@@ -18,14 +18,15 @@ x-zendesk:
   locale: en-us
   section: Deep linking using OneLink
   section_id: 6551203111057
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360014821438-OneLink-troubleshooting-and-FAQ
+  url: https://support.appsflyer.com/hc/en-us/articles/360014821438-OneLink-troubleshooting-and-FAQ
 ---
 > **At a glance:** Quickly find solutions for testing and debugging OneLink custom link redirection/behavior issues.
 
 <div id="onelink-troubleshooting-guide" />
 
 ## OneLink troubleshooting guide
+
+<Embed title="OneLink troubleshooting guide" typeOfEmbed="iframe" url="https://form.typeform.com/to/bgBOGSiK" providerUrl="https://form.typeform.com" height="500px" width="100%" />
 
 <div id="onelink-frequently-asked-questions" />
 
