@@ -45,10 +45,7 @@ x-zendesk:
 
 1. 通过单击 **合作** > **数据洁净室**，在AppsFlyer侧边菜单中。 
 
-   <Image align="center" alt="from Collaborate.png" src="https://support.appsflyer.com/hc/article_attachments/32328511584529" width="37.55%" />
 2. 转到 **合作** 选项卡> **+ 新的合作**.
-
-   <Image align="center" alt="在协作选项卡中，单击新建协作arrow.png" src="https://support.appsflyer.com/hc/article_attachments/32348047403665" width="1240px" />
 
    将显示新的协作屏幕。
 
@@ -84,7 +81,6 @@ x-zendesk:
    <Image align="center" alt="添加协作者 点击Add.png" src="https://files.readme.io/958f88782e8cd36bbfa1962b51de72824200952be183a968d311fa6ef164553e-34014450760465.png" width="2088px" />
 2. 输入协作者的电子邮件。
 
-   <Image align="center" alt="add a collaborator.png" src="https://support.appsflyer.com/hc/article_attachments/32324746219537" width="83.55%" />
 3. 设置您的 **数据权限策略**.<Anchor target="_blank" href="/marketers/zh/docs/data-collaboration-platform-dcp-create-and-manage-sources#共享权限">详情请见此处说明。</Anchor>  
    该策略将适用于与协作关联的所有源，除非根据单个源进行修改。权限包括：
    * **对协作者可见** - 允许协作者查看您与协作关联的源。禁用后，您的源将仅对您可见。
@@ -92,8 +88,6 @@ x-zendesk:
    * **建立受众群体** - 允许协作者在构建其 <Anchor target="_blank" href="/marketers/zh/docs/data-collaboration-platform-dcp-add-connections">观众</Anchor>.您可以指定是可以使用所有关联数据还是只能使用相交数据（相交数据是指双方的共同用户。
    * **合作伙伴联系** - 允许协作者将受众发送到 <Anchor target="_blank" href="/marketers/zh/docs/data-collaboration-platform-dcp-add-connections">合作伙伴目的地</Anchor>.
    * **文件导出** - 允许协作者将受众文件导出到他们的云存储桶。
-
-     <Image align="center" alt="数据permissions.png" src="https://support.appsflyer.com/hc/article_attachments/34012032112913" width="93.74%" />
 
      设置权限后，单击 **救**.
 4. 点击 **救** 再。创建协作后，协作者将在其收件箱中收到协作邀请。当他们通过电子邮件登录 AppsFlyer 时，他们将能够开始与您合作。
@@ -122,8 +116,6 @@ x-zendesk:
 
    点击 **编辑权限** 在源旁边。  
 
-   <Image align="center" alt="edit permissions.png" src="https://support.appsflyer.com/hc/article_attachments/33579354753425" width="81.53%" />
-
    根据您的偏好设置权限（<Anchor target="_blank" href="/marketers/zh/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">了解权限</Anchor>），然后单击 **救**.  
 
    <Image align="center" alt="权限source1.png" src="https://files.readme.io/e4b025bf9cd944024e578ac4bcfd60c46d847b3e403b1da737e3451eb708e5a9-34019077412369.png" width="90.08%" />
@@ -150,7 +142,6 @@ x-zendesk:
 
 1. 在数据协作平台（数据洁净室）中，转到 **合作** 选项卡>特定协作。   
 
-   <Image align="center" alt="从合作到特定collaboration.png" src="https://support.appsflyer.com/hc/article_attachments/34019991093649" width="82.25%" />
 2. 在协作仪表板中，单击 **相关来源** 部分或右上角的作菜单> **相关来源**.  
 
    <Image align="center" alt="actions menu open.png" src="https://files.readme.io/6f77b81a05cdb6ac3f3084d0521ba084b8dae57f9ae7b8cdc823ef1cfa138636-34019992385553.png" width="1377px" />
@@ -185,7 +176,6 @@ x-zendesk:
 
 1. 在数据协作平台（数据洁净室）中，转到 **合作** 选项卡>特定协作。  
 
-   <Image align="center" alt="从合作到特定collaboration.png" src="https://support.appsflyer.com/hc/article_attachments/34019991093649" width="82.25%" />
 2. 在协作仪表板中，单击右上角的作（3 个点）菜单，然后选择特定作。   
 
    <Image align="center" alt="actions menu open.png" src="https://files.readme.io/6f77b81a05cdb6ac3f3084d0521ba084b8dae57f9ae7b8cdc823ef1cfa138636-34019992385553.png" width="1377px" />
@@ -220,7 +210,6 @@ x-zendesk:
 
 1. 在数据协作平台（数据洁净室）中，转到 **合作** 选项卡>特定协作。  
 
-   <Image align="center" alt="从合作到特定collaboration.png" src="https://support.appsflyer.com/hc/article_attachments/34019991093649" width="574px" />
 2. 点击 **管理访问权限** （在右上角）。   
 
    <Image align="center" alt="管理access.png" src="https://files.readme.io/e9cfaf5da2b147f68255d6d442078a3770db4c9873109d1188b9a2b5c0f4e65f-36132545995281.png" width="475px" />
