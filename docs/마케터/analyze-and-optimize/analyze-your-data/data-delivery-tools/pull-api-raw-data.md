@@ -24,7 +24,7 @@ x-zendesk:
 
 > **개요:** 이 API를 사용하여 CSV 파일 형식으로 원시 데이터 보고서를 받을 수 있습니다.
 
-[altPullAPIRaw\_us-en.pngalt](https://support.appsflyer.com/hc/article_attachments/30996075641233)
+![PullAPIRaw\_us-en.png](https://files.readme.io/d2dc13f6bbe81ffaed69a2677ea39d94cace3b697b5f47572cd6d08093e9ce38-30996075641233.png)
 
 <div id="pull-api-raw-data" />
 
