@@ -77,7 +77,7 @@ x-zendesk:
 
 ユーザー属性は、オーディエンスルールセット内のフィルターとして機能します。この例では、マーケティング担当者が設定した基準（好きなスポーツとゲームスコア）を使用します。
 
-[altUserAttributedExample.jpgalt](https://support.appsflyer.com/hc/article_attachments/30205926953745)
+![UserAttributedExample.jpg](https://files.readme.io/4ca398cc713653f6fc5e38bdd7d5a549a98b20d611aeef699a3f7c31f72f9b99-30205926953745.jpg)
 
 </Accordion>
 
@@ -137,7 +137,7 @@ x-zendesk:
 
 ユーザー属性を管理するには、**オーディエンス** > **ユーザー属性**タブに移動します。
 
-[altAudiencesUserAttributes\_us-en.pngalt](https://support.appsflyer.com/hc/article_attachments/30205882472721)
+![AudiencesUserAttributes\_us-en.png](https://files.readme.io/3a999b4ed99f665a761ddeaed5921260a7973ec82d913f99a1191b0b8241aaf6-30205882472721.png)
 
 | 機能 | 説明 |
 | --- | --- |
@@ -183,7 +183,7 @@ x-zendesk:
 
 ユーザー属性データは、CSVファイルを通じて追加または削除されます。次の図と例のCSVファイルは、この記事で説明されているシナリオと一致しています。
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012423857">ユーザー属性の例.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view">ユーザー属性の例.csv</Anchor>
 
 <Image align="center" alt="属性のファイル.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 
