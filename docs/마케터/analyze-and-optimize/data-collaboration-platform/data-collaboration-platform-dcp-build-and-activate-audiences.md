@@ -71,7 +71,6 @@ x-zendesk:
 
 1. 앱스플라이어의 사이드 메뉴에서 **협업** > **데이터 클린룸**을 선택합니다.
 
-   <Image align="center" alt="from Collaborate.png" src="https://support.appsflyer.com/hc/article_attachments/32455804422545" width="266px" />
 2. **협업** 탭에서 해당 협업을 클릭합니다.
 
    <Image align="center" alt="연관된 collaboration.png 을 클릭합니다." src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
@@ -103,7 +102,7 @@ x-zendesk:
 
      **참고:** 소스 권한에 "**오디언스 구축**" > "**모든 데이터 사용 가능** - **유니버설 데이터셋**"이 활성화된 경우에만 이 세 가지 옵션을 사용할 수 있습니다. <Anchor target="_blank" href="/marketers/ko/docs/data-collaboration-platform-dcp-create-and-manage-sources#공유-권한">소스 권한에 대해 더 알아보기</Anchor>  
 
-     <Image alt="arrow.png 으로 활성화된 모든 데이터 허가를 사용할 수" src="https://support.appsflyer.com/hc/article_attachments/34588579107345" width="87.42%" /> 있습니다.
+      있습니다.
 4. **다음**을 클릭합니다.
 
 <div id="step-2-define-the-audience" />
@@ -156,7 +155,6 @@ x-zendesk:
 
 1. 앱스플라이어의 사이드 메뉴에서 **협업** > **데이터 클린룸**을 선택합니다.
 
-   <Image align="center" alt="from Collaborate.png" src="https://support.appsflyer.com/hc/article_attachments/32455804422545" width="266px" />
 2. **협업** 탭에서 해당 협업을 클릭합니다.
 
    <Image align="center" alt="연관된 collaboration.png 을 클릭합니다." src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
@@ -257,8 +255,6 @@ Meta ads 및 <Anchor target="_blank" href="https://support.google.com/google-ads
    6. **저장**을 클릭하세요.
 4. **저장 및 전송** 을 클릭합니다.
 
-<Image align="center" alt="미디어 파트너 connection.png 을 선택합니다." src="https://support.appsflyer.com/hc/article_attachments/35682279443857" width="610px" />
-
 #### 오디언스를 클라우드 서비스로 내보내기
 
 잠재 고객을 클라우드 서비스로 보냅니다. 오디언스는 <Anchor target="_blank" href="/marketers/ko/docs/data-locker-for-marketers">앱스플라이어 데이터 락커</Anchor> 연결을 사용하여 선택한 클라우드 서비스로 내보냅니다. 사용자 ID의 CSV가 선택한 버킷에 기록됩니다.
@@ -282,8 +278,6 @@ Meta ads 및 <Anchor target="_blank" href="https://support.google.com/google-ads
 ## 오디언스 관리
 
 관련 공동 작업 대시보드의 **오디언스** 섹션에서 연관된 오디언스를 보고 관리할 수 있습니다.
-
-<Image align="center" alt="Audiences section.png" src="https://support.appsflyer.com/hc/article_attachments/32456187667345" width="2836px" />
 
 **이 페이지에서 할 수 있는 작업:**
 
@@ -328,8 +322,6 @@ Meta ads 및 <Anchor target="_blank" href="https://support.google.com/google-ads
 ### 잠재 고객 상태
 
 공동 작업과 연결된 오디언스의 상태를 볼 수 있습니다.
-
-<Image align="center" alt="잠재 고객 상태 - doctored with arrow.png" src="https://support.appsflyer.com/hc/article_attachments/36573611849361" />
 
 오디언스는 다양한 상태를 가질 수 있습니다.
 
