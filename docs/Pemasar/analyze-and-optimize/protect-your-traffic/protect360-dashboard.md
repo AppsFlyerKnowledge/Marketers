@@ -29,8 +29,6 @@ x-zendesk:
 
 > **Sekilas**: Dashboard Protect360 memberikan wawasan tentang lalu lintas penipuan dan penginstalan yang diblokir karena penerapan aturan validasi.
 
-<Image align="center" alt="p360_dashboard_main.png" src="https://support.appsflyer.com/hc/article_attachments/5218491552273" />
-
 <div id="about-protect360-dashboard" />
 
 ## Tentang dashboard Protect360
@@ -106,8 +104,6 @@ Metrik headline memungkinkan Anda untuk melihat:
 Untuk setiap KPI terdapat nilai persentasenya. Nilai ini menunjukkan bagaimana KPI yang disajikan terkait dengan rentang tanggal paralel sebelumnya. Misalnya, minggu ini dibandingkan dengan minggu lalu, atau hari apa pun yang dipilih dalam rentang tanggal dibandingkan dengan jumlah hari yang sama sebelumnya: jika ini menunjukkan peningkatan estimasi penghematan sebesar X%, berarti rentang tanggal paralel sebelumnya memiliki X% lebih sedikit penginstalan, atribusi ulang, dan interaksi ulangpalsu.
 
 **Estimasi penghematan**
-
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/4403139246993" />
 
 Estimasi metrik penghematan:
 
