@@ -569,8 +569,6 @@ Vous pouvez intégrer les données de vos agences partenaires dans le tableau de
 
 3. Après avoir sélectionné le partenaire et les apps dans la fenêtre d'intégration des partenaires, cochez la case **Agence**.
 
-<Image align="center" alt="Select_Agengy_with_arrow.jpg" src="https://support.appsflyer.com/hc/article_attachments/18565355455761" />
-
 4. Sélectionnez ensuite l'agence concernée dans le menu déroulant **Sélectionner une agence**.
 
 5. Cliquez sur **Enregistrer**.
