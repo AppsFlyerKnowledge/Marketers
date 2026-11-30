@@ -73,6 +73,6 @@ x-zendesk:
 
 **Comment LAT se traduit par ATT dans iOS 14**
 
-[altLATtoiOS14.5.pngalt](https://support.appsflyer.com/hc/article_attachments/360017977837)
+![LATtoiOS14.5.png](https://files.readme.io/334355417c5ab894f05f64f7108b1e936e92a5a725841d24dabdf7fb7142fb17-360017977837.png)
 
 <div data-zendesk-anchors="att-values=valeurs-att h_01HGX9468F5YF0KSHB3S49CW2Y=valeurs-att att-values-defined-by-apple=valeurs-att-d%C3%A9finies-par-apple h_01HGX9468F0TFTMKP1W2J6GEBV=valeurs-att-d%C3%A9finies-par-apple additional-att-values-defined-by-appsflyer=valeurs-att-suppl%C3%A9mentaires-d%C3%A9finies-par-appsflyer h_01HGX96RG9NX9QM2WTX8789DDR=valeurs-att-suppl%C3%A9mentaires-d%C3%A9finies-par-appsflyer is-lat-in-ios%E2%80%94considerations-and-how-lat-translates-to-att-in-ios-14=lat-dans-ios--consid%C3%A9rations-et-comment-lat-se-traduit-en-att-dans-ios-14 h_01HGX9468F0VTYNXBJRSTNBCMB=lat-dans-ios--consid%C3%A9rations-et-comment-lat-se-traduit-en-att-dans-ios-14" />
