@@ -80,10 +80,8 @@ Pour commencer l'attribution de campagnes Meta Ads avec AppsFlyer, procédez com
    1. Accédez à vos applications sur [Meta pour les développeurs](https://developers.facebook.com/apps).
    2. Sélectionnez l'app.  
 
-      <Image align="center" alt="find-fb-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899320112017" />
    3. Pour copier l'identifiant de votre application, cliquez dessus en haut de écran.  
 
-      <Image align="center" alt="meta-ads-copy-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899342893585" />
    4. Dans AppsFlyer, dans le menu latéral, sélectionnez Collaboration **> Marketplace partenaire**
    5. Recherchez Meta Ads et sélectionnez-le.
    6. Cliquez sur **Configurer l'intégration. Tu es dirigé vers la page de configuration de l'intégration.**
@@ -204,8 +202,6 @@ Un ciblage large est nécessaire pour obtenir une visibilité Données d'install
 * Ciblage détaillé : Segments d'intérêt, comportements, et les données démographiques avancées sont définies comme étant détendues.
 * Audiences personnalisées : Réglez sur Relaxed.
 * Pour un ciblage « détendu », le « ciblage détaillé Advantage » la case pour les campagnes publicitaires doit être sélectionnée :  
-
-  <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/22950622532497" width="569px" />
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -349,7 +345,6 @@ Attribution de retargeting AppsFlyer pour les méta-annonces les annonceurs attr
 4. Activez **l'attribution de réengagement post-vue**.
 5. Définissez le curseur de la **fenêtre rétrospective post-vue de réengagement** sur la valeur souhaitée (24 heures maximum). Il s’agit de la période qui commence au moment de de l'impression publicitaire, et durant laquelle l’application doit être lancée pour que l’impression soit enregistrée comme réengagement.
 
-   <Image align="center" alt="re-engagement_view-through_toggle.png" src="https://support.appsflyer.com/hc/article_attachments/13880480985489" />
 6. Définissez la **fenêtre de réengagement**.  
     Il s'agit de la période au cours de laquelle les événements intégrés à l'application de l'utilisateur sont attribués à la source média de retargeting, comme source principale.  
     Vous pouvez définir la valeur en jours (1-90), en heures (jusqu'à à 23), voire à vie. La valeur par défaut est 30 jours.  
