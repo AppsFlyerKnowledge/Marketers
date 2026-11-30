@@ -343,8 +343,6 @@ Menguji in-app event memungkinkan Anda untuk memastikan bahwa pendapatan terkait
 
    Anda akan melihat event, pendapatan event (jika pendapatan terkait dengan event tersebut), dan sumber media yang terkait dengan event tersebut. Tunggu hingga 60-70 menit sampai event muncul di dashboard.
 
-   <Image align="center" alt="Testing_InAppEvents_Attribution" src="https://support.appsflyer.com/hc/article_attachments/4406219144593" />
-
 **Tips!** Pertimbangkan untuk mengunduh <Anchor target="_blank" href="/marketers/id/docs/raw-data-reporting-overview">laporan data lengkap in-app event</Anchor> untuk memastikan bahwa event tersebut diatribusikan dengan benar. Pengunduhan laporan ini membutuhkan waktu beberapa menit.
 
 **Untuk mengunduh laporan ini:**
