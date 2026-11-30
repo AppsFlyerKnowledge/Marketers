@@ -56,8 +56,6 @@ Select the Media Source for which you want to view the data.
 
 Use the **Geo** dropdown to select a specific geo region and view app activities for that region.
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/203515273/DB4.png" />
-
 ## Group by options
 
 The grouping options allow you to further categorize the results of your filters. Under the **Group By** filter, click the dropdown to view your grouping options:
