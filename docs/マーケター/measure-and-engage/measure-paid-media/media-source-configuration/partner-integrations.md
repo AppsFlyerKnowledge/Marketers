@@ -61,8 +61,6 @@ x-zendesk:
 * パートナーリストを[フィルター](/docs/partner-integrations#パートナーリストのフィルター)する
 * 特定のパートナーを[検索](/docs/partner-integrations#パートナーについて学ぶ)する
 
-<Image align="center" alt="partner marketplace updated.png" src="https://support.appsflyer.com/hc/article_attachments/30603947718801" />
-
 ### パートナーマーケットプレイスを探索する
 
 目的に最も合ったパートナーを簡単に見つけられるよう、カテゴリに応じてセクション分けされています。例：
@@ -77,8 +75,6 @@ x-zendesk:
 <div id="partner-cards" />
 
 #### パートナーカード
-
-<Image align="center" alt="google_meta.png" src="https://support.appsflyer.com/hc/article_attachments/30603947722129" />
 
 パートナーサービスに関する基本情報については、パートナーカードを参照してください。
 
@@ -121,12 +117,10 @@ DCRパートナーは、ファーストパーティおよびサードパーテ�
 
 ### パートナーを探す
 
-<Image align="center" alt="パートナー検索3.png" src="https://support.appsflyer.com/hc/article_attachments/30603976116369" />
-
 特定のパートナーを検索するには、パートナーマーケットプレイスの検索バーを使用してください。パートナーマーケットプレイスで検索バーを使用する場合：
 
 * パートナーを名前またはPIDで検索できます。
-* 既存のパートナーには、連携管理 <Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/30603947731089" width="19px" /> アイコンが表示されます。現在選択されているアプリの設定ページに移動します。
+* 既存のパートナーには、連携管理  アイコンが表示されます。現在選択されているアプリの設定ページに移動します。
 * パートナーロゴの左にある緑やオレンジの点は、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#integration-activity-indication">連携のアクティビティレベル</Anchor>を示します。
 * パートナーを検索して訪問すると、次回の検索時に最近の5つのパートナーが表示されます。
 * [アクティブなパートナー連携内](/docs/partner-integrations#連携済みパートナー)を検索することもできます。
@@ -186,8 +180,6 @@ AppsFlyerは、お客様に代わって紹介メールを送信することで�
 > * 一部のパートナーは、ランディングページ経由で連絡を取りたい場合があります。この場合、**紹介してください**の代わりに**パートナーに連絡してください**というボタンが表示されます。
 
 #### パートナーのパフォーマンス
-
-<Image align="center" alt="Partner performance page.png" src="https://support.appsflyer.com/hc/article_attachments/30603976126097" />
 
 マーケターの判断をサポートするために、このセクションではパートナーのパフォーマンスメトリックを示し、品質レベルを明示しています。
 
@@ -251,7 +243,6 @@ AppsFlyerは、お客様に代わって紹介メールを送信することで�
 
 1. AppsFlyer管理画面 左メニュー **連携** > **パートナーマーケットプレイス** を選択します。
 2. パートナーマーケットプレイスページの右上隅にある3つのドットをクリックして、**新規パートナーの招待**を選択します。   
-   <Image align="center" alt="invite_new_partner.png" src="https://support.appsflyer.com/hc/article_attachments/30603976129297" />
 3. パートナーの名前と関連するメールアドレスを入力します。  
    パートナーには、登録リンクが記載されたメールが送信され、サインアッププロセスが始まります。
 
@@ -261,7 +252,7 @@ AppsFlyerは、お客様に代わって紹介メールを送信することで�
 
 * AppsFlyer管理画面 左メニュー **連携** > **連携済みパートナー**を選択します。
 * マーケットプレイスの**連携済みパートナー**セクションまたは画面（下記参照）から、[パートナーカード](/docs/partner-integrations#パートナーカード)を選択します。
-* パートナーマーケットプレイスの検索バーでパートナーを検索するとき、連携パートナーの横に表示される <Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/30603947731089" width="19px" /> アイコンをクリックします。
+* パートナーマーケットプレイスの検索バーでパートナーを検索するとき、連携パートナーの横に表示される  アイコンをクリックします。
 
 ### 連携済みパートナー
 
@@ -275,17 +266,15 @@ AppsFlyerは、お客様に代わって紹介メールを送信することで�
 > 📘 **注記**
 >
 > * パートナーカードをクリックすると、パートナーの構成ページに移動します。
-> * 品質基準を満たすパートナーの場合、パートナーカードにマウスをホバーすると、**パートナーパフォーマンス**アイコン **![](https://support.appsflyer.com/hc/article_attachments/30603947739793) が表示されます。これをクリックすると、直近の[パートナーのパフォーマンス](/docs/partner-integrations#パートナーのパフォーマンス)が表示されます。**
+> * 品質基準を満たすパートナーの場合、パートナーカードにマウスをホバーすると、**パートナーパフォーマンス**アイコン ** が表示されます。これをクリックすると、直近の[パートナーのパフォーマンス](/docs/partner-integrations#パートナーのパフォーマンス)が表示されます。**
 
 #### 連携済みパートナー — セクション
 
-[![marketplace_active_integrations_section.JPG](https://support.appsflyer.com/hc/article_attachments/30603947742225)](https://support.appsflyer.com/hc/article_attachments/30603947742225)パートナーマーケットプレイスページの上部にある**連携済みパートナー**セクションでは、現在選択されているアプリ（パートナーマーケットプレイスに入る前に最後に選択されたアプリ）の最近の<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#active-partners">アクティブなパートナー</Anchor>が表示されます。
+パートナーマーケットプレイスページの上部にある**連携済みパートナー**セクションでは、現在選択されているアプリ（パートナーマーケットプレイスに入る前に最後に選択されたアプリ）の最近の<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#active-partners">アクティブなパートナー</Anchor>が表示されます。
 
 **すべて表示**をクリックすると、**連携済みパートナー**画面が開き、アプリで連携されているアクティブなパートナーがすべて表示されます。
 
 #### 連携済みパートナー — ページ
-
-<Image align="center" alt="active integratins page.png" src="https://support.appsflyer.com/hc/article_attachments/30603976137617" />
 
 **連携済みパートナー**画面には、すべての<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">アクティブな</Anchor>連携パートナーが表示されます。このページから、連携の管理、アクティブなパートナー内の検索、および現在選択されているアプリに接続されていないパートナーの新しい連携を作成することができます。**連携済みパートナー**画面は2つのセクションに分かれています：
 
@@ -309,7 +298,7 @@ AppsFlyerは、お客様に代わって紹介メールを送信することで�
 | <span id="change-apps"></span>アプリを変更する | アクティブなパートナー連携のリストは、現在選択されているアプリに依存します。別のアプリの<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#active-partners">アクティブなパートナー</Anchor>を見るには：<ol><li>アプリアイコンをクリックすると、すべてのアプリのリストが開きます。</li><li>別のアプリを選択してください。</li></ol> |
 | <span id="filter-by-supported-features"></span>**サポートされている機能**でパートナーをフィルターする | サポートされている機能を選んで、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#active-partners">アクティブな連携</Anchor>をフィルターします。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution">**広告収益：**</Anchor>公開した広告からの広告収益データを受け取る</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">**オーディエンス：**</Anchor> AppsFlyerオーディエンスでセグメント化されたユーザーグループをパートナーに送信する</li><li><Anchor target="_blank" href="/marketers/ja/docs/set-up-cross-platform-links-for-multi-device-campaigns">**クロスプラットフォーム：**</Anchor>あるプラットフォームからのインストールを別のプラットフォームでの広告表示にアトリビューション</li><li><Anchor target="_blank" href="/partners/ja/docs/cost-reporting-on-the-attribution-link-for-ad-networks">**コスト：**</Anchor>APIまたはアトリビューションリンク経由でパートナーキャンペーンのコストデータを受信する</li><li><Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">**リターゲティング：**</Anchor>ユーザーのリエンゲージメントのアトリビューション</li><li><Anchor target="_blank" href="/marketers/ja/docs/measure-view-through-engagements">**ビュースルー：**</Anchor>ユーザー獲得やリターゲティングのアトリビューション</li></ul>iOSアプリの場合、**Appleのプライバシー**機能が表示されます。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">**高度なプライバシー：**</Anchor> AppsFlyerによる集約型高度プライバシー(AAP)によるアトリビューション</li><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">**SKAN：**</Anchor>SKANソリューションによるアトリビューション</li></ul> |
 | <span id="review-and-deactivate"></span>未使用の連携を確認して無効化する | 現在選択されているアプリに、過去30日以上コンバージョンがない<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#active-partners">アクティブ</Anchor>なパートナー連携がある場合、警告メッセージが表示されます。データプライバシーの問題を防ぐために、これらの連携を<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#未使用の連携を無効にする">無効化する</Anchor>ことをお勧めします。 |
-| <span id="view-your-privacy-preserving-overview"></span>**プライバシー保護の概要**を確認 <Image alt="beta (small).png" src="https://support.appsflyer.com/hc/article_attachments/30603947747345" width="65px" /> | ベータアカウントで利用可能なプライバシー保護の概要を使用して、AppsFlyerプラットフォームの使用中にプライバシーとデータ共有の意識を高めます。 |
+| <span id="view-your-privacy-preserving-overview"></span>**プライバシー保護の概要**を確認  | ベータアカウントで利用可能なプライバシー保護の概要を使用して、AppsFlyerプラットフォームの使用中にプライバシーとデータ共有の意識を高めます。 |
 | <span id="see-partner-performance"></span>**パートナーパフォーマンス**ページをご覧ください | パートナーカードのパートナーパフォーマンスアイコンをクリックすると、[パフォーマンスのさまざまな側面](/docs/partner-integrations#パートナーのパフォーマンス)が表示されます。 |
 | <span id="manage-the-integration"></span>連携を管理する | パートナーカードをクリックすると、パートナー連携設定ページを表示し管理できます。 |
 
