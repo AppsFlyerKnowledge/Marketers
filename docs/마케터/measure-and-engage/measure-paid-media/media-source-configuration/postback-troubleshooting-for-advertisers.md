@@ -105,7 +105,7 @@ x-zendesk:
 
 이벤트에 대한 조건이 정의된 경우 해당 조건에 따라 포스트백이 전송됩니다. 포스트백 전송을 제한하는 조건이 있는지 확인하십시오.
 
-[altin\_app\_event\_condition\_\_1\_.pngalt](https://support.appsflyer.com/hc/article_attachments/51858070994833)
+![in\_app\_event\_condition\_\_1\_.png](https://files.readme.io/bf936764489a183c644bb5b699a7608183cfd22400d86004b2f3e7c37ba4740e-51858070994833.png)
 
 </Accordion>
 
