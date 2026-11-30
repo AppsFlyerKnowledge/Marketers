@@ -47,9 +47,9 @@ AppsFlyer使用全球领先的IP定位数据服务商<Anchor target="_blank" hre
 * 地理位置信息可能包括以下字段：
   * 国家/地区：使用ISO 3166（alpha-2）编码。如果无法提供具体国家信息，则显示为EU（欧洲）或AS（亚洲）。
   * 城市：可对应城市内的街区或区域，而非城市的行政边界。
-  * DMA（指定市场区域）： 由<Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>公司定义的电视市场区域，在导出CSV文件中显示为<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012539677">Metro codes</Anchor>。
+  * DMA（指定市场区域）： 由<Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>公司定义的电视市场区域，在导出CSV文件中显示为<Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view">Metro codes</Anchor>。
   * 地区：地理区域或大洲。
-  * 州或省：请参见<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012615238">CSV文件中的本地化州/省名称表</Anchor>。我们使用该表中的地区字段，最多为3位字母或数字。
+  * 州或省：请参见<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit">CSV文件中的本地化州/省名称表</Anchor>。我们使用该表中的地区字段，最多为3位字母或数字。
   * 邮政编码
 * AppsFlyer定期更新IP地址与地理位置对应表，通常每周一次。
 
