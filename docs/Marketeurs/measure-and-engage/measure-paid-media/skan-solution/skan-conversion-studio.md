@@ -283,7 +283,7 @@ Créez une valeur de conversion personnalisée pour le mappage d'événements et
 
 <Accordion title="Composant de prévisions">
 
-<table><tbody><tr><td colspan="2"><p><img alt="Predict-SKAN_Conversion_Studio__1_.png" src="https://support.appsflyer.com/hc/article_attachments/7742007538065"/></p></td></tr><tr><td><p>Obligatoire</p></td><td><p>Non</p></td></tr><tr><td><p>Pluri-utilisation autorisée</p></td><td><p>Non</p></td></tr><tr><td><p>Options des paramètres</p></td><td><ul><li><span>Lecture seule</span></li><li><span>La fenêtre d'activité est définie sur 24 heures</span></li><li><span>D'autres paramètres se basent sur les paramètres de Prévisions.</span></li></ul></td></tr><tr><td><p>Disponibilité</p></td><td><ul><li>Disponible pour les abonnés à Predict</li><li>Pour bénéficier de l’accès à Predict, contactez votre CSM</li></ul></td></tr></tbody></table>
+<table><tbody><tr><td colspan="2"><p></p></td></tr><tr><td><p>Obligatoire</p></td><td><p>Non</p></td></tr><tr><td><p>Pluri-utilisation autorisée</p></td><td><p>Non</p></td></tr><tr><td><p>Options des paramètres</p></td><td><ul><li><span>Lecture seule</span></li><li><span>La fenêtre d'activité est définie sur 24 heures</span></li><li><span>D'autres paramètres se basent sur les paramètres de Prévisions.</span></li></ul></td></tr><tr><td><p>Disponibilité</p></td><td><ul><li>Disponible pour les abonnés à Predict</li><li>Pour bénéficier de l’accès à Predict, contactez votre CSM</li></ul></td></tr></tbody></table>
 
 </Accordion>
 
