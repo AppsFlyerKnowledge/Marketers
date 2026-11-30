@@ -52,19 +52,15 @@ x-zendesk:
    <Image align="center" alt="twitter-mmp-selection.png" src="https://files.readme.io/ebe8e97971c01e0d87c694d2ca1fcc996abf608309d96badcbcda2713ab80d3e-6148393350033.png" />
 6. Sebuah notifikasi ditampilkan untuk menginformasikan bahwa Anda akan meninggalkan X Ads untuk mengunjungi situs web AppsFlyer. Klik **Buka AppsFlyer** dan masuk ke Dashboard Anda.  
 
-   <Image align="center" alt="twitter-go-to-appsflyer.png" src="https://support.appsflyer.com/hc/article_attachments/4411046208401" width="576px" />
 7. Di AppsFlyer, di bawah **Konfigurasi**, buka **Pasar Mitra**.
 8. Cari **X Ads** dan pilih itu.
 9. Dalam tab **Integrasi** , terima Syarat dan Ketentuan X Ads untuk Pencatatan Konversi Aplikasi Seluler (MACT), lalu klik **Simpan integrasi**.
 10. Nyalakan **Aktifkan mitra**, dan klik **Masuk dengan X Ads**.
 11. Otorisasi AppsFlyer untuk menggunakan akun X Ads Anda dengan mengeklik **Otorisasi aplikasi**.   
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/4411037924497/Twitter_Ads_6.png" width="476px" />
 12. Nyalakan kembali **Aktifkan Mitra** untuk menampilkan pengaturan tab **Integrasi** dan mengaktifkan atribusi.  
     **Catatan:** Sakelar harus tetap nyala (diaktifkan) selama Anda bekerja dengan mitra. Pelajari lebih lanjut tentang <Anchor target="_blank" href="/marketers/id/docs/partner-activation-deactivation">aktivasi mitra.</Anchor>
 13. Pilih akun X Ads Anda untuk mengaktifkannya, lalu klik **Simpan & Tutup**.  
-
-    <Image align="center" alt="twitter_account_name.png" src="https://support.appsflyer.com/hc/article_attachments/4411046818193" />
 
 </Accordion>
 
