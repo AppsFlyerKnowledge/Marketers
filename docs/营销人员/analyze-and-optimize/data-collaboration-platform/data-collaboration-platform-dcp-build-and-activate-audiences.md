@@ -71,7 +71,6 @@ x-zendesk:
 
 1. 在AppsFlyer中，从侧边菜单选择**协作** > **数据清理室**。
 
-   <Image align="center" alt="from Collaborate.png" src="https://support.appsflyer.com/hc/article_attachments/32455804422545" width="266px" />
 2. 在**协作**选项卡中，点击相关的协作。
 
    <Image align="center" alt="点击相关协作.png" src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
@@ -103,7 +102,6 @@ x-zendesk:
 
      **请注意：** 只有在来源权限已启用 "**构建观众**" > "**可以使用所有数据** - **通用数据集**" 时，所有三个选项才会可用。<Anchor target="_blank" href="/marketers/zh/docs/data-collaboration-platform-dcp-create-and-manage-sources#共享权限">了解更多关于来源权限的信息</Anchor>  
 
-     <Image align="center" alt="可以使用所有数据权限已启用 w arrow.png" src="https://support.appsflyer.com/hc/article_attachments/34588579107345" width="87.42%" />
 4. 点击**Next**。
 
 <div id="step-2-define-the-audience" />
@@ -156,7 +154,6 @@ x-zendesk:
 
 1. 在AppsFlyer中，从侧边菜单选择**协作** > **数据清理室**。
 
-   <Image align="center" alt="from Collaborate.png" src="https://support.appsflyer.com/hc/article_attachments/32455804422545" width="266px" />
 2. 在**协作**选项卡中，点击相关的协作。
 
    <Image align="center" alt="点击相关协作.png" src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
@@ -257,8 +254,6 @@ x-zendesk:
    6. 点击**保存**。
 4. 点击 **保存并发送**.
 
-<Image align="center" alt="选择媒体合作伙伴连接.png" src="https://support.appsflyer.com/hc/article_attachments/35682279443857" width="610px" />
-
 #### 将受众导出到云服务
 
 将受众发送到您的云服务。受众通过您的 <Anchor target="_blank" href="/marketers/zh/docs/data-locker-for-marketers">AppsFlyer 数据存储</Anchor> 连接导出到所选的云服务。用户 ID 的 CSV 文件写入您选择的存储桶。
@@ -282,8 +277,6 @@ x-zendesk:
 ## 管理人群包
 
 您可以从相关协作仪表板的 **受众** 部分查看和管理相关受众。
-
-<Image align="center" alt="Audiences section.png" src="https://support.appsflyer.com/hc/article_attachments/32456187667345" width="2836px" />
 
 **您可以从此页面执行的操作：**
 
@@ -328,8 +321,6 @@ x-zendesk:
 ### 观众状态
 
 您可以查看与协作相关的观众状态。
-
-<Image align="center" alt="观众状态 - doctored w arrow.png" src="https://support.appsflyer.com/hc/article_attachments/36573611849361" />
 
 观众可以有多种状态：
 
