@@ -73,6 +73,6 @@ x-zendesk:
 
 **iOS14에서 LAT를 ATT로 변환하는 방법**
 
-[altLATtoiOS14.5.pngalt](https://support.appsflyer.com/hc/article_attachments/51858110622353)
+![LATtoiOS14.5.png](https://files.readme.io/5740e3adf3047a4c76c2d7628cc9fad846cb9561b39dd6a241acc2aade8cda8c-51858110622353.png)
 
 <div data-zendesk-anchors="att-values=att-%EA%B0%92 h_01HGX9468F5YF0KSHB3S49CW2Y=att-%EA%B0%92 att-values-defined-by-apple=apple%EC%97%90%EC%84%9C-%EC%A0%95%EC%9D%98%ED%95%9C-att-%EA%B0%92 h_01HGX9468F0TFTMKP1W2J6GEBV=apple%EC%97%90%EC%84%9C-%EC%A0%95%EC%9D%98%ED%95%9C-att-%EA%B0%92 additional-att-values-defined-by-appsflyer=%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%A0%95%EC%9D%98%ED%95%9C-%EC%B6%94%EA%B0%80-att-%EA%B0%92 h_01HGX96RG9NX9QM2WTX8789DDR=%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%A0%95%EC%9D%98%ED%95%9C-%EC%B6%94%EA%B0%80-att-%EA%B0%92 is-lat-in-ios%E2%80%94considerations-and-how-lat-translates-to-att-in-ios-14=ios%EC%97%90%EC%84%9C-lat%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-ios-14%EC%97%90%EC%84%9C-lat%EB%A5%BC-%EC%95%B1-%EC%B6%94%EC%A0%81-%ED%88%AC%EB%AA%85%EC%84%B1%EC%9C%BC%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95 h_01HGX9468F0VTYNXBJRSTNBCMB=ios%EC%97%90%EC%84%9C-lat%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD-%EB%B0%8F-ios-14%EC%97%90%EC%84%9C-lat%EB%A5%BC-%EC%95%B1-%EC%B6%94%EC%A0%81-%ED%88%AC%EB%AA%85%EC%84%B1%EC%9C%BC%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95" />
