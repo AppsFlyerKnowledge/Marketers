@@ -63,8 +63,6 @@ Partner Marketplace为您呈现已与AppsFlyer对接的渠道，其中囊括了�
 * 使用[筛选条件](/docs/partner-integrations#筛选渠道列表)对渠道列表进行筛选
 * [搜索](/docs/partner-integrations#深入了解具体渠道)具体渠道
 
-<Image align="center" alt="partner marketplace updated.png" src="https://support.appsflyer.com/hc/article_attachments/30603947718801" />
-
 ### 探索Partner Marketplace平台
 
 为了便于您找到最贴合您需求的渠道，该页面会根据您所在的垂类将渠道分别呈现在不同板块中。使用场景示例:
@@ -79,8 +77,6 @@ Partner Marketplace为您呈现已与AppsFlyer对接的渠道，其中囊括了�
 <div id="partner-cards" />
 
 #### 渠道简介卡片
-
-<Image align="center" alt="google_meta.png" src="https://support.appsflyer.com/hc/article_attachments/30603947722129" />
 
 您可以在渠道简介卡片中快速了解关于渠道服务的基础信息。
 
@@ -123,12 +119,10 @@ DCR合作平台是指提供第一方和第三方数据的技术平台。<Anchor 
 
 ### 搜索渠道
 
-<Image align="center" alt="partner search3.png" src="https://support.appsflyer.com/hc/article_attachments/30603976116369" />
-
 您可以通过Partner Marketplace中的搜索栏找到具体的渠道。在Partner Marketplace中使用搜索栏时：
 
 * 可以搜索渠道名称或PID。
-* 现有的已对接合作渠道名称旁会出现管理对接图标<Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/30603947731089" width="19px" />。点击渠道名称后会进入该渠道在当前选定应用中的配置页面。
+* 现有的已对接合作渠道名称旁会出现管理对接图标。点击渠道名称后会进入该渠道在当前选定应用中的配置页面。
 * 渠道logo左侧的绿色和橘色圆点用于表示该渠道对接的<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#integration-activity-indication">活跃</Anchor>程度。
 * 搜索并访问相关渠道后，最近访问的五个渠道会出现在下一次搜索结果中。
 * 您还可以在[您的活跃对接](/docs/partner-integrations#活跃渠道)中搜索。
@@ -188,8 +182,6 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 > * 部分渠道更希望广告主通过落地页与其联系。这时页面会显示**联系渠道**按钮，而不是**为我牵线**。
 
 #### 渠道表现
-
-<Image align="center" alt="Partner performance page.png" src="https://support.appsflyer.com/hc/article_attachments/30603976126097" />
 
 为了便于广告主判断是否要与某个具体渠道对接，我们会在这部分展示该渠道在各个方面的投放效果指标，以说明其质量水平。
 
@@ -253,7 +245,6 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 
 1. 从AppsFlyer后台的侧边栏中选择**协作** > **Partner Marketplace**。
 2. 点击Partner Marketplace页面右上角的三个竖点图标，并选择**邀请新渠道**。   
-   <Image align="center" alt="invite_new_partner.png" src="https://support.appsflyer.com/hc/article_attachments/30603976129297" />
 3. 输入渠道名称和对应的邮箱地址。  
    该渠道会收到一封带有注册链接的邮件，他们可以使用该链接进行注册。
 
@@ -263,7 +254,7 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 
 * 从AppsFlyer后台左侧的菜单栏中选择**协作** > **活跃对接**。
 * 进入**活跃对接**部分或Marketplace中的页面（见下文说明），选择相关[渠道简介卡片](/docs/partner-integrations#渠道简介卡片)。
-* 在Partner Marketplace的搜索栏中搜索某个渠道时，点击对接渠道旁显示的<Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/30603947731089" width="19px" />图标。
+* 在Partner Marketplace的搜索栏中搜索某个渠道时，点击对接渠道旁显示的图标。
 
 ### 活跃渠道
 
@@ -277,17 +268,15 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 > 📘 **注意**
 >
 > * 点击渠道简介卡片后会进入渠道配置页。
-> * 对于符合质量标准的渠道，当鼠标悬停在其渠道简介卡片时会出现**渠道表现**图标![partner](https://support.appsflyer.com/hc/article_attachments/30603947739793)。点击该图标后就会进入[渠道效果数据表](/docs/partner-integrations#渠道表现)。
+> * 对于符合质量标准的渠道，当鼠标悬停在其渠道简介卡片时会出现**渠道表现**图标。点击该图标后就会进入[渠道效果数据表](/docs/partner-integrations#渠道表现)。
 
 #### 活跃对接部分
 
-[![marketplace_active_integrations_section.JPG](https://support.appsflyer.com/hc/article_attachments/30603947742225)](https://support.appsflyer.com/hc/article_attachments/30603947742225)**活跃对接**部分位于Partner Marketplace页面顶部，其中显示当前选定应用下的近期<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#active-partners">活跃渠道</Anchor>（即进入Partner Marketplace前最后一次选择的应用）。
+**活跃对接**部分位于Partner Marketplace页面顶部，其中显示当前选定应用下的近期<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#active-partners">活跃渠道</Anchor>（即进入Partner Marketplace前最后一次选择的应用）。
 
 点击**查看全部**后，界面会打开**活跃对接**页面，其中显示您所有应用下的活跃对接渠道。
 
 #### 活跃对接页面
-
-<Image align="center" alt="active integratins page.png" src="https://support.appsflyer.com/hc/article_attachments/30603976137617" />
 
 **活跃对接渠道**页面仅呈现您正在使用的所有<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation">活跃</Anchor>渠道。您可以通过此页面管理现有对接，搜索具体的活跃渠道，并针对尚未连接到当前选定应用的渠道创建新对接。**活跃对接**页面分为以下两个部分；
 
@@ -311,7 +300,7 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 | <span id="change-apps"></span>切换应用 | 活跃渠道对接列表中的内容取决于您当前选定的应用。如需查看其他应用的活跃渠道，请按以下方式操作：<ol><li>点击应用图标，界面会以列表形式显示您的所有应用。</li><li>选择另一个应用。</li></ol> |
 | <span id="filter-by-supported-features"></span>按**适用功能**筛选渠道 | 在您的<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#active-partners">活跃对接</Anchor>中进行筛选出支持选定功能的渠道：<ul><li><Anchor target="_blank" href="/marketers/zh/docs/roi360-guide-ad-revenue-attribution">**广告收入：**</Anchor>您发布的广告所带来的收入数据</li><li><Anchor target="_blank" href="/marketers/zh/docs/audiences-guide">**受众共享：**</Anchor> 向渠道发送您在AppsFlyer的受众共享面板中创建的用户分组</li><li><Anchor target="_blank" href="/marketers/zh/docs/set-up-cross-platform-links-for-multi-device-campaigns">**跨平台：**</Anchor>将一个平台上发生的激活归因到另一个平台上的广告展示</li><li><Anchor target="_blank" href="/partners/zh/docs/cost-reporting-on-the-attribution-link-for-ad-networks">**成本：**</Anchor>通过API或归因链接接收渠道投放的成本数据</li><li><Anchor target="_blank" href="/marketers/zh/docs/retargeting-attribution-guide">**再营销：**</Anchor>用户再互动归因</li><li><Anchor target="_blank" href="/marketers/zh/docs/measure-view-through-engagements">**浏览型归因：**</Anchor>对拉新或再营销广告进行归因</li></ul>对于iOS应用，界面会显示**Apple隐私**功能：<ul><li><Anchor target="_blank" href="/marketers/zh/docs/apply-aggregated-advanced-privacy-framework">**高级隐私保护：**</Anchor> 通过AppsFlyer的汇总层级高级隐私保护（AAP）进行归因</li><li><Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-solution-guide">**SKAN：**</Anchor>通过SKAN解决方案进行归因</li></ul> |
 | <span id="review-and-deactivate"></span>检查并停用闲置对接 | 如果当前选定应用的部分<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#active-partners">活跃</Anchor>渠道对接在最近至少30天内没有带来转化，界面会显示相应的提醒消息。为了防止出现数据隐私问题，建议您<Anchor target="_blank" href="/marketers/zh/docs/partner-activation-deactivation#deactivate-unused-integrations">停用</Anchor>这些对接。 |
-| <span id="view-your-privacy-preserving-overview"></span>查看**隐私保护总览面板**<Image alt="beta (small).png" src="https://support.appsflyer.com/hc/article_attachments/30603947747345" width="65px" /> | 隐私保护总览面板对参加Beta测试的客户开放，可帮助广告主提升隐私意识，并在使用AppsFlyer时强化数据共享安全。 |
+| <span id="view-your-privacy-preserving-overview"></span>查看**隐私保护总览面板** | 隐私保护总览面板对参加Beta测试的客户开放，可帮助广告主提升隐私意识，并在使用AppsFlyer时强化数据共享安全。 |
 | <span id="see-partner-performance"></span>详见**渠道表现**页面 | 点击渠道简介卡片中的渠道表现图标即可查看[其各方面的投放效果](/docs/partner-integrations#渠道表现)。 |
 | <span id="manage-the-integration"></span>管理对接 | 点击渠道简介卡片即可查看并管理该渠道的对接设置。 |
 
