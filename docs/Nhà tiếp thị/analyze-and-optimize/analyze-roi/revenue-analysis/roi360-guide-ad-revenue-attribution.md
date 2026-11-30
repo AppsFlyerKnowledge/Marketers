@@ -114,8 +114,6 @@ Các phần sau đây mô tả các loại phân bổ doanh thu quảng cáo có
 
 <Accordion title="Xem, chỉnh sửa và xóa đối tác tích hợp doanh thu quảng cáo">
 
-<Image align="center" alt="delete_edit_adi.png" src="https://support.appsflyer.com/hc/article_attachments/13751607197713" />
-
 **Cách xem, chỉnh sửa hoặc xóa tích hợp mạng doanh thu quảng cáo**:
 
 1. Trong AppsFlyer, đi tới **ROI360** > **Revenue Settings** > **Ad revenue** và chọn ứng dụng của bạn.  
@@ -134,8 +132,6 @@ Có thể xảy ra tình trạng trùng lặp một phần dữ liệu doanh thu
 
 1. Trong AppsFlyer, đi đến **ROI360** > **Revenue Settings** > **Ad Revenue**.
 2. Trong **General Settings**, nhấp vào **Deduplicate ad revenue when two mediation partners cross-reference each other**. **Lưu ý**: Không hủy trùng lặp nếu 2 nền tảng trung gian điều giải các định dạng quảng cáo khác nhau. Ví dụ, khi nền tảng 1 hiển thị Biểu ngữ và Xen kẽ, và nền tảng 2 hiển thị các quảng cáo AppOpen và Native.
-
-<Image align="center" alt="dedup.png" src="https://support.appsflyer.com/hc/article_attachments/17299804281361" />
 
 </Accordion>
 
@@ -183,7 +179,7 @@ Mức độ chi tiết hợp nhất cho doanh thu quảng cáo hoạt động nh
 * Trạng thái hoạt động của tích hợp doanh thu quảng cáo có sẵn như sau:
 
   * <Anchor target="_blank" href="/marketers/vi/docs/dashboard-cost-and-ad-revenue-status">Bảng điều khiển trạng thái tích hợp chi phí và doanh thu quảng cáo</Anchor>: Danh sách tập trung các đối tác được bật tích hợp doanh thu quảng cáo cho một hoặc nhiều ứng dụng có trong tài khoản của bạn.
-  * Một số đối tác cho phép bạn thử nghiệm kết nối API. Nếu có sẵn, nút **Test connection** (Thử nghiệm kết nối) sẽ hiển thị. <Image alt="mceclip0.png" src="https://support.appsflyer.com/hc/article_attachments/360006975517" width="104px" />
+  * Một số đối tác cho phép bạn thử nghiệm kết nối API. Nếu có sẵn, nút **Test connection** (Thử nghiệm kết nối) sẽ hiển thị. 
   * Để xác minh rằng kết nối API đang hoạt động:
   * Nhấp vào **Test connection (Thử nghiệm kết nối).**  
     Thông báo **Đã xác minh mã khóa API sẽ hiển thị.** Nếu không, hãy làm theo hướng dẫn hành động khắc phục trong bảng sau.
@@ -225,15 +221,13 @@ Phân bổ doanh thu quảng cáo có sẵn như sau:
 
 #### **Bảng điều khiển tổng quan - báo cáo hiệu suất hợp nhất**
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360002239229" />
-
 Trong Bảng điều khiển tổng quan:
 
 * Giá trị, bao gồm cả doanh thu, là LTV. Xem <Anchor target="_blank" href="/marketers/vi/docs/troubleshooting-discrepancies-in-appsflyer-dashboards-and-reports">So sánh giữa LTV và dữ liệu hoạt động</Anchor>.
 * Cột **Doanh thu** bao gồm tất cả doanh thu, cả doanh thu quảng cáo và mua hàng trong ứng dụng.
 * Truy cập sâu vào phân cấp quảng cáo (nguồn truyền thông, chiến dịch, bộ quảng cáo, địa lý) để xem các **sự kiện kiếm tiền** trong báo cáo.
 
-**Bảng điều khiển sự kiện**[![](https://support.appsflyer.com/hc/article_attachments/360002218905)](https://support.appsflyer.com/hc/article_attachments/360002218905)
+**Bảng điều khiển sự kiện**
 
 Trong Bảng điều khiển hoạt động:
 
@@ -619,7 +613,7 @@ Bạn có thể định cấu hình đăng lại doanh thu quảng cáo cho mạ
 
 <Accordion title="Câu hỏi thường gặp">
 
-<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Làm cách nào để tôi có thể nhận tổng doanh thu quảng cáo từ mỗi nền tảng?**<ul><li>Phân bổ doanh thu quảng cáo được liên kết và hiển thị liên quan đến nguồn thu hút người dùng.</li><li>Điều này cung cấp chế độ xem LTV về ROI và KPI của bạn.</li><li>Để xem tổng doanh thu từ mỗi nền tảng kiếm tiền, hãy [sử dụng một sự kiện trong ứng dụng khác nhau cho từng mạng](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) và sử dụng quy trình sau:<ol><li>Trong Bảng điều khiển tổng quan, hãy chuyển đến **bảng báo cáo hiệu suất hợp nhất.**</li><li>Chọn tối đa bốn sự kiện kiếm tiền đại diện cho các nền tảng bạn muốn truy vấn.</li></ol></li></ul>![selecting_monetized_events.png](https://support.appsflyer.com/hc/article_attachments/360002218865)<ol><li>Tải xuống báo cáo bằng cách nhấp vào **Export CSV** (Xuất CSV).</li><li>Tổng hợp cột **Doanh thu** của sự kiện kiếm tiền trên nền tảng được yêu cầu</li></ol>![revenue_sum_up.png](https://support.appsflyer.com/hc/article_attachments/360002218885)<br /><br />Lưu ý: Tổng doanh thu quảng cáo này là dữ liệu LTV, tức là toàn bộ doanh thu được tạo ra bởi một mạng kiếm tiền cho ứng dụng của bạn từ những người dùng đã cài đặt trong phạm vi ngày được chỉ định. |
+<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Làm cách nào để tôi có thể nhận tổng doanh thu quảng cáo từ mỗi nền tảng?**<ul><li>Phân bổ doanh thu quảng cáo được liên kết và hiển thị liên quan đến nguồn thu hút người dùng.</li><li>Điều này cung cấp chế độ xem LTV về ROI và KPI của bạn.</li><li>Để xem tổng doanh thu từ mỗi nền tảng kiếm tiền, hãy [sử dụng một sự kiện trong ứng dụng khác nhau cho từng mạng](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) và sử dụng quy trình sau:<ol><li>Trong Bảng điều khiển tổng quan, hãy chuyển đến **bảng báo cáo hiệu suất hợp nhất.**</li><li>Chọn tối đa bốn sự kiện kiếm tiền đại diện cho các nền tảng bạn muốn truy vấn.</li></ol></li></ul><ol><li>Tải xuống báo cáo bằng cách nhấp vào **Export CSV** (Xuất CSV).</li><li>Tổng hợp cột **Doanh thu** của sự kiện kiếm tiền trên nền tảng được yêu cầu</li></ol><br /><br />Lưu ý: Tổng doanh thu quảng cáo này là dữ liệu LTV, tức là toàn bộ doanh thu được tạo ra bởi một mạng kiếm tiền cho ứng dụng của bạn từ những người dùng đã cài đặt trong phạm vi ngày được chỉ định. |
 | --- |
 | **Doanh thu quảng cáo có sẵn trên trang hoạt động không?**<br /><br />Có. Trang Hoạt động báo cáo về doanh thu kết hợp từ giao dịch mua trong ứng dụng và doanh thu quảng cáo. **Lưu ý**: Dữ liệu doanh thu quảng cáo được gửi đến AppsFlyer hàng ngày, vào ngày sau khi xảy ra sự kiện |
 <span id="01ECF1PZ39C7CG3R7H9P64QF51"></span>| **Tôi có cần kích hoạt đối tác trong tab Integration (Tích hợp) không?**<br /><br />Nếu bạn tương tác với đối tác chỉ để kiếm tiền từ quảng cáo (doanh thu quảng cáo), không bật tùy chọn **Activate Partner** trong thẻ Integration. Chỉ bật dữ liệu **Get Ad Revenue** trong thẻ Ad Revenue. |
