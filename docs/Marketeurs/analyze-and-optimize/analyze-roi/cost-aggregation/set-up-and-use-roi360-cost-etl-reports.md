@@ -90,8 +90,6 @@ Vous pouvez personnaliser les autres dimensions, ainsi que les mesures disponibl
 
 **Exemple de structure de répertoire**
 
-<Image align="center" alt="cost_etl_structure_4.jpg" src="https://support.appsflyer.com/hc/article_attachments/360019240077" />
-
 **Structure du répertoire**
 
 ```
@@ -212,14 +210,12 @@ Cette action de configuration doit être réalisée par un utilisateur admin.
 6. Dans **Calendrier des rapports**, sélectionnez le moment où vous souhaitez recevoir le premier rapport. Les rapports qui suivront arriveront environ toutes les 6 heures.
 7. Ouvrez les **paramètres Amazon S3**.  
 
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360019202837" />
 8. Sélectionnez la région de votre compartiment S3 dans la liste déroulante.  
    Si votre région n'est pas listée, contactez votre CSM.
 9. Saisissez le nom de votre compartiment Amazon S3.
 10. Cliquez sur **Suivant**.  
     L'extrait de code des règles du compartiment s'affiche.  
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360019263058" />
 11. Copiez l'extrait de code des règles du compartiment et collez-le dans vos paramètres AWS.
     1. Dans AWS, sélectionnez le compartiment que vous avez créé pour l’ETL des coûts.
     2. Allez dans l'onglet **Autorisations**.
