@@ -590,7 +590,7 @@ altAppsFlyerAdmin\_us-en.pngalt고정 모드를 사용하여 컨버전 스튜디
 3. 필요한 경우, 현재 설정을 제거하려면 **삭제**를 클릭하세요.
 4. **+ 측정 추가**를 클릭합니다. **우선순위**를 선택합니다.   
    우선순위 1이 표시됩니다.  
-   [altPriority1.pngalt](https://support.appsflyer.com/hc/article_attachments/30448037735057)
+   ![Priority1.png](https://files.readme.io/83094c76a0b7d8464c4b7e331d109e8d87abd44999b6dabc84f8371a92888c23-30448037735057.png)
 5. 다음 중 측정 구성 요소를 선택하세요:
    * 수익
    * 인앱 이벤트
