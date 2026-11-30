@@ -63,8 +63,6 @@ Il existe plusieurs façons de découvrir des partenaires sur le marketplace et 
 * [Filtrer](/docs/partner-integrations#filtrer-la-liste-des-partenaires) la liste des partenaires
 * [Rechercher](/docs/partner-integrations#en-savoir-plus-sur-les-partenaires) des partenaires spécifiques
 
-<Image align="center" alt="partner marketplace updated.png" src="https://support.appsflyer.com/hc/article_attachments/20378873828625" />
-
 ### Utilisation du Marketplace partenaires
 
 Pour vous aider à trouver plus facilement les partenaires les mieux adaptés à vos besoins, ils sont classés par catégories. Exemple :
@@ -79,8 +77,6 @@ Pour vous aider à trouver plus facilement les partenaires les mieux adaptés à
 <div id="partner-cards" />
 
 #### Cartes partenaires
-
-<Image align="center" alt="google_meta.png" src="https://support.appsflyer.com/hc/article_attachments/20687080901009" />
 
 Parcourez les fiches partenaires pour obtenir des informations de base sur les services partenaires :
 
@@ -123,12 +119,10 @@ Utilisez les filtres en haut de la page pour trouver des partenaires pertinents 
 
 ### Rechercher des partenaires
 
-<Image align="center" alt="partner search3.png" src="https://support.appsflyer.com/hc/article_attachments/18891644678417" />
-
 Utilisez la barre de recherche du Marketplace partenaires pour rechercher des partenaires spécifiques. Lorsque vous utilisez la barre de recherche dans le Marketplace partenaires :
 
 * Vous pouvez rechercher des partenaires par leur nom ou leur PID
-* L'icône <Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/15743907755537" width="19px" /> (Gérer l’intégration) apparaît pour les partenaires existants. Elle mène à la page de configuration de votre application actuellement sélectionnée.
+* L'icône  (Gérer l’intégration) apparaît pour les partenaires existants. Elle mène à la page de configuration de votre application actuellement sélectionnée.
 * Un point vert ou orange à gauche du logo du partenaire indique le <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation#integration-activity-indication">niveau d'activité</Anchor> pour l'intégration.
 * Une fois que vous avez recherché et visité des partenaires, les cinq résultats les plus récents s'affichent dans vos recherches suivantes.
 * Vous pouvez également effectuer une recherche [dans vos intégrations de partenaires actifs](/docs/partner-integrations#intégrations-actives).
@@ -188,8 +182,6 @@ AppsFlyer peut vous aider à vous connecter avec un partenaire en lui envoyant u
 > * Certains partenaires préfèrent être contactés via leur page de renvoi. Dans ce cas, le bouton **Contacter le partenaire** apparaît à la place de **Me présenter**.
 
 #### Performances des partenaires
-
-<Image align="center" alt="Partner performance page.png" src="https://support.appsflyer.com/hc/article_attachments/20440065104017" />
 
 Pour aider les spécialistes du marketing à décider d'intégrer ou non le partenaire, cette section présente différents aspects de leurs mesures de performance, indiquant leur niveau de qualité.
 
@@ -253,7 +245,6 @@ Avant que de nouvelles intégrations de réseaux publicitaires puissent être aj
 
 1. **Dans AppsFlyer, dans le menu latéral, sélectionnez** **Collaboration** > Marketplace partenaires.
 2. **Dans le coin supérieur droit de la page Marketplace partenaires, cliquez sur les 3 points et sélectionnez**Inviter un nouveau partenaire.   
-   <Image align="center" alt="invite_new_partner.png" src="https://support.appsflyer.com/hc/article_attachments/11264293319825" />
 3. Saisissez le nom et l'adresse e-mail du partenaire.  
    Le partenaire recevra un e-mail contenant un lien d'inscription.
 
@@ -263,7 +254,7 @@ Vous pouvez gérer les intégrations existantes (<Anchor target="_blank" href="/
 
 * **Dans AppsFlyer, dans le menu latéral, sélectionnez** **Collaboration** > Intégration active
 * Dans la section ou la page **Intégrations actives** (voir ci-dessous) du Marketplace, sélectionnez la [carte partenaire.](/docs/partner-integrations#cartes-partenaires)
-* Lorsque vous recherchez un partenaire dans la barre de recherche du Marketplace partenaires, cliquez sur l’icône<Image alt="" src="https://support.appsflyer.com/hc/article_attachments/15743907755537" width="19px" /> altmanage\_integration\_cogwheel.png apparaissant à côté de vos partenaires intégrés.
+* Lorsque vous recherchez un partenaire dans la barre de recherche du Marketplace partenaires, cliquez sur l’icône altmanage\_integration\_cogwheel.png apparaissant à côté de vos partenaires intégrés.
 
 ### Intégrations actives
 
@@ -277,17 +268,15 @@ Recherchez des intégrations de partenaires actifs des manières suivantes :
 > 📘 **Remarque :**
 >
 > * En cliquant sur une carte partenaire, vous accédez à la page de configuration du partenaire.
-> * Pour les partenaires qui répondent aux critères de qualité, l'icône **Performances du partenaire** ![](https://support.appsflyer.com/hc/article_attachments/16114883788049) apparaît lorsque vous survolez les cartes partenaires. En cliquant dessus, vous accédez au [tableau des performances des partenaires](/docs/partner-integrations#performances-des-partenaires).
+> * Pour les partenaires qui répondent aux critères de qualité, l'icône **Performances du partenaire**  apparaît lorsque vous survolez les cartes partenaires. En cliquant dessus, vous accédez au [tableau des performances des partenaires](/docs/partner-integrations#performances-des-partenaires).
 
 #### Intégrations actives – section
 
-[![marketplace_active_integrations_section.JPG](https://support.appsflyer.com/hc/article_attachments/15001567724561)](https://support.appsflyer.com/hc/article_attachments/15001567724561) La section **Intégrations actives** , en haut de la page Partner Marketplace, affiche <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation#active-partners">les partenaires actifs</Anchor> récents pour l'application actuellement sélectionnée (la dernière application sélectionnée avant votre accès au Marketplace).
+ La section **Intégrations actives** , en haut de la page Partner Marketplace, affiche <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation#active-partners">les partenaires actifs</Anchor> récents pour l'application actuellement sélectionnée (la dernière application sélectionnée avant votre accès au Marketplace).
 
 En cliquant sur **Afficher tout,** vous ouvrez la page **Intégrations actives**, où vous pouvez voir tous vos partenaires actifs connectés à l'une de vos applications.
 
 #### Intégrations actives : page
-
-<Image align="center" alt="active integrations page.png" src="https://support.appsflyer.com/hc/article_attachments/20439646101649" />
 
 La page **Intégrations actives** affiche tous vos partenaires intégrés <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation">actifs</Anchor> . À partir de cette page, vous pouvez gérer n'importe laquelle de vos intégrations, rechercher parmi vos partenaires actifs et créer de nouvelles intégrations pour les partenaires qui ne sont pas connectés à l'application actuellement sélectionnée. La page **Intégrations actives** est divisée en deux sections :
 
@@ -311,7 +300,7 @@ La page **Intégrations actives** affiche tous vos partenaires intégrés <Ancho
 | <span id="change-apps"></span>Changer d'application | La liste des intégrations de partenaires actives dépend de l'application actuellement sélectionnée. Voir les partenaires actifs d'une autre application :<ol><li>Cliquez sur l'icône des apps pour ouvrir la liste de toutes vos apps.</li><li>Sélectionnez une autre app.</li></ol> |
 | <span id="filter-by-supported-features"></span>Filtrer les partenaires par **fonctionnalités prises en charge** | <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation#active-partners">Sélectionnez les fonctionnalités prises en charge pour filtrer vos intégrations actives :</Anchor><ul><li><Anchor target="_blank" href="/marketers/fr/docs/roi360-guide-ad-revenue-attribution">**Revenus publicitaires :**</Anchor> recevoir des données sur les revenus publicitaires de vos publicités publiées.</li><li><Anchor target="_blank" href="/marketers/fr/docs/audiences-guide">**Audiences :**</Anchor> envoi au partenaire de vos groupes d'utilisateurs, répartis par audiences AppsFlyer .</li><li><Anchor target="_blank" href="/marketers/fr/docs/set-up-cross-platform-links-for-multi-device-campaigns">**Multiplate-forme :**</Anchor> attribution des installations d'une plate-forme aux vues de publicités affichées sur une autre plate-forme.</li><li><Anchor target="_blank" href="/partners/fr/docs/cost-reporting-on-the-attribution-link-for-ad-networks">**Coût :**</Anchor> Coût : réception des données de coût de la campagne partenaire, via API ou via le lien d'attribution</li><li><Anchor target="_blank" href="/marketers/fr/docs/retargeting-attribution-guide">**Retargeting :**</Anchor> attribution pour le réengagement des utilisateurs</li><li><Anchor target="_blank" href="/marketers/fr/docs/measure-view-through-engagements">**Visualisation :**</Anchor> attribution de l’acquisition d’utilisateurs ou du retargeting</li></ul>Pour les apps iOS, les fonctionnalités **de confidentialité Apple** apparaissent :<ul><li>Protection de la vie privée avancée  attribution via la confidentialité avancée agrégée (CAA) AppsFlyer</li><li><Anchor target="_blank" href="/marketers/fr/docs/skadnetwork-skan-solution-guide">**SKAN :**</Anchor> attribution par la solution SKAN</li></ul> |
 | <span id="review-and-deactivate"></span>Examiner et désactiver les intégrations inutilisées | Si l'application actuellement sélectionnée a des intégrations de partenaires <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation#active-partners">actives</Anchor> sans conversion au cours des 30 derniers jours ou plus, un message d'avertissement s'affiche. Pour éviter de créer des problèmes de confidentialité des données, nous vous recommandons de désactiver  ces intégrations. |
-| <span id="view-your-privacy-preserving-overview"></span>Voir votre **Vue d’ensemble de la préservation de la vie privée** <Image alt="bêta (petit).png" src="https://support.appsflyer.com/hc/article_attachments/20438841591057" width="65px" /> | Utilisez l'aperçu de la préservation de la confidentialité, disponible pour les comptes bêta, pour accroître la sensibilisation à la confidentialité et au partage de données lors de l'utilisation de la plate-forme AppsFlyer. |
+| <span id="view-your-privacy-preserving-overview"></span>Voir votre **Vue d’ensemble de la préservation de la vie privée**  | Utilisez l'aperçu de la préservation de la confidentialité, disponible pour les comptes bêta, pour accroître la sensibilisation à la confidentialité et au partage de données lors de l'utilisation de la plate-forme AppsFlyer. |
 | <span id="see-partner-performance"></span>Voir la page **Performances des partenaires** | Cliquez sur l'icône des performances du partenaire sur une fiche partenaire pour afficher [différents aspects de ses performances](/docs/partner-integrations#performances-des-partenaires). |
 | <span id="manage-the-integration"></span>Gérer l'intégration | Cliquez sur une fiche partenaire pour afficher et gérer la page de configuration de l'intégration partenaire. |
 
