@@ -391,7 +391,7 @@ Utiliza los reportes de raw data de Incrementality para analizar la interacción
   * A través de <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Actualización de datos: diaria 19:00-23:00 UTC
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012600697">Descargar ejemplos de archivos de raw data de incrementalidad</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Descargar ejemplos de archivos de raw data de incrementalidad</Anchor>
 
 <div id="available-reports" />
 
