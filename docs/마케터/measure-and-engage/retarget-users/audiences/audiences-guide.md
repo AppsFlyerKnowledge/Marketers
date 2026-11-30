@@ -255,7 +255,7 @@ x-zendesk:
 1. 앱스플라이어 왼쪽 패널에서 **참여** > **오디언스**로 이동합니다.
 2. **오디언스** 탭에서 오디언스를 선택합니다.
 3. **연결** 탭으로 이동합니다.  
-   [![audience_split_1200px.png](https://support.appsflyer.com/hc/article_attachments/30258966527249)](https://support.appsflyer.com/hc/article_attachments/30258966527249) 현재 설정 표시:  
+    현재 설정 표시:  
    * 맨 위 오른쪽 창에는 (모든 파트너의) 예상 총 오디언스 및 업로드 크기가 표시됩니다.
    * 오른쪽 하단에는 다음이 시각적으로 표시됩니다.
      * 각 파트너별 예상 업로드 크기
@@ -359,7 +359,7 @@ x-zendesk:
 | --- | --- |
 | <span id="create-a-new-audience"></span>새 오디언스 생성 | 새 오디언스 생성 |
 | <span id="change-audience-settings"></span>오디언스 설정 변경 | **오디언스 이름**을 클릭하고 다음 중 하나를 수행합니다.<ul><li>**빌드** 탭에서 다음을 수행합니다. 규칙 세트를 확인하고 변경합니다.</li><li>**연결** 탭에서 다음을 수행합니다. 오디언스 분할 및 대조군 옵션을 설정합니다.</li></ul> |
-| <span id="actions"></span>작업 | 오디언스 메인 페이지에서 오디언스 위로 마우스를 가져갈 때 오른쪽에 표시되는 <Image alt="3_dots_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" /> 아이콘에서:<ul><li>**히스토리 보기**: 오디언스 크기 및 파트너 간 분할을 포함한 오디언스 업로드 기록을 표시합니다.</li><li>**지금 업로드**: 오디언스를 연결된 파트너에게 보냅니다.</li><li>**CSV로 다운로드**:<ul><li>선택한 식별자가 포함된 CSV 파일로 오디언스 목록을 생성하고 다운로드합니다. <Anchor target="_blank" href="/marketers/ko/docs/audiences-user-identifier-policy">사용자 식별자 정책</Anchor>을 준수하는 데이터만 다운로드됩니다.</li><li>각 파트너별로 한 개 파일이 생성됩니다.</li><li>오디언스를 계산한 후 파일(들)이 다운로드됩니다. 오디언스를 만들거나 수정한 후 일정한 시간이 걸릴 수 있습니다.</li><li>다운로드되는 파일은 5백만 개의 레코드로 제한됩니다. 더 큰 파일의 경우, 파일을 <Anchor target="_blank" href="/marketers/ko/docs/audiences-partner-connections#amazon-s3">S3 버킷</Anchor>으로 보내십시오.</li><li>파트너 네트워크에 연결된 오디언스만 매일 업데이트되고 최신 상태로 유지됩니다. 오디언스가 파트너 네트워크에 연결되어 있지 않으면 오디언스 생성 날짜 이후에도 최신 상태로 유지되지 않습니다. 최신 정보를 다운로드하려면 오디언스를 복제하여 재생성한 다음(아래 참조) 복제된 오디언스의 CSV를 다운로드할 수 있습니다.</li></ul></li><li>**복제**:<ul><li>오디언스 정의를 복사합니다.</li><li>오디언스를 복제할 때, 고유한 이름을 지정하십시오.</li><li>[선택 사항] 복제 중에 연결된 하나 이상의 파트너를 삭제합니다.</li></ul></li><li>**지금 계산하기**: [가져온 오디언스의 경우] 오디언스의 사용자 수를 다시 계산합니다. 계산 결과가 올바르지 않은 경우, 필요에 따라 새로 고침하십시오.</li><li>**<span id="pause"></span>일시 중지:**</li></ul><ul><li>오디언스를 일시 중지하면 해당 오디언스가 비활성화되어 더 이상 계산되거나 연결된 파트너에게 업로드되지 않습니다.(지난 3년간의 기존 오디언스 데이터는 유지됨)</li><li>사용하지 않는 오디언스를 일시 중지하여 허용된 최대 활성 오디언스 수 이내로 유지할 수 있습니다. 한 번에 최대 100개의 활성 맞춤/추천 오디언스와 최대 500개의 가져온 활성 오디언스를 보유할 수 있습니다.</li></ul>**오디언스를 일시 중지하는 방법:**<ol><li>주 오디언스 페이지의 오디언스 위로 마우스를 가져가면 <Image alt="3 dots icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" />(작업 메뉴) 아이콘이 오른쪽에 나타납니다.</li></ol>![Actions menu.jpg](https://support.appsflyer.com/hc/article_attachments/30258966545297)<ol><li>아이콘을 클릭하고 **일시 중지**를 선택합니다.</li></ol>이제 오디언스가 일시 중지되었습니다.<br /><br />오디언스 옆에 있는 확인란을 선택한 다음 오른쪽 상단에 나타나는 **일시 중지**를 클릭하여 한 번에 여러 오디언스를 일시 중지할 수도 있습니다.<ul><li>**삭제:** 오디언스를 영구적으로 삭제합니다.</li></ul> |
+| <span id="actions"></span>작업 | 오디언스 메인 페이지에서 오디언스 위로 마우스를 가져갈 때 오른쪽에 표시되는  아이콘에서:<ul><li>**히스토리 보기**: 오디언스 크기 및 파트너 간 분할을 포함한 오디언스 업로드 기록을 표시합니다.</li><li>**지금 업로드**: 오디언스를 연결된 파트너에게 보냅니다.</li><li>**CSV로 다운로드**:<ul><li>선택한 식별자가 포함된 CSV 파일로 오디언스 목록을 생성하고 다운로드합니다. <Anchor target="_blank" href="/marketers/ko/docs/audiences-user-identifier-policy">사용자 식별자 정책</Anchor>을 준수하는 데이터만 다운로드됩니다.</li><li>각 파트너별로 한 개 파일이 생성됩니다.</li><li>오디언스를 계산한 후 파일(들)이 다운로드됩니다. 오디언스를 만들거나 수정한 후 일정한 시간이 걸릴 수 있습니다.</li><li>다운로드되는 파일은 5백만 개의 레코드로 제한됩니다. 더 큰 파일의 경우, 파일을 <Anchor target="_blank" href="/marketers/ko/docs/audiences-partner-connections#amazon-s3">S3 버킷</Anchor>으로 보내십시오.</li><li>파트너 네트워크에 연결된 오디언스만 매일 업데이트되고 최신 상태로 유지됩니다. 오디언스가 파트너 네트워크에 연결되어 있지 않으면 오디언스 생성 날짜 이후에도 최신 상태로 유지되지 않습니다. 최신 정보를 다운로드하려면 오디언스를 복제하여 재생성한 다음(아래 참조) 복제된 오디언스의 CSV를 다운로드할 수 있습니다.</li></ul></li><li>**복제**:<ul><li>오디언스 정의를 복사합니다.</li><li>오디언스를 복제할 때, 고유한 이름을 지정하십시오.</li><li>[선택 사항] 복제 중에 연결된 하나 이상의 파트너를 삭제합니다.</li></ul></li><li>**지금 계산하기**: [가져온 오디언스의 경우] 오디언스의 사용자 수를 다시 계산합니다. 계산 결과가 올바르지 않은 경우, 필요에 따라 새로 고침하십시오.</li><li>**<span id="pause"></span>일시 중지:**</li></ul><ul><li>오디언스를 일시 중지하면 해당 오디언스가 비활성화되어 더 이상 계산되거나 연결된 파트너에게 업로드되지 않습니다.(지난 3년간의 기존 오디언스 데이터는 유지됨)</li><li>사용하지 않는 오디언스를 일시 중지하여 허용된 최대 활성 오디언스 수 이내로 유지할 수 있습니다. 한 번에 최대 100개의 활성 맞춤/추천 오디언스와 최대 500개의 가져온 활성 오디언스를 보유할 수 있습니다.</li></ul>**오디언스를 일시 중지하는 방법:**<ol><li>주 오디언스 페이지의 오디언스 위로 마우스를 가져가면 (작업 메뉴) 아이콘이 오른쪽에 나타납니다.</li></ol><ol><li>아이콘을 클릭하고 **일시 중지**를 선택합니다.</li></ol>이제 오디언스가 일시 중지되었습니다.<br /><br />오디언스 옆에 있는 확인란을 선택한 다음 오른쪽 상단에 나타나는 **일시 중지**를 클릭하여 한 번에 여러 오디언스를 일시 중지할 수도 있습니다.<ul><li>**삭제:** 오디언스를 영구적으로 삭제합니다.</li></ul> |
 | <span id="bulk-actions"></span>벌크 액션 | 다중 오디언스에 대해 동일한 작업을 수행합니다. 대량 작업을 사용하려면, 둘 이상의 오디언스를 선택하고 다음 대량 작업 중 하나를 선택합니다.<ul><li>**지금 업로드**</li><li>**겹치는 오디언스 표시**: 선택한 오디언스 중에 겹치는 오디언스를 표시합니다.</li><li>**삭제**</li></ul> |
 
 </Accordion>
@@ -374,12 +374,10 @@ x-zendesk:
 
 <Accordion title="오디언스 세그멘테이션 규칙 집합">
 
-<Image align="center" alt="audience_segmentation_rulesets.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018214801" />
-
 * 오디언스 세그먼트 규칙 세트는 정밀 필터링을 활성화하는 하나 이상의 규칙으로 구성됩니다.
 * 연산자(and, or, exclude)를 사용하여 룰 세트를 결합합니다.
 * 규칙이 정의되고 계층화되면 예상 오디언스 크기가 실시간으로 표시됩니다.
-* <Image alt="duplicate_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30258966550033" width="17px" /> 아이콘을 클릭하여 규칙 세트를 복제할 수 있습니다.
+*  아이콘을 클릭하여 규칙 세트를 복제할 수 있습니다.
 * 오디언스가 여러 규칙 집합으로 구성된 경우 중첩 시각화 표시를 사용하면 오디언스 세그먼트를 더 잘 이해할 수 있습니다.
 * 규칙 평가를 적용하는 데 사용되는 [사용자 식별자](/docs/audiences-guide#user-identifier-device-id-vs-customer-id)는 디바이스 ID[기본값] 또는 고객 사용자 ID(customer user ID, CUID) 중 하나입니다.
 
@@ -397,7 +395,7 @@ x-zendesk:
 >
 > 지난 달에 앱을 삭제한 뉴욕 사용자.
 >
-> <Image align="center" alt="example_location_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966552209" />
+> 
 
 <div id="example-user-attributes-based-rule" />
 
@@ -405,7 +403,7 @@ x-zendesk:
 >
 > 최근 7일 동안 1회 이상 앱을 실행하고 가장 좋아하는 무기가 검인 사용자입니다.
 >
-> <Image align="center" alt="example_user_attributes_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966566801" />
+> 
 
 <div id="example-revenue" />
 
@@ -413,7 +411,7 @@ x-zendesk:
 >
 > 지난 7일 동안 앱을 설치하고 $1 을 지출한 사용자.
 >
-> <Image align="center" alt="example_revenue.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966567825" />
+> 
 
 <div id="example-owned-media-filter" />
 
@@ -423,7 +421,7 @@ x-zendesk:
 >
 > 다음은 지난 7일 동안 한 번 이상 앱을 실행하고 특정 이메일 캠페인과 특정 광고 세트 및 광고로 인해 인스톨을 진행한 사용자의 예입니다.
 >
-> <Image align="center" alt="Owned_media_example.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966580753" />
+> 
 >
 > 오디언스는 온드 미디어 또는 유료 미디어에서 개인화된 메시지로 이러한 사용자를 리인게이지하는 데 사용하거나 캠페인을 실행할 때 관련성이 없거나 불필요한 광고가 표시되지 않도록 제외 목록으로 사용할 수 있습니다.
 
@@ -435,7 +433,7 @@ x-zendesk:
 >
 > 지난 2 일 동안, 광고를 클릭했지만 인스톨은 하지 않은 잠재 사용자에 대한 오디언스를 작성합니다.
 >
-> <Image align="center" alt="example_remarketing.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018231313" />
+> 
 >
 > 이들은 최근에는 광고를 클릭할 만큼 해당 모바일 앱에 관심이 있었지만, 어떤 이유로 앱을 설치하지 않았습니다. 또는 앱을 설치했으나 아직 실행하지 않았습니다. 일부 유저는 이 앱을 인스톨 하라는 리마인더(푸시)만 단지 필요할 뿐입니다. 다른 유저는 최종적으로 전환시키려는 앱에 대한 추가 화면이나 기능 설명이 필요할 수도 있습니다. 그러므로, 신규 오디언스에 대한 주요 광고 소재가 있다면, 광고를 클릭했으나 설치 하지 않은 오디언스에게는 다른 광고 소재를 사용하는 것이 좋을 수 있습니다.
 
@@ -449,7 +447,7 @@ x-zendesk:
 * 규칙 세트는 이벤트, 수익, 지역, 어트리뷰션, 사용자 어트리뷰트, 디바이스 및 온드 미디어 등 다양합니다.
 * 규칙은 아래 테이블에 표시된 것처럼 다양한 파라미터와 설정을 가집니다.
 
-<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>이벤트</h4><p><img alt="engagement_filter_with_A___B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966588305"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>광고를 본</li><li>광고를 클릭한</li><li>앱 설치</li><li>앱을 설치하지 않은</li><li>앱을 실행한</li><li>앱을 실행하지 않은</li><li>앱을 삭제한 </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>기간 및 빈도 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>인앱 이벤트</h4><p><img alt="in-app_event_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018249873"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>수행한 이벤트[<em>이벤트 이름</em>]</li><li>수행하지 않은 이벤트: [<em>이벤트 이름</em>] </li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>기간 및 빈도 </p></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>이벤트 어트리뷰트 + 값:</p><ul><li>은</li><li>보다 큰</li><li>보다 작은</li></ul></td></tr><tr><td colspan="3"><p><a href="./in-app-events-overview" target="_blank"><strong>인앱 이벤트</strong></a><strong>와 관련된 참고 사항:</strong></p><ul><li>인앱 이벤트 목록은 <a href="./about-data-freshness-and-timezone-support#daily-processing" target="_blank">매일</a> 업데이트됩니다. </li><li> <strong>이벤트 수행</strong>이 선택되고, 인앱이벤트에 이와 연관된 어트리뷰트가 있는 경우, 인앱이벤트 어트리뷰션 값을 사용해 필터링할 수 있습니다. </li><li><p>인앱이벤트는 기본적으로 어트리뷰트 당 100개의 고유 값으로 제한됩니다. 예를 들어 이벤트가 "구매"이고 어트리뷰트가 "콘텐츠 유형"인 경우 가능한 콘텐츠 유형은 100개(또는 그 미만)뿐입니다. 그러나 숫자 값은 제한이 없습니다.<br/>목록에 표시되지 않는 인앱이벤트 속성(파라미터) 및 값이 있는 경우 <strong>이벤트 어트리뷰트(Add event attribute)</strong> &gt; <strong>항목 추가(Add item)</strong>를 클릭하여 수동으로 추가할 수 있습니다.<br/> </p><p><strong><img alt="Add_item.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966609297"/></strong></p><p>다음 사항을 참고하십시오.</p><p>- 수동으로 추가한 이벤트 항목은 모두 문자열 형태(텍스트)로만 입력해야 합니다. 숫자 값을 추가하면 안 되며 추가하면 올바르게 작동하지 않을 것입니다.</p><p>- 수동으로 추가한 이벤트 항목이 추가된 경우 "예상 오디언스 규모"가 정확하게 반영되지 않을 수 있습니다. <br/>100개 이상의 어트리트/값을 목록에 표시해야 하는 경우 CSM에 문의하거나 hello@AppsFlyer.com으로 이메일을 보낼 수 있습니다.</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>수익</h4><p><img alt="revenue_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966611089"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>총 인앱 구매 수익</li><li>총 광고 수익</li><li>총수익 </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>은</li><li>보다 큰</li><li>보다 작은 경우 </li></ul><p><strong>정의:</strong></p><ul><li> <strong>총 인앱 구매 수익:</strong> 특정 디바이스/CUID에 대한 <code>af_revenue</code> 파라미터를 사용하여 리포트된 모든 이벤트의 총 가치</li><li> <strong>총 광고 수익:</strong> 특정 디바이스/CUID에서 생성된 총 광고 수익</li><li> <strong>총수익</strong>: 총 인앱 구매 수익 + 총 광고 수익</li></ul><p><strong>참고:</strong></p><ul><li> <strong>총 광고 수익</strong> 및 <strong>총 수익</strong> 필터를 사용하려면 앱스플라이어 계정에서 <a href="./roi360-guide-ad-revenue-attribution" target="_blank">광고 수익 어트리뷰션</a> 을 구현해야 합니다.</li><li>모든 수익 필터 옵션은 USD로 측정됩니다.</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>지역</h4><p><img alt="location_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018257041"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>위치 </li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>은</li><li>같지 않은</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p><strong>위치 옵션</strong></p><ul><li>국가</li><li>주</li><li>도시</li></ul></td></tr><tr><td colspan="3"><p><strong>위치와 관련한 참고사항:</strong></p><ul><li>여러 국가를 선택하는 경우 주를 선택할 수 없습니다.</li><li>여러 개의 주를 선택하는 경우 도시를 선택할 수 있습니다.</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>온드 미디어</h4><p><img alt="doctored_owned_media_image_with_app_specified__final_version_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966614801"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>온드 미디어 소스</li><li>온드 미디어 캠페인</li><li>온드 미디어 광고 세트</li><li>온드 미디어 광고</li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>은</li><li>같지 않은</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>다음과 같은 값:</p><ul><li>이메일</li><li>SMS</li><li>웹</li><li>소셜 미디어(유료 광고 제외)</li><li>QR 코드</li><li>추천 측정</li><li>특정 미디어 캠페인, 광고 세트 및 광고</li></ul></td></tr><tr><td colspan="3"><p>특정 온드 미디어 소스에 어트리뷰트된 사용자로 구성된 타겟 오디언스를 구축할 수 있습니다. 또한 세분화 수준을 선택하고 특정 온드 미디어 소스, 캠페인, 광고 세트 및/또는 개별 광고에서 온 사용자를 타겟팅할 수 있습니다.</p><p>생성한 오디언스를 활용하여 온드 미디어나 유료 미디어에서 맞춤형 메시지로 사용자의 재참여를 유도하거나, 신규 유저 확보 및 리인게이지먼트 캠페인 진행 시 불필요하거나 관련 없는 광고가 노출되지 않도록 제외 리스트로 활용하세요.</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>디바이스</h4><p><img alt="device_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966618897"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>디바이스 브랜드</li><li>디바이스 모델</li><li>앱 버전</li><li>OS 버전</li><li>통신사</li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>은</li><li>같지 않은 </li></ul></td><td> <img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/> 선택한 값</td></tr><tr><td colspan="3"><h4><span id="attribution"></span>어트리뷰션</h4><p><img alt="Attribution_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966620049"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><ul><li>오가닉</li><li>리타겟팅</li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>False</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>사용자 기여</a></h4><p><img alt="user_attribute_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966622097"/></p></td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><p>사용자 기여 이름</p></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>문자열 유형<ul><li>은</li><li>같지 않은</li></ul></li><li>숫자 유형<ul><li>은</li><li>보다 큼</li><li>보다 작음</li></ul></li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/><br/>문자열의 경우: 값 선택</p><p>숫자의 경우: 값 입력</p></td></tr></tbody></table>
+<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>이벤트</h4><p></p></td></tr><tr><td><p></p><ul><li>광고를 본</li><li>광고를 클릭한</li><li>앱 설치</li><li>앱을 설치하지 않은</li><li>앱을 실행한</li><li>앱을 실행하지 않은</li><li>앱을 삭제한 </li></ul></td><td colspan="2"><p></p><p>기간 및 빈도 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>인앱 이벤트</h4><p></p></td></tr><tr><td><p></p><ul><li>수행한 이벤트[<em>이벤트 이름</em>]</li><li>수행하지 않은 이벤트: [<em>이벤트 이름</em>] </li></ul></td><td><p></p><p>기간 및 빈도 </p></td><td><p></p><p>이벤트 어트리뷰트 + 값:</p><ul><li>은</li><li>보다 큰</li><li>보다 작은</li></ul></td></tr><tr><td colspan="3"><p><a href="./in-app-events-overview" target="_blank"><strong>인앱 이벤트</strong></a><strong>와 관련된 참고 사항:</strong></p><ul><li>인앱 이벤트 목록은 <a href="./about-data-freshness-and-timezone-support#daily-processing" target="_blank">매일</a> 업데이트됩니다. </li><li> <strong>이벤트 수행</strong>이 선택되고, 인앱이벤트에 이와 연관된 어트리뷰트가 있는 경우, 인앱이벤트 어트리뷰션 값을 사용해 필터링할 수 있습니다. </li><li><p>인앱이벤트는 기본적으로 어트리뷰트 당 100개의 고유 값으로 제한됩니다. 예를 들어 이벤트가 "구매"이고 어트리뷰트가 "콘텐츠 유형"인 경우 가능한 콘텐츠 유형은 100개(또는 그 미만)뿐입니다. 그러나 숫자 값은 제한이 없습니다.<br/>목록에 표시되지 않는 인앱이벤트 속성(파라미터) 및 값이 있는 경우 <strong>이벤트 어트리뷰트(Add event attribute)</strong> &gt; <strong>항목 추가(Add item)</strong>를 클릭하여 수동으로 추가할 수 있습니다.<br/> </p><p><strong></strong></p><p>다음 사항을 참고하십시오.</p><p>- 수동으로 추가한 이벤트 항목은 모두 문자열 형태(텍스트)로만 입력해야 합니다. 숫자 값을 추가하면 안 되며 추가하면 올바르게 작동하지 않을 것입니다.</p><p>- 수동으로 추가한 이벤트 항목이 추가된 경우 "예상 오디언스 규모"가 정확하게 반영되지 않을 수 있습니다. <br/>100개 이상의 어트리트/값을 목록에 표시해야 하는 경우 CSM에 문의하거나 hello@AppsFlyer.com으로 이메일을 보낼 수 있습니다.</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>수익</h4><p></p></td></tr><tr><td><p></p><ul><li>총 인앱 구매 수익</li><li>총 광고 수익</li><li>총수익 </li></ul></td><td colspan="2"><p></p><ul><li>은</li><li>보다 큰</li><li>보다 작은 경우 </li></ul><p><strong>정의:</strong></p><ul><li> <strong>총 인앱 구매 수익:</strong> 특정 디바이스/CUID에 대한 <code>af_revenue</code> 파라미터를 사용하여 리포트된 모든 이벤트의 총 가치</li><li> <strong>총 광고 수익:</strong> 특정 디바이스/CUID에서 생성된 총 광고 수익</li><li> <strong>총수익</strong>: 총 인앱 구매 수익 + 총 광고 수익</li></ul><p><strong>참고:</strong></p><ul><li> <strong>총 광고 수익</strong> 및 <strong>총 수익</strong> 필터를 사용하려면 앱스플라이어 계정에서 <a href="./roi360-guide-ad-revenue-attribution" target="_blank">광고 수익 어트리뷰션</a> 을 구현해야 합니다.</li><li>모든 수익 필터 옵션은 USD로 측정됩니다.</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>지역</h4><p></p></td></tr><tr><td><p></p><ul><li>위치 </li></ul></td><td><p></p><ul><li>은</li><li>같지 않은</li></ul></td><td><p></p><p><strong>위치 옵션</strong></p><ul><li>국가</li><li>주</li><li>도시</li></ul></td></tr><tr><td colspan="3"><p><strong>위치와 관련한 참고사항:</strong></p><ul><li>여러 국가를 선택하는 경우 주를 선택할 수 없습니다.</li><li>여러 개의 주를 선택하는 경우 도시를 선택할 수 있습니다.</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>온드 미디어</h4><p></p></td></tr><tr><td><p></p><ul><li>온드 미디어 소스</li><li>온드 미디어 캠페인</li><li>온드 미디어 광고 세트</li><li>온드 미디어 광고</li></ul></td><td><p></p><ul><li>은</li><li>같지 않은</li></ul></td><td><p></p><p>다음과 같은 값:</p><ul><li>이메일</li><li>SMS</li><li>웹</li><li>소셜 미디어(유료 광고 제외)</li><li>QR 코드</li><li>추천 측정</li><li>특정 미디어 캠페인, 광고 세트 및 광고</li></ul></td></tr><tr><td colspan="3"><p>특정 온드 미디어 소스에 어트리뷰트된 사용자로 구성된 타겟 오디언스를 구축할 수 있습니다. 또한 세분화 수준을 선택하고 특정 온드 미디어 소스, 캠페인, 광고 세트 및/또는 개별 광고에서 온 사용자를 타겟팅할 수 있습니다.</p><p>생성한 오디언스를 활용하여 온드 미디어나 유료 미디어에서 맞춤형 메시지로 사용자의 재참여를 유도하거나, 신규 유저 확보 및 리인게이지먼트 캠페인 진행 시 불필요하거나 관련 없는 광고가 노출되지 않도록 제외 리스트로 활용하세요.</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>디바이스</h4><p></p></td></tr><tr><td><p></p><ul><li>디바이스 브랜드</li><li>디바이스 모델</li><li>앱 버전</li><li>OS 버전</li><li>통신사</li></ul></td><td><p></p><ul><li>은</li><li>같지 않은 </li></ul></td><td>  선택한 값</td></tr><tr><td colspan="3"><h4><span id="attribution"></span>어트리뷰션</h4><p></p></td></tr><tr><td><p></p><ul><li>오가닉</li><li>리타겟팅</li></ul></td><td><p></p><ul><li>False</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>사용자 기여</a></h4><p></p></td></tr><tr><td><p></p><p>사용자 기여 이름</p></td><td><p></p><ul><li>문자열 유형<ul><li>은</li><li>같지 않은</li></ul></li><li>숫자 유형<ul><li>은</li><li>보다 큼</li><li>보다 작음</li></ul></li></ul></td><td><p><br/>문자열의 경우: 값 선택</p><p>숫자의 경우: 값 입력</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -506,7 +504,6 @@ x-zendesk:
 6. 이 파트너와 공유할 수 있는 권한을 부여한 사용자 식별자를 선택하십시오.
    * 지원되는 식별자는 파트너에 따라 다릅니다. 선택한 파트너가 지원하는 해당 식별자만 목록에 표시됩니다.
    * <Anchor target="_blank" href="/marketers/ko/docs/audiences-user-identifier-policy">계정 수준 사용자 식별자 정책</Anchor>을 준수하는 식별자만 업로드됩니다. 계정 정책에서 허용되지 않는 식별자를 선택하면 주의 메시지가 표시됩니다.  
-     <Image align="center" alt="doctored_connection_image.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966624017" />
 7. **저장**을 클릭합니다.
 
 </Accordion>
@@ -518,7 +515,7 @@ x-zendesk:
 **기존 연결 관리 방법:**
 
 1. 파트너를 선택합니다.
-2. 연결을 선택하세요. ![Edit_connection_screen.jpg](https://support.appsflyer.com/hc/article_attachments/30259018273553)
+2. 연결을 선택하세요. 
 3. 다음 작업 중 하나를 수행하십시오.
 
 | 옵션 | 절차 |
@@ -540,15 +537,13 @@ x-zendesk:
 
 <Accordion title="오디언스 대시보드">
 
-<Image align="center" alt="new_dashboard_image_doctored.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966628625" />
-
 | 열 | 설명 |
 | --- | --- |
 | <span id="audience-name"></span>오디언스 이름 | 오디언스 이름 |
 | <span id="size"></span>사이즈 | 오디언스 기준과 일치하는 모든 사용자 |
 | <span id="upload-size"></span>업로드 크기 | 계정 수준 <Anchor target="_blank" href="/marketers/ko/docs/audiences-user-identifier-policy">사용자 식별자 정책</Anchor>과 링크된 파트너 연결에 대해 선택한 식별자를 적용한 후 업로드할 수 있는 오디언스 크기입니다.<br /><br />**참고:** 파트너 측의 실제 크기는 다음과 같은 여러 가지 이유로 다를 수 있습니다.<ul><li>파트너 매칭 프로세스.</li><li>iOS의 업로드 크기는 IDFV를 기반으로 한 보강 세그먼트 수를 나타내며, 여기에는 중복된 IDFA가 포함될 수 있습니다. 파트너 측에 업로드할 때 중복 제거가 이루어져 크기 불일치가 발생할 수 있습니다.</li></ul> |
 | <span id="app-name"></span>앱 이름 | 오디언스 정의에서 참조된 앱(들)입니다. 이것들은 반드시 오디언스를 활용하는 캠페인에 의해 타겟이 되는 앱은 아닙니다. |
-| <span id="upload-to"></span>업로드 대상 | <ul><li>오디언스를 보낼 파트너의 아이콘</li><li><Image alt="SplitAudiences.png" src="https://support.appsflyer.com/hc/article_attachments/30259018280465" width="36px" />는 오디언스가 파트너 간에 분할되어 있음을 나타냅니다.</li></ul> |
+| <span id="upload-to"></span>업로드 대상 | <ul><li>오디언스를 보낼 파트너의 아이콘</li><li>는 오디언스가 파트너 간에 분할되어 있음을 나타냅니다.</li></ul> |
 | <span id="incrementality"></span>성과증분측정 | Incrementatlity를 <Anchor target="_blank" href="/marketers/ko/docs/incrementality-for-remarketing-overview">구독하는 경우 이 열이 표시됩니다.</Anchor> 상태는 다음과 같습니다.<ul><li>**보류 중** - 캠페인 시작일로부터 시작되는 초기 데이터 수집 기간(48시간)</li><li>**캠페인 연결** - 실험에 연결할 관련 캠페인을 선택합니다. 캠페인 제안이 있는 경우 미리 선택됩니다(추가 제안은 드롭다운 목록에서 관련성을 기준으로 정렬됨).</li><li>**활성** - 실험이 진행 중입니다.</li><li>**완료됨** - 실험이 종료되었습니다.</li></ul>상태를 클릭하면 Incrementatlity 대시보드로 이동합니다. |
 | <span id="upload-status"></span>상태 업로드 | <ul><li>현재 오디언스 업로드 상태</li><li>툴팁은 가장 최근에 업로드한 날짜와 시간을 표시합니다.</li><li>실패하는 경우, **세부사항 보기**를 클릭하고 표시되는 자세한 오류 메시지에 따라 정정 조치를 수행하십시오.</li></ul> |
 
@@ -589,8 +584,6 @@ x-zendesk:
 
 초기 **캠페인 지표** 뷰는 각 오디언스에 대한 다음과 같은 개요 캠페인 데이터를 표시합니다.
 
-<Image align="center" alt="campaign_metrics_summary_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018286225" width="433px" />
-
 | 열 | 설명 |
 | --- | --- |
 | <span id="campaigns"></span>캠페인 | 선택한 기간에 오디언스를 대상으로 사용한 총 캠페인 수(지원 파트너와 함께 진행되는 캠페인만 해당) |
@@ -601,18 +594,16 @@ x-zendesk:
 
 #### 상세 보기
 
-요약 보기에서 <Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" /> 아이콘을 클릭하여 선택한 오디언스에 대한 상세 보기로 들어갑니다. (마우스를 해당 행에 놓으면 <Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" /> 아이콘이 행의 맨 오른쪽에 나타납니다.)
+요약 보기에서  아이콘을 클릭하여 선택한 오디언스에 대한 상세 보기로 들어갑니다. (마우스를 해당 행에 놓으면  아이콘이 행의 맨 오른쪽에 나타납니다.)
 
 상세 보기에는 지원되는 파트너 및 캠페인별로 분류된 데이터가 표시됩니다.
 
-<Image align="center" alt="campaign_metrics_detailed_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018293649" />
+선택한 오디언스가 하나 이상의 앱을 대상으로 사용된 경우 드롭다운 목록 를 사용하여 앱별로 데이터를 필터링합니다.
 
-선택한 오디언스가 하나 이상의 앱을 대상으로 사용된 경우 드롭다운 목록 ![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697)를 사용하여 앱별로 데이터를 필터링합니다.
-
-**개요 대시보드** 링크 ![pin_B.png](https://support.appsflyer.com/hc/article_attachments/30258966657169)를 클릭하여 개요 대시보드에서 캠페인을 볼 수 있습니다.
+**개요 대시보드** 링크 를 클릭하여 개요 대시보드에서 캠페인을 볼 수 있습니다.
 
 * 대시보드가 관련 캠페인에 의해 자동으로 필터링된 새 브라우저 탭에서 열립니다.
-* **개요 대시보드** 링크가 비활성화된 경우 드롭다운 목록 ![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697)에서 단일 앱을 선택하여 대시보드 링크를 활성화할 수 있습니다. 링크가 활성화된 후 해당 링크를 클릭하면 선택한 앱의 개요 대시보드가 나타납니다.
+* **개요 대시보드** 링크가 비활성화된 경우 드롭다운 목록 에서 단일 앱을 선택하여 대시보드 링크를 활성화할 수 있습니다. 링크가 활성화된 후 해당 링크를 클릭하면 선택한 앱의 개요 대시보드가 나타납니다.
 
 | 열 | 설명 |
 | --- | --- |
