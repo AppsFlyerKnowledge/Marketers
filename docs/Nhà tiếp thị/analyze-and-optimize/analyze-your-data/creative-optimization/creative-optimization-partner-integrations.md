@@ -569,8 +569,6 @@ Bạn có thể tích hợp với các đối tác đại lý của mình để 
 
 3. Sau khi chọn Đối tác và Ứng dụng trong cửa sổ tích hợp đối tác, hãy nhấp vào nút chuyển đổi **Đại lý**.
 
-<Image align="center" alt="Select_Agengy_with_arrow.jpg" src="https://support.appsflyer.com/hc/article_attachments/18565355455761" />
-
 4. Sau đó, chọn đại lý cụ thể từ menu thả xuống **Select agency**.
 
 5. Nhấp vào **Save**.
