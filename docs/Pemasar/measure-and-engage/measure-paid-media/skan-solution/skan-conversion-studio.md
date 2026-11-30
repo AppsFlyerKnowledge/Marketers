@@ -285,7 +285,7 @@ Buat CV Anda sendiri ke pemetaan event dan atur sendiri CV di aplikasi. Gunakan 
 
 <Accordion title="Prediksi komponen">
 
-<table><tbody><tr><td colspan="2"><p><img alt="Predict-SKAN_Conversion_Studio__1_.png" src="https://support.appsflyer.com/hc/article_attachments/7742007538065"/></p></td></tr><tr><td><p>Wajib</p></td><td><p>Tidak</p></td></tr><tr><td><p>Boleh digunakan berkali-kali</p></td><td><p>Tidak</p></td></tr><tr><td><p>Opsi pengaturan</p></td><td><ul><li><span>Hanya-baca</span></li><li><span>Jendela aktivitas diatur ke 24 jam</span></li><li><span>Pengaturan lain didasarkan pada pengaturan Prediksi.</span></li></ul></td></tr><tr><td><p>Ketersediaan</p></td><td><ul><li>Tersedia untuk Memprediksi pelanggan</li><li>Untuk mendapatkan akses Prediksi, hubungi CSM Anda</li></ul></td></tr></tbody></table>
+<table><tbody><tr><td colspan="2"><p></p></td></tr><tr><td><p>Wajib</p></td><td><p>Tidak</p></td></tr><tr><td><p>Boleh digunakan berkali-kali</p></td><td><p>Tidak</p></td></tr><tr><td><p>Opsi pengaturan</p></td><td><ul><li><span>Hanya-baca</span></li><li><span>Jendela aktivitas diatur ke 24 jam</span></li><li><span>Pengaturan lain didasarkan pada pengaturan Prediksi.</span></li></ul></td></tr><tr><td><p>Ketersediaan</p></td><td><ul><li>Tersedia untuk Memprediksi pelanggan</li><li>Untuk mendapatkan akses Prediksi, hubungi CSM Anda</li></ul></td></tr></tbody></table>
 
 </Accordion>
 
