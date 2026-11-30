@@ -340,8 +340,6 @@ Les agences travaillant pour le compte d'annonceurs peuvent activer l'intégrati
 4. Saisissez l'**ID du compte TikTok** de votre agence. Cela permet d'identifier le trafic de l'agence et de le séparer de celui de l'annonceur .
 5. Cliquez sur **Enregistrer l'intégration**.
 
-   <Image align="center" alt="tiktok_agency_account_id.png" src="https://support.appsflyer.com/hc/article_attachments/15195630638609" width="442px" />
-
 > ❗️ **Avertissement**
 >
 > Les identifiants des comptes TikTok for Business NE DOIVENT PAS être partagés entre l'annonceur et l'agence. S'ils sont partagés, TOUTES les installations de l'annonceur sont automatiquement attribuées dans le tableau de bord de l'agence.
