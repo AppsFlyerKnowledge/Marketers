@@ -304,8 +304,6 @@ Ingat hal berikut ini saat menentukan nama dan parameter event di aplikasi:
 * Perhatikan bahwa AppsFlyer mengumpulkan alamat IP perangkat selama <Anchor target="_blank" href="https://www.appsflyer.com/services-privacy-policy/#engagementinformation">interaksi</Anchor>. Dalam beberapa yurisdiksi atau skenario penggunaan, alamat IP dapat dianggap sebagai informasi pribadi (PII). Kami menggunakan alamat IP untuk mendapatkan lokasi geografis yang luas (kota, tingkat kecamatan) perangkat tetapi bukan alamat spesifik. Jika perlu, Anda dapat memilih untuk <Anchor target="_blank" href="/marketers/id/docs/apply-ip-masking-to-user-data">menyembunyikan alamat IP</Anchor> agar tidak muncul dalam laporan data lengkap.
 * Event in-app adalah satu-satunya sumber data pendapatan di AppsFlyer. Anda dapat melampirkan nilai pendapatan tertentu untuk setiap event dan melihatnya di dashboard aplikasi. Pelajari lebih lanjut tentang [parameter monetisasi](/docs/in-app-events-overview#revenue-events).
 
-  <Image align="center" alt="revenue_data.png" src="https://support.appsflyer.com/hc/article_attachments/360020607037" />
-
 </Accordion>
 
 <div id="limitations" />
