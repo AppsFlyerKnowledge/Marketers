@@ -69,7 +69,7 @@ Les sections contiennent les informations pour générer et utiliser l'API de Co
 | --- | --- |
 | Chemin | `https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id` |
 | Paramètres du chemin d'accès (obligatoire) | <ul><li>`app_id` : l'identifiant de l'application tel qu'il apparaît dans le tableau de bord d'AppsFlyer. Utilisez-le exactement tel qu'il s'affiche dans le tableau de bord.</li></ul> |
-| Paramètres de requête<br /><br />(facultatif) | Les résultats sont renvoyés au format CSV ou JSON. La structure du fichier CSV est en tableau, tandis que celle du fichier JSON est conçue pour être enregistrée.<ul><li>[Défaut] <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">`csv`</Anchor> le [nom du fichier](/docs/cohort-api#csv-file-name-structure) dépend de la requête.</li><li>`json` contenant une requête et une partie résultat</li><li>Exemple : `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
+| Paramètres de requête<br /><br />(facultatif) | Les résultats sont renvoyés au format CSV ou JSON. La structure du fichier CSV est en tableau, tandis que celle du fichier JSON est conçue pour être enregistrée.<ul><li>[Défaut] `csv` le [nom du fichier](/docs/cohort-api#csv-file-name-structure) dépend de la requête.</li><li>`json` contenant une requête et une partie résultat</li><li>Exemple : `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
 | Méthode HTTP | `POST` |
 | Types de contenu acceptés | `application/json` |
 | Autorisation | <ul><li>Jeton porteur dans l'en-tête de la requête</li><li>Contactez votre CSM pour activer l'API de Cohorte et <Anchor target="_blank" href="/marketers/fr/docs/managing-appsflyer-tokens">obtenir le jeton depuis le tableau de bord</Anchor>.<ul><li>Le même jeton est utilisé pour l'ensemble des apps du compte.</li></ul></li></ul> |
@@ -196,7 +196,7 @@ curl -L -X POST 'https://hq1.appsflyer.com/api/cohorts/v1/data/app/<insert your 
 }'
 ```
 
-Exemples de fichiers renvoyés : <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">CSV</Anchor>, <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006773078">JSON</Anchor>
+Exemples de fichiers renvoyés : CSV, JSON
 
 </Accordion>
 
