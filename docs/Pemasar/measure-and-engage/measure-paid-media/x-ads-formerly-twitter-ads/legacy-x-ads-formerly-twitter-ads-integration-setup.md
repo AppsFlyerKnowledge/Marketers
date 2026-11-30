@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: X Ads (formerly Twitter Ads)
   section_id: 6551370375569
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/36433415114769--Legacy-X-Ads-formerly-Twitter-Ads-integration-setup
+  url: https://support.appsflyer.com/hc/en-us/articles/36433415114769--Legacy-X-Ads-formerly-Twitter-Ads-integration-setup
 ---
 > **At a glance:** Integrate your X Ads account with AppsFlyer to display attribution data of X Ads campaigns.
 
@@ -56,7 +55,6 @@ x-zendesk:
 10. Turn on **Activate partner**, and click **Log in with X Ads**.
 11. Authorize AppsFlyer to use your X Ads account by clicking **Authorize app**.
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/4411037924497/Twitter_Ads_6.png" />
 12. Turn on **Activate Partner** again to display the **Integration** tab settings and enable attribution.  
     **Note:** The toggle must stay on (activated) for as long as you work with the partner. Learn more about <Anchor target="_blank" href="/marketers/id/docs/partner-activation-deactivation">partner activation.</Anchor>
 13. Select your X Ads accounts to activate them, then click **Save & Close**.
