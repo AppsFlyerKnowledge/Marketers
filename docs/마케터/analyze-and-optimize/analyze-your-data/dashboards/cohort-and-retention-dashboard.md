@@ -301,7 +301,7 @@ cohort use case 3.png
 
 #### 인앱 이벤트 전환 (In-app event conversion)
 
-광고주는 인앱이벤트 af\_purchase를 정의합니다. 코호트 테이블에는 코호트에서 구매한 앱 사용자의 비율이 표시됩니다. 예를 들어, 10일째 되는 날에는 Facebook 광고 미디어소스에 기여한 코호트 사용자의 36.27%가 구매를 수행했음을 알 수 있습니다[.](https://support.appsflyer.com/hc/article_attachments/51857267497873)
+광고주는 인앱이벤트 af\_purchase를 정의합니다. 코호트 테이블에는 코호트에서 구매한 앱 사용자의 비율이 표시됩니다. 예를 들어, 10일째 되는 날에는 Facebook 광고 미디어소스에 기여한 코호트 사용자의 36.27%가 구매를 수행했음을 알 수 있습니다[.](https://files.readme.io/61e8a4a3a39fe7800f84ce51baaee2f8af2f46cdaa57815e8b60926f4f3ade9e-51857267497873.png)
 
 cohort use case 3.png
 
