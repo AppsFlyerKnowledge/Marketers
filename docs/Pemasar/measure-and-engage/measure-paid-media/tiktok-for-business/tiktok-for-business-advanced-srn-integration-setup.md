@@ -341,8 +341,6 @@ Agensi yang bekerja atas nama pemasang iklan dapat mengaktifkan integrasi TikTok
 4. Masukkan **ID Akun TikTok** agensi Anda. Ini mengidentifikasi lalu lintas agensi dan membedakannya dari lalu lintas pemasang iklan.
 5. Klik **Simpan Integrasi**.  
 
-   <Image align="center" alt="tiktok_agency_account_id.png" src="https://support.appsflyer.com/hc/article_attachments/15195630638609" width="442px" />
-
 > ❗️ **Peringatan**
 >
 > ID akun TikTok untuk Bisnis TIDAK BOLEH dibagikan antara pemasang iklan atau agensi. Jika ID dibagikan, maka SEMUA penginstalan pemasang iklan secara otomatis teratribusi di dashboard agensi.
