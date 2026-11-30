@@ -51,19 +51,15 @@ x-zendesk:
    <Image align="center" alt="twitter-mmp-selection.png" src="https://files.readme.io/ebe8e97971c01e0d87c694d2ca1fcc996abf608309d96badcbcda2713ab80d3e-6148393350033.png" />
 6. Một thông báo hiển thị cho bạn biết rằng bạn sắp rời khỏi X Ads để truy cập trang web AppsFlyer. Nhấp vào **Go to AppsFlyer** và đăng nhập vào Bảng điều khiển của bạn.  
 
-   <Image align="center" alt="twitter-go-to-appsflyer.png" src="https://support.appsflyer.com/hc/article_attachments/4411046208401" width="576px" />
 7. Trong AppsFlyer, dưới phần **Configuration (Cấu hình)** đi đến **Partner Marketplace (Thị trường Đối tác)**.
 8. Tìm kiếm **X Ads** và chọn.
 9. Trong tab **Integration** , chấp nhận các Điều khoản và Điều kiện của X Ads để Ghi nhận Chuyển đổi Ứng dụng Di động (MACT), sau đó nhấp vào **Save integration**.
 10. Bật **Activate partner** và nhấp vào **Log in with X Ads**.
 11. Cho phép AppsFlyer sử dụng tài khoản X Ads của bạn bằng cách nhấp vào **Authorize app**.   
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/4411037924497/Twitter_Ads_6.png" width="476px" />
 12. Bật lại **Activate Partner** để hiển thị cài đặt tab **Integration** và bật phân bổ.  
     **Lưu ý:** Nút bật/tắt phải luôn ở trạng thái bật (được kích hoạt) trong thời gian bạn làm việc với đối tác. Tìm hiểu thêm về <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation">kích hoạt đối tác.</Anchor>
 13. Chọn tài khoản X Ads của bạn để kích hoạt chúng, sau đó nhấp vào **Save & Close**.  
-
-    <Image align="center" alt="twitter_account_name.png" src="https://support.appsflyer.com/hc/article_attachments/4411046818193" />
 
 </Accordion>
 
