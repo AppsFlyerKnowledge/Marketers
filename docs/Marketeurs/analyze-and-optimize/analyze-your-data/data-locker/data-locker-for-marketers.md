@@ -266,7 +266,7 @@ Si vous configurez Data Locker avec un service de stockage cloud appartenant à 
 
 **Important !** Si vous n'avez pas d'abonnement à Data Locker et que vous avez uniquement accès aux analyses de cohorte ou aux données SKAN, vous devez suivre la procédure pour le stockage cloud appartenant aux marketeurs.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Pour configurer Data Locker :**
+** Pour configurer Data Locker :**
 
 1. Un admin doit effectuer la configuration.
 2. Dans Appsflyer, allez dans **Integration**>**Data Locker**.
@@ -343,7 +343,7 @@ Si vous configurez Data Locker avec un service de stockage cloud appartenant à 
 
 Un admin peut réinitialiser les identifiants du compartiment AppsFlyer à tout moment. Important ! Si vous réinitialisez les identifiants, vous devez mettre à jour vos scripts d'importation des données avec les nouveaux identifiants.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Pour réinitialiser les identifiants d'un stockage appartenant à AppsFlyer :**
+** Pour réinitialiser les identifiants d'un stockage appartenant à AppsFlyer :**
 
 1. Dans Appsflyer, allez dans **Integration**>**Data Locker**.
 2. Sélectionnez la destination appartenant à AppsFlyer.
