@@ -304,8 +304,6 @@ Hãy lưu ý những chi tiết sau khi xác định tên và thông số sự k
 * AppsFlyer thu thập địa chỉ IP của thiết bị trong <Anchor target="_blank" href="https://www.appsflyer.com/services-privacy-policy/#engagementinformation">quá trình tương tác</Anchor>. Trong một số khu vực pháp lý hoặc các trường hợp sử dụng, địa chỉ IP có thể được coi là PII. Chúng tôi sử dụng địa chỉ IP để lấy vị trí địa lý rộng (cấp thành phố, quận) của thiết bị nhưng không sử dụng địa chỉ cụ thể. Nếu cần, bạn có thể chọn <Anchor target="_blank" href="/marketers/vi/docs/apply-ip-masking-to-user-data">ẩn địa chỉ IP</Anchor> để chúng không xuất hiện trong báo cáo dữ liệu thô.
 * Sự kiện trong ứng dụng là nguồn dữ liệu doanh thu duy nhất trên AppsFlyer. Bạn có thể gắn một giá trị doanh thu cụ thể cho từng sự kiện và xem nó trên bảng điều khiển của ứng dụng. Tìm hiểu thêm về các [thông số kiếm tiền](/docs/in-app-events-overview#revenue-events).
 
-  <Image align="center" alt="revenue_data.png" src="https://support.appsflyer.com/hc/article_attachments/360020607037" />
-
 </Accordion>
 
 <div id="limitations" />
