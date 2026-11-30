@@ -246,7 +246,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 1. AppsFlyer管理画面 左メニュー **エンゲージメント** > **オーディエンス**へ移動します。
 2. **オーディエンス**タブで、オーディエンスを選択してください。
 3. **連携**タブに移動します。  
-   [![audience_split_1200px.png](https://support.appsflyer.com/hc/article_attachments/30258966527249)](https://support.appsflyer.com/hc/article_attachments/30258966527249) 現在の設定が表示されます：  
+    現在の設定が表示されます：  
    * 上部右側のパネルには、推定オーディエンス数とアップロードサイズが表示されます（すべてのパートナーの場合）。
    * 右下には、以下のようなイメージが表示されます。
      * 各パートナーの推定アップロードサイズ
@@ -350,7 +350,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 | --- | --- |
 | <span id="create-a-new-audience"></span>新しいオーディエンスの作成 | 新しいオーディエンスの作成 |
 | <span id="change-audience-settings"></span>オーディエンス設定の変更 | **オーディエンス名**をクリックし、次の作業を実行してください。<ul><li>**作成**タブで：ルールセットの表示と変更</li><li>**連携**タブに移動します。オーディエンス分割とコントロールグループ</li></ul> |
-| <span id="actions"></span>アクション | <Image alt="3_dots_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" /> アイコンは、メインのAudiencesページでオーディエンスの上にカーソルを置くと右側に表示されます：<ul><li>**履歴の表示**：オーディエンスのサイズやパートナー間の分割などを含むオーディエンスのアップロード履歴を表示します。</li><li>**今すぐアップロード** ：接続パートナーにオーディエンスを送信します。</li><li>**CSVとしてダウンロード** ：<ul><li>選択した識別子を含むCSVファイルを生成してダウンロードします。<Anchor target="_blank" href="/marketers/ja/docs/audiences-user-identifier-policy">ユーザー識別子ポリシー</Anchor>に準拠したデータのみがダウンロードされます。</li><li>各パートナーごとに1つのファイルが生成されます。</li><li>ファイルのダウンロードは、オーディエンスの計算後に行われますが、オーディエンスを作成または変更してから時間がかかることがあります。</li><li>ダウンロードするファイルに含まれるレコードは、最大500万件までです。大きなファイルの場合は、ファイルを<Anchor target="_blank" href="/marketers/ja/docs/audiences-partner-connections#amazon-s3">S3バケット</Anchor>に送信してください。</li><li>パートナーネットワークに連携されているオーディエンスのみが毎日更新され、最新の状態に保たれます。オーディエンスがパートナーネットワークに接続されていない場合、オーディエンス作成日を超えて最新の状態に保たれることはありません。最新の情報をダウンロードする場合は、オーディエンスを複製して再作成し (以下を参照)、複製したオーディエンスからCSVをダウンロードします。</li></ul></li><li>**複製**：<ul><li>オーディエンスの定義をコピーします。</li><li>オーディエンスを複製する場合は、一意の名前を付けてください。</li><li>[オプション] 複製中に、接続されているパートナーを1つ以上削除できます。</li></ul></li><li>**今すぐ計算**：[インポートされたオーディエンス向け] オーディエンスに含まれるユーザー数を再度計算します。必要に応じて、オーディエンスのサイズが正しくなさそうな場合に、オーディエンスサイズを更新してください。</li><li>**<span id="pause"></span>一時停止：**</li></ul><ul><li>オーディエンスを一時停止すると、そのデータが計算されなくなり、接続パートナーにアップロードされなくなります（過去3年間の既存のオーディエンスデータは保持されます）。</li><li>使用しないオーディエンスを一時停止することで、アクティブなオーディエンスの最大数を維持できます。一度に最大100のアクティブなカスタム / 推奨オーディエンスと最大500のアクティブなインポートオーディエンスを持つことができます。</li></ul>**オーディエンスを停止する：**<br /><br />1.メインのオーディエンス画面で各行のオーディエンスにカーソルを合わせると、<Image alt="3dots icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" />（アクションメニュー）アイコンが右側に表示されます。<br /><br />![Actions menu.jpg](https://support.appsflyer.com/hc/article_attachments/30258966545297)<br /><br />2.アイコンをクリックし、**一時停止**を選択します。<br /><br />オーディエンスが停止されます。<br /><br />また、オーディエンスの横にあるボックスをチェックし、右上に表示される**一時停止**をクリックすることで、複数のオーディエンスを一度に一時停止することができます。<ul><li>**削除：** オーディエンスを永久に削除します。</li></ul> |
+| <span id="actions"></span>アクション |  アイコンは、メインのAudiencesページでオーディエンスの上にカーソルを置くと右側に表示されます：<ul><li>**履歴の表示**：オーディエンスのサイズやパートナー間の分割などを含むオーディエンスのアップロード履歴を表示します。</li><li>**今すぐアップロード** ：接続パートナーにオーディエンスを送信します。</li><li>**CSVとしてダウンロード** ：<ul><li>選択した識別子を含むCSVファイルを生成してダウンロードします。<Anchor target="_blank" href="/marketers/ja/docs/audiences-user-identifier-policy">ユーザー識別子ポリシー</Anchor>に準拠したデータのみがダウンロードされます。</li><li>各パートナーごとに1つのファイルが生成されます。</li><li>ファイルのダウンロードは、オーディエンスの計算後に行われますが、オーディエンスを作成または変更してから時間がかかることがあります。</li><li>ダウンロードするファイルに含まれるレコードは、最大500万件までです。大きなファイルの場合は、ファイルを<Anchor target="_blank" href="/marketers/ja/docs/audiences-partner-connections#amazon-s3">S3バケット</Anchor>に送信してください。</li><li>パートナーネットワークに連携されているオーディエンスのみが毎日更新され、最新の状態に保たれます。オーディエンスがパートナーネットワークに接続されていない場合、オーディエンス作成日を超えて最新の状態に保たれることはありません。最新の情報をダウンロードする場合は、オーディエンスを複製して再作成し (以下を参照)、複製したオーディエンスからCSVをダウンロードします。</li></ul></li><li>**複製**：<ul><li>オーディエンスの定義をコピーします。</li><li>オーディエンスを複製する場合は、一意の名前を付けてください。</li><li>[オプション] 複製中に、接続されているパートナーを1つ以上削除できます。</li></ul></li><li>**今すぐ計算**：[インポートされたオーディエンス向け] オーディエンスに含まれるユーザー数を再度計算します。必要に応じて、オーディエンスのサイズが正しくなさそうな場合に、オーディエンスサイズを更新してください。</li><li>**<span id="pause"></span>一時停止：**</li></ul><ul><li>オーディエンスを一時停止すると、そのデータが計算されなくなり、接続パートナーにアップロードされなくなります（過去3年間の既存のオーディエンスデータは保持されます）。</li><li>使用しないオーディエンスを一時停止することで、アクティブなオーディエンスの最大数を維持できます。一度に最大100のアクティブなカスタム / 推奨オーディエンスと最大500のアクティブなインポートオーディエンスを持つことができます。</li></ul>**オーディエンスを停止する：**<br /><br />1.メインのオーディエンス画面で各行のオーディエンスにカーソルを合わせると、（アクションメニュー）アイコンが右側に表示されます。<br /><br /><br /><br />2.アイコンをクリックし、**一時停止**を選択します。<br /><br />オーディエンスが停止されます。<br /><br />また、オーディエンスの横にあるボックスをチェックし、右上に表示される**一時停止**をクリックすることで、複数のオーディエンスを一度に一時停止することができます。<ul><li>**削除：** オーディエンスを永久に削除します。</li></ul> |
 | <span id="bulk-actions"></span>一括操作 | 複数オーディエンスに同じアクションを適用します。一括アクションを使用するには、2つ以上のオーディエンスを選択し、以下の一括アクションのいずれかを選択してください。<ul><li>**今すぐアップロード**</li><li>**複製**：選択したオーディエンスを複製します。</li><li>**削除**</li></ul> |
 
 </Accordion>
@@ -365,12 +365,10 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 
 <Accordion title="オーディエンスセグメントのルールセット">
 
-<Image align="center" alt="audience_segmentation_rulesets.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018214801" />
-
 * オーディエンスセグメントのルールセットは、正確なフィルタリングを有効にするために1つまたは複数のルールで構成されます。
 * [AND]、[OR]、[除外] のいずれかを使用してルールセットを結合します。
 * ルールを定義し、階層化すると、推定オーディエンスサイズがリアルタイムに表示されます。
-* ルールセットは、<Image alt="duplicate_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30258966550033" width="17px" />アイコンをクリックして複製することができます。
+* ルールセットは、アイコンをクリックして複製することができます。
 * オーディエンスが複数のルールセットで構成されている場合は、重複ビジュアライゼーション表示を使用することで、オーディエンスセグメントを理解しやすくなります。
 * ルールを適用するために使用される[ユーザー識別子](/docs/audiences-guide#user-identifier-device-id-vs-customer-id)は、デバイスID [デフォルト] または顧客ユーザーID（CUID）です。
 
@@ -388,7 +386,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 >
 > 先月アプリをアンインストールしたニューヨークのユーザー
 >
-> <Image align="center" alt="example_location_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966552209" />
+> 
 
 <div id="example-user-attributes-based-rule" />
 
@@ -396,7 +394,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 >
 > 過去7日間に最低1回アプリを起動し、好きな武器 (FavoriteWeapon) が刀 (Sword) であるユーザー。
 >
-> <Image align="center" alt="example_user_attributes_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966566801" />
+> 
 
 <div id="example-revenue" />
 
@@ -404,7 +402,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 >
 > 過去7日間にアプリをインストールし、$1を課金したユーザー
 >
-> <Image align="center" alt="example_revenue.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966567825" />
+> 
 
 <div id="example-owned-media-filter" />
 
@@ -414,7 +412,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 >
 > 過去7日間に少なくとも1回アプリを起動し、インストールが特定のメールキャンペーンと特定の広告セットと広告に紐づくユーザーの例を次に示します。
 >
-> <Image align="center" alt="Owned_media_example.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966580753" />
+> 
 >
 > オーディエンスは、オウンドメディアまたは有料メディアでパーソナライズされたメッセージでこれらのユーザーをリエンゲージするために、またはキャンペーンの実行時に無関係または不要な広告が表示されないようにするための除外リストとして使用できます。
 
@@ -426,7 +424,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 >
 > 過去2日間に広告をクリックしたがインストールしていない見込みユーザーのオーディエンスを構築しましょう。
 >
-> <Image align="center" alt="example_remarketing.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018231313" />
+> 
 >
 > これらは最近モバイルアプリに興味を持って広告をクリックしたが何かしらの理由でアプリをインストールしなかった、またはアプリをインストールしたが起動しなかったユーザーです。一部のユーザーはインストールさせるためのリマインダー（プッシュ）が必要です。他のユーザーは、最終的にコンバージョンに至るためにはアプリ画面や機能をより詳しく見る必要があるかもしれません。したがって、新規オーディエンスに使用している主な広告デザインがある場合、クリックしたがインストールしなかったオーディエンスには、別のデザインを用意したほうが効果的な場合があります。
 
@@ -440,7 +438,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 * イベント、収益、国、属性、ユーザー属性、デバイス、オウンドメディアなど、さまざまなルールセットのフィルタの種類があります。
 * 以下の表で示すとおり、ルールには異なるパラメーターと設定があります。
 
-<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>イベント</h4><img alt="engagement_filter_with_A___B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966588305"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>広告を閲覧した</li><li>広告をクリックした</li><li>アプリをインストールした</li><li>アプリをインストールしなかった</li><li>アプリを起動した</li><li>アプリを起動しなかった</li><li>アプリのアンインストール </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>時間枠と頻度 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>アプリ内イベント</h4><img alt="in-app_event_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018249873"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>イベントを実行した [<em>イベント名を選択</em>]</li><li>イベントを実行しなかった [<em>イベント名を選択</em>] </li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>時間枠と頻度 </p></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>イベント属性 + 値：</p><ul><li>である</li><li>より大きい</li><li>より小さい</li></ul></td></tr><tr><td colspan="3"><p><strong><a href="./in-app-events-overview" target="_blank">アプリ内イベント</a>に関する注意事項：</strong></p><ul><li>アプリ内イベントの一覧は<a href="./about-data-freshness-and-timezone-support#日次処理" target="_blank">毎日</a>更新されます。 </li><li> <strong>イベントを実行した</strong>が選択され、アプリ内イベントに属性がある場合、アプリ内イベントの属性の値で絞り込むことができます。 </li><li><p>デフォルトでは、アプリ内イベントは、属性ごとに100個の一意の値に制限されています。例えば、イベントが「purchase」で、属性が「content-type」である場合、可能なコンテンツタイプは100個（以下）までしか設定できません。ただし、数値は無制限です。<br/>リストに表示されないアプリ内イベントの属性（パラメーター）と値がある場合、<strong>イベント属性を追加</strong> &gt; <strong>アイテムを追加</strong> をクリックして、手動で追加できます。<br/> </p><p><strong><img alt="Add_item.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966609297"/></strong></p><p>注記：</p><p>- 手動で追加されたすべてのイベント項目は、文字列型 (テキスト) のみで入力する必要があります。数値は追加すべきではなく、追加すると正しく機能しません。</p><p>- 手動で追加したイベント項目が追加されると、「推定オーディエンスサイズ」が正確に反映されない場合があります。 <br/>100個以上の属性／値をリストに表示する必要がある場合は、担当CSMまたは hello@AppsFlyer.com までご連絡ください。</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>収益</h4><img alt="revenue_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966611089"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>アプリ内購入の合計収益</li><li>広告収益による収益合計</li><li>合計収益 </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>である</li><li>より大きい</li><li>未満 </li></ul><p><strong>定義：</strong></p><ul><li> <strong>アプリ内購入の合計収益：</strong> 特定のデバイス / CUIDの <code>af_revenue</code> パラメーターを使用してレポートされたすべてのイベントの合計値</li><li> <strong>総広告収益：</strong> 特定のデバイス / CUID によって生成された合計広告収益</li><li> <strong>合計収益</strong>：アプリ内購入の合計収益 + 広告の総収益</li></ul><p><strong>注：</strong></p><ul><li> <strong>合計広告収益</strong>フィルターと <strong>合計収益</strong>フィルターを使用するには、<a href="./roi360-guide-ad-revenue-attribution" target="_blank">広告収益計測</a>を実装する必要があります。</li><li>すべての収益フィルターオプションは米ドルで計測されます。</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>国</h4><img alt="location_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018257041"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>Location </li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>である</li><li>でない</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p><strong>地域オプション</strong></p><ul><li>国</li><li>State</li><li>City</li></ul></td></tr><tr><td colspan="3"> <strong>位置情報に関して：</strong><ul><li>複数の国が選択されている場合、州は選択できません。</li><li>複数の州が選択されている場合は、都市を選択できます。</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>オウンドメディア</h4><img alt="doctored_owned_media_image_with_app_specified__final_version_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966614801"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>オウンドメディアソース</li><li>オウンドメディアキャンペーン</li><li>オウンドメディア広告セット</li><li>オウンドメディア広告</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>である</li><li>でない</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>以下のような値：</p><ul><li>Email</li><li>SMS</li><li>Web</li><li>ソーシャルメディア（有料広告を除く）</li><li>QRコード</li><li>紹介</li><li>特定のメディアキャンペーン、広告セット、広告</li></ul></td></tr><tr><td colspan="3"><p>特定のオウンドメディアソースに帰属するユーザーで構成されるターゲットオーディエンスを構築できます。さらに、粒度のレベルを選択し、特定のオウンドメディアソース、キャンペーン、広告セット、個々の広告から来たユーザーをターゲットにすることもできます。</p><p>作成したオーディエンスを使用して、オウンドメディアまたは有料メディアでパーソナライズされたメッセージでユーザーをリエンゲージしたり、除外リストとして使用して、ユーザー獲得キャンペーンやリエンゲージメントキャンペーンの実行時に無関係な広告や不要な広告が表示されないようにします。</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>デバイス</h4><img alt="device_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966618897"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>Device brand</li><li>Device model</li><li>App version</li><li>OS version</li><li>Carrier</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>である</li><li>でない </li></ul></td><td> <img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/> 選択された値</td></tr><tr><td colspan="3"><h4> <span id="attribution"></span>アトリビューション</h4><img alt="Attribution_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966620049"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li> オーガニック</li><li>リターゲティング</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>False</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>ユーザー属性</a></h4><img alt="user_attribute_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966622097"/> </td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><p>ユーザー属性名</p></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>文字列型<ul><li>である</li><li>でない</li></ul></li><li>数値型<ul><li>である</li><li>より大きい</li><li>より小さい</li></ul></li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/><br/>文字列の場合：値を選択</p><p>数字の場合：数値を入力します。</p></td></tr></tbody></table>
+<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>イベント</h4> </td></tr><tr><td> <ul><li>広告を閲覧した</li><li>広告をクリックした</li><li>アプリをインストールした</li><li>アプリをインストールしなかった</li><li>アプリを起動した</li><li>アプリを起動しなかった</li><li>アプリのアンインストール </li></ul></td><td colspan="2"><p></p><p>時間枠と頻度 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>アプリ内イベント</h4> </td></tr><tr><td> <ul><li>イベントを実行した [<em>イベント名を選択</em>]</li><li>イベントを実行しなかった [<em>イベント名を選択</em>] </li></ul></td><td><p></p><p>時間枠と頻度 </p></td><td><p></p><p>イベント属性 + 値：</p><ul><li>である</li><li>より大きい</li><li>より小さい</li></ul></td></tr><tr><td colspan="3"><p><strong><a href="./in-app-events-overview" target="_blank">アプリ内イベント</a>に関する注意事項：</strong></p><ul><li>アプリ内イベントの一覧は<a href="./about-data-freshness-and-timezone-support#日次処理" target="_blank">毎日</a>更新されます。 </li><li> <strong>イベントを実行した</strong>が選択され、アプリ内イベントに属性がある場合、アプリ内イベントの属性の値で絞り込むことができます。 </li><li><p>デフォルトでは、アプリ内イベントは、属性ごとに100個の一意の値に制限されています。例えば、イベントが「purchase」で、属性が「content-type」である場合、可能なコンテンツタイプは100個（以下）までしか設定できません。ただし、数値は無制限です。<br/>リストに表示されないアプリ内イベントの属性（パラメーター）と値がある場合、<strong>イベント属性を追加</strong> &gt; <strong>アイテムを追加</strong> をクリックして、手動で追加できます。<br/> </p><p><strong></strong></p><p>注記：</p><p>- 手動で追加されたすべてのイベント項目は、文字列型 (テキスト) のみで入力する必要があります。数値は追加すべきではなく、追加すると正しく機能しません。</p><p>- 手動で追加したイベント項目が追加されると、「推定オーディエンスサイズ」が正確に反映されない場合があります。 <br/>100個以上の属性／値をリストに表示する必要がある場合は、担当CSMまたは hello@AppsFlyer.com までご連絡ください。</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>収益</h4> </td></tr><tr><td> <ul><li>アプリ内購入の合計収益</li><li>広告収益による収益合計</li><li>合計収益 </li></ul></td><td colspan="2"><p></p><ul><li>である</li><li>より大きい</li><li>未満 </li></ul><p><strong>定義：</strong></p><ul><li> <strong>アプリ内購入の合計収益：</strong> 特定のデバイス / CUIDの <code>af_revenue</code> パラメーターを使用してレポートされたすべてのイベントの合計値</li><li> <strong>総広告収益：</strong> 特定のデバイス / CUID によって生成された合計広告収益</li><li> <strong>合計収益</strong>：アプリ内購入の合計収益 + 広告の総収益</li></ul><p><strong>注：</strong></p><ul><li> <strong>合計広告収益</strong>フィルターと <strong>合計収益</strong>フィルターを使用するには、<a href="./roi360-guide-ad-revenue-attribution" target="_blank">広告収益計測</a>を実装する必要があります。</li><li>すべての収益フィルターオプションは米ドルで計測されます。</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>国</h4> </td></tr><tr><td> <ul><li>Location </li></ul></td><td> <ul><li>である</li><li>でない</li></ul></td><td><p></p><p><strong>地域オプション</strong></p><ul><li>国</li><li>State</li><li>City</li></ul></td></tr><tr><td colspan="3"> <strong>位置情報に関して：</strong><ul><li>複数の国が選択されている場合、州は選択できません。</li><li>複数の州が選択されている場合は、都市を選択できます。</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>オウンドメディア</h4> </td></tr><tr><td> <ul><li>オウンドメディアソース</li><li>オウンドメディアキャンペーン</li><li>オウンドメディア広告セット</li><li>オウンドメディア広告</li></ul></td><td> <ul><li>である</li><li>でない</li></ul></td><td><p></p><p>以下のような値：</p><ul><li>Email</li><li>SMS</li><li>Web</li><li>ソーシャルメディア（有料広告を除く）</li><li>QRコード</li><li>紹介</li><li>特定のメディアキャンペーン、広告セット、広告</li></ul></td></tr><tr><td colspan="3"><p>特定のオウンドメディアソースに帰属するユーザーで構成されるターゲットオーディエンスを構築できます。さらに、粒度のレベルを選択し、特定のオウンドメディアソース、キャンペーン、広告セット、個々の広告から来たユーザーをターゲットにすることもできます。</p><p>作成したオーディエンスを使用して、オウンドメディアまたは有料メディアでパーソナライズされたメッセージでユーザーをリエンゲージしたり、除外リストとして使用して、ユーザー獲得キャンペーンやリエンゲージメントキャンペーンの実行時に無関係な広告や不要な広告が表示されないようにします。</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>デバイス</h4> </td></tr><tr><td> <ul><li>Device brand</li><li>Device model</li><li>App version</li><li>OS version</li><li>Carrier</li></ul></td><td> <ul><li>である</li><li>でない </li></ul></td><td>  選択された値</td></tr><tr><td colspan="3"><h4> <span id="attribution"></span>アトリビューション</h4> </td></tr><tr><td> <ul><li> オーガニック</li><li>リターゲティング</li></ul></td><td> <ul><li>False</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>ユーザー属性</a></h4> </td></tr><tr><td><p></p><p>ユーザー属性名</p></td><td> <ul><li>文字列型<ul><li>である</li><li>でない</li></ul></li><li>数値型<ul><li>である</li><li>より大きい</li><li>より小さい</li></ul></li></ul></td><td><p><br/>文字列の場合：値を選択</p><p>数字の場合：数値を入力します。</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -497,7 +495,6 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 6. このパートナーとの共有を許可するユーザー識別子を選択してください。
    * 対応する識別子は、パートナーによって異なります。選択したパートナーがサポートしている識別子のみがリストに表示されます。
    * <Anchor target="_blank" href="/marketers/ja/docs/audiences-user-identifier-policy">アカウントレベルのユーザー識別子ポリシー</Anchor>に準拠した識別子のみがアップロードされます。アカウントポリシーで許可されていない識別子を選択した場合は、注意書きが表示されます。  
-     <Image align="center" alt="doctored_connection_image.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966624017" />
 7. **保存**をクリックします。
 
 </Accordion>
@@ -509,7 +506,7 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 **既存の連携を管理する方法：**
 
 1. パートナーを選択してください。
-2. 接続を選択してください。 ![](https://support.appsflyer.com/hc/article_attachments/30259018273553) alt>接続画面.jpgalt
+2. 接続を選択してください。  alt>接続画面.jpgalt
 3. 以下のいずれかのアクションを実行してください：
 
 | オプション | 手順 |
@@ -531,15 +528,13 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 
 <Accordion title="オーディエンス管理画面">
 
-<Image align="center" alt="new_dashboard_image_doctored.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966628625" />
-
 | 列 | 説明 |
 | --- | --- |
 | <span id="audience-name"></span>オーディエンス名 | オーディエンス名 |
 | <span id="size"></span>サイズ | 視聴者の条件に一致するすべてのユーザー |
 | <span id="upload-size"></span>アップロードサイズ | アカウントレベルの<Anchor target="_blank" href="/marketers/ja/docs/audiences-user-identifier-policy">ユーザー識別子ポリシー</Anchor>を適用し、接続されたパートナー連携の識別子を選択した後の、アップロード可能なオーディエンスサイズの推定値。<br /><br />**注記：** パートナー側の実際のサイズは、さまざまな理由により異なる場合があります：<ul><li>パートナーのマッチングプロセス。</li><li>iOSのアップロードサイズは、重複したIDFAを含む可能性のあるIDFVに基づく強化されたセグメントの数を反映しています。パートナー側にアップロードされるときに重複排除が行われ、サイズの不一致が生じる可能性があります。</li></ul> |
 | <span id="app-name"></span>アプリ名 | オーディエンスの定義で参照されるアプリ。これらは、オーディエンスを活用したキャンペーンで対象となるアプリとは限りません。 |
-| <span id="upload-to"></span>アップロード先： | <ul><li>オーディエンスが送信されるパートナーのアイコンが表示されます</li><li><Image alt="SplitAudiences.png" src="https://support.appsflyer.com/hc/article_attachments/30259018280465" width="36px" />は、オーディエンスがパートナー間で分割されていることを示します。</li></ul> |
+| <span id="upload-to"></span>アップロード先： | <ul><li>オーディエンスが送信されるパートナーのアイコンが表示されます</li><li>は、オーディエンスがパートナー間で分割されていることを示します。</li></ul> |
 | <span id="incrementality"></span>Incrementality | この列は、<Anchor target="_blank" href="/marketers/ja/docs/incrementality-for-remarketing-overview">Incrementality機能を契約している場合に表示されます。</Anchor> ステータスには以下のいずれかが表示されます：<ul><li>**保留中** - キャンペーン開始日から始まる初期データ収集期間（48時間）</li><li>**接続先キャンペーン** - テストにリンクする関連するキャンペーンを選択してください。キャンペーンの提案がある場合は、事前に選択されます (ドロップダウンリストで関連性順に並べられた追加の提案が表示されます)。</li><li>**アクティブ** - テストが進行中です。</li><li>**完了** - テストが終了しました。</li></ul>ステータスをクリックすると、Incrementality管理画面に移動します。 |
 | <span id="upload-status"></span>アップロード状況 | <ul><li>現在のオーディエンスアップロード状況</li><li>ツールチップには、最新のアップロードの日時が表示されます。</li><li>失敗した場合は、**詳細を表示**をクリックし、表示されるエラーメッセージの詳細に従って修正措置を実行します</li></ul> |
 
@@ -577,8 +572,6 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 
 最初に**キャンペーン指標**が表示される際には、各オーディエンスのキャンペーンデータのサマリーが表示されます。
 
-<Image align="center" alt="campaign_metrics_summary_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018286225" width="433px" />
-
 | Column | 説明 |
 | --- | --- |
 | <span id="campaigns"></span>キャンペーン | 選択された期間中にターゲットとしてオーディエンスを使用したキャンペーンの総数（対応しているパートナーと実施したキャンペーンのみ） |
@@ -589,18 +582,16 @@ AppsFlyerのAudiencesでは、オーディエンスセグメントを簡単に�
 
 #### 詳細表示
 
-要約ビューから、<Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" />アイコンをクリックして、選択したオーディエンスの詳細画面に入ります。（<Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" />アイコンは、マウスを行のどこかに置くと、行の右端に表示されます）。
+要約ビューから、アイコンをクリックして、選択したオーディエンスの詳細画面に入ります。（アイコンは、マウスを行のどこかに置くと、行の右端に表示されます）。
 
 詳細表示では、サポートされているパートナーやキャンペーンごとに分けられたデータが表示されます。
 
-<Image align="center" alt="campaign_metrics_detailed_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018293649" />
+選択したオーディエンスが複数のアプリをターゲットにしていた場合は、ドロップダウンリスト  を使用してアプリ別にデータを絞り込みます。
 
-選択したオーディエンスが複数のアプリをターゲットにしていた場合は、ドロップダウンリスト ![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697) を使用してアプリ別にデータを絞り込みます。
-
-**オーバービュー管理画面の**リンク ![pin_B.png](https://support.appsflyer.com/hc/article_attachments/30258966657169) をクリックして、オーバービュー管理画面でキャンペーンを確認できます。
+**オーバービュー管理画面の**リンク  をクリックして、オーバービュー管理画面でキャンペーンを確認できます。
 
 * 管理画面は新しいブラウザタブで開き、自動的に関連するキャンペーンで絞り込まれています。
-* **オーバービュー管理画面**のリンクが無効になっている場合、ドロップダウンリスト ![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697) から単一のアプリを選択することでリンクを有効にできます。リンクが有効になったら、それをクリックすることで選択したアプリのオーバービュー管理画面に移動します。
+* **オーバービュー管理画面**のリンクが無効になっている場合、ドロップダウンリスト  から単一のアプリを選択することでリンクを有効にできます。リンクが有効になったら、それをクリックすることで選択したアプリのオーバービュー管理画面に移動します。
 
 | Column | 説明 |
 | --- | --- |
