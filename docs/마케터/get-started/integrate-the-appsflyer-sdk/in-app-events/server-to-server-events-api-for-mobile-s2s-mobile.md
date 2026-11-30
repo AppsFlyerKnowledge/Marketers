@@ -136,7 +136,7 @@ API를 통해 이벤트를 발송하려면 개발자에게 <Anchor target="_blan
 
 <Accordion title="타임스탬프 S2S 이벤트">
 
-[alt타임스탬핑 로직 다이어그램alt](https://support.appsflyer.com/hc/article_attachments/30446139690129)
+![타임스탬핑 로직 다이어그램](https://files.readme.io/4c084aef40b92cd07f58d7eda0a11caf429cd7e70d8d62a63a1bfa351f2fef07-30446139690129.png)
 
 S2S 이벤트가 앱스플라이어에 대량으로 도달하면 `eventTime` 속성 값과 도착 시간에 맞추어 타임스탬프가 찍힙니다. `eventTime` 속성은 인앱 이벤트의 발생 시간을 나타냅니다.
 
