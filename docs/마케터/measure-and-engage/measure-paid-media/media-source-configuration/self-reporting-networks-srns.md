@@ -273,7 +273,7 @@ SRN 캠페인은 특정 오디언스를 타겟으로 해야 하지만 항상 그
 * 캠페인의 5%에서는 최소 40%가 기존 앱 사용자였습니다.
 * **결론: SRN 유저 유입 캠페인에서 타겟 사용자 10명 중 1명은 이미 기존 사용자입니다.**
 
-[alt잘못된 대상 사용자.pngalt](https://support.appsflyer.com/hc/article_attachments/30709726739473)
+![잘못된 대상 사용자.png](https://files.readme.io/de9eaafc92cc7c8a993c405e170bdf6895a788b5488e953c3eb08512120ee507-30709726739473.png)
 
 <div id="solving-the-mistargeting-problem" />
 
