@@ -265,7 +265,7 @@ Nếu bạn đang thiết lập Data Locker bằng dịch vụ lưu trữ đám 
 
 **Lưu ý**! Nếu bạn không đăng ký Data Locker và muốn truy cập dữ liệu phân tích Nhóm người hoặc dữ liệu SKAN, bạn phải hoàn tất quy trình về dịch vụ lưu trữ đám mây do nhà tiếp thị sở hữu.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Để thiết lập Data Locker:**
+** Để thiết lập Data Locker:**
 
 1. Quản trị viên cần thực hiện thiết lập.
 2. Trong Appsflyer, đi đến **Tích hợp** > **Data Locker**.
@@ -342,7 +342,7 @@ Nếu bạn đang thiết lập Data Locker bằng dịch vụ lưu trữ đám 
 
 Quản trị viên có thể đặt lại thông tin đăng nhập của bộ chứa AppsFlyer bất kỳ lúc nào. Lưu ý! Nếu bạn đặt lại thông tin đăng nhập, bạn phải cập nhật các tập lệnh nhập dữ liệu của mình bằng thông tin đăng nhập được cập nhật.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Để đặt lại thông tin đăng nhập của bộ lưu trữ do AppsFlyer sở hữu:**
+** Để đặt lại thông tin đăng nhập của bộ lưu trữ do AppsFlyer sở hữu:**
 
 1. Trong Appsflyer, đi đến **Tích hợp** > **Data Locker**.
 2. Hãy chọn điểm đích do AppsFlyer sở hữu.
