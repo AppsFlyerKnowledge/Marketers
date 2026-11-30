@@ -90,8 +90,6 @@ Bạn có thể tùy chỉnh các phương diện và số liệu khác có tron
 
 **Cấu trúc thư mục ví dụ**
 
-<Image align="center" alt="cost_etl_structure_4.jpg" src="https://support.appsflyer.com/hc/article_attachments/360019240077" />
-
 **Cấu trúc thư mục**
 
 ```
@@ -212,14 +210,12 @@ Quy trình cấu hình này phải được thực hiện bởi người dùng q
 6. Trong phần **Lịch báo cáo**, chọn thời điểm bạn muốn nhận báo cáo đầu tiên. Các báo cáo tiếp theo sẽ được gửi cách nhau khoảng 6 giờ.
 7. Đi tới **cài đặt Amazon S3**.  
 
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360019202837" />
 8. Chọn vùng bộ chứa S3 của bạn từ danh sách thả xuống.  
    Nếu khu vực của bạn không được hiển thị, hãy liên hệ với CSM của bạn.
 9. Nhập tên bộ chứa Amazon S3 của bạn.
 10. Nhấp vào **Next** (Tiếp theo).  
     Đoạn mã chính sách bộ chứa sẽ hiển thị.  
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360019263058" />
 11. Sao chép đoạn mã chính sách bộ chứa và dán vào cài đặt AWS của bạn.
     1. Trong AWS, Chọn bộ chứa bạn đã tạo cho ETL Chi phí.
     2. Đi tới tab **Permissions** (Quyền).
