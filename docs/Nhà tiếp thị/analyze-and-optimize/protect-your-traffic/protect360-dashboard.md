@@ -29,8 +29,6 @@ x-zendesk:
 
 > **Khái quát**: Bảng điều khiển Protect360 cung cấp những thông tin chuyên sâu về lưu lượng truy cập gian lận và các lượt cài đặt bị chặn do việc áp dụng các quy tắc xác thực.
 
-<Image align="center" alt="p360_dashboard_main.png" src="https://support.appsflyer.com/hc/article_attachments/5218491552273" />
-
 <div id="about-protect360-dashboard" />
 
 ## Giới thiệu về bảng điều khiển Protect360
@@ -106,8 +104,6 @@ Các số liệu dạng tiêu đề cho phép bạn xem:
 Đối với mỗi chỉ số KPI, sẽ có một giá trị phần trăm. Giá trị này thể hiện chỉ số KPI được hiển thị có liên quan như thế nào với khoảng ngày song song trước đó. Ví dụ, tuần này so với tuần trước hoặc bất kỳ ngày nào được chọn trong phạm vi ngày so với cùng số ngày trước đó: nếu chỉ số hiển thị mức tiết kiệm ước tính tăng X%, thì điều này có nghĩa là phạm vi ngày song song trước đó có lượt cài đặt, phân bổ lại và thu hút lại gian lận ít hơn X%.
 
 **Mức tiết kiệm ước tính**
-
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/4403139246993" />
 
 Số liệu về số tiền tiết kiệm ước tính:
 
