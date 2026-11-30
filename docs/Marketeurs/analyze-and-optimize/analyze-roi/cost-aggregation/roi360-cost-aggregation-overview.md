@@ -131,8 +131,6 @@ Le mécanisme de hiérarchisation des coûts a une incidence sur les rapports de
 
 **Priorisation de la méthode de calcul du coût des campagnes**
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/24855895951377" />
-
 <div id="closed-beta--cost-split" />
 
 <div id="limitations" />
