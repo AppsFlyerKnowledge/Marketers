@@ -40,7 +40,7 @@ x-zendesk:
 | <span id="appsflyer-api-and-s2s-tokens"></span><Anchor target="_blank" href="/marketers/ko/docs/managing-appsflyer-tokens">앱스플라이어 토큰</Anchor> | 앱스플라이어 토큰을 사용하여 API 및 S2S 호출을 인증하세요. 최대 보안을 위해 토큰을 관리하고 주기적으로 교체하세요. |
 | <span id="audit-log"></span><Anchor target="_blank" href="/marketers/ko/docs/audit-log">감사 로그</Anchor> | 로그인, 유저 관리 작업, API 호출 등을 검토하여 무단 액세스를 식별합니다. |
 
-[altnew-security-center.jpgalt](https://support.appsflyer.com/hc/article_attachments/26342886419985)
+![new-security-center.jpg](https://files.readme.io/1ead57a2a6fbbdf8dc80e657683b50e120495dde6eb328c3b97c5144b1a4f4d8-26342886419985.jpg)
 
 **보안 센터에 액세스하려면:**
 
