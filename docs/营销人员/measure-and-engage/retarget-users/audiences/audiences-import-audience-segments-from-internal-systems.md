@@ -108,8 +108,6 @@ x-zendesk:
 * 行数上限：1千万
 * 如果您使用Excel制作该文件，请将其另存为**CSV (Comma delimited) (\*.csv)** 文件，如下图所示：
 
-  <Image align="center" alt="CSV.jpg" src="https://support.appsflyer.com/hc/article_attachments/18502652300561" width="339px" />
-
 <div id="note" />
 
 <div id="identifier-hash" />
@@ -149,8 +147,8 @@ x-zendesk:
 
 **CSV文件样例：**
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/4413851475729">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/4413840980497">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**使用CSV文件创建并导入人群包的方法如下：**
 
