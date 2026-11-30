@@ -136,7 +136,7 @@ AppsFlyer IDをCUIDとマッピングすると、ユーザーと実行された�
 
 <Accordion title="タイムスタンプ S2S イベント">
 
-[altタイムスタンプロジック図alt](https://support.appsflyer.com/hc/article_attachments/30447054736145)
+![タイムスタンプロジック図](https://files.readme.io/f0b7cfff2ca412391d482d13508e983e92220eb2dfd2f03d7b643ef9e79fc2a7-30447054736145.png)
 
 S2SイベントがAppsFlyerに一括で到着すると、`eventTime`プロパティの値と到着時間に基づいてタイムスタンプが付与されます。`eventTime`プロパティはアプリ内イベントの発生時間を示します。
 
