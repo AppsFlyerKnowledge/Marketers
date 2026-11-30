@@ -170,7 +170,7 @@ Dans ce cas, vous pouvez simplement sélectionner l'option **CUID** comme param�
 
 Une fois la connexion entrante de Braze configurée, les événements d'engagement que vous avez définis apparaîtront comme options dans les [filtres de règles](/docs/audiences-use-braze-events-in-audience-creation/%20/docs/audiences-guide#all-about-rulesets) pour définir les audiences.
 
-[altensemble\_règles\_braze\_audiences.pngalt](https://support.appsflyer.com/hc/article_attachments/4886242115089)
+![ensemble\_règles\_braze\_audiences.png](https://files.readme.io/b4c1b06ad3aa70f123dd5279c90c6ad8960853932f5cfe838cb9a788f300be63-4886242115089.png)
 
 **Remarque :** Il faut environ 24 heures pour que les événements d'engagement de messages Braze soient disponibles dans AppsFlyer après le lancement du flux dans Braze.
 
