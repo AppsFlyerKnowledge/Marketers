@@ -569,8 +569,6 @@ Anda dapat berintegrasi dengan mitra agensi Anda untuk memasukkan data mereka ke
 
 3. Setelah memilih Mitra dan Aplikasi di jendela integrasi mitra, klik sakelar **Agensi** .
 
-<Image align="center" alt="Select_Agengy_with_arrow.jpg" src="https://support.appsflyer.com/hc/article_attachments/18565355455761" />
-
 4. Lalu, pilih agensi tertentu dari menu tarik-turun **Pilih agensi** .
 
 5. Klik **Simpan**.
