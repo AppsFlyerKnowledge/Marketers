@@ -22,8 +22,7 @@ x-zendesk:
   locale: en-us
   section: Dashboards
   section_id: 6550925337873
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/211490886-Advanced-filter-and-group-by-options-in-events-and-activity-dashboards
+  url: https://support.appsflyer.com/hc/en-us/articles/211490886-Advanced-filter-and-group-by-options-in-events-and-activity-dashboards
 ---
 > **At a glance**: Use advanced filter and group by options in events and activity dashboards.
 
@@ -60,8 +59,6 @@ Select the Media Source for which you want to view the data.
 <Image align="center" alt="" src="https://files.readme.io/362d109b0b6f1d54b6393b577b34137df3d3b45017aa6dac488caed898468b85-206119563.png" />
 
 Use the **Geo** dropdown to select a specific geo region and view app activities for that region.
-
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/203515273/DB4.png" />
 
 <div id="group-by-options" />
 
