@@ -28,7 +28,7 @@ x-zendesk:
 
 다음 시각적 요소는 **로데이터 내보내기** 페이지로 처음 이동했을 때 표시됩니다; **내 리포트** 페이지는 다운로드 또는 복제가 가능한 리포트가 있는 경우에 표시됩니다.
 
-[altRawDataSplash.pngalt](https://support.appsflyer.com/hc/article_attachments/30446824138513)
+![RawDataSplash.png](https://files.readme.io/066d928efe86afe1569f8e9676ebf8d75e2997336194797043d5d3d2c2c5bf3c-30446824138513.png)
 
 **내 리포트**
 
@@ -38,7 +38,7 @@ x-zendesk:
 
 리포트를 생성하거나 다운로드하려면 이 문서의 절차 섹션을 참조하세요.
 
-[altMyReportsRawDataExport.pngalt](https://support.appsflyer.com/hc/article_attachments/30446824144529)
+![MyReportsRawDataExport.png](https://files.readme.io/b6254efc834e3513d7bd2c7eae711a9b164b422ccd32c228200f7ae9e11c8818-30446824144529.png)
 
 <div id="raw-data-export-page-features-and-filter-options" />
 
