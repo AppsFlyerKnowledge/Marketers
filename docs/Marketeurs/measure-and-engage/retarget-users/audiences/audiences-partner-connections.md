@@ -117,7 +117,7 @@ Une connexion de partenaire vous permet d'envoyer en continu vos audiences aux p
 | MoPub Acquire | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/crossinstall.png" width="60px" /> | Clé API | <ul><li>idfa</li><li>GAID</li></ul> |
 | myTarget | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mail.ru.png" width="151px" /> | Instructions de connexion pour [MyTarget](/docs/audiences-partner-connections#mytarget) | <ul><li>idfa</li><li>GAID</li></ul> |
 | Opera Mobile | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/operamobile.png" width="151px" /> | Clé API | <ul><li>IDFA (haché)</li><li>GAID (haché)</li></ul> |
-| Oracle | <Image alt="oracle.png" src="https://support.appsflyer.com/hc/article_attachments/360018515197" width="151px" /> | Instructions de connexion pour [Oracle](/docs/audiences-partner-connections#oracle-data-cloud) | <ul><li>idfa</li><li>GAID</li></ul> |
+| Oracle |  | Instructions de connexion pour [Oracle](/docs/audiences-partner-connections#oracle-data-cloud) | <ul><li>idfa</li><li>GAID</li></ul> |
 | Paytunes | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/paytunes.png" width="151px" /> | Clé d'API | <ul><li>IDFA (haché)</li><li>GAID (haché)</li></ul> |
 | Personaly | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/persona.ly.png" width="151px" /> | Clé d'API | <ul><li>idfa</li><li>GAID</li></ul> |
 | Petal Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/huaweiadsglobal.png?v=1" width="100px" /> | Téléphone/e-mail/ID de connexion, mot de passe, compte publicitaire Huawei | <ul><li>GAID</li><li>OAID</li></ul> |
@@ -125,7 +125,7 @@ Une connexion de partenaire vous permet d'envoyer en continu vos audiences aux p
 | Remerge | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/remerge.png" width="151px" /> | ID de clé d'accès, clé d'accès secrète, chemin | <ul><li>idfa</li><li>GAID</li></ul> |
 | RevX | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/revx.png?v=1" width="102px" /> | Clé d'API | <ul><li>idfa</li><li>GAID</li></ul> |
 | RTBhouse | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/rtbhouse.png" width="151px" /> | Clé d'API | <ul><li>idfa</li><li>GAID</li></ul> |
-| SFTP | <Image alt="sftp.png" src="https://support.appsflyer.com/hc/article_attachments/360018561618" width="80px" /> | Instructions de connexion pour [SFTP](/docs/audiences-partner-connections#sftp) | <ul><li>idfa</li><li>GAID</li><li>imei</li><li>OAID</li><li>IDFV</li><li>CUID</li><li>E-mail (haché)</li><li>Téléphone (haché)</li></ul> |
+| SFTP |  | Instructions de connexion pour [SFTP](/docs/audiences-partner-connections#sftp) | <ul><li>idfa</li><li>GAID</li><li>imei</li><li>OAID</li><li>IDFV</li><li>CUID</li><li>E-mail (haché)</li><li>Téléphone (haché)</li></ul> |
 | SHAREit | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/shareit.png" width="151px" /> | Clé API | <ul><li>idfa</li><li>GAID</li></ul> |
 | Shenzhen Fumao Technology Co. (Szfumaokeji) |  | Clé API | <ul><li>IDFA (haché)</li><li>GAID (haché)</li></ul> |
 | Singumedia | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/singumediqv.png" width="96px" /> | Clé API | <ul><li>IDFA (haché)</li><li>GAID (haché)</li></ul> |
@@ -575,12 +575,10 @@ Les audiences synchronisées avec MoEngage depuis AppsFlyer seront disponibles s
 
 1. Créez une nouvelle connexion Oracle Data Cloud, comme illustré dans la capture d'écran ci-dessous :
 
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/16081403701265" />
 2. Copiez l'**ID de siège** **AppsFlyer** et demandez à votre responsable de compte Oracle Data Cloud de l'autoriser à le répertorier pour vous. Cela permettra à AppsFlyer de créer des catégories en votre nom.
 3. Insérez votre **ID de siège** et votre **ID de site** (vous pouvez les obtenir auprès de votre responsable de compte Oracle Data Cloud).
 4. Après avoir vérifié votre **ID de siège**, une liste déroulante affiche toutes vos **Catégories parent** :
 
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/16081403708945" />
 5. Sélectionnez la **catégorie parent** dans laquelle vos sous-catégories doivent être créées.
 6. Cliquez sur **Ajouter une connexion**.
 
