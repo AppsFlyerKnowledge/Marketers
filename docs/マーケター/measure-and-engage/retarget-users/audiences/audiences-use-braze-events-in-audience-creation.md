@@ -170,7 +170,7 @@ partnerInfo:brazeInfo];
 
 Braze の着信接続が設定されると、定義したエンゲージメントイベントが、オーディエンスを定義するための[ルールセット フィルター](/docs/audiences-use-braze-events-in-audience-creation/%20/docs/audiences-guide#all-about-rulesets)のオプションとして表示されます。
 
-[altオーディエンス\_braze\_ruleset.pngalt](https://support.appsflyer.com/hc/article_attachments/30205809793937)
+![オーディエンス\_braze\_ruleset.png](https://files.readme.io/71bc269433c38ba40517d54bb214bf77c3334c8b0ba1f2bd2beabb90772714b9-30205809793937.png)
 
 **注:** Braze で現在のイベントを開始してから、BrazeメッセージエンゲージメントイベントがAppsFlyerで利用できるようになるまでに約24時間かかります。
 
