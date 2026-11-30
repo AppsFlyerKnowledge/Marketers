@@ -137,7 +137,7 @@ Dashboard 設定は、アプリケーションがレガシー <Anchor target="_b
         * オーガニック
         * 非オーガニック
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/5c46dc05b4df07f3f60ff6015f115b4bc89106a6eb594f43d777af2100fdf460-360010368477.png" width="201px" />](https://support.appsflyer.com/hc/article_attachments/51444204175505)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/5c46dc05b4df07f3f60ff6015f115b4bc89106a6eb594f43d777af2100fdf460-360010368477.png" width="201px" />
       </td>
     </tr>
     <tr>
