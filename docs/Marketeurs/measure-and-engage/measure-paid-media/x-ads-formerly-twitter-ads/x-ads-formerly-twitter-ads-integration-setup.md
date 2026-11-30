@@ -45,19 +45,15 @@ x-zendesk:
    <Image align="center" alt="twitter-mmp-selection.png" src="https://files.readme.io/ebe8e97971c01e0d87c694d2ca1fcc996abf608309d96badcbcda2713ab80d3e-6148393350033.png" />
 6. Une notification s'affiche pour vous informer que vous êtes sur le point de quitter X Ads pour accéder au site d'AppsFlyer. Cliquez sur **Aller sur AppsFlyer** et connectez-vous à votre tableau de bord.  
 
-   <Image align="center" alt="twitter-go-to-appsflyer.png" src="https://support.appsflyer.com/hc/article_attachments/4411046208401" width="576px" />
 7. Dans AppsFlyer, allez dans **Configuration** et ouvrez **Marketplace des partenaires**.
 8. Recherchez et sélectionnez **X Ads**.
 9. Dans l'onglet **Integration** , acceptez les conditions générales de X Ads concernant l'enregistrement des conversions des apps mobile (MACT), puis cliquez sur **Enregistrer l'intégration**.
 10. Enclenchez **Activer le partenaire**, puis cliquez sur **Se connecter avec X Ads**.
 11. Autorisez AppsFlyer à utiliser votre compte X Ads en cliquant sur **Autoriser l'application**.   
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/4411037924497/Twitter_Ads_6.png" width="476px" />
 12. Enclenchez à nouveau l'option **Activer le partenaire** pour afficher les paramètres de l'onglet **Intégration** et activer l'attribution.  
     **Remarque :** La case doit rester cochée (option activée) tant que vous travaillez avec le partenaire. En savoir plus sur <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation">l'activation d'un partenaire.</Anchor>
 13. Sélectionnez vos comptes X Ads pour les activer, puis cliquez sur **Enregistrer et fermer**.  
-
-    <Image align="center" alt="twitter_account_name.png" src="https://support.appsflyer.com/hc/article_attachments/4411046818193" />
 
 
 <div id="x-ads-attribution-setup" />
