@@ -177,7 +177,7 @@ iOS 자격 증명을 설정하려면 다음 단계를 따르십시오.
 3. **권한** 섹션에서 **계정 권한** 탭으로 이동하여 다음 두 가지를 모두 선택합니다.
 
    * 재무 데이터, 주문 및 취소 설문조사 응답을 확인합니다.
-   * [주문 및 구독 관리](https://support.appsflyer.com/hc/article_attachments/51857152739985).
+   * [주문 및 구독 관리](https://files.readme.io/481d07cabc5582d858d8b65b057d59854ea3f85dfc986fed54d1fcdbc5e3a696-51857152739985.png).
 4. **App 권한** 탭에서 **App 추가**를 클릭한 다음 앱을 선택합니다. 필요한 경우 여러 앱을 추가합니다.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
