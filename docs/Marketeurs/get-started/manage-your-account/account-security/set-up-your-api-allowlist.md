@@ -29,7 +29,7 @@ x-zendesk:
 ---
 > **En bref :** Protégez votre compte AppsFlyer en définissant une liste d'autorisations API.
 
-## [altListe d'autorisations APIalt](https://support.appsflyer.com/hc/article_attachments/4423224122385)
+## ![Liste d'autorisations API](https://files.readme.io/426b7d3b12c2141eafb7f2d06a0ebc5e0023bf5ede43a9f9c36ab57d0f8a9fa8-4423224122385.png)
 
 <div id="overview" />
 
