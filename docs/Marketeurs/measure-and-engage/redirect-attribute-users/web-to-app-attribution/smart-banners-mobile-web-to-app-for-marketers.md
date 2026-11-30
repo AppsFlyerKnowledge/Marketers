@@ -528,7 +528,7 @@ Veuillez noter que diverses modifications apportées aux bannières intelligente
 | Page spécifique | Lorsque vous configurez votre groupe de bannières pour afficher des bannières sur une page spécifique, la règle de bannière s'applique uniquement à l'hôte/au chemin d'accès que vous saisissez. S'il n'y a pas de correspondance parfaite (par exemple, si la page de votre site comporte des chaînes supplémentaires non incluses dans la configuration de la règle), la règle ne s'applique pas. |
 | Changement de nom | Les noms des bannières et des groupes de bannières peuvent être modifiés. Ceci n'impacte aucunement les données de performances qui restent inchangées. |
 
-* [Korean\_compressed\_OneLink\_Smart\_Banner\_cheat\_sheet.pdf](https://support.appsflyer.com/hc/fr/article_attachments/17854820505489)
+* Korean\_compressed\_OneLink\_Smart\_Banner\_cheat\_sheet.pdf
 
   (3 Mo)
 
