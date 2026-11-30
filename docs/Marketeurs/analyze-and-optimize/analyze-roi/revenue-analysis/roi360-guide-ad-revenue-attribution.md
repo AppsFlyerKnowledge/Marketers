@@ -113,8 +113,6 @@ Les sections suivantes décrivent les types d'attribution de revenus publicitair
 
 <Accordion title="Afficher, modifier et supprimer les revenus publicitaires des partenaires intégrés">
 
-<Image align="center" alt="delete_edit_adi.png" src="https://support.appsflyer.com/hc/article_attachments/13751607197713" />
-
 **Pour afficher, modifier ou supprimer les intégrations des réseaux de revenus publicitaires :**:
 
 1. Dans AppsFlyer, allez dans **ROI360** > **Paramètres des revenus** > **Revenus publicitaires** et sélectionnez votre app.  
@@ -133,8 +131,6 @@ Une partie des données des revenus publicitaires peut se retrouver en double lo
 
 1. Dans AppsFlyer, allez dans **ROI360** > **Paramètres des revenus** > **Revenus publicitaires**.
 2. Dans **Paramètres généraux**, cliquez sur **Supprimer les doublons quand deux plateformes de médiation se croisent.Remarque** : Ne supprimez pas les doublons si les deux plateformes média gèrent des formats publicitaires différents. Par exemple, lorsque la plateforme 1 affiche des bannières et des interstitiels, et que la plateforme 2 affiche des publicités Natives et AppOpen.
-
-<Image align="center" alt="dedup.png" src="https://support.appsflyer.com/hc/article_attachments/17299804281361" />
 
 </Accordion>
 
@@ -182,7 +178,7 @@ La granularité agrégée des revenus publicitaires fonctionne comme suit :
 * Le statut opérationnel de l'intégration des revenus publicitaires est indiqué comme suit :
 
   * <Anchor target="_blank" href="/marketers/fr/docs/dashboard-cost-and-ad-revenue-status">Tableau de bord du statut de l'intégration des coûts et revenus publicitaires</Anchor> : la liste exhaustive des partenaires pour qui l'intégration des revenus publicitaires est activée, et ce pour une ou plusieurs apps hébergées sur votre compte.
-  * Certains partenaires vous permettent de tester la connexion API. Dans ce cas, un bouton **Tester la connexion** s'affiche. <Image alt="mceclip0.png" src="https://support.appsflyer.com/hc/article_attachments/360006975517" width="104px" />
+  * Certains partenaires vous permettent de tester la connexion API. Dans ce cas, un bouton **Tester la connexion** s'affiche. 
   * Pour vérifier que la connexion API est opérationnelle :
   * Cliquez sur **Tester la connexion.**   
     Le message **Clé API vérifiée s'affiche.** Si le message ne s'affiche pas, suivez les instructions du tableau suivant pour corriger le problème.
@@ -224,15 +220,13 @@ L'attribution des revenus publicitaires est disponible comme suit :
 
 #### **Tableau de bord général - rapport de performance agrégé**
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360002239229" />
-
 Dans le tableau Vue d'ensemble :
 
 * Les valeurs, y compris les revenus, sont des LTV. Voir <Anchor target="_blank" href="/marketers/fr/docs/troubleshooting-discrepancies-in-appsflyer-dashboards-and-reports">La LTV et les données d'activité.</Anchor>
 * La colonne **Revenus** inclut l'ensemble des revenus, y compris les revenus publicitaires et les achats in-app.
 * Descendez dans la hiérarchie publicitaire (source média, campagne, ad set, geo) pour consulter les événements **monétisés** du rapport.
 
-**Tableau de bord des événements**[![](https://support.appsflyer.com/hc/article_attachments/360002218905)](https://support.appsflyer.com/hc/article_attachments/360002218905)
+**Tableau de bord des événements**
 
 Dans le tableau de bord Activité :
 
@@ -619,7 +613,7 @@ Pour envoyer des postbacks aux réseaux publicitaires UA, vous devez avoir une i
 
 <Accordion title="FAQ">
 
-<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Comment puis-je obtenir le revenu publicitaire total de chaque plateforme ?**<ul><li>L'attribution des revenus publicitaires est liée et s'affiche par rapport à la source d'acquisition utilisateur.</li><li>Cela permet d'avoir une vue de la LTV de votre ROI et de vos KPI.</li><li>Pour afficher le revenu total de chaque plateforme de monétisation, [utilisez un événement in-app différent pour chaque réseau](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) et suivez la procédure suivante :<ol><li>Dans le dashboard général, rendez-vous dans **tableau de rapports des performances agrégées**.</li><li>Sélectionnez jusqu'à quatre événements monétisés représentant les plate-formes que vous souhaitez interroger.</li></ol></li></ul>![selecting_monetized_events.png](https://support.appsflyer.com/hc/article_attachments/360002218865)<ol><li>Téléchargez le rapport en cliquant sur **Exporter le CSV.**</li><li>Additionnez les chiffres de la colonne **Revenue** correspondant à l'événement monétisé de la plateforme demandée.</li></ol>![revenue_sum_up.png](https://support.appsflyer.com/hc/article_attachments/360002218885)<br /><br />Remarque : ce revenu publicitaire total est composé de données LTV, c'est-à-dire l'entièreté des revenus générés par un réseau monétisé sur votre app, et ce pour les utilisateurs qui ont installé l'app pendant la période spécifiée. |
+<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Comment puis-je obtenir le revenu publicitaire total de chaque plateforme ?**<ul><li>L'attribution des revenus publicitaires est liée et s'affiche par rapport à la source d'acquisition utilisateur.</li><li>Cela permet d'avoir une vue de la LTV de votre ROI et de vos KPI.</li><li>Pour afficher le revenu total de chaque plateforme de monétisation, [utilisez un événement in-app différent pour chaque réseau](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) et suivez la procédure suivante :<ol><li>Dans le dashboard général, rendez-vous dans **tableau de rapports des performances agrégées**.</li><li>Sélectionnez jusqu'à quatre événements monétisés représentant les plate-formes que vous souhaitez interroger.</li></ol></li></ul><ol><li>Téléchargez le rapport en cliquant sur **Exporter le CSV.**</li><li>Additionnez les chiffres de la colonne **Revenue** correspondant à l'événement monétisé de la plateforme demandée.</li></ol><br /><br />Remarque : ce revenu publicitaire total est composé de données LTV, c'est-à-dire l'entièreté des revenus générés par un réseau monétisé sur votre app, et ce pour les utilisateurs qui ont installé l'app pendant la période spécifiée. |
 | --- |
 | **Les revenus publicitaires sont-ils disponibles sur la page d'activité ?**<br /><br />Oui. La page Activité indique l'ensemble des revenus issus des achats in-app et des revenus publicitaires. **Remarque** : les données de revenus publicitaires sont envoyées à AppsFlyer sur une base quotidienne, le lendemain de l'événement. |
 <span id="01ECF1PZ39C7CG3R7H9P64QF51"></span>| **Dois-je activer le partenaire dans l'onglet Intégration ?**<br /><br />Si vous collaborez avec le partenaire uniquement en ce qui concerne la monétisation publicitaire (revenus publicitaires), ne choisissez pas l'option **Activer le partenaire** dans l'onglet intégration. Activez uniquement **Obtenir les revenus publicitaires** dans l'onglet des revenus publicitaires. |
