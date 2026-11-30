@@ -86,10 +86,8 @@ AppsFlyer phân bổ dữ liệu cho mỗi ID Ứng dụng. Có thể sử dụn
    1. Đi tới ứng dụng của bạn trên [Meta dành cho nhà phát triển](https://developers.facebook.com/apps).
    2. Chọn ứng dụng.  
 
-      <Image align="center" alt="find-fb-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899320112017" />
    3. Để sao chép ID ứng dụng của bạn, hãy nhấp vào ID đó ở trên cùng của màn hình. màn.  
 
-      <Image align="center" alt="meta-ads-copy-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899342893585" />
    4. Trong AppsFlyer, từ menu bên, chọn **Collaborate** > **Partner Marketplace**
    5. Tìm kiếm và chọn quảng cáo Meta.
    6. Nhấp vào **Set up integration**. Bạn đang được chuyển đến trang thiết lập tích hợp.
@@ -210,8 +208,6 @@ Cần nhắm mục tiêu rộng để nhận dữ liệu cài đặt lượt xem
 * Nhắm mục tiêu chi tiết: Phân khúc sở thích, hành vi, và nhân khẩu học nâng cao được đặt là thoải mái.
 * Đối tượng tùy chỉnh: Đặt là tùy thích.
 * Đối với "thoải mái", "Nhắm mục tiêu chi tiết lợi thế" Hộp cho các chiến dịch quảng cáo phải được chọn:  
-
-  <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/22950622532497" width="569px" />
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -355,7 +351,6 @@ Phân bổ nhắm mục tiêu lại AppsFlyer cho quảng cáo Meta cho phép Nh
 4. Bật tính năng **Phân bổ lượt xem hết tương tác lại**.
 5. Đặt thanh trượt **Khoảng thời gian xem lại lượt xem hết tương tác lại** về giá trị mong muốn (tối đa 24 giờ). Đó là khoảng thời gian bắt đầu từ lúc hiển thị quảng cáo, trong đó ứng dụng phải được khởi chạy để lượt hiển thị được ghi nhận như một lượt tương tác lại.
 
-   <Image align="center" alt="re-engagement_view-through_toggle.png" src="https://support.appsflyer.com/hc/article_attachments/13880480985489" />
 6. Thiết lập **Khoảng thời gian tương tác lại**.  
     Đây là khoảng thời gian diễn ra sự kiện trong ứng dụng của người dùng Tất cả các sự kiện trong ứng dụng được phân bổ cho nguồn truyền thông nhắm mục tiêu lại làm nguồn chính.  
     Bạn có thể đặt giá trị theo ngày (1-90), giờ (tăng đến 23), hoặc thậm chí cả đời. Thời gian mặc định là 30 ngày.  
