@@ -76,7 +76,7 @@ Amplitude 플랫폼 내에서 오디언스-Amplitude 연동을 설정하세요.
 
    **대상 및 주기 정의** 대화 상자가 열립니다.
 
-   [altamplitude\_define\_destination\_and\_cadence\_dialog.pngalt](https://support.appsflyer.com/hc/article_attachments/30283235273873)
+   ![amplitude\_define\_destination\_and\_cadence\_dialog.png](https://files.readme.io/f35bfb99d5835992a3de87cf2afc9b9760e282af2cf0e92f30114facf4a7c9a5-30283235273873.png)
 5. **동기화할 API 대상 선택** 목록에서 해당 앱스플라이어 대상의 이름을 선택합니다.
 6. 이 코호트를 앱스플라이어에 한 번만 동기화할지 또는 예약된 동기화로 동기화할지 선택하세요. (예약된 동기화의 경우 매일 또는 매시간 업데이트할지 선택합니다.)
 7. **동기화** 버튼을 클릭하여 동기화를 시작하세요.
@@ -85,6 +85,6 @@ Amplitude 플랫폼 내에서 오디언스-Amplitude 연동을 설정하세요.
 
 기본적으로 새 오디언스의 이름은 동기화된 Amplitude 코호트의 이름 뒤에 영숫자 식별자가 붙은 형태입니다. 원하면 오디언스 대시보드에서 오디언스 이름을 편집할 수 있습니다.
 
-[altamplitude\_imported\_audience.pngalt](https://support.appsflyer.com/hc/article_attachments/30283235275025)
+![amplitude\_imported\_audience.png](https://files.readme.io/bcfdc0ed242f1ef5496056f544778005f91c53470d2110b77780e2875c25e715-30283235275025.png)
 
 <div data-zendesk-anchors="overview=amplitude-%EC%97%B0%EB%8F%99%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC h_01HNZP6HDVC5RBMKTCZY81HG4M=amplitude-%EC%97%B0%EB%8F%99%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC setting-up-the-integration=%EC%97%B0%EB%8F%99-%EC%84%A4%EC%A0%95 h_01HNZP6HDVZH6Q1KGJE7FXSPMT=%EC%97%B0%EB%8F%99-%EC%84%A4%EC%A0%95 define-appsflyer-data-destinations=%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%A0%95%EC%9D%98 h_01HNZP6HDVV3GSEPARCY1VABX8=%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%A0%95%EC%9D%98 sync-amplitude-cohorts-to-appsflyer-destinations=amplitude-%EC%BD%94%ED%98%B8%ED%8A%B8%EB%A5%BC-%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4-%EB%8C%80%EC%83%81%EC%97%90-%EB%8F%99%EA%B8%B0%ED%99%94%ED%95%98%EA%B8%B0 h_01HNZP6HDV6EFPCM5FE5XBAS78=amplitude-%EC%BD%94%ED%98%B8%ED%8A%B8%EB%A5%BC-%EC%95%B1%EC%8A%A4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B4-%EB%8C%80%EC%83%81%EC%97%90-%EB%8F%99%EA%B8%B0%ED%99%94%ED%95%98%EA%B8%B0" />
