@@ -108,8 +108,6 @@ CSVファイルをアップロードするか、オーディエンスインポ�
 * 最大行数:1000万
 * Excelでファイルを準備する場合、以下の画像のように**CSV (カンマ区切り) (\*.csv)** ファイルとして保存してください。
 
-  <Image align="center" alt="CSV.jpg" src="https://support.appsflyer.com/hc/article_attachments/18502652300561" width="339px" />
-
 <div id="note" />
 
 <div id="identifier-hash" />
@@ -149,8 +147,8 @@ CSVファイルをアップロードするか、オーディエンスインポ�
 
 **CSVファイルの例:**
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/4413851475729">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/4413840980497">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**CSVファイルを使用して新しいオーディエンスを作成しインポートする方法:**
 
