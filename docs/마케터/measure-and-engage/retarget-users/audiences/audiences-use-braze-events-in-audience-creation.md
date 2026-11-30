@@ -170,7 +170,7 @@ partnerInfo:brazeInfo];
 
 Braze 수신 연결이 설정되면, 정의한 인게이지먼트 이벤트가 오디언스를 정의하기 위한 [규칙 집합 필터](/docs/audiences-use-braze-events-in-audience-creation/%20/docs/audiences-guide#all-about-rulesets)에서 옵션으로 표시됩니다.
 
-[altaudiences\_braze\_ruleset.pngalt](https://support.appsflyer.com/hc/article_attachments/30448288631313)
+![audiences\_braze\_ruleset.png](https://files.readme.io/7596bcc158ea32345bf6351c2d0c59f5ffc4b944c57ee8796b6b60effc43073e-30448288631313.png)
 
 **참고:** Braze에서 현재를 실행한 후, Braze 메시지 인게이지먼트 이벤트가 앱스플라이어에서 사용할 수 있게 되기까지 약 24시간이 소요됩니다.
 
