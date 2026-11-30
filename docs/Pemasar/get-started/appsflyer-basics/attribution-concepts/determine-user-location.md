@@ -28,8 +28,7 @@ x-zendesk:
   locale: en-us
   section: Attribution concepts
   section_id: 6551394235409
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360000847378-Determine-user-location
+  url: https://support.appsflyer.com/hc/en-us/articles/360000847378-Determine-user-location
 ---
 > **At a glance:** User location is determined using the device IP address which is mapped to the general location of the user (city, state, country, and so on). User location impacts creatives selection, campaign cost, engagement, and user quality.
 
@@ -48,9 +47,9 @@ The IP address is converted by AppsFlyer into geo-location information using dat
 * The geo-location information can include:
   * Territory (country): ISO 3166 (alpha-2) codes, or  EU (Europe) or AS (Asia) if no territory-specific information is available.
   * City: This can correlate to a neighborhood or district within the city without being directly related to the actual city boundaries.
-  * DMA (designated market area, regions, or geographic areas for television viewing measured by the <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> company. <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012539677">Metro codes in CSV file.</Anchor>
+  * DMA (designated market area, regions, or geographic areas for television viewing measured by the <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> company. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view">Metro codes in CSV file.</Anchor>
   * Region: The geographic region or continent.
-  * State or province: See table of <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012615238">localized state names in CSV file</Anchor>. We use the region field in this table. This consists of up to 3 letters or numbers.
+  * State or province: See table of <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit">localized state names in CSV file</Anchor>. We use the region field in this table. This consists of up to 3 letters or numbers.
   * Postal code.
 * IP address to geo-location tables are updated at regular intervals, usually weekly.
 
