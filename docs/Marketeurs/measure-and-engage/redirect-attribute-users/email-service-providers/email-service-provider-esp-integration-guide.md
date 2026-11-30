@@ -57,26 +57,26 @@ Les campagnes d’e-mails des FSM pour les utilisateurs d'apps mobile peuvent en
 
 | Liste des ESP pris en charge |
 | --- |
-| <Image alt="Bluecore-850x480.png" src="https://support.appsflyer.com/hc/article_attachments/10488115966609" width="252px" /> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"><Image alt="Blueshift.png" src="https://support.appsflyer.com/hc/article_attachments/27174452398737" width="273px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"><Image alt="braze.png" src="https://support.appsflyer.com/hc/article_attachments/360005507337" width="175px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![CleverTap.png](https://support.appsflyer.com/hc/article_attachments/27174461142929)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![Customer.io.png](https://support.appsflyer.com/hc/article_attachments/27174502908177)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/emaillabs-integration-with-appsflyer">![email_labs_en-us.png](https://support.appsflyer.com/hc/article_attachments/9296858735121)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![Emarsys.png](https://support.appsflyer.com/hc/article_attachments/27174515613969)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![ExpertSender.png](https://support.appsflyer.com/hc/article_attachments/27174576950161)</Anchor> |
-| <Image alt="hubspot_logo_en-us.png" src="https://support.appsflyer.com/hc/article_attachments/8610865848849" width="175px" /> |
-| <Anchor target="_blank" href="/marketers/fr/docs/iterable-integration-with-appsflyer"><Image alt="iterable-logo.png" src="https://support.appsflyer.com/hc/article_attachments/360016192957" width="175px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"><Image alt="klaviyo.png" src="https://support.appsflyer.com/hc/article_attachments/10577276917521" width="250px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![MailExpress.png](https://support.appsflyer.com/hc/article_attachments/27174580640657)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"><Image alt="MailGun.png" src="https://support.appsflyer.com/hc/article_attachments/27174583418129" width="226px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"><Image alt="MoEngage.png" src="https://support.appsflyer.com/hc/article_attachments/27174612972561" width="228px" /></Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/oracle-responsys-integration-with-appsflyer">![Screen_Shot_2022-09-30_at_22.15.48.png](https://support.appsflyer.com/hc/article_attachments/9523595395089)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![RD Station.png](https://support.appsflyer.com/hc/article_attachments/27174585202961)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![Reteno.png](https://support.appsflyer.com/hc/article_attachments/27174637167121)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![sailthru.png](https://support.appsflyer.com/hc/article_attachments/360008755558)</Anchor> |
-| <Image alt="salesforce.png" src="https://support.appsflyer.com/hc/article_attachments/360005590298" width="147px" /> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![Screen_Shot_2022-09-30_at_22.06.29.png](https://support.appsflyer.com/hc/article_attachments/9523487444241)</Anchor> |
-| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer">![Screen_Shot_2022-09-30_at_22.09.40.png](https://support.appsflyer.com/hc/article_attachments/9523494174481)</Anchor> |
+|  |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/emaillabs-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+|  |
+| <Anchor target="_blank" href="/marketers/fr/docs/iterable-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/oracle-responsys-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+|  |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
+| <Anchor target="_blank" href="/marketers/fr/docs/set-up-your-esp-integration-with-appsflyer"></Anchor> |
 
 <div data-zendesk-anchors="overview=%C3%A0-propos-de-lint%C3%A9gration-esp h_01J3JHJCCASM6E5QYJB5VHQ8HK=%C3%A0-propos-de-lint%C3%A9gration-esp supported-email-service-providers=les-esp-pris-en-charge h_01H92VH355BQ13SP72VNJEKW1E=les-esp-pris-en-charge" />
