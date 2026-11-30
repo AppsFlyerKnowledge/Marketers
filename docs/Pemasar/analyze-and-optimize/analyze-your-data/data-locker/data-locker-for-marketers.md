@@ -265,7 +265,7 @@ Jika Anda mengatur Data Locker menggunakan layanan penyimpanan cloud milik pemas
 
 **Catatan**! Jika Anda tidak memiliki langganan Data Locker dan mengakses analitik Cohorts atau data SKAN, Anda tetap harus menyelesaikan prosedur layanan penyimpanan cloud milik pemasar.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Untuk mengatur Data Locker:**
+** Untuk mengatur Data Locker:**
 
 1. Admin perlu melakukan pengaturan.
 2. Di AppsFlyer, buka **Integrasi** > **Data Locker**.
@@ -342,7 +342,7 @@ Jika Anda mengatur Data Locker menggunakan layanan penyimpanan cloud milik pemas
 
 Admin dapat mereset kredensial bucket AppsFlyer kapan saja. Perhatikan! Jika Anda mereset kredensial, Anda harus memperbarui skrip impor data dengan kredensial yang diperbarui.
 
-**![AppsFlyerAdmin_us-en.png](https://support.appsflyer.com/hc/article_attachments/16581340456849) Untuk mereset kredensial penyimpanan yang dimiliki AppsFlyer:**
+** Untuk mereset kredensial penyimpanan yang dimiliki AppsFlyer:**
 
 1. Di AppsFlyer, buka **Integrasi** > **Data Locker**.
 2. Pilih tujuan yang dimiliki AppsFlyer.
