@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: China market
   section_id: 6552042145425
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/115004639203-Android-app-promotion-in-China
+  url: https://support.appsflyer.com/hc/en-us/articles/115004639203-Android-app-promotion-in-China
 ---
 > **At a glance:** Best practices to promote your Android app in the Chinese market.
 
@@ -186,47 +185,47 @@ Integrated media sources in China:
 | Zuo Ye Bang | 作业帮 | zuoyebang\_int | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zuoyebang.png?v=1" width="64px" /> |
 | Chuniu | 初牛 | chuniu\_int | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/chuniu.png?v=1" width="108px" /> |
 | Zuiyou | 最右 | zuiyou\_int | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zuiyou.png" width="30px" /> |
-| Himalaya Ads | 喜马拉雅广告平台 | ximalaya\_int | ![ximalaya.png](https://support.appsflyer.com/hc/article_attachments/360002781137/ximalaya.png) |
+| Himalaya Ads | 喜马拉雅广告平台 | ximalaya\_int |  |
 | Wifi Master Key Ads | WiFi万能钥匙广告平台 | wifimasterkey\_int | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wifimasterkey.png" width="144px" /> |
 | vivo Ads | vivo营销平台 | vivoads\_int | <Image alt="vivo-logo.png" src="https://files.readme.io/fd5eea06d85e2b9993c0fcc961dacc9559d917aea1e78ad1c069546649a8eb86-360003580657.png" width="144px" /> |
 | ShiHuo Ads | 识货广告 | shihuo\_int | <Image alt="__logo.png" src="https://files.readme.io/d5ae526235128f06bcb986130b1e6ae2cb1f66e0d053760a0f6ad9565c5bbfc1-360004371338.png" width="120px" /> |
 | OneSavour Ads | OneSavour广告 | onesavour\_int | <Image alt="onesavour_logo.png" src="https://files.readme.io/e18db5eb6450c5cc1ddd8b5425808a502ee82790e330ccf5a42454cb6260835b-360004371358.png" width="120px" /> |
 | Qianka | 钱咖 | qianka\_int | <Image alt="__.jpeg" src="https://files.readme.io/bd78e74e85eecdd7abf85be01b5bf0bb532941900fe42f6a2e9d9bf91219c5fe-360004682538.jpg" width="112px" /> |
-| SMZDM | 什么值得买 | smzdm\_int | <Image alt="logo.png" src="https://support.appsflyer.com/hc/article_attachments/360005790558/logo.png" width="108px" /> |
-| MGTV | 芒果TV | mgtv\_int | <Image alt="250.png" src="https://support.appsflyer.com/hc/article_attachments/360005790578/250.png" width="106px" /> |
-| AdView Ads | 快友 | adview\_int | <Image alt="adview_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006700317/adview_logo.png" width="108px" /> |
-| XTrader | 灵集 | thextrader\_int | <Image alt="thextrader_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775358/thextrader_logo.png" width="96px" /> |
-| Dianrui | 点锐 | dianrui\_int | <Image alt="dianrui_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775378/dianrui_logo.png" width="108px" /> |
-| Samsung | 三星国内 | samsungcheilcn\_int | <Image alt="samsungcheilcn_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775478/samsungcheilcn_logo.png" width="104px" /> |
-| Netease Music | 网易云音乐 | neteasemusic\_int | ![neteasemusic_logo.png](https://support.appsflyer.com/hc/article_attachments/360006700477/neteasemusic_logo.png) |
-| Yixia | 小咖秀（一下科技） | yixia\_int | ![yixia_logo.png](https://support.appsflyer.com/hc/article_attachments/360006700497/yixia_logo.png) |
-| Shenqi | 神奇互娱 | shenqi\_int | ![shenqi_logo.png](https://support.appsflyer.com/hc/article_attachments/360006775498/shenqi_logo.png) |
+| SMZDM | 什么值得买 | smzdm\_int |  |
+| MGTV | 芒果TV | mgtv\_int |  |
+| AdView Ads | 快友 | adview\_int |  |
+| XTrader | 灵集 | thextrader\_int |  |
+| Dianrui | 点锐 | dianrui\_int |  |
+| Samsung | 三星国内 | samsungcheilcn\_int |  |
+| Netease Music | 网易云音乐 | neteasemusic\_int |  |
+| Yixia | 小咖秀（一下科技） | yixia\_int |  |
+| Shenqi | 神奇互娱 | shenqi\_int |  |
 | Tangguo | 传诺（糖果广告） | tangguo\_int | n/a |
-| Hotmobi | Hotmobi | hotmobi\_int | <Image alt="hotmobi_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775538/hotmobi_logo.png" width="120px" /> |
-| Zplay | 掌游天下 | zplay\_int | <Image alt="zplay_logo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775578/zplay_logo.png" width="120px" /> |
-| Yumi Mobi | 玉米移动 | yumimobi\_int | <Image alt="yumimobi.png" src="https://support.appsflyer.com/hc/article_attachments/360006775598/yumimobi.png" width="120px" /> |
-| Lanpan | 蓝畔 | lanpan\_int | ![lanpan_.png](https://support.appsflyer.com/hc/article_attachments/360006700577/lanpan_.png) |
-| Xinlan | 新蓝(新效科技） | xinlan\_int | <Image alt="xinlan.png" src="https://support.appsflyer.com/hc/article_attachments/360006775618/xinlan.png" width="104px" /> |
-| Youlan Ads | 幽蓝 | youlanad\_int | <Image alt="youlanad.png" src="https://support.appsflyer.com/hc/article_attachments/360006775718/youlanad.png" width="104px" /> |
-| Avazu Ads | 艾维邑动 | avazu\_int | <Image alt="avazu.png" src="https://support.appsflyer.com/hc/article_attachments/360006700637/avazu.png" width="81px" /> |
+| Hotmobi | Hotmobi | hotmobi\_int |  |
+| Zplay | 掌游天下 | zplay\_int |  |
+| Yumi Mobi | 玉米移动 | yumimobi\_int |  |
+| Lanpan | 蓝畔 | lanpan\_int |  |
+| Xinlan | 新蓝(新效科技） | xinlan\_int |  |
+| Youlan Ads | 幽蓝 | youlanad\_int |  |
+| Avazu Ads | 艾维邑动 | avazu\_int |  |
 | Shangbang | 上榜（今日赚） | shangbang\_int | n/a |
-| 51bizhi | 51壁纸 | 51bizhi\_int | ![51bizhi.png](https://support.appsflyer.com/hc/article_attachments/360006775838/51bizhi.png) |
-| Chandashi | 禅大师 | chandashi | ![chandashi.png](https://support.appsflyer.com/hc/article_attachments/360006700677/chandashi.png) |
-| Ann9 | 应用雷达 | ann9adnetwork\_int | ![ann9adnetwork.png](https://support.appsflyer.com/hc/article_attachments/360006775858/ann9adnetwork.png) |
-| Gomo | 久邦数码 | gomo\_int | <Image alt="gomo.png" src="https://support.appsflyer.com/hc/article_attachments/360006775878/gomo.png" width="112px" /> |
-| Vision Mobile | 掌上互动 | adzshd\_int | ![adzshd.png](https://support.appsflyer.com/hc/article_attachments/360006775898/adzshd.png) |
-| Adjuz | 巨掌广告 | adjuz | <Image alt="adjuz.png" src="https://support.appsflyer.com/hc/article_attachments/360006700717/adjuz.png" width="108px" /> |
-| Guohe Ads | 果合广告 | guohe\_int | <Image alt="guohe.png" src="https://support.appsflyer.com/hc/article_attachments/360006700777/guohe.png" width="99px" /> |
-| Mintegral | Mintegral | mingtegral\_int | <Image alt="mintegral.png" src="https://support.appsflyer.com/hc/article_attachments/360006700797/mintegral.png" width="105px" /> |
-| Mobvista | Mobvista | mobvista\_int | <Image alt="mobvista.png" src="https://support.appsflyer.com/hc/article_attachments/360006700857/mobvista.png" width="114px" /> |
-| Emar | 亿玛 | yima\_int | <Image alt="yima.png" src="https://support.appsflyer.com/hc/article_attachments/360006775938/yima.png" width="116px" /> |
-| Centrixlink | 隐逸数字 | centrixlink\_int | <Image alt="centrixlink.png" src="https://support.appsflyer.com/hc/article_attachments/360006775958/centrixlink.png" width="88px" /> |
-| Codrim | 氪金 | codrim\_int | <Image alt="codrim.png" src="https://support.appsflyer.com/hc/article_attachments/360006700837/codrim.png" width="100px" /> |
-| lbadvisor | 量江湖（比邻弘科） | lbadvisor | <Image alt="lbadvisor.png" src="https://support.appsflyer.com/hc/article_attachments/360006775978/lbadvisor.png" width="88px" /> |
-| ADYOYU | 涌玉 | yoyuad\_int | <Image alt="yoyuad.png" src="https://support.appsflyer.com/hc/article_attachments/360006701357/yoyuad.png" width="51px" /> |
-| KUAIZI | 筷子科技 | kuaizi\_int | <Image alt="kuaizi.png" src="https://support.appsflyer.com/hc/article_attachments/360006701397/kuaizi.png" width="96px" /> |
-| Yeahmobi | 易点天下 | yeahmobi\_int | <Image alt="yeahmobi.png" src="https://support.appsflyer.com/hc/article_attachments/360006701457/yeahmobi.png" width="97px" /> |
-| HUYA | 虎牙直播 | huya\_int | <Image alt="____LOGO.png" src="https://support.appsflyer.com/hc/article_attachments/360008824198/____LOGO.png" width="93px" /> |
-| MJweather | 墨迹天气 | mjweather\_int | <Image alt="200-50.jpg" src="https://support.appsflyer.com/hc/article_attachments/360009924837/200-50.jpg" width="100px" /> |
-| Codoon | 咕咚 | codoon\_int | <Image alt="__logo.png" src="https://support.appsflyer.com/hc/article_attachments/360009924537/__logo.png" width="112px" /> |
-| LongXi DSP | 珑玺DSP | lxdsp\_int | <Image alt="lxdsp_int.png" src="https://support.appsflyer.com/hc/article_attachments/360010023738/lxdsp_int.png" width="112px" /> |
+| 51bizhi | 51壁纸 | 51bizhi\_int |  |
+| Chandashi | 禅大师 | chandashi |  |
+| Ann9 | 应用雷达 | ann9adnetwork\_int |  |
+| Gomo | 久邦数码 | gomo\_int |  |
+| Vision Mobile | 掌上互动 | adzshd\_int |  |
+| Adjuz | 巨掌广告 | adjuz |  |
+| Guohe Ads | 果合广告 | guohe\_int |  |
+| Mintegral | Mintegral | mingtegral\_int |  |
+| Mobvista | Mobvista | mobvista\_int |  |
+| Emar | 亿玛 | yima\_int |  |
+| Centrixlink | 隐逸数字 | centrixlink\_int |  |
+| Codrim | 氪金 | codrim\_int |  |
+| lbadvisor | 量江湖（比邻弘科） | lbadvisor |  |
+| ADYOYU | 涌玉 | yoyuad\_int |  |
+| KUAIZI | 筷子科技 | kuaizi\_int |  |
+| Yeahmobi | 易点天下 | yeahmobi\_int |  |
+| HUYA | 虎牙直播 | huya\_int |  |
+| MJweather | 墨迹天气 | mjweather\_int |  |
+| Codoon | 咕咚 | codoon\_int |  |
+| LongXi DSP | 珑玺DSP | lxdsp\_int |  |
