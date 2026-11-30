@@ -86,10 +86,8 @@ Untuk mulai mengatribusikan kampanye Meta ads dengan AppsFlyer, ikuti langkah-la
    1. Buka aplikasi Anda di [Meta untuk pengembang](https://developers.facebook.com/apps).
    2. Pilih aplikasi.  
 
-      <Image align="center" alt="find-fb-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899320112017" />
    3. Untuk menyalin ID aplikasi Anda, klik di bagian atas halaman layar.  
 
-      <Image align="center" alt="meta-ads-copy-app-id.jpg" src="https://support.appsflyer.com/hc/article_attachments/25899342893585" />
    4. Di AppsFlyer, dari menu samping, pilih **Berkolaborasi** > **Pasar Mitra**
    5. Cari Meta ads dan pilih.
    6. Klik **Atur integrasi**. Anda diarahkan ke halaman pengaturan integrasi.
@@ -208,8 +206,6 @@ Penargetan yang luas diperlukan untuk menerima data penginstalan *view-through*.
 * Penargetan Terperinci: Segmen minat, perilaku, dan demografi lanjut usia ditetapkan sebagai santai.
 * Audiens Khusus: Atur sebagai relaks.
 * Untuk "santai", "Penargetan terperinci yang menguntungkan" untuk kampanye iklan harus dipilih:  
-
-  <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/22950622532497" width="569px" />
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -352,7 +348,6 @@ Atribusi penargetan ulang AppsFlyer untuk iklan Meta memungkinkan pengiklan meng
 4. Aktifkan **Atribusi *view-through* interaksi ulang**.
 5. Atur ***Slider* *re-engagement view-through lookback window* (jendela lihat balik lihat-tayang interaksi ulang)** ke nilai yang diinginkan (sampai 24 jam). Ini merupakan periode waktu yang dimulai dari tayangan iklan, saat aplikasi harus diluncurkan agar tayangan dapat dicatat sebagai interaksi ulang.
 
-   <Image align="center" alt="re-engagement_view-through_toggle.png" src="https://support.appsflyer.com/hc/article_attachments/13880480985489" />
 6. Atur **Jendela interaksi ulang**.  
     Ini adalah periode ketika peristiwa dalam aplikasi pengguna dikaitkan dengan sumber media penargetan ulang, sebagai sumber utama.  
     Anda dapat mengatur nilai dalam hari (1-90), jam (ke atas) hingga 23), atau bahkan seumur hidup. Nilai *default*-nya adalah 30 hari.  
