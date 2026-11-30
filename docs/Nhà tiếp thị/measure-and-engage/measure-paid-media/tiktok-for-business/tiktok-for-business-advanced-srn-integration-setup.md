@@ -341,8 +341,6 @@ Các đại lý làm việc thay mặt cho nhà quảng cáo có thể bật ch�
 4. Nhập **ID Tài khoản TikTok** đại lý của bạn. Điều này xác định lưu lượng truy cập của đại lý và phân biệt với lưu lượng truy cập của nhà quảng cáo.
 5. Nhấp vào **Save Integration**.  
 
-   <Image align="center" alt="tiktok_agency_account_id.png" src="https://support.appsflyer.com/hc/article_attachments/15195630638609" width="442px" />
-
 > ❗️ **Cảnh báo**
 >
 > KHÔNG ĐƯỢC PHÉP chia sẻ ID tài khoản TikTok For Business với nhà quảng cáo hoặc đại lý. Nếu đã chia sẻ, TẤT CẢ lượt cài đặt của nhà quảng cáo sẽ tự động được phân bổ trên bảng điều khiển của đại lý.
