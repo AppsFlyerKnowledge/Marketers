@@ -25,7 +25,7 @@ x-zendesk:
 
 > **한눈에 보기:** 사용자 특성에 대한 데이터를 오디언스에 추가하여 귀사의 사용자를 관련 그룹으로 세분화하는 능력을 향상시켜 보세요.
 
-[altUserAttributionNavigationXL3\_us-en.pngalt](https://support.appsflyer.com/hc/article_attachments/30448659840785)
+![UserAttributionNavigationXL3\_us-en.png](https://files.readme.io/f27b5cd1b17299e6b9348682f8d911b1fd7f507952d2b350d849f18edb513307-30448659840785.png)
 
 <div id="about-user-attributes" />
 
@@ -77,7 +77,7 @@ x-zendesk:
 
 유저 속성은 오디언스 규칙 세트에서 필터로 작용합니다. 이 예시는 마케터가 설정한 기준(좋아하는 스포츠와 게임 점수)을 사용합니다.
 
-[alt유저속성예.jpgalt](https://support.appsflyer.com/hc/article_attachments/30448652652561)
+![유저속성예.jpg](https://files.readme.io/b75bf63651a08f6f12a393e0918484ec77095229c02f30a5b938e8731dc9ad9f-30448652652561.jpg)
 
 </Accordion>
 
@@ -137,7 +137,7 @@ x-zendesk:
 
 유저 속성을 관리하려면 **오디언스** > **유저 속성** 탭으로 이동하세요.
 
-[alt오디언스유저속성\_us-en.pngalt](https://support.appsflyer.com/hc/article_attachments/30448652658961)
+![오디언스유저속성\_us-en.png](https://files.readme.io/5ae3b055bf2988c0ef891fef2a9d6f6e0c3d36ae8fb2fb11b5dd6244cbe8c717-30448652658961.png)
 
 | 기능 | 설명 |
 | --- | --- |
@@ -183,7 +183,7 @@ x-zendesk:
 
 유저 속성 데이터는 CSV 파일을 통해 추가되거나 제거됩니다. 다음 그림과 CSV 파일 예시는 이 문서에서 설명하는 기능과 일치합니다.
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012423857">유저 속성 예제.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view">유저 속성 예제.csv</Anchor>
 
 <Image align="center" alt="속성파일.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 
