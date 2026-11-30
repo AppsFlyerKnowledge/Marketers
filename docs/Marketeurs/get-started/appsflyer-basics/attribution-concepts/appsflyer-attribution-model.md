@@ -35,8 +35,6 @@ x-zendesk:
 ---
 > **En bref :** AppsFlyer détermine la source média qui incite un utilisateur à installer une app ou à s'y ré-engager, AppsFlyer attribue ensuite l'action de l'utilisateur à cette même source en utilisant en se basant sur sa méthode d'attribution.
 
-<Image align="center" alt="Mobile_user_journey.png" src="https://support.appsflyer.com/hc/article_attachments/19544107641105" />
-
 <div id="what-is-attribution" />
 
 ## Qu’est-ce que l’attribution ?
@@ -80,8 +78,6 @@ Un certain nombre de modèles d'attribution sont pris en charge par AppsFlyer (c
 <table><thead><tr><th>Méthode</th><th>Utilise un ID</th><th>Méthode</th><th><p>Attribué par</p></th><th><p>Android (1)</p></th><th>iOS </th><th>Plateforme Windows Universelle</th><th>Plateformes CTV, PC et console (3)</th></tr></thead><tbody><tr><td><a href="#install-referrer-android-only">Référent</a></td><td>Non</td><td>Déterministe</td><td>AppsFlyer</td><td>Oui (2)</td><td>Non</td><td>Oui</td><td>Non</td></tr><tr><td><a href="./appsflyer-attribution-model#device-id-matching">Correspondance du Device ID</a></td><td>Oui</td><td>Déterministe</td><td>AppsFlyer</td><td>Oui </td><td>Oui</td><td>Oui</td><td>Oui</td></tr><tr><td><a href="./appsflyer-attribution-model#probabilistic-modeling">Modélisation probabiliste</a></td><td>Non</td><td>Probabiliste</td><td>AppsFlyer</td><td>Oui </td><td>Oui </td><td>Non</td><td>Oui</td></tr><tr><td><a href="./appsflyer-attribution-model#aggregated-advanced-privacy-aap">Confidentialité avancée agrégée (CAA)</a></td><td>Non</td><td>Données agrégées</td><td>AppsFlyer</td><td>Non</td><td>Oui</td><td>Non</td><td>Non</td></tr><tr><td><a href="./appsflyer-attribution-model#preload-campaigns">Pré-chargement</a></td><td>Non</td><td>Déterministe</td><td>AppsFlyer</td><td>Oui</td><td>Non</td><td>Oui</td><td>Non</td></tr><tr><td> <a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a> (SKAN)</td><td>Non</td><td>Déterministe</td><td>Apple</td><td>Non</td><td>Oui</td><td>Non</td><td>Non</td></tr><tr><td><a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a></td><td>Non</td><td>Déterministe</td><td>Apple</td><td>Non</td><td>Oui</td><td>Non</td><td>Non</td></tr><tr><td><a href="./appsflyer-attribution-model#deep-link">Deep link</a></td><td>Non</td><td>Déterministe</td><td>AppsFlyer</td><td>Oui</td><td>Oui</td><td>Oui</td><td>Non</td></tr><tr><td colspan="7"><p>(1) Google Play et stores tiers</p><p>(2) Prise en charge par certains stores tiers</p><p>(3) Voir la <a href="./ctv-pc-and-console-platform-attribution-concepts#plateformes-prises-en-charge" target="_blank">liste complète des plateformes <span>CTV, PC et console</span></a> </p></td><td></td></tr></tbody></table>
 
 Les méthodes d'attribution sont appliquées en fonction de l'ordre des priorités indiqué dans le schéma. Lors d'une nouvelle installation, s'il y a plus d'un engagement valide, **AppsFlyer privilégie les clics sur les impressions et choisit les méthodes déterministes avant les méthodes probabilistes**.
-
-<Image align="center" alt="Attribution method priorities 23.png" src="https://support.appsflyer.com/hc/article_attachments/19910400460561" />
 
 Vous trouverez ci-dessous une explication détaillée des modèles d'attribution AppsFlyer.
 
