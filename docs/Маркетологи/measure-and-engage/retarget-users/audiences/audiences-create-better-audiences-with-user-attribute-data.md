@@ -188,7 +188,7 @@ x-zendesk:
 
 Данные атрибутов пользователя добавляются или удаляются через CSV файл. Рисунок и пример CSV файла, приведенные ниже, соответствуют сценарию, описанному в этой статье.
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012423857">Пример атрибутов пользователя.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view">Пример атрибутов пользователя.csv</Anchor>
 
 <Image align="center" alt="Файл для атрибутов.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 
