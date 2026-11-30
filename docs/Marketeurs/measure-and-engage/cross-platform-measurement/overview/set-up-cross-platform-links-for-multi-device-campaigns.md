@@ -81,7 +81,7 @@ Pour activer la même priorité aux impressions multiplateformes :
 
 1. Dans AppsFlyer, dans le menu latéral, sélectionnez**Collaboration**>**Intégrations actives**et sélectionnez le partenaire intégré.
 2. Dans l’onglet **Intégration**, allez dans **Multiplateforme** et activez **Priorité égale d’attribution multiplateforme.**
-3. Définissez la**Fenêtre rétrospective de priorité égale d’attribution**. [![](https://support.appsflyer.com/hc/article_attachments/13049451072017)](https://support.appsflyer.com/hc/article_attachments/13049451072017)
+3. Définissez la**Fenêtre rétrospective de priorité égale d’attribution**. 
 4. Cliquez sur **Enregistrer l'intégration**.
 
 </Accordion>
