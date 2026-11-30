@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: X Ads (formerly Twitter Ads)
   section_id: 6551370375569
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/4410464352017-X-Ads-formerly-Twitter-Ads-FAQ-and-discrepancies
+  url: https://support.appsflyer.com/hc/en-us/articles/4410464352017-X-Ads-formerly-Twitter-Ads-FAQ-and-discrepancies
 ---
 > **At a glance:** Resolve X Ads FAQs and understand discrepancies.
 
@@ -122,8 +121,6 @@ If your app was subscribed to another attribution provider in the past, which wa
 **Error: The app is associated with a different attribution provider. Please associate it with AppsFlyer.**
 
 Alternatively, the following error may also appear:  
-
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360001502209/X%20Ads_error_2.png" />
 
 **Error: Error has occurred while saving X Ads configuration. Some accounts failed to update: XX Multiple provider ids to same (appid, conversionType) for event appid2872.**
 
