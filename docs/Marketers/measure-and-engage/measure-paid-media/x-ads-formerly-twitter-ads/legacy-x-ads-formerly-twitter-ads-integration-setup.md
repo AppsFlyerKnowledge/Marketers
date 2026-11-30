@@ -61,7 +61,6 @@ x-zendesk:
 10. Activa **Activar partner** y haz clic en **Iniciar sesión con X Ads**.
 11. Autoriza a AppsFlyer a usar tu cuenta de X Ads haciendo clic en **Autorizar aplicación**.
 
-    <Image align="center" alt="" src="https://support.appsflyer.com/hc/en-us/article_attachments/4411037924497/Twitter_Ads_6.png" width="476px" />
 12. Activa de nuevo **Activar partner** para mostrar la configuración de la pestaña **Integración** y habilitar la atribución.  
     **Nota:** El selector debe permanecer activado (activado) mientras trabajes con el partner. Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners.</Anchor>
 13. Selecciona tus cuentas de X Ads para activarlas y, a continuación, haz clic en **Guardar & cerrar**.
