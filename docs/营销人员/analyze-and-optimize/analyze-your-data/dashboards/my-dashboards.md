@@ -472,7 +472,7 @@ My Dashboards 的交互式界面支持用户自定义设置面板。你可以参
 3. 如果您想要的面板视图不在已固定和最近查看的面板列表中，请在当前显示的面板顶部，从下拉菜单中选择您想要查看的面板。  
    <Image align="center" alt="" src="https://files.readme.io/61ed0305275c4285dddb7f3c08cd9bc615a4cbefe5b797f52f729fbf63b63894-25379509854737.png" />
 4. 选择应用、视图类型、归因日期范围和展示筛选条件。  
-   [<Image alt="" src="https://files.readme.io/e5f199337ac15b974236a03d689d3bfe1d297c0f93847469712aac607943b22d-33835119730961.png" width="787px" />image\_\_9\_.png](https://support.appsflyer.com/hc/article_attachments/33445413132561)
+   [<Image alt="" src="https://files.readme.io/e5f199337ac15b974236a03d689d3bfe1d297c0f93847469712aac607943b22d-33835119730961.png" width="787px" />image\_\_9\_.png](https://files.readme.io/b01b2cd6cdf0bd537432ce916c180cbd6ecbca63004359c84828ff58f9630abe-33445413132561.png)
 
 </Accordion>
 
