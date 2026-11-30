@@ -29,8 +29,6 @@ x-zendesk:
 
 > **En bref :** Le tableau de bord Protect360 contient les informations relatives au trafic frauduleux et aux installations bloquées suite aux règles de validation.
 
-<Image align="center" alt="p360_dashboard_main.png" src="https://support.appsflyer.com/hc/article_attachments/5218491552273" />
-
 <div id="about-protect360-dashboard" />
 
 ## À propos du tableau de bord Protect360
@@ -105,8 +103,6 @@ Les métriques principales vous permettent d’afficher :
 Pour chaque KPI, il existe un pourcentage. Cette valeur indique l'évolution du KPI sur une durée identique mais au cours de la période précédente. Exemple : comparaison entre la semaine en cours et la semaine précédente, ou entre un même nombre de jours sur deux périodes adjacentes : si on observe une augmentation de X % des économies estimées, cela signifie que la période identique précédente a eu - X %d'installations, de réattributions et de ré-engagements frauduleux.
 
 **Estimation des économies**
-
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/4403139246993" />
 
 Métriques des économies estimées :
 
