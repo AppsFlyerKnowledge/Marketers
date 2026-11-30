@@ -399,7 +399,7 @@ ROI360 애드온은 귀사의 광고 마케팅에 대한 투자 수익률을 측
 
 <Accordion title="청구 세부 정보">
 
-이 탭에서 귀사의 회사 세부 정보와 청구 담당자를 보고 업데이트할 수 있습니다. [altbilling\_details\_tab2.pngalt](https://support.appsflyer.com/hc/article_attachments/30445641360273)
+이 탭에서 귀사의 회사 세부 정보와 청구 담당자를 보고 업데이트할 수 있습니다. ![billing\_details\_tab2.png](https://files.readme.io/916dde008c073c828aa643677ce23b9c5882c60a27778a5299d0119a6893f224-30445641360273.png)
 
 <div id="company-billing-details" />
 
