@@ -35,8 +35,6 @@ x-zendesk:
 ---
 > **Sekilas:** AppsFlyer menentukan sumber media yang memotivasi pengguna untuk menginstal atau berinteraksi ulang dengan aplikasi dan mengatribusikan tindakan pengguna ke sumber tersebut menggunakan model atribusi AppsFlyer.
 
-<Image align="center" alt="Mobile_user_journey.png" src="https://support.appsflyer.com/hc/article_attachments/19544107641105" />
-
 <div id="what-is-attribution" />
 
 ## Apa itu atribusi?
@@ -80,8 +78,6 @@ AppsFlyer menggunakan sejumlah metode atribusi yang tercantum dalam tabel beriku
 <table><thead><tr><th>Metode</th><th>Menggunakan ID</th><th>Teknik</th><th><p>Diatribusikan oleh</p></th><th><p>Android (1)</p></th><th>iOS </th><th>Platform Universal Window</th><th>Platform CTV, PC, dan konsol (3)</th></tr></thead><tbody><tr><td><a href="#install-referrer-android-only">Referrer (Pengarah)</a></td><td>Tidak</td><td>Deterministik</td><td>AppsFlyer</td><td>Ya (2)</td><td>Tidak</td><td>Ya</td><td>Tidak</td></tr><tr><td><a href="./appsflyer-attribution-model#device-id-matching">Pencocokan ID Device</a></td><td>Ya</td><td>Deterministik</td><td>AppsFlyer</td><td>Ya </td><td>Ya</td><td>Ya</td><td>Ya</td></tr><tr><td><a href="./appsflyer-attribution-model#probabilistic-modeling">Pemodelan probabilistik</a></td><td>Tidak</td><td>Probabilistik</td><td>AppsFlyer</td><td>Ya </td><td>Ya </td><td>Tidak</td><td>Ya</td></tr><tr><td><a href="./appsflyer-attribution-model#aggregated-advanced-privacy-aap">Privasi Tingkat Lanjut Gabungan (Aggregated Advanced Privacy/AAP)</a></td><td>Tidak</td><td>Teragregasi</td><td>AppsFlyer</td><td>Tidak</td><td>Ya</td><td>Tidak</td><td>Tidak</td></tr><tr><td><a href="./appsflyer-attribution-model#preload-campaigns">Pramuat</a></td><td>Tidak</td><td>Deterministik</td><td>AppsFlyer</td><td>Ya</td><td>Tidak</td><td>Ya</td><td>Tidak</td></tr><tr><td> <a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a> (SKAN)</td><td>Tidak</td><td>Deterministik</td><td>Apple</td><td>Tidak</td><td>Ya</td><td>Tidak</td><td>Tidak</td></tr><tr><td><a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a></td><td>Tidak</td><td>Deterministik</td><td>Apple</td><td>Tidak</td><td>Ya</td><td>Tidak</td><td>Tidak</td></tr><tr><td><a href="./appsflyer-attribution-model#deep-link">Tautan langsung</a></td><td>Tidak</td><td>Deterministik</td><td>AppsFlyer</td><td>Ya</td><td>Ya</td><td>Ya</td><td>Tidak</td></tr><tr><td colspan="7"><p>(1) Google Play dan toko aplikasi pihak ketiga</p><p>(2) Didukung oleh beberapa toko aplikasi pihak ketiga</p><p>(3) Lihat <a href="./ctv-pc-and-console-platform-attribution-concepts#platform-yang-didukung" target="_blank">daftar lengkap platform <span>CTV, PC, dan konsol</span></a> </p></td><td></td></tr></tbody></table>
 
 Metode atribusi digunakan sesuai dengan prioritas yang ditunjukkan pada grafik. Pada penginstalan baru, jika ada lebih dari satu interaksi yang valid, **AppsFlyer memprioritaskan klik daripada tayangan, dan deterministik daripada metode probabilistik**.
-
-<Image align="center" alt="Attribution method priorities 23.png" src="https://support.appsflyer.com/hc/article_attachments/19910400460561" />
 
 Temukan penjelasan rinci tentang model atribusi AppsFlyer di bawah ini.
 
