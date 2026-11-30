@@ -391,7 +391,7 @@ Incrementalityローデータレポートを使用して、ユーザーのリマ
   * <Anchor target="_blank" href="/marketers/ja/docs/data-locker-for-marketers">Data Locker</Anchor>経由
   * データ更新頻度：UTC時間で毎日19:00 - 23:00（日本時間：毎日 4:00 - 8:00）
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012600697">Incrementalityローデータサンプルファイル</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Incrementalityローデータサンプルファイル</Anchor>
 
 <div id="available-reports" />
 
