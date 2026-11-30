@@ -240,7 +240,7 @@ x-zendesk:
 
 **完全なURL:** 完全なURL： トラフィックを計測したいWebサイトの完全なURLを入力してください。これは <Anchor target="_blank" href="/marketers/ja/docs/onboarding-guide-to-people-based-attribution#2">PBA Web SDK</Anchor> を実装した（または実装する予定の）Webサイトです。
 
-[altURL\_diagramalt](https://support.appsflyer.com/hc/article_attachments/30306774125457) 実施されています。
+![URL\_diagram](https://files.readme.io/4824e5d8cceb8d2b55841e142f698d8afd6de43bac0dc2f25258288fc704a63d-30306774125457.png) 実施されています。
 
 次を含める –
 
