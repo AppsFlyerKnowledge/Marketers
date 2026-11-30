@@ -30,8 +30,6 @@ x-zendesk:
 ---
 > **Sekilas**: Apple Search Ads (ASA), mitra AppsFlyer SRN, membantu pengguna untuk menemukan aplikasi Anda di App Store menggunakan kata kunci.
 
-<Image align="center" alt="apple_search_ads.png" src="https://support.appsflyer.com/hc/article_attachments/17210504660625" width="217px" />
-
 Relevansi aplikasi menentukan apakah iklan Anda ditampilkan sebagai tanggapan atas permintaan pencarian di App Store. Respons pengguna terhadap iklan adalah sinyal relevansi iklan. ASA menggunakan respons pengguna sebagai sinyal dalam memutuskan iklan mana untuk ditampilkan paling sering.
 
 ASA menawarkan [atribusi seluler berbasis klik](/docs/apple-ads-integration-setup#asa-attribution), <Anchor target="_blank" href="/marketers/id/docs/retargeting-attribution-guide">penargetan ulangpengguna</Anchor>, dan data <Anchor target="_blank" href="/marketers/id/docs/roi360-cost-aggregation-overview">biaya</Anchor> melalui API (dengan langganan ROI360).
