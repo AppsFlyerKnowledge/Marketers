@@ -285,7 +285,7 @@ Tạo ánh xạ CV tới sự kiện của riêng bạn và tự đặt CV trong
 
 <Accordion title="Thành phần Dự đoán">
 
-<table><tbody><tr><td colspan="2"><p><img alt="Predict-SKAN_Conversion_Studio__1_.png" src="https://support.appsflyer.com/hc/article_attachments/7742007538065"/></p></td></tr><tr><td><p>Bắt buộc</p></td><td><p>Không</p></td></tr><tr><td><p>Được phép sử dụng nhiều lần</p></td><td><p>Không</p></td></tr><tr><td><p>Tùy chọn cài đặt</p></td><td><ul><li><span>Chỉ đọc</span></li><li><span>Khung thời gian hoạt động được đặt thành 24 giờ</span></li><li><span>Các cài đặt khác đều dựa trên cài đặt Dự đoán</span></li></ul></td></tr><tr><td><p>Tính khả dụng</p></td><td><ul><li>Có sẵn cho người đăng ký Dự đoán</li><li>Để nhận quyền truy cập Dự đoán, liên hệ với CSM của bạn</li></ul></td></tr></tbody></table>
+<table><tbody><tr><td colspan="2"><p></p></td></tr><tr><td><p>Bắt buộc</p></td><td><p>Không</p></td></tr><tr><td><p>Được phép sử dụng nhiều lần</p></td><td><p>Không</p></td></tr><tr><td><p>Tùy chọn cài đặt</p></td><td><ul><li><span>Chỉ đọc</span></li><li><span>Khung thời gian hoạt động được đặt thành 24 giờ</span></li><li><span>Các cài đặt khác đều dựa trên cài đặt Dự đoán</span></li></ul></td></tr><tr><td><p>Tính khả dụng</p></td><td><ul><li>Có sẵn cho người đăng ký Dự đoán</li><li>Để nhận quyền truy cập Dự đoán, liên hệ với CSM của bạn</li></ul></td></tr></tbody></table>
 
 </Accordion>
 
