@@ -30,8 +30,6 @@ x-zendesk:
 ---
 > **Khái quát:** Apple Search Ads (ASA), một đối tác SRN của AppsFlyer, hỗ trợ người dùng tìm ứng dụng của bạn trong App Store bằng cách sử dụng từ khóa.
 
-<Image align="center" alt="apple_search_ads.png" src="https://support.appsflyer.com/hc/article_attachments/17210504660625" width="217px" />
-
 Mức độ liên quan của ứng dụng xác định xem quảng cáo của bạn có phải là quảng cáo được hiển thị theo một truy vấn tìm kiếm trong Cửa hàng Ứng dụng hay không. Phản hồi của người dùng đối với một quảng cáo là một tín hiệu về mức độ liên quan của quảng cáo. ASA sử dụng phản hồi của người dùng làm tín hiệu để quyết định quảng cáo nào sẽ hiển thị nhiều nhất.
 
 ASA cung cấp [phân bổ di động dựa trên lượt nhấp](/docs/apple-ads-integration-setup#asa-attribution), <Anchor target="_blank" href="/marketers/vi/docs/retargeting-attribution-guide">nhắm mục tiêu lại</Anchor> người dùng và dữ liệu <Anchor target="_blank" href="/marketers/vi/docs/roi360-cost-aggregation-overview">chi phí</Anchor> thông qua API (với đăng ký ROI360).
