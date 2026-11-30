@@ -85,7 +85,7 @@ x-zendesk:
 1. 앱스플라이어의 사이드 메뉴에서 설정 > **수익 설정** > 광고 수익을 선택합니다.
 2. 광고 수익 연동에서 + 광고 수익 연동 추가를 클릭합니다.
 3. 매출 파트너 추가를 선택하고 다음을 클릭합니다.  
-   **[![ad revenue 3.6(2).png](https://support.appsflyer.com/hc/article_attachments/23135465810961)](https://support.appsflyer.com/hc/article_attachments/23135465810961)**
+   ****
 4. 받으려는 광고 수익 데이터 유형을 선택합니다. **참고**: 일러두기: 일부 광고 네트워크는 아래에 나열된 모든 옵션을 제공하지는 않습니다.
    * 어트리뷰션 수익. 유저 인입 소스에 기반한 수익을 의미합니다. 어트리뷰트 수익 리포트는 다음 수준일 수 있습니다.
      * S2S API를 통한 [집약형 수준](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events).
@@ -114,8 +114,6 @@ x-zendesk:
 
 <Accordion title="광고 수익 연동 파트너 보기, 편집 및 삭제">
 
-<Image align="center" alt="delete_edit_adi.png" src="https://support.appsflyer.com/hc/article_attachments/13751607197713" />
-
 **광고 매출 네트워크 연동을 보거나, 편집하거나, 삭제하려면**:
 
 1. 앱스플라이어의 사이드 메뉴에서 설정 > 수익설정 > 광고 수익을 선택하고 앱을 선택합니다.  
@@ -135,8 +133,6 @@ x-zendesk:
 2. 1. 앱스플라이어의 사이드 메뉴에서 설정 > **수익 설정** > 광고 수익을 선택합니다.
    2. **일반 설정에서** **두 중재 파트너가 서로 상호 참조할 때 광고 수익 중복 제거**를 클릭합니다. **참고**:
       * 예를 들어 플랫폼 1에 배너 및 전면 광고가 표시되고 플랫폼 2에 AppOpen 및 네이티브 광고가 표시되는 경우입니다.
-
-<Image align="center" alt="dedup.png" src="https://support.appsflyer.com/hc/article_attachments/17299804281361" />
 
 </Accordion>
 
@@ -225,15 +221,13 @@ x-zendesk:
 
 #### **개요 대시보드 - 종합 성과 리포트**
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360002239229" />
-
 개요 대시보드에서:
 
 * 수익을 포함한 값은 LTV입니다. <Anchor target="_blank" href="/marketers/ko/docs/troubleshooting-discrepancies-in-appsflyer-dashboards-and-reports">LTV 대 액티비티 데이터</Anchor>를 참고하십시오.
 * **수익** 열은 광고 수익과 인앱 구매를 포함하는 모든 수익을 포함합니다.
 * 광고 체계(미디어소스, 캠페인, 광고 세트, 지역)를 따라 내려가면서, 리포트에서 **현금화** 이벤트를 봅니다.
 
-**이벤트 대시보드**[![](https://support.appsflyer.com/hc/article_attachments/360002218905)](https://support.appsflyer.com/hc/article_attachments/360002218905)
+**이벤트 대시보드**
 
 액티비티 대시보드에서:
 
@@ -439,7 +433,7 @@ S2S API 연동의 경우 데이터를 사용할 수 있는 가장 빠른 시기�
 
 <Accordion title="자주 묻는 질문">
 
-| **각 플랫폼에서의 광고 수익 총합을 어떻게 확인할 수 있습니까?**<ul><li>광고 수익 어트리뷰션은 유저 유입(UA) 소스와 연결되어 표시됩니다.</li><li>이는 ROI와 KPI의 LTV 보기를 제공합니다.</li><li>각 광고 수익화 플랫폼에서의 수익 총합을 보려면, [각 네트워크 별로 다른 인앱 이벤트를 사용하고](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) 다음 절차를 진행하십시오.<ol><li>개요 대시보드에서 **집약형 성과 리포트 표**로 이동합니다.</li><li>**CSV 다운로드**를 클릭하여, 리포트를 다운로드합니다.</li><li>선택한 플랫폼의 수익화된 이벤트 **수익** 열을 총합합니다.<br />![revenue_sum_up.png](https://support.appsflyer.com/hc/article_attachments/360002218885)</li></ol></li></ul> |
+| **각 플랫폼에서의 광고 수익 총합을 어떻게 확인할 수 있습니까?**<ul><li>광고 수익 어트리뷰션은 유저 유입(UA) 소스와 연결되어 표시됩니다.</li><li>이는 ROI와 KPI의 LTV 보기를 제공합니다.</li><li>각 광고 수익화 플랫폼에서의 수익 총합을 보려면, [각 네트워크 별로 다른 인앱 이벤트를 사용하고](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) 다음 절차를 진행하십시오.<ol><li>개요 대시보드에서 **집약형 성과 리포트 표**로 이동합니다.</li><li>**CSV 다운로드**를 클릭하여, 리포트를 다운로드합니다.</li><li>선택한 플랫폼의 수익화된 이벤트 **수익** 열을 총합합니다.<br /></li></ol></li></ul> |
 | --- |
 | **광고 수익이 액티비티 페이지에서 사용 가능합니까?**<br /><br />네. 액티비티 페이지는 인앱 이벤트와 광고 수익을 결합한 매출을 리포트 합니다. **참고:** 참고: 광고 수익 데이터는 이벤트 다음 날에 앱스플라이어로 일 별 전송됩니다. |
 <span id="01ECF1PZ39C7CG3R7H9P64QF51"></span>| **연동 탭에서 파트너를 활성화해야합니까?**<br /><br />광고 수익화(광고 수익)만을 위해 파트너와 협업하는 경우, 연동 탭에서 **파트너 활성화**를 사용하도록 설정하지 마십시오. 광고 수익 탭에서 **광고 수익 얻기**만 활성화합니다. |
