@@ -30,8 +30,6 @@ x-zendesk:
 ---
 > **En bref :** Apple Search Ads (ASA), un partenaire SRN d'AppsFlyer, aide les utilisateurs à trouver votre application dans l'App Store à l'aide de mots-clés.
 
-<Image align="center" alt="apple_search_ads.png" src="https://support.appsflyer.com/hc/article_attachments/17210504660625" width="217px" />
-
 C'est la pertinence de l'application qui définit si votre publicité s'affichera en réponse à une recherche dans l'App Store. La manière dont l'utilisateur répond à une publicité indique la pertinence de cette même publicité. ASA utilise la réponse de l'utilisateur comme curseur pour décider quelles publicités afficher en premier.
 
 > 📘 **Note**
