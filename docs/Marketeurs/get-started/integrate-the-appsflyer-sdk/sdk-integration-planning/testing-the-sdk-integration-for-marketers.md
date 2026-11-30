@@ -128,7 +128,7 @@ Pour des erreurs d'intégration, contactez votre développeur.
 
 1. Dans AppsFlyer, dans le menu latéral, sélectionnez **Paramètres** > **Tests d'intégration SDK**.
 
-   [altMoteur de clavier Maestro 2024-10-06 10.00.47.pngalt](https://support.appsflyer.com/hc/article_attachments/29754088076433)
+   ![Moteur de clavier Maestro 2024-10-06 10.00.47.png](https://files.readme.io/7aa8aa9c2e4c65a3bc59ab9c7b8c60e33a89fbf667e3736576974c07492263a6-29754088076433.png)
 2. Cliquez sur **Retargeting**.
 
    [altalt](https://files.readme.io/7c5eb6870e8d4c25a817f6c2895163b699e0a4972a6cc675b94396c386288d72-31828925858961.png)
@@ -260,8 +260,6 @@ Le test des événements in-app vous permet de vérifier que les revenus associ�
 2. Ouvrez le tableau de bord de l'application et cliquez sur **Événements**.
 
    Vous devriez voir les événements, leurs revenus (si des revenus leur sont associés) et la source média à laquelle ils sont attribués. Prévoyez jusqu'à 60 à 70 minutes pour que les événements apparaissent dans le tableau de bord.
-
-   <Image align="center" alt="Test_d'attribution_d'événements_in-app" src="https://support.appsflyer.com/hc/article_attachments/4406219144593" />
 
 **Astuce !** Pensez à télécharger le rapport de données brutes sur les événements in-app  pour vérifier que les événements sont correctement attribués. Le téléchargement de ce rapport peut prendre plusieurs minutes.
 
