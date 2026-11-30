@@ -138,7 +138,7 @@ x-zendesk:
 > * 이벤트 이름은 대소문자를 구분합니다. 불일치를 피하려면 모든 매체 소스와 앱 버전에서 올바른 이벤트 이름을 사용하세요.
 > * 이벤트 이름을 입력할 때 이벤트 이름 앞이나 뒤에 밑줄이 그어진 공백(언더바)을 사용할 수 있습니다. 앱스플라이어에서 보낸 이벤트 이름에 밑줄이 그어진 공백이 정확히 동일할 때만 사용해야 합니다.
 
-[alt이벤트\_이름\_입력.pngalt](https://support.appsflyer.com/hc/article_attachments/30448114068753)
+![이벤트\_이름\_입력.png](https://files.readme.io/95ea898fef16c5f17f107c1a4473d9d70fb7f92548ed720ea4c9cbbc625acda5-30448114068753.png)
 
 </Accordion>
 
@@ -149,7 +149,7 @@ x-zendesk:
 * **앱스플라이어 이벤트**: 귀사의 앱 이벤트 목록에서 이벤트를 선택하세요.
 * **파트너 이벤트**에 매핑됨: 사전 정의된 파트너 이벤트 목록에서 귀사의 앱 이벤트에 해당하는 이벤트를 선택하세요.
 
-[alt앱\_내\_이벤트\_포스트백\_en-us.pngalt](https://support.appsflyer.com/hc/article_attachments/30448114070033)
+![앱\_내\_이벤트\_포스트백\_en-us.png](https://files.readme.io/867a4e0eec5a3d55383880ad1343bc0c99924d627dcaf8aaf479c0300d11dcd6-30448114070033.png)
 
 </Accordion>
 
@@ -287,7 +287,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 >
 > 게임 앱을 운영하는 마케터는 수준 10이나 수준 50을 달성한 사용자, 또는 앱 구매에 3달러를 지출한 사용자만을 대상으로 애드 네트워크를 통해 운영되는 캠페인을 최적화하려고 합니다.
 >
-> [altin_app_event_condition__1_.pngalt](https://support.appsflyer.com/hc/article_attachments/30448097840657)
+> ![in_app_event_condition__1_.png](https://files.readme.io/12bb6c87e5e88950af27ba48787ccb68e117bd1e3056c2ba0115485a652fed1c-30448097840657.png)
 >
 > **이 이벤트에 대한 조건은 다음과 같이 설정됩니다.**
 >
@@ -363,7 +363,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
      * 수익 없는 값
      * 값과 수익
 
-[alt앱\_내\_이벤트\_포스트백\_en-us.pngalt](https://support.appsflyer.com/hc/article_attachments/30448114091153)
+![앱\_내\_이벤트\_포스트백\_en-us.png](https://files.readme.io/ee1b0d46e2360a5e497d849b4df4cc5f2c439d22bc0c1ff7450041e1bce14a70-30448114091153.png)
 
 <div id="custom-events" />
 
