@@ -35,8 +35,6 @@ x-zendesk:
 ---
 > **Khái quát:** AppsFlyer xác định nguồn truyền thông thúc đẩy người dùng cài đặt hoặc thu hút lại với một ứng dụng và phân bổ hành động của người dùng cho nguồn đó bằng cách sử dụng mô hình phân bổ của AppsFlyer.
 
-<Image align="center" alt="Mobile_user_journey.png" src="https://support.appsflyer.com/hc/article_attachments/19544107641105" />
-
 <div id="what-is-attribution" />
 
 ## Phân bổ là gì?
@@ -80,8 +78,6 @@ AppsFlyer sử dụng một số phương thức phân bổ được liệt kê 
 <table><thead><tr><th>Phương thức</th><th>Sử dụng ID</th><th>Kỹ thuật</th><th><p>Được phân bổ bởi</p></th><th><p>Android (1)</p></th><th>iOS </th><th>Nền tảng Window Universal</th><th>Nền tảng CTV, PC và bảng điều khiển (3)</th></tr></thead><tbody><tr><td><a href="#install-referrer-android-only">Liên kết giới thiệu</a></td><td>Không</td><td>Xác định</td><td>AppsFlyer</td><td>Có (2)</td><td>Không</td><td>Có</td><td>Không</td></tr><tr><td><a href="./appsflyer-attribution-model#device-id-matching">Khớp ID thiết bị</a></td><td>Có</td><td>Xác định</td><td>AppsFlyer</td><td>Có </td><td>Có</td><td>Có</td><td>Có</td></tr><tr><td><a href="./appsflyer-attribution-model#probabilistic-modeling">Mô hình xác suất</a></td><td>Không</td><td>Xác suất</td><td>AppsFlyer</td><td>Có </td><td>Có </td><td>Không</td><td>Có</td></tr><tr><td><a href="./appsflyer-attribution-model#aggregated-advanced-privacy-aap">Quyền riêng tư Nâng cao Hợp nhất (AAP)</a></td><td>Không</td><td>Hợp nhất</td><td>AppsFlyer</td><td>Không</td><td>Có</td><td>Không</td><td>Không</td></tr><tr><td><a href="./appsflyer-attribution-model#preload-campaigns">Tải trước</a></td><td>Không</td><td>Xác định</td><td>AppsFlyer</td><td>Có</td><td>Không</td><td>Có</td><td>Không</td></tr><tr><td> <a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a> (SKAN)</td><td>Không</td><td>Xác định</td><td>Apple</td><td>Không</td><td>Có</td><td>Không</td><td>Không</td></tr><tr><td><a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a></td><td>Không</td><td>Xác định</td><td>Apple</td><td>Không</td><td>Có</td><td>Không</td><td>Không</td></tr><tr><td><a href="./appsflyer-attribution-model#deep-link">Liên kết sâu</a></td><td>Không</td><td>Xác định</td><td>AppsFlyer</td><td>Có</td><td>Có</td><td>Có</td><td>Không</td></tr><tr><td colspan="7"><p>(1) Google Play và các cửa hàng của bên thứ ba</p><p>(2) Được hỗ trợ bởi một số cửa hàng bên thứ ba</p><p>(3) Xem <a href="./ctv-pc-and-console-platform-attribution-concepts#nền-tảng-được-hỗ-trợ" target="_blank">danh sách đầy đủ các nền tảng <span>CTV, PC và bảng điều khiển</span></a> </p></td><td></td></tr></tbody></table>
 
 Các phương thức phân bổ được sử dụng theo mức độ ưu tiên được hiển thị trong bảng. Khi có lượt cài đặt mới, nếu có nhiều hơn một hành động thu hút hợp lệ, **AppsFlyer sẽ ưu tiên lượt nhấp thay vì lượt hiển thị và phương thức xác định hơn là phương pháp xác suất**.
-
-<Image align="center" alt="Attribution method priorities 23.png" src="https://support.appsflyer.com/hc/article_attachments/19910400460561" />
 
 Xem mô tả chi tiết bên dưới về các mô hình phân bổ của AppsFlyer.
 
