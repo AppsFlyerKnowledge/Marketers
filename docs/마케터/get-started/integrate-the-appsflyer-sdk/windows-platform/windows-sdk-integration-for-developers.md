@@ -45,9 +45,9 @@ x-zendesk:
 
 <Image align="center" alt="" src="https://files.readme.io/dcce7e82d681f6b0dfa5c6da26d183f331212dde51148d027d4dc75cb57d104a-21241904425489.png" />
 
-[altalt](https://support.appsflyer.com/hc/article_attachments/51857613739153)
+![](https://files.readme.io/54a10c8cc2e0f27e7442c9618533cf1e8af963f1f81766e1f9aa939d4257dd95-51857613739153.png)
 
-[altalt](https://support.appsflyer.com/hc/article_attachments/51857613739409)
+![](https://files.readme.io/e991d0ef34ff5f0af3721ade0af27c39f3a8ab89b1984fc3c4c16e731714112d-51857613739409.png)
 
 <div id="recording-app-launchasynchronously" />
 
