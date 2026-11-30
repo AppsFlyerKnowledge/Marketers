@@ -66,7 +66,7 @@ x-zendesk:
 >
 > 반면, 미디어 소스 B는 5,949개의 인스톨과 가장 낮은 앱 삭제율(12%)을 보였습니다.
 >
-> [alt앱 삭제율.pngalt](https://support.appsflyer.com/hc/article_attachments/30448123869585)
+> ![앱 삭제율.png](https://files.readme.io/8e9d33a397c70f79640a342039824c60b17763cbd4e2946e5a21e2ffc2b55c48-30448123869585.png)
 >
 > 이러한 데이터 인사이트를 바탕으로 미디어 소스 B에 더 많은 예산을 재분배하고 더 많은 참여 사용자를 확보할 수 있습니다.
 
@@ -194,7 +194,7 @@ x-zendesk:
    6. **권한 추가**를 클릭합니다.
    7. In <Image alt="adjusted.png" src="https://files.readme.io/c9fc0c6358ff89e1004ac1ab348a4b286d58c8a5cbe024aeb5c637136f3a67ac-33839382508049.png" width="20px" /> **필터**에서 **cloudmessaging.messages.create** 권한을 선택합니다.
 
-      [altalt](https://support.appsflyer.com/hc/article_attachments/30448138892817)
+      ![](https://files.readme.io/90668bcfb2d540ca2a85055d86043e4f1f39fb5051c567e6b8a65358c85ca220-30448138892817.png)
    8. **추가**를 클릭한 다음 **만들기**를 클릭합니다.
 4. **앱스플라이어에 FCM 앱 삭제 역할을 할당하려면:**
    1. 사이드 메뉴에서 **IAM**을 선택합니다.
