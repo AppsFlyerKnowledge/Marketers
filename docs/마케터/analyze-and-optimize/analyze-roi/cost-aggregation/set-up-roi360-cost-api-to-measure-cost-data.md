@@ -140,7 +140,7 @@ Cost API를 사용하여 집계된 마케팅 비용 데이터(비용 관련 LTV 
 5. 액션 항목에서, 계정 위로 마우스 오버합니다.  
    **연결 삭제** 옵션이 표시됩니다.
 6. **연결 삭제**를 클릭합니다.  
-   확인 메시지가 표시됩니다. [altOauthDelete\_en-us.pngalt](https://support.appsflyer.com/hc/article_attachments/360008572837)
+   확인 메시지가 표시됩니다. altOauthDelete\_en-us.pngalt
 7. **삭제**를 클릭합니다.  
    계정 연결이 삭제되었습니다.  
    이전에 연결되었던 계정의 비용 데이터 수집이 즉시 종료됩니다. 과거 데이터에는 영향이 없습니다.
