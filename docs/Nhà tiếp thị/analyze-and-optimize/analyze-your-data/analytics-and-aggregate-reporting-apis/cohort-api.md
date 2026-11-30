@@ -69,7 +69,7 @@ Các phần này chứa thông tin cần thiết để bạn tạo và sử dụ
 | --- | --- |
 | Đường dẫn | `https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id` |
 | Thông số đường dẫn  (bắt buộc) | <ul><li>`app_id`: Là mã định danh ứng dụng được dùng trong bảng điều khiển AppsFlyer. Chèn đúng theo mã này như được hiển thị trong bảng điều khiển.</li></ul> |
-| Thông số truy vấn<br /><br />(tùy chọn) | Kết quả trả về dưới dạng CSV hoặc JSON. Cấu trúc tệp CSV ở dạng bảng trong khi cấu trúc của bản ghi JSON được định hướng.<ul><li>[Mặc định] <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">`csv`</Anchor> [tên tệp](/docs/cohort-api#csv-file-name-structure) phụ thuộc vào truy vấn.</li><li>`json` chứa phần truy vấn và kết quả</li><li>Ví dụ: `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
+| Thông số truy vấn<br /><br />(tùy chọn) | Kết quả trả về dưới dạng CSV hoặc JSON. Cấu trúc tệp CSV ở dạng bảng trong khi cấu trúc của bản ghi JSON được định hướng.<ul><li>[Mặc định] `csv` [tên tệp](/docs/cohort-api#csv-file-name-structure) phụ thuộc vào truy vấn.</li><li>`json` chứa phần truy vấn và kết quả</li><li>Ví dụ: `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
 | Phương thức HTTP | `POST` |
 | Loại nội dung được chấp nhận | `application/json` |
 | Ủy quyền | <ul><li>Mã thông báo truy cập trong tiêu đề yêu cầu</li><li>Hãy liên hệ với CSM của bạn để bật API Nhóm người và sau đó <Anchor target="_blank" href="/marketers/vi/docs/managing-appsflyer-tokens">Nhận mã thông báo trong bảng điều khiển</Anchor><ul><li>Mã thông báo tương tự được sử dụng cho tất cả các ứng dụng trong tài khoản</li></ul></li></ul> |
@@ -196,7 +196,7 @@ curl -L -X POST 'https://hq1.appsflyer.com/api/cohorts/v1/data/app/<insert your 
 }'
 ```
 
-Các tệp mẫu được trả về: <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">CSV</Anchor>, <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006773078">JSON</Anchor>
+Các tệp mẫu được trả về: CSV, JSON
 
 </Accordion>
 
