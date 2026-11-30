@@ -63,8 +63,6 @@ Có một số cách để khám phá các đối tác trên thị trường và
 * [Bộ lọc](/docs/partner-integrations#lọc-danh-sách-đối-tác) Danh sách đối tác
 * [Tìm kiếm](/docs/partner-integrations#tìm-hiểu-về-đối-tác) Dành cho đối tác cụ thể
 
-<Image align="center" alt="partner marketplace updated.png" src="https://support.appsflyer.com/hc/article_attachments/20378873828625" />
-
 ### Khám phá Thị trường đối tác
 
 Để giúp bạn dễ dàng tìm thấy đối tác phù hợp nhất với nhu cầu của mình, chúng được trình bày trong các phần, theo danh mục của bạn. Ví dụ:
@@ -79,8 +77,6 @@ Có một số cách để khám phá các đối tác trên thị trường và
 <div id="partner-cards" />
 
 #### Thẻ đối tác
-
-<Image align="center" alt="google_meta.png" src="https://support.appsflyer.com/hc/article_attachments/20687080901009" />
 
 Duyệt qua thẻ đối tác để biết thông tin cơ bản về dịch vụ đối tác:
 
@@ -123,12 +119,10 @@ Sử dụng các bộ lọc ở đầu trang để tìm đối tác có liên qu
 
 ### Tìm kiếm đối tác
 
-<Image align="center" alt="partner search3.png" src="https://support.appsflyer.com/hc/article_attachments/18891644678417" />
-
 Sử dụng thanh tìm kiếm trên Trung tâm đối tác để tìm các đối tác cụ thể. Khi sử dụng thanh tìm kiếm trong Thị trường đối tác:
 
 * Bạn có thể tìm kiếm đối tác theo tên của họ hoặc PID
-* Tích hợp Quản lý <Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/15743907755537" width="19px" /> biểu tượng xuất hiện cho các đối tác hiện có. Nó dẫn đến trang cấu hình của ứng dụng hiện đang được chọn của bạn
+* Tích hợp Quản lý  biểu tượng xuất hiện cho các đối tác hiện có. Nó dẫn đến trang cấu hình của ứng dụng hiện đang được chọn của bạn
 * Một chấm màu xanh lá cây hoặc màu cam ở bên trái logo đối tác cho biết <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#integration-activity-indication">Mức độ hoạt động</Anchor> để tích hợp.
 * Khi bạn đã tìm kiếm và truy cập các đối tác, năm đối tác gần đây sẽ hiển thị trong các tìm kiếm tiếp theo của bạn
 * Bạn cũng có thể tìm kiếm [Trong tích hợp đối tác đang hoạt động của bạn](/docs/partner-integrations#tích-hợp-tích-cực)
@@ -188,8 +182,6 @@ AppsFlyer có thể giúp bạn kết nối với đối tác bằng cách thay 
 > * Một số đối tác muốn được tiếp cận qua trang đích của họ. Trong trường hợp này, các **Liên hệ với đối tác** nút xuất hiện thay vì **Giới thiệu tôi**.
 
 #### Hiệu suất của đối tác
-
-<Image align="center" alt="Partner performance page.png" src="https://support.appsflyer.com/hc/article_attachments/20440065104017" />
 
 Để giúp các nhà tiếp thị quyết định có nên tích hợp với đối tác hay không, phần này hiển thị các khía cạnh khác nhau trong số liệu hiệu suất của họ, cho biết mức độ chất lượng của họ.
 
@@ -253,7 +245,6 @@ Trước khi có thể thêm tích hợp mạng quảng cáo mới vào Thị tr
 
 1. Trong AppsFlyer, từ menu bên, chọn **Collaborate** > **Partner Marketplace**.
 2. Từ góc trên cùng bên phải của trang Thị trường đối tác, nhấp vào dấu 3 chấm và chọn **Mời đối tác mới**.   
-    <Image align="center" alt="invite_new_partner.png" src="https://support.appsflyer.com/hc/article_attachments/11264293319825" />
 3. Nhập tên của đối tác và địa chỉ email có liên quan.  
    Đối tác sẽ nhận được email có liên kết đăng ký để bắt đầu quá trình đăng ký.
 
@@ -263,7 +254,7 @@ Bạn có thể quản lý hiện có (<Anchor target="_blank" href="/marketers/
 
 * Trong AppsFlyer, từ menu bên, chọn Collaborate > **Active Integrations**.
 * Từ **Tích hợp hoạt động** hoặc trang (xem bên dưới) Trong Marketplace, chọn nút [Thẻ đối tác.](/docs/partner-integrations#thẻ-đối-tác)
-* Khi tìm kiếm đối tác trong thanh tìm kiếm trên Thị trường đối tác, hãy nhấp vào biểu tượng <Image alt="manage_integration_cogwheel.png" src="https://support.appsflyer.com/hc/article_attachments/15743907755537" width="19px" /> biểu tượng xuất hiện bên cạnh Đối tác tích hợp của bạn
+* Khi tìm kiếm đối tác trong thanh tìm kiếm trên Thị trường đối tác, hãy nhấp vào biểu tượng  biểu tượng xuất hiện bên cạnh Đối tác tích hợp của bạn
 
 ### Tích hợp tích cực
 
@@ -277,17 +268,15 @@ Tìm tiện ích tích hợp đối tác đang hoạt động theo các cách sa
 > 📘 **Lưu ý**
 >
 > * Nhấp vào thẻ đối tác sẽ dẫn đến trang cấu hình đối tác.
-> * Đối với các đối tác đáp ứng tiêu chí chất lượng, **Hiệu suất của đối tác** biểu tượng ![đối tác](https://support.appsflyer.com/hc/article_attachments/16114883788049) xuất hiện khi di chuột qua các thẻ đối tác. Nhấp vào nó sẽ dẫn đến [Bảng hiệu suất đối tác](/docs/partner-integrations#hiệu-suất-của-đối-tác).
+> * Đối với các đối tác đáp ứng tiêu chí chất lượng, **Hiệu suất của đối tác** biểu tượng  xuất hiện khi di chuột qua các thẻ đối tác. Nhấp vào nó sẽ dẫn đến [Bảng hiệu suất đối tác](/docs/partner-integrations#hiệu-suất-của-đối-tác).
 
 #### Tiện ích tích hợp hiện hoạt—phần
 
-[![marketplace_active_integrations_section.JPG](https://support.appsflyer.com/hc/article_attachments/15001567724561)](https://support.appsflyer.com/hc/article_attachments/15001567724561) Các **Tích hợp hoạt động** ở đầu trang Thị trường đối tác, hiển thị gần đây <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#active-partners">Đối tác tích cực</Anchor> cho ứng dụng hiện được chọn (ứng dụng cuối cùng được chọn trước khi bạn vào Trung tâm đối tác).
+ Các **Tích hợp hoạt động** ở đầu trang Thị trường đối tác, hiển thị gần đây <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#active-partners">Đối tác tích cực</Anchor> cho ứng dụng hiện được chọn (ứng dụng cuối cùng được chọn trước khi bạn vào Trung tâm đối tác).
 
 Nhấp vào **Hiển thị tất cả** Mở **Tích hợp hoạt động** , nơi bạn có thể xem tất cả các đối tác đang hoạt động được kết nối với bất kỳ ứng dụng nào của bạn.
 
 #### Tích hợp tích cực
-
-<Image align="center" alt="active integratins page.png" src="https://support.appsflyer.com/hc/article_attachments/20439646101649" />
 
 Các **Tích hợp hoạt động** trang hiển thị tất cả <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation">hoạt động</Anchor> Đối tác tích hợp. Từ trang này, bạn có thể quản lý bất kỳ tiện ích tích hợp nào, tìm kiếm trong các đối tác đang hoạt động và tạo tiện ích tích hợp mới cho các đối tác chưa được kết nối với ứng dụng hiện được chọn. Các **Tích hợp hoạt động** Trang được chia thành hai phần:
 
@@ -311,7 +300,7 @@ Các **Tích hợp hoạt động** trang hiển thị tất cả <Anchor target
 | <span id="change-apps"></span>Thay đổi ứng dụng | Danh sách các tiện ích tích hợp đối tác đang hoạt động tùy thuộc vào ứng dụng hiện được chọn. Để xem <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#active-partners">Đối tác tích cực</Anchor> của một ứng dụng khác:<ol><li>Nhấp vào biểu tượng ứng dụng để mở danh sách tất cả các ứng dụng của bạn.</li><li>Chọn một ứng dụng khác.</li></ol> |
 | <span id="filter-by-supported-features"></span>Lọc đối tác theo **Các tính năng được hỗ trợ** | Chọn các tính năng được hỗ trợ để lọc <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#active-partners">Tích hợp tích cực</Anchor>:<ul><li>Doanh thu quảng cáo Ad revenue: Nhận dữ liệu doanh thu quảng cáo từ các quảng cáo bạn đã đăng</li><li>Audiences Audiences: Gửi đối tác mà các nhóm người dùng của bạn được phân đoạn tại AppsFlyer Audiences</li><li>Nền tảng chéo Cross-platform: Phân bổ lượt cài đặt từ một nền tảng cho lượt xem quảng cáo được hiển thị trên nền tảng khác</li><li>cost Cost: Nhận dữ liệu chi phí của chiến dịch đối tác qua API hoặc đường dẫn phân bổ</li><li>Nhắm mục tiêu lại Nhắm mục tiêu lại: Phân bổ để thu hút lại người dùng</li><li>Lượt xem hết  View-through: Phân bổ thu hút hoặc nhắm mục tiêu lại người dùng</li></ul>Đối với ứng dụng iOS, tính năng **quyền riêng tư của Apple** xuất hiện:<ul><li>Quyền riêng tư Nâng cao Quyền riêng tư Nâng cao: Phân bổ theo /a>Quyền riêng tư Nâng cao Tổng hợp (AAP) của AppsFlyer</li><li>**SKAN**: SKAN: Phân bổ theo giải pháp SKAN</li></ul> |
 | <span id="review-and-deactivate"></span>Xem lại và hủy kích hoạt các tiện ích tích hợp không sử dụng | Nếu ứng dụng hiện được chọn có <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation#active-partners">hoạt động</Anchor> Tích hợp đối tác không có chuyển đổi từ 30 ngày qua trở lên, một thông báo cảnh báo sẽ hiển thị. Để ngăn chặn phát sinh các vấn đề về quyền riêng tư dữ liệu, bạn nên hủy kích hoạt các tích hợp này. |
-| <span id="view-your-privacy-preserving-overview"></span>Xem của bạn **Tổng quan về bảo vệ quyền riêng tư**<br /><br /><Image alt="beta (small).png" src="https://support.appsflyer.com/hc/article_attachments/20438841591057" width="65px" /> | Sử dụng tổng quan về Bảo vệ quyền riêng tư, có sẵn cho tài khoản Beta, để nâng cao nhận thức về quyền riêng tư và chia sẻ dữ liệu trong khi sử dụng nền tảng AppsFlyer. |
+| <span id="view-your-privacy-preserving-overview"></span>Xem của bạn **Tổng quan về bảo vệ quyền riêng tư**<br /><br /> | Sử dụng tổng quan về Bảo vệ quyền riêng tư, có sẵn cho tài khoản Beta, để nâng cao nhận thức về quyền riêng tư và chia sẻ dữ liệu trong khi sử dụng nền tảng AppsFlyer. |
 | <span id="see-partner-performance"></span>Xem **Hiệu suất của đối tác** trang | Nhấp vào biểu tượng Hiệu suất của đối tác trên thẻ đối tác để xem [Các khía cạnh khác nhau của hiệu suất của họ](/docs/partner-integrations#hiệu-suất-của-đối-tác). |
 | <span id="manage-the-integration"></span>Quản lý tiện ích tích hợp | Nhấp vào thẻ đối tác để xem và quản lý trang thiết lập tiện ích tích hợp cho đối tác. |
 
