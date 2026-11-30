@@ -113,8 +113,6 @@ Bagian berikut menjelaskan jenis atribusi pendapatan iklan yang tersedia, serta 
 
 <Accordion title="Lihat, edit, dan hapus mitra terintegrasi pendapatan iklan">
 
-<Image align="center" alt="delete_edit_adi.png" src="https://support.appsflyer.com/hc/article_attachments/13751607197713" />
-
 **Untuk melihat, mengedit, atau menghapus integrasi jaringan pendapatan iklan**:
 
 1. Di AppsFlyer, buka **ROI360** > **Pengaturan Pendapatan** > **Pendapatan iklan** dan pilih aplikasi Anda.  
@@ -133,8 +131,6 @@ Duplikasi sebagian dari data pendapatan iklan dapat terjadi jika aplikasi menggu
 
 1. Di AppsFlyer, buka **ROI360** > **Pengaturan Pendapatan** > **Pendapatan Iklan**.
 2. Di **Pengaturan Umum**, klik **Hapus duplikat pendapatan iklan saat dua mitra mediasi saling melakukan referensi silang**. **Catatan**: Jangan hapus duplikat jika 2 platform mediasi memediasi format iklan yang berbeda. Misalnya, ketika platform 1 menampilkan Spanduk dan Interstisial, dan platform 2 menampilkan iklan AppOpen dan Native.
-
-<Image align="center" alt="dedup.png" src="https://support.appsflyer.com/hc/article_attachments/17299804281361" />
 
 </Accordion>
 
@@ -182,7 +178,7 @@ Perincian agregat untuk pendapatan iklan berfungsi sebagai berikut:
 * Status operasional integrasi pendapatan iklan tersedia sebagai berikut:
 
   * <Anchor target="_blank" href="/marketers/id/docs/dashboard-cost-and-ad-revenue-status">Dashboard status integrasi biaya dan pendapatan iklan</Anchor>: Daftar mitra terpusat yang integrasi pendapatan iklannya diaktifkan untuk satu atau beberapa aplikasi yang ada di akun Anda.
-  * Beberapa mitra memungkinkan Anda menguji koneksi API. Jika tersedia, tombol  **Test connection (Tes Koneksi)** ditampilkan. <Image alt="mceclip0.png" src="https://support.appsflyer.com/hc/article_attachments/360006975517" width="104px" />
+  * Beberapa mitra memungkinkan Anda menguji koneksi API. Jika tersedia, tombol  **Test connection (Tes Koneksi)** ditampilkan. 
   * Untuk memverifikasi bahwa koneksi API beroperasi:
   * Klik  **Test connection (Tes koneksi).**   
      Pesan **kode API terverifikasi ditampilkan.** Jika tidak demikian, ikuti panduan tindakan korektif dalam tabel berikut.
@@ -224,15 +220,13 @@ Atribusi pendapatan iklan tersedia sebagai berikut:
 
 #### **Dashboard ikhtisar - laporan kinerja gabungan**
 
-<Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360002239229" />
-
 Di dashboard Ikhtisar:
 
 * Nilai, termasuk pendapatan, adalah LTV. Lihat <Anchor target="_blank" href="/marketers/id/docs/troubleshooting-discrepancies-in-appsflyer-dashboards-and-reports">LTV vs. data aktivitas</Anchor>.
 * Kolom ***Revenue (Pendapatan)*** mencakup semua pendapatan, termasuk pendapatan iklan dan pembelian in-app.
 * Telusuri hierarki periklanan (sumber media, kampanye, set iklan, geo) untuk melihat **event yang dimonetisasi** dalam laporan.
 
-**Dashboard event**[![](https://support.appsflyer.com/hc/article_attachments/360002218905)](https://support.appsflyer.com/hc/article_attachments/360002218905)
+**Dashboard event**
 
 Di dashboard Aktivitas:
 
@@ -619,7 +613,7 @@ Untuk mengirimkan postback ke jaringan iklan UA, Anda harus memiliki integrasi t
 
 <Accordion title="Pertanyaan Umum">
 
-<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Bagaimana saya bisa mendapatkan total pendapatan iklan dari setiap platform?**<ul><li>Atribusi pendapatan iklan ditautkan dan ditampilkan terkait dengan sumber akuisisi pengguna.</li><li>Ini memberikan tampilan LTV dari ROI dan KPI Anda.</li><li>Untuk melihat total pendapatan dari setiap platform monetisasi [, gunakan in-app event yang berbeda untuk setiap jaringan](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) dan gunakan prosedur berikut:<ol><li>Di dasbor Ikhtisar, buka **tabel laporan kinerja gabungan.**</li><li>Pilih hingga empat  event yang dimonetisasi yang mewakili platform yang ingin Anda kueri.</li></ol></li></ul>![selecting_monetized_events.png](https://support.appsflyer.com/hc/article_attachments/360002218865)<ol><li>Unduh laporan dengan, klik **Ekspor CSV.**</li><li>Ringkas **kolom Pendapatan** dari acara monetisasi platform yang diminta</li></ol>![revenue_sum_up.png](https://support.appsflyer.com/hc/article_attachments/360002218885)<br /><br />Catatan: Total pendapatan iklan ini adalah data LTV, artinya ini adalah seluruh pendapatan yang dihasilkan oleh jaringan yang memonetisasi aplikasi Anda dari pengguna yang menginstal selama rentang tanggal yang ditentukan. |
+<span id="01ECF1PZ38DM24YCZPVH104FP4"></span>| **Bagaimana saya bisa mendapatkan total pendapatan iklan dari setiap platform?**<ul><li>Atribusi pendapatan iklan ditautkan dan ditampilkan terkait dengan sumber akuisisi pengguna.</li><li>Ini memberikan tampilan LTV dari ROI dan KPI Anda.</li><li>Untuk melihat total pendapatan dari setiap platform monetisasi [, gunakan in-app event yang berbeda untuk setiap jaringan](/docs/roi360-guide-ad-revenue-attribution#aggregate-granularity-using-app-open-or-inapp-events) dan gunakan prosedur berikut:<ol><li>Di dasbor Ikhtisar, buka **tabel laporan kinerja gabungan.**</li><li>Pilih hingga empat  event yang dimonetisasi yang mewakili platform yang ingin Anda kueri.</li></ol></li></ul><ol><li>Unduh laporan dengan, klik **Ekspor CSV.**</li><li>Ringkas **kolom Pendapatan** dari acara monetisasi platform yang diminta</li></ol><br /><br />Catatan: Total pendapatan iklan ini adalah data LTV, artinya ini adalah seluruh pendapatan yang dihasilkan oleh jaringan yang memonetisasi aplikasi Anda dari pengguna yang menginstal selama rentang tanggal yang ditentukan. |
 | --- |
 | **Apakah pendapatan iklan tersedia di halaman aktivitas?**<br /><br />Ya. Halaman Aktivitas melaporkan pendapatan gabungan dari pembelian in-app dan pendapatan iklan. **Catatan** : Data pendapatan iklan dikirim ke AppsFlyer setiap hari, sehari setelah event. |
 <span id="01ECF1PZ39C7CG3R7H9P64QF51"></span>| **Apakah saya perlu mengaktifkan mitra di tab Integrasi?**<br /><br />Jika Anda berinteraksi dengan mitra hanya untuk monetisasi iklan (pendapatan iklan): jangan aktifkan **Aktifkan Mitra** di tab integrasi. Aktifkan hanya  **Dapatkan data Pendapatan Iklan** di tab Pendapatan Iklan. |
