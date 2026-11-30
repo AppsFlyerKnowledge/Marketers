@@ -47,9 +47,9 @@ AppsFlyerは、IP位置情報の世界的な大手企業である<Anchor target=
 * 所在地の情報には、以下が含まれる場合があります。
   * 国・地域：ISO 3166の2文字コード（alpha-2）を使用します。国・地域を特定できない場合は、EU（ヨーロッパ）またはAS（アジア）を使用します。
   * 市区町村：市内の地区や近隣エリアに対応する場合があり、実際の市の行政区域と直接一致するとは限りません。
-  * DMA：<Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>がテレビ視聴者数を計測するために定める市場地域や地理的エリアです。<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012539677">都市圏コードのCSVファイル。</Anchor>
+  * DMA：<Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>がテレビ視聴者数を計測するために定める市場地域や地理的エリアです。<Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view">都市圏コードのCSVファイル。</Anchor>
   * 地域：地理的な地域または大陸です。
-  * 州・都道府県：<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012615238">各地域の州名をまとめたCSVファイル</Anchor>を参照してください。この表のregionフィールドを使用します。最大3文字の英字または数字で構成されます。
+  * 州・都道府県：<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit">各地域の州名をまとめたCSVファイル</Anchor>を参照してください。この表のregionフィールドを使用します。最大3文字の英字または数字で構成されます。
   * 郵便番号。
 * IPアドレスと所在地の対応表は、定期的に更新されます。通常は週次で更新されます。
 
