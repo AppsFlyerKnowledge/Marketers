@@ -222,8 +222,6 @@ Par exemple, si vous souhaitez valider les installations en fonction de la plate
 
 Visualisez l'impact estimé de vos règles de validation sur le trafic, c'est-à-dire le nombre d'installations et d'attributions bloquées qui pourraient survenir.
 
-<Image align="center" alt="vr_estimate.png" src="https://support.appsflyer.com/hc/article_attachments/360019928077/vr_estimate.png" />
-
 > 📘 **Remarque**
 >
 > * L'estimateur de règles de validation est uniquement accessible aux annonceurs. Les partenaires n'ont pas accès.
@@ -239,8 +237,6 @@ Visualisez l'impact estimé de vos règles de validation sur le trafic, c'est-à
 4. Choisissez si vous voulez baser l'impact estimé sur les données depuis le jour précédent ou sur les 7 derniers jours.
    * L'estimation des nouveaux blocages, ainsi que le pourcentage du trafic nouvellement bloqué en raison de la règle de validation, s'affichent.
    * Lorsque la règle est définie sur des sources non organiques uniquement, l'estimation affiche l'impact de la règle par rapport à l'ensemble de votre trafic. Pour voir l'impact par rapport aux sources uniquement (par exemple, une source média ou une campagne spécifique), dans la légende du graphique, désélectionnez **Autres sources**.  
-
-     <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360020016218/vr_estimate_other_sources.png" />
 
 </Accordion>
 
