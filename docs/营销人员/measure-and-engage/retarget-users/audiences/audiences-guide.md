@@ -246,7 +246,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 1. 点击AppsFlyer面板的左侧菜单栏中的**互动** > **受众共享**。
 2. 在**受众共享**选项卡中选择相关人群包。
 3. 进入**连接**选项卡。  
-   [![audience_split_1200px.png](https://support.appsflyer.com/hc/article_attachments/30258966527249)](https://support.appsflyer.com/hc/article_attachments/30258966527249) 当前设置显示：  
+    当前设置显示：  
    * 右上方的窗格中会显示预估的人群包总体规模以及对所有渠道的总上传量。
    * 右下方的窗格中会显示一个环形图，体现以下两方面的情况：
      * 对各渠道的预估上传量
@@ -350,7 +350,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 | --- | --- |
 | <span id="create-a-new-audience"></span>创建新的人群包 | 创建新的人群包 |
 | <span id="change-audience-settings"></span>更改人群包设置 | 点选一个**人群包名称**，然后执行以下任一操作：<ul><li>在**配置**选项卡中查看和更改规则组合。</li><li>在**连接**选项卡中设置人群包的拆分和对照组选项。</li></ul> |
-| <span id="actions"></span>可用操作 | 进入受众共享的主面板，将鼠标悬停在相关人群包上，该列右侧会显示<Image alt="3_dots_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" />图标：<ul><li>**查看历史记录**：该操作可呈现人群包的上传历史，包括人群包规模以及各渠道间的拆分比例。</li><li>**立即上传**：该操作可向已连接的渠道发送该人群包。</li><li>**下载CSV文件**：<ul><li>生成并下载CSV格式的人群包列表，其中包含您选定的标识符。下载的文件中仅包含符合相关<Anchor target="_blank" href="/marketers/zh/docs/audiences-user-identifier-policy">用户标识符</Anchor>规定的数据。</li><li>针对每个渠道生成一个文件。</li><li>人群包计算完毕后文件才会下载，因此您创建或更改某个人群包后可能需要等待一段时间才能下载。</li><li>下载的文件限长5百万条。如果数据量较大，请将邮件发送到<Anchor target="_blank" href="/marketers/zh/docs/audiences-partner-connections#amazon-s3">S3数据存储桶</Anchor>。</li><li>人群包只有在连接到渠道平台后才会每天更新。没有连接到渠道的人群包则不会在创建日期之后持续更新。如果您需要下载最新信息，可以复制并重新创建该人群包（见下文），然后下载该人群包副本的CSV文件。</li></ul></li><li>**复制**：<ul><li>复制相关人群包的受众定义。</li><li>创建人群包副本时，请确保其名称与其他人群包不重复。</li><li>【可选】在创建副本时移除一个或多个已连接的渠道。</li></ul></li><li>**重新计算**：【适用于导入的人群包】重新计算某个人群包中的用户数。您可以根据实际需要使用该功能，当预估的人群包规模与您的认知有偏差时刷新预估值。</li><li>**<span id="pause"></span>暂停：**</li></ul><ul><li>暂停某个人群包后，该人群包就会处于停用状态，因此AppsFlyer不再计算该人群包中的用户，也不会将其发送到关联渠道（但会保留现有人群包过去3年的数据）。</li><li>您可以暂停不再使用的人群包，以确保您的活跃人群包数量不超过上限。您最多可以同时有100个活跃的自定义/推荐人群包以及500个活跃的导入人群包。</li></ul>**人群包的暂停方式如下：**<ol><li>进入受众共享的主面板，将鼠标悬停在相关人群包上，该列右侧会显示<Image alt="3_dots_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018212369" width="7px" />操作图标：</li></ol>![Actions menu.jpg](https://support.appsflyer.com/hc/article_attachments/30258966545297)<ol><li>点击该图标并选择**暂停**。</li></ol>完成上述操作后，该人群包即已暂停。<br /><br />您也可以一次性暂停多个人群包，只需勾选相关人群包左侧的复选框，然后点击界面右上方显示的**暂停**按钮即可。<ul><li>**删除：** 永久性删除该人群包。</li></ul> |
+| <span id="actions"></span>可用操作 | 进入受众共享的主面板，将鼠标悬停在相关人群包上，该列右侧会显示图标：<ul><li>**查看历史记录**：该操作可呈现人群包的上传历史，包括人群包规模以及各渠道间的拆分比例。</li><li>**立即上传**：该操作可向已连接的渠道发送该人群包。</li><li>**下载CSV文件**：<ul><li>生成并下载CSV格式的人群包列表，其中包含您选定的标识符。下载的文件中仅包含符合相关<Anchor target="_blank" href="/marketers/zh/docs/audiences-user-identifier-policy">用户标识符</Anchor>规定的数据。</li><li>针对每个渠道生成一个文件。</li><li>人群包计算完毕后文件才会下载，因此您创建或更改某个人群包后可能需要等待一段时间才能下载。</li><li>下载的文件限长5百万条。如果数据量较大，请将邮件发送到<Anchor target="_blank" href="/marketers/zh/docs/audiences-partner-connections#amazon-s3">S3数据存储桶</Anchor>。</li><li>人群包只有在连接到渠道平台后才会每天更新。没有连接到渠道的人群包则不会在创建日期之后持续更新。如果您需要下载最新信息，可以复制并重新创建该人群包（见下文），然后下载该人群包副本的CSV文件。</li></ul></li><li>**复制**：<ul><li>复制相关人群包的受众定义。</li><li>创建人群包副本时，请确保其名称与其他人群包不重复。</li><li>【可选】在创建副本时移除一个或多个已连接的渠道。</li></ul></li><li>**重新计算**：【适用于导入的人群包】重新计算某个人群包中的用户数。您可以根据实际需要使用该功能，当预估的人群包规模与您的认知有偏差时刷新预估值。</li><li>**<span id="pause"></span>暂停：**</li></ul><ul><li>暂停某个人群包后，该人群包就会处于停用状态，因此AppsFlyer不再计算该人群包中的用户，也不会将其发送到关联渠道（但会保留现有人群包过去3年的数据）。</li><li>您可以暂停不再使用的人群包，以确保您的活跃人群包数量不超过上限。您最多可以同时有100个活跃的自定义/推荐人群包以及500个活跃的导入人群包。</li></ul>**人群包的暂停方式如下：**<ol><li>进入受众共享的主面板，将鼠标悬停在相关人群包上，该列右侧会显示操作图标：</li></ol><ol><li>点击该图标并选择**暂停**。</li></ol>完成上述操作后，该人群包即已暂停。<br /><br />您也可以一次性暂停多个人群包，只需勾选相关人群包左侧的复选框，然后点击界面右上方显示的**暂停**按钮即可。<ul><li>**删除：** 永久性删除该人群包。</li></ul> |
 | <span id="bulk-actions"></span>批量操作 | 您可以同时对多个人群包进行相同的操作。使用批量操作功能时，请选择一个或多个人群包，然后执行以下任一操作：<ul><li>**立即上传**</li><li>**显示重叠流量**：显示所选人群包之间的重叠流量</li><li>**删除**</li></ul> |
 
 </Accordion>
@@ -365,12 +365,10 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 
 <Accordion title="用于人群细分的规则组合">
 
-<Image align="center" alt="audience_segmentation_rulesets.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018214801" />
-
 * 人群细分规则组合由一条或多条规则组成，帮助广告主实现精准的人群筛选。
 * 通过逻辑运算符来组合规则：and（并且）、or（或者）、exclude（排除）。
 * 在逐步设定并叠加规则的过程中，预估的人群包规模会实时更新。
-* 您可以使用<Image alt="duplicate_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30258966550033" width="17px" />图标来复制规则组合。
+* 您可以使用图标来复制规则组合。
 * 如果一个人群包中包含多个规则组合，您可以通过重叠图来了解人群细分情况。
 * AF会使用设备ID（默认）或客户用户ID（即CUID）作为[用户标识符](/docs/audiences-guide#user-identifier-device-id-vs-customer-id)来统计符合规则的用户。
 
@@ -388,7 +386,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 >
 > 上个月卸载了该应用的纽约用户
 >
-> <Image align="center" alt="example_location_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966552209" />
+> 
 
 <div id="example-user-attributes-based-rule" />
 
@@ -396,7 +394,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 >
 > 选出具有以下特征的用户：在最近七天内至少打开应用一次，且最喜欢的武器是剑。
 >
-> <Image align="center" alt="example_user_attributes_based_rule.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966566801" />
+> 
 
 <div id="example-revenue" />
 
@@ -404,7 +402,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 >
 > 选出在过去7天内激活应用并消费1美元的用户。
 >
-> <Image align="center" alt="example_revenue.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966567825" />
+> 
 
 <div id="example-owned-media-filter" />
 
@@ -414,7 +412,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 >
 > 下图示例中筛选出的用户具有以下特征：在最近7天内至少打开过一次应用，他们的激活被归因到某次邮件营销的某个广告系列的某些广告组的某些广告。
 >
-> <Image align="center" alt="Owned_media_example.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966580753" />
+> 
 >
 > 您可以使用人群包在自有或付费媒体上进行定向投放，通过个性化广告内容吸引这些用户再次使用您的应用，或在投放广告时将这些用户列入禁投名单，避免无效广告打扰用户。
 
@@ -426,7 +424,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 >
 > 选出那些在最近两天内点击了广告但没有激活应用的潜在用户，建立人群包。
 >
-> <Image align="center" alt="example_remarketing.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018231313" />
+> 
 >
 > 这些用户最近点击过您的广告，表示他们对您的应用感兴趣，但出于某些原因没有安装应用，或者安装了应用但没有打开。有些用户可能只需要一个小小的提醒，就能推动其激活应用。其他人可能需要查看您应用的更多展示或功能才能实现最终转换。因此，对于那些已点击而未激活的用户，建议您不要投放用于拉新的主素材，而是使用其他素材来做再营销。
 
@@ -440,7 +438,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 * 规则组合配置选项中包含各类筛选条件，包括事件、收入、地理位置、归因、用户特征、设备及自有媒体。
 * 规则的参数和设置各不相同，具体请见下表：
 
-<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>事件</h4><img alt="engagement_filter_with_A___B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966588305"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>看过广告</li><li>点击过广告</li><li>已激活应用</li><li>未激活应用</li><li>打开过应用</li><li>未打开应用</li><li>卸载了应用程序 </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>时间范围和频次 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>应用内事件</h4><img alt="in-app_event_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018249873"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>完成了事件：[<em>事件名称</em>]</li><li>未完成事件：[<em>事件名称]</em> </li></ul></td><td><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><p>时间范围和频次 </p></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>事件参数 + 值：</p><ul><li>是</li><li>大于</li><li>小于</li></ul></td></tr><tr><td colspan="3"><p><a href="./in-app-events-overview" target="_blank"><strong>应用内事件</strong></a><strong>相关说明：</strong></p><ul><li>应用内事件列表<a href="./about-data-freshness-and-timezone-support#daily-processing" target="_blank">每天</a>更新一次。 </li><li>如果您选择了<strong>Did event</strong>（完成了事件），且该事件具有关联的参数，您可以通过事件的参数值来进行筛选。 </li><li><p>默认情况下，应用内事件的每个参数最多可以有100个独立值。比如“purchase”（购买）事件的“content-type”（内容类型）参数最多只能出现100种内容类型。但数值型参数值不受此限制影响。<br/>如果您发现列表中的应用内事件参数和参数值有所缺失，可以点击<strong>添加事件参数</strong> &gt; <strong>添加项目</strong>，手动添加相关参数和值。<br/> </p><p><strong><img alt="Add_item.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966609297"/></strong></p><p>请注意：</p><p>- 所有手动添加的事件参数必须以字符串（文本）的形式输入。不可添加数值，即使添加也无法正常生效。</p><p>- 手动添加事件后，“预估人群包规模”可能无法准确反映实际的人群包大小。 <br/>如果您需要用到的参数/值超过100个，请请联系您的CSM或发送邮件至hello@AppsFlyer.com。</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>收入</h4><img alt="revenue_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966611089"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>应用内购总收入</li><li>广告变现总收入</li><li>总体收入 </li></ul></td><td colspan="2"><p><img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/></p><ul><li>是</li><li>大于</li><li>小于 </li></ul><p><strong>定义：</strong></p><ul><li> <strong>应用内购总收入</strong>：某个具体的设备ID/CUID通过<code>af_revenue</code>参数上报的所有事件值的总和。</li><li> <strong>广告变现总收入</strong>：某个具体的设备ID/CUID带来的广告收入总和</li><li> <strong>总体收入</strong>：应用内购总收入 + 广告变现总收入</li></ul><p><strong>请注意：</strong></p><ul><li>如需使用<strong>广告变现总收入</strong>和<strong>总收入</strong>这两个筛选条件，必须确保您在AppsFlyer账户中启用了<a href="./roi360-guide-ad-revenue-attribution" target="_blank">广告收入归因</a>。</li><li>所有与收入有关的筛选条件都是按美元计算的。</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>国家/地区</h4><img alt="location_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018257041"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>地理位置 </li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>是</li><li>不是</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p><strong>位置选项</strong></p><ul><li>国家</li><li>State（州）</li><li>City（城市）</li></ul></td></tr><tr><td colspan="3"> <strong>关于位置的备注：</strong><ul><li>如果您选择了多个国家，就不能选择州。</li><li>如果您选择了多个州，仍能选择城市。</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>自有媒体</h4><img alt="doctored_owned_media_image_with_app_specified__final_version_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966614801"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>自有媒体渠道</li><li>自有媒体广告系列</li><li>自有媒体广告组</li><li>自有媒体广告</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>是</li><li>不是</li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/></p><p>AF支持的自有媒体包括：</p><ul><li>电子邮件</li><li>短信</li><li>网页</li><li>社交媒体（付费广告除外）</li><li>二维码</li><li>推荐</li><li>具体广告系列、广告组和广告</li></ul></td></tr><tr><td colspan="3"><p>您可以为自有媒体带来的用户创建专门的人群包，用于定向投放。此外，您还可以对人群进行更精细的划分，按具体的渠道、广告系列、广告组和/或单个广告创建人群包。</p><p>您可以使用人群包在自有或付费媒体上进行定向投放，通过个性化广告内容吸引这些用户再次使用您的应用，或在投放拉新/再营销广告时将这些用户列入禁投名单，避免无效广告打扰用户。</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>设备</h4><img alt="device_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966618897"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>设备品牌</li><li>设备型号</li><li>App version</li><li>OS version</li><li>Carrier</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>是</li><li>不是 </li></ul></td><td> <img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/>选定值</td></tr><tr><td colspan="3"><h4><span id="attribution"></span>归因</h4><img alt="Attribution_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966620049"/> </td></tr><tr><td> <img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/><ul><li>自然</li><li>再营销</li></ul></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>否</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>用户归因</a></h4><img alt="user_attribute_filter.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966622097"/> </td></tr><tr><td><p><img alt="A_.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018241809"/></p><p>用户特征名称</p></td><td> <img alt="B.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966598929"/><ul><li>字符串类型<ul><li>是</li><li>不是</li></ul></li><li>数字类型<ul><li>是</li><li>大于</li><li>小于</li></ul></li></ul></td><td><p><img alt="C.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018252561"/><br/>字符串：选择一个值</p><p>数字：输入一个值</p></td></tr></tbody></table>
+<table><tbody><tr><td colspan="3"><h4><span id="h_01K5EH9WVTEX56980MCR81ZAHH"></span><span id="contains-does-not-contain-logic"></span><span id="h_01K5EHGKDPWS16HP9Q7KX9JXFY"></span><span id="events"></span>事件</h4> </td></tr><tr><td> <ul><li>看过广告</li><li>点击过广告</li><li>已激活应用</li><li>未激活应用</li><li>打开过应用</li><li>未打开应用</li><li>卸载了应用程序 </li></ul></td><td colspan="2"><p></p><p>时间范围和频次 </p></td></tr><tr><td colspan="3"><h4><span id="inapp-events"></span>应用内事件</h4> </td></tr><tr><td> <ul><li>完成了事件：[<em>事件名称</em>]</li><li>未完成事件：[<em>事件名称]</em> </li></ul></td><td><p></p><p>时间范围和频次 </p></td><td><p></p><p>事件参数 + 值：</p><ul><li>是</li><li>大于</li><li>小于</li></ul></td></tr><tr><td colspan="3"><p><a href="./in-app-events-overview" target="_blank"><strong>应用内事件</strong></a><strong>相关说明：</strong></p><ul><li>应用内事件列表<a href="./about-data-freshness-and-timezone-support#daily-processing" target="_blank">每天</a>更新一次。 </li><li>如果您选择了<strong>Did event</strong>（完成了事件），且该事件具有关联的参数，您可以通过事件的参数值来进行筛选。 </li><li><p>默认情况下，应用内事件的每个参数最多可以有100个独立值。比如“purchase”（购买）事件的“content-type”（内容类型）参数最多只能出现100种内容类型。但数值型参数值不受此限制影响。<br/>如果您发现列表中的应用内事件参数和参数值有所缺失，可以点击<strong>添加事件参数</strong> &gt; <strong>添加项目</strong>，手动添加相关参数和值。<br/> </p><p><strong></strong></p><p>请注意：</p><p>- 所有手动添加的事件参数必须以字符串（文本）的形式输入。不可添加数值，即使添加也无法正常生效。</p><p>- 手动添加事件后，“预估人群包规模”可能无法准确反映实际的人群包大小。 <br/>如果您需要用到的参数/值超过100个，请请联系您的CSM或发送邮件至hello@AppsFlyer.com。</p></li></ul></td></tr><tr><td colspan="3"><h4><span id="revenue::3358edf4"></span>收入</h4> </td></tr><tr><td> <ul><li>应用内购总收入</li><li>广告变现总收入</li><li>总体收入 </li></ul></td><td colspan="2"><p></p><ul><li>是</li><li>大于</li><li>小于 </li></ul><p><strong>定义：</strong></p><ul><li> <strong>应用内购总收入</strong>：某个具体的设备ID/CUID通过<code>af_revenue</code>参数上报的所有事件值的总和。</li><li> <strong>广告变现总收入</strong>：某个具体的设备ID/CUID带来的广告收入总和</li><li> <strong>总体收入</strong>：应用内购总收入 + 广告变现总收入</li></ul><p><strong>请注意：</strong></p><ul><li>如需使用<strong>广告变现总收入</strong>和<strong>总收入</strong>这两个筛选条件，必须确保您在AppsFlyer账户中启用了<a href="./roi360-guide-ad-revenue-attribution" target="_blank">广告收入归因</a>。</li><li>所有与收入有关的筛选条件都是按美元计算的。</li></ul></td></tr><tr><td colspan="3"><h4><span id="geo"></span>国家/地区</h4> </td></tr><tr><td> <ul><li>地理位置 </li></ul></td><td> <ul><li>是</li><li>不是</li></ul></td><td><p></p><p><strong>位置选项</strong></p><ul><li>国家</li><li>State（州）</li><li>City（城市）</li></ul></td></tr><tr><td colspan="3"> <strong>关于位置的备注：</strong><ul><li>如果您选择了多个国家，就不能选择州。</li><li>如果您选择了多个州，仍能选择城市。</li></ul></td></tr><tr><td colspan="3"><h4><span id="owned-media"></span>自有媒体</h4> </td></tr><tr><td> <ul><li>自有媒体渠道</li><li>自有媒体广告系列</li><li>自有媒体广告组</li><li>自有媒体广告</li></ul></td><td> <ul><li>是</li><li>不是</li></ul></td><td><p></p><p>AF支持的自有媒体包括：</p><ul><li>电子邮件</li><li>短信</li><li>网页</li><li>社交媒体（付费广告除外）</li><li>二维码</li><li>推荐</li><li>具体广告系列、广告组和广告</li></ul></td></tr><tr><td colspan="3"><p>您可以为自有媒体带来的用户创建专门的人群包，用于定向投放。此外，您还可以对人群进行更精细的划分，按具体的渠道、广告系列、广告组和/或单个广告创建人群包。</p><p>您可以使用人群包在自有或付费媒体上进行定向投放，通过个性化广告内容吸引这些用户再次使用您的应用，或在投放拉新/再营销广告时将这些用户列入禁投名单，避免无效广告打扰用户。</p></td></tr><tr><td colspan="3"><h4><span id="device"></span>设备</h4> </td></tr><tr><td> <ul><li>设备品牌</li><li>设备型号</li><li>App version</li><li>OS version</li><li>Carrier</li></ul></td><td> <ul><li>是</li><li>不是 </li></ul></td><td> 选定值</td></tr><tr><td colspan="3"><h4><span id="attribution"></span>归因</h4> </td></tr><tr><td> <ul><li>自然</li><li>再营销</li></ul></td><td> <ul><li>否</li><li>True</li></ul></td><td> </td></tr><tr><td colspan="3"><h4><a href="./audiences-create-better-audiences-with-user-attribute-data" target="_blank"><span id="user-attributes"></span>用户归因</a></h4> </td></tr><tr><td><p></p><p>用户特征名称</p></td><td> <ul><li>字符串类型<ul><li>是</li><li>不是</li></ul></li><li>数字类型<ul><li>是</li><li>大于</li><li>小于</li></ul></li></ul></td><td><p><br/>字符串：选择一个值</p><p>数字：输入一个值</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -497,7 +495,6 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 6. 选择您向该渠道开放共享的用户标识符。
    * 各渠道支持的标识符可能会有所不同。该列表中仅显示选定渠道支持的标识符。
    * AF仅会上传符合您<Anchor target="_blank" href="/marketers/zh/docs/audiences-user-identifier-policy">账户层级用户标识符规定</Anchor>的标识符。如果您选择的标识符不符合账户层级的规定，界面会显示警告消息。  
-     <Image align="center" alt="doctored_connection_image.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966624017" />
 7. 点击**保存**。
 
 </Accordion>
@@ -509,7 +506,7 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 **请按以下方式管理现有连接：**
 
 1. 选择一个渠道。
-2. 选择一个连接。![](https://support.appsflyer.com/hc/article_attachments/30259018273553) altEdit\_connection\_screen.jpgalt
+2. 选择一个连接。 altEdit\_connection\_screen.jpgalt
 3. 完成以下任一操作：
 
 | 选项 | 流程 |
@@ -531,15 +528,13 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 
 <Accordion title="受众共享面板">
 
-<Image align="center" alt="new_dashboard_image_doctored.jpg" src="https://support.appsflyer.com/hc/article_attachments/30258966628625" />
-
 | 栏位 | 描述 |
 | --- | --- |
 | <span id="audience-name"></span>人群包名称 | 人群包名称 |
 | <span id="size"></span>规模 | 所有符合目标人群判定条件的用户数量。 |
 | <span id="upload-size"></span>上传量 | 根据您账户层级的<Anchor target="_blank" href="/marketers/zh/docs/audiences-user-identifier-policy">用户标识符规定</Anchor>以及您为该渠道连接指定的标识符类型，得出的可上传用户数量。<br /><br />**请注意：** 受以下因素影响，该数字可能会与渠道侧的实际用户数量有所差异：<ul><li>渠道的判定流程。</li><li>对于iOS，上传量反映的是基于IDFV划分的增强受众段数量，可能包含重复的IDFA。渠道侧在接收数据时会进行去重处理，这也可能导致差异。</li></ul> |
 | <span id="app-name"></span>App name | 人群包的受众定义中所配置的应用，不一定是使用该人群包进行定向推广的应用。 |
-| <span id="upload-to"></span>上传至 | <ul><li>人群包接收渠道的图标</li><li><Image alt="SplitAudiences.png" src="https://support.appsflyer.com/hc/article_attachments/30259018280465" width="36px" />图标表示该人群包被拆分到了不同渠道</li></ul> |
+| <span id="upload-to"></span>上传至 | <ul><li>人群包接收渠道的图标</li><li>图标表示该人群包被拆分到了不同渠道</li></ul> |
 | <span id="incrementality"></span>增量分析 | 如果您购买了<Anchor target="_blank" href="/marketers/zh/docs/incrementality-for-remarketing-overview">增量分析产品，界面就会显示这一栏。</Anchor> 可能出现的状态包括：<ul><li>**准备中**——即初始的数据收集期（48小时），从投放日期开始计算。</li><li>**关联到广告系列**——选择相关的广告系列，将其关联到该实验。这里会预选AF推荐的广告系列，且下拉菜单中会按相关性列出其他的推荐选项。</li><li>**进行中**——该试验正在进行中。</li><li>**已完成**——该实验已结束。</li></ul>点击状态后可进入增量分析面板。 |
 | <span id="upload-status"></span>上传状态 | <ul><li>当前的人群包上传状态</li><li>提示框中会显示最近一次上传的日期和时间。</li><li>如果上传失败，请点击**查看详情**并根据报错消息中显示的信息做相应的调整。</li></ul> |
 
@@ -579,8 +574,6 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 
 初始的**投放指标**视图会呈现各人群包的投放数据摘要：
 
-<Image align="center" alt="campaign_metrics_summary_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018286225" width="433px" />
-
 | 表头 | 描述 |
 | --- | --- |
 | <span id="campaigns"></span>广告系列 | 在选定时间范围内使用了该人群包进行定向投放的广告系列总数（仅限在适用渠道上投放的广告系列） |
@@ -591,18 +584,16 @@ AF会通过用户标识符来统计符合指定规则的用户。可选的用户
 
 #### 详情视图
 
-在选定人群包的摘要视图中点击<Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" />图标，进入详情视图。（<Image alt="show_detailed_view_icon.png" src="https://support.appsflyer.com/hc/article_attachments/30259018287633" width="24px" />图标在鼠标所在行的最右侧）。
+在选定人群包的摘要视图中点击图标，进入详情视图。（图标在鼠标所在行的最右侧）。
 
 详情视图会显示按适用渠道和广告系列进行细分的数据。
 
-<Image align="center" alt="campaign_metrics_detailed_view.jpg" src="https://support.appsflyer.com/hc/article_attachments/30259018293649" />
+如果您选定的人群包被用于多个应用的定向推广，请使用下拉菜单按应用筛选数据。
 
-如果您选定的人群包被用于多个应用的定向推广，请使用下拉菜单![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697)按应用筛选数据。
-
-点击**数据总览面板**链接![pin_B.png](https://support.appsflyer.com/hc/article_attachments/30258966657169)后，可在数据总览面板中查看相关广告系列：
+点击**数据总览面板**链接后，可在数据总览面板中查看相关广告系列：
 
 * 浏览器会新开一个标签页显示数据总览面板，其中自动筛选出相关的广告系列。
-* 如果**数据总览面板**链接不可用，请在下拉菜单![pin_A.png](https://support.appsflyer.com/hc/article_attachments/30259018295697)中选定一个应用，就能启用该链接。这时点击该链接就会进入选定应用的数据总览面板。
+* 如果**数据总览面板**链接不可用，请在下拉菜单中选定一个应用，就能启用该链接。这时点击该链接就会进入选定应用的数据总览面板。
 
 | 表头 | 描述 |
 | --- | --- |
