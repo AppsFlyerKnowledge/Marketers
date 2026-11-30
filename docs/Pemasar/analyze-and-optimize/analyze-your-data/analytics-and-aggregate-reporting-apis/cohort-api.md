@@ -69,7 +69,7 @@ Bagian tersebut berisi informasi yang diperlukan bagi Anda untuk membuat dan men
 | --- | --- |
 | Jalur | `https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id` |
 | Parameter jalur  (wajib) | <ul><li>`app_id`: Apakah pengidentifikasi aplikasi seperti yang ditemukan di dashboard AppsFlyer. Masukkan persis seperti yang ditampilkan di dashboard.</li></ul> |
-| Parameter kueri<br /><br />(opsional) | Hasil dikembalikan sebagai CSV atau JSON. Struktur file CSV berbentuk tabel sedangkan struktur file JSON berorientasi pada catatan.<ul><li>[Default] <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">`csv`</Anchor> [nama file](/docs/cohort-api#csv-file-name-structure) tergantung pada kueri.</li><li>`json` berisi bagian kueri dan hasil</li><li>Contoh: `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
+| Parameter kueri<br /><br />(opsional) | Hasil dikembalikan sebagai CSV atau JSON. Struktur file CSV berbentuk tabel sedangkan struktur file JSON berorientasi pada catatan.<ul><li>[Default] `csv` [nama file](/docs/cohort-api#csv-file-name-structure) tergantung pada kueri.</li><li>`json` berisi bagian kueri dan hasil</li><li>Contoh: `format=json`</li><li>`https://hq1.appsflyer.com/api/cohorts/v1/data/app/app_id?format=json`</li></ul> |
 | Metode HTTP | `POST` |
 | Jenis konten yang diterima | `application/json` |
 | Otorisasi | <ul><li>Token pembawa di header permintaan</li><li>Hubungi CSM Anda untuk mengaktifkan API Kelompok lalu <Anchor target="_blank" href="/marketers/id/docs/managing-appsflyer-tokens">Dapatkan token di dashboard</Anchor><ul><li>Token yang sama digunakan untuk semua aplikasi di akun</li></ul></li></ul> |
@@ -196,7 +196,7 @@ curl -L -X POST 'https://hq1.appsflyer.com/api/cohorts/v1/data/app/<insert your 
 }'
 ```
 
-Contoh file yang dikembalikan: <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006698277">CSV</Anchor>, <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360006773078">JSON</Anchor>
+Contoh file yang dikembalikan: CSV, JSON
 
 </Accordion>
 
