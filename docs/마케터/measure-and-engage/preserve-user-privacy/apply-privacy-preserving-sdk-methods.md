@@ -133,7 +133,7 @@ start 및 stop 메서드를 사용하는 방법에 대한 개발자 참조 및 �
 
 다음 이미지는 익명화(삭제 및 해싱) 후 원시 데이터의 예제 행을 보여줍니다.
 
-[altalt](https://support.appsflyer.com/hc/article_attachments/51858190977297)
+![](https://files.readme.io/95657261b34fc217b13f1f88bf4a4c556da534028ff475e56aa9d135daa9f207-51858190977297.png)
 
 <div id="impact-on-attribution-2" />
 
