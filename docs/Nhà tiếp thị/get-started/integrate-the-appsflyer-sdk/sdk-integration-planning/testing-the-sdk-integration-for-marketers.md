@@ -345,8 +345,6 @@ Việc thử nghiệm sự kiện trong ứng dụng cho phép bạn xác nhận
 
    Bạn sẽ thấy các sự kiện, doanh thu của sự kiện (nếu doanh thu được liên kết với các sự kiện) và nguồn truyền thông mà các sự kiện được liên kết đến. Chờ tối đa 60-70 phút để các sự kiện xuất hiện trong bảng điều khiển.
 
-   <Image align="center" alt="Testing_InAppEvents_Attribution" src="https://support.appsflyer.com/hc/article_attachments/4406219144593" />
-
 **Mẹo!** Nên cân nhắc tải xuống <Anchor target="_blank" href="/marketers/vi/docs/raw-data-reporting-overview">báo cáo dữ liệu thô về sự kiện trong ứng dụng</Anchor> để xác minh rằng các sự kiện được phân bổ chính xác. Thời gian tải xuống báo cáo này sẽ là vài phút.
 
 **Để tải xuống báo cáo:**
