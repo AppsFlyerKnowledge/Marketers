@@ -41,7 +41,7 @@ x-zendesk:
 
 <Anchor target="_blank" href="/marketers/ko/docs/meta-ads-integration-setup#inapp-event-mapping">메타에서 이벤트를 매핑하는</Anchor> 방법에 대해 자세히 알아보세요.
 
-[alt앱\_내\_이벤트\_포스트백\_en-us.pngalt](https://support.appsflyer.com/hc/article_attachments/51858084853137)
+![앱\_내\_이벤트\_포스트백\_en-us.png](https://files.readme.io/cdbde273becd344a1a353d3d47ed9293da60cfe266160395444fb5804848efd1-51858084853137.png)
 
 메타 광고에 삭제 효과를 전송하기 위해 미리 정의된 이벤트는 없습니다. 앱 제거를 보내려면 [사용자 정의 이벤트](/docs/meta-ads-in-app-event-mapping#커스텀-인앱-이벤트-매핑)를 사용하십시오.
 
