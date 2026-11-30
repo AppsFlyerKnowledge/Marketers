@@ -183,7 +183,7 @@ x-zendesk:
 
 通过CSV文件添加或移除用户特征数据。以下CSV示例文件符合上文所述的示例场景。
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012423857">User-attribute-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view">User-attribute-example.csv</Anchor>
 
 <Image align="center" alt="FileForAttributes.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 
