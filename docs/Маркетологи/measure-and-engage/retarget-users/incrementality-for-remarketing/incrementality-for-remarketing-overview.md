@@ -391,7 +391,7 @@ x-zendesk:
   * Через <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Обновление данных: ежедневно 19:00-23:00 UTC
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/360012600697">Скачать примеры файлов с отчетами инкрементальности по сырым данным</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Скачать примеры файлов с отчетами инкрементальности по сырым данным</Anchor>
 
 <div id="available-reports" />
 
