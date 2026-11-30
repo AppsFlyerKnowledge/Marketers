@@ -106,15 +106,11 @@ Pengenal perangkat termasuk hal-hal berikut:
    <Tabs>
    <Tab title="Android">
 
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360005641117" width="233px" />
-
    **Tautan:** [Google Play](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid&hl=en) dan [Toko di luar pasar](https://apkpure.com/my-device-id-by-appsflyer/com.appsflyer.android.deviceid)
 
    </Tab>
 
    <Tab title="iOS">
-
-   <Image align="center" alt="" src="https://support.appsflyer.com/hc/article_attachments/360001988157" width="233px" />
 
    </Tab>
 
