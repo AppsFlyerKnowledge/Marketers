@@ -318,7 +318,6 @@ L'autorisation ads\_read fournit aux clients Meta Ads un accès API aux données
 2. Sélectionnez un ID d’app Facebook.
 3. Accédez à **Examen de l'app** > **Autorisations et fonctionnalités**.
 
-   <Image align="center" alt="FBad_permission.png" src="https://support.appsflyer.com/hc/article_attachments/4409499084433" width="421px" />
 4. Vérifiez que **ads\_read** a le statut **Prêt**. Si tel est le cas, aucune autre action n'est requise.
 5. Si vous n'avez pas l'autorisation ads\_read, vous devez la demander comme suit :
    1. Accédez à **Examen de l'app** > **Demandes**.
