@@ -43,7 +43,7 @@ Le **journal d'audit** offre un point central pour examiner diverses activités 
 
 Une description des données fournies par le journal d’audit et un résumé de ses fonctionnalités figurent dans le tableau ci-dessous.
 
-[altjournal\_d'audit.pngalt](https://support.appsflyer.com/hc/article_attachments/6867050961809)
+![journal\_d'audit.png](https://files.readme.io/cdd8008f3cbe2c7c7f2519c8ebf46d539dd701bf94ca67d40abcdf1c37def4f9-6867050961809.png)
 
 |  | Élément | Description |
 | --- | --- | --- |
