@@ -156,8 +156,8 @@ Si los campos de consentimiento no se completan con valores, se enviarán a Goog
 
 **Archivos CSV de ejemplo:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view">nuevo-ejemplo-importación-android.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view">nuevo-ejemplo-importación-ios.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">nuevo-ejemplo-importación-android.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">nuevo-ejemplo-importación-ios.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**Para crear e importar una nueva audiencia usando un archivo CSV:**
 
