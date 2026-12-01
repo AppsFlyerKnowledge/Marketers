@@ -39,7 +39,7 @@ O AppsFlyer Audiences suporta automaticamente os seguintes identificadores de di
 
 Alguns parceiros de publicidade também permitem a correspondência de audiências personalizadas com base em identificadores de utilizador adicionais. O Audiences oferece-lhe a opção de utilizar estes identificadores, se forem configurados especificamente através do SDK da AppsFlyer ou da API S2S-mobile.
 
-Estes identificadores adicionais podem incluir números de telefone e e-mails, sendo que só podem **ser usados se encriptados com hash SHA256**.  A utilização desses identificadores adicionais está sujeita aos [Termos de Utilização de Identificadores Adicionais](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view).
+Estes identificadores adicionais podem incluir números de telefone e e-mails, sendo que só podem **ser usados se encriptados com hash SHA256**.  A utilização desses identificadores adicionais está sujeita aos [Termos de Utilização de Identificadores Adicionais](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
 
 <div id="next-steps" />
 
