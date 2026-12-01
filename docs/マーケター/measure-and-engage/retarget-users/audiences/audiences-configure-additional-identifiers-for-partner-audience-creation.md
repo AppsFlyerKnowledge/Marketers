@@ -37,7 +37,7 @@ AppsFlyer Audiencesは、カスタムオーディエンスを<Anchor target="_bl
 
 一部の広告パートナーは、追加のユーザー識別子に基づくカスタムオーディエンスのマッチングもサポートしています。オーディエンスでは、AppsFlyer SDKまたはS2SモバイルAPIを利用してこれらの識別子を特別に設定した場合に、これらを使用する選択肢を提供します。
 
-**これらの追加識別子には電話番号やメールが含まれますが、SHA256ハッシュで暗号化されている場合に限り利用できます。  これらの追加の識別子の使用には、[Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view)（追加識別子の利用規約）への同意が必要です。**
+**これらの追加識別子には電話番号やメールが含まれますが、SHA256ハッシュで暗号化されている場合に限り利用できます。  これらの追加の識別子の使用には、[Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link)（追加識別子の利用規約）への同意が必要です。**
 
 <div id="h_01HNZNWZ9XSY47T58Z5YR7Q65S" />
 
