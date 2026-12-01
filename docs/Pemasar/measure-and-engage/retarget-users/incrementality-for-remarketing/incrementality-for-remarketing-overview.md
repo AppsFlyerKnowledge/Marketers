@@ -190,7 +190,7 @@ Use Incrementality raw data reports to analyze the interaction of users with rem
   * Via <Anchor target="_blank" href="/marketers/id/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Data freshness: daily 19:00-23:00 UTC
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Download example Incrementality raw data files</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view?usp=drive_link">Download example Incrementality raw data files</Anchor>
 
 <div id="available-reports" />
 
