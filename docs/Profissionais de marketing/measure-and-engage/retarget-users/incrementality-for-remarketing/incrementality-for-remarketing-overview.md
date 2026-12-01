@@ -391,7 +391,7 @@ Use os relatórios de dados brutos de Incrementalidade para analisar a interaç�
   * Através do <Anchor target="_blank" href="/marketers/pt/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Atualização dos dados: diariamente 19:00-23:00 UTC
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Faça o download de exemplos de arquivos de dados brutos de Incrementalidade</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view?usp=drive_link">Faça o download de exemplos de arquivos de dados brutos de Incrementalidade</Anchor>
 
 <div id="available-reports" />
 
