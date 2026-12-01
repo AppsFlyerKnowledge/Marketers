@@ -37,7 +37,7 @@ AppsFlyer Audiences automatically supports the following device identifiers for 
 
 Some advertising partners also support custom audience matching based on additional user identifiers. Audiences offers you the option to use these identifiers if you specifically configure them through the AppsFlyer SDK or S2S-mobile API.
 
-Such additional identifiers can include phone numbers and emails, but can **only be used if encrypted with SHA256 hashing**.  Your use of such additional identifiers is subject to the [Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view).
+Such additional identifiers can include phone numbers and emails, but can **only be used if encrypted with SHA256 hashing**.  Your use of such additional identifiers is subject to the [Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
 
 <div id="next-steps" />
 
