@@ -183,7 +183,7 @@ x-zendesk:
 
 ユーザー属性データは、CSVファイルを通じて追加または削除されます。次の図と例のCSVファイルは、この記事で説明されているシナリオと一致しています。
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view">ユーザー属性の例.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view?usp=drive_link">ユーザー属性の例.csv</Anchor>
 
 <Image align="center" alt="属性のファイル.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 
