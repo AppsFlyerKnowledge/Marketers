@@ -58,6 +58,7 @@ x-zendesk:
 10. Nyalakan **Aktifkan mitra**, dan klik **Masuk dengan X Ads**.
 11. Otorisasi AppsFlyer untuk menggunakan akun X Ads Anda dengan mengeklik **Otorisasi aplikasi**.   
 
+    <Image align="center" alt="" src="https://lh3.googleusercontent.com/d/1MZMTnlFEOasqMCCNZj2vp90dWIHiipmk" width="476px" />
 12. Nyalakan kembali **Aktifkan Mitra** untuk menampilkan pengaturan tab **Integrasi** dan mengaktifkan atribusi.  
     **Catatan:** Sakelar harus tetap nyala (diaktifkan) selama Anda bekerja dengan mitra. Pelajari lebih lanjut tentang <Anchor target="_blank" href="/marketers/id/docs/partner-activation-deactivation">aktivasi mitra.</Anchor>
 13. Pilih akun X Ads Anda untuk mengaktifkannya, lalu klik **Simpan & Tutup**.  
