@@ -37,7 +37,7 @@ x-zendesk:
 
 일부 광고 파트너는 추가 사용자 식별자를 기반으로 한 커스텀 오디언스 매칭도 지원합니다. 오디언스에서는 앱스플라이어 SDK 또는 S2S-mobile API를 통해 특별히 설정하는 경우 이러한 식별자를 활용할 수 있는 옵션을 제공합니다.
 
-이러한 추가 식별자에는 전화번호와 이메일이 포함될 수 있으며, **SHA256 해싱으로 암호화된 경우에만** 사용할 수 있습니다.  이러한 추가 식별자를 사용할 때는 [추가 식별자 이용약관](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view)의 적용을 받습니다.
+이러한 추가 식별자에는 전화번호와 이메일이 포함될 수 있으며, **SHA256 해싱으로 암호화된 경우에만** 사용할 수 있습니다.  이러한 추가 식별자를 사용할 때는 [추가 식별자 이용약관](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link)의 적용을 받습니다.
 
 <div id="next-steps" />
 
