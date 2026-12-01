@@ -51,7 +51,7 @@ AppsFlyerのAPIは、広告主やパートナーにアトリビューション�
 
 ### Audiencesのアップロード
 
-ファイアウォールやプロキシサーバーなど、ネットワーク境界の機器を使用している場合は、この[AudiencesのIP許可リスト](https://support.appsflyer.com/hc/article_attachments/16888953497617)に記載されたAppsFlyerのIPアドレスを許可するよう、セキュリティチームに依頼してください。
+ファイアウォールやプロキシサーバーなど、ネットワーク境界の機器を使用している場合は、この[AudiencesのIP許可リスト](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk)に記載されたAppsFlyerのIPアドレスを許可するよう、セキュリティチームに依頼してください。
 
 <Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">Audiences</Anchor>の詳細を確認してください。
 
