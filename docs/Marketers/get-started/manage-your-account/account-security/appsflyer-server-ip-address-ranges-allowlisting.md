@@ -51,7 +51,7 @@ Las direcciones permitidas utilizan los siguientes bloques CIDR:
 
 ### Cargar Audiences
 
-Si usas dispositivos de perímetro de red, como firewalls y servidores proxy, debes pedirle a tu equipo de seguridad que te permita agregar las direcciones IP de AppsFlyer como se indica en esta [lista de IP permitidas para Audiences](https://support.appsflyer.com/hc/article_attachments/16888953497617).
+Si usas dispositivos de perímetro de red, como firewalls y servidores proxy, debes pedirle a tu equipo de seguridad que te permita agregar las direcciones IP de AppsFlyer como se indica en esta [lista de IP permitidas para Audiences](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk).
 
 Aprende más sobre <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiences</Anchor>.
 
