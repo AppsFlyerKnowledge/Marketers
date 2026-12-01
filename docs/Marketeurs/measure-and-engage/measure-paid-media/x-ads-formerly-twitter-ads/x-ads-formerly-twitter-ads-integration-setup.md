@@ -51,6 +51,7 @@ x-zendesk:
 10. Enclenchez **Activer le partenaire**, puis cliquez sur **Se connecter avec X Ads**.
 11. Autorisez AppsFlyer à utiliser votre compte X Ads en cliquant sur **Autoriser l'application**.   
 
+    <Image align="center" alt="" src="https://lh3.googleusercontent.com/d/1MZMTnlFEOasqMCCNZj2vp90dWIHiipmk" width="476px" />
 12. Enclenchez à nouveau l'option **Activer le partenaire** pour afficher les paramètres de l'onglet **Intégration** et activer l'attribution.  
     **Remarque :** La case doit rester cochée (option activée) tant que vous travaillez avec le partenaire. En savoir plus sur <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation">l'activation d'un partenaire.</Anchor>
 13. Sélectionnez vos comptes X Ads pour les activer, puis cliquez sur **Enregistrer et fermer**.  
