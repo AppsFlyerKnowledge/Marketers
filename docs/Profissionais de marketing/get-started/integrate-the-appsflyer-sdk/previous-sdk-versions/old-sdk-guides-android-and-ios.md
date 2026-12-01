@@ -47,18 +47,18 @@ Neste artigo, você encontra os guias de integração dos SDKs da AppsFlyer desd
 
 Veja abaixo os links para os guias de integração de versões mais antigas do SDK para Android:
 
-* [Guia de integração do SDK para Android V.2.3.18](https://support.appsflyer.com/hc/article_attachments/49929302635281)
-* [Guia de integração do SDK para Android V.3.3.0](https://support.appsflyer.com/hc/article_attachments/49929333019153)
-* [Guia de integração do SDK para Android V.4.3.1](https://support.appsflyer.com/hc/article_attachments/49929333019409)
-* [Guia de integração do SDK para Android V.4.3.2](https://support.appsflyer.com/hc/article_attachments/49929333019921)
-* [Guia de integração do SDK para Android V.4.3.3](https://support.appsflyer.com/hc/article_attachments/49929302636049)
-* [Guia de integração do SDK para Android V.4.3.4](https://support.appsflyer.com/hc/article_attachments/49929302636561)
-* [Guia de integração do SDK para Android V.4.3.5](https://support.appsflyer.com/hc/article_attachments/49929302636689)
-* [Guia de integração do SDK para Android V.4.3.8](https://support.appsflyer.com/hc/article_attachments/49929333022993)
-* [Guia de integração do SDK para Android V.4.4.1](https://support.appsflyer.com/hc/article_attachments/49929333023249)
-* [Guia de integração do SDK para Android V.4.5.0](https://support.appsflyer.com/hc/article_attachments/49929333023889)
-* [Guia de integração do SDK para Android V.4.5.1](https://support.appsflyer.com/hc/article_attachments/49929333024145)
-* [Guia de integração do SDK para Android V.4.6.0](https://support.appsflyer.com/hc/article_attachments/49929333024273)
+* [Guia de integração do SDK para Android V.2.3.18](https://drive.google.com/file/d/1QPSqO3k922kG_eOMCqqUdA4agexn6I6h/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.3.3.0](https://drive.google.com/file/d/1RJsTNBOsab5bS-WDfnq1Io4VoogySB4E/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.1](https://drive.google.com/file/d/1sey1iXZjcWW7GiNkL0zr47yYL0C4IIKX/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.2](https://drive.google.com/file/d/13jc_QLaNLJA5i89GwNGzFs6voxmm14xa/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.3](https://drive.google.com/file/d/1TBm5UgYn3abtqtAv7cHjertcay2Ep-lw/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.4](https://drive.google.com/file/d/1CIL2uP9jBF0vWYf-bZlYkp5Iwu6xo0xa/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.5](https://drive.google.com/file/d/19UTCLmbAufQdD4IqUvX18nPEKYwilKfC/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.3.8](https://drive.google.com/file/d/1yo1FhaRW2XRMZDKF5jrEmCBCNeOUqKOy/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.4.1](https://drive.google.com/file/d/1DlnBlrUFDCHyWsgGYcaMcPTrRmtlONV0/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.5.0](https://drive.google.com/file/d/1Bux0mN46ipbGzWzY_QBHy6ctqmXeoRmm/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.5.1](https://drive.google.com/file/d/1FPDWB9fPEl8-r3rxqnKWPwLPRhk0KyQR/view?usp=drivesdk)
+* [Guia de integração do SDK para Android V.4.6.0](https://drive.google.com/file/d/1rZPguWsNQtJCajHdX3aBw0v0KV4pC4sD/view?usp=drivesdk)
 
 ## /docs/ctv-pc-and-console-platform-attribution-concepts
 
@@ -68,19 +68,19 @@ Clique <Anchor target="_blank" href="/marketers/pt/docs/sdk-integration-overview
 
 Veja abaixo estão os links para os guias de integração de versões mais antigas do SDK para iOS:
 
-* [Guia de integração do SDK para iOS V.3.3.3](https://support.appsflyer.com/hc/article_attachments/49929302638609)
-* [Guia de integração do SDK para iOS V.4.3.7](https://support.appsflyer.com/hc/article_attachments/49929333028497)
-* [Guia de integração do SDK para iOS V.4.3.8](https://support.appsflyer.com/hc/article_attachments/49929333028881)
-* [Guia de integração do SDK para iOS V.4.3.9](https://support.appsflyer.com/hc/article_attachments/49929333029649)
-* [Guia de integração do SDK para iOS V.4.4.0](https://support.appsflyer.com/hc/article_attachments/49929333030289)
-* [Guia de integração do SDK para iOS V.4.4.1](https://support.appsflyer.com/hc/article_attachments/49929333030545)
-* [Guia de integração do SDK para iOS V.4.5.2](https://support.appsflyer.com/hc/article_attachments/49929333032593)
-* [Guia de integração do SDK para iOS V.4.5.3](https://support.appsflyer.com/hc/article_attachments/49929333032849)
+* [Guia de integração do SDK para iOS V.3.3.3](https://drive.google.com/file/d/1u3yQQTL9Ng0UO21WnlvfCTwblMe5T_gF/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.3.7](https://drive.google.com/file/d/1_ZCygw-AjaiI0n0Fes6EHmOaAtF12GSR/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.3.8](https://drive.google.com/file/d/1bqAC8U569rv0goWkUFnMapUTSuPgUhPZ/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.3.9](https://drive.google.com/file/d/1ohedQRR3CzqhPZhoWH06Sbfv2fKSedsL/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.4.0](https://drive.google.com/file/d/184MB1Qj5UdDweTfGBgNaypzzcZ05wqyT/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.4.1](https://drive.google.com/file/d/1XeAK5JpG5dDtEguZrVXMjjzg5wxwuD38/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.5.2](https://drive.google.com/file/d/1eI-k5Xn8-0c9Dhh7A4xTjTvC9ceSERmS/view?usp=drivesdk)
+* [Guia de integração do SDK para iOS V.4.5.3](https://drive.google.com/file/d/16XmmO0cHw_LMfTl7dZrQIYADm9QknfZA/view?usp=drivesdk)
 
 ## Windows Phone
 
 <Image align="center" alt="windows_phone_logo.jpg" src="https://files.readme.io/19886494c67468d413342f829e68194a9128e44f70a92efbc840319765575c13-360001324197.jpg" />
 
-* [Guia de integração do SDK para Windows Phone V.2.0](https://support.appsflyer.com/hc/article_attachments/49929333033361)
+* [Guia de integração do SDK para Windows Phone V.2.0](https://drive.google.com/file/d/1ST8iwzefem4_Zr3otqfnD_MM3x1jHQtX/view?usp=drivesdk)
 
 <div data-zendesk-anchors="overview=escrit%C3%B3rios h_01HHVZD51JXAER240EV5XNFV0R=escrit%C3%B3rios h_01HHVZC42ETEG1RRSXMFBVV4T0=dica android=com-o-android h_01HHVZF1STRF4399VNMHWA1T6M=com-o-android ios=com-o-android h_01HHVZFV4NJBFQ0N77PP76EWWP=com-o-android h_01HHVZG8SX1GVBG1JH0VQTYYSX=windows-phone" />
