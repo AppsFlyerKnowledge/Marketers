@@ -47,9 +47,9 @@ IP-адрес преобразуется в AppsFlyer в информацию о
 * Информация о геолокации может включать:
   * Территория (страна): Коды по ISO 3166 (alpha-2) или EU (Европа) или AS (Азия), если информация о конкретной территории недоступна.
   * Город: Это может коррелировать с районом в городе, не будучи напрямую связанным с фактическими границами города.
-  * DMA (обозначенная рыночная зона), регионы или географические области для просмотра телевидения, измеряемые компанией <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view">Коды метро в файле CSV.</Anchor>
+  * DMA (обозначенная рыночная зона), регионы или географические области для просмотра телевидения, измеряемые компанией <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view?usp=drivesdk">Коды метро в файле CSV.</Anchor>
   * Регион: Географический регион или континент.
-  * Штат или провинция: Смотрите таблицу <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit">локализованных названий штатов в файле CSV</Anchor>. В этой таблице мы используем поле region. Он состоит из 3 букв или цифр.
+  * Штат или провинция: Смотрите таблицу <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit?usp=drivesdk">локализованных названий штатов в файле CSV</Anchor>. В этой таблице мы используем поле region. Он состоит из 3 букв или цифр.
   * Почтовый индекс.
 * IP-адреса для таблиц геолокации обновляются через регулярные промежутки времени, обычно еженедельно.
 
