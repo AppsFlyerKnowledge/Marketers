@@ -57,6 +57,7 @@ x-zendesk:
 10. Bật **Activate partner** và nhấp vào **Log in with X Ads**.
 11. Cho phép AppsFlyer sử dụng tài khoản X Ads của bạn bằng cách nhấp vào **Authorize app**.   
 
+    <Image align="center" alt="" src="https://lh3.googleusercontent.com/d/1MZMTnlFEOasqMCCNZj2vp90dWIHiipmk" width="476px" />
 12. Bật lại **Activate Partner** để hiển thị cài đặt tab **Integration** và bật phân bổ.  
     **Lưu ý:** Nút bật/tắt phải luôn ở trạng thái bật (được kích hoạt) trong thời gian bạn làm việc với đối tác. Tìm hiểu thêm về <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation">kích hoạt đối tác.</Anchor>
 13. Chọn tài khoản X Ads của bạn để kích hoạt chúng, sau đó nhấp vào **Save & Close**.  
