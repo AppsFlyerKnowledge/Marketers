@@ -389,7 +389,7 @@ Les rapports de données brutes d'incrémentalité vous permettent d’analyser 
   * Via <Anchor target="_blank" href="/marketers/fr/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Actualisation des données : tous les jours de 19:00 à 23:00 UTC
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view">Téléchargez ici des exemples de fichiers de données brutes d'incrémentalité</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view?usp=drive_link">Téléchargez ici des exemples de fichiers de données brutes d'incrémentalité</Anchor>
 
 <div id="available-reports" />
 
