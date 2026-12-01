@@ -47,9 +47,9 @@ AppsFlyer convierte la dirección IP en información de geolocalización utiliza
 * La información de geolocalización puede incluir:
   * Territorio (país): Códigos ISO 3166 (alpha-2), o UE (Europa) o AS (Asia) si no se dispone de información específica del territorio.
   * Ciudad: Esto puede correlacionarse con un vecindario o distrito dentro de la ciudad sin estar directamente relacionado con los límites reales de la ciudad.
-  * DMA: área de mercado, regiones o áreas geográficas designadas de audiencia televisiva medida por la empresa <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view">Códigos Metro en archivo CSV.</Anchor>
+  * DMA: área de mercado, regiones o áreas geográficas designadas de audiencia televisiva medida por la empresa <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor>. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view?usp=drivesdk">Códigos Metro en archivo CSV.</Anchor>
   * Región: La región geográfica o continente.
-  * Estado o provincia: Ver tabla de <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit">nombres de estado localizados en un archivo CSV</Anchor>. Usamos el campo de región en esta tabla. Consta de hasta 3 letras o números.
+  * Estado o provincia: Ver tabla de <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit?usp=drivesdk">nombres de estado localizados en un archivo CSV</Anchor>. Usamos el campo de región en esta tabla. Consta de hasta 3 letras o números.
   * Código postal.
 * Las tablas de direcciones IP a geolocalización se actualizan a intervalos regulares, generalmente semanalmente.
 
