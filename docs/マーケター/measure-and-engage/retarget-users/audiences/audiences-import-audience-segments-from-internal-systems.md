@@ -147,8 +147,8 @@ CSVファイルをアップロードするか、オーディエンスインポ�
 
 **CSVファイルの例:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**CSVファイルを使用して新しいオーディエンスを作成しインポートする方法:**
 
