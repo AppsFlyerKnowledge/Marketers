@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-05-17T19:16:15Z'
-  edited_at: '2026-11-02T01:14:23Z'
+  edited_at: '2026-12-01T01:45:00Z'
   id: 115002504686
   locale: es
   section: Google Ads
@@ -159,7 +159,7 @@ Cuando AppsFlyer envía datos de conversión de cualquier evento que aún no est
 **Para verificar las conversiones de tu aplicación:**
 
 1. En Google Ads, ve a la página **Conversiones** > **Resumen**.
-2. Asegúrate de que el evento `first_open` aparezca en la lista de eventos de conversión de terceros de todas tus aplicaciones. Este evento es obligatorio para la medición de instalaciones.
+2. Asegúrate de que el evento `first_open` aparezca en la lista de eventos de conversión de terceros de todas tus aplicaciones. Este evento debe figurar en la lista para la medición de instalaciones. En la mayoría de los casos, Google Ads lo añade automáticamente. Si no aparece, impórtalo manualmente siguiendo los pasos que se indican a continuación.
 3. Si tienes pensado medir el re-engagement con Google, asegúrate de que el evento `session_start` también aparezca en la lista.
 4. Asegúrate de que cada evento in-app que quieras medir con Google aparezca en la lista.
 
@@ -311,12 +311,12 @@ La siguiente tabla describe la asignación de parámetros entre Google Ads y App
 | Campaña (`c`) | Sí | Sí | Sí |
 | ID de campaña (`af_c_id`) | Sí | Sí | Sí |
 | Adset (`af_adset`)  <br />Se completa mediante el parámetro `ad_group_name`.  <br />Si este parámetro es null, AF completa `af_adset` con `ad_group_id`. | Sí | Sí | Sí |
-| ID del adset (`af_adset_id`) completado por el parámetro `ad_group_id` de Google. | Sí | Sí | Sí |
-| Anuncio (`af_ad`). | No aplica | N/D | No aplica |
+| ID del adset (`af_adset_id`) completado por el parámetro `ad_group_id` de Google. En las campañas Performance Max, donde `ad_group_id` no está disponible, AppsFlyer asigna `asset_group_id` al campo ID del adset. | Sí | Sí | Sí |
+| Anuncio (`af_ad`). | No aplica | No aplica | N/D |
 | ID del anuncio (`af_ad_id`)  <br />Completado por el parámetro `creative_id` de Google. | Sí | Sí | Sí |
 | Tipo de anuncio (`af_ad_type`) | Sí* | Sí* | Sí* |
 | ID de sitio (`af_siteid`) | GoogleSearch/  <br />SearchPartners | N/D | YouTubeVideos/  <br />VideoPartners |
-| Palabras clave | No aplica | N/D | No aplica |
+| Palabras clave | No aplica | No aplica | N/D |
 
 <div id="populate-the-channel-parameter" />
 

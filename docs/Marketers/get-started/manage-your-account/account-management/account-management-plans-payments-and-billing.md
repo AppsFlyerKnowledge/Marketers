@@ -512,7 +512,7 @@ Al pagar cuentas con el [estado](/docs/account-management-plans-payments-and-bil
 
 <Accordion title="Detalles de facturación">
 
-Desde esta pestaña, puedes ver y actualizar los datos de tu empresa y las personas de contacto para la facturación. [![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+Desde esta pestaña, puedes ver y actualizar los datos de tu empresa y las personas de contacto para la facturación. ![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 

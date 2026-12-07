@@ -100,7 +100,7 @@ x-zendesk:
         3. Selecciona la aplicación para la que deseas acceder a tu clave de descifrado.
         4. Ve a **Configuración** > **Básica** en el lado izquierdo de la página.
 
-           [![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
+           ![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
         5. Desplázate hacia abajo hasta la sección **Android** y verás tu clave de descifrado con la etiqueta **Clave de descifrado de la Referencia de instalación** debajo del campo **Nombres de paquete**. **Nota**: Esta es la misma sección en la que configuraste el nombre de tu paquete y Google Play Store.
 
         **Para habilitar el mecanismo de referente en AppsFlyer.**

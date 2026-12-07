@@ -1,6 +1,8 @@
 ---
 title: Gestiona tus aplicaciones
-excerpt: Define tus aplicaciones en AppsFlyer y administra la configuración de la aplicación
+excerpt: >-
+  Define tus aplicaciones en AppsFlyer y administra la configuración de la
+  aplicación
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -13,6 +15,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6551015977105-Gestiona-tus-aplicaciones
 ---
+- [Residencia del almacenamiento de datos: elige dónde se almacenan los datos de tu aplicación](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
 - [Aplica la configuración a varias aplicaciones a la vez](/docs/apply-settings-to-multiple-apps-at-once)
 - [Cambiar la configuración de moneda de la aplicación](/docs/changing-app-currency-settings)
 - [Línea de producto: agrupa aplicaciones para la atribución multiplataforma](/docs/product-line-group-apps-for-cross-platform-attribution)

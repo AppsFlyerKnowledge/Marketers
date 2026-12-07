@@ -82,7 +82,7 @@ El propietario de la aplicación puede compartir cualquier ID de enlace con cual
 
 > 📘 **Nota:**
 >
-> * En el panel de control de Google Ads, haz clic en (3 puntos) >> ***Linked accounts (Cuentas enlazadas)*** >> ***Third-party app analytics details (Detalles de análisis de aplicaciones de terceros)*** [![](https://files.readme.io/63ae5d2642a8e288a0318f26263a7e484a1c9f152114fcd24aa37f4db660e027-49754322618641.png)](https://files.readme.io/63ae5d2642a8e288a0318f26263a7e484a1c9f152114fcd24aa37f4db660e027-49754322618641.png)
+> * En el panel de control de Google Ads, haz clic en (3 puntos) >> ***Linked accounts (Cuentas enlazadas)*** >> ***Third-party app analytics details (Detalles de análisis de aplicaciones de terceros)*** ![](https://files.readme.io/63ae5d2642a8e288a0318f26263a7e484a1c9f152114fcd24aa37f4db660e027-49754322618641.png)
 > * La otra cuenta debe aprobar la "participación".
 > * Como resultado, la otra cuenta está autorizada para publicar campañas de Google Ads para la aplicación.
 

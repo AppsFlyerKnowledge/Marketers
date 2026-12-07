@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2021-07-15T11:30:45Z'
-  edited_at: '2026-10-20T03:44:21Z'
+  edited_at: '2026-11-26T01:18:44Z'
   id: 4404083608849
   locale: es
   section: Overview
@@ -92,7 +92,7 @@ Ejemplos:
 * CTV-to-mobile. El usuario ve el anuncio de la aplicación móvil en un dispositivo Roku. Luego instalan o abren la aplicación de Android o iOS.
 * De web de escritorio a consola. El usuario ve el anuncio del juego en la web de desktop. Luego continúa en una plataforma de PC o consola, como PlayStation, Xbox o Steam.
 
-Los enlaces OneLink multiplataforma solo admiten el método de atribución de modelado probabilístico (basado en la dirección IP). Por este motivo, las instalaciones múltiples de varios usuarios se pueden atribuir a la misma impresión. El flujo de atribución se ilustra en el siguiente diagrama.
+Los enlaces OneLink multiplataforma solo admiten el método de atribución de modelado probabilístico. Por este motivo, las instalaciones múltiples de varios usuarios se pueden atribuir a la misma impresión. El flujo de atribución se ilustra en el siguiente diagrama.
 
 Todos los destinos/plataformas de aplicaciones posibles se configuran en la plantilla de OneLink. Con ese fin, los enlaces multiplataforma de OneLink no contienen un ID de aplicación específico o información específica de la plataforma en la URL. En su lugar, la URL incluye el ID de plantilla, que contiene todos los posibles destinos/plataformas de app configurados.
 

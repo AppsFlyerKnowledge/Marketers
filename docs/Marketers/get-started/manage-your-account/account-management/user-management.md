@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2021-10-17T11:54:49Z'
-  edited_at: '2026-09-22T00:14:46Z'
+  edited_at: '2026-12-04T13:36:35Z'
   id: 4409128270481
   locale: es
   section: Account management
@@ -576,7 +576,7 @@ Los siguientes dashboards de AppsFlyer **no están disponibles** para los usuari
 * Las alertas de Protect360 se actualizan a la hora UTC diaria.
 * Retención
 * Atribución people-based
-* Incrementalidad
+* Incrementalidad: UA y remarketing (tampoco disponible para usuarios cuyo acceso está limitado a aplicaciones específicas)
 
 Además, las siguientes funciones de AppsFlyer **no están disponibles** para estos usuarios:
 

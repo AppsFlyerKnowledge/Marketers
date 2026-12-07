@@ -1,7 +1,6 @@
 ---
 title: Protege tu tráfico
-excerpt: >-
-  Configura reglas de validación y alertas de Protect360 y protégete del fraude
+excerpt: Configura reglas de validación y alertas de Protect360 y protégete del fraude
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -14,12 +13,12 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6551015912465-Protege-tu-tr%C3%A1fico
 ---
+- [Guía antifraude de Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [\[Beta cerrada\] API de reglas de Validación](/docs/closed-beta-validation-rules-api)
 - [Beta cerrada: Protect360 Explora insights con el asistente antifraude Val](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Guía de onboarding de Protect360](/docs/protect360-onboarding-guide)
 - [\[Beta\] Fraud protection studio](/docs/beta-fraud-protection-studio)
 - [\[Beta cerrada\] Implementación de la regla de serie de eventos para la prevención avanzada del fraude](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Guía antifraude de Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Panel de control de Protect360](/docs/protect360-dashboard)
 - [Detección básica de fraude e insights con el dashboard de ProtectLITE y reportes](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Informes de datos sin procesar de Protect360](/docs/protect360-raw-data-reports)

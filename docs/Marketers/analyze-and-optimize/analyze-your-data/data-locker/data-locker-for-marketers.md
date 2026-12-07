@@ -693,7 +693,7 @@ Antes de comenzar:
 
 1. En Cyberduck, haz clic en Acción.
 2. Selecciona **Nuevo marcador**. Se abre la ventana.
-3. En el primer campo (marcado [1] en la captura de pantalla a continuación) selecciona **Amazon S3.** [![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
+3. En el primer campo (marcado [1] en la captura de pantalla a continuación) selecciona **Amazon S3.** ![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
 4. Completa los campos de la siguiente manera:
    * **Apodo:** Texto libre
    * **Servidor:** s3.amazonaws.com
@@ -718,7 +718,7 @@ Antes de comenzar:
 **Para configurar el navegador Amazon S3**:
 
 1. En el navegador S3, haz clic en **Cuentas** > **Agregar** **Nueva cuenta**.  
-   Se abre la ventana Agregar nueva cuenta. [![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
+   Se abre la ventana Agregar nueva cuenta. ![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
 2. Completa los campos de la siguiente manera:
    * **Nombre de la cuenta**: texto libre.
    * **ID de clave de acceso:** copia la clave de acceso de AWS tal como aparece en el panel de credenciales.

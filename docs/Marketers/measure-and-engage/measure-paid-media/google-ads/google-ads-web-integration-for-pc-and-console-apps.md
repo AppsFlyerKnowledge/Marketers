@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2024-01-18T11:04:33Z'
-  edited_at: '2026-09-17T00:27:24Z'
+  edited_at: '2026-12-03T01:55:28Z'
   id: 21768823915665
   locale: es
   section: Google Ads
@@ -144,8 +144,14 @@ Configura la asignación de postbacks de eventos in-app enviados a Google Ads We
 | --- | --- |
 | **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<ul><li>Haz clic en **Agregar elemento**, ingresa el nombre del evento y haz clic en ![check.png](https://files.readme.io/66d595d0ac8a01489ce810bbd3865fca2556342086dc6b20f26fa3d7b7e3afc2-19124971382289.png).</li></ul> |
 | **Asignado al evento de partner** | El ID de acción de conversión de cada evento, tal como se define del lado del partner.<ol><li><span class="af-ol-a"></span>En la página de **Objetivos de conversión** de Google Ads, haz clic en la acción de conversión que has creado.</li><li>En la página de **Detalles** de la acción de conversión, copia el **ID de acción de conversión** del parámetro de URL `ctId=`.</li><li>Regresa a AppsFlyer y pégala. Por ejemplo, si `ctid=123456789`, pega `123456789`.</li></ol> |
-| **para usuarios de** | **Sólo este partner:** Los postbacks de eventos in-app se envían solo para eventos atribuidos a este partner, es decir, el usuario que los realizó proviene de este partner. |
+| **para usuarios de** | **Solo este partner:** Los postbacks de eventos in-app solo se envían para eventos atribuidos a este partner; es decir, el usuario que lo realizó procedía de este partner.<br /><br />**Todas las fuentes de medios, incluidas las orgánicas:** Los postbacks de eventos in-app se envían para los eventos de todas las fuentes de medios, incluidas las orgánicas. Google Ads solo acepta conversiones que tengan un click ID, por lo que esta opción no tiene actualmente ningún efecto práctico para las aplicaciones de PC y consola. Ver la nota debajo de la tabla. |
 | **incluyendo** | **Valores e ingresos:** Todos los parámetros del evento, incluyendo el valor de los ingresos (si existe en el evento), se envían en el postback. |
+
+   <div id="note-2" />
+
+   > 📘 **Nota:**
+   >
+   > **Condiciones de envío de postbacks:** Google Ads solo acepta conversiones que tengan un click ID (`gclid`, `gbraid` o `wbraid`). AppsFlyer no envía postbacks para los usuarios orgánicos ni para los procedentes de otras fuentes, independientemente de lo que selecciones en **para usuarios de**. Las aplicaciones de PC y consola no admiten actualmente el método alternativo de correo electrónico o teléfono con hash (Advanced Matching Data Sharing).
 
 3. [Opcional] Haz clic en el ícono **Agregar condiciónaltconditional-iae-postbacks-icon.pngalt para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.**
 4. Establece la **ventana de postbacks de eventos in-app**, si es necesario (lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">configuración de la ventana de postbacks de eventos in-app</Anchor>).
@@ -257,9 +263,9 @@ En Google Ads, puedes seleccionar de la lista predefinida de acciones y objetivo
 3. Nota
 4. Selecciona **Importar** en la lista de tipos de conversión y luego selecciona **Importación manual mediante API o cargas** > **Seguimiento de conversiones a partir de clics**.
 
-   <div id="note-2" />
+   <div id="note-3" />
 
-   > 📘 **Nota:**
+   > 📘 **Nota**
    >
    > Si la **importación manual usando API o cargas** no está disponible:
    >
@@ -300,12 +306,26 @@ Todas las atribuciones web-to-app de Google aparecen en `googleadwords_int` en l
 * **Las exportaciones de raw data y las respuestas de la API** incluyen el PID `googleadwords_int` en el campo `media_source` para la actividad web de Google. Para verificar los detalles de configuración de la campaña web, consulta el campo `original_url` que muestra `googleads_int` como el PID utilizado durante la creación de campañas web.
 * **Los reportes de postbacks** muestran `googleads_int` como la fuente de medios original a la que se envió el postback.
 
-<div id="traits-and-limitations" />
+<div id="cost-clicks-and-impressions" />
 
-## Especificaciones y limitaciones
+## Costos, clics e impresiones
 
-| Caducado | Nota |
-| --- | --- |
-| Clics e impresiones (limitación temporal) | Los clics y las impresiones de las campañas orientadas a aplicaciones para PC & consola no están disponibles temporalmente en Google SRN (`googleadwords_int`). |
+**Costo:** Los clientes de ROI360 pueden obtener datos de costo de las aplicaciones para PC y consolas. Para obtener datos de costo, configura la integración de costos con Google Ads en **Configuración de costos** o en la pestaña **Costo**. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data">Configurar la API de costos de ROI360 para medir los datos de costos</Anchor>.
 
-<div data-zendesk-anchors="h_01JP7SMGEPTQGHRYYCBWECH46X=nota overview=nota-1 h_01HK4QHRJG6WTN9P6ZG83XQ6AY=nota-1 prerequisites=requisitos-previos h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisitos-previos activate-partner=activar-partners-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activar-partners-en-appsflyer setting-up-metaweb-in-appsflyer=configura-google-ads-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configura-google-ads-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-partner h_01HFXV8HPH6X92YETNAGZ910AV=activar-partner transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general h_01JK8XJJWQK5MEJF7GTC5C1707=nota-2 enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB0GZKWB53KTBWJ51RMBM=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab h_01K88M617Q7SVMDEKP5HTKANJM=consejo setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configura-campa%C3%B1as-en-google-ads-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configura-campa%C3%B1as-en-google-ads-web-para-aplicaciones-de-pc-y-consola h_01HMR6HVJF4QT1EZKYZKRVTWEE=campaigns-that-redirect-to-a-crossplatform-landing-page h_01HMR6HVJFMN1V7VM58ZMQFEXF=campaigns-that-redirect-to-a-single-app-store h_01HMTXEZB3W19TKK8ZR6JK2TPG=creating-conversion-actions-and-goals h_01HV6FR2TFYT11H9EVT9Y9TZ3S=nota-3 google%20view-web-to-app=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 h_01K88H6ETM23EV0PTR8GS13KRN=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 view-in-the-dashboard=ver-en-el-dashboard h_01K88H6ETMG7007CJ0ADD8VQH4=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88H6ETM502Z2XDC63602FGD=ver-en-reportes-raw-data-y-api traits-and-limitations=especificaciones-y-limitaciones h_01KB5085FX7G6Y5E200KVH0ABJ=especificaciones-y-limitaciones" />
+**Clics e impresiones:** Los clientes que no tienen ROI360 pueden obtener clics e impresiones de las aplicaciones para PC y consolas. Para obtenerlos, configura la integración de la red de autoinforme (SRN) con Google Ads en la pestaña **Costo** de Google Ads Web.
+
+<div id="troubleshoot-google-ads-web-postbacks" />
+
+## Solución de problemas con los postbacks de Google Ads Web
+
+<div id="h_NEW_ID_3" />
+
+<Accordion title="No aparecen conversiones en Google Ads aunque los postbacks de eventos in-app están activados">
+
+**Causa:** Google Ads solo acepta conversiones que tengan un click ID (`gclid`, `gbraid` o `wbraid`). Los usuarios orgánicos y los procedentes de otras fuentes no tienen un click id, por lo que AppsFlyer no envía sus postbacks. Esto ocurre incluso si seleccionas **Todas las fuentes de medios, incluidas las orgánicas** en [Postbacks de eventos in-app](/docs/google-ads-web-integration-for-pc-and-console-apps#postbacks-de-eventos-in-app). Las aplicaciones de PC y consola no admiten actualmente el método alternativo de correo electrónico o teléfono con hash (Advanced Matching Data Sharing), por lo que esa opción no tiene ningún efecto práctico.
+
+**Para obtener conversiones en Google Ads:** Asegúrate de que los usuarios lleguen a tu aplicación a través de campañas de Google Ads cuyos enlaces incluyan el click ID. Consulta la [pestaña Enlaces de atribución](/docs/google-ads-web-integration-for-pc-and-console-apps#attribution-link-tab).
+
+</Accordion>
+
+<div data-zendesk-anchors="h_01JP7SMGEPTQGHRYYCBWECH46X=nota overview=nota-1 h_01HK4QHRJG6WTN9P6ZG83XQ6AY=nota-1 prerequisites=requisitos-previos h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisitos-previos activate-partner=activar-partners-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activar-partners-en-appsflyer setting-up-metaweb-in-appsflyer=configura-google-ads-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configura-google-ads-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-partner h_01HFXV8HPH6X92YETNAGZ910AV=activar-partner transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general h_01JK8XJJWQK5MEJF7GTC5C1707=nota-2 enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB0GZKWB53KTBWJ51RMBM=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app h_NEW_ID_1=nota-3 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab h_01K88M617Q7SVMDEKP5HTKANJM=consejo setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configura-campa%C3%B1as-en-google-ads-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configura-campa%C3%B1as-en-google-ads-web-para-aplicaciones-de-pc-y-consola h_01HMR6HVJF4QT1EZKYZKRVTWEE=campaigns-that-redirect-to-a-crossplatform-landing-page h_01HMR6HVJFMN1V7VM58ZMQFEXF=campaigns-that-redirect-to-a-single-app-store h_01HMTXEZB3W19TKK8ZR6JK2TPG=creating-conversion-actions-and-goals h_01HV6FR2TFYT11H9EVT9Y9TZ3S=nota-4 google%20view-web-to-app=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 h_01K88H6ETM23EV0PTR8GS13KRN=ver-datos-de-atribuci%C3%B3n-web-to-app-a-partir-del-2-de-noviembre-de-2025 view-in-the-dashboard=ver-en-el-dashboard h_01K88H6ETMG7007CJ0ADD8VQH4=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88H6ETM502Z2XDC63602FGD=ver-en-reportes-raw-data-y-api cost-clicks-and-impressions=costos-clics-e-impresiones h_01KC2Q8M4V7R3N9XTE5JY6WBDZ=costos-clics-e-impresiones h_NEW_ID_2=soluci%C3%B3n-de-problemas-con-los-postbacks-de-google-ads-web troubleshoot-google-ads-web-postbacks=soluci%C3%B3n-de-problemas-con-los-postbacks-de-google-ads-web no-conversions-appear-in-google-ads=h_NEW_ID_3" />

@@ -45,7 +45,7 @@ Web SDK envía eventos web a PBA, que están disponibles a través de paneles de
       <td>
         <span id="page-main-view"></span>**Vista principal de la página**
 
-        [<Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />](https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg)
+        <Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />
 
         * Los eventos más recientes aparecen primero.
         * **Caché de eventos**:
@@ -69,7 +69,7 @@ Web SDK envía eventos web a PBA, que están disponibles a través de paneles de
     </tr>
     <tr>
       <td>
-        **Vista detallada**[<Image alt="mceclip0.png" src="https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png" width="573px" />](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)
+        **Vista detallada**<Image alt="mceclip0.png" src="https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png" width="573px" />
 
         Haz clic en una fila de evento para mostrar su contenido después del procesamiento. Consulta <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">los parámetros de eventos del SDK web</Anchor> para obtener información adicional.
       </td>
@@ -150,9 +150,9 @@ Enviar eventos de ejemplo de cada uno de los tipos descritos.
 
 | Paso | Acción<br /><br />(Ingrese comandos) | Página de integración de prueba del SDK web<br /><br />(Resultado esperado) |
 | --- | --- | --- |
-| 1 | Abre una nueva pestaña en el navegador y navega hasta cualquier página de tu sitio web. | PBA registra un `'pageLoad'` evento cada vez que tu sitio web se abre/actualiza:<br /><br />[<Image alt="PBATestingWebSDKPageLoadEvent_en-us.png" src="https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png" width="226px" />](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
-| 2 | Inicia sesión o regístrate en tu sitio web como usuario <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">para activar un evento setCustomerUserId</Anchor>. | [<Image alt="mceclip3.png" src="https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png" width="226px" />](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
-| 3 | <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Comienza a enviar eventos web</Anchor> para verificar que PBA los procese correctamente.<br /><br />**Nota:**<br /><br />Si no se especifica, `eventRevenue` y `eventRevenueCurrency` se rellenan con valores predeterminados:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>[<Image alt="PBAWebSDKTestEventEVENT_en-us.png" src="https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png" width="233px" />](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />Consulta <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">Parámetros de eventos del SDK web para obtener detalles adicionales.</Anchor> | [<Image alt="mceclip5.png" src="https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png" width="226px" />](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
+| 1 | Abre una nueva pestaña en el navegador y navega hasta cualquier página de tu sitio web. | PBA registra un `'pageLoad'` evento cada vez que tu sitio web se abre/actualiza:<br /><br /><Image alt="PBATestingWebSDKPageLoadEvent_en-us.png" src="https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png" width="226px" /> |
+| 2 | Inicia sesión o regístrate en tu sitio web como usuario <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">para activar un evento setCustomerUserId</Anchor>. | <Image alt="mceclip3.png" src="https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png" width="226px" /> |
+| 3 | <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Comienza a enviar eventos web</Anchor> para verificar que PBA los procese correctamente.<br /><br />**Nota:**<br /><br />Si no se especifica, `eventRevenue` y `eventRevenueCurrency` se rellenan con valores predeterminados:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul><Image alt="PBAWebSDKTestEventEVENT_en-us.png" src="https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png" width="233px" /><br /><br />Consulta <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">Parámetros de eventos del SDK web para obtener detalles adicionales.</Anchor> | <Image alt="mceclip5.png" src="https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png" width="226px" /> |
 
 </Accordion>
 

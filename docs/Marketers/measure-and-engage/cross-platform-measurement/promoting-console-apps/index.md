@@ -1,6 +1,8 @@
 ---
 title: Promoción de aplicaciones de consola
-excerpt: Cómo promover y medir la atribución de tus aplicaciones de consola desde cualquier lugar
+excerpt: >-
+  Cómo promover y medir la atribución de tus aplicaciones de consola desde
+  cualquier lugar
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -13,7 +15,6 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/15329052471057-Promoci%C3%B3n-de-aplicaciones-de-consola
 ---
-- [Integración de PlayStation con AppsFlyer](/docs/playstation-integration-with-appsflyer)
 - [Integración de Nintendo Switch con AppsFlyer](/docs/nintendo-switch-integration-with-appsflyer)
 - [Integración de Meta Quest (Oculus) con AppsFlyer](/docs/meta-quest-oculus-integration-with-appsflyer)
 - [Integración de Xbox con AppsFlyer](/docs/xbox-integration-with-appsflyer)

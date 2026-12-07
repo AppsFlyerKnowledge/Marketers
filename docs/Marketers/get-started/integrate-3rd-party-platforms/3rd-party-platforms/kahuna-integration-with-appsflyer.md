@@ -105,7 +105,7 @@ Para obtener más detalles sobre la activación de partners, haz clic <Anchor ta
 
 **Clave secreta de Kahuna, staging y production**
 
-Kahuna se conecta con AppsFlyer mediante una clave secreta única. Si aún no la tienes, debes obtenerla de Kahuna para continuar con la integración o seguir los pasos que se indican a continuación. [![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
+Kahuna se conecta con AppsFlyer mediante una clave secreta única. Si aún no la tienes, debes obtenerla de Kahuna para continuar con la integración o seguir los pasos que se indican a continuación. ![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
 
 <div id="obtaining-the-kahuna-secret-key" />
 

@@ -149,7 +149,7 @@ Para asignar los campos de fuente personalizados de engagement, sigue estos paso
 1. Si estás configurando una campaña combinada **On-site and Off-site campaign**, en el paso **Map source fields**, expande **Data for on-site attribution;** de lo contrario, pasa al paso siguiente.
 2. Asigna todos los campos obligatorios en **Required**.
 3. (Opcional) Expande **Datos de enriquecimiento opcionales** para asignar campos adicionales.
-4. Haz clic en **Guardar**. Aparece el mensaje **fuente `{source name}` creada** .[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Haz clic en **Guardar**. Aparece el mensaje **fuente `{source name}` creada** .<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 

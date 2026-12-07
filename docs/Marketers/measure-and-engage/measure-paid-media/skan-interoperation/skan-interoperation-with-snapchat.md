@@ -120,7 +120,7 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
         4. Verifica y, si es necesario, actualiza el ID de la aplicación Snap que se muestra en AppsFlyer con el ID de la aplicación que se muestra en el <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">panel de control de Snapchat</Anchor>.
         5. Si no está activo, activa **Postbacks de eventos in-app**.  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png" width="432px" />](https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png" width="432px" />
 
            Verifica que los **nombres de eventos del SDK** de los eventos in-app que configuraste en la medición de SKAN estén asignados a **identificadores de eventos de Partners,** es decir, a los nombres de eventos de Snapchat. Debes asignar los eventos de tipo de medición SKAN seleccionados actualmente o los eventos en tu <Anchor target="_blank" href="/marketers/es/docs/skan-cv-decode-map-your-cv-to-events">asignación de conversión personalizado</Anchor>.   
            [Práctica recomendada]: El tipo de medición predeterminado es “ingresos”.
@@ -152,7 +152,7 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
         1. Ve a tu panel de control de Snapchat.
         2. En **Comparte postbacks con este MMP**, selecciona AppsFlyer.
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
         3. Haz clic en **Actualizar**.
       </td>
     </tr>
@@ -169,7 +169,7 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
 
 | Discrepancia | Detalles |
 | --- | --- |
-| Filtros del panel de control | **Causa de discrepancia**<ul><li>AppsFlyer: El panel de SKAN contiene instalaciones relacionadas con los postbacks de iOS recibidos.</li><li>Snapchat: De forma predeterminada, el panel de control y el reporte de Snapchat incluyen tanto SKAN como instalaciones atribuidas tradicionalmente (IDFA). Filtra el reporte de Snapchat para obtener solo instalaciones de SKAN.</li></ul>**Solución**<br /><br />Alinea los filtros del panel de control de Snapchat para mostrar solo las instalaciones de SKAN como se indica en la captura de pantalla que sigue.<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| Filtros del panel de control | **Causa de discrepancia**<ul><li>AppsFlyer: El panel de SKAN contiene instalaciones relacionadas con los postbacks de iOS recibidos.</li><li>Snapchat: De forma predeterminada, el panel de control y el reporte de Snapchat incluyen tanto SKAN como instalaciones atribuidas tradicionalmente (IDFA). Filtra el reporte de Snapchat para obtener solo instalaciones de SKAN.</li></ul>**Solución**<br /><br />Alinea los filtros del panel de control de Snapchat para mostrar solo las instalaciones de SKAN como se indica en la captura de pantalla que sigue.<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
 | Diferencias en la fecha de instalación | **Causa de discrepancia**<br /><br />Puede haber diferencias entre las fechas de instalación de AppsFlyer y Snapchat como se indica a continuación:<ul><li>AppsFlyer: Deriva la fecha de instalación utilizando la siguiente fórmula: Hora de llegada del postback: 24 horas Ventana de medición (predeterminado: 24 horas). Entonces el ajuste predeterminado es 48 horas. Todas las horas UTC. <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#skan">Actualización de los datos de SKAN.</Anchor></li><li>Snapchat: Generalmente, utiliza la hora de llegada del postback de iOS como fecha de instalación sin ajustes.</li></ul>**Solución**<br /><br />Tenga en cuenta lo anterior al comparar resultados. |
 
 </Accordion>
