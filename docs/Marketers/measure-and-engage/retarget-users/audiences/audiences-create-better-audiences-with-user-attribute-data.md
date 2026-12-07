@@ -191,7 +191,7 @@ User-attribute field list
 
 User-attribute data is added or removed via a CSV file. The figure and example CSV file that follows, match the scenario describing the feature in this article.
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view?usp=drive_link">User-attribute-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1N_QhyE0hle4VVCNze14ukaHmg90aR0yy">User-attribute-example.csv</Anchor>
 
 <Image align="center" alt="FileForAttributes.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 

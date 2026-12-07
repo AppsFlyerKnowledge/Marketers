@@ -160,9 +160,9 @@ Ensure that your server complies with the following requirements:
 | --- | --- | --- | --- |
 | 1 | Method | POST or GET |  |
 | 2 | Endpoint URL | - |  |
-| 3 | Event message types | <ul><li>Select at least one event message type.</li><li>To select in-app event messages, you need to record an in-app event. Until you do so, you can't select in-app event messages.</li></ul>[![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png)](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
+| 3 | Event message types | <ul><li>Select at least one event message type.</li><li>To select in-app event messages, you need to record an in-app event. Until you do so, you can't select in-app event messages.</li></ul>![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
 | 4 | <ul><li>Fields</li><li>The list of fields is common to all message types</li></ul> | **<span id="01H8E8DET2PBGQAKHJY40R1P9Z"></span>Warning**<br />Selecting all does not automatically include message fields that are added in the future. To include new fields, you must update the selection manually.<br /><br /><br /><br />Select the fields required.<ul><li>The most common fields are preselected by default.</li><li>We don't send empty/null fields</li></ul> |  |
-| 5 | In-app event type | Filter by in-app events to reduce traffic sent to your endpoint.<ul><li>Select one or more or all in-app events. Note! If the event does not display in the list search for it.</li><li>You can only select an in-app event after it has been recorded at least once. If necessary, use <Anchor target="_blank" href="/marketers/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor> to fire the event.</li><li>[![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
+| 5 | In-app event type | Filter by in-app events to reduce traffic sent to your endpoint.<ul><li>Select one or more or all in-app events. Note! If the event does not display in the list search for it.</li><li>You can only select an in-app event after it has been recorded at least once. If necessary, use <Anchor target="_blank" href="/marketers/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor> to fire the event.</li><li>![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
 
 </Accordion>
 
@@ -183,7 +183,7 @@ All team members with permissions to access the API can make changes to Push API
 5. Select one or more event types. **Note**: If the in-app event messages are disabled, it means no in-app events have been recorded until now.
 6. Select the fields to populate the Push API message. Note:
    * Mandatory fields always sent: App ID, Event name, Event time, IDFA (iOS) or Advertising ID (Android)
-   * Use the controls depicted in the following figure to select optional fields.  [![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
+   * Use the controls depicted in the following figure to select optional fields.  ![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
      * The most common fields are preselected by default. You can cancel the selections.
      * Select optional fields as needed.
      * Use **Clear all** to clear all optional fields.

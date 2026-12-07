@@ -370,7 +370,7 @@ If an experiment cell measures a partner other than Meta, Google Ads or TikTok, 
 
 #### A tour of the dashboard
 
-[**![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)
+**![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**
 
 **The top of the dashboard displays 2 visual graphs:**
 

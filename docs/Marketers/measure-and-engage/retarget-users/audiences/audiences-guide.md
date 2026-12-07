@@ -255,7 +255,7 @@ Use the toggle that splits the audience among partners and a control group to ef
 1. In the AppsFlyer left-side panel, go to **Engage** > **Audiences**.
 2. In the **Audiences** tab, select the audience.
 3. Go to the **Connect** tab.  
-   [![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png)](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) The current settings display:
+   ![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) The current settings display:
    * The top, right-side pane displays estimated total audience and upload sizes (for all partners)
    * The bottom, right-side presents a visualization of:
      * Estimated upload size for each partner

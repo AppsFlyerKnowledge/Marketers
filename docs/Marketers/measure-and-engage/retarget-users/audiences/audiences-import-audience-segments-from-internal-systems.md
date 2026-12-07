@@ -155,8 +155,8 @@ If the consent fields are not filled in with values, they will be sent to Google
 
 **Example CSV files:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**To create and import a new audience using a CSV file:**
 

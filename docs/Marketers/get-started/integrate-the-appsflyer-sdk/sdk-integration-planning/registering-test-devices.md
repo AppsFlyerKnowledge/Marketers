@@ -111,7 +111,7 @@ Device identifiers include the following:
 
    </Accordion>
 
-2. On an iOS 14.5+ device, if you want to allow IDFA collection, tap **Allow** when the ATT prompt displays. [<Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
+2. On an iOS 14.5+ device, if you want to allow IDFA collection, tap **Allow** when the ATT prompt displays. <Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />
 3. On the Android/iOS/Windows screen, tap **Register** to register the device:
 
    <div id="android::db8cc168" />

@@ -48,9 +48,9 @@ The IP address is converted by AppsFlyer into geo-location information using dat
 * The geo-location information can include:
   * Territory (country): ISO 3166 (alpha-2) codes, or  EU (Europe) or AS (Asia) if no territory-specific information is available.
   * City: This can correlate to a neighborhood or district within the city without being directly related to the actual city boundaries.
-  * DMA (designated market area, regions, or geographic areas for television viewing measured by the <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> company. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view?usp=drivesdk">Metro codes in CSV file.</Anchor>
+  * DMA (designated market area, regions, or geographic areas for television viewing measured by the <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> company. <Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj">Metro codes in CSV file.</Anchor>
   * Region: The geographic region or continent.
-  * State or province: See table of <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit?usp=drivesdk">localized state names in CSV file</Anchor>. We use the region field in this table. This consists of up to 3 letters or numbers.
+  * State or province: See table of <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/export?format=xlsx">localized state names in CSV file</Anchor>. We use the region field in this table. This consists of up to 3 letters or numbers.
   * Postal code.
 * IP address to geo-location tables are updated at regular intervals, usually weekly.
 
