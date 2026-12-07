@@ -82,7 +82,7 @@ AppsFlyer针对每个应用记录一个Link ID。<strong>如果有多个账户�
 
 > 📘 **注意**
 >
-> * 在Google Ads面板中点击菜单图标（三点）>> ***Linked accounts*** >> ***Third-party app analytics details*** [![](https://files.readme.io/a13ca54ec48a70db5c745c27709c3ae890fdadbe4d75cf3d276c5e29fc9f20f3-51165480046865.png)](https://files.readme.io/a13ca54ec48a70db5c745c27709c3ae890fdadbe4d75cf3d276c5e29fc9f20f3-51165480046865.png)
+> * 在Google Ads面板中点击菜单图标（三点）>> ***Linked accounts*** >> ***Third-party app analytics details*** ![](https://files.readme.io/a13ca54ec48a70db5c745c27709c3ae890fdadbe4d75cf3d276c5e29fc9f20f3-51165480046865.png)
 > * 对方账户需要同意“共享”。
 > * 操作完成后，对方账户就可获得授权，为相关应用投放Google Ads广告。
 

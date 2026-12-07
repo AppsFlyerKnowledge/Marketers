@@ -14,7 +14,7 @@ x-zendesk:
 ---
 - [购买与订阅验证](/docs/purchase-and-subscription-validation)
 - [收入归因简介](/docs/roi360-revenue-attribution-overview)
-- [ROI360 指南 - 广告收入归因](/docs/roi360-guide-ad-revenue-attribution)
+- [ROI360 指南——广告收入归因](/docs/roi360-guide-ad-revenue-attribution)
 - [使用Tax API调整净收入的衡量](/docs/set-up-tax-and-store-commission-rates-with-the-net-revenue-api)
 - [ROI360中展示层级广告收入的SDK API对接指南](/docs/integrate-the-roi360-ad-revenue-sdk-api)
 - [详情请见Data Locker中的Revenue ETL报告。](/docs/revenue-etl-reports)

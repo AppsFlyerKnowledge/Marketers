@@ -265,7 +265,7 @@ https://impression.appsflyer.com/ADD-APP-ID?pid=dv360_int&af_siteid=%24{UNIVERSA
 
 Cost, clicks, and impressions are supported for this integration through ROI360.
 
-ROI360 customers can create and edit cost integrations in the **Cost tab** and in **Cost settings**. See <Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用cost-api">how to enable cost integration</Anchor>.
+ROI360 customers can create and edit cost integrations in the **Cost tab** and in **Cost settings**. See <Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用-cost-api">how to enable cost integration</Anchor>.
 
 Starting September 7, 2026, clicks and impressions will no longer be reported through attribution. To keep receiving these metrics, set up the DV360 SRN/Cost integration.
 
@@ -302,7 +302,7 @@ Agencies are able to run campaigns with GMP-DV360 on your behalf.
 | Procedure performed by | Procedure |
 | --- | --- |
 | Advertiser | <ol><li>Verify that you've completed advertiser GMP-DV360 integration.</li><li>In AppsFlyer, from the side menu, select **Collaborate** > **Active Integrations**.</li><li>Select an agency.</li><li>Go to the **Permissions** tab, and turn on **Agency permissions**.</li><li>[Optional] In the **Integration** tab turn on **In-app event postback**. This enables the agency to turn on or off postbacks on their end.</li></ol> |
-| Agency | <ol><li>In AppsFlyer, from the side menu, select **Collaborate** > **Active Integrations**.</li><li>Select **Google Marketing Platform - Display & Video 360 (DV360).**</li><li>Go to the **Integration tab**.<br />The integration status with GMP displays. [![mceclip2.png](https://files.readme.io/153226084274c9e2bf0c5cfdca65f7d36076a2020c605e21177c8c71613b69f6-360017196637.png)](https://files.readme.io/153226084274c9e2bf0c5cfdca65f7d36076a2020c605e21177c8c71613b69f6-360017196637.png)</li><li>Verify that **Activate Partner** is **On.** If this is not the case, the advertiser must complete [Advertiser GMP-DV360 integration.](#setting-up-gmp-dv360-for-advertisers)</li><li>Verify that the remaining settings, such as the lookback windows and in-app event mapping, are correct. If necessary, ask the advertiser to make changes.</li><li>Enter one or more **DBM Advertiser ID**s. The ID is available in your <Anchor target="_blank" href="https://support.google.com/displayvideo/answer/11415707?hl=en">GMP dashboard.</Anchor></li><li>Click **Save**.</li></ol> |
+| Agency | <ol><li>In AppsFlyer, from the side menu, select **Collaborate** > **Active Integrations**.</li><li>Select **Google Marketing Platform - Display & Video 360 (DV360).**</li><li>Go to the **Integration tab**.<br />The integration status with GMP displays. ![mceclip2.png](https://files.readme.io/153226084274c9e2bf0c5cfdca65f7d36076a2020c605e21177c8c71613b69f6-360017196637.png)</li><li>Verify that **Activate Partner** is **On.** If this is not the case, the advertiser must complete [Advertiser GMP-DV360 integration.](#setting-up-gmp-dv360-for-advertisers)</li><li>Verify that the remaining settings, such as the lookback windows and in-app event mapping, are correct. If necessary, ask the advertiser to make changes.</li><li>Enter one or more **DBM Advertiser ID**s. The ID is available in your <Anchor target="_blank" href="https://support.google.com/displayvideo/answer/11415707?hl=en">GMP dashboard.</Anchor></li><li>Click **Save**.</li></ol> |
 
 ## GMP-DV360 discrepancies
 

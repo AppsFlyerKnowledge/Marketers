@@ -205,7 +205,7 @@ Snapchat 不支持归因链接。
 
 <Accordion title="成本数据同步状态">
 
-您可以在成本（及广告收入）对接状态面板，或各广告平台单独的面板中，<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">查看 Cost API 状态</Anchor>，以及 AppsFlyer 上一次成功拉取匹配成本数据的时间。
+您可以在成本（及广告收入）对接状态面板，或各广告平台单独的面板中，<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">查看 Cost API 状态</Anchor>，以及 AppsFlyer 上一次成功拉取匹配成本数据的时间。
 
 </Accordion>
 
@@ -335,6 +335,8 @@ AppsFlyer 提供多种延迟深度链接方案：
   * 广告系列名称和 ID（自 2025 年 12 月 15 日起）
   * 广告组名称和 ID（自 2025 年 12 月 15 日起）
 * 自 2026 年 10 月 6 日起，`snapchat_int` 的浏览型归因数据在部分情况下会在原始数据中受到限制。相关限制逻辑由 Snapchat 管理。
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

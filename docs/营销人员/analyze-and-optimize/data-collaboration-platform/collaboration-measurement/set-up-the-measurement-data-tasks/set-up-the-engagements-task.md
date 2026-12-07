@@ -141,7 +141,7 @@ To map the engagement custom source fields, follow these steps
 1. If you are setting a combined **On-site and Off-site campaign**, in the **Map source fields** step, expand the **Data for on-site attribution;** else, skip to the step below.
 2. Map all required fields under **Required**.
 3. (Optional) Expand **Optional enrichment data** to map additional fields.
-4. Click **Save**. The **`{source name}` source created** message is displayed.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Click **Save**. The **`{source name}` source created** message is displayed.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 

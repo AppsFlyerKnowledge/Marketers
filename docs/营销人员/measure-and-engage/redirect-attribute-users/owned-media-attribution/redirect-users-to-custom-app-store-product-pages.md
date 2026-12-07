@@ -78,7 +78,7 @@ Prerequisites:
 
 * Custom store listing created in Google Console.  
   **Note**: In Google Console, the custom listing must be set to be via a unique URL param.
-* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor>
+* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor>
 * <Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink custom link</Anchor>
 
 **To add a redirection to a custom store listing to a OneLink custom link**:
@@ -108,7 +108,7 @@ To set up redirections to a custom product page in the App Store, you can either
 Prerequisites:
 
 * Custom product page created in App Store Connect
-* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor>
+* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor>
 * <Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink custom link</Anchor>
 
 **To add a redirection to a custom product page to a OneLink custom link**:

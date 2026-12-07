@@ -17,4 +17,4 @@ x-zendesk:
 - [为Snapchat创建网页广告](/docs/snapchat-create-web-based-campaigns)
 - [Snapchat—Web integration setup for PC and console apps](/docs/snapchat-web-integration-setup-for-pc-and-console-apps)
 - [Snapchat营销伙伴设置指南](/docs/snapchat-marketing-partners-setup)
-- [Snapchat数据差异说明](/docs/snapchat-integration-discrepancies)
+- [Snapchat integration discrepancies](/docs/snapchat-integration-discrepancies)

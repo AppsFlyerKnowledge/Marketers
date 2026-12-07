@@ -106,6 +106,8 @@ AppsFlyer 支持与 Google Ads (`googleads_int`) 的集成，用于网站应用�
 
 将您的网站事件映射到 Google Ads 转换操作。AppsFlyer 通过 OCI 将这些事件发送到 Google，以支持基于转换的优化。
 
+<div id="note-3" />
+
 <div id="note-2" />
 
 > 📘 **注意**
@@ -117,9 +119,9 @@ AppsFlyer 支持与 Google Ads (`googleads_int`) 的集成，用于网站应用�
 3. 点击**添加事件**。
 4. 在 **AppsFlyer 事件** 列中，选择您想要发送的网站事件（例如，`purchase`，`sign_up`）。
 
-   <div id="note-4" />
+   <div id="note-5" />
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **注意**
    >
@@ -177,7 +179,7 @@ AppsFlyer 支持与 Google Ads (`googleads_int`) 的集成，用于网站应用�
 
 7. 输入**转化名称**并点击**添加**。
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **注意**
    >
@@ -214,7 +216,7 @@ Google<Anchor target="_blank" href="https://support.google.com/google-ads/answer
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **注意**
 >
@@ -232,7 +234,7 @@ Google Ads 活动的网络归因数据可在跨平台仪表板和原始数据导
 * 原始数据导出网络归因数据也可以在<Anchor target="_blank" href="/marketers/zh/docs/raw-data-export-page">原始数据导出页面</Anchor>中获取。
   * `media_source`字段显示归因于 Google Ads 的网络事件的`googleadwords_int`。
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **注意**
 >
@@ -244,7 +246,7 @@ Google Ads 活动的网络归因数据可在跨平台仪表板和原始数据导
 
 要获取 Google Ads 的网络归因数据和网络成本数据的完整表现视图，请确保在仪表板和<Anchor target="_blank" href="/marketers/zh/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">成本 ETL 报告</Anchor>中拥有<Anchor target="_blank" href="/marketers/zh/docs/roi360-onboarding-guide#roi360简介">ROI360 套件</Anchor>，并完成以下设置：
 
-1. 通过`googleadwords_int`将成本连接到您的网站应用（而不是通过`googleads_int`）从**成本**选项卡或**成本设置**页面。有关如何连接成本的更多信息，请参见<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用cost-api">设置 ROI360 成本 API 以测量成本数据</Anchor>。
+1. 通过`googleadwords_int`将成本连接到您的网站应用（而不是通过`googleads_int`）从**成本**选项卡或**成本设置**页面。有关如何连接成本的更多信息，请参见<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用-cost-api">设置 ROI360 成本 API 以测量成本数据</Anchor>。
 2. 在着陆页 URL 中包含活动 ID（`af_c_id`）。确保 URL 包含完整的活动层级，以便在最细粒度的级别查看与网络归因匹配的成本、点击和展示次数。
 
 <div id="troubleshooting-in-app-event-postbacks" />

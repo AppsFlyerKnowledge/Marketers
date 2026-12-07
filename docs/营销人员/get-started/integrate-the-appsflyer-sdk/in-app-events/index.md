@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551285343761
 ---
+- [应用内事件生成器 <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [应用内事件概览](/docs/in-app-events-overview)
 - [应用内事件 — 事件结构](/docs/in-app-events-event-structure)
-- [应用内事件生成器 <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [移动设备的S2S事件API（S2S-mobile）](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [客户用户ID字段（CUID）](/docs/customer-user-id-field-cuid)
 - [\[历史版本\]应用内购买的收据验证功能](/docs/legacy-receipt-validation-for-in-app-purchases)

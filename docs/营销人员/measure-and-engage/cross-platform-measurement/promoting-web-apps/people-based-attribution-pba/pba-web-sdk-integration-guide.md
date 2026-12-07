@@ -1095,8 +1095,8 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    将电子邮件发送到服务器的目的是为了获取该CUID。  
    服务器返回CUID后，会通过 setCustomerUserId()传递给AppsFlyer。  
    继续按照该流程创建触发条件和标签。
-3. 在感谢页面加载后，添加一个新的标签，用于归因订阅。[![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
-4. 给该标签起一个唯一的名称，并选择Custom HTML（自定义HTML）作为标签类型 [![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
+3. 在感谢页面加载后，添加一个新的标签，用于归因订阅。![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
+4. 给该标签起一个唯一的名称，并选择Custom HTML（自定义HTML）作为标签类型 ![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
 
    ```html
    <script>

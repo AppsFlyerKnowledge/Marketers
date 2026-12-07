@@ -52,7 +52,7 @@ AppsFlyer provides the following measurement methods:
 | SRN | Method |
 | --- | --- |
 | Advanced SRNs (such as Tiktok and Snapchat) | Based on clicks and impressions from the Advanced SRN |
-| Meta ads | <ul><li><Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#适用于ios的aggregate-event-measurementaem">Using AEM for iOS devices</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Using the following parameters for Android devices:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
+| Meta ads | <ul><li><Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#ios-版聚合事件衡量aem">Using AEM for iOS devices</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Using the following parameters for Android devices:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
 | Google Ads | Using the `gbraid` parameter for iOS devices |
 | Apple Search Ads (ASA) | Using <Anchor target="_blank" href="/marketers/zh/docs/apple-ads-integration-setup#asa-attribution">ASA attribution</Anchor> |
 | <ul><li>Google Ads</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok</li><li>X ads</li><li>Yahoo! Japan</li></ul> | <Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-solution-guide">SKAN</Anchor> |

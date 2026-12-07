@@ -1,5 +1,5 @@
 ---
-title: 从PBA迁移至网页端效果衡量
+title: 从 PBA 迁移至网页端效果衡量
 metadata:
   keywords:
     - Developers
@@ -13,452 +13,455 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-07-26T11:53:06Z'
-  edited_at: '2026-10-14T10:00:32Z'
+  edited_at: '2026-12-03T12:57:02Z'
   id: 49156441281425
   locale: zh-cn
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/zh-cn/articles/49156441281425
 ---
-> **概览：** AppsFlyer已对网页端衡量解决方案进行升级，旧版基于用户的归因(PBA)将更新为「网页端效果衡量」。本文将为您介绍本次升级的具体变化和迁移步骤，以及报告和服务器端对接所涉及的完整字段映射。
-
-<div id="comparing-pba-and-web-performance-measurement" />
-
-<div id="note" />
+> **At a glance:** 基于用户的归因（PBA）将由 AppsFlyer 升级后的网页端衡量解决方案网页端效果衡量取代。本文将介绍此次升级涉及的变化、迁移步骤，以及报表和服务器对接所涉及的完整字段映射关系。
 
 <div id="why-were-upgrading-your-web-measurement" />
 
-## 为何升级网页端衡量方案
+## 为什么要升级网页端效果衡量
 
-网页端衡量的重要性日益凸显。许多用户会在网站上完成转化，网站也是用户进入移动应用的重要起点。网站不只是落地页，还承载着问答流程、个性化新客引导、付费墙和网页端商店等完整获客流程，往往能够以更低的获客成本吸引意向更高的用户。
+网页端效果衡量的重要性日益凸显。您的网站承载着大量用户转化，也是用户开启移动应用增长之旅的起点。它不只是一个落地页，更是一套完整的用户获取转化链路，涵盖测验流程、个性化引导、付费墙和 Web 商店等环节。这些环节往往能够以更低的获客成本吸引意向更高的用户。
 
-AppsFlyer正在以移动端的衡量标准对网页端衡量能力进行更新。旧版网页端产品基于用户的归因(PBA)将更新为「网页端效果衡量」。新版解决方案基于AppsFlyer核心归因引擎和统一数据模型构建。除PBA现有的全部功能外，网页端效果衡量还新增了以下功能：
+AppsFlyer 正在提升网页端效果衡量能力，使其达到与移动端同等的专业水准。原有的网页端产品 People-Based Attribution (PBA) 将由全新的网页端效果衡量（Web Performance Measurement）取代。新产品基于 AppsFlyer 核心归因引擎和统一数据模型构建。它不仅涵盖 PBA 现有的全部功能，还带来以下优势：
 
-* **单一可信数据源**：在同一平台衡量网页端和移动应用，并统一进行成本汇总、优化回传和素材优化。
-* **优化预算决策**：根据业务逻辑灵活配置归因，将更多预算投入真正有效的广告系列。
-* **提升ROAS**：向广告平台发送更丰富的优化回传，并通过完整的服务器端配置衡量更多转化，让广告平台利用更优质的信号进行优化。
-* **衡量真正的跨平台ROI**：衡量用户在网页端、应用及其他平台上的完整旅程。
-* **简洁统一的报表**：通过统一的数据面板和报表查看所有平台的数据，每小时更新一次。
+* **统一的数据来源**：在同一平台集中衡量网页端和移动应用效果，并整合成本汇总、优化回传和广告素材优化功能。
+* **更科学的预算决策**：灵活配置归因方式，使其符合您的业务逻辑，从而将更多预算投向真正有效的广告活动。
+* **提升广告支出回报率（ROAS）**：向广告平台回传更丰富的优化数据，并通过完整的服务器端配置衡量更多转化事件，帮助广告平台利用更全面的信号优化投放。
+* **准确衡量跨平台投资回报**：追踪用户在网页、应用及其他平台上的完整旅程，全面衡量跨平台投资回报。
+* **简化报表，统一数据视图**：通过一个面板和一套数据报表查看所有平台的效果数据，数据每小时更新一次。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> 仅需简单操作即可完成迁移。您可以继续使用原有的Web SDK，无需修改网站代码。
+> 您无需更换 Web SDK。网页端效果衡量沿用现有 SDK，无需修改网站代码。其他迁移工作的具体内容则取决于您目前获取数据的方式，包括通过面板、Data Locker 还是服务器到服务器（S2S）API 获取数据。
 
-> 🚧 **重要提示！**
->
-> 迁移后，部分数据可能会出现差异。网页端效果衡量采用更先进、更灵活的归因逻辑，因此数据结果可能会与PBA存在差异。
+<div id="comparing-pba-and-web-performance-measurement" />
+
+## PBA 与网页端效果衡量对比
+
+本节将从整体功能和流量来源识别两个方面，对比 PBA 与网页端效果衡量。
 
 <div id="web-performance-measurement-vs-pba" />
 
-## 网页端效果衡量与PBA对比
+### 网页端效果衡量与 PBA 的功能对比
 
-<table><thead><tr><th>功能</th><th>说明</th><th>与PBA对比</th><th>网页端效果衡量</th></tr></thead><tbody><tr><td colspan="4"><strong>数据</strong></td></tr><tr><td>数据时效性</td><td>数据多久后可在报表中显示</td><td>✗每天更新</td><td>✓报表每小时更新，数据延迟约2小时</td></tr><tr><td>数据模型</td><td>数据结构与移动端归因数据是否一致</td><td>✗与移动端不同</td><td>✓与移动端一致，便于合并和分析</td></tr><tr><td colspan="4"><strong>报表</strong></td></tr><tr><td>活跃数据面板</td><td>按事件发生时间统计的数据面板</td><td>✓支持</td><td>✓支持</td></tr><tr><td>群组面板</td><td>获客群组表现随时间变化</td><td>✗不支持</td><td>✓支持</td></tr><tr><td>Data Locker原始数据</td><td>通过Data Locker导出并访问原始归因数据</td><td>✓支持</td><td>✓支持</td></tr><tr><td>广告层级数据颗粒度</td><td>报告可从广告系列逐层细分至广告层级</td><td>✗仅面板支持，原始数据不支持</td><td>✓面板和原始数据均支持完整的广告系列层级粒度</td></tr><tr><td>跨平台LTV</td><td>打通网页端和移动端用户旅程，呈现统一的LTV</td><td>✗不支持</td><td>✓支持</td></tr><tr><td colspan="4"><strong>成本与信号</strong></td></tr><tr><td>网页端成本</td><td>接收并报告网页端广告的支出数据</td><td>✗不支持</td><td>✓支持</td></tr><tr><td>优化回传</td><td>向广告平台回传优化信号</td><td>✗不支持</td><td>✓支持</td></tr><tr><td colspan="4"><strong>实施</strong></td></tr><tr><td>网页端SDK(Pixel)</td><td>用于衡量网页访问和事件的客户端SDK</td><td>✓支持</td><td>✓沿用原有SDK，无需对代码进行调整</td></tr><tr><td>S2S支持</td><td><b>对访问和事件进行完整的服务器端衡量</b></td><td>✗仅支持事件</td><td>✓支持事件和访问可通过服务器端实施。</td></tr><tr><td colspan="4"><strong>归因引擎</strong></td></tr><tr><td>归因窗口</td><td>可配置回溯窗口、归因窗口、再互动窗口和非活跃窗口</td><td>✗仅支持点击回溯窗口</td><td>✓支持5个可配置窗口（完全掌控）</td></tr><tr><td>自定义UA事件</td><td>定义除首次访问外还定义哪些事件属于获客事件</td><td>✗仅限首次访问</td><td>✓支持任意自定义事件，例如注册、购买</td></tr><tr><td>UA与再营销</td><td>分别对新用户获取和再互动进行归因</td><td>✗无UA概念，事件归因至最终触点</td><td>✓提供独立的UA和再营销视图，并支持双重归因</td></tr></tbody></table>
+下表从数据、报表和归因等方面对比了 PBA 与网页端效果衡量的功能。
 
-<div id="step-4-if-you-use-the-pba-brand-bundle-for-cross-platform-reporting" />
+<table><tbody><tr><td>功能</td><td>说明</td><td>PBA</td><td>网页端效果衡量</td></tr><tr><td colspan="4"><strong>数据</strong></td></tr><tr><td>数据更新时效</td><td>数据多久后可用于报表分析</td><td> <span>✗</span> 每日更新</td><td> <span>✓</span> 每小时生成报表，数据延迟约 2 小时</td></tr><tr><td>数据模型</td><td>是否与移动端归因数据采用一致的数据结构</td><td> <span>✗</span> 与移动端不同</td><td> <span>✓</span> 与移动端保持一致，便于关联和分析</td></tr><tr><td colspan="4"><strong>报表</strong></td></tr><tr><td>活动面板</td><td>基于事件发生时间展示数据的面板</td><td> <span>✓</span> 支持</td><td> <span>✓</span> 支持</td></tr><tr><td>Cohort 面板</td><td>按获客批次分析用户群组随时间变化的效果</td><td> <span>✗</span> 不支持</td><td> <span>✓</span> 支持</td></tr><tr><td>Data Locker 原始数据</td><td>通过 Data Locker 导出原始归因数据</td><td> <span>✓</span> 支持</td><td> <span>✓</span> 支持</td></tr><tr><td>广告级数据粒度</td><td>报表是否支持从广告活动细分到广告层级</td><td> <span>✗</span> 仅面板支持，原始数据不支持</td><td> <span>✓</span> 面板和原始数据均支持完整的广告活动层级细分</td></tr><tr><td>跨平台 LTV</td><td>关联网页端和移动端用户旅程，统一计算用户生命周期价值（LTV）</td><td> <span>✗</span> 不支持</td><td> <span>✓</span> 支持</td></tr><tr><td colspan="4"><strong>成本与优化信号</strong></td></tr><tr><td>网页端广告成本</td><td>获取并展示网页端广告活动的投放成本</td><td> <span>✗</span> 不支持</td><td> <span>✓</span> 支持</td></tr><tr><td>优化回传</td><td>向广告平台回传优化信号</td><td> <span>✗</span> 不支持</td><td> <span>✓</span> 支持</td></tr><tr><td colspan="4"><strong>实施配置</strong></td></tr><tr><td>Web SDK</td><td>用于衡量网页访问和事件的客户端 SDK</td><td> <span>✓</span> 支持</td><td> <span>✓</span> 沿用相同 SDK，无需修改代码</td></tr><tr><td>S2S 支持</td><td>通过完整的服务器端方案衡量访问和事件</td><td> <span>✗</span> 仅支持事件</td><td> <span>✓</span> 支持事件和访问。可实现完整的服务器端配置。</td></tr><tr><td colspan="4"><strong>归因引擎</strong></td></tr><tr><td>归因窗口</td><td>可配置回溯窗口、归因窗口、再互动窗口和非活跃窗口</td><td> <span>✗</span> 仅支持点击回溯窗口</td><td> <span>✓</span> 支持 5 种可配置窗口，提供完整控制权</td></tr><tr><td>自定义 UA 事件</td><td>除首次访问外，可自定义用于判定用户获取（UA）的事件</td><td> <span>✗</span> 仅支持首次访问</td><td> <span>✓</span> 支持任意自定义事件，例如注册、购买</td></tr><tr><td>UA 与再营销</td><td>分别归因新用户获取和再互动</td><td> <span>✗</span> 无 UA 概念，事件归因于最后一次触点</td><td> <span>✓</span> 提供独立的 UA 和再营销视图，并支持双重归因</td></tr></tbody></table>
 
-<div id="step-3-if-you-consume-pbas-raw-data-reports" />
+<div id="traffic-source-resolution-pba-vs-web-performance-measurement" />
 
-<div id="step-2-if-you-send-events-through-the-s2s-api" />
+### 流量来源识别：PBA 与网页端效果衡量的区别
 
-<div id="step-1-create-a-web-app-required-everyone" />
+如果您发现媒体资源、渠道或广告活动的报表数据与 PBA 中的结果不同，原因如下。两种产品采用相同的基本识别方式：根据网页访问时的 URL 参数和引荐来源，按照优先级列表依次匹配流量来源，并以第一个匹配成功的结果为准。不过，部分识别规则已发生变化，因此报表中显示的流量来源数据也可能有所不同。具体规则请参阅：<Anchor target="_blank" href="/marketers/zh/docs/pba-media-source-attribution-rules">PBA 媒体资源归因规则</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/about-traffic-source-resolution">关于流量来源识别</Anchor>。
 
-<div id="note-1" />
+<Accordion title="媒体资源值更名">
+
+| 触发条件 | PBA 值 | 新值 |
+| --- | --- | --- |
+| Google 展示广告/视频广告（utm\_source=Google + utm\_medium= cpm / display/banner/video/listing） | `doubleclick_int` | `dv360_int` |
+| 通过 UTM 识别的 Twitter（twitter + cpc） | X Ads | Twitter |
+
+网页端效果衡量还会将更多 PID 值映射为显示名称，例如将 `iossearchads_int` 映射为 Apple Search Ads、`metweb_int` 映射为 Facebook Ads、`twitterweb_int` 映射为 Twitter、`tiktokweb_int` 映射为 `tiktokglobal_int`、`snapweb_int` 映射为 `snapchat_int`。基于旧原始值创建的报表需要适配新值。
+
+在网页端效果衡量中，普通网站引荐流量的域名后缀会被保留。例如，来自 `m.facebook.com` 的引荐流量会解析为 `facebook.com`，来自 `shop.example.co.uk` 的引荐流量会解析为 `example.co.uk`。针对搜索、AI 问答、电子邮件和广告的特定引荐来源映射优先级更高。
+
+</Accordion>
+
+<Accordion title="点击 ID 覆盖范围扩大，且不再支持 dclid">
+
+PBA 可识别三个点击 ID：`gclid` 对应 `googleadwords_int`，`dclid` 对应 `doubleclick_int`，`msclkid` 对应 `bingsearch_int`。
+
+网页端效果衡量可识别更多点击 ID：将 `gclid`/`wbraid`/`gbraid` 识别为 `googleadwords_int`，将 `msclkid` 识别为 `bingsearch_int`，将 `twclid` 识别为 Twitter，将 `vmcid` 识别为 `yahoogemini_int`，将 `sccid` 识别为 `snapchat_int`，将 `li_fat_id` 识别为 `linkedin_int`，将 `ttclid` 识别为 `tiktokglobal_int`，将 `tbclid` 识别为 `taboola_int`，将 `ob_click_id`/`dicbo` 识别为 `outbrain_int`，将 `yclid` 识别为 `yandex_int`，将 `rdt_cid` 识别为 `reddit_int`。
+
+> 🚧 **Important**
+>
+> 两项行为变更：不再单独使用 dclid 识别流量来源（PBA 曾将其识别为 doubleclick\_int），并且明确不使用 fbclid。
+
+</Accordion>
+
+<Accordion title="UTM 自定义规则覆盖范围扩大">
+
+网页端效果衡量中的自定义 `utm_source` + `utm_medium` 映射覆盖范围更广：相比 PBA 仅支持单一 medium 值的规则，新版支持更多 medium 同义值（paid、paid\_search、paid-search 等），并新增对 TikTok、Snapchat 和 Pinterest 的支持。如果没有匹配的自定义规则，两者都会回退到原始 `utm_source` 值。
+
+</Accordion>
+
+<Accordion title="渠道">
+
+网页端效果衡量为来自社交平台和 AI 助手的付费流量与自然流量分别设置渠道。其他类别包括电子邮件、消息传递、自然搜索、视频、引荐流量、直接流量和付费广告。
+
+识别出媒体资源后，您还可以在广告活动链接中添加 `af_channel`，使用自定义渠道名称。请参阅<Anchor target="_blank" href="/marketers/zh/docs/about-traffic-source-resolution#步骤-4渠道分类">完整渠道列表和自定义渠道说明</Anchor>。
+
+</Accordion>
 
 <div id="migrate-to-web-performance-measurement" />
 
-## 迁移步骤
+## 迁移至网页端效果衡量
 
-下表将迁移流程分为5个步骤。所有客户均需创建网页端应用；其余步骤取决于当前使用的PBA功能，例如S2S API或Data Locker报告。
+迁移包含一个所有用户都必须完成的步骤。然后，根据您的 PBA 配置完成适用的步骤。
 
-| 操作 | 适用对象 | 操作说明 |
-| --- | --- | --- |
-| 创建网页端应用 | 所有客户 | <Anchor target="_blank" href="/marketers/zh/docs/adding-an-app-to-appsflyer#web">创建新的网页端应用</Anchor>时，在**网页端SDK ID**字段中选择现有的网页端Dev Key。该操作可为您省去更改代码的步骤，网站上的现有代码即可继续正常运行。随后，在新应用中配置归因设置。 |
-| 迁移至新版S2S API | 使用PBA S2S API的客户 | 设置<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-s2s-api-for-web-performance-measurement">新版S2S API</Anchor>。新版API同时支持访问和事件，可完全通过服务器端实施。请参阅下方的[S2S API迁移附录](#附录从pba-web-s2s迁移至新版s2s-api)。 |
-| 迁移至新版Data Locker报告 | 使用PBA Data Locker报告的客户 | 在UI中启用<Anchor target="_blank" href="/marketers/zh/docs/export-web-performance-measurement-report-data-from-data-locker">新版网页端报告</Anchor>，并将BI/ETL切换至更新后的数据。新报告遵循在所有平台（包括移动应用程序、网站、CTV 和 PC）上共享的单一架构。请参阅下方的[原始数据字段映射附录](#附录原始数据报告变更)。 |
-| 检查归因参数 | 建议执行 | PBA采用独立的<Anchor target="_blank" href="/marketers/zh/docs/pba-media-source-attribution-rules">媒体渠道归因规则</Anchor>。网页端效果衡量采用<Anchor target="_blank" href="/marketers/zh/docs/about-traffic-source-resolution">优化后的流量来源识别方式</Anchor>，提高分析准确性。请查看两者之间的差异，了解报告中可能出现的数据结果。请参阅下方的[流量来源识别对比附录](#附录pba与网页端效果衡量的流量来源识别对比网页端效果衡量)。 |
-| 将应用归入同一产品线 | 可选 | 创建产品线，并将网页端应用与移动应用归入同一产品线，即可使用<Anchor target="_blank" href="/marketers/zh/docs/beta-user-based-cross-platform-attribution">跨平台用户LTV报告</Anchor>，功能类似于PBA Brand Bundle。 |
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> 迁移后，部分数据可能会出现差异。网页端效果衡量采用更先进、更灵活的归因逻辑，因此数据结果可能会与PBA存在差异。**<Anchor target="_blank" href="/marketers/zh/docs/about-traffic-source-resolution#步骤-1记录识别访问">应用打开记录逻辑</Anchor>保持不变。按照行业标准，系统仍会将30分钟内的用户活动记录为同一次应用打开。**
+> **预计数据会有差异（适用于所有用户）**
+>
+> PBA 的数据与迁移后获得的数据不会完全一致。网页端效果衡量的归因逻辑更加先进、灵活。 PBA 采用自有的媒体资源归因规则，而网页端效果衡量采用改进后的流量来源识别方式。如需了解预期取值，请参阅下文「流量来源识别：PBA 与网页端效果衡量的区别」。会话记录逻辑本身没有变化；一次会话仍按 30 分钟的活动时间计算，这也是行业标准。
+
+<div id="step-1-create-a-web-app-required-everyone" />
+
+### 第 1 步。创建网页应用（必需步骤，适用于所有用户）
+
+1. <Anchor target="_blank" href="/marketers/zh/docs/adding-an-app-to-appsflyer#web">创建新的网页应用</Anchor>，并在 **Web SDK ID** 字段中选择您现有的网页端 Dev Key。这样无需修改代码，您网站的现有代码也能照常运行。
+2. 在新应用中<Anchor target="_blank" href="/marketers/zh/docs/configure-web-performance-measurement-settings">配置归因设置</Anchor>。
+
+<div id="step-2-if-you-send-events-through-the-s2s-api" />
+
+### 第 2 步。如果您通过 S2S API 发送事件
+
+迁移至新的 S2S API：
+
+1. 参阅[从 PBA Web-S2S 迁移至新版 S2S API](#从-pba-web-s2s-迁移至新版-s2s-api)，了解新 API 与当前 PBA S2S 对接方式在端点、身份验证和载荷字段方面的区别。
+2. 为网页端效果衡量配置<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-s2s-api-for-web-performance-measurement">新版 S2S API</Anchor>。
+3. 更新您的服务器端对接，将数据发送到新的端点。
+
+<div id="step-3-if-you-consume-pbas-raw-data-reports" />
+
+### 第 3 步。如果您使用 PBA 的原始数据报表
+
+改用新的 Data Locker 报表。 End User Events（最终用户事件）报表将取代<Anchor target="_blank" href="/marketers/zh/docs/pba-raw-data-reports">PBA 的网站访问和网站事件报表</Anchor>。
+
+1. 确认您已开通 Data Locker。如果尚未开通，您需要将其添加到您的账户中或购买。
+2. 参阅[原始数据字段映射](#原始数据字段映射)，了解完整的字段级映射，以及已重命名、重新定义或弃用的字段。
+3. 按照<Anchor target="_blank" href="/marketers/zh/docs/export-web-performance-measurement-report-data-from-data-locker">从 Data Locker 导出 AppsFlyer 网页归因报表数据</Anchor>中的说明，启用新报表。
+4. 更新 BI/ETL 配置，使其指向新报表的位置和字段。无论事件是通过 SDK 还是 S2S 传入，均适用此操作；两种方式传入的事件都会进入同一份原始数据报表。
+
+<div id="step-4-if-you-use-the-pba-brand-bundle-for-cross-platform-reporting" />
+
+### 第 4 步。如果您使用 PBA 品牌套件生成跨平台报表
+
+1. <Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution">创建产品线</Anchor>。
+2. 将网页应用与其他应用归入该产品线，以启用<Anchor target="_blank" href="/marketers/zh/docs/beta-user-based-cross-platform-attribution">跨平台用户 LTV 报表</Anchor>。
 
 <div id="capabilities-being-discontinued" />
 
-## 停用的功能
+## 即将停止支持的功能
 
-| 功能 | 具体变化 | 详细说明 |
+| 功能 | 具体变化 | 说明 |
 | --- | --- | --- |
-| 转化路径 | 已弃用。 | — |
-| 网页端助攻激活（网页端广告系列推动用户后续完成移动端激活，并获得助攻归因） | 不再提供专门的「网页端助攻激活」视图。 | Web-to-app用户旅程可通过智能脚本和智能横幅进行衡量。跨平台报告可提供类似的分析，但结果并不完全相同。与PBA一样，该报告基于CUID：<ul><li>此前由网页端广告系列助攻、并报告为自然激活的用户，现在将显示为非自然用户获取。此类情况不再视为助攻，网页端广告系列将作为获客来源。</li><li>**如果网页端广告系列助攻了一次非自然激活，网页端广告系列将被视为用户获取来源，移动端激活则会被视为跨平台再营销。**</li></ul> |
-| 回溯重算 | 除默认延迟的30分钟外，系统不会回溯重算此前数据。 | 系统将在延迟30分钟内确定归因结果，用户可在此期间完成身份识别。 |
-| 原始数据字段 | 网页端不再支持移动端相关字段。部分字段将重命名，部分字段值也会发生变化。 | 请参阅下方的[原始数据字段映射附录](#附录原始数据报告变更)。 |
-| 延迟传入的S2S事件 | 如果事件在发生当日UTC时间结束30分钟后才传入，系统仍会接收该事件，但会将事件时间替换为AppsFlyer收到事件的时间。 | 请实时发送事件，最好在事件发生后30分钟内发送，不要将事件汇总后每日一次性上传。为确保归因准确，请尽量在事件发生后及时传入数据。这会使网页端与移动端现有的处理逻辑保持一致。 |
-
-<div id="note-2" />
+| 转化路径 | 已弃用。 | 不适用 |
+| 网页端助攻安装（将归因贡献分配给协助促成后续移动应用安装的网页端广告活动） | 不再提供专门的「网页端助攻安装」视图。 | 通过智能脚本和智能横幅衡量网页到应用的用户旅程。跨平台报表可提供类似的分析，但并不完全相同。与 PBA 一样，它基于客户用户标识符（CUID）：<ul><li>此前归为自然安装、但获得网页端广告活动助攻的安装，现在会显示为非自然的用户获取。这些并不属于助攻，网页端广告活动才是获客来源。</li><li>助攻非自然安装的网页端广告活动：网页端广告活动计为用户获取，移动端安装计为跨平台再营销。</li></ul> |
+| 追溯重算 | 除默认的 30 分钟延迟外，不进行追溯重算。 | 归因会延迟 30 分钟后才最终确定，以便用户在此窗口期内表明自己的身份。 |
+| 原始数据字段 | 网页端不再使用与移动应用相关的字段。部分字段更名，部分字段值发生变化。 | 如需查看完整的字段映射，请参阅[原始数据字段映射](#原始数据字段映射)。 |
+| 延迟到达的 S2S 事件 | 如果事件在其发生当日的 UTC 日期结束后超过 30 分钟才到达，系统仍会接收，但会将事件时间替换为 AppsFlyer 接收该事件的时间。 | 实时发送事件，最好在事件发生后 30 分钟内发送，不要将事件汇总后每天上传一次。准确归因取决于系统能否在事件发生后尽快接收到事件。这使网页端的行为与现有移动端行为保持一致。 |
 
 <div id="raw-data-field-mapping" />
 
-## 附录：原始数据报告变更
+## 原始数据字段映射
 
-本附录逐一列出了PBA原始数据报告（网站访问和网站事件）中所有字段与新版终端用户事件报告字段之间的映射关系。来源：<Anchor target="_blank" href="/marketers/zh/docs/pba-raw-data-reports">PBA原始数据报告</Anchor>。
+如果您已在使用 PBA 的网站访问和网站事件原始数据报表，相关变化如下。报表将迁移至 Data Locker。以下参照<Anchor target="_blank" href="/marketers/zh/docs/pba-raw-data-reports">PBA 原始数据报表</Anchor>，列出与新版 End User Events 报表之间完整的逐字段映射关系。
 
-范围：PBA网站访问和网站事件报告。
+> 📘 **Note**
+>
+> 所有平台的原始数据和跨平台报表只能通过 Data Locker 获取。如果您尚未开通 Data Locker，请参阅上文的第 3 步或第 4 步。
 
-* **未变更**：字段名称和数据均保持不变。
-* **已更名**：数据保持不变，但列名称已更新。
-* **已重新定义**：字段名称相同或相近，但数据或值格式发生变化，继续使用前需仔细检查。
-* **已弃用**：新版报告中没有对应字段。
+* **无变化**，字段名称和数据均保持不变。
+* **已重命名**，数据不变，列名已更新。
+* **已重新定义**，名称相同或相近，但数据或值格式已变化（再次使用前需仔细核对）。
+* **已弃用**，新报表中没有对应字段。
 
-| 字段名称 | 说明 | 状态 | 新字段/备注 |
+| 字段名称 | 说明 | 状态 | 新字段／备注 |
 | --- | --- | --- | --- |
-| `advertising_id` | 广告ID(GAID) | 已弃用 | 移动端/设备广告ID，PBA使用该字段关联跨平台数据。跨平台LTV和用户旅程报告基于CUID，不使用此字段。 |
-| `af_web_id` | 由网页端SDK发送的Cookie ID | 已更名 | `appsflyer_id_value`，对应同一个网页端Cookie。 |
-| `amazon_aid` | Amazon Fire TV广告ID | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| `android_id` | Android设备ID | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| `app_id` | 最近安装的应用ID | 已弃用 | 移动端跨平台字段。新版报告中的网页端应用标识符为`unified_app_id`(「website-`{domain}`」)，两者含义不同。 |
-| `app_name` | 最近安装的应用名称 | 未变更 | `app_name`。 |
-| `app_version` | 最近安装的应用版本 | 已弃用 | 移动端跨平台字段，不适用于网页端。 |
-| `appsflyer_id` | AppsFlyer（激活）ID | 已弃用 | 移动端激活ID。新版`appsflyer_id_value`为网页端Cookie(`af_web_id`)，属于不同的标识符。 |
-| **`attributed_touch_time`** | 归因网站访问的时间戳 | 已更名 | `event_time__attribution`，即归因触点（广告交互）的发生时间。 |
-| **`attributed_touch_type`** | 触点类型，固定为「web visit」 | 已弃用 | 该字段在PBA中为固定值。目前通过`end_user_event_type`(SESSION/IN\_APP)区分访问和事件。 |
-| **`bundle_id`** | PBA组合ID | 已弃用 | 跨平台报告改用产品线分组，将网页端应用和移动应用归入同一产品线。 |
-| **`campaign`** | 归因至网站访问 | 已更名 | `campaign_name`。 |
-| **`campaign_id`** | 归因至网站访问 | 未变更 | `campaign_id`。 |
-| **`city`** | 根据IP地址识别 | 未变更 | `city`。 |
-| **`country_code`** | 根据IP地址识别 | 未变更 | `country_code`。 |
-| **`customer_user_id`** | 客户用户ID(CUID) | 未变更 | `customer_user_id`。 |
-| **`device_type`** | 设备类型 | 已更名 | `device_category`，字段值有所不同（「Desktop」与「MOBILE\_PHONE」/「TV」）。 |
-| **`dma`** | 根据IP地址识别 | 未变更 | `dma`。 |
-| **`event_name`** | 访问：固定为「website visit」。事件：传入的事件名称 | 已重新定义 | 访问记录中为空（PBA中记录为“website visit”）。事件记录保持不变。 |
-| **`event_revenue`** | 以购买币种计算的事件收入金额 | 已更名 | `revenue_value_original`。 |
-| **`event_revenue_currency`** | `event_revenue`对应的3位币种代码 | 已更名 | `revenue_currency_original`。 |
-| **`event_revenue_usd`** | 将`event_revenue`换算为美元后的金额 | 已更名 | `revenue_usd`。 |
-| **`event_source`** | 网页端SDK或服务器到服务器(S2S) | 未变更 | `event_source`。 |
-| **`event_time`** | 访问：访问时间。事件：事件发生时间 | 未变更 | `event_time`。 |
-| **`event_type`** | 标准事件/转化事件/网站访问 | 已重新定义 | 不再提供转化事件标记。目前通过`end_user_event_type`(SESSION/IN\_APP)区分访问和事件。 |
-| **`event_url`** | 事件发生页面的URL（对于访问记录，该值与原始URL相同） | 未变更 | `event_url`，目前也是获取URL查询参数（UTM等）的主要字段。 |
-| **`event_value`** | 事件：JSON格式的事件详情。访问：空值 | 未变更 | `event_value`。 |
-| **`idfa`** | 广告标识符 | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| **`idfv`** | 广告标识符 | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| **`imei`** | 设备标识符 | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| **`install_time`** | 最近一次应用激活时间 | 已弃用 | 移动端跨平台字段。网页端用户获取（转化）时间由`event_time__conversion`记录，两者含义不同。 |
-| **`ip`** | 访客IP地址 | 已更名 | `ip_address_value`，字段值不变；另新增`ip_address_type`，用于记录哈希处理方式。 |
-| **`language`** | User Agent报告的语言（例如「English」） | 已重新定义 | `language`，字段值格式改为ISO 639-1语言代码和国家/地区代码。 |
-| **`media_channel`** | 归因至网站访问（「Ad」） | 已弃用 | 如有需要，可通过`sub_param_1-5`获取相关信息。 |
-| **`media_source`** | 归因至网站访问 | 未变更 | `media_source`。 |
-| **`media_type`** | 归因至网站访问（「Paid」） | 已弃用 | 网页端记录中为空。目前通过`is_organic`布尔值区分自然流量和付费流量。 |
-| **`oaid`** | 广告标识符 | 已弃用 | 移动端/设备ID，不适用于网页端。 |
-| **`original_url`** | 归因访问中的重定向URL | 已更名 | 已合并至`event_url`（在访问记录中，`event_url`与原始URL相同）。不再提供单独的列。 |
-| **`platform`** | 平台（「macOS」「Windows」） | 已重新定义 | 平台固定为「WEBSITE」。操作系统信息已移至`os_version`/`user_agent`。 |
-| **`postal_code`** | 根据IP地址识别 | 未变更 | `postal_code`。 |
-| <strong>`query_params` </strong>| 重定向URL中的查询参数，以JSON格式记录 | 已弃用 |<strong> 原始查询字符串保存在`event_url`中，不再提供解析后的JSON列。</strong> |
-| **`referrer`** | 归因网站访问的HTTP Referrer | 已更名 | `http_referrer`。 |
-| **`region`** | 根据IP地址识别（「NA」） | 已更名 | `continent`，即大洲代码，例如「NA」。 |
-| **`state`** | 根据IP地址识别 | 未变更 | `state`。 |
+| `advertising_id` | 广告 ID（GAID） | 已弃用 | 移动端或设备的广告 ID，在 PBA 中跨平台关联。跨平台 LTV 报表和用户旅程报表均基于 CUID，不使用此字段。 |
+| `af_web_id` | Web SDK 发送的 Cookie ID | 已重命名 | `appsflyer_id_value`，仍是同一个网页 Cookie。 |
+| `amazon_aid` | Amazon Fire TV 广告 ID | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `android_id` | Android 设备 ID | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `app_id` | 最近安装的应用 ID | 已弃用 | 移动端跨平台字段。新报表中的网页应用标识符是 `unified_app_id`（「website-`{domain}`」），二者概念不同。 |
+| `app_name` | 最近安装的应用名称 | 无变化 | `app_name`。 |
+| `app_version` | 最近安装的应用版本 | 已弃用 | 移动端跨平台字段，与网页端无关。 |
+| `appsflyer_id` | AppsFlyer（安装）ID | 已弃用 | 移动端安装 ID。新的 `appsflyer_id_value` 是网页 Cookie（`af_web_id`），是一个独立的标识符。 |
+| `attributed_touch_time` | （归因）网页访问的时间戳 | 已重命名 | `event_time__attribution`，即归因触点（互动）的时间。 |
+| `attributed_touch_type` | 触点类型，始终为「网页访问」 | 已弃用 | PBA 中的固定值。访问与事件的区分现位于 `end_user_event_type` 中（SESSION / IN\_APP）。 |
+| `bundle_id` | PBA 品牌套件 ID | 已弃用 | 在跨平台报表中，已由产品线（Product Line）分组（网页端和移动应用）取代。 |
+| `campaign` | 归因于网页访问 | 已重命名 | `campaign_name`。 |
+| `campaign_id` | 归因于网页访问 | 无变化 | `campaign_id`。 |
+| `city` | 通过 IP 地址解析 | 无变化 | `city`。 |
+| `country_code` | 通过 IP 地址解析 | 无变化 | `country_code`。 |
+| `customer_user_id` | 客户用户标识符（CUID） | 无变化 | `customer_user_id`。 |
+| `device_type` | 设备类型 | 已重命名 | `device_category`，取值不同（「Desktop」与「MOBILE\_PHONE」/「TV」）。 |
+| `dma` | 通过 IP 地址解析 | 无变化 | `dma`。 |
+| `event_name` | 访问：始终为「website visit」。事件：发送的事件名称 | 重新定义 | 访问时为空（PBA 写入的是「website visit」）。事件保持不变。 |
+| `event_revenue` | 以购买货币计价的事件收入金额 | 已重命名 | `revenue_value_original`。 |
+| `event_revenue_currency` | `event_revenue` 对应的 3 位货币代码 | 已重命名 | `revenue_currency_original`。 |
+| `event_revenue_usd` | 换算为美元的 `event_revenue` | 已重命名 | `revenue_usd`。 |
+| `event_source` | Web SDK 或 Server-to-server | 无变化 | `event_source`。 |
+| `event_time` | 访问：访问时间。事件：事件发生时间 | 无变化 | `event_time`。 |
+| `event_type` | 标准事件/转化事件/网页访问 | 重新定义 | 转化事件标记已不存在。访问与事件的区分位于 `end_user_event_type` 中（SESSION / IN\_APP）。 |
+| `event_url` | 事件发生所在网页的 URL（访问记录中等同于 Original URL） | 无变化 | `event_url`，现在也是读取 URL 查询参数（UTM 等）的主要字段。 |
+| `event_value` | 事件：以 JSON 格式表示的事件详情。访问：null | 无变化 | `event_value`。 |
+| `idfa` | 广告标识符 | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `idfv` | 广告标识符 | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `imei` | 设备标识符 | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `install_time` | 最近一次应用安装时间 | 已弃用 | 移动端跨平台字段。网页用户获取（转化）时间为 `event_time__conversion`，二者概念不同。 |
+| `ip` | 访客 IP 地址 | 已重命名 | `ip_address_value`，值相同，另有 `ip_address_type` 表示哈希方法。 |
+| `language` | 由用户代理报表（例如「English」） | 已重新定义 | `language`，值格式改为 ISO 639-1 语言代码加国家/地区代码。 |
+| `media_channel` | 归因于网页访问（「广告」） | 已重命名 | `channel`，取值不同。 |
+| `media_source` | 归因于网站访问 | 无变化 | `media_source`。 |
+| `media_type` | 归因于网页访问（「付费」） | 已弃用 | 网页端数据中为空。自然流量与付费流量的区分现由 `is_organic` 布尔值决定。 |
+| `oaid` | 广告标识符 | 已弃用 | 移动端或设备 ID，与网页端无关。 |
+| `original_url` | 归因访问期间用于将用户重定向的 URL | 已重命名 | 已合并至 `event_url`（在访问记录中，`event_url` 等于原始 URL）。独立列已移除。 |
+| `platform` | 平台（「macOS」「Windows」） | 已重新定义 | 平台始终为「WEBSITE」。操作系统信息已移至 `os_version` / `user_agent`。 |
+| `postal_code` | 根据 IP 地址解析 | 无变化 | `postal_code`。 |
+| `query_params` | 跳转 URL 上的查询参数，采用 JSON 格式 | 已弃用 | 原始查询字符串位于 `event_url` 中。已移除解析后的 JSON 列。 |
+| `referrer` | 归因网页访问的 HTTP 引荐来源 | 已重命名 | `http_referrer`。 |
+| `region` | 根据 IP 地址解析（「NA」） | 已重命名 | `continent`，洲代码，例如「NA」。 |
+| `state` | 根据 IP 地址解析 | 无变化 | `state`。 |
 
-<div id="readytouse-codingagent-prompt-for-data-locker-etl-migration" />
+<Accordion title="Data Locker ETL 迁移的即用型编程智能体提示词">
 
-<Accordion title="用于Data Locker ETL迁移的AI编程智能体提示词">
-
-为了简化迁移流程，我们准备了一段可以直接用于AI编程智能体（Claude Code、Cursor或类似工具）的提示词。授予智能体访问现有ETL代码的权限，然后粘贴下方提示词。提示词中包含完整的字段映射和所有处理逻辑差异。智能体将分析当前的数据管道，并根据新版报告重新构建数据管道。
+为便于此次迁移，我们为您的 AI 编程智能体（如 Claude Code、Cursor 或类似工具）准备了一份即用型提示词。授予智能体访问您现有 ETL 代码的权限，然后粘贴以下提示词；其中包含完整的字段映射和所有行为差异。该提示词会引导智能体了解您当前的数据管道，并针对新报表重建管道。
 
 ```
-You are migrating an ETL pipeline from AppsFlyer's legacy PBA Data Locker raw-data reports (Website visits + Website events) to AppsFlyer's Web Performance Measurement Data Locker report (End User Events). Everything you need is in this prompt: the structural changes, the complete field-by-field mapping, and the validation steps. Do not guess anything beyond what is written here; if something is ambiguous, ask me.
+您正在将 ETL 管道从 AppsFlyer 旧版 PBA Data Locker 原始数据报表（Website visits + Website events）迁移到 AppsFlyer 网页端效果衡量 Data Locker 报表（End User Events）。本提示词包含您需要的全部信息：结构变更、完整的逐字段映射以及验证步骤。请勿猜测本文未说明的内容；如有不明确之处，请向我询问。
 
-## Step 1: Learn the current pipeline
+## 步骤 1：了解当前管道
 
-Before writing any code, explore the existing codebase and produce an inventory:
-1. Which PBA reports we consume (Website visits, Website events, or both) and where they are ingested.
-2. Every PBA field we read, and where each is used downstream (transforms, joins, dashboards, alerts, exports).
-3. The load cadence and scheduling assumptions (PBA delivered daily).
-4. Any logic that separates or joins visit rows and event rows.
-5. Any filters, groupings, or hardcoded values keyed on PBA field values (e.g. media_source names, channel labels, event_type, platform values).
+编写任何代码之前，请先检查现有代码库并列出清单：
+1. 我们使用了哪些 PBA 报表（Website visits、Website events，或两者），以及它们是在哪里导入的。
+2. 我们使用的每个 PBA 字段，以及每个字段在下游的使用位置（转换、关联、面板、提醒、导出）。
+3. 数据加载频率及调度所依据的假设（PBA 每日交付数据）。
+4. 用于区分或关联访问行与事件行的所有逻辑。
+5. 任何基于 PBA 字段值设置的筛选条件、分组或硬编码值（例如 media_source 名称、渠道标签、event_type 和 platform 值）。
 
-Present this inventory to me and wait for my confirmation before proceeding.
+向我展示这份清单，待我确认后再继续。
 
-## Step 2: Ask me these questions
+## 步骤 2：向我提出以下问题
 
-1. Is the new End User Events report already enabled in Data Locker (enabled from the AppsFlyer UI)? If not, I need to enable it first.
-2. What is our new web app's Unified App ID? Format: "website-{domain}" (e.g. website-www.example.com). If I don't know it, I'll get it from the AppsFlyer dashboard before we continue.
-3. Do we want a parallel-run period (old and new pipelines side by side, comparing outputs) or a direct cutover? Recommend parallel-run.
-4. Should the new pipeline also consume the Conversions report (unique attribution instances, no duplicate rows) or the cross-platform End User Events report (CUID-deduplicated, web+mobile user-level)? Default scope is the platform-level End User Events report, the direct successor of the PBA reports.
+1. 新的 End User Events 报表是否已在 Data Locker 中启用（需在 AppsFlyer 界面中启用）？如果尚未启用，我需要先启用该报表。
+2. 我们新网页应用的统一应用 ID（Unified App ID）是什么？格式："website-{domain}"（例如 website-www.example.com）。如果我不知道，我会先从 AppsFlyer 面板中获取，然后再继续。
+3. 我们需要设置一段并行运行期（新旧管道同时运行并对比输出），还是直接切换？建议并行运行。
+4. 新管道是否还应使用 Conversions 报表（唯一的归因实例，没有重复行），或跨平台 End User Events 报表（按 CUID 去重，包含网页端和移动端的用户层级数据）？默认范围为平台层级的 End User Events 报表，它是 PBA 报表的直接替代。
 
-## Structural changes to design around
+## 需要纳入设计考量的结构变更
 
-1. **One report instead of two.** PBA split visits and events into two reports. The new End User Events report holds both: visits are rows with end_user_event_type = 'SESSION', events are rows with end_user_event_type = 'IN_APP'. Only IN_APP rows carry a valid event_name; on SESSION rows event_name is empty (PBA wrote "website visit" there).
-2. **One schema across platforms.** The report is shared by website, mobile, CTV, and PC. Always filter platform = 'WEBSITE' to isolate web data.
-3. **Dual attribution credit, deduplicate.** The same action can appear twice: a primary-credit row and a secondary-credit row (original UA source, for UA-view LTV). Filter is_primary_attribution = true by default to avoid double-counting. Drop the filter only for dedicated UA-view vs retargeting-view analysis using conversion_type.
-4. **Hourly instead of daily.** The new report delivers hourly with approximately 2 hours of data freshness. Redesign incremental loads around hourly batches instead of a daily drop.
-5. **Organic vs paid.** PBA's media_type ("Paid") is gone. Use the is_organic boolean; never infer organic/paid from media_source.
-6. **User counting.** Count and join users with COALESCE(customer_user_id, appsflyer_id_value), the stable customer user ID first, the cookie-based ID as fallback.
-7. **Empty values.** STRING fields are '', NUMERIC fields are NULL.
+1. **用一份报表取代两份。** PBA 将访问和事件分别放在两份报表中。新的 End User Events 报表同时包含两者：访问对应 end_user_event_type = 'SESSION' 的行，事件对应 end_user_event_type = 'IN_APP' 的行。只有 IN_APP 行包含有效的 event_name；SESSION 行的 event_name 为空（PBA 在此处写入的是 "website visit"）。
+2. **跨平台使用同一数据结构。** 网站、移动端、CTV 和 PC 共用这份报表。始终使用 platform = 'WEBSITE' 进行筛选，以单独获取网页端数据。
+3. **双重归因，需要去重。** 同一操作可能出现两次：一行记录主要归因，另一行记录次要归因（归于原始获客来源，用于获客视角的 LTV）。默认使用 is_primary_attribution = true 进行筛选，避免重复计数。只有在使用 conversion_type 专门分析获客视角与再营销视角时，才移除此筛选条件。
+4. **由每日更新改为每小时更新。** 新报表每小时交付一次，数据延迟约 2 小时。围绕每小时批次而非每日交付来重新设计增量加载。
+5. **自然流量与付费流量。** PBA 的 media_type（"Paid"）已不再提供。使用 is_organic 布尔值；切勿根据 media_source 推断自然流量或付费流量。
+6. **用户计数。** 使用 COALESCE(customer_user_id, appsflyer_id_value) 统计并关联用户：优先使用稳定的客户用户 ID，以基于 Cookie 的 ID 作为备选。
+7. **空值。** STRING 字段为 ''，NUMERIC 字段为 NULL。
 
-## Field-by-field mapping (PBA → End User Events)
+## 逐字段映射（PBA → End User Events）
 
-Status legend: Unchanged = same name and data. Renamed = same data, new column. Redefined = data or value format changes (handle with care). Deprecated = no equivalent.
+状态说明：无变化 = 字段名称和数据均相同。已重命名 = 数据相同，列名为新名称。已重新定义 = 数据或值格式发生变化（需谨慎处理）。已弃用 = 无对应字段。
 
-| PBA field | Status | New field / handling |
+| PBA 字段 | 状态 | 新字段/处理方式 |
 |---|---|---|
-| advertising_id | Deprecated | Mobile/device ID. Cross-platform reports are CUID-based; drop it. |
-| af_web_id | Renamed | appsflyer_id_value, same web cookie. |
-| amazon_aid | Deprecated | Mobile/device ID, not relevant for web. |
-| android_id | Deprecated | Mobile/device ID, not relevant for web. |
-| app_id | Deprecated | Mobile cross-platform field. The new web app identifier is unified_app_id ("website-{domain}"), a different concept, not a rename. |
-| app_name | Unchanged | app_name. |
-| app_version | Deprecated | Mobile cross-platform field. |
-| appsflyer_id | Deprecated | Mobile install ID. Note: the new appsflyer_id_value is the web cookie (PBA's af_web_id), NOT this field. |
-| attributed_touch_time | Renamed | event_time__attribution. |
-| attributed_touch_type | Deprecated | Was a constant. Visit-vs-event now lives in end_user_event_type. |
-| bundle_id | Deprecated | Replaced by the Product Line grouping in the cross-platform report. |
-| campaign | Renamed | campaign_name. |
-| campaign_id | Unchanged | campaign_id. |
-| city | Unchanged | city. |
-| country_code | Unchanged | country_code. |
-| customer_user_id | Unchanged | customer_user_id. |
-| device_type | Renamed + values change | device_category, values differ (e.g. "Desktop" → "MOBILE_PHONE" / "TV" style values). Update any value-keyed logic. |
-| dma | Unchanged | dma. |
-| event_name | Redefined | Events: unchanged. Visits: now empty (PBA wrote "website visit"). Use end_user_event_type = 'SESSION' to identify visits. |
-| event_revenue | Renamed | revenue_value_original. |
-| event_revenue_currency | Renamed | revenue_currency_original. |
-| event_revenue_usd | Renamed | revenue_usd. |
-| event_source | Unchanged | event_source. |
-| event_time | Unchanged | event_time. |
-| event_type | Redefined | "Conversion event" marking no longer exists. Visit-vs-event lives in end_user_event_type (SESSION / IN_APP). |
-| event_url | Unchanged | event_url, now also the primary place URL query params (UTMs, etc.) are read from. |
-| event_value | Unchanged | event_value. |
-| idfa / idfv / imei / oaid | Deprecated | Mobile/device IDs, not relevant for web. |
-| install_time | Deprecated | Mobile field. The web user-acquisition time is event_time__conversion, a separate concept. |
-| ip | Renamed | ip_address_value (plus ip_address_type for the hashing method). |
-| language | Redefined | language, format changes to ISO 639-1 + country code (was e.g. "English"). |
-| media_channel | Deprecated | Can be covered by sub_param_1-5 if needed. |
-| media_source | Unchanged | media_source (but see value renames below). |
-| media_type | Deprecated | Use the is_organic boolean instead. |
-| original_url | Renamed | Consolidated into event_url (on visits, event_url equals the original URL). Standalone column gone. |
-| platform | Redefined | platform is always "WEBSITE". The OS moved to os_version / user_agent. |
-| postal_code | Unchanged | postal_code. |
-| query_params | Deprecated | The raw query string lives in event_url; the parsed-JSON column is gone. Re-implement parsing from event_url if needed. |
-| referrer | Renamed | http_referrer. |
-| region | Renamed | continent, continent code (e.g. "NA"). |
-| state | Unchanged | state. |
+| advertising_id | 已弃用 | 移动端/设备 ID。跨平台报表基于 CUID，请移除此字段。 |
+| af_web_id | 已重命名 | appsflyer_id_value，同一个网页 Cookie。 |
+| amazon_aid | 已弃用 | 移动端/设备 ID，与网页端无关。 |
+| android_id | 已弃用 | 移动端/设备 ID，与网页端无关。 |
+| app_id | 已弃用 | 移动端跨平台字段。新的网页应用标识符为 unified_app_id（"website-{domain}"），这是另一个概念，并非重命名。 |
+| app_name | 无变化 | app_name。 |
+| app_version | 已弃用 | 移动端跨平台字段。 |
+| appsflyer_id | 已弃用 | 移动端安装 ID。注意：新的 appsflyer_id_value 对应网站 Cookie（PBA 的 af_web_id），而不是此字段。 |
+| attributed_touch_time | 已重命名 | event_time__attribution。 |
+| attributed_touch_type | 已弃用 | 原为常量。现在通过 end_user_event_type 区分网站访问和事件。 |
+| bundle_id | 已弃用 | 已由跨平台报表中的产品线（Product Line）分组取代。 |
+| campaign | 已重命名 | campaign_name。 |
+| campaign_id | 无变化 | campaign_id。 |
+| city | 无变化 | city。 |
+| country_code | 无变化 | country_code。 |
+| customer_user_id | 无变化 | customer_user_id。 |
+| device_type | 已重命名，且取值变化 | device_category，取值不同（例如，"Desktop" → "MOBILE_PHONE" / "TV" 等取值）。请更新所有依赖这些取值的逻辑。 |
+| dma | 无变化 | dma。 |
+| event_name | 已重新定义 | 事件：无变化。访问：现在为空（PBA 曾写入 "website visit"）。使用 end_user_event_type = 'SESSION' 识别访问。 |
+| event_revenue | 已重命名 | revenue_value_original。 |
+| event_revenue_currency | 已重命名 | revenue_currency_original。 |
+| event_revenue_usd | 已重命名 | revenue_usd。 |
+| event_source | 无变化 | event_source。 |
+| event_time | 无变化 | event_time。 |
+| event_type | 已重新定义 | 「转化事件」标记已不存在。访问与事件的区分位于 end_user_event_type（SESSION / IN_APP）中。 |
+| event_url | 无变化 | event_url，现在也是读取 URL 查询参数（UTM 等）的主要字段。 |
+| event_value | 无变化 | event_value。 |
+| idfa / idfv / imei / oaid | 已弃用 | 移动端/设备 ID，与网页端无关。 |
+| install_time | 已弃用 | 移动端字段。网页用户获取时间由 event_time__conversion 表示，这是另一个概念。 |
+| ip | 已重命名 | 改为 ip_address_value（另有 ip_address_type 表示哈希方法）。 |
+| language | 已重新定义 | language，格式改为 ISO 639-1 语言代码加国家/地区代码（此前的值如 "English"）。 |
+| media_channel | 已重命名，且取值变化 | channel，取值不同（参见下文「归因取值变更」）。 |
+| media_source | 无变化 | media_source（但请参见下文的取值重命名）。 |
+| media_type | 已弃用 | 改用布尔值 is_organic。 |
+| original_url | 已重命名 | 已合并至 event_url（访问记录中，event_url 等于原始 URL）。不再有独立列。 |
+| platform | 已重新定义 | platform 始终为 "WEBSITE"。操作系统信息改由 os_version / user_agent 表示。 |
+| postal_code | 无变化 | postal_code。 |
+| query_params | 已弃用 | 原始查询字符串位于 event_url 中；解析后的 JSON 列已移除。如有需要，请重新实现从 event_url 解析查询字符串的逻辑。 |
+| referrer | 已重命名 | 改为 http_referrer。 |
+| region | 已重命名 | continent，大洲代码（例如 "NA"）。 |
+| state | 无变化 | state。 |
 
-## Attributed-value changes (update filters and groupings)
+## 归因取值变更（更新筛选条件和分组）
 
-The attribution engine resolves traffic sources differently, so some VALUES change even where field names don't:
-- media_source renames: doubleclick_int → dv360_int (Google display/video via UTM); "X Ads" → "Twitter" (Twitter via UTM). More PID values now remap to display names (e.g. iossearchads_int → Apple Search Ads, metweb_int → Facebook Ads, tiktokweb_int → tiktokglobal_int, snapweb_int → snapchat_int).
-- Channel labels change format: Direct / Organic search / Social media / Email / Ad / Referral / Other become DIRECT / ORGANIC_SEARCH / SOCIAL_MEDIA / EMAIL / AD / REFERRAL / OTHER.
-- Click-ID coverage expanded (more networks resolve from click IDs); dclid alone no longer resolves; fbclid is not used.
+归因引擎识别流量来源的方式有所不同，因此即使字段名称不变，部分取值也会变化：
+- media_source 取值重命名：doubleclick_int → dv360_int（通过 UTM 识别的 Google 展示广告/视频广告）；"X Ads" → "Twitter"（通过 UTM 识别的 Twitter）。现在，更多 PID 值会映射为显示名称（例如 iossearchads_int → Apple Search Ads、metweb_int → Facebook Ads、tiktokweb_int → tiktokglobal_int、snapweb_int → snapchat_int）。
+- 渠道取值变化：PBA 的标签（Direct、Organic search、Social media、Email、Ad、Referral、Other）将由网页端效果衡量的渠道（paid_ai、paid_social、paid、email、messaging、aeo、seo、organic_video、organic_social、referral、direct、other）取代。识别出媒体资源时，会使用 af_channel 值。
+- 点击 ID 覆盖范围扩大（更多广告平台可通过点击 ID 识别）；仅凭 dclid 不再能完成识别；不使用 fbclid。
 
-Scan the codebase for any filter, CASE, join key, or dashboard grouping keyed on these old values and update them.
+扫描代码库，找出依据这些旧取值设置的筛选条件、CASE 表达式、关联键或面板分组，并进行更新。
 
-## Step 3: Build
+## 步骤 3：构建
 
-1. Propose the new ETL design (ingestion, schema, incremental hourly logic, the mandatory filters from "Structural changes").
-2. After my approval, implement it, reusing our existing conventions and infrastructure.
-3. For every Deprecated field the inventory found in downstream use, list the consumer and propose a resolution (drop, replace with the suggested alternative, or flag to the business owner).
+1. 提出新的 ETL 设计（数据摄取、架构、按小时增量处理的逻辑，以及「结构变更」中的强制筛选条件）。
+2. 经我批准后，沿用我们现有的规范和基础设施实施该方案。
+3. 对于清单中发现的每个仍被下游使用的已弃用字段，列出其使用方，并提出处理方案（移除、替换为建议的替代字段，或提交业务负责人处理）。
 
-## Step 4: Validate
+## 步骤 4：验证
 
-1. Run both pipelines on the same day range and compare: visits (SESSION rows) vs PBA website visits, events (IN_APP rows) vs PBA website events, and revenue totals.
-2. Expect differences, not equality: the new attribution logic is more advanced, so attributed dimensions (media_source, campaign) will not match PBA exactly. Session counting logic is unchanged (30 minutes of activity), so visit volumes should be in the same ballpark.
-3. Verify the is_primary_attribution filter is applied everywhere; its absence shows up as inflated event counts.
-4. Produce a short migration report: what was mapped, what was dropped, what changed in values, and any open items for the business owner.
+1. 针对相同的日期范围运行两条管道，并比较：访问量（SESSION 行）与 PBA 网站访问量、事件量（IN_APP 行）与 PBA 网站事件量，以及收入总额。
+2. 预期会存在差异，而不会完全一致：新的归因逻辑更先进，因此归因维度（media_source、campaign）不会与 PBA 完全一致。会话计数逻辑未变（30 分钟活动），因此预计访问量将保持在大致相同的水平。
+3. 确认所有位置都已应用 is_primary_attribution 筛选条件；如果遗漏，事件数量会虚高。
+4. 编写一份简短的迁移报告，说明映射了哪些内容、舍弃了哪些内容、哪些取值发生了变化，以及有哪些待业务负责人处理的事项。
 ```
 
 </Accordion>
 
 <div id="pba-web-s2s-to-new-s2s-api-migration" />
 
-## 附录：从PBA Web-S2S迁移至新版S2S API
+## 从 PBA Web-S2S 迁移至新版 S2S API
 
-如果目前通过<Anchor target="_blank" href="/marketers/zh/docs/web-server-to-server-events-api-for-pba-web-s2s">网页端服务器到服务器事件API(Web-S2S)</Anchor>向PBA报告事件，请迁移至<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-s2s-api-for-web-performance-measurement">新版S2S API</Anchor>。新版API同时支持访问和事件，因此网站可以完全通过服务器端运行；PBA S2S仅支持接收事件。
+如果您通过<Anchor target="_blank" href="/marketers/zh/docs/web-server-to-server-events-api-for-pba-web-s2s">Web 服务器到服务器事件 API（Web-S2S）</Anchor>向 PBA 上报事件，请迁移至<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-s2s-api-for-web-performance-measurement">新版 S2S API</Anchor>。新版 API 同时支持访问和事件，因此您的网站可以完全通过服务器端运行；PBA 的 S2S 则仅接收事件。
 
-<div id="endpoints-and-authentication" />
+<Accordion title="端点和身份验证">
 
-<Accordion title="端点与身份验证">
-
-|  | PBA Web-S2S | 新版S2S API |
+|  | PBA Web-S2S | 新版 S2S API |
 | --- | --- | --- |
-| 基础URL | `https://webs2s.appsflyer.com` | `https://events.appsflyer.com` |
-| 事件调用 | <strong>`POST /v1/{bundleId}/event` </strong>|<strong> `POST /v2.0/s2s/inapps/app/web/{appId}`</strong> |
-| 访问调用 | 不支持（访问数据只能通过网页端SDK传入） | **`POST /v2.0/s2s/visits/app/web/{appId}`** |
-| 身份关联调用 | `POST /v1/{bundleId}/setcuid`（用于将CUID与网页端用户关联的单独调用） | 无需单独调用。身份信息通过每个事件或访问的`user_id`对象直接传入。 |
-| 应用标识符 | 路径中的`bundleId`（品牌组合ID） | 路径中的`appId`=网页端`unified_app_id`(「website-`{domain}`」) |
-| 身份验证 | 每次调用时，在JSON正文中传入`webDevKey` | 在Authorization请求头中传入S2S API密钥 |
-| 内容类型 | <strong>`application/json` </strong>|<strong> `application/json`</strong> |
+| 基础 URL | `https://webs2s.appsflyer.com` | `https://events.appsflyer.com` |
+| 事件调用 | `POST /v1/{bundleId}/event` | `POST /v2.0/s2s/inapps/app/web/{appId}` |
+| 访问调用 | 不支持（访问数据仅来自 Web SDK） | `POST /v2.0/s2s/visits/app/web/{appId}` |
+| 身份信息调用 | `POST /v1/{bundleId}/setcuid`（单独发起请求，将 CUID 与网页用户关联） | 无需单独请求；每次发送事件或访问请求时，身份信息都包含在 `user_id` 对象中 |
+| 应用标识符 | 路径中的 `bundleId`（品牌套件 ID） | 路径中的 `appId`，即网页的 `unified_app_id`（「website-`{domain}`」） |
+| 身份验证 | 每次请求的 JSON 请求体中都包含 `webDevKey` | 在 Authorization 请求头中传递 S2S API 密钥 |
+| 内容类型 | `application/json` | `application/json` |
 | 成功响应 | 200 OK | 202 Accepted |
 
 </Accordion>
 
-<div id="payload-field-mapping" />
+<Accordion title="载荷字段映射">
 
-<Accordion title="请求数据字段映射">
-
-| PBA Web-S2S字段 | 新版S2S字段 | 备注 |
+| PBA Web-S2S 字段 | 新版 S2S 字段 | 备注 |
 | --- | --- | --- |
-| <strong>`customerUserId` </strong>|<strong> `user_id.customer_user_id`</strong> | 现已嵌套在`user_id`对象中。 |
-| <strong>`afUserId` </strong>|<strong> `user_id.appsflyer_id`</strong> | 现已嵌套在`user_id`对象中。至少传入`customer_user_id`或`appsflyer_id`中的一个；识别出用户身份后，请同时传入两个字段。 |
-| **`webDevKey`** | — | 已从请求正文中移除。身份验证已移至Authorization请求头，应用则通过路径中的`appId`进行识别。 |
-| `eventType`（固定为EVENT） | — | 已移除。类型由端点（/inapps或/visits）决定。 |
-| <strong>`eventName` </strong>|<strong> `event_name`</strong> | 长度为1-64个字符，不能包含`@ = + -`。 |
-| `timestamp`（Unix毫秒时间戳，13位） | `timestamp`（Unix毫秒时间戳） | 格式不变。建议每次调用时均传入；如果未传入，AppsFlyer将使用收到数据的时间。 |
-| <strong>`eventValue` </strong>|<strong> `event_value`</strong> | 支持自由格式，并可包含`custom_parameters`子对象。 |
-| <strong>`eventRevenue` </strong>|<strong> `event_revenue`</strong> | 现为可选字段（PBA要求必须传入，才能在面板中显示）。 |
-| <strong>`eventRevenueCurrency` </strong>|<strong> `event_revenue_currency`</strong> | 现为可选字段（PBA要求必须传入，才能在面板中显示）。 |
-| <strong>`referrer` </strong>|<strong> `http_referrer`</strong> | 已重命名。 |
-| <strong>`userAgent` </strong>|<strong> `user_agent`</strong> | 已重命名。 |
-| <strong>`ip` </strong>|<strong> `ip`</strong> | 未更改。 |
-| — | **`event_url`** | 新增字段。访问调用必填，事件调用可选。 |
-| — | **`customer_dedup_id`** | 新增字段。用于对来自其他来源（例如网页端SDK）的同一事件进行去重。 |
-| — | `email_hashed` `phone_number_hashed` `phone_number_e164_hashed` `first_name_hashed` `last_name_hashed` | 新增字段。**对标准化后的值进行SHA256哈希处理（64位小写十六进制），用于补充身份信息。** |
+| `customerUserId` | `user_id.customer_user_id` | 现嵌套在 `user_id` 对象中。 |
+| `afUserId` | `user_id.appsflyer_id` | 现嵌套在 `user_id` 对象中。至少发送 `customer_user_id` 或 `appsflyer_id` 中的一个；如果已识别用户，请同时发送两者。 |
+| `webDevKey` | 不适用 | 已从请求正文中移除。身份验证已移至 Authorization 请求头；路径中的 `appId` 用于标识应用。 |
+| `eventType`（始终为 EVENT） | 不适用 | 已移除。类型由端点（/inapps 或 /visits）决定。 |
+| `eventName` | `event_name` | 长度为 1–64 个字符；不能包含 `@ = + -`。 |
+| `timestamp`（Unix 毫秒时间戳，13 位数字） | `timestamp`（Unix 毫秒时间戳） | 格式相同。建议每次调用时都提供时间戳；如果省略，AppsFlyer 将使用接收时间。 |
+| `eventValue` | `event_value` | 格式不限；支持 `custom_parameters` 子对象。 |
+| `eventRevenue` | `event_revenue` | 现为可选字段（PBA 要求提供该字段，用于面板展示）。 |
+| `eventRevenueCurrency` | `event_revenue_currency` | 现为可选字段（PBA 要求提供该字段，用于面板展示）。 |
+| `referrer` | `http_referrer` | 已重命名。 |
+| `userAgent` | `user_agent` | 已重命名。 |
+| `ip` | `ip` | 无变化。 |
+| 不适用 | `event_url` | 新增。访问数据必须提供；事件数据可选。 |
+| 不适用 | `customer_dedup_id` | 新增。对来自其他来源（例如 Web SDK）的同一事件进行去重。 |
+| 不适用 | `email_hashed`、`phone_number_hashed`、`phone_number_e164_hashed`、`first_name_hashed`、`last_name_hashed` | 新增。对规范化后的值进行 SHA256 哈希（64 位小写十六进制字符），用于补充身份信息。 |
 
 </Accordion>
 
-<div id="s2s-api-notes" />
+<Accordion title="S2S API 注意事项">
 
-<Accordion title="S2S API注意事项">
-
-* <strong>访问现已支持通过服务器端传入。</strong>PBA S2S仅支持接收事件，访问数据必须通过网页端SDK传入。新版/visits端点支持网站完全通过服务器端运行。
-* <strong>不再需要调用setcuid。</strong>PBA需要使用网页端SDK，因此必须单独调用接口，将CUID与网页端用户关联。新版API会在每次请求中直接传入身份信息，因此不再需要执行此步骤。
-* <strong>延迟数据接收窗口。</strong>请实时发送事件和访问数据，最好在事件发生后30分钟内发送，不要将数据汇总后每日一次性上传。如果数据在事件发生当日UTC时间结束30分钟后才传入，系统仍会接收数据，但会将事件时间替换为AppsFlyer收到数据的时间。
+* **访问数据现已支持通过服务器端发送。** PBA 的 S2S API 过去只接收事件；访问数据必须通过 Web SDK 发送。借助新的 /visits 端点，网站可完全采用服务器端方案。
+* **无需再调用 setcuid。** PBA 需要使用 Web SDK，因此必须另行调用接口，将 CUID 与网页用户关联。新 API 的每个请求都包含身份信息，因此无需再执行该步骤。
+* <strong>延迟接收窗口。</strong>请实时发送事件和访问数据，最好在事件发生后 30 分钟内发送，不要每天集中上传一次。如果数据在事件发生当日 UTC 时间结束 30 分钟后才送达，系统仍会接收，但事件时间会改为 AppsFlyer 接收数据的时间。
 
 </Accordion>
 
-<div id="s2s-service-migration-readytouse-codingagent-prompt" />
+<Accordion title="S2S 服务迁移：可直接使用的编程智能体提示词">
 
-<Accordion title="用于S2S服务迁移的AI编程智能体提示词">
-
-如果目前通过PBA服务器到服务器API报告事件，可以使用我们为AI编程智能体（Claude Code、Cursor或类似工具）准备的提示词。授予智能体访问AppsFlyer事件发送服务的权限，然后粘贴下方提示词。提示词中包含完整的端点和请求数据映射。智能体将分析当前的实施方式，并完成新版API的实施。
+如果您通过 PBA Server-to-server API 上报事件，我们已为您的 AI 编程智能体（Claude Code、Cursor 或类似工具）准备了一份可直接使用的提示词。授予智能体访问向 AppsFlyer 发送事件的服务的权限，然后粘贴以下提示词；其中包含完整的端点和载荷映射。该提示词会引导智能体了解您当前的实现方式，并构建更新后的版本。
 
 ```
-You are migrating a server-side integration from AppsFlyer's legacy PBA Web S2S events API (webs2s.appsflyer.com) to AppsFlyer's new S2S API for Web Performance Measurement (events.appsflyer.com). Everything you need is in this prompt: endpoints, authentication, the complete payload mapping, and the behavior changes. Do not guess anything beyond what is written here; if something is ambiguous, ask me.
+您正在将服务器端对接从 AppsFlyer 旧版 PBA Web S2S 事件 API（webs2s.appsflyer.com）迁移到 AppsFlyer 新版网页端效果衡量 S2S API（events.appsflyer.com）。此提示词包含您需要的所有信息：端点、身份验证、完整的载荷映射以及行为变更。不要猜测这里未写明的内容；如有歧义，请询问我。
 
-## Step 0: Ask me these questions before touching code
+## 步骤 0：修改代码之前，请先向我提出以下问题
 
-1. Should we modify the existing service in place, or create a new service/module alongside it (allowing a parallel-run and clean cutover)? Recommend a new module alongside.
-2. Do I know our new web app's Unified App ID? Format: "website-{domain}" (e.g. website-www.example.com). It replaces PBA's bundle ID in the URL path. If I don't know it, I'll get it from the AppsFlyer dashboard before we continue.
-3. Do I have the new S2S API key? Authentication moved from the webDevKey in the request body to an Authorization header carrying this key. If I don't have it, I'll retrieve it from the AppsFlyer dashboard.
-4. Do we want to send events only (like PBA), or adopt the new visits endpoint too? The new API supports server-side visits, so the website can run fully server-side; PBA accepted events only.
-5. Is the AppsFlyer Web SDK still running on our site? (Determines whether visits come from the SDK and whether we need event deduplication between SDK and S2S.)
+1. 我们应该直接修改现有服务，还是在现有服务旁新建服务或模块（以便并行运行并顺利切换）？建议在现有服务旁新建模块。
+2. 我是否知道我们新网页应用的统一应用 ID？格式："website-{domain}"（例如 website-www.example.com）。它会替换 URL 路径中的 PBA bundle ID。如果我不知道，我会在继续之前先从 AppsFlyer 面板获取。
+3. 我是否已有新的 S2S API 密钥？身份验证不再使用请求正文中的 webDevKey，而是使用携带此密钥的 Authorization 请求头。如果我还没有这个密钥，会从 AppsFlyer 面板获取。
+4. 我们是只发送事件（与 PBA 一样），还是也使用新的访问端点？新 API 支持服务器端访问，因此网站可以完全在服务器端运行；PBA 仅接受事件。
+5. 我们的网站是否仍在运行 AppsFlyer Web SDK？（用于确定访问数据是否来自 SDK，以及是否需要对 SDK 和 S2S 发送的事件进行去重。）
 
-## Step 1: Learn the current service
+## 步骤 1：了解当前服务
 
-Explore the codebase and produce an inventory:
-1. Every call site to webs2s.appsflyer.com, the /event calls and any /setcuid calls.
-2. The fields populated on each call (customerUserId, afUserId, eventName, eventValue, eventRevenue, timestamp, referrer, userAgent, ip, etc.) and where their values come from.
-3. Error handling and monitoring keyed on the 200 OK response.
-4. Retry, batching, and queueing behavior.
+检查代码库并整理清单：
+1. 所有调用 webs2s.appsflyer.com 的位置，包括 /event 调用和所有 /setcuid 调用。
+2. 每次调用填充的字段（customerUserId、afUserId、eventName、eventValue、eventRevenue、timestamp、referrer、userAgent、ip 等）及其值的来源。
+3. 以 200 OK 响应为依据的错误处理和监控机制。
+4. 重试、批量处理和排队行为。
 
-Present this inventory to me and wait for my confirmation before proceeding.
+向我提交这份清单，等我确认后再继续。
 
-## What changed: endpoints and authentication
+## 变更内容：端点和身份验证
 
-|  | PBA Web-S2S (old) | New S2S API |
+|  | PBA Web-S2S（旧版） | 新 S2S API |
 |---|---|---|
-| Base URL | https://webs2s.appsflyer.com | https://events.appsflyer.com |
-| Event call | POST /v1/{bundleId}/event | POST /v2.0/s2s/inapps/app/web/{appId} |
-| Visit call | Not available | POST /v2.0/s2s/visits/app/web/{appId} |
-| Identity call | POST /v1/{bundleId}/setcuid | None, identity is inline in the user_id object on every call |
-| App identifier in path | bundleId (brand bundle ID) | appId = the web Unified App ID ("website-{domain}") |
-| Authentication | webDevKey in the JSON body | Authorization header with the S2S API key |
-| Content type | application/json | application/json (415 if missing) |
-| Success response | 200 OK | 202 Accepted |
+| 基础 URL | https://webs2s.appsflyer.com | https://events.appsflyer.com |
+| 事件调用 | POST /v1/{bundleId}/event | POST /v2.0/s2s/inapps/app/web/{appId} |
+| 访问调用 | 不支持 | POST /v2.0/s2s/visits/app/web/{appId} |
+| 身份信息调用 | POST /v1/{bundleId}/setcuid | 无，每次调用都在 user_id 对象中内联传递身份信息 |
+| 路径中的应用标识符 | bundleId（品牌套件 ID） | appId = 网页统一应用 ID（"website-{domain}"） |
+| 身份验证 | JSON 正文中的 webDevKey | 携带 S2S API 密钥的 Authorization 请求头 |
+| 内容类型 | application/json | application/json（缺失时返回 415） |
+| 成功响应 | 200 OK | 202 Accepted |
 
-## Payload field mapping
+## 载荷字段映射
 
-| PBA field | New field | Note |
+| PBA 字段 | 新字段 | 说明 |
 |---|---|---|
-| customerUserId | user_id.customer_user_id | Nested in the user_id object. |
-| afUserId | user_id.appsflyer_id | Nested in the user_id object. Send at least one of customer_user_id or appsflyer_id; send both whenever the user is identified. |
-| webDevKey | (removed) | Auth moved to the Authorization header; the app is identified by appId in the path. |
-| eventType (always "EVENT") | (removed) | The endpoint (/inapps vs /visits) determines the type. |
-| eventName | event_name | 1-64 chars; cannot contain @ = + - characters. |
-| timestamp (Unix ms) | timestamp (Unix ms) | Same format. Recommended on every call; if omitted, AppsFlyer uses receive time. |
-| eventValue | event_value | Free-form; supports a custom_parameters sub-object. |
-| eventRevenue | event_revenue | Now optional (PBA required it for dashboards). |
-| eventRevenueCurrency | event_revenue_currency | Now optional (PBA required it for dashboards). |
-| referrer | http_referrer | Renamed. |
-| userAgent | user_agent | Renamed. |
-| ip | ip | Unchanged. |
-| (new) | event_url | Required on visits; optional on events. |
-| (new) | customer_dedup_id | Deduplicates against the same event arriving from another source (e.g. the Web SDK). |
-| (new) | email_hashed, phone_number_hashed, phone_number_e164_hashed, first_name_hashed, last_name_hashed | SHA256 (64-char lowercase hex) of normalized values, for identity enrichment. |
+| customerUserId | user_id.customer_user_id | 嵌套在 user_id 对象中。 |
+| afUserId | user_id.appsflyer_id | 嵌套在 user_id 对象中。至少发送 customer_user_id 或 appsflyer_id 中的一个；识别出用户后，始终同时发送两者。 |
+| webDevKey |（已移除）| 身份验证改用 Authorization 请求头；路径中的 appId 用于标识应用。 |
+| eventType（始终为 "EVENT"）|（已移除）| 由端点（/inapps 或 /visits）决定类型。 |
+| eventName | event_name | 1 至 64 个字符；不能包含 @、=、+、- 字符。 |
+| timestamp（Unix ms） | timestamp（Unix ms） | 格式相同。建议每次调用都发送；如果省略，AppsFlyer 将使用接收时间。 |
+| eventValue | event_value | 格式不限；支持 custom_parameters 子对象。 |
+| eventRevenue | event_revenue | 现在为可选字段（PBA 要求提供此字段以用于面板）。 |
+| eventRevenueCurrency | event_revenue_currency | 现为可选字段（PBA 的面板此前要求提供此字段）。 |
+| referrer | http_referrer | 已重命名。 |
+| userAgent | user_agent | 已重命名。 |
+| ip | ip | 未更改。 |
+| （新增） | event_url | 访问时必填；事件中可选。 |
+| （新增） | customer_dedup_id | 对来自其他来源（例如 Web SDK）的同一事件进行去重。 |
+| （新增） | email_hashed, phone_number_hashed, phone_number_e164_hashed, first_name_hashed, last_name_hashed | 规范化后值的 SHA256 哈希（64 个小写十六进制字符），用于身份信息补充。 |
 
-## Behavior changes and gotchas
+## 行为变化及注意事项
 
-1. **appId is the Unified App ID, not the "Web SDK ID".** The AppsFlyer app settings page shows a "Web SDK ID" UUID (the former Web Dev Key, kept for SDK continuity). The S2S path must carry the Unified App ID ("website-{domain}"), never that UUID. A 401 "app not found" usually means a wrong appId in the path or a missing/invalid Authorization header.
-2. **Success is 202, not 200.** Update health checks, retries, and alerting accordingly.
-3. **Don't validate against the old endpoint.** The legacy endpoint may still return 200, but that response is not proof that data reached Web Performance Measurement. Always verify events actually appear in the new web app's data.
-4. **Drop the setcuid flow entirely.** Identity travels inline in the user_id object on every event and visit.
-5. **Visits before events.** The system expects a visit before any event from a user; events for a user with no prior visit are classified as organic. Visits come from the Web SDK, or, new, from the /visits endpoint.
-6. **Send in real time; don't batch.** Send every event and visit as it happens, preferably within 30 minutes of the event occurring. Data that arrives later than 30 minutes after the end of the UTC day in which the event occurred is still accepted, but its event time is replaced with the receive time, which distorts attribution. Always send a timestamp. Note that the approximately 30-minute attribution delay you may read about is a separate, server-side hold on AppsFlyer's side, nothing for us to implement.
-7. **Full server-side option (if we adopt visits).** With no Web SDK, our server owns the web user identifier: generate a stable ID for first-time visitors, persist it as a server-set first-party HTTP cookie (Set-Cookie header, not JavaScript; JS cookies are capped at approximately 7 days on Safari), reuse it on every request, and send it as user_id.appsflyer_id. The visit payload must include event_url (and should include ip, user_agent, http_referrer for attribution quality).
-8. **SDK + S2S together.** If both send the same event, populate customer_dedup_id so AppsFlyer keeps one copy.
+1. **appId 是统一应用 ID，而不是「Web SDK ID」。** AppsFlyer 的应用设置页面会显示一个标为「Web SDK ID」的 UUID（即原 Web Dev Key，为保持 SDK 的连续性而保留）。 S2S 请求路径必须使用统一应用 ID（「website-{domain}」），绝不能使用该 UUID。收到 401「找不到应用」响应，通常表示路径中的 appId 错误，或缺少 Authorization 请求头，或该请求头无效。
+2. **成功状态码是 202，不是 200。** 请相应更新健康检查、重试和告警。
+3. **不要通过旧端点验证。** 旧端点可能仍会返回 200，但这不能证明数据已到达网页端效果衡量。务必核实事件确实出现在新网页应用的数据中。
+4. **完全弃用 setcuid 流程。** 每次发送事件和访问请求时，都在 user_id 对象中直接传递身份信息。
+5. **先发送访问，再发送事件。** 系统要求先收到用户的访问数据，再收到该用户的任何事件；如果用户此前没有访问记录，其事件会被归类为自然流量。访问数据可由 Web SDK 发送，现在也可通过 /visits 端点发送。
+6. **实时发送，不要批量发送。** 每次发生事件或访问后都应发送相应数据，最好在事件发生后 30 分钟内发送。如果数据在事件发生当天的 UTC 日期结束 30 分钟后才到达，系统仍会接收，但会将事件时间替换为接收时间，导致归因失真。发送数据时务必附上时间戳。注意，您可能读到的约 30 分钟归因延迟是另一项由 AppsFlyer 服务器端执行的暂缓处理，我们无需实现。
+7. **完全服务器端方案（如果采用 visits）。** 不使用 Web SDK 时，网页用户标识符由我们的服务器管理：为首次访客生成稳定的 ID，并将其持久保存为服务器设置的第一方 HTTP Cookie（通过 Set-Cookie 响应头设置，而非 JavaScript；Safari 中，JS Cookie 的有效期上限约为 7 天），在每次请求中重复使用，并作为 user_id.appsflyer_id 发送。访问载荷必须包含 event_url；为提高归因质量，建议同时包含 ip、user_agent 和 http_referrer。
+8. **同时使用 SDK 和 S2S。** 如果两者发送同一事件，请填充 customer_dedup_id，以便 AppsFlyer 只保留一份事件数据。
 
-## Step 2: Build
+## 步骤 2：构建
 
-1. Propose the design: new client/module, config (base URL, appId, API key storage in our secrets manager, never hardcoded), payload builders for events (and visits, if in scope), and the response/retry handling for 202.
-2. After my approval, implement it following our existing conventions.
-3. Map every field from the inventory through the payload mapping above; flag any field we currently send that has no new equivalent.
+1. 提出设计方案，包括新客户端或模块、配置（基础 URL、appId，以及将 API 密钥存储在我们的密钥管理器中，绝不硬编码）、事件的载荷构建器（如果访问数据在范围内，也包括访问数据的载荷构建器），以及针对 202 响应的处理和重试逻辑。
+2. 经我批准后，按照我们现有的规范实施。
+3. 按照上方的载荷映射，逐一映射清单中的所有字段；标记当前发送但在新方案中没有对应字段的字段。
 
-## Step 3: Validate
+## 步骤 3：验证
 
-1. Send a test event (and visit, if in scope) and confirm a 202 response.
-2. Verify the test data appears in the new web app in AppsFlyer (dashboard or Data Locker); this is the real success signal, not the HTTP response.
-3. Confirm event names comply with the new constraints (1-64 chars, no @ = + -).
-4. If running in parallel with the old service, compare event volumes between old and new for a few days before cutover, then decommission the old calls including setcuid.
+1. 发送一个测试事件（如果适用，还需发送一次访问），并确认收到 202 响应。
+2. 确认测试数据出现在 AppsFlyer 的新网页应用中（面板或 Data Locker）。这才是验证成功的真实依据，而不是 HTTP 响应。
+3. 确认事件名称符合新限制（1–64 个字符，不含 @ = + -）。
+4. 如果新旧服务并行运行，请在切换前连续几天比较两者的事件量，然后停用旧服务的调用，包括 setcuid 调用。
 ```
 
 </Accordion>
 
-<div id="important" />
-
-<div id="traffic-source-resolution-pba-vs-web-performance-measurement" />
-
-## 附录：PBA与网页端效果衡量的流量来源识别对比网页端效果衡量
-
-如果媒体渠道、渠道或广告系列值与PBA报告中的结果不同，您可以在本节了解具体原因。两种方案采用相同的基本逻辑：根据网站访问中的URL参数和HTTP Referrer识别媒体渠道，并按照优先级顺序逐项匹配，以首个匹配结果为准。但部分规则已发生变化，因此报告中显示的值也会有所不同。来源：<Anchor target="_blank" href="/marketers/zh/docs/pba-media-source-attribution-rules">PBA媒体渠道归因规则</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/about-traffic-source-resolution">流量来源识别简介</Anchor>。
-
-<div id="media-source-values-renamed" />
-
-<Accordion title="媒体渠道值更名">
-
-| 触发条件 | PBA值 | 新值 |
-| --- | --- | --- |
-| Google展示广告/视频广告（utm\_source=Google+utm\_medium=cpm/display/banner/video/listing） | <strong>`doubleclick_int` </strong>|<strong> `dv360_int`</strong> |
-| 通过UTM识别的Twitter（twitter+cpc） | X Ads | Twitter |
-
-网页端效果衡量还会将更多PID值映射为对应的显示名称，例如将`iossearchads_int`映射为Apple Search Ads、`metweb_int`映射为Facebook Ads、`twitterweb_int`映射为Twitter、`tiktokweb_int`映射为`tiktokglobal_int`、`snapweb_int`映射为`snapchat_int`。基于旧版原始值构建的报告需要调整，以适配新的字段值。
-
-</Accordion>
-
-<div id="click-id-coverage-expanded-and-dclid-dropped" />
-
-<Accordion title="扩大Click ID覆盖范围，不再使用dclid">
-
-PBA可识别3种Click ID：将`gclid`识别为`googleadwords_int`、`dclid`识别为`doubleclick_int`、`msclkid`识别为`bingsearch_int`。
-
-网页端效果衡量支持识别更多Click ID：将`gclid`/`wbraid`/`gbraid`识别为`googleadwords_int`、`msclkid`识别为`bingsearch_int`、`twclid`识别为Twitter、`vmcid`识别为`yahoogemini_int`、`sccid`识别为`snapchat_int`、`li_fat_id`识别为`linkedin_int`、`ttclid`识别为`tiktokglobal_int`、`tbclid`识别为`taboola_int`、`ob_click_id`/`dicbo`识别为`outbrain_int`、`yclid`识别为`yandex_int`、`rdt_cid`识别为`reddit_int`。
-
-> ❗️ **注意**
->
-> 处理逻辑有两项变化：系统不再单独使用`dclid`识别流量来源（PBA会将其识别为`doubleclick_int`），并且明确不使用`fbclid`。
-
-</Accordion>
-
-<div id="utm-custom-rules-expanded" />
-
-<Accordion title="扩展UTM自定义规则">
-
-网页端效果衡量扩大了自定义`utm_source`+`utm_medium`映射的覆盖范围，支持更多medium同义值（paid、paid\_search、paid-search等），并新增对TikTok、Snapchat和Pinterest的支持。相比之下，PBA仅支持少量单一medium规则。如果没有匹配的自定义规则，两种方案均会使用`utm_source`的原始值。
-
-</Accordion>
-
-<div id="channel" />
-
-<Accordion title="渠道">
-
-渠道**值**的格式也会发生变化，由PBA中的Direct/Organic search/Social media/Email/Ad/Referral/Other改为DIRECT/ORGANIC\_SEARCH/SOCIAL\_MEDIA/EMAIL/AD/REFERRAL/OTHER。使用旧版标签设置的筛选条件和分组需要相应更新。
-
-</Accordion>
-
-<div data-zendesk-anchors="why-were-upgrading-your-web-measurement=%E4%B8%BA%E4%BD%95%E5%8D%87%E7%BA%A7%E7%BD%91%E9%A1%B5%E7%AB%AF%E8%A1%A1%E9%87%8F%E6%96%B9%E6%A1%88 h_01KYM7JM37WVTV7XHEHVTPKWM9=%E4%B8%BA%E4%BD%95%E5%8D%87%E7%BA%A7%E7%BD%91%E9%A1%B5%E7%AB%AF%E8%A1%A1%E9%87%8F%E6%96%B9%E6%A1%88 h_01KYM7JM375VPAAVQEN43F2X73=%E6%B3%A8%E6%84%8F h_01KYM7JM37WTAX6JTQFZJ189TK=%E9%87%8D%E8%A6%81%E6%8F%90%E7%A4%BA web-performance-measurement-vs-pba=%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E4%B8%8Epba%E5%AF%B9%E6%AF%94 h_01KYM7JM3711FXC132MSC3B4A8=%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E4%B8%8Epba%E5%AF%B9%E6%AF%94 migration-steps=%E8%BF%81%E7%A7%BB%E6%AD%A5%E9%AA%A4 h_01KYM7JM37HG8YAX02XMSKBTPP=%E8%BF%81%E7%A7%BB%E6%AD%A5%E9%AA%A4 h_01KYM7JM37ZHHDBR961W2XGWPN=%E6%B3%A8%E6%84%8F-1 capabilities-being-discontinued=%E5%81%9C%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD h_01KYM7JM37JJ25D3RFE2V7BM4D=%E5%81%9C%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD appendix-raw-data-reports-changes=%E9%99%84%E5%BD%95%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A%E5%8F%98%E6%9B%B4 h_01KYM7JM37Z7Z21FJ2G83T2WPG=%E9%99%84%E5%BD%95%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A%E5%8F%98%E6%9B%B4 h_01KYM7JM38PDKMST3E5CWN3NC1=readytouse-codingagent-prompt-for-data-locker-etl-migration appendix-pba-web-s2s-to-new-s2s-api-migration=%E9%99%84%E5%BD%95%E4%BB%8Epba-web-s2s%E8%BF%81%E7%A7%BB%E8%87%B3%E6%96%B0%E7%89%88s2s-api h_01KYM7JM38K9C01XDZY99KZVTX=%E9%99%84%E5%BD%95%E4%BB%8Epba-web-s2s%E8%BF%81%E7%A7%BB%E8%87%B3%E6%96%B0%E7%89%88s2s-api h_01KYM7JM38NY2VQKWGV884M79N=endpoints-and-authentication h_01KYM7JM38RBC9SCJ3YESYP68H=payload-field-mapping h_01KYM7JM38H9EJZDF9441XBRHQ=s2s-api-notes h_01KYM7JM38RS0DZ13ZW228S9EB=s2s-service-migration-readytouse-codingagent-prompt appendix-traffic-source-resolution-pba-vs-web-performance-measurement=%E9%99%84%E5%BD%95pba%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E7%9A%84%E6%B5%81%E9%87%8F%E6%9D%A5%E6%BA%90%E8%AF%86%E5%88%AB%E5%AF%B9%E6%AF%94%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F h_01KYM7JM387R5YEYJK9CD0AQJ0=%E9%99%84%E5%BD%95pba%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E7%9A%84%E6%B5%81%E9%87%8F%E6%9D%A5%E6%BA%90%E8%AF%86%E5%88%AB%E5%AF%B9%E6%AF%94%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F h_01KYM7JM388C143S76GH58DEZB=media-source-values-renamed h_01KYM7JM380B4S13JDW9FWHMWT=click-id-coverage-expanded-and-dclid-dropped h_01KYM7JM3889HC2VTC1QN9JAZG=%E6%B3%A8%E6%84%8F-2 h_01KYM7JM38CNVZ43EFK0HMJ3VY=utm-custom-rules-expanded h_01KYM7JM38E9P4MS4Q6TNZ1TH1=channel" />
+<div data-zendesk-anchors="why-were-upgrading-your-web-measurement=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%8D%87%E7%BA%A7%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F h_01KYM7JM37WVTV7XHEHVTPKWM9=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%8D%87%E7%BA%A7%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F comparing-pba-and-web-performance-measurement=pba-%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E5%AF%B9%E6%AF%94 h_01KYM7JM3711FXC132MSC3B4A9=pba-%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E5%AF%B9%E6%AF%94 web-performance-measurement-vs-pba=%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E4%B8%8E-pba-%E7%9A%84%E5%8A%9F%E8%83%BD%E5%AF%B9%E6%AF%94 h_01KYM7JM3711FXC132MSC3B4A8=%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E4%B8%8E-pba-%E7%9A%84%E5%8A%9F%E8%83%BD%E5%AF%B9%E6%AF%94 traffic-source-resolution-pba-vs-web-performance-measurement=%E6%B5%81%E9%87%8F%E6%9D%A5%E6%BA%90%E8%AF%86%E5%88%ABpba-%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E7%9A%84%E5%8C%BA%E5%88%AB h_01KYM7JM387R5YEYJK9CD0AQJ0=%E6%B5%81%E9%87%8F%E6%9D%A5%E6%BA%90%E8%AF%86%E5%88%ABpba-%E4%B8%8E%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F%E7%9A%84%E5%8C%BA%E5%88%AB migrate-to-web-performance-measurement=%E8%BF%81%E7%A7%BB%E8%87%B3%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F h_01KYM7JM37HG8YAX02XMSKBTPP=%E8%BF%81%E7%A7%BB%E8%87%B3%E7%BD%91%E9%A1%B5%E7%AB%AF%E6%95%88%E6%9E%9C%E8%A1%A1%E9%87%8F h_01KYM7JM37HG8YAX02XMSKBTPP01=%E7%AC%AC-1-%E6%AD%A5%E5%88%9B%E5%BB%BA%E7%BD%91%E9%A1%B5%E5%BA%94%E7%94%A8%E5%BF%85%E9%9C%80%E6%AD%A5%E9%AA%A4%E9%80%82%E7%94%A8%E4%BA%8E%E6%89%80%E6%9C%89%E7%94%A8%E6%88%B7 create-a-web-app=%E7%AC%AC-1-%E6%AD%A5%E5%88%9B%E5%BB%BA%E7%BD%91%E9%A1%B5%E5%BA%94%E7%94%A8%E5%BF%85%E9%9C%80%E6%AD%A5%E9%AA%A4%E9%80%82%E7%94%A8%E4%BA%8E%E6%89%80%E6%9C%89%E7%94%A8%E6%88%B7 h_01KYM7JM37HG8YAX02XMSKBTPP02=%E7%AC%AC-2-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E9%80%9A%E8%BF%87-s2s-api-%E5%8F%91%E9%80%81%E4%BA%8B%E4%BB%B6 if-you-send-events-through-the-s2s-api=%E7%AC%AC-2-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E9%80%9A%E8%BF%87-s2s-api-%E5%8F%91%E9%80%81%E4%BA%8B%E4%BB%B6 h_01KYM7JM37HG8YAX02XMSKBTPP03=%E7%AC%AC-3-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E4%BD%BF%E7%94%A8-pba-%E7%9A%84%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%8A%A5%E8%A1%A8 if-you-consume-pbas-raw-data-reports=%E7%AC%AC-3-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E4%BD%BF%E7%94%A8-pba-%E7%9A%84%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%8A%A5%E8%A1%A8 h_01KYM7JM37HG8YAX02XMSKBTPP04=%E7%AC%AC-4-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E4%BD%BF%E7%94%A8-pba-%E5%93%81%E7%89%8C%E5%A5%97%E4%BB%B6%E7%94%9F%E6%88%90%E8%B7%A8%E5%B9%B3%E5%8F%B0%E6%8A%A5%E8%A1%A8 if-you-use-pba-brand-bundle-for-cross-platform-reporting=%E7%AC%AC-4-%E6%AD%A5%E5%A6%82%E6%9E%9C%E6%82%A8%E4%BD%BF%E7%94%A8-pba-%E5%93%81%E7%89%8C%E5%A5%97%E4%BB%B6%E7%94%9F%E6%88%90%E8%B7%A8%E5%B9%B3%E5%8F%B0%E6%8A%A5%E8%A1%A8 capabilities-being-discontinued=%E5%8D%B3%E5%B0%86%E5%81%9C%E6%AD%A2%E6%94%AF%E6%8C%81%E7%9A%84%E5%8A%9F%E8%83%BD h_01KYM7JM37JJ25D3RFE2V7BM4D=%E5%8D%B3%E5%B0%86%E5%81%9C%E6%AD%A2%E6%94%AF%E6%8C%81%E7%9A%84%E5%8A%9F%E8%83%BD raw-data-field-mapping=%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E5%AD%97%E6%AE%B5%E6%98%A0%E5%B0%84 h_01KYM7JM37Z7Z21FJ2G83T2WPG=%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E5%AD%97%E6%AE%B5%E6%98%A0%E5%B0%84 pba-web-s2s-to-new-s2s-api-migration=%E4%BB%8E-pba-web-s2s-%E8%BF%81%E7%A7%BB%E8%87%B3%E6%96%B0%E7%89%88-s2s-api h_01KYM7JM38K9C01XDZY99KZVTX=%E4%BB%8E-pba-web-s2s-%E8%BF%81%E7%A7%BB%E8%87%B3%E6%96%B0%E7%89%88-s2s-api" />

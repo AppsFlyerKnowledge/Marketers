@@ -81,6 +81,8 @@ AppsFlyer支持与TikTok Web Ads（`tiktokweb_int`）的集成，用于网站应
 6. Access token输入相关的token。要生成或检索它，请遵循相同的 <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">抖音文档</Anchor>。
 7. **限制抖音网页广告对用户个人信息的使用（CCPA）：** 打开此开关可确保数据的使用方式符合相关的<Anchor target="_blank" href="/marketers/zh/docs/send-opendsr-api-requests">数据保护法</Anchor>规定。
 
+<div id="note-1" />
+
 <div id="note" />
 
 > 📘 **注意**
@@ -109,9 +111,9 @@ AppsFlyer支持与TikTok Web Ads（`tiktokweb_int`）的集成，用于网站应
 8. 【可选】点击**添加条件**图标，设置事件的<Anchor target="_blank" href="/marketers/zh/docs/in-app-event-postback-configuration#带条件的应用内事件回传">映射条件</Anchor>。
 9. 点击**保存对接**。
 
-<div id="note-2" />
+<div id="note-3" />
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **注意**
 >
@@ -156,7 +158,7 @@ AppsFlyer支持与TikTok Web Ads（`tiktokweb_int`）的集成，用于网站应
 | `af_ad` | `__cid_name__` |
 | `af_ad_id` | `__cid__` |
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **注意**
    >
@@ -171,7 +173,7 @@ AppsFlyer支持与TikTok Web Ads（`tiktokweb_int`）的集成，用于网站应
    https://www.example.com?pid=tiktokweb_int&c=__campaign_name__&af_c_id=__campaign_id__&af_adset=__aid_name__&af_adset_id=__aid__&af_ad=__cid_name__&af_ad_id=__cid__
    ```
 
-   <div id="note-4" />
+   <div id="note-5" />
 
    > 📘 **注意**
    >

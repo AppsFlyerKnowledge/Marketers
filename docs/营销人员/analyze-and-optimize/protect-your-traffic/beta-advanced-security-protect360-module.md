@@ -84,7 +84,9 @@ SDK 欺骗是一种高级欺诈策略，攻击者直接向 AppsFlyer 服务器�
 
 注意：向开发人员询问用于对应用程序进行签名的所有[证书哈希](https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint)。安全模块使用这些证书来验证流量是否来自您的应用，因此应包含所有相关哈希。
 
-<div id="step-3-excluded-app-versions-from-detection" />
+<div id="note" />
+
+<div id="step-3-keep-your-excluded-app-versions-up-to-date" />
 
 #### 第4步：从检测中排除的应用版本
 
@@ -100,11 +102,15 @@ SDK 欺骗是一种高级欺诈策略，攻击者直接向 AppsFlyer 服务器�
 2. 您的构建将进入**进行中**，直到构建完成。这可能需要10-15分钟。
 3. 完成后，单击构建上的**复制代码**按钮复制代码，并将其发送给开发人员以集成到应用程序 SDK 中。"
 
-<div id="note" />
+<div id="what-to-expect-in-implemented-mode" />
+
+<div id="move-from-tagged-to-implemented-mode" />
+
+<div id="note-1" />
 
 > 📘 **注意**
 >
-> 生成后，检测模式默认设置为**标记**。在此模式下，AppsFlyer 会标记可疑流量，但不阻止它。安全版本启用后，切换到**已实施**模式以阻止欺骗流量。有关标记模式和已实现模式的详细信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/beta-fraud-protection-studio#fps模式">FPS模式</Anchor>。
+> 生成后，检测模式默认设置为**标记**。在此模式下，AppsFlyer 会标记可疑流量，但不阻止它。安全版本启用后，切换到**已实施**模式以阻止欺骗流量。有关标记模式和已实现模式的详细信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/beta-fraud-protection-studio#fps-模式">FPS模式</Anchor>。
 
 </Accordion>
 

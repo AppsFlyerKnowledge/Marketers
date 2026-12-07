@@ -194,8 +194,8 @@ x-zendesk:
 
 | 操作 | D. Columns | 使用场景 | 示例 |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID | <ul><li>如果您所有的安卓用户都有 GAID。</li><li>如果您的用户仅使用 iOS</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + Device ID type | <ul><li>如果您的部分安卓用户只有 IMEI 或 Android ID，而没有 GAID（如第三方应用商店、4.4.2 以下的安卓版本）。</li><li>Android ID 必须为十六进制格式。</li></ul>**注意**：<ul><li>ID 类型列必须使用以下准确的字符串：advertiserId（也支持 amazon\_aid）、idfa、idfv、android\_id、imei。</li><li>如果您使用的是 android\_id 或 imei，但后续 AppsFlyer 接收到了规格更高的标识符，就会将其记录为新的转化归因。</li><li>`android_id` 和 `imei` 默认不会由 AppsFlyer SDK 收集。如果使用其中任一标识符，请确保在<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/api#setandroididdata">SDK 对接过程中收集相应字段</Anchor>。</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID | <ul><li>如果您所有的安卓用户都有 GAID。</li><li>如果您的用户仅使用 iOS</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | App ID + Device ID + Device ID type | <ul><li>如果您的部分安卓用户只有 IMEI 或 Android ID，而没有 GAID（如第三方应用商店、4.4.2 以下的安卓版本）。</li><li>Android ID 必须为十六进制格式。</li></ul>**注意**：<ul><li>ID 类型列必须使用以下准确的字符串：advertiserId（也支持 amazon\_aid）、idfa、idfv、android\_id、imei。</li><li>如果您使用的是 android\_id 或 imei，但后续 AppsFlyer 接收到了规格更高的标识符，就会将其记录为新的转化归因。</li><li>`android_id` 和 `imei` 默认不会由 AppsFlyer SDK 收集。如果使用其中任一标识符，请确保在<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/api#setandroididdata">SDK 对接过程中收集相应字段</Anchor>。</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **CSV 文件规则：**
 

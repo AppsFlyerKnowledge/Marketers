@@ -41,7 +41,7 @@ There are two versions of OneLink Smart Script:
 
 | **Who's involved**<ul><li>**Advertiser**:<ul><li>Decides what the outgoing URL should contain. This includes what attribution data to append to the link, and data required for deep linking. Either by manipulating the incoming URL or by forcing certain values.</li><li>Makes sure all campaigns leading to the mobile website have incoming URLs with parameters that the script works for.</li></ul></li><li>**Web developer**:<ul><li>Configures the data to initialize the script.</li><li>Enters the setters necessary to generate the outgoing OneLink URLs based on the incoming URL parameters provided by the marketer. This includes mandatory and optional parameters.</li><li>Embeds the script in the website or specific page/s.</li></ul></li></ul> |
 | --- |
-| **Prerequisites**<ul><li>An AppsFlyer account with at least one app.</li><li>A <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor> that serves as the value of the [OneLinkURL parameter](/docs/legacy-onelink-smart-script-v1-setup#parameters).</li></ul> |
+| **Prerequisites**<ul><li>An AppsFlyer account with at least one app.</li><li>A <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor> that serves as the value of the [OneLinkURL parameter](/docs/legacy-onelink-smart-script-v1-setup#parameters).</li></ul> |
 
 **To implement the script on the web page**:
 
@@ -175,7 +175,7 @@ However, desktop users shouldn't immediately be sent to an app store, because th
 
 **To set up the script for desktop users**:
 
-* In your <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor>, set a destination URL for **When link is clicked on desktop**. The URL should redirect to a dedicated web/landing page. The landing page can contain a web form where they fill in their details to get an SMS or an email with a link to download the app. It's up to you to create the web form and provide the URL to it in the script.
+* In your <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor>, set a destination URL for **When link is clicked on desktop**. The URL should redirect to a dedicated web/landing page. The landing page can contain a web form where they fill in their details to get an SMS or an email with a link to download the app. It's up to you to create the web form and provide the URL to it in the script.
 
 **Result**: The script detects the device or platform the user is on. If it's desktop, the script generates an outgoing OneLink URL that redirects the user to your dedicated web/landing page.
 

@@ -1,5 +1,5 @@
 ---
-title: 从Firebase Dynamic Links迁移到AppsFlyer
+title: 从 Firebase Dynamic Links 迁移到 AppsFlyer
 metadata:
   keywords:
     - Marketers
@@ -12,143 +12,158 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2023-06-19T09:27:37Z'
-  edited_at: '2026-10-14T09:59:53Z'
+  edited_at: '2026-11-12T12:28:34Z'
   id: 16282289097105
   locale: zh-cn
   section: Marketer onboarding
   section_id: 6550866490129
   url: https://support.appsflyer.com/hc/zh-cn/articles/16282289097105
 ---
-> **概要：**
+> **概览：** 按照我们的分步指南，从 Firebase Dynamic Links 迁移到 AppsFlyer OneLink。
 
-
-
-<div id="migrate-from-firebase-to-appsflyer" />
 
 <div id="about-the-migration" />
 
-## 如何从Firebase迁移到AppsFlyer
+## 关于迁移
+
+Google 的 <Anchor target="_blank" href="https://firebase.google.com/docs/dynamic-links">Firebase Dynamic Links</Anchor> 将于 2025 年 8月 25 日弃用。自该日起，Firebase Dynamic Links 提供的所有链接（包括托管在自定义域名和 page.link 子域名下的链接）都将失效，且无法创建新链接。如果您使用 Firebase Dynamic Links，请尽快采取措施，将链接迁移到其他服务，以免广告系列的用户路径中断。
+
+借助 AppsFlyer OneLink，您可以轻松为自有媒体或付费媒体创建具备归因、跳转和深度链接功能的链接，不受设备、操作系统、渠道或平台限制。与 AppsFlyer 合作，创建个性化、场景化的用户路径，引导用户进入您的应用，最大限度提高转化率和收入。按照以下说明，即可将 Firebase Dynamic Links 迁移到 AppsFlyer。
+
+<div id="migrate-from-firebase-to-appsflyer" />
+
+## 从 Firebase 迁移到 AppsFlyer
+
+本节介绍如何将 Firebase 动态链接迁移到 AppsFlyer OneLink。
+
+**迁移到 AppsFlyer：**
 
 **前期准备**
 
-* 来自Firebase的动态链接
-* 应用开发人员
+开始之前，您需要准备：
 
-迁移到 AppsFlyer：
+* Firebase 中的动态链接
+* 应用开发人员
 
 <div id="step-1-create-an-appsflyer-account" />
 
-<Accordion title="第1步：创建一个AppsFlyer账号">
+<Accordion title="第 1 步。创建 AppsFlyer 账户">
 
-* <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">创建一个AppsFlyer账号</Anchor>。
-* <Anchor target="_blank" href="/marketers/zh/docs/user-management">在账户下添加用户，并为其开放必要权限</Anchor>
+* <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">创建 AppsFlyer 账户</Anchor>。
+* <Anchor target="_blank" href="/marketers/zh/docs/user-management">添加账户用户，并为其分配相应权限</Anchor>。
 
 </Accordion>
 
 <div id="step-2-add-your-app" />
 
-<Accordion title="第2步：添加您的应用">
+<Accordion title="第 2 步。添加您的应用">
 
-* 在AppsFlyer后台<Anchor target="_blank" href="/marketers/zh/docs/adding-an-app-to-appsflyer">添加您的应用</Anchor>。
-* 【可选】<Anchor target="_blank" href="/marketers/zh/docs/set-up-re-attribution-window">再归因窗口期</Anchor>默认为90天，您可以根据自己对活跃用户的定义来调整该窗口。
-
-用于添加标识符
+* 在 AppsFlyer 中<Anchor target="_blank" href="/marketers/zh/docs/adding-an-app-to-appsflyer">添加您的 App</Anchor> 。
+* 【可选】 <Anchor target="_blank" href="/marketers/zh/docs/set-up-re-attribution-window">再归因窗口期 &lt;0>默认为90天，您可以根据自己对活跃用户的定义来调整该窗口。</Anchor>
 
 </Accordion>
 
 <div id="step-3-create-a-onelink-template" />
 
-<Accordion title="第3步：">
+<Accordion title="第 3 步。创建 OneLink 模板（需与应用开发人员协作）">
 
-您必须先配置模板，然后才能创建链接并打造终端用户体验。
+**此步骤需要您和应用开发人员共同参与**.
 
-* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">创建一个OneLink模板</Anchor>
-  * <Anchor target="_blank" href="/marketers/zh/docs/user-management">配置模板的市场人员必须具备AppsFlyer的管理员账户或OneLink</Anchor>模板的添加/修改权限。
+创建链接和终端用户体验前，必须先创建 OneLink 模板。您为各个广告系列创建的所有 OneLink 链接，其跳转逻辑均以该模板为基础。
+
+* 创建 OneLink 模板
+  * 您必须是 AppsFlyer 管理员用户，或拥有 <Anchor target="_blank" href="/marketers/zh/docs/user-management">添加或编辑 OneLink 模板的权限</Anchor>
 
 </Accordion>
 
 <div id="step-4-set-up-the-appsflyer-sdk" />
 
-<Accordion title="第4步：">
+<Accordion title="第 4 步。配置 AppsFlyer SDK（由应用开发人员完成）">
 
-在您的应用中接入AppsFlyer SDK是为了在该应用与AppsFlyer之间建立连接，实现以下功能：
+**此步骤需要应用开发人员参与**。
 
-* 深度链接 - SDK支持Unified Deep Linking（UDL）方案
-* 归因 - SDK上报应用激活、应用打开、应用内事件等。
+接入应用的 AppsFlyer SDK 负责连接应用与 AppsFlyer 平台。实现以下功能：
 
-按照以下步骤将AppsFlyer SDK接入您的应用中。
+* 深度链接 -  SDK 支持实现统一深度链接（UDL）
+* 归因 — SDK 上报应用激活、应用打开、应用内事件等。
+
+按照以下步骤将 AppsFlyer SDK 接入您的应用。
 
 <div id="appsflyer-sdk-integration-steps" />
 
-#### AppsFlyer SDK对接流程
+#### AppsFlyer SDK 对接步骤
 
-1. 将AppsFlyer SDK接入相关应用。  
-   具体操作说明请参见<Anchor target="_blank" href="/marketers/zh/docs/sdk-integration-overview">安卓</Anchor>和iOS的SDK接入指南。
-2. 使用AppsFlyer的推荐方案映射您想要记录的应用内事件。  
-   您可以通过<Anchor target="_blank" href="/marketers/zh/docs/in-app-events-overview">SDK</Anchor>或<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor>来完成映射。
-3. 处理Firebase的SDK。  
-   您可以删除其他SDK，直接切换到AppsFlyer，或将其他SDK保留数周，在过渡期间同时使用两个SDK。下表对这两种方法进行了分析对比。  
+1. 将 AppsFlyer SDK 接入应用。  
+   请参阅 Android 和 iOS 的 <Anchor target="_blank" href="/marketers/zh/docs/sdk-integration-overview">SDK 对接</Anchor>指南。
+2. 使用 AppsFlyer 的事件定义，映射您希望记录的应用内事件。  
+   您可以通过 <Anchor target="_blank" href="/marketers/zh/docs/in-app-events-overview">SDK</Anchor> 或 <Anchor target="_blank" href="/marketers/zh/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor> 完成此操作。
+3. 处理 Firebase 的 SDK。  
+   您可以删除其他SDK，直接切换到AppsFlyer，或将其他SDK保留数周，在过渡期间同时使用两个SDK。下表对这两种方案进行了分析对比。
 
-| 可选方案 | 后续任务  <br />发布更新后的应用版本 | 成效 |
+| 操作 | 发布更新版应用后  <br />的情况 | 影响 |
 | --- | --- | --- |
-| 删除Firebase的SDK（推荐） | 仅AppsFlyer记录新增激活并更新用户记录。  <br />在所有用户都完成应用更新之前，Firebase仍会显示用户执行的事件。 | <ul><li>快速过渡。</li><li>无重复归因。</li><li>您可以查看是否仍然存在含有Firebase SDK的应用版本</li></ul> |
-| 在过渡期间保留Firebase的SDK | AppsFlyer和Firebase同时对新增激活进行归因，并记录事件。过渡完毕后请务必移除Firebase的SDK。 | <ul><li>可以进行数据验证。也就是说，您可以比较AppsFlyer和Firebase提供的数据。</li><li>会产生重复归因，从而导致广告平台收取双重费用，</li><li>工作量更大。</li></ul> |
+| 移除 Firebase 的 SDK（推荐） | 只有 AppsFlyer 会记录新安装和更新应用的用户。  <br />在用户也更新其应用之前，Firebase 仍会显示用户执行的事件。 | <ul><li>快速过渡</li><li>无重复归因</li><li>您可以查看是否仍有应用版本保留 Firebase SDK</li></ul> |
+| 在过渡期内保留 Firebase 的 SDK | AppsFlyer 和 Firebase 都会对新安装进行归因并报告事件。在稍后的某个时间，移除 Firebase 的 SDK。 | <ul><li>可以进行数据验证。也就是说，您可以比较 AppsFlyer 和 Firebase 提供的数据</li><li>重复归因，可能导致广告平台重复收费</li><li>工作量更大</li></ul> |
 
-4. 完成配置流程中的所有待办事项后，请在商店中上线更新后的应用版本（即装有AppsFlyer SDK的应用）。这样，后续的新用户就会由AppsFlyer归因。   
-   **请注意**：
-   * 请确保在App Store、Google Play和其他第三方商店中上线更新后的应用。
-   * 安卓应用可能会有非官方的APK下载渠道（请使用您的应用包名进行搜索，检查是否存在这种情况）。APK下载站点中的应用更新需要一定的时间，在此期间可能会有自然用户通过这些站点下载不带AppsFlyer SDK的旧版本应用。
-   * 应用商店中的新版本上线可能需要几天时间才能全部完成，在此期间用户仍有可能下载到旧版本的应用。
+4. 完成工作范围内的所有其他任务后，将包含 AppsFlyer SDK 的应用版本更新到市场中。新用户由 AppsFlyer 进行归因。   
+   **注意**：
+   * 请确保在 iOS、Google Play 以及所有相关的 Android 非官方应用市场中更新应用。
+   * 安卓应用可能会有非官方的 APK 下载渠道（请使用您的应用包名进行搜索，检查是否存在这种情况）。 APK 网站更新到最新应用版本需要一些时间，因此自然用户仍可能通过这些网站安装不包含 AppsFlyer SDK 的旧版本。
+   * 应用商店可能需要几天时间才能完成应用更新的全面发布。在此期间安装应用的用户仍可能获得旧版本。
 
 </Accordion>
 
 <div id="step-5-understand-parameter-mapping" />
 
-<Accordion title="第5步：">
+<Accordion title="第 5 步。了解参数映射（应用开发人员的任务）">
 
-了解Firebase Dynamic Links参数如何映射到AppsFlyer的相应参数。
+**此步骤需要应用开发人员参与**.
 
-正确映射和理解相应的参数将确保您的链接可获得连贯一致的结果。
+了解 Firebase Dynamic Links 参数如何映射到 AppsFlyer 的相应参数。
 
-下表列出了Firebase的所有参数和对应的AppsFlyer参数。
+正确映射并理解相应参数将确保您的链接获得相同的结果。
 
-迁移到AppsFlyer时，您可以参考此表，为当前所有现行参数进行映射。
+下表列出了 Firebase 的所有参数及对应的 AppsFlyer 参数。
+
+迁移至 AppsFlyer 时，请参考此表，查找您目前使用的所有参数所对应的 AppsFlyer 参数。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> 若有未列出的Firebase参数，那是因为AppsFlyer已在 OneLink模板设置中涵盖了该参数，因而无需在链接中另行添加。
+> 如果表中没有列出某个 Firebase 参数，是因为 AppsFlyer 已在 OneLink 模板设置中涵盖了该参数，您无需在链接中添加该参数。
 
-<table><thead><tr><th>分组</th><th>Firebase</th><th>AppsFlyer</th><th>说明</th></tr></thead><tbody><tr><td>移动端参数</td><td>链接</td><td><ul><li>af_dp</li><li>deep_link_value</li></ul></td><td><ul><li> <strong>af_dp - URI scheme，作为调起iOS和安卓应用时的备用方案。</strong> </li><li> <strong>deep_link_value</strong> - 是一个值的名称，指的是用户点击链接后跳转到应用中的哪个具体页面。</li></ul></td></tr><tr><td> <br/>安卓参数</td><td>afl</td><td>af_android_url</td><td></td></tr><tr><td rowspan="2">iOS参数<br/><br/> </td><td>ifl</td><td>af_ios_url</td><td></td></tr><tr><td>efr</td><td>af_force_deeplink</td><td>使用af_dp中的URI scheme强制打开iOS应用。若不添加此参数，系统不会使用URI scheme打开应用</td></tr><tr><td>其他平台的URL</td><td>OFL</td><td>af_web_dp</td><td></td></tr><tr><td rowspan="3"> <br/>社交媒体标签<br/><br/> </td><td>st</td><td>af_og_title</td><td>用于对社交媒体上共享内容的标题进行自定义</td></tr><tr><td>sd</td><td>af_og_description</td><td>用于对社交媒体上共享内容的描述进行自定义</td></tr><tr><td>si</td><td>af_og_image</td><td>用于对社交媒体上共享内容的图像进行自定义</td></tr><tr><td rowspan="5"><p>分析参数 <br/><br/><br/><br/> </p></td><td>utm_source</td><td>pid</td><td>Media Source（媒体渠道）</td></tr><tr><td>utm_medium</td><td>af_channel</td><td>用于标识分发广告的媒体渠道</td></tr><tr><td>utm_campaign</td><td>c</td><td>即广告系列的名称</td></tr><tr><td>utm_term</td><td>af_keywords</td><td>文本定向型广告的关键词列表</td></tr><tr><td>utm_content</td><td>af_adset</td><td>某个广告系列下的一系列相关广告</td></tr></tbody></table>
+<table><thead><tr><th>分组</th><th>Firebase</th><th>AppsFlyer</th><th>描述</th></tr></thead><tbody><tr><td>移动端参数</td><td>链接</td><td><ul><li>af_dp</li><li>deep_link_value</li></ul></td><td><ul><li> <strong>af_dp</strong>：作为调起 iOS 和 Android 应用的备用方式的 URI 方案。</li><li> <strong>deep_link_value</strong> - 是一个值的名称，指的是用户点击链接后跳转到应用中的哪个具体页面。</li></ul></td></tr><tr><td> <br/>安卓参数</td><td>afl</td><td>af_android_url</td><td>可将 Android 用户引导至自定义网页（该网页的域名必须列入<a href="./set-up-your-domain-redirect-allowlist" target="_blank">跳转允许列表</a>）</td></tr><tr><td rowspan="2">iOS 参数<br/><br/> </td><td>ifl</td><td>af_ios_url</td><td>可将 iOS 用户引导至自定义网页（该网页的域名必须列入<a href="./set-up-your-domain-redirect-allowlist" target="_blank">跳转允许列表</a>）</td></tr><tr><td>efr</td><td>af_force_deeplink</td><td>用于通过 af_dp URI scheme 强制打开 iOS 应用。若不添加此参数，系统不会使用 URI scheme 打开应用</td></tr><tr><td>其他平台的 URL</td><td>ofl</td><td>af_web_dp</td><td>将桌面端用户跳转至自定义网页</td></tr><tr><td rowspan="3"> <br/>社交媒体标签<br/><br/> </td><td>st</td><td>af_og_title</td><td>用于自定义社交媒体上分享内容的标题</td></tr><tr><td>sd</td><td>af_og_description</td><td>用于自定义社交媒体上分享内容的描述</td></tr><tr><td>si</td><td>af_og_image</td><td>用于自定义社交媒体上分享内容的图片</td></tr><tr><td rowspan="5"><p>分析参数 <br/><br/><br/><br/> </p></td><td>utm_source</td><td>pid</td><td>媒体渠道</td></tr><tr><td>utm_medium</td><td>af_channel</td><td>用于标识分发广告的媒体渠道</td></tr><tr><td>utm_campaign</td><td>c</td><td>投放活动名称</td></tr><tr><td>utm_term</td><td>af_keywords</td><td>文本定向投放广告系列的关键词列表</td></tr><tr><td>utm_content</td><td>af_adset</td><td>与某个广告系列关联的一组广告</td></tr></tbody></table>
 
 </Accordion>
 
 <div id="step-6-create-onelink-links-with-mapped-parameters" />
 
-<Accordion title="第6步：">
+<Accordion title="第 6 步。使用已映射的参数创建 OneLink 链接">
 
-您可以使用已映射的参数，在OneLink模板中创建OneLink链接。
+您可以使用已映射的参数，在您的 OneLink 模板中创建 OneLink 链接。
 
-请参考下表信息，选择最贴合您需求的迁移方式。
+您可以通过 CSV 文件<Anchor target="_blank" href="/marketers/zh/docs/perform-onelink-bulk-actions-via-csv">批量</Anchor>创建链接，使用 <Anchor target="_blank" href="/marketers/zh/docs/use-onelink-api-to-create-links-in-large-scale-campaigns">OneLink API</Anchor> 以编程方式创建链接，使用 <Anchor target="_blank" href="/marketers/zh/docs/onelink-guide">AppsFlyer 数据面板</Anchor> 逐个创建链接，在 <Anchor target="_blank" href="/marketers/zh/docs/user-invite-attribution">SDK</Anchor> 中创建链接，或手动构建 <Anchor target="_blank" href="/marketers/zh/docs/understand-onelink-short-vs-long-urls">长链接</Anchor>。
 
-| Firebase | AppsFlyer | 适用场景 | 说明 |
+请参考下表，选择最适合您需求的方式。
+
+| Firebase | AppsFlyer | 适用场景 | 注意事项 |
 | --- | --- | --- | --- |
-| Firebase面板 | <Anchor target="_blank" href="/marketers/zh/docs/onelink-guide">OneLink管理页面</Anchor> | 您想要逐个创建OneLink链接。该方式可帮助您充分利用OneLink的所有功能和可用场景 |  |
-| Dynamic Link Builder API | <Anchor target="_blank" href="/marketers/zh/docs/user-invite-attribution">SDK</Anchor> | 您希望以程序化的方式生成链接，用于用户邀请和推荐等 | <ul><li>需要iOS或安卓开发人员</li></ul> |
-| Firebase REST API | <Anchor target="_blank" href="/marketers/zh/docs/use-onelink-api-to-create-links-in-large-scale-campaigns">OneLink API</Anchor> | 您希望在移动端以外的环境中以程序化的方式创建链接 | <ul><li>需要开发人员</li><li>免费套餐不支持该功能</li></ul> |
-| 手动创建链接 | <Anchor target="_blank" href="/marketers/zh/docs/understand-onelink-short-vs-long-urls">长链</Anchor> | 您希望使用查询参数手动创建链接。适用于不需要短链的场景（如CTA按钮或横幅背后的链接） |  |
-|  | <Anchor target="_blank" href="/marketers/zh/docs/perform-onelink-bulk-actions-via-csv">批量链接</Anchor> | 您希望将所有Firebase动态链接批量迁移到AppsFlyer。<br /><br />建议您使用这种方式，因其可确保快速无误地迁移所有链接 | <ul><li>[需要完成前期准备：根据相应的Firebase参数映射链接参数的键值对](/docs/migrate-from-firebase-dynamic-links-to-appsflyer#map-parameters)</li><li>免费套餐不支持该功能</li></ul> |
-|  | <Anchor target="_blank" href="/marketers/zh/docs/smart-banners-mobile-web-to-app-for-marketers">智能横幅</Anchor> |  |  |
-|  | <Anchor target="_blank" href="/marketers/zh/docs/set-up-smart-script-to-convert-web-visitors">智能脚本</Anchor> | 如果您希望在网页中创建动态长链，用于网页到应用的用户体验 |  |
+| Firebase 控制台 | OneLink 管理页面 | 您希望逐个创建 OneLink 链接。通过这种方式，您可以充分利用 OneLink 的全部功能和可能性 |  |
+| Dynamic Link Builder API | SDK | 您希望在应用内以编程方式生成链接，用于用户邀请和推荐等场景 | <ul><li>需要 iOS 或 Android 开发者</li></ul> |
+| Firebase REST API | OneLink API | 您希望在移动应用之外以编程方式创建链接 | <ul><li>需要开发人员支持</li><li>免费套餐不支持该功能</li></ul> |
+| 手动创建链接 | 长链接 | 您希望使用查询参数手动创建链接。适用于不需要短链的场景，例如链接位于按钮或横幅后方 |  |
+|  | <Anchor target="_blank" href="/marketers/zh/docs/perform-onelink-bulk-actions-via-csv">批量链接</Anchor> | 您希望将所有 Firebase 动态链接批量迁移到 AppsFlyer。<br /><br />建议您使用这种方式，以快速无误地迁移所有链接 | <ul><li>需要先[根据相应的 Firebase 参数映射链接参数的键和值](/docs/migrate-from-firebase-dynamic-links-to-appsflyer#map-parameters)</li><li>免费套餐不支持该功能。</li></ul> |
+|  | 智能横幅 | 您希望在移动网页端创建横幅，通过深度链接将用户引导至应用 |  |
+|  | 智能脚本 | 如果您希望在网页中动态创建长链，用于网页到应用的体验 |  |
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **相关文档**
+> 📄 **另请参阅**
 >
-> * <Anchor target="_blank" href="/marketers/zh/docs/brand-onelink-with-your-domain">品牌域名</Anchor>
-> * <Anchor target="_blank" href="/marketers/zh/docs/using-firebase-and-google-tag-manager-with-appsflyer-overview">结合使用Firebase和Google Tag Manager与AppsFlyer的对接 - 概述</Anchor>
+> * 品牌域名
+> * 结合使用 Firebase 和 Google Tag Manager 与 AppsFlyer 的对接 - 概述Google
 
-<div data-zendesk-anchors="overview=%E5%A6%82%E4%BD%95%E4%BB%8Efirebase%E8%BF%81%E7%A7%BB%E5%88%B0appsflyer how-to-migrate-from-firebase-to-appsflyer=%E5%A6%82%E4%BD%95%E4%BB%8Efirebase%E8%BF%81%E7%A7%BB%E5%88%B0appsflyer h_01J7ZPPQ340PNQ70FZAQY4GBZ1=%E5%A6%82%E4%BD%95%E4%BB%8Efirebase%E8%BF%81%E7%A7%BB%E5%88%B0appsflyer 01H8K961JHRXNQHBVN930XW70Q=%E5%A6%82%E4%BD%95%E4%BB%8Efirebase%E8%BF%81%E7%A7%BB%E5%88%B0appsflyer 01H8K961JHCK0Z4GTTHCAKF98E=%E5%A6%82%E4%BD%95%E4%BB%8Efirebase%E8%BF%81%E7%A7%BB%E5%88%B0appsflyer h_01J5QWWGWGDBEF8RY3DZ5XAN3G=step-1-create-an-appsflyer-account h_01J5QWWGWGN17673GYFZWPNKQR=step-2-add-your-app h_01J5QWWGWGKJPRCG9N93B8KBYW=step-3-create-a-onelink-template h_01J5QWWGWGCQFHBQ9EC0QTPF4S=step-4-set-up-the-appsflyer-sdk appsflyer-sdk-integration-steps=appsflyer-sdk%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B h_01J5QXST2K890DV7QS6S9K3A01=appsflyer-sdk%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B h_01J5QWWGWGPRF5DRMMQ14BJCFA=step-5-understand-parameter-mapping 01H8K961JHBXVKXM0XQYY605EQ=%E6%B3%A8%E6%84%8F h_01J5QWWGWG3ST19WDRZXN8FK8Q=step-6-create-onelink-links-with-mapped-parameters h_01HE7SZPKKQETH260G45V0D0HN=%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3" />
+<div data-zendesk-anchors="overview=%E5%85%B3%E4%BA%8E%E8%BF%81%E7%A7%BB h_01J7ZPPQ340PNQ70FZAQY4GBZ1=%E5%85%B3%E4%BA%8E%E8%BF%81%E7%A7%BB 01H8K961JHRXNQHBVN930XW70Q=%E5%85%B3%E4%BA%8E%E8%BF%81%E7%A7%BB how-to-migrate-from-firebase-to-appsflyer=%E4%BB%8E-firebase-%E8%BF%81%E7%A7%BB%E5%88%B0-appsflyer 01H8K961JHCK0Z4GTTHCAKF98E=%E4%BB%8E-firebase-%E8%BF%81%E7%A7%BB%E5%88%B0-appsflyer h_01J5QWWGWGDBEF8RY3DZ5XAN3G=step-1-create-an-appsflyer-account h_01J5QWWGWGN17673GYFZWPNKQR=step-2-add-your-app h_01J5QWWGWGKJPRCG9N93B8KBYW=step-3-create-a-onelink-template h_01J5QWWGWGCQFHBQ9EC0QTPF4S=step-4-set-up-the-appsflyer-sdk appsflyer-sdk-integration-steps=appsflyer-sdk-%E5%AF%B9%E6%8E%A5%E6%AD%A5%E9%AA%A4 h_01J5QXST2K890DV7QS6S9K3A01=appsflyer-sdk-%E5%AF%B9%E6%8E%A5%E6%AD%A5%E9%AA%A4 h_01J5QWWGWGPRF5DRMMQ14BJCFA=step-5-understand-parameter-mapping 01H8K961JHBXVKXM0XQYY605EQ=%E6%B3%A8%E6%84%8F h_01J5QWWGWG3ST19WDRZXN8FK8Q=step-6-create-onelink-links-with-mapped-parameters h_01HE7SZPKKQETH260G45V0D0HN=%E5%8F%A6%E8%AF%B7%E5%8F%82%E9%98%85" />

@@ -245,6 +245,16 @@ B并肩使用经典归因和增量数据
       > 如果所选应用和国家存在地理设计规则，计算地理设计时会自动应用。参见 [地理设计政策](#h_01_geo-design-policy) 了解更多。
 
 
+      <div id="tip-1" />
+
+      <div id="note-3" />
+
+      <div id="measure-other-partners-with-a-manual-holdout" />
+
+      <div id="tip" />
+
+      <div id="note-2" />
+
       <div id="note-1" />
 
       > 📘 **注意**
@@ -287,7 +297,7 @@ B并肩使用经典归因和增量数据
 4. **查看摘要**-检查实验摘要是否良好，然后单击**启动实验**。  
    实验开始。初始结果将在24小时内显示。
 
-   <div id="note-2" />
+   <div id="note-4" />
 
    > 📘 **注意**
    >
@@ -318,7 +328,7 @@ B并肩使用经典归因和增量数据
 
 #### 面板导览
 
-[**![新增增量分析dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)
+**![新增增量分析dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**
 
 **控制面板顶部显示2个可视图形：**
 
@@ -421,7 +431,7 @@ B并肩使用经典归因和增量数据
 2. 打开动作菜单并选择 **删除**.
 3. 确认 **删除规则？** 对话。
 
-<div id="note-3" />
+<div id="note-5" />
 
 > 📘 **注意**
 >

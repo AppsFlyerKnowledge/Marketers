@@ -238,7 +238,7 @@ AppsFlyer可以代您向相关渠道发送介绍函，帮助您与其取得联�
 
 > 📘 **注意**
 >
-> * 仅账号<Anchor target="_blank" href="/marketers/zh/docs/user-management#在appsflyer中添加新的对接渠道">管理员</Anchor>可通过邀请链接邀请新的渠道。
+> * 仅账号<Anchor target="_blank" href="/marketers/zh/docs/user-management#邀请新渠道加入-appsflyer">管理员</Anchor>可通过邀请链接邀请新的渠道。
 > * 该选项对购买了Growth和Enterprise<Anchor target="_blank" href="/marketers/zh/docs/account-management-plans-payments-and-billing#appsflyer-plans">套餐</Anchor>的客户开放。
 
 **请按以下步骤邀请新渠道与AppsFlyer进行对接：**

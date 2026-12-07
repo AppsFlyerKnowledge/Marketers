@@ -65,7 +65,7 @@ x-zendesk:
 
 ### 成本数据同步状态
 
-<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次获取匹配成本数据的时间以及</Anchor> API状态。
+<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次获取匹配成本数据的时间以及</Anchor> API状态。
 
 Google Ads允许您同步多个帐户以获取成本数据。对于已完成对接的账户，AppsFlyer会显示成本对接的状态以及最近一次拉取到匹配成本数据的时间。
 
@@ -87,7 +87,7 @@ Google Ads（AdWords）的收入对接已于2020年11月30日下线。如需获�
 
 <Accordion title="常见问题解答">
 
-| **为什么看不到成本数据？**<br /><br />这可能是由以下几种原因造成的：<ul><li>登录时，务必确保使用正确的Google帐户。<br />如果您使用的Google账号不正确，则无法拉取或显示任何成本数据。如果发生这种情况，您必须从Google应用权限中删除相关应用，并使用正确的帐户登录，具体操作如下：<ol><li>点击下列链接: <Anchor target="_blank" href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</Anchor></li><li>在Google后台删除“AppsFlyer Cost”，然后重新登录。</li></ol></li><li>某些情况下，虽然代理的成本对接已打开，但仍拉不到成本数据，这是因为该代理用户没有权限访问正确的Google Ads Customer ID。这会导致广告主看到的成本数据不完整。</li></ul>确保登录到成本选项卡中的代理用户可以访问对接选项卡中的Google Ads Customer ID。<br /><br />[<Image alt="" src="https://files.readme.io/2d17b3dad78e02c76253f30db0c15c18eb837b531becabc07ccad274258c2c61-49938966132753.png" width="457px" />](https://files.readme.io/2d17b3dad78e02c76253f30db0c15c18eb837b531becabc07ccad274258c2c61-49938966132753.png)<ul><li>在iOS搜索或Android着陆页广告系列中使用空格或特殊字符可能会导致成本数据与点击数据匹配问题并造成成本数据缺失。</li><li>若代理在收集到成本数据后关闭成本对接，但广告主的成本对接仍处于活跃状态，则从代理关闭对接之日起，成本数据仅关联到广告主。</li></ul> |
+| **为什么看不到成本数据？**<br /><br />这可能是由以下几种原因造成的：<ul><li>登录时，务必确保使用正确的Google帐户。<br />如果您使用的Google账号不正确，则无法拉取或显示任何成本数据。如果发生这种情况，您必须从Google应用权限中删除相关应用，并使用正确的帐户登录，具体操作如下：<ol><li>点击下列链接: <Anchor target="_blank" href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</Anchor></li><li>在Google后台删除“AppsFlyer Cost”，然后重新登录。</li></ol></li><li>某些情况下，虽然代理的成本对接已打开，但仍拉不到成本数据，这是因为该代理用户没有权限访问正确的Google Ads Customer ID。这会导致广告主看到的成本数据不完整。</li></ul>确保登录到成本选项卡中的代理用户可以访问对接选项卡中的Google Ads Customer ID。<br /><br /><Image alt="" src="https://files.readme.io/2d17b3dad78e02c76253f30db0c15c18eb837b531becabc07ccad274258c2c61-49938966132753.png" width="457px" /><ul><li>在iOS搜索或Android着陆页广告系列中使用空格或特殊字符可能会导致成本数据与点击数据匹配问题并造成成本数据缺失。</li><li>若代理在收集到成本数据后关闭成本对接，但广告主的成本对接仍处于活跃状态，则从代理关闭对接之日起，成本数据仅关联到广告主。</li></ul> |
 | --- |
 | **分地理位置的点击数据是怎么来的？**<br /><br />在某些情况下，AppsFlyer会从Google收到不完整的地理位置点击数据。发生这种情况时，AppsFlyer会从其他Google渠道获取缺失的地理位置点击信息。因此，按地理位置分组时，来自Google广告系列的总点击次数可能与另一分组维度的总点击次数不同。 |
 

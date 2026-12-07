@@ -1,5 +1,5 @@
 ---
-title: Apple Ads（搜索广告）对接设置
+title: Apple Ads 对接设置
 metadata:
   keywords:
     - cost
@@ -21,414 +21,450 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-31T09:04:38Z'
-  edited_at: '2026-10-14T10:14:53Z'
+  edited_at: '2026-12-07T12:52:28Z'
   id: 213747963
   locale: zh-cn
   section: Apple Ads
   section_id: 6551310453393
   url: https://support.appsflyer.com/hc/zh-cn/articles/213747963
 ---
-> **概要：** Apple Search Ads（ASA）是AppsFlyer的SRN对接渠道。用户在App Store使用关键词搜索时，ASA能让他们看到您的应用。
+> **At a glance:** Apple Ads 是 AppsFlyer 的 SRN 对接渠道，可帮助用户通过关键词在 App Store 中找到您的应用。
 
-<Image align="center" alt="apple_search_ads.png" src="https://files.readme.io/20c980a800209d1ba77cec42ccfdb8c0d5659562f2c30b2aaa6ec36cae52ab50-51911955934097.png" width="217px" />
+<Image align="center" alt="medium_originaljpeg_apple_ads_logo_blk_highres_720 (1) (1).jpg" src="https://files.readme.io/f89d1a5ec1a1de2ec2dfdec7465465fc2be73e0cf41ddd6be8b2e3f62de3c9e8-47598828154001.jpg" width="719px" />
 
-用户在App Store搜索后是否会出现您的广告取决于广告相关性。用户对于广告的反应是广告相关性的一种体现，因此ASA会通过用户对广告的反应来判定最常显示哪些广告。
+应用相关性决定您的广告是否会作为 App Store 搜索查询的结果展示出来。用户对广告的反应是广告相关性的信号。 Apple Ads 将用户的反馈作为信号，决定最常展示哪些广告。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> * AppsFlyer现已支持Apple Search Ads的点击归因、用户<Anchor target="_blank" href="/marketers/zh/docs/retargeting-attribution-guide">再营销</Anchor>以及通过API获取的<Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview">成本数据</Anchor>（需订阅 ROI360）。
-> * 自2025年3月27日起，AppsFlyer新增了对Apple Search Ads展示归因的支持。
+> * AppsFlyer 支持 Apple Ads 基于点击的移动归因、用户再营销，以及通过 API 获取成本数据（需订阅 ROI360）。
+> * 自 2025 年 3 月 27 日起，AppsFlyer 还将支持 Apple Ads 基于展示的移动归因。
+> * 自 2026 年 9 月 1 日起，Apple Ads 会为所有 iOS 归因认领添加精确的时间戳。
 
 <div id="set-up-apple-ads-integration" />
 
-## ASA对接设置指南
+## 设置 Apple Ads 对接
 
-<div id="get-started" />
-
-<Accordion title="开始">
+<Accordion title="开始使用">
 
 **前期准备**
 
-* 在您的应用中接入最新版本的AppsFlyer iOS SDK
+* 已采用最新版本的 AppsFlyer iOS SDK
 
-**请按以下步骤在AppsFlyer后台配置ASA对接：**
+**在 AppsFlyer 中设置 Apple Ads：**
 
-您可以在**活跃对接** 页面完成设置，但在添加新合作伙伴前，请先前往<Anchor target="_blank" href="/marketers/zh/docs/partner-integrations">Partner Marketplace</Anchor>。请按照下文说明，在各个选项卡中完成相关的对接配置。
+设置在**活跃对接**页面中完成，但要查找新渠道，必须先前往 <Anchor target="_blank" href="/marketers/zh/docs/partner-integrations">Partner Marketplace</Anchor>。请使用相关选项卡完成配置，具体如下所述。
 
-<div id="note-1" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> 设置对接前，请务必先<Anchor target="_blank" href="/marketers/zh/docs/partner-integrations#联系相关渠道">联系相关渠道</Anchor>并在其平台上开设账户。
+> 设置对接之前，请务必联系渠道并在其平台开通账号。
 
 </Accordion>
 
-<div id="integration" />
+<Accordion title="对接选项卡">
 
-<Accordion title="渠道对接选项卡">
+Apple Ads 是 SRN，通过 API 与 AppsFlyer 对接。因此，没有回传设置。请根据您的归因目标完成以下各部分。
 
-Apple Search Ads是一个自归因渠道（即SRN），它是通过 API与AppsFlyer对接的，因此没有回传设置。请根据您的归因目标完成以下各板块的设置。
-
-<table><thead><tr><th>板块 </th><th>说明</th></tr></thead><tbody><tr><td>对接激活</td><td><p><strong>请按以下方式启用或修改该对接：</strong></p><ol><li> <strong>启用方式：</strong> 从AppsFlyer的侧边栏中选择<strong>协作</strong> &gt; <strong>Partner Marketplace</strong>。<br/><strong>修改方式</strong>：从AppsFlyer面板左侧的菜单栏中选择<strong>协作</strong> &gt; <strong>活跃对接</strong>。</li><li>搜索并选择相关渠道。</li><li>点击<strong>设置对接</strong>，界面会跳转到对接设置页。</li><li>进入<strong>渠道对接</strong>选项卡，选择需要对接的应用，并打开<strong>启用该渠道</strong>开关。<br/><strong>请注意：</strong> 在您与该渠道合作期间，请确保该开关总是处于打开<a href="./partner-activation-deactivation" target="_blank">（启用）</a>状态。</li><li>请按照下文说明，在各个选项卡中完成相关的对接配置。</li></ol></td></tr><tr><td>安装点击归因</td><td><p>设置点击回溯窗口，即从点击到激活的最长时间跨度。这样，AppsFlyer就能将在该窗口期内发生的激活归因到ASA。</p><p>可用范围：1–30天<br/><br/>有关回溯窗口的更多信息，请参见<a href="./set-up-lookback-windows" target="_blank">回溯窗口说明</a>。</p></td></tr><tr><td>浏览型激活归因</td><td><p>设置浏览回溯窗口，即从浏览到激活的最长时间跨度。浏览型激活归因回溯窗口滑块仅支持以小时为单位设置（最大：24小时，默认：24小时</p><p>可用范围：1–24小时</p><p>有关回溯窗口的更多信息，请参见<a href="./set-up-lookback-windows" target="_blank">回溯窗口说明</a>。</p></td></tr><tr><td rowspan="2">重装激活 </td><td><p><strong>重装激活归因</strong></p><p>打开<strong>重装激活归因</strong>开关后，AppsFlyer就可以将重装激活归因到ASA。</p><p>重装激活归因回溯窗口沿用激活归因的设置。</p><p>AF会将用户在<a href="./set-up-re-attribution-window" target="_blank">再归因窗口期</a>内完成的重装激活归因到ASA。</p><p>您可以在数据总览面板的再营销视图中查看重装激活数据。</p><p>原始数据中的<strong>Store reinstall</strong>（来自商店的重装激活） 字段为true。 </p><p>目前ASA的再营销不支持再互动。</p></td></tr><tr><td><p><strong>不活跃窗口期</strong></p><p>您可以通过设置用户的<a href="./set-retargeting-inactivity-window" target="_blank">不活跃窗口期</a>（以天为单位）来调整再营销广告的投放范围。 </p></td></tr><tr><td>数据回传</td><td>目前，Apple Ads对接不支持回传。 </td></tr></tbody></table>
+<table><thead><tr><th>部分 </th><th>详情</th></tr></thead><tbody><tr><td>对接激活</td><td><p><strong>要设置新对接：</strong></p><ol><li>在 AppsFlyer 中，前往<strong>协作 &gt; 渠道对接 &gt; Marketplace</strong> 选项卡。</li><li>选择相关应用。 </li><li>搜索渠道并选择<strong>对接</strong>。</li><li>在<strong>对接</strong>选项卡中，开启<strong>激活渠道</strong>开关。与该渠道合作期间，请始终保持开启。</li><li>请使用相关选项卡完成配置，具体如下所述。</li></ol><p><strong>要编辑现有对接：</strong></p><p>在 AppsFlyer 中，前往<strong>协作 &gt; 渠道对接 &gt; 活跃对接</strong>选项卡，搜索渠道并进行更改。</p></td></tr><tr><td>激活点击归因</td><td><ol><li><p><strong>设置激活点击回溯窗口</strong><br/>设置从广告点击到激活的最长时间。这样 AppsFlyer 就能将回溯窗口内发生的激活（首次启动）归因给 Apple Ads。</p><ul><li> <strong>范围：</strong>1–30 天</li><li> <strong>默认值：</strong>30 天</li></ul><p>如需了解更多信息，请参阅<a href="./set-up-lookback-windows" target="_blank">回溯窗口详解</a>。</p></li></ol><ol><li> <strong>预注册（预订）广告系列衡量</strong><br/>如果您为 iOS 应用投放预注册广告系列，请设置预注册广告系列回溯窗口。 <br/>此滑块决定用于将激活归因给预注册广告系列的回溯窗口。<br/>预注册回溯窗口允许对预注册（预订）应用发布时发生的激活进行归因，并将其关联回最初的广告互动。 <ul><li> <strong>范围：</strong>1–90 天</li><li> <strong>默认值：</strong> 90 天</li></ul></li></ol></td></tr><tr><td>激活浏览归因</td><td><ol><li><p><span><strong>设置激活浏览回溯窗口</strong></span><br/>设置从广告浏览到激活的最长时间。 AppsFlyer 会将此窗口内发生的激活（首次启动）归因给 Apple Ads。<strong>注意：</strong>激活浏览回溯窗口滑块仅支持小时（最长：24 小时，默认：24 小时）。 </p><ul><li> <strong>范围：</strong>1–24 小时</li><li> <strong>默认值：</strong> 24 小时</li></ul><p>如需了解更多信息，请参阅<a href="./set-up-lookback-windows" target="_blank">回溯窗口详解</a>。</p></li><li> <strong>预注册（预订）广告系列衡量</strong><br/>如果您为 iOS 应用投放预注册广告系列，请设置预注册广告系列回溯窗口。<br/>此滑块决定用于将激活归因给预注册广告系列的回溯窗口。<br/>预注册回溯窗口允许对预注册（预订）应用发布时发生的激活进行归因，并将其关联回最初的广告互动。<ul><li> <strong>范围：</strong> 1–61 天</li><li> <strong>默认值：</strong> 61 天</li></ul></li></ol></td></tr><tr><td rowspan="2">重新安装 </td><td><p><strong>重装激活归因</strong></p><p>如果<strong>重装激活归因</strong>已开启，AppsFlyer 可以将重装激活归因给 Apple Ads。</p><p>重装激活归因回溯窗口设置依据激活归因设置。</p><p>如果用户处于<a href="./set-up-re-attribution-window" target="_blank">再归因窗口</a>（在原始激活时设置）内，该激活将作为重装激活归因给 Apple Ads。</p><p>可在概览数据面板的再营销视图中查看重新安装。</p><p>原始数据中的 Store reinstall（来自商店的重装激活） 字段为 true。 </p><p>目前，Apple Ads 再营销不支持再互动。</p></td></tr><tr><td><p><strong>不活跃窗口</strong></p><p>设置用户<a href="./set-retargeting-inactivity-window" target="_blank">不活跃阈值</a>（天数），以控制再营销广告系列的影响。 </p></td></tr><tr><td>回传</td><td>目前，Apple Ads 对接不支持回传。  </td></tr></tbody></table>
 
 </Accordion>
-
-<div id="cost-tab" />
 
 <Accordion title="成本选项卡">
 
-成本对接可提供下列汇总数据：
+成本对接提供以下汇总数据：
 
-* 广告系列、广告组、国家/地区和关键词维度的成本数据。详情请见<Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">广告平台成本对接表</Anchor>，其中详细说明了适用维度、指标和功能。  
-  **请注意：** 您需要购买ROI360才能获得成本数据。
-* 点击、展示数据以及扩充数据——关键词、广告系列名称以及广告组。
+* 您的广告系列、广告组、地理位置/国家和关键词的成本数据。有关支持的维度、指标和功能的完整详情，请参阅<Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">广告平台成本对接表</Anchor>。  
+  **注意：** 成本数据需要订阅 ROI360。
+* 点击、展示数据以及增强数据——关键词、广告系列名称和广告组。
 
-<div id="note-2" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> * ASA成本对接支持同时使用多个ASA账户。也就是说，如果您使用不同的ASA账户投放同一个应用的广告，AppsFlyer能够接收所有相关账户的数据。
-> * ASA的报告API不上报“campaign groups”（广告系列组）的成本数据，因此AppsFlyer后台没有该数据。
-> * 如需使用Apple账户登录，您需要有ASA管理员权限（只读或读写权限都可以）。
-> * 通过Apple登录时，您之前提供的所有API证书都会停止拉取数据。
-> * 通过Apple登录时，ASA campaign group（广告系列组）的授权无法累积。也就是说当您对接新的应用时，针对以往应用选定的campaign group授权会被撤销，需要重新选定。
-> * 通过Apple登录时，您不能使用<Anchor target="_blank" href="https://support.apple.com/en-il/guide/apple-business-manager/axmb19317543/web">federated login</Anchor>（联合登录）。
+> * 支持使用多个 Apple Ads 账号。也就是说，如果您使用不同的 Apple Ads 账号为同一应用投放广告系列，AppsFlyer 可以从所有账号接收这些数据。
+> * 同一 Apple Ads 账号中的多个用户可以各自连接自己的 Apple Ads 成本对接。 AppsFlyer 会将每个成本对接分开保存。当您 Apple 账号中的其他用户创建新的 Apple 成本对接时，您的连接会保持不变，不会被覆盖。每个成本对接根据已登录用户的 Apple Ads 权限拉取成本数据。
+> * Apple Ads 报告 API 不支持「广告系列组」的成本数据，因此 AppsFlyer 中没有「广告系列组」数据。
+> * 要使用 Apple 登录，您需要 Apple Ads **Campaign Group Manage** 权限（Account Read Only 或 Account Read and Write）。
+> * 使用 Apple 登录时，Apple Ads 广告系列组的授权不会累积。这意味着，当您对接新应用时，之前应用中所选广告系列组的授权将被撤销，除非再次选择它们。
+> * 使用 Apple 登录时，不能使用联合登录。
 
-**如需获取成本、点击、展示和扩充数据：**
+**如需获取成本、点击、展示和增强数据：**
 
-* 请按照<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">对接指南</Anchor>进行操作。
+* 请遵循<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">这些对接说明</Anchor>
 
-您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次拉取成本数据的时间以及<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">成本API状态</Anchor>。
+在成本（和广告收入）对接状态数据面板或各广告平台数据面板中<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">查看您的成本 API 状态</Anchor>，以及 AppsFlyer 上次成功拉取匹配成本数据的时间。
 
 </Accordion>
 
-<div id="permissions-tab" />
+<Accordion title="权限选项卡">
 
-<Accordion title="授权选项卡">
-
-<Anchor target="_blank" href="/marketers/zh/docs/set-up-an-integrated-partner#permissions-tab">详情请见广告平台与代理权限设置指南。</Anchor>
+<Anchor target="_blank" href="/marketers/zh/docs/set-up-an-integrated-partner#permissions-tab">设置广告平台和代理权限。</Anchor>
 
 </Accordion>
 
 <div id="set-up-agencies-and-apple-ads-marketing-partners" />
 
-## 设置代理和ASA营销伙伴
+## 设置代理和 Apple Ads 营销合作伙伴
 
-<div id="principles" />
+<Accordion title="原则">
 
-<Accordion title="原理">
+**Apple Ads：营销合作伙伴与代理的对比**
 
-**Apple Search Ads：平台官方合作渠道与代理的区别**
+广告主和代理可以选择与 Apple Ads 营销合作伙伴合作，在 Apple Ads 上上报并优化广告系列。
 
-广告商和代理商可以选择与 ASA 营销合作伙伴合作 以报告和优化 ASA 上的活动。
-
-代理商和营销合作伙伴之间的区别已列出 具体请参考下方表格；
+代理与营销合作伙伴之间的区别见下表。
 
 <div id="agency-vs-marketing-partner" />
 
-#### 代理商与营销合作伙伴对比表
+#### 代理与营销合作伙伴对比
 
-|  | Agency（代理） | 平台官方合作渠道 |
+|  | 代理 | 营销合作伙伴 |
 | --- | --- | --- |
-| AppsFlyer是否发送回传 | 否 | 是 |
-| 技术 | 广告代投 | 可通过附加值技术方案优化投放 |
+| AppsFlyer 是否发送回传 | 否 | 是 |
+| 技术 | 代表您投放广告系列 | 拥有优化广告系列的增值技术解决方案 |
 
 <div id="configuring-agencies-and-marketing-partners" />
 
-#### 如何配置代理商和营销合作伙伴
+#### 配置代理和营销合作伙伴
 
-使用以下检查表以确保您完成所有步骤 在配置过程中。详细说明包含在 每种合作伙伴类型的后续部分中。
+请使用下方清单确保完成配置流程中的所有步骤。后续各部分为每种合作伙伴类型提供了详细说明。
 
 <div id="configuration-steps-checklist" />
 
-#### 配置操作清单
+#### 配置步骤清单
 
-| 配置方 | 与代理商对接 | 与营销合作伙伴对接 |
+| 配置方 | 与代理对接 | 与营销合作伙伴对接 |
 | --- | --- | --- |
-| 广告主 | <ol><li>在 AppsFlyer 的 ASA 集成标签中， 打开**激活渠道开关**。</li><li>在代理权限中选择代理商， 打开**代理权限**开关。</li></ol> | <ol><li>在 ASA 集成标签中，打开 启用渠道</li><li>在 ASA 仪表板中获取营销合作伙伴的 campaign\_group\_id</li><li>在营销合作伙伴的对接选项卡中执行以下操作：<ol><li>打开**激活渠道开关**。</li><li>设置Campaign Group。</li><li>配置应用内事件回传。</li></ol></li></ol> |
-| Agency（代理） | 在 ASA 集成标签中，设置 Apple Search Ads Campaign Group | <ol><li>在 ASA 集成标签中，打开 启用渠道</li><li>在 ASA 仪表板中获取营销合作伙伴的 campaign\_group\_id</li><li>在营销合作伙伴的对接选项卡中执行以下操作：<ol><li>打开**激活渠道开关**。</li><li>设置Campaign Group。</li><li>配置应用内事件回传。</li></ol></li></ol> |
+| 广告主 | <ol><li>在 AppsFlyer 的 Apple Ads 对接选项卡中，开启**激活渠道。**</li><li>选择代理；在代理权限选项卡中，开启**代理权限。**</li></ol> | <ol><li>在 Apple Ads 对接选项卡中，开启**激活渠道。**</li><li>在 Apple Ads 数据面板中，获取营销合作伙伴的 **Campaign Group ID。**</li><li>在营销合作伙伴的对接选项卡中：<ol><li>开启**激活渠道。**</li><li>设置 Campaign Group。</li><li>配置应用内事件回传。</li></ol></li></ol> |
+| 代理 | 在 Apple Ads 对接选项卡中，设置 **Apple Ads Campaign Group。** | <ol><li>在 Apple Ads 对接选项卡中，开启**激活渠道。**</li><li>在 Apple Ads 数据面板中，获取营销合作伙伴的 **Campaign Group ID。**</li><li>在营销合作伙伴的对接选项卡中：<ol><li>开启**激活渠道。**</li><li>设置 Campaign Group。</li><li>配置应用内事件回传。</li></ol></li></ol> |
 
 </Accordion>
 
-<div id="marketing-partner-setup" />
+<Accordion title="营销合作伙伴设置">
 
-<Accordion title="营销合作伙伴的设置方式">
+**要设置营销合作伙伴：**
 
-**请按以下方式设置营销合作伙伴：**
+1. 如有需要，激活 **Apple Ads 对接：**
+   1. 在 AppsFlyer 中，前往**配置** > **活跃对接渠道** > **Apple Ads**。
+   2. 开启**激活渠道**。
+   3. 点击**保存。**
+2. <strong>在您的 Apple Ads 数据面板中，</strong>获取与营销合作伙伴相关的 Apple Ads Campaign Group ID 参数。请参照下方截图找到该 ID。
 
-1. 请根据实际需要激活**Apple Search Ads对接**：
-   1. 在 AppsFlyer 中，转到 **配置** **活动集成合作伙伴** > Apple Search Ads
-   2. 打开**激活渠道**开关。
-   3. 点击**保存**。
-2. **从Apple Search Ads后台** 获取 与 Apple Search Ads 活动组 ID 参数相关的 平台官方合作渠道使用以下屏幕截图作为指南 以定位 ID。  ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
-3. **在AppsFlyer后台配置ASA营销合作伙伴：**
-   1. 从AppsFlyer后台的侧边栏中选择 协作： 活跃对接
-   2. 搜索要配置的**Apple Search Ads*营销合作伙伴。***  
-       界面会显示营销合作伙伴列表。
-   3. 选择要配置的营销合作伙伴。
-   4. 打开**激活渠道**开关。
-   5. 输入合作伙伴名称 **Apple Search Ads 活动组 ID** 是您 在之前的步骤中检索到的。请仅输入数字。 只要
+   <Image align="center" alt="ASACGroupID.png" src="https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png" />
+3. **在 AppsFlyer 中配置 Apple Ads 营销合作伙伴：**
+   1. 在 AppsFlyer 侧边栏中，选择**协作** > **活跃对接。**
+   2. 搜索 **Apple Ads** ***营销合作伙伴。***  
+      此时会显示营销合作伙伴列表。
+   3. 选择营销合作伙伴。
+   4. 开启**激活渠道**。
+   5. 输入您在前面步骤中获取的渠道的 **Apple Ads Campaign Group ID** 。仅输入数字。
    6. 点击**保存**。
 4. 【可选】配置应用内事件回传：
-   1. 打开**应用内事件回传**开关。
-   2. 点击 **添加事件** 以添加 SDK 事件 到列表中。
-   3. 请配置以下参数：
-      1. **AppsFlyer事件**：名称 事件，接收自 AppsFlyer，来自 集成在您的应用中的 SDK，或来自服务器 到服务器事件。**提示：** 如果您 如果列表中没有显示您想要查看的事件， 确保在具有的设备上激活事件 非有机安装并重新检查。
-      2. **回传内容：** 选择其中一个 具体方法如下：没有值和没有收入，值 和没有收入，或值和收入。
-5. 点击**保存对接**。
+   1. 开启**应用内事件回传。**
+   2. 点击**添加事件**，将 SDK 事件添加到列表中。
+   3. 请完成以下参数：
+      1. **SDK 事件名称**：AppsFlyer 从应用中对接的 SDK 或服务器到服务器事件接收到的事件名称。**提示：** 如果您在列表中没有看到所需的事件，请确保在带有非自然激活的设备上触发该事件，然后重新检查。
+      2. **发送收入：** 选择以下选项之一：无值且无收入、有值但无收入，或有值且有收入。
+5. **点击保存对接**。
 
 </Accordion>
 
-<div id="agency-setup" />
+<Accordion title="代理设置">
 
-<Accordion title="代理商的设置方式">
-
-广告主允许代理机构代表他们运行活动，使用 Apple Search Ads。广告主和代理机构都执行设置操作 在 AppsFlyer 中，如本节所述。
+广告主允许代理使用 Apple Ads 代表其投放广告系列。广告主和代理都需要按本节所述在 AppsFlyer 中执行设置操作。
 
 **前期准备**
 
-在 AppsFlyer 上配置代理机构之前，代理机构和 广告主必须在 ASA 平台上采取以下步骤：
+在 AppsFlyer 中配置代理之前，代理和广告主都必须在 Apple Ads 平台上执行以下步骤：
 
 * **代理：**
-  1. 在代理账号中创建单独的Campaign Group。
-  2. 邀请广告主作为活动组经理或 通过链接账户角色连接他们的应用商店 连接账户
-* **广告主：** 在收到邀请后， 链接账户，广告主必须将活动组链接到 其 App Store Connect 账户。
+  1. 在代理账号中创建单独的 Campaign Group。
+  2. 邀请广告主担任 Campaign Group Manager，或通过 Link Accounts 角色连接其 App Store Connect 账号。
+* **广告主：** 收到账号关联邀请后，广告主必须将广告系列组关联到其 App Store Connect 账号。
 
-请参阅 ASA 文档中的 <Anchor target="_blank" href="https://searchads.apple.com/help/get-started/0012-link-app-store-connect-accounts">如何将客户的 App Store Connect 账户链接到代理账户。</Anchor>
+请参阅 Apple Ads 文档：<Anchor target="_blank" href="https://searchads.apple.com/help/get-started/0012-link-app-store-connect-accounts">如何将客户的 App Store Connect 账号关联到代理账号。</Anchor>
 
-**Apple Search Ads Campaign Group**
+**Apple Ads 广告系列组**
 
-* 代理活动和广告主活动必须是单独的 Apple 搜索广告 ID 活动组。
-* 请勿在Campaign Group名称中使用特殊则符或空格。
-* 当您使用 Apple 登录时，ASA 活动组的授权 不是累积的。这意味着当您集成一个新应用时， 之前选择的活动组的授权将被撤销，除非再次选择。 您需要选择有限访问 和每个相关的活动 组（与您想要为广告主连接的应用相关）。 转到 集成 标签，打开
+* 代理广告系列和广告主广告系列必须属于不同的 Apple Ads ID 广告系列组。
+* 请勿在组名称中使用特殊字符和空格。
+* 使用 Apple 登录时，Apple Ads 广告系列组的授权不会累积。这意味着，当您对接新应用时，之前应用所选广告系列组的授权将被撤销，除非再次选择。您需要选择 **Limited Access** 以及每个相关的广告系列组（与您要为广告主连接的应用相关）。
 
 <div id="advertiser-actions" />
 
-#### **广告主需要完成的操作**
+#### **广告主需执行的操作**
 
 **前期准备**：
 
-<Anchor target="_blank" href="/marketers/zh/docs/set-up-an-integrated-partner#代理权限">为代理开放权限</Anchor>。
+<Anchor target="_blank" href="/marketers/zh/docs/set-up-an-integrated-partner#代理权限">向代理授予权限</Anchor>。
 
-**请按以下步骤启用ASA归因：**
+**要启用 Apple Ads 归因，广告主需要：**
 
-1. 从AppsFlyer后台的侧边栏中选择 协作： 活跃对接
-2. 选择**Apple Search Ads**。
-3. [可选] 如果您想归因于在重新归因窗口期间重新安装应用的用户，请打开 启用渠道
-4. 从侧边菜单中，选择 协作 > 当一个代理与 Apple 搜索广告营销合作伙伴合作时， 重装激活归因
-5. 点击**保存**。
-
-<div id="note-3" />
+1. 在 AppsFlyer 侧边栏中，选择**协作** > **活跃对接。**
+2. 选择 **Apple Ads。**
+3. 前往**对接**选项卡，开启**激活渠道**。
+4. 【可选】如果您想归因在再归因窗口内重新安装应用的用户，请开启**重装激活归因。**
+5. 点击**保存。**
 
 <div id="agency-actions" />
 
-#### **代理需要完成的操作**
+#### **代理需执行的操作**
 
-1. **从Apple Search Ads后台**随单赠送 campaign\_group\_id使用以下屏幕截图作为指南 以定位 ID。请仅复制数字部分。 ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
-2. 在AppsFlyer选择相关应用。
-3. 该代理必须在两个中配置相同的活动组 ID 活跃对接
-4. 选择**Apple Search Ads**。
-5. 输入**Apple Search Ads Campaign ID**参数。 请注意：请仅输入数字，切勿输入其他字符。
+1. <strong>在您的 Apple Ads 数据面板中，</strong>获取您的 Campaign Group ID。请参照下方截图找到该 ID。仅复制数字部分。
+
+   <Image align="center" alt="ASACGroupID.png" src="https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png" />
+2. 在 AppsFlyer 中，选择一个应用。
+3. 在侧边栏中，选择**协作** > **活跃对接**。
+4. 选择 **Apple Ads。**
+5. 输入 **Apple Ads Campaign ID** 参数。注意！仅输入数字（不要输入其他字符）
 6. 点击**保存**。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> Apple 搜索广告配置页面和营销合作伙伴 之间。 配置页面。
-
-<div id="note-4" />
+> 当代理与 Apple Ads 营销合作伙伴合作时，必须在 Apple Ads 配置页面和营销合作伙伴配置页面上配置相同的广告系列组 ID。
 
 <div id="cost-clicks-and-impressions-data" />
 
 ### 成本、点击和展示数据
 
-如果您启用成本 API，AppsFlyer 将接收成本, 点击， 以及通过 API 从 ASA 接收的展示数据。 请参阅 <Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">广告网络成本集成表</Anchor> 以获取 其中列出了所有的适配维度、指标和 **请注意**： 您需要购买ROI360才能获得成本数据。 没有 ROI360，仅 接收点击和展示数据。
+如果您启用成本 API，AppsFlyer 会通过 API 从 Apple Ads 接收成本、点击和展示数据。 有关支持的维度、指标和功能的完整详情，请参阅<Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">广告平台成本对接表</Anchor>。 **注意**：成本数据需要订阅 ROI360。 没有 ROI360 时，只能接收点击和展示数据。
 
-**Cost API的启用方式如下**：
+**要启用成本 API**：
 
-* 请完成<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">对接指南中的操作</Anchor>。 确保在提示您登录 Apple Search Ads 时 在 **选择权限** 中选择其中一个 具体方法如下：
-  * **Account Read and Write（账户读写权限）**
-  * **Account Read Only（账户只读权限）**  
-     **请注意**：如果您选择有限访问和 特定的广告系列组，您可能会遇到数据错误。
+* 请遵循<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">这些对接说明</Anchor>。请确保在系统提示在**选择权限**中登录您的 Apple Ads 账号时，选择以下选项之一：
+  * **Account Read and Write**
+  * **Account Read Only**  
+     **注意**：如果您选择 Limited Access 和特定的广告系列组，可能会遇到数据错误。
 
-<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">您可以在成本（和广告收入）对接状态面板或ASA的对接面板中查看Cost API的状态</Anchor> 以及上一次AppsFlyer拉取到 匹配成本数据 单个广告网络仪表板。
+在成本（和广告收入）对接状态数据面板或各广告平台数据面板中<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">查看您的成本 API 状态</Anchor>，以及 AppsFlyer 上次成功拉取匹配成本数据的时间。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> Apple Search Ads 成本数据在 SKAN 仪表板或 SKAN Pull API 中不可用，因为 SKAN 回传不包括广告系列级别的数据。 但是，成本数据在 SSOT 报告中可用，这些报告将 SKAN 安装数据与通过我们的经典 Apple Search Ads 集成检索的成本信息结合在一起。
+> SKAdNetwork（SKAN）数据面板或 SKAN Pull API 中没有 Apple Ads 成本数据，因为 SKAN 回传不包含广告系列层级的数据。不过，SSOT 报告中提供成本数据，这些报告将 SKAN 激活数据与通过我们的经典 Apple Ads 对接获取的成本信息相结合。
 
 </Accordion>
 
-<div id="disable-agencies-and-marketing-partners" />
+<Accordion title="停用代理和营销合作伙伴">
 
-<Accordion title="如何停用代理和营销合作伙伴">
+**要停止记录由代理或营销合作伙伴产生的 Apple Ads 激活归因：**
 
-**如需停止记录由代理和营销合作伙伴带来的ASA激活归因，请完成以下操作：**
-
-1. 从AppsFlyer后台的侧边栏中选择 协作： 活跃对接
-2. 根据实际情况选择相关的代理或营销合作伙伴。
-3. 删除以下内容的 **Apple Search Ads 广告系列组 ID 字段。**
-4. 点击**保存对接**。
+1. 在 AppsFlyer 侧边栏中，选择**协作** > **活跃对接。**
+2. 根据情况选择代理或营销合作伙伴。
+3. 删除 **Apple Ads Campaign Group ID 字段**的内容。
+4. 点击**保存对接。**
 
 </Accordion>
 
-<div id="before-september-1-2026" />
+<div id="skadnetwork-and-adattributionkit-integration" />
 
-<div id="after-september-1-2026" />
+## SKAdNetwork 和 AdAttributionKit 对接
+
+<Accordion title="开始使用 SKAN 和 AAK 衡量">
+
+AppsFlyer 中通过 SKAdNetwork（SKAN）和 AdAttributionKit（AAK）进行的 Apple Ads 衡量依赖回传副本。此衡量与针对 App Store 广告的 AdServices 归因相互独立。
+
+Apple News 在运行 iOS 26.2 或更高版本的设备上使用 AAK。仅当广告使用应用的 App Store URL 时，Apple News 才支持 AAK 归因。 Apple News 归因无法通过 AdServices 获取。
+
+</Accordion>
+
+<Accordion title="设置 SKAN 和 AAK 回传副本">
+
+请让您的 iOS 开发者配置您的应用，向 AppsFlyer 发送 SKAdNetwork（SKAN）和 AdAttributionKit（AAK）回传副本。详情请参阅<Anchor target="_blank" href="/marketers/zh/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">将 SKAN 和 AdAttributionKit 回传副本直接发送到 AppsFlyer</Anchor> 和 <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#send-skan-and-adattributionkit-postback-copies-to-appsflyer">Dev Hub 说明</Anchor>。
+
+<div id="skan-and-aak-interoperability" />
+
+#### SKAN 和 AAK 互操作性
+
+当您的应用调用 SKAdNetwork 更新转化值 API 时，SKAdNetwork 会将该调用镜像到 AdAttributionKit。因此，AAK 回传携带的转化值与 SKAN 回传相同。详情请参阅 <Anchor target="_blank" href="https://developer.apple.com/documentation/adattributionkit/adattributionkit-skadnetwork-interoperability">AdAttributionKit 和 SKAdNetwork 互操作性</Anchor>。
+
+</Accordion>
+
+<Accordion title="SKAN 和 AAK 数据与报告">
+
+AppsFlyer 通过其标准 SKAN 报告流程处理 Apple Ads SKAN 和 AAK 回传副本。数据可在 SKAN 数据面板、API、Data Locker 导出和 Single Source of Truth（SSOT）中查看。
+
+媒体渠道为 **Apple Search Ads**，广告网络标识符为 `com.apple.ads`。
+
+Apple Ads 使用展示位置标识符，而不是广告主的广告系列 ID。展示位置映射可在 SKAN 原始数据报告中查看，其中 `skad_campaign_id` 用于标识展示位置：
+
+| 展示位置标识符 | 展示位置 |
+| --- | --- |
+| 10 | 搜索结果 |
+| 20 | 搜索标签页 |
+| 30 | Today 标签页 |
+| 40 | 产品页面 |
+| 90 | Apple News 和 Apple Stocks |
+
+在 AAK 回传中，Apple News 的 `publisher-item-identifier` 为 `1066498020`，Apple Stocks 的为 `1069512882`。它在 SKAN 数据面板中显示为**子渠道 ID**，在 SKAN 原始数据和回传副本报告中显示为 `skad_source_app_id`。
+
+</Accordion>
+
+<Accordion title="SKAN 和 AAK 的限制">
+
+* 此对接无法提供实际的广告系列 ID 和广告系列层级的报告。不会填充广告系列、广告组、广告、地理位置和素材的增强字段。
+* App Store 上的广告在运行 iOS 11.3 或更高版本的设备和应用中登记在 SKAN 1.0–3.0 版本中，且仅支持点击归因。
+* Apple News AAK 衡量支持下载和重新下载。不支持再互动衡量。
+* SKAN 数据面板或 SKAN Pull API 中没有 Apple Ads 成本数据。 SSOT 可以包含通过经典 Apple Ads 对接获取的成本。
+* Apple News 未包含在 <Anchor target="_blank" href="https://developer.apple.com/documentation/apple-ads-platform-api">Apple Ads Platform API v1</Anchor>（原 Campaign Management API）中。该对接无法提供 Apple News 成本数据。
+
+</Accordion>
 
 <div id="additional-information" />
 
-## 其他相关信息
+## 更多信息
 
-<div id="asa-attribution" />
+<Accordion title="Apple Ads 归因">
 
-<Accordion title="ASA归因">
+Apple Ads 独立于 SKAdNetwork 运作，无论 ATT（App Tracking Transparency）授权状态如何，都能确定性地归因用户。 这意味着，对于归因到 Apple Ads 的用户，您可以使用我们的 <Anchor target="_blank" href="/marketers/zh/docs/appsflyer-attribution-model">LTV 归因模型</Anchor>提供的全部功能和衡量能力。
 
-Apple Search Ads是独立于SKAdNetwork运作的，且无论用户的ATT授权状态如何，ASA都能对其进行确定性归因。也就是说，对于归因到ASA的用户，AF的<Anchor target="_blank" href="/marketers/zh/docs/appsflyer-attribution-model">LTV归因模型</Anchor>能为您提供完整的一系列功能和衡量数据。
+Apple Ads 归因不依赖 IDFA；归因通过设备令牌完成（确定性归因）。
 
-ASA的归因不依赖IDFA，而是通过来自设备的token完成（确定性归因），且在不同的ATT授权情况下有所不同：
+<div id="after-september-1-2026" />
 
-| **ATT授权** | **可用的点击/展示时间** | **点击/展示回溯窗口** | **说明** |
+#### 2026 年 9 月 1 日之后
+
+无论 ATT 状态如何，均可获得点击和展示时间。 回溯窗口由广告主设置，AppsFlyer 对该互动应用其最后一次触点归因规则。
+
+<div id="before-september-1-2026" />
+
+#### 2026 年 9 月 1 日之前
+
+点击和展示时间的可用性以及回溯窗口因 ATT 授权状态而异：
+
+| **ATT 授权状态** | **可用的点击/展示时间** | **点击/展示回溯窗口** | **备注** |
 | --- | --- | --- | --- |
-| 是 | 是 | 由广告主设置 | 使用AppsFlyer末次点击归因原则 |
-| 否 | 否 | 点击：30天  <br />（由ASA设置）  <br />展示次数24小时 | 未提供点击或展示时间。确定性匹配优先 |
+| 是 | 是 | 由广告主设置 | 使用 AppsFlyer 最后一次触点归因规则 |
+| 否 | 否 | 点击：30 天（由 Apple Ads 设置），展示：24 小时 | 不提供点击或展示时间。优先考虑确定性候选 |
 
 </Accordion>
 
-<div id="discrepancies" />
+<Accordion title="差异">
 
-<Accordion title="数据差异">
+AppsFlyer 与 Apple Ads 使用不同的归因逻辑，因此两个平台之间存在差异。 <Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#归因">Apple Ads</Anchor> 是一个 SRN，通过 API 上报新增激活。
 
-由于AppsFlyer和Apple Search Ads使用的归因逻辑不同，因此两个平台之间会有数据差异。<Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#归因">Apple Search Ads</Anchor>作为一个SRN，会通过API上报新增激活。
+**Apple Ads 通过 API 向 AppsFlyer 上报**
 
-**Apple Search Ads通过API将数据上报给AppsFlyer。**
-
-* 广告系列是按国家/地区汇总的。
-* 如果某个广告系列的展示次数少于100次，则不会上报其展示、点击或分国家/地区成本数据。
-* 在AppsFlyer中按照Geo进行分组时，不会显示数据不可用的Geo，并且不可用的数据总数将显示在N/A下。
+* 广告系列按地理位置汇总。
+* 以下数据不会上报：某个广告系列中展示次数不足 100 次的地理位置的展示、点按或成本。
+* 在 AppsFlyer 中按地理位置分组时，不会显示数据不可用的地理位置，不可用数据的总计会显示在 N/A 下。
 
 <div id="retargeting-related-discrepancies" />
 
-### 再营销相关的数据差异
+### 与再营销相关的差异
 
-除了衡量拉新广告以外，AppsFlyer还提供再营销归因机制，可让广告主衡量并分析再营销投放。
+AppsFlyer 的再营销归因机制使广告主除了获客广告系列之外，还能衡量和分析再营销广告系列。
 
-下图说明了投放ASA再营销广告时产生数据差异的原因（与再营销控件的设置无关）。
+下图展示了在 Apple Ads 上投放的再营销广告系列（无论再营销控制设置如何）可能出现差异的情形。
 
-**再营销启用时**
+**再营销开启时**
 
-<Image align="center" alt="ASA R Enabled2.jpg" src="https://files.readme.io/0d26cc4844aa97adb793a266cb2a51961a1345e71a24eec305fcc16539d86027-31197524086801.jpg" />
+ <Image align="center" alt="ASA R Enabled2.jpg" src="https://files.readme.io/0d26cc4844aa97adb793a266cb2a51961a1345e71a24eec305fcc16539d86027-31197524086801.jpg" />
 
-**再营销停用时**
+**再营销关闭时**
 
-<Image align="center" alt="ASA_R_Disabled.png" src="https://files.readme.io/425a0e1e802482a00230d7ceaebdcaa7f74523fb6feb75d60168f94b56886201-31197514618001.png" />
-
-<div id="20260901" />
-
-<div id="h_01M0YZYCC5S0E3HA296KAA0SDZ" />
-
-<div id="missing-conversion-payload-for-gender-and-age-targeted-users" />
-
-<div id="preregistration-click-and-impression-lookback-window-discrepancy" />
-
-<div id="see-also" />
-
-<div id="before-september-1-2026-1" />
-
-<div id="after-september-1-2026-1" />
+ <Image align="center" alt="ASA_R_Disabled.png" src="https://files.readme.io/425a0e1e802482a00230d7ceaebdcaa7f74523fb6feb75d60168f94b56886201-31197514618001.png" />
 
 <div id="additional-reasons-for-discrepancies" />
 
-### 其他可能产生数据差异的原因
+### 其他可能导致差异的原因
 
-下表列出了数据差异的主要原因
+下表列出了产生差异的主要原因。
 
-| 数据差异 | Apple Search Ads | AppsFlyer |
+| 差异 | Apple Ads | AppsFlyer |
 | --- | --- | --- |
-| <span id="differences-related-to-appsflyer-sdk-versions"></span>与AppsFlyer SDK版本有关的差异 | 转化衡量与AppsFlyer SDK的版本无关 | AdsServices需要V6.1.3+的SDK才能正确归因。 |
-| <span id="limit-ad-tracking-lat-and-att"></span>LAT（限制广告跟踪）和ATT | 总是统计转化。<br /><br />如果您的广告有年龄和性别限制，则投放时会屏蔽掉启用LAT的用户。<br /><br />18岁以下的Apple用户默认启用LAT。 | LAT用户的转化会归因到自然量。<br /><br />如果已接入AdServices且用户安装了iOS14.3+，则可对拒绝授权的用户进行正确归因。 |
-| <span id="counting-users"></span>统计用户数 | 根据下载统计用户数 | 根据首次应用启动统计用户数 |
-| <span id="reinstall-a-user-after-installing-the-app-deletes-it-clicks-on-a-search-ad-then-installs-the-app-again"></span>重装激活：用户下载某应用后将其卸载，然后在点击某则搜索广告后重新下载该应用 | 计为一次转化（激活） | <ul><li>如果有IDFA：AppsFlyer可识别出重装激活，但出于UA的目的不统计这类激活。请注意：再营销开启时，重装激活会记录为再营销激活（即再归因）。</li><li>如果没有IDFA：AppsFlyer可以通过IDFV来区分新增激活和重装激活。<ol><li>如果用户设备上安装了同一个广告主的其他应用，AppsFlyer会给ASA记录一次再归因。</li><li>如果没有其他应用，则AppsFlyer会给ASA记录一次新增激活。</li></ol></li></ul> |
-| <span id="click-lookback-window"></span>点击回溯窗口 | 30天固定窗口期 | 对于没有点击时间的AdServices响应，点击回溯窗口是固定的（30天）。 |
-| <span id="impression-lookback-window"></span>展示回溯窗口 | 固定 24 小时窗口 | 对于没有展示时间的 AdServices 响应，展示回溯窗口固定为 24 小时窗口。 |
-| <span id="winning-click"></span>获得归因的点击 | 只要用户与广告互动且下载了应用，就总是归因给ASA | 比照多个广告平台的数据，按末次点击原则归因 |
-| <span id="install-time"></span>激活时间 | 应用下载时间 | 应用首次打开时间 |
-| <span id="time-zone"></span>时区 | 应用商店的本地时区 | UTC或AppsFlyer后台应用配置中的指定时区 |
-| <span id="conversion-data"></span>转化数据 | ASA带来的新增激活更新到AppsFlyer后台可能会有5秒钟的延时 | 在5秒之内完成归因，归因完成时转化数据API立即响应。如果未接收到任何数据，则表示该次响应为自然转化 |
-| <span id="cost-data"></span>成本数据 | 上报所有关键词的成本数据 | 群组面板或群组API中不上报包含大写字母的成本数据 |
-| <span id="geo-locations"></span>地理位置 | Apple Search Ads允许广告主根据国家和地区来进行定向投放，Apple Search Ads支持数量有限的 [**国家**](https://searchads.Apple.com/storefronts/) 。 | AppsFlyer根据IP地址来识别用户的准确地理位置，因此可上报Apple Search Ads中不可用的地理位置信息。<br /><br />请注意：用户从自己所处国家的应用商店下载并激活应用时，AppsFlyer上报的地理位置数据与ASA一致。 |
+| <span id="differences-related-to-appsflyer-sdk-versions"></span>与 AppsFlyer SDK 版本有关的差异 | 无论 AppsFlyer SDK 版本如何，均统计转化。 | 对于 AdServices，需要 SDK V6.1.3 及以上版本才能正确归因。 |
+| <span id="limit-ad-tracking-lat-and-att"></span>限制广告跟踪（LAT）和 ATT | 始终统计转化。<br /><br />如果您的广告系列受年龄和性别限制，LAT 用户将被排除。<br /><br />18 岁以下的 Apple 用户始终为 LAT。 | LAT 转化会归因到自然量。<br /><br />如果实施了 AdServices 且已安装 iOS 14.3+，未授权用户也能被正确归因。 |
+| <span id="counting-users"></span>统计用户 | 按下载统计用户 | 按首次打开应用统计用户 |
+| <span id="reinstall-a-user-after-installing-the-app-deletes-it-clicks-on-a-search-ad-then-installs-the-app-again"></span>重新安装：用户安装应用后将其删除，点击 Apple 广告，然后再次安装应用 | 计为一次转化（激活） | <ul><li>有 IDFA 时：AppsFlyer 会识别出重新安装，并且不将其计入获客。提示！ 启用再营销后，重新安装会被记录为再营销激活（又称再归因）</li><li>没有 IDFA 时：AppsFlyer 可以依靠 IDFV 判断这是重新安装还是新激活：<ol><li>如果设备上安装了一个或多个同一开发商的其他应用，AppsFlyer 会将 Apple Ads 归因为再归因。</li><li>否则（如果不存在其他应用），AppsFlyer 会将该激活归因给 Apple Ads。</li></ol></li></ul> |
+| <span id="click-lookback-window"></span>点击回溯窗口 | 固定 30 天窗口 | 对于 AdServices 返回的、没有点击时间的响应，点击回溯窗口固定为 30 天。 |
+| <span id="impression-lookback-window"></span>展示回溯窗口 | 固定 24 小时窗口 | 对于 AdServices 返回的、没有展示时间的响应，展示回溯窗口固定为 24 小时。 |
+| <span id="preregistration-click-and-impression-lookback-window-discrepancy"></span>预注册点击和展示回溯窗口差异 |  | 对于 AdServices 返回的、没有点击或展示时间的响应，点击或展示回溯窗口是固定的。<ul><li>**点击**：90 天</li><li>**展示**：61 天</li></ul> |
+| <span id="winning-click"></span>获胜点击 | 如果用户有互动并下载了应用，则始终归因给自己。 | 可以查看多个广告平台，并按照最后一次点击方法进行归因 |
+| <span id="install-time"></span>激活时间 | 应用下载时间 | 应用首次打开 |
+| <span id="time-zone"></span>时区 | 应用商店的本地时区 | UTC 时区或 AppsFlyer 设置中指定的时区 |
+| <span id="conversion-data"></span>转化数据 | AppsFlyer 可能需要 5 秒以上才能获知激活由 Apple Ads 带来 | 在 5 秒内完成归因，此时转化数据 API 会做出响应。如果没有收到数据，则响应为自然量。 |
+| <span id="cost-data"></span>成本数据 | 上报所有关键词的成本数据 | 在群组数据面板或群组 API 中，不报告包含大写字母的关键词的成本数据。 |
+| <span id="geo-locations"></span>地理位置 | Apple Ads 允许广告主按国家和地区定向用户。 Apple Ads 仅支持有限数量的[**国家**](https://searchads.apple.com/storefronts/)。 | AppsFlyer 会根据 IP 地址识别用户的确切地理位置，因此会报告 Apple Ads 中没有的地理位置。<br /><br />提示！身处应用商店实际所在国家时安装的用户，在 AppsFlyer 和 Apple Ads 中的地理位置数据相同 |
+| <span id="missing-conversion-payload-for-gender-and-age-targeted-users"></span>按性别或年龄定向的用户缺少转化载荷（自 2026 年 9 月 1 日起适用） | Apple Ads 报告中可能会统计这些转化，即使 Apple 没有为该群体提供归因认领。 | 设置了年龄或性别定向的广告组会返回值为 false 的归因载荷，因此这些用户在 AppsFlyer 中不会归因给 Apple Ads。这可能导致受影响广告组的 Apple Ads 报告的转化多于 AppsFlyer。 |
 
 </Accordion>
-
-<div id="tips" />
 
 <Accordion title="提示">
 
-您在投放ASA广告时可以收集到有价值的营销数据，帮助您提升iOS应用在所有媒体渠道上的拉新效果。
+与 Apple Ads 合作可以让您收集有价值的营销数据，这会影响您针对 iOS 应用在所有媒体渠道上的获客工作。
 
-下表所列的建议可提升ASA广告的数据收集效果：
+以下提示可帮助您充分利用 Apple Ads：
 
-| 提示 | 说明 |
+| 提示 | 详情 |
 | --- | --- |
-| <span id="get-keyword-data"></span>获取关键词数据 | Apple Search Ads与AppsFlyer共享关键词数据。您可以通过原始数据和数据分析工具（数据透视表、留存和群组）查看关键词数据。<br /><br />**请注意：**<ul><li>关键词数据可能会延迟8-12小时，且有些情况下仅包含关键词ID，没有关键词内容。</li><li>如需获取关键词数据，请务必确保您的“成本”开关已打开。关键词数据通过[成本对接](/docs/apple-ads-integration-setup#cost-tab)提供，无需购买ROI360即可获取。</li></ul>如果AppsFlyer后台出现关键词数据缺失，可能是有以下原因造成的：<ul><li>**套餐类型：**  关键词数据由Apple Search Ads与具有Apple Search Ads [高级](https://searchads.Apple.com/advanced/) 套餐的广告客户共享。</li><li>**广告系列类型：** 您可以在Apple搜索广告中配置不同的广告系列关键词匹配类型。根据匹配类型，Apple Search Ads共享以下关键词：<ul><li>**完全匹配**（Exact match）：用户在发起搜索时实际使用的关键词</li><li>**广泛匹配**（Broad match）：Apple在执行搜索时使用的关键词。这些字词与用户实际使用的关键词近似。</li><li>**搜索匹配**（Search match）：Apple**不会**将这些关键词共享给广告主。</li></ul></li></ul>**仅exact match或broad match**搜索广告可上报完整的关键词数据。 |
-| <span id="compare-the-quality-of-users-based-on-keyword-data"></span>根据关键词数据比较用户质量 | 关键词也有优劣之分，即使有些关键词的成本相同，但吸引到的用户质量不同。您可以使用留存或<Anchor target="_blank" href="/marketers/zh/docs/pivot-table-user-metrics">数据透视</Anchor>表来找出ROI表现最佳的关键词。 |
-| <span id="analyze-keyword-cost"></span>分析关键词成本 | 当ASA关键词广告配置为[exact match（精准匹配）或broad match（广泛匹配）](/docs/apple-ads-integration-setup#get-keyword-data)时，AF后台可提供汇总的关键词成本数据。关键词成本数据具有以下特征：<ul><li>2019年10月13日以后的历史数据可用。</li><li>维度：<ul><li>日期</li><li>广告系列</li><li>广告组</li></ul></li><li>数据分析工具：<ul><li><Anchor target="_blank" href="/marketers/zh/docs/cohort-and-retention-dashboard">群组</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/pivot-table-user-metrics">数据透视表</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api">Master API</Anchor></li></ul></li></ul>**局限性**<ul><li>仅可使用上述维度来对成本数据进行筛选和分组。也就是说，您无法使用地理位置等维度对成本数据进行筛选或分组。</li></ul>**<span id="cohort-example"></span>群组示例**<br />以下示例展示了可用于查看成本和ROI信息的群组设置。<br /><br />**群组设置**<br /><br />[<Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" />](https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png)<br /><br />**得到的群组数据表**<br /><br />下表展示了总体成本和群组ROI<br /><br />[<Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" />](https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png)<br /><br />**<span id="pivot-example"></span>数据透视表示例**<br /><br />**数据透视表设置**<br /><br />[<Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" />](https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png)<br /><br />**得到的数据透视表**<br /><br />[<Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" />](https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png) |
-| <span id="find-the-best-performing-creative-set"></span>找出效果最好的广告组 | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png)<br /><br />建议您测试潜在用户对不同素材组反应，并根据转化率选出效果最好的素材组。此外，您也可以根据用户互动的程度来判断素材组质量的优劣。<br /><br />您可以通过这种方式提升ASA乃至iOS上所有潜在用户的转化，因为这些用户都会通过App Store接触到您的应用。对于ASA带来的激活，AppsFlyer会在<Anchor target="_blank" href="/marketers/zh/docs/raw-data-field-dictionary">原始数据</Anchor>的**Ad ID**参数中显示广告组ID，这样您就能对比不同广告组的投放效果了。 |
-| <span id="target-redownloaders"></span>定向投放到重新下载的用户 | 将ASA广告定向投放到过去已经使用过您产品的用户，可能会获得最佳的投放效果。<br /><br />如果一个用户卸载了您的应用，之后因为您的ASA再营销广告而又重新下载、安装、激活了该应用，ASA会将其记录为一次Re-Download（重新下载）。如果该次重装激活发生在<Anchor target="_blank" href="/marketers/zh/docs/set-up-re-attribution-window">再归因窗口期</Anchor>内，那么AppsFlyer将其记录为再归因。如在窗口期外，则记录为新增激活。<br /><br />![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
+| <span id="get-keyword-data"></span>获取关键词数据 | Apple Ads 与 AppsFlyer 共享关键词数据。 您可以在原始数据以及 Pivot、留存和群组等分析工具中查看关键词数据。<br /><br />**注意：**<ul><li>获取关键词数据可能会延迟 8-12 小时，在某些情况下可能只包含关键词 ID 而不包含关键词词条</li><li>要获取关键词数据，必须开启成本开关。关键词数据作为[成本对接](/docs/apple-ads-integration-setup#cost-tab)的一部分提供，无需订阅 ROI360。</li></ul>如果 AppsFlyer 中缺少关键词数据，可能是由以下原因造成的：<ul><li>**套餐类型：** Apple Ads 仅向拥有 Apple Ads [高级](https://searchads.apple.com/advanced/)套餐的广告主共享关键词数据。</li><li>**广告系列类型：** 您可以在 Apple Ads 中配置不同的广告系列关键词匹配类型。根据匹配类型，Apple Ads 按以下方式共享关键词：<ul><li>**精确匹配**：用户搜索的确切关键词</li><li>**广泛匹配**：Apple 用于执行搜索的关键词。这些关键词与用户的实际搜索词相近。</li><li>**搜索匹配**：Apple **不**与广告主共享这些关键词。</li></ul></li></ul>**仅使用精确匹配或广泛匹配**搜索广告系列，才能获得完整的关键词数据。 |
+| <span id="compare-the-quality-of-users-based-on-keyword-data"></span>基于关键词数据比较用户质量 | 并非所有关键词都一样，即使不同关键词的成本相同，吸引到的用户质量也可能不同。使用留存或 <Anchor target="_blank" href="/marketers/zh/docs/pivot-table-user-metrics">Pivot</Anchor> 报告，找出能让您的 ROI 最大化的关键词。 |
+| <span id="analyze-keyword-cost"></span>分析关键词成本 | 当 Apple Ads 关键词广告系列配置为[精确匹配或广泛匹配](/docs/apple-ads-integration-setup#get-keyword-data)时，平台包含汇总的关键词成本数据。 关键词成本数据具有以下特征：<ul><li>历史数据自 2019 年 10 月 13 日起可用。</li><li>维度：<ul><li>日期</li><li>广告系列</li><li>广告组</li></ul></li><li>分析工具：<ul><li><Anchor target="_blank" href="/marketers/zh/docs/cohort-and-retention-dashboard">群组</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/pivot-table-user-metrics">Pivot</Anchor></li><li><Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api">Master API</Anchor></li></ul></li></ul>**局限性**<ul><li>仅使用所注明的维度来筛选和分组成本数据查询。例如，不要使用地理位置进行筛选或分组。</li></ul>**<span id="h_01M0YZYCC5S0E3HA296KAA0SDZ"></span>示例**<br /><br />**<span id="cohort-example"></span>群组示例**<br /><br />以下示例展示如何设置群组以查看成本和 ROI 信息。<br /><br />**群组设置**<br /><br /><Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" /><br /><br />**群组结果表**<br /><br />在下表中显示总成本和群组 ROI<br /><br /><Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" /><br /><br />**<span id="pivot-example"></span>Pivot 示例**<br /><br />**Pivot 设置**<br /><br /><Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" /><br /><br />**Pivot 结果表**<br /><br /><Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" /> |
+| <span id="find-the-best-performing-creative-set"></span>找出表现最佳的素材集 | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png) <br /><br />测试潜在用户对您所用不同素材集的反应是一种良好做法。表现最佳的素材集转化率最高。 此外，最佳素材集转化的用户互动程度更高。<br /><br />这会影响您所有的 iOS 潜在用户，而不仅仅是 Apple Ads 的潜在用户，因为他们都会进入您在应用商店的应用页面。不过，对于 Apple Ads 激活，AppsFlyer 会在<Anchor target="_blank" href="/marketers/zh/docs/raw-data-field-dictionary">原始数据</Anchor>的 **Ad ID** 参数中标明素材集 ID，让您可以比较不同素材集的表现。 |
+| <span id="target-redownloaders"></span>定向重新下载用户 | 您过去的用户可能是您使用 Apple Ads 定向的最佳受众。<br /><br />卸载了您的应用、又因您的 Apple Ads 再营销广告系列而再次安装的用户，在 Apple Ads 中称为 Re-Downloader。 如果重新安装发生在<Anchor target="_blank" href="/marketers/zh/docs/set-up-re-attribution-window">再归因窗口</Anchor>内，AppsFlyer 称之为再归因。在所有其他情况下，则视为新激活。<br /><br /> ![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
 
 </Accordion>
 
-<div id="asa-change-log" />
-
-<Accordion title="ASA对接变更日志">
+<Accordion title="Apple Ads 更新日志">
 
 | 生效日期 | 更新/变更 |
 | --- | --- |
-| <span id="20230207"></span>2023-02-07 | 无论您使用哪一种套餐，`Campaign name`（广告系列名称）、`Adset name`（广告组名称）和`Keywords`（关键词）这三个扩充的归因参数仅在成本对接启用时可用。  <br />**也就是说，如果您想要在面板和原始数据报告中看到广告系列名称、广告组名称或关键词，必须在相关渠道对接页面的成本选项卡中打开成本对接的开关。** |
-| <span id="20220216"></span>2022-02-16 | 在ASA对接配置页面启用Cost API后，即可通过Cost API拉取关键词成本数据。请注意：无论广告主订购了何种套餐，都可使用该API。 |
-| <span id="20210407"></span>2021-04-07 | Apple Search Ads对接：Apple Search Ads是独立于SKAdNetwork运作的，能对用户进行确定性归因。也就是说，对于归因到ASA的用户，AF的<Anchor target="_blank" href="/marketers/zh/docs/appsflyer-attribution-model">LTV归因模型</Anchor>能为您提供完整的一系列功能和衡量数据。 |
-| <span id="20210307"></span>2021-03-07 | Apple Search Ads推出Campaign Management API V4.0。该API用于成本及其他投放相关数据，对归因没有影响。我们正在逐步采用这个新API的过程中，广告主侧无需进行任何操作。 |
-| <span id="20210215"></span>2021-02-15 | 此后若启用ASA [Cost API](/docs/apple-ads-integration-setup#cost-tab)，可填充广告系列名称和广告组名称字段。无论广告主订购了何种套餐，都可使用该API。 |
+| <span id="20260901"></span>2026-09-01 | 自 2026 年 9 月 1 日起：<ul><li>无论 ATT 状态如何，Apple 的 AdServices API 都会为所有 iOS 归因认领添加互动时间戳。 AppsFlyer 使用此时间戳，对这些认领应用广告主配置的回溯窗口和最后一次触点归因规则。</li><li>对于设置了年龄或性别定向的广告组，Apple 将返回值为 false 的归因载荷，这意味着无法对该定向群体进行 SRN 衡量。</li></ul>详情请参阅 Apple 的 AdServices 开发者文档。 |
+| <span id="20230207"></span>2023-02-07 | 增强归因参数 `Campaign name`、`Adset name` 和 `Keywords` 仅在启用成本选项卡时可用，与您的订阅套餐无关。  <br /> **这意味着，要让您的数据面板和原始数据报告显示广告系列名称、广告组名称或关键词，必须启用成本选项卡。** |
+| <span id="20220216"></span>2022-02-16 | 关键词可通过成本 API 获取。您必须在 Apple Ads 对接页面中启用 API。注意！ 无论您的订阅套餐如何，所有广告主都可以使用该 API。 |
+| <span id="20210407"></span>2021-04-07 | Apple Ads 对接：Apple Ads 独立于 SKAdNetwork 运作，并确定性地归因用户。这意味着，对于归因到 Apple Ads 的用户，您可以使用我们的 <Anchor target="_blank" href="/marketers/zh/docs/appsflyer-attribution-model">LTV 归因模型</Anchor>提供的全部功能和衡量能力。 |
+| <span id="20210307"></span>2021-03-07 | Apple Ads 正在推出 Campaign Management API V4.0。该 API 涉及成本及其他与广告系列相关的数据。对归因没有影响。我们正在采用更新后的 API。您无需执行任何操作。 |
+| <span id="20210215"></span>2021-02-15 | 自该日期起，如果您启用 Apple Ads [成本 API](/docs/apple-ads-integration-setup#cost-tab)，可以填充广告系列名称和广告组名称字段。 无论订阅套餐如何，所有广告主都可以使用该 API。 |
 
-ASA的对接更新及变更
+Apple Ads 更新和变更
 
 </Accordion>
 
-<div id="availability-of-apple-search-ads-campaign-parameters" />
+<Accordion title="Apple Ads 广告系列参数的可用性">
 
-<Accordion title="Apple Search Ads的广告参数可用性">
-
-下表列出了原始数据报告和面板中的归因参数可用性。
+下表显示了归因参数在原始数据报告或数据面板中的可用性。
 
 | 原始数据报告参数 | 可用性 |
 | --- | --- |
-| Campaign name（广告系列名称） | 必须在ASA对接配置页面中启用[Cost](/docs/apple-ads-integration-setup#cost-tab) API后才能看到该参数。无论广告主订购了何种套餐，都可使用该API。 |
-| Campaign ID | 总是可用 |
-| Adset name（广告组名称） | 必须在ASA对接配置页面中启用[Cost](/docs/apple-ads-integration-setup#cost-tab) API后才能看到该参数。无论广告主订购了何种套餐，都可使用该API。 |
-| 广告组ID | 总是可用 |
-| Ad | 目前不可用 |
-| 广告ID | 该参数仅在同时符合以下两个条件时可用：<ul><li>用户的操作系统为iOS 15.2及以上</li><li>相关广告使用了<Anchor target="_blank" href="https://developer.apple.com/app-store/product-page/">Custom Product Pages</Anchor>（自定义产品页），且其广告系列投放在以下任一广告位：<ul><li>`Today tab`</li><li>`Search results`</li></ul></li></ul> |
-| Keywords | 必须在ASA对接配置页面中启用[Cost](/docs/apple-ads-integration-setup#cost-tab) API后才能看到该参数。无论广告主订购了何种套餐，都可使用该API。 |
-| Keyword ID | 该参数可通过原始数据报告获取。如果您使用Data Locker、Push API和数据导出页，需要在其中手动选择该字段。对于Pull API，则需在`调用`时在`&additional_fields`参数中添加<Anchor target="_blank" href="/marketers/zh/docs/pull-api-raw-data#additional-fields">keyword\_id</Anchor>。 |
-| Keyword Match Type（关键词匹配类型） | 目前不可用 |
+| 广告系列名称 | 要使此参数可用，您必须在 Apple Ads 对接页面启用[成本](/docs/apple-ads-integration-setup#cost-tab) API。无论订阅套餐如何，所有广告主都可以使用该 API |
+| 广告系列 ID | 始终可用 |
+| 广告组名称 | 要使此参数可用，您必须在 Apple Ads 对接页面启用[成本](/docs/apple-ads-integration-setup#cost-tab) API。无论订阅套餐如何，所有广告主都可以使用该 API |
+| 广告组 ID | 始终可用 |
+| 广告 | 目前不可用 |
+| 广告 ID | 仅当同时满足以下两个条件时，此参数才可用：<ul><li>用户使用 iOS 15.2 及以上版本</li><li>广告使用</li></ul><Anchor target="_blank" href="https://developer.apple.com/app-store/product-page/">自定义产品页面</Anchor>，且广告系列与以下任一广告展示位置相关：<ul><li>`Today 标签页`</li><li>`搜索结果`</li></ul> |
+| 关键词 | 要使此参数可用，您必须在 Apple Ads 对接页面启用[成本](/docs/apple-ads-integration-setup#cost-tab) API。无论订阅套餐如何，所有广告主都可以使用该 API |
+| 关键词 ID | 该参数可通过原始数据报告获取。 不过，必须在 Data Locker、Push API 和导出数据中明确选择该参数。对于 Pull API，请将 `keyword_id` 添加到 `&additional_fields` 参数中（<Anchor target="_blank" href="/marketers/zh/docs/pull-api-raw-data#additional-fields">Pull API 调用</Anchor>）。 |
+| 关键词匹配类型 | 目前不可用 |
 
 </Accordion>
 
-<div id="impact-of-aggregated-advanced-privacy" />
+<Accordion title="汇总高级隐私的影响">
 
-<Accordion title="汇总层级高级隐私保护（AAP）的影响">
+自 iOS 14 起，[ATTrackingManager](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus/)（ATT）决定 IDFA 的可用性，而 Apple Ads 控制由 Apple Ads 带来的激活的用户层级归因数据。因此，由 Apple Ads 带来的激活的用户层级数据可用性不受<Anchor target="_blank" href="/marketers/zh/docs/apply-aggregated-advanced-privacy-framework">汇总高级隐私</Anchor>影响。
 
-从iOS 14开始，IDFA的可用性由[ATTrackingManager](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus/)（即ATT）控制。而对于来自ASA的激活，其用户层级归因数据由ASA控制。因此，对于来自ASA的激活，其用户层级数据的可用性不受<Anchor target="_blank" href="/marketers/zh/docs/apply-aggregated-advanced-privacy-framework">AAP</Anchor>（汇总层级的高级隐私保护）的影响。
+<div id="after-september-1-2026-1" />
 
-| **ATT授权状态** | **可用的点击/展示时间** | **点击/展示回溯窗口** | **说明** | **可用数据** | **IDFA是否可用** |
+#### 2026 年 9 月 1 日之后
+
+| **ATT 授权状态** | **可用的点击/展示时间** | **点击/展示回溯窗口** | **备注** | **数据可用性** | **IDFA 是否可用** |
 | --- | --- | --- | --- | --- | --- |
-| 同意授权 | 是 | 由广告主设置 | 使用AppsFlyer末次点击归因原则 | *用户级别归因数据 | 是 |
-| 拒绝授权 | 否 | 点击：30天  <br />（由ASA设置）<br /><br />展示：24小时 | 确定性匹配优先 | 用户级别的归因数据，不带点击/展示时间。 | 否 |
+| 已授权和未授权 | 是 | 由广告主设置 | 使用 AppsFlyer 最后一次触点归因规则 | 用户层级归因数据 | 已授权为是，未授权为否 |
+
+<div id="before-september-1-2026-1" />
+
+#### 2026 年 9 月 1 日之前
+
+点击/展示时间的可用性、回溯窗口和数据可用性因 ATT 授权状态而异：
+
+| **ATT 授权状态** | **可用的点击/展示时间** | **点击/展示回溯窗口** | **备注** | **数据可用性** | **IDFA 是否可用** |
+| --- | --- | --- | --- | --- | --- |
+| 已授权 | 是 | 由广告主设置 | 使用 AppsFlyer 最后一次触点归因规则 | 用户层级归因数据 | 是 |
+| 未授权 | 否 | 点击：30 天（由 Apple Ads 设置），展示：24 小时 | 优先考虑确定性候选。 | 没有点击/展示时间的用户层级归因数据。 | 否 |
 
 </Accordion>
 
-> 📄 **相关文档**
->
-> * <Anchor target="_blank" href="/marketers/zh/docs/apply-aggregated-advanced-privacy-framework">汇总层级的高级隐私保护（AAP）框架</Anchor>
-> * <Anchor target="_blank" href="/marketers/zh/docs/set-up-lookback-windows">回溯窗口详解</Anchor>
+<div id="see-also" />
 
-<div data-zendesk-anchors="h_01J3WQNHJZSW1MX8SWXTNX8JKD=%E6%B3%A8%E6%84%8F set-up-asa-integration=asa%E5%AF%B9%E6%8E%A5%E8%AE%BE%E7%BD%AE%E6%8C%87%E5%8D%97 h_01HDPCGMP2CY4B37VM3AT2P114=asa%E5%AF%B9%E6%8E%A5%E8%AE%BE%E7%BD%AE%E6%8C%87%E5%8D%97 h_01HDPCGMP35S325269JETX1EJW=get-started h_01HDPCGMP383Y223E1YXF60C8S=%E6%B3%A8%E6%84%8F-1 h_01HDPCGMP3JC93JWHM2SM8EVZA=integration h_01JP51C2KK0B7PQAT6NB8ANK3B=cost-tab h_01HDPCGMP3XGYXVZZJ8SGDK3G2=%E6%B3%A8%E6%84%8F-2 h_01HDPCGMP3KXMKSHN0GFD6MAFG=permissions-tab set-up-agencies-and-asa-marketing-partners=%E8%AE%BE%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8Casa%E8%90%A5%E9%94%80%E4%BC%99%E4%BC%B4 h_01HDPCGMP3D96BG496G7H97YWP=%E8%AE%BE%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8Casa%E8%90%A5%E9%94%80%E4%BC%99%E4%BC%B4 h_01HDPCGMP3EBHM0CQXKP05SG9F=principles agency-vs-marketing-partner=%E4%BB%A3%E7%90%86%E5%95%86%E4%B8%8E%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%AF%B9%E6%AF%94%E8%A1%A8 h_01HDPCGMP3YGJEA942DF2YC9P1=%E4%BB%A3%E7%90%86%E5%95%86%E4%B8%8E%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%AF%B9%E6%AF%94%E8%A1%A8 configuring-agencies-and-marketing-partners=%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E4%BB%A3%E7%90%86%E5%95%86%E5%92%8C%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 h_01HDPCGMP3NQQ76SC32SEC8TS4=%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E4%BB%A3%E7%90%86%E5%95%86%E5%92%8C%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 configuration-steps-checklist=%E9%85%8D%E7%BD%AE%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95 h_01HDPCGMP39HE117X4MP25M77W=%E9%85%8D%E7%BD%AE%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95 h_01HDPCGMP3BT4YJWJ2G8X76NSE=marketing-partner-setup h_01HDPCGMP3X6B4RYF289WY49P7=agency-setup advertiser-actions=%E5%B9%BF%E5%91%8A%E4%B8%BB%E9%9C%80%E8%A6%81%E5%AE%8C%E6%88%90%E7%9A%84%E6%93%8D%E4%BD%9C h_01HDPCGMP3S3PHHH3F6KZE3SEV=%E5%B9%BF%E5%91%8A%E4%B8%BB%E9%9C%80%E8%A6%81%E5%AE%8C%E6%88%90%E7%9A%84%E6%93%8D%E4%BD%9C agency-actions=%E4%BB%A3%E7%90%86%E9%9C%80%E8%A6%81%E5%AE%8C%E6%88%90%E7%9A%84%E6%93%8D%E4%BD%9C h_01HDPCGMP3MK61YRMCQA2KA5X2=%E4%BB%A3%E7%90%86%E9%9C%80%E8%A6%81%E5%AE%8C%E6%88%90%E7%9A%84%E6%93%8D%E4%BD%9C h_01HDPCGMP3E7PZB8FDG4XN79JA=%E6%B3%A8%E6%84%8F-3 cost-clicks-and-impressions-data=%E6%88%90%E6%9C%AC%E7%82%B9%E5%87%BB%E5%92%8C%E5%B1%95%E7%A4%BA%E6%95%B0%E6%8D%AE h_01HDPCGMP3AVYYK2X03RF057FN=%E6%88%90%E6%9C%AC%E7%82%B9%E5%87%BB%E5%92%8C%E5%B1%95%E7%A4%BA%E6%95%B0%E6%8D%AE h_01JYM0FHV098KXW5RAWW3N916W=%E6%B3%A8%E6%84%8F-4 h_01HDPCGMP3113BYD1GPJM7XBQH=disable-agencies-and-marketing-partners additional-information=%E5%85%B6%E4%BB%96%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF h_01HDPCGMP3BXVASH2YJ9G8AS2C=%E5%85%B6%E4%BB%96%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF h_01HDPCGMP31QFVN1SWBCABJ65K=asa-attribution h_01HDPCGMP4DCKH898AEWAY6N01=discrepancies retargeting-related-discrepancies=%E5%86%8D%E8%90%A5%E9%94%80%E7%9B%B8%E5%85%B3%E7%9A%84%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82 h_01HDPCGMP4Z9M3QR6QGRR7A8BM=%E5%86%8D%E8%90%A5%E9%94%80%E7%9B%B8%E5%85%B3%E7%9A%84%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82 additional-reasons-for-discrepancies=%E5%85%B6%E4%BB%96%E5%8F%AF%E8%83%BD%E4%BA%A7%E7%94%9F%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82%E7%9A%84%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4QJ3HYEP7EAYMHRQQ=%E5%85%B6%E4%BB%96%E5%8F%AF%E8%83%BD%E4%BA%A7%E7%94%9F%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82%E7%9A%84%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4A8NAD8SYD191YJYR=tips h_01HDPCGMP4HNS84AVWH7J8H7YA=%E5%85%B6%E4%BB%96%E5%8F%AF%E8%83%BD%E4%BA%A7%E7%94%9F%E6%95%B0%E6%8D%AE%E5%B7%AE%E5%BC%82%E7%9A%84%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4MF9FBP4WDRHVZ4BR=cohort-example h_01HDPCGMP4EFMZ4FHZ8WBWW9R2=pivot-example h_01HDPCGMP4XKB75F6R7DDWDHPB=asa-change-log h_01HDPCGMP40MW37BFT8A096PNG=availability-of-apple-search-ads-campaign-parameters h_01HDPCGMP48M04SDA4FGYW6XNQ=impact-of-aggregated-advanced-privacy h_01HDPD3C1T4ZXXZ2RE0GSXPZP3=%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3" />
+#### 另请参阅
+
+* <Anchor target="_blank" href="/marketers/zh/docs/apply-aggregated-advanced-privacy-framework">汇总高级隐私框架</Anchor>
+* <Anchor target="_blank" href="/marketers/zh/docs/set-up-lookback-windows">回溯窗口详解</Anchor>
+
+<div data-zendesk-anchors="set-up-asa-integration=%E8%AE%BE%E7%BD%AE-apple-ads-%E5%AF%B9%E6%8E%A5 h_01HDPCGMP2CY4B37VM3AT2P114=%E8%AE%BE%E7%BD%AE-apple-ads-%E5%AF%B9%E6%8E%A5 set-up-agencies-and-asa-marketing-partners=%E8%AE%BE%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8C-apple-ads-%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 h_01HDPCGMP3D96BG496G7H97YWP=%E8%AE%BE%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8C-apple-ads-%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 agency-vs-marketing-partner=%E4%BB%A3%E7%90%86%E4%B8%8E%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%AF%B9%E6%AF%94 h_01HDPCGMP3YGJEA942DF2YC9P1=%E4%BB%A3%E7%90%86%E4%B8%8E%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%AF%B9%E6%AF%94 configuring-agencies-and-marketing-partners=%E9%85%8D%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8C%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 h_01HDPCGMP3NQQ76SC32SEC8TS4=%E9%85%8D%E7%BD%AE%E4%BB%A3%E7%90%86%E5%92%8C%E8%90%A5%E9%94%80%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4 configuration-steps-checklist=%E9%85%8D%E7%BD%AE%E6%AD%A5%E9%AA%A4%E6%B8%85%E5%8D%95 h_01HDPCGMP39HE117X4MP25M77W=%E9%85%8D%E7%BD%AE%E6%AD%A5%E9%AA%A4%E6%B8%85%E5%8D%95 advertiser-actions=%E5%B9%BF%E5%91%8A%E4%B8%BB%E9%9C%80%E6%89%A7%E8%A1%8C%E7%9A%84%E6%93%8D%E4%BD%9C h_01HDPCGMP3S3PHHH3F6KZE3SEV=%E5%B9%BF%E5%91%8A%E4%B8%BB%E9%9C%80%E6%89%A7%E8%A1%8C%E7%9A%84%E6%93%8D%E4%BD%9C agency-actions=%E4%BB%A3%E7%90%86%E9%9C%80%E6%89%A7%E8%A1%8C%E7%9A%84%E6%93%8D%E4%BD%9C h_01HDPCGMP3MK61YRMCQA2KA5X2=%E4%BB%A3%E7%90%86%E9%9C%80%E6%89%A7%E8%A1%8C%E7%9A%84%E6%93%8D%E4%BD%9C cost-clicks-and-impressions-data=%E6%88%90%E6%9C%AC%E7%82%B9%E5%87%BB%E5%92%8C%E5%B1%95%E7%A4%BA%E6%95%B0%E6%8D%AE h_01HDPCGMP3AVYYK2X03RF057FN=%E6%88%90%E6%9C%AC%E7%82%B9%E5%87%BB%E5%92%8C%E5%B1%95%E7%A4%BA%E6%95%B0%E6%8D%AE h_01M6XCV1TAD9ZR8QVZYV5N7RGV=skadnetwork-%E5%92%8C-adattributionkit-%E5%AF%B9%E6%8E%A5 h_01M6XCV1TAVKNW9FEPM6J063VE=skan-%E5%92%8C-aak-%E4%BA%92%E6%93%8D%E4%BD%9C%E6%80%A7 additional-information=%E6%9B%B4%E5%A4%9A%E4%BF%A1%E6%81%AF h_01HDPCGMP3BXVASH2YJ9G8AS2C=%E6%9B%B4%E5%A4%9A%E4%BF%A1%E6%81%AF h_01M0YZYCC477D5MMBC6D5BD3MG=2026-%E5%B9%B4-9-%E6%9C%88-1-%E6%97%A5%E4%B9%8B%E5%90%8E h_01M0YZYCC4RRSRWBDAKN6ECV7N=2026-%E5%B9%B4-9-%E6%9C%88-1-%E6%97%A5%E4%B9%8B%E5%89%8D retargeting-related-discrepancies=%E4%B8%8E%E5%86%8D%E8%90%A5%E9%94%80%E7%9B%B8%E5%85%B3%E7%9A%84%E5%B7%AE%E5%BC%82 h_01HDPCGMP4Z9M3QR6QGRR7A8BM=%E4%B8%8E%E5%86%8D%E8%90%A5%E9%94%80%E7%9B%B8%E5%85%B3%E7%9A%84%E5%B7%AE%E5%BC%82 additional-reasons-for-discrepancies=%E5%85%B6%E4%BB%96%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E5%B7%AE%E5%BC%82%E7%9A%84%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4QJ3HYEP7EAYMHRQQ=%E5%85%B6%E4%BB%96%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E5%B7%AE%E5%BC%82%E7%9A%84%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4MF9FBP4WDRHVZ4BR=cohort-example h_01HDPCGMP4EFMZ4FHZ8WBWW9R2=pivot-example h_01M0YZYCC5H6FBKYNEHZA91BSZ=2026-%E5%B9%B4-9-%E6%9C%88-1-%E6%97%A5%E4%B9%8B%E5%90%8E-1 h_01M0YZYCC5QK9A6T9KV2XDSK8P=2026-%E5%B9%B4-9-%E6%9C%88-1-%E6%97%A5%E4%B9%8B%E5%89%8D-1 h_01M0YZYCC5V5N4Z3M3327W2XFT=%E5%8F%A6%E8%AF%B7%E5%8F%82%E9%98%85" />

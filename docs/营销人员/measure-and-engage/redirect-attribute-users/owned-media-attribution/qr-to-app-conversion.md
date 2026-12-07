@@ -64,7 +64,7 @@ x-zendesk:
 * 如需归因： 确保您的所有应用中都<Anchor target="_blank" href="/marketers/zh/docs/integrate-the-appsflyer-sdk">已安装AppsFlyer SDK</Anchor>。
   * 如果您的应用中尚未安装SDK，仍可创建有效的跳转链接，但无法实现深度链接或延迟深度链接，也无法在面板中衡量激活情况。
 
-* 设置一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板</Anchor>。
+* 设置一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板</Anchor>。
 
 **对于二维码到应用的转化，请按以下方式设置二维码：**
 

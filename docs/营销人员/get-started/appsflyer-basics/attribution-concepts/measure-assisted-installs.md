@@ -70,7 +70,7 @@ For each of the contributing networks, the raw data report includes the followin
 * Name of the involved agency (partner), if there was one
 * Match type (<Anchor target="_blank" href="/marketers/zh/docs/raw-data-field-dictionary#attribution::cecc12c5">The same as install match types.</Anchor>)
 
-See <Anchor target="_blank" href="/marketers/zh/docs/raw-data-reporting-overview#用户链路报告">user journey raw data.</Anchor>
+See <Anchor target="_blank" href="/marketers/zh/docs/raw-data-reporting-overview#用户路径报告">user journey raw data.</Anchor>
 
 > 📘 **Note**
 >
