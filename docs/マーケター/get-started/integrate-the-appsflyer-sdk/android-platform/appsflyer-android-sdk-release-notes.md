@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-03-09T20:17:19Z'
-  edited_at: '2026-10-28T09:10:53Z'
+  edited_at: '2026-11-05T12:07:15Z'
   id: 115001256006
   locale: ja
   section: Android platform
@@ -49,6 +49,8 @@ AppsFlyerでは、サポート範囲と計測への影響を明確にするた�
 
 | バージョン | リリース日 | 変更内容 |
 | --- | --- | --- |
+| 7.0.4 | 2026-10-26 | <ul><li>`setUserEmail` APIにおけるGmailメールアドレスの処理を改善しました。</li></ul> |
+| 7.0.2 | 2026-10-19 | <ul><li>広告収益のメディエーションパートナーとしてgoogleAdManagerとcloudXをサポートしました。</li><li>純収益をレポートするための新しいアプリ内イベントパラメーターを追加しました。</li><li>安定性およびパフォーマンスを改善しました。</li></ul> |
 | 7.0.1 | 2026-07-22 | <ul><li>アプリからSDKに、ハッシュ化した顧客のメールアドレス、電話番号、氏名、FacebookログインIDを提供し、アドネットワークパートナーと共有できるようになりました。 SDK自体がこれらの情報を収集することはありません。情報はアプリから提供され、送信されるのはハッシュ化された値のみです。平文で送信されることはありません。</li><li>`setUserEmails`メソッドと`setPhoneNumber`メソッドを削除しました。これらを使用している場合は、`setUserEmail`と`setUserPhone`に切り替える必要があります。</li></ul> |
 | 6.18.1 | 2026-05-25 | <ul><li>購入コネクタで、接続の問題により失敗した購入検証がキャッシュされ、再試行されない問題を修正しました。この問題により、購入データが欠落する可能性がありました。</li></ul> |
 | 6.18.0 | 2026-03-17 | <ul><li>安定性の向上と不具合の修正を行いました。</li></ul> |
@@ -61,15 +63,15 @@ AppsFlyerでは、サポート範囲と計測への影響を明確にするた�
 | 6.17.0 | 2025-04-24 | <ul><li>AppSet IDの収集をサポートしました。<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#collecting-appset-id">開発者向けの手順</Anchor>を参照してください。</li></ul> |
 | 6.16.2 | 2025-03-02 | <ul><li>SDKの実装時にビルドエラーが発生する可能性がある問題を修正しました。</li></ul> |
 | 6.16.1 | 2025-02-17 | <ul><li>DMAの同意データをAppsFlyerに手動で送信するためのAPIを更新しました。</li></ul> |
-| 6.16.0 | 2024-12-17 | <ul><li>Samsungのプリロードアトリビューションをサポートしました。<Anchor target="_blank" href="/marketers/ja/docs/set-up-appsflyer-preload-referrer-attribution#samsungプリロードリファラー">詳細はこちら</Anchor>。</li><li>Privacy SandboxのアトリビューションAPIで、収益計測をサポートしました（クローズドベータ版）。</li><li>安定性の問題を解消し、セキュリティを強化するため、Dexguardをv9.8.12に更新しました。</li></ul> |
+| 6.16.0 | 2024-12-17 | <ul><li>Samsungのプリロードアトリビューションをサポートしました。<Anchor target="_blank" href="/marketers/ja/docs/set-up-appsflyer-preload-referrer-attribution#samsungのプリロードリファラ">詳細はこちら</Anchor>。</li><li>Privacy SandboxのアトリビューションAPIで、収益計測をサポートしました（クローズドベータ版）。</li><li>安定性の問題を解消し、セキュリティを強化するため、Dexguardをv9.8.12に更新しました。</li></ul> |
 | 6.15.2 | 2024-10-10 | <ul><li>安定性の向上と不具合の修正を行いました。</li><li>Privacy Sandbox Attribution APIに関する内部更新を行いました。</li></ul> |
 | 6.15.1 | 2024-08-28 | 以下のバージョンを更新しました。<ul><li>targetSDKVersion: v34</li><li>Gradle: v8.7</li><li>Java: v17</li></ul> |
 | 6.15.0 | 2024-07-31 | <ul><li>広告収益データをAppsFlyerに送信する`logAdRevenue`メソッドを追加しました。**注意：** このバージョン以降、広告収益コネクタは使用せず、`logAdRevenue`メソッドに置き換える必要があります。<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue-1">詳細はこちら</Anchor></li></ul> |
-| 6.14.2 | 2024-06-10 | <ul><li>Unityでビルドしたアプリで、Meta Install Referrerの取得に関する問題を修正しました。</li></ul> |
-| 6.14.1 | 2024-05-29 | SDKの保守更新を行いました。 |
-| 6.14.0 | 2024-04-18 | <ul><li>更新された購入検証の処理フローをサポートしました。この機能は現在クローズドベータ版です。詳細はこちら。</li><li>Huaweiリファラの連携を更新しました。<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#huawei-install-referrer">詳細はこちら</Anchor>。</li></ul> |
-| 6.13.1 | 2024-04-03 | SDKの保守更新を行いました。 |
-| 6.13.0 | 2024-02-08 | <ul><li>Googleの新しいEU同意ポリシー（DMA）に対応しました。</li></ul> |
+| 6.14.2  <br />サポート終了：  <br />2027-03-08 | 2024-06-10 | <ul><li>Unityでビルドしたアプリで、Meta Install Referrerの取得に関する問題を修正しました。</li></ul> |
+| 6.14.1  <br />サポート終了：  <br />2027-03-08 | 2024-05-29 | SDKの保守更新を行いました。 |
+| 6.14.0  <br />サポート終了：  <br />2027-03-08 | 2024-04-18 | <ul><li>更新された購入検証の処理フローをサポートしました。この機能は現在クローズドベータ版です。詳細はこちら。</li><li>Huaweiリファラの連携を更新しました。<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#huawei-install-referrer">詳細はこちら</Anchor>。</li></ul> |
+| 6.13.1  <br />サポート終了：  <br />2027-03-08 | 2024-04-03 | SDKの保守更新を行いました。 |
+| 6.13.0  <br />サポート終了：  <br />2027-03-08 | 2024-02-08 | <ul><li>Googleの新しいEU同意ポリシー（DMA）に対応しました。</li></ul> |
 
 <div id="unsupported-sdk-versions" />
 
@@ -114,7 +116,7 @@ AppsFlyerでは、サポート範囲と計測への影響を明確にするた�
 | 6.4.1  <br />サポート終了：  <br />2025-03-03 | 2021-10-17 | V3.5.4より前のGradleバージョンを使用した場合のコンパイルエラーを解消しました。 |
 | 6.4.0  <br />サポート終了：  <br />2025-03-03 | 2021-09-12 | **新しいAPI：** <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setsharingfilterforpartners">`setSharingFilterForPartners`</Anchor>を使用すると、SDKによるデータ共有の対象から除外するパートナーを設定できます。<br /><br />このバージョン以降、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setsharingfilter">`setSharingFilter`</Anchor>と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setsharingfilterforallpartners">`setSharingFilterForAllPartners`</Anchor>は非推奨です。 |
 | 6.3.2<br /><br />サポート終了： 2024-08-31 | 2021-06-06 | **新しいAPI**：[`setDisableAdvertisingIdentifiers`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setdisableadvertisingidentifiers) |
-| 6.3.1  <br />サポート終了： 2024-08-31 | 2021-05-26 | <ul><li>**新しいAPI**：[`performOnDeepLinking`](https://dev.appsflyer.com/hc/docs/conversion-data)</li><li><Anchor target="_blank" href="/marketers/ja/docs/user-invite-attribution#手順">ユーザー招待API</Anchor>を、`start`の呼び出し前、または`stop`の呼び出し後に実行できるようになりました。</li><li>**不具合の修正**：`waitForCustomerUserId`による待機状態が、`setCustomerUserId`を呼び出しても解除されない問題を修正しました。</li></ul> |
+| 6.3.1  <br />サポート終了： 2024-08-31 | 2021-05-26 | <ul><li>**新しいAPI**：[`performOnDeepLinking`](https://dev.appsflyer.com/hc/docs/conversion-data)</li><li><Anchor target="_blank" href="/marketers/ja/docs/user-invite-attribution#設定手順">ユーザー招待API</Anchor>を、`start`の呼び出し前、または`stop`の呼び出し後に実行できるようになりました。</li><li>**不具合の修正**：`waitForCustomerUserId`による待機状態が、`setCustomerUserId`を呼び出しても解除されない問題を修正しました。</li></ul> |
 | 6.3.0  <br />サポート終了： 2024-08-31 | 2021-04-29 | <ul><li>**不具合の修正**：アプリ内イベントの送信リクエストが失敗した際に、`onConversionDataFail`が誤って呼び出される問題を修正しました。</li><li>**不具合の修正**：不正検知に使用するモーションセンサーの指標の収集に関する問題を修正しました。</li><li>**不具合の修正**：<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unified-deep-linking-udl">UDL</Anchor>の難読化に関する修正を行いました。</li><li>OneLink APIの技術的な更新を行いました。</li></ul> |
 | 6.2.3  <br />サポート終了： 2024-08-31 | 2021-03-04 | SDKの保守更新を行いました。 |
 | 6.2.0  <br />サポート終了： 2024-08-31 | 2021-02-07 | <ul><li>**新しいAPI**：<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setpartnerdata">`setPartnerData`</Anchor></li></ul> |

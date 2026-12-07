@@ -206,7 +206,7 @@ Protect360レポートの基本的なフィールド構成は、ユーザー獲�
 | ブロック理由 | 説明 |
 | --- | --- |
 | ip\_blacklist | 状況に応じて作成されるリストに基づきます（<Anchor target="_blank" href="/marketers/ja/docs/protect360-anti-fraud-guide#ip-denylists">詳細</Anchor>）。 |
-| click\_capping | そのアドネットワークで、クリック不正の割合が極めて高いことが検知されています。<Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#インプレッションとクリックの上限ブロックcapping">詳しくはこちら</Anchor> |
+| click\_capping | そのアドネットワークで、クリック不正の割合が極めて高いことが検知されています。<Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#インプレッションの受け付け制限キャッピング">詳しくはこちら</Anchor> |
 | click\_signing | クリックの署名を検証できません。<Anchor target="_blank" href="/partners/ja/docs/click-signing-for-ad-networks">詳しくはこちら</Anchor> |
 | input\_validation | 無効なメディアソース名 |
 

@@ -51,7 +51,7 @@ Attribute website visits and conversions to the search engine or AI answer engin
 
 <Image align="center" alt="Google Chrome 2026-11-01 19.17.00.png" src="https://files.readme.io/b0303adbc9f9d5baf0be323844859ffd6987257534b6843e10777f290926eef4-52556690362257.png" width="2266px" />
 
-Learn more about <Anchor target="_blank" href="/marketers/ja/docs/about-traffic-source-resolution#ステップ２メディアソースの判定">traffic source resolution</Anchor>.
+Learn more about <Anchor target="_blank" href="/marketers/ja/docs/about-traffic-source-resolution#ステップ2--メディアソースの判定">traffic source resolution</Anchor>.
 
 ## Use case 2: App install measurement
 

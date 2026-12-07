@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551026275217
 ---
-- [コストの集計](/docs/cost-aggregation)
 - [概要](/docs/overview-analyze-roi)
+- [コストの集計](/docs/cost-aggregation)
 - [収益の分析](/docs/revenue-analysis)

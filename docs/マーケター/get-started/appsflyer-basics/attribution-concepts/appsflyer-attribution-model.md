@@ -71,7 +71,7 @@ AppsFlyerでアトリビューションの対象となるのは、以下のイ�
 
 AppsFlyerは、以下の表に示す複数のアトリビューション方法を使用しています。
 
-<table><tbody><tr><td>方法</td><td>デバイスIDの使用</td><td>計測方式</td><td>アトリビューションの判定元</td><td>Android（Google Playおよびサードパーティのストア）</td><td>iOS</td><td>ユニバーサルWindowsプラットフォーム（UWP）</td><td>CTV・PC・コンソールのプラットフォーム（3）</td></tr><tr><td> <a href="#install-referrer-android-only">リファラ</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい（2）</td><td>いいえ</td><td>はい</td><td>いいえ</td></tr><tr><td> <a href="#device-id-matching">Device ID Matching</a>（1）</td><td>はい</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td> <a href="#probabilistic-modeling">確率論的モデリング</a>（1）</td><td>いいえ</td><td>確率論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>いいえ</td><td>はい</td></tr><tr><td> <a href="#preload-campaigns">プリロード</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td></tr><tr><td><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork (SKAN)</a></td><td>いいえ</td><td>決定論的</td><td>Apple</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td> <a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a> (1)</td><td>いいえ</td><td>決定論的</td><td>Apple</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td> <a href="#deep-link">ディープリンク</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td colspan="8">（1）AppsFlyerのダッシュボードやレポートでは、「Classic」のアトリビューション方法と表記されることがあります。<br/>（2）一部のサードパーティのストアで対応しています。<br/>（3）<a href="./ctv-pc-and-console-platform-attribution-concepts#サポートされているプラットフォーム" target="_blank">CTV・PC・コンソールのプラットフォーム一覧</a>をご覧ください。</td></tr></tbody></table>
+<table><tbody><tr><td>方法</td><td>デバイスIDの使用</td><td>計測方式</td><td>アトリビューションの判定元</td><td>Android（Google Playおよびサードパーティのストア）</td><td>iOS</td><td>ユニバーサルWindowsプラットフォーム（UWP）</td><td>CTV・PC・コンソールのプラットフォーム（3）</td></tr><tr><td> <a href="#install-referrer-android-only">リファラ</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい（2）</td><td>いいえ</td><td>はい</td><td>いいえ</td></tr><tr><td> <a href="#device-id-matching">Device ID Matching</a>（1）</td><td>はい</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td> <a href="#probabilistic-modeling">確率論的モデリング</a>（1）</td><td>いいえ</td><td>確率論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>いいえ</td><td>はい</td></tr><tr><td> <a href="#preload-campaigns">プリロード</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td></tr><tr><td><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork (SKAN)</a></td><td>いいえ</td><td>決定論的</td><td>Apple</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td> <a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a> (1)</td><td>いいえ</td><td>決定論的</td><td>Apple</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td> <a href="#deep-link">ディープリンク</a>（1）</td><td>いいえ</td><td>決定論的</td><td>AppsFlyer</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td colspan="8">（1）AppsFlyerのダッシュボードやレポートでは、「Classic」のアトリビューション方法と表記されることがあります。<br/>（2）一部のサードパーティのストアで対応しています。<br/>（3）<a href="./ctv-pc-and-console-platform-attribution-concepts#対応プラットフォーム" target="_blank">CTV・PC・コンソールのプラットフォーム一覧</a>をご覧ください。</td></tr></tbody></table>
 
 <div id="attribution-method-priorities-attribution-waterfall" />
 
@@ -114,7 +114,7 @@ Device ID Matchingは、iOSのアトリビューションで主に使用され�
 
 <Accordion title="Self-Reporting NetworkのDevice ID Matching">
 
-従来のアトリビューション方法の1つです。アプリの初回起動時に、AppsFlyerはアプリ設定を確認し、Meta広告、Snapchat、Google広告などの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srn媒体">Self-Reporting Network</Anchor>（SRN）からのトラフィックが想定されるかを判断します。
+従来のアトリビューション方法の1つです。アプリの初回起動時に、AppsFlyerはアプリ設定を確認し、Meta広告、Snapchat、Google広告などの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#appsflyerと連携しているsrn">Self-Reporting Network</Anchor>（SRN）からのトラフィックが想定されるかを判断します。
 
 デバイスIDを取得でき、iOSではATTへの同意が得られている場合、AppsFlyerは新規インストールの一意のデバイスIDを使用して、該当するSRNに問い合わせます。この問い合わせには、SRNが定義するモバイル計測パートナー（MMP）向けAPIを使用します。 AppsFlyerは、応答に基づいて新規ユーザーをSRNに紐付ける場合があります。
 
@@ -230,7 +230,7 @@ AppsFlyerの各種キャンペーン計測方法を使用して、クリック�
 
 **ビュースルー計測を有効にするには、以下を設定します。**
 
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#ビュースルー計測のルックバック期間">設定画面</Anchor>でルックバック期間を設定します。
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#ビュースルーアトリビューションのルックバック期間">設定画面</Anchor>でルックバック期間を設定します。
 
 <Anchor target="_blank" href="/marketers/ja/docs/measure-view-through-engagements">ビュースルー計測の詳細</Anchor>
 
@@ -275,7 +275,7 @@ AppsFlyerの各種キャンペーン計測方法を使用して、クリック�
 
 **エンゲージビュー計測を有効にするには、以下を設定します。**
 
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#ビュースルー計測のルックバック期間">設定画面</Anchor>でルックバック期間を設定します。
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#ビュースルーアトリビューションのルックバック期間">設定画面</Anchor>でルックバック期間を設定します。
 
 <Anchor target="_blank" href="/marketers/ja/docs/measure-view-through-engagements">ビュースルー計測の詳細</Anchor>
 

@@ -1,5 +1,5 @@
 ---
-title: Smart Script｜クロスプラットフォーム向けランディングページ
+title: Smart Scriptを使用したクロスプラットフォーム向けランディングページ
 metadata:
   keywords:
     - CTV
@@ -15,25 +15,25 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2023-09-10T07:17:21Z'
-  edited_at: '2026-10-21T19:04:30Z'
+  edited_at: '2026-11-18T16:46:22Z'
   id: 18440789126289
   locale: ja
   section: Overview
   section_id: 15323084579345
   url: https://support.appsflyer.com/hc/ja/articles/18440789126289
 ---
-> **概要：** AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用して、Web-to-appアトリビューションを行います。つまり、任意のメディアソースのWeb広告を見たユーザーを、CTV、PC、コンソール、モバイルなどのプラットフォーム上のアプリユーザーへ転換できます。
+> **概要：** AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用して、Webからアプリへのアトリビューションを行います。あらゆるメディアソースのWeb広告を見たユーザーを、CTV、PC、コンソール、モバイルのアプリ利用につなげられます。
 
 <div id="overview" />
 
 ## 概要
 
-AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用すると、Web-to-appアトリビューションを行えます。これにより、Web上に表示された広告から、任意のプラットフォーム上のインストールをアトリビューションできます。
+AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用すると、Webからアプリへのアトリビューションを行えます。つまり、どのプラットフォームで発生したインストールでも、Webに表示された広告の成果として計測できます。
 
-クロスプラットフォーム向けランディングページ内のSmart Scriptは、受信リンク（Web広告上のリンク）を使用して、元のメディアソースとWeb広告をインストールに正しくアトリビューションするため、次の2つの処理を行います。
+クロスプラットフォーム向けランディングページのSmart Scriptは、受信リンク（Web広告に設定されたリンク）を使用して、次の2つの処理を行います。これにより、インストールを元のメディアソースとWeb広告の成果として計測します。
 
-* AppsFlyerへインプレッションを送信するクロスプラットフォームOneLinkリンクを作成する。
-* 各アプリ／プラットフォーム向けのダイレクトアトリビューションリンクを作成する。
+* AppsFlyerにインプレッションを送信するクロスプラットフォームOneLinkリンクを生成します。
+* アプリ・プラットフォームごとにダイレクトアトリビューションリンクを生成します。
 
 <div id="setup" />
 
@@ -43,20 +43,20 @@ AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けラ�
 
 #### 作業範囲
 
-| **関係者**<ul><li>**広告主**：<ul><li>Smart Script内の[クロスプラットフォームインプレッション](#create-crossplatform-impression-link)および[ダイレクトアトリビューションリンク](#create-direct-attribution-links)に含める内容を、Smart Script内の<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>に基づいて決定します。受信URLの値を操作する、または特定の値を強制的に設定することで、送信URLに追加されるアトリビューションデータを決定します。</li><li>Webサイトへ流入するすべてのキャンペーンで、Smart Scriptが処理できるパラメータを含む受信URLが使用されていることを確認します。</li><li><Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-onelink-smart-script/examples/test_page.html">Smart Scriptをテスト</Anchor>します。</li></ul></li><li>**Web開発者**：<ul><li>スクリプトに引数を追加し、クロスプラットフォーム向けランディングページにSmart Scriptを実装します。</li><li>Smart Scriptをテストします。</li></ul></li></ul> |
+| **担当者と役割**<ul><li>**広告主**：<ul><li>Smart Scriptの<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>に基づいて、生成する[クロスプラットフォームインプレッションリンク](#create-crossplatform-impression-link)と[ダイレクトアトリビューションリンク](#create-direct-attribution-links)に含める情報を決めます。受信URLの情報を加工するか、特定の値を指定して上書きすることで、送信URLに追加するアトリビューションデータを決定します。</li><li>Webサイトに誘導するすべてのキャンペーンで、受信URLにスクリプトが処理できるパラメータが含まれていることを確認します。</li><li><Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-onelink-smart-script/examples/test_page.html">Smart Scriptをテストします</Anchor>。</li></ul></li><li>**Web開発者**：<ul><li>スクリプトに引数を追加し、ランディングページにSmart Scriptを実装します。</li><li>Smart Scriptをテストします。</li></ul></li></ul> |
 | --- |
-| **前提条件**<ul><li>少なくとも1つのアプリが登録されているAppsFlyerアカウント。</li><li>インプレッションURL用： <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>でクロスプラットフォームアトリビューションが有効になっていること。</li></ul> |
+| **前提条件**<ul><li>アプリが1つ以上登録されているAppsFlyerアカウント。</li><li>インプレッションURL用：クロスプラットフォームアトリビューションを有効にした<Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>。</li></ul> |
 
 <div id="create-crossplatform-impression-link" />
 
 <Accordion title="クロスプラットフォームインプレッションリンクの作成">
 
-**AppsFlyerへインプレッションを送信するクロスプラットフォームOneLinkリンクを作成するには**：
+**AppsFlyerにインプレッションを送信するクロスプラットフォームOneLinkリンクを作成するには**：
 
-1. 受信リンクのパラメータを、インプレッションリンクに含めるパラメータ（メディアソース、キャンペーン、広告名など）へマッピングします。
-   * 受信URLを処理するスクリプト内の<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>について詳しくは、こちらを参照してください。
-   * <Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">OneLinkURL引数</Anchor>には、クロスプラットフォームアトリビューションを有効にしたOneLinkテンプレートのドメイン＋IDを指定します。
-2. 開発者に、Smart Scriptの引数を初期化し、Smart Scriptの`generateOneLinkURL`メソッドを呼び出すよう依頼します。<Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">開発者向けデモと手順</Anchor>を参照してください。  
+1. 受信リンクのパラメータを、インプレッションリンクに含めるパラメータ（メディアソース、キャンペーン、広告名など）にマッピングします。
+   * 受信URLを処理するスクリプトの<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>については、こちらをご覧ください。
+   * Smart Scriptの<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">OneLinkURL引数</Anchor>の値には、クロスプラットフォームアトリビューションを有効にしたOneLinkテンプレートのドメイン＋IDを指定します。
+2. 開発者に、Smart Scriptの引数を初期化し、Smart Scriptの`generateOneLinkURL`メソッドを呼び出すよう依頼します。<Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">開発者向けのデモと手順をご覧ください</Anchor>。  
    **注意：** クロスプラットフォームアトリビューションを有効にするには、`af_xplatform=true`パラメータが必須です。
 
 </Accordion>
@@ -65,15 +65,15 @@ AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けラ�
 
 <Accordion title="ダイレクトアトリビューションリンクの作成">
 
-1. 受信リンクのパラメータを、送信するダイレクトアトリビューションリンクに含めるパラメータ（メディアソース、キャンペーン、広告名など）へマッピングします。受信URLを処理するスクリプト内の<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>について詳しくは、こちらを参照してください。
-2. 開発者にSmart Scriptの引数を初期化し、Smart Scriptの`generateDirectClickURL`メソッドを実行するよう依頼します。これにより、各プラットフォーム／アプリ向けのリンクを作成します。開発者向けの<Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">デモ</Anchor>と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/create-direct-click-url">手順</Anchor>を参照してください。  
-   **注意：** 開発者は、以下のパラメータを追加する必要があります。  
+1. 受信リンクのパラメータを、生成するダイレクトアトリビューションリンクに含めるパラメータ（メディアソース、キャンペーン、広告名など）にマッピングします。受信URLを処理するスクリプトの<Anchor target="_blank" href="/marketers/ja/docs/set-up-smart-script-to-convert-web-visitors#arguments">引数</Anchor>については、こちらをご覧ください。
+2. 開発者に、Smart Scriptの引数を初期化し、Smart Scriptの`generateDirectClickURL`メソッドを実行するよう依頼します。これにより、プラットフォーム・アプリごとのリンクを生成します。開発者向けの<Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">デモ</Anchor>と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/create-direct-click-url">手順</Anchor>をご覧ください。  
+   **注意：** 開発者は次のパラメータを追加する必要があります。  
 
-| パラメータ／引数 | 備考 | 回答の記入欄（ご自身または開発者向け） |
+| パラメータ / 引数 | 説明 | 設定値の記入欄（ご自身または開発者用） |
 | --- | --- | --- |
-| platform | プラットフォームを示す文字列です。以下のいずれかを指定する必要があります。<ul><li>smartcast</li><li>tizen</li><li>roku</li><li>webos</li><li>vidaa</li><li>playstation</li><li>android</li><li>ios</li><li>steam</li><li>quest</li><li>battlenet</li><li>nativepc</li></ul> |  |
+| platform | プラットフォームを示す文字列です。次のいずれかを指定してください。<ul><li>smartcast</li><li>tizen</li><li>roku</li><li>webos</li><li>vidaa</li><li>playstation</li><li>android</li><li>ios</li><li>steam</li><li>quest</li><li>battlenet</li><li>nativepc</li></ul> |  |
 | app\_id | <ul><li>アプリID</li><li>例：123456</li></ul> |  |
-| redirectURL | <ul><li>プラットフォーム／アプリのユーザーをリダイレクトするURL。</li><li>例：`https://store.steampowered.com/app/123456/Team_Fortress_2/`</li></ul> |  |
+| redirectURL | <ul><li>プラットフォーム・アプリのユーザーをリダイレクトする先のURL。</li><li>例：`https://store.steampowered.com/app/123456/Team_Fortress_2/`</li></ul> |  |
 
 </Accordion>
 

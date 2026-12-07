@@ -136,7 +136,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 <Accordion title="1.2 App Store Connectのキーの設定">
 
 1. レシート検証を有効にします。 #enable-receipt-validation
-2. <strong>［App Store Connectのキー］</strong>の手順で、<strong>［アプリ内課金キー］</strong>フィールドの[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)<strong>［アップロード］</strong>をクリックし、p8ファイルをアップロードします。
+2. <strong>［App Store Connectのキー］</strong>の手順で、<strong>［アプリ内課金キー］</strong>フィールドの<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" /><strong>［アップロード］</strong>をクリックし、p8ファイルをアップロードします。
 3. <strong>［App Store Connectのキー］</strong>セクションに、App Store Connectでコピーした値を貼り付けます。
 
    * **キーID**
@@ -183,22 +183,22 @@ iOSの認証情報を設定するには、次の手順を実行します。
 
 1. **サービスアカウント**を作成するか、既存のサービスアカウントを使用します。
 
-   1. <span class="af-ol-a"></span>Google Cloudの<strong>［サービスアカウント］</strong>で、<strong>［サービスアカウントを作成］</strong>をクリックします。[![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
-   2. サービスアカウントの詳細を入力します。[![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
-   3. メールアドレスをコピーします。[![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
-   4. <strong>［作成して続行］</strong>をクリックします。[![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
-   5. <strong>［このサービスアカウントにプロジェクトへのアクセスを許可する］</strong>の手順で、**Pub/Sub**のサブスクライバーロールを選択します。[![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
+   1. <span class="af-ol-a"></span>Google Cloudの<strong>［サービスアカウント］</strong>で、<strong>［サービスアカウントを作成］</strong>をクリックします。![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
+   2. サービスアカウントの詳細を入力します。![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
+   3. メールアドレスをコピーします。![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
+   4. <strong>［作成して続行］</strong>をクリックします。![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
+   5. <strong>［このサービスアカウントにプロジェクトへのアクセスを許可する］</strong>の手順で、**Pub/Sub**のサブスクライバーロールを選択します。![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
    6. **［続行］**＞<strong>［完了］</strong>の順にクリックします。
 
       <Image align="center" alt="" src="https://files.readme.io/27406f405e31a7ad613b49c92c304e39366b0aee313f6b9eb8c109c5bf5f4a33-42144934524049.png" />
 2. サービスアカウントの秘密鍵をダウンロードします。
 
    1. <span class="af-ol-a"></span>Google Cloudの<strong>［サービスアカウント］</strong>で、先ほど作成したアカウントを一覧から選び、<strong>［その他の操作］</strong>アイコンをクリックします。
-   2. <strong>［鍵を管理］</strong>をクリックします。[![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
+   2. <strong>［鍵を管理］</strong>をクリックします。![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
    3. **［鍵を追加］**＞<strong>［新しい鍵を作成］</strong>をクリックします。
 
       <Image align="center" alt="" src="https://files.readme.io/01b244c8fb818b9b479e154876de2a3a5ff258b2d7e83a91a2ea804791cd3e26-42144939182097.png" />
-   4. <strong>［秘密鍵の作成］</strong>ポップアップで、<strong>［キーのタイプ］</strong>から<strong>［JSON］</strong>を選択し、<strong>［作成］</strong>をクリックします。[![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
+   4. <strong>［秘密鍵の作成］</strong>ポップアップで、<strong>［キーのタイプ］</strong>から<strong>［JSON］</strong>を選択し、<strong>［作成］</strong>をクリックします。![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
    5. <strong>［作成］</strong>をクリックします。秘密鍵のJSONファイルがダウンロードされます。
 
       <Image align="center" alt="" src="https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png" />
@@ -225,7 +225,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 3. <strong>［権限］</strong>セクションの<strong>［アカウントの権限］</strong>タブで、次の両方を選択します。
 
    * 財務データ、注文、解約に関するアンケートの回答の閲覧。
-   * 注文と定期購入の管理。[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * 注文と定期購入の管理。![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. <strong>［アプリの権限］</strong>タブで、<strong>［アプリを追加］</strong>をクリックし、対象のアプリを選択します。必要に応じて複数のアプリを追加します。
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -249,7 +249,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 **サービスアカウントの秘密鍵をAppsFlyerにアップロードするには、次の手順を実行します**。
 
 1. <Anchor target="_blank" href="/marketers/ja/docs/about-receipt-validation#レシート検証の有効化">レシート検証を有効にします</Anchor><Anchor target="_blank" href="/marketers/ja/docs/about-receipt-validation#レシート検証の有効化">。</Anchor>
-2. <strong>［サービスアカウントのキーと権限］</strong>の手順で、<strong>［GoogleのJSONキーをアップロード］</strong>フィールドの[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)<strong>［アップロード］</strong>をクリックします。
+2. <strong>［サービスアカウントのキーと権限］</strong>の手順で、<strong>［GoogleのJSONキーをアップロード］</strong>フィールドの<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" /><strong>［アップロード］</strong>をクリックします。
 3. [手順1.2](#12-configure-your-service-account-in-the-google-cloud-platform)でダウンロードしたJSONファイルをアップロードします。
 4. <strong>［キーを検証］</strong>をクリックします。 **注意：**
 

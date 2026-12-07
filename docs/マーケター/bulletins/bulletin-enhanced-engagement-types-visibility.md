@@ -1,5 +1,5 @@
 ---
-title: お知らせ：エンゲージメントタイプの可視性の強化
+title: お知らせ ｜ エンゲージメントタイプの表示対象を拡大
 metadata:
   keywords:
     - Marketers
@@ -13,16 +13,16 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-10-29T15:52:59Z'
-  edited_at: '2026-10-14T09:35:56Z'
+  edited_at: '2026-11-18T14:57:16Z'
   id: 29614354758545
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/29614354758545
 ---
-| **更新情報** | 拡張エンゲージメントタイプ（ETT）はすべてのアカウントで確認可能になります。 |
+| **変更内容** | Enriched Engagement Types（EET）が、すべてのアカウントに表示されるようになります。 |
 | --- | --- |
-| **影響** | <ul><li>はすべてのサポートしているネットワーク（クリックネットワークとSRNの両方）でレポートされます。</li><li>`engagement_type` パラメータがない、または不一致の場合、<Anchor target="_blank" href="/marketers/ja/docs/bulletin-unspecified-engagement-type">デフォルトは `click_unspecified` または `impression_unspecified`</Anchor> になります。</li><li>エンゲージビューとエンゲージクリックは、クリックと同じ<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#attribution-model-with-enriched-engagement-types-beta">アトリビューションの優先順位</Anchor>を持ち、すべての広告ネットワークで一貫性を確保します。</li><li>アトリビューションとインストール数には影響しません。</li><li>（非SRNの<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#networks-that-report-engagement-types">対応媒体</Anchor>のみ）連携タブにエンゲージクリックとエンゲージビューの新しいルックバック期間スライダーを追加します。デフォルトは7日間です。</li><li>SRNの対応媒体の場合、ルックバック期間は、パートナー**連携**タブで設定されたクリックスルールックバック期間から取得されます。</li><li>ダッシュボードで**エンゲージメントタイプ**のディメンションを利用できます。</li><li>選択した場合、`engagement_type` がローデータレポートに含まれます。</li><li>エンゲージビューは `attributed_touch_type=impression` としてレポートされます（Google広告にも適用）。</li><li>2024年11月19日以降、クリックからエンゲージビューへのシフトが起こる可能性があります。<ul><li>`attributed_touch_type=click` の減少</li><li>`attributed_touch_type=impression` の増加</li></ul></li><li>エンゲージビューは、**ビュースルー**計測設定がオフの場合でも計測され、レポートされます。 これらのインプレッションをエンゲージビューとして識別するには、`attributed_touch_type` のみではなく、ダッシュボードやローデータレポートで `engagement_type=engaged_view` の指標を使用します。</li><li>合計インプレッション数は、エンゲージビューと通常のビューの両方を含みます。IPMを計算するには、**総インプレッション数からエンゲージビューを差し引く**必要があります。理由：エンゲージビューはインプレッションのサブセットであり、二重にカウントするとインプレッション数が膨れ上がります。</li><li>インストールは常に最も強いタッチタイプにアトリビューションされます。ビューとエンゲージビューの両方がレポートされている場合、インストールはエンゲージビューにアトリビューションされます。</li></ul> |
-| **発効日** | 2024年11月 |
-| **対応媒体** | 現在、許可されたネットワークのみがエンゲージメントタイプをAppsFlyerにレポートできます。 |
-| **知っておくべきこと** | ETTに関連するすべての情報はナレッジベースに記載されています：<ul><li><Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types">EET - 拡張エンゲージメントタイプ</Anchor></li><li><Anchor target="_blank" href="/partners/ja/docs/enriched-engagement-types-guide-for-ad-networks">パートナー向けの拡張エンゲージメントタイプガイド</Anchor></li></ul> |
+| **影響** | <ul><li>対応するすべてのアドネットワーク（クリックベースのアドネットワークとSRN）について、エンゲージメントタイプが報告されます。</li><li>`engagement_type`パラメータが未設定、または値が一致しない場合は、<Anchor target="_blank" href="/marketers/ja/docs/bulletin-unspecified-engagement-type">デフォルトで`click_unspecified`または`impression_unspecified`が設定されます</Anchor>。</li><li>エンゲージビューとエンゲージクリックの<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#attribution-model-with-enriched-engagement-types-beta">アトリビューションの優先度は、クリックと同じ</Anchor>になり、アドネットワーク間で統一されます。</li><li>アトリビューションやインストール数への影響はありません。</li><li><Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#networks-that-report-engagement-types">対応する非SRNアドネットワーク</Anchor>のみ：連携タブに、エンゲージクリックとエンゲージビューのルックバック期間を設定する新しいスライダーが追加されます。デフォルトは、既存の連携では7日、新しい連携では2日です。</li><li>対応するSRNアドネットワークでは、パートナーの**連携**タブで設定したクリックスルーのルックバック期間が使用されます。</li><li>ダッシュボードで**エンゲージメントタイプ**のディメンションを確認できます。</li><li>広告主が選択した場合、ローデータレポートに`engagement_type`が含まれます。</li><li>エンゲージビューは`attributed_touch_type=impression`で報告されます（Google AdsとTikTokも同様）。</li><li>11月19日以降、クリックからエンゲージビューへの移行が生じる場合があります。<ul><li>`attributed_touch_type=click`の減少</li><li>`attributed_touch_type=impression`の増加</li></ul></li><li>**ビュースルー**のトグルが無効でも、エンゲージビューは計測・報告されます。これらのインプレッションがエンゲージビューであることを識別するには、`attributed_touch_type`だけに頼らず、ダッシュボードとローデータレポートの`engagement_type=engaged_view`指標を使用してください。</li><li>総インプレッション数には、エンゲージビューと通常のビューの両方が含まれます。 IPMを算出するには、**総インプレッション数からエンゲージビュー数を差し引く**必要があります。エンゲージビューはインプレッションの一部であり、重複計上するとインプレッション数が過大になるためです。</li><li>インストールは、常に最も優先度の高い接触タイプにアトリビューションされます。ビューとエンゲージビューの両方が報告された場合、インストールはエンゲージビューにアトリビューションされます。同じキャンペーンの接触であるため、ビューは貢献としては記録されません。</li></ul> |
+| **適用日** | 2024年11月 |
+| **対応するアドネットワーク** | 現時点では、許可されたアドネットワークのみがAppsFlyerにエンゲージメントタイプを報告できます。 |
+| **留意事項** | EETに関する情報は、以下のKB記事をご確認ください。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types">Enriched Engagement Types</Anchor></li><li><Anchor target="_blank" href="/partners/ja/docs/enriched-engagement-types-guide-for-ad-networks">パートナー向けEnriched Engagement Typesガイド</Anchor></li></ul> |

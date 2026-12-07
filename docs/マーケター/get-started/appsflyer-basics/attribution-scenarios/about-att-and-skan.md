@@ -17,7 +17,7 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2020-08-11T09:19:23Z'
-  edited_at: '2026-10-21T18:43:07Z'
+  edited_at: '2026-11-18T16:44:40Z'
   id: 360011890298
   locale: ja
   section: Attribution scenarios
@@ -25,6 +25,8 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ja/articles/360011890298
 ---
 > **概要**：iOS 14.5以降、Appleは<Anchor target="_blank" href="https://developer.apple.com/documentation/apptrackingtransparency">AppTrackingTransparency</Anchor>（ATT）の実装と、その利用条件の遵守を求めています。 ATTでは、*アプリがユーザーのデータを収集し、アプリやWebサイトをまたいだトラッキングを目的として他社と共有する場合*、ATTの同意確認画面を使用し、広告を掲載するアプリと広告主のアプリの両方で、ユーザーの同意を得る必要があります。トラッキングを行わない場合は、同意確認画面を表示する必要はありません。
+
+<Image align="center" alt="iOS14-consent-pre-ATT-enforcement-6522_Cover-image_917x480.jpg" src="https://files.readme.io/622b57cf6b6b7ad9472b3d072f44d9b451e82fec6b0c918427e39e9e6700602e-360019478118.jpg" />
 
 <div id="attribution-measurement-in-an-att-environment" />
 
@@ -56,6 +58,8 @@ AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-so
 
 **SKANの処理の流れ**
 
+<Image align="center" alt="SKAN_flow_-_Affinity_diagram_2.png" src="https://files.readme.io/2e29f01cf9cf3689777bbd42044e42c0b9f1d4fb719ed75413d29dd84489686d-13112278947601.png" />
+
 1. 広告主が、AppsFlyer Conversion StudioでSKANの計測設定を行います。
 2. ユーザーがアプリを初めて起動します。
 3. 各計測期間中に、AppsFlyerがユーザーの行動と定義済みのCV設定ルールに基づいて、CVを設定します。
@@ -81,7 +85,7 @@ ATTの同意確認画面は、広告主がユーザーデータを収集・共�
 
 ATTには、次の表に示すいずれかの状態が設定されます。 初期状態では、iOSによって「未選択（Not determined）」または「制限あり（Restricted）」に設定されます。
 
-同意確認画面を表示して、ユーザーの状態を*未選択（Not determined）*から*許可（Authorized）*に変更するかどうかは任意です。ただし、同意確認画面を表示しない場合は、*許可を得ることはできません。 0>*
+同意確認画面を表示して、ユーザーの状態を*未選択（Not determined）*から*許可（Authorized）*に変更するかどうかは任意です。ただし、同意確認画面を表示しない場合は、*許可を得ることはできません。*
 
 | ATTの状態 | 同意の有無  <br />（IDFAの利用可否） | 説明 |
 | --- | --- | --- |
@@ -117,17 +121,17 @@ iOS 14では、同じインストールが従来のダッシュボードとSKAN�
 
 | 分野 | 記事 | 主な関連情報：よくある質問、計測結果の差異、比較 |
 | --- | --- | --- |
-| SKAN | SKANローデータの項目 | did\_winとSKAN 3.0に対応する追加のSKANローデータ項目 |
-| SKAN | SKANソリューション | <ul><li>アプリのインストールからダッシュボード更新までの時間</li><li>SKANにおけるオーガニックの指標</li><li>AppsFlyerとSKANのアトリビューションの比較</li><li>SKANの計測結果の差異に関するよくある質問</li></ul> |
-| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skan-interoperation">SKANのパートナー連携</Anchor>（記事セクション） | SKAN連携済みパートナー一覧 |
-| SKAN | Meta広告とAppsFlyerのSKAN連携 | <ul><li>トラブルシューティングと計測結果の差異</li><li>計測方法とデータ反映タイミングの違い</li></ul> |
-| SKAN | SnapchatとAppsFlyerのSKAN連携 | 計測結果の差異に関するガイド |
-| プライバシー | Aggregated Advanced Privacy（AAP） | <ul><li>AAPの影響を受ける機能</li></ul> |
-| プライバシー | データ提供が制限されるメディアソース | 提供が制限されるローデータ項目 |
-| iOS 14 | App Storeのプライバシー情報と審査に向けた準備 |  |
+| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skan-raw-data-reports">SKANローデータの項目</Anchor> | did\_winとSKAN 3.0に対応する追加のSKANローデータ項目 |
+| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKANソリューション</Anchor> | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide#timing-from-app-install-until-dashboard-and-reports-update">アプリのインストールからダッシュボード更新までの時間</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide#organic-metrics-in-the-context-of-skadnetwork">SKANにおけるオーガニックの指標</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer#appsflyer-attribution-vs-skan-attribution">AppsFlyerとSKANのアトリビューションの比較</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer#faq-skan-discrepancies">SKANの計測結果の差異に関するよくある質問</Anchor></li></ul> |
+| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skan-interoperation">SKANのパートナー連携</Anchor>（記事セクション） | <Anchor target="_blank" href="/marketers/ja/docs/skan-integrated-partners-list">SKAN連携済みパートナー一覧</Anchor> |
+| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads">Meta adsとAppsFlyerのSKAN連携</Anchor> | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads#troubleshooting-discrepancies-and-faq">トラブルシューティングと計測結果の差異</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads#measurement-and-timing-differences-between-appsflyer-and-facebook">計測方法とデータ反映タイミングの違い</Anchor></li></ul> |
+| SKAN | <Anchor target="_blank" href="/marketers/ja/docs/skan-interoperation-with-snapchat">SnapchatとAppsFlyerのSKAN連携</Anchor> | <Anchor target="_blank" href="/marketers/ja/docs/skan-interoperation-with-snapchat#discrepancies-guide">計測結果の差異に関するガイド</Anchor> |
+| プライバシー | <Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定（AAP）</Anchor> | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework#aapの影響を受ける機能">AAPの影響を受ける機能</Anchor></li></ul> |
+| プライバシー | <Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">データ提供が制限されるメディアソース</Anchor> | <Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions#unavailable-attribution-fields">提供が制限されるローデータ項目</Anchor> |
+| iOS 14 | <Anchor target="_blank" href="/marketers/ja/docs/preparing-for-the-app-store-review-nutrition-labels">App Storeのプライバシー情報と審査に向けた準備</Anchor> |  |
 | iOS 14 | <Anchor target="_blank" href="/marketers/ja/docs/basic-sdk-integration-guide#configure-app-tracking-transparency-att-support">アプリでのATTの設定</Anchor>（開発者向けSDKガイド） |  |
-| iOS 14 | GoogleやMeta広告などのセルフレポーティングネットワーク（SRN）について | SRNのインストールはどこで確認できますか？ |
-| 請求 | iOSアプリの請求 |  |
+| iOS 14 | <Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">Google、Meta adsなどのセルフレポーティングネットワーク（SRN）について</Anchor> | <Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#ios-145-srn-attribution">SRNのインストールはどこで確認できますか？</Anchor> |
+| 請求 | <Anchor target="_blank" href="https://content.appsflyer.com/ios-14-hub/billing/">iOSアプリの請求</Anchor> |  |
 
 <div id="ios-14-impact-on-attribution-and-measurement" />
 
@@ -200,6 +204,8 @@ V6.10より前のSDKを使用するアプリでは、SKAN 4が機能しません
 
 詳しくは、次のフローチャートを参照してください。
 
+<Image align="center" alt="SKAN_4_matrix_-_Page_8__1_.png" src="https://files.readme.io/0dbd4cae34d9f9fed80dbe835485789dab75d46dbb38de055f454d01efb97350-13756140934545.png" />
+
 </Accordion>
 
 <div id="in-skan-am-i-limited-to-100-campaign-ids-per-ad-network" />
@@ -243,6 +249,6 @@ V6.10より前のSDKを使用するアプリでは、SKAN 4が機能しません
 
 > 📄 **関連情報**
 >
-> * AppsFlyerの利用開始手順
+> * <Anchor target="_blank" href="/marketers/ja/docs/getting-started-onboarding-for-marketers#ステップ3アトリビューションの設定">AppsFlyerの利用開始手順</Anchor>
 
 <div data-zendesk-anchors="attribution-measurement-in-an-att-environment=att%E3%81%8C%E9%81%A9%E7%94%A8%E3%81%95%E3%82%8C%E3%82%8B%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC h_01HE0C8YXSXSX003X0671Z97KZ=att%E3%81%8C%E9%81%A9%E7%94%A8%E3%81%95%E3%82%8C%E3%82%8B%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC h_01HE0C8YXSCA8M57F1RG4CJ7HK=skan-solution-principles h_01HE0C8YXSSCTQJAPDE27FB1H8=att-principles h_01HE0C8YXS0BFA2M16D1Q2PQYW=which-dashboard-has-the-install ios-14-important-knowledge=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85 h_01HE0C8YXS3BH109DF1Y1KNK5P=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85 ios-14-and-skan-articles-and-links=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3skan%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%98%E4%BA%8B%E3%81%A8%E3%83%AA%E3%83%B3%E3%82%AF h_01HE0C8YXSPZKBWXC51Z2636R0=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3skan%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%98%E4%BA%8B%E3%81%A8%E3%83%AA%E3%83%B3%E3%82%AF h_01HE0C8YXSTCVA8YYR4BQVHVXS=ios-14-impact-on-attribution-and-measurement metrics=%E6%8C%87%E6%A8%99 h_01HE0C8YXSJMYN81FKPCA8ATK7=%E6%8C%87%E6%A8%99 deep-linking=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01HE0C8YXS6ADG1SQCMVP0W69B=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF faq%E2%80%94ios-14=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8att%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HE0C8YXSV9VSK1NPG9RCTQW1=ios%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8att%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HE0C8YXS1FFYQJ8YZXP9W9ZV=what-happens-to-an-app-using-an-sdk-version-before-v6 h_01HE0C8YXSKA0325YJSXV81ZB9=is-it-mandatory-to-display-the-att-prompt faq%E2%80%94skan=skan%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HE0C8YXSQKH8ER1Q5VS6Z0NM=skan%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F how-do-i-know-when-i%E2%80%99ll-receive-postbacks-and-if-they%E2%80%99ll-be-skan-3-or-skan-4=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXS44YXAN2DV2ZR03GE=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXSCWM892QH0N7YQ8HP=in-skan-am-i-limited-to-100-campaign-ids-per-ad-network h_01HE0C8YXSSWHV45M6P7SQGCRD=what-is-the-use-case-for-skan-raw-data h_01HE0C8YXS8GJKFC23S1R9TWW0=why-dont-the-conversion-values-i-receive-match-my-configuration-in-appsflyer-conversion-studio why-doesn%E2%80%99t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE0C8YXS1VW1T50ARJE0MP62=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE7SNR02VQDKG55QP06ECNAR=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

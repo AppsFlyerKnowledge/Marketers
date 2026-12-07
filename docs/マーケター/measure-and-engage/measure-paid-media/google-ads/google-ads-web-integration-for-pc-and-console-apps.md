@@ -131,6 +131,8 @@ AppsFlyerは、<Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwor
 
 インストールのポストバックは、Google Ads Webにのみ自動送信されます。
 
+<div id="note-2" />
+
 <div id="in-app-event-postbacks" />
 
 #### アプリ内イベントポストバック
@@ -148,7 +150,7 @@ Google Ads Webに送信するアプリ内イベントポストバックのマッ
 | **送信するデータ** | **イベント値と収益：** 収益値（イベントに含まれる場合）を含む、すべてのイベントパラメータをポストバックで送信します。 |
 
 3. ［任意］［**条件を追加**］<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />アイコンをクリックして、イベントに<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件を設定</Anchor>します。
-4. 必要に応じて、［**アプリ内イベントのポストバック期間**］を設定します（<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントのポストバック期間の設定</Anchor>の詳細を参照）。
+4. 必要に応じて、［**アプリ内イベントのポストバック期間**］を設定します（<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントのポストバック期間の設定</Anchor>の詳細を参照）。
 5. **連携を保存**をクリックします。
 6. ［任意］連携設定を保存した後に、他のアプリのこのパートナーとの連携設定を編集することも可能です：
    1. 左上のパートナー名の下にあるアプリ名をクリックし、アプリリストを開きます。
@@ -255,7 +257,7 @@ Google Adsでは、定義済みのコンバージョンアクションと目標�
 3. コンバージョンアクションのデータソースとして、［**オフラインコンバージョン**］を選択します。
 4. コンバージョンの種類のリストから［**インポート**］を選択し、［**APIまたはアップロードによる手動インポート**］>［**クリック経由のコンバージョンを計測**］を選択します。
 
-   <div id="note-2" />
+   <div id="note-3" />
 
    > 📘 **注意**
    >
@@ -291,14 +293,18 @@ Web経由のコンバージョンイベントは元の`googleads_int`PIDでGoogl
 
 GoogleのWeb to Appの計測結果はすべて、オーバービューダッシュボードとアクティビティダッシュボードで`googleadwords_int`として表示されます。これにより、プラットフォームを横断したキャンペーンの成果を1つにまとめて確認できます。標準のフィルタと内訳表示を使用して、Google Adsのデータ内でアプリとWebのトラフィックを比較できます。
 
+<div id="h_NEW_ID_3" />
+
+<div id="troubleshoot-google-ads-web-postbacks" />
+
+<div id="cost-clicks-and-impressions" />
+
 <div id="view-in-raw-data-and-api-reports" />
 
 ### ローデータレポートとAPIレポートでの確認
 
 * **ローデータのエクスポートとAPIレスポンス**では、GoogleのWeb上のアクティビティについて、`media_source`フィールドに`googleadwords_int`PIDが含まれます。 Webキャンペーンの設定詳細を確認するには、`original_url`フィールドを参照してください。Webキャンペーンの作成時に使用されたPIDとして`googleads_int`が表示されます。
 * **ポストバックレポート**には、ポストバックの送信先となった元のメディアソースとして`googleads_int`が表示されます。
-
-<div id="traits-and-limitations" />
 
 ## 機能と制限事項
 

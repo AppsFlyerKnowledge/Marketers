@@ -1,5 +1,5 @@
 ---
-title: Set up the Campaigns task
+title: 「キャンペーン」タスクの設定
 metadata:
   keywords:
     - Marketers
@@ -12,139 +12,145 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T11:31:27Z'
-  edited_at: '2026-10-01T00:06:53Z'
+  edited_at: '2026-11-18T15:00:21Z'
   id: 38190881693969
   locale: ja
   section: Set up the measurement data tasks
   section_id: 38035061674769
   url: https://support.appsflyer.com/hc/ja/articles/38190881693969
 ---
-> **At a glance:** Learn how to configure the campaign source for on-site, off-site and combined campaigns (on-site and off-site campaigns).
+> **概要：** オンサイト、オフサイト、または両方を併用する場合のキャンペーンソースの設定方法を説明します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#campaign-mapping">The campaign source</Anchor> connects on-site conversion events to their respective off-site, on-site, and combined campaigns, enabling accurate attribution and performance reporting. Unlike other tasks in DCP (such as conversions or engagements), the **Campaigns task is identical for both on-site and off-site campaigns**. This means you follow the same configuration process regardless of the campaign type.
+<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#campaign-mapping">キャンペーンソース</Anchor>は、オンサイトのコンバージョンイベントを、対応するオフサイト、オンサイト、または両方を併用するキャンペーンに紐付け、正確なアトリビューションとパフォーマンスレポートの作成を可能にします。コンバージョンやエンゲージメントなど、DCPの他のタスクとは異なり、**「キャンペーン」タスクの設定はオンサイトとオフサイトで共通です**。キャンペーンの種類にかかわらず、同じ手順で設定します。
 
-## Prerequisites
+<div id="prerequisites" />
 
-Before the Campaigns task can be set up, the collaboration owner needs to assign it to the collaborator who owns the platform where the conversion events are generated. For more information, see Assign configuration tasks
+## 前提条件
 
-## Set up the Campaigns task
+「キャンペーン」タスクを設定する前に、コラボレーションのオーナーが、コンバージョンイベントの発生元となるプラットフォームを所有するコラボレーターにタスクを割り当てる必要があります。詳しくは、設定タスクの割り当てを参照してください。
 
-The campaigns source links internal conversion events to campaign-level identifiers (for example, campaign ID) in the context of on-site, off-site, or combined campaigns. The campaign information you set in this task is submitted via a custom data source to DCP.
+<div id="set-up-the-campaigns-task" />
+
+## 「キャンペーン」タスクの設定
+
+キャンペーンソースは、オンサイト、オフサイト、または両方を併用するキャンペーンにおいて、内部のコンバージョンイベントをキャンペーンIDなどのキャンペーン単位の識別子に紐付けます。このタスクで設定するキャンペーン情報は、カスタムデータソースを介してDCPに送信されます。
 
 <div id="1-prepare-campaign-data" />
 
-<Accordion title="1. Prepare campaign data">
+<Accordion title="1. キャンペーンデータの準備">
 
-Before you set up the campaign source in DCP, prepare the campaign’s custom source and upload it to your cloud service. For details about the mapping schema and how to load the campaign source to your cloud environment, see <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#キャンペーンマッピングソースを準備する">Prepare campaign source</Anchor>.
+DCPでキャンペーンソースを設定する前に、キャンペーンのカスタムソースを準備し、クラウドサービスにアップロードしてください。マッピングスキーマと、キャンペーンソースをクラウド環境に読み込む方法については、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#キャンペーンマッピングソースの準備">キャンペーンソースの準備</Anchor>を参照してください。
 
-To set up the campaign source in DCP:
+DCPでキャンペーンソースを設定するには、次の手順に従います。
 
-1. Go to the **collaboration measurement** page.
-2. Click **Campaigns**.
-3. On the **Campaigns** dialog, click **+ New campaign source**.
-4. In the **New campaign source** dialog, enter a name in the **Source name** field according to <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">requirements and guidelines</Anchor>.
-5. Click **Next**.
+1. <strong>「コラボレーション計測」</strong>ページを開きます。
+2. <strong>「キャンペーン」</strong>をクリックします。
+3. <strong>「キャンペーン」</strong>ダイアログで、<strong>「+ 新しいキャンペーンソース」</strong>をクリックします。
+4. <strong>「新しいキャンペーンソース」</strong>ダイアログの<strong>「ソース名」</strong>フィールドに、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">要件とガイドライン</Anchor>に従って名前を入力します。
+5. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="2-open-campaigns-settings" />
 
-<Accordion title="2. Open campaigns settings">
+<Accordion title="2. キャンペーン設定を開く">
 
-The **Measurement settings** page is where you configure how campaigns are collected, attributed, and connected to media partner data as part of your collaboration setup.
+<strong>「計測設定」</strong>ページでは、コラボレーションの設定の一環として、キャンペーンの収集方法、アトリビューション、およびメディアパートナーのデータとの紐付けを設定します。
 
-To open the **Measurement settings** page, follow these steps:
+<strong>「計測設定」</strong>ページを開くには、次の手順に従います。
 
-1. In AppsFlyer, from the side menu, go to **Collaborate** > **Data Clean Room**.
-2. On the **Data Collaboration Platform** page, select the collaboration you want to set.
-3. At the bottom of the collaboration page, click **Set up measurement.**
-   * If the link is disabled, set up the collaboration's <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">data sources</Anchor> and <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">audiences</Anchor>.
-4. On the **Measurement Setting** page, click the **Campaigns** pane to open the **Campaigns** dialog.
+1. AppsFlyerのサイドメニューで、**連携** > **Data Clean Room**を開きます。
+2. <strong>「データコラボレーションプラットフォーム」</strong>ページで、設定するコラボレーションを選択します。
+3. コラボレーションページの下部で、<strong>「計測の設定」</strong>をクリックします。
+   * リンクが無効な場合は、コラボレーションの<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">データソース</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンス</Anchor>を設定してください。
+4. <strong>「計測設定」</strong>ページで、<strong>「キャンペーン」</strong>パネルをクリックし、<strong>「キャンペーン」</strong>ダイアログを開きます。
 
-   > 📘 **Note**
+   <div id="note" />
+
+   > 📘 **注意**
    >
-   > * If the **Campaigns** dialog is locked, it means that the **Campaigns** task is assigned to your collaborator, and you cannot view its content. If you are the collaboration owner, you can unlock by reassigning the task to yourself. However, any previous settings will be deleted, and the task will be reset.
-   > * If the **Campaigns** pane is grayed out, ask the collaboration owner to assign you the Campaigns task.
+   > * <strong>「キャンペーン」</strong>ダイアログがロックされている場合、<strong>「キャンペーン」</strong>タスクは連携相手に割り当てられており、内容を表示できません。コラボレーションのオーナーであれば、タスクを自分に割り当て直すことでロックを解除できます。ただし、それまでの設定は削除され、タスクはリセットされます。
+   > * <strong>「キャンペーン」</strong>パネルがグレー表示されている場合は、コラボレーションのオーナーに「キャンペーン」タスクの割り当てを依頼してください。
 
 
 </Accordion>
 
 <div id="3-set-campaign-data-provision-method" />
 
-<Accordion title="3. Set campaign data provision method">
+<Accordion title="3. キャンペーンデータの提供方法の設定">
 
-Campaign data is provided to DCP in a custom source file stored in your cloud.
+キャンペーンデータは、クラウドに保存したカスタムソースファイルでDCPに提供します。
 
-To set up the conversion provision method in DCP, follow these steps:
+DCPでキャンペーンデータの提供方法を設定するには、次の手順に従います。
 
-1. In the **Campaigns** dialog, click + **New campaign source**.
-2. In the **New conversion source** dialog, in the **Source name** step, set the campaign source's name in the **Source name** field according to the <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">requirements and guidelines</Anchor>.
-3. Click **Next**.
+1. <strong>「キャンペーン」</strong>ダイアログで、+ <strong>「新しいキャンペーンソース」</strong>をクリックします。
+2. <strong>「新しいキャンペーンソース」</strong>ダイアログの<strong>「ソース名」</strong>ステップで、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">要件とガイドライン</Anchor>に従って、<strong>「ソース名」</strong>フィールドにキャンペーンソースの名前を入力します。
+3. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="4-set-source-location" />
 
-<Accordion title="4. Set source location">
+<Accordion title="4. ソースの保存場所の設定">
 
-Set the location of the campaign's source in your cloud service.
+クラウドサービス内のキャンペーンソースの保存場所を設定します。
 
-1. In the **Set source location step**, select the connection from which the source is accessed.
-   * If your account does not have connections defined, the **New connection** dialog will open, prompting you to create one.
-   * If you have existing connections but want to use a new one, open the **Select connection** list and select **+ New connection**.
-2. Set the access details according to your cloud service:
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソース保存場所">BigQuery</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソース保存場所">Snowflake</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージバケットのソース保存場所">Amazon S3 and GCS</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#source-location-as-local-files">Local file system</Anchor>
-3. Select how new data should be handled. For more information, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Set source sync method</Anchor>.
-4. Click **Next**.
+1. <strong>「ソースの保存先を設定」</strong>ステップで、ソースへのアクセスに使用する接続を選択します。
+   * アカウントに接続が設定されていない場合は、<strong>「新しい接続」</strong>ダイアログが開き、接続の作成を求められます。
+   * 既存の接続があっても新しい接続を使用する場合は、<strong>「接続の選択」</strong>リストを開き、<strong>「+ 新しい接続」</strong>を選択します。
+2. クラウドサービスに応じて、アクセス情報を設定します。
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソースの保存場所">BigQuery</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソースの保存場所">Snowflake</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージのバケット内のソースの保存場所">Amazon S3とGCS</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルを使用するソースの保存場所">ローカルファイルシステム</Anchor>
+3. 新しいデータの処理方法を選択します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">ソースの同期方法の設定</Anchor>を参照してください。
+4. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="5-map-campaign-fields" />
 
-<Accordion title="5. Map campaign fields">
+<Accordion title="5. キャンペーンフィールドのマッピング">
 
-If a custom source is used to provide conversion events to DCP, map your on-site custom conversion source fields to their corresponding DCP fields.
+カスタムソースを使用してDCPにキャンペーンデータを提供する場合は、カスタムキャンペーンソースのフィールドを、対応するDCPフィールドにマッピングします。
 
-**Load campaign source fields**
+**キャンペーンソースのフィールドの読み込み**
 
-If the campaign source fields are not already loaded, you might have to load them manually to have them mapped to DCP fields.
+キャンペーンソースのフィールドがまだ読み込まれていない場合、DCPフィールドにマッピングするために、手動で読み込む必要がある場合があります。
 
-To load conversion source fields, follow these steps:
+キャンペーンソースのフィールドを読み込むには、次の手順に従います。
 
-1. In the **Map source fields** step, click **Load fields from source**.
-2. For information about how to manually load fields, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-load-your-source-fields">Load your source fields</Anchor>.
+1. <strong>「ソースフィールドをマッピング」</strong>ステップで、<strong>「ソースから項目を読み込む」</strong>をクリックします。
+2. 手動でのフィールドの読み込みについては、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-ソースフィールドの読み込み">ソースフィールドの読み込み</Anchor>を参照してください。
 
-**Auto-map campaign fields**
+**キャンペーンフィールドの自動マッピング**
 
-When campaign source fields are loaded, DCP automatically maps them to their corresponding DCP fields. Auto mapping can take up to 10 seconds. A banner displays the mapping result, showing how many fields were mapped and listing any source columns that could not be matched.
+キャンペーンソースのフィールドを読み込むと、DCPが対応するDCPフィールドに自動でマッピングします。自動マッピングには最大10秒かかる場合があります。マッピング結果がバナーに表示されます。マッピングされたフィールド数と、一致するフィールドが見つからなかったソース列を確認できます。
 
-To re-trigger auto mapping, click **Update mapping**.
+自動マッピングを再実行するには、<strong>「マッピングを更新」</strong>をクリックします。
 
-**Map campaign fields**
+**キャンペーンフィールドのマッピング**
 
-If the conversion source fields are loaded, you can map them to the DCP fields.
+キャンペーンソースのフィールドが読み込まれていれば、DCPフィールドにマッピングできます。
 
-To map the campaigns' custom source fields, follow these steps:
+キャンペーンのカスタムソースフィールドをマッピングするには、次の手順に従います。
 
-1. Map the fields under **Source fields** to their corresponding fields under **DCP fields**.
-   * For a list of fields and descriptions, see The campaigns scheme.
-2. Click **Save**. The **campaign\_mapping source created** message is displayed.
+1. **ソースフィールド**の各フィールドを、**DCPフィールド**の対応するフィールドにマッピングします。
+   * フィールドの一覧と説明は、キャンペーンのスキーマを参照してください。
+2. <strong>「保存」</strong>をクリックします。 **campaign\_mappingソースを作成しました**というメッセージが表示されます。
 
 </Accordion>
 
 <div id="5-align-collaborator-name" />
 
-<Accordion title="6. Align collaborator name">
+<Accordion title="6. コラボレーター名の統一">
 
-The final step after completing the Campaigns task is to align the collaborator’s name. This is required because each DCP account has only one campaign source. Since the account owner can maintain multiple collaborations with different collaborators, DCP needs to know which collaborator is active in the current collaboration.
+「キャンペーン」タスクの完了後、最後にコラボレーター名を統一します。 DCPアカウントごとにキャンペーンソースは1つしかないため、この設定が必要です。アカウントのオーナーは異なる相手と複数のコラボレーションを作成できるため、DCPが現在のコラボレーションの連携相手を識別できるようにする必要があります。
 
-To align the collaborator name:
+コラボレーター名を統一するには、次の手順に従います。
 
-* In the **Campaigns** dialog, under **Align collaborator names**, select the collaborator of the current collaboration.
+* <strong>「キャンペーン」</strong>ダイアログの**コラボレーター名を統一**で、現在のコラボレーションの連携相手を選択します。
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K3BEVMGMPENVYY18EB0ANQCP=prerequisites h_01K3BEVMGM6EEP6DY54HDDVKTR=set-up-the-campaigns-task h_01K3BEVMGMC9C09FJTRVMS2J32=1-prepare-campaign-data h_01K3BEVMGMT28RXKBN31EBAFYJ=2-open-campaigns-settings h_01K3BEVMGMGV8GVGKZFDCSC0DF=note h_01K3BEVMGM2D9TA52F9F36Z31W=3-set-campaign-data-provision-method h_01K3BEVMGM67JV6VT6TBXTYACC=4-set-source-location h_01K3BEVMGNNFYFF939RHB8Z8E1=5-map-campaign-fields h_01K3BEVMGN4MAV9B0HP2TK5XCC=5-align-collaborator-name" />
+<div data-zendesk-anchors="prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K3BEVMGMPENVYY18EB0ANQCP=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 set-up-the-campaigns-task=%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E8%A8%AD%E5%AE%9A h_01K3BEVMGM6EEP6DY54HDDVKTR=%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E8%A8%AD%E5%AE%9A h_01K3BEVMGMC9C09FJTRVMS2J32=1-prepare-campaign-data h_01K3BEVMGMT28RXKBN31EBAFYJ=2-open-campaigns-settings h_01K3BEVMGMGV8GVGKZFDCSC0DF=%E6%B3%A8%E6%84%8F h_01K3BEVMGM2D9TA52F9F36Z31W=3-set-campaign-data-provision-method h_01K3BEVMGM67JV6VT6TBXTYACC=4-set-source-location h_01K3BEVMGNNFYFF939RHB8Z8E1=5-map-campaign-fields h_01K3BEVMGN4MAV9B0HP2TK5XCC=5-align-collaborator-name" />

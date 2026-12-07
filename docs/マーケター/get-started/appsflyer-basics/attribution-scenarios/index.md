@@ -13,11 +13,11 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ja/sections/6551328497041
 ---
 - [ATTとSKANについて <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
-- [複数ストアにおけるAndroidアプリ計測の設定 <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
-- [AppsFlyerプリロードリファラーの計測](/docs/set-up-appsflyer-preload-referrer-attribution)
-- [Measure attribution in the Chinese domestic market](/docs/measure-attribution-in-the-chinese-domestic-market)
-- [Google Playインストールでプレロードキャンペーンを測定する](/docs/measure-preload-campaigns-with-google-play-install)
+- [複数のAndroidアプリストアでのアトリビューション計測の設定 <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [プライバシーに配慮したキャンペーン計測](/docs/privacy-preserving-campaign-measurement)
+- [AppsFlyerのプリロードリファラ計測の設定](/docs/set-up-appsflyer-preload-referrer-attribution)
+- [中国国内市場におけるアトリビューション計測](/docs/measure-attribution-in-the-chinese-domestic-market)
+- [Google Play Installを使用したプリロードキャンペーンの計測](/docs/measure-preload-campaigns-with-google-play-install)
 - [アンインストールの計測](/docs/measure-uninstalls)
 - [ビュースルーエンゲージメントの計測](/docs/measure-view-through-engagements)
-- [Measure podcast-based campaigns](/docs/measure-podcast-based-campaigns)
+- [ポッドキャスト広告キャンペーンの計測](/docs/measure-podcast-based-campaigns)

@@ -106,7 +106,7 @@ AppsFlyerは、ユーザーのインストールとリエンゲージメント�
 <Image align="center" alt="Winclap Analyticsのアプリ内イベントポストバックの設定" src="https://files.readme.io/f14f801a50b3c699f71141a387a9d75586bae7b91aad88f29f97778408ee12fb-50896714404369.png" />
 
 1. <strong><em>［アプリ内イベントポストバック］</em></strong>をオンにします。
-2. 必要に応じて<strong><em>［アプリ内イベントポストバック期間］</em></strong>を設定します（<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>の詳細を参照）。
+2. 必要に応じて<strong><em>［アプリ内イベントポストバック期間］</em></strong>を設定します（<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>の詳細を参照）。
 3. <strong><em>［イベントを追加］</em></strong>をクリックし、SDKイベントをリストに追加します。
 4. 以下のパラメータを設定します。
 

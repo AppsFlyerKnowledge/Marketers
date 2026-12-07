@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Data freshness update for Activity metrics in My Dashboards'
+title: お知らせ ｜ マイダッシュボードのアクティビティ指標の反映時間の更新
 deprecated: false
 hidden: false
 table_of_contents: false
@@ -7,17 +7,16 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-10-19T09:01:45Z'
-  edited_at: '2026-10-25T09:37:02Z'
+  edited_at: '2026-11-18T14:59:25Z'
   id: 52067114260241
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/52067114260241-Bulletin-Data-freshness-update-for-Activity-metrics-in-My-Dashboards
+  url: https://support.appsflyer.com/hc/ja/articles/52067114260241
 ---
-| Section | Details |
+| 項目 | 詳細 |
 | --- | --- |
-| **What's new** | We're updating data freshness (how soon new events appear) for Activity metrics in My Dashboards. Events from web, connected TV (CTV), PC, and console apps will appear faster. Events from mobile apps will appear slightly slower than they do today.<br /><br />Expected freshness for Activity metrics:<ul><li>**Web apps:** Up to 3.5 hours</li><li>**CTV, PC, and console apps:** Up to 50 minutes</li><li>**Mobile apps:** Up to 70 minutes</li></ul> |
-| **Effective date** | Starting **October 25, 2026**, the update rolls out gradually over the next two weeks. |
-| **Action required** | No action is required. The change applies automatically. |
-| **What you should know** | Keep the following in mind:<ul><li>**Who this affects:** All advertisers, agencies, and partners.</li><li>**Activity metrics only:** Cohort and lifetime value (LTV) periods aren't affected.</li><li>**Classic attribution only:** The update applies to Classic attribution. Cross-platform data freshness in My Dashboards remains daily.</li><li>**LTV metrics for CTV, PC, and console apps:** Freshness doesn't change. Data continues to appear in real time.</li><li>**Ad revenue metrics:** Freshness doesn't change in My Dashboards. Data stays continuous and appears 15 to 60 minutes after the event occurs.</li><li>**Gradual rollout:** The change reaches accounts gradually. You might see the new freshness at any point during the rollout.</li></ul> |
+| **変更内容** | マイダッシュボードのアクティビティ指標について、新しいイベントが表示されるまでの時間を更新します。 Web、コネクテッドTV（CTV）、PC、コンソールの各アプリのイベントは、反映が早くなります。モバイルアプリのイベントは、現在より多少遅くなります。<br /><br />アクティビティ指標の反映時間の目安：<ul><li>**Webアプリ：** 最大3.5時間</li><li>**CTV・PC・コンソールのアプリ：** 最大50分</li><li>**モバイルアプリ：** 最大70分</li></ul> |
+| **適用日** | **2026年10月25日**から、その後2週間にかけて段階的に適用されます。 |
+| **必要な対応** | 対応は不要です。変更は自動的に適用されます。 |
+| **留意事項** | 以下にご留意ください。<ul><li>**対象者：** すべての広告主、代理店、パートナー。</li><li>**アクティビティ指標のみが対象：** コホートとライフタイムバリュー（LTV）の期間には影響しません。</li><li>**従来のアトリビューションのみが対象：** この更新は、従来のアトリビューション（Classic attribution）に適用されます。マイダッシュボードのクロスプラットフォームデータは、引き続き日次更新です。</li><li>**CTV・PC・コンソールのLTV指標：** 反映時間は変わりません。引き続き、リアルタイムでデータが表示されます。</li><li>**広告収益指標：** マイダッシュボードでの反映時間は変わりません。引き続き継続的に更新され、イベント発生から15〜60分で表示されます。</li><li>**段階的な適用：** アカウントごとに段階的に変更が適用されます。適用期間中のどの時点で新しい反映時間に切り替わるかは、アカウントによって異なります。</li></ul> |

@@ -1,5 +1,5 @@
 ---
-title: Meta Quest (Oculus) integration with AppsFlyer
+title: Meta Quest（Oculus）とAppsFlyerの連携
 metadata:
   keywords:
     - CTV
@@ -13,36 +13,40 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2022-12-08T10:10:00Z'
-  edited_at: '2026-10-13T00:58:50Z'
+  edited_at: '2026-11-18T18:24:28Z'
   id: 11241398279569
   locale: ja
   section: Promoting Console apps
   section_id: 15329052471057
   url: https://support.appsflyer.com/hc/ja/articles/11241398279569
 ---
-> **At a glance:** Integrate your Meta Quest (Oculus) app with AppsFlyer to receive attribution and event data for your campaigns on Meta Quest (Oculus).
+> **概要：** Meta Quest（Oculus）アプリをAppsFlyerと連携し、Meta Quest（Oculus）のキャンペーンのアトリビューションデータとイベントデータを取得します。
 
-## About Meta Quest (Oculus) attribution
+<div id="about-meta-quest-oculus-attribution" />
 
-The Meta Quest (Oculus) OS for gaming runs across all Meta Quest (Oculus) devices.
+## Meta Quest（Oculus）のアトリビューションについて
 
-Apps running on Meta Quest can integrate with AppsFlyer via S2S API or SDK to receive attribution data and performance measurements about which sources and campaigns drive app open and in-app events. Marketers rely on these insights to measure and optimize marketing activities.
+ゲーム向けのMeta Quest（Oculus）OSは、すべてのMeta Quest（Oculus）デバイスで動作します。
 
-## Integration procedures
+Meta Questで動作するアプリは、S2S APIまたはSDKを使用してAppsFlyerと連携できます。これにより、アプリの起動やアプリ内イベントにつながった流入元とキャンペーンについて、アトリビューションデータとパフォーマンスの計測結果を取得できます。マーケターはこれらのデータを活用して、マーケティング施策の効果を計測・最適化します。
 
-The following table lists the tasks required to integrate your Meta Quest (Oculus) app with AppsFlyer.
+<div id="integration-procedures" />
+
+## 連携手順
+
+Meta Quest（Oculus）アプリをAppsFlyerと連携するために必要な作業を、次の表に示します。
 
 <Table>
   <thead>
     <tr>
       <th>
-        Task
+        作業
       </th>
       <th>
-        Actions
+        対応内容
       </th>
       <th>
-        Who's involved
+        担当者
       </th>
     </tr>
   </thead>
@@ -50,105 +54,105 @@ The following table lists the tasks required to integrate your Meta Quest (Oculu
   <tbody>
     <tr>
       <td>
-        App setup
+        アプリの設定
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Create an AppsFlyer account</Anchor>
-        * <Anchor target="_blank" href="/marketers/ja/docs/user-management">Add account users with appropriate permissions</Anchor>
-        * <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">Add your Meta Quest (Oculus) app in AppsFlyer</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">AppsFlyerアカウントの作成</Anchor>
+        * <Anchor target="_blank" href="/marketers/ja/docs/user-management">適切な権限を付与したアカウントユーザーの追加</Anchor>
+        * <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">AppsFlyerへのMeta Quest（Oculus）アプリの追加</Anchor>
       </td>
       <td>
-        Marketer
-      </td>
-    </tr>
-    <tr>
-      <td>
-        SDK integration with your app (via S2S or SDK)
-      </td>
-      <td>
-        There are two methods of integration you can use: S2S and SDK.
-
-        For the S2S method, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">integrate the AppsFlyer API</Anchor> into your app with commands to report the following events to AppsFlyer.
-
-        * First opens
-        * In-app events
-        * Sessions
-
-        **Note**:
-
-        * First app opens must be reported before in-app events and sessions.
-        * For the `device_ids` parameter, select the type `custom`.
-          * The `custom` generated ID for <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">first opens</Anchor> should match your <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">in-app events</Anchor>, and <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">sessions</Anchor> ID.
-          * Send events using the API. Tell your developer which events to send. Verify that when you set up the API, you set up and map the events to send to AppsFlyer.
-          * To report owned media engagements, integrate the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">impression engagement API.</Anchor>
-
-        For the SDK method, there are two versions: <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unity">Unity</Anchor>, and <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unreal">Unreal</Anchor>.
-
-        **Note**:
-
-        If you have an existing user base and therefore want the first session to be considered a session and not an install, the developer can use the method `skipFirst=true`.
-      </td>
-      <td>
-        App developer
+        マーケター
       </td>
     </tr>
     <tr>
       <td>
-        Cross-platform landing page setup
+        アプリへのSDK実装（S2SまたはSDK）
       </td>
       <td>
-        **Recommended**: A cross-platform landing page running the AppsFlyer Smart Script lets you perform web-to-app attribution. It's most recommended when your campaign promotes an app that's also available on other platforms, like Epic and Native PC.
+        連携方法には、S2SとSDKの2種類があります。
 
-        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Learn about cross-platform landing pages</Anchor>
+        S2S方式では、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">AppsFlyer APIをアプリに実装</Anchor>し、次のイベントをAppsFlyerに送信する処理を組み込みます。
 
-        <Anchor target="_blank" href="/marketers/ja/docs/cross-platform-landing-pages-with-smart-script">Learn how to set up a cross-platform landing page</Anchor>
+        * 初回起動
+        * アプリ内イベント
+        * セッション
 
-        **Note**:
+        **注意**：
 
-        For Meta Quest, the following parameters are required:
+        * アプリ内イベントやセッションより先に、アプリの初回起動を送信する必要があります。
+        * `device_ids`パラメータの種類には、`custom`を選択してください。
+          * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">初回起動</Anchor>用に生成した`custom`のIDは、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">アプリ内イベント</Anchor>と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">セッション</Anchor>で使用するIDと一致させてください。
+          * APIを使用してイベントを送信します。送信するイベントを開発者に伝えてください。 APIの設定時に、AppsFlyerに送信するイベントの設定とマッピングが完了していることを確認してください。
+          * オウンドメディアのエンゲージメントを送信するには、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">インプレッションエンゲージメントAPIを実装</Anchor>してください。
 
-        * **platform**: quest
-        * **QUEST\_APP\_ID**: The Quest Store app ID.  
-          For Quest 2, this is the number in the store URL, for example:
+        SDK方式には、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unity">Unity</Anchor>版と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unreal">Unreal</Anchor>版の2種類があります。
+
+        **注意**：
+
+        既存ユーザーがいるため、初回セッションをインストールではなくセッションとして扱いたい場合は、開発者が`skipFirst=true`メソッドを使用できます。
+      </td>
+      <td>
+        アプリ開発者
+      </td>
+    </tr>
+    <tr>
+      <td>
+        クロスプラットフォーム向けランディングページの設定
+      </td>
+      <td>
+        **推奨**：AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用すると、Webからアプリへのアトリビューションを行えます。 EpicやNative PCなど、ほかのプラットフォームでも提供しているアプリを宣伝するキャンペーンでは、特にこの方法を推奨します。
+
+        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">クロスプラットフォーム向けランディングページについて詳しく見る</Anchor>
+
+        <Anchor target="_blank" href="/marketers/ja/docs/cross-platform-landing-pages-with-smart-script">クロスプラットフォーム向けランディングページの設定方法</Anchor>
+
+        **注意**：
+
+        Meta Questでは、次のパラメータが必須です。
+
+        * **platform**：quest
+        * **QUEST\_APP\_ID**：QuestストアのアプリID。  
+          Quest 2の場合は、ストアURLに含まれる次のような番号を指定します。
 
           ```http
           https://www.oculus.com/experiences/quest/XXXXXXXXXXXXXXXX/
           ```
 
-          where **XXXXXXXXXXXXXXXX** is your unique app ID.
+          **XXXXXXXXXXXXXXXX**は、アプリ固有のIDです。
         * **media\_source**
 
-        The following parameters are not required but recommended:
+        次のパラメータは必須ではありませんが、指定することを推奨します。
 
         * **campaign**
         * **ad**
         * **ad\_set**
-        * **storefront\_redirect\_url**: The full URL of the Oculus storefront for your app, including your **QUEST\_APP\_ID**. For example, `https://www.oculus.com/experiences/quest/XXXXXXXXXXXXXXXX/`
+        * **storefront\_redirect\_url**：**QUEST\_APP\_ID**を含む、Oculusストアのアプリページの完全なURL。例：`https://www.oculus.com/experiences/quest/XXXXXXXXXXXXXXXX/`
       </td>
       <td>
-        Marketer (may require developer assistance)
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Link setup
-      </td>
-      <td>
-        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">Learn how to create direct attribution links</Anchor>
-      </td>
-      <td>
-        Marketer
+        マーケター（開発者のサポートが必要な場合があります）
       </td>
     </tr>
     <tr>
       <td>
-        Report setup/view data
+        リンクの設定
       </td>
       <td>
-        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの可用性">Learn about data availability in dashboards and reports</Anchor>
+        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">ダイレクトアトリビューションリンクの作成方法</Anchor>
       </td>
       <td>
-        Marketer/Data engineer
+        マーケター
+      </td>
+    </tr>
+    <tr>
+      <td>
+        レポートの設定・データの確認
+      </td>
+      <td>
+        <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの取得方法">ダッシュボードとレポートで取得できるデータについて詳しく見る</Anchor>
+      </td>
+      <td>
+        マーケター / データエンジニア
       </td>
     </tr>
   </tbody>
@@ -156,17 +160,19 @@ The following table lists the tasks required to integrate your Meta Quest (Oculu
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Traits and limitations">
+<Accordion title="仕様と制限事項">
 
-| Trait | Remarks |
+| 項目 | 説明 |
 | --- | --- |
-| Retargeting | Not currently supported |
-| Cost data | Import cost data via <Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">Cost Import</Anchor> using the upload file **by email** method. You can also pull data **via API** for Google, Meta, or TikTok. |
+| リターゲティング | 現在、対応していません。 |
+| コストデータ | <Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">コストインポート</Anchor>の**メール**アップロード方式で、コストデータをインポートします。 Google、Meta、TikTokのデータは、**API経由**で取得することも可能です。 |
 
 </Accordion>
 
-> 📄 **See also**
->
-> * <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV, PC, and console platform overview</Anchor>
+<div id="see-also" />
 
-<div data-zendesk-anchors="about-meta-quest-attribution=about-meta-quest-oculus-attribution 01H7Z1MK9JHA4C5CB7YME4AJMA=about-meta-quest-oculus-attribution 01H7Z1MK9JNRKAY9VNH5RTF03F=integration-procedures 01H7Z1MK9KXFY4XVPCDSJPQ26N=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=see-also" />
+> 📄 **関連情報**
+>
+> * <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV・PC・コンソールの概要</Anchor>
+
+<div data-zendesk-anchors="about-meta-quest-attribution=meta-questoculus%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 01H7Z1MK9JHA4C5CB7YME4AJMA=meta-questoculus%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 integration-procedures=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 01H7Z1MK9JNRKAY9VNH5RTF03F=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 01H7Z1MK9KXFY4XVPCDSJPQ26N=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

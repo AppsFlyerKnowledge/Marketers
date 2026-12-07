@@ -99,7 +99,7 @@ Metaのリエンゲージメントとして計測されると、リエンゲー�
 
 ## クロスプラットフォームリエンゲージメントアトリビューションの設定
 
-クロスプラットフォームリエンゲージメントアトリビューションを設定するには、プロダクトラインの設定に加えて、AppsFlyerでリエンゲージメント用の設定を行う必要があります。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#how-to-create-a-product-line">プロダクトラインの作成方法</Anchor>を参照してください。
+クロスプラットフォームリエンゲージメントアトリビューションを設定するには、プロダクトラインの設定に加えて、AppsFlyerでリエンゲージメント用の設定を行う必要があります。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#プロダクトラインの作成方法">プロダクトラインの作成方法</Anchor>を参照してください。
 
 <div id="view-cross-platform-attribution-results" />
 

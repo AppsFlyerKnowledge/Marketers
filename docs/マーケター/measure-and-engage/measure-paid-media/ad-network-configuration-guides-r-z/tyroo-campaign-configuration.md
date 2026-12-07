@@ -26,7 +26,7 @@ x-zendesk:
 YouAppi を使ったキャンペーンを設定するには、以下の手順に従ってください。
 
 
-**<span id="setting-up-tyroo"></span>前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**<span id="setting-up-tyroo"></span>前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 

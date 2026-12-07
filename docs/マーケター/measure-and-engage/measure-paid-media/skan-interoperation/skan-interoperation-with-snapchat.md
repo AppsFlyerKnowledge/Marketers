@@ -1,5 +1,5 @@
 ---
-title: SKAN interoperation with Snapchat
+title: SnapchatとのSKAN連携
 metadata:
   keywords:
     - Advertisers
@@ -13,54 +13,58 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-02-10T20:20:51Z'
-  edited_at: '2026-10-01T00:32:07Z'
+  edited_at: '2026-11-12T11:59:07Z'
   id: 360017604077
   locale: ja
   section: SKAN interoperation
   section_id: 6552115163153
   url: https://support.appsflyer.com/hc/ja/articles/360017604077
 ---
-> **At a glance:** SKAN interoperability enables Snapchat to share SKAN postbacks with AppsFlyer and enables AppsFlyer to share your conversion value measurement mapping with Snapchat.
+> **概要：** SKAN連携により、SnapchatからAppsFlyerにSKANポストバックを共有し、AppsFlyerからSnapchatにコンバージョン値の計測マッピングを共有できます。
 
-## SKAN interoperability: AppsFlyer &lt;-> Snapchat
+<div id="skan-interoperability-appsflyer---snapchat" />
 
-If you work with multiple ad network partners, the best practice is to configure your SKAN integration in AppsFlyer. By doing so, SKAN performance metrics, enriched with other metrics like cost, are available in the AppsFlyer platform. 
+## AppsFlyerとSnapchatのSKAN連携
 
-**Scope of SKAN interoperability with Snapchat**
+複数のアドネットワークパートナーを利用している場合は、AppsFlyerでSKAN連携を設定することをおすすめします。これにより、コストなどの指標を組み合わせたSKANのパフォーマンス指標を、AppsFlyer上で確認できます。 
 
-The interoperation allows AppsFlyer and Snapchat to share the SKAN conversion value map, enabling both to provide you with performance metrics. If you enable the Snapchat partner integration in AppsFlyer, then AppsFlyer provides Snapchat with events for optimization purposes.
+**SnapchatとのSKAN連携でできること**
 
-**Snapchat app install ads guidance**
+この連携により、AppsFlyerとSnapchatの間でSKANコンバージョン値のマップを共有し、両方のプラットフォームでパフォーマンス指標を確認できます。 AppsFlyerでSnapchatとのパートナー連携を有効にすると、最適化に使用するイベントがAppsFlyerからSnapchatに送信されます。
 
-In configuring your Snapchat iOS 14 app install campaigns, consider the following Snapchat guidance:
+**Snapchatのアプリインストール広告に関するガイダンス**
 
-*Effective February 18, 2021, SKAdNetwork will be available in Snapchat Ads Manager for all advertisers. We recommend that apps configure and begin to test, to ensure no disruption to measurement or scale for app acquisition iOS 14 campaigns on Snapchat. In the future, SKAdNetwork will be a requirement to access App Goal-Based Bidding for iOS Campaigns on Snapchat.*
+SnapchatでiOS 14向けアプリインストールキャンペーンを設定する際は、以下のSnapchatのガイダンスを考慮してください。
 
-*Please complete your SKAdNetwork integration in your AppsFlyer MMP dashboard, and complete the configuration of your Conversion Value mapping prior to launching SKAdNetwork ad sets within Snapchat Ads Manager. Snapchat’s setup guide for SKAdNetwork can be found [here](https://businesshelp.snapchat.com/s/article/skadnetwork).*
+*2021年2月18日から、すべての広告主がSnapchat Ads ManagerでSKAdNetworkを利用できます。 SnapchatのiOS 14向けアプリユーザー獲得キャンペーンで、計測や配信規模に影響が出ないよう、アプリの設定とテストを開始することをおすすめします。今後、SnapchatのiOSキャンペーンでApp Goal-Based Bidding（アプリの目標に基づく入札）を利用するには、SKAdNetworkが必須になります。*
 
-**Implementation requirements**
+*Snapchat Ads ManagerでSKAdNetwork広告セットを配信する前に、AppsFlyerのMMP管理画面でSKAdNetwork連携とコンバージョン値のマッピングの設定を完了してください。 SnapchatのSKAdNetwork設定ガイドは、[こちら](https://businesshelp.snapchat.com/s/article/skadnetwork)をご覧ください。*
 
-Consider the following in Snapchat:
+**実装要件**
 
-* Configure a [Snap App ID](https://businesshelp.snapchat.com/en-US/a/snap-app-id) for each app you advertise on Snapchat.
-* Opt-in the Snapchat Ad Sets for SKAN measurement.
-* For a given app, you are limited to a maximum of 10 Ad Sets at a time opted into SKAN attribution.
+Snapchat側で、以下の設定を行ってください。
 
-### Enabling AppsFlyer SKAN interoperation with Snapchat
+* Snapchatで広告を配信するアプリごとに、[Snap App ID](https://businesshelp.snapchat.com/en-US/a/snap-app-id)を設定します。
+* Snapchatの広告セットで、SKAN計測を有効にします。
+* 1つのアプリで、同時にSKANアトリビューションを有効にできる広告セットは、最大10件です。
 
-Interoperation is achieved via settings in the AppsFlyer and Snapchat dashboards. No interoperation is required in the app itself. However, you need to adopt the most recent AppsFlyer SDK.
+<div id="enabling-appsflyer-skan-interoperation-with-snapchat" />
+
+### AppsFlyerとSnapchatのSKAN連携の有効化
+
+AppsFlyerとSnapchatの管理画面で設定すると、連携が有効になります。アプリ自体で連携のための作業を行う必要はありません。ただし、最新のAppsFlyer SDKを導入する必要があります。
 
 <Table>
   <thead>
     <tr>
       <th>
-        Step
+        手順
       </th>
       <th>
-        Action
+        項目
       </th>
       <th>
-        Details
+        詳細
       </th>
     </tr>
   </thead>
@@ -71,10 +75,10 @@ Interoperation is achieved via settings in the AppsFlyer and Snapchat dashboards
         1
       </td>
       <td>
-        App prerequisites
+        アプリの前提条件
       </td>
       <td>
-        * Adopt the most recent AppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">SDK</Anchor> into your app.
+        * アプリに最新のAppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">SDK</Anchor>を実装します。
       </td>
     </tr>
     <tr>
@@ -82,20 +86,20 @@ Interoperation is achieved via settings in the AppsFlyer and Snapchat dashboards
         2
       </td>
       <td>
-        SKAN settings review
+        SKAN設定の確認
       </td>
       <td>
-        Set up and turn on AppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKAN solution.</Anchor>
+        AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKANソリューション</Anchor>を設定し、有効にします。
 
-        **To view SKAN settings**:
+        **SKAN設定を確認する手順**：
 
-        1. In AppsFlyer, go to **Settings** > **SKAN Conversion Studio**.
-        2. Click options (⋮), and verify that **SKAN measurement** is on.  
+        1. AppsFlyerで、**［設定］** > <strong>［SKAN Conversion Studio］</strong>に移動します。
+        2. オプション（⋮）をクリックし、<strong>［SKAN計測］</strong>がオンになっていることを確認します。  
 
            ![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)
-        3. Select your preferred measurement mode.  
-           Learn more about <Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
-        4. Make a note of the exact event names set. You need them in the next step.
+        3. 使用する計測モードを選択します。  
+           詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>をご覧ください。
+        4. 設定したイベント名を、表記を変えずに正確に控えておきます。次の手順で使用します。
       </td>
     </tr>
     <tr>
@@ -103,35 +107,37 @@ Interoperation is achieved via settings in the AppsFlyer and Snapchat dashboards
         3
       </td>
       <td>
-        In-app event mapping
+        アプリ内イベントのマッピング
       </td>
       <td>
-        Review, and if necessary, make changes to your Snapchat in-app event mappings.
+        Snapchat向けのアプリ内イベントのマッピングを確認し、必要に応じて変更します。
 
-        **To view and set in-app event mappings**:
+        **アプリ内イベントのマッピングを確認・設定する手順**：
 
-        1. In AppsFlyer, Go to **Settings** > **Active Integrations**.
-        2. Search for and select **Snapchat**.
-        3. From the **Integration** tab, if **Activate partner** isn't turned on, turn it on.
-        4. Verify, and if necessary update, the Snap app ID that displays in AppsFlyer with the app ID that displays in the <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">Snapchat dashboard</Anchor>.
-        5. If not on, turn on **In-app events postback**.  
+        1. AppsFlyerで、**［設定］** > <strong>［有効な連携］</strong>に移動します。
+        2. <strong>［Snapchat］</strong>を検索して選択します。
+        3. <strong>［連携］</strong>タブで、<strong>［パートナーを有効化］</strong>がオフの場合は、オンにします。
+        4. AppsFlyerに表示されているSnap App IDが、<Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">Snapchatの管理画面</Anchor>に表示されているアプリIDと一致していることを確認し、必要に応じて更新します。
+        5. <strong>［アプリ内イベントのポストバック］</strong>がオフの場合は、オンにします。  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />](https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />
 
-           Verify that the in-app events **SDK event names** you set in SKAN measurement are mapped to **Partner event identifiers,** meaning Snapchat event names. You must map the currently-selected SKAN measurement type events or the events in your <Anchor target="_blank" href="/marketers/ja/docs/skan-cv-decode-map-your-cv-to-events">Custom conversion map</Anchor>. **Note**! The default measurement type is revenue.
+           SKAN計測で設定したアプリ内イベントの<strong>［SDKイベント名］</strong>が、**［パートナー側のイベント名／ID］**、すなわちSnapchatのイベント名にマッピングされていることを確認します。現在選択しているSKAN計測タイプのイベント、または<Anchor target="_blank" href="/marketers/ja/docs/skan-cv-decode-map-your-cv-to-events">カスタムコンバージョンマップ</Anchor>内のイベントをマッピングする必要があります。**注意：** デフォルトの計測タイプは収益です。
 
            <div id="inapp-event-mapping-guide" />
 
-           #### In-app event mapping guide
+           <div id="in-app-event-mapping-guide" />
 
-        | Measurement type | Mapping requirement |
+           #### アプリ内イベントのマッピングガイド
+
+        | 計測タイプ | 必要なマッピング |
         | --- | --- |
-        | Custom | Map the in-app events you set in Custom to the corresponding Snap events.<br /><br />To report revenue by postback you must set **Send revenue** to **Values & revenue**.<br /><br />![SendValueandRevenue.png](https://files.readme.io/412c60db2b09d80a989b7546a6819aa1b030732e0ce004b323dc09db1015c238-11331054047377.png)<br /><br />*af\_skad\_revenue* is used for overall revenue and mapped to the Snap revenue event.<br /><br />**Note**! It's OK to map more than one event to the Snap revenue event. |
-        | Revenue | Map af\_skad\_revenue to PURCHASE |
-        | Conversion | Map 1–6 conversion events to the corresponding Snapchat events. |
-        | Engagement | Map the engagement event you set to the corresponding Snapchat event. |
+        | カスタム | 「カスタム」で設定したアプリ内イベントを、対応するSnapのイベントにマッピングします。<br /><br />ポストバックで収益をレポートするには、<strong>［収益の送信］</strong>を<strong>［イベント値と収益］</strong>に設定する必要があります。<br /><br />![SendValueandRevenue.png](https://files.readme.io/412c60db2b09d80a989b7546a6819aa1b030732e0ce004b323dc09db1015c238-11331054047377.png)<br /><br />*af\_skad\_revenue*は収益全体の計測に使用し、Snapの収益イベントにマッピングします。<br /><br />**注意：** 複数のイベントをSnapの収益イベントにマッピングしても問題ありません。 |
+        | 収益 | af\_skad\_revenueをPURCHASEにマッピングします。 |
+        | コンバージョン | 1～6個のコンバージョンイベントを、対応するSnapchatのイベントにマッピングします。 |
+        | エンゲージメント | 設定したエンゲージメントイベントを、対応するSnapchatのイベントにマッピングします。 |
 
-        6. Click **Save integration**.
+        6. <strong>［連携を保存］</strong>をクリックします。
       </td>
     </tr>
     <tr>
@@ -139,34 +145,38 @@ Interoperation is achieved via settings in the AppsFlyer and Snapchat dashboards
         4
       </td>
       <td>
-        Allow Snapchat to share postbacks with AppsFlyer
+        SnapchatからAppsFlyerへのポストバック共有の許可
       </td>
       <td>
-        1. Go to your Snapchat dashboard.
-        2. In the **Please share postbacks with this MMP**, select AppsFlyer.
+        1. Snapchatの管理画面に移動します。
+        2. <strong>［Please share postbacks with this MMP（ポストバックを共有するMMP）］</strong>で、AppsFlyerを選択します。
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
-        3. Click **Update**.
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
+        3. <strong>［Update（更新）］</strong>をクリックします。
       </td>
     </tr>
   </tbody>
 </Table>
 
-## Additional information
+<div id="additional-information" />
+
+## 追加情報
 
 <div id="discrepancies-guide" />
 
-<Accordion title="Discrepancies guide">
+<Accordion title="データの差異に関するガイド">
 
-| Discrepancy | Details |
+| 差異 | 詳細 |
 | --- | --- |
-| Dashboard filters | **Discrepancy cause**<ul><li>AppsFlyer: The SKAN dashboard contains installs relating to iOS postbacks received.</li><li>Snapchat: By default, the Snapchat dashboard and report includes both SKAN and installs attributed traditionally (IDFA). Filter the Snapchat report to get only SKAN installs.</li></ul>**Solution**<br /><br />Align the Snapchat dashboard filters to display SKAN installs only as indicated in the screenshot that follows.<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
-| Install date differences | **Discrepancy cause**<br /><br />There can be differences between the AppsFlyer and Snapchat install dates as follows:<ul><li>AppsFlyer: Derives the install date using the following formula: Postback arrival time - 24 hours - measurement window (default 24 hours.) So the default adjustment is 48 hours. All times UTC. <Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support#skan">SKAN data freshness</Anchor></li><li>Snapchat: Typically uses the iOS postback arrival time as the install date without adjustment.</li></ul>**Solution**<br /><br />Take the above into consideration when comparing results. |
+| ダッシュボードのフィルタ | **差異の原因**<ul><li>AppsFlyer：SKANダッシュボードには、受信したiOSポストバックに対応するインストールが表示されます。</li><li>Snapchat：デフォルトでは、Snapchatのダッシュボードとレポートに、SKANによるインストールと従来の方法（IDFA）でアトリビューションされたインストールの両方が含まれます。 Snapchatのレポートにフィルタを適用して、SKANインストールのみを表示します。</li></ul>**解決方法**<br /><br />以下のスクリーンショットのように、Snapchatのダッシュボードのフィルタを調整し、SKANインストールのみを表示します。<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| インストール日の違い | **差異の原因**<br /><br />AppsFlyerとSnapchatでは、次のようにインストール日が異なる場合があります。<ul><li>AppsFlyer：次の式でインストール日を算出します。ポストバック到着日時 - 24時間 - 計測期間（デフォルトは24時間）。そのため、デフォルトでは到着日時から48時間前に調整されます。時刻はすべてUTCです。 <Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support#skan">SKANデータの更新頻度</Anchor></li><li>Snapchat：通常は調整を行わず、iOSポストバックの到着日時をインストール日として使用します。</li></ul>**解決方法**<br /><br />結果を比較する際は、上記の違いを考慮してください。 |
 
 </Accordion>
 
-> 📄 **See also**
->
-> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">AppsFlyer SKAN solution guide</Anchor>
+<div id="see-also" />
 
-<div data-zendesk-anchors="skan-interoperability-appsflyer-snapchat=skan-interoperability-appsflyer---snapchat h_01HDNZ3SP97C331D45AP1F8CM7=skan-interoperability-appsflyer---snapchat h_01HDNZ3SP9FZ3AXCNG185DJQY1=enabling-appsflyer-skan-interoperation-with-snapchat inapp-event-mapping-guide=in-app-event-mapping-guide h_01HDNZ3SPA742313RAJPYSEHWV=in-app-event-mapping-guide h_01HDNZ3SPASN8P9G5YYQGRFC8F=additional-information h_01HDNZ3SPA99XHVBPXVWB5MN86=discrepancies-guide h_01HDNZ1BW5EBP0JCX84MTYPQ6K=see-also" />
+> 📄 **関連情報**
+>
+> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">AppsFlyer SKANソリューションガイド</Anchor>
+
+<div data-zendesk-anchors="skan-interoperability-appsflyer-snapchat=appsflyer%E3%81%A8snapchat%E3%81%AEskan%E9%80%A3%E6%90%BA h_01HDNZ3SP97C331D45AP1F8CM7=appsflyer%E3%81%A8snapchat%E3%81%AEskan%E9%80%A3%E6%90%BA enabling-appsflyer-skan-interoperation-with-snapchat=appsflyer%E3%81%A8snapchat%E3%81%AEskan%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 h_01HDNZ3SP9FZ3AXCNG185DJQY1=appsflyer%E3%81%A8snapchat%E3%81%AEskan%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 inapp-event-mapping-guide=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89 h_01HDNZ3SPA742313RAJPYSEHWV=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89 additional-information=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01HDNZ3SPASN8P9G5YYQGRFC8F=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01HDNZ3SPA99XHVBPXVWB5MN86=discrepancies-guide h_01HDNZ1BW5EBP0JCX84MTYPQ6K=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

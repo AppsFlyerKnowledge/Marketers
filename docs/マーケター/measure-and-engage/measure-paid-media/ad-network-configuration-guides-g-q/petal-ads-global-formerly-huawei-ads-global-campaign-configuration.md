@@ -64,7 +64,7 @@ The **Integration Tab** is divided into different sections:
 
 #### Activate partner
 
-To enable the configuration, <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">activate the partner</Anchor>.
+To enable the configuration, <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">activate the partner</Anchor>.
 
 This toggle must be turned on for as long as you work with the partner.
 
@@ -85,7 +85,7 @@ Configure in-app event postbacks that are sent to Petal Ads Global.
 **To configure in-app event postbacks:**
 
 1. Turn on **In-app event postbacks**.
-2. Set the <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">**In-app events postback window**</Anchor>.
+2. Set the <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">**In-app events postback window**</Anchor>.
 3. To add an SDK Event to the list, click **Add event**.
 4. Select the following parameters for each event:
 

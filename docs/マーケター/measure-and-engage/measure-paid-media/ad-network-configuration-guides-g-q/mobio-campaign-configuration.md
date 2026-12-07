@@ -26,7 +26,7 @@ x-zendesk:
 <Image align="center" alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobio.png?v=1" />
 
 
-**<span id="setting-up-mobio"></span>前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**<span id="setting-up-mobio"></span>前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -185,7 +185,7 @@ AppLovinに紐づくユーザーからのイベントのみにするには、**�
 * オーガニック集計データへのアクセスを許可します。
 * ***アプリ内イベントのポストバック設定を許可する*** - 連携タブでアプリ内イベントのポストバックをマッピングする権限を許可します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
 
 </Accordion>
 

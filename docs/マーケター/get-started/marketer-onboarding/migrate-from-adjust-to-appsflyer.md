@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-12-02T10:01:48Z'
-  edited_at: '2026-10-21T09:13:50Z'
+  edited_at: '2026-11-26T18:56:46Z'
   id: 30563700129297
   locale: ja
   section: Marketer onboarding
@@ -20,6 +20,8 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ja/articles/30563700129297
 ---
 > **概要：** AdjustからAppsFlyerへの移行計画を立てるためのガイドです。移行期間中の二重請求、データの重複、データの欠落を防ぐ方法を説明します。
+
+<Image align="center" alt="" src="https://files.readme.io/cc012894dd05255c0b7fa448b1c95d925d556ddb43dc461086bb71e9279da90d-30633481029137.png" width="1765px" />
 
 <div id="about-migrating-to-appsflyer" />
 
@@ -37,14 +39,14 @@ AdjustからAppsFlyerへ移行することで、信頼性が高く、幅広い�
 
 ## 移行に必要な作業
 
-以下の表に、移行に必要な主な手順をまとめています。作業全体の詳しい内訳を確認し、進捗を記録するには、<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">こちらのスプレッドシート</Anchor>をダウンロードしてください。
+![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)以下の表に、移行に必要な主な手順をまとめています。作業全体の詳しい内訳を確認し、進捗を記録するには、<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">こちらのスプレッドシート</Anchor>をダウンロードしてください。
 
 これらの作業は並行して進められます。マーケティング担当者、開発者、データエンジニアは、大半の作業をそれぞれ同時に進めることが可能です。以下の対応をおすすめします。
 
 * AppsFlyer SDKを実装した更新版アプリを公開する前に、すべての作業を完了する。
 * デバイスIDの移行前に、既存のマーケティングキャンペーンを一時停止する。
 
-<table><thead><tr><th>手順</th><th>担当者</th><th>所要時間の目安</th><th>補足</th></tr></thead><tbody><tr><td> AppsFlyerアカウントの作成</td><td>マーケティング担当者 / AppsFlyer管理画面の利用者</td><td>2時間</td><td> </td></tr><tr><td> AppsFlyerへのアプリの追加</td><td>マーケティング担当者 / AppsFlyer管理画面の利用者</td><td>2時間</td><td> </td></tr><tr><td> SDKの実装</td><td>アプリ開発者</td><td>実装に1日、テストと修正に1週間</td><td><ul><li> <strong>推奨：</strong>公開前のテスト用アプリにAppsFlyer SDKを実装し、テストを行ってください。</li><li>本番用アプリは、ほかのすべての作業を完了してから、アプリストアで更新する必要があります。</li></ul></td></tr><tr><td> デバイスIDの移行（任意）</td><td>データエンジニア</td><td>1～2週間</td><td rowspan="2"><ul><li>移行前に既存のキャンペーンを一時停止し、アプリのバージョンを更新してから再開することを検討してください。 </li><li>移行漏れを防ぐため、最終的な移行日にデバイスIDの移行を再度実施することを検討してください。 </li></ul></td></tr><tr><td> キャンペーンの移行</td><td>マーケティング担当者 / ユーザー獲得施策の担当者</td><td>メディアソースごとに1～3日</td></tr><tr><td> レポート取得の設定</td><td>データエンジニア</td><td>3～6週間</td><td> </td></tr></tbody></table>
+<table><thead><tr><th>手順</th><th>担当者</th><th>所要時間の目安</th><th>補足</th></tr></thead><tbody><tr><td>1. AppsFlyerアカウントの作成</td><td>マーケティング担当者 / AppsFlyer管理画面の利用者</td><td>2時間</td><td> </td></tr><tr><td>2. AppsFlyerへのアプリの追加</td><td>マーケティング担当者 / AppsFlyer管理画面の利用者</td><td>2時間</td><td> </td></tr><tr><td>3. SDKの実装</td><td>アプリ開発者</td><td>実装に1日、テストと修正に1週間</td><td><ul><li> <strong>推奨：</strong>公開前のテスト用アプリにAppsFlyer SDKを実装し、テストを行ってください。</li><li>本番用アプリは、ほかのすべての作業を完了してから、アプリストアで更新する必要があります。</li></ul></td></tr><tr><td>4. デバイスIDの移行（任意）</td><td>データエンジニア</td><td>1～2週間</td><td rowspan="2"><ul><li>移行前に既存のキャンペーンを一時停止し、アプリのバージョンを更新してから再開することを検討してください。 </li><li>移行漏れを防ぐため、最終的な移行日にデバイスIDの移行を再度実施することを検討してください。 </li></ul></td></tr><tr><td>5. キャンペーンの移行</td><td>マーケティング担当者 / ユーザー獲得施策の担当者</td><td>メディアソースごとに1～3日</td></tr><tr><td>6. レポート取得の設定</td><td>データエンジニア</td><td>3～6週間</td><td> </td></tr></tbody></table>
 
 <div id="step-1-create-an-appsflyer-account" />
 
@@ -159,7 +161,7 @@ SRNは、モバイル計測パートナー（MMP）から、特定のデバイ�
 
 **SRNのキャンペーンを移行するには**：
 
-* AppsFlyerで、対象の<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srn媒体">SRN</Anchor>を有効化し、設定します。
+* AppsFlyerで、対象の<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#appsflyerと連携しているsrn">SRN</Anchor>を有効化し、設定します。
 
 <div id="note-1" />
 
@@ -205,7 +207,7 @@ SRNは、モバイル計測パートナー（MMP）から、特定のデバイ�
 
 SKAdNetwork（SKAN）のアトリビューションでは、コンバージョン値を更新するSDKを1つに限定する必要があります。複数のSDKが更新すると、SKANデータが意味をなさなくなります。そのため、移行後はAppsFlyer SDKのみがSKANのコンバージョン値を更新するようにしてください。
 
-AppsFlyerでのSKANのコンバージョン値の設定方法をご確認ください。
+<Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">AppsFlyerでのSKANのコンバージョン値の設定方法をご確認ください。</Anchor>
 
 </Accordion>
 
@@ -252,7 +254,7 @@ AppsFlyerでは、複数の方法で<Anchor target="_blank" href="/marketers/ja/
 | &lt;0>device\_id0> | <ul><li>Android：gaidまたはandroid\_id</li><li>iOS：IDFV（取得できる場合は推奨）またはIDFA</li><li>同じデバイスIDとアプリIDの組み合わせを、複数の行に重複して記載しないでください。重複がある場合は、ファイル内で最後に記載された行が使用されます。</li></ul> | はい | <ul><li>**gaid**（小文字）：9c9a82fb-d5de-4cd1-90c3-527441c11828</li><li>**android\_id**（小文字）：f35aea8908254891</li><li>**IDFV**（大文字）：A7328D98-A973-402A-8B87-D22A8611F2AF</li><li>**IDFA**（大文字）：9876F1SS-2983-3855-27RR-2R626772VFNB</li></ul> |
 | &lt;0>id\_type0> | <ul><li>Android： advertiserId（amazon\_aidにも対応）、android\_id</li><li>iOS：idfaまたはidfv</li><li>現在、OAIDやIMEIなど、ほかの識別子には対応していません。<br />Google Play以外からインストールしたAndroidユーザーには、流入元情報を引き継がない移行を使用してください。</li></ul> | はい | <ul><li>advertiserId</li><li>android\_id</li><li>idfa</li><li>idfv</li></ul> |
 | &lt;0>install\_time0> | 元のアプリのインストール日時を、<Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor>に準拠した以下のUTC形式で指定します：  <br />**yyyy-mm-ddTHH:MM:SS.SSS** | いいえ | 2018-01-22T08:45:33.412 |
-| &lt;0>media\_source0> | <ul><li>以下のいずれか：<ul><li>AppsFlyerのパートナーID</li><li>独自のメディアソース（パートナーIDは使用不可）</li></ul></li><li>AppsFlyerで必要なパートナーIDの一覧を取得するには、以下の手順を実行します。<ul><li>対象となるすべての連携済みパートナーを有効化します。</li><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">Get active integrations API</Anchor>を実行し、有効なすべての連携の一覧を取得します。</li><li>APIが返す**media\_source\_name**を、CSVの**media\_source**の値として使用します。</li><li>例外：<ul><li>Apple Search Adsには、**Apple Search Ads**を使用します。</li><li>Twitterには、**twitter**を使用します。</li></ul></li></ul></li><li>形式：大文字と小文字を区別</li></ul> | はい | 非オーガニック：facebook\_int、googleadwords\_int<br /><br />オーガニック：organic |
+| &lt;0>media\_source0> | <ul><li>以下のいずれか：<ul><li>AppsFlyerのパートナーID</li><li>独自のメディアソース（パートナーIDは使用不可）</li></ul></li><li>AppsFlyerで必要なパートナーIDの一覧を取得するには、以下の手順を実行します。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">対象となるすべての連携済みパートナーを有効化します。</Anchor></li><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">Get active integrations API</Anchor>を実行し、有効なすべての連携の一覧を取得します。</li><li>APIが返す**media\_source\_name**を、CSVの**media\_source**の値として使用します。</li><li>例外：<ul><li>Apple Search Adsには、**Apple Search Ads**を使用します。</li><li>Twitterには、**twitter**を使用します。</li></ul></li></ul></li><li>形式：大文字と小文字を区別</li></ul> | はい | 非オーガニック：facebook\_int、googleadwords\_int<br /><br />オーガニック：organic |
 | &lt;0>integrated\_partner0> | <ul><li>メディアソースが連携済みパートナーかどうかを示します。連携済みパートナーではない場合は、オーガニックまたは独自のメディアソースを指します。</li><li>形式：大文字と小文字を区別</li></ul> | はい | <ul><li>yes</li><li>no（media\_sourceが独自のメディアソースの場合）</li></ul> |
 | &lt;0>campaign0> | アトリビューションの詳細をより細かく記録するには、元のキャンペーン名を指定します。<br /><br />形式：文字列 | いいえ |  |
 | &lt;0>campaign\_id0> | アトリビューションの詳細をより細かく記録するには、元のキャンペーンIDを指定します。<br /><br />形式：文字列（スペースは使用不可） | いいえ |  |
@@ -270,7 +272,7 @@ AppsFlyerでは、複数の方法で<Anchor target="_blank" href="/marketers/ja/
 * 文字コードはUTF-8を使用してください。
 * ［任意］ZIPまたはGZIPでファイルを圧縮します。
 
-CSVのサンプル
+<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQPvcJ3zXjsB5Zrn8vqD_-QXFPjguDU9Y8_LfK6-2eOgdlDltmFdGoM-94Ouw-D327oMp9p0ZbFFawF/pub?gid=0&single=true&output=csv">CSVのサンプル</Anchor>
 
 </Accordion>
 
@@ -286,8 +288,8 @@ CSVのサンプル
 
 | 選択肢 | 列 | 使用する条件 | 例 |
 | --- | --- | --- | --- |
-|  | アプリID + IDFA / GAID / IDFV | <ul><li>すべてのAndroidユーザーにGAIDがある場合。</li><li>iOSユーザーのみの場合。</li></ul> |  |
-|  | アプリID + デバイスID + デバイスIDの種類 | <ul><li>Androidユーザーの一部にGAIDがなく、IMEIまたはAndroid IDのみがある場合（Google Play以外のAndroidアプリ配信先、Android 4.4.2未満など）。</li><li>Android IDは、16進数形式で指定する必要があります。</li></ul>**注意**：<ul><li>**IDの種類**の列には、以下の文字列を正確に使用してください：advertiserId（amazon\_aidにも対応）、idfa、idfv、android\_id、imei。</li><li>android\_idまたはimeiを使用した後に、AppsFlyerがより適切な識別子を受信すると、新たなアトリビューションが記録される場合があります。</li></ul> |  |
+| 1 | アプリID + IDFA / GAID / IDFV | <ul><li>すべてのAndroidユーザーにGAIDがある場合。</li><li>iOSユーザーのみの場合。</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | アプリID + デバイスID + デバイスIDの種類 | <ul><li>Androidユーザーの一部にGAIDがなく、IMEIまたはAndroid IDのみがある場合（Google Play以外のAndroidアプリ配信先、Android 4.4.2未満など）。</li><li>Android IDは、16進数形式で指定する必要があります。</li></ul>**注意**：<ul><li>**IDの種類**の列には、以下の文字列を正確に使用してください：advertiserId（amazon\_aidにも対応）、idfa、idfv、android\_id、imei。</li><li>android\_idまたはimeiを使用した後に、AppsFlyerがより適切な識別子を受信すると、新たなアトリビューションが記録される場合があります。</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **CSVファイルの作成ルール：**
 
@@ -301,7 +303,7 @@ CSVのサンプル
 * IDFA / IDFVは大文字で指定します。
 * 最大2,500万行を含められます。
 
-CSVのサンプル
+<Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQPvcJ3zXjsB5Zrn8vqD_-QXFPjguDU9Y8_LfK6-2eOgdlDltmFdGoM-94Ouw-D327oMp9p0ZbFFawF/pub?gid=935533759&single=true&output=csv">CSVのサンプル</Anchor>
 
 </Accordion>
 

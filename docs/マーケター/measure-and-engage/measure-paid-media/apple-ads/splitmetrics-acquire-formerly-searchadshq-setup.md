@@ -1,5 +1,5 @@
 ---
-title: SplitMetrics Acquire (formerly SearchAdsHQ) setup
+title: SplitMetrics Acquire（旧SearchAdsHQ） ｜ 連携設定
 metadata:
   keywords:
     - Advertisers
@@ -13,70 +13,82 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-08-15T08:21:04Z'
-  edited_at: '2026-10-01T00:28:35Z'
+  edited_at: '2026-11-10T19:13:41Z'
   id: 360002249257
   locale: ja
   section: Apple Ads
   section_id: 6551310453393
   url: https://support.appsflyer.com/hc/ja/articles/360002249257
 ---
-> **At a glance:** Optimize Apple Ads campaigns by using SplitMetrics Acquire. When configured, AppsFlyer sends postbacks to SplitMetrics Acquire.
+> **概要：** SplitMetrics Acquireを利用して、Apple Adsキャンペーンを最適化します。設定すると、AppsFlyerからSplitMetrics Acquireにポストバックが送信されます。
 
-## Enabling Apple Ads attribution
+<div id="enabling-apple-ads-attribution" />
 
-Both advertisers and agencies can enable Attribution for Apple Ads.
+## Apple Adsのアトリビューションの有効化
 
-> 📘 **Note**
+広告主と代理店のどちらも、Apple Adsのアトリビューションを有効にできます。
+
+<div id="note" />
+
+> 📘 **注意**
 >
-> If the advertiser or the agency disables attribution for Apple Ads, attribution for this app, including postback sending to Apple Ads Marketing Partners stops.
+> 広告主または代理店がApple Adsのアトリビューションを無効にすると、そのアプリのアトリビューションと、Apple Adsマーケティングパートナーへのポストバック送信が停止します。
 
-* **Advertisers**: follow the instructions below on how to enable attribution for Apple Ads.
-* **Agencies**: <Anchor target="_blank" href="/marketers/ja/docs/apple-ads-integration-setup#agency-setup">follow these instructions</Anchor> to enable attribution for Apple Ads.
+* **広告主**：以下の手順に従って、Apple Adsのアトリビューションを有効にしてください。
+* **代理店**：<Anchor target="_blank" href="/marketers/ja/docs/apple-ads-integration-setup#agency-setup">こちらの手順</Anchor>に従って、Apple Adsのアトリビューションを有効にしてください。
 
-## Setting up SplitMetrics Acquire on AppsFlyer
+<div id="setting-up-splitmetrics-acquire-on-appsflyer" />
 
-### Getting required information from SplitMetrics Acquire
+## AppsFlyerでのSplitMetrics Acquireの設定
 
-Before you start configuring SplitMetrics Acquire on AppsFlyer, obtain your **client\_id** and your **Apple Ads campaign group ID**.
+<div id="getting-required-information-from-splitmetrics-acquire" />
 
-* For client\_id, go to your SplitMetrics Acquire dashboard, click **Integrations** > **AppsFlyer**. In the popup that opens, copy the ID.
-* For Apple  Ads Campaign Group ID: **In your Apple Ads dashboard,** get the Apple Ads Campaign Group ID parameter related to SplitMetrics Acquire. Use the screenshot that follows as a guide to locating the ID.  ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
+### SplitMetrics Acquireからの必要情報の取得
 
-### Setting up campaigns on AppsFlyer
+AppsFlyerでSplitMetrics Acquireを設定する前に、**client\_id**と**Apple AdsのキャンペーングループID**を取得してください。
 
-**To set up a SplitMetrics Acquire:**
+* client\_idは、SplitMetrics Acquireの管理画面で**Integrations（連携）** > **AppsFlyer**をクリックして確認します。表示されたポップアップでIDをコピーします。
+* Apple AdsのキャンペーングループIDは、**Apple Adsの管理画面**で、SplitMetrics Acquireに対応するIDを取得します。 IDの確認場所は、以下のスクリーンショットを参考にしてください。  ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
 
-1. **In AppsFlyer, configure SplitMetrics Acquire:**
-   1. In AppsFlyer, from the side menu, select **Collaboration** > **Partner Integrations** > **Active Integrations.**
-   2. Search for SplitMetrics Acquire.  
-      The list of marketing partners displays.
-   3. Select SplitMetrics Acquire.
-   4. Turn on **Activate Partner**.
-   5. Enter the client ID in the **client\_id** field.
-   6. Enter SplitMetrics Acquire's **Apple Ads Campaign ID** that you retrieved in the earlier step. Enter the digits (numbers) only.
-   7. Click **Save**.
-2. If you want to record attributions for Apple Ads, also turn on the **Apple Ads integration:**
-   1. In AppsFlyer, from the side menu, select **Collaboration** > **Partner Integrations** > **Partner Marketplace**.
-   2. Search for and select the partner. You're directed to the partner configuration page.
-   3. From the **Integration** tab, turn on **Activate partner**.
-   4. Click **Save Integration**.
+<div id="setting-up-campaigns-on-appsflyer" />
 
-#### Configuring in-app event postbacks
+### AppsFlyerでのキャンペーン設定
 
-**To configure postback that should be sent to SplitMetrics Acquire upon in-app events:**
+**SplitMetrics Acquireを設定する手順：**
 
-1. Enter the client\_id.
-2. Turn on **In-app events postback**.
-3. Click **Add Event** to add an SDK Event to the list.
-4. Complete the following parameters:
+1. **AppsFlyerでSplitMetrics Acquireを設定します。**
+   1. AppsFlyerのサイドメニューから、**［連携］** > **［パートナー連携］** > <strong>［有効な連携］</strong>を選択します。
+   2. SplitMetrics Acquireを検索します。  
+      マーケティングパートナーの一覧が表示されます。
+   3. SplitMetrics Acquireを選択します。
+   4. <strong>［パートナーを有効化］</strong>をオンにします。
+   5. **client\_id**欄にクライアントIDを入力します。
+   6. SplitMetrics Acquireの<strong>［Apple Ads Campaign ID］</strong>欄に、先ほど取得したキャンペーングループIDを入力します。数字のみを入力してください。
+   7. <strong>［保存］</strong>をクリックします。
+2. Apple Adsのアトリビューションを記録する場合は、**Apple Adsとの連携も有効にします。**
+   1. AppsFlyerのサイドメニューから、**［連携］** > **［パートナー連携］** > <strong>［Partner Marketplace］</strong>を選択します。
+   2. 対象のパートナーを検索して選択します。パートナーの設定ページに移動します。
+   3. <strong>［連携］</strong>タブで、<strong>［パートナーを有効化］</strong>をオンにします。
+   4. <strong>［連携を保存］</strong>をクリックします。
+
+<div id="configuring-in-app-event-postbacks" />
+
+#### アプリ内イベントのポストバックの設定
+
+**アプリ内イベントの発生時にSplitMetrics Acquireへ送信するポストバックを設定する手順：**
+
+1. client\_idを入力します。
+2. <strong>［アプリ内イベントのポストバック］</strong>をオンにします。
+3. <strong>［イベントを追加］</strong>をクリックし、SDKイベントを一覧に追加します。
+4. 以下の項目を設定します。
 
    
 
-| Parameter Name | Description |
+| パラメータ名 | 説明 |
 | --- | --- |
-| SDK Event Name | The name of the event, as received by AppsFlyer either from the SDK integrated in your app, or from server-to-server events. **Tip:** If you don't see the event you want in the list, make sure to activate the event on a device with a non-organic installation and recheck. |
-| Send Revenue | Select one of the following: No values and no revenue, Values & no revenue, or Values & revenue. |
+| SDKイベント名 | アプリに実装されたSDKまたはサーバー間（S2S）イベントから、AppsFlyerが受信したイベント名です。**ヒント：** 目的のイベントが一覧に表示されない場合は、非オーガニックインストールのデバイスでそのイベントを発生させ、再度確認してください。 |
+| 収益の送信 | 「イベント値・収益なし」「イベント値のみ（収益なし）」「イベント値と収益」のいずれかを選択します。 |
 
-5. Click **Save Integration**.
+5. <strong>［連携を保存］</strong>をクリックします。
 
-<div data-zendesk-anchors="enabling-apple-search-ads-attribution=enabling-apple-ads-attribution h_01HBB5JWBAZMD5BHPGQYHYQY0Q=enabling-apple-ads-attribution h_01HBB5JWBA612TQV90K56H319J=note setting-up-searchadshq-on-appsflyer=setting-up-splitmetrics-acquire-on-appsflyer h_01HBB5JWBA6QPV3ZN0FCBK0BHR=setting-up-splitmetrics-acquire-on-appsflyer getting-required-information-from-searchadshq=getting-required-information-from-splitmetrics-acquire h_01HBB5JWBA6CGAAQAA9DZ4XMNS=getting-required-information-from-splitmetrics-acquire h_01HBB5JWBAMHKBAMQD4TTQSZ0H=setting-up-campaigns-on-appsflyer configuring-inapp-event-postbacks=configuring-in-app-event-postbacks h_01HBB5JWBBHMKT3Z9JKEQJAZZ7=configuring-in-app-event-postbacks" />
+<div data-zendesk-anchors="enabling-apple-search-ads-attribution=apple-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 h_01HBB5JWBAZMD5BHPGQYHYQY0Q=apple-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 h_01HBB5JWBA612TQV90K56H319J=%E6%B3%A8%E6%84%8F setting-up-searchadshq-on-appsflyer=appsflyer%E3%81%A7%E3%81%AEsplitmetrics-acquire%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HBB5JWBA6QPV3ZN0FCBK0BHR=appsflyer%E3%81%A7%E3%81%AEsplitmetrics-acquire%E3%81%AE%E8%A8%AD%E5%AE%9A getting-required-information-from-searchadshq=splitmetrics-acquire%E3%81%8B%E3%82%89%E3%81%AE%E5%BF%85%E8%A6%81%E6%83%85%E5%A0%B1%E3%81%AE%E5%8F%96%E5%BE%97 h_01HBB5JWBA6CGAAQAA9DZ4XMNS=splitmetrics-acquire%E3%81%8B%E3%82%89%E3%81%AE%E5%BF%85%E8%A6%81%E6%83%85%E5%A0%B1%E3%81%AE%E5%8F%96%E5%BE%97 setting-up-campaigns-on-appsflyer=appsflyer%E3%81%A7%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E8%A8%AD%E5%AE%9A h_01HBB5JWBAMHKBAMQD4TTQSZ0H=appsflyer%E3%81%A7%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E8%A8%AD%E5%AE%9A configuring-inapp-event-postbacks=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HBB5JWBBHMKT3Z9JKEQJAZZ7=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E8%A8%AD%E5%AE%9A" />

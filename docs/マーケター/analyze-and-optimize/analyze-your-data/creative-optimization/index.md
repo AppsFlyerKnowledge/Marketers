@@ -13,6 +13,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/ja/sections/4419063475217-Creative-Optimization
 ---
+- [\[Beta\] Creative Optimization with AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Creative Optimization｜導入手順](/docs/creative-optimization-onboarding-guide)
 - [Creative Optimization｜ガイド](/docs/creative-optimization-guide)
 - [Creative Optimization｜オーバービューダッシュボード](/docs/creative-optimization-overview-dashboard)

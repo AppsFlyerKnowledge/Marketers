@@ -1,5 +1,5 @@
 ---
-title: Set up the Conversions task
+title: 「コンバージョン」タスクの設定
 metadata:
   keywords:
     - Marketers
@@ -12,238 +12,260 @@ x-zendesk:
     - Marketers
     - Retail Media Measurement
   created_at: '2025-08-18T10:13:32Z'
-  edited_at: '2026-10-01T00:06:56Z'
+  edited_at: '2026-11-18T15:00:24Z'
   id: 38187770114449
   locale: ja
   section: Set up the measurement data tasks
   section_id: 38035061674769
   url: https://support.appsflyer.com/hc/ja/articles/38187770114449
 ---
-> **At a glance:** :AAG: Learn how to configure conversion events for on-site and off-site campaigns.
+> **概要：** オンサイトとオフサイトのキャンペーンのコンバージョンイベントを設定する方法を説明します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#conversions">Conversion events</Anchor> capture valuable post-engagement actions—such as purchases—across various campaign setups. While the structure and content of each conversion event remain consistent, the way conversions are measured, attributed, and shared varies depending on whether it’s an <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-campaigns">on-site</Anchor>, <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#off-site-campaigns">off-site</Anchor>, or <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-and-off-site-campaigns">on-site and off-site</Anchor> campaign. This article explains how to set the Conversion task for each campaign type.
+<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#conversions">コンバージョンイベント</Anchor>は、さまざまなキャンペーン構成で、広告接触後の購入など、価値のあるユーザー行動を記録します。コンバージョンイベントの構造と内容は共通ですが、計測、アトリビューション、共有の方法は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-campaigns">オンサイト</Anchor>、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#off-site-campaigns">オフサイト</Anchor>、または<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-and-off-site-campaigns">オンサイトとオフサイトの併用</Anchor>のいずれかによって異なります。この記事では、キャンペーンの種類ごとに「コンバージョン」タスクを設定する方法を説明します。
 
-## Prerequisites
+<div id="prerequisites" />
 
-Before the Conversions task can be set up, the collaboration owner needs to assign it to the collaborator who owns the platform where the conversion events are generated. For more information, see Assign configuration tasks
+## 前提条件
 
-## Set up on-site campaign conversions
+「コンバージョン」タスクを設定する前に、コラボレーションのオーナーが、コンバージョンイベントの発生元となるプラットフォームを所有するコラボレーターにタスクを割り当てる必要があります。詳しくは、設定タスクの割り当てを参照してください。
 
-In the context of on-site campaigns, all conversion events originate from the collaborator’s owned properties—such as their app, website, or in-store systems. These conversion events are typically collected using the AppsFlyer SDK or submitted via custom data sources and attributed solely to on-site user engagements.
+<div id="set-up-on-site-campaign-conversions" />
 
-To set up on-site conversions, follow these steps:
+## オンサイトキャンペーンのコンバージョン設定
 
-1. [Prepare conversion data](#prepare-conversion-data)
-2. [Open conversion settings](#open-conversion-settings)
-3. [Set data provision method](#set-conversion-data-provision-method)
-4. [Set source location](#set-conversion-source-location)
-5. [Map on-site conversion source fields](#map-onsite-conversion-source-fields)
+オンサイトキャンペーンでは、すべてのコンバージョンイベントが、連携相手のアプリ、Webサイト、店舗内システムなどの自社環境で発生します。これらのコンバージョンイベントは、通常、AppsFlyer SDKで収集するか、カスタムデータソースを介して送信し、オンサイトのユーザーエンゲージメントのみに紐付けます。
 
-## Set up off-site campaign conversions
+オンサイトのコンバージョンを設定するには、次の手順に従います。
 
-In the context of on-site campaigns, conversion events occur within the collaborator’s properties, such as their app, website, or in-store systems, but attribution is based on engagements that took place on external platforms, such as Meta or Google.
+1. [コンバージョンデータの準備](#prepare-conversion-data)
+2. [コンバージョン設定を開く](#open-conversion-settings)
+3. [データの提供方法の設定](#set-conversion-data-provision-method)
+4. [ソースの保存場所の設定](#set-conversion-source-location)
+5. [オンサイトのコンバージョンソースフィールドのマッピング](#map-onsite-conversion-source-fields)
 
-To set up off-site conversions, follow these steps:
+<div id="set-up-off-site-campaign-conversions" />
 
-1. [Prepare conversion data](#prepare-conversion-data)
-2. [Open conversion settings](#open-conversion-settings)
-3. [Set data provision method](#set-conversion-data-provision-method)
-4. [Set source location](#set-conversion-source-location)
-5. [Map off-site conversion source fields](#map-offsite-conversion-source-fields)
+## オフサイトキャンペーンのコンバージョン設定
 
-## Set up on-site and off-site conversions
+オフサイトキャンペーンでは、コンバージョンイベントは連携相手のアプリ、Webサイト、店舗内システムなどの自社環境で発生しますが、アトリビューションはMetaやGoogleなどの外部プラットフォームでのエンゲージメントに基づきます。
 
-In combined on-site and off-site campaign setups, conversions from the collaborator’s properties may be attributed to engagements from either on-site or off-site sources.
+オフサイトのコンバージョンを設定するには、次の手順に従います。
 
-To set up on-site and off-site conversions, follow these steps:
+1. [コンバージョンデータの準備](#prepare-conversion-data)
+2. [コンバージョン設定を開く](#open-conversion-settings)
+3. [データの提供方法の設定](#set-conversion-data-provision-method)
+4. [ソースの保存場所の設定](#set-conversion-source-location)
+5. [オフサイトのコンバージョンソースフィールドのマッピング](#map-offsite-conversion-source-fields)
 
-1. [Prepare conversion data](#prepare-conversion-data)
-2. [Open conversion settings](#open-conversion-settings)
-3. [Set data provision method](#set-conversion-data-provision-method)
-4. [Set source location](#set-conversion-source-location)
-5. [Map on-site conversion source fields](#map-onsite-conversion-source-fields)
-6. [Map off-site conversion source fields](#map-offsite-conversion-source-fields)
+<div id="set-up-on-site-and-off-site-conversions" />
 
-## Configuration activities
+## オンサイトとオフサイトを併用する場合のコンバージョン設定
+
+オンサイトとオフサイトを併用するキャンペーンでは、連携相手の自社環境で発生したコンバージョンが、オンサイトまたはオフサイトのいずれのエンゲージメントにも紐付く可能性があります。
+
+オンサイトとオフサイトのコンバージョンを設定するには、次の手順に従います。
+
+1. [コンバージョンデータの準備](#prepare-conversion-data)
+2. [コンバージョン設定を開く](#open-conversion-settings)
+3. [データの提供方法の設定](#set-conversion-data-provision-method)
+4. [ソースの保存場所の設定](#set-conversion-source-location)
+5. [オンサイトのコンバージョンソースフィールドのマッピング](#map-onsite-conversion-source-fields)
+6. [オフサイトのコンバージョンソースフィールドのマッピング](#map-offsite-conversion-source-fields)
+
+<div id="configuration-activities" />
+
+## 設定手順
 
 <div id="prepare-conversion-data" />
 
-<Accordion title="Prepare conversion data">
+<Accordion title="コンバージョンデータの準備">
 
-Before you set up the custom conversion source in DCP, you can provide conversion data in one of two ways:
+DCPでカスタムコンバージョンソースを設定する前に、次のいずれかの方法でコンバージョンデータを用意します。
 
-* **Custom source file:** Create a conversion source file and upload it to your cloud service. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Prepare custom source files for conversions</Anchor>.
-* **AppsFlyer SDK:** Integrate the AppsFlyer SDK into your app to automatically send in-app conversion events to DCP. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Prepare in-app events for conversions.</Anchor>
+* **カスタムソースファイル：** コンバージョンソースファイルを作成し、クラウドサービスにアップロードします。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">コンバージョン用カスタムソースファイルの準備</Anchor>を参照してください。
+* **AppsFlyer SDK：** アプリにAppsFlyer SDKを実装し、アプリ内のコンバージョンイベントをDCPに自動送信します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">コンバージョン用アプリ内イベントの準備</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="open-conversion-settings" />
 
-<Accordion title="Open conversion settings">
+<Accordion title="コンバージョン設定を開く">
 
-The **Measurement settings** page is where you configure how conversions and engagements are collected, attributed, and shared with media partners as part of your off-site collaboration setup.
+<strong>「計測設定」</strong>ページでは、オフサイトのコラボレーションの設定の一環として、コンバージョンとエンゲージメントの収集方法、アトリビューション、およびメディアパートナーとの共有方法を設定します。
 
-To open the **measurement settings** page, follow these steps:
+<strong>「計測設定」</strong>ページを開くには、次の手順に従います。
 
-1. In AppsFlyer, from the side menu, go to **Collaborate** > **Data Clean Room**.
-2. On the **Data Collaboration Platform** page, select the collaboration you want to set.
-3. At the bottom of the collaboration page, click **Set up measurement.** (If the link is disabled, set up the collaboration's <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">data sources</Anchor> and <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">audiences</Anchor>.)
-4. On the **Measurement Settings** page, click the **Conversions** pane to open the **Conversions** dialog.
+1. AppsFlyerのサイドメニューで、**連携** > **Data Clean Room**を開きます。
+2. <strong>「データコラボレーションプラットフォーム」</strong>ページで、設定するコラボレーションを選択します。
+3. コラボレーションページの下部で、**「計測の設定」をクリックします。** （リンクが無効な場合は、コラボレーションの<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">データソース</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンス</Anchor>を設定してください。）
+4. <strong>「計測設定」</strong>ページで、<strong>「コンバージョン」</strong>パネルをクリックし、<strong>「コンバージョン」</strong>ダイアログを開きます。
 
-   > 📘 **Note**
+   <div id="note" />
+
+   > 📘 **注意**
    >
-   > * If the **Conversion** dialog is locked, it means that the **Conversion** task has been assigned to your collaborator and that you cannot view its content. If you are the collaboration owner, you can unlock it by reassigning the task to yourself. However, any previous settings will be deleted, and the task will be reset.
-   > * If the **Conversion** pane is grayed out, ask the collaboration owner to assign you the Conversion task.
+   > * <strong>「コンバージョン」</strong>ダイアログがロックされている場合、<strong>「コンバージョン」</strong>タスクは連携相手に割り当てられており、内容を表示できません。コラボレーションのオーナーであれば、タスクを自分に割り当て直すことでロックを解除できます。ただし、それまでの設定は削除され、タスクはリセットされます。
+   > * <strong>「コンバージョン」</strong>パネルがグレー表示されている場合は、コラボレーションのオーナーに「コンバージョン」タスクの割り当てを依頼してください。
 
 
 </Accordion>
 
 <div id="set-conversion-data-provision-method" />
 
-<Accordion title="Set conversion data provision method">
+<Accordion title="コンバージョンデータの提供方法の設定">
 
-Conversion data is provided to DCP either via in-app events, custom source, or both:
+コンバージョンデータは、アプリ内イベント、カスタムソース、またはその両方でDCPに提供します。
 
-* **In-app events** — The origin of the conversion event data is the AppsFlyer SDK integrated into your mobile app. The SDK sends conversion events in real time from your app whenever the user performs a converting activity.
-* **Custom source** — The origin of the conversion events is a custom source file stored in your cloud.
+* **アプリ内イベント**：モバイルアプリに実装したAppsFlyer SDKが、コンバージョンイベントデータの提供元です。ユーザーがコンバージョンに該当する行動を取るたびに、SDKがアプリからコンバージョンイベントをリアルタイムで送信します。
+* **カスタムソース**：クラウドに保存したカスタムソースファイルが、コンバージョンイベントの提供元です。
 
-To set up the conversion provision method in DCP, follow these steps:
+DCPでコンバージョンの提供方法を設定するには、次の手順に従います。
 
-1. In the **Conversions** dialog, select the conversion provisioning type: in-app events, custom source file, or both.
-2. Depending on your provisioning method, enter the following details:
-   * **In-app events:**
-     1. Select the app that sends the in-app events containing the conversion data.
-     2. In the **Select conversion event** list, select which of the in-app events sent by the AppsFlyer SDK is the conversion event.
-     3. In the **Advertised item (SKU)** field, choose the parameter that contains the conversion event SKUs.
-   * **Custom source:**
-     1. Click on + **New conversion source**.
-     2. In the **New conversion source** dialog, enter the conversion source's name in the **Source name** field according to the <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">requirements and guidelines</Anchor>.
-3. Click **Next**.
+1. <strong>「コンバージョン」</strong>ダイアログで、コンバージョンの提供方法として、アプリ内イベント、カスタムソースファイル、またはその両方を選択します。
+2. 提供方法に応じて、次の情報を入力します。
+   * **アプリ内イベント：**
+     1. コンバージョンデータを含むアプリ内イベントを送信するアプリを選択します。
+     2. <strong>「コンバージョンイベントを選択」</strong>リストで、AppsFlyer SDKが送信するアプリ内イベントのうち、コンバージョンイベントに該当するものを選択します。
+     3. <strong>「広告対象の商品（SKU）」</strong>フィールドで、コンバージョンイベントのSKUを含むパラメータを選択します。
+   * **カスタムソース：**
+     1. + <strong>「新しいコンバージョンソース」</strong>をクリックします。
+     2. <strong>「新しいコンバージョンソース」</strong>ダイアログの<strong>「ソース名」</strong>フィールドに、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">要件とガイドライン</Anchor>に従ってコンバージョンソースの名前を入力します。
+3. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="set-conversion-source-location" />
 
-<Accordion title="Set conversion source location">
+<Accordion title="コンバージョンソースの保存場所の設定">
 
-If a custom source is used to provide conversion events, enable DCP to access them by following these steps:
+カスタムソースでコンバージョンイベントを提供する場合は、次の手順でDCPからアクセスできるようにします。
 
-1. In the **Set source location** step, select the connection from which the source is accessed.
-   * If your account does not have connections defined, the **New connection** dialog will open, prompting you to create one.
-   * If you have existing connections but want to use a new one, open the **Select connection** list and select **+ New connection.**
-2. Set the source access details according to your cloud service:
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソース保存場所">BigQuery</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソース保存場所">Snowflake</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージバケットのソース保存場所">Amazon S3 and GCS</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルをソースとして使用する">Local file system</Anchor>
-3. Select how new data should be handled. For more information, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Set source sync method</Anchor>.
-4. Click **Next**.
+1. <strong>「ソースの保存先を設定」</strong>ステップで、ソースへのアクセスに使用する接続を選択します。
+   * アカウントに接続が設定されていない場合は、<strong>「新しい接続」</strong>ダイアログが開き、接続の作成を求められます。
+   * 既存の接続があっても新しい接続を使用する場合は、<strong>「接続の選択」</strong>リストを開き、<strong>「+ 新しい接続」</strong>を選択します。
+2. クラウドサービスに応じて、ソースへのアクセス情報を設定します。
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソースの保存場所">BigQuery</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソースの保存場所">Snowflake</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージのバケット内のソースの保存場所">Amazon S3とGCS</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルを使用するソースの保存場所">ローカルファイルシステム</Anchor>
+3. 新しいデータの処理方法を選択します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">ソースの同期方法の設定</Anchor>を参照してください。
+4. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="map-onsite-conversion-source-fields" />
 
-<Accordion title="Map on-site conversion source fields">
+<Accordion title="オンサイトのコンバージョンソースフィールドのマッピング">
 
-If a custom source is used to provide conversion events to DCP, map your on-site custom conversion source fields to their corresponding DCP fields.
+カスタムソースでDCPにコンバージョンイベントを提供する場合は、オンサイトのカスタムコンバージョンソースのフィールドを、対応するDCPフィールドにマッピングします。
 
-> 📘 **Note**
+<div id="note-1" />
+
+> 📘 **注意**
 >
-> The **DCP conversion events database** stores all the conversion events of the current collaboration under a unitary scheme, including conversion events originating from **in-app events** or **off-site campaigns** (if you’re running a combined on-site off-site campaign).
+> **DCPのコンバージョンイベントデータベース**には、現在のコラボレーションのすべてのコンバージョンイベントが統一スキーマで保存されます。**アプリ内イベント**や、オンサイト・オフサイトを併用するキャンペーンの場合は**オフサイトキャンペーン**のコンバージョンイベントも含まれます。
 
-**Load conversion source fields**
+**コンバージョンソースのフィールドの読み込み**
 
-If the conversion source fields are not already loaded, you might have to load them manually to have them mapped to DCP fields.
+コンバージョンソースのフィールドがまだ読み込まれていない場合、DCPフィールドにマッピングするために、手動で読み込む必要がある場合があります。
 
-To load conversion source fields, follow these steps:
+コンバージョンソースのフィールドを読み込むには、次の手順に従います。
 
-1. In the **Map source fields** step, click **Load fields from source**.
-2. For information about how to manually load fields, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1ソースフィールドを読み込む">Load your source fields</Anchor>.
+1. <strong>「ソースフィールドをマッピング」</strong>ステップで、<strong>「ソースから項目を読み込む」</strong>をクリックします。
+2. 手動でのフィールドの読み込みについては、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-ソースフィールドの読み込み">ソースフィールドの読み込み</Anchor>を参照してください。
 
-**Auto-map conversion fields**
+**コンバージョンフィールドの自動マッピング**
 
-When conversion source fields are loaded, DCP automatically maps them to their corresponding DCP fields. Auto mapping can take up to 10 seconds. A banner displays the mapping result, showing how many fields were mapped and listing any source columns that could not be matched.
+コンバージョンソースのフィールドを読み込むと、DCPが対応するDCPフィールドに自動でマッピングします。自動マッピングには最大10秒かかる場合があります。マッピング結果がバナーに表示されます。マッピングされたフィールド数と、一致するフィールドが見つからなかったソース列を確認できます。
 
-To re-trigger auto mapping, click **Update mapping**.
+自動マッピングを再実行するには、<strong>「マッピングを更新」</strong>をクリックします。
 
-**Map conversion fields**
+**コンバージョンフィールドのマッピング**
 
-If the conversion source fields are loaded, you can map them to the DCP fields.
+コンバージョンソースのフィールドが読み込まれていれば、DCPフィールドにマッピングできます。
 
-To map the conversion custom source fields, follow these steps
+コンバージョンのカスタムソースフィールドをマッピングするには、次の手順に従います。
 
-1. If you are setting a **combined** **on-site and off-site campaign**, expand **Data for on-site attribution;** otherwise, skip to the step below.
-2. Map all required fields under **Required**.
-3. (Optional) Expand **Optional enrichment data** to map additional fields.
+1. **併用型のオンサイト・オフサイトキャンペーン**を設定する場合は、<strong>「オンサイトアトリビューション用データ」</strong>を展開します。それ以外<strong>は、</strong>次のステップに進みます。
+2. <strong>「必須」</strong>にあるフィールドをすべてマッピングします。
+3. （任意）<strong>「追加データ（任意）」</strong>を展開し、追加のフィールドをマッピングします。
 
-   > 📘 **Note**
+   <div id="note-5" />
+
+   <div id="note-2" />
+
+   > 📘 **注意**
    >
-   > If the campaign is combined with an Off-site campaign, and you map a field (for example, Event ID) that's already mapped in an off-site channel, you'll be prompted with an **Override field?** message. Click **Yes, continue** to confirm and apply the mapping across channels.
+   > オフサイトキャンペーンと併用する場合に、オフサイトチャネルですでにマッピングされているフィールド（イベントIDなど）をマッピングすると、<strong>フィールドを上書きしますか？</strong>という メッセージが表示されます。<strong>「はい、続行」</strong>をクリックして確定すると、チャネル間でマッピングが適用されます。
 
-4. Click **Save**. The **`{source name}` source created** message is displayed.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. <strong>「保存」</strong>をクリックします。 **`{source name}`ソースを作成しました**というメッセージが表示されます。<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />
 
 </Accordion>
 
 <div id="map-offsite-conversion-source-fields" />
 
-<Accordion title="Map off-site conversion source fields">
+<Accordion title="オフサイトのコンバージョンソースフィールドのマッピング">
 
-If a custom source is used to provide conversion events from off-site campaigns, map your off-site custom conversion source fields to their corresponding DCP fields.
+カスタムソースでオフサイトキャンペーンのコンバージョンイベントを提供する場合は、オフサイトのカスタムコンバージョンソースのフィールドを、対応するDCPフィールドにマッピングします。
 
-> 📘 **Note**
+<div id="note-3" />
+
+> 📘 **注意**
 >
-> The **DCP conversion events database** stores all the conversion events of the current collaboration under a unitary scheme, including conversion events originating from **in-app events** or **on-site campaigns** (if you’re running a combined on-site off-site campaign).
+> **DCPのコンバージョンイベントデータベース**には、現在のコラボレーションのすべてのコンバージョンイベントが統一スキーマで保存されます。**アプリ内イベント**や、オンサイト・オフサイトを併用するキャンペーンの場合は**オンサイトキャンペーン**のコンバージョンイベントも含まれます。
 
-**Load conversion source fields**
+**コンバージョンソースのフィールドの読み込み**
 
-If the conversion source fields are not already loaded, you might have to load them manually to have them mapped to DCP fields.
+コンバージョンソースのフィールドがまだ読み込まれていない場合、DCPフィールドにマッピングするために、手動で読み込む必要がある場合があります。
 
-To load conversion source fields, follow these steps:
+コンバージョンソースのフィールドを読み込むには、次の手順に従います。
 
-1. In the **Map source fields** step, click **Load fields from source**.
-2. For information about how to manually load fields, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1ソースフィールドを読み込む">Load your source fields</Anchor>.
+1. <strong>「ソースフィールドをマッピング」</strong>ステップで、<strong>「ソースから項目を読み込む」</strong>をクリックします。
+2. 手動でのフィールドの読み込みについては、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-ソースフィールドの読み込み">ソースフィールドの読み込み</Anchor>を参照してください。
 
-**Auto-map conversion fields**
+**コンバージョンフィールドの自動マッピング**
 
-When conversion source fields are loaded, DCP automatically maps them to their corresponding DCP fields. Auto mapping can take up to 10 seconds. A banner displays the mapping result, showing how many fields were mapped and listing any source columns that could not be matched.
+コンバージョンソースのフィールドを読み込むと、DCPが対応するDCPフィールドに自動でマッピングします。自動マッピングには最大10秒かかる場合があります。マッピング結果がバナーに表示されます。マッピングされたフィールド数と、一致するフィールドが見つからなかったソース列を確認できます。
 
-To re-trigger auto mapping, click **Update mapping**.
+自動マッピングを再実行するには、<strong>「マッピングを更新」</strong>をクリックします。
 
-**Map conversion fields**
+**コンバージョンフィールドのマッピング**
 
-If the conversion source fields are loaded, you can map them to the DCP fields. When you share conversion data with external platforms like Meta or Google, AppsFlyer sends only the fields required for each partner to match conversions against their own campaign engagement events.
+コンバージョンソースのフィールドが読み込まれていれば、DCPフィールドにマッピングできます。 MetaやGoogleなどの外部プラットフォームとコンバージョンデータを共有する際、AppsFlyerは、各パートナーが自社のキャンペーンのエンゲージメントイベントとコンバージョンを照合するために必要なフィールドのみを送信します。
 
-The fields shown here depend on the conversion source types you selected during setup:
+ここに表示されるフィールドは、設定時に選択したコンバージョンソースの種類によって異なります。
 
-1. If you are setting a **combined** **on-site and off-site campaign**, expand **Data for off-site attribution;** otherwise, skip to the step below.
-2. Turn on **Meta Ads** or **Google Ads,** depending on your data sources:
+1. **併用型のオンサイト・オフサイトキャンペーン**を設定する場合は、<strong>「オフサイトアトリビューション用データ」</strong>を展開します。それ以外<strong>は、</strong>次のステップに進みます。
+2. データソースに応じて、**Meta Ads**または**Google Ads**を有効にします。
 
-   > 📘 **Note**
+   <div id="note-4" />
+
+   > 📘 **注意**
    >
-   > When you share conversion data with external platforms like Meta or Google, AppsFlyer sends only the fields required for each partner to match conversions against their own campaign engagement events.
+   > MetaやGoogleなどの外部プラットフォームとコンバージョンデータを共有する際、AppsFlyerは、各パートナーが自社のキャンペーンのエンゲージメントイベントとコンバージョンを照合するために必要なフィールドのみを送信します。
 
 
-   **Meta Ads field mapping**
+   **Meta Adsのフィールドマッピング**
 
-   Map the fields under **Source fields** to their corresponding fields under **DCP fields**. The DCP fields listed here reflect the required parameters for Meta Ads.
+   **ソースフィールド**の各フィールドを、**DCPフィールド**の対応するフィールドにマッピングします。ここに表示されるDCPフィールドは、Meta Adsの必須パラメータに対応しています。
 
-   * Map all six required fields under **Required**.
-   * Expand **Optional enrichment data** to map additional fields (for example, First name, IDFA, and email).
+   * <strong>「必須」</strong>にある6つのフィールドをすべてマッピングします。
+   * <strong>「追加データ（任意）」</strong>を展開し、名、IDFA、メールアドレスなどの追加フィールドをマッピングします。
 
-   **Google Ads field mapping**
+   **Google Adsのフィールドマッピング**
 
-   Map the fields under **Source fields** to their corresponding fields under **DCP fields**. The DCP fields listed here reflect the required parameters for Google Ads.
+   **ソースフィールド**の各フィールドを、**DCPフィールド**の対応するフィールドにマッピングします。ここに表示されるDCPフィールドは、Google Adsの必須パラメータに対応しています。
 
-   * Map all five required fields under **Required**.
-   * Map at least one identifier under **At least one is required**.
-   * Expand **Optional enrichment data** to map recommended fields like revenue, client user agent, or hashed identifiers.
+   * <strong>「必須」</strong>にある5つのフィールドをすべてマッピングします。
+   * <strong>「少なくとも1つ必須」</strong>にある識別子を1つ以上マッピングします。
+   * <strong>「追加データ（任意）」</strong>を展開し、収益、クライアントのユーザーエージェント、ハッシュ化された識別子などの推奨フィールドをマッピングします。
 
-   > 📘 **Note**
+   > 📘 **注意**
    >
-   > If the campaign is combined with an Off-site campaign, and you map a field (for example, Event ID) that's already mapped in an off-site channel, you'll be prompted with an **Override field?** message. Click **Yes, continue** to confirm and apply the mapping across channels.
+   > オンサイトキャンペーンと併用する場合に、オンサイトチャネルですでにマッピングされているフィールド（イベントIDなど）をマッピングすると、<strong>フィールドを上書きしますか？</strong>という メッセージが表示されます。<strong>「はい、続行」</strong>をクリックして確定すると、チャネル間でマッピングが適用されます。
 
-3. Click **Save** to complete the source setup.
+3. <strong>「保存」</strong>をクリックして、ソースの設定を完了します。
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K38T7G97M4403CPYYVG4F0SG=prerequisites set-up-onsite-campaign-conversions=set-up-on-site-campaign-conversions h_01K38T7G970AVGNTPN6JN7E5SC=set-up-on-site-campaign-conversions set-up-offsite-campaign-conversions=set-up-off-site-campaign-conversions h_01K38T7G97KP9NHFPPFG3F4992=set-up-off-site-campaign-conversions set-up-onsite-and-offsite-conversions=set-up-on-site-and-off-site-conversions h_01K38T7G97ZXZZQ48ZRY4A019F=set-up-on-site-and-off-site-conversions h_01K38T7G975KF5036EZTNA4NYJ=configuration-activities h_01K38T7G974NCK1XE35KG4CF79=prepare-conversion-data h_01K38T7G97156TM1AJD7HTNZ2K=open-conversion-settings h_01K38T7G97VGR60QBE1YP565XQ=note h_01K38T7G975CFGND94MK9B4PZS=set-conversion-data-provision-method h_01K38T7G979CKD39QCFV7ZESY5=set-conversion-source-location h_01K38T7G97XNE4AS4YE64QWK80=map-onsite-conversion-source-fields h_01K38T7G9738EZBAM1XVMASGK0=note-3 h_01K38T7G97HV111FQ6CQCQMXHH=note-5 h_01K38T7G976GHY5W6YDHJD1DY7=map-offsite-conversion-source-fields h_01K38T7G97WFBS0HHX1ASR2F5W=note-3 h_01K38T7G97MZF6RYY3YRG2EVPQ=note-4 h_01K38T7G976MJZWGDYMK6EB76A=note-5" />
+<div data-zendesk-anchors="prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K38T7G97M4403CPYYVG4F0SG=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 set-up-onsite-campaign-conversions=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A h_01K38T7G970AVGNTPN6JN7E5SC=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A set-up-offsite-campaign-conversions=%E3%82%AA%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A h_01K38T7G97KP9NHFPPFG3F4992=%E3%82%AA%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A set-up-onsite-and-offsite-conversions=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A8%E3%82%AA%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%B5%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A h_01K38T7G97ZXZZQ48ZRY4A019F=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A8%E3%82%AA%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%B5%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A configuration-activities=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 h_01K38T7G975KF5036EZTNA4NYJ=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 h_01K38T7G974NCK1XE35KG4CF79=prepare-conversion-data h_01K38T7G97156TM1AJD7HTNZ2K=open-conversion-settings h_01K38T7G97VGR60QBE1YP565XQ=%E6%B3%A8%E6%84%8F h_01K38T7G975CFGND94MK9B4PZS=set-conversion-data-provision-method h_01K38T7G979CKD39QCFV7ZESY5=set-conversion-source-location h_01K38T7G97XNE4AS4YE64QWK80=map-onsite-conversion-source-fields h_01K38T7G9738EZBAM1XVMASGK0=%E6%B3%A8%E6%84%8F-3 h_01K38T7G97HV111FQ6CQCQMXHH=%E6%B3%A8%E6%84%8F-2 h_01K38T7G976GHY5W6YDHJD1DY7=map-offsite-conversion-source-fields h_01K38T7G97WFBS0HHX1ASR2F5W=%E6%B3%A8%E6%84%8F-3 h_01K38T7G97MZF6RYY3YRG2EVPQ=%E6%B3%A8%E6%84%8F-4 h_01K38T7G976MJZWGDYMK6EB76A=%E6%B3%A8%E6%84%8F-5" />

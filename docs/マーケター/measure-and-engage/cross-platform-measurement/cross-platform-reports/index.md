@@ -11,5 +11,5 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/50467263168657
 ---
-- [Conversions cross-platform report](/docs/conversions-cross-paltform-report)
-- [［Beta機能］クロスプラットフォーム・エンドユーザーイベントレポート｜Data Locker](/docs/end-user-events-cross-platform-report-in-data-locker)
+- [クロスプラットフォームコンバージョンレポート](/docs/conversions-cross-paltform-report)
+- [Data Lockerのクロスプラットフォームユーザーイベントレポート](/docs/end-user-events-cross-platform-report-in-data-locker)

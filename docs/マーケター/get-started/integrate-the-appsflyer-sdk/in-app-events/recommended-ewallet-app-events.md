@@ -1,5 +1,5 @@
 ---
-title: おすすめのeWalletアプリイベント
+title: 電子ウォレットアプリの推奨イベント
 metadata:
   keywords:
     - Advertisers
@@ -14,272 +14,274 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-06-10T11:36:07Z'
-  edited_at: '2026-10-14T09:21:08Z'
+  edited_at: '2026-11-10T19:07:42Z'
   id: 4402425586065
   locale: ja
   section: In-app events
   section_id: 6551285343761
   url: https://support.appsflyer.com/hc/ja/articles/4402425586065
 ---
-> **概要：** 概要：この記事で提案されている電子マネーアプリ向けのアプリ内イベントを記録して、ユーザージャーニー全体を通してユーザーの質を計測しましょう。
+> **概要：** 電子ウォレットアプリで推奨アプリ内イベントを記録し、ユーザーの一連の行動に基づいてユーザーの質を評価します。
 
-## <Image alt="InApp_Events_eWallet.png" src="https://files.readme.io/4d2ed4994bbe8e8eca7009b8ec8f5dbf22a626421a7a1efb213ddb4a12c7b487-4402543191825.png" width="67px" /> eWallet
+<div id="-ewallet" />
 
-電子マネーアプリを使用すると、ユーザーはデバイスを介してデジタル決済または購入を行うことができます。推奨される一般的な計測イベントには、資金の追加、コンテンツの表示、販売業者の選択、プロモーションの表示、決済完了などがあります。
+## <Image alt="InApp_Events_eWallet.png" src="https://files.readme.io/4d2ed4994bbe8e8eca7009b8ec8f5dbf22a626421a7a1efb213ddb4a12c7b487-4402543191825.png" width="67px" /> 電子ウォレット
 
-このイベントを計測することで、次のことを決定することができます。
+電子ウォレットアプリでは、ユーザーがデバイスからデジタル決済や購入を行えます。記録をおすすめする代表的なイベントは、チャージ、コンテンツの閲覧、加盟店の選択、プロモーションの閲覧、決済の完了です。
 
-* どのようなコンテンツやプロモーションがユーザーに人気かを把握し、その後類似または関連する表示を提供することができます。
-* 電子マネーを使用して請求書の支払いをする最も人気のあるサービスの種類は何かを把握できます。
-* どの販売業者が最も人気が高いかを分析できます。
+これらのイベントの記録を、次のような分析や施策に活用できます。
+
+* ユーザーに人気のコンテンツやプロモーションを把握し、類似商品や関連商品を提案
+* 料金の支払いに電子ウォレットがよく利用されるサービスの種類
+* 最も人気のある加盟店
 
 <div id="important" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> * アプリ内イベントの実装に関するマーケティング担当者向けの <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor> を必ずお読みください。
-> * 実装プロセスを合理化するには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ewallet">アプリ内イベントジェネレーター</Anchor>を使用してください。このツールには、この記事で説明している典型的なアプリ内イベントが全て含まれており、これらをビジネスニーズに応じて変更することができます。完了後、ファイルを開発担当者と共有してください。
-> * この記事に含まれる推奨イベントごとに、iOS、Android、および Unity 開発者向けの <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ewallet&view=code">コードサンプル</Anchor> があります。
-> * 開発担当者向けの詳細な手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerディベロッパーハブ</Anchor>** を参照してください。
+> * アプリ内イベントの実装に関するマーケター向けの<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor>を必ずお読みください。
+> * 実装を効率よく進めるには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ewallet">アプリ内イベント生成ツール</Anchor>を利用してください。このツールには、本記事で紹介する代表的なアプリ内イベントがすべて含まれており、ビジネス上の要件に合わせて変更できます。イベントの設定が完了したら、生成したファイルを開発者に共有してください。
+> * 本記事の各推奨イベントには、iOS、Android、Unityの開発者向けの<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ewallet&view=code">コードサンプル</Anchor>があります。
+> * 開発者向けの詳しい手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerの開発者向けドキュメント</Anchor>で確認できます**。
 >
-> アプリ内イベント計測の詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">リッチアプリ内イベントガイド</Anchor>を参照してください。
+> アプリ内イベントの記録については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">アプリ内イベントガイド</Anchor>を参照してください。
 
 <Image align="center" alt="Flowchart_for_recommended_events e-Wallet_app_user_journey" src="https://files.readme.io/cf1f91f9c89d1f45448a6172e48b7f59fdce767f00c893d91b12a5f2d043945f-4404610923409.png" />
 
 <div id="recommended-structures-for-predefined-events" />
 
-## 規定イベントで推奨される構造
+## 定義済みイベントの推奨構成
 
-以下のセクションでは、電子マネー分野で一般的なイベント構造のリストを提供しています。各構造には、既定のイベント名と推奨されるイベントパラメーターが含まれています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、電子ウォレット業界で一般的に使用されるイベント構成を示します。各構成には、定義済みのイベント名と、使用を推奨するイベントパラメータが含まれています。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="登録を完了する (af_complete_registration)">
+<Accordion title="登録完了（af_complete_registration）">
 
 **目的**
 
-アプリをインストールし、サインアップを完了したユーザーがどれだけいるか、またユーザーが好むサインアップ方法を確認しましょう。
+アプリをインストールして登録を完了したユーザー数や、ユーザーに好まれる登録方法を把握します。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがサインアップ手順を完了したとき
+ユーザーが登録を完了したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_登録方法 | サインアップ方法の種類 | Email、Facebook、Google |
+| af\_registration\_method | 登録方法の種類 | Email, Facebook, Google |
 
 </Accordion>
 
 <div id="login-af_login" />
 
-<Accordion title="ログイン (af_login)">
+<Accordion title="ログイン（af_login）">
 
 **目的**
 
-登録ユーザーのリテンションを理解しましょう
+登録済みユーザーの継続利用状況の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが正常にログインしたとき
+ユーザーがログインに成功したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
-パラメーターなしで送信できます
+追加のパラメータなしで送信できます。
 
 </Accordion>
 
 <div id="content-view-af_content_view" />
 
-<Accordion title="コンテンツビュー (af_content_view)">
+<Accordion title="コンテンツの閲覧（af_content_view）">
 
 **目的**
 
-特定のコンテンツの表示率を決定します。このイベントを計測すると、次のことに役立ちます。
+特定のコンテンツの閲覧率を把握します。このイベントを使用すると、次のことができます。
 
-* ユーザー向けにどのようなコンテンツが最も人気かを把握し、マーケティングキャンペーンを最適化することができます。
-* アイテム表示と販売業者を関連付けることができます。
+* ユーザーに人気のあるコンテンツの種類の把握と、その情報に基づくマーケティングキャンペーンの最適化
+* 閲覧されたアイテムと、そのアイテムを提供する加盟店の関連性の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが特定のアイテムやカテゴリーコンテンツを表示したとき
+ユーザーが特定のアイテムまたはカテゴリのコンテンツを閲覧したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
 | item | アイテムの種類 | cinema ticket |
-| merchant\_name | 販売業者の名前 | cineplex |
+| merchant\_name | 加盟店名 | cineplex |
 
 </Accordion>
 
 <div id="recommended-structures-for-custom-events" />
 
-## カスタムイベントで推奨される構造
+## カスタムイベントの推奨構成
 
-次のセクションでは、カスタムビエント名と推奨されるイベントパラメーターのイベント構造リストを示しています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、カスタムイベント名と使用を推奨するイベントパラメータを含むイベント構成を示します。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="wallet-complete-topup-wallet_complete_topup" />
 
-<Accordion title="電子マネーの料金チャージ完了(wallet_complete_topup)">
+<Accordion title="ウォレットへのチャージ完了（wallet_complete_topup）">
 
 **目的**
 
-料金チャージは、パッケージやアプリ内で提供されているその他のサービスを購入するために使用されます。このイベントを記録し、他のデータと比較することでユーザーについて詳しく理解しましょう。例えば、ユーザーがアカウントに入金する金額を知り、チャージ金額を使用して、予算内でカスタマイズされたキャンペーンをターゲットにすることができます。
+チャージした資金は、アプリ内で提供されるパッケージ商品やその他のサービスの購入に使用できます。このイベントを記録し、他のデータと比較することで、ユーザーへの理解を深められます。たとえば、ユーザーがアカウントにいくら入金するかを把握し、チャージ金額をもとに、そのユーザーの予算に合ったキャンペーンを配信できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが銀行口座またはクレジットカードから電子マネーアプリに資金を追加したとき
+ユーザーが銀行口座またはクレジットカードから電子ウォレットアプリへのチャージを完了したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| top\_up\_amount | 決済額 | 100 |
-| top\_up\_method | 決済方法の種類 | bank transfer |
+| top\_up\_amount | チャージ金額 | 100 |
+| top\_up\_method | チャージ方法 | bank transfer |
 
 </Accordion>
 
 <div id="payment-transaction-completed-payment_transaction_completed" />
 
-<Accordion title="決済完了 ( payment_transaction_completed )">
+<Accordion title="決済完了（ payment_transaction_completed ）">
 
 **目的**
 
-このイベントを計測すると、次のことに役立ちます。
+このイベントを使用すると、次のことができます。
 
-* トランザクションで支払いを完了したユーザーを把握できます。
-* 大規模なトランザクションを特定し、多額の資金をアプリに追加したユーザーをリターゲットします。
+* 取引の支払いを完了したユーザーの特定
+* 高額な取引の特定と、多額のチャージを行うユーザーへのリターゲティング
 
-**トリガー**
+**送信タイミング**
 
-特定の購入取引が完了したとき
+特定の購入に対する決済が完了したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| item | 支払われたアイテム | prepaid card reload |
-| 量 | 支払額 | 1 |
-| transaction\_amount | トランザクションの金額 | 50 |
+| item | 支払い対象のアイテム | prepaid card reload |
+| quantity | 支払い金額 | 1 |
+| transaction\_amount | 取引金額 | 50 |
 
 </Accordion>
 
 <div id="bill-payment-success-bill_payment_success" />
 
-<Accordion title="請求書支払いの成功 (bill_payment_success)">
+<Accordion title="料金の支払い成功（bill_payment_success）">
 
 **目的**
 
-このイベントは、ユーザーが請求書の支払い時に電子マネーアプリを使用する最も一般的なサービスの種類（水道代、電気代、クレジットカード残高など）を判断するのに役立ちます。
+このイベントでは、電子ウォレットでの支払いが多い料金やサービスの種類（水道料金、電気料金、クレジットカードの利用代金など）を把握できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが電子マネーアプリを使用して請求書、クレジットカードの明細書、映画館のチケットなどの支払いを行ったとき
+ユーザーが電子ウォレットで、料金やクレジットカードの利用代金、映画のチケット代などを支払うとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| merchant\_name | 販売業者の名前 | Electricity provider |
-| payment\_amount | 支払額 | 100 |
-| カテゴリ | サービスの種類 | Electricity |
+| merchant\_name | 加盟店名 | Electricity provider |
+| payment\_amount | 支払い金額 | 100 |
+| category | サービスの種類 | Electricity |
 
 </Accordion>
 
 <div id="promo-promo" />
 
-<Accordion title="プロモーション (promo)">
+<Accordion title="プロモーション（promo）">
 
 **目的**
 
-このイベントは、次のような判断に役立ちます。
+このイベントを使用すると、次のことを把握できます。
 
-* 提供されているプロモーションがユーザーに人気があるかどうか
-* プロモーションがユーザーへの追加製品のクロスセルに役立つかどうか
+* 提供しているプロモーションの人気度
+* プロモーションが他の商品のクロスセルに役立っているかどうか
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがアプリ内で利用可能なプロモーションを選択したとき
+ユーザーがアプリ内のプロモーションを選択したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| promo\_type | 提供されたプロモーションの種類 | 30% off |
+| promo\_type | 提供しているプロモーションの種類 | 30% off |
 
 </Accordion>
 
 <div id="voucher-redeem-voucher_redeem" />
 
-<Accordion title="クーポン使用 (voucher_redeem)">
+<Accordion title="クーポンの利用（voucher_redeem）">
 
 **目的**
 
-このイベントは、次のような判断に役立ちます。
+このイベントを使用すると、次のことを把握できます。
 
-* プロモーションコードを使用するユーザーの数
+* プロモーションコードを利用したユーザー数
 * ユーザーが好むクーポンや割引の種類
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがクーポンコードを使用したとき
+ユーザーがプロモーションコードを利用したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
 | voucher\_ID | クーポンのID | 1735103 |
-| merchant\_name | 販売業者の名前 | cineplex |
+| merchant\_name | 加盟店名 | cineplex |
 
 </Accordion>
 
 <div id="select-merchant-select_merchant" />
 
-<Accordion title="販売業者の選択 ( select_merchant )">
+<Accordion title="加盟店の選択（ select_merchant ）">
 
 **目的**
 
-このイベントは、どの販売業者が最も人気があるかを判断し、このデータを使用して、類似のマーチャントに電子マネーサービスへの参加を試みるのに役立ちます。
+このイベントでは、最も人気のある加盟店を把握し、類似する加盟店に電子ウォレットサービスへの参加を促す際に、そのデータを活用できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが利用可能な販売業者のリストから選択したとき
+ユーザーが利用可能な加盟店の一覧から加盟店を選択したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| merchant\_name | 販売業者の名前 | cineplex |
-| type | ビジネスの種類 | cinema |
-| 金額 | 広告主が使用する通貨 | USD |
-| merchant\_ID | トランザクションに関与する支払処理システムに、どの資金をどこに送金するかを指示するビジネスに添付された特定の ID | 123456 |
+| merchant\_name | 加盟店名 | cineplex |
+| type | 業種 | cinema |
+| amount | 広告主が使用する通貨 | USD |
+| merchant\_ID | 取引に関わる決済処理システムが、送金する資金とその送金先を識別するための、加盟店固有のID | 123456 |
 
 </Accordion>
 
 <div id="scan-barcode-success-scan_barcode_success" />
 
-<Accordion title="バーコードスキャンの成功 ( scan_barcode_success )">
+<Accordion title="バーコードの読み取り成功（ scan_barcode_success ）">
 
 **目的**
 
-このイベントを計測すると、次のことに役立ちます。
+このイベントを使用すると、次のことができます。
 
-* ユーザーが販売業者との特定の取引をいつ完了したかを理解できます。
-* どの販売業者が最も人気が高いかを分析できます。
+* ユーザーが加盟店との特定の取引を完了したタイミングの把握
+* 最も人気のある加盟店の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが電子マネーアプリを使用して訪問した各加盟店のQRコードをスキャンしたとき
+ユーザーが電子ウォレットアプリを使用して、訪問した各加盟店のQRコードを読み取ったとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| merchant\_name | 販売業者の名前 | cineplex |
-| merchant\_ID | トランザクションに関与する支払処理システムに、どの資金をどこに送金するかを指示するビジネスに添付された特定の ID | 123456 |
+| merchant\_name | 加盟店名 | cineplex |
+| merchant\_ID | 取引に関わる決済処理システムが、送金する資金とその送金先を識別するための、加盟店固有のID | 123456 |
 
 </Accordion>
 
-<div data-zendesk-anchors="ewallet=-ewallet h_01HGTAEVWFZXCA7AV0P35W992F=-ewallet h_01HGTAEVWFR4QS6XAT1T28N1R5=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAEVWF8SVYTQMQ12219HX0=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAEVWFBA3CD7ZA40VCER95=complete-registration-af_complete_registration h_01HGTAEVWGDBN8B3P2YHQJ5RYF=login-af_login h_01HGTAEVWGYFYEZBD3ZED7GGFG=content-view-af_content_view recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAEVWG39P9A84P926BG3VE=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAEVWGNYC5Z0ACHV8CFVNQ=wallet-complete-topup-wallet_complete_topup h_01HGTAEVWG36K4V4Z0NN8QYDNV=payment-transaction-completed-payment_transaction_completed h_01HGTAEVWG136M86GM1JPV74RH=bill-payment-success-bill_payment_success h_01HGTAEVWG34EXM28GW2ZN0NRC=promo-promo h_01HGTAEVWG0EHESWPQHCX4P3SH=voucher-redeem-voucher_redeem h_01HGTAEVWGKGC7N8ZB0MMQJ4YE=select-merchant-select_merchant h_01HGTAEVWG20101JC5VVK29Y0E=scan-barcode-success-scan_barcode_success" />
+<div data-zendesk-anchors="ewallet=-%E9%9B%BB%E5%AD%90%E3%82%A6%E3%82%A9%E3%83%AC%E3%83%83%E3%83%88 h_01HGTAEVWFZXCA7AV0P35W992F=-%E9%9B%BB%E5%AD%90%E3%82%A6%E3%82%A9%E3%83%AC%E3%83%83%E3%83%88 h_01HGTAEVWFR4QS6XAT1T28N1R5=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAEVWF8SVYTQMQ12219HX0=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAEVWFBA3CD7ZA40VCER95=complete-registration-af_complete_registration h_01HGTAEVWGDBN8B3P2YHQJ5RYF=login-af_login h_01HGTAEVWGYFYEZBD3ZED7GGFG=content-view-af_content_view recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAEVWG39P9A84P926BG3VE=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAEVWGNYC5Z0ACHV8CFVNQ=wallet-complete-topup-wallet_complete_topup h_01HGTAEVWG36K4V4Z0NN8QYDNV=payment-transaction-completed-payment_transaction_completed h_01HGTAEVWG136M86GM1JPV74RH=bill-payment-success-bill_payment_success h_01HGTAEVWG34EXM28GW2ZN0NRC=promo-promo h_01HGTAEVWG0EHESWPQHCX4P3SH=voucher-redeem-voucher_redeem h_01HGTAEVWGKGC7N8ZB0MMQJ4YE=select-merchant-select_merchant h_01HGTAEVWG20101JC5VVK29Y0E=scan-barcode-success-scan_barcode_success" />

@@ -103,7 +103,7 @@ AppsFlyerは、アプリ向けダイナミックリマーケティングおよ�
 * ショッピングキャンペーンについては<Anchor target="_blank" href="https://support.google.com/google-ads/answer/2454022?hl=en">こちらをご参照ください。</Anchor>
 * Google Adsのエンゲージメント向けアプリキャンペーンの詳細は<Anchor target="_blank" href="https://support.google.com/google-ads/answer/9234180">こちらをご参照ください。</Anchor>
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
 ### 非アプリキャンペーン（Demand GenおよびSEM）への対応
 

@@ -179,7 +179,7 @@ Webリファラを収集するためのSmart Scriptの設定方法は、<Anchor 
 | --- | --- |
 | ブラウザ | オーガニック検索の計測は、以下のブラウザには対応していません。<ul><li>AndroidのFirefox</li><li>iOSのSafari以外のすべてのブラウザ。</li></ul> |
 | SwiftUIアプリ（iOS） | SwiftUIで開発されたiOSアプリでは、オーガニック検索の計測に対応していません。 |
-| リエンゲージメント期間 | オーガニック検索のリエンゲージメント期間は、30日で固定されています。期間の長さは変更できません。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#計測期間">リターゲティング計測ガイド</Anchor>をご覧ください。 |
+| リエンゲージメント期間 | オーガニック検索のリエンゲージメント期間は、30日で固定されています。期間の長さは変更できません。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#inclusion-windows">リターゲティング計測ガイド</Anchor>をご覧ください。 |
 
 </Accordion>
 

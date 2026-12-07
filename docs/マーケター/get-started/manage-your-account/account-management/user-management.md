@@ -433,7 +433,7 @@ APIトークンやサーバー間トークンの作成、名前の変更、削�
 
 #### 新しいパートナーをAppsFlyerに招待する
 
-管理者ロールのユーザーは、パートナーマーケットプレイスから<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#appsflyerに新規パートナーを招待する">招待リンクを送信</Anchor>し、AppsFlyerとまだ連携していないパートナーを招待できます。
+管理者ロールのユーザーは、パートナーマーケットプレイスから<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#appsflyerへの新しいパートナーの招待">招待リンクを送信</Anchor>し、AppsFlyerとまだ連携していないパートナーを招待できます。
 
 <div id="account-owner" />
 

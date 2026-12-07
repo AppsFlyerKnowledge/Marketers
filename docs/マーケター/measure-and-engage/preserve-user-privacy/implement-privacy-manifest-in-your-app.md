@@ -1,5 +1,5 @@
 ---
-title: プライバシーマニフェスト
+title: アプリへのプライバシーマニフェストの組み込み
 metadata:
   keywords:
     - Developers
@@ -13,99 +13,99 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-15T10:17:30Z'
-  edited_at: '2026-10-14T09:37:29Z'
+  edited_at: '2026-11-26T15:05:33Z'
   id: 21677433322641
   locale: ja
   section: Preserve user privacy
   section_id: 6551440878097
   url: https://support.appsflyer.com/hc/ja/articles/21677433322641
 ---
-> **概要：** WWDC23 で、Apple は新しいプライバシーマニフェストを導入しました。プライバシーマニフェストを使用すると、アプリ開発者はアプリのプライバシー慣行についてより正確な説明を提供できるようになります。AppsFlyer は、AppsFlyer SDK 用のプライバシーマニフェストを作成しました。詳細は以下で説明します。
+> **概要：** AppleはWWDC23で、新たにプライバシーマニフェストを発表しました。プライバシーマニフェストを利用すると、アプリ開発者は、アプリのプライバシーに関する取り組みをより正確に説明できます。 AppsFlyerは、AppsFlyer SDK用のプライバシーマニフェストを作成しています。以下でその内容を説明します。
 
 <div id="background" />
 
 ## 背景
 
-プライバシーマニフェストを使用すると、アプリ開発者は、アプリを通じて個別に収集し、アプリで使用されるサードパーティのSDKなどのサードパーティの依存関係を使用して収集するデータのカテゴリの記録を作成できます。この情報は、アプリ開発者がユーザーに提供するNutrition Labelsなどを通じて、アプリのプライバシー慣行を正確に表現するのに役立ちます。
+プライバシーマニフェストには、アプリが独自に収集するデータに加え、アプリ内で使用するサードパーティSDKなどの外部コンポーネントを通じて収集するデータの種類も記録できます。この情報は、ユーザーに表示するプライバシーラベルなどを通じて、アプリのプライバシーに関する取り組みを正確に説明するうえで役立ちます。
 
-多くの場合、アプリ開発者は、サードパーティのSDKがどのようなデータを収集しているか、または特定のSDKが何にデータを使用しているかを認識していません。プライバシーマニフェストを使用すると、サードパーティのSDKがこの情報をアプリ開発者に簡単に渡し、正確な情報を作成できるようになります。
+アプリ開発者は、サードパーティSDKが収集するデータや、各SDKがデータを使用する目的を把握できていないことが少なくありません。プライバシーマニフェストにより、サードパーティSDKはこうした情報をアプリ開発者に簡単に伝えられるため、正確なプライバシーラベルの作成に役立ちます。
 
 <div id="what-are-nutrition-labels" />
 
-### Privacy Nutrition Lablesとは何ですか？
+### プライバシーラベルとは？
 
-Nutrition Labels は、アプリのプライバシー慣行に関する情報を読みやすく理解しやすい形式で提供します。エンドユーザーは、アプリがどのようなデータを収集し、どのような目的で収集しているかについて、より透明性を高めることができます。Nutrition Labels の詳細については、<Anchor target="_blank" href="/marketers/ja/docs/preparing-for-the-app-store-review-nutrition-labels">こちら</Anchor>をご覧ください。
+プライバシーラベルは、アプリのプライバシーに関する取り組みを、読みやすく分かりやすい形式で示すものです。エンドユーザーは、アプリがどのデータを、何の目的で収集しているかを、より明確に把握できます。プライバシーラベルの詳細は、<Anchor target="_blank" href="/marketers/ja/docs/preparing-for-the-app-store-review-nutrition-labels">こちら</Anchor>をご覧ください。
 
 <div id="what-is-in-the-appsflyer-privacy-manifest" />
 
-## AppsFlyer プライバシー マニフェストには何が含まれていますか?
+## AppsFlyerのプライバシーマニフェストに含まれる内容
 
 <div id="important" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> AppsFlyer SDK に加えて、独自のデータ収集、必須理由 API、アプリまたは他の SDK での使用状況を決定し、その情報を Nutrition Labels に報告する必要があります。
+> AppsFlyer SDKに関する情報に加え、自社のアプリや他のSDKによるデータ収集、使用理由の申告が必要なAPIの使用、およびデータの使用状況を確認し、プライバシーラベルで申告する必要があります。
 
-AppsFlyer SDK 6.14.0 には、AppsFlyer プライバシーマニフェストが含まれています。これには以下が含まれます：
+AppsFlyer SDK 6.14.0には、AppsFlyerのプライバシーマニフェストが含まれています。内容は以下のとおりです。
 
-* [データ使用状況](#データ使用状況)
-* [必須理由 API](#必須理由-api)
+* [データの使用](#データの使用)
+* [使用理由の申告が必要なAPI（Required Reason APIs）](#使用理由の申告が必要なapi)
 * [トラッキングドメイン](#トラッキングドメイン)
 
 <div id="data-usage" />
 
-### データ使用状況
+### データの使用
 
-Apple は、アプリおよび SDK 開発者に、アプリまたはサードパーティの SDK が収集するデータのカテゴリと理由を記録することを義務付けています。
+Appleは、アプリとSDKの開発者に、アプリやサードパーティSDKが収集するデータの種類と、その収集理由を記録するよう求めています。
 
-アプリ開発者は、Xcode を使用して、収集されたデータに関する情報をまとめたプライバシーレポートを作成できます。
+アプリ開発者は、その情報をもとに、収集するデータの内容をまとめたプライバシーレポートをXcodeで作成できます。
 
-以下は、プライバシーマニフェストに含まれる、AppsFlyer SDK によって収集されるデータタイプです。
+AppsFlyer SDKが収集し、プライバシーマニフェストに記載されているデータの種類は、以下のとおりです。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> 次の表は、AppsFlyerソフトウェアのデフォルト実装を前提としています。アプリ開発者は、AppsFlyer SDK の特定の構成と使用状況に応じて、独自のマニフェストを適切に調整する責任があります。
+> 以下は、AppsFlyerをデフォルト設定で使用することを前提としています。アプリ開発者の責任で、AppsFlyer SDKの実際の設定や利用方法に合わせて、自社のマニフェストを調整してください。
 
 | 名前 | NSPrivacyCollectedDataType | NSPrivacyCollectedDataTypeLinked | NSPrivacyCollectedDataTypeTracking | NSPrivacyCollectedDataTypePurposes |
 | --- | --- | --- | --- | --- |
-| デバイス ID (IDFA、IDFV) | NSPrivacyCollectedDataTypeDeviceID | はい | はい | NSPrivacyCollectedDataTypePurposeThirdPartyAdvertising |
-| 製品のインタラクション（発売） | NSPrivacyCollectedDataTypeProductInteraction | いいえ | いいえ | NSPrivacyCollectedDataTypePurposeAnalytics |
+| デバイスID（IDFA、IDFV） | NSPrivacyCollectedDataTypeDeviceID | はい | はい | NSPrivacyCollectedDataTypePurposeThirdPartyAdvertising |
+| サービスの操作（起動） | NSPrivacyCollectedDataTypeProductInteraction | いいえ | いいえ | NSPrivacyCollectedDataTypePurposeAnalytics |
 
 <div id="required-reason-apis" />
 
-### 必須理由 API
+### 使用理由の申告が必要なAPI
 
-Apple は、使用の根拠を示す必要がある API のリストを提供しました。これらの API を使用するアプリと SDK では、プライバシーマニフェストの必須理由 API セクションに詳細を記載する必要があります。これらの API は、<Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api?language=objc">Apple のトピックのリスト</Anchor>に従って、機能と提供される情報に基づいてカテゴリに分類されます。これらは、AppsFlyer SDK バージョン 6.14.0 プライバシーマニフェストに含まれる API です。
+Appleは、使用理由の申告が必要なAPIの一覧を公開しています。これらのAPIを使用するアプリやSDKでは、プライバシーマニフェストのRequired Reason APIセクションに詳細を記載する必要があります。これらのAPIは、<Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api?language=objc">Appleが示す分類</Anchor>に従い、機能や提供する情報に応じてカテゴリに分けられています。 AppsFlyer SDK 6.14.0のプライバシーマニフェストに含まれるAPIは、以下のとおりです。
 
-* <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">File Timestamp APIs</Anchor>
-* <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">User defaults APIs</Anchor>
+* <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">ファイルのタイムスタンプに関するAPI</Anchor>
+* <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">ユーザーデフォルトに関するAPI</Anchor>
 
-Required Reason API の使用方法を明確にするために、アプリ開発者は API カテゴリを宣言し、API を使用する理由を指定する必要があります。以下は、AppsFlyer API とその使用方法です。
+これらのAPIの使用状況を明らかにするため、アプリ開発者は、APIのカテゴリと使用理由を申告する必要があります。 AppsFlyerで使用するAPIと、その用途を以下に示します。
 
 <div id="sdk-version-6140-and-above" />
 
-<Accordion title="SDK バージョン 6.14.0 以上">
+<Accordion title="SDK 6.14.0以降">
 
-| API カテゴリ | API カテゴリタイプ | 理由 | 備考 |
+| APIカテゴリ | APIカテゴリの種類 | 使用理由 | 補足 |
 | --- | --- | --- | --- |
-| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">File Timestamp APIs</Anchor> | NSPrivacyAccessedAPICategoryFileTimestamp | C617.1 | SDK では、 NSFileCreationDate API と<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilecreationdate?language=objc">NSFileModificationDate</Anchor> API を使用して、アプリのインストール日とアプリの更新日を決定します。 |
-| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">User defaults APIs</Anchor> | NSPrivacyAccessedAPICategoryUserDefaults | CA92.1 | SDK には、その操作に必要なデータが格納されます。例：アプリが起動された回数のメンテナンスなど |
+| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">ファイルのタイムスタンプに関するAPI</Anchor> | NSPrivacyAccessedAPICategoryFileTimestamp | C617.1 | SDKは、<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilecreationdate?language=objc">NSFileCreationDate</Anchor>と<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilemodificationdate?language=objc">NSFileModificationDate</Anchor>のAPIを使用して、アプリのインストール日と更新日を取得します。 |
+| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">ユーザーデフォルトに関するAPI</Anchor> | NSPrivacyAccessedAPICategoryUserDefaults | CA92.1 | SDKは、動作に必要なデータを保存します。たとえば、アプリの起動回数の記録などが該当します。 |
 
 </Accordion>
 
 <div id="sdk-versions-6130-and-earlier" />
 
-<Accordion title="SDK バージョン 6.13.x 以前">
+<Accordion title="SDK 6.13.x以前">
 
-| API カテゴリ | API カテゴリタイプ | 理由 | 備考 |
+| APIカテゴリ | APIカテゴリの種類 | 使用理由 | 補足 |
 | --- | --- | --- | --- |
-| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">File Timestamp APIs</Anchor> | NSPrivacyAccessedAPICategoryFileTimestamp | C617.1 | SDK では、 NSFileCreationDate API と<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilecreationdate?language=objc">NSFileModificationDate</Anchor> API を使用して、アプリのインストール日とアプリの更新日を決定します。 |
-| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278394">System boot time APIs</Anchor> | NSPrivacyAccessedAPICategorySystemBootTime | 35F9.1 | SDK のパフォーマンス（リクエストの実行にかかった時間など）を測定 |
-| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">User defaults APIs</Anchor> | NSPrivacyAccessedAPICategoryUserDefaults | CA92.1 | SDK には、その操作に必要なデータが格納されます。例：アプリが起動された回数のメンテナンスなど |
+| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278393">ファイルのタイムスタンプに関するAPI</Anchor> | NSPrivacyAccessedAPICategoryFileTimestamp | C617.1 | SDKは、<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilecreationdate?language=objc">NSFileCreationDate</Anchor>と<Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/nsfilemodificationdate?language=objc">NSFileModificationDate</Anchor>のAPIを使用して、アプリのインストール日と更新日を取得します。 |
+| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278394">システムの起動時刻に関するAPI</Anchor> | NSPrivacyAccessedAPICategorySystemBootTime | 35F9.1 | SDKのパフォーマンスの計測（リクエストの実行にかかった時間など） |
+| <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">ユーザーデフォルトに関するAPI</Anchor> | NSPrivacyAccessedAPICategoryUserDefaults | CA92.1 | SDKは、動作に必要なデータを保存します。たとえば、アプリの起動回数の記録などが該当します。 |
 
-便宜上、上記の必須理由を含む以下のコードスニペットをコピーして、PrivacyInfo.xcprivacy ファイル内に貼り付けることができます。
+以下のコードには、上記の使用理由が含まれています。コピーしてPrivacyInfo.xcprivacyファイル内に貼り付けて利用できます。
 
 ```xml
 <key>NSPrivacyAccessedAPITypes</key>
@@ -143,7 +143,7 @@ Required Reason API の使用方法を明確にするために、アプリ開発
 
 ### トラッキングドメイン
 
-アプリまたはサードパーティの SDK で使用されるトラッキングドメインはすべて、プライバシーマニフェストに記録する必要があります。ユーザーが App Tracking Transparency (ATT) フレームワークを通じて許可を付与しない (オプトアウトする) 場合、iOS オペレーティングシステムはそのドメインへのすべての送信トラフィックをブロックします。AppsFlyer SDK は、サーバーリクエストの前にユーザーの ATT ステータスを確認し、ユーザーがオプトインしたかどうかに基づいてリクエストを実行します。
+アプリやサードパーティSDKで使用するトラッキングドメインは、すべてプライバシーマニフェストに記録する必要があります。ユーザーがApp Tracking Transparency（ATT）で許可しない場合、iOSはそのドメインへのすべての送信トラフィックをブロックします。 AppsFlyer SDKは、サーバーにリクエストを送信する前に必ずユーザーのATTステータスを確認し、同意の有無に応じてリクエストを実行します。
 
 <div id="faq" />
 
@@ -151,18 +151,18 @@ Required Reason API の使用方法を明確にするために、アプリ開発
 
 <div id="do-i-have-to-update-my-appsflyer-sdk" />
 
-<Accordion title="AppsFlyer にはプライバシーマニフェストをサポートする SDK がありますか?">
+<Accordion title="AppsFlyerに、プライバシーマニフェストに対応したSDKはありますか？">
 
-はい、バージョン 6.14.0 以降、SDK はプライバシーマニフェストを完全にサポートしています。
+はい。SDK 6.14.0以降で、プライバシーマニフェストに完全に対応しています。
 
 </Accordion>
 
 <div id="do-i-have-to-report-my-own-data-collection" />
 
-<Accordion title="自分でデータ収集内容をレポートする必要がありますか？">
+<Accordion title="自社で行っているデータ収集についても申告が必要ですか？">
 
-はい、AppsFlyer またはその他の SDK に加えて、独自のデータ収集と使用方法を決定し、デフォルトの AppsFlyer SDK 構成に加えられた構成変更 (アプリ内イベントの計測など) を含め、その情報を Nutrition Labels に報告する必要があります。
+はい。AppsFlyerや他のSDKに関する情報に加えて、自社によるデータの収集と使用状況を確認し、プライバシーラベルで申告する必要があります。AppsFlyer SDKのデフォルト設定を変更している場合（アプリ内イベントの計測など）は、その変更内容も含めてください。
 
 </Accordion>
 
-<div data-zendesk-anchors="background=%E8%83%8C%E6%99%AF h_01HCY4D9EKHYB5B3YNWRCB53F4=%E8%83%8C%E6%99%AF what-are-nutrition-labels=privacy-nutrition-lables%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%A7%E3%81%99%E3%81%8B h_01HCY4ZASEAR69RT3YMHMSE4NP=privacy-nutrition-lables%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%A7%E3%81%99%E3%81%8B what-to-consider-when-getting-your-app-ready-to-ios17=appsflyer-%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC-%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%90%AB%E3%81%BE%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B h_01HCY4D9EKTKB50BSZD7RBMMYB=appsflyer-%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC-%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%90%AB%E3%81%BE%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B h_01HQ5C9WGW669HBWSG4WQMJTGP=%E9%87%8D%E8%A6%81 data-usage=%E3%83%87%E3%83%BC%E3%82%BF%E4%BD%BF%E7%94%A8%E7%8A%B6%E6%B3%81 h_01HQ03P71BG159MCE3VQY4GTMH=%E3%83%87%E3%83%BC%E3%82%BF%E4%BD%BF%E7%94%A8%E7%8A%B6%E6%B3%81 h_01HT9QHRQSKDQ8GR17N7X5QB8N=%E6%B3%A8%E6%84%8F required-reason-apis=%E5%BF%85%E9%A0%88%E7%90%86%E7%94%B1-api h_01HQ03NV880VHFTXQDE8R6ZRZH=%E5%BF%85%E9%A0%88%E7%90%86%E7%94%B1-api h_01HSZSWW6Y91BTY1GNXMMVJCEQ=sdk-version-6140-and-above h_01HT9QVD9KZVN7RXWP03XCH8JZ=sdk-versions-6130-and-earlier required-reasons-api=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 h_01HQ03NV88SJPYKBM66S7X6GP8=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 faq=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F 01HQQXSN96D4QTTYHG8CBE8695=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HCY5XRA96XAYYGB4XCZ8EXXG=do-i-have-to-update-my-appsflyer-sdk h_01HDDQV25KC9XWF7CJ7QBH4XW2=do-i-have-to-report-my-own-data-collection" />
+<div data-zendesk-anchors="background=%E8%83%8C%E6%99%AF h_01HCY4D9EKHYB5B3YNWRCB53F4=%E8%83%8C%E6%99%AF what-are-nutrition-labels=%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%99%E3%83%AB%E3%81%A8%E3%81%AF h_01HCY4ZASEAR69RT3YMHMSE4NP=%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%99%E3%83%AB%E3%81%A8%E3%81%AF what-to-consider-when-getting-your-app-ready-to-ios17=appsflyer%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%81%AB%E5%90%AB%E3%81%BE%E3%82%8C%E3%82%8B%E5%86%85%E5%AE%B9 h_01HCY4D9EKTKB50BSZD7RBMMYB=appsflyer%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%81%AB%E5%90%AB%E3%81%BE%E3%82%8C%E3%82%8B%E5%86%85%E5%AE%B9 h_01HQ5C9WGW669HBWSG4WQMJTGP=%E9%87%8D%E8%A6%81 data-usage=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E7%94%A8 h_01HQ03P71BG159MCE3VQY4GTMH=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E7%94%A8 h_01HT9QHRQSKDQ8GR17N7X5QB8N=%E6%B3%A8%E6%84%8F required-reason-apis=%E4%BD%BF%E7%94%A8%E7%90%86%E7%94%B1%E3%81%AE%E7%94%B3%E5%91%8A%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AAapi h_01HQ03NV880VHFTXQDE8R6ZRZH=%E4%BD%BF%E7%94%A8%E7%90%86%E7%94%B1%E3%81%AE%E7%94%B3%E5%91%8A%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AAapi h_01HSZSWW6Y91BTY1GNXMMVJCEQ=sdk-version-6140-and-above h_01HT9QVD9KZVN7RXWP03XCH8JZ=sdk-versions-6130-and-earlier required-reasons-api=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 h_01HQ03NV88SJPYKBM66S7X6GP8=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 faq=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F 01HQQXSN96D4QTTYHG8CBE8695=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HCY5XRA96XAYYGB4XCZ8EXXG=do-i-have-to-update-my-appsflyer-sdk h_01HDDQV25KC9XWF7CJ7QBH4XW2=do-i-have-to-report-my-own-data-collection" />

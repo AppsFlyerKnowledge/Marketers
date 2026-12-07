@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6550930711057
 ---
-- [ローデータレポート｜概要](/docs/raw-data-reporting-overview)
-- [ローデータ項目の手引き](/docs/raw-data-field-dictionary)
-- [データの利用可能期間](/docs/data-availability-windows)
+- [ローデータレポートの概要](/docs/raw-data-reporting-overview)
+- [ローデータのフィールド一覧](/docs/raw-data-field-dictionary)
+- [データ取得可能期間](/docs/data-availability-windows)

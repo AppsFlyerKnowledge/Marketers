@@ -1,5 +1,5 @@
 ---
-title: Use the Web SDK Test page
+title: Web SDKテストページの使用方法
 metadata:
   keywords:
     - SDK Test
@@ -9,80 +9,92 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-08-23T16:04:12Z'
-  edited_at: '2026-10-01T00:42:14Z'
+  edited_at: '2026-11-18T18:26:11Z'
   id: 50118956978577
   locale: ja
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/ja/articles/50118956978577
 ---
-> **At a glance:** Use the Web SDK Test page to validate the Web SDK installation and event recording in real time. Run it when you first integrate the SDK and whenever you add or change an event.
+> **At a glance:** Web SDKテストページを使用すると、Web SDKの実装とイベントの記録をリアルタイムで検証できます。 SDKの初回実装時と、イベントを追加・変更した際にテストを実行してください。
 
-## Overview
+<div id="overview" />
 
-The Web SDK Test page opens your website in a new browser tab with a dedicated test session. Every Web SDK activity in that tab, including page loads, events, and identity calls, streams live into the test page, where you can inspect each event and its properties. This lets you verify your implementation in minutes, without waiting for data to appear in reports.
+## 概要
 
-Use it to check that:
+Web SDKテストページは、専用のテストセッションを設定した新しいブラウザタブでWebサイトを開きます。そのタブで発生したページの読み込み、イベント、ユーザー識別の呼び出しなど、Web SDKのすべてのアクティビティがテストページにリアルタイムで表示され、イベントと各プロパティを確認できます。レポートへのデータ反映を待たずに、数分で実装を検証できます。
 
-* The Web SDK loads on the intended pages.
-* Your events fire with the correct name, revenue, and properties.
-* The customer user ID (CUID) is set after login or signup.
+次の点を確認できます。
 
-Run a test whenever you first integrate the SDK or change your event setup.
+* 対象のページでWeb SDKが読み込まれること。
+* イベント名、収益、プロパティが正しい内容でイベントが発生すること。
+* ログインや登録の後に、カスタマーユーザーID（CUID）が設定されること。
 
-## Prerequisites
+SDKの初回実装時と、イベントの設定を変更した際にテストを実行してください。
 
-Before you run a test, make sure you have:
+<div id="prerequisites" />
 
-* A web app in AppsFlyer. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#web">Create a web app in AppsFlyer</Anchor> in Onboard Web Performance Measurement.
-* The AppsFlyer Web SDK is deployed on the pages you want to test. For more information, see the <Anchor target="_blank" href="/marketers/ja/docs/integrate-appsflyer-web-sdk">Integrate AppsFlyer Web SDK</Anchor> section.
+## 前提条件
 
-## Run a test
+テストを実行する前に、次の準備ができていることを確認してください。
 
-Once your prerequisites are in place, run a test as follows:
+* AppsFlyerにWebアプリが登録されていること。詳細は、「Web Performance Measurementの導入」の<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#web">AppsFlyerでのWebアプリの作成</Anchor>をご覧ください。
+* テスト対象のページにAppsFlyer Web SDKが実装されていること。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/integrate-appsflyer-web-sdk">AppsFlyer Web SDKの実装</Anchor>をご覧ください。
 
-1. In AppsFlyer, from the side menu, go to **Settings** > **SDK Integration Tests**.
-2. Select **Web SDK Test**.
-3. In the **Test your Web SDK** dialog:
-   * Select your web app.
-   * The **URL** field is pre-filled with the app's configured website URL. The test runs on this URL by default. Change it to test a specific page.
-4. Click **Start test**. Your website opens in a new browser tab with a dedicated test session. You don't need to do anything there.
-5. Return to the Web SDK Test page. Events from the test tab appear automatically in the **Live events** table as you browse and interact with your website.
+<div id="run-a-test" />
+
+## テストの実行
+
+前提条件を満たしたら、次の手順でテストを実行します。
+
+1. AppsFlyerのサイドメニューで、［**設定**］＞［**SDK連携テスト**］に移動します。
+2. ［**Web SDKテスト**］を選択します。
+3. ［**Web SDKのテスト**］ダイアログで、次の設定を行います。
+   * Webアプリを選択します。
+   * ［**URL**］には、アプリに設定されているWebサイトのURLがあらかじめ入力されています。デフォルトでは、このURLでテストを実行します。特定のページをテストする場合は、URLを変更してください。
+4. ［**テストを開始**］をクリックします。専用のテストセッションを設定した新しいブラウザタブで、Webサイトが開きます。このタブで操作する必要はありません。
+5. Web SDKテストページに戻ります。 Webサイトを閲覧・操作すると、テスト用タブのイベントが［**リアルタイムイベント**］の表に自動的に表示されます。
 
 > 📘 **Note**
 >
-> The test captures only activity from the browser tab it opens. Visiting your website directly without starting a test doesn't display events on this page.
+> テストで記録されるのは、テストによって開いたタブ内のアクティビティのみです。テストを開始せずにWebサイトに直接アクセスしても、このページにイベントは表示されません。
 
-## View the Live events table
+<div id="view-the-live-events-table" />
 
-Each row in the **Live events** table shows the event timestamp, type, name, and validation status.
+## リアルタイムイベントの表の確認
 
-| Event type | What it means |
+［**リアルタイムイベント**］の各行には、イベントのタイムスタンプ、種類、名前、検証ステータスが表示されます。
+
+| イベントの種類 | 意味 |
 | --- | --- |
-| `pageLoad` | The Web SDK loaded and recorded a visit on a page. |
-| `setCustomerUserId` | The SDK sets the customer user ID (CUID). |
-| `EVENT` | AppsFlyer recorded an event you defined. The **Event name** column shows the event name, for example, purchase. |
+| `pageLoad` | Web SDKが読み込まれ、ページへの訪問が記録されたことを示します。 |
+| `setCustomerUserId` | SDKがカスタマーユーザーID（CUID）を設定したことを示します。 |
+| `EVENT` | 定義したイベントがAppsFlyerに記録されたことを示します。［**イベント名**］列には、purchaseなどのイベント名が表示されます。 |
 
-The **Live events** table also supports:
+［**リアルタイムイベント**］の表では、次の操作も可能です。
 
-* **Event details:** Click a row to open the Event details panel, to view every property the event includes, for example, revenue and event values.
-* **Search:** Use the search box to find a specific event.
-* **Export:** Click **Export CSV** to download the results.
+* **イベントの詳細：** 行をクリックするとイベントの詳細パネルが開き、収益やイベント値など、イベントに含まれるすべてのプロパティを確認できます。
+* **検索：** 検索ボックスで特定のイベントを検索します。
+* **エクスポート：** ［**CSVをエクスポート**］をクリックして結果をダウンロードします。
 
-## Restart or clear a test
+<div id="restart-or-clear-a-test" />
 
-Use one of these options to restart or clear a test:
+## テストの再開始・クリア
 
-* **Restart test:** Clears the event list and opens a new browser tab with a new test session. You can use this to start a clean run.
-* **Restart with new app / URL:** Reopens the setup dialog to test a different web app or page.
-* **Clear logs:** Clears only the event list. The current test session and browser tab stay active, so new events keep streaming in.
+次のいずれかの方法で、テストを再開始またはクリアします。
 
-## Common testing scenarios
+* **テストを再開始：** イベントリストをクリアし、新しいテストセッションのブラウザタブを開きます。テストを最初からやり直す場合に使用できます。
+* **別のアプリ / URLで再開始：** 設定ダイアログを再度開き、別のWebアプリやページをテストします。
+* **ログをクリア：** イベントリストのみをクリアします。現在のテストセッションとブラウザタブは有効なままのため、新しいイベントの表示は継続します。
 
-You can just run a test after every change to your Web SDK setup or events. It's the fastest way to catch issues before they affect your data. Common scenarios include:
+<div id="common-testing-scenarios" />
 
-* **First Web SDK integration:** Browse the pages where you installed the SDK and verify that a `pageLoad` event appears for each one.
-* **Adding or changing an event:** Trigger the event on your website, for example, complete a purchase. Then verify that an EVENT row appears with the correct event name, revenue, and properties in the event details.
-* **Implementing customer user ID:** Sign up or log in on your website and verify that a `setCustomerUserId` event appears. Setting the CUID improves attribution accuracy and unifies user journeys across platforms.
+## 主なテストの場面
 
-<div data-zendesk-anchors="h_01WSDKTP0000000000OVRVW=overview h_01WSDKTP0000000000PREQ1=prerequisites h_01WSDKTP0000000000RUNT1=run-a-test h_01WSDKTP0000000000REVW1=view-the-live-events-table h_01WSDKTP0000000000RSTR1=restart-or-clear-a-test h_01WSDKTP0000000000WHEN1=common-testing-scenarios" />
+Web SDKの設定やイベントを変更するたびに、テストを実行してください。データに影響が及ぶ前に問題を見つける、最も手早い方法です。主なテストの場面は次のとおりです。
+
+* **Web SDKの初回実装：** SDKを実装したページを閲覧し、各ページで`pageLoad`イベントが表示されることを確認します。
+* **イベントの追加・変更：** Webサイト上で購入を完了するなどして、イベントを発生させます。続いて、EVENTの行が表示され、イベントの詳細に正しいイベント名、収益、プロパティが含まれることを確認します。
+* **カスタマーユーザーIDの実装：** Webサイトで登録またはログインし、`setCustomerUserId`イベントが表示されることを確認します。 CUIDを設定すると、アトリビューションの精度が向上し、プラットフォームをまたぐユーザージャーニーを統合できます。
+
+<div data-zendesk-anchors="h_01WSDKTP0000000000OVRVW=%E6%A6%82%E8%A6%81 overview=%E6%A6%82%E8%A6%81 h_01WSDKTP0000000000PREQ1=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01WSDKTP0000000000RUNT1=%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C run-a-test=%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C h_01WSDKTP0000000000REVW1=%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A1%A8%E3%81%AE%E7%A2%BA%E8%AA%8D view-the-live-events-table=%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A1%A8%E3%81%AE%E7%A2%BA%E8%AA%8D h_01WSDKTP0000000000RSTR1=%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%86%8D%E9%96%8B%E5%A7%8B%E3%82%AF%E3%83%AA%E3%82%A2 restart-or-clear-a-test=%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%86%8D%E9%96%8B%E5%A7%8B%E3%82%AF%E3%83%AA%E3%82%A2 h_01WSDKTP0000000000WHEN1=%E4%B8%BB%E3%81%AA%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%A0%B4%E9%9D%A2 common-testing-scenarios=%E4%B8%BB%E3%81%AA%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%A0%B4%E9%9D%A2" />

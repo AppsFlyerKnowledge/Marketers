@@ -1,5 +1,5 @@
 ---
-title: お知らせ：
+title: お知らせ ｜ UAアドネットワーク向け広告収益シグナルに新しいフィールドを追加
 metadata:
   keywords:
     - Marketers
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-07-24T09:03:32Z'
-  edited_at: '2026-10-14T09:25:44Z'
+  edited_at: '2026-11-18T14:58:13Z'
   id: 26957246184209
   locale: ja
   section: Bulletins
@@ -25,30 +25,30 @@ x-zendesk:
   <tbody>
     <tr>
       <td>
-        **変更点**
+        **変更内容**
       </td>
       <td>
-
-      </td>
-    </tr>
-    <tr>
-      <td>
-        **発効日**
-      </td>
-      <td>
-        2022年9月
+        広告収益シグナルに新しいフィールドが追加されます。
       </td>
     </tr>
     <tr>
       <td>
-        **知っておくべきこと**
+        **適用日**
       </td>
       <td>
-        各フィールドの定義と詳細については、<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">ローデータ項目の手引き</Anchor>を参照してください。
+        2024年9月19日
+      </td>
+    </tr>
+    <tr>
+      <td>
+        **留意事項**
+      </td>
+      <td>
+        以下の表に、UAアドネットワーク向けの広告収益シグナルに追加されるフィールドを示します。各フィールドの定義と詳細は、<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">ローデータのフィールド辞書</Anchor>を参照してください。
 
         | レポート | APIフィールド名 |
         | --- | --- |
-        | <Anchor target="_blank" href="/partners/ja/docs/ad-revenue-signals-for-ua-ad-networks">広告収益のシグナルデータ：UAアドネットワーク向け</Anchor> | * ad\_unit<br />* 配置<br />* mediation\_network<br />* ad\_revenue\_ad\_type<br />* engagement\_type |
+        | <Anchor target="_blank" href="/partners/ja/docs/ad-revenue-signals-for-ua-ad-networks">UAアドネットワーク向け広告収益シグナル</Anchor> | * ad\_unit<br />* placement<br />* mediation\_network<br />* ad\_revenue\_ad\_type<br />* engagement\_type |
       </td>
     </tr>
     <tr>
@@ -56,7 +56,7 @@ x-zendesk:
         **必要な対応**
       </td>
       <td>
-        新しいフィールドを取り込んで使用できるようにBIシステムを設定してください。
+        新しいフィールドを取り込み、使用できるよう、BIシステムを設定してください。
       </td>
     </tr>
   </tbody>

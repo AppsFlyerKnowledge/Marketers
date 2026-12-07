@@ -96,7 +96,9 @@ Advanced Security Moduleを設定すると、アプリ内のトラフィック�
 
 注意：アプリの署名に使用するすべての[証明書ハッシュ値](https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint)を、開発者に確認してください。 Security Moduleは、これらの証明書を使ってトラフィックが対象アプリから送信されたことを検証するため、該当するハッシュ値をすべて含める必要があります。
 
-<div id="step-3-excluded-app-versions-from-detection" />
+<div id="note" />
+
+<div id="step-3-keep-your-excluded-app-versions-up-to-date" />
 
 #### **ステップ3：検知対象から除外するアプリバージョンの指定**
 
@@ -112,7 +114,11 @@ Advanced Security Moduleを設定すると、アプリ内のトラフィック�
 2. ビルドが完了するまでは、<strong>［処理中（In progress）］</strong>の状態になります。完了までに10～15分かかる場合があります。
 3. 完了後、ビルドの<strong>［コードをコピー（Copy code）］</strong>ボタンをクリックしてコードをコピーし、アプリのSDKに組み込めるよう開発者に共有します。 0>
 
-<div id="note" />
+<div id="what-to-expect-in-implemented-mode" />
+
+<div id="move-from-tagged-to-implemented-mode" />
+
+<div id="note-1" />
 
 > 📘 **注意**
 >

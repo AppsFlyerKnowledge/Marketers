@@ -1,5 +1,5 @@
 ---
-title: おすすめのホテル予約アプリイベント
+title: ホテル予約アプリの推奨イベント
 metadata:
   keywords:
     - Advertisers
@@ -14,324 +14,326 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T14:49:54Z'
-  edited_at: '2026-10-14T09:36:12Z'
+  edited_at: '2026-11-10T19:07:53Z'
   id: 360019843558
   locale: ja
   section: In-app events
   section_id: 6551285343761
   url: https://support.appsflyer.com/hc/ja/articles/360019843558
 ---
-> **概要：** 概要：ホテル予約アプリで推奨されるアプリ内イベントを記録して、ユーザージャーニー全体を通じてユーザーの質を計測しましょう。
+> **概要：** ホテル予約アプリで推奨アプリ内イベントを記録し、ユーザーの一連の行動に基づいてユーザーの質を評価します。
 
-## <Image alt="InApp_Events_hotel.png" src="https://files.readme.io/ffc23cc65b6b6cfe99c12e988cca3df6667058b7e3a672db3639472a17602546-20659548553745.png" width="100px" /> Hotel booking
+<div id="-hotel-booking" />
 
-ホテル予約アプリを使用すると、簡単にホテルを予約できるだけでなく、最も優れた割引価格を選ぶことができます。計測をお勧めする一般的なイベントは、検索、購入、旅行の予約、ウィッシュリストへ追加などです。
+## <Image alt="InApp_Events_hotel.png" src="https://files.readme.io/ffc23cc65b6b6cfe99c12e988cca3df6667058b7e3a672db3639472a17602546-20659548553745.png" width="100px" /> ホテル予約
 
-これらのイベントを計測することで、次のような判断に役立ちます。
+ホテル予約アプリでは、旅行者が魅力的な宿泊プランを比較し、簡単にホテルを予約できます。記録をおすすめする代表的なイベントは、検索、購入、旅行予約、ウィッシュリストへの追加です。
 
-* どのキャンペーンやメディアソースが実際に旅行を予約するユーザーをもたらしているか
-* どのキャンペーンやメディアソースが最も多く予約し、収益性の高いユーザーをもたらしているか
+イベントを記録すると、次のことを把握できます。
 
-ホテルの評価、季節、国、子供の数などの設定を、特定のメディアソースから訪れるユーザーに紐づけることができます。そして、それらのユーザー設定をターゲティングすることでキャンペーンを最適化できます。
+* 実際に旅行の予約をするユーザーを獲得したキャンペーンやメディアソース
+* 予約回数が多く、より多くの収益を生むユーザーを獲得したキャンペーンやメディアソース
+
+特定のメディアソースから流入したユーザーについて、ホテルの評価、旅行の季節や国、同行する子どもの人数などの好みや条件を把握できます。これらの好みや条件に合わせたターゲティングで、キャンペーンを最適化できます。
 
 <div id="important" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> * アプリ内イベントの実装に関するマーケティング担当者向けの <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor> を必ずお読みください。
-> * 実装プロセスを合理化するには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=hotel_booking">アプリ内イベントジェネレーター</Anchor>を使用してください。このツールには、この記事で説明している典型的なアプリ内イベントが全て含まれており、これらをビジネスニーズに応じて変更することができます。完了後、ファイルを開発担当者と共有してください。
-> * この記事に含まれる推奨イベントごとに、iOS、Android、Unity開発者向けの <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=hotel_booking&view=code">コードサンプル</Anchor> があります。
-> * 開発担当者向けの詳細な手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerディベロッパーハブ</Anchor>** を参照してください。
+> * アプリ内イベントの実装に関するマーケター向けの<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor>を必ずお読みください。
+> * 実装を効率よく進めるには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=hotel_booking">アプリ内イベント生成ツール</Anchor>を利用してください。このツールには、本記事で紹介する代表的なアプリ内イベントがすべて含まれており、ビジネス上の要件に合わせて変更できます。イベントの設定が完了したら、生成したファイルを開発者に共有してください。
+> * 本記事の各推奨イベントには、iOS、Android、Unityの開発者向けの<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=hotel_booking&view=code">コードサンプル</Anchor>があります。
+> * 開発者向けの詳しい手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerの開発者向けドキュメント</Anchor>で確認できます**。
 >
-> アプリ内イベント計測の詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">リッチアプリ内イベントガイド</Anchor>を参照してください。
+> アプリ内イベントの記録については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">アプリ内イベントガイド</Anchor>を参照してください。
 
 <Image align="center" alt="Flowchart_for_recommended_events_hotel_booking_app_user_journey" src="https://files.readme.io/f425bc8865d731eb4934b6f32123156c7016ea1f75472e8878e76636aa593073-4402679204241.png" />
 
 <div id="recommended-structures-for-predefined-events" />
 
-## 規定イベントで推奨される構造
+## 定義済みイベントの推奨構成
 
-次のセクションでは、ホテル予約アプリで一般的なイベント構造のリストを示しています。各構造には、既定のイベント名と推奨されるイベントパラメーターが含まれています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、ホテル予約業界で一般的に使用されるイベント構成を示します。各構成には、定義済みのイベント名と、使用を推奨するイベントパラメータが含まれています。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="登録を完了する (af_complete_registration)">
+<Accordion title="登録完了（af_complete_registration）">
 
 **目的**
 
-アプリをインストールしてサインアッププロセスを完了したユーザー数、ユーザーが好むサインアップ方法、実際にサインアップするユーザーを引き付けるメディアソースについて理解しましょう。
+アプリをインストールして登録を完了したユーザー数、ユーザーに好まれる登録方法、実際に登録するユーザーを獲得したメディアソースを把握します。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがサインアップ手順を完了したとき
+ユーザーが登録を完了したとき
 
-イベントパラメーター
+イベントパラメータ
 
 | フィールド名 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_登録方法 | サインアップ方法の種類 | Email、Facebook |
+| af\_registration\_method | 登録方法の種類 | email, Facebook |
 
 </Accordion>
 
 <div id="login-af_login" />
 
-<Accordion title="ログイン (af_login)">
+<Accordion title="ログイン（af_login）">
 
 **目的**
 
-登録ユーザーのリテンションを理解しましょう
+登録済みユーザーの継続利用状況の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが正常にログインしたとき
+ユーザーがログインに成功したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
-パラメーターなしで送信できます
+追加のパラメータなしで送信できます。
 
 </Accordion>
 
 <div id="search-af_search" />
 
-<Accordion title="検索 (af_search)">
+<Accordion title="検索（af_search）">
 
 **目的**
 
-ユーザーが探しているものを知り、どの検索結果が最も関連性が高く購入に繋がったかさらに、特定の地域のユーザーが何を検索しているかを確認し、これに応じて、さまざまなメディアソースでターゲットを定めることができます。
+ユーザーが何を探しているか、どの検索結果が検索意図に合い、予約・購入につながっているかを把握します。さらに、特定の地域のユーザーが検索している内容を把握し、それに応じて複数のメディアソースでターゲティングできます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが検索を実行したとき
+ユーザーが検索したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_date\_a | チェックイン日 | 2024-02-26 |
-| af\_date\_b | チェックアウト日 | 2024-02-26 |
-| af\_destination\_a | ユーザーロケーション | ロンドン |
-| af\_destination\_b | ホテルの場所 | マドリード |
-| af\_num\_adults | 宿泊者数 | 2 |
-| af\_num\_children | 子供の数 | 0 |
+| af\_date\_a | チェックイン日 | 2018/07/26 |
+| af\_date\_b | チェックアウト日 | 2018/08/01 |
+| af\_destination\_a | ユーザーの所在地 | London |
+| af\_destination\_b | ホテルの所在地 | Madrid |
+| af\_num\_adults | 宿泊する大人の人数 | 2 |
+| af\_num\_children | 子どもの人数 | 0 |
 
 </Accordion>
 
 <div id="content-view-af_content_view" />
 
-<Accordion title="コンテンツビュー (af_content_view)">
+<Accordion title="コンテンツの閲覧（af_content_view）">
 
 **目的**
 
-このイベントは、次のような判断に役立ちます。
+このイベントを使用すると、次のことができます。
 
-* 検索結果が検索キーワードと関連性があるかを把握します。
-* ユーザーが探しているプロパティの種類
-* 季節的なトレンド
-* 人気のある場所
-* 広告やプロモーションでユーザーを引き寄せ、そのユーザーをリターゲティングするメディアソースはどれか
+* 検索結果が検索条件に合っているかどうか
+* ユーザーが探している宿泊施設の種類
+* 季節ごとの傾向
+* 人気の旅行先
+* ユーザーを獲得したメディアソースの把握と、広告やプロモーションでのリターゲティング
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが物件を閲覧しているとき
+ユーザーが宿泊施設を閲覧しているとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | ホテルの定価 | 674 |
-| af\_content\_id | ホテルID |  |
-| af\_date\_a | チェックイン日 | 2024-02-26 |
-| af\_date\_b | チェックアウト日 | 2024-02-26 |
-| af\_destination\_a | ユーザーロケーション | ロンドン |
-| af\_destination\_b | ホテルの場所 | マドリード |
-| af\_class | 客室タイプ | デラックス |
-| af\_num\_adults | 宿泊者数 | 2 |
-| af\_num\_children | 子供の数 | 0 |
-| af\_hotel\_score | レビューによるホテルスコア | 9.6 |
-| af\_推奨星評価 | 希望するホテルの星評価 | 5 |
-| af\_preferred\_neighborhoods | ホテルが位置するエリア | 中心部 |
+| af\_price | ホテルの表示宿泊料金 | 674 |
+| af\_content\_id | ホテルのID | ODIRNH |
+| af\_date\_a | チェックイン日 | 2018/07/26 |
+| af\_date\_b | チェックアウト日 | 2018/08/01 |
+| af\_destination\_a | ユーザーの所在地 | London |
+| af\_destination\_b | ホテルの所在地 | Madrid |
+| af\_class | 客室タイプ | Deluxe |
+| af\_num\_adults | 宿泊する大人の人数 | 2 |
+| af\_num\_children | 子どもの人数 | 0 |
+| af\_hotel\_score | ホテルのレビュー評価 | 9.6 |
+| af\_preferred\_star\_ratings | 希望するホテルの星評価 | 5 |
+| af\_preferred\_neighborhoods | ホテルがある地域 | Centro |
 
 </Accordion>
 
 <div id="add-to-wishlist-af_add_to_wishlist" />
 
-<Accordion title="ウィッシュリストに追加 (af_add_to_wishlist)">
+<Accordion title="ウィッシュリストへの追加（af_add_to_wishlist）">
 
 **目的**
 
-ユーザーが予約に関心のあるホテルと目的地を記録します。例えば、ユーザーが探しているホテル、地域、評価が分かれば、このデータを使用してユーザーをリターゲティングできます。
+ユーザーが予約を検討しているホテルや目的地を記録します。例えば、ユーザーが探しているホテル、地域、星評価が分かれば、そのデータをリターゲティングに活用できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがウィッシュリストにリストを追加したとき
+ユーザーがウィッシュリストに施設を追加したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | ホテルの定価 | 674 |
-| af\_content\_id | ホテルID |  |
-| af\_date\_a | チェックイン日 | 2024-02-26 |
-| af\_date\_b | チェックアウト日 | 2024-02-26 |
-| af\_destination\_a | ユーザーロケーション | ロンドン |
-| af\_destination\_b | ホテルの場所 | マドリード |
-| af\_class | 客室タイプ | デラックス |
-| af\_num\_adults | 宿泊者数 | 2 |
-| af\_num\_children | 子供の数 | 0 |
-| af\_hotel\_score | レビューによるホテルスコア | 9.6 |
-| af\_推奨星評価 | 希望するホテルの星評価 | 5 |
-| af\_preferred\_neighborhoods | ホテルが位置するエリア | 中心部 |
-| purchase\_method | 購入方法 | クレジットカード |
-| af\_クーポンコード | プロモーションコードまたはロイヤルティー報酬ポイント |  |
-| property\_type | 物件タイプ | ホテル |
+| af\_price | ホテルの表示宿泊料金 | 674 |
+| af\_content\_id | ホテルのID | ODIRNH |
+| af\_date\_a | チェックイン日 | 2018/07/26 |
+| af\_date\_b | チェックアウト日 | 2018/08/01 |
+| af\_destination\_a | ユーザーの所在地 | London |
+| af\_destination\_b | ホテルの所在地 | Madrid |
+| af\_class | 客室タイプ | Deluxe |
+| af\_num\_adults | 宿泊する大人の人数 | 2 |
+| af\_num\_children | 子どもの人数 | 0 |
+| af\_hotel\_score | ホテルのレビュー評価 | 9.6 |
+| af\_preferred\_star\_ratings | 希望するホテルの星評価 | 5 |
+| af\_preferred\_neighborhoods | ホテルがある地域 | Centro |
+| purchase\_method | 支払い方法 | Credit card |
+| af\_coupon\_code | プロモーションコードまたは会員特典のポイント | SUM2018 |
+| property\_type | 宿泊施設の種類 | Hotel |
 
 </Accordion>
 
 <div id="initiated-checkout-af_initiated_checkout" />
 
-<Accordion title="チェックアウト開始 (af_initiated_checkout)">
+<Accordion title="購入手続きの開始（af_initiated_checkout）">
 
 **目的**
 
-購入者がチェックアウトを開始する際の行動を理解しましょう。このイベントは、次のような判断に役立ちます。
+購入手続きに進んだ際の購入者の行動を把握します。このイベントを使用すると、次のことを把握できます。
 
-* クレジットカードやeウォレットなど、どのような購入方法が使用されたか
-* ユーザーがチェックアウトを完了したかどうか
+* 使用された支払い方法（クレジットカード、電子ウォレットなど）
+* ユーザーが購入手続きを完了したかどうか
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがクレジットカード情報を追加、またはeウォレットを接続したとき
+ユーザーがクレジットカード情報を追加するか、電子ウォレットを連携したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | ホテルの定価 | 674 |
-| af\_content\_id | ホテルID |  |
-| af\_date\_a | チェックイン日 | 2024-02-26 |
-| af\_date\_b | チェックアウト日 | 2024-02-26 |
-| af\_destination\_a | ユーザーロケーション | ロンドン |
-| af\_destination\_b | ホテルの場所 | マドリード |
-| af\_class | 客室タイプ | デラックス |
-| af\_num\_adults | 宿泊者数 | 2 |
-| af\_num\_children | 子供の数 | 0 |
-| af\_hotel\_score | レビューによるホテルスコア | 9.6 |
-| af\_推奨星評価 | 希望するホテルの星評価 | 5 |
-| af\_preferred\_neighborhoods | ホテルが位置するエリア | 中心部 |
-| purchase\_method | 購入方法 | クレジットカード |
-| af\_クーポンコード | プロモーションコードまたはロイヤルティー報酬ポイント |  |
-| property\_type | 物件タイプ | ホテル |
+| af\_price | ホテルの表示宿泊料金 | 674 |
+| af\_content\_id | ホテルのID | ODIRNH |
+| af\_date\_a | チェックイン日 | 2018/07/26 |
+| af\_date\_b | チェックアウト日 | 2018/08/01 |
+| af\_destination\_a | ユーザーの所在地 | London |
+| af\_destination\_b | ホテルの所在地 | Madrid |
+| af\_class | 客室タイプ | Deluxe |
+| af\_num\_adults | 宿泊する大人の人数 | 2 |
+| af\_num\_children | 子どもの人数 | 0 |
+| af\_hotel\_score | ホテルのレビュー評価 | 9.6 |
+| af\_preferred\_star\_ratings | 希望するホテルの星評価 | 5 |
+| af\_preferred\_neighborhoods | ホテルがある地域 | Centro |
+| purchase\_method | 支払い方法 | Credit card |
+| af\_coupon\_code | プロモーションコードまたは会員特典のポイント | SUM2018 |
+| property\_type | 宿泊施設の種類 | Hotel |
 
 </Accordion>
 
 <div id="purchase-af_purchase" />
 
-<Accordion title="購入 (af_purchase)">
+<Accordion title="購入（af_purchase）">
 
 **目的**
 
-ホテル予約アプリの購入トレンドを理解しましょう。このイベントを計測すると、次のことに役立ちます。
+ホテル予約アプリでの購入傾向を把握します。このイベントを使用すると、次のことができます。
 
-* アドネットワークと広告代理店間のユーザーのLTV（顧客生涯価値）とキャンペーンのROIを判断します。
-* どのようなオファーがユーザーに最も人気があるのかを特定します。
-* キャンペーンのターゲティングを最適化するために、購入されたアイテムとキャンペーンを相互参照します。
+* アドネットワーク別・広告代理店別のユーザーLTVとキャンペーンROIの把握
+* ユーザーに最も人気のある宿泊プランの把握
+* キャンペーンと購入内容を照合し、キャンペーンのターゲティングを最適化
 
-**トリガー**
+**送信タイミング**
 
-購入が正常に完了しユーザーに「ありがとうございました」が表示されたとき
+購入が正常に完了し、ユーザーがサンクスページにアクセスしたとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_収益</Anchor> | 購入による収益の予測 | 1205.99 |
-| af\_price | 全体の購入金額の合計 | 4000 |
-| af\_content\_id | 商品ID | 121 |
-| af\_content\_type | 商品カテゴリ | hotel |
-| af\_currency | Currency code | AUD |
-| af\_数量 | カート内の商品の数 | 1 |
-| 注文ID | 購入後に生成されるオーダーID | X123ABC |
-| af\_領収書ID | CRITEOとGoogle AdWordsのリターゲティング連携に必要なオーダーID | X123ABC |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 購入による推定収益 | 1205.99 |
+| af\_price | 購入の合計金額 | 4000 |
+| af\_content\_id | アイテムID | 121 |
+| af\_content\_type | アイテムのカテゴリ | hotel |
+| af\_currency | 通貨コード | AUD |
+| af\_quantity | カート内のアイテム数 | 1 |
+| af\_order\_id | 購入後に生成される注文のID | X123ABC |
+| af\_receipt\_id | 注文ID。CriteoとGoogle Adsのリターゲティング連携で必須です。 | X123ABC |
 
 </Accordion>
 
 <div id="travel-booking-af_travel_booking" />
 
-<Accordion title="旅行予約 (af_travel_booking)">
+<Accordion title="旅行予約（af_travel_booking）">
 
 **目的**
 
-アプリの全体的な予約率を決定します。このイベントを計測すると、次のことに役立ちます。
+アプリ全体の予約率を把握します。このイベントを使用すると、次のことができます。
 
-* 予約から発生した収益を記録
-* 子供と一緒にホテルを予約するユーザー数を把握
-* 季節的なトレンドを理解
-* 人気のあるホテルを決定
+* 予約による収益の記録
+* 子ども連れでホテルを予約したユーザー数の把握
+* 季節ごとの傾向の把握
+* 人気のホテルの把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがホテルを予約した後で予約完了ページが表示されたとき
+ユーザーがホテル予約後にサンクスページへアクセスしたとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_収益</Anchor> | 予約による収益 | 647.95 |
-| af\_currency | Currency code | 英ポンド |
-| af\_price | ホテルの定価 | 674 |
-| af\_content\_id | ホテルID |  |
-| af\_date\_a | 2024-02-26 | チェックイン日 |
-| af\_date\_b | チェックアウト日 | 2024-02-26 |
-| af\_destination\_a | ユーザーロケーション | ロンドン |
-| af\_destination\_b | ホテルの場所 | マドリード |
-| af\_class | 客室タイプ | デラックス |
-| af\_num\_adults | 宿泊者数 | 2 |
-| af\_num\_children | 子供の数 | 0 |
-| af\_hotel\_score | レビューによるホテルスコア | 9.6 |
-| af\_推奨星評価 | 希望するホテルの星評価 | 5 |
-| af\_preferred\_neighborhoods | ホテルが位置するエリア | 中心部 |
-| purchase\_method | 購入方法 | クレジットカード |
-| af\_クーポンコード | プロモーションコードまたはロイヤルティー報酬ポイント |  |
-| property\_type | 物件タイプ | ホテル |
-|  | ユーザーの初回予約 | true |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 予約による収益 | 647.95 |
+| af\_currency | 通貨コード | GBP |
+| af\_price | ホテルの表示宿泊料金 | 674 |
+| af\_content\_id | ホテルのID | ODIRNH |
+| af\_date\_a | 2018/07/26 | Check-in date |
+| af\_date\_b | チェックアウト日 | 2018/08/01 |
+| af\_destination\_a | ユーザーの所在地 | London |
+| af\_destination\_b | ホテルの所在地 | Madrid |
+| af\_class | 客室タイプ | Deluxe |
+| af\_num\_adults | 宿泊する大人の人数 | 2 |
+| af\_num\_children | 子どもの人数 | 0 |
+| af\_hotel\_score | ホテルのレビュー評価 | 9.6 |
+| af\_preferred\_star\_ratings | 希望するホテルの星評価 | 5 |
+| af\_preferred\_neighborhoods | ホテルがある地域 | Centro |
+| purchase\_method | 支払い方法 | Credit card |
+| af\_coupon\_code | プロモーションコードまたは会員特典のポイント | SUM2018 |
+| property\_type | 宿泊施設の種類 | Hotel |
+| new\_booking | ユーザーの初回予約かどうか | true |
 
 </Accordion>
 
 <div id="recommended-structures-for-custom-events" />
 
-## カスタムイベントで推奨される構造
+## カスタムイベントの推奨構成
 
-次のセクションでは、カスタムビエント名と推奨されるイベントパラメーターのイベント構造リストを示しています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、カスタムイベント名と使用を推奨するイベントパラメータを含むイベント構成を示します。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="first-purchase-first_purchase" />
 
-<Accordion title="初回購入 (first_purchase)">
+<Accordion title="初回購入（first_purchase）">
 
 **目的**
 
-[購入](/docs/recommended-hotel-booking-app-events#purchase-af_purchase)イベントと同じです。さらに、このイベントは次のことを判断するのに役立ちます。
+[購入](/docs/recommended-hotel-booking-app-events#purchase-af_purchase)イベントと同じです。さらに、このイベントを使用すると、次のことを把握できます。
 
-* 新規購入者が購入するまでにどれくらいの時間がかかるのか
-* どの商品が初回購入時に購入されやすいか
-* 初回購入の平均的な価格と収益
+* 新規購入者が購入に至るまでの時間
+* 初回購入者に人気の予約商品やプラン
+* 初回購入の平均価格と平均収益
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが最初の購入を完了したとき
+ユーザーが初回購入を完了したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_収益</Anchor> | 購入からの収益 | 1205.95 |
-| af\_price | 全体の購入金額の合計 | 4000 |
-| af\_content\_id | 商品ID | 2024-02-26 |
-| af\_content\_type | 商品カテゴリ | hotel |
-| af\_currency | 通貨設定 | AUD |
-| af\_数量 | カート内の商品の数 | 1 |
-| 注文ID | 購入後に生成されるオーダーID | X123ABC |
-| af\_領収書ID | CRITEOとGoogle AdWordsのリターゲティング連携に必要なオーダーID | X123ABC |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 購入による収益 | 1205.95 |
+| af\_price | 購入の合計金額 | 4000 |
+| af\_content\_id | アイテムID | 121, 262 |
+| af\_content\_type | アイテムのカテゴリ | hotel |
+| af\_currency | 通貨 | AUD |
+| af\_quantity | カート内のアイテム数 | 1 |
+| af\_order\_id | 購入後に生成される注文のID | X123ABC |
+| af\_receipt\_id | 注文ID。CriteoとGoogle Adsのリターゲティング連携で必須です。 | X123ABC |
 
 </Accordion>
 
-<div data-zendesk-anchors="hotel-booking=-hotel-booking h_01HGTB0APWWTRER6GAWJ7TJ05S=-hotel-booking h_01HGTB0APWQDX7VN96GM7520ZH=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTB0APW933179Q90HFASW1V=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTB0APWRKRGCJ5TFKTPHH33=complete-registration-af_complete_registration h_01HGTB0APW1XY5R69CJ8PSQV6C=login-af_login h_01HGTB0APW5YF2DASC0HYDPTA9=search-af_search h_01HGTB0APXTQWBS4EXJ8D724G0=content-view-af_content_view h_01HGTB0APXS95QGK17RE8B3Y1E=add-to-wishlist-af_add_to_wishlist h_01HGTB0APX1XX2W3YX85W75F6B=initiated-checkout-af_initiated_checkout h_01HGTB0APXGPW16FRY3C7VSMDM=purchase-af_purchase h_01HGTB0APXJFHMPGYC63ZTV4R9=travel-booking-af_travel_booking recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTB0APXP6WVM1AVEMEY6KVS=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTB0APX4ND0NGVTK9FA38QR=first-purchase-first_purchase" />
+<div data-zendesk-anchors="hotel-booking=-%E3%83%9B%E3%83%86%E3%83%AB%E4%BA%88%E7%B4%84 h_01HGTB0APWWTRER6GAWJ7TJ05S=-%E3%83%9B%E3%83%86%E3%83%AB%E4%BA%88%E7%B4%84 h_01HGTB0APWQDX7VN96GM7520ZH=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTB0APW933179Q90HFASW1V=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTB0APWRKRGCJ5TFKTPHH33=complete-registration-af_complete_registration h_01HGTB0APW1XY5R69CJ8PSQV6C=login-af_login h_01HGTB0APW5YF2DASC0HYDPTA9=search-af_search h_01HGTB0APXTQWBS4EXJ8D724G0=content-view-af_content_view h_01HGTB0APXS95QGK17RE8B3Y1E=add-to-wishlist-af_add_to_wishlist h_01HGTB0APX1XX2W3YX85W75F6B=initiated-checkout-af_initiated_checkout h_01HGTB0APXGPW16FRY3C7VSMDM=purchase-af_purchase h_01HGTB0APXJFHMPGYC63ZTV4R9=travel-booking-af_travel_booking recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTB0APXP6WVM1AVEMEY6KVS=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTB0APX4ND0NGVTK9FA38QR=first-purchase-first_purchase" />

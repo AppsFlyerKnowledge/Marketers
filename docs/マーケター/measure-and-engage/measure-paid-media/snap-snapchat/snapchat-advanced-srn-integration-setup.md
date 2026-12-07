@@ -33,13 +33,13 @@ x-zendesk:
 
 ## 概要
 
-アドバンスSRN連携では、広告配信面アプリと広告主アプリの<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary?query=glossar#dual-consent">両方でATTの同意が得られている</Anchor>成果については通常のSRNのトラフィックとしてレポート・計測されます。同意のないトラフィックについては、AppsFlyerはプライバシー制限に従い、<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アドバンスsrnのアトリビューションはどのように機能しますか">他のアトリビューション方法</Anchor>を使用してSnapchatからのクリックとインプレッションに基づいてアトリビューションを付与および計測できます。
+アドバンスSRN連携では、広告配信面アプリと広告主アプリの<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary?query=glossar#dual-consent">両方でATTの同意が得られている</Anchor>成果については通常のSRNのトラフィックとしてレポート・計測されます。同意のないトラフィックについては、AppsFlyerはプライバシー制限に従い、<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アドバンスsrnのアトリビューションはどのように行われますか">他のアトリビューション方法</Anchor>を使用してSnapchatからのクリックとインプレッションに基づいてアトリビューションを付与および計測できます。
 
 <div id="set-up-snapchat-integration" />
 
 ## Snapchat連携設定
 
-**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>し、アカウントを開設してください。
 
 **連携を有効化または編集する：**
 
@@ -164,7 +164,7 @@ x-zendesk:
 
 1. **パートナーID**を設定します（必要な場合）。
 2. **アプリ内イベントポストバック**を有効にします。
-3. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
+3. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
 4. 利用可能な場合は、イベントを自動的に送信するか、手動で送信するかを選択します。すべてのイベントをそのまま送信する方法については<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped">こちら</Anchor>をご参照ください。
 5. **イベントを追加**をクリックし、SDKまたはS2Sイベントをリストに追加してください。
 6. 必要なパラメーターを完了してください。
@@ -234,7 +234,7 @@ x-zendesk:
 > 📘 **備考**
 >
 > * Snapchatでのキャンペーン設定がiOSまたはAndroidアプリ用であることを確認してください。両方ではありません。キャンペーンが両方のアプリを対象としている場合、AppsFlyerはアプリあたりのコストを分類できず、コストはAppsFlyerに表示されません。
-> * コストデータの不整合を避けるために、<Anchor target="_blank" href="/marketers/ja/docs/changing-app-time-zone-settings#タイムゾーンの変更方法">アプリ設定</Anchor>とSnapchat広告アカウントで同じタイムゾーンを設定してください。
+> * コストデータの不整合を避けるために、<Anchor target="_blank" href="/marketers/ja/docs/changing-app-time-zone-settings#タイムゾーンの変更">アプリ設定</Anchor>とSnapchat広告アカウントで同じタイムゾーンを設定してください。
 > * Snapの費用を設定した後は、重大な不一致や費用データの欠落の原因となる可能性があるため、実行中のキャンペーン、広告セット、または単一の広告の名前を変更しないでください。
 
 </Accordion>
@@ -351,6 +351,8 @@ Snapchatでディープリンクを実行するには：
   * Attributed touch type (impression)
   * 起因するタッチ時間 (日付のみ "dd/mm/yyyy" 記録されます)
   * キャンペーンは 「制限あり」として報告されます
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

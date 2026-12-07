@@ -1,5 +1,5 @@
 ---
-title: Kenshoo (Meta campaign management partner) configuration
+title: Kenshoo（Metaキャンペーン管理パートナー）の設定
 metadata:
   keywords:
     - Facebook
@@ -17,45 +17,51 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-20T11:51:44Z'
-  edited_at: '2026-10-01T00:31:41Z'
+  edited_at: '2026-11-18T18:28:11Z'
   id: 360001430625
   locale: ja
   section: Meta campaign management partners
   section_id: 6551188365457
   url: https://support.appsflyer.com/hc/ja/articles/360001430625
 ---
-> **At a glance:** Kenshoo, an AppsFlyer integrated partner (formerly known as Facebook Marketing Partners), empowers every marketer in the world with technology to build brands and generate demand across all media.
+> **概要：** Metaキャンペーン管理パートナー（旧称：Facebook Marketing Partners）のKenshooは、AppsFlyerの連携済みパートナーです。あらゆるメディアでブランド構築と需要創出を支援する技術を、世界中のマーケターに提供しています。
 
-## Setting up Kenshoo
+<div id="setting-up-kenshoo" />
 
-**Prerequisite:** An account with the partner. If you don't have an account, contact the partner to open one before setting up the integration.
+## Kenshoo連携の設定
 
-**To set up a new integration:**
+**前提条件：** パートナーのアカウントが必要です。アカウントがない場合は、連携を設定する前にパートナーへ連絡し、開設してください。
 
-1. In AppsFlyer, go to **Collaborate > Partner Integrations > Marketplace** tab.  
-   (**To edit an existing integration:** Go to **Collaborate > Partner Integrations > Active integrations** tab.)
-2. Select the relevant app.
-3. Search for the partner and select **Integrate**.
-4. In the **Integration** tab, turn on the **Activate partner** toggle.   
-   **Important note:** The toggle **must stay on (active) as long as you work with the partner**. <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">Learn more</Anchor>
-5. Complete the configuration using the relevant tabs, as described below.
+**新しい連携を設定するには、次の手順に従ってください。**
 
-### In-app events
+1. AppsFlyerで、**連携 > パートナー連携 > Marketplace**タブに移動します。  
+   （**既存の連携を編集する場合：連携 > パートナー連携 > 有効な連携**タブに移動します。）
+2. 対象のアプリを選択します。
+3. パートナーを検索し、**連携**を選択します。
+4. **連携**タブで、<strong>「パートナーを有効化」</strong>のトグルをオンにします。   
+   **重要な注意：パートナーとの連携中は、このトグルを常にオン（有効）にしておく必要があります**。<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">詳しくはこちら</Anchor>
+5. 以下の説明に従い、該当するタブで設定を完了します。
 
-1. To send in-app event postbacks to Kenshoo, turn on **In-app event postbacks**.
-2. Set the configuration according to the guidelines <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#定義済みイベントのマッピング">here</Anchor>.
-3. Click **Save**.
+<div id="in-app-events" />
+
+### アプリ内イベント
+
+1. Kenshooにアプリ内イベントのポストバックを送信するには、**アプリ内イベントのポストバック**を有効にします。
+2. <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#定義済みイベントのマッピング">こちら</Anchor>のガイドラインに従って設定します。
+3. <strong>「保存」</strong>をクリックします。
 
 <Image align="center" alt="meta_campaign_management_partner_settings.png" src="https://files.readme.io/776ce8b6017e1f39186df6a9e1614b6eeed7585327156369c9650d2f9645f42b-14238309599121.png" />
 
-**Edit existing integration:**
+**既存の連携の編集：**
 
-In AppsFlyer, go to **Collaborate > Partner Integrations > Active integrations** tab, search for the partner, and make your changes.
+AppsFlyerで、**連携 > パートナー連携 > 有効な連携**タブに移動し、パートナーを検索して設定を変更します。
 
-Learn more about <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">partner integrations</Anchor>.
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">パートナー連携</Anchor>の詳細をご確認ください。
 
-## Configuring on Kenshoo
+<div id="configuring-on-kenshoo" />
 
-When you configure your campaigns on Kenshoo the campaign name must begin with "**kenshoo\_**".
+## Kenshoo側の設定
 
-<div data-zendesk-anchors="h_01HKA16D48JGQAXKNWPS1MM841=setting-up-kenshoo inapp-events=in-app-events h_01HKA16D48XD9E54N8N84R5W4C=in-app-events h_01HKA16D48F3SH874DHCPRA40M=configuring-on-kenshoo" />
+Kenshooでキャンペーンを設定する際は、キャンペーン名の先頭に「**kenshoo\_**」を付ける必要があります。
+
+<div data-zendesk-anchors="setting-up-kenshoo=kenshoo%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HKA16D48JGQAXKNWPS1MM841=kenshoo%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A inapp-events=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 h_01HKA16D48XD9E54N8N84R5W4C=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 configuring-on-kenshoo=kenshoo%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HKA16D48F3SH874DHCPRA40M=kenshoo%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A" />

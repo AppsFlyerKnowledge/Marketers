@@ -1,5 +1,5 @@
 ---
-title: X広告（旧Twitter広告）連携設定
+title: X Ads（旧Twitter Ads）連携の設定
 metadata:
   keywords:
     - Advertisers
@@ -13,34 +13,34 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:33:40Z'
-  edited_at: '2026-10-14T09:24:55Z'
+  edited_at: '2026-11-18T18:29:35Z'
   id: 4410472471825
   locale: ja
   section: X Ads (formerly Twitter Ads)
   section_id: 6551370375569
   url: https://support.appsflyer.com/hc/ja/articles/4410472471825
 ---
-> **概要：** X広告アカウントをAppsFlyerと連携して、X広告キャンペーンのアトリビューションデータを反映します。
+> **概要：** X AdsアカウントをAppsFlyerと連携し、X Adsキャンペーンのアトリビューションデータを表示します。
 
 <div id="overview" />
 
 ## 概要
 
-X広告はアドバンスSRNであり、AppsFlyerは、広告IDを取得できないユーザーも含めて、すべてのユーザーのコンバージョンイベントを計測できます。
+X AdsはアドバンスSRN（セルフレポーティングネットワーク）です。AppsFlyerは、プライバシーを保護するさまざまな計測手法で、X Adsキャンペーンの計測に対応しています。
 
 <div id="x-ads-attribution-flow-in-appsflyer" />
 
-### AppsFlyerでのX広告の計測フロー
+### AppsFlyerにおけるX Adsのアトリビューションフロー
 
-**X広告におけるAppsFlyer計測フロー：**
+**AppsFlyerにおけるX Adsのアトリビューションフローは、以下のとおりです。**
 
-1. AppsFlyerは、サーバー間（S2S）連携を経由してX広告からすべてのエンゲージメント（広告接触）データを受け取り、次のようにアトリビューションします：
-   * インストールイベントとエンゲージメント（広告接触）の両方にモバイル端末IDが含まれている場合、AppsFlyerは決定論的（ID）マッチングを実行します。
-   * インストールまたはエンゲージメント（広告接触）のいずれかに端末IDがない場合、AppsFlyerは確率論的モデリング（PMOD）を適用してアトリビューションを行います。
-2. AppsFlyerは、インストールがX広告の成果に紐づいているかどうかに関係なく、連携を通じてすべてのインストールポストバックをX広告に送信できます。
-3. ユーザーがApp Tracking Transparency（ATT）の同意を拒否し、高プライバシーポストバック（AP）が有効になっている場合、X広告に送信されるポストバック内の特定のデータ項目が制限されます。制限されるデータ項目：
+1. AppsFlyerは、サーバー間（S2S）連携でX Adsからすべてのエンゲージメントデータを受信し、以下の方法でアトリビューションを行います。
+   * インストールイベントとエンゲージメントの両方にモバイル広告ID（MAID）が含まれる場合は、確定的なIDマッチングを行います。
+   * インストールとエンゲージメントのいずれかに広告IDがない場合は、お客様が別途設定していない限り、確率的モデリングでアトリビューションを行います。
+2. インストールがX Adsにアトリビューションされたかどうかにかかわらず、すべてのインストールのポストバックが、お客様の連携を通じてX Adsに送信されます。
+3. 広告IDがなく、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーモード（AP）</Anchor>が有効な場合、X Adsに送信されるポストバックの一部のフィールドが制限されます。制限されるフィールド：
 
-   * X広告のエンゲージメントID
+   * X AdsのエンゲージメントID
    * ハッシュ化されたデバイスID
    * IPアドレス
    * ユーザーエージェント
@@ -49,92 +49,90 @@ X広告はアドバンスSRNであり、AppsFlyerは、広告IDを取得でき�
 
 <div id="connecting-your-x-ads-account-to-appsflyer" />
 
-## X広告アカウントをAppsFlyerに接続する
-
-<div id="h_01HDJVBAEZATGM580CNC7BCVTN" />
+## X AdsアカウントとAppsFlyerの接続
 
 <div id="note" />
 
-> 📘 **注**
+> 📘 **注意**
 >
-> 開始する前に、X広告アカウントに<Anchor target="_blank" href="https://business.X%20Ads.com/en/help/account-setup/billing-basics.html">支払い方法</Anchor>が追加されていることを確認してください。これが完了していない場合はAppsFlyerでパートナー連携をアクティベートできません。
+> 開始前に、X Adsアカウントにお支払い方法を追加していることを確認してください。追加していない場合、AppsFlyerでパートナー連携を有効にできません。
 
-1. <Anchor target="_blank" href="https://business.x.com/en/advertising">X広告</Anchor>管理画面から、X広告アカウントにログインしてください。  
-   [広告] ページが自動的に表示されない場合は、左上の [広告] ボタンをクリックします。
-2. **Simple (NEW)** または **Advanced** キャンペーンのいずれかを選択するように求められたら、**Advaned** を選択します。
-3. **キャンペーンの目的**で、**アプリインストール**または**アプリエンゲージメント**を選択し、**次へ**をクリックします。
+1. <Anchor target="_blank" href="https://business.x.com/en/advertising">X Ads</Anchor>でX Adsアカウントにログインします。  
+   広告ページに自動的に移動しない場合は、左上の広告ボタンをクリックします。
+2. **Simple (NEW)** または**Advanced**のキャンペーンの選択を求められたら、**Advanced**を選択します。
+3. **キャンペーンの目的**で、**アプリのインストール**または**アプリのリエンゲージメント**を選択し、<strong>「次へ」</strong>をクリックします。
 
    <Image align="center" alt="X-Ads-campaign-objective.png" src="https://files.readme.io/44e5aca3895fc5aefa22f91542b9c23f9798b246ac8086e97a3994244fc2c5a8-36433415100561.png" />
-4. アプリを選択し、**モバイル測定パートナー**をクリックします。
-5. **コンバージョントラッキング**画面で、**AppsFlyerへ移動**をクリックします。
+4. アプリを選択し、**モバイル計測パートナー**のリンクをクリックします。
+5. **コンバージョントラッキング**ページで、<strong>「AppsFlyerに移動」</strong>をクリックします。
 
    <Image align="center" alt="X-Ads-mmp-selection.png" src="https://files.readme.io/718bc93d2fcf606a8c165aed70364659ba23b74891b22775c5522ee9e4c7901a-36433422307345.png" />
-6. X広告からAppsFlyerのウェブサイトに移動することを知らせるメッセージが表示されます。**AppsFlyerに移動**をクリックしてAppsFlyer管理画面にログインします。
-7. AppsFlyer管理画面 左メニュー **連携** > **連携済みパートナー**へ移動します。
-8. **X広告**を検索して選択します。
-9. **連携**タブで、モバイルアプリコンバージョン計測（MACT）に関するX広告の利用規約に同意し、**設定を保存**をクリックします。
-10. **パートナーを有効にする**をオンにし、**X広告でログイン**をクリックしてください。
-11. **アプリを認証**をクリックして、AppsFlyerがTwitter広告アカウントを使用することを承認します。
-12. **パートナー連携の有効化**をもう一度オンにして、**連携**タブの設定を表示し、アトリビューションを有効にします。  
-    **注：** このトグルは、このパートナーとの作業を続ける限りオン（有効）のままにしておく必要があります。詳細は<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">パートナーの有効化</Anchor>を参照してください。
-13. X広告アカウントを選択して有効化し、**保存して閉じる**をクリックします。
+6. X AdsからAppsFlyerのWebサイトへ移動することを知らせる通知が表示されます。 <strong>「AppsFlyerに移動」</strong>をクリックし、管理画面にログインします。
+7. AppsFlyerのサイドメニューで、**連携** > **パートナー連携 > Marketplace**タブ**を選択します。**
+8. **X Ads**を検索して選択します。
+9. **連携**タブで、X Adsのモバイルアプリコンバージョン記録（MACT）の利用規約に同意し、<strong>「連携を保存」</strong>をクリックします。
+10. <strong>「パートナーを有効化」</strong>をオンにし、<strong>「X Adsでログイン」</strong>をクリックします。
+11. <strong>「アプリを認証（Authorize app）」</strong>をクリックし、AppsFlyerにX Adsアカウントの使用を許可します。
+12. 再度<strong>「パートナーを有効化」</strong>をオンにし、**連携**タブの設定を表示して、アトリビューションを有効にします。  
+    **注意：** パートナーとの連携中は、このトグルを常にオン（有効）にしておく必要があります。<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">パートナーの有効化</Anchor>の詳細をご確認ください。
+13. 有効にするX Adsアカウントを選択し、<strong>「保存して閉じる」</strong>をクリックします。
 
 <div id="x-ads-attribution-setup" />
 
-## X広告における計測の設定
+## X Adsのアトリビューション設定
 
-連携済みパートナーの設定画面のヘッダーについての詳細は、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">こちら</Anchor>をクリックしてください。
+パートナー設定ページのヘッダーの詳しい説明は、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">こちら</Anchor>を参照してください。
 
 <div id="integration-tab" />
 
 <Accordion title="連携タブ">
 
-**連携タブ**は以下のセクションに分かれています。設定を有効にするために、初回訪問時に<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">パートナーを有効にする</Anchor>必要があります。
+**連携タブ**は、以下のセクションに分かれています。初回のアクセス時に設定を行うには、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">パートナーを有効にする</Anchor>必要があります。
 
 <div id="ad-account-connected" />
 
-### 広告アカウントとの連携
+### 接続済み広告アカウント
 
-アトリビューションを有効にする広告アカウントを選択してください。
+アトリビューションを有効にするアカウントを選択します。
 
 <Image align="center" alt="X-Ads_msc_new_4.png" src="https://files.readme.io/8b8ecdfd79bc87d4a65766ce67e48a06524d825e04d5e642eb5e9741069a2f6c-36433422308241.png" />
 
-**注記：** AppsFlyerでは最大200個の広告アカウントを接続できます。この上限に達しないようにし、すべてのアクティブなアカウントのアトリビューションを継続するために、使用されていない広告アカウントを削除することをお勧めします。
+**注意：** AppsFlyerで接続できる広告アカウントは、最大200件です。上限に達するのを防ぎ、利用中のすべてのアカウントでアトリビューションを継続できるよう、使用していない広告アカウントは削除することをお勧めします。
 
 <div id="advanced-privacy" />
 
-### 高プライバシーポストバック
+### 高プライバシーモード
 
-iOSアプリのみ：<strong>高プライバシーポストバック（AP）</strong>のトグルを使用すると、ポストバックを介してX広告と共有するユーザーデータのレベルを制御できます。この設定は、iOS 14.5以降のプライバシー要件に準拠しています。  
-高プライバシーポストバックがオンの場合：
+iOSアプリのみ：<strong>高プライバシーモード（AP）</strong>のトグルで、ポストバックを通じてX Adsと共有するユーザーデータの範囲を制御できます。この設定は、iOS 14.5以降のプライバシー要件に対応しています。  
+APのトグルがオンの場合：
 
-* ポストバックは、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーポストバックテンプレート</Anchor>に従います。
-* <Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">集計データと匿名データ</Anchor>のみが共有されます。デバイスレベルの識別子は含まれません。
+* ポストバックには、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーモードのテンプレート</Anchor>が適用されます。
+* 共有されるのは、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">集計済みの匿名データのみ</Anchor>です。デバイスレベルの識別子は含まれません。
 
 <div id="note-1" />
 
 > 📘 **注意**
 >
-> * 高プライバシーポストバックのトグルは、X広告の連携を有効にすると**デフォルトでオンに**なります。
-> * X広告によると、高プライバシーポストバックを**オン**にすると、キャンペーンイベントが**過少にレポート**され、X広告のパフォーマンス最適化が制限される可能性があります。
+> * X Ads連携を有効にすると、高プライバシーモードのトグルは**デフォルトでオン**になります。
+> * X Adsによると、高プライバシーモードを**オン**のままにすると、キャンペーンイベントが**過少に報告**され、X Adsでのパフォーマンス最適化が制限される可能性があります。
 
 <div id="click-through-attribution" />
 
-### クリックスルー計測
+### クリックスルーアトリビューション
 
-スライダーを使用して、**クリックからインストールまでの最大時間**を設定してください。ルックバック期間内に発生するインストール（初回起動）のみがX広告の成果に紐づきます。
+スライダーで、**クリックからインストールまでの最長期間**を設定します。ルックバック期間内に発生したインストール（初回起動）のみが、X Adsにアトリビューションされる可能性があります。
 
-この値は、1～23時間または1～30日間のいずれかに設定できます。X広告管理画面の設定に合わせて、クリックスルーのルックバック期間を14日に設定することをお勧めします。
+1〜23時間または1〜30日に設定できます。 X Adsの設定に合わせ、クリックスルーのルックバック期間を14日に設定することをお勧めします。
 
 <Image align="center" alt="X-Ads_msc_new_6.png" src="https://files.readme.io/359f6145751f45d38c151572f1ba0c525d232d16ffaee6b68453da0bc1826a69-36433422308369.png" />
 
 <div id="view-through-attribution-lookback-window" />
 
-### ビュースルー計測のルックバック期間
+### ビュースルーアトリビューションのルックバック期間
 
-スライダーを使用して、**インプレッションからインストールまでの最大時間**を設定できます。広告のインプレッション後、ほかに関連する広告がクリックされなかった場合、このルックバック期間内に発生したインストール（初回起動）のみが X広告に紐付けられます。
+スライダーで、**インプレッションからインストールまでの最長期間**を設定します。他に関連する広告クリックがない場合、広告のインプレッション後、このルックバック期間内に発生したインストール（初回起動）のみが、X Adsにアトリビューションされます。
 
-この値は1～23時間または1～7日間で設定できます。  X広告管理画面の設定に合わせて、ビュースルーのルックバック期間を1日に設定することをお勧めします。
+1〜23時間または1〜7日に設定できます。 X Adsの設定に合わせ、ビュースルーのルックバック期間を1日に設定することをお勧めします。
 
 <Image align="center" alt="X-Ads_msc_new_7.png" src="https://files.readme.io/15c9d815b05c03dfdf8578ed5af297c411991ab74accc5539fc1dbca178c3336-36433422308497.png" />
 
@@ -142,41 +140,41 @@ iOSアプリのみ：<strong>高プライバシーポストバック（AP）</st
 
 ### 再インストール設定
 
-再インストールのアトリビューションを有効にするには、**再インストール計測**トグルをオンにします。
+新しい連携では、<strong>「リアトリビューション計測」</strong>のトグルはデフォルトでオンになります。リアトリビューション計測では、リアトリビューション期間内にアプリを再インストールしたユーザーを計測できます。
 
-再インストールアトリビューションには、インストールアトリビューション設定から値が適用されるため、ルックバック期間を設定する必要はありません。
+インストールアトリビューションの設定値を使用するため、ルックバック期間を別途設定する必要はありません。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/measure-reinstalls">再インストールの計測</Anchor>を参照してください。
 
 <div id="re-engagement-settings" />
 
-### リエンゲージメントCVの計測設定
+### リエンゲージメント設定
 
-Xでのリターゲティングキャンペーンの場合、AppsFlyerは**リエンゲージメントCV**計測のみをサポートしています。これは、アプリをすでにインストールしているユーザーによるリターゲティングキャンペーンとの接触を意味します。
+X Adsのリターゲティングキャンペーンでは、AppsFlyerは**リエンゲージメント**の計測のみに対応しています。広告へのエンゲージメント時点で、既にアプリをインストールしているユーザーによる、リターゲティングキャンペーンへのエンゲージメントを指します。
 
 <div id="important" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> アプリ設定画面で、[リエンゲージメントCV計測] が有効になっていることを確認してください。詳細：<Anchor target="_blank" href="/marketers/ja/docs/app-settings#reengagement-attribution">こちら</Anchor>
+> アプリ設定ページで、アプリのリターゲティングが有効になっていることを確認してください。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/app-settings#reengagement-attribution">こちら</Anchor>を参照してください。
 
-X広告のリターゲティング計測は、リエンゲージメントコンバージョンのみが含まれます。
+X Adsのリターゲティングアトリビューションに含まれるのは、リエンゲージメントのコンバージョンのみです。
 
-**リエンゲージメントCV計測**のトグルを有効にして、Xのリエンゲージメント計測を開始します。
+X Adsのリエンゲージメントのアトリビューションを開始するには、**リエンゲージメントアトリビューション**のトグルをオンにします。
 
 <div id="re-engagement-click-through-lookback-window" />
 
-#### リエンゲージメントCV：クリックスルーのルックバック期間
+#### リエンゲージメントのクリックスルールックバック期間
 
-**リエンゲージメントCVのクリックスルー ルックバック期間**を設定します（広告がクリックされてからの最大期間。この期間内に、リターゲティングされたユーザーを広告に紐づけることができます）。値は、時間数（最大23時間）または日数（1～30日）を設定できます。
+**リエンゲージメントのクリックスルールックバック期間**を設定します。広告のクリック後、リターゲティング対象ユーザーをその広告にアトリビューションできる最長期間です。時間単位（最大23時間）または日単位（1〜30日）で設定できます。
 
 <Image align="center" alt="X-Ads-reengagement-activate.png" src="https://files.readme.io/318deeab0432870035a163a7b8a5b8c03be7d683bfc369104c8577674fde0036-36433422309905.png" />
 
 <div id="re-engagement-view-through-lookback-window" />
 
-#### リエンゲージメントCV - ビュースルー：ルックバック期間
+#### リエンゲージメントのビュースルールックバック期間
 
-リターゲティング広告のインプレッション計測を開始するには、**リエンゲージメントCV ビュースルーCV計測**の設定を有効にします。
+リターゲティング広告のインプレッションに基づくアトリビューションを開始するには、**リエンゲージメントのビュースルーアトリビューション**を有効にします。
 
-**リエンゲージメントCV - ビュースルー：ルックバック期間**を設定します（広告が閲覧されてからの最大期間。この期間内に、リターゲティングされたユーザーを広告に紐づけることができます）。値は、時間数（最大23）または日数（1～7）を設定できます。
+続いて、**リエンゲージメントのビュースルールックバック期間**を設定します。広告の視聴後、リターゲティング対象ユーザーをその広告にアトリビューションできる最長期間です。時間単位（最大23時間）または日単位（1〜7日）で設定できます。
 
 <Image align="center" alt="X-Ads-reengagement-view-through.png" src="https://files.readme.io/4faf93b6d8a8e45043eb9440d8f56a70eba2da51f3a572ea6cd698e072f033c6-36433415112849.png" />
 
@@ -184,54 +182,54 @@ X広告のリターゲティング計測は、リエンゲージメントコン�
 
 #### リエンゲージメント期間
 
-**リエンゲージメント期間**（アプリ内イベントをリターゲティング媒体の成果に紐づける期間）の長さを設定します。値は、日数（1～90）、時間数（最大23）または lifetime（ライフタイム）を設定できます。
+**リエンゲージメント期間**を設定します。ユーザーのアプリ内イベントを、リターゲティングのメディアソースにアトリビューションする期間です。日単位（1〜90日）、時間単位（最大23時間）、またはライフタイムに設定できます。
 
 <Image align="center" alt="X-Ads-reengagement-window.png" src="https://files.readme.io/5bc42bd967929a88fd38f8bdd9cc36046a6f0381d1883ab1f26f5c680185a74c-36433415113105.png" width="628px" />
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### リターゲティング計測における休眠期間の設定
+#### リターゲティングCVの計測対象からアクティブユーザーを除外
 
-指定された期間内にアクティブユーザーのリターゲティングコンバージョンが記録されないように、非アクティブ期間を設定します。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/set-retargeting-inactivity-window">リターゲティング向けの休眠期間</Anchor>をご覧ください。
+指定した期間内にアクティブだったユーザーのリターゲティングコンバージョンを記録しないよう、休眠期間を設定します。<Anchor target="_blank" href="/marketers/ja/docs/set-retargeting-inactivity-window">リターゲティングの休眠期間</Anchor>の詳細をご確認ください。
 
 <div id="in-app-event-postback-settings" />
 
 ### アプリ内イベントのポストバック設定
 
-このセクションでは、パートナーへポストバックするAppsFlyerのイベントをマッピングできます。
+このセクションでは、ポストバックを通じて、AppsFlyerのイベントをパートナーのイベントにマッピングできます。
 
 <Image align="center" alt="In-app_event_postbacks_en-us.png" src="https://files.readme.io/d89725172c53c309b5b58227ce53812e12f9cd4ee7611a6c375970b395122b15-36433415113361.png" />
 
-**アプリ内イベントのポストバックを設定する：**
+**アプリ内イベントのポストバックを設定するには、次の手順に従ってください。**
 
 1. **パートナーID**を設定します（必要な場合）。
-2. **アプリ内イベントポストバック**を有効にします。
-3. **イベントを追加**をクリックし、SDKまたはS2Sイベントをリストに追加してください。
-4. 以下の表に従って、必要なパラメータを入力します。  
+2. **アプリ内イベントのポストバック**を有効にします。
+3. <strong>「イベントを追加」</strong>をクリックし、SDKまたはサーバー間（S2S）のイベントをリストに追加します。
+4. 以下の表に従って、必要なパラメータを設定します。
 
 | パラメータ | 説明 |
 | --- | --- |
-| **AppsFlyerイベント** | これは、アプリに連携されたSDKまたはサーバー間イベントからAppsFlyerが受信したイベントの名前です。<br />**ヒント：** お探しのイベントが見つかりませんか？<ul><li>デバイス上で非オーガニックインストールによってアプリ内イベントが発生しているかを確認し、再度チェックしてください。</li><li>**AppsFlyerイベント**にイベントを入力し、**カスタムイベントを作成**をクリックしてください。詳細：カスタムイベントマッピング</li></ul> |
-| **このパートナーに紐づくCV** | パートナー側で定義されている各イベントの固有の名前またはID。ドロップダウンボックスから、最も適切な事前定義されたAppsFlyerイベントを選択してください。 |
-| **送信オプション** | イベントの送信オプションを選択してください：<br /><br /><br /><br />**注**<br />Xが代理店運用（経由）のCVのポストバックを受け取るには、**オーガニックを含むすべてのメディアソース**を選択する必要があります。そうでなければ、X広告はX経由でCVしたポストバックのみを受け取ります。<ul><li>**このパートナーのみ：** このイベントがこのパートナーに紐付いている場合にのみポストバックを送信します。</li><li>**オーガニックを含むすべてのメディアソース：** すべてのパートナーとオーガニックイベントに紐付くイベントのポストバックを送信します。</li></ul> |
-| **送信データ** | <ul><li>**データなし（デフォルト）：** イベント値なしでイベント自体のみを送信します。</li><li>**イベント値と収益：** 収益を**含む**アプリ内イベントに付随する全てのイベント値を送信します。</li><li>**イベント値のみ ：** 収益額**を除く**、すべてのパラメーターを送信します。</li></ul> |
+| **AppsFlyerイベント** | アプリに実装したSDK、またはサーバー間（S2S）のイベント送信でAppsFlyerが受信するイベント名。<br />**ヒント**：目的のイベントが表示されない場合は、次の方法をお試しください。<ul><li>非オーガニックインストールのデバイスでイベントを発生させ、再度確認します。</li><li><strong>「AppsFlyerイベント」</strong>にイベント名を入力し、<strong>「カスタムイベントを作成」</strong>をクリックします。<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#カスタムイベント">カスタムイベントのマッピング</Anchor>の詳細を参照してください。</li></ul> |
+| **パートナー側のイベント名／ID** | パートナー側で定義されている、各イベントの一意の名前またはID。ドロップダウンリストから、定義済みのAppsFlyerイベントのうち、最も適したものを選択します。 |
+| **対象ユーザーの流入元** | イベントを送信する条件を選択します。<br /><br /><br /><br />**<span id="h_01HDJVBAEZATGM580CNC7BCVTN"></span>注意**<br />代理店にアトリビューションされたイベントのポストバックをX Adsが受信するには、**オーガニックを含むすべてのメディアソース**を選択する必要があります。選択しない場合、これらのポストバックはX Adsに送信されません。<ul><li>**このパートナーのみ**：このパートナーにアトリビューションされたイベントのみ、ポストバックを送信します。</li><li>**オーガニックを含むすべてのメディアソース**：アトリビューション先のパートナーにかかわらず、すべてのイベント（オーガニックを含む）のポストバックを送信します。</li></ul> |
+| **送信するデータ** | <ul><li>**データなし（デフォルト）**：イベント値を含めず、イベントの発生のみを送信します。</li><li>**値と収益**：収益額がイベントにある場合は、その値を**含む**、すべてのイベントパラメータを送信します。</li><li>**収益を除く値**：収益額を**除く**、すべてのパラメータを送信します。</li></ul> |
 
-5. [オプション] <Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> をクリックして、特定のアプリ内イベントをパートナーに送信するための条件を設定します。  
-   詳細：<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">アプリ内イベントポストバックの条件設定</Anchor>
+5. ［任意］<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />をクリックし、特定のアプリ内イベントをパートナーに送信する条件を設定します。  
+   <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件付きアプリ内イベントポストバック</Anchor>の詳細をご確認ください。
 
 </Accordion>
 
 <div id="attribution-link-tab" />
 
-<Accordion title="計測リンクタブ">
+<Accordion title="アトリビューションリンクタブ">
 
-X広告はアトリビューションに計測リンクを使用しません。
+X Adsは、アトリビューションリンクを使用してアトリビューションを行いません。
 
 <div id="note-2" />
 
 > 📘 **注意**
 >
-> Meta広告, Apple Search Ads, Adwords, X広告などのすべての<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">セルフレポーティングネットワーク（SRN）</Anchor>では、外部計測リンクを使用しないため、このタブは機能しません。
+> Meta Ads、Apple Ads、Google Ads、X Adsなど、すべての<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">セルフレポーティングネットワーク（SRN）</Anchor>は外部のアトリビューションリンクを使用しないため、このタブは機能しません。
 
 </Accordion>
 
@@ -239,17 +237,17 @@ X広告はアトリビューションに計測リンクを使用しません。
 
 <Accordion title="コストタブ">
 
-コスト連携では、以下の集計データを提供します：
+コスト連携では、以下の集計データを取得できます。
 
-* キャンペーン、広告セット、広告、チャネル、地域 / 国別のコストデータ。サポートされているディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークコスト連携に関する表</Anchor>を参照してください。  
-  **注記：** コストデータの連携には<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>機能のご契約が必要です。
-* クリック、インプレッションに関するデータ、及びキーワードやキャンペーン名、広告セットなどの補足データ。
+* キャンペーン、広告セット、広告、チャネル、地域・国別のコストデータ。対応するディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークのコスト連携一覧</Anchor>を参照してください。  
+  **注意：** コストデータの取得には、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>のご契約が必要です。
+* クリック、インプレッション、補完データ（キーワード、キャンペーン名、広告セット）。
 
-**コストAPIを有効にするには：**
+**コストAPIを有効にするには、次の手順に従ってください**。
 
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">これらの連携手順</Anchor>に従ってください。
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">こちらの連携手順</Anchor>に従います。
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータスを表示</Anchor>と一致するコストデータを引き出すことができた最後の時刻を、AppsFlyerがコスト（および広告収益）連携ステータス管理画面、または個別のアドネットワーク管理画面のいずれかで確認してください。
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータス</Anchor>と、対応するコストデータをAppsFlyerが最後に取得できた時刻は、コスト（および広告収益）連携ステータスダッシュボード、または各アドネットワークのダッシュボードで確認できます。
 
 </Accordion>
 
@@ -257,7 +255,7 @@ X広告はアトリビューションに計測リンクを使用しません。
 
 <Accordion title="広告収益タブ">
 
-X広告では広告収益計測はご利用いただけません。
+X Adsの広告収益は取得できません。
 
 </Accordion>
 
@@ -265,123 +263,123 @@ X広告では広告収益計測はご利用いただけません。
 
 <Accordion title="権限タブ">
 
-このタブでは、パートナーがアドネットワークの場合、代理店の場合、または両方の場合に、X広告のメンバーに付与する権限を選択できます。X広告のアトリビューションが無効になっている場合でも、権限タブはアクティブであり、X広告に権限を付与することができます。
+このタブでは、X Adsがアドネットワーク、代理店、またはその両方として機能する場合に、付与する権限を選択できます。 X Adsのアトリビューションを無効にしていても、権限タブは利用でき、X Adsに操作権限を付与できます。
 
-これらのトグルを使用して、アプリごとにアドネットワークへの権限付与を設定してください：
+以下のトグルで、アドネットワークがアプリに関する自社の連携設定を管理できるよう、権限を付与します。
 
 <div id="ad-network-permissions" />
 
-### アドネットワークへの権限付与
+### アドネットワークの権限
 
-* **パートナー連携の設定を許可する** - パートナーに連携タブの設定（アプリ内イベントのポストバックを除く）を許可します。
-* **アプリ内イベントのポストバック設定を許可する** - 連携タブでアプリ内イベントのポストバックをマッピングする設定をパートナーに許可します。
-* **リテンションレポートへのアクセスを許可** - パートナーのリテンションデータへのアクセスを許可します。
-* **リテンションレポートへのアクセスを許可する**  - このパートナー経由のロイヤルユーザーデータのみへアクセスを許可します。
-* **アプリ内イベント集計データへのアクセスを許可する** - このパートナー経由のアプリ内イベントデータのみへアクセスを許可します。
-* **収益集計データへのアクセス権限を許可する**‐ このパートナーに紐づく収益データのみへアクセスを許可します。
-* **Protect360管理画面へのアクセスを許可する** - 広告主がProtect360機能を利用している場合、パートナーのProtect360データへアクセスを許可します。
+* **連携設定の変更を許可**：連携タブの設定をパートナーに許可します（アプリ内イベントのポストバックを除く）。
+* **アプリ内イベントのポストバック設定を許可**：連携タブで、自社へのアプリ内イベントのポストバックのマッピングを設定することを許可します。
+* **リテンションレポートへのアクセスを許可**：パートナー自身のリテンションデータのみが対象です。
+* **ロイヤルユーザーの集計データへのアクセスを許可**：パートナー自身のロイヤルユーザーデータのみが対象です。
+* **アプリ内イベントの集計データへのアクセスを許可**：パートナー自身のアプリ内イベントデータのみが対象です。
+* **収益の集計データへのアクセスを許可**：パートナーにアトリビューションされた収益データのみが対象です。
+* **Protect360ダッシュボードへのアクセスを許可**：パートナー自身のProtect360データのみが対象です。広告主側でこの機能が有効になっている必要があります。
 
-詳細：<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークへの権限付与</Anchor>
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークの権限</Anchor>の付与について、ご確認ください。
 
 <div id="agency-permissions" />
 
-### 代理店権限
+### 代理店の権限
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">代理店へアクセス許可を付与する</Anchor>方法をご覧ください。
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">代理店の権限の付与</Anchor>について、ご確認ください。
 
 </Accordion>
 
 <div id="x-ads-features" />
 
-## X広告の機能
+## X Adsの機能
 
 <div id="mobile-app-promotion-on-x-ads" />
 
-<Accordion title="X広告を使用したモバイルアプリのプロモーション">
+<Accordion title="X Adsでのモバイルアプリのプロモーション">
 
-X広告モバイルアプリプロモーションは、X上でアプリの広告を掲載する方法です。広告主は、インストールやアプリエンゲージメント、ディープリンクを促す魅力的なデザインのアプリカードを使用して、モバイルアプリをプロモーションできます。アプリユーザーは、Xタイムラインから直接手軽にアプリをインストールし、使い始めることができます。
+X Adsのモバイルアプリプロモーションは、X Ads上でアプリを宣伝する方法です。魅力的なアプリカードのデザインを使用して、インストール、アプリのエンゲージメント、ディープリンクを促進できます。ユーザーは、X Adsのタイムラインから直接、簡単にアプリをインストールし、利用できます。
 
 </Accordion>
 
 <div id="webtoapp-measuring-app-activity-for-nonapp-campaigns-android-only" />
 
-<Accordion title="Web-to-App：非アプリキャンペーンのアプリアクティビティの計測（Androidのみ）">
+<Accordion title="Web-to-app ｜ アプリ以外を目的とするキャンペーンのアプリアクティビティの計測（Androidのみ）">
 
-AppsFlyerとX広告の連携では、Androidでの**非アプリキャンペーン**のインストール、リエンゲージメント、アプリ内イベントなどのアプリアクティビティを計測できます。
+X AdsとAppsFlyerの連携により、Androidで**アプリ以外を目的とするキャンペーン**でも、インストール、リエンゲージメント、アプリ内イベントなどのアプリアクティビティを計測できます。
 
-たとえば、広告のリンク先が**ウェブのランディングページ**であっても、アプリのインストールやその他のインストール後のアクティビティを計測できるため、Web-to-App（W2A）のユーザージャーニーを計測できます。
+たとえば、広告の遷移先が**Webランディングページ**でも、アプリのインストールやインストール後のアクティビティを計測し、Web-to-app（W2A）のユーザージャーニーを把握できます。
 
-Xの非アプリキャンペーンからのアプリアクティビティを測定し、ユーザー行動に関する貴重なインサイトを取得するには、X広告マネージャーで次の手順を実行します：
+Xのアプリ以外を目的とするキャンペーンから発生するアプリアクティビティを計測し、ユーザー行動のインサイトを得るには、X Adsマネージャーで以下を設定します。
 
-1. X Ads Managerでキャンペーン作成フォームを開きます。
-2. **配信**セクションで、**アプリコンバージョン**計測を有効にして、キャンペーンの結果発生したインストールとアプリ内コンバージョンの計測を有効にします。詳細については、<Anchor target="_blank" href="https://business.x.com/en/help/campaign-setup/create-an-app-installs-campaign/mobile-app-measurement-and-attribution">X Adsのドキュメント</Anchor>（*Measuring app conversions on non-app objectives*セクション）を参照してください。
+1. X Adsマネージャーで、キャンペーンの作成フォームを開きます。
+2. <strong>配信（Delivery）</strong>セクションで、<strong>アプリコンバージョン（App Conversions）</strong>計測を有効にします。これにより、キャンペーンから発生するインストールとアプリ内コンバージョンを計測できます。詳しくは、<Anchor target="_blank" href="https://business.x.com/en/help/campaign-setup/create-an-app-installs-campaign/mobile-app-measurement-and-attribution">X Adsのドキュメント</Anchor>の*「Measuring app conversions on non-app objectives」*を参照してください。
 
 <div id="important-1" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> この機能は現在、**Android でのみ**サポートされています。
+> この機能は、現時点では**Androidのみに対応しています**。
 
 </Accordion>
 
 <div id="twitter-ads-and-appsflyer-skan-interoperation" />
 
-<Accordion title="X広告とAppsFlyerのSKAN相互運用">
+<Accordion title="X AdsとAppsFlyerのSKAN連携">
 
-X Adsは、SKAdNetworkのポストバックデータを専用のAPIで送信します。X AdsからのSKANデータは<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAN計測数値</Anchor>に表示されます。
+X Adsは、専用APIを通じてSKAdNetworkのポストバックデータを送信します。 X AdsのSKANデータは、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKANダッシュボード</Anchor>に表示されます。
 
-X Adsは、次のデータ項目を使用してSKANポストバックを強化します。
+X Adsは、SKANポストバックに以下のデータフィールドを追加します。
 
-* Campaign name
-* Campaign ID
-* Adset name
-* Adset ID
+* キャンペーン名
+* キャンペーンID
+* 広告セット名
+* 広告セットID
 
 </Accordion>
 
 <div id="twitter-user-privacy" />
 
-<Accordion title="X広告のエンドユーザープライバシー">
+<Accordion title="X Adsのユーザープライバシー">
 
-X Adsの広告主とユーザーは、広告主やビジネスパートナーと情報を共有する方法を管理できます。
+X Adsの広告主とユーザーは、広告主やビジネスパートナーとの情報共有方法を制御できます。
 
-* **2021年7月31日**以降、Twitter Advanced Mobile Measurement（AMM）プログラムに参加していない広告主は、全てのTwitter MACTユーザーレベルデータの受信を停止します。結果として、AppsFlyerローデータにおいて、**すべてのX広告データが制限されます**。詳細：<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions#x-ads-formerly-twitter">X広告のデータ制限</Anchor>
-* 広告主がAMMプログラムに参加しており、ユーザーがプライバシー通知を承認している場合、**ローデータ制限は適用**されません。
-* AMMステータスに関係なく、ユーザーがEUに在住し、ビジネスパートナーとのデータ共有に同意している場合は、**ローデータ制限は適用されません**。
-* AMMステータスに関係なく、ユーザーがEUに在住し、ビジネスパートナーとのデータ共有に同意しない場合は、**ローデータ制限は適用されます**。
-* 集計アトリビューションデータは、AppsFlyerに正しく反映され、X Adsポリシーには影響されません。
+* **2021年7月31日**以降、X AdsのAdvanced Mobile Measurement（AMM）プログラムに**参加していない**広告主は、X AdsのMACTユーザーレベルデータを取得できなくなります。そのため、AppsFlyerのローデータツールでは、**X Adsのすべてのデータが制限されます**。 <Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions#x-ads-formerly-twitter">X Adsのデータ制限の詳細をご確認ください。</Anchor>
+* 広告主がAMMプログラムに参加し、ユーザーがプライバシー通知を確認している場合、**ローデータの制限は適用されません**。
+* AMMの参加状況にかかわらず、ユーザーがEU域内におり、ビジネスパートナーとのデータ共有に同意している場合、**ローデータの制限は適用されません**。
+* EU域内のユーザーがビジネスパートナーとのデータ共有に**同意していない**場合、**ローデータの制限が適用されます**。
+* 集計アトリビューションデータは、AppsFlyerに正しく反映され、X Adsのポリシーの影響を受けません。
 
-AMMプログラムを通じて、広告主はX Adsに監査を行う権利を付与することで、より完全なユーザーレベルデータを受け取ることができます。この監査により、X Adsのデータは、業界標準およびデータ保護法に準拠し、測定目的にのみ使用されることが保証されます。
+AMMプログラムを通じて、広告主はX Adsに監査の権限を付与することで、より完全なユーザーレベルデータを取得できます。この監査は、X Adsのデータが業界標準やデータ保護法に従い、計測目的のみに使用されていることを確認するためのものです。
 
-詳細：<Anchor target="_blank" href="https://business.x.com/en/help/campaign-setup/create-an-app-installs-campaign/mobile-app-measurement-and-attribution">FAQセクション - AMMプログラム</Anchor>詳細なガイダンスは、X広告の担当者へお問い合わせください。
+<Anchor target="_blank" href="https://business.x.com/en/help/campaign-setup/create-an-app-installs-campaign/mobile-app-measurement-and-attribution">AMMプログラムの詳細は、よくある質問のセクションを参照してください</Anchor>。詳しい案内は、X Adsのアカウントマネージャーにお問い合わせください。
 
 </Accordion>
 
 <div id="advanced-srn-parameter-names" />
 
-## アドバンスSRNパラメーター名
+## アドバンスSRNのパラメータ名
 
-X広告のアドバンスSRN連携において、以下のデータ項目は AppsFlyer ダッシュボード、集計レポート、およびイベントレベルのローデータにおいて、従来の対応するデータ項目と置き換えられます。
+X AdsのアドバンスSRN連携では、AppsFlyerのダッシュボード、集計レポート、イベントレベルのローデータで、従来のフィールドが以下のものに**置き換わります**。
 
-| **AppsFlyerの**  <br />**データ列** | **レガシーSRN** | アドバンスSRN |
+| **AppsFlyerの**  <br />**データ列** | **従来のSRN** | アドバンスSRN |
 | --- | --- | --- |
 | **PID** | Twitter | Twitter |
-| **Campaign Name** | Campaign Name | Campaign name |
-| **Campaign ID** | Campaign ID  <br />（base36：X管理画面とは異なる値。例：21I3V9） | Campaign ID  <br />（base10：X管理画面と同じ値。例：123456789） |
-| **Adset Name** | Line Item ID  <br />（base36：X管理画面とは異なる値。例：21I3V9） | Line Item Name |
-| **Adset ID** | Line Item ID  <br />（base36：X管理画面とは異なる値。例：21I3V9） | Line Item ID  <br />（base10：X管理画面と同じ値。例：123456789） |
-| **Ad Name** | Tweet ID | Ad Name  <br />（利用可能な場合） |
-| **Ad ID** | Tweet ID | Tweet ID |
-| **Match Type** | srn | id\_matching / probabilistic |
+| **キャンペーン名** | キャンペーン名 | キャンペーン名 |
+| **キャンペーンID** | キャンペーンID  <br />（36進数：Xの管理画面とは異なる値。例：21I3V9） | キャンペーンID  <br />（10進数：Xの管理画面と同じ値。例：123456789） |
+| **広告セット名** | ラインアイテムID  <br />（36進数：Xの管理画面とは異なる値。例：21I3V9） | ラインアイテム名 |
+| **広告セットID** | ラインアイテムID  <br />（36進数：Xの管理画面とは異なる値。例：21I3V9） | ラインアイテムID  <br />（10進数：Xの管理画面と同じ値。例：123456789） |
+| **広告名** | ツイートID | 広告名  <br />（取得できる場合） |
+| **広告ID** | ツイートID | ツイートID |
+| **マッチタイプ** | srn | id\_matching / probabilistic |
 
 <div id="traits-and-limitations" />
 
-## 特性と制限
+## 特性と制限事項
 
-| 特性 | 備考 |
+| 特性 | 補足 |
 | --- | --- |
-| プリロール計測 | X広告は、プリロールキャンペーンのMMPアトリビューションをサポートしていません。 |
-| 広告名 "Untitled" | Ad Name（広告名）はX広告データモデルにおいて必須ではないため、反映されません。X Ads Managerで広告名が定義されていない場合、AppsFlyerでは<strong>「Untitled」</strong>と表示されます |
-| コスト | X広告の場合、SKANのみのキャンペーン（SKANインストールのみ、他のインストールなし）のコストデータは代理店で利用できません。コスト連携は広告主が設定する必要があります。コストデータは広告主のみが閲覧できます。 |
+| プレロールのアトリビューションは未対応 | X Adsは、プレロールキャンペーンのMMPによるアトリビューションに対応していません。 |
+| 広告名「Untitled」 | X Ads（旧Twitter Ads）のデータモデルでは、広告名は必須ではないため、設定されていない場合があります。 X Adsマネージャーで広告名を設定していない場合、AppsFlyerでは<strong>「Untitled」</strong>と表示されます。 |
+| コスト | X Adsでは、SKANのみのキャンペーン（SKANインストールのみがあり、通常のインストールがないキャンペーン）のコストデータを、代理店は取得できません。コスト連携は広告主が設定する必要があります。データを確認できるのも広告主のみです。 |
 
-<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 h_01JV7CGQNZNEM3P98K6KSYKB0D=%E6%A6%82%E8%A6%81 xads-attribution-flow-in-appsflyer=appsflyer%E3%81%A7%E3%81%AEx%E5%BA%83%E5%91%8A%E3%81%AE%E8%A8%88%E6%B8%AC%E3%83%95%E3%83%AD%E3%83%BC h_01JZG83EKX39SF8355EW62C462=appsflyer%E3%81%A7%E3%81%AEx%E5%BA%83%E5%91%8A%E3%81%AE%E8%A8%88%E6%B8%AC%E3%83%95%E3%83%AD%E3%83%BC connecting-your-X-Ads-ads-account-to-appsflyer=x%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92appsflyer%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B h_01HDJVCRYQESA17XZ83GS81YZ3=x%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92appsflyer%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B h_01JV7D6AWYQ981HY6C130B021B=%E6%B3%A8 X-Ads-ads-attribution-setup=x%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%A8%88%E6%B8%AC%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDJVBAEZ5W3JH1BN7WXJ08P6=x%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%A8%88%E6%B8%AC%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDJVBAEZSFKRXAKQJP58N550=integration-tab ad-account-connected=%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA h_01HDJVBAEZD89BSGHQTPR84HSC=%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA xads_advanced_privacy_toggle=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF advanced-privacy=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF h_01JV7HVQJ2GTP74G6JYB300E71=%E6%B3%A8%E6%84%8F clickthrough-attribution=%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E8%A8%88%E6%B8%AC h_01HDJVBAEZFJWQ6FD4Q4GSPD76=%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E8%A8%88%E6%B8%AC viewthrough-attribution-lookback-window=%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E8%A8%88%E6%B8%AC%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZ2H91WBHNSMRQYQ7H=%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E8%A8%88%E6%B8%AC%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reinstall-settings=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%AD%E5%AE%9A h_01HDJVBAF0XRWRZJQSS4STH7YN=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%AD%E5%AE%9A reengagement-settings=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%81%AE%E8%A8%88%E6%B8%AC%E8%A8%AD%E5%AE%9A h_01HDJVBAEZZR1W06YH4XJSBKHV=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%81%AE%E8%A8%88%E6%B8%AC%E8%A8%AD%E5%AE%9A h_01JV9YQ7ZHRDD2NA5ENQXJQ31V=%E9%87%8D%E8%A6%81 reengagement-clickthrough-lookback-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZ59ERYD2WQQYK6T37=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reengagement-viewthrough-lookback-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv---%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZSCK7430NJ8AMQYVY=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv---%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reengagement-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%9C%9F%E9%96%93 h_01HDJVBAEZCMWY5X47FEEFXTBX=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%9C%9F%E9%96%93 ignore-active-users=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BC%91%E7%9C%A0%E6%9C%9F%E9%96%93%E3%81%AE%E8%A8%AD%E5%AE%9A h_01JVC3PWDR9KHEFBQF5NWHCQJN=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BC%91%E7%9C%A0%E6%9C%9F%E9%96%93%E3%81%AE%E8%A8%AD%E5%AE%9A inapp-event-postback-settings=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A h_01HDJVBAEZ5ZM9RDXPWTJPPYVA=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A h_01HDJVBAEZATGM580CNC7BCVTN=%E6%B3%A8 h_01HDJVBAEZR1Q2SVE9MEQ9EXKP=attribution-link-tab h_01HDJVBAEZ7R7BKFAZYXXBGS5Y=%E6%B3%A8%E6%84%8F-1 h_01HDJVBAEZYSWN59VNXTDEWX93=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab h_01HDJVBAF0KEVSWJ0EW54AEAWV=permissions-tab ad-network-permissions=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%B8%E3%81%AE%E6%A8%A9%E9%99%90%E4%BB%98%E4%B8%8E h_01HDJVBAF0BMSCKF6J9NJ019YJ=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%B8%E3%81%AE%E6%A8%A9%E9%99%90%E4%BB%98%E4%B8%8E agency-permissions=%E4%BB%A3%E7%90%86%E5%BA%97%E6%A8%A9%E9%99%90 h_01HDJVBAF0W3ZE7J93CRE8EBRP=%E4%BB%A3%E7%90%86%E5%BA%97%E6%A8%A9%E9%99%90 x-ad-features=x%E5%BA%83%E5%91%8A%E3%81%AE%E6%A9%9F%E8%83%BD h_01JZWQA6DXRZ17SRVT4HM2MQSH=x%E5%BA%83%E5%91%8A%E3%81%AE%E6%A9%9F%E8%83%BD h_01JZWQA6DX3BRNG8B5CJGA57AM=mobile-app-promotion-on-x-ads h_01JZWQA6DX7W9102P5S6KWJ1WB=webtoapp-measuring-app-activity-for-nonapp-campaigns-android-only h_01JZWQA6DX8AX5XG3W4A6XB53S=%E9%87%8D%E8%A6%81-1 h_01H9QR6TH74PKBGM5RC4M118GE=twitter-ads-and-appsflyer-skan-interoperation h_01H9QR6TH74R50K00H7FYN61KC=twitter-user-privacy x-ads-data-differences=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E5%90%8D advanced-srn-parameter-names=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E5%90%8D traits-and-limitations=%E7%89%B9%E6%80%A7%E3%81%A8%E5%88%B6%E9%99%90 h_01JYGPBHHNQARG3GRMQJA95JKD=%E7%89%B9%E6%80%A7%E3%81%A8%E5%88%B6%E9%99%90" />
+<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 h_01JV7CGQNZNEM3P98K6KSYKB0D=%E6%A6%82%E8%A6%81 xads-attribution-flow-in-appsflyer=appsflyer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bx-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%AD%E3%83%BC h_01JZG83EKX39SF8355EW62C462=appsflyer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bx-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%AD%E3%83%BC connecting-your-X-Ads-ads-account-to-appsflyer=x-ads%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8appsflyer%E3%81%AE%E6%8E%A5%E7%B6%9A h_01HDJVCRYQESA17XZ83GS81YZ3=x-ads%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8appsflyer%E3%81%AE%E6%8E%A5%E7%B6%9A h_01JV7D6AWYQ981HY6C130B021B=%E6%B3%A8%E6%84%8F X-Ads-ads-attribution-setup=x-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A h_01HDJVBAEZ5W3JH1BN7WXJ08P6=x-ads%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A h_01HDJVBAEZSFKRXAKQJP58N550=integration-tab ad-account-connected=%E6%8E%A5%E7%B6%9A%E6%B8%88%E3%81%BF%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88 h_01HDJVBAEZD89BSGHQTPR84HSC=%E6%8E%A5%E7%B6%9A%E6%B8%88%E3%81%BF%E5%BA%83%E5%91%8A%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88 xads_advanced_privacy_toggle=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%89 advanced-privacy=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%89 h_01JV7HVQJ2GTP74G6JYB300E71=%E6%B3%A8%E6%84%8F-1 clickthrough-attribution=%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 h_01HDJVBAEZFJWQ6FD4Q4GSPD76=%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 viewthrough-attribution-lookback-window=%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZ2H91WBHNSMRQYQ7H=%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reinstall-settings=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%AD%E5%AE%9A h_01HDJVBAF0XRWRZJQSS4STH7YN=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%AD%E5%AE%9A reengagement-settings=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A h_01HDJVBAEZZR1W06YH4XJSBKHV=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A h_01JV9YQ7ZHRDD2NA5ENQXJQ31V=%E9%87%8D%E8%A6%81 reengagement-clickthrough-lookback-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZ59ERYD2WQQYK6T37=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reengagement-viewthrough-lookback-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 h_01HDJVBAEZSCK7430NJ8AMQYVY=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%AB%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF%E6%9C%9F%E9%96%93 reengagement-window=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%9C%9F%E9%96%93 h_01HDJVBAEZCMWY5X47FEEFXTBX=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%9C%9F%E9%96%93 ignore-active-users=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0cv%E3%81%AE%E8%A8%88%E6%B8%AC%E5%AF%BE%E8%B1%A1%E3%81%8B%E3%82%89%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E9%99%A4%E5%A4%96 h_01JVC3PWDR9KHEFBQF5NWHCQJN=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0cv%E3%81%AE%E8%A8%88%E6%B8%AC%E5%AF%BE%E8%B1%A1%E3%81%8B%E3%82%89%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E9%99%A4%E5%A4%96 inapp-event-postback-settings=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A h_01HDJVBAEZ5ZM9RDXPWTJPPYVA=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A h_01HDJVBAEZR1Q2SVE9MEQ9EXKP=attribution-link-tab h_01HDJVBAEZ7R7BKFAZYXXBGS5Y=%E6%B3%A8%E6%84%8F-2 h_01HDJVBAEZYSWN59VNXTDEWX93=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab h_01HDJVBAF0KEVSWJ0EW54AEAWV=permissions-tab ad-network-permissions=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E6%A8%A9%E9%99%90 h_01HDJVBAF0BMSCKF6J9NJ019YJ=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E6%A8%A9%E9%99%90 agency-permissions=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E6%A8%A9%E9%99%90 h_01HDJVBAF0W3ZE7J93CRE8EBRP=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E6%A8%A9%E9%99%90 x-ad-features=x-ads%E3%81%AE%E6%A9%9F%E8%83%BD h_01JZWQA6DXRZ17SRVT4HM2MQSH=x-ads%E3%81%AE%E6%A9%9F%E8%83%BD h_01JZWQA6DX3BRNG8B5CJGA57AM=mobile-app-promotion-on-x-ads h_01JZWQA6DX7W9102P5S6KWJ1WB=webtoapp-measuring-app-activity-for-nonapp-campaigns-android-only h_01JZWQA6DX8AX5XG3W4A6XB53S=%E9%87%8D%E8%A6%81-1 h_01H9QR6TH74PKBGM5RC4M118GE=twitter-ads-and-appsflyer-skan-interoperation h_01H9QR6TH74R50K00H7FYN61KC=twitter-user-privacy x-ads-data-differences=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%90%8D advanced-srn-parameter-names=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%90%8D traits-and-limitations=%E7%89%B9%E6%80%A7%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01JYGPBHHNQARG3GRMQJA95JKD=%E7%89%B9%E6%80%A7%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85" />

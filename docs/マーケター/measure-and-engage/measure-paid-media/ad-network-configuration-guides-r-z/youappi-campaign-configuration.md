@@ -29,7 +29,7 @@ YouAppi を使ったキャンペーンを設定するには、以下の手順に
 
 ## YouAppiの設定
 
-**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -234,7 +234,7 @@ AppsFlyerはコストの詳細をAPIで取得します。サポートされて�
 * オーガニック集計データへのアクセスを許可します。
 * ***アプリ内イベントのポストバック設定を許可する***：代理店に連携タブでアプリ内イベントのポストバックをマッピングする権限を許可します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
 
 </Accordion>
 

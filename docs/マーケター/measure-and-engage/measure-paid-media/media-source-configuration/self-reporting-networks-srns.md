@@ -21,78 +21,78 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2018-10-22T05:21:45Z'
-  edited_at: '2026-10-14T09:28:22Z'
+  edited_at: '2026-11-12T11:58:08Z'
   id: 360001546905
   locale: ja
   section: Media source configuration
   section_id: 6551067072785
   url: https://support.appsflyer.com/hc/ja/articles/360001546905
 ---
-> **概要：** セルフレポーティングネットワーク（SRN）におけるアトリビューション、ディープリンク、iOSへの影響、FAQについて学びましょう。
+> **概要：** セルフレポーティングネットワーク（SRN）のアトリビューション、ディープリンク、iOSに関する留意点、よくある質問を説明します。
 
 <div id="srns-integrated-with-appsflyer" />
 
-## SRN媒体
+## AppsFlyerと連携しているSRN
 
 | **SRN** | **ロゴ** |
 | --- | --- |
 | <Anchor target="_blank" href="/marketers/ja/docs/amazon-ads-campaign-configuration">Amazon Ads</Anchor> | <Image alt="amazon-ads-logo.png" src="https://files.readme.io/0a4c9078bd683c51bad40408c894f6e2b7314d7c369bd46ac90c3e622f62f0a7-11927906589329.png" width="134px" /> |
 | <Anchor target="_blank" href="/marketers/ja/docs/apple-ads-integration-setup">Apple Ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/iossearchads.png" width="131px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-integration-setup-for-advertisers">Google広告</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/googleadwords.png?v=1" width="47px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/google-marketing-platform-display-video-360-dv360-integration">Google Marketing Platform (DV360)</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/doubleclick.png?v=1" width="45px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup">Meta広告</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/facebook.png?v=1" width="67px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-integration-setup-for-advertisers">Google Ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/googleadwords.png?v=1" width="47px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/google-marketing-platform-display-video-360-dv360-integration">Google Marketing Platform（DV360）</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/doubleclick.png?v=1" width="45px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup">Meta ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/facebook.png?v=1" width="67px" /> |
 | <Anchor target="_blank" href="/marketers/ja/docs/roku-integration-with-appsflyer">Roku</Anchor> | <Image alt="roku.png" src="https://files.readme.io/4909a45e611700e5c2a69f94710226e65e10faf620e3a7939a2c038bea1736ca-33565070184337.png" width="150px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/snapchat-advanced-srn-integration-setup">Snapchat— アドバンスSRN</Anchor> | <Image alt="snapchat_logo.png" src="https://files.readme.io/c9b62d55d5c1497011d7411a21dca6f1668308bbe2806ab238b71742c421b182-32259457816209.png" width="41px" /> |
-| Tencentソーシャル広告 | <Image alt="blobid0.jpg" src="https://files.readme.io/6d6e9661c9d81f80ffeedfdf4850a84f3cc183faa49a514d1d3bb116641738da-32259428896017.jpg" width="80px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup">TikTok for Business— アドバンスSRN</Anchor> | ![TTFB_logo__4C_horizontal_black.png](https://files.readme.io/caa8c9e02b161eea10740cb79f26d04d3324e87b9cfd929281374d2d7936ef2e-32259428903953.png) |
-| <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-setup-guide-overview">X広告</Anchor> | <Image alt="X Ads logo.png" src="https://files.readme.io/cecae90650321943ad1cb6d22b7f27d3d28b0484f1706cb1be1a19099dfbb20d-20375448207377.png" width="37px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/yahoo-integration-setup">Yahoo（Oath：Ad Platforms / Yahoo Gemini)</Anchor> | <Image alt="verizonmedia.png" src="https://files.readme.io/36291ff556d07a5dbf2ae8ff693ea33d21dae9e0518a94b251202634a24049cf-32259428916369.png" width="76px" /> |
-| <Anchor target="_blank" href="/marketers/ja/docs/yahoo-japan-search-ads-campaign-configuration">Yahoo!検索広告</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yahoojapansearch.png" width="139px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/snapchat-advanced-srn-integration-setup">Snapchat ｜ アドバンスSRN</Anchor> | <Image alt="snapchat_logo.png" src="https://files.readme.io/c9b62d55d5c1497011d7411a21dca6f1668308bbe2806ab238b71742c421b182-32259457816209.png" width="41px" /> |
+| Tencent Social Ads | <Image alt="blobid0.jpg" src="https://files.readme.io/6d6e9661c9d81f80ffeedfdf4850a84f3cc183faa49a514d1d3bb116641738da-32259428896017.jpg" width="80px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup">TikTok for Business ｜ アドバンスSRN</Anchor> | ![TTFB_logo__4C_horizontal_black.png](https://files.readme.io/caa8c9e02b161eea10740cb79f26d04d3324e87b9cfd929281374d2d7936ef2e-32259428903953.png) |
+| <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-setup-guide-overview">X Ads</Anchor> | <Image alt="X Ads logo.png" src="https://files.readme.io/cecae90650321943ad1cb6d22b7f27d3d28b0484f1706cb1be1a19099dfbb20d-20375448207377.png" width="37px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/yahoo-integration-setup">Yahoo（Oath: Ad Platforms / Yahoo Gemini）</Anchor> | <Image alt="verizonmedia.png" src="https://files.readme.io/36291ff556d07a5dbf2ae8ff693ea33d21dae9e0518a94b251202634a24049cf-32259428916369.png" width="76px" /> |
+| <Anchor target="_blank" href="/marketers/ja/docs/yahoo-japan-search-ads-campaign-configuration">Yahoo! Search Ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yahoojapansearch.png" width="139px" /> |
 
-**注記：** SRNには、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention">ユーザーレベルのデータ利用とデータ保持期間の制限</Anchor>が存在します。
+**注意：** SRNには、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention">ユーザーレベルのデータの利用と保持に関する制限</Anchor>があります。
 
 <div id="attribution" />
 
 ## アトリビューション
 
-非SRN（アドネットワーク）は計測リンクを使用してコンバージョンをAppsFlyerにレポートしますが、SRNは、AppsFlyerからインストール通知を受け取ると、デバイスIDを用いて自己アトリビューションを行います。iOSアプリに関しては、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKAN</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシーフレームワーク</Anchor>がアトリビューションに使用されます。
+非SRNのアドネットワークはアトリビューションリンクを使ってAppsFlyerにイベントを報告します。一方、SRNはAppsFlyerからインストールの通知を受けると、デバイスIDを使って自社でアトリビューションを行います。 iOSアプリのアトリビューションには、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKAN</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定（AAP）のフレームワーク</Anchor>が使用されます。
 
-SRNおよび非SRNのAppsFlyerアトリビューションは次の基準に基づいています：
+SRNと非SRNのいずれについても、AppsFlyerのアトリビューションは次の仕組みに基づいています。
 
 * ラストタッチおよびマルチタッチの手法。
-* 関連するインプレッションとクリックデータを順序付けるためのAppsFlyer標準のアトリビューションロジック。
+* 関連するインプレッションとクリックのデータを順序付ける、AppsFlyerの標準アトリビューションロジック。
 
 <div id="how-does-attribution-work-with-srns" />
 
-### SRNでのアトリビューションはどのように行われますか？
+### SRNのアトリビューションはどのように行われますか？
 
-SRNは、新規インストールやアプリ内イベントなどのイベントを次の方法でAppsFlyerにレポートします：
+SRNは、新規インストールやアプリ内イベントなどを、次の仕組みでAppsFlyerに報告します。
 
-* APIを使用してアトリビューションおよび計測プロバイダーと通信します。
-* サードパーティのアトリビューションプロバイダーがインストールを検出すると、広告IDを用いてネットワークに照会します。
-* 関連する広告のクリックやインプレッションの詳細をレポートします。
+* APIを使用して、アトリビューション・計測プロバイダーと通信します。
+* サードパーティのアトリビューションプロバイダーがインストールを検出すると、広告IDを使ってSRNに問い合わせます。
+* SRNは、関連する広告クリックやインプレッションの詳細を報告します。
 
-AppsFlyerがアトリビューションを実行した後、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention#パートナー別のデータ保持期間">パートナーデータ保持期間</Anchor>内に、アプリ内ポストバックがSRNに送信されます。
+AppsFlyerがアトリビューションを行った後、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention#パートナーごとのデータ保持期間">パートナーのデータ保持期間</Anchor>中は、お客様からSRNにアプリ内イベントのポストバックが送信されます。
 
 <div id="how-does-attribution-work-with-advanced-srns" />
 
-### アドバンスSRNのアトリビューションはどのように機能しますか？
+### アドバンスSRNのアトリビューションはどのように行われますか？
 
-アドバンスSRNは、通常のSRNと同じアトリビューション手法をサポートしています。さらに、アドバンスSRNは、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary#aggregated-advanced-privacy">高プライバシーフレームワーク</Anchor>を通じた計測にも対応しています。ネットワークによっては、双方の同意が得られている場合に広告IDを使用したアトリビューションを行う方法や、クリックおよびインプレッションデータに基づいてキャンペーン計測をモデリングする方法が含まれます。
+アドバンスSRNは、通常のSRNと同じアトリビューション方法に対応しています。さらに、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary#aggregated-advanced-privacy">高プライバシー一括設定（AAP）</Anchor>のフレームワークによる計測にも対応しています。対応内容はアドネットワークによって異なり、二重同意が得られた場合の広告IDに基づくアトリビューションや、クリックとインプレッションのデータに基づくキャンペーン計測モデリングなどが含まれます。
 
 <div id="install-attribution" />
 
 ### インストールアトリビューション
 
-アプリの潜在ユーザーは、アプリをインストールする前に複数の広告に接触します。一般的に、アトリビューションプロバイダーはラストタッチアトリビューションを提供し、実際のインストール前に発生した最後のクリックにインストールを紐付けます。
+ユーザーは、アプリをインストールするまでに、複数の広告を見たり、広告に反応したりします。一般的にアトリビューションプロバイダーは、実際のインストール直前の最後のクリックにインストールを紐づける、ラストタッチアトリビューションを提供しています。
 
-アプリを初めて起動したとき：
+アプリの初回起動時には、次の処理が行われます。
 
-* AppsFlyerは次を確認します：
-  * アプリがSRNからのトラフィックを受信するように設定されているかどうか
-  * 広告ID（端末ID）が存在するかどうか
-* これらの条件が両方とも満たされている場合、AppsFlyerは広告IDを使ってSRNを照会します。
-* AppsFlyerはSRNの主張を考慮した上でアトリビューションを実行します。
+* AppsFlyerは、以下を確認します。
+  * アプリがSRNからのトラフィックを受け入れるように設定されていること。
+  * ユーザーの広告IDがあること。
+* 両方の条件を満たす場合、AppsFlyerは広告IDを使ってSRNに問い合わせます。
+* AppsFlyerは、SRNからのアトリビューションの申告を考慮したうえで、アトリビューションを行います。
 
 <div id="install-attribution-examples" />
 
@@ -100,33 +100,33 @@ AppsFlyerがアトリビューションを実行した後、<Anchor target="_bla
 
 <div id="example-a-assisted-attribution" />
 
-<Accordion title="例A：アシストアトリビューション">
+<Accordion title="例A ｜ アシストアトリビューション">
 
 <Image align="center" alt="SRN_1.png" src="https://files.readme.io/8e244c99f54b36a4e88b03bf05bb7ca0da2db5c7c601882ea9f68c191c38981b-32259428920337.png" />
 
-**月曜日：** ネットワークAがユーザーのクリックをレポートします。
+**月曜日：** ネットワークAがユーザーのクリックを報告します。
 
-**火曜日：** ネットワークBが動画とのエンゲージメントをレポートします。
+**火曜日：** ネットワークBが動画エンゲージメントを報告します。
 
-**水曜日：** ネットワークCはプレイアブル広告のクリックをレポートし、30分後にインストールが行われます。
+**水曜日：** ネットワークCがプレイアブル広告のクリックを報告し、その30分後にインストールが発生します。
 
-**AppsFlyer**はインストールをネットワークCにアトリビューションし、ネットワークAとBがインストールを「支援」（アシスト）したと見なします。
+**AppsFlyer**は、インストールをネットワークCにアトリビューションし、ネットワークAとBをインストールのアシスト元として評価します。
 
-AppsFlyerは、広告主に対してインストール前のエンゲージメントを示すアシストデータを提供します。これにより、広告主はマルチタッチまたは細分化されたアトリビューションモデルをカスタマイズできます。詳細については、<Anchor target="_blank" href="/marketers/ja/docs/measure-assisted-installs">「アシストインストールの説明」</Anchor>をご覧ください。
+AppsFlyerは、アシストデータ（インストール前に発生した、アトリビューション先にならなかったエンゲージメント）を広告主に提供します。広告主はこのデータを使って、マルチタッチアトリビューションや貢献度を配分するアトリビューションのモデルをカスタマイズできます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/measure-assisted-installs">アシストインストールの説明</Anchor>をご覧ください。
 
 </Accordion>
 
 <div id="example-b-last-click-attribution" />
 
-<Accordion title="例B：ラストクリックアトリビューション">
+<Accordion title="例B ｜ ラストクリックアトリビューション">
 
 <Image align="center" alt="SRN_2.png" src="https://files.readme.io/6817d8235acfdbbb5324d07ea8a31ace21cf2306e8e099129d9802e3e0d58b0c-32259457863825.png" />
 
-**ネットワークD** (SRN) はネットワークCより数分前にクリックをレポートします。
+**ネットワークD**（SRN）は、ネットワークCより数分早いクリックを報告します。
 
-**ネットワークC**は標準のアトリビューション連携を使用します。
+**ネットワークC**は、標準的なアトリビューション連携を使用しています。
 
-**AppsFlyer**は、最後のクリックを行ったネットワークCにインストールを帰属させます。
+最後のクリックがネットワークCで発生しているため、**AppsFlyer**はインストールをネットワークCにアトリビューションします。
 
 </Accordion>
 
@@ -134,40 +134,40 @@ AppsFlyerは、広告主に対してインストール前のエンゲージメ�
 
 ### アトリビューション期間
 
-アトリビューション期間には、ルックバックとビュースルーが含まれます。 一部のSRNは、インプレッションコスト（CPM）やアクション単価（CPA）に基づいてインストールの費用を広告主に請求します。これらは1～28日間の期間内に発生したクリックまたはインプレッションを基にしています。
+アトリビューション期間には、ルックバック期間とビュースルー期間があります。 一部のSRNは、1〜28日の期間内に発生したクリックやインプレッションを基に、インプレッション単価（CPM）やアクション単価（CPA）によって、インストールに対する料金を広告主に請求します。
 
-**AppsFlyer**は、広告主の希望するアトリビューション方法とルックバック期間に基づいて、インストール、アクティビティ、eCPI、eCPAをアトリビューションします。
+**AppsFlyer**は、広告主が希望するアトリビューション方法とルックバック期間に基づき、インストール、アクティビティ、実効インストール単価（eCPI）、実効アクション単価（eCPA）をアトリビューションします。
 
-**広告主**は、SRNアトリビューション期間とビュースルーモデルに基づきインストールに費用が発生する可能性があります。
+**広告主**は、SRNのアトリビューションのルックバック期間やビュースルーモデルに基づいて、インストールの料金を支払う必要が生じる場合があります。
 
-* 広告主はAppsFlyerのサードパーティユニバーサルアトリビューション手法によって広告費用を最適化し、配分できると期待しています。
-* どうしてでしょう？AppsFlyerは広告主が定義した条件に基づいて実際のeCPIとeCPAをレポートするためです。
-* SRNは、独自の支払い条件を定めることが多いため、短期的に利益を得られる可能性があります。しかし、広告主はサードパーティのアトリビューションプロバイダーを利用してこの問題を解決します。
+* 広告主は、AppsFlyerが提供するサードパーティとしての統一的なアトリビューション手法を、広告費の最適化と配分に役立てることを期待しています。
+* その理由は、 AppsFlyerが広告主の定めた条件に基づいて、実際のeCPIとeCPAをレポートするためです。
+* SRNは独自の支払い条件を定めることが多いため、短期的にはSRNに有利になる場合があります。広告主はサードパーティのアトリビューションプロバイダーを利用することで、この偏りを是正できます。
 
 <div id="deep-linking-with-srns" />
 
-## SRNとのディープリンク
+## SRNでのディープリンク
 
-ユーザーがリンクをクリックした際にアプリを開くためには、アプリリンク、ユニバーサルリンク、またはURIスキームを設定するだけです。ただし、アプリ内の特定のページまたはアクティビティへのディープリンクやディファードディープリンクを実行するには、SRNはAppsFlyerの方法を使わずに独自の方法を利用しています。
+リンクをクリックしたユーザーがアプリを開けるようにするには、App Links / Universal Links / URIスキームを設定するだけで対応できます。ただし、ディープリンクやディファードディープリンクでアプリ内の特定のページや画面に遷移させる場合、SRNはAppsFlyerのディープリンク方式を使わず、独自の方法を使用します。
 
-では、ユーザーをディープリンクし、SRNから関連するデータを取得するにはどうすればよいでしょうか？
+では、SRNから必要なデータを取得し、ユーザーをディープリンクで遷移させるには、どうすればよいでしょうか。
 
 <div id="direct-deep-linking" />
 
 <Accordion title="ダイレクトディープリンク">
 
-ユーザーのデバイスがディープリンクを実行するとき、AppsFlyerのディープリンクメソッドを呼び出さずに、SRNとのダイレクトディープリンクが行われます。以下の例では、既存ユーザーが広告をクリックするとFacebookの方法でアクティビティに直接リダイレクトされ、新規ユーザーはAppsFlyerのコンバージョンデータを使用して同様の体験をします。Meta広告がどのように<Anchor target="_blank" href="/marketers/ja/docs/meta-ads-faq#who-needs-facebooks-sdk">OneLinkをディープリンクに活用しているかを学ぶ</Anchor>
+ユーザーのデバイスでSRNのダイレクトディープリンクが実行される際、AppsFlyerのディープリンクメソッドは呼び出されません。次の例では、広告をクリックした既存ユーザーはFacebookの仕組みで対象の画面に直接遷移します。新規ユーザーにも、AppsFlyerのコンバージョンデータを使って同じ体験を提供できます。 <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-faq#who-needs-facebooks-sdk">Meta adsでOneLinkを使ってディープリンクを実装する方法</Anchor>をご覧ください。
 
 <div id="example" />
 
 > 📄 **例**
 >
-> "greatapp"のモバイルマーケティング担当者であるジルは、一般オーディエンスを対象にMeta広告でディープリンクキャンペーンを実行することを決めました。このキャンペーンでは、クリックしたユーザーを「ボーナス」アクティビティにリダイレクトします。
-> モバイル開発者のジャックは、コンバージョンデータを取得した後、このロジックを追加します。
+> 「greatapp」のモバイルマーケティング担当者Jillは、一般のオーディエンスを対象に、Meta adsでディープリンクキャンペーンを実施することにしました。このキャンペーンでは、クリックしたすべてのユーザーを「bonus」画面に遷移させます。
+> モバイル開発者のJackは、コンバージョンデータの取得後に次のロジックを追加します。
 >
-> 1. これはFacebook由来ですか（"is\_fb=true"）？
-> 2. もしtrueであれば、広告グループパラメータの値を取得します。
-> 3. 値に「ボーナス」という言葉が含まれている場合、ユーザーを「ボーナス」アクティビティに送ります。
+> 1. Facebook経由かどうか（"is\_fb=true"）を確認します。
+> 2. 該当する場合、広告グループのパラメータの値を取得します。
+> 3. 値に「bonus」という文字列が含まれていれば、ユーザーを「bonus」画面に遷移させます。
 
 </Accordion>
 
@@ -175,33 +175,33 @@ AppsFlyerは、広告主に対してインストール前のエンゲージメ�
 
 <Accordion title="ディファードディープリンク">
 
-ディープリンクとは異なり、AppsFlyerのGCD APIを利用することで、SRNによるディファードディープリンクが可能になります。  AppsFlyerがコンバージョンデータの情報を受け取り、アプリの初回起動時にそのデータが利用可能になります。新規ユーザーがSRN上のリターゲティングキャンペーンをクリックした後にアプリインストールを行うことになった場合に、AppsFlyerが取得したコンバージョンデータを利用することで、初回起動時アプリ内で新規ユーザーを特定ページへ遷移させることが可能です。
+ダイレクトディープリンクとは異なり、SRNのディファードディープリンクはAppsFlyerのGCD APIを使用して実装できます。  AppsFlyerはコンバージョンデータを受信し、初回起動時にアプリがそのデータを取得できるようにします。 SRNのディープリンク / リターゲティングキャンペーンをクリックしてからインストールした新規ユーザーは、このコンバージョンデータを使って、起動時にアプリ内の目的の画面に遷移させることができます。
 
-ディファードディープリンクは、Google Ads、Meta（アプリにFasebook SDKがインストールされている場合）、Snapchat、および実際のディープリンク値を使用してTikTok for Businessをサポートしています。この値は、`af_dp`フィールドを使用してGCD経由でクエリできます。TikTok for Businessの場合、この値は `deep_link_value` フィールドからもアクセスできます。
+Google Ads、Meta（アプリにFB SDKを実装している場合）、Snapchat、TikTok for Businessでは、実際のディープリンク値を使ったディファードディープリンクに対応しています。この値は、GCDを介して`af_dp`フィールドから取得できます。 TikTok for Businessでは、`deep_link_value`フィールドからもこの値を取得できます。
 
-しかし、他のSRNでは、通常のAppsFlyerディープリンクパラメーターはディープリンクデータに含まれていません。アプリ内でこのデータを使用するには、開発者は、キャンペーン、広告セット、または単一の広告名などの利用可能なパラメーターに基づくさらなるロジックを使用する必要があります。
+一方、ほかのSRNでは、通常のAppsFlyerのディープリンクパラメータは、ディープリンクデータに含まれていません。このデータをアプリ内で利用するには、キャンペーン名、広告セット名、広告名など、取得可能なパラメータに基づく追加のロジックを開発者が実装する必要があります。
 
 </Accordion>
 
 <div id="ios-implications" />
 
-## iOSへの影響
+## iOSに関する留意点
 
-ほとんどのSRNはSKAdNetworkをサポートしており、AppsFlyerと必要な連携を行えます。
+ほとんどのSRNはSKAdNetworkに対応しており、AppsFlyerとの必要な連携も実装されています。
 
 <div id="ios-145-srn-attribution" />
 
-<Accordion title="iOS 14.5 SRNアトリビューション">
+<Accordion title="iOS 14.5でのSRNアトリビューション">
 
-iOS 14.5以降、ユーザーが広告主と媒体アプリの両方でATTに同意すると(<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary#デュアル同意">二重同意</Anchor>)、SRNインストールはSKAdNetwork管理画面に記録<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">され、従来の管理画面にも</Anchor>表示されます。
+iOS 14.5以降では、ユーザーが広告主アプリとパブリッシャーアプリの両方でATTに同意した場合（<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-knowledge-base-glossary#デュアル同意">二重同意</Anchor>）、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAdNetworkダッシュボード</Anchor>に記録されるSRN経由のインストールが、従来のダッシュボードにも表示されます。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> * 従来の管理画面では、SRN起因のインストールが減少する様子が示されています。SRNのパフォーマンスを評価する際は、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAdNetwork管理画面</Anchor>を使用してください。全体としてSRNアトリビューションのインストールは減少し、オーガニックインストールが増加することが予想されます。ただし、アドバンスSRNの場合、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー</Anchor>フレームワークやその他のプライバシー保護手法による計測もサポートされているため、その影響は小さくなります。
-> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAdNetwork管理画面</Anchor>は、インストール後48～72時間の遅延で更新されます。
-> * Apple Ads（ASA）によるインストールは、SKAdNetwork管理画面には記録されません。
+> * 従来のダッシュボードでは、SRNにアトリビューションされるインストール数が減少します。 SRNの成果を評価する際は、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAdNetworkダッシュボード</Anchor>を使用してください。全体として、SRNにアトリビューションされるインストールが減り、その分オーガニックインストールが増えることが想定されます。ただし、アドバンスSRNは<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定（AAP）</Anchor>のフレームワークやその他のプライバシー保護手法による計測にも対応しているため、影響は比較的小さくなります。
+> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">SKAdNetworkダッシュボード</Anchor>は、インストールから48〜72時間遅れて更新されます。
+> * Apple Ads（ASA）経由のインストールは、SKAdNetworkダッシュボードではアトリビューションされません。
 
 </Accordion>
 
@@ -209,17 +209,17 @@ iOS 14.5以降、ユーザーが広告主と媒体アプリの両方でATTに同
 
 <Accordion title="SRNへのイベントポストバックの送信">
 
-イベントポストバックを受信するSRNでは、ポストバックにデバイスIDが含まれていることが前提となります。これにより、SRNは報告されるユーザー行動を自力でアトリビューションすることができます。多くのiOS 14ユーザーは同意しておらず、デバイスID（IDFA）へのアクセスを許可していません。このケースでは、次のようなことが予想されます：
+SRNが受信したイベントポストバックを処理するには、ポストバックにデバイスIDが含まれている必要があります。 SRNはこのIDを使って、報告されたユーザーの行動を自社でアトリビューションします。 iOS 14ユーザーの多くは、デバイスID（IDFA）へのアクセスに同意していません。この場合、次のような影響が想定されます。
 
-* SRNに送信されるイベントポストバックの数の減少
-* すべてのイベントを記録するAppsFlyerとSRNの間で発生する、イベントポストバック数の差異
+* SRNに送信されるイベントポストバック数の減少
+* すべてのイベントを記録するAppsFlyerと、SRNとの間でのイベントポストバック数の差異
 
 <div id="note-1" />
 
 > 📘 **注意**
 >
-> * 広告IDを取得できない場合、インストール、アプリ起動、アプリ内イベントのポストバックはSRNに送信されません。[ただし、一部のケースでは、広告IDを取得できない場合でも、限定的なポストバックがSRNに送信されることがあります。](/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid)[。](/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid)
-> * クリック型アドネットワークは、イベントポストバック情報のセルフアトリビューションにデバイスIDではなく独自のトランザクションIDを使用するため、影響を受けません。
+> * 広告IDを取得できない場合、インストール、アプリ起動、アプリ内イベントのポストバックはSRNに送信されません。[ただし、一部のケースでは、広告IDを取得できなくても、限定的なポストバックがSRNに送信される場合があります](/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid)[。](/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid)
+> * クリックを利用するアドネットワークは、デバイスIDではなく独自のトランザクションIDを使ってイベントポストバック情報を自社でアトリビューションするため、この影響を受けません。
 
 </Accordion>
 
@@ -229,84 +229,84 @@ iOS 14.5以降、ユーザーが広告主と媒体アプリの両方でATTに同
 
 <div id="how-does-retargeting-work-with-srns" />
 
-<Accordion title="SRNでのリターゲティングはどのように作業しますか？">
+<Accordion title="SRNでのリターゲティングはどのように行われますか？">
 
-非SRNからのリターゲティングクリックは、リターゲティングアトリビューションリンクに `is_retargeting=true` パラメータが存在することで簡単に識別できます。  
-SRNでは同様の指標はありません。代わりに、 AppsFlyerはSRNからのリエンゲージメントのアトリビューションを可能にするロジックを使用します。
+非SRNのリターゲティングクリックは、リターゲティング用のアトリビューションリンクに`is_retargeting=true`パラメータがあることで簡単に識別できます。  
+SRNには、これに相当する識別情報がありません。そのため、AppsFlyerは別のロジックを使って、SRNからのリエンゲージメントをアトリビューションします。
 
 * 前提条件：
-  * **アプリ設定**画面で、**リターゲティングを有効にする**トグルをオンに設定します。
-  * **連携済みパートナー**画面でSRNを選択し、**リターゲティング計測を有効にする**トグルをオンに設定します。
-* アプリの起動ごとに、AppsFlyerはデバイスIDを用いてSRNにアプリのキャンペーン広告への直近のエンゲージメント状況を問い合わせます。
-  * SRNからエンゲージメントの詳細が返ってきた場合、AppsFlyerはエンゲージメントのルックバック期間内であること、およびリエンゲージメントCV間の最短期間を超えていることを確認します。
-  * 検証されたエンゲージメントはリエンゲージメントとして記録され、SRNにアトリビューションされます。
+  * ［**アプリ設定**］ページで［**リターゲティングを有効化**］をオンにします。
+  * ［**有効な連携**］ページでSRNを選択し、［**リターゲティング**］をオンにします。
+* AppsFlyerは、アプリが起動されるたびに、そのデバイスIDに紐づくユーザーが、そのアプリのキャンペーン広告に最近反応したかをSRNに問い合わせます。
+  * SRNからエンゲージメントの詳細が返された場合、AppsFlyerは、そのエンゲージメントがルックバック期間内にあり、前回のリエンゲージメントから最小間隔を過ぎているかを検証します。
+  * 検証を通過したエンゲージメントは、リエンゲージメントとして記録され、SRNにアトリビューションされます。
 
 </Accordion>
 
 <div id="what-is-srn-mistargeting" />
 
-<Accordion title="SRNのミスターゲティングとは何ですか？">
+<Accordion title="SRNでの意図しないターゲティングとは何ですか？">
 
-SRNキャンペーンは特定のターゲット層を狙うべきですが、必ずしもそうなるとは限りません。ユーザー獲得キャンペーンでの非ユーザーとリターゲティングキャンペーンでの既存ユーザー。
+SRNキャンペーンでは、ユーザー獲得キャンペーンはアプリ未利用者、リターゲティングキャンペーンは既存ユーザーを対象とするべきですが、必ずしもそのとおりに配信されるとは限りません。
 
-1つのSRNを使用してユーザー獲得とリターゲティングキャンペーンの両方を実行すると、ユーザーのターゲットが誤る可能性があります。その結果、意図しないトラフィックに対して支払いをすることになります。
+同じSRNでユーザー獲得とリターゲティングの両方のキャンペーンを実施すると、意図しないユーザーに広告が配信されることがあります。その結果、想定していないトラフィックに費用を支払うことになります。
 
-**シナリオ：** AppsFlyerプラットフォーム上で、SRNがユーザー獲得キャンペーン用に有効になっています。
+**想定する状況：** AppsFlyerで、あるSRNとの連携をユーザー獲得キャンペーン用に有効にしています。
 
-* アプリが起動するたびに、AppsFlyerはSRNにクエリを行い、該当の広告ID（ユーザー）において直近エンゲージメントがあったかを問い合わせます。
-* はいの場合、
-  * SRNからキャンペーン名が返されます。
-  * AppsFlyerはそれが初回起動かどうかを判断し、それに応じてアトリビューションをします。  
-    **初回起動**：新しいインストールはそのキャンペーンによるものと見なされます。  
-    **2回目以降の起動**：リターゲティングイベントがキャンペーンに紐づけられます。
+* AppsFlyerはアプリの起動のたびに、その広告IDのユーザーに最近のエンゲージメントがあるかをSRNに問い合わせます。
+* エンゲージメントがある場合、次の処理が行われます。
+  * SRNがキャンペーン名を返します。
+  * AppsFlyerは初回起動かどうかを判断し、それに応じてアトリビューションします。  
+    **初回起動**：新規インストールがキャンペーンにアトリビューションされます。  
+    **2回目以降の起動**：リターゲティングイベントがキャンペーンにアトリビューションされます。
 
-**結論：** ユーザー獲得キャンペーンでリターゲティングイベントを取得するのは効率的ではありません。
+**結果：** ユーザー獲得キャンペーンからリターゲティングイベントが発生し、無駄な費用につながります。
 
 <div id="is-mistargeting-a-problem" />
 
-#### 誤ったターゲティングは問題でしょうか?
+#### 意図しないターゲティングは、どの程度問題になりますか？
 
-AppsFlyerのデータアナリストが、特定の月におけるMeta広告**ユーザー獲得**キャンペーンを解析しました。
+AppsFlyerのデータアナリストが、ある月のMeta adsの**ユーザー獲得**キャンペーンを調査しました。
 
-* リターゲティングが有効化されていました。
-* キャンペーンの30％では、少なくとも15％が既存のアプリユーザーでした。
-* キャンペーンの5％では、少なくとも40％が既存のアプリユーザーでした。
-* **結論：SRNのユーザー獲得キャンペーンでは、10人に1人がすでに既存のユーザーです。**
+* 調査対象では、リターゲティングが有効になっていました。
+* キャンペーンの30%で、配信対象ユーザーの15%以上が既存のアプリユーザーでした。
+* キャンペーンの5%では、配信対象ユーザーの40%以上が既存のアプリユーザーでした。
+* **調査の結果、SRNのユーザー獲得キャンペーンでは、配信対象の10人に1人が、すでにアプリを利用していることが分かりました。**
 
 <Image align="center" alt="mistargeted_users.png" src="https://files.readme.io/e135e9fc9ccda47a5d06c9595f171a60f9892f4c63212b4e459eeec897b16a3b-32259428927505.png" />
 
 <div id="solving-the-mistargeting-problem" />
 
-#### 誤ったターゲティングの問題を解決する
+#### 意図しないターゲティングの解消
 
-**基本的なソリューション：** ユーザー獲得キャンペーンに既存のアプリユーザーを含めないでください。
+**基本的な対策：** ユーザー獲得キャンペーンの対象から、既存のアプリユーザーを除外します。
 
-* SRNは潜在的な新規ユーザーのみを対象とします。
-* **同じ予算で新規ユーザー獲得の結果を最大化します**。
-* たとえば、月に1回、定期的に（手動で）キャンペーンを更新します。
-* しかし、時間差があるため、アプリのインストール後の最初の1か月に既存ユーザーがユーザー獲得キャンペーンの対象になり得ます。
+* これにより、SRNの配信対象を新規ユーザー候補に限定できます。
+* **同じ予算で新規ユーザー獲得の成果を最大化できます**。
+* たとえば月1回など、定期的にキャンペーンの対象を手動で更新します。
+* ただし、更新の間隔が空くため、インストール後の最初の1か月は、既存ユーザーにもユーザー獲得キャンペーンの広告が配信される可能性があります。
 
-AppsFlyerのプレミアム機能である<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">**オーディエンス**</Anchor>を使用すると、ユーザーベースの任意のセグメントを毎日数十のアドネットワークに自動的に連携できます。
+AppsFlyerのプレミアム機能である<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">**Audiences**</Anchor>を利用すると、ユーザーの任意のセグメントを、数十のアドネットワークに毎日自動送信できます。
 
-AppsFlyerの調査によると、誤ったターゲティングを解決することで、マーケティングやユーザー獲得の取り組みに大きな影響を与える可能性があります。
+AppsFlyerの調査では、意図しないターゲティングを解消することで、マーケティングやユーザー獲得の成果が大きく改善する可能性が示されています。
 
 </Accordion>
 
 <div id="why-is-the-original-url-field-empty-in-raw-data-reports" />
 
-<Accordion title="ローデータレポートでオリジナルのURL項目が空白なのはなぜですか？">
+<Accordion title="ローデータレポートのOriginal URLフィールドが空なのはなぜですか？">
 
-クリックはSRN環境で行われるため、AppsFlyerの計測リンクは使用されていません。そのため、クリックに関連するオリジナルのURLデータはAppsFlyerでは利用できません。
+クリックはSRNの環境内で発生し、AppsFlyerのアトリビューションリンクは使用されません。そのため、AppsFlyerはそのクリックに紐づくOriginal URLのデータを取得できません。
 
 </Accordion>
 
 <div id="dashboard-doesnt-show-srn-clicks-and-impressions" />
 
-<Accordion title="管理画面にSRNのクリック数とインプレッション数が表示されない">
+<Accordion title="ダッシュボードにSRNのクリックやインプレッションが表示されない">
 
-クリックはSRN環境で行われるため、AppsFlyerの計測リンクは使用されていません。したがって、一部のSRNはクリックおよびインプレッションデータをAppsFlyerに提供しません。
+クリックはSRNの環境内で発生し、AppsFlyerのアトリビューションリンクは使用されません。そのため、一部のSRNはクリックやインプレッションのデータをAppsFlyerに提供していません。
 
-<Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#cost-clicks-and-impressions">Meta Ads</Anchor>および<Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-cost-and-ad-revenue">Google</Anchor>は、AppsFlyerに集計データを提供します。
+<Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#cost-clicks-and-impressions">Meta Ads</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-cost-and-ad-revenue">Google</Anchor>は、集計データをAppsFlyerに提供しています。
 
 </Accordion>
 
@@ -314,33 +314,33 @@ AppsFlyerの調査によると、誤ったターゲティングを解決する�
 
 <Accordion title="代理店はSRNキャンペーンを設定できますか？">
 
-はい、<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#セルフレポーティング広告ネットワーク">代理店によるSRN設定についてはこちら</Anchor>をご覧ください。
+はい。<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#セルフレポーティングネットワーク">代理店によるSRNの設定についてはこちら</Anchor>をご覧ください。
 
 </Accordion>
 
 <div id="does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid" />
 
-<Accordion title="広告IDが利用できない場合でもポストバックを送信できますか？">
+<Accordion title="広告IDがなくてもポストバックは送信されますか？">
 
-広告IDが空の文字列（“”）になっている場合、または「00000000-0000-0000-0000-000000000000」（すべてゼロのIDFA）と表示される場合、インストール、アプリ起動、アプリ内イベントのポストバックは送信されません。ただし、以下のケースを除きます。
+広告IDが空文字列（“”）、または「00000000-0000-0000-0000-000000000000」（ゼロ化されたIDFA）の場合、次の例外を除き、インストール、アプリ起動、アプリ内イベントのポストバックは送信されません。
 
-* Google広告：Google広告とのリマーケティング計測連携の一環として、双方の同意が得られていない状態でユーザーがアプリ起動またはアプリ内イベントを実行した場合、`gbraid`とイベント情報がGoogle Adsに送信されます（`additional_data_json`イベントの場合）。
-* Google広告：AndroidでデバイスIDが取得できない場合でも、リファラー値に`gclid`が含まれている場合（インストール）、またはリエンゲージメントイベントに`gclid`パラメーターを含むディープリンクが含まれている場合、`gclid`とイベント情報がGoogle広告に送信されます。
-* Meta：FacebookのクッキーまたはキャンペーンID（ディープリンクや以前のリエンゲージメント）またはAEMトグルが有効になっている場合。
-* Snapchatおよび<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup">TikTok for Business - アドバンスSRN</Anchor>：確率論的モデリングによってインストールがSnapchatまたはTikTokに紐付けられ、そのインストールに関連するアプリ内イベントが発生した場合、ポストバックが送信されます。
+* Google Ads：Google Adsとのリマーケティング計測連携では、二重同意が得られていないユーザーがアプリを起動したりアプリ内イベントを実行したりすると、`gbraid`とイベント情報がGoogle Adsに送信されます（`additional_data_json`イベント）。
+* Google Ads：AndroidでデバイスIDがない場合でも、インストールのリファラに`gclid`が含まれているか、リエンゲージメントイベントのディープリンクに`gclid`パラメータが含まれていれば、`gclid`とイベント情報がGoogle Adsに送信されます。
+* Meta：Facebook CookieやキャンペーンID（ディープリンクまたは過去のリエンゲージメントに含まれるもの）がある場合、またはAEMのスイッチが有効な場合。
+* Snapchatと<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup">TikTok for Business ｜ アドバンスSRN</Anchor>：確率論的モデリングによってSnapchatまたはTikTokにアトリビューションされたインストールに紐づくアプリ内イベントを受信した場合、ポストバックが送信されます。
 
-**Google広告** `gbraid` **パラメータ：** Googleによって生成される集約識別子で、デバイスのグループを識別し、ディープリンクによって参照されます。
+**Google Adsの**`gbraid`**パラメータ：** Googleが生成する集計識別子です。デバイスのグループを識別し、ディープリンクで参照されます。
 
-**GoogleクリックID（** `gclid` **パラメータ)：** 広告クリックの際にURL内で渡されるパラメータで、キャンペーンや広告に関連するその他のクリック属性を識別します。これは広告のトラッキングとキャンペーンのアトリビューションに使用されます。
+**Google Click ID（**`gclid`**パラメータ）：** 広告のクリック時にURLで渡されるパラメータで、キャンペーンや広告に紐づくその他のクリック属性を識別します。広告のトラッキングやキャンペーンのアトリビューションに使用されます。
 
 </Accordion>
 
 <div id="are-clicks-and-impressions-from-srns-available-in-raw-data-reports" />
 
-<Accordion title="SRNからのクリックとインプレッションは、ローデータレポートで利用可能ですか？">
+<Accordion title="SRNのクリックとインプレッションはローデータレポートで取得できますか？">
 
-いいえ、SRNからのクリックとインプレッションのローデータレポートは共有されません。SRNデータはアトリビューションに使用されますが、クリックとインプレッションのローデータはレポートに含まれていません。これは、TikTok、Snap、Meta、Googleを含むすべてのSRNに適用されます。
+いいえ。SRNのクリックとインプレッションは、ローデータレポートでは共有されません。 SRNのデータはアトリビューションに使用されますが、クリックとインプレッションのローデータはレポートに含まれません。これは、TikTok、Snap、Meta、Googleを含むすべてのSRNに適用されます。
 
 </Accordion>
 
-<div data-zendesk-anchors="srns-integrated-with-appsflyer=srn%E5%AA%92%E4%BD%93 h_01HFM2MET40AFB84AW5N8GKWF3=srn%E5%AA%92%E4%BD%93 attribution=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 h_01HFM2MET4ZNKEZBT3S74N8CMC=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 how-does-attribution-work-with-srns=srn%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B h_01HFM2MET42R6C87XB5RWX9ABJ=srn%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B how-does-attribution-work-with-advanced%E2%80%94srns=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E6%A9%9F%E8%83%BD%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B h_01HFM2MET4Q6WCSANH18VTGBQX=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E6%A9%9F%E8%83%BD%E3%81%97%E3%81%BE%E3%81%99%E3%81%8B install-attribution=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 h_01HFM2MET4YQGN3GZKTTBRQ4HK=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 install-attribution-examples=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BE%8B h_01HFM2MET40Y9V8YGA20CCGVNN=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BE%8B h_01HFM2MET47BP3T07NTRVDWSJ3=example-a-assisted-attribution h_01HFM2MET4FY6SRS534NEA25WV=example-b-last-click-attribution attribution-windows=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%9C%9F%E9%96%93 h_01HFM2MET4ZJF290QNE3TPXQMA=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%9C%9F%E9%96%93 deep-linking-with-srns=srn%E3%81%A8%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01HFM2MET4ZA6WD6HX92JNFW7X=srn%E3%81%A8%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01HFM2MET4VZX943736W52V0ZJ=direct-deep-linking h_01HFM2MET4HSVHM0Q1C8D5Z279=%E4%BE%8B h_01HFM2MET4WGVMRJW7NJ7TF8GQ=deferred-deep-linking ios-implications=ios%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF h_01HFM2MET4DGERZJ18A7CEFDS9=ios%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF h_01HFM2MET4SRX0YRZRMHBY6DKT=ios-145-srn-attribution h_01HFM2MET471M5J2XFE7G2Z6J3=%E6%B3%A8%E6%84%8F h_01HFM2MET42KNAMWE9S9BSF4PK=sending-event-postbacks-to-srns h_01HFM2MET4WJ6TMTXM03NFFCAG=%E6%B3%A8%E6%84%8F-1 faq=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HFM2MET49FZ8QHDMA7H92BTE=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HFM2MET4VYGPWR98HMAWK4YP=how-does-retargeting-work-with-srns h_01HFM2MET4JGYTW6P1VGYMYGFS=what-is-srn-mistargeting is-mistargeting-a-problem=%E8%AA%A4%E3%81%A3%E3%81%9F%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AF%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B h_01HFM2MET4C1HMWH715XP42ZAQ=%E8%AA%A4%E3%81%A3%E3%81%9F%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AF%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B solving-the-mistargeting-problem=%E8%AA%A4%E3%81%A3%E3%81%9F%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E5%95%8F%E9%A1%8C%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B h_01HFM2MET41CDCP8VNGR39YMCK=%E8%AA%A4%E3%81%A3%E3%81%9F%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E5%95%8F%E9%A1%8C%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B h_01HFM2MET4DETEHT8PACHS6C6B=why-is-the-original-url-field-empty-in-raw-data-reports h_01HFM2MET48Y4ATGB1HNDGSFEP=dashboard-doesnt-show-srn-clicks-and-impressions h_01HFM2MET4JEA8BBGN564CQPYX=can-agencies-configure-srn-campaigns h_01HFM2MET42V7AVV2BPZGDRARV=does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid h_01JMJ79S862T4M96ECZPVRZVJJ=are-clicks-and-impressions-from-srns-available-in-raw-data-reports" />
+<div data-zendesk-anchors="srns-integrated-with-appsflyer=appsflyer%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E3%81%A6%E3%81%84%E3%82%8Bsrn h_01HFM2MET40AFB84AW5N8GKWF3=appsflyer%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E3%81%A6%E3%81%84%E3%82%8Bsrn attribution=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 h_01HFM2MET4ZNKEZBT3S74N8CMC=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 how-does-attribution-work-with-srns=srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B h_01HFM2MET42R6C87XB5RWX9ABJ=srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B how-does-attribution-work-with-advanced%E2%80%94srns=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B h_01HFM2MET4Q6WCSANH18VTGBQX=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9srn%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B install-attribution=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 h_01HFM2MET4YQGN3GZKTTBRQ4HK=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3 install-attribution-examples=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BE%8B h_01HFM2MET40Y9V8YGA20CCGVNN=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BE%8B h_01HFM2MET47BP3T07NTRVDWSJ3=example-a-assisted-attribution h_01HFM2MET4FY6SRS534NEA25WV=example-b-last-click-attribution attribution-windows=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%9C%9F%E9%96%93 h_01HFM2MET4ZJF290QNE3TPXQMA=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%9C%9F%E9%96%93 deep-linking-with-srns=srn%E3%81%A7%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01HFM2MET4ZA6WD6HX92JNFW7X=srn%E3%81%A7%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01HFM2MET4VZX943736W52V0ZJ=direct-deep-linking h_01HFM2MET4HSVHM0Q1C8D5Z279=%E4%BE%8B h_01HFM2MET4WGVMRJW7NJ7TF8GQ=deferred-deep-linking ios-implications=ios%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9 h_01HFM2MET4DGERZJ18A7CEFDS9=ios%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%95%99%E6%84%8F%E7%82%B9 h_01HFM2MET4SRX0YRZRMHBY6DKT=ios-145-srn-attribution h_01HFM2MET471M5J2XFE7G2Z6J3=%E6%B3%A8%E6%84%8F h_01HFM2MET42KNAMWE9S9BSF4PK=sending-event-postbacks-to-srns h_01HFM2MET4WJ6TMTXM03NFFCAG=%E6%B3%A8%E6%84%8F-1 faq=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HFM2MET49FZ8QHDMA7H92BTE=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01HFM2MET4VYGPWR98HMAWK4YP=how-does-retargeting-work-with-srns h_01HFM2MET4JGYTW6P1VGYMYGFS=what-is-srn-mistargeting is-mistargeting-a-problem=%E6%84%8F%E5%9B%B3%E3%81%97%E3%81%AA%E3%81%84%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AF%E3%81%A9%E3%81%AE%E7%A8%8B%E5%BA%A6%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B h_01HFM2MET4C1HMWH715XP42ZAQ=%E6%84%8F%E5%9B%B3%E3%81%97%E3%81%AA%E3%81%84%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AF%E3%81%A9%E3%81%AE%E7%A8%8B%E5%BA%A6%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B solving-the-mistargeting-problem=%E6%84%8F%E5%9B%B3%E3%81%97%E3%81%AA%E3%81%84%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E8%A7%A3%E6%B6%88 h_01HFM2MET41CDCP8VNGR39YMCK=%E6%84%8F%E5%9B%B3%E3%81%97%E3%81%AA%E3%81%84%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AE%E8%A7%A3%E6%B6%88 h_01HFM2MET4DETEHT8PACHS6C6B=why-is-the-original-url-field-empty-in-raw-data-reports h_01HFM2MET48Y4ATGB1HNDGSFEP=dashboard-doesnt-show-srn-clicks-and-impressions h_01HFM2MET4JEA8BBGN564CQPYX=can-agencies-configure-srn-campaigns h_01HFM2MET42V7AVV2BPZGDRARV=does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid h_01JMJ79S862T4M96ECZPVRZVJJ=are-clicks-and-impressions-from-srns-available-in-raw-data-reports" />

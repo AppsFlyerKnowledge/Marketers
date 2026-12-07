@@ -1,5 +1,5 @@
 ---
-title: お知らせ：スマートバナー経由の計測において、複数のメディアソースに対応しました。
+title: お知らせ ｜ Smart Bannersが複数のメディアソースによるアトリビューションに対応
 metadata:
   keywords:
     - OneLink
@@ -16,16 +16,16 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2021-08-24T07:01:05Z'
-  edited_at: '2026-10-14T09:37:57Z'
+  edited_at: '2026-11-18T14:58:40Z'
   id: 4406100924689
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/4406100924689
 ---
-| **新着情報** | スマートバナーにおいて、アトリビューションのために複数のメディアソースタイプを選択できるようになりました。もはや複数タイプのWeb-to-AppのURLに対応できます。 |
+| **変更内容** | Smart Bannerの設定で、アトリビューションに使用するメディアソースの種類を複数選択できるようになります。 Web-to-appのURLの種類を 1つに限定する必要がなくなります。 |
 | --- | --- |
-| **発効日** | 2021年8月25日 |
-| **対象** | Smart Banners - バナーグループの設定 |
-| 詳細 | **変更前：**<br /><br />**変更後：** 上記のメディアソースの1つ以上をサポートするように構成することができます。 |
-| **お知らせ事項** | <ul><li>既存のスマートバナーやバナーグループがある場合は、設定はそのままです。</li><li>新しいバナーグループでは、UIが変更され、複数のメディアソースオプションを選択できるようになりました。</li><li>現行の Smart Banners Web SDK が統合されている必要があります。この機能は古い（非推奨）Web SDKではサポートされていません。</li></ul>[![](https://files.readme.io/35d3888899ee7d95cb81152ab5a72de5bfcf1df40568b7f2fea00c947658fd42-4406108511633.png)](https://files.readme.io/35d3888899ee7d95cb81152ab5a72de5bfcf1df40568b7f2fea00c947658fd42-4406108511633.png) |
+| **適用日** | 2021年8月25日 |
+| **対象** | Smart Bannersのバナーグループ設定 |
+| **変更点** | **変更前：** バナーグループごとに、1種類のメディアソースに対応していました。 受信リンクのアトリビューションパラメータ、**または**受信リンクのUTMパラメータ、**または**デフォルトのアトリビューションパラメータ（フォールバックにも使用）のいずれかを選択する必要がありました。 AppsFlyerは、受信URLで「pid」または「utm\_source」のいずれかを探していました。<br /><br />**変更後：** バナーグループのメディアソースを1種類に限定する必要がなくなります。上記のメディアソースを、1つ以上組み合わせて設定できます。受信リンクのアトリビューションパラメータ<strong>、および／または</strong>受信リンクのUTMパラメータ<strong>、および／または</strong>デフォルトのアトリビューションパラメータを選択できます。これにより、バナーのリンクをより柔軟にカスタマイズし、ユーザーに適したWeb-to-appの体験を提供できます。 |
+| **留意事項** | <ul><li>既存のSmart Bannersとバナーグループの設定は、そのまま維持されます。</li><li>新しいバナーグループでは、複数のメディアソースを選択できるよう、UIが変更されています。</li><li>現行の<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#smart-banners-only">Smart Banners Web SDK</Anchor>を実装する必要があります。旧Web SDK（サポート終了）では、この機能を利用できません。</li></ul>![](https://files.readme.io/35d3888899ee7d95cb81152ab5a72de5bfcf1df40568b7f2fea00c947658fd42-4406108511633.png) |

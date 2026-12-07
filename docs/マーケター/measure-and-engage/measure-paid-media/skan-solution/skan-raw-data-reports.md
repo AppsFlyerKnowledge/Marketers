@@ -43,7 +43,7 @@ x-zendesk:
   * SKAN V3のポストバックでは、次の式を使用します。インストール日＝ポストバック到着時刻−36時間−［最終アクティブ時間帯の平均値］。 
     * ［最終アクティブ時間帯の平均値］のデフォルトは12時間です。
     * CVが0の場合、最終アクティブ時間帯の平均値は0に設定されます。
-  * Googleは独自にインストール時刻を推定し、AppsFlyerはその時刻を使用します。**注意**：Googleによるインストールの報告には、最大45日かかる場合があります。<Anchor target="_blank" href="/marketers/ja/docs/get-skan-postback-data-from-google-ads#google-adsとのskan連携">詳細はこちら</Anchor>
+  * Googleは独自にインストール時刻を推定し、AppsFlyerはその時刻を使用します。**注意**：Googleによるインストールの報告には、最大45日かかる場合があります。<Anchor target="_blank" href="/marketers/ja/docs/get-skan-postback-data-from-google-ads#get-skan-postback-data-from-google-ads">詳細はこちら</Anchor>
 
 利用できるレポートの種類：
 

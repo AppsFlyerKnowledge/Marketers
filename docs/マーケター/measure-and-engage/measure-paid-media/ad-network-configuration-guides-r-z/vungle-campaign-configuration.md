@@ -159,7 +159,7 @@ You can allow Vungle to configure your app as an agency.
 | **Allow access to aggregate organic data** | Agency’s aggregate organic data |
 | **Allow to configure in-app event postbacks** | Set up in-app event postbacks that are mapped to the integration tab. |
 
-Learn more about granting <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">agency permissions</Anchor>.
+Learn more about granting <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">agency permissions</Anchor>.
 
 </Accordion>
 

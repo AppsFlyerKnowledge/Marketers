@@ -1,5 +1,5 @@
 ---
-title: アプリ所有者向けアプリリスト API
+title: アプリ所有者向けアプリ一覧API
 metadata:
   keywords:
     - Advertisers
@@ -13,42 +13,42 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2020-08-17T18:07:10Z'
-  edited_at: '2026-10-14T09:34:07Z'
+  edited_at: '2026-11-26T18:58:59Z'
   id: 360011999877
   locale: ja
   section: Manage your apps
   section_id: 6551015977105
   url: https://support.appsflyer.com/hc/ja/articles/360011999877
 ---
-> **概要：** AppsFlyer アカウントに関連付けられているアクティブなアプリと保留中のアプリを取得します。
+> **概要：** AppsFlyerアカウントに紐づく、有効なアプリと保留中のアプリの一覧を取得します。
 
 <Image align="center" alt="mceclip0.png" src="https://files.readme.io/34b4b3d56ca5d7419830ba26701483f64ebb0a908e1e8e7ed65779bb89a14c67-24507752775313.png" />
 
-アドネットワークの場合は、<Anchor target="_blank" href="/partners/ja/docs/app-list-api-for-ad-networks">アドネットワーク用アプリリストAPIを使用してください</Anchor>。
+アドネットワークは、<Anchor target="_blank" href="/partners/ja/docs/app-list-api-for-ad-networks">アドネットワーク向けアプリ一覧API</Anchor>を使用してください。
 
-**参考記事**：<Anchor target="_blank" href="/marketers/ja/docs/about-advertiser-apis">広告主向け API リスト</Anchor>
+**関連情報**：<Anchor target="_blank" href="/marketers/ja/docs/about-advertiser-apis">広告主向けAPI一覧</Anchor>
 
 <div id="get-app-list-api" />
 
-## アプリリストの取得API
+## アプリ一覧取得API
 
-以下のセクションに、API を使用するために必要な情報を記載しています。
+以下では、このAPIを使用するために必要な情報を説明します。
 
-アプリリスト基本情報の取得
+**アプリ一覧取得の基本情報**
 
 <div id="get-api-list-basics" />
 
-<Accordion title="API リストの基本情報を取得">
+<Accordion title="APIによる一覧取得の基本情報">
 
-<table><thead><tr><th>カテゴリ</th><th>アイテム</th><th><p><span>説明</span></p></th></tr></thead><tbody><tr><td rowspan="3">リクエスト</td><td>HTTP メソッド</td><td><code>GET</code></td></tr><tr><td>経路</td><td><p><span>https://hq1.appsflyer.com/api/mng/apps</span></p></td></tr><tr><td>認証ヘッダー  </td><td><ul><li>認証ヘッダーには、Bearerトークンを含める必要があります。  </li><li>管理者ユーザーは、次のようにダッシュボードでトークンを取得します。<a href="./managing-appsflyer-tokens" target="_blank">管理者はメールドロップダウンリスト &gt; API トークンの順で移動し、V2.0 トークンを取得します</a> </li></ul></td></tr><tr><td rowspan="3"><p> レスポンス</p></td><td><p>結果</p></td><td><p>JSON 形式で返されます</p></td></tr><tr><td>リクエスト制限</td><td><ul><li>20リクエスト / 分</li><li>100リクエスト / 日</li></ul></td></tr><tr><td>レコード数の制限</td><td><p>1リクエストにつき、1,000レコードまで取得可能です。1,000以上のレコードが返される場合には、この記事内で紹介されているページネーションのリクエストを使用してください。</p></td></tr></tbody></table>
+<table><thead><tr><th>カテゴリ</th><th>項目</th><th><span>説明</span></th></tr></thead><tbody><tr><td rowspan="3">リクエスト</td><td>HTTPメソッド</td><td><code>GET</code></td></tr><tr><td>パス</td><td><span>https://hq1.appsflyer.com/api/mng/apps</span></td></tr><tr><td>Authorizationヘッダー </td><td><ul><li>必須のAuthorizationヘッダーにBearerトークンを含めます。 </li><li>管理者は、管理画面から次の手順でトークンを取得できます：<a href="./managing-appsflyer-tokens" target="_blank">メールアドレスのドロップダウン＞APIトークンに移動し、V2.0トークンを取得します。</a> </li></ul></td></tr><tr><td rowspan="3"> レスポンス</td><td>結果</td><td>JSON形式で返されます。</td></tr><tr><td>リクエスト数の上限</td><td><ul><li>1分あたり20リクエスト</li><li>1日あたり100リクエスト</li></ul></td></tr><tr><td>レコード数の上限</td><td>1リクエストあたり1,000件。 1,000件を超えるレコードを取得する場合は、この記事で説明するページネーションのリクエストで、続きのデータを取得します。</td></tr></tbody></table>
 
 </Accordion>
 
 <div id="api-request" />
 
-<Accordion title="API リクエスト">
+<Accordion title="APIリクエスト">
 
-API リクエストは、メソッド、経路、必須の機能パラメーター、オプションのページネーションパラメーターで構成されています。また、API トークンは認証ヘッダーに含まれます。
+APIリクエストは、メソッド、パス、必須のcapabilitiesパラメータ、および任意のページネーション用パラメータで構成されます。トークンはAuthorizationヘッダーに含めます。
 
 **メソッド**
 
@@ -56,38 +56,38 @@ API リクエストは、メソッド、経路、必須の機能パラメータ�
 GET https://hq1.appsflyer.com/api/mng/apps
 ```
 
-アプリリストの必須パラメーターの取得：
+アプリ一覧取得の必須パラメータ：
 
-| クエリパラメーター | 説明 |
+| クエリパラメータ | 説明 |
 | --- | --- |
-|  | この API には必須のクエリパラメーターはありません |
+|  | このAPIに必須のクエリパラメータはありません。 |
 
 <div id="pagination-mechanism" />
 
-#### **ページネーションの仕組みについて**
+#### **ページネーションの仕組み**
 
-随時機能するページネーションの仕組みが実装されています。
+ページネーションは常に有効です。
 
-**ページネーションの仕様：**
+**ページネーションの基本仕様：**
 
-* リクエスト(ページ)毎に最大1,000レコードまで返します。
-* レスポンスJSON には、以下のページネーション関連のキーが含まれています：
-  * **meta.total\_items**:全ページ合算でのレコード数です。これは、照会されている*機能*が付与されているアプリの数を表します。
-  * ページネーションリンク(下記 JSON を参照)には、以下のキーが含まれます：  
-    * **links.prev**：それよりも前のリクエストがあった場合 - 前のページを生成するために使用されたリクエストが入ります。
-    * **links.self**:現在のリクエスト：現在の JSON （ページ）を生成するために使用されたリクエスト
-    * **links.next**:次のページを取得するためのリクエストです。*次へ*のキーがない場合は、これが最終ページです。
+* 1リクエスト（1ページ）あたり最大1,000件のレコードが返されます。
+* レスポンスのJSONには、ページネーションに関する次のキーが含まれます。
+  * **meta.total\_items**：すべてのページで返されるレコードの合計件数。問い合わせ対象の*capabilities*権限が付与されているアプリの数を表します。
+  * ページネーション用リンクには、次のキーがあります（以下のJSON例を参照）。
+    * **links.prev**：前のリクエストがある場合に、前のページを生成するために使用したリクエスト。
+    * **links.self**：現在のリクエスト。現在のJSON（ページ）を生成するために使用したリクエストです。
+    * **links.next**：次のページを取得するためのリクエスト。 *next*キーがない場合は、最後のページです。
 
-**次のいずれかのページネーションの制御方法を使用してください。**
+**次のいずれかの方法でページネーションを制御します。**
 
-* [ベストプラクティス] JSON *内のリンクを使用する*：*links.next* キーが存在する場合は、それを使用して次のページを取得するリクエストを作成します。*links.next* のキーがないJSON を受け取るまでは、この作業を続けてください。
-* *limit*と*offset* のパラメーターを*total\_items*のキーを組み合わせたプログラムを実装してください。
+* ［推奨］JSON内の*links*を使用します。*links.next*キーがある場合は、その値を使用して次のページを取得するリクエストを作成します。 *links.next*キーが含まれないJSONを受け取るまで、これを繰り返します。
+* *limit*パラメータと*offset*パラメータを*total\_items*キーと組み合わせて、プログラムで処理します。
 
-**ページネーションリンク JSON の例**
+**ページネーション用リンクのJSON例**
 
-* 次の例には、データセクションの2つのレコードで構成される2回目のリクエストの結果が含まれています (表示されていません)。
-* 返されるレコードの総数は6です。
-* **links.next** キーには、2ページ目 (レコード5と6) を返すリクエストが含まれています。
+* 以下は2回目のリクエストの結果で、dataセクションには2件のレコードが含まれています（レコードは省略）。
+* 返されるレコードの合計件数は6件です。
+* **links.next**キーには、2ページ目にあたるレコード5と6を返すリクエストが含まれています。
 
 ```json
 {                                                                                         
@@ -103,46 +103,46 @@ GET https://hq1.appsflyer.com/api/mng/apps
 }
 ```
 
-ページネーション機能のパラメーター（任意）：
+ページネーションのパラメータ（任意）：
 
-| クエリパラメーター | 説明 |
+| クエリパラメータ | 説明 |
 | --- | --- |
-| limit | コール毎に返されるレコード数<ul><li>最大値：2024-02-26</li><li>`limit`を送信しない場合、自動的に1,000に設定されます。</li><li>例： `limit=2`</li><li>必須：いいえ</li></ul> |
-| offset | コールで返される最初のレコードです。レコード番号は0から始まります。<ul><li>`offset`を送信しない場合、自動的に0に設定されます。</li><li>例：`offset=2`</li><li>必須：いいえ</li></ul> |
+| limit | 1回の呼び出しで返されるレコード数<ul><li>最大：1,000件</li><li>`limit`を送信しない場合は、自動的に1,000に設定されます。</li><li>例：`limit=2`</li><li>必須：いいえ</li></ul> |
+| offset | 呼び出しで最初に返すレコードの位置。レコード番号は0から始まります。<ul><li>`offset`を送信しない場合は、自動的に0に設定されます。</li><li>例：`offset=2`</li><li>必須：いいえ</li></ul> |
 
 </Accordion>
 
 <div id="json-response" />
 
-<Accordion title="JSON レスポンス">
+<Accordion title="JSONレスポンス">
 
 | **キー** | **説明** |
 | --- | --- |
-| id | アプリ ID (例:`id123456789`, `com.myapp.com` |
-| type | 常に戻る `app` |
-| name | App name |
-| platform | iOS or Android が返されます。 |
+| id | アプリID。例：`id123456789`、`com.myapp.com` |
+| type | 常に`app`が返されます。 |
+| name | アプリ名 |
+| platform | iOSまたはAndroid |
 | currency | アプリ固有の通貨コード |
 | time\_zone | アプリ固有のタイムゾーン |
-| total\_items | アカウントに格納されているアプリの数 |
-| links | ページネーション機能（パラメーターのセクションを参照してください）<ul><li>prev: 前のページを生成するために使用されたコールが返されます。</li><li>self: そのページを生成するために使用されたコールが返されます。</li><li>next: 次のページを生成するために使用するコールが返されます。</li></ul> |
+| total\_items | アカウントに登録されているアプリの数 |
+| links | ページネーションの仕組み（パラメータのセクションで説明）<ul><li>prev：前のページの生成に使用した呼び出し</li><li>self：現在のページの生成に使用した呼び出し</li><li>next：次のページの生成に使用した呼び出し</li></ul> |
 
 </Accordion>
 
 <div id="get-app-list-curl-example-and-response" />
 
-<Accordion title="アプリリスト取得の cURL の例とそのレスポンス">
+<Accordion title="アプリ一覧取得のcURLリクエスト例とレスポンス">
 
-**Curl リクエスト**
+**cURLリクエスト**
 
-この例は、任意のページネーションパラメーターを含む完全なコール内容が記載されています。
+以下は、任意のページネーション用パラメータを含む、呼び出し全体の例です。
 
 ```bash
 cURL --location --request GET 'https://hq1.appsflyer.com/api/mng/apps?limit=1000&offset=0' \
 -H 'Authorization: Bearer {API V2.0 token having more than 700 characters available to the admin in the dashboard.}' \
 ```
 
-**JSON レスポンス**
+**JSONレスポンス**
 
 ```json
 {
@@ -192,17 +192,17 @@ cURL --location --request GET 'https://hq1.appsflyer.com/api/mng/apps?limit=1000
 
 <div id="http-response-codes" />
 
-<Accordion title="HTTP のレスポンスコード">
+<Accordion title="HTTPレスポンスコード">
 
-| コード | メッセージ | 備考 / トラブルシューティング |
+| コード | メッセージ | 補足／トラブルシューティング |
 | --- | --- | --- |
-| 200 | OK | 有効なデータが返されました |
-| 200 | OK | **症状**：データ返却なし<br /><br />**アクション**：bearer ヘッダー内に認証トークンがあることを確認してください。 |
-| 400 | Bad request | JSON内に含まれているメッセージを確認してください。 |
-| 401 | Unauthorized | **メッセージ**：認証トークンの形式が正しくありません<br /><br />正しいトークンであることを確認してください。トークン文字数は700字以上です。 |
-| 404 | Not found | <ul><li>ネットワークやファイアウォールに関する問題を処理してください。</li><li>AppsFlyer の<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-server-ip-address-ranges-allowlisting">IP アドレスが許可リストに登録されていること</Anchor>を確認してください</li><li>必ず直近に発行された最新のトークンを使用してください。</li><li>データが見つかりませんでした：アプリが見つかりません。</li></ul> |
-| 429 | Too many requests | レート制限を超えました |
+| 200 | OK | 有効なデータが返されました。 |
+| 200 | OK | **症状**：データが返されない<br /><br />**対処方法**：Bearer認証のヘッダーに認証トークンが含まれていることを確認してください。 |
+| 400 | Bad request | JSONに含まれるメッセージを確認してください。 |
+| 401 | Unauthorized | **メッセージ**：認証トークンの形式が不正です。<br /><br />正しいトークンを使用していることを確認してください。トークンは700文字以上である必要があります。 |
+| 404 | Not found | <ul><li>ネットワークやファイアウォールに関する問題を解決してください。</li><li>AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-server-ip-address-ranges-allowlisting">IPアドレスが許可リストに登録されている</Anchor>ことを確認してください。</li><li>最後に発行された最新のトークンを使用していることを確認してください。</li><li>データが見つかりません：アプリが見つかりませんでした。</li></ul> |
+| 429 | Too many requests | レート制限を超えています。 |
 
 </Accordion>
 
-<div data-zendesk-anchors="get-app-list-api=%E3%82%A2%E3%83%97%E3%83%AA%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%8F%96%E5%BE%97api pagination-mechanism=%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6" />
+<div data-zendesk-anchors="get-app-list-api=%E3%82%A2%E3%83%97%E3%83%AA%E4%B8%80%E8%A6%A7%E5%8F%96%E5%BE%97api h_01KQS56KS2G7TD4VHZCHVP0W9S=%E3%82%A2%E3%83%97%E3%83%AA%E4%B8%80%E8%A6%A7%E5%8F%96%E5%BE%97api h_01KQS56KS26TY81ACBN2XBK3W2=get-api-list-basics h_01KQS56KS27NETZ4C5RY28V804=api-request pagination-mechanism=%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF h_01KQS56KS33VFVX099T1S2928G=%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF h_01KQS56KS3Q5EEVSSC7G1FEFXR=json-response h_01KQS56KS3EZCH1KBBQQKTXWYP=get-app-list-curl-example-and-response h_01KQS56KS3S04KDZ58J7XKQNCK=http-response-codes" />

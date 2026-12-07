@@ -232,7 +232,7 @@ SKAdNetworkダッシュボードのオーガニック指標は、以下の仕組
 | 項目 | 補足 |
 | --- | --- |
 | アドネットワークのアクセス | アドネットワークにはポストバックが提供されます。 |
-| 代理店 | 対応していません。代理店が、SKAdNetworkキャンペーンを実施するアドネットワークを有効にすることはできません。代理店の方へご自身で有効にせず、広告主にアドネットワークの有効化を依頼してください。代理店は、<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#skadnetworkの代理店データ">SKANの代理店識別</Anchor>を実装することで、自社が獲得したユーザーであることを示せます。 |
+| 代理店 | 対応していません。代理店が、SKAdNetworkキャンペーンを実施するアドネットワークを有効にすることはできません。代理店の方へご自身で有効にせず、広告主にアドネットワークの有効化を依頼してください。代理店は、<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#skadnetworkを利用する代理店キャンペーン">SKANの代理店識別</Anchor>を実装することで、自社が獲得したユーザーであることを示せます。 |
 | 運用媒体の開示設定 | N/A |
 | タイムゾーン | UTC |
 | 通貨 | USD |

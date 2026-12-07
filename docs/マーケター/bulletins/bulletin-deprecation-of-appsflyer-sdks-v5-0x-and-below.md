@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Deprecation of AppsFlyer SDKs V5.0x and below'
+title: お知らせ ｜ AppsFlyer SDK V5.0x以前のサポート終了
 metadata:
   keywords:
     - Developers
@@ -14,16 +14,15 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-10-25T10:00:14Z'
-  edited_at: '2022-10-25T11:10:49Z'
+  edited_at: '2026-11-18T14:57:04Z'
   id: 10113358959121
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/10113358959121-Bulletin-Deprecation-of-AppsFlyer-SDKs-V5-0x-and-below
+  url: https://support.appsflyer.com/hc/ja/articles/10113358959121
 ---
-> **At a glance:** As of Oct. 31, 2022, AppsFlyer SDK versions 5.0x or older, for Android and iOS, are deprecated.
+> **概要：** 2022年10月31日をもって、Android・iOS向けAppsFlyer SDKバージョン5.0x以前のサポートを終了します。
 
-| **What's changing** | As of Oct. 31, 2022, AppsFlyer SDK versions 5.0x or below, for Android and iOS, are deprecated. Apps that have these SDKs will continue to work, but no data will be collected in AppsFlyer for these apps. |
+| **変更点** | 2022年10月31日をもって、Android・iOS向けAppsFlyer SDKバージョン5.0x以前のサポートを終了します。これらのSDKを使用しているアプリは引き続き動作しますが、AppsFlyerではデータが収集されなくなります。 |
 | --- | --- |
-| **What you must know** | <ul><li>If your apps contain SDK V5.0.x or older you MUST integrate the latest SDK versions to continue collecting measurement data, use deep linking, get fraud protection, and more.</li><li>Visit <Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">here</Anchor> to see what new information and features the updated AppsFlyer SDKs can supply you.</li></ul> |
+| **留意事項** | <ul><li>SDK V5.0.x以前を使用している場合、計測データの収集、ディープリンク、不正対策などを引き続き利用するには、必ず最新バージョンのSDKを実装してください。</li><li>更新されたAppsFlyer SDKで利用できる新しい情報や機能は、<Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">こちら</Anchor>をご確認ください。</li></ul> |

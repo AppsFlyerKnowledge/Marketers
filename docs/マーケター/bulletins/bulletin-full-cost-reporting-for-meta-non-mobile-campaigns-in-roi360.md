@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Full cost reporting for Meta non-mobile campaigns in ROI360'
+title: お知らせ ｜ ROI360でMetaの非モバイルキャンペーンのコスト全体をレポート
 deprecated: false
 hidden: false
 metadata:
@@ -14,79 +14,80 @@ x-zendesk:
   content_tags:
     - Marketers
   created_at: '2026-11-01T08:56:35Z'
-  edited_at: '2026-11-02T08:47:17Z'
+  edited_at: '2026-11-18T14:59:23Z'
   id: 52545079276561
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/52545079276561-Bulletin-Full-cost-reporting-for-Meta-non-mobile-campaigns-in-ROI360
+  url: https://support.appsflyer.com/hc/ja/articles/52545079276561
 ---
-| **Section** | **Details** |
+| **項目** | **詳細** |
 | --- | --- |
-| **What's new** | After this update, ROI360 now reports the full cost of Meta non-mobile campaigns in the Channel and Geo reports, and the number of reported Meta clicks has increased. This change resolves the known discrepancy between Meta's dashboard and the Geo and Channel reports.<br /><br />Meta reports the cost of non-mobile campaigns without app IDs. ROI360 attributes this cost to apps that have attribution in AppsFlyer and splits it across those apps in proportion to each app's conversions. This approach applies to both the Geo and Channel reports. After the update:<ul><li>The cost at the campaign level is the same in the Geo and Channel reports because both reports include all costs Meta reports.</li><li>The app-level cost can differ between the Geo and Channel reports. ROI360 splits the cost across apps by matching the cost breakdown to the conversion breakdown. Because the two reports use different granularity (geo and channel), the conversion breakdown per app differs, so the cost allocated to each app differs too.</li></ul> |
-| **Effective date** | November 9, 2026<br /><br />The changes go live gradually. They apply to new data going forward and backfill historical data for the last 7 days. |
-| **What you need to do** | If you apply in-house logic to complete the cost from Meta in the Channel and Geo reports, remove this logic after the update goes live to avoid over-reporting the cost. |
-| **What you should know** | **Channel report**<ul><li>Change: Today, ROI360 measures only the cost that clearly maps to a mobile app (iOS or Android). After this update, ROI360 reports the total cost of Meta non-mobile campaigns and resolves the apps using attribution data and cost-split logic. This closes the known discrepancy with Meta.</li><li>Impact: The total cost in the Channel report increases at the campaign and app levels to match your actual Meta spend.</li></ul>For an example, see the [Channel report example](#REPLACE_CHANNEL_EXAMPLE_ID).<br /><br />**Geo report**<ul><li>Change: Today, geo-level cost for Meta non-mobile campaigns is available only to beta customers. After this update, geo-level cost is available to all customers in the dashboard and in the Cost ETL Geo report. ROI360 allocates costs across geos and attributed apps using cost-split logic.</li><li>Impact: The total cost measured from Meta with Geo granularity increases at the campaign and app levels.</li></ul>For an example, see the [Geo report example](#REPLACE_GEO_EXAMPLE_ID).<br /><br />**Clicks metric**<ul><li>Change: **After this update, ROI360 uses a different Meta metric for clicks.** Today, ROI360 uses Meta's Inline clicks metric, which measures only the number of clicks on links to selected destinations or experiences, on or off Meta-owned properties. After this update, ROI360 uses Meta's clicks metric, which measures the total number of ad clicks. This can include inline link clicks, page likes, post comments, and event responses.</li><li>Impact: Reported clicks from Meta increase.</li></ul> |
+| **変更内容** | 今回の更新により、ROI360のチャネル別・地域別レポートに、Metaの非モバイルキャンペーンのコスト全体が含まれるようになります。また、報告されるMetaのクリック数も増加します。これにより、Metaの管理画面と、地域別・チャネル別レポートの間で発生していた既知の差異が解消されます。<br /><br />Metaは、非モバイルキャンペーンのコストを、アプリIDなしで報告します。 ROI360は、このコストをAppsFlyerでアトリビューションがあるアプリに紐付け、各アプリのコンバージョン数に応じて配分します。この方法は、地域別・チャネル別の両方のレポートに適用されます。更新後は、以下のようになります。<ul><li>両方のレポートにMetaが報告するすべてのコストが含まれるため、キャンペーン単位のコストは一致します。</li><li>アプリ単位のコストは、地域別レポートとチャネル別レポートで異なる場合があります。 ROI360は、コストの内訳をコンバージョンの内訳に対応させ、アプリ間でコストを配分します。地域とチャネルでは粒度が異なり、アプリ別のコンバージョンの内訳も異なるため、各アプリに配分されるコストも変わります。</li></ul> |
+| **適用日** | 2026年11月9日<br /><br />変更は段階的に適用されます。今後の新しいデータに適用されるほか、過去7日分のデータも遡って補完されます。 |
+| **必要な対応** | 地域別・チャネル別レポートのMetaコストを補完する社内独自の処理を使用している場合は、コストの過大計上を防ぐため、更新の適用後にその処理を削除してください。 |
+| **留意事項** | **チャネル別レポート**<ul><li>変更内容：現在、ROI360は、モバイルアプリ（iOSまたはAndroid）に明確に紐付くコストのみを計測しています。更新後は、Metaの非モバイルキャンペーンの総コストを報告し、アトリビューションデータとコストの配分ロジックを使用して、対象アプリを特定します。これにより、Metaとの既知の差異が解消されます。</li><li>影響：チャネル別レポートの総コストがキャンペーン・アプリ単位で増加し、Metaでの実際の広告費と一致するようになります。</li></ul>例は、[チャネル別レポートの例](#REPLACE_CHANNEL_EXAMPLE_ID)を参照してください。<br /><br />**地域別レポート**<ul><li>変更内容：現在、Metaの非モバイルキャンペーンの地域別コストは、Beta機能をご利用のお客様にのみ提供されています。更新後は、すべてのお客様が、管理画面とコストETLの地域別レポートで、地域別のコストを確認できるようになります。 ROI360は、コストの配分ロジックを使用し、地域とアトリビューションされたアプリにコストを配分します。</li><li>影響：Metaから取得する地域別の総コストが、キャンペーン・アプリ単位で増加します。</li></ul>例は、[地域別レポートの例](#REPLACE_GEO_EXAMPLE_ID)を参照してください。<br /><br />**クリック指標**<ul><li>変更内容：<strong>更新後、ROI360はMetaの別のクリック指標を使用します。</strong>現在、ROI360はMetaのInline clicks指標を使用しています。これは、Metaのサービス内外の指定された遷移先や体験へのリンクのクリック数のみを計測する指標です。更新後は、広告のクリック総数を計測するMetaのclicks指標を使用します。インラインリンクのクリック、ページへの「いいね！」、投稿へのコメント、イベントへの回答などが含まれる場合があります。</li><li>影響：Metaから報告されるクリック数が増加します。</li></ul> |
 
 <div id="examples" />
 
-## Examples
+## 例
 
 <div id="channel-report-example" />
 
-### Channel report example
+### チャネル別レポートの例
 
-**When the Meta dashboard shows cost by impression device:**
+**Metaの管理画面に、インプレッションデバイス別のコストが以下のように表示される場合：**
 
-| **Impression device** | **Cost** |
+| **インプレッションデバイス** | **コスト** |
 | --- | --- |
 | iPhone | $100 |
 | Android | $200 |
-| Desktop | $50 |
-| **Total** | **$350** |
+| デスクトップ | $50 |
+| **合計** | **$350** |
 
-**Before the update, ROI360 reports partial cost:**
+**更新前、ROI360は一部のコストのみを報告します。**
 
-| **App ID** | **Cost** |
+| **アプリID** | **コスト** |
 | --- | --- |
 | id12345 | $100 |
 | android.com | $200 |
-| **Total** | **$300** |
+| **合計** | **$300** |
 
-ROI360 reports only the cost that clearly maps to mobile apps. It doesn't report the rest. In this example, that's the $50 that Meta returned with impression device = desktop.
+ROI360は、モバイルアプリに明確に紐付くコストのみを報告します。それ以外は報告しません。この例では、Metaがインプレッションデバイスをdesktopとして返した$50が該当します。
 
-**After the update, ROI360 reports all costs:**
+**更新後、ROI360はすべてのコストを報告します。**
 
-| **App ID** | **Ratio** | **Cost** |
+| **アプリID** | **比率** | **コスト** |
 | --- | --- | --- |
 | id12345 | 0.3 | $105 |
 | android.com | 0.6 | $210 |
 | www.test.com | 0.1 | $35 |
-| **Total** |  | **$350** |
+| **合計** |  | **$350** |
 
-ROI360 reports all the cost at the campaign level, aligned with Meta reporting. It splits the cost across the attributed apps (mobile and non-mobile).
+ROI360は、Metaのレポートと一致する、キャンペーン単位のすべてのコストを報告します。そのコストを、アトリビューションされたアプリ（モバイル・非モバイル）間で配分します。
 
 <div id="geo-report-example" />
 
-### Geo report example
+<div id="geo-report-example" />
 
-**When the Meta dashboard shows cost by geo:**
+### 地域別レポートの例
 
-| **Geo** | **Cost** |
+**Metaの管理画面に、地域別のコストが以下のように表示される場合：**
+
+| **地域** | **コスト** |
 | --- | --- |
 | UK | $200 |
 | BE | $150 |
-| **Total** | **$350** |
+| **合計** | **$350** |
 
-**After the update, ROI360 reports cost by geo and app:**
+**更新後、ROI360は地域別・アプリ別のコストを報告します。**
 
-| **Geo** | **App ID** | **Cost** |
+| **地域** | **アプリID** | **コスト** |
 | --- | --- | --- |
 | UK | id12345 | $50 |
 | UK | android.com | $150 |
 | BE | id12345 | $50 |
 | BE | android.com | $100 |
-| **Total** |  | **$350** |
+| **合計** |  | **$350** |
 
-<div data-zendesk-anchors="h_01M6BT1WAPZBCJQMGSFEYNX4D4=examples h_01M6BT1WAPJHDGF5N5SACGDWAX=channel-report-example h_01M6BT1WAP2PW79ZZPM4WD7SKK=geo-report-example" />
+<div data-zendesk-anchors="h_01M6BT1WAPZBCJQMGSFEYNX4D4=%E4%BE%8B h_01M6BT1WAPJHDGF5N5SACGDWAX=%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB%E5%88%A5%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BE%8B h_01M6BT1WAP2PW79ZZPM4WD7SKK=%E5%9C%B0%E5%9F%9F%E5%88%A5%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BE%8B" />

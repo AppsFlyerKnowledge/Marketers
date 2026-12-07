@@ -12,12 +12,12 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551015912465
 ---
+- [Protect360｜不正対策ガイド <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [［Closed beta機能］検証ルールAPI](/docs/closed-beta-validation-rules-api)
 - [［Closed beta機能］Protect360｜不正対策アシスタント「Val」による分析結果の活用](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Protect360｜導入ガイド](/docs/protect360-onboarding-guide)
 - [［Beta機能］Fraud Protection Studio](/docs/beta-fraud-protection-studio)
 - [［Closed beta機能］イベントの順序・実行間隔を検証するルールによる高度な不正対策](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Protect360｜不正対策ガイド <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Protect360｜ダッシュボード](/docs/protect360-dashboard)
 - [ProtectLITEのダッシュボードとレポートによる基本的な不正検知・分析](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Protect360｜ローデータレポート](/docs/protect360-raw-data-reports)

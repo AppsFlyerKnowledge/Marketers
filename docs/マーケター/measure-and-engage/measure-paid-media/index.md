@@ -30,4 +30,4 @@ x-zendesk:
 - [アドネットワーク設定ガイド（R〜Z）](/docs/ad-network-configuration-guides-r-z)
 - [中国市場](/docs/china-market)
 - [中国国内向けアドネットワークの設定](/docs/china-domestic-market-ad-network-configuration)
-- [ChatGPT 広告（OpenAI）の連携設定](/docs/chatgpt-ads-openai-integration-setup)
+- [ChatGPT Ads（OpenAI） ｜ 連携設定](/docs/chatgpt-ads-openai-integration-setup)
