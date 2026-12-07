@@ -18,7 +18,7 @@ x-zendesk:
     - Protect360
     - Agencies
   created_at: '2021-12-20T07:40:11Z'
-  edited_at: '2026-10-19T14:40:01Z'
+  edited_at: '2026-12-03T14:17:39Z'
   id: 4414296864913
   locale: ru
   section: Bulletins

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2020-11-22T09:00:27Z'
-  edited_at: '2026-10-19T14:40:44Z'
+  edited_at: '2026-12-03T14:18:20Z'
   id: 360015724037
   locale: ru
   section: Bulletins
@@ -32,7 +32,7 @@ x-zendesk:
       <td>
         Страница правил валидации получила новый макет и расширенную функциональность.
 
-        [![](https://files.readme.io/ed1bfe9c2d4a806bd1c00449f6245a965d2be4257a39076f1b33abd24ec8836a-360014789398.jpg)](https://files.readme.io/ed1bfe9c2d4a806bd1c00449f6245a965d2be4257a39076f1b33abd24ec8836a-360014789398.jpg)
+        ![](https://files.readme.io/ed1bfe9c2d4a806bd1c00449f6245a965d2be4257a39076f1b33abd24ec8836a-360014789398.jpg)
       </td>
     </tr>
     <tr>

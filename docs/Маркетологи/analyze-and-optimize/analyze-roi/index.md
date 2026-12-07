@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551026275217
 ---
-- [Агрегирование данных о расходах](/docs/cost-aggregation)
 - [Обзор](/docs/overview-analyze-roi)
+- [Агрегирование данных о расходах](/docs/cost-aggregation)
 - [Анализ дохода](/docs/revenue-analysis)

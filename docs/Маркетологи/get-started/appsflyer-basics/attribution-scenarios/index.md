@@ -15,8 +15,8 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ru/sections/6551328497041
 ---
 - [Об ATT и SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Измерение кампаний с соблюдением конфиденциальности](/docs/privacy-preserving-campaign-measurement)
 - [Настройте атрибуцию для нескольких магазинов Android <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Измерение кампаний с соблюдением конфиденциальности](/docs/privacy-preserving-campaign-measurement)
 - [Атрибуция рефереров предварительной загрузки AppsFlyer](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Измерение атрибуции на внутреннем рынке Китая](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Атрибуция предварительной загрузки при помощи Google Play Auto Install](/docs/measure-preload-campaigns-with-google-play-install)

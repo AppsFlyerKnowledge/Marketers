@@ -168,7 +168,7 @@ x-zendesk:
 
         1. В AppsFlyer перейдите в **Настройки** > **SKAN Conversion Studio**.
         2. Откройте параметры ⋮ icon и проверьте, что **Измерение SKAN** включено.  
-           [![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
+           ![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
         3. Выберите предпочитаемый режим измерения.  
            Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
         4. Запишите точные названия событий. Они понадобятся вам на следующем этапе. **Примечание:** Имена чувствительны к регистру.
@@ -224,13 +224,13 @@ x-zendesk:
       <td>
         1. В Meta ads откройте Events Manager и перейдите на вкладку **Настройки**.
 
-           [<Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />](https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg)
+           <Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />
         2. В настройках нажмите **Настроить события**.
 
-           [<Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />](https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg)
+           <Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />
         3. В менеджере событий выберите **Импорт из партнерского приложения.**
 
-           [<Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />](https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png)
+           <Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />
         4. Отобразится поле для вставки **URL-адреса подключения MMP**.   
            Это обновляет Meta с сопоставлением CV и **инструктирует Facebook SDK (пакет средств разработки ПО) вашего приложения прекратить настройку CV**. Если импорт из партнерского приложения отключен — [устранение неполадок](/docs/skadnetwork-skan-interoperation-with-meta-ads#import-from-partner-app-is-disabled).
         5. Следуйте инструкциям в интерфейсе пользователя Meta реклама. Происходит одно из следующих событий:
@@ -258,7 +258,7 @@ x-zendesk:
 
         Эта настройка находится на странице настроек **Кампании по установке новых приложений**.
 
-        [![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
+        ![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
       </td>
     </tr>
   </tbody>

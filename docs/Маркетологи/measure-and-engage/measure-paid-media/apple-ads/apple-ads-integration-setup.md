@@ -234,6 +234,10 @@ x-zendesk:
 
 <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#статус-api-затрат">Просмотрите статус вашего API данных о затратах</Anchor> и время, когда AppsFlyer получил соответствующие данные о затратах в последний раз, либо на дэшборде статуса интеграции затрат (и доходов от рекламы), либо на дэшборде отдельной рекламной сети.
 
+<div id="skan-and-aak-interoperability" />
+
+<div id="skadnetwork-and-adattributionkit-integration" />
+
 > 📘 **Note**
 >
 > Данные о затратах Apple Ads недоступны в дэшборде SKAdNetwork (SKAN) или в SKAN Pull API, потому что постбэки SKAN не содержат данных на уровне кампании. Тем не менее, данные о стоимости доступны в отчётах SSOT, которые объединяют данные о установках SKAN с информацией о затратах, полученные через нашу классическую интеграцию с Apple Search Ads.

@@ -93,7 +93,7 @@ x-zendesk:
       <td>
         **Таблица атрибуции**
 
-        [![Website Attribution Table](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
+        ![Website Attribution Table](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
 
         * Метрики доступны для сайта в целом с разбивкой по событиям конверсии.
         * Детальная информация от уровня медиа-источника до отдельного объявления позволяет выявлять конкретные медиа-источники и объявления, генерирующие трафик веб-сайта.

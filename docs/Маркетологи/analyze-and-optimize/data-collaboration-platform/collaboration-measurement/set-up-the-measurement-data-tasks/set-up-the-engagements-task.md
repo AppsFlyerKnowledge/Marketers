@@ -149,7 +149,7 @@ x-zendesk:
 1. Если вы настраиваете комбинированную **On-site and Off-site campaign**, на шаге **Map source fields** разверните **Data for on-site attribution;** else, пропустите шаг ниже.
 2. Сопоставьте все обязательные поля в разделе **Required**.
 3. (Необязательно) Разверните **Optional enrichment data** чтобы сопоставить дополнительные поля.
-4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created** .[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created** .<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 

@@ -14,7 +14,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/15329052471057
 ---
-- [Интеграция PlayStation с AppsFlyer](/docs/playstation-integration-with-appsflyer)
 - [Интеграция Nintendo Switch с AppsFlyer](/docs/nintendo-switch-integration-with-appsflyer)
 - [Интеграция Meta Quest (Oculus) с AppsFlyer](/docs/meta-quest-oculus-integration-with-appsflyer)
 - [Интеграция Xbox с AppsFlyer](/docs/xbox-integration-with-appsflyer)

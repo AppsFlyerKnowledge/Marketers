@@ -17,7 +17,7 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2021-07-18T08:44:11Z'
-  edited_at: '2026-10-19T14:40:29Z'
+  edited_at: '2026-12-03T14:18:06Z'
   id: 4404213118481
   locale: ru
   section: Bulletins

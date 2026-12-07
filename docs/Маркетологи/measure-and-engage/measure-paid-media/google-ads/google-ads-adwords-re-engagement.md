@@ -103,7 +103,7 @@ AppsFlyer поддерживает динамический ремаркетин
 * Подробные сведения о торговых кампаниях см. <Anchor target="_blank" href="https://support.google.com/google-ads/answer/2454022?hl=en">здесь</Anchor>.
 * Подробные сведения о кампаниях Google Ads для приложений, ориентированных на вовлечение, см. <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9234180">здесь</Anchor>.
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
 ### Поддержка кампаний без привязки к приложению (кампании для создания спроса и поисковый маркетинг)
 

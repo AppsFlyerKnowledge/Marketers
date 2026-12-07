@@ -120,7 +120,7 @@ x-zendesk:
         4. Проверьте и, при необходимости, замените идентификатор приложения Snap, отображаемый в AppsFlyer, на идентификатор приложения, который отображается на <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">панели управления Snapchat</Anchor>.
         5. Если **Постбэки по внутренним событиям приложения** еще не активированы, активируйте их.  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />](https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />
 
            Убедитесь, что внутренние события приложения и **имена событий SDK**, заданные вами в измерениях SKAN, сопоставлены с **идентификаторами событий партнера,** т. е. с именами событий Snapchat. Необходимо сопоставить выбранные в данный момент события типа измерения SKAN или события в <Anchor target="_blank" href="/marketers/ru/docs/skan-cv-decode-map-your-cv-to-events">настраиваемой карте конверсий</Anchor>. **Примечание**! Тип измерения по умолчанию — доход.
 
@@ -151,7 +151,7 @@ x-zendesk:
         1. Перейдите на панель управления Snapchat.
         2. В разделе **Please share postbacks with this MMP** (Поделиться постбэками с этим MMP) выберите AppsFlyer.
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
         3. Нажмите **Update** (Обновить).
       </td>
     </tr>
@@ -168,7 +168,7 @@ x-zendesk:
 
 | Расхождения | Подробности |
 | --- | --- |
-| Фильтры дэшборда | **Причина несоответствия**<ul><li>AppsFlyer: Дэшборд SKAN содержит установки, относящиеся к полученным постбэкам iOS.</li><li>Snapchat: По умолчанию панель управления и отчет Snapchat включают как установки SKAN, так и традиционно атрибутированные установки (IDFA). Отфильтруйте отчет Snapchat, чтобы получить только установки SKAN.</li></ul>**Решение**<br /><br />Настройте фильтры панели управления Snapchat так, чтобы отображались только установки SKAN, как показано на следующем снимке.<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| Фильтры дэшборда | **Причина несоответствия**<ul><li>AppsFlyer: Дэшборд SKAN содержит установки, относящиеся к полученным постбэкам iOS.</li><li>Snapchat: По умолчанию панель управления и отчет Snapchat включают как установки SKAN, так и традиционно атрибутированные установки (IDFA). Отфильтруйте отчет Snapchat, чтобы получить только установки SKAN.</li></ul>**Решение**<br /><br />Настройте фильтры панели управления Snapchat так, чтобы отображались только установки SKAN, как показано на следующем снимке.<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
 | Разница в датах установки | **Причина несоответствия**<br /><br />Между датами установки AppsFlyer и Snapchat могут быть следующие различия:<ul><li>AppsFlyer: Получает дату установки по следующей формуле: Время прибытия постбэка - 24 часа - окно измерения (по умолчанию 24 часа). Таким образом, по умолчанию корректировка составляет 48 часов. Время UTC. <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#skan">Актуальность данных SKAN</Anchor></li><li>Snapchat: Как правило, в качестве даты установки используется время прибытия постбэка iOS без корректировки.</li></ul>**Решение**<br /><br />Учитывайте вышесказанное при сравнении результатов. |
 
 </Accordion>

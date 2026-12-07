@@ -12,12 +12,12 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551015912465
 ---
+- [Руководство по использованию системы защиты от мошенничества Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [\[Закрытая бета\] API правил валидации](/docs/closed-beta-validation-rules-api)
 - [Закрытая бета: Protect360 Explore — изучайте инсайты с антифрод-ассистентом Val](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Protect360 – руководство по подключению](/docs/protect360-onboarding-guide)
 - [\[Бета\] Fraud protection studio – Защита от мошенничеств](/docs/beta-fraud-protection-studio)
 - [\[Closed beta\] Внедрение правила «Серия событий» для расширенной защиты от фрода](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Руководство по использованию системы защиты от мошенничества Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Дэшборд Protect360](/docs/protect360-dashboard)
 - [Базовое выявление фрода и инсайты с дэшбордом ProtectLITE и отчетностью](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Отчеты Protect360 по необработанным данным](/docs/protect360-raw-data-reports)
