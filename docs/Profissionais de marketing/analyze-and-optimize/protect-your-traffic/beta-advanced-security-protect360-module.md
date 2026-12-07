@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2025-09-17T15:23:22Z'
-  edited_at: '2026-11-02T01:04:13Z'
+  edited_at: '2026-11-12T03:28:14Z'
   id: 39145848948625
   locale: pt
   section: Protect your traffic
@@ -48,7 +48,7 @@ Essa solução é especialmente útil para aplicativos que enfrentam discrepânc
 
 **Como funciona**
 
-O módulo é acionado após a primeira abertura do aplicativo (registrada pelo SDK), antes que a instalação seja atribuída. Para usar o módulo avançado de segurança, você deve usar o Android SDK v6.15.2 ou versões mais recentes.
+O módulo é acionado após a primeira abertura do aplicativo (registrada pelo SDK), antes que a instalação seja atribuída. Para usar o módulo avançado de segurança, você deve usar o Android SDK v6.17.4 ou versões mais recentes.
 
 <div id="prerequisites" />
 
@@ -56,7 +56,7 @@ O módulo é acionado após a primeira abertura do aplicativo (registrada pelo S
 
 Antes de começar, certifique-se de que você tem o seguinte:
 
-* **SDK do Android v6.15.2 ou posterior** integrado ao seu aplicativo.
+* **SDK do Android v6.17.4 ou posterior** integrado ao aplicativo.
 * **Um token da API V2** — necessário para a autenticação no repositório Maven quando seu desenvolvedor integrar a dependência do Módulo de Segurança. Consulte <Anchor target="_blank" href="/marketers/pt/docs/managing-appsflyer-tokens#aplicações-o-token-api-v2">Gerenciamento de tokens da AppsFlyer</Anchor> para saber como recuperar ou gerar um.
 * **Todos os hashes de certificado (SHA-256)** de cada certificado usado para assinar seu aplicativo (debug e release). Consulte <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint">Como gerar uma impressão digital SHA256</Anchor>.
 
@@ -96,13 +96,20 @@ Configure o módulo avançado de segurança para validar se o tráfego in-app es
 
 Atenção: Peça ao seu desenvolvedor todos os [hashes de certificado](https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint) usados para assinar o aplicativo. O módulo de segurança usa esses certificados para validar se o tráfego vem do seu aplicativo. Portanto, todos os hashes relevantes devem ser incluídos.
 
-<div id="step-3-excluded-app-versions-from-detection" />
+<div id="step-3-keep-your-excluded-app-versions-up-to-date" />
 
-#### **3º passo: Versões de aplicativos excluídas da detecção**
+#### **Etapa 3: mantenha a lista de versões excluídas do aplicativo atualizada**
 
-* Adicione as versões do aplicativo que devem ser excluídas da detecção de segurança avançada. Normalmente, elas incluem:
-  * Versões lançadas antes da integração do módulo avançado de segurança.
-  * Builds de teste ou builds legados que não incluem o módulo.
+O Módulo de segurança avançada ignora as versões excluídas. O tráfego dessas versões não é verificado nem bloqueado. Mantenha esta lista atualizada:
+
+* **Exclua as versões que não incluem o módulo.** Você precisa excluir as versões mais antigas que ainda estão em uso e geram tráfego legítimo, mas não têm uma build ativa. Caso contrário, o tráfego válido dessas versões poderá ser sinalizado ou bloqueado.
+* **Revise a lista regularmente e remova as versões de que você não precisa mais.** O tráfego excluído não está protegido. Quando seus usuários migrarem para a versão atual, remova as versões mais antigas da lista.
+
+<div id="note" />
+
+> 📘 **Atenção**
+>
+> Se uma versão apresentar 100% de tráfego marcado no modo Marcado, é provável que ela não tenha uma build ativa. Adicione essa versão à lista de exclusões, a menos que você tenha certeza de que ela não deve gerar tráfego válido.
 
 <div id="step-4-build-activation" />
 
@@ -112,11 +119,41 @@ Atenção: Peça ao seu desenvolvedor todos os [hashes de certificado](https://d
 2. Seu build terá o status **em andamento** até que o build seja concluído. Isso pode levar de 10 a 15 minutos.
 3. Uma vez concluído, copie o código clicando no botão **copiar código** no build e envie-o ao seu desenvolvedor para integrar ao SDK do aplicativo.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Atenção**
 >
-> Feito o build, o modo de detecção fica definido como **tagged** por padrão. Nesse modo, a AppsFlyer sinaliza qualquer tráfego suspeito, mas não o bloqueia. Depois que a versão segura estiver ativa, mude para o modo **implemented** para bloquear o tráfego falsificado. Para obter mais informações sobre os modos Tagged e Implemented, consulte <Anchor target="_blank" href="/marketers/pt/docs/beta-fraud-protection-studio#modos-fps">FPS Modes</Anchor>.
+> Feito o build, o modo de detecção fica definido como **tagged** por padrão. Nesse modo, a AppsFlyer sinaliza qualquer tráfego suspeito, mas não o bloqueia. Depois que a versão protegida entrar em operação, continue verificando seus dados no modo **Marcado** até confirmar que a integração está correta e que os dados esperados estão marcados. Quando você mudar para o modo **Implementado**, os dados que estavam no modo **Marcado** serão bloqueados. Você pode voltar ao modo **Marcado**, mas não pode recuperar os dados bloqueados no modo Implementado. Os dados do modo Implementado incluem o número agregado de instalações, reinstalações e reatribuições bloqueadas. Para obter mais informações sobre os modos Tagged e Implemented, consulte <Anchor target="_blank" href="/marketers/pt/docs/beta-fraud-protection-studio#modos-fps">FPS Modes</Anchor>.
+
+<div id="move-from-tagged-to-implemented-mode" />
+
+#### **Passe do modo Marcado para o modo Implementado**
+
+Depois de validar seus dados no Fraud Protection Studio e no dashboard do Protect360, envie uma solicitação ao seu CSM ou a [Support@appsflyer.com](mailto:Support@appsflyer.com) para mudar para o modo **Implementado** e começar a bloquear o tráfego gerado por spoofing.
+
+O modo Implementado se aplica ao tráfego em tempo real, então a AppsFlyer analisa seu tráfego antes que você possa mudar de modo. Todos os clientes podem voltar ao modo **Marcado**.
+
+**Para mudar para o modo Implementado:**
+
+1. No **Módulo de segurança avançada**, acesse a seção **Status da detecção** e clique em **Implementar**. Uma janela pop-up é exibida com informações sobre o modo Implementado.
+2. Leia a mensagem e clique em **Ok**.
+3. Envie sua solicitação ao seu CSM ou a [Support@appsflyer.com](mailto:Support@appsflyer.com).
+4. Aguarde a AppsFlyer analisar seu tráfego. A AppsFlyer compartilha com seu CSM o status de aprovação ou recusa em 24 a 48 horas.
+
+Quando a análise for concluída:
+
+* **Aprovado:** o botão **Implementado** fica habilitado.
+* **Recusado:** seu CSM entra em contato com você para orientar sobre as próximas etapas.
+
+<div id="what-to-expect-in-implemented-mode" />
+
+#### **O que esperar do modo Implementado**
+
+Depois que você passar para o modo Implementado:
+
+* As possíveis instalações identificadas como spoofing são bloqueadas antes da atribuição. Elas não avançam nem são contabilizadas como instalações. O número de instalações registrado pela AppsFlyer pode diminuir e se aproximar dos números da loja de aplicativos.
+* O tráfego bloqueado aparece como **Implemented attribution spoofing** no dashboard do Protect360 e como **Bloqueado** no gráfico **Principais versões do aplicativo por status de detecção** no Fraud Protection Studio.
+* Os relatórios exibem apenas dados agregados. O detalhamento por aplicativo está disponível.
 
 </Accordion>
 
@@ -288,4 +325,4 @@ Os resultados da detecção ficam disponíveis no dashboard do Protect360 e no F
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K5EBZV8BY54H332WTWEMYVSA=importante what-is-sdk-spoofing=o-que-%C3%A9-spoofing-de-sdk h_01KH8MPFJBSN67PSQXX25NG6ZZ=o-que-%C3%A9-spoofing-de-sdk about-the-advanced-security-module=sobre-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01K5C4BCNRE8JWQ9DA20DJ3A07=sobre-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01K9PRQNEWSECTION0001AB=pr%C3%A9-requisitos prerequisites=pr%C3%A9-requisitos h_01K9PRQNEWSECTION0002AB=importante-1 set-the-advanced-security-module=configure-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01KHK6M3CTY4YSCRTSMS707S5Z=configure-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a step-1-open-and-select-an-app=1%C2%BA-passo-abra-e-selecione-um-aplicativo h_01KH8XDACWA2C46MEEGFMM6J8M=1%C2%BA-passo-abra-e-selecione-um-aplicativo step-2-add-certificate=2%C2%BA-passo-adicionar-certificado h_01KH8XDACYBFZJWHZZCD0JSNGJ=2%C2%BA-passo-adicionar-certificado step-3-excluded-app-versions-from-detection=3%C2%BA-passo-vers%C3%B5es-de-aplicativos-exclu%C3%ADdas-da-detec%C3%A7%C3%A3o h_01KH8XDAD08E1JJVVSV9GY4RAB=3%C2%BA-passo-vers%C3%B5es-de-aplicativos-exclu%C3%ADdas-da-detec%C3%A7%C3%A3o step-4-build-activation=4%C2%BA-passo-ativar-build h_01KH8XDAD122D7PWP2367YVNP2=4%C2%BA-passo-ativar-build h_01KH8XJXN717M3GDJNPPMWDBHY=aten%C3%A7%C3%A3o when-to-update-the-configuration=quando-atualizar-a-configura%C3%A7%C3%A3o h_01KH8XDAD3M4RARMK7DS7RA08X=quando-atualizar-a-configura%C3%A7%C3%A3o what-you-can-update=o-que-voc%C3%AA-pode-atualizar h_01KH8XDAD46P524Z2H8BBZRAR1=o-que-voc%C3%AA-pode-atualizar best-practices=pr%C3%A1ticas-recomendadas h_01KH8XDAD5PVKNPW37PMG3NKHH=pr%C3%A1ticas-recomendadas data-visibility=visibilidade-de-dados h_01K5C4BCNTBVDQX8DGTGEAN01T=visibilidade-de-dados how-to-access=como-acessar h_01K5C4BCNZBS424A4PMS7AR8XG=como-acessar the-advanced-security-module-page=p%C3%A1gina-do-m%C3%B3dulo-de-seguran%C3%A7a-avan%C3%A7ado h_01K5C4BCP14ARR3JMDPMRWZPTT=p%C3%A1gina-do-m%C3%B3dulo-de-seguran%C3%A7a-avan%C3%A7ado h_01K5C4BVN5CQVP8HJG1MBV72AW=status-de-detec%C3%A7%C3%A3o h_01K5C4BVN69SK4TBNWPFPWYXPN=principais-vers%C3%B5es-do-app-por-status-de-detec%C3%A7%C3%A3o h_01K5C4BVN6XA4SNP4TK9SSRHS9=insights what-is-advanced-security=o-que-%C3%A9-a-seguran%C3%A7a-avan%C3%A7ada h_01KH9HERVW7QE2JXCGBBC206VW=o-que-%C3%A9-a-seguran%C3%A7a-avan%C3%A7ada what-problem-does-advanced-security-solve=quais-problemas-a-seguran%C3%A7a-avan%C3%A7ada-resolve h_01KH9HERVX8V537KQBSMAR31T8=quais-problemas-a-seguran%C3%A7a-avan%C3%A7ada-resolve what-is-attribution-spoofing=o-que-%C3%A9-spoofing-de-atribui%C3%A7%C3%A3o h_01KH9HERVY5G1J5KQV9ZKTHGXX=o-que-%C3%A9-spoofing-de-atribui%C3%A7%C3%A3o how-does-advanced-security-prevent-attribution-spoofing=como-a-seguran%C3%A7a-avan%C3%A7ada-previne-o-spoofing-de-atribui%C3%A7%C3%A3o h_01KH9HERVZAT11WNX99R2EQCPB=como-a-seguran%C3%A7a-avan%C3%A7ada-previne-o-spoofing-de-atribui%C3%A7%C3%A3o does-advanced-security-affect-the-app-or-user-experience=a-seguran%C3%A7a-avan%C3%A7ada-afeta-o-aplicativo-ou-a-experi%C3%AAncia-do-usu%C3%A1rio h_01KH9HERW0XFEGCKGJZA6C44HY=a-seguran%C3%A7a-avan%C3%A7ada-afeta-o-aplicativo-ou-a-experi%C3%AAncia-do-usu%C3%A1rio who-should-use-advanced-security=quem-deve-usar-a-seguran%C3%A7a-avan%C3%A7ada h_01KH9HERW00N9M05DSF8998JE0=quem-deve-usar-a-seguran%C3%A7a-avan%C3%A7ada is-advanced-security-available-for-all-platforms=a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-dispon%C3%ADvel-para-todas-as-plataformas h_01KH9HERW13WYZYBAGA9XXKW1B=a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-dispon%C3%ADvel-para-todas-as-plataformas how-do-i-know-advanced-security-is-working=como-sei-que-a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-funcionando h_01KH9HERW2CQ76W33ERFTP0FS9=como-sei-que-a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-funcionando" />
+<div data-zendesk-anchors="h_01K5EBZV8BY54H332WTWEMYVSA=importante what-is-sdk-spoofing=o-que-%C3%A9-spoofing-de-sdk h_01KH8MPFJBSN67PSQXX25NG6ZZ=o-que-%C3%A9-spoofing-de-sdk about-the-advanced-security-module=sobre-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01K5C4BCNRE8JWQ9DA20DJ3A07=sobre-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01K9PRQNEWSECTION0001AB=pr%C3%A9-requisitos prerequisites=pr%C3%A9-requisitos h_01K9PRQNEWSECTION0002AB=importante-1 set-the-advanced-security-module=configure-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a h_01KHK6M3CTY4YSCRTSMS707S5Z=configure-o-m%C3%B3dulo-avan%C3%A7ado-de-seguran%C3%A7a step-1-open-and-select-an-app=1%C2%BA-passo-abra-e-selecione-um-aplicativo h_01KH8XDACWA2C46MEEGFMM6J8M=1%C2%BA-passo-abra-e-selecione-um-aplicativo step-2-add-certificate=2%C2%BA-passo-adicionar-certificado h_01KH8XDACYBFZJWHZZCD0JSNGJ=2%C2%BA-passo-adicionar-certificado step-3-excluded-app-versions-from-detection=etapa-3-mantenha-a-lista-de-vers%C3%B5es-exclu%C3%ADdas-do-aplicativo-atualizada h_01KH8XDAD08E1JJVVSV9GY4RAB=etapa-3-mantenha-a-lista-de-vers%C3%B5es-exclu%C3%ADdas-do-aplicativo-atualizada h_01KQ2M8B3N6P0R2T4V7XZ9AD5F=aten%C3%A7%C3%A3o step-4-build-activation=4%C2%BA-passo-ativar-build h_01KH8XDAD122D7PWP2367YVNP2=4%C2%BA-passo-ativar-build h_01KH8XJXN717M3GDJNPPMWDBHY=aten%C3%A7%C3%A3o-1 move-from-tagged-to-implemented-mode=passe-do-modo-marcado-para-o-modo-implementado h_01KQ2M7TZ4W9R8XD3VBN5C6HJE=passe-do-modo-marcado-para-o-modo-implementado what-to-expect-in-implemented-mode=o-que-esperar-do-modo-implementado h_01KQ2M8C9D1F3H5K7M0P2R4SXW=o-que-esperar-do-modo-implementado when-to-update-the-configuration=quando-atualizar-a-configura%C3%A7%C3%A3o h_01KH8XDAD3M4RARMK7DS7RA08X=quando-atualizar-a-configura%C3%A7%C3%A3o what-you-can-update=o-que-voc%C3%AA-pode-atualizar h_01KH8XDAD46P524Z2H8BBZRAR1=o-que-voc%C3%AA-pode-atualizar best-practices=pr%C3%A1ticas-recomendadas h_01KH8XDAD5PVKNPW37PMG3NKHH=pr%C3%A1ticas-recomendadas data-visibility=visibilidade-de-dados h_01K5C4BCNTBVDQX8DGTGEAN01T=visibilidade-de-dados how-to-access=como-acessar h_01K5C4BCNZBS424A4PMS7AR8XG=como-acessar the-advanced-security-module-page=p%C3%A1gina-do-m%C3%B3dulo-de-seguran%C3%A7a-avan%C3%A7ado h_01K5C4BCP14ARR3JMDPMRWZPTT=p%C3%A1gina-do-m%C3%B3dulo-de-seguran%C3%A7a-avan%C3%A7ado h_01K5C4BVN5CQVP8HJG1MBV72AW=status-de-detec%C3%A7%C3%A3o h_01K5C4BVN69SK4TBNWPFPWYXPN=principais-vers%C3%B5es-do-app-por-status-de-detec%C3%A7%C3%A3o h_01K5C4BVN6XA4SNP4TK9SSRHS9=insights what-is-advanced-security=o-que-%C3%A9-a-seguran%C3%A7a-avan%C3%A7ada h_01KH9HERVW7QE2JXCGBBC206VW=o-que-%C3%A9-a-seguran%C3%A7a-avan%C3%A7ada what-problem-does-advanced-security-solve=quais-problemas-a-seguran%C3%A7a-avan%C3%A7ada-resolve h_01KH9HERVX8V537KQBSMAR31T8=quais-problemas-a-seguran%C3%A7a-avan%C3%A7ada-resolve what-is-attribution-spoofing=o-que-%C3%A9-spoofing-de-atribui%C3%A7%C3%A3o h_01KH9HERVY5G1J5KQV9ZKTHGXX=o-que-%C3%A9-spoofing-de-atribui%C3%A7%C3%A3o how-does-advanced-security-prevent-attribution-spoofing=como-a-seguran%C3%A7a-avan%C3%A7ada-previne-o-spoofing-de-atribui%C3%A7%C3%A3o h_01KH9HERVZAT11WNX99R2EQCPB=como-a-seguran%C3%A7a-avan%C3%A7ada-previne-o-spoofing-de-atribui%C3%A7%C3%A3o does-advanced-security-affect-the-app-or-user-experience=a-seguran%C3%A7a-avan%C3%A7ada-afeta-o-aplicativo-ou-a-experi%C3%AAncia-do-usu%C3%A1rio h_01KH9HERW0XFEGCKGJZA6C44HY=a-seguran%C3%A7a-avan%C3%A7ada-afeta-o-aplicativo-ou-a-experi%C3%AAncia-do-usu%C3%A1rio who-should-use-advanced-security=quem-deve-usar-a-seguran%C3%A7a-avan%C3%A7ada h_01KH9HERW00N9M05DSF8998JE0=quem-deve-usar-a-seguran%C3%A7a-avan%C3%A7ada is-advanced-security-available-for-all-platforms=a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-dispon%C3%ADvel-para-todas-as-plataformas h_01KH9HERW13WYZYBAGA9XXKW1B=a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-dispon%C3%ADvel-para-todas-as-plataformas how-do-i-know-advanced-security-is-working=como-sei-que-a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-funcionando h_01KH9HERW2CQ76W33ERFTP0FS9=como-sei-que-a-seguran%C3%A7a-avan%C3%A7ada-est%C3%A1-funcionando" />

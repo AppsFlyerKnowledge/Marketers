@@ -15,6 +15,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/pt/sections/6551015977105-Gerencie-seus-aplicativos
 ---
+- [Residência de armazenamento de dados: escolha onde os dados do seu aplicativo são armazenados](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
 - [Aplique configurações a vários aplicativos de uma vez](/docs/apply-settings-to-multiple-apps-at-once)
 - [Alterando as configurações de moeda do aplicativo](/docs/changing-app-currency-settings)
 - [Linha de produto: agrupe aplicativos para atribuição multiplataforma](/docs/product-line-group-apps-for-cross-platform-attribution)

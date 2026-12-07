@@ -21,20 +21,20 @@ x-zendesk:
     - Marketing Analytics
     - Agencies
   created_at: '2017-10-08T15:20:55Z'
-  edited_at: '2026-08-18T00:03:02Z'
+  edited_at: '2026-11-18T01:00:25Z'
   id: 115005099063
   locale: pt
   section: Analytics and aggregate reporting/APIs
   section_id: 6550976670225
   url: https://support.appsflyer.com/hc/pt/articles/115005099063
 ---
-> **Visão geral:** Por que algumas dimensões de dados agregados são exibidas como *Excedidas*e como evitar atingir os limites de cardinalidade.
+> **Visão geral:** entenda porque algumas dimensões de dados agregados são exibidas como *excedidas* e saiba como evitar atingir os limites de cardinalidade.
 
 <div id="what-are-exceeded-dimensions" />
 
 ## O que são dimensões excedidas?
 
-A AppsFlyer coleta seus dados de instalação e eventos e os agrega. Os dados são agregados usando valores exclusivos que preenchem uma determinada dimensão. O número de valores exclusivos em uma dimensão é chamado de cardinalidade. A maioria das ferramentas de análise e relatórios agregados tem limites de cardinalidade por dimensão. Quando o número de valores exclusivos em uma dimensão excede o limite de cardinalidade, os dados restantes são agrupados em um grupo *Excedidos*. E quando o número de valores exclusivos na dimensão da fonte de mídia excede o limite de cardinalidade, os dados restantes do canal de mídia **bem como todas as dimensões com base nas fontes de mídia restantes** são agrupados nos grupos *Excedidos*.
+A AppsFlyer coleta seus dados de instalação e eventos e os agrega. Os dados são agregados usando valores exclusivos que preenchem uma determinada dimensão. O número de valores exclusivos em uma dimensão é chamado de cardinalidade. A maioria das ferramentas de analytics e relatórios agregados possuem limites de cardinalidade por dimensão. Quando o número de valores exclusivos em uma dimensão excede o limite de cardinalidade, os dados restantes são agrupados em um grupo *Exceeded*. Além disso, quando a mesma coisa acontece na fonte de mídia, os dados restantes dessa fonte **e todas as dimensões que se baseiam nas fontes de mídia restantes** são agrupados em *Exceeded*.
 
 Os exemplos a seguir ilustram a cardinalidade e como ela afeta seus relatórios.
 
@@ -42,31 +42,31 @@ Os exemplos a seguir ilustram a cardinalidade e como ela afeta seus relatórios.
 
 > 📄 **Exemplo**
 >
-> **Exemplo A: Limite de cardinalidade do ID da campanha**
+> **Exemplo A: limite de cardinalidade do Campaign ID**
 >
-> O limite de cardinalidade da ID da campanha é 3000. Se o número de IDs de campanha informados em um determinado dia exceder 3000, todos os IDs de campanha restantes serão agrupados no Exceeded\_CampaignID\_Limit.
+> O limite de cardinalidade do Campaign ID é 3000. Se o número de campaign IDs informados em um determinado dia exceder 3000, todos os campaign IDs restantes serão agrupados em Exceeded\_CampaignID\_Limit.
 >
-> **Exemplo B: Limite de cardinalidade de eventos**
+> **Exemplo B: limite de cardinalidade de eventos**
 >
-> * Suponha que o limite de cardinalidade de Eventos é 3.
-> * Em um determinado dia, 7 eventos únicos são relatados: A, B, C, D, E, F e G. Em outras palavras, a cardinalidade de eventos é 7.
+> * Vamos supor que o limite de cardinalidade de eventos é 3.
+> * Em um determinado dia, 7 eventos únicos são relatados: A, B, C, D, E, F e G. Nesse caso, a cardinalidade de eventos é 7.
 > * Nos relatórios agregados, os eventos A, B, C são listados separadamente. Os eventos D, E, F e G são agrupados em Exceeded\_Events\_Limit.
 
 As dimensões excedidas e os limites de cardinalidade afetam os dados agregados da seguinte maneira:
 
-* Dahsboard de Visão Geral
-* Exportação de dados agregados e relatórios da Pull API
-* Relatórios da API mestre
-* Dados de cliques e impressões nos painéis de atividades e personalizados
-* Painel do Protect360
+* Dashboard Overview
+* Relatórios de dados agregados e da Pull API
+* Relatórios da Master API
+* Dados de cliques e impressões nos dashboards personalizados e de Atividades
+* Dashboard do Protect360
 
 Os dados brutos não são afetados pelos limites de cardinalidade.
 
-Se uma grande parte dos seus dados estiver agrupada em agrupamentos *Excedidos*, esses dados não são divididos. Isso pode levar a resultados imprecisos em relatórios de análise. Se necessário, use dados brutos para criar agrupamentos sem limites de cardinalidade.
+Se uma grande parte dos seus dados estiver agrupada em *Exceeded*, esses dados não passam por uma análise mais detalhada. Como consequência, você pode observar resultados imprecisos em relatórios de analytics. Se necessário, use dados brutos para criar agrupamentos sem limites de cardinalidade.
 
-A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
+A tabela a seguir lista os limites de cardinalidade por dia e por aplicativo.
 
-<table><tbody><tr><th>Dimensão</th><th>Nome do grupo excedido</th><th>Tipo de limite por...</th><th>Limite de cardinalidade por dia </th><th>Cardinalidade para Protect360 por dia</th></tr><tr><td>Anúncio</td><td>Limite de anúncios excedido</td><td>Canal de mídia</td><td>1000</td><td>-</td></tr><tr><td>ID do anúncio</td><td>Limite de IDs de anúncio excedido</td><td>Canal de mídia</td><td>1000</td><td>-</td></tr><tr><td>Conjunto de anúncios</td><td>Limite de conjuntos de anúncios excedido</td><td>Canal de mídia</td><td>1000</td><td>-</td></tr><tr><td>ID do conjunto de anúncios</td><td>Limite de IDs de conjuntos de anúncios excedido</td><td>Canal de mídia</td><td>1000</td><td>-</td></tr><tr><td>Campanha</td><td>Exceeded_Campaign_Limit</td><td>Canal de mídia</td><td>3000</td><td><ul><li>Instalações/eventos in-app 3000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td>ID da campanha</td><td>Limite de IDs de campanha excedido</td><td>Canal de mídia</td><td>3000</td><td><ul><li>Instalações/eventos in-app 3000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td>Canal</td><td>Exceeded_Channels_Limit</td><td>Canal de mídia</td><td>20</td><td>20</td></tr><tr><td>ID do site</td><td>Limite de IDs de site excedido</td><td>Canal de mídia</td><td>1000\*\*</td><td><ul><li>Instalações/eventos in-app 1000</li></ul></td></tr><tr><td>Eventos</td><td>Exceeded_Events_Limit</td><td>Aplicativo </td><td>300</td><td>Instalações/eventos in-app 300</td></tr><tr><td>Palavras-chave</td><td>Limite de palavras-chave excedido</td><td>Canal de mídia</td><td>1000</td><td>-</td></tr><tr><td>Nomes dos canais de mídia\*</td><td>Limite da fonte de mídia excedido</td><td>Aplicativo</td><td>1000</td><td><ul><li>Instalações/eventos in-app 1000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td colspan="5"><p>E <span>quando o número de valores exclusivos na dimensão da fonte de mídia excede o limite de cardinalidade, os dados restantes do canal de mídia </span> <strong>bem como todas as dimensões com base nas fontes de mídia restantes</strong><span> são agrupados nos grupos </span><em>Excedidos</em><span>.</span></p><p><span>\*\* Consulte <a href="./measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">Exceeded_SiteID_Limit</a> para mais detalhes e limites.</span></p></td></tr></tbody></table>
+<table><tbody><tr><th>Dimensão</th><th>Nome do grupo Exceeded</th><th>Tipo de limite por...</th><th>Limite de cardinalidade por dia </th><th>Cardinalidade para Protect360 por dia</th></tr><tr><td>Ad</td><td>Exceeded_Ad_Limit</td><td>Canal de mídia</td><td>1.000</td><td>-</td></tr><tr><td>Ad ID</td><td>Exceeded_AdID_Limit</td><td>Canal de mídia</td><td>1.000</td><td>-</td></tr><tr><td>Ad set</td><td>Exceeded_AdSet_Limit</td><td>Canal de mídia</td><td>1.000</td><td>-</td></tr><tr><td>Adset ID</td><td>Exceeded_AdSetID_Limit</td><td>Canal de mídia</td><td>1.000</td><td>-</td></tr><tr><td>Campaign</td><td>Exceeded_Campaign_Limit</td><td>Canal de mídia</td><td>3.000</td><td><ul><li>Instalações/eventos in-app: 3000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td>Campaign ID</td><td>Exceeded_CampaignID_Limit</td><td>Canal de mídia</td><td>3.000</td><td><ul><li>Instalações/eventos in-app: 3000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td>Channel</td><td>Exceeded_Channels_Limit</td><td>Canal de mídia</td><td>20</td><td>20</td></tr><tr><td>Site ID</td><td>Exceeded_SiteID_Limit</td><td>Canal de mídia</td><td>1000\*\*</td><td><ul><li>Instalações/eventos in-app/impressões/cliques: 1000\*\*</li></ul></td></tr><tr><td>Events</td><td>Exceeded_Events_Limit</td><td>Aplicativo </td><td>300</td><td>Instalações/eventos in-app: 300</td></tr><tr><td>Keywords</td><td>Exceeded_Keywords_Limit</td><td>Canal de mídia</td><td>1.000</td><td>-</td></tr><tr><td>Media source names\*</td><td>Exceeded_MediaSource_Limit</td><td>Aplicativo</td><td>1.000</td><td><ul><li>Instalações/eventos in-app: 1000</li><li>Impressões/cliques: 100 </li></ul></td></tr><tr><td colspan="5"><p>\* <span>Se o número de valores exclusivos na dimensão media source ultrapassar o limite de cardinalidade, os dados </span> <strong>e todas as dimensões que se baseiam nos canais de mídia restantes</strong><span> são agrupados em </span><em>Exceeded</em><span>.</span></p><p><span>\*\* Consulte <a href="./measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">Exceeded_SiteID_Limit</a> para mais informações.</span></p></td></tr></tbody></table>
 
 <div id="cardinality-limits-per-dimension" />
 
@@ -76,17 +76,17 @@ A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
 
 <Accordion title="Exceeded_AdSet_Limit e Exceeded_Ad_Limit">
 
-* Estão disponíveis até 1000 nomes de conjuntos de anúncios exclusivos e 1000 nomes de anúncios exclusivos por canal de mídia.
-  * Em um determinado dia, as informações do conjunto de anúncios do 1001º conjunto de anúncios e acima são agrupadas na fonte **Exceeded\_AdSet\_Limit** . O mesmo se aplica à fonte **Exceeded\_Ad\_Limit** .
+* Até 1.000 nomes de adset e 1.000 nomes de anúncios por canal de mídia.
+  * Exemplo: em um determinado dia, as informações do 1001º ad set em diante são agrupadas em **Exceeded\_AdSet\_Limit** . O mesmo se aplica à fonte **Exceeded\_Ad\_Limit** .
 
 <div id="tip" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> "Divida e conquiste" novamente. Defina um pequeno número de nomes gerais de conjuntos de anúncios (de preferência até 50) e atribua todos os nomes de conjuntos de anúncios anteriores como anúncios únicos. Você também pode usar o **af\_sub** nos links de atribuição da AppsFlyer. Isso permite que você:
-> 1. Impeça a visualiazação de **Exceeded\_AdSet\_Limit** ou **Exceeded\_Ad\_Limit.**
-> 2. Otimize com eficiência de acordo com conjuntos de anúncios significativos e tráfego de anúncios.
-> 3. Realize uma análise profunda com base no conjunto de anúncios e nos nomes dos anúncios nos dados brutos.
+> Defina um pequeno número de nomes genéricos de ad set (de preferência até 50) e atribua todos os nomes anteriores como anúncios únicos. Você também pode usar os parâmetros **af\_sub** nos links de atribuição da AppsFlyer. Isso permite que você:
+> 1. Oculte a visualização de **Exceeded\_AdSet\_Limit** ou **Exceeded\_Ad\_Limit.**
+> 2. Faça otimizações eficazes de acordo com ad sets e tráfego de anúncios específicos.
+> 3. Faça uma análise aprofundada nos dados brutos, com base no ad set e nos nomes dos anúncios.
 
 </Accordion>
 
@@ -94,8 +94,8 @@ A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
 
 <Accordion title="Exceeded_AdSetID_Limit e Exceeded_AdID_Limit">
 
-* Estão disponíveis até 1000 IDs de conjuntos de anúncios exclusivos e 1000 IDs de anúncios exclusivos por fonte de mídia.
-  * Em um determinado dia, as informações do ID do conjunto de anúncios do ID do 1001º conjunto de anúncios e acima são agrupadas na fonte **Exceeded\_AdSet\_Limit** . O mesmo se aplica à fonte **Exceeded\_AdID\_Limit** .
+* Até 1.000 ad set IDs e 1.000 ad IDs por canal de mídia.
+  * Exemplo: em um determinado dia, as informações do 1001º ad set ID em diante são agrupadas em **Exceeded\_AdSetID\_Limit**. O mesmo se aplica à fonte **Exceeded\_AdID\_Limit** .
 
 </Accordion>
 
@@ -103,28 +103,28 @@ A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
 
 <Accordion title="Exceeded_Campaign_Limit">
 
-**[![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
+**![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
 
-* Até 3000 nomes de campanha exclusivos por dia estão disponíveis.
-  * Em um dia, as informações da campanha 3001ª e acima são agrupadas na fonte **Exceeded\_Campaign\_Limit** .
+* Até 3.000 nomes de campanha por dia.
+  * Exemplo: em um determinado dia, as informações da 3001ª campanha em diante são agrupadas em **Exceeded\_Campaign\_Limit**.
 
 <div id="tip-1" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> Defina um pequeno número de nomes gerais de campanhas (de preferência até 300) e atribua todos os nomes de campanhas anteriores como conjuntos de anúncios. Nos links de atribuição da AppsFlyer, o parâmetro é **af\_adset**. Isso permite que você:
-> 1. Impeça a visualização de **Exceeded\_Campaign\_Limit**.
-> 2. Otimize com eficiência de acordo com conjuntos de tráfego de conjuntos de anúncios significativos.
-> 3. Realize uma análise profunda com base nos nomes das campanhas e conjunto de dados nos dados brutos.
+> Defina um pequeno número de nomes genéricos de campanha (de preferência até 300) e atribua todos os nomes anteriores como conjuntos de anúncios. Nos links de atribuição da AppsFlyer, o parâmetro é **af\_adset**. Isso permite que você:
+> 1. Oculte a visualização de **Exceeded\_Campaign\_Limit**.
+> 2. Faça otimizações eficazes de acordo com o tráfego de adset relevante.
+> 3. Faça uma análise aprofundada nos dados brutos, com base nas campanhas e nos nomes de ad set.
 
 </Accordion>
 
 <div id="exceeded_campaignid_limit" />
 
-<Accordion title="Limite de IDs de campanha excedido">
+<Accordion title="Exceeded_CampaignID_Limit">
 
-* Até 3000 IDs de campanha exclusivos por dia estão disponíveis.
-  * Durante um único dia, todas as informações da campanha do ID da campanha 3001 e superior são atribuídas à fonte **Exceeded\_CampaignID\_Limit** .
+* Até 3.000 campaign IDs exclusivos por dia.
+  * Exemplo: em um determinado dia, as informações do 3001ª campaign ID em diante são agrupadas em **Exceeded\_CampaignID\_Limit**.
 
 </Accordion>
 
@@ -132,8 +132,8 @@ A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
 
 <Accordion title="Exceeded_Channels_Limit">
 
-* Estão disponíveis até 20 nomes de canais exclusivos por dia por canal de mídia. Para o Protect360, o limite é 1000.
-  * Em um dia, todas as informações do canal do 21º canal e acima são atribuídas à fonte **Exceeded\_Channel\_Limit** .
+* Até 20 nomes de canais exclusivos por dia, por canal de mídia. Para o Protect360, o limite é 1.000.
+  * Exemplo: em um determinado dia, as informações do 21ª canal em diante são agrupadas em **Exceeded\_Channel\_Limit**.
 
 </Accordion>
 
@@ -141,105 +141,105 @@ A tabela a seguir lista os limites de cardinalidade por dia, por aplicativo.
 
 <Accordion title="Exceeded_Events_Limit">
 
-* Até 300 nomes de eventos exclusivos por dia estão disponíveis.
-  * Em um dia, todas as informações do evento do 301º evento e acima são atribuídas ao nome do evento chamado **Exceeded\_Events\_Limit**.
+* Até 300 nomes de eventos exclusivos por dia.
+  * Exemplo: em um determinado dia, as informações do 301ª evento em diante são agrupadas em **Exceeded\_Events\_Limit**.
 
 <div id="tip-2" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> Para parar de ver **Exceeded\_Events\_Limit**, considere usar:
+> Para ocultar **Exceeded\_Events\_Limit**, considere usar:
 >
-> * <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">Eventos avançados in-app</Anchor>. Em vez de reportar centenas de eventos diferentes, defina um pequeno número de nomes gerais de eventos (de preferência até 20). Use valores de eventos dinâmicos para diferenciar esses eventos. Isso permite otimizar de acordo com os parâmetros de valor e executar análises com base nos valores do evento, que estão disponíveis por meio do <Anchor target="_blank" href="/marketers/pt/docs/raw-data-reporting-overview">Relatório de dados brutos de eventos in-app.</Anchor>
+> * <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">Eventos in-app avançados</Anchor>. Em vez de relatar centenas de eventos diferentes, defina um pequeno número de nomes genéricos de eventos (de preferência até 20). Use valores de eventos dinâmicos para diferenciar esses eventos. Isso permite a otimização de acordo com os parâmetros de valor, além da execução de análises com base nos valores do evento, que estão disponíveis por meio do <Anchor target="_blank" href="/marketers/pt/docs/raw-data-reporting-overview">relatório de dados brutos de eventos in-app.</Anchor>
 > * <Anchor target="_blank" href="/marketers/pt/docs/implement-validation-rules-to-prevent-fraud">Regras de validação</Anchor> para remover eventos in-app desnecessários da plataforma da AppsFlyer.
 
 <div id="example-1" />
 
 > 📄 **Exemplo**
 >
-> Seu aplicativo com.greatapp envia um evento de compra no aplicativo para cada cor de meias que vende, por exemplo, buy\_red\_socks, buy\_blue\_socks, buy\_white\_socks, etc. Para evitar essa inflação de eventos diferentes, restrinja-os a um único evento, buy\_socks, e insira a cor como um <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">parâmetro de evento</Anchor>. Para evitar essa inflação de eventos diferentes, restrinja-os a um único evento, buy\_socks, e insira a cor como um <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">parâmetro de evento</Anchor>.
+> Seu aplicativo com.greatapp envia um evento de compra in-app para cada cor de meias que vende, por exemplo, buy\_red\_socks, buy\_blue\_socks, buy\_white\_socks, etc. Para evitar essa inflação de eventos diferentes, restrinja-os a um único evento, como buy\_socks, e insira a cor como um <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">parâmetro de evento</Anchor>.
 
 </Accordion>
 
 <div id="exceeded_keywords_limit" />
 
-<Accordion title="Limite de palavras-chave excedido">
+<Accordion title="Exceeded_Keywords_Limit">
 
-* Até 1000 palavras-chave exclusivas por dia por canal de mídia de mídia estão disponíveis.
-  * Em um dia, as informações da palavra-chave 1001 e acima é agrupada na fonte **Exceeded\_Keywords\_Limit**.
+* Até 1.000 palavras-chave por dia e por canal de mídia de mídia.
+  * Exemplo: em um determinado dia, as informações da 1001ª palavra-chave em diante são agrupadas em **Exceeded\_Keywords\_Limit**.
 
 </Accordion>
 
 <div id="exceeded_mediasource_limit" />
 
-<Accordion title="Limite da fonte de mídia excedido">
+<Accordion title="Exceeded_MediaSource_Limit">
 
-* Até 1000 nomes de canal de mídia por dia estão disponíveis.
-  * Em um dia, as informações da campanha do nome da fonte de mídia 1001 e acima são agrupadas na fonte **Exceeded\_MediasSource\_Limit**.
+* Até 1000 nomes de canal de mídia por dia.
+  * Exemplo: em um determinado dia, as informações do 1001º canal de mídia em diante são agrupadas em **Exceeded\_MediasSource\_Limit**.
 
 </Accordion>
 
 <div id="exceeded_siteid_limit" />
 
-<Accordion title="Limite de IDs de site excedido">
+<Accordion title="Exceeded_SiteID_Limit">
 
-O ID do site (por cliques, impressões, instalações e eventos in-app) tem 2 limites: 1.000 e 5.000.
+O site ID (por cliques, impressões, instalações e eventos in-app) tem 2 limites: 1.000 e 5.000.
 
-* Até 1000 IDs de site exclusivos por dia por mídia estão disponíveis.
-  * Em um dia, as informações de ID do site do ID do site 1001 e acima por canal de mídia são agrupadas em um ID de site exclusivo chamado **Exceeded\_SiteID\_Limit.** Portanto, se você vir o ID do site **Exceeded\_SiteID\_Limit**, isso significa que há muitos IDs de site usados de acordo com o canal de mídia em questão, e tentar otimizar o tráfego da fonte de acordo com os IDs do site se torna menos preciso e menos eficaz.
-* A partir de 19 de agosto de 2024, se houver mais de 5.000 IDs de site por dia por canal de mídia, apenas 10 IDs de site serão exibidos. Todos os outros IDs de site são agrupados em um único ID de site chamado **Exceeded\_SiteID\_Limit**.
+* No geral, até 1.000 site IDs por dia e por mídia.
+  * Exemplo: em um determinado dia, as informações do 1001º site ID em diante, por canal de mídia, são agrupadas em **Exceeded\_SiteID\_Limit.** Portanto, se você identificar o site ID **Exceeded\_SiteID\_Limit**, isso significa que muitos site IDs foram usados de acordo para o canal de mídia em questão. Assim, a otimização do tráfego da fonte segundo site IDs passa a ser menos precisa e menos eficaz.
+* A partir de 19 de agosto de 2024, sempre que houver mais de 5.000 site IDs por dia e por canal de mídia, apenas 10 site IDs são exibidos. Todos os outros site IDs são agrupados em um único site ID chamado **Exceeded\_SiteID\_Limit**.
 
 <div id="tip-3" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> "Divida e conquiste". Em vez de usar milhares de IDs de site por canal de mídia, o que distorce seus dados agregados, use um segundo parâmetro em seus links de atribuição chamado **af\_sub\_siteid.** Defina um pequeno número de IDs de site gerais (de preferência até 50) e atribua todas os IDs de site anteriores como IDs de subsite nesses IDs de site gerais. Isso permite que você:
-> 1. Impeça a visualização de **Exceeded\_SiteID\_Limit**
-> 2. Otimize com eficiência de acordo com o tráfego de IDs de sites significativos
-> 3. Realize uma análise profunda com base nos IDs de site e IDs de sub-site nos dados brutos
+> Em vez de usar milhares de site IDs por canal de mídia, que podem distorcer seus dados agregados, use o segundo parâmetro **af\_sub\_siteid** em seus links de atribuição. Defina um pequeno número de site IDs genéricos (de preferência até 50) e atribua todos os site IDs anteriores como sub-site IDs sob esses IDs genéricos. Isso permite que você:
+> 1. Oculte a visualização de **Exceeded\_SiteID\_Limit**
+> 2. Faça otimizações eficazes de acordo com o tráfego de site IDs relevante.
+>  Faça uma análise aprofundada nos dados brutos, com base nos site IDs e sub-site IDs.
 
 <div id="note" />
 
-> 📘 **Observação**
+> 📘 **Atenção**
 >
-> No Relatório de retenção, você não vê um Exceeded\_SiteID\_Limit mas nem todos os IDs de site são mostrados. As IDs de site são mostradas aleatoriamente, mas é uma limitação da interface do usuário mostrar tudo (quando elas excederam o limite). Para contornar esse problema, recupere os dados de retenção da API mestre.
+> No relatório de retenção, não é possível visualizar um Exceeded\_SiteID\_Limit e nem todos os site IDs são exibidos. Site IDs são mostrados aleatoriamente. Isso se deve a uma limitação da interface do usuário (quando o limite é ultrapassado). Para contornar esse problema, recupere os dados de retenção da Master API.
 
 </Accordion>
 
 <div id="how-to-avoid-getting-exceeded-sources" />
 
-## Como evitar fontes excedidas?
+## Como evitar fontes Exceeded?
 
 <div id="the-long-term-solution" />
 
-### A solução a longo prazo
+### A solução de longo prazo
 
-A maioria dos anunciantes não encontrará fontes de **Excedido**, pois normalmente não definem 3000 campanhas manualmente.
+A maioria dos anunciantes não se depara fontes **Exceeded**, pois é raro que eles configurem 3.000 campanhas manualmente.
 
-Se você encontrar fontes de **Excedido** provavelmente é porque uma ou mais fontes de mídia estão usando valores dinâmicos para nomes de campanhas, IDs de sites, conjuntos de anúncios ou anúncios. Eventos dinâmicos in-app dentro do código do aplicativo podem fazer com que a fonte de dados **Exceeded\_Events\_Limit** apareça.
+Se você encontrar fontes de **Exceeded**, a causa mais provável é que um ou mais canais de mídia estão usando valores dinâmicos para nomes de campanhas, site IDs, ad sets e/ou anúncios. Eventos dinâmicos in-app dentro do código do aplicativo podem fazer com que a fonte **Exceeded\_Events\_Limit** apareça.
 
 <div id="tip-4" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> Use apenas valores estáticos para nomes de eventos in-app, campanhas, IDs de sites, conjuntos de anúncios e anúncios para evitar receber fontes de **Excedido**.
+> Use apenas valores estáticos para nomes de eventos in-app, campanhas, site IDs, ad sets e anúncios para evitar fontes **Exceeded**.
 >
-> Além disso, verifique dicas específicas para qualquer fonte de **Excedido** acima.
+> Além disso, verifique as dicas específicas para qualquer fonte **Exceeded** mencionada acima.
 
 <div id="the-short-term-solution" />
 
 ### A solução de curto prazo
 
-A solução de longo prazo pode levar de alguns dias a algumas semanas para ser totalmente implementada.
+Sabemos que nossa primeira sugestão de solução pode levar dias ou semanas para ser completamente implementada.
 
-Mas e se você quiser ver seus dados agora?
+E se você quiser ver seus dados agora?
 
-Conforme explicado, uma fonte de **Excedido** ocorre quando a AppsFlyer recebe a origem de N+1 clique (ou evento) durante um único dia. É possível que os canais de mídia mais proeminentes que você usa cheguem no final do dia e, portanto, sejam combinados com os dados de uma fonte de **Excedido**. Aqui está um truque simples para minimizar o efeito de qualquer fonte de **Excedido** que você vir:
+Uma fonte **Exceeded** ocorre quando a AppsFlyer recebe a origem de N+1 clique (ou evento) durante um único dia. É possível que os canais de mídia que você usa enviem dados no final do dia, que acabam sendo combinados com os dados de uma fonte **Exceeded**. Para minimizar o efeito de qualquer fonte **Exceeded**, temos uma dica:
 
 <div id="tip-5" />
 
-> 👍 **Observação**
+> 👍 **Dica**
 >
-> Esqueça o hoje e olhe apenas para os dados de ontem e de antemão. Todos os dias, um processo de agregação recalcula os dados do último dia e, em retrospecto, atribui apenas as fontes menores (não as mais atrasadas) a qualquer fonte de **Excedido**. Isso garante que a distorção causada pelo excesso de cliques seja mínima!
+> Ignore o dia de hoje e olhe apenas para os dados de ontem e dos dias anteriores. Todos os dias, um processo de agregação recalcula os dados do último dia e, em retrospecção, atribui apenas as fontes menores (não as mais atrasadas) a qualquer fonte **Exceeded**. Assim, a distorção causada pelo excesso de cliques se torna mínima!
 
-<div data-zendesk-anchors="what-are-exceeded-dimensions=o-que-s%C3%A3o-dimens%C3%B5es-excedidas h_01J1VY82KFVMRW99RK0SXWSEZ4=o-que-s%C3%A3o-dimens%C3%B5es-excedidas h_01J1VY82KFXYA0XCA1XFVTJ2DZ=exemplo cardinality-limits-per-dimension=limites-de-cardinalidade-por-dimens%C3%A3o h_01J1VY82KF5WP6PJQ1MKYPP7YY=limites-de-cardinalidade-por-dimens%C3%A3o h_01J1VY82KF9XQ08EQ2BH89B6QK=exceeded_adset_limit-and-exceeded_ad_limit h_01J1VY82KFM4VAD4FG5CEKTQK6=observa%C3%A7%C3%A3o h_01J1VY82KFWMF6DN3XNFSWBFHH=exceeded_adsetid_limit-and-exceeded_adid_limit h_01J1VY82KFF7AWBCB54KRPJNS4=exceeded_campaign_limit h_01J1VY82KFBPK2PAHSSMCER6TW=observa%C3%A7%C3%A3o-1 h_01J1VY82KF4TFVTGQ31RCE3QK7=exceeded_campaignid_limit h_01J1VY82KFXPX63XKKKTZ9AWN1=exceeded_channels_limit h_01J1VY82KFRDRVNEAG6S72Q1T4=exceeded_events_limit h_01J1VY82KFYXAXTJ613VAN1PXX=observa%C3%A7%C3%A3o-2 h_01J1VY82KF48N1M8DZ89XQBJTD=exemplo-1 h_01J1VY82KFAFK03F3SDJBA5ZNX=exceeded_keywords_limit h_01J1VY82KFV85460FCZB77EY1A=exceeded_mediasource_limit h_01J1VY82KFQG2ZGF91F80X2AAK=exceeded_siteid_limit h_01J1VY82KFMD2DJWDYXF8528CY=observa%C3%A7%C3%A3o-3 h_01J1VY82KFQRVCAW82ZSNJ96G7=observa%C3%A7%C3%A3o-4 how-to-avoid-getting-exceeded-sources=como-evitar-fontes-excedidas h_01J1VY82KFE9E2DNRNPBRQSW22=como-evitar-fontes-excedidas the-long-term-solution=a-solu%C3%A7%C3%A3o-a-longo-prazo h_01J1VY82KFDBASKPRK2GJ16FDZ=a-solu%C3%A7%C3%A3o-a-longo-prazo h_01J1VY82KFSWQ2Y4WSSASYDFWR=observa%C3%A7%C3%A3o-5 the-short-term-solution=a-solu%C3%A7%C3%A3o-de-curto-prazo h_01J1VY82KFR7Z8422MYFK71ET8=a-solu%C3%A7%C3%A3o-de-curto-prazo h_01J1VY82KF83SADWJCESRNSJCJ=observa%C3%A7%C3%A3o-6" />
+<div data-zendesk-anchors="what-are-exceeded-dimensions=o-que-s%C3%A3o-dimens%C3%B5es-excedidas h_01J1VY82KFVMRW99RK0SXWSEZ4=o-que-s%C3%A3o-dimens%C3%B5es-excedidas h_01J1VY82KFXYA0XCA1XFVTJ2DZ=exemplo cardinality-limits-per-dimension=limites-de-cardinalidade-por-dimens%C3%A3o h_01J1VY82KF5WP6PJQ1MKYPP7YY=limites-de-cardinalidade-por-dimens%C3%A3o h_01J1VY82KF9XQ08EQ2BH89B6QK=exceeded_adset_limit-and-exceeded_ad_limit h_01J1VY82KFM4VAD4FG5CEKTQK6=dica h_01J1VY82KFWMF6DN3XNFSWBFHH=exceeded_adsetid_limit-and-exceeded_adid_limit h_01J1VY82KFF7AWBCB54KRPJNS4=exceeded_campaign_limit h_01J1VY82KFBPK2PAHSSMCER6TW=dica-1 h_01J1VY82KF4TFVTGQ31RCE3QK7=exceeded_campaignid_limit h_01J1VY82KFXPX63XKKKTZ9AWN1=exceeded_channels_limit h_01J1VY82KFRDRVNEAG6S72Q1T4=exceeded_events_limit h_01J1VY82KFYXAXTJ613VAN1PXX=dica-2 h_01J1VY82KF48N1M8DZ89XQBJTD=exemplo-1 h_01J1VY82KFAFK03F3SDJBA5ZNX=exceeded_keywords_limit h_01J1VY82KFV85460FCZB77EY1A=exceeded_mediasource_limit h_01J1VY82KFQG2ZGF91F80X2AAK=exceeded_siteid_limit h_01J1VY82KFMD2DJWDYXF8528CY=dica-3 h_01J1VY82KFQRVCAW82ZSNJ96G7=aten%C3%A7%C3%A3o how-to-avoid-getting-exceeded-sources=como-evitar-fontes-exceeded h_01J1VY82KFE9E2DNRNPBRQSW22=como-evitar-fontes-exceeded the-long-term-solution=a-solu%C3%A7%C3%A3o-de-longo-prazo h_01J1VY82KFDBASKPRK2GJ16FDZ=a-solu%C3%A7%C3%A3o-de-longo-prazo h_01J1VY82KFSWQ2Y4WSSASYDFWR=dica-4 the-short-term-solution=a-solu%C3%A7%C3%A3o-de-curto-prazo h_01J1VY82KFR7Z8422MYFK71ET8=a-solu%C3%A7%C3%A3o-de-curto-prazo h_01J1VY82KF83SADWJCESRNSJCJ=dica-5" />

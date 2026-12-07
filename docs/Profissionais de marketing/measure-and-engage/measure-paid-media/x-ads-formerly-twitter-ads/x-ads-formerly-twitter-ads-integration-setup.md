@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:33:40Z'
-  edited_at: '2026-09-16T00:30:45Z'
+  edited_at: '2026-11-23T01:14:01Z'
   id: 4410472471825
   locale: pt
   section: X Ads (formerly Twitter Ads)
@@ -150,15 +150,13 @@ Não é necessário configurar janelas de lookback para atribuição de reinstal
 
 ### Configurações de reengajamento
 
-Para campanhas de retargeting no X Ads, a AppsFlyer oferece suporte somente para a mensuração de **reengajamento**. Nesse caso, isso representa o engajamento de um usuário que já tem o app instalado com uma campanha de retargeting.
+Para campanhas de retargeting no X Ads, a AppsFlyer é compatível com a mensuração de reatribuição e reengajamento.
 
 <div id="important" />
 
 > 🚧 **Importante!**
 >
 > Certifique-se de que o retargeting esteja habilitado para o aplicativo na página de configurações do aplicativo. Para mais informações, clique <Anchor target="_blank" href="/marketers/pt/docs/app-settings#reengagement-attribution">aqui</Anchor>.
-
-A atribuição de retargeting do X Ads inclui somente conversões de reengajamento.
 
 Ative o botão de **atribuição de reengajamento** para começar a atribuir reengajamentos para o X Ads.
 

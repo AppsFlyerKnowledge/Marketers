@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Signal Hub
   created_at: '2025-09-16T10:56:07Z'
-  edited_at: '2026-08-22T00:07:43Z'
+  edited_at: '2026-11-24T01:38:54Z'
   id: 39096485642001
   locale: pt
   section: Signal Hub
@@ -32,7 +32,7 @@ x-zendesk:
 
 O Signal Hub da AppsFlyer é uma solução avançada e segura, que permite que as marcas acessem dados de alto valor de grandes marcas (incluindo empresas de finanças) para desbloquear insights que vão muito além dos seus próprios dados. Ao enriquecer audiências com sinais de compra reais, os profissionais de marketing conseguem identificar usuários de alto valor mais cedo, personalizando campanhas com base em comportamentos de consumo comprovados e ativando audiências instantaneamente em grandes plataformas de mídia como Meta, Google e TikTok.
 
-Com a infraestrutura de clean room da AppsFlyer e integrações com fornecedores de resolução de identidade, tudo fica seguro em termos de privacidade. Além disso, nenhuma configuração personalizada é necessária e a solução é totalmente mensurável através da atribuição omnichannel.
+Usar a infraestrutura de clean room da AppsFlyer e as integrações com parceiros de identidade não exige configuração personalizada e é totalmente mensurável por meio da atribuição omnichannel.
 
 **Para começar a usar o Signal Hub, siga os passos abaixo:**
 
@@ -55,13 +55,13 @@ Com a infraestrutura de clean room da AppsFlyer e integrações com fornecedores
 
 **<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>Pré-requisitos:** Uma <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">conta</Anchor> da AppsFlyer. Para acessar o Signal Hub, fale com o seu CSM ou envie uma mensagem para hello@appsflyer.com
 
-<Accordion title="Passo 1. Aceite o convite para a colaboração">
+<Accordion title="1. Aceite o convite para a colaboração">
 
 Depois de se inscrever no Signal Hub, a AppsFlyer agendará uma breve reunião para discutir os detalhes da sua colaboração, incluindo quais sinais de compra serão incluídos. Feito isso, você receberá um convite para a colaboração por email. Clique no link do email, faça o login na sua conta e aceite a colaboração.
 
 </Accordion>
 
-<Accordion title="Passo 2. Adicione seus dados first-party à colaboração (opcional)">
+<Accordion title="3. Adicione seus dados first-party à colaboração (opcional)">
 
 Se quiser criar audiências usando seus dados first-party, você pode <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-create-a-collaboration#associate-or-manage-sources">associar seus dados existentes da AppsFlyer</Anchor> (dados do seu SDK) à colaboração.
 
@@ -69,13 +69,13 @@ Além disso, você pode [conectar fontes de dados externas](/docs/signal-hub-gui
 
 </Accordion>
 
-<Accordion title="Passo 3. Crie audiências de alta intenção e ative-as">
+<Accordion title="3. Crie audiências de alta intenção e ative-as">
 
 Depois de ter todas as fontes de dados relevantes associadas à sua colaboração, você pode começar <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-build-and-activate-audiences">criando uma audiência enriquecida</Anchor> usando a fonte de dados de sinais de compra. Quando terminar, tudo estará pronto para enviá-las para ativação.
 
 </Accordion>
 
-<Accordion title="Passo 4. Mensure os resultados das campanhas">
+<Accordion title="4. Mensure os resultados das campanhas">
 
 Depois de executar suas campanhas, consulte os resultados nos seus dashboards da AppsFlyer, como o <Anchor target="_blank" href="/marketers/pt/docs/my-dashboards#dashboard-templates">dashboard de análise de performance</Anchor>.
 

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-09-10T12:27:00Z'
+  edited_at: '2026-11-26T01:21:34Z'
   id: 11904659502737
   locale: pt
   section: Amazon Ads
@@ -53,8 +53,6 @@ Complete as etapas abaixo na Amazon Ads:
 ## Configurar Amazon Ads
 
 A integração com Amazon Ads permite atribuição de cliques e impressões. A janela de configuração inclui os seguintes separadores: Integração, Link de Atribuição, Custo, Receita de Anúncio e Permissões. Para Amazon Ads estão disponíveis os separadores Integração e Permissões.
-
-<div id="note" />
 
 > 📘 **Observação**
 >
@@ -288,5 +286,15 @@ Atualmente, a AppsFlyer disponibiliza dois métodos de compartilhamento do conse
 | Reinstalações e reatribuições | Reinstalações e reatribuições não são aceitos na integração. |
 | Atribuição de preload | A mensuração de preload não faz parte dessa integração, mas pode ser obtida através da integração legada amazon\_int. |
 | Limitação de postbacks | No Android, quando o campo `advertiserIdEnabled` é definido como "false", a instalação ou o reengajamento não serão enviados para a Amazon mesmo se o Advertiser ID estiver disponível. |
+
+<div id="note-6" />
+
+> 📘 **Note**
+>
+> **Tipo de engajamento enriquecido:**
+>
+> * Como parte da integração com a Amazon Ads, a Amazon está reportando visualizações engajadas para a AppsFlyer.
+> * As visualizações engajadas têm a mesma prioridade que um clique e usam a janela de lookback de clique.
+> * Saiba mais <Anchor target="_blank" href="/marketers/pt/docs/about-enriched-engagement-types">aqui</Anchor>.
 
 <div data-zendesk-anchors="activate-partner=ativar-parceiro 01H88VAJH3B5ESK12D3ATMMVZ8=ativar-parceiro complete-the-setup-in-amazon-ads=concluir-a-configura%C3%A7%C3%A3o-na-amazon-ads h_01KMG57HR62CC9TX495SG3WSRD=concluir-a-configura%C3%A7%C3%A3o-na-amazon-ads setting-up-amazon-dsp-integration=configurar-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=configurar-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=observa%C3%A7%C3%A3o 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=ativar-parceiro-1 01H88VAJH34GP7FK1KTJGRDPM7=ativar-parceiro-1 general-settings=configura%C3%A7%C3%B5es-gerais 01H88VAJH3F2FJK5YP3M2V7RWD=configura%C3%A7%C3%B5es-gerais install-attribution=atribui%C3%A7%C3%A3o-de-instala%C3%A7%C3%A3o 01H88VAJH3SSG6ZNV7XQ46W5CX=atribui%C3%A7%C3%A3o-de-instala%C3%A7%C3%A3o reengagement-attribution=atribui%C3%A7%C3%A3o-de-reengajamento h_01J4RC3GR8B04RNFSD61QK45C0=atribui%C3%A7%C3%A3o-de-reengajamento ignore-active-users-for-retargeting=ignorar-usu%C3%A1rios-ativos-para-redirecionamento h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usu%C3%A1rios-ativos-para-redirecionamento h_01HMXNJVHK9C3FT8E04RE0TH99=observa%C3%A7%C3%A3o-1 inapp-event-postbacks=envios-de-eventos-na-aplica%C3%A7%C3%A3o 01H88VAJH3AS37MVF75GANWX4B=envios-de-eventos-na-aplica%C3%A7%C3%A3o 01JEXXHXMEC5M7N1BDSGS3ZZ51=nota 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=observa%C3%A7%C3%A3o-2 h_01HDNZ59NQEDFC3D8JYGENR1NR=consulte-tamb%C3%A9m deferred-deep-linking=deep-linking-diferido 01J9G5FQGB0219RGWVW06BQPG7=deep-linking-diferido raw-data-restrictions=restri%C3%A7%C3%B5es-de-dados-brutos 01JBY7HD39BA9ZNR2N2TYYPBW3=restri%C3%A7%C3%B5es-de-dados-brutos ctvtomobile-attribution=atribui%C3%A7%C3%A3o-ctv-to-mobile h_01JZG6S5TB1888XG9560MKEBF3=atribui%C3%A7%C3%A3o-ctv-to-mobile support-amazon-eu-consent-policy=suporte-%C3%A0-pol%C3%ADtica-de-consentimento-da-amazon-na-ue h_01KP0DJ73P9FRX51SR3RS4YWVP=suporte-%C3%A0-pol%C3%ADtica-de-consentimento-da-amazon-na-ue h_01KP0DJ73PDB7FM1RG0VV99707=aten%C3%A7%C3%A3o dma-consent-methods=m%C3%A9todos-de-consentimento-do-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=m%C3%A9todos-de-consentimento-do-dma h_01KP0DJ73PNPYT0TRWF089VE9R=aten%C3%A7%C3%A3o-1 h_01KP0DJ73PC4ABGRPRDAR7BW5B=consulte-tamb%C3%A9m-1 traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01J6S6HS0H0M6GQ81WGZ3XT0P9=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />

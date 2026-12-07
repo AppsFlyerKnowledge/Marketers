@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2020-07-09T09:50:46Z'
-  edited_at: '2026-11-02T13:15:12Z'
+  edited_at: '2026-11-08T13:39:02Z'
   id: 360011016138
   locale: pt
   section: Ad network configuration guides (R-Z)
@@ -103,7 +103,7 @@ Nesta seção, você pode configurar postbacks de eventos in-app que são enviad
 | Nome do parâmetro | Descrição |
 | --- | --- |
 | **Nome do evento do SDK** | O nome do evento, conforme recebido pelo AppsFlyer ou do SDK ou de eventos de servidor para servidor.  <br />**Dica**: Se você não vir o evento desejado na lista, ative esse evento em um dispositivo com uma instalação não orgânica e verifique novamente. |
-| **Identificador de evento do parceiro** | O nome ou ID exclusivo de cada evento conforme definido pelo Reddit. Selecione o evento predefinido mais adequado para seu evento SDK:<ul><li>rdt\_install</li><li>rdt\_signup</li><li>rdt\_app\_launch</li><li>rdt\_search</li><li>rdt\_view\_content</li><li>rdt\_add\_payment\_info</li><li>rdt\_add\_to\_cart</li><li>rdt\_purchase</li><li>rdt\_completed\_tutorial</li><li>rdt\_level\_achieved</li><li>rdt\_spend\_credits</li><li>rdt\_ad\_click</li><li>rdt\_ad\_view</li><li>rdt\_add\_to\_wishlist</li><li>rdt\_unlock\_achievement</li><li>rdt\_login</li><li>rdt\_rate</li><li>rdt\_checkout</li><li>rdt\_start\_trial</li><li>rdt\_subscribe</li><li>rdt\_onboard\_started</li><li>rdt\_onboard\_completed</li><li>rdt\_first\_time\_purchase</li></ul> |
+| **Identificador de evento do parceiro** | O nome ou ID exclusivo de cada evento conforme definido pelo Reddit. Selecione o evento predefinido mais adequado para seu evento SDK:<ul><li>rdt\_install</li><li>rdt\_signup</li><li>rdt\_app\_launch</li><li>rdt\_search</li><li>rdt\_view\_content</li><li>rdt\_add\_payment\_info</li><li>rdt\_add\_to\_cart</li><li>rdt\_purchase</li><li>rdt\_completed\_tutorial</li><li>rdt\_level\_achieved</li><li>rdt\_spend\_credits</li><li>rdt\_ad\_click</li><li>rdt\_ad\_view</li><li>rdt\_add\_to\_wishlist</li><li>rdt\_unlock\_achievement</li><li>rdt\_login</li><li>rdt\_rate</li><li>rdt\_checkout</li><li>rdt\_start\_trial</li><li>rdt\_subscribe</li><li>rdt\_onboard\_started</li><li>rdt\_onboard\_completed</li><li>rdt\_first\_time\_purchase</li><li>rdt\_uninstall</li></ul> |
 | **Opção de envio** | Selecione se deseja enviar eventos por:<ul><li>Somente Reddit</li><li>todas as fontes, incluindo orgânicas</li></ul> |
 | **Enviar dados do evento** | <ul><li>**Sem valores e sem receita:** envia apenas o evento em si sem o valor do evento.</li><li>**Valores e sem receita:** envia todos os parâmetros, com exceção do valor da receita.</li><li>**Valores e receita**: envia todos os parâmetros do evento, inclusive o valor da receita (se existir no evento).</li></ul> |
 

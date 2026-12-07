@@ -1,5 +1,5 @@
 ---
-title: Incorpore as taxas da agência aos custos da campanha
+title: Incorporando taxas de agência aos custos de campanha
 metadata:
   keywords:
     - Advertisers
@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2021-06-03T13:53:23Z'
-  edited_at: '2026-08-19T00:01:07Z'
+  edited_at: '2026-11-17T03:24:30Z'
   id: 4402103019665
   locale: pt
   section: Cost aggregation
@@ -26,22 +26,22 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **Em resumo:** As regras de taxa de agência fazem parte do recurso premium ROI360 da AppsFlyer, que permite que os anunciantes adicionem as taxas percentuais que as agências cobram pelo tráfego para que possam ver o custo total da campanha.
+> **Resumo:** As regras para taxas de agência fazem parte do recurso premium do ROI360 da AppsFlyer. Com elas, é possível que os anunciantes adicionem percentuais de taxas cobradas pelas agências sobre o tráfego, bem como visualizar o custo total da campanha.
 
 <div id="overview" />
 
-## Escritórios
+## Visão geral
 
-As regras de taxa de agência são definidas pelo anunciante (com privilégios de administrador da conta AppsFlyer) no Builder de regras, usando condições personalizadas que adicionam percentuais de taxa ao custo das campanhas de agência para aplicativos específicos e/ou canais de mídia.
+As regras para taxas de agência são definidas pelo anunciante (com privilégios de administrador da conta AppsFlyer) no builder de regras. Com condições personalizadas, é possível adicionar percentuais de taxa aos custos de campanha das agências para aplicativos específicos e/ou canais de mídia.
 
-O ROI360 usa a regra de taxa de agência para calcular o custo total do anúncio com a taxa, com base na API da ad network e no custo do link de Atribuição. O cálculo se aplica em todos os níveis de granularidade (campanha, conjunto de anúncios etc.). Os resultados são exibidos nos seus dashboards, relatórios e no Cost ETL; não nos dashboards e relatórios da agência ou da ad network. **Observação**: Os relatórios do Cost ETL têm campos adicionais para taxas de agência.
+O ROI360 usa essa regra para calcular o custo total do anúncio com a taxa, baseado na API da ad network e no custo do link de atribuição. O cálculo se aplica a todos os níveis de granularidade (campanha, conjunto de anúncios, etc.). Os resultados são exibidos nos seus dashboards, relatórios e no Cost ETL; não nos dashboards e relatórios da agência ou da ad network. **Observação**: os relatórios do Cost ETL têm <Anchor target="_blank" href="/marketers/pt/docs/set-up-and-use-roi360-cost-etl-reports#file-fields">campos adicionais para taxas de agência</Anchor>.
 
-As regras de agência ajudam os anunciantes a:
+As regras para agências ajudam os anunciantes a:
 
-* Entender o custo real de suas campanhas de anúncios
+* Entender o custo real das suas campanhas de anúncios
 * Economizar tempo e esforço manual para gerar relatórios sobre dados de custo
-* Gerenciar a performance da agência
-* Analisar com precisão os dados históricos de custo
+* Gerenciar a performance de agências
+* Analisar com precisão os dados de custo históricos
 
 <div id="procedures" />
 
@@ -53,15 +53,15 @@ Consulte as seções a seguir para ver instruções sobre como visualizar, adici
 
 <Accordion title="Ver lista de regras">
 
-**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Para visualizar todas as regras de taxa de agência criadas na sua conta**:
+**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Para visualizar todas as regras para taxas de agência criadas na sua conta**:
 
-1. Na AppsFlyer, no menu lateral, selecione **Configurações** > **Controle de custo.**  
-   A tela Controle de custo exibe a lista de regras de agência. As regras são categorizadas nos seguintes status possíveis:
-   * **Ativo:** A data de início da regra é hoje ou anterior, e as regras já calcularam dados de taxa pelo menos uma vez.
-   * **Inativo:** A data de término da regra está no passado (ou seja, antes de hoje).
-   * **Agendado:** Há dados aguardando processamento. Depois de criar uma regra ou editar a data/o preço, a regra fica como Agendada até ser processada e, em seguida, muda para Ativo ou Inativo.
-   * **Falha:** A regra não consegue calcular por motivos técnicos.
-2. Filtre as regras na lista usando as opções de filtro: Parceiro, Aplicativo e canal de mídia.
+1. Na AppsFlyer, no menu lateral, selecione **Configurações** > **Controle de custo**.  
+   A tela de controle de custo exibe a lista de regras para agências. As regras são categorizadas nos seguintes status possíveis:
+   * **Ativa:** a regra deve ter uma data de início igual ou anterior à data atual e já ter calculado os dados de taxas pelo menos uma vez.
+   * **Inativa:** a data de término da regra está no passado (ou seja, antes do dia de hoje).
+   * **Agendada:** ainda há dados que aguardam processamento. Depois de criar uma regra ou editar data/preço, a regra fica com o status "Agendada" até ser processada e, em seguida, muda para "Ativa" ou "Inativa".
+   * **Falha:** não é possível calcular a regra por motivos técnicos.
+2. Filtre as regras na lista usando as opções de filtro: parceiro, aplicativo e canal de mídia.
 
 </Accordion>
 
@@ -69,26 +69,26 @@ Consulte as seções a seguir para ver instruções sobre como visualizar, adici
 
 <Accordion title="Adicionar regra">
 
-A interface de usuário do criador de regras foi projetada para criação de regras interativa. **Dica!** Familiarize-se e teste o criador de regras antes de ler este artigo em detalhes.
+A interface do builder de regras foi projetada para a criação de regras interativas. **Dica!** Conheça e experimente o builder de regras antes de ler este artigo em detalhes.
 
-**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Para adicionar uma nova regra**:
+**Para adicionar uma nova regra**:
 
-1. No AppsFlyer, no menu lateral, selecione **Configurações** > **Controle de custos.**
-2. Clique em + **Adicionar regra de taxas de agência**.  
-   A tela da regra de taxas de agência é exibida.
+1. Na AppsFlyer, no menu lateral, selecione **Configurações** > **Controle de custo**.
+2. Clique em + **Adicionar regra para taxas de agência**.  
+   A tela da regra para taxas de agência é exibida.
 3. Selecione um parceiro (agência).
-4. Escolha um ou mais aplicativos ou selecione **Todos os aplicativos**. Se você selecionar **Todos os aplicativos**, a regra será aplicada a todos os seus aplicativos, incluindo os aplicativos adicionados à sua conta no futuro.
-5. Selecione uma ou mais fontes de mídia ou marque Todas as fontes de mídia. Se você marcar Todas as fontes de mídia, a regra se aplica a todas as fontes de mídia, incluindo as adicionadas no futuro.
-   * Se a agência com a qual você trabalha não for transparente, a opção **Todos os canais de mídia** será selecionada por padrão, e você não poderá selecionar um canal de mídia específico.
-   * Se o aplicativo selecionado não for transparente, a lista suspensa de canal de mídia permanecerá desabilitada, a menos que o aplicativo selecionado na lista suspensa contenha anúncios da Meta ou anúncios da X, pois esses são sempre transparentes.
+4. Escolha um ou mais aplicativos ou selecione **Todos os aplicativos**. Se você selecionar **Todos os aplicativos**, a regra será aplicada a todos os seus aplicativos, incluindo aqueles adicionados à sua conta no futuro.
+5. Selecione um ou mais canais de mídia ou marque "Todos os canais de mídia". Se você marcar "Todos os canais de mídia", a regra se aplica a todos os canais de mídia, incluindo aqueles adicionados no futuro.
+   * Se a agência com a qual você trabalha não agir com transparência, a opção **Todos os canais de mídia** será selecionada por padrão e você não poderá selecionar um canal de mídia específico.
+   * Se o aplicativo selecionado não oferecer transparência, o menu suspenso de origem de mídia permanecerá desabilitado. A exceção ocorre quando o aplicativo selecionado inclui Meta Ads ou X Ads, pois são sempre transparentes.
 6. Insira uma data de início.
 7. [Opcional] Insira uma data de término.
-8. Insira o percentual da taxa de agência. Pode ser um número entre 100 e -100 (para refletir descontos ou reembolsos da agência).
+8. Insira o percentual de taxas de agência. Pode ser um número entre 100 e -100 (para refletir descontos ou reembolsos concedidos pela agência).
 9. Clique em **Criar regra**.
 
 <div id="note" />
 
-> 📘 **Observação:**
+> 📘 **Observação**
 >
 > Os erros a seguir podem impedir a criação da sua regra:
 >
@@ -103,38 +103,38 @@ A interface de usuário do criador de regras foi projetada para criação de reg
 
 **Considerações:**
 
-Ao editar ou excluir uma regra, os dados calculados anteriormente (até 90 dias no passado) são substituídos:
+Ao editar ou excluir uma regra, os dados calculados anteriormente (de até 90 dias retroativos) são substituídos:
 
 * No caso de uma regra editada, o custo total reflete o percentual atualizado da taxa de agência.
 * No caso de uma regra excluída, a taxa de agência é removida do custo total.
 
-**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Para editar, duplicar ou excluir uma regra**:
+**Para editar, duplicar ou excluir uma regra**:
 
-1. Na [lista de regras](/docs/incorporate-agency-fees-into-campaign-costs#view-rule-list), passe o cursor sobre a regra que você quer editar, duplicar ou excluir.
+1. Na [lista de regras](/docs/incorporate-agency-fees-into-campaign-costs#view-rule-list), passe o cursor sobre a regra que você deseja editar, duplicar ou excluir.
 2. Clique no **Menu** ⋮ no lado direito.
 3. Selecione a ação que você deseja realizar.
 
 <div id="note-1" />
 
-> 📘 **Observação:**
+> 📘 **Observação**
 >
-> A agência e a data de início de uma regra não podem ser editadas após a criação da regra. Se você precisar alterá-las, exclua a configuração antiga e crie uma nova regra.
+> A agência e a data de início de uma regra não podem ser editadas após sua criação. Se você precisar alterá-las, exclua a configuração antiga e crie uma nova regra.
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificações e limitações">
+<Accordion title="Características e limitações">
 
 | Caraterística | Observações |
 | --- | --- |
-| Agências e ad networks | Agências e ad networks não podem visualizar regras nem ver os dados de custo total de anúncios resultantes das regras de taxa de agência em seus dashboards e relatórios. |
-| Relevância dos dados | <Anchor target="_blank" href="/marketers/pt/docs/about-data-freshness-and-timezone-support#intraday-during-the-day">Intradiário</Anchor>. Os cálculos iniciais podem levar até 5 horas para serem exibidos. |
-| Histórico de dados | As regras podem ser criadas e impactar dados de até 90 dias no passado. |
-| Frequência de processamento de regras | Novas regras de taxa de agência são processadas a cada **4 horas**. Isso significa que uma regra pode levar até **4 horas** para ser aplicada. |
+| Agências e ad networks | Agências e ad networks não podem visualizar regras nem consultar, em seus dashboards e relatórios, o custo total dos anúncios, incluindo as taxas de agência. |
+| Atualização de dados | <Anchor target="_blank" href="/marketers/pt/docs/about-data-freshness-and-timezone-support#intraday-during-the-day">Intradiária</Anchor>. Os cálculos iniciais podem levar até 5 horas para serem exibidos. |
+| Histórico de dados | As regras podem ser criadas e aplicadas a dados de até 90 dias retroativos. |
+| Frequência do processamento de regras | Novas regras para taxas de agência são processadas a cada **4 horas**. Isso significa que uma regra pode levar até **4 horas** para ser aplicada. |
 
-Especificações e limitações
+Características e limitações
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=escrit%C3%B3rios h_01HFV23CD24HQVC82NNNBDKFRH=escrit%C3%B3rios procedures=procedimentos h_01HFV23CD38RXRT59DNGZAADV1=procedimentos h_01HFV23CD3F5ZPT4D3X8PHJS4T=view-rule-list h_01HFV23CD3MZSZDKTH8CZAY954=add-rule h_01HFV23CD3W6J9QSPHBV9NE19S=observa%C3%A7%C3%A3o h_01HFV23CD3SHHR1HRK6DX4QCET=edit-duplicate-or-delete-a-rule h_01HFV23CD3QH6X0WJEAFTMXNMD=observa%C3%A7%C3%A3o-1 h_01HFV23CD3E486GBA5XBSN41RA=traits-and-limitations" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01HFV23CD24HQVC82NNNBDKFRH=vis%C3%A3o-geral procedures=procedimentos h_01HFV23CD38RXRT59DNGZAADV1=procedimentos h_01HFV23CD3F5ZPT4D3X8PHJS4T=view-rule-list h_01HFV23CD3MZSZDKTH8CZAY954=add-rule h_01HFV23CD3W6J9QSPHBV9NE19S=observa%C3%A7%C3%A3o h_01HFV23CD3SHHR1HRK6DX4QCET=edit-duplicate-or-delete-a-rule h_01HFV23CD3QH6X0WJEAFTMXNMD=observa%C3%A7%C3%A3o-1 h_01HFV23CD3E486GBA5XBSN41RA=traits-and-limitations" />

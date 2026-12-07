@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2024-03-19T14:29:53Z'
-  edited_at: '2026-10-29T01:10:11Z'
+  edited_at: '2026-11-23T01:01:18Z'
   id: 23461861877009
   locale: pt
   section: Dashboards
@@ -293,17 +293,19 @@ Clique em **Guardar**.
 
 <div id="order-table-data-by-metric" />
 
-<Accordion title="Ordenar dados da tabela por métrica">
+<Accordion title="Principais resultados por métrica específica">
 
-Nos widgets de tabela, você pode ordenar dados por uma métrica específica para controlar quais linhas são mostradas primeiro. Isso ajuda você a se concentrar em campanhas, fontes de mídia, aplicativos ou outras dimensões de agrupamento selecionadas, com base na métrica mais relevante para sua análise.  
+Nos widgets de tabela, você pode usar **Principais resultados por** para escolher a métrica que determina quais linhas aparecem primeiro. Isso ajuda você a se concentrar nas campanhas, nos canais de mídia, nos aplicativos ou em outras dimensões de agrupamento selecionadas com melhor performance, com base na métrica mais importante para sua análise.  
 
-Por padrão, o My Dashboards ordena os dados de tabela utilizando a lógica predefinida. Quando você escolhe uma métrica para ordenar, a AppsFlyer busca e exibe as linhas superiores com base na métrica selecionada.
+Por padrão, o My Dashboards classifica as linhas da tabela por Instalações. Quando você escolhe uma métrica em **Principais resultados por**, a AppsFlyer classifica por essa métrica todas as linhas que correspondem aos seus filtros e ao intervalo de datas e, em seguida, busca e exibe os principais resultados. A tabela pode exibir as 50, 100 ou 200 primeiras linhas.
+
+Como a AppsFlyer classifica as linhas antes de exibi-las, mudar a métrica pode alterar quais linhas aparecem na tabela, não apenas sua ordem. Isso é diferente de classificar uma coluna, o que apenas reorganiza as linhas já exibidas. Se uma campanha, um canal de mídia ou um aplicativo que você esperava ver não aparecer na tabela, talvez não esteja entre os principais resultados da métrica selecionada. Selecione outra métrica ou aplique um filtro para essa dimensão.
 
 <div id="limitations" />
 
 #### Limitações
 
-Algumas métricas não permitem ordenação. Atualmente, só podem ser ordenadas:
+Algumas métricas não são compatíveis com **Principais resultados por**. As seguintes métricas não são compatíveis no momento:
 
 * Métricas personalizadas
 * Métricas calculadas
@@ -475,6 +477,7 @@ Quando estiver analisando os dados da web no dashboard, lembre-se:
 | --- | --- |
 | Agregação de cohort | A agregação de cohort possui um limite diário. |
 | Retargeting e reengajamento | A partir de 1º de maio de 2026, os cohorts cross-platform também podem ser baseados na data de reengajamento do usuário, ou seja, a data de uma nova conversão atribuída ao usuário após sua aquisição inicial.<br /><br />Isso é um acréscimo ao cohort existente, baseado na data de aquisição do usuário (a primeira vez que a AppsFlyer registra seu CUID na linha de produto). |
+| Grupo de plataformas | O agrupamento e a filtragem por Grupo de plataformas não são compatíveis com as métricas Custo, Cliques e Impressões. |
 | Disponibilidade de dados | Os dados estão disponíveis a partir de 1º de novembro de 2025, ou a partir da data em que você criou sua linha de produto e ativou a atribuição cross-platform. |
 | Atualização de dados | Diária. Os dados podem levar até 8 horas após a meia-noite (UTC) para ficarem disponíveis. |
 
@@ -1230,22 +1233,13 @@ Os anunciantes gerenciam o acesso de agências e ad networks na **aba de permiss
     </tr>
     <tr>
       <td>
-        Métricas de atividade
-      </td>
-      <td>
-        * Métricas de atividade são compatíveis apenas com a visualização unificada.
-        * Um intervalo de datas de até 60 dias pode ser escolhido.
-      </td>
-    </tr>
-    <tr>
-      <td>
         Métricas de cohort
       </td>
       <td>
         * Dados orgânicos de usuários únicos e métricas de retenção não incluem eventos não atribuídos. Isso pode fazer com que você veja valores mais baixos para métricas de cohort do que para métricas de LTV.
         * Para granularidade de tempo semanal e mensal, é possível adicionar 4 métricas de coorte por tabela. Se mais métricas forem necessárias, elas podem ser adicionadas em uma tabela separada.
           * Não há limite para métricas de coorte quando a granularidade de tempo é diária
-        * Um intervalo de datas de até 62 dias pode ser escolhido.
+        * Um intervalo de datas de até 90 dias pode ser escolhido.
       </td>
     </tr>
     <tr>
@@ -1324,11 +1318,11 @@ Os anunciantes gerenciam o acesso de agências e ad networks na **aba de permiss
           * 3 anos para métricas diárias
           * 1 ano para métricas mensais
         * Métricas de cohort incluem dados a partir de 1 de outubro de 2024.
+        * As métricas de desinstalações do período de D0 a D180 incluem dados a partir de novembro de 2026.
         * O intervalo de datas inclui até:
 
           * 3 anos para impressões, cliques, custos, atribuições e métricas de LTV
         * Métricas de atividade e cohort:
-          * 60 dias para análise diária
           * Até 12 meses para análise mensal
         * Dados semanais e mensais são exibidos no fuso horário UTC.
       </td>
@@ -1338,7 +1332,15 @@ Os anunciantes gerenciam o acesso de agências e ad networks na **aba de permiss
         Atualização de dados
       </td>
       <td>
-        Os dados em tempo real não estão disponíveis para cohorts semanais e mensais e para agrupamento ou filtragem por versão do aplicativo e versão do sistema operacional. O tempo real também não está disponível para aplicativos web, CTV ou PC e console para métricas de cohort e atividade. Isso não se aplica às métricas de LTV para CTV e aplicativos de PC e console, que permanecem disponíveis em tempo real.
+        Os dados em tempo real não estão disponíveis para cohorts semanais e mensais e para agrupamento ou filtragem por versão do aplicativo e versão do sistema operacional. Os dados em tempo real também não estão disponíveis para aplicativos web, de CTV, de PC e console nas métricas de cohort. Isso não se aplica às métricas de LTV para CTV e aplicativos de PC e console, que permanecem disponíveis em tempo real.
+
+        As métricas de atividade (atribuição clássica) têm os seguintes prazos de atualização dos dados:
+
+        * **Aplicativos web:** até 3,5 horas
+        * **Aplicativos de CTV, PC e console:** até 50 minutos
+        * **Aplicativos mobile:** até 70 minutos
+
+        A atualização se aplica apenas à atribuição clássica. Os dados multiplataforma continuam com atualização diária.
 
         **Atenção**: para web, CTV e apps de PC e console, as métricas de instalações, reengajamentos e reatribuições agora são disponibilizadas pelo nosso pipeline de dados preparado para IA (migrado entre 21 de julho e 10 de agosto de 2026). Isso significa que essas métricas para essas plataformas agora aparecem com atraso, em vez de continuamente.
 
@@ -1513,7 +1515,7 @@ Os anunciantes gerenciam o acesso de agências e ad networks na **aba de permiss
         Exportar dados da tabela
       </td>
       <td>
-        Limitado às 1000 linhas superiores
+        Limitado às 100,000 linhas superiores
       </td>
     </tr>
     <tr>

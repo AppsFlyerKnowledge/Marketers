@@ -12,14 +12,14 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2025-09-15T15:49:21Z'
-  edited_at: '2026-08-18T00:02:43Z'
+  edited_at: '2026-11-17T03:25:16Z'
   id: 39071744864657
   locale: pt
   section: Analytics and aggregate reporting/APIs
   section_id: 6550976670225
   url: https://support.appsflyer.com/hc/pt/articles/39071744864657
 ---
-> **Resumo:** saiba como calcular os usuários ativos diários e mensais para obter insights valiosos sobre as suas campanhas
+> **Resumo:** saiba como calcular seus usuários ativos diários e mensais para obter insights valiosos sobre as suas campanhas
 
 <div id="overview" />
 
@@ -31,9 +31,9 @@ Esse artigo explica como calcular o DAU e MAU utilizando consultas em duas tabel
 
 <div id="note" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
-> A partir de fevereiro de 2025, o dashboard de atividades na AppsFlyer mostrará dados unificados (UA e retargeting) por padrão. Talvez você observe um pequeno delta entre os dados brutos e os números do dashboard por conta de <Anchor target="_blank" href="/marketers/pt/docs/activity-metrics-in-my-dashboards#especificações-e-limitações">ajustes algorítmicos aprovados</Anchor>.
+> A partir de fevereiro de 2025, o dashboard de atividades na AppsFlyer mostra dados unificados (UA e retargeting) por padrão. Talvez você observe um pequeno delta entre os dados brutos e os números do dashboard por conta de <Anchor target="_blank" href="/marketers/pt/docs/activity-metrics-in-my-dashboards#especificações-e-limitações">ajustes algorítmicos aprovados</Anchor>.
 
 <div id="querying-for-active-unique-users" />
 
@@ -226,4 +226,4 @@ FROM all_sessions;
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01K58WFCYQJE3JVR6Q4G5P1T3V=vis%C3%A3o-geral h_01K58WFCYQSX0YTSGWBC02TCG1=observa%C3%A7%C3%A3o querying-for-active-unique-users=consulta-de-usu%C3%A1rios-exclusivos-ativos h_01K58WFCYQ942VY9P70GHVG6SH=consulta-de-usu%C3%A1rios-exclusivos-ativos calculate-daily-active-users-dau=calcular-daily-active-users-dau h_01K58WFCYQ406CW66EEYPP5GFJ=calcular-daily-active-users-dau query-for-dau-%E2%80%93-user-acquisition-ua=query-for-dau---user-acquisition-ua h_01K58WFCYQVXBZN97BWHA8FC3C=query-for-dau---user-acquisition-ua query-for-dau-%E2%80%93-retargeting=query-for-dau---retargeting h_01K58WFCYQ4XNKQ9CW4D3KV2E2=query-for-dau---retargeting query-for-dau-%E2%80%93-unified-ua-retargeting=query-for-dau---unified-ua-retargeting h_01K58WFCYQ0NM0E44531YDJBCH=query-for-dau---unified-ua-retargeting calculate-monthly-active-users-mau=calcular-monthly-active-users-mau h_01K58WFCYQ251WMSNSD0EYXV69=calcular-monthly-active-users-mau query-for-mau-%E2%80%93-user-acquisition-ua=query-for-mau---user-acquisition-ua h_01K58WFCYQAV6T3S7SABSTMYKS=query-for-mau---user-acquisition-ua query-for-mau-%E2%80%93-retargeting=query-for-mau---retargeting h_01K58WFCYQ4H5CFQPPC5JQKHTJ=query-for-mau---retargeting query-for-mau-%E2%80%93-unified-ua-retargeting=query-for-mau---unified-ua-retargeting h_01K58WFCYQA1W91CHM1PN31MFG=query-for-mau---unified-ua-retargeting" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01K58WFCYQJE3JVR6Q4G5P1T3V=vis%C3%A3o-geral h_01K58WFCYQSX0YTSGWBC02TCG1=aten%C3%A7%C3%A3o querying-for-active-unique-users=consulta-de-usu%C3%A1rios-exclusivos-ativos h_01K58WFCYQ942VY9P70GHVG6SH=consulta-de-usu%C3%A1rios-exclusivos-ativos calculate-daily-active-users-dau=calcular-daily-active-users-dau h_01K58WFCYQ406CW66EEYPP5GFJ=calcular-daily-active-users-dau query-for-dau-%E2%80%93-user-acquisition-ua=query-for-dau---user-acquisition-ua h_01K58WFCYQVXBZN97BWHA8FC3C=query-for-dau---user-acquisition-ua query-for-dau-%E2%80%93-retargeting=query-for-dau---retargeting h_01K58WFCYQ4XNKQ9CW4D3KV2E2=query-for-dau---retargeting query-for-dau-%E2%80%93-unified-ua-retargeting=query-for-dau---unified-ua-retargeting h_01K58WFCYQ0NM0E44531YDJBCH=query-for-dau---unified-ua-retargeting calculate-monthly-active-users-mau=calcular-monthly-active-users-mau h_01K58WFCYQ251WMSNSD0EYXV69=calcular-monthly-active-users-mau query-for-mau-%E2%80%93-user-acquisition-ua=query-for-mau---user-acquisition-ua h_01K58WFCYQAV6T3S7SABSTMYKS=query-for-mau---user-acquisition-ua query-for-mau-%E2%80%93-retargeting=query-for-mau---retargeting h_01K58WFCYQ4H5CFQPPC5JQKHTJ=query-for-mau---retargeting query-for-mau-%E2%80%93-unified-ua-retargeting=query-for-mau---unified-ua-retargeting h_01K58WFCYQA1W91CHM1PN31MFG=query-for-mau---unified-ua-retargeting" />

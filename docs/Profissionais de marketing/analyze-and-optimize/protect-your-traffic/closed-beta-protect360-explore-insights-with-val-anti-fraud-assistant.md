@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2025-06-23T14:26:18Z'
-  edited_at: '2026-08-18T00:07:50Z'
+  edited_at: '2026-11-10T01:31:55Z'
   id: 36467082193553
   locale: pt
   section: Protect your traffic
@@ -72,12 +72,13 @@ Observação: depois que um insight é dispensado, ele não aparecerá novamente
 
 ## Como acessar e usar o Explore Insights (Val)
 
-1. Para acessar o Explore Insights, clique no botão **Explore Insights** no canto superior direito da página do Protect360.
-2. <Image align="center" alt="Screenshot 2025-07-27 at 15.51.34.png" src="https://files.readme.io/7fafbd4b22ac860913ff452b81c659cff77170fc400ec8e1f4939e0e2fe1410c-37563710382225.png" width="1962px" />
-3. Clique no botão **Take action** para realizar uma ação do usuário no insight.  
-   As ações que você pode executar estão listadas em [Tipo de insight](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant#tipos-de-insights).
-4. As setas à esquerda e à direita levam você ao próximo item de ação ou ao anterior.
-5. Os widgets abaixo do item de ação fornecem informações para ajudar você a tomar uma decisão.
+1. Para acessar o Explore insights, clique no botão **Explore insights** no canto superior direito da página do Protect360.
+
+   <Image align="center" alt="Screenshot 2025-07-27 at 15.51.34.png" src="https://files.readme.io/7fafbd4b22ac860913ff452b81c659cff77170fc400ec8e1f4939e0e2fe1410c-37563710382225.png" width="1962px" />
+2. Clique no botão **Take action** para realizar uma ação relacionada ao usuário com base no insight.  
+   As ações disponíveis estão listadas em [Tipo de insight](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant#tipos-de-insights).
+3. Use as setas à esquerda e à direita para ir ao próximo item de ação ou voltar ao anterior.
+4. Os widgets abaixo do item de ação fornecem informações para ajudar você a tomar uma decisão.
 
 <Image align="center" alt="image (11).png" src="https://files.readme.io/0b3d88e18897b7f38c1f70c779e7e5cdcf09565fb5cb7bdc6d9d72309d58e6ad-37563710384529.png" width="1060px" />
 

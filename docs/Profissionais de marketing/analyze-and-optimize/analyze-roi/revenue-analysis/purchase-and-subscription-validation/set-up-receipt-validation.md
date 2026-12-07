@@ -183,22 +183,22 @@ Na etapa 1, obtenha as seguintes credenciais de *Google Play* e *Google Cloud
 
 1. Crie ou localize a **service account**:
 
-   1. <span class="af-ol-a"></span>Acesse a seção **Service Accounts** na plataforma Google Cloud e clique **CREATE SERVICE ACCOUNT**.[![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
-   2. Insira os detalhes da service account.[![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
-   3. Copie o endereço de e-mail.[![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
-   4. Clique **Create and continue**.[![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
-   5. Na etapa **Grant this service account access to the project** , selecione a função de assinante do **Pub/Sub** .[![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
+   1. <span class="af-ol-a"></span>Acesse a seção **Service Accounts** na plataforma Google Cloud e clique **CREATE SERVICE ACCOUNT**.![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
+   2. Insira os detalhes da service account.![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
+   3. Copie o endereço de e-mail.![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
+   4. Clique **Create and continue**.![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
+   5. Na etapa **Grant this service account access to the project** , selecione a função de assinante do **Pub/Sub** .![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
    6. Clique **Continue** > **Done**.
 
       <Image align="center" alt="" src="https://files.readme.io/27406f405e31a7ad613b49c92c304e39366b0aee313f6b9eb8c109c5bf5f4a33-42144934524049.png" />
 2. Faça o download da service account private key:
 
    1. <span class="af-ol-a"></span>Na plataforma Google Cloud, acesse a seção **Service accounts** , localize na lista a conta desejada (a que você acabou de criar) e clique no ícone **More actions** .
-   2. Clique **Manage keys**.[![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
+   2. Clique **Manage keys**.![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
    3. Clique em **Add key** > **Create new key**.
 
       <Image align="center" alt="" src="https://files.readme.io/01b244c8fb818b9b479e154876de2a3a5ff258b2d7e83a91a2ea804791cd3e26-42144939182097.png" />
-   4. No pop-up **Create private key** popup, under **Key type**, selecione **JSON**, e clique **Create**.[![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
+   4. No pop-up **Create private key** popup, under **Key type**, selecione **JSON**, e clique **Create**.![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
    5. Clique **Create**. O arquivo JSON de chave privada é baixado.
 
       <Image align="center" alt="" src="https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png" />
@@ -225,7 +225,7 @@ Na etapa 1, obtenha as seguintes credenciais de *Google Play* e *Google Cloud
 3. Na seção **Permissions** , vá para a aba **Account permissions** , e selecione ambas:
 
    * Visualizar dados financeiros, pedidos e respostas à pesquisa de cancelamento.
-   * Gerenciar pedidos e assinaturas[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * Gerenciar pedidos e assinaturas![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. Na aba **App permissions** , clique **Add app,** then select your app. Adicione vários aplicativos, se necessário.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -249,7 +249,7 @@ Faça o upload e valide a chave JSON do Google que você baixou em [step 1.2](#
 **Para fazer o upload da chave privada da conta de serviço para a AppsFlyer, siga estas etapas**:
 
 1. <Anchor target="_blank" href="/marketers/pt/docs/about-receipt-validation#ativando-a-validação-de-recibos">Ative a validação de recibos</Anchor><Anchor target="_blank" href="/marketers/pt/docs/about-receipt-validation#ativando-a-validação-de-recibos">.</Anchor>
-2. Na etapa **Service Account Key and Permissions** , no campo **Upload Google JSON key** , clique em [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)  **Upload**.
+2. Na etapa **Service Account Key and Permissions** , no campo **Upload Google JSON key** , clique em <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />  **Upload**.
 3. Faça o upload do arquivo JSON que você baixou em [step 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 4. Clique **Validar chave**. **Atenção:**
 

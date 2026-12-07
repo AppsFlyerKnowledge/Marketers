@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T16:46:08Z'
-  edited_at: '2026-08-18T00:23:14Z'
+  edited_at: '2026-11-30T01:13:13Z'
   id: 43525434385809
   locale: pt
   section: AppsFlyer Web Attribution
@@ -55,8 +55,11 @@ A mensuração de performance web oferece suporte aos seguintes parâmetros.
 | 6 | `af_ad` | Ad name | PID | Yes | `ad_name` |
 | 7 | `af_ad_id` | ID do anúncio | PID | Yes | `id_anúncio` |
 | 8 | `utm_source` | Canal de mídia | UTM | Yes | `fonte_de_mídia` |
-| 9 | `utm_medium` | Tipo de mídia | UTM | Sem | `media_type` |
+| 9 | `utm_medium` | Ajuda a identificar o canal de mídia e atribuir um canal | UTM | Não como uma dimensão separada | Não é compatível como um campo separado. O valor pode ser extraído de `event_url` quando a URL contém `utm_medium`. |
 | 10 | `utm_campaign` | Campaign name | UTM | Yes | `campaign_name` |
+| 11 | `af_channel` | Canal personalizado, usado quando um canal de mídia é identificado | PID | Yes | `Disponível apenas em relatórios avançados.` |
+
+Você pode usar `utm_medium` junto com `pid` para ajudar a AppsFlyer a atribuir um canal. Para definir o canal por conta própria, use `af_channel`. Seu valor personalizado é usado quando um canal de mídia é identificado. Veja <Anchor target="_blank" href="/marketers/pt/docs/about-traffic-source-resolution#etapa-4-classificação-de-canais">Classificação de canais</Anchor>.
 
 <div id="choose-the-right-attribution-parameters" />
 

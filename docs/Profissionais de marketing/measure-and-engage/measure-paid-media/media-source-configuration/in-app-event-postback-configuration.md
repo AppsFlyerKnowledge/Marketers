@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-11T08:47:14Z'
-  edited_at: '2026-09-28T00:13:32Z'
+  edited_at: '2026-11-24T01:48:49Z'
   id: 208439256
   locale: pt
   section: Media source configuration
@@ -30,13 +30,19 @@ x-zendesk:
 
 Os eventos in-app permitem que os profissionais de marketing mensurem o engajamento no aplicativo e a qualidade do usuário de diferentes canais, para que eles criem uma estratégia de aquisição de usuários apropriada. As ad networks usam informações de eventos in-app para otimizar campanhas e executar campanhas de custo por ação/evento. As ad networks recebem dados de eventos in-app por meio de postbacks, que são enviados em tempo real. <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">Saiba mais sobre eventos in-app avançados</Anchor>.
 
+<div id="note" />
+
+> 📘 **Atenção**
+>
+> Para aplicativos de site, a AppsFlyer envia postbacks de eventos in-app ao parceiro após a atribuição ser concluída. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos.
+
 <div id="postback-in-app-event-selection" />
 
 ## Seleção de eventos in-app em postbacks
 
 Os profissionais de marketing podem selecionar quais eventos in-app querem enviar por postback para ad networks, usando as configurações descritas neste artigo.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Atenção**
 >
@@ -64,7 +70,7 @@ Os postbacks são sempre enviados com base na configuração da janela **atual**
 | 15 de janeiro | A janela é alterada para 20 dias. |
 | 18 de janeiro | O usuário faz outra compra.<br /><br />Desta vez, o postback é enviado, porque o evento se enquadra na janela atual (20 dias). |
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **Atenção**
 >
@@ -76,7 +82,7 @@ Os postbacks são sempre enviados com base na configuração da janela **atual**
 
 Quando se começa a configurar os postbacks de eventos in-app, a janela padrão é automaticamente definida para seis meses.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Atenção**
 >
@@ -103,7 +109,7 @@ Por exemplo, quando um usuário compra algo através de um aplicativo, um profis
 
 Para garantir que os eventos do profissional de marketing correspondam aos mesmos eventos dos parceiros, os nomes dos eventos devem ser mapeados.
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Atenção**
 >
@@ -119,9 +125,9 @@ Cada parceiro decide qual dos métodos a seguir deve ser usado para mapear seus 
 * [Selecionar o ID do evento na lista](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [Enviar eventos como eles estão (não mapeados)](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
-> 📘 **Atenção**
+> 📘 **Importante!**
 >
 > * Nem todos os métodos de mapeamento aparecem para todos os parceiros
 > * Você pode [dar permissão ao parceiro](/docs/in-app-event-postback-configuration#mapeamento-de-eventos-por-ad-networks) para fazer o mapeamento propriamente dito.
@@ -131,7 +137,7 @@ Cada parceiro decide qual dos métodos a seguir deve ser usado para mapear seus 
 * **Evento da AppsFlyer**: a partir da lista de eventos do seu aplicativo, selecione um evento.
 * **mapeado para o evento do parceiro**: no campo de texto, insira o ID do evento conforme recebido do parceiro que corresponde ao seu evento do aplicativo (evento da AppsFlyer)
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Importante!**
 >
@@ -160,7 +166,7 @@ Você pode escolher quais eventos não mapeados você quer enviar para o parceir
 * **Adicionar manualmente:** Selecione eventos específicos.
 * **Enviar todos os eventos (exceto desinstalações e sessões)**. Isso não inclui desinstalações, sessões (inicializações do aplicativo), e o evento `af_app_open`.
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Importante!**
 >
@@ -210,7 +216,7 @@ Você pode escolher que tipo de dados de eventos você deseja compartilhar com o
 * **Valores e receita**: Envie todos os parâmetros do evento, **incluindo** o valor da receita (se existir no evento).
 * **Valores, receita & receita líquida**: Envie todos os parâmetros do evento, incluindo os valores de receita e receita líquida (se existirem no evento).
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Importante!**
 >
@@ -234,7 +240,7 @@ Quando a opção **Valores, receita e receita líquida** é selecionada, `af_net
 https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-monetary=(net-monetary)&content_id=(af_content_id)
 ```
 
-<div id="note-8" />
+<div id="note-9" />
 
 > 📘 **Importante!**
 >
@@ -258,7 +264,7 @@ A tabela abaixo mostra como os parâmetros são enviados:
 
 | Nome do campo | event\_value | monetário | símbolos monetários | net-monetary |
 | --- | --- | --- | --- | --- |
-| **Sem valores e sem receita** | N/D | Sequência de caracteres | N/D | Sequência de caracteres |
+| **Sem valores e sem receita** | N/D | Sequência de caracteres | Sequência de caracteres | Sequência de caracteres |
 | **Com valores e sem receita** | `{"af_currency":"N/A","af_content_id":"1234567","af_revenue":"N/A","af_content_type":"category_a"}&monetary=N/A&content_id=1234567` | N/D | N/D | Sequência de caracteres |
 | **Valores e receita** | `{"af_currency":"USD","af_content_id":"1234567","af_revenue":50.87,"af_content_type":"category_a"}&monetary=50.87&content_id=1234567` | 50.87 | USD | N/D |
 | **Valores, receita e receita líquida** | `{"af_currency":"USD","af_content_id":"1234567","af_revenue":50.87,"af_net_revenue":35.61,"af_content_type":"category_a"}&monetary=50.87&net-monetary=35.61&content_id=1234567` | 50.87 | USD | 35.61 |
@@ -323,7 +329,7 @@ Ao configurar as condições, certifique-se de que as seguintes considerações 
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **Importante!**
 >
@@ -369,7 +375,7 @@ A lista de eventos disponíveis para mapeamento mostra apenas os eventos já rel
 4. Associe o evento ao identificador do parceiro.
 5. Clique em **Salvar integração** para certificar-se de que o mapeamento será registrado.
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **Importante!**
 >
@@ -401,7 +407,7 @@ Depois que a ad network receber as permissões, ela poderá mapear os eventos se
 
 Os profissionais de marketing podem permitir que as agências configurem postbacks de eventos no aplicativo.
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📘 **Importante!**
 >
@@ -421,4 +427,4 @@ Os profissionais de marketing podem permitir que as agências configurem postbac
 * <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-overview">Eventos in-app avançados, visão geral</Anchor>
 * <Anchor target="_blank" href="/marketers/pt/docs/in-app-events-event-structure">Eventos in-app avançados, estrutura do evento</Anchor>
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01HE0FQ1AB6NQCTKFTDW22SRYC=vis%C3%A3o-geral postback-inapp-event-selection=sele%C3%A7%C3%A3o-de-eventos-in-app-em-postbacks h_01HBZCRNKGH1PAK8RC846PPRTS=sele%C3%A7%C3%A3o-de-eventos-in-app-em-postbacks h_01HBZCRNKGQTJ4VJ00TVTS14N2=aten%C3%A7%C3%A3o inapp-event-postback-window=janela-de-postback-de-eventos-in-app h_01HBZCRNKGS71QGK5506N07K84=janela-de-postback-de-eventos-in-app h_01K9MBNYC6PPHXSZ3KNVNSDASJ=aten%C3%A7%C3%A3o-1 default-postback-window=janela-de-postback-padr%C3%A3o h_01HBZCRNKGV5CREN5K0RBDMBH6=janela-de-postback-padr%C3%A3o h_01HBZCRNKGVXN233AFFHG42NW9=aten%C3%A7%C3%A3o-2 who-can-configure-postback-windows=quem-pode-configurar-janelas-de-postback h_01HBZCRNKG7AECFSBXV2WDD9AR=quem-pode-configurar-janelas-de-postback event-mapping=mapeamento-de-eventos h_01HBZCRNKG7SZ4T41BY60BAJZN=mapeamento-de-eventos h_01HBZCRNKGT64TE2XYK9VS4ATD=aten%C3%A7%C3%A3o-3 mapping-methods=m%C3%A9todos-de-mapeamento h_01HBZCRNKG4EF9MSY696SD5VQ9=m%C3%A9todos-de-mapeamento h_01HBZCVAGPSNDJMWRWENEP45N7=aten%C3%A7%C3%A3o-4 h_01HBZCRNKG1E63DZRSDWTB8CJN=importante h_01HBZCRNKGXJ683VHFTE277ER9=importante-1 options-for-sending-postbacks=op%C3%A7%C3%B5es-para-envio-de-postbacks h_01HBZCRNKG1VN7E6TVCPDW7M73=op%C3%A7%C3%B5es-para-envio-de-postbacks data-to-include-in-the-postbacks=dados-a-incluir-nos-postbacks h_01HBZCRNKGESY50NSZGTVPT25M=dados-a-incluir-nos-postbacks h_01KRKDVVV246YZYGM5G2ZJR63W=importante-2 sharing-revenue=compartilhar-receita 01J9Y0T400M5Z62Q9CKF8M75WR=compartilhar-receita h_01KRKDVVV2YF4XMKNCVEG1FFSG=importante-3 h_01KRKDVVV242YPHP2W8EWTBSMD=observa%C3%A7%C3%A3o conditional-inapp-event-postbacks=postbacks-condicionais-de-eventos-in-app h_01HBZCRNKG5X3B2NJZZP6ER2CX=postbacks-condicionais-de-eventos-in-app considerations=considera%C3%A7%C3%B5es h_01HBZCRNKHBR57YVHZQP7NJBAP=considera%C3%A7%C3%B5es h_01HBZCRNKHF6TFP0N302D7DCMD=importante-4 editing-multiple-events=editando-v%C3%A1rios-eventos h_01HBZCRNKHHD3WC4GTJT9NSJ4C=editando-v%C3%A1rios-eventos custom-events=eventos-personalizados h_01HBZCRNKH754PANWSZ4FMXJVQ=eventos-personalizados h_01HBZCRNKH4PVR3FEMTMERW3M1=importante-5 event-mapping-by-ad-networks=mapeamento-de-eventos-por-ad-networks h_01HBZCRNKH1GCZY17R04WTZ0MQ=mapeamento-de-eventos-por-ad-networks event-mapping-by-agencies=mapeamento-de-eventos-por-ag%C3%AAncias h_01HBZCRNKHHF3E6CZNQQG0Q4VS=mapeamento-de-eventos-por-ag%C3%AAncias h_01K5B6QS6YXKMJSEWE2WFT5AQC=importante-6" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01HE0FQ1AB6NQCTKFTDW22SRYC=vis%C3%A3o-geral h_01HE0FQ1ABPOSTBKDELAY1=aten%C3%A7%C3%A3o postback-inapp-event-selection=sele%C3%A7%C3%A3o-de-eventos-in-app-em-postbacks h_01HBZCRNKGH1PAK8RC846PPRTS=sele%C3%A7%C3%A3o-de-eventos-in-app-em-postbacks h_01HBZCRNKGQTJ4VJ00TVTS14N2=aten%C3%A7%C3%A3o-1 inapp-event-postback-window=janela-de-postback-de-eventos-in-app h_01HBZCRNKGS71QGK5506N07K84=janela-de-postback-de-eventos-in-app h_01K9MBNYC6PPHXSZ3KNVNSDASJ=aten%C3%A7%C3%A3o-2 default-postback-window=janela-de-postback-padr%C3%A3o h_01HBZCRNKGV5CREN5K0RBDMBH6=janela-de-postback-padr%C3%A3o h_01HBZCRNKGVXN233AFFHG42NW9=aten%C3%A7%C3%A3o-3 who-can-configure-postback-windows=quem-pode-configurar-janelas-de-postback h_01HBZCRNKG7AECFSBXV2WDD9AR=quem-pode-configurar-janelas-de-postback event-mapping=mapeamento-de-eventos h_01HBZCRNKG7SZ4T41BY60BAJZN=mapeamento-de-eventos h_01HBZCRNKGT64TE2XYK9VS4ATD=aten%C3%A7%C3%A3o-4 mapping-methods=m%C3%A9todos-de-mapeamento h_01HBZCRNKG4EF9MSY696SD5VQ9=m%C3%A9todos-de-mapeamento h_01HBZCVAGPSNDJMWRWENEP45N7=importante h_01HBZCRNKG1E63DZRSDWTB8CJN=importante-1 h_01HBZCRNKGXJ683VHFTE277ER9=importante-2 options-for-sending-postbacks=op%C3%A7%C3%B5es-para-envio-de-postbacks h_01HBZCRNKG1VN7E6TVCPDW7M73=op%C3%A7%C3%B5es-para-envio-de-postbacks data-to-include-in-the-postbacks=dados-a-incluir-nos-postbacks h_01HBZCRNKGESY50NSZGTVPT25M=dados-a-incluir-nos-postbacks h_01KRKDVVV246YZYGM5G2ZJR63W=importante-3 sharing-revenue=compartilhar-receita 01J9Y0T400M5Z62Q9CKF8M75WR=compartilhar-receita h_01KRKDVVV2YF4XMKNCVEG1FFSG=importante-4 h_01KRKDVVV242YPHP2W8EWTBSMD=observa%C3%A7%C3%A3o conditional-inapp-event-postbacks=postbacks-condicionais-de-eventos-in-app h_01HBZCRNKG5X3B2NJZZP6ER2CX=postbacks-condicionais-de-eventos-in-app considerations=considera%C3%A7%C3%B5es h_01HBZCRNKHBR57YVHZQP7NJBAP=considera%C3%A7%C3%B5es h_01HBZCRNKHF6TFP0N302D7DCMD=importante-5 editing-multiple-events=editando-v%C3%A1rios-eventos h_01HBZCRNKHHD3WC4GTJT9NSJ4C=editando-v%C3%A1rios-eventos custom-events=eventos-personalizados h_01HBZCRNKH754PANWSZ4FMXJVQ=eventos-personalizados h_01HBZCRNKH4PVR3FEMTMERW3M1=importante-6 event-mapping-by-ad-networks=mapeamento-de-eventos-por-ad-networks h_01HBZCRNKH1GCZY17R04WTZ0MQ=mapeamento-de-eventos-por-ad-networks event-mapping-by-agencies=mapeamento-de-eventos-por-ag%C3%AAncias h_01HBZCRNKHHF3E6CZNQQG0Q4VS=mapeamento-de-eventos-por-ag%C3%AAncias h_01K5B6QS6YXKMJSEWE2WFT5AQC=importante-7" />

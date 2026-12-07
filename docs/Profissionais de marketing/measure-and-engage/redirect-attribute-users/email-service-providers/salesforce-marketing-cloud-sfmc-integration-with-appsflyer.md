@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T14:53:41Z'
-  edited_at: '2026-10-23T01:27:36Z'
+  edited_at: '2026-11-28T01:22:00Z'
   id: 50431751712529
   locale: pt
   section: Email service providers
@@ -76,7 +76,7 @@ Para definir um domínio de gravação de cliques, siga os guias oficiais do SFM
 
 <Accordion title="Etapa 2: Carregue seu certificado SSL no SFMC">
 
-Para que os Links Universais do iOS funcionem corretamente, o domínio de gravação de cliques deve incluir o certificado SSL do seu domínio, que deve estar instalado na sua conta SFMC. Instruções sobre como configurar seus certificados SSL podem ser encontradas no <Anchor target="_blank" href="https://help.salesforce.com/articleView?id=mc_es_ssl_certificates.htm&type=5">guia oficial do SFMC</Anchor>.
+Para que os Links Universais do iOS funcionem corretamente, seu domínio de gravação de cliques deve incluir o certificado SSL do seu domínio, que deve estar instalado na sua conta SFMC. Você encontra instruções para configurar seus certificados SSL no <Anchor target="_blank" href="https://help.salesforce.com/articleView?id=mc_es_ssl_certificates.htm&type=5">guia oficial do SFMC</Anchor>.
 
 </Accordion>
 
@@ -84,7 +84,7 @@ Para que os Links Universais do iOS funcionem corretamente, o domínio de grava�
 
 Para habilitar deep linking de e-mails no SFMC:
 
-1. Faça login na sua conta SFMC e vá para a visualização **Email Studio**
+1. Entre na sua conta SFMC e acesse a visualização **Email Studio**
 2. Clique na aba **Admin**
 3. No menu lateral, clique em **deep linking**. Nesta visualização, você pode configurar uma nova integração de deep link com seu aplicativo ou modificar as existentes.
 
@@ -112,14 +112,14 @@ Para habilitar deep linking de e-mails no SFMC:
 
 > 📘 **Importante!**
 >
-> Caso ainda não tenha feito isso, certifique-se de configurar seu aplicativo para que ele seja compatível com <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">deep linking com o OneLink</Anchor>.
+> Se ainda não fez isso, configure seu aplicativo para que ele seja compatível com <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">deep linking com o OneLink</Anchor>.
 
 Depois de configurar seu domínio de gravação de cliques para ser compatível com Links Universais, conforme descrito anteriormente, você precisa configurar seu aplicativo para fazer deep link e resolver o Link Universal.
 
 1. Associe o domínio de gravação de cliques no Xcode:
 
    <Image align="center" alt="[TEXTO ALT NECESSÁRIO: descreva a tela de domínios associados no Xcode]" src="https://files.readme.io/02bee3d75c32d494d80719b2718ddf4648440bcb3ebcb2132799e44e38852629-50431735589009.png" width="1135px" />
-2. Forneça o domínio de gravação de cliques para a API do SDK `setResolveDeepLinkURLs`. Esta API precisa ser chamada antes da inicialização do SDK. Para mais informações, consulte a documentação do SDK sobre <Anchor target="_blank" href="/marketers/pt/docs/sdk-integration-overview">como resolver URLs de deep link</Anchor>.
+2. Forneça o domínio de gravação de cliques para a API do SDK `setResolveDeepLinkURLs`. Esta API precisa ser chamada antes da inicialização do SDK. Para saber mais, consulte a documentação do SDK sobre <Anchor target="_blank" href="/marketers/pt/docs/sdk-integration-overview">resolução de URLs de deep link</Anchor>.
 
    ```swift
    AppsFlyerLib.shared().resolveDeepLinkURLs = ["example.com", "click.example.com"]
@@ -168,21 +168,21 @@ https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&af_dp=testapp://pa
 
 <Accordion title="Etapa 1: Instale o aplicativo OneLink do SFMC AppExchange">
 
-1. Peça ao seu CSM ou envie um e-mail para hello@appsflyer.com para ativar a instalação do aplicativo no SFMC AppExchange.
-2. No Salesforce, acesse o link do AppExchange que seu CSM compartilhar assim que o aplicativo estiver ativado.
+1. Peça ao seu CSM ou envie um e-mail para hello@appsflyer.com para habilitar a instalação do aplicativo na AppExchange do SFMC.
+2. No Salesforce, acesse o link da AppExchange que seu CSM compartilha assim que o aplicativo é habilitado.
 3. Clique em **Instalar**.
-4. Conceda permissões: peça ao administrador do Salesforce Marketing Cloud para conceder acesso ao aplicativo a usuários individuais ou a Unidades de Negócios. Talvez seja necessário fazer um "hard refresh" para ver as novas permissões.
-5. Dê aos usuários acesso ao aplicativo AppsFlyer OneLink: acesse **Apps > Pacotes instalados**, selecione a guia **ACCESS**, selecione os usuários que devem poder usar o OneLink e clique em **Salvar**. Novamente, talvez seja necessário fazer um "hard refresh".
+4. Conceda permissões: peça ao administrador do Salesforce Marketing Cloud para conceder acesso ao aplicativo para usuários individuais ou Business Units. Talvez seja necessário fazer um "hard refresh" para ver as novas permissões.
+5. Conceda aos usuários acesso ao aplicativo OneLink da AppsFlyer: acesse **Aplicativos > Pacotes instalados**, selecione a aba **Acesso**, selecione os usuários que poderão usar o OneLink e clique em **Salvar**. Mais uma vez, talvez você precise forçar a atualização da página.
 
 </Accordion>
 
 <Accordion title="Etapa 2: Conclua a configuração básica">
 
-Conclua as etapas em "[Configurar o Deep Linking padrão de e-mail do SFMC](#configure-o-deep-linking-padrão-de-e-mail-do-sfmc)" acima.
+Conclua as etapas em "[Configurar o deep linking padrão de e-mail da SFMC](#configure-o-deep-linking-padrão-de-e-mail-do-sfmc)" acima.
 
 </Accordion>
 
-<Accordion title="Etapa 3: Crie links do OneLink no Salesforce usando o aplicativo AppsFlyer OneLink">
+<Accordion title="Etapa 3: Crie links do OneLink no Salesforce usando o aplicativo OneLink da AppsFlyer">
 
 Crie um link de atribuição separado para cada campanha.
 
@@ -190,27 +190,28 @@ Crie um link de atribuição separado para cada campanha.
 
 **Para criar um link do OneLink:**
 
-1. No **Salesforce**, abra o aplicativo **AppsFlyer** OneLink.
+1. No **Salesforce**, abra o aplicativo OneLink da **AppsFlyer**.
 2. Clique em **Adicionar OneLink**.
 3. Digite um nome no campo **Nome do link**. Considere o seguinte:
    * Escolha um nome fácil de identificar.
-   * O nome do link será usado ao aplicar OneLinks a campanhas de e-mail.
-4. No campo **URL base**, insira a URL longa do OneLink copiada da página **Links personalizados do AppsFlyer OneLink**.
-   * Use uma URL longa para garantir que o aplicativo analise e defina os parâmetros de link.
-   * Saiba como <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#testing">copiar a URL de um link existente</Anchor> ou <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">criar um novo link do OneLink</Anchor>.
-5. [Opcional] Para adicionar mais parâmetros, clique em **Adicionar parâmetro**. Veja a <Anchor target="_blank" href="/marketers/pt/docs/about-link-structure-and-parameters#parâmetros-do-link-de-atribuição">lista de parâmetros recomendados</Anchor>.
-6. [Opcional] Para definir uma macro interna do Salesforce Marketing Cloud, clique no ícone localizado à direita de um parâmetro.
-   * Recomenda-se definir uma **Subscriber key** para cada parâmetro do **OneLink**.
-   * Isso permite conectar as conversões de e-mail atribuídas aos seus dados do Salesforce.
+   * O nome do link será usado quando você aplicar links do OneLink a campanhas de e-mail.
+4. No campo **Base URL**, insira a URL longa do OneLink copiada da página **Links personalizados do OneLink da AppsFlyer**. Por exemplo, `https://example.onelink.me/ABcd`.
+   * Use uma URL longa para garantir que o aplicativo analise e defina os parâmetros do link.
+   * Saiba como <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#testing">copiar a URL de um link existente</Anchor> ou <Anchor target="_blank" href="/marketers/pt/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">criar um link do OneLink</Anchor>.
+   * Verifique se o parâmetro `pid` no link do OneLink está definido como `sfmcemail_int` (`pid=sfmcemail_int`). Sem ele, os [postbacks](#sincronização-avançada-de-dados-de-eventos-in-app-do-sfmc) não funcionam.
+5. [Opcional] Para adicionar mais parâmetros, clique em **Adicionar parâmetro**. Consulte a <Anchor target="_blank" href="/marketers/pt/docs/about-link-structure-and-parameters#parâmetros-do-link-de-atribuição">lista de parâmetros recomendados</Anchor>.
+6. [Opcional] Para definir uma macro interna do Salesforce Marketing Cloud, clique no ícone à direita de um parâmetro.
+   * Recomendamos definir uma **chave do assinante** para cada parâmetro do **OneLink**.
+   * Assim, você pode relacionar as conversões atribuídas a e-mails aos seus dados do Salesforce.
 7. Clique em **Gerar link**.
 
 </Accordion>
 
 <Accordion title="Etapa 4: Envie e-mails com links de atribuição personalizados">
 
-1. No **Salesforce Email Studio**, crie um novo modelo ou e-mail.
-2. Clique no ícone **Edit**, na guia **Content** e selecione **Blocks**.
-3. Role a tela para baixo até encontrar **AppsFlyer Button CB** ou **AppsFlyer Image CB**.
+1. No **Salesforce Email Studio**, crie um modelo ou e-mail.
+2. Clique no ícone **Editar**, depois na aba **Conteúdo** e selecione **Blocos**.
+3. Role a página para encontrar **AppsFlyer Button CB** ou **AppsFlyer Image CB**.
 
    <Image align="center" alt="[ALT TEXT NEEDED: currently the filename sf_email_edit_onelink_new.PNG; describe the Content Blocks panel shown]" src="https://files.readme.io/565a80933451dbdb1606b20f8d71964019a36f14ffd0b0ba295649a96b056cf0-50431751706641.png" width="396px" />
 4. Arraste a imagem/o botão para o corpo do e-mail.
@@ -251,14 +252,6 @@ Crie um link de atribuição separado para cada campanha.
 
 </Accordion>
 
-<div id="dynamic-emails" />
-
-## E-mails dinâmicos
-
-Se você precisar gerar links dinamicamente para representar conteúdo dinâmico por usuário, use a API do OneLink.
-
-Para isso, use uma atividade de script do Automation Studio no Journey Builder do SFMC que chame a API do OneLink antes do envio, grave o deep link gerado em um campo da Data Extension de envio para cada contato e, em seguida, faça o e-mail buscar esse campo com uma simples consulta de AMPscript.
-
 <div id="advanced-sfmc-in-app-events-data-sync" />
 
 ## Sincronização avançada de dados de eventos in-app do SFMC
@@ -277,30 +270,36 @@ Quando um usuário realiza um evento in-app (por exemplo, ao concluir uma compra
 
 <Accordion title="Etapa 1: Ativar o envio de postback na AppsFlyer">
 
-1. Na AppsFlyer, acesse **Colaborar > Integrações ativas** e pesquise por Salesforce Marketing Cloud.
+1. Na AppsFlyer, acesse **Colaborar > Integrações ativas** e pesquise Salesforce Marketing Cloud.
 2. Selecione o aplicativo que você quer configurar e clique em **Configurar integração**.
-3. Na guia **Integração**, verifique se a opção **Ativar parceiro** está ativada.
+3. Na aba **Integração**, verifique se a opção **Ativar parceiro** está ativada.
 4. Role até **Postbacks de eventos in-app** e ative a opção.
-5. Clique em **Adicionar evento** e mapeie os eventos da AppsFlyer que você quer enviar para o SFMC. Para cada evento, selecione-o na lista de eventos do seu aplicativo e defina a condição de envio: **Somente este parceiro** (envia apenas eventos atribuídos ao tráfego do SFMC) ou **Todas as fontes de mídia, inclusive orgânico** (recomendado para a criação de audiências, pois envia cada ocorrência do evento independentemente da atribuição).
+5. Clique em **Adicionar evento** e mapeie os eventos da AppsFlyer que você quer enviar à SFMC. Para cada evento, selecione-o na lista de eventos do seu aplicativo e defina a condição de envio:
+
+| Configuração | Quem ele captura | Principal caso de uso |
+| --- | --- | --- |
+| **Somente esse parceiro** | Novos usuários adquiridos por meio de um clique em e-mail da SFMC | Aquisição por e-mail, confirmação de instalação, jornadas pós-instalação |
+| **Todos os canais de mídia, incluindo orgânicos** | Todos os usuários, independentemente da fonte de aquisição | Marketing de ciclo de vida, criação de audiências, jornadas de retargeting baseadas no comportamento no aplicativo |
+
 6. Clique em **Guardar integração**.
 
 <div id="note-1" />
 
 > 📘 **Note**
 >
-> Somente os eventos que a AppsFlyer já recebeu do seu SDK ou da integração S2S aparecem na lista de eventos. Se um evento estiver faltando, primeiro verifique a implementação do seu SDK.
+> A lista de eventos mostra apenas os eventos que a AppsFlyer já recebeu do seu SDK ou da sua integração S2S. Se um evento não aparecer, verifique primeiro a implementação do SDK.
 
 </Accordion>
 
 <Accordion title="Etapa 2: Verificar a Data Extension no SFMC">
 
-Depois que o primeiro postback for enviado, a AppsFlyer criará automaticamente uma Data Extension na sua conta do SFMC, chamada Installs-`{mid} ou Events-{mid}`. Para verificar:
+Após o envio do primeiro postback, a AppsFlyer cria automaticamente uma Data Extension na sua conta da SFMC, chamada Installs-`{mid} ou Events-{mid}`. Para verificar:
 
 1. No SFMC, acesse **Email Studio > Data Extensions**.
 2. Pesquise a Data Extension do seu aplicativo.
-3. Confirme se as linhas estão sendo preenchidas com dados de evento. Cada linha deve incluir o identificador de contato, o nome do evento, o carimbo de data/hora do evento e os parâmetros do evento.
+3. Confirme se as linhas estão sendo preenchidas com dados de evento. Cada linha deve incluir o identificador do contato, o nome do evento, o timestamp do evento e os parâmetros do evento.
 
-Se a Data Extension não foi criada automaticamente, confirme se o aplicativo do conector do SFMC está instalado corretamente e se o administrador do SFMC concedeu a ele as permissões necessárias para gravar dados.
+Se a Data Extension não tiver sido criada automaticamente, confirme se o aplicativo conector da SFMC está instalado corretamente e se o administrador da SFMC concedeu a ele as permissões necessárias para gravar dados.
 
 </Accordion>
 
@@ -309,12 +308,12 @@ Se a Data Extension não foi criada automaticamente, confirme se o aplicativo do
 1. No SFMC, abra o Journey Builder e crie ou edite uma jornada.
 2. Defina a fonte de entrada como **Data Extension** e selecione a Data Extension da AppsFlyer para seu aplicativo.
 3. Configure os critérios de entrada, por exemplo, contatos cujo event\_name seja igual a af\_purchase.
-4. Monte as etapas da jornada de que você precisa (enviar e-mail, esperar, ramificar por valor do evento e assim por diante).
+4. Crie as etapas necessárias da jornada (enviar um e-mail, aguardar, criar ramificações com base no valor do evento e assim por diante).
 5. Ative a jornada.
 
 > 👍 **Tip**
 >
-> Use o parâmetro af\_sub1 nos seus OneLinks para transmitir a subscriber key do SFMC como identificador do usuário. Isso permite que os postbacks correspondam ao registro de contato correto no Salesforce, possibilitando a personalização no nível do contato, em vez de apenas a atribuição no nível da campanha.
+> Use o parâmetro af\_sub1 nos seus links OneLink para transmitir a chave de assinante da SFMC como identificador de usuário. Isso permite associar os postbacks ao registro de contato correto no Salesforce e personalizar a experiência por contato, em vez de se limitar à atribuição por campanha.
 
 </Accordion>
 
@@ -373,7 +372,7 @@ Todos os campos de instalação acima, mais:
 | Campo | Gravado | Notas |
 | --- | --- | --- |
 | É atribuição primária | Sem | Existe no esquema, não foi registrado |
-| Janela de reengajamento | Sem | Existe no esquema, não foi registrado |
+| Janela de reengajamento | Sem | Existe no esquema, mas não é gravado |
 | Valor do evento | Sem | Existe no esquema, não foi registrado |
 | Moeda da receita do evento | Sem | Existe no esquema, não foi registrado |
 | Receita do evento em USD | Sem | Existe no esquema, não foi registrado |
@@ -388,4 +387,4 @@ Todos os campos de instalação acima, mais:
 * **Eventos aparecem, mas não há contatos correspondentes**: Certifique-se de que você esteja passando af\_sub1=%%\_subscriberkey%% nos seus OneLinks para que os postbacks possam corresponder aos contatos do SFMC.
 * **Extensão de Dados não criada**: Entre em contato com seu CSM ou com o suporte da AppsFlyer para confirmar se o conector foi provisionado corretamente para a sua conta.
 
-<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=aba-de-integra%C3%A7%C3%A3o h_01M1EKQ4FWVTQ3R02AE6QREKKK=compara%C3%A7%C3%A3o-padr%C3%A3o-vs-avan%C3%A7ado h_01M1EKQ4FW9XVMFC7FXD8551C1=pr%C3%A9-requisitos h_01M1EKQ4FW115929RS4BR442QF=configure-o-deep-linking-padr%C3%A3o-de-e-mail-do-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=exemplo h_01HE7RCE5N1WQA3XEN9W1QY29K=importante h_01M1EKQ4FW5Q23VEPA4YJK9MQF=enviar-e-mails-com-deep-linking-de-e-mail-padr%C3%A3o-do-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=configure-a-integra%C3%A7%C3%A3o-avan%C3%A7ada-do-appexchange-do-sfmc h_01HA51F56HX6VQDYNAQAADKBHJ=exemplo-1 h_01M1EKQ4FW48QWSZ9W5J80AZVZ=e-mails-din%C3%A2micos h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=sincroniza%C3%A7%C3%A3o-avan%C3%A7ada-de-dados-de-eventos-in-app-do-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=como-funciona h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=campos-de-dados-de-postback h_01M1EKQ4FW366GDCCXJS7TDEQS=resolu%C3%A7%C3%A3o-de-problemas" />
+<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=aba-de-integra%C3%A7%C3%A3o h_01M1EKQ4FWVTQ3R02AE6QREKKK=compara%C3%A7%C3%A3o-padr%C3%A3o-vs-avan%C3%A7ado h_01M1EKQ4FW9XVMFC7FXD8551C1=pr%C3%A9-requisitos h_01M1EKQ4FW115929RS4BR442QF=configure-o-deep-linking-padr%C3%A3o-de-e-mail-do-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=exemplo h_01HE7RCE5N1WQA3XEN9W1QY29K=importante h_01M1EKQ4FW5Q23VEPA4YJK9MQF=enviar-e-mails-com-deep-linking-de-e-mail-padr%C3%A3o-do-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=configure-a-integra%C3%A7%C3%A3o-avan%C3%A7ada-do-appexchange-do-sfmc h_01HA51F56HX6VQDYNAQAADKBHJ=exemplo-1 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=sincroniza%C3%A7%C3%A3o-avan%C3%A7ada-de-dados-de-eventos-in-app-do-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=como-funciona h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=campos-de-dados-de-postback h_01M1EKQ4FW366GDCCXJS7TDEQS=resolu%C3%A7%C3%A3o-de-problemas" />

@@ -93,7 +93,7 @@ Usando o dashboard de Atribuição do Site, os anunciantes obtêm insight sobre 
       <td>
         **Tabela de atribuição**
 
-        [![WebsiteAttributionTable](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
+        ![WebsiteAttributionTable](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
 
         * As métricas estão disponíveis para o site como um todo com uma análise por evento de conversão.
         * Analise da fonte de mídia até o nível do anúncio para descobrir fontes de mídia específicas e anúncios que estão direcionando tráfego para o site.

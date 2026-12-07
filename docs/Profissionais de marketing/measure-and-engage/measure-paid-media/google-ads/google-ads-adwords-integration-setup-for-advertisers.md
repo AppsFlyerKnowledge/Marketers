@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-05-17T19:16:15Z'
-  edited_at: '2026-11-02T01:14:23Z'
+  edited_at: '2026-12-01T01:45:03Z'
   id: 115002504686
   locale: pt
   section: Google Ads
@@ -159,7 +159,7 @@ Quando a AppsFlyer envia dados de conversão para qualquer evento que ainda não
 **Para verificar as conversões do seu aplicativo:**
 
 1. No Google Ads, acesse a página **Conversions** > **Summary**.
-2. Verifique se o evento `first_open` aparece na lista de eventos de conversão de terceiros para todos os seus aplicativos. Esse evento é necessário para a mensuração de instalação.
+2. Verifique se o evento `first_open` aparece na lista de eventos de conversão de terceiros para todos os seus aplicativos. Esse evento deve estar na lista para a mensuração de instalações. Na maioria dos casos, o Google Ads o adiciona automaticamente. Se não aparecer, importe-o manualmente seguindo as etapas abaixo.
 3. Se você pretende mensurar reengajamentos com o Google, verifique se o evento `session_start` também aparece na lista.
 4. Verifique se cada evento in-app que você quer mensurar com o Google aparece na lista.
 
@@ -308,13 +308,13 @@ A tabela abaixo descreve o mapeamento de parâmetros entre o Google Ads e a Apps
 | **Tipo de ad network** | **Busca** | **Exibição** | **YouTube** |
 | --- | --- | --- | --- |
 | Canal (`af_channel`) | Veja a tabela abaixo, [Como preencher o parâmetro `Canal`](/docs/google-ads-adwords-integration-setup-for-advertisers#preencha-o-parâmetro-canal) |  |  |
-| Campanha (`c`) | Yes | Sim | Yes |
-| ID da campanha (`af_c_id`) | Yes | Sim | Yes |
+| Campanha (`c`) | Yes | Yes | Yes |
+| ID da campanha (`af_c_id`) | Yes | Sim | Sim |
 | Adset (`af_adset`)  <br />Preenchido pelo parâmetro `ad_group_name`.  <br />Se este parâmetro for nulo, a AF preenche `af_adset` com `ad_group_id`. | Yes | Yes | Yes |
-| Adset ID (`af_adset_id`) preenchido pelo parâmetro `ad_group_id` do Google. | Yes | Sim | Yes |
+| Adset ID (`af_adset_id`) preenchido pelo parâmetro `ad_group_id` do Google. Nas campanhas Performance Max, em que `ad_group_id` não está disponível, a AppsFlyer mapeia `asset_group_id` para o campo ID do adset. | Yes | Yes | Sim |
 | Anúncio (`af_ad`). | N/D | N/D | N/D |
 | `af_ad_id`Ad IDaf\_ad\_id  <br />Preenchido pelo parâmetro `creative_id` do Google. | Yes | Yes | Yes |
-| Tipo de anúncio (`af_ad_type`) | Yes* | Sim* | Yes* |
+| Tipo de anúncio (`af_ad_type`) | Yes* | Yes* | Sim* |
 | ID do site (`af_siteid`) | GoogleSearch/  <br />Parceiros de busca | N/D | YouTubeVideos/  <br />Parceiros de vídeo |
 | Palavras-chave | N/D | N/D | N/D |
 

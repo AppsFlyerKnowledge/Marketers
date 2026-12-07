@@ -149,7 +149,7 @@ Para mapear os campos personalizados da fonte de engajamento, siga estas etapas
 1. Se você estiver configurando uma **On-site and Off-site campaign** combinada, na etapa **Map source fields**, expanda o **Data for on-site attribution;** caso contrário, pule para a etapa abaixo.
 2. Mapeie todos os campos obrigatórios sob **Required**.
 3. (Opcional) Expanda **Optional enrichment data** para mapear campos adicionais.
-4. Clique em **Salvar**. A mensagem **`{source name}` source created** é exibida.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Clique em **Salvar**. A mensagem **`{source name}` source created** é exibida.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 

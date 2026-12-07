@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-06-11T09:28:10Z'
-  edited_at: '2026-08-18T00:16:55Z'
+  edited_at: '2026-11-08T13:34:22Z'
   id: 16062655361937
   locale: pt
   section: SSO authentication
@@ -33,28 +33,28 @@ A primeira etapa da configuração do processo de SSO da AppsFlyer é realizada 
 
 <Accordion title="Crie o aplicativo da AppsFlyer no Ping Identity">
 
-**Pré-requisito:** uma conta do Ping Identity com privilégios administrativos.
+**Pré-requisito:** Uma conta do Ping Identity com privilégios de administrador.
 
-1. No menu de administração do Ping Identity, acesse **<Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">Aplicativos</Anchor>** e clique em +.
+1. No menu de administração do Ping Identity, acesse <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">**Aplicativos**</Anchor> e clique em +.
 2. Na seção aberta à direita:
    * Insira o nome que você quer exibir na lista de aplicativos do plugin do Ping Identity.
    * Selecione SAML Application como o tipo de aplicativo.
 3. Clique em **Configure**. A configuração de SAML é exibida.
-   * Para autenticação iniciada pelo provedor de serviço (AppsFlyer), selecione **Import From URL**:
+   * Para autenticação iniciada pelo provedor de serviços (AppsFlyer), selecione **Importar da URL**:
      * **URL de importação:** <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/sso-metadata">https://hq1.appsflyer.com/auth/sso-metadata</Anchor>
-     * **URLs ACS:** Insira o link a seguir usando o ID da sua conta da AppsFlyer:  
+     * **URLs de ACS:** Insira o link a seguir usando o ID da sua conta da AppsFlyer:  
        <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/sso-callback">https://hq1.appsflyer.com/auth/sso-callback</Anchor>
-     * **Entity ID:** Insira o link a seguir: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com/</Anchor>  
+     * **ID da entidade:** Insira o link a seguir: <Anchor target="_blank" href="https://hq1.appsflyer.com">https://hq1.appsflyer.com</Anchor>
 
        <Image align="center" alt="ping" src="https://files.readme.io/8b265666f05bc4f6ab984151d7d73653b9ea5dcb837898d17e96bf9c392fe638-16063467179921.png" width="419px" />
-   * Para autenticação iniciada pelo IdP (Ping Identity), selecione **Manually Enter**:
+   * Para autenticação iniciada pelo IdP (Ping Identity), selecione **Inserir manualmente**:
      * **ACS URLs:** Insira o link a seguir usando o ID da sua conta da AppsFlyer:   
        `https://hq1.appsflyer.com/auth/sso-callback/<Insira aqui o ID da sua conta da AppsFlyer>`
-     * **Entity ID:** Insira o link a seguir: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com/</Anchor>
+     * **ID da entidade:** Insira o link a seguir: <Anchor target="_blank" href="https://hq1.appsflyer.com">https://hq1.appsflyer.com</Anchor>
 4. Clique em **Guardar**.
 5. Na guia **Configuration**:
    1. Clique em **Download Metadata**.
-   2. No canto superior direito, clique no ícone de edição e preencha os campos abaixo:  
+   2. No canto superior direito, clique no ícone Editar e preencha os campos abaixo:
 
       <Image align="center" alt="ping" src="https://files.readme.io/386fab01b9389d88ea0c4870ba2ea8e33d9ab6e27322059be5e46efbf248714b-16063435689233.png" width="487px" />
 
@@ -66,10 +66,10 @@ A primeira etapa da configuração do processo de SSO da AppsFlyer é realizada 
         * ALGORITMO: selecione **AES\_256**.
       * **CERTIFICADO:**
         * Selecione **Importar** e faça upload do <Anchor target="_blank" href="/marketers/pt/docs/set-up-sso-authentication-with-your-identity-provider-idp#obtaining-the-appsflyer-certificate-from-the-metadata-url">certificado de criptografia da AppsFlyer</Anchor>. Este certificado é assinado pela AppsFlyer e é usado tanto para criptografar quanto para assinar a solicitação.  
-          **Observação:** Você pode fazer upload do certificado da AppsFlyer assinado pela Amazon. Entre em contato com seu CSM para obter este certificado.
+          **Atenção:** Você pode fazer o upload do certificado da AppsFlyer assinado pela Amazon. Entre em contato com seu CSM para obter esse certificado.
         * Selecione **Enforced Signed Authn Request**.
 6. Clique em **Guardar**.
-7. Na guia **Attribute Mappings**, clique no ícone de edição e selecione **Email Address** em **PingOne Mappings**.  
+7. Na guia **Attribute Mappings**, clique no ícone de edição e selecione **Email Address** em **PingOne Mappings**.
 
    <Image align="center" alt="ping-identity" src="https://files.readme.io/b93ac5463868c8f5f7760b60492a30f7ae59c52b766e76ef57fbe42e00f4bf2b-16292200523025.png" width="620px" />
 8. Clique em **Guardar**.
@@ -82,7 +82,7 @@ A primeira etapa da configuração do processo de SSO da AppsFlyer é realizada 
 
 Agora que o aplicativo SAML do Ping Identity foi criado, vamos criar grupos de usuários e depois adicionar usuários aos grupos.
 
-1. No menu de administração do Ping Identity, acesse **Identity** > **<Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/group">Groups</Anchor>** e clique em +.  
+1. No menu de administração do Ping Identity, acesse **Identidade** > <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/group">**Grupos**</Anchor> e clique em +.
 
    <Image align="center" alt="ping" src="https://files.readme.io/fcc2a3f035a285d96d7b7c3e83cfeed64e86cb0f0807e6acced75df89bd8dfc4-16292210866705.png" width="216px" />
 2. Na seção aberta à direita, insira o nome do grupo e clique em **Salvar**.
@@ -94,7 +94,7 @@ Agora que o aplicativo SAML do Ping Identity foi criado, vamos criar grupos de u
 
 <Accordion title="Criar usuários do Ping Identity e atribuí-los a grupos e funções">
 
-1. No menu de administração do Ping Identity, acesse **Identity** > <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/user">**Users**</Anchor> e clique em +.  
+1. No menu de administração do Ping Identity, acesse **Identidade** > <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/user">**Usuários**</Anchor> e clique em +.
 
    <Image align="center" alt="ping" src="https://files.readme.io/802946a62c1df918b82cccc1cf0855ffea8167ed91aa6b0d6bce8973c37b4e75-16292200536081.png" />
 2. Na seção aberta à direita:
@@ -115,7 +115,7 @@ Agora que o aplicativo SAML do Ping Identity foi criado, vamos criar grupos de u
 
 ### Forneça acesso aos seus grupos
 
-1. No menu de administração do Ping Identity, acesse **Connections** > **<Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">Applications</Anchor>** e selecione o aplicativo que você criou.  
+1. No menu de administração do Ping Identity, acesse **Conexões** > <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">**Aplicativos**</Anchor> e selecione o aplicativo que você criou.
 
    <Image align="center" alt="pi-applications.png" src="https://files.readme.io/6c8545bc5334747d7da6a090ca745c1b00cfedc3f48e59ccc304c814885cd183-16522614384785.png" />
 2. Na seção aberta à direita, selecione a guia **Access** e clique no botão Editar.
@@ -125,8 +125,8 @@ Agora que o aplicativo SAML do Ping Identity foi criado, vamos criar grupos de u
 
 ### Ative o aplicativo
 
-1. No menu de administração do Ping Identity, acesse **Connections** > **<Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">Applications</Anchor>** e selecione o aplicativo que você criou.
-2. Ative o aplicativo.  
+1. No menu de administração do Ping Identity, acesse **Conexões** > <Anchor target="_blank" href="https://console.pingone.com/index.html?env=7ea15898-af17-4469-8a1e-eba50c4675a1#/7ea15898-af17-4469-8a1e-eba50c4675a1/applications">**Aplicativos**</Anchor> e selecione o aplicativo que você criou.
+2. Ative o aplicativo.
 
    <Image align="center" alt="pi-appsflyer" src="https://files.readme.io/24c34f3426ae7b46301316937ae8485464e0b3810808e3bbcc1be843ba34a616-16523020816657.png" />
 
@@ -136,7 +136,7 @@ Agora que o aplicativo SAML do Ping Identity foi criado, vamos criar grupos de u
 
 <Accordion title="Conclua o processo na AppsFlyer">
 
-Agora que você configurou a parte do IdP, volte para a AppsFlyer para <Anchor target="_blank" href="/marketers/pt/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">concluir a configuração</Anchor>. Em seguida, você pode fazer o <Anchor target="_blank" href="/marketers/pt/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">teste</Anchor> para verificar se funciona.
+Agora que você configurou a parte do IdP, volte à AppsFlyer para <Anchor target="_blank" href="/marketers/pt/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">concluir a configuração</Anchor>. Depois, você pode fazer um <Anchor target="_blank" href="/marketers/pt/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">teste</Anchor> para verificar se funciona.
 
 </Accordion>
 

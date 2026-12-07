@@ -99,7 +99,7 @@ O painel de controle do aplicativo promovido permite que você determine quais a
 
 1. Vá para **Visão geral**.
 2. Selecione o canal de mídia **af\_cross\_promotion** (ou o seu canal de mídia personalizado).
-3. Agrupe por **ID do site** para ver a lista de aplicativos de origem.[![CrossPromo_IDDoSite](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
+3. Agrupe por **ID do site** para ver a lista de aplicativos de origem.![CrossPromo_IDDoSite](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
 
 <div id="analysis" />
 

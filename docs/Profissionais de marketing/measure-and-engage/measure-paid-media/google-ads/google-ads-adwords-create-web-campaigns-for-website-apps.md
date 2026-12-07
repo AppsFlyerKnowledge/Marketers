@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2026-04-07T12:46:10Z'
-  edited_at: '2026-10-20T03:47:55Z'
+  edited_at: '2026-11-20T01:16:16Z'
   id: 45498975339537
   locale: pt
   section: Google Ads
@@ -106,12 +106,18 @@ Associe os eventos do seu site às ações de conversão do Google Ads. A AppsFl
 >
 > No caso dos aplicativos web, todos os eventos são eventos web. Não há eventos de instalação. Cada evento para o qual você deseja que o Google faça a otimização deve ser associado a um ID de ação de conversão correspondente do Google Ads.
 
+<div id="note-3" />
+
+> 📘 **Atenção**
+>
+> A AppsFlyer envia postbacks de eventos in-app ao Google Ads após a conclusão da atribuição. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos.
+
 1. Ative **Postbacks de eventos in-app**.
 2. Defina a **janela de postback de eventos in-app**, se necessário. A janela é aberta durante o primeiro evento de conversão do usuário no site (equivalente à data de instalação no mobile).
 3. Clique em **Adicionar evento**.
 4. Na coluna **Eventos da AppsFlyer**, selecione o evento do site que você deseja enviar (por exemplo, `purchase`, `sign_up`).
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **Atenção**
    >
@@ -125,7 +131,7 @@ Associe os eventos do seu site às ações de conversão do Google Ads. A AppsFl
 7. Na coluna **Incluindo**, selecione se deseja incluir os valores de receita no postback.
 8. Clique em **Salvar integração**.
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Atenção**
 >
@@ -174,7 +180,7 @@ Para cada evento do site mapeado na AppsFlyer, crie uma ação de conversão cor
    > Para usar a API de Conversões Offline com GBRAID/WBRAID (além de GCLID), certifique-se de que o campo **Count** na ação de conversão esteja definido como **Every** (padrão) e NÃO **One**.
 
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **Atenção**
    >
@@ -211,9 +217,9 @@ O Google <Anchor target="_blank" href="https://support.google.com/google-ads/ans
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
-> 📘 **Atenção**
+> 📘 **Importante!**
 >
 > As campanhas do Google Web Ads podem usar dois URLs por engajamento: o URL final e o URL do template de rastreamento. No entanto, o URL do template de rastreamento não é obrigatório nas campanhas de aplicativos de sites em que o destino do anúncio é um site. Um URL de modelo de rastreamento pode ser necessário somente quando o objetivo da campanha for web-to-mobile. Para mais informações, veja o artigo sobre as <Anchor target="_blank" href="/marketers/pt/docs/google-ads-adwords-create-web-based-campaigns">campanhas web-to-app do Google Ads</Anchor>.
 
@@ -229,7 +235,7 @@ Os dados de atribuição web relativos às campanhas do Google Ads estão dispon
 * **Exportação de dados brutos:** Os dados de atribuição web também estão disponíveis na <Anchor target="_blank" href="/marketers/pt/docs/raw-data-export-page">Página de exportação de dados brutos</Anchor>.
   * O campo `media_source` apresenta `googleadwords_int` para os eventos da web atribuídos ao Google Ads.
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Importante!**
 >
@@ -287,6 +293,7 @@ Certifique-se de que os eventos de postback no aplicativo estejam mapeados para 
 | Caraterística | Observações |
 | --- | --- |
 | Cliques e impressões | Cliques e impressões para campanhas na web exigem uma <Anchor target="_blank" href="/marketers/pt/docs/roi360-onboarding-guide">assinatura do ROI360</Anchor>. |
+| Envio de postback | A AppsFlyer envia postbacks ao Google Ads após a conclusão da atribuição. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos. |
 
 <div id="see-also" />
 
@@ -294,4 +301,4 @@ Certifique-se de que os eventos de postback no aplicativo estejam mapeados para 
 >
 > * <Anchor target="_blank" href="/marketers/pt/docs/web-performance-measurement-overview">Mensuração da performance web - visão geral</Anchor>
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KNM00RR7V9BAA2BSPDECHC9F=vis%C3%A3o-geral prerequisites=pr%C3%A9-requisitos h_01KNM00RR7H7A9CE06APEZSXKR=pr%C3%A9-requisitos how-to-set-up-a-google-ads-web-campaign=como-configurar-uma-campanha-do-google-ads-na-web h_01KNM00RR77P8VD2YJ2R7DZBVX=como-configurar-uma-campanha-do-google-ads-na-web set-up-the-google-ads-integration-in-appsflyer=configure-a-integra%C3%A7%C3%A3o-do-google-ads-na-appsflyer h_01KNM00RR7E8MFSTGYKFEJDS1C=configure-a-integra%C3%A7%C3%A3o-do-google-ads-na-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=aten%C3%A7%C3%A3o h_01KNM00RR86C5VKBVTA9X6QRAS=aten%C3%A7%C3%A3o-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=aten%C3%A7%C3%A3o-2 h_01KNM00RR89XJ0BZKFDXVC4860=aten%C3%A7%C3%A3o-3 h_01M520ZTQ1QT2F03TMY9TZBPSY=aten%C3%A7%C3%A3o-4 set-up-a-web-conversion-campaign-in-google-ads=configurar-uma-campanha-de-convers%C3%A3o-na-web-no-google-ads h_01KNM00RR8SAS3TM1NG5DC58TF=configurar-uma-campanha-de-convers%C3%A3o-na-web-no-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=importante h_01KNM00RR8N96SNP1YK0CTN6YZ=aten%C3%A7%C3%A3o-5 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=importante-1 h_01KNM00RR8A704MKGVVC6MQ2KN=aten%C3%A7%C3%A3o-6 view-web-attribution-data=ver-dados-de-mensura%C3%A7%C3%A3o-de-performance-web h_01KNM00RR8EYJAX2KRGCM65E9M=ver-dados-de-mensura%C3%A7%C3%A3o-de-performance-web h_01KNM00RR86Q2GTHVNC505KCXZ=importante-2 measure-web-attribution-data-with-web-cost=mensurar-dados-de-performance-web-com-custo-web h_01KNM00RR9TF8JRTJXWN23MF1S=mensurar-dados-de-performance-web-com-custo-web troubleshooting-in-app-event-postbacks=solu%C3%A7%C3%A3o-de-problemas-postbacks-de-eventos-in-app h_01KNM00RR9Z0BM5EE62M17EE0F=solu%C3%A7%C3%A3o-de-problemas-postbacks-de-eventos-in-app h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC2B644Y44631ZQKC1HPEF4=veja-tamb%C3%A9m" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KNM00RR7V9BAA2BSPDECHC9F=vis%C3%A3o-geral prerequisites=pr%C3%A9-requisitos h_01KNM00RR7H7A9CE06APEZSXKR=pr%C3%A9-requisitos how-to-set-up-a-google-ads-web-campaign=como-configurar-uma-campanha-do-google-ads-na-web h_01KNM00RR77P8VD2YJ2R7DZBVX=como-configurar-uma-campanha-do-google-ads-na-web set-up-the-google-ads-integration-in-appsflyer=configure-a-integra%C3%A7%C3%A3o-do-google-ads-na-appsflyer h_01KNM00RR7E8MFSTGYKFEJDS1C=configure-a-integra%C3%A7%C3%A3o-do-google-ads-na-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=aten%C3%A7%C3%A3o h_01KNM00RR86C5VKBVTA9X6QRAS=aten%C3%A7%C3%A3o-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=aten%C3%A7%C3%A3o-2 h_01KNM00RR8POSTBKDELAY01=aten%C3%A7%C3%A3o-3 h_01KNM00RR89XJ0BZKFDXVC4860=aten%C3%A7%C3%A3o-4 h_01M520ZTQ1QT2F03TMY9TZBPSY=aten%C3%A7%C3%A3o-5 set-up-a-web-conversion-campaign-in-google-ads=configurar-uma-campanha-de-convers%C3%A3o-na-web-no-google-ads h_01KNM00RR8SAS3TM1NG5DC58TF=configurar-uma-campanha-de-convers%C3%A3o-na-web-no-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=importante h_01KNM00RR8N96SNP1YK0CTN6YZ=aten%C3%A7%C3%A3o-6 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=importante-1 h_01KNM00RR8A704MKGVVC6MQ2KN=importante-2 view-web-attribution-data=ver-dados-de-mensura%C3%A7%C3%A3o-de-performance-web h_01KNM00RR8EYJAX2KRGCM65E9M=ver-dados-de-mensura%C3%A7%C3%A3o-de-performance-web h_01KNM00RR86Q2GTHVNC505KCXZ=importante-3 measure-web-attribution-data-with-web-cost=mensurar-dados-de-performance-web-com-custo-web h_01KNM00RR9TF8JRTJXWN23MF1S=mensurar-dados-de-performance-web-com-custo-web troubleshooting-in-app-event-postbacks=solu%C3%A7%C3%A3o-de-problemas-postbacks-de-eventos-in-app h_01KNM00RR9Z0BM5EE62M17EE0F=solu%C3%A7%C3%A3o-de-problemas-postbacks-de-eventos-in-app h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC2B644Y44631ZQKC1HPEF4=veja-tamb%C3%A9m" />

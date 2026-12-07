@@ -12,7 +12,7 @@ x-zendesk:
     - Cross-Platform Measurement
     - pm-gil-bouchnik
   created_at: '2025-09-16T13:58:09Z'
-  edited_at: '2026-08-18T00:08:48Z'
+  edited_at: '2026-11-24T01:39:10Z'
   id: 39104189339793
   locale: pt
   section: Attribution concepts
@@ -25,7 +25,7 @@ x-zendesk:
 
 ## O que é atribuição user-based?
 
-Esse tipo de atribuição é um modelo cross-platform que usa de um <Anchor target="_blank" href="/marketers/pt/docs/customer-user-id-field-cuid">Customer User ID (CUID)</Anchor> persistente para conectar eventos de conversão entre plataformas. Usando o CUID, esse modelo atribui qualquer atividade à fonte de mídia responsável por impulsionar o primeiro evento de conversão do usuário.
+Esse tipo de atribuição é um modelo cross-platform que usa de um <Anchor target="_blank" href="/marketers/pt/docs/customer-user-id-field-cuid">Customer User ID (CUID)</Anchor> persistente para conectar eventos de conversão entre plataformas. Você fornece o CUID, e ele vincula a atividade apenas dos seus próprios usuários, dentro da sua própria conta. Usando o CUID, esse modelo atribui qualquer atividade à fonte de mídia responsável por impulsionar o primeiro evento de conversão do usuário.
 
 > 📘 **Note**
 >
@@ -117,7 +117,7 @@ A janela de processamento de enriquecimento de CUID é o período (1–4 horas) 
 
 > 👍 **Tip**
 >
-> Para maximizar a correspondência entre plataformas, inclua sempre um CUID em cada evento in-app enviado.
+> Para maximizar a correspondência entre plataformas, inclua sempre um CUID em cada evento in-app enviado. Você fornece o CUID, e ele é usado apenas dentro da sua conta. Você é responsável por obter qualquer consentimento dos usuários necessário para usar isso.
 
 <div id="set-up-cross-platform-attribution" />
 
