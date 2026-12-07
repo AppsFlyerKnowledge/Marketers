@@ -87,6 +87,14 @@ iOS 앱의 경우, <Anchor target="_blank" href="/marketers/ko/docs/apply-aggreg
 
 <Image align="center" alt="default_postbacks.png" src="https://files.readme.io/d78c2e8335e80c3a1b18b57ba3b2974ffd5622a3728c85b6ecd89569b48e905b-14963640623505.png" />
 
+<div id="migrating-an-existing-pba-integration" />
+
+<div id="setting-up-the-web-sdk-integration" />
+
+<div id="important-1" />
+
+<div id="setting-up-the-web-integration" />
+
 <div id="in-app-event-postbacks" />
 
 #### 인앱 이벤트 포스트백
@@ -142,8 +150,6 @@ Xsolla에 대한 권한이 없습니다.
 
 </Accordion>
 
-<div id="setting-up-the-pba-web-sdk-integration" />
-
 ## PBA 웹 SDK 통합 설정하기
 
 이 연동을 통해, PBA 대시보드 내에서 앱 성과 분석에 활용할 수 있는 LTV 데이터와 인사이트를 얻을 수 있습니다.
@@ -165,8 +171,6 @@ Xsolla에 대한 권한이 없습니다.
    5. **AppsFlyer Dev Key** 필드에 앱스플라이어 웹 개발 키를 입력하세요. [앱스플라이어에서 웹 개발 키를 찾는 방법](/docs/xsolla-integration-with-appsflyer#앱스플라이어에서-웹-개발-키-찾기)은 아래에서 확인하세요.
    6. **Connect**를 클릭하세요.
 
-<div id="finding-the-web-dev-key-in-appsflyer" />
-
 #### 앱스플라이어에서 웹 개발 키 찾기
 
 1. **나의 앱** 페이지에서, **View brand bundles**를 클릭합니다.
@@ -178,6 +182,8 @@ Xsolla에 대한 권한이 없습니다.
 
 ## 앱스플라이어에서 엑솔라의 이벤트 식별하기
 
+<div id="web-performance-measurement-integration" />
+
 <div id="tech-partner-s2s-integration" />
 
 ### 기술 파트너(S2S) 연동:
@@ -188,8 +194,6 @@ Xsolla에 대한 권한이 없습니다.
 * xsolla-billing-refund - 구매 환불한 황목
 
 두 이벤트 모두 모바일 앱 인앱 이벤트의 일부입니다.
-
-<div id="web-sdk-integration" />
 
 ### 웹 SDK 연동:
 

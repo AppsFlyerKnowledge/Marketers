@@ -207,7 +207,7 @@ Google Play 설치 리퍼러 API 외에도, 앱스플라이어는 Meta 설치 �
 * 지역: 국가 그룹 및 국가가 지원됩니다. **참고:** 도시나 우편번호 등을 특정하여 더욱 세밀하게 설정된 지역을 타겟팅하는 경우, 해당 지역을 포함하는 타겟팅 캠페인은 ‘완화됨’으로 설정해야 합니다.
 * 세부 타겟팅: 관심 세그먼트, 행동 및 고급 인구 통계 설정은 완화됩니다.
 * 커스텀 오디언스: 완화된 상태로 설정합니다.
-* "완화된" 기법의 어트리뷰션을 적용하려면 광고 캠페인 설정 시 "어드밴티지 상세 타겟팅(Advantage detailed targeting)" 체크박스를 반드시 선택해야 합니다. [![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
+* "완화된" 기법의 어트리뷰션을 적용하려면 광고 캠페인 설정 시 "어드밴티지 상세 타겟팅(Advantage detailed targeting)" 체크박스를 반드시 선택해야 합니다. ![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -271,7 +271,7 @@ Google Play 리퍼러 API 또는 Meta 설치 리퍼러에서 얻은 데이터는
 
 #### 비용 데이터 동기화 상태
 
-<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">비용 API 상태</Anchor>와 앱스플라이어가 마지막으로 일치하는 비용 데이터를 가져온 시점은, 비용(및 광고 수익) 연동 상태 대시보드 또는 개별 애드 네트워크 대시보드에서 확인할 수 있습니다.
+<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-상태">비용 API 상태</Anchor>와 앱스플라이어가 마지막으로 일치하는 비용 데이터를 가져온 시점은, 비용(및 광고 수익) 연동 상태 대시보드 또는 개별 애드 네트워크 대시보드에서 확인할 수 있습니다.
 
 여러 계정을 동기화하여 비용 데이터를 가져올 수 있습니다. 동기화된 각 계정에 대해, 앱스플라이어는 비용 연동 상태와 일치하는 비용 데이터를 마지막으로 불러온 시점을 표기합니다.
 
@@ -501,6 +501,8 @@ Meta 앱 설치 캠페인을 설정할 때는 드롭다운 목록에서 앱을 �
 <Image align="center" alt="" src="https://files.readme.io/77d508b62d5445cac071262cb35e4a89a6dfa5be439325254c0b8f6c5f51606c-30354145644561.png" />
 
 </Accordion>
+
+<div id="note-4" />
 
 <div id="ios-14-updates-relating-to-meta-ads" />
 

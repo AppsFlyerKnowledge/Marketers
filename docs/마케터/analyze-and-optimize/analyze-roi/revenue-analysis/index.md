@@ -18,6 +18,6 @@ x-zendesk:
 - [세금 API를 사용하여 순수익 측정값을 편집하십시오.](/docs/set-up-tax-and-store-commission-rates-with-the-net-revenue-api)
 - [ROI360 노출 수준 광고 수익 SDK API 통합 가이드](/docs/integrate-the-roi360-ad-revenue-sdk-api)
 - [ROI360 수익 ETL 데이터 락커 보고서](/docs/revenue-etl-reports)
-- [UA 파트너와 광고 수익 데이터를 공유하세요.](/docs/share-ad-revenue-data-with-partners)
+- [파트너와 광고 수익 데이터 공유](/docs/share-ad-revenue-data-with-partners)
 - [Compare ROI360 ad revenue data with partner data](/docs/compare-roi360-ad-revenue-data-with-partner-data)
 - [API를 통해 ROI360 광고 수익 파트너 연동 설정](/docs/set-up-roi360-ad-revenue-partner-integrations-via-api)

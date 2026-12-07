@@ -9,6 +9,7 @@ x-zendesk:
   category_id: 6550444307985
   content_tags:
     - pm-yael-sharabi
+    - pm-inbar-agassi
     - Marketers
     - Data Clean Room
   created_at: '2024-04-25T12:55:13Z'
@@ -38,6 +39,16 @@ x-zendesk:
 * **시각적 오디언스 빌더:** 시각적 오디언스 빌더는 비 기술 사용자가 SQL 기술을 필요로 하지 않고도 오디언스 세그먼트를 생성할 수 있는 사용자 친화적인 도구입니다. 그래픽 인터페이스를 사용하여 고급 오디언스 세분화를 할 수 있습니다.
 * **SQL 오디언스 빌더:** 제한 없이 데이터를 쿼리할 수 있는 SQL 쿼리입니다. SQL 전문 지식 필요.
 
+<div id="ai-audience-builder" />
+
+<div id="supported-sources-and-transactional-data" />
+
+<div id="summary-panel" />
+
+<div id="example-prompts" />
+
+<div id="note" />
+
 <div id="key-features" />
 
 <div id="build-an-audience" />
@@ -63,7 +74,7 @@ x-zendesk:
 
 **아래 단계에 따라 시각적 오디언스 빌더를 사용하여 오디언스를 구축하십시오.**
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **참고**
 >
@@ -80,7 +91,7 @@ x-zendesk:
    <Image align="center" alt="새로운 Aud 비주얼 오디언스 builder.png" src="https://files.readme.io/31458edec870140b9c4eb0805aef0175ca5f3c698b6faa380f979398046eb58b-32455804445201.png" width="355px" />
 4. 아래의 **잠재 고객 작성기** 과정을 진행하십시오.
 
-<div id="note-1" />
+<div id="note-2" />
 
 <div id="step-1-details-and-sources" />
 
@@ -121,11 +132,11 @@ x-zendesk:
 
      <div id="working-with-transactional-data-sources" />
 
-     <div id="note-3" />
+     <div id="note-4" />
 
      <div id="summary-right-side-preview-pane" />
 
-     <div id="note-2" />
+     <div id="note-3" />
 
      > 📘 **참고**
      >
@@ -147,7 +158,7 @@ x-zendesk:
 
 아래 단계에 따라 SQL 오디언스 빌더를 사용하여 오디언스를 구축하십시오.
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **참고**
 >
@@ -169,7 +180,7 @@ x-zendesk:
 
 오디언스 이름을 지정하고 **다음**을 클릭합니다.
 
-<div id="note-5" />
+<div id="note-6" />
 
 <div id="build-query" />
 
@@ -219,7 +230,7 @@ SQL 빌더를 사용하여 데이터를 쿼리하고 오디언스를 생성합�
 
 <div id="connect-an-audience-to-media-partners" />
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **참고**
 >
@@ -232,9 +243,9 @@ Meta ads 및 <Anchor target="_blank" href="https://support.google.com/google-ads
 
 <div id="export-to-cloud-storage" />
 
-<div id="note-8" />
+<div id="note-9" />
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **참고**
 >

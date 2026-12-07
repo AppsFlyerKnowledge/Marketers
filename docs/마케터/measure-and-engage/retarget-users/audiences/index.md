@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551336428945
 ---
-- [오디언스 온보딩 가이드](/docs/audiences-onboarding-guide)
 - [오디언스(Audiences) 가이드 <span class="af-star">★</span>](/docs/audiences-guide)
-- [\[클로즈 베타\] AI 예측 오디언스를 사용하여 높은 의도를 가진 사용자에게 도달하세요.](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
+- [오디언스 온보딩 가이드](/docs/audiences-onboarding-guide)
+- [예측 오디언스를 사용해 행동 의향이 높은 사용자에게 도달하세요](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
 - [오디언스 유저 식별자 정책](/docs/audiences-user-identifier-policy)
 - [오디언스—파트너 연결](/docs/audiences-partner-connections)
 - [오디언스 - 오디언스 가져오기](/docs/audiences-import-audience-segments-from-internal-systems)

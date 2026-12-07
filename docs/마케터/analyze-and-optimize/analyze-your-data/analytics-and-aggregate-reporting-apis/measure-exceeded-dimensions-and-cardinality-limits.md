@@ -103,7 +103,7 @@ x-zendesk:
 
 <Accordion title="캠페인 한도 초과">
 
-**[![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
+**![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
 
 * 하루에 최대 3000개의 고유 캠페인 이름을 사용할 수 있습니다.
   * 어떤 날에는 3001번째 캠페인 정보부터 **캠페인 한도 초과** 소스로 그룹화됩니다.

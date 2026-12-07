@@ -166,7 +166,7 @@ SDK는 캠페인 세부 정보를 얻기 위해 클릭 도메인 뒤에 있는 �
 #### 1단계: Xcode에서 클릭 도메인 연결
 
 1. Xcode에서 프로젝트를 클릭합니다.
-2. ***기능***을 클릭합니다.[![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
+2. ***기능***을 클릭합니다.![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
 3. ***연결된 도메인***을 켭니다.
 4. + 기호를 클릭하고 클릭 도메인을 추가합니다. 예를 들면 applinks:click.example.com과 같습니다.
 

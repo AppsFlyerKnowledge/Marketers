@@ -277,6 +277,8 @@ AppsFlyer는 현재 DMA 동의 공유의 두 가지 방법을 지원합니다.
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/send-consent-for-dma-compliance">AppsFlyer SDK를 통한 DMA 동의 보내기</Anchor>
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/s2s-events-api3-overview">AppsFlyer S2S를 통해 DMA 동의 보내기</Anchor> (검색 결과 `consent_data`)
 
+<div id="note-6" />
+
 <div id="traits-and-limitations" />
 
 ## 특징 및 제약 사항

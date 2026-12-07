@@ -245,6 +245,16 @@ UA를 위한 Incrementality를 시작하려면 아래 단계를 따라 하세요
       > 선택한 앱 및 국가에 대한 지역 설계 규칙이 있는 경우 지역 설계를 계산할 때 해당 규칙이 자동으로 적용됩니다. 자세한 내용은 [지리 설계 정책을](#h_01_geo-design-policy) 참조하십시오.
 
 
+      <div id="tip-1" />
+
+      <div id="note-3" />
+
+      <div id="measure-other-partners-with-a-manual-holdout" />
+
+      <div id="tip" />
+
+      <div id="note-2" />
+
       <div id="note-1" />
 
       > 📘 **참고**
@@ -287,7 +297,7 @@ UA를 위한 Incrementality를 시작하려면 아래 단계를 따라 하세요
 4. **리뷰 요약** - 실험 요약이 괜찮아 보이는지 확인한 후 클릭 **발사 실험**.  
    실험이 시작된다. 초기 결과는 24시간 이내에 표시됩니다.
 
-   <div id="note-2" />
+   <div id="note-4" />
 
    > 📘 **참고**
    >
@@ -318,7 +328,7 @@ UA를 위한 Incrementality를 시작하려면 아래 단계를 따라 하세요
 
 #### 대시보드 안내
 
-[**![새로운 점진적 dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)
+**![새로운 점진적 dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**
 
 **대시보드 상단에는 두 개의 시각적 그래프가 표시됩니다:**
 
@@ -421,7 +431,7 @@ UA를 위한 Incrementality를 시작하려면 아래 단계를 따라 하세요
 2. 작업 메뉴를 열고 **삭제를** 선택합니다.
 3. **삭제 규칙에서 확인하시겠습니까?** 대화.
 
-<div id="note-3" />
+<div id="note-5" />
 
 > 📘 **참고**
 >

@@ -120,7 +120,7 @@ Snapchat에서 다음 사항을 고려하세요.
         4. 앱스플라이어에 표시되는 Snap 앱 ID를 확인하고 필요한 경우 <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">Snapchat 대시보드</Anchor>에 표시되는 앱 ID로 업데이트합니다.
         5. 설정되어 있지 않으면 **인앱이벤트 포스트백**을 설정합니다.  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />](https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />
 
            SKAN 측정에서 설정한 인앱이벤트, **SDK 이벤트 이름**이 Snapchat 이벤트 이름을 의미하는 **파트너 이벤트 식별자**에 매핑되는지 확인하십시오. 현재 선택한 SKAN 측정 유형 이벤트 또는 <Anchor target="_blank" href="/marketers/ko/docs/skan-cv-decode-map-your-cv-to-events">사용자 지정 전환 맵</Anchor>의 이벤트를 매핑해야 합니다. **참고**! 기본 측정 유형은 수익입니다.
 
@@ -151,7 +151,7 @@ Snapchat에서 다음 사항을 고려하세요.
         1. Snapchat 대시보드로 이동합니다.
         2. **이 MMP와 포스트백을 공유하세요**에서 앱스플라이어를 선택합니다.
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
         3. **업데이트**를 클릭합니다.
       </td>
     </tr>
@@ -168,7 +168,7 @@ Snapchat에서 다음 사항을 고려하세요.
 
 | 차이 | 상세정보 |
 | --- | --- |
-| 대시보드 필터 | **불일치 원인**<ul><li>앱스플라이어: SKAN 대시보드에는 수신된 iOS 포스트백과 관련된 설치가 포함되어 있습니다.</li><li>Snapchat: 기본적으로, Snapchat 대시보드와 리포트에는 SKAN과 전통적으로 어트리뷰션된 설치(IDFA)가 모두 포함됩니다. Snapchat 리포트를 필터링하여 SKAN 설치만 가져옵니다.</li></ul>**해결 방안**<br /><br />Snapchat 대시보드 필터를 정렬하여 다음 스크린샷에 표시된 대로 SKAN 설치만 표시합니다.<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| 대시보드 필터 | **불일치 원인**<ul><li>앱스플라이어: SKAN 대시보드에는 수신된 iOS 포스트백과 관련된 설치가 포함되어 있습니다.</li><li>Snapchat: 기본적으로, Snapchat 대시보드와 리포트에는 SKAN과 전통적으로 어트리뷰션된 설치(IDFA)가 모두 포함됩니다. Snapchat 리포트를 필터링하여 SKAN 설치만 가져옵니다.</li></ul>**해결 방안**<br /><br />Snapchat 대시보드 필터를 정렬하여 다음 스크린샷에 표시된 대로 SKAN 설치만 표시합니다.<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
 | 설치 날짜 차이 | **불일치 원인**<br /><br />앱스플라이어 및 Snapchat 설치 날짜는 다음과 같이 차이가 있을 수 있습니다.<ul><li>앱스플라이어: 다음 수식을 사용하여 설치 날짜를 도출합니다. 포스트백 도착 시간 - 24시간 - 측정 기간(기본값 24시간) 따라서 기본 조정은 48시간입니다. 모든 시간은 UTC입니다. <Anchor target="_blank" href="/marketers/ko/docs/about-data-freshness-and-timezone-support#skan">SKAN 데이터 최신성</Anchor></li><li>Snapchat: 일반적으로 iOS 포스트백 도착 시간을 조정 없이 설치 날짜로 사용합니다.</li></ul>**해결 방안**<br /><br />결과를 비교할 때 위의 사항을 고려하세요. |
 
 </Accordion>

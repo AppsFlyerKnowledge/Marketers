@@ -210,13 +210,13 @@ x-zendesk:
 
 **비용 API를 활성화 하려면**:
 
-* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#비용-api-활성화">이 연동 지침</Anchor>을 따르세요.
+* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">이 연동 지침</Anchor>을 따르세요.
 
 <div id="cost-data-sync-status" />
 
 <Accordion title="비용 데이터 동기화 상태">
 
-<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">비용 API 상태와</Anchor> 앱스플라이어가 비용(및 광고 수익) 통합 상태 대시보드 또는 개별 광고 네트워크 대시보드에서 일치하는 비용 데이터를 가져온 마지막 시간을 확인합니다.
+<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-상태">비용 API 상태와</Anchor> 앱스플라이어가 비용(및 광고 수익) 통합 상태 대시보드 또는 개별 광고 네트워크 대시보드에서 일치하는 비용 데이터를 가져온 마지막 시간을 확인합니다.
 
 </Accordion>
 
@@ -347,6 +347,8 @@ x-zendesk:
   * 어트리뷰트 터치 유형(노출)
   * 어트리뷰트 터치 시간(날짜로만 리포트됨 - "dd/mm/yyyy")
   * 캠페인은 "제한됨"으로 보고됩니다.
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

@@ -131,6 +131,8 @@ Google Ads 웹과의 연동은 설치 및 인앱 이벤트에 대한 포스트�
 
 인스톨에 대한 포스트백은 자동으로 Google Ads Web으로만 전송됩니다.
 
+<div id="note-2" />
+
 <div id="in-app-event-postbacks" />
 
 #### 인앱이벤트 포스트백
@@ -257,7 +259,7 @@ Google Ads에서는 미리 정의된 전환 작업 및 목표 목록에서 선�
 3. 전환 작업 데이터 소스로 **오프라인 전환**을 선택하십시오.
 4. 전환 유형 목록에서 **가져오기**를 선택한 다음 **API를 사용한 수동 가져오기 또는 업로드** > **클릭으로 인한 전환 추적**을 선택합니다.
 
-   <div id="note-2" />
+   <div id="note-3" />
 
    > 📘 **참고**
    >
@@ -293,14 +295,18 @@ Google Ads에서는 미리 정의된 전환 작업 및 목표 목록에서 선�
 
 모든 Google 웹-앱 귀속은 개요 및 활동 대시보드의 `googleadwords_int` 아래에 나타납니다. 이는 플랫폼 전반에 걸쳐 캠페인 결과의 단일 통합 뷰를 제공합니다. 표준 필터와 분류를 사용하여 Google Ads 데이터 내에서 앱과 웹 트래픽을 비교하십시오.
 
+<div id="h_NEW_ID_3" />
+
+<div id="troubleshoot-google-ads-web-postbacks" />
+
+<div id="cost-clicks-and-impressions" />
+
 <div id="view-in-raw-data-and-api-reports" />
 
 ### 원시 데이터 및 API 보고서에서 보기
 
 * **원시 데이터 내보내기 및 API 응답**은 Google 웹 활동을 위한 `media_source` 필드에 `googleadwords_int` PID를 포함합니다. 웹 캠페인 설정 세부정보를 확인하려면 웹 캠페인 생성 시 사용된 PID로 `googleads_int`를 표시하는 `original_url` 필드를 참조하십시오.
 * **포스트백 보고서**는 포스트백이 전송된 원래 미디어 소스로 `googleads_int`를 보여줍니다.
-
-<div id="traits-and-limitations" />
 
 ## 특징 및 제약 사항
 

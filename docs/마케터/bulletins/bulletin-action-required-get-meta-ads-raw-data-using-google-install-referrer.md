@@ -98,7 +98,7 @@ x-zendesk:
         3. 귀사의 복호화 키에 액세스하려는 앱을 선택하세요.
         4. 페이지의 좌측에 있는 **설정** > **기본**으로 이동합니다.
 
-           [![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+           ![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
         5. **Android** 섹션으로 아래로 스크롤하면 **패키지 이름** 필드 아래에 **인스톨 레퍼러 암호 해독 키**라는 암호 해독 키가 표시됩니다. **참고**: 이 섹션은 패키지 이름과 구글 플레이 스토어를 설정한 것과 같은 섹션입니다.
 
         **앱스플라이어에서 레퍼러 메커니즘을 활성화하는 방법.**
