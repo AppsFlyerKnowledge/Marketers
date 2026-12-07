@@ -693,7 +693,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 
 1. 在Cyberduck后台点击“Action”（操作）。
 2. 选择**New Bookmark**（新建书签），打开配置窗口。
-3. 在第一个字段（在下面的截图中标记为 [1]）中选择 **Amazon S3。** [![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
+3. 在第一个字段（在下面的截图中标记为 [1]）中选择 **Amazon S3。** ![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
 4. 填写以下字段：
    * <strong>昵称：</strong> 自定义文本
    * **Server**（服务器）：s3.amazonaws.com

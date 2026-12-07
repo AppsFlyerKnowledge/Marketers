@@ -1,5 +1,5 @@
 ---
-title: '[Beta] Agent Hub概览'
+title: '[Beta] Agent Hub 概览'
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Agent Hub
   created_at: '2025-11-16T10:18:23Z'
-  edited_at: '2026-10-22T14:20:01Z'
+  edited_at: '2026-11-06T13:23:52Z'
   id: 40967933109649
   locale: zh-cn
   section: AI
@@ -25,7 +25,7 @@ x-zendesk:
 
 > **At a glance:** Agent Hub 是 AppsFlyer 的集中式平台，用于管理由 AI 驱动的预置型智能体，这些预置型智能体会主动分析数据，将可执行的营销洞察融入您的日常工作流中。这些智能体会持续分析您的数据，输出有价值的洞察并推荐可执行的优化建议，帮助团队在协作环境中高效开展工作。
 
-<Embed title="[Beta] Agent Hub概览" typeOfEmbed="youtube" url="https://www.youtube.com/embed/LEuqdVEXBD0?si=jdY_wuNsSypbz5Yg" providerUrl="https://www.youtube.com" />
+<Embed title="[Beta] Agent Hub 概览" typeOfEmbed="youtube" url="https://www.youtube.com/embed/LEuqdVEXBD0?si=jdY_wuNsSypbz5Yg" providerUrl="https://www.youtube.com" />
 
 <div id="about-agent-hub" />
 
@@ -37,9 +37,9 @@ x-zendesk:
 
 ## Agent Hub 页面
 
-Agent Hub 页面包含两个选项卡：**我的智能体** 和 &lt;0>活动&lt;0>。您可以通过这两个标签页管理智能体，并查看已完成的运行记录。
+Agent Hub 页面包含两个选项卡：**我的智能体** 和 **活动**。您可以通过这两个标签页管理智能体，并查看已完成的运行记录。
 
-使用 **我的智能体** 设置、部署和管理智能体。使用**活动&lt;0>查看已完成的运行结果和历史记录、提交反馈，并通过 AI Assistant 分析智能体的运行逻辑。**
+使用 **我的智能体** 设置、部署和管理智能体。使用**活动**查看已完成的运行结果和历史记录、提交反馈，并通过 AI Assistant 分析智能体的运行逻辑。
 
 <Accordion title="我的智能体">
 
@@ -79,7 +79,7 @@ Agent Hub 的部分功能需额外配置，具体视您使用的通知渠道而�
 
 选择 **AppsFlyer Agent Hub** -> **添加**
 
-<Image align="center" alt="Slack 应用目录中选中的 AppsFlyer Agent Hub 应用及 Add 按钮Slack" src="https://files.readme.io/6290174c2950340f7766abb94f0080dbbcbd954cc44896a0f0ec1155fdd00524-40967906092049.png" width="624px" />
+<Image align="center" alt="Slack 应用目录中选中的 AppsFlyer Agent Hub 应用及 Add 按钮 Slack" src="https://files.readme.io/6290174c2950340f7766abb94f0080dbbcbd954cc44896a0f0ec1155fdd00524-40967906092049.png" width="624px" />
 
 * 以下角色默认拥有完整访问权限：
   * 管理员
@@ -165,11 +165,11 @@ Agent Hub 的部分功能需额外配置，具体视您使用的通知渠道而�
 
 #### 使用 AI 助手分析活动
 
-通过 分析活动0> 向 AI 助手提问，分析此次运行。
+通过**分析活动**向 AI 助手提问，分析此次运行。
 
 所有智能体均可使用 **分析活动**。打开后，AI 助手会根据所选运行记录的上下文回答问题，帮助您了解智能体如何得出运行结果、使用了哪些数据，以及考虑或排除了哪些因素。
 
-此功能并非与预置型智能体进行通用对话。 AI助手仅回答与所选运行记录相关的问题。不会执行新的智能体工作、访问此次运行范围之外的数据，也不会进行预测。
+此功能并非与预置型智能体进行通用对话。 AI 助手仅回答与所选运行记录相关的问题。不会执行新的智能体工作、访问此次运行范围之外的数据，也不会进行预测。
 
 如需向 AI 助手提问，请按以下步骤操作：
 
@@ -204,7 +204,7 @@ Agent Hub 的部分功能需额外配置，具体视您使用的通知渠道而�
 
 使用活跃数据标签页和分析活跃数据时，请注意以下事项：
 
-* 账号必须启用AI助手。如果 AI 助手已禁用，则无法使用**分析活动**。请参阅 <Anchor target="_blank" href="/marketers/zh/docs/account-settings#agent-hub">账号设置</Anchor>。
+* 账号必须启用 AI 助手。如果 AI 助手已禁用，则无法使用**分析活动**。请参阅 <Anchor target="_blank" href="/marketers/zh/docs/account-settings#agent-hub">账号设置</Anchor>。
 * 活跃数据历史仅包含过去 30 天内已完成的运行记录。
 * 删除智能体也会删除相关历史活跃数据，包括输出结果、发现和推理数据。此操作无法撤销。
 * AI 助手仅回答与所选运行记录相关的问题。它不会执行新的分析、访问权限此次运行之外的数据，也不会做出预测。
@@ -227,7 +227,7 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 您可以像向团队中的分析师交代任务一样，用自然语言向智能体说明需求。智能体会先确认对任务的理解，展示执行思路，并解释各项术语的定义。只有在您确认执行计划后，智能体才会开始运行。
 
-<div id="create-a-custom-agent" />
+<div id="how-to-make-an-agent" />
 
 #### 创建自定义智能体
 
@@ -351,11 +351,9 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 如果推理结果同样为空，您可能请求了当前尚不存在的数据。请参阅上方的**限制**，调整任务描述后重试。
 
-<div id="h_01M5VP47MCYYQVP89CJN9KZ4BP" />
+<div id="h_01M7Q5QW46FVQHD1FN20GK3R6V" />
 
-<div id="h_01M57AQ8G83P5H1JDJ4FM9ETCV" />
-
-<div id="note-2" />
+<div id="h_01M6A3KZ7XQ4N8RW5TB2VD9HYC" />
 
 <div id="note-1" />
 
@@ -398,36 +396,27 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="发现素材优化机会">
 
-**功能：** 找出为您带来最佳表现的素材，并识别哪些渠道尚未投放这些素材。智能体会评估您过去 30 天内所有合作伙伴的素材表现，对优胜素材进行排名，然后逐一检查各渠道是否已投放这些素材。最终提供具体的投放建议，并附上相关数据依据。
+<strong>作用。</strong>找出为您带来最佳表现的素材，并告诉您这些素材在哪些渠道尚未运行。智能体会评估您过去 30 天内所有渠道的素材表现，对优胜素材进行排名，然后逐一检查各渠道是否已运行这些素材。最终提供具体的运行建议，并附上相关数据依据。
 
-**适用范围：** 过去 30 天内跨合作伙伴的素材层级花费和 ROAS。需启用素材优化。
+<strong>适用范围。</strong>过去 30 天内跨渠道的素材层级花费和 ROAS。需启用素材优化。
 
-**运行结果：** 表现最佳的素材及其花费和 ROAS；针对各合作渠道，列出尚未投放的优质素材，并说明建议新增投放的原因。结果通过 Slack 或电子邮件发送。
+<strong>运行结果。</strong>表现最佳的素材及其花费和 ROAS；此外，针对每个渠道，指出这些素材中哪些当前尚未运行，并说明将其加入的理由。结果通过 Slack 或电子邮件发送。
 
-**运行频率：** 可通过标准运行计划选项配置，也可按需运行。
+<strong>运行频率。</strong>可通过标准日程安排选项进行配置，或按需运行。
 
 </Accordion>
 
 <div id="h_01M3PDTFQE2WB2SNWBCS81C2DE" />
 
-<Accordion title="生成效果摘要">
+<Accordion title="自定义高管摘要">
 
-**功能：** 自动生成原本需要手动整理、用于向管理层和相关利益方汇报的效果摘要。智能体会根据您选择的 KPI 分析汇总数据，识别指定周期内的重要趋势、表现突出项和关键变化，并整理成附有建议的摘要，可直接转发。
+<strong>功能。</strong>撰写原本需要您手动整理、用于向管理者和相关利益方汇报的表现更新。智能体会读取您汇总的分析数据，识别该周期内的重要趋势、表现突出项和关键变化，并将其整理成附有建议的摘要，可直接转发。
 
-**适用范围：** 涵盖各个应用、地理位置、媒体渠道等维度的汇总分析数据。无需高级订阅。
+<strong>适用范围。</strong>跨您的应用和媒体渠道的汇总分析数据。无需高级版订阅。
 
-**运行结果：**
+<strong>运行结果。</strong>文字摘要：主要趋势、表现最佳和最差的项目、显著变化，以及建议的后续步骤。结果通过 Slack 或电子邮件发送。
 
-* 文字摘要：核心亮点、需要关注的问题、重要变化，以及建议的后续步骤。
-* My Dashboards 视图，智能体根据您选择的 KPI 自动生成仪表板视图，方便您进一步查看摘要背后的详细数据。
-
-以上两项内容均通过 Slack 或电子邮件发送。
-
-**运行频率：** 可配置。通常选择按周发送。
-
-**设置方式：** 选择应用、要涵盖的 KPI、分组层级，以及任何其他筛选条件（如媒体渠道、地理位置、代理）。
-
-**温馨提示：** 配套的 My Dashboards 视图是临时生成的 AI 视图，可在 **My Dashboards** > **AI generated** 下中查看。每次 运行后，系统都会用最新数据覆盖该视图；如果未保存，视图将在 30 天后删除。
+<strong>运行频率。</strong>可通过标准日程安排选项进行配置，或按需运行。
 
 </Accordion>
 
@@ -435,13 +424,13 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="深度研究分析">
 
-**功能：** 每周运行一次调查，分析 发生了哪些变化及其原因。智能体会在每周一对比最近两个完整自然周（周一至周日）的数据，并深入分析各合作渠道、地区、操作系统版本和 SDK 版本的原始事件级数据，发现汇总仪表板无法呈现的变化，包括可能被误认为效果波动的配置问题。
+<strong>功能。</strong>每周运行一次调查，分析发生了哪些变化及其原因。每周一，智能体都会对比最近两个完整自然周（周一至周日），并深入分析跨渠道、地理位置、OS 版本和 SDK 版本的原始事件级数据，以发现汇总数据面板无法呈现的变化，包括看似表现变化的配置问题。
 
-**适用范围：** 已充分积累、适合分析的原始事件级 数据。智能体会刻意排除当前周， 以避免使用不完整或尚未成熟的数据。例如，在周一， 1 月 26 日，它会将 1 月 12–18 日与 1 月 5–11 日进行比较。无需高级版订阅。
+<strong>适用范围。</strong>原始且已成熟的事件级数据。智能体会刻意排除当前周，以避免使用不完整或尚未成熟的数据。例如，在周一 1 月 26 日，它会将 1 月 12–18 日与 1 月 5–11 日进行比较。无需高级订阅。
 
-**运行结果：** 一份文字报告，说明每周环比变化中的重要发现、变化原因，以及分析过程中发现的配置问题。结果通过 Slack 或电子邮件发送。结果通过 Slack 或电子邮件发送。
+<strong>运行结果。</strong>一份书面报告，说明每周环比的重要变化、推动这些变化的原因，以及过程中发现的配置问题。结果通过 Slack 或电子邮件发送。
 
-**运行频率：** 每周一运行，或按需运行。
+<strong>运行频率。</strong>每周一次，于周一运行，或按需运行。
 
 </Accordion>
 
@@ -449,13 +438,13 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="检测效果异常">
 
-**功能：** 每天监控您的关键 KPI， 并在出现不应发生的变动时通知您。 智能体会将每项指标与其预期范围进行比较，标记显著的正向或负向异常，并说明发生了什么变化以及变化出现在哪里：某个渠道的 CPI 飙升、某个地理位置的 IPM 下降，或某个广告活动出现断崖式下滑。
+<strong>任务。</strong>每天监控您的关键 KPI，并在出现不应发生的变动时通知您。智能体会将每项指标与其预期范围进行比较，标记显著的正向或负向异常，并说明发生了什么变化以及变化出现在哪里：某个渠道的 CPI 飙升、某个地理位置的 IPM 下降，或某个广告活动出现断崖式下滑。
 
-**分析数据：** 覆盖渠道、广告系列和地理位置的每日 KPI 数据。无需高级版订阅。
+<strong>适用范围。</strong>覆盖渠道、广告活动和地理位置等维度的每日 KPI 数据。无需高级订阅。
 
-**运行结果：以事件说明形式呈现的异常提醒，指出发生变化的指标、变化幅度、涉及的合作渠道、广告系列或地区，以及可能的原因。结果通过 Slack 或电子邮件发送。没有异常的日期不会发送提醒。[确认]**
+<strong>运行结果。</strong>以事件说明形式呈现的提醒：指出哪些指标发生了变化、变化幅度、涉及哪个渠道、广告活动或地理位置，以及可能的原因。结果通过 Slack 或电子邮件发送。
 
-**运行频率：** 可通过标准运行计划选项配置，也可按需运行。
+<strong>运行频率。</strong>可通过标准计划选项配置，或按需运行。
 
 </Accordion>
 
@@ -463,13 +452,13 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="检测配置问题">
 
-**功能：** 检查归因和衡量配置，及时发现可能影响数据质量的问题。 智能体会检查 SKAdNetwork 和 Cost 对接是否处于非活跃状态、是否通过概率建模关闭了展示归因，以及其他配置问题，帮助您在这些问题影响广告系列效果分析之前及时处理。
+<strong>任务。</strong>审核您的衡量配置，并就那些会悄然降低数据质量的缺口向您发出提醒。智能体会检查 SKAdNetwork 和 成本 中是否存在非活跃对接、是否通过概率建模停用了浏览型归因，以及其他配置问题，帮助您在这些问题扭曲广告活动效果解读之前及时发现并处理。
 
-**适用范围：** 各应用和合作渠道的对接状态及配置状态。无需高级版订阅。
+<strong>适用范围。</strong>您各个应用和渠道的对接与配置状态。无需高级订阅。
 
-**运行结果：** 提醒中会列出 发现的每个问题、其所在位置以及修复方法。 结果通过 Slack 或电子邮件发送。
+<strong>运行结果。</strong>提醒中会列出发现的每个问题、其所在位置以及修复方法。结果通过 Slack 或电子邮件发送。
 
-**运行频率：** 可通过标准 调度选项配置，或按需运行。
+<strong>运行频率。</strong>可通过标准运行计划选项配置，也可按需运行。
 
 </Accordion>
 
@@ -477,13 +466,13 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="监控应用版本发布">
 
-**功能：** 让您无需等待开发团队， 也能及时了解自有应用的发布情况。智能体 会监控 iOS 和 Android 应用商店中的应用发布，在某个版本上线时提醒您，追踪发布进度，并 标出与营销相关的变化：新功能、 应用内行为变化，以及新增或移除的事件。 借助这些信息，您可以根据应用的实际功能和事件配置调整用户获取（UA）广告系列。
+<strong>任务。</strong>让您无需等待开发团队，也能及时了解自有应用的发布情况。智能体会监控 iOS 和 Android 应用商店中的应用发布，在某个版本上线时提醒您，追踪发布进度，并标出与营销相关的变化：新功能、应用内行为变化，以及新增或移除的事件。借助这些信息，您可以根据应用的实际内容调整获客广告系列。
 
-**适用范围：** 自有应用的应用商店版本发布数据及应用内事件定义。无需高级订阅。
+<strong>适用范围。</strong>自有应用的应用商店发布数据及应用内事件定义。无需高级版订阅。
 
-**运行结果：** 版本发布提醒，包含版本、分阶段发布状态以及与营销相关的变更摘要。结果通过 Slack 或电子邮件发送。
+<strong>运行结果。</strong>发布提醒，包含版本、分阶段发布状态以及与营销相关的变更摘要。结果通过 Slack 或电子邮件发送。
 
-**运行频率：** 可通过标准计划选项配置，或按需执行。
+<strong>运行频率。</strong>可通过标准运行计划选项配置，也可按需运行。
 
 </Accordion>
 
@@ -491,13 +480,31 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="优化反作弊策略（Protect360）">
 
-**任务：** 查找流量中早期的作弊迹象，并提供应对建议。该智能体会扫描您的 Protect360 数据以发现新出现的模式，报告关键发现，在降低欺诈风险的同时尽可能保障广告效果。
+<strong>任务。</strong>查找流量中早期的作弊迹象，并提供应对建议。该智能体会扫描您的 Protect360 数据以发现新出现的模式，报告关键发现，并建议您采取行动，在降低作弊风险的同时不牺牲表现。
 
-**适用范围：** Protect360 数据。需要 Protect360 和 Protect360 封闭 beta 功能。
+**适用范围。** Protect360 数据。需要 Protect360 和 Protect360 封闭 beta 功能。
 
-**运行结果：** 在 Protect360 数据面板中提供发现和优化建议。
+<strong>运行结果。</strong>在 Protect360 数据面板中提供发现和建议。
 
-**运行频率：** 每周一运行，或按需运行。
+<strong>运行频率。</strong>每周一运行，或按需运行。
+
+</Accordion>
+
+<div id="h_01M57AQ8G83P5H1JDJ4FM9ETCV" />
+
+<Accordion title="衡量获客增量分析">
+
+**用途。获客增量分析**智能体会引导您完成增量分析测试的整个生命周期，因此您无需成为专家也能运行它。它会定义要测试的内容，说明实验结果意味着什么，并推荐具体的营销行动——将原本陡峭、需要专业知识的学习曲线转化为引导式工作流，用于衡量您的付费获客支出的因果影响：哪些安装或事件是由您的广告带来的，哪些增长则是即使不运行广告也会获得的。
+
+<strong>适用范围。</strong>过去 90 天的安装、应用内事件、收入和成本数据；所有用于获客的增量分析实验数据。
+
+<strong>运行结果。</strong>一份由三部分组成的结构化报告：(1) 您当前的获客状态，以及对任何活跃或已完成实验的分析；(2) 按顺序排列的测试计划，用于定义下一步要测试什么，以及这对您的预算为何重要；(3) 建议采取的营销行动——增长、保持、削减或重新测试。
+
+<strong>运行频率。</strong>按计划运行，默认每周一次。您可以将频率提高到每天一次，或在需要获取最新解读时随时临时触发运行。
+
+<strong>设置方式。</strong>需要订阅“用于获客的增量分析”高级产品。在 Agent Hub 中启动该智能体，然后选择应用、国家/地区和成功指标，再设置运行频率（或临时运行）；该智能体会继承任何现有的用于获客的增量分析地理位置设计策略。
+
+<strong>须知。</strong>该智能体只提供建议——绝不会自行调整预算或发起实验，需由您审批并执行。智能体是针对特定应用、国家/地区和事件的。例如，您的 Android 和 iOS 应用需要分别使用两个独立的智能体。与任何 AI 输出一样，采取行动前请务必先验证。
 
 </Accordion>
 
@@ -505,23 +512,83 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="网页端健康检查">
 
-**功能：** 检查网页端应用的事件采集情况，以及转化归因到营销来源的方式。 该报告会显示哪些方面运行良好，标记可能导致归因不准确的问题，并针对您的实施提供改进建议。
+<strong>用途。</strong>检查您的 Web 应用如何收集事件，以及如何将转化归因到营销来源。该报告会显示哪些方面运行良好，标记可能导致归因不准确的问题，并针对您的实施提供改进建议。
 
-**适用范围：** 您所选的网页端应用的归因设置，以及近期的 SDK 或服务器到服务器数据。检查范围包括数据收集、事件和收入、广告活动链接、referrer、身份以及跨平台设置。默认分析窗口为七天。
+<strong>适用范围。</strong>您所选 Web 应用的归因设置，以及近期的 SDK 或服务器到服务器数据。检查范围包括数据收集、事件和收入、广告活动链接、referrer、身份以及跨平台设置。默认分析窗口为七天。
 
-**运行结果：** 一份包含两个部分的报告：已检查且结果良好的内容，以及建议改进项。发现结果包括支持数据、建议的修复方法，以及基于影响程度的绿色、黄色或红色状态。
+<strong>运行结果。</strong>一份报告包含两个部分：已检查且结果良好的内容，以及建议改进项。发现结果包括支持数据、建议的修复方法，以及基于影响程度的绿色、黄色或红色状态。
 
-**运行频率：** 可通过标准计划选项配置，或按需执行。
+<strong>执行频率。</strong>可通过标准计划选项配置，或按需执行。
+
+</Accordion>
+
+<div id="h_01M5VP47MCYYQVP89CJN9KZ4BP" />
+
+<Accordion title="[Closed beta] 优化 Apple Ads 广告展示份额">
+
+<strong>作用。</strong>将您的 Apple Ads 广告展示份额 (SoV) 保持在您为关键关键词设定的范围内，同时避免支付过高费用。 SoV，也称为曝光份额，是指某个关键词的符合条件搜索中您的广告出现的百分比。当某个关键词偏离目标范围时，智能体会建议调整出价：提高最高单次点击成本 (max CPT) 出价以恢复份额，或降低出价以避免支付过高费用。
+
+**智能体如何检查您的 SoV。** Apple 提供的 SoV 报告会延迟一天，但竞价会在当天不断变化。为弥补这一差距，智能体会根据今天的运行数据每小时估算一次您的 SoV。它会根据 Apple 前一天的官方 SoV 对估算结果进行校准。您会在数小时内获知变化。
+
+<strong>适用范围。</strong>按小时提供的关键词级 Apple Ads 广告数据（曝光、点击、花费和当前最高 max CPT 出价），以及 Apple 的每日广告展示份额报告。智能体会通过您在 **Cost Settings** 中的 Apple Ads 连接拉取这两类数据，并使用过去 30 天的数据作为历史记录。需要 ROI360。
+
+<strong>运行结果。</strong>对于每个超出目标范围的关键词和地理位置，一次运行会提供：
+
+* Apple 最新的 SoV 范围，以及该关键词高于还是低于目标。
+* 以 % 表示的建议出价调整幅度。
+* 该关键词运行所在的每个广告系列和广告组的当前最高 max CPT 出价，以及建议的最高 max CPT 出价的准确数值。
+
+符合目标的关键词或暂时还没有建议的关键词会列在最后。发送到 Slack 或 email，以及 **活动** 标签页。
+
+<strong>应用推荐。</strong>在**活动**标签页中，每次出价变更都会显示为一张卡片。点击**应用**可将推荐出价发送到 Apple Ads；编辑出价后再点击**应用**，或点击**拒绝**。在您应用推荐设置之前，Apple Ads 中不会有任何变化。
+
+<strong>运行频率。</strong>运行计划选项包括：
+
+* **按触发条件：** 仅当有新的推荐或推荐发生变化时，智能体才会发送信息。检查频率取决于智能体检查您的 SoV 的频率。请参阅本节中的**智能体如何检查您的 SoV**。
+* **无计划：** 智能体仅在您手动运行时才会运行。
+
+**设置方式。要部署智能体：**
+
+1. 在**成本设置**中，将 Apple Ads 与用于运行关键词的账户连接。
+
+   <div id="note-2" />
+
+   > 📘 **注意**
+   >
+   > 请使用具有**读取 & 写入**权限的非代理账户连接 Apple Ads。 Read & Write 让您可以直接在 Agent Hub 中应用出价变更。如果只有只读访问权限，您可以获取推荐，但无法应用这些推荐。您需要在 Apple Ads 中手动更改出价。
+
+2. 在 **Agent Hub** 中，点击 **Optimize Apple Ads Share of Voice** 卡片上的 **Deploy Agent**。
+3. 输入**智能体名称**，或保留预填名称。
+4. 在 **选择您的 iOS 应用**下，选择该应用。每个智能体只能关联一个应用。
+5. 在 **关键词**下，输入至少一个、最多三个关键词，与其在您的 Apple Ads 广告系列中的设置一致。
+6. 在 **Apple Ads 地理位置**下，最多选择五个地理位置。
+7. 在 **目标 Share of Voice 范围**下，选择范围，例如 81-90%。
+8. 在 **选择您希望如何接收结果** 下，选择 **Slack**、**email** 或同时选择两者。
+9. 在 **运行计划** 下，选择 **按触发条件** 或 **无计划**。
+10. 点击 **部署智能体**。
+
+<strong>暂无建议。</strong>在以下两种情况下，关键词和地理位置会显示此状态：
+
+* 数据不足。例如，该关键词的搜索量较低，Apple 不会报告其 SoV，或者该关键词未在此地理位置运行。
+* 出价最近发生了变化。智能体会先等待观察此次变更的效果，然后再提出建议。
+
+<strong>限制。</strong>请注意以下限制：
+
+* <strong>首次运行在次日进行。</strong>部署新智能体后，系统会在次日早晨（UTC）回填过去 30 天的历史数据。只有在回填完成后，智能体才会开始运行。
+* **Apple Ads 连接。成本设置** 中的 Apple Ads 连接必须是非代理机构账户。应用出价变更需要读取 & 写入权限。
+* <strong>不支持自动出价。</strong>如果某个广告活动在 Apple Ads 端使用自动出价，则其关键词不会有手动设置的最高 CPT 出价。智能体无法为这些关键词推荐或应用出价变更。
+* <strong>请使用单一地理位置的广告活动。</strong>对于广告活动定向运行的所有国家/地区，Apple Ads 会为每个广告组中的每个关键词只设置一个出价。如果某个广告活动定向运行多个国家/地区，则对某一地理位置的出价变更也会同时影响其他地理位置。建议可能不够准确。
+* <strong>每个智能体的适用范围。</strong>一个应用、最多三个关键词，以及最多五个地理位置。如需更多关键词或地理位置，请创建更多智能体。
+
+<strong>温馨提示。</strong>智能体绝不会自行更改出价。每项更改都需由您批准。与任何 AI 输出一样，在应用建议前请先进行验证。
 
 </Accordion>
 
 </Accordion>
-
-## 常见问题
 
 <Accordion title="我可以创建自己的预置型智能体吗？">
 
-可以。您可以借助自定义智能体按照您的需求完成的任务。请参阅上方的 [**自定义智能体**](#h_01M3PDTFQDFQNMHTWKP23JV1A8)。
+可以。您可以借助自定义智能体按照您的需求完成的任务。请参阅上方的 **自定义智能体**。
 
 </Accordion>
 
@@ -563,7 +630,7 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 <Accordion title="为什么我没有收到 Agent Hub 的电子邮件通知？">
 
-如果您已完成接收电子邮件通知所需的设置，但仍未收到 Agent Hub 的邮件，可能是因为您之前取消订阅了 AppsFlyer 的电子邮件。请联系AppsFlyer支持团队获取帮助。
+如果您已完成接收电子邮件通知所需的设置，但仍未收到 Agent Hub 的邮件，可能是因为您之前取消订阅了 AppsFlyer 的电子邮件。请联系 AppsFlyer 支持团队获取帮助。
 
 </Accordion>
 
@@ -573,4 +640,4 @@ Agent Hub 中的预置智能体负责执行特定的预定义任务，而自定�
 
 </Accordion>
 
-<div data-zendesk-anchors="about-agent-hub=%E5%85%B3%E4%BA%8E-agent-hub h_01KA62R2NX6YEFMVG0SN0Y7NQ9=%E5%85%B3%E4%BA%8E-agent-hub agent-hub-page=agent-hub-%E9%A1%B5%E9%9D%A2 h_01KQF6P3ED1KB47THJP8J3KAE5=agent-hub-%E9%A1%B5%E9%9D%A2 prerequisites-and-permissions=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6%E5%92%8C%E6%9D%83%E9%99%90 h_01KQF8YAEDQW52YMK3W4FE2KE1=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6%E5%92%8C%E6%9D%83%E9%99%90 h_01KQF8H9A6FPB3VVBWAAXM257W=slack%E5%8F%AF%E9%80%89 h_01KQF8HEEMRBFK1K54VH2YDPSC=%E7%94%B5%E5%AD%90%E9%82%AE%E4%BB%B6%E5%8F%AF%E9%80%89 set-up-an-agent=%E8%AE%BE%E7%BD%AE%E6%99%BA%E8%83%BD%E4%BD%93 h_01KQF8T91KTZ01YKJD8JT6G0ZJ=%E8%AE%BE%E7%BD%AE%E6%99%BA%E8%83%BD%E4%BD%93 view-activity-output=%E6%9F%A5%E7%9C%8B%E6%B4%BB%E8%B7%83%E6%95%B0%E6%8D%AE%E8%BE%93%E5%87%BA h_01KQF6P3EJMJDMF0BWWXQA091K=%E6%9F%A5%E7%9C%8B%E6%B4%BB%E8%B7%83%E6%95%B0%E6%8D%AE%E8%BE%93%E5%87%BA analyze-activity-with-ai-assistant=%E4%BD%BF%E7%94%A8-ai-%E5%8A%A9%E6%89%8B%E5%88%86%E6%9E%90%E6%B4%BB%E5%8A%A8 h_01KQF6P3EMCX0HQKPVQ89S9VGF=%E4%BD%BF%E7%94%A8-ai-%E5%8A%A9%E6%89%8B%E5%88%86%E6%9E%90%E6%B4%BB%E5%8A%A8 h_01KQF6P3EPWHV7J742F3S4Q0GY=%E6%94%AF%E6%8C%81%E4%B8%8E%E4%B8%8D%E6%94%AF%E6%8C%81%E7%9A%84%E9%97%AE%E9%A2%98 notes=%E6%B3%A8%E6%84%8F h_01KQF7NTQYDGA17KCCMTNYY72H=%E6%B3%A8%E6%84%8F agent-types=%E6%99%BA%E8%83%BD%E4%BD%93%E7%B1%BB%E5%9E%8B h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=%E6%99%BA%E8%83%BD%E4%BD%93%E7%B1%BB%E5%9E%8B create-a-custom-agent=%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%99%BA%E8%83%BD%E4%BD%93 h_01M3PDTFQEJA8GAE579P1AZG0E=%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%99%BA%E8%83%BD%E4%BD%93 step-1-define-the-agent=%E6%AD%A5%E9%AA%A4-1%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1 h_01M3PDTFQECPBKDEXMQMPZJTCS=%E6%AD%A5%E9%AA%A4-1%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1 step-2-review-the-agent-plan=%E6%AD%A5%E9%AA%A4-2%E5%AE%A1%E6%A0%B8%E6%99%BA%E8%83%BD%E4%BD%93%E8%AE%A1%E5%88%92 h_01M3PDTFQEF9QCN15FKMRST3GW=%E6%AD%A5%E9%AA%A4-2%E5%AE%A1%E6%A0%B8%E6%99%BA%E8%83%BD%E4%BD%93%E8%AE%A1%E5%88%92 step-3-configure-and-deploy=%E6%AD%A5%E9%AA%A4-3%E9%85%8D%E7%BD%AE%E5%B9%B6%E9%83%A8%E7%BD%B2 h_01M3PDTFQE7FN9GPTJ5GEKSNVG=%E6%AD%A5%E9%AA%A4-3%E9%85%8D%E7%BD%AE%E5%B9%B6%E9%83%A8%E7%BD%B2 h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=%E6%B3%A8%E6%84%8F-1 h_01M3PDTFQENS64JZYT2Y56QMXQ=%E6%B3%A8%E6%84%8F-2 h_01M3VQQHDMVHDFDQYJEP24MW0C=%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98" />
+<div data-zendesk-anchors="about-agent-hub=%E5%85%B3%E4%BA%8E-agent-hub h_01KA62R2NX6YEFMVG0SN0Y7NQ9=%E5%85%B3%E4%BA%8E-agent-hub agent-hub-page=agent-hub-%E9%A1%B5%E9%9D%A2 h_01KQF6P3ED1KB47THJP8J3KAE5=agent-hub-%E9%A1%B5%E9%9D%A2 prerequisites-and-permissions=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6%E5%92%8C%E6%9D%83%E9%99%90 h_01KQF8YAEDQW52YMK3W4FE2KE1=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6%E5%92%8C%E6%9D%83%E9%99%90 h_01KQF8H9A6FPB3VVBWAAXM257W=slack%E5%8F%AF%E9%80%89 h_01KQF8HEEMRBFK1K54VH2YDPSC=%E7%94%B5%E5%AD%90%E9%82%AE%E4%BB%B6%E5%8F%AF%E9%80%89 set-up-an-agent=%E8%AE%BE%E7%BD%AE%E6%99%BA%E8%83%BD%E4%BD%93 h_01KQF8T91KTZ01YKJD8JT6G0ZJ=%E8%AE%BE%E7%BD%AE%E6%99%BA%E8%83%BD%E4%BD%93 view-activity-output=%E6%9F%A5%E7%9C%8B%E6%B4%BB%E8%B7%83%E6%95%B0%E6%8D%AE%E8%BE%93%E5%87%BA h_01KQF6P3EJMJDMF0BWWXQA091K=%E6%9F%A5%E7%9C%8B%E6%B4%BB%E8%B7%83%E6%95%B0%E6%8D%AE%E8%BE%93%E5%87%BA analyze-activity-with-ai-assistant=%E4%BD%BF%E7%94%A8-ai-%E5%8A%A9%E6%89%8B%E5%88%86%E6%9E%90%E6%B4%BB%E5%8A%A8 h_01KQF6P3EMCX0HQKPVQ89S9VGF=%E4%BD%BF%E7%94%A8-ai-%E5%8A%A9%E6%89%8B%E5%88%86%E6%9E%90%E6%B4%BB%E5%8A%A8 h_01KQF6P3EPWHV7J742F3S4Q0GY=%E6%94%AF%E6%8C%81%E4%B8%8E%E4%B8%8D%E6%94%AF%E6%8C%81%E7%9A%84%E9%97%AE%E9%A2%98 notes=%E6%B3%A8%E6%84%8F h_01KQF7NTQYDGA17KCCMTNYY72H=%E6%B3%A8%E6%84%8F agent-types=%E6%99%BA%E8%83%BD%E4%BD%93%E7%B1%BB%E5%9E%8B h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=%E6%99%BA%E8%83%BD%E4%BD%93%E7%B1%BB%E5%9E%8B create-a-custom-agent=%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%99%BA%E8%83%BD%E4%BD%93 h_01M3PDTFQEJA8GAE579P1AZG0E=%E5%88%9B%E5%BB%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E6%99%BA%E8%83%BD%E4%BD%93 step-1-define-the-agent=%E6%AD%A5%E9%AA%A4-1%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1 h_01M3PDTFQECPBKDEXMQMPZJTCS=%E6%AD%A5%E9%AA%A4-1%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1 step-2-review-the-agent-plan=%E6%AD%A5%E9%AA%A4-2%E5%AE%A1%E6%A0%B8%E6%99%BA%E8%83%BD%E4%BD%93%E8%AE%A1%E5%88%92 h_01M3PDTFQEF9QCN15FKMRST3GW=%E6%AD%A5%E9%AA%A4-2%E5%AE%A1%E6%A0%B8%E6%99%BA%E8%83%BD%E4%BD%93%E8%AE%A1%E5%88%92 step-3-configure-and-deploy=%E6%AD%A5%E9%AA%A4-3%E9%85%8D%E7%BD%AE%E5%B9%B6%E9%83%A8%E7%BD%B2 h_01M3PDTFQE7FN9GPTJ5GEKSNVG=%E6%AD%A5%E9%AA%A4-3%E9%85%8D%E7%BD%AE%E5%B9%B6%E9%83%A8%E7%BD%B2 h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=%E6%B3%A8%E6%84%8F-1 h_01M3PDTFQENS64JZYT2Y56QMXQ=%E6%B3%A8%E6%84%8F-2 h_01M5VP47MCS7HM339EW9AT6NGG=%E6%B3%A8%E6%84%8F-3" />

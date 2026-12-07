@@ -100,7 +100,7 @@ If the following was not added automatically, add it to the APP\_NAME-app.xml:
 >
 >    See sample screenshot that follows.
 >
->    [![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
+>    ![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
 > 5. Build the APK.back (will appear under `app_name/dist` folder).
 >    `apktool b app`
 > 6. Sign the APK.

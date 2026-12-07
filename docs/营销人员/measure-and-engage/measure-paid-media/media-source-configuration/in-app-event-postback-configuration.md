@@ -24,6 +24,8 @@ x-zendesk:
 ---
 > **概要：** 本文介绍了如何使用应用事件数据来衡量应用互动及用户质量，并优化投放。
 
+<div id="note" />
+
 <div id="overview" />
 
 ## 速览
@@ -36,7 +38,7 @@ x-zendesk:
 
 广告主可以通过本文所述的回传设置，选择向广告平台发送哪些事件的回传。
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **注意**
 >
@@ -64,7 +66,7 @@ x-zendesk:
 | 1月15日 | 窗口期更改为20天。 |
 | 1月18日 | 用户再次完成购买事件。<br /><br />向广告平台发送该事件的回传，因为该事件仍在当前窗口期（20天）的范围内。 |
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **注意**
 >
@@ -76,7 +78,7 @@ x-zendesk:
 
 首次设置应用内事件回传时，窗口期默认为六个月。
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **注意**
 >
@@ -101,7 +103,7 @@ x-zendesk:
 
 因此，您必须对事件名称进行映射，这样才能确保广告主侧的事件能正确地匹配到对应的渠道事件。
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **注意**
 >
@@ -117,7 +119,7 @@ x-zendesk:
 * [从列表中选择相关事件ID](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [按原样发送事件（不映射）](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **注意**
 >
@@ -131,7 +133,7 @@ x-zendesk:
 * **AppsFlyer事件**：从应用事件的下拉列表中选择一个事件。
 * **渠道映射事件**：在文本字段中输入与您的应用事件（即AppsFlyer事件）对应的渠道侧事件ID。
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **注意**
 >
@@ -164,7 +166,7 @@ x-zendesk:
 * 手动添加<strong>：</strong>选择具体的事件。
 * **发送所有事件（卸载和session除外）**：将您的所有事件都发送给渠道，但这不包括卸载、session（即应用打开）和`af_app_opened`事件。
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **注意**
 >
@@ -214,7 +216,7 @@ x-zendesk:
 * **发送值与收入**：发送所有事件参数，包括收入（若有）。
 * 事件值、收入和净收入发送所有事件参数，包括收入值和净收入值（如果它们在事件中存在）。
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **注意**
 >
@@ -238,7 +240,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&content
 https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-monetary=(net-monetary)&content_id=(af_content_id)
 ```
 
-<div id="note-8" />
+<div id="note-9" />
 
 > 📘 **注意**
 >
@@ -337,7 +339,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **注意**
 >
@@ -383,7 +385,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 4. 将该事件关联到该渠道中对应的事件标识符。
 5. 点击**保存对接**，确保将映射设置录入系统。
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **注意**
 >
@@ -415,7 +417,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 广告主可为代理开放权限，让代理配置应用内事件回传。
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📘 **注意**
 >

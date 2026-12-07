@@ -430,7 +430,7 @@ x-zendesk:
    1. 需要选择一个OneLink模板，用于打开应用（并实现深度链接）。
    2. 【可选】输入**深度链接值**。
    3. 【可选】输入**其他的深度链接值**。
-3. 根据需要添加用于<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#安卓专用参数">安卓</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#ios专用参数">iOS</Anchor>应用的参数。
+3. 根据需要添加用于<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#安卓专用参数">安卓</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#ios-专用参数">iOS</Anchor>应用的参数。
 4. 【可选】选择其他的归因参数。
 
 <div id="attribution-link-parameters" />
@@ -558,7 +558,7 @@ x-zendesk:
 
 #### 成本数据同步状态
 
-您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次获取匹配成本数据的时间以及<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">API状态</Anchor>。
+您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次获取匹配成本数据的时间以及<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">API状态</Anchor>。
 
 </Accordion>
 
@@ -573,7 +573,7 @@ x-zendesk:
 #### 启用广告收入归因
 
 1. 确认渠道支持的<Anchor target="_blank" href="/marketers/zh/docs/roi360-guide-ad-revenue-attribution#list-of-ad-revenue-integrated-partners">归因级别</Anchor>（汇总级别或用户级别）。
-2. 按照<Anchor target="_blank" href="/marketers/zh/docs/roi360-guide-ad-revenue-attribution#启用方式">广告收入对接指南</Anchor>进行设置。
+2. 按照<Anchor target="_blank" href="/marketers/zh/docs/roi360-guide-ad-revenue-attribution#实施">广告收入对接指南</Anchor>进行设置。
 
 <div id="ad-revenue-api-status-messages" />
 

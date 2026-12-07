@@ -146,7 +146,7 @@ The charts available depend on the selected measurement type.
           * Clicks
         * Click-to-install rate
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />](https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />
       </td>
     </tr>
     <tr>
@@ -154,7 +154,7 @@ The charts available depend on the selected measurement type.
         Installs per day grouped by advertising hierarchy element
       </td>
       <td>
-        Elements available: Media source, Campaign, Site ID, Adset, Ad,Version [<Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />](https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png)
+        Elements available: Media source, Campaign, Site ID, Adset, Ad,Version <Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />
       </td>
     </tr>
     <tr>
@@ -164,7 +164,7 @@ The charts available depend on the selected measurement type.
       <td>
         Elements available: Media source, Campaign, Site ID, Adset, Ad, Version
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />](https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />
       </td>
     </tr>
     <tr>
@@ -174,7 +174,7 @@ The charts available depend on the selected measurement type.
       <td>
         Top events contain both organic and non-organic users. Use the media source filter, at the top of the page, to distinguish between organic and non-organic users or per selected media sources.
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />](https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />
       </td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ The charts available depend on the selected measurement type.
         Top countries
       </td>
       <td>
-        [<Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />](https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png)
+        <Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />
 
         Note: This chart is available to agencies and not to advertisers
       </td>
@@ -202,7 +202,7 @@ The charts available depend on the selected measurement type.
         * All other metrics in the dashboard are calculated using iOS postbacks forwarded by ad networks to AppsFlyer or from data provided directly by SRNs. Expect discrepancies between postback copy metrics and the other metrics.
         * The postback copy chart isn't available to agencies.
 
-        [<Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />](https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png)
+        <Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />
 
         | Dimension | Remarks |
         | --- | --- |

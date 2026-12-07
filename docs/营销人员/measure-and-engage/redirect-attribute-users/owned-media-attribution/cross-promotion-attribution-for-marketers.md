@@ -99,7 +99,7 @@ x-zendesk:
 
 1. 进入**数据总览**面板。
 2. 在媒体渠道一栏中选择**af\_cross\_promotion**（或您自定义的渠道名称）。
-3. 选择**子渠道ID**对面板数据进行分组，表格中就会列出所有的流量侧应用。[![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
+3. 选择**子渠道ID**对面板数据进行分组，表格中就会列出所有的流量侧应用。![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
 
 <div id="analysis" />
 

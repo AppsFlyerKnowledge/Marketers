@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551267006225
 ---
-- [结合使用Firebase和Google Tag Manager与AppsFlyer的对接 - 概述](/docs/using-firebase-and-google-tag-manager-with-appsflyer-overview)
+- [Using Firebase and Google Tag Manager with AppsFlyer—Overview](/docs/using-firebase-and-google-tag-manager-with-appsflyer-overview)
 - [Using Firebase and Google Tag Manager with AppsFlyer—Google Tag Manager setup](/docs/using-firebase-and-google-tag-manager-with-appsflyer-google-tag-manager-setup)
 - [Using Firebase and Google Tag Manager with AppsFlyer—Sending installs and events](/docs/using-firebase-and-google-tag-manager-with-appsflyer-sending-installs-and-events)

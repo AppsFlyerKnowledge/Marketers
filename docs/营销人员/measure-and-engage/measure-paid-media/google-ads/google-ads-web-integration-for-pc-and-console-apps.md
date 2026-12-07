@@ -109,7 +109,7 @@ Google Ads Web对接仅支持激活和应用内事件的回传。
 
 #### 启用浏览型归因
 
-AppsFlyer支持通过启用<Anchor target="_blank" href="/marketers/zh/docs/google-ads-adwords-create-web-based-campaigns#create-a-landing-page-with-onelink-smart-script">智能脚本</Anchor>或<Anchor target="_blank" href="/marketers/zh/docs/google-ads-adwords-create-web-based-campaigns#create-a-landing-page-with-onelink-smart-banners">智能横幅</Anchor>的落地页，对Google Web广告系列进行浏览型归因。这项功能可以基于概率模型(PMOD)，将因广告曝光而触发的App激活进行归因，即使用户并未直接点击广告。
+AppsFlyer支持通过启用<Anchor target="_blank" href="/marketers/zh/docs/google-ads-adwords-create-web-based-campaigns#使用-onelink-smart-script-创建落地页">智能脚本</Anchor>或<Anchor target="_blank" href="/marketers/zh/docs/google-ads-adwords-create-web-based-campaigns#使用-onelink-智能横幅创建落地页">智能横幅</Anchor>的落地页，对Google Web广告系列进行浏览型归因。这项功能可以基于概率模型(PMOD)，将因广告曝光而触发的App激活进行归因，即使用户并未直接点击广告。
 
 当用户看到Google广告并访问启用了智能脚本或智能横幅的落地页时，AppsFlyer可以将后续发生的App激活归因至最初的网页曝光事件，包括跨平台场景。
 
@@ -130,6 +130,8 @@ AppsFlyer支持通过启用<Anchor target="_blank" href="/marketers/zh/docs/goog
 #### 默认回传
 
 激活回传自动发送到Google Ads Web，不会发送到其他渠道。
+
+<div id="note-2" />
 
 <div id="in-app-event-postbacks" />
 
@@ -257,7 +259,7 @@ AppsFlyer支持通过启用<Anchor target="_blank" href="/marketers/zh/docs/goog
 3. 选择 **离线转化** 作为您的转化操作数据源。
 4. 从转化类型（Conversion Types）列表中选择**Import**，然后选择**Manual import using API or uploads** > **Track conversions from clicks**。
 
-   <div id="note-2" />
+   <div id="note-3" />
 
    > 📘 **注意**
    >
@@ -293,14 +295,18 @@ AppsFlyer支持通过启用<Anchor target="_blank" href="/marketers/zh/docs/goog
 
 所有 Google 网页到应用的归因都出现在概览和活动仪表板的 `googleadwords_int` 下。这提供了跨平台广告系列结果的单一、综合视图。使用标准过滤器和细分来比较您的 Google Ads 数据中的应用和网页流量。
 
+<div id="h_NEW_ID_3" />
+
+<div id="troubleshoot-google-ads-web-postbacks" />
+
+<div id="cost-clicks-and-impressions" />
+
 <div id="view-in-raw-data-and-api-reports" />
 
 ### 在原始数据和 API 报告中查看
 
 * **原始数据导出和 API 响应** 在 `media_source` 字段中包含 `googleadwords_int` PID，用于 Google 网页活动。要验证网页广告系列设置的详细信息，请参考显示 `googleads_int` 作为创建网页广告系列时使用的 PID 的 `original_url` 字段。
 * **回传报告** 显示 `googleads_int` 作为发送回传的原始媒体来源。
-
-<div id="traits-and-limitations" />
 
 ## 特点与局限性
 

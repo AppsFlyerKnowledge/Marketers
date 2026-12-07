@@ -435,7 +435,7 @@ API reference: <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/
 * 使用[GA4探索(Explorations)](https://support.google.com/analytics/answer/7579450?hl=en&ref_topic=12153537,12153943,2986333,&sjid=20462331341270448-EU&visit_id=638532662145815538-1056226594&rd=1#access-analysis&zippy=%2Cin-this-article)：您可以基于所有相关参数探索原始事件数据。**前提条件：** 请在您的GA4属性中启用[BigQuery](https://support.google.com/analytics/answer/9823238)导出功能。
 * **事件报告**：广告主可在事件报告中查看回传事件。该报告可能位于一个或多个报告集合下。  
   例如，事件报告可以在[生命周期](https://support.google.com/analytics/answer/12924233?hl=en)或[游戏报告](https://support.google.com/analytics/answer/12925133?hl=en&sjid=5454549956257318969-NC)集合中找到，路径为**互动（Engagement）** > **事件（Events）**。   
-  有关事件报告的更多信息，请参见[Google文档](https://support.google.com/analytics/answer/12926615?sjid=5454549956257318969-NC)。[![](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)
+  有关事件报告的更多信息，请参见[Google文档](https://support.google.com/analytics/answer/12926615?sjid=5454549956257318969-NC)。![](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)
 * **流量获取报告**：帮助您了解网站和应用中访问者的来源。
 
   在[生命周期](https://support.google.com/analytics/answer/12924233?hl=en)集合下，转到**获客** > **流量获取**。

@@ -12,7 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/15329052471057
 ---
-- [AppsFlyer中的PlayStation对接配置](/docs/playstation-integration-with-appsflyer)
 - [Nintendo Switch integration with AppsFlyer](/docs/nintendo-switch-integration-with-appsflyer)
 - [Meta Quest (Oculus) integration with AppsFlyer](/docs/meta-quest-oculus-integration-with-appsflyer)
 - [AppsFlyer中的Xbox对接](/docs/xbox-integration-with-appsflyer)

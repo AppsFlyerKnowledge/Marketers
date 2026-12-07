@@ -399,7 +399,7 @@ ROI360付费功能可帮助您衡量广告营销投入的回报率。付费功�
 
 <Accordion title="付款信息">
 
-您可以在这个选项卡中查看并更新付款公司和账单联系人信息。[![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+您可以在这个选项卡中查看并更新付款公司和账单联系人信息。![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 

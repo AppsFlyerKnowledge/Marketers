@@ -33,7 +33,7 @@ x-zendesk:
 
 > 📘 **注意**
 >
-> 从 2025 年 2 月开始，AppsFlyer 中的活动仪表板默认显示统一（UA 和重定向）数据。您可能会注意到原始数据和仪表板数字之间存在轻微差异，原因是 <Anchor target="_blank" href="/marketers/zh/docs/activity-metrics-in-my-dashboards#特点与局限性">批准的算法调整</Anchor>。
+> 从 2025 年 2 月开始，AppsFlyer 中的活动仪表板默认显示统一（UA 和重定向）数据。您可能会注意到原始数据和仪表板数字之间存在轻微差异，原因是 <Anchor target="_blank" href="/marketers/zh/docs/activity-metrics-in-my-dashboards#规格与限制">批准的算法调整</Anchor>。
 
 <div id="querying-for-active-unique-users" />
 

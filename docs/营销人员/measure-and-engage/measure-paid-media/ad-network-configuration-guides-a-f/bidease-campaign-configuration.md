@@ -108,7 +108,7 @@ Configure mapping of in-app events with Bidease events, sent via postbacks:
 
 > 📘 **Note**
 >
-> **For iOS apps only:** Your control over data shared with the partner via postbacks and <Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">reports</Anchor> depends on the **Advanced Privacy (for iOS 14.5+ and later)** <Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#高级隐私保护">toggle state</Anchor>.
+> **For iOS apps only:** Your control over data shared with the partner via postbacks and <Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">reports</Anchor> depends on the **Advanced Privacy (for iOS 14.5+ and later)** <Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">toggle state</Anchor>.
 
 </Accordion>
 

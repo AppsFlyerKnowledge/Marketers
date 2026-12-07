@@ -39,7 +39,7 @@ x-zendesk:
 
 ## 迁移任务
 
-[![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)下表列出了迁移所需的主要步骤。如需查看各项常规任务的详细说明并记录进度，请下载 <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">此 Excel 表格</Anchor>。
+![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)下表列出了迁移所需的主要步骤。如需查看各项常规任务的详细说明并记录进度，请下载 <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">此 Excel 表格</Anchor>。
 
 这些任务可以并行开展，也就是说，营销人员、开发人员和数据工程师大多可以同时执行各自负责的任务。请注意，我们建议您：
 
@@ -288,8 +288,8 @@ x-zendesk:
 
 | 方案 | 列 | 适用场景 | 示例 |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID/IDFV | <ul><li>如果您所有的安卓用户都拥有 GAID 标识符。</li><li>仅限 iOS 用户</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + Device ID type | <ul><li>如果您部分安卓用户只有 IMEI 或 Android ID，而没有 GAID（例如第三方应用商店渠道，或安卓版本低于 4.4.2）。</li><li>Android ID 必须为十六进制格式。</li></ul>**注意**：<ul><li>**ID type** 列请使用准确的字符串：advertiserId（也支持 amazon\_aid）、idfa、idfv、android\_id、imei。</li><li>如果您使用 android\_id 或 imei，而 AppsFlyer 之后又获取到了更优的标识符，则可能会记录一次新的归因。</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID/IDFV | <ul><li>如果您所有的安卓用户都拥有 GAID 标识符。</li><li>仅限 iOS 用户</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | App ID + Device ID + Device ID type | <ul><li>如果您部分安卓用户只有 IMEI 或 Android ID，而没有 GAID（例如第三方应用商店渠道，或安卓版本低于 4.4.2）。</li><li>Android ID 必须为十六进制格式。</li></ul>**注意**：<ul><li>**ID type** 列请使用准确的字符串：advertiserId（也支持 amazon\_aid）、idfa、idfv、android\_id、imei。</li><li>如果您使用 android\_id 或 imei，而 AppsFlyer 之后又获取到了更优的标识符，则可能会记录一次新的归因。</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **CSV 文件规则：**
 

@@ -149,7 +149,7 @@ ironSource通过专属的Advertiser ID（由6位数字组成）和密码与AppsF
 
 > 📘 **注意事项**
 >
-> * 仅适用于iOS应用：通过回传和<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">报告</Anchor>与渠道共享数据时，您对这些数据的控制范围取决于<strong>高级隐私模式（用于iOS14.5+）</strong>的<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#高级隐私保护">启用状态</Anchor>：
+> * 仅适用于iOS应用：通过回传和<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">报告</Anchor>与渠道共享数据时，您对这些数据的控制范围取决于<strong>高级隐私模式（用于iOS14.5+）</strong>的<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">启用状态</Anchor>：
 > * 您可以向ironSource发送<Anchor target="_blank" href="/marketers/zh/docs/roi360-guide-ad-revenue-attribution#ad-revenue-event-postbacks-for-ad-networks">广告收入回传</Anchor>，以便ironSource侧根据相关的广告收入数据优化投放：
 >   * **AppsFlyer事件名称：** af\_ad\_revenue
 >   * **渠道映射事件名称：** adRevenue
@@ -176,7 +176,7 @@ AppsFlyer通过API获取成本信息。详情请见<Anchor target="_blank" href=
 
 * <Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">请按照对接指南进行操作</Anchor>
 
-您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次拉取成本数据的时间以及<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api状态">成本API状态</Anchor>。
+您可以在成本（及广告收入）对接状态面板或单独的广告平台面板中查看AppsFlyer最近一次拉取成本数据的时间以及<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-状态">成本API状态</Anchor>。
 
 </Accordion>
 

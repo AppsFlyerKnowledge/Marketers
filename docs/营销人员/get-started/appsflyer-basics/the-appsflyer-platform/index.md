@@ -16,5 +16,5 @@ x-zendesk:
 - [关于广告主API](/docs/about-advertiser-apis)
 - [广告主、代理和广告平台的数据访问权限](/docs/manage-data-access-permissions)
 - [About data freshness and timezone support](/docs/about-data-freshness-and-timezone-support)
-- [AppsFlyer 移动应用](/docs/about-the-appsflyer-mobile-app)
+- [About the AppsFlyer mobile app](/docs/about-the-appsflyer-mobile-app)
 - [Navigate AppsFlyer with the launchpad](/docs/navigate-appsflyer-with-the-launchpad)

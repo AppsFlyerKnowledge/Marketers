@@ -334,7 +334,7 @@ CTV应用也可以进行SDK对接测试。详情请见[CTV测试说明](#测试c
    <Image align="center" alt="Set_Reattribution_window" src="https://files.readme.io/1fe0c8c4add90c75237b0c5c97b6ff26d8f08ff95bd952912ef746fdec2e9f3d-31828933628561.png" />
 2. 此时可完成以下任一操作：
    * 创建一条专用于测试应用的归因链接。确保该链接中包含再营销参数`is_retargeting=true`以及设备ID（advertising ID）。如需查看GAID、IDFA或IDFV，请按照<Anchor target="_blank" href="/marketers/zh/docs/registering-test-devices">测试设备加白</Anchor>说明完成操作。   
-     以下示例中的归因链接带有安卓专用的设备ID（GAID）参数。如需了解其他的设备ID参数（如IDFA或IDFV），请参考<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#ios专用参数">归因链接的结构及参数</Anchor>。
+     以下示例中的归因链接带有安卓专用的设备ID（GAID）参数。如需了解其他的设备ID参数（如IDFA或IDFV），请参考<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#ios-专用参数">归因链接的结构及参数</Anchor>。
 
      ```
 
@@ -343,7 +343,7 @@ CTV应用也可以进行SDK对接测试。详情请见[CTV测试说明](#测试c
      ```http
      https://app.appsflyer.com/<app_id>?pid=Test&c=Test&is_retargeting=true&advertising_id=<GAID>
      ```
-   * 从<Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink模板</Anchor>中获取<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">自定义链接的长链</Anchor>。请确保<Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">再营销广告</Anchor>已激活。下图为自定义长链示例：![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
+   * 从<Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink模板</Anchor>中获取<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">自定义链接的长链</Anchor>。请确保<Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">再营销广告</Anchor>已激活。下图为自定义长链示例：![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
 
 完成上述操作后，您就可以进行再归因和再互动测试了。
 

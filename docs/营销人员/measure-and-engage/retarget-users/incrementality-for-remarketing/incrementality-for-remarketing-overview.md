@@ -389,7 +389,7 @@ AppsFlyer增量分析在非SRN（基于归因链接的广告平台）中采用�
   * 通过<Anchor target="_blank" href="/marketers/zh/docs/data-locker-for-marketers">Data Locker</Anchor>下载
   * 数据更新频率：每日19:00–23:00（UTC）
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view?usp=drive_link">下载示例：增量分析原始数据文件</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V">下载示例：增量分析原始数据文件</Anchor>
 
 <div id="available-reports" />
 

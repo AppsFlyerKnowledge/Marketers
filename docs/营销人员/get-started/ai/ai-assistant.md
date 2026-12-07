@@ -13,7 +13,7 @@ x-zendesk:
     - AI Assistant
     - Marketers
   created_at: '2025-08-26T08:30:32Z'
-  edited_at: '2026-10-28T15:20:24Z'
+  edited_at: '2026-11-11T12:37:05Z'
   id: 38423389662609
   locale: zh-cn
   section: AI
@@ -154,12 +154,35 @@ AI 助手生成回答时，会综合参考以下 AppsFlyer 数据源：
 
 </Accordion>
 
-<Accordion title="反馈">
+<Accordion title="反馈和创建工单">
 
-您的反馈有助于持续优化 AI 助手。如遇回答不清晰、不完整或有误的情况，可通过以下方式反馈：
+<div id="feedback-and-improvements" />
 
-* 使用点赞/点踩功能，或添加自定义留言。
-* 直接在聊天窗口中继续提问，引导 AI 助手完善回答。
+### 反馈与改进
+
+您的反馈对改进 AI 助手至关重要。如果回答不清楚、不完整或不正确，您可以使用点赞／点踩选项或添加自定义评论来进行反馈。您也可以直接在聊天窗口中继续对话，引导 AI 助手完善回答。您的每条反馈都能帮助我们提升助手的准确性和有效性。
+
+<div id="open-a-ticket-from-the-ai-assistant" />
+
+### 通过 AI 助手创建工单
+
+您可以通过 AI 助手联系 AppsFlyer，也可以在顶部菜单中选择 **帮助 > 联系我们的团队**。点击 **联系我们的团队** 后，AI 助手会打开并询问如何为您提供帮助。输入您的问题，先获取 AI 生成的回答。
+
+如果回答未能解决您的问题，请尝试换一种问法，并提供更多关于您需求的详细信息。如果多次尝试仍无帮助，您可以将问题提交 AppsFlyer 团队。
+
+您可以要求 AI 助手将您的请求转交给相关团队，例如：
+
+* 「向支持团队提交工单。」
+* 「请帮我向我的 CSM 提交工单。」
+* 「创建账单工单。」
+* 「我需要作弊防护团队的帮助。」
+* 「请帮我联系我的渠道解决方案代表。」
+
+AI 助手会查看您的请求，并将工单转交给相关团队，例如技术支持团队、客户成功团队、财务或防作弊团队。创建工单前，助手可能会进一步提问，以便为相关团队提供所需的详细信息。
+
+每个 AI 助手互动只能创建一个工单。
+
+如需查看完整的团队列表及限制，请参阅<Anchor target="_blank" href="/marketers/zh/docs/contact-appsflyer-through-the-ai-assistant">通过 AI 助手联系 AppsFlyer</Anchor>。
 
 </Accordion>
 
@@ -203,4 +226,4 @@ AI 助手生成回答时，会综合参考以下 AppsFlyer 数据源：
 
 </Accordion>
 
-<div data-zendesk-anchors="about-ai-assistant=ai-%E5%8A%A9%E6%89%8B%E7%AE%80%E4%BB%8B h_01K3JQZ60KZ1FFE56BJ8VE6H33=ai-%E5%8A%A9%E6%89%8B%E7%AE%80%E4%BB%8B what-you-can-do=ai-%E5%8A%A9%E6%89%8B%E7%9A%84%E5%8A%9F%E8%83%BD h_01K3JQZWVFBRAQJJSA4JE4G9MS=ai-%E5%8A%A9%E6%89%8B%E7%9A%84%E5%8A%9F%E8%83%BD where-to-open-it=%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80-ai-%E5%8A%A9%E6%89%8B h_01K3JQZWVKJC9M6WTMD99BVHF3=%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80-ai-%E5%8A%A9%E6%89%8B h_01K4A6BP6WXBFRH4BX53CDFSB9=%E5%B0%8F%E8%B4%B4%E5%A3%AB other-features=%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD h_01K4A7VTJF5KD1MDFTPJD515WE=%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD conversation-history=%E5%AF%B9%E8%AF%9D%E5%8E%86%E5%8F%B2 h_01KC3F9H3IYBC7E8F0A1B2C3D4=%E5%AF%B9%E8%AF%9D%E5%8E%86%E5%8F%B2 other-information=%E5%85%B6%E4%BB%96%E4%BF%A1%E6%81%AF h_01K3JQZWVTFZH26J2C14D1RCTM=%E5%85%B6%E4%BB%96%E4%BF%A1%E6%81%AF" />
+<div data-zendesk-anchors="about-ai-assistant=ai-%E5%8A%A9%E6%89%8B%E7%AE%80%E4%BB%8B h_01K3JQZ60KZ1FFE56BJ8VE6H33=ai-%E5%8A%A9%E6%89%8B%E7%AE%80%E4%BB%8B what-you-can-do=ai-%E5%8A%A9%E6%89%8B%E7%9A%84%E5%8A%9F%E8%83%BD h_01K3JQZWVFBRAQJJSA4JE4G9MS=ai-%E5%8A%A9%E6%89%8B%E7%9A%84%E5%8A%9F%E8%83%BD where-to-open-it=%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80-ai-%E5%8A%A9%E6%89%8B h_01K3JQZWVKJC9M6WTMD99BVHF3=%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80-ai-%E5%8A%A9%E6%89%8B h_01K4A6BP6WXBFRH4BX53CDFSB9=%E5%B0%8F%E8%B4%B4%E5%A3%AB other-features=%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD h_01K4A7VTJF5KD1MDFTPJD515WE=%E5%85%B6%E4%BB%96%E5%8A%9F%E8%83%BD conversation-history=%E5%AF%B9%E8%AF%9D%E5%8E%86%E5%8F%B2 h_01KC3F9H3IYBC7E8F0A1B2C3D4=%E5%AF%B9%E8%AF%9D%E5%8E%86%E5%8F%B2 other-information=%E5%85%B6%E4%BB%96%E4%BF%A1%E6%81%AF h_01K3JQZWVTFZH26J2C14D1RCTM=%E5%85%B6%E4%BB%96%E4%BF%A1%E6%81%AF h_01M6GHC6N2JE2W5FN825DW9GBJ=%E5%8F%8D%E9%A6%88%E4%B8%8E%E6%94%B9%E8%BF%9B h_01M6GHC6N3WY65VBTS1MVZYSKW=%E9%80%9A%E8%BF%87-ai-%E5%8A%A9%E6%89%8B%E5%88%9B%E5%BB%BA%E5%B7%A5%E5%8D%95" />

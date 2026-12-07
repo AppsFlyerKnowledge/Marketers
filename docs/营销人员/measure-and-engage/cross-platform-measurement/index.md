@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551947798801
 ---
+- [概览](/docs/overview)
+- [跨平台报告](/docs/cross-platform-reports)
+- [平台](/docs/platforms)
 - [推广 CTV 应用](/docs/promoting-ctv-apps)
 - [推广游戏主机应用](/docs/promoting-console-apps)
 - [推广桌面应用](/docs/promoting-desktop-apps)
 - [推广网页端应用](/docs/promoting-web-apps)
-- [概览](/docs/overview)
-- [跨平台报告](/docs/cross-platform-reports)
-- [平台](/docs/platforms)

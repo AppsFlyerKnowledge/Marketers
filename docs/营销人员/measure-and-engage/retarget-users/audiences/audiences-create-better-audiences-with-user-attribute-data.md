@@ -41,7 +41,7 @@ x-zendesk:
 
 用户特征数据**不会与广告渠道共享**。
 
-您可以选择在应用层级或账户层级添加用户特征，详见下文说明。若您在应用层级添加了用户特征，则您账户下的用户需要获取相关<Anchor target="_blank" href="/marketers/zh/docs/user-management#速览">应用的权限</Anchor>，然后才能管理并使用这些特征信息。
+您可以选择在应用层级或账户层级添加用户特征，详见下文说明。若您在应用层级添加了用户特征，则您账户下的用户需要获取相关<Anchor target="_blank" href="/marketers/zh/docs/user-management#数据总览">应用的权限</Anchor>，然后才能管理并使用这些特征信息。
 
 请参考下列场景，了解用户特征的具体使用方式。
 
@@ -183,7 +183,7 @@ x-zendesk:
 
 通过CSV文件添加或移除用户特征数据。以下CSV示例文件符合上文所述的示例场景。
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view?usp=drive_link">User-attribute-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1N_QhyE0hle4VVCNze14ukaHmg90aR0yy">User-attribute-example.csv</Anchor>
 
 <Image align="center" alt="FileForAttributes.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 

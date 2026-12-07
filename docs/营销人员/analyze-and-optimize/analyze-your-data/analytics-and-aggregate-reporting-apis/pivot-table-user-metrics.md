@@ -147,8 +147,8 @@ x-zendesk:
 | 板块 | 说明 |
 | --- | --- |
 | 应用 | 选择该数据透视表所覆盖的应用。 |
-| 维度 | [<Image alt="" src="https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png" width="221px" />](https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png)<br /><br />您可以使用这些维度对数据透视表的分组方式、结构和排序进行调整。<br /><br />**请按以下方式选择维度**：<ol><li>点击**维度**。</li><li>选择一个维度，将其拖曳到所需板块内。在各板块中的维度设置分别会对透视表起到下列作用：<ul><li>**行**：“行”板块中的维度设置决定了报告的分组层级。</li><li>**列**：“列”板块中所选的各维度在表格中单独成列，因此“列”中的维度越多，数据表就会扩展得越大。</li></ul></li></ol> |
-| KPI | [<Image alt="" src="https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png" width="294px" />](https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png)<br /><br />KPI按以下类别分组<ul><li>LTV</li><li><Anchor target="_blank" href="/marketers/zh/docs/activity-dashboard#特点与局限性">活跃数据</Anchor></li><li>留存：留存天数、留存率。 **请注意**：在留存板块中向下滚动可，可看到留存率选项及Protect360部分（对启用了Protect360的账户开放）。</li><li><Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api#kpis">指标说明</Anchor></li></ul>大多数情况下，建议将KPI拖曳到“值”板块。您也可以根据实际需求将KPI用作一个维度。<br /><br />将KPI拖曳到所需板块。 |
+| 维度 | <Image alt="" src="https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png" width="221px" /><br /><br />您可以使用这些维度对数据透视表的分组方式、结构和排序进行调整。<br /><br />**请按以下方式选择维度**：<ol><li>点击**维度**。</li><li>选择一个维度，将其拖曳到所需板块内。在各板块中的维度设置分别会对透视表起到下列作用：<ul><li>**行**：“行”板块中的维度设置决定了报告的分组层级。</li><li>**列**：“列”板块中所选的各维度在表格中单独成列，因此“列”中的维度越多，数据表就会扩展得越大。</li></ul></li></ol> |
+| KPI | <Image alt="" src="https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png" width="294px" /><br /><br />KPI按以下类别分组<ul><li>LTV</li><li><Anchor target="_blank" href="/marketers/zh/docs/activity-dashboard#特点与局限性">活跃数据</Anchor></li><li>留存：留存天数、留存率。 **请注意**：在留存板块中向下滚动可，可看到留存率选项及Protect360部分（对启用了Protect360的账户开放）。</li><li><Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api#kpis">指标说明</Anchor></li></ul>大多数情况下，建议将KPI拖曳到“值”板块。您也可以根据实际需求将KPI用作一个维度。<br /><br />将KPI拖曳到所需板块。 |
 | 值 | 选择一个运算符，为各个KPI设置计算方式：<ul><li>加总</li><li>计数</li><li>最大值</li><li>最小值</li><li>比率</li><li>平均值</li></ul> |
 | 筛选条件 | 将所需筛选条件拖曳到筛选条件板块。选择筛选条件的设置方式:<ul><li>文本</li><li>多选</li></ul> |
 
@@ -169,7 +169,7 @@ x-zendesk:
 | --- | --- |
 | (1) 选定维度 | 第一列是您选定的报告分组维度。这些维度按数据透视表编辑页面中显示的顺序进行分组。在上图示例中，数据表的主要维度为应用名称，其次是媒体渠道，最后为激活日期。 |
 | （2）指标 | 其余各列是您在数据透视表编辑页面的**值**板块中选择的KPI。在上图示例中，第一个KPI是展示量，之后为点击、激活等等。 |
-| （3）筛选条件 | 您在数据透视表编辑页面中为该报告设置的筛选条件会显示在此处。您可以输入字符串，或在下拉菜单中选择多个选项。<br /><br />[**![](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png)**](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png) |
+| （3）筛选条件 | 您在数据透视表编辑页面中为该报告设置的筛选条件会显示在此处。您可以输入字符串，或在下拉菜单中选择多个选项。<br /><br />**![](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png)** |
 | （4）选定日期 | 使用日期选择器将查询范围缩小到特定日期。您可以使用预先设定的日期范围按钮，也可以选择自定义的日期范围。 |
 | （5）操作 | [报告列表](/docs/pivot-table-user-metrics#view-a-pivot-report)中各报告的可用操作可能有所不同，点击具体报告一行中的操作图标后即可查看可用操作。 |
 
