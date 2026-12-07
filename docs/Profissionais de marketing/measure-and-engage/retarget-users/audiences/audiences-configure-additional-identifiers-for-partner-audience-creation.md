@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-02-14T16:23:45Z'
-  edited_at: '2026-08-19T00:35:05Z'
+  edited_at: '2026-11-24T01:51:38Z'
   id: 360017807278
   locale: pt
   section: Audiences
@@ -39,7 +39,7 @@ O AppsFlyer Audiences suporta automaticamente os seguintes identificadores de di
 
 Alguns parceiros de publicidade também permitem a correspondência de audiências personalizadas com base em identificadores de utilizador adicionais. O Audiences oferece-lhe a opção de utilizar estes identificadores, se forem configurados especificamente através do SDK da AppsFlyer ou da API S2S-mobile.
 
-Estes identificadores adicionais podem incluir números de telefone e e-mails, sendo que só podem **ser usados se encriptados com hash SHA256**.  A utilização desses identificadores adicionais está sujeita aos [Termos de Utilização de Identificadores Adicionais](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
+Esses identificadores adicionais podem incluir números de telefone e e-mails, mas **só podem ser usados com hash SHA256.** O uso desses identificadores adicionais está sujeito aos [Termos de uso de identificadores adicionais](https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm).
 
 <div id="next-steps" />
 
@@ -61,7 +61,7 @@ Pode optar por configurar um ou mais identificadores, listados na tabela abaixo.
 
 <Accordion title="Identificadores adicionais — parâmetros e formatação">
 
-<table><tbody><tr><td>Identificador</td><td>Nome do parâmetro</td><td>Formato</td><td>Valor de exemplo (antes da aplicação de hash)</td></tr><tr><td>Endereço de email</td><td>email_sha256</td><td><p><strong>SDK v7.0.0 e anteriores:</strong></p><ul><li>Minúscula</li><li>Sem espaços</li><li>Aplicar hash no cliente (SHA256) antes de enviar</li></ul><p><strong>SDK v7.0.1 e posteriores:</strong> Texto simples. O SDK normaliza e aplica hash automaticamente.</p></td><td>name@domain.com</td></tr><tr><td>Número de telefone<br/>(ver nota abaixo)</td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 e posteriores:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong></p><ul><li>Sem símbolos, letras ou zeros iniciais</li><li>Inclua o código do país</li><li>Com hash SHA256</li></ul><p><strong>v7.0.1 e posteriores:</strong> Texto simples. O SDK concatena o código do país e o número, normaliza e aplica hash automaticamente.</p></td><td>442070313000</td></tr><tr><td><p>Número de telefone E164</p><p>(ver nota abaixo)</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 e posteriores:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong></p><ul><li>Número de telefone E164</li><li>Com hash SHA256</li></ul><p><strong>v7.0.1 e posteriores:</strong> Texto simples. O SDK concatena o código do país e o número, normaliza e aplica hash automaticamente.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p><strong><span id="h_01HNZNWZ9XSY47T58Z5YR7Q65S"></span>numero_telefone_sha256</strong></p><p>Diferentes parceiros de publicidade aceitam diferentes formatos de número de telefone. Portanto, se optar por usar o número de telefone, configure ambos os identificadores: <em>Número de telefone</em> e <em>Número de telefone E164.</em></p></td></tr></tbody></table>
+<table><tbody><tr><td>Identificador</td><td>Nome do parâmetro</td><td>ID da rede de anúncios para a qual o postback foi enviado</td><td>Valor de exemplo (antes da aplicação de hash)</td></tr><tr><td>Endereço de email</td><td>email_sha256</td><td><p><strong>SDK v7.0.0 e anteriores:</strong></p><ul><li>Minúscula</li><li>Sem espaços em branco</li><li>Aplicar hash no cliente (SHA256) antes de enviar</li></ul><p><strong>SDK v7.0.1 e posteriores:</strong> Texto simples. O SDK normaliza e aplica hash automaticamente.</p></td><td>name@domain.com</td></tr><tr><td>Número de telefone<br/>(ver nota abaixo)</td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 e posteriores:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong></p><ul><li>Sem símbolos, letras ou zeros à esquerda</li><li>Incluir o código do país</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 e posteriores:</strong> Texto simples. O SDK concatena o código do país e o número, normaliza e aplica hash automaticamente.</p></td><td>442070313000</td></tr><tr><td><p>Número de telefone E164</p><p>(ver nota abaixo)</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 e posteriores:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 e anteriores (ou S2S):</strong></p><ul><li>Número de telefone E164</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 e posteriores:</strong> Texto simples. O SDK concatena o código do país e o número, normaliza e aplica hash automaticamente.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p> <strong>Importante!</strong></p><p>Diferentes parceiros de publicidade aceitam diferentes formatos de número de telefone. Portanto, se optar por usar o número de telefone, configure ambos os identificadores: <em>Número de telefone</em> e <em>Número de telefone E164.</em></p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -81,7 +81,7 @@ Ao enviar identificadores para Públicos através do SDK:
 
 > 📘 **Note**
 >
-> **Atenção**
+> **Importante!**
 >
 > Lembre-se das seguintes mudanças dependentes da versão:
 >
@@ -124,9 +124,9 @@ SDK v7.0.0 e anteriores — setAdditionalData
 
 > 📘 **Note**
 >
-> **Atenção**
+> **Importante!**
 >
-> Você deve aplicar hash previamente aos dois valores (SHA-256) antes de passá-los.
+> Você deve aplicar hash aos dois valores (SHA-256) antes de enviá-los.
 
 <div id="sdk-v701-and-later--setuserphone-recommended" />
 
@@ -165,9 +165,9 @@ AppsFlyerLib.shared().setUserPhone(countryCode: "1", phoneNumber: "(650) 555-121
 
 > 📘 **Note**
 >
-> **Atenção**
+> **Importante!**
 >
-> Passe o código de discagem do país e o número local como texto simples. Símbolos e espaços são permitidos no número local. O SDK concatena, normaliza e aplica hash aos dois valores localmente (SHA-256). Não aplique hash previamente.
+> Forneça o código de discagem do país e o número local em texto simples. O número local pode conter símbolos e espaços. O SDK concatena, normaliza e aplica hash aos dois valores localmente (SHA-256). Não aplique hash previamente.
 
 Para definir um *Endereço de e-mail* com hash como um identificador de utilizador adicional:
 
@@ -240,9 +240,9 @@ AppsFlyerLib.shared().setUserEmail("name@domain.com")
 
 > 📘 **Note**
 >
-> **Nota**
+> **Importante!**
 >
-> Passe o e-mail em texto simples. O SDK o normaliza e faz o hashing localmente (SHA-256). Não aplique hash previamente. Apenas um único e-mail é aceito por chamada: chamar `setUserEmail` novamente substitui o valor definido anteriormente em vez de adicioná-lo.
+> Forneça o e-mail em texto simples. O SDK normaliza e aplica hash a ele localmente (SHA-256). Não aplique hash previamente. Apenas um único e-mail é aceito por chamada: chamar `setUserEmail` novamente substitui o valor definido anteriormente em vez de adicioná-lo.
 
 <div id="android-sdk-configuration" />
 
@@ -282,9 +282,9 @@ AppsFlyerLib.getInstance().setAdditionalData(customDataMap)
 
 > 📘 **Note**
 >
-> **Atenção**
+> **Importante!**
 >
-> Você deve aplicar hash previamente aos dois valores (SHA-256) antes de passá-los.
+> Você deve aplicar hash aos dois valores (SHA-256) antes de enviá-los.
 
 <div id="sdk-v701-and-later--setuserphone-recommended-1" />
 
@@ -322,9 +322,9 @@ AppsFlyerLib.getInstance().setUserPhone("1", "(650) 555-1212")
 
 > 📘 **Note**
 >
-> **Nota**
+> **Importante!**
 >
-> Passe o código de discagem do país e o número local como texto simples. O SDK concatena, normaliza e aplica hash aos dois valores localmente (SHA-256). Não aplique hash previamente.
+> Forneça o código de discagem do país e o número local em texto simples. O SDK concatena, normaliza e aplica hash aos dois valores localmente (SHA-256). Não aplique hash previamente.
 
 Para definir um *Endereço de e-mail* com hash como um identificador de utilizador adicional:
 
@@ -395,9 +395,9 @@ AppsFlyerLib.getInstance().setUserEmail("name@domain.com");
 
 > 📘 **Note**
 >
-> **Nota**
+> **Importante!**
 >
-> Apenas um único e-mail é aceito por chamada na v7.0.1 e posterior. Não há suporte para vários e-mails: chamar `setUserEmail` novamente substitui o valor definido anteriormente, em vez de adicioná-lo.
+> Na versão 7.0.1 e posteriores, apenas um e-mail é aceito por chamada. Não há suporte para vários e-mails: chamar `setUserEmail` novamente substitui o valor definido anteriormente, em vez de adicioná-lo.
 
 <div id="s2s-reference-and-code-samples" />
 
@@ -407,7 +407,7 @@ Ao enviar identificadores para públicos-alvo por <Anchor target="_blank" href="
 
 <Accordion title="Envio de identificadores através de S2S">
 
-Formato:
+ID da rede de anúncios para a qual o postback foi enviado:
 
 * JSON aninhado
 * O valor da chave deve ser `audiences`

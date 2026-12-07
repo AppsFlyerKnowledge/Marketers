@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2026-07-02T09:03:27Z'
-  edited_at: '2026-09-28T00:03:24Z'
+  edited_at: '2026-12-07T01:07:34Z'
   id: 48341412127249
   locale: pt
   section: Protect your traffic
@@ -184,7 +184,7 @@ sim, sim, As regras criadas via API ficam visíveis na interface do AppsFlyer, m
 
 <Accordion title="Posso gerenciar algumas regras pela API e outras pela interface?">
 
-sim, sim, Regras gerenciadas pela API e regras criadas na interface coexistem na mesma conta. As regras gerenciadas pela API aparecem como somente leitura na interface. As regras criadas na interface não são acessíveis via API.
+sim, Você pode gerenciar ambas na mesma conta. As regras gerenciadas pela API são somente leitura na interface, e atualizar uma regra da interface pela API a converte em uma regra gerenciada pela API.
 
 </Accordion>
 
@@ -228,6 +228,6 @@ Somente eventos de instalação. Eventos in-app não são compatíveis com esta 
 
 > 📄 **Consulte também**
 >
-> * Implemente regras de validação para evitar fraudes
+> * <Anchor target="_blank" href="/marketers/pt/docs/implement-validation-rules-to-prevent-fraud">Implemente regras de validação para evitar fraudes</Anchor>
 
 <div data-zendesk-anchors="h_01KWH1NW583T8SPZFF5REMQC6V=aten%C3%A7%C3%A3o about-the-validation-rules-api=sobre-a-api-de-regras-de-valida%C3%A7%C3%A3o h_01KWH1NW58A3YK7FKR1C4WBRF3=sobre-a-api-de-regras-de-valida%C3%A7%C3%A3o how-it-works=como-funciona h_01KWH1NW58P5AB47847E99YG6G=como-funciona h_01KWH1NW594YT5S9FT8VWX77SG=aten%C3%A7%C3%A3o-1 scope-and-supported-configurations=escopo-e-configura%C3%A7%C3%B5es-compat%C3%ADveis h_01KWH1NW594XM03VQKNJPY37B7=escopo-e-configura%C3%A7%C3%B5es-compat%C3%ADveis faq=perguntas-frequentes h_01KWH1NW59J9QHP37KMMK18JBG=perguntas-frequentes h_01KWH1NW59G3WG3KHVRGY9TMV4=consulte-tamb%C3%A9m" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-01-20T09:55:51Z'
-  edited_at: '2026-08-18T00:29:55Z'
+  edited_at: '2026-11-25T01:21:53Z'
   id: 4417296925073
   locale: pt
   section: Google Ads
@@ -103,25 +103,13 @@ A AppsFlyer é compatível com remarketing dinâmico para aplicativos e campanha
 * Para saber mais sobre campanhas de compras, clique <Anchor target="_blank" href="https://support.google.com/google-ads/answer/2454022?hl=en">aqui</Anchor>.
 * Para saber mais sobre o Google Ads para engajamento, clique <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9234180">aqui</Anchor>.
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
-### Suporte para campanhas não relacionadas a aplicativos (Demand Gen e SEM)
+### Suporte a campanhas sem app
 
-A AppsFlyer oferece suporte apenas para a mensuração de campanhas de reengajamento não relacionadas a aplicativos no Google, incluindo:
+Com base na solução atualizada [W2AA](https://support.google.com/google-ads/answer/16440462?hl=en "https://support.google.com/google-ads/answer/16440462?hl=en") (aquisição da web para app), o Google reivindica instalações (first\_open) e reatribuição (reinstall\_open) para qualquer tipo de campanha, incluindo campanhas sem app (não ACI / ACE / ACPre). Isso se soma às reivindicações de reengajamento (session\_start), que sempre foram compatíveis com campanhas sem app.
 
-* Campanhas de Demand Gen
-* Campanhas de Search Engine Marketing (SEM)
-
-Na AppsFlyer, essas campanhas estão **prontas para uso** e não exigem:
-
-* Rastreamento paralelo
-* Implementação de Smart Script
-
-**Limitações:**
-
-* **Instalações** de campanhas de Demand Gen ou SEM não são atribuídas em nenhuma plataforma.
-
-**Opt-out:** no momento, o Google não oferece suporte para opt-in ou opt-out na mensuração de campanhas não relacionadas a aplicativos (ao contrário de plataformas como TikTok e Meta).
+O único caso em que o Google não reivindica instalações para campanhas sem app é quando a URL final leva o usuário diretamente do anúncio do Google para a App Store ou o Google Play. Nesse caso, o Google recomenda usar campanhas ACI (app) e evitar campanhas sem app. A forma recomendada de mensurar instalações nesse caso é usar a solução W2A da AppsFlyer para googleads\_int, conforme explicado <Anchor target="_blank" href="/marketers/pt/docs/google-ads-adwords-create-web-based-campaigns">aqui</Anchor>.
 
 <div id="see-also" />
 
@@ -129,4 +117,4 @@ Na AppsFlyer, essas campanhas estão **prontas para uso** e não exigem:
 >
 > * Para considerações sobre o iOS 14, consulte <Anchor target="_blank" href="/marketers/pt/docs/get-skan-postback-data-from-google-ads">Interoperabilidade do Google Ads para SKAdNetwork com a AppsFlyer</Anchor>.
 
-<div data-zendesk-anchors="google-ads-retargeting-campaigns=campanhas-de-retargeting-do-google-ads h_01HDP34BWZFG09ABN5NQB6EY32=campanhas-de-retargeting-do-google-ads setting-up-google-ads-app-campaigns-for-engagement=como-configurar-campanhas-de-aplicativos-do-google-ads-para-engajamento h_01HDP34BWZXXNZDE0SR4MXBC9V=como-configurar-campanhas-de-aplicativos-do-google-ads-para-engajamento h_01HDP34BWZNHY08NDX6YSE9CXR=enabling-retargeting-in-app-settings h_01HDP34BWZNNNT4HRMXJB2X3S2=enable-google-ads-retargeting-in-appsflyer h_01HDP34BWZ8MGJKEZFC77VYWNG=importing-session-start-conversions-in-google-ads h_01HDP34BWZHWVKKNB7CEHY73R0=aten%C3%A7%C3%A3o h_01HDP34BWZ64XG2G0PTH6XCCMG=setting-up-deep-linking-for-app-campaigns-for-engagement dynamic-remarketing-and-shopping-campaigns=remarketing-din%C3%A2mico-e-campanhas-de-compras h_01HDP34BWZ990SD3B1C5DZRESK=remarketing-din%C3%A2mico-e-campanhas-de-compras h_google-non-app-campaign-support=suporte-para-campanhas-n%C3%A3o-relacionadas-a-aplicativos-demand-gen-e-sem support-for-nonapp-campaigns-demand-gen-and-sem=suporte-para-campanhas-n%C3%A3o-relacionadas-a-aplicativos-demand-gen-e-sem h_01HDP2XBSEJVQ5G0MD0V5R05CM=veja-tamb%C3%A9m" />
+<div data-zendesk-anchors="google-ads-retargeting-campaigns=campanhas-de-retargeting-do-google-ads h_01HDP34BWZFG09ABN5NQB6EY32=campanhas-de-retargeting-do-google-ads setting-up-google-ads-app-campaigns-for-engagement=como-configurar-campanhas-de-aplicativos-do-google-ads-para-engajamento h_01HDP34BWZXXNZDE0SR4MXBC9V=como-configurar-campanhas-de-aplicativos-do-google-ads-para-engajamento h_01HDP34BWZNHY08NDX6YSE9CXR=enabling-retargeting-in-app-settings h_01HDP34BWZNNNT4HRMXJB2X3S2=enable-google-ads-retargeting-in-appsflyer h_01HDP34BWZ8MGJKEZFC77VYWNG=importing-session-start-conversions-in-google-ads h_01HDP34BWZHWVKKNB7CEHY73R0=aten%C3%A7%C3%A3o h_01HDP34BWZ64XG2G0PTH6XCCMG=setting-up-deep-linking-for-app-campaigns-for-engagement dynamic-remarketing-and-shopping-campaigns=remarketing-din%C3%A2mico-e-campanhas-de-compras h_01HDP34BWZ990SD3B1C5DZRESK=remarketing-din%C3%A2mico-e-campanhas-de-compras h_google-non-app-campaign-support=suporte-a-campanhas-sem-app support-for-nonapp-campaigns-demand-gen-and-sem=suporte-a-campanhas-sem-app h_01HDP2XBSEJVQ5G0MD0V5R05CM=veja-tamb%C3%A9m" />

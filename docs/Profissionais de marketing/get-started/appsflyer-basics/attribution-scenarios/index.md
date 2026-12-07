@@ -16,8 +16,8 @@ x-zendesk:
     https://support.appsflyer.com/hc/pt/sections/6551328497041-Cen%C3%A1rios-de-atribui%C3%A7%C3%A3o
 ---
 - [Sobre ATT e SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Mensuração de campanha com preservação da privacidade](/docs/privacy-preserving-campaign-measurement)
 - [Como configurar a atribuição multi-store do Android <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Mensuração de campanha com preservação da privacidade](/docs/privacy-preserving-campaign-measurement)
 - [Atribuição de preload referrer da AppsFlyer](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Meça a atribuição no mercado doméstico chinês](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Atribuição de pré-carga usando o Google Play Auto Install](/docs/measure-preload-campaigns-with-google-play-install)

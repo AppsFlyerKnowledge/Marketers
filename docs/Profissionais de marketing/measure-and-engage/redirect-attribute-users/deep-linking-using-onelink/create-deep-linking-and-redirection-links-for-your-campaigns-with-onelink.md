@@ -38,10 +38,6 @@ Os passos necessários para configurar um link estão descritos na próxima seç
 * Configurações de deep linking e redirecionamentos
 * Configurações de parâmetros adicionais
 
-<div id="create-onelink-links-in-onelink-management" />
-
-<div id="create-onelink-links-from-your-ai-tool" />
-
 <div id="create-a-onelink-link" />
 
 ## Crie um link do OneLink
@@ -52,17 +48,31 @@ Os passos necessários para configurar um link estão descritos na próxima seç
 | **Tempo necessário**<br /><br />30 minutos para a maioria dos links, mas aproximadamente 3 horas para links que exigem a funcionalidade de deep linking ou deferred deep linking. |
 | **Resultado**<ul><li>Um link que envia os usuários para a loja de aplicativos correta, para a página web ou para o aplicativo em seu dispositivo, oferecendo precisamente a experiência que você deseja que eles tenham.</li></ul> |
 
-> 👍 **Tip**
->
-> **Crie links OneLink a partir da sua ferramenta de IA**
->
-> Você também pode criar links OneLink descrevendo-os em linguagem simples em uma ferramenta de IA conectada ao <Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp">MCP da AppsFlyer</Anchor><Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp">.</Anchor> Por exemplo: "Crie um link para nossa newsletter de Black Friday por e-mail que abra a página da promoção no aplicativo." A IA mapeia sua solicitação para os parâmetros corretos, mostra os detalhes do link e cria o link somente depois da sua aprovação. Os links são criados em um modelo do OneLink existente. <Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp#onelink-management">Saiba mais</Anchor>
+<div id="create-onelink-links-from-your-ai-tool" />
 
-**Para criar um link do OneLink com uma experiência de usuário específica:**
+### **Crie links OneLink com sua ferramenta de IA**
+
+Você pode criar links OneLink descrevendo-os em linguagem simples, no AI Assistant da AppsFlyer ou em uma ferramenta de IA conectada ao <Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp">MCP da AppsFlyer</Anchor><Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp">.</Anchor> Por exemplo: "Crie um link para nossa newsletter de e-mail de Black Friday que abra a página da promoção no aplicativo." A IA mapeia sua solicitação para os parâmetros corretos, faz perguntas complementares se faltarem detalhes, mostra os detalhes do link e cria o link somente depois da sua aprovação. Os links são criados em um modelo OneLink existente e aparecem no gerenciamento do OneLink como qualquer outro link. <Anchor target="_blank" href="/marketers/pt/docs/beta-appsflyer-mcp#onelink-management">Saiba mais</Anchor>
+
+**Para criar um link OneLink com o AI Assistant:**
+
+1. Na AppsFlyer, no menu lateral, selecione **Engajamento** > **gerenciar o OneLink**.
+2. Selecione o modelo OneLink relevante e clique no **Link Generator**.
+3. Selecione um prompt sugerido ou descreva o link de que você precisa.
+4. Revise os detalhes do link e aprove.
+5. Certifique-se de que a sua <Anchor target="_blank" href="/marketers/pt/docs/set-up-your-domain-redirect-allowlist">redirect allowlist de domínio</Anchor> está atualizada com todos os domínios para os quais você deseja redirecionar os usuários.
+
+**Limite:** Até 10 links por dia por conta, compartilhados entre o AI Assistant e o MCP.
+
+<div id="create-onelink-links-in-onelink-management" />
+
+### **Crie links OneLink no gerenciamento do OneLink**
+
+**Para criar um link OneLink no gerenciamento do OneLink:**
 
 1. **Na AppsFlyer, no menu lateral, selecione** **engajamento** > gerenciar o OneLink.
 2. **Selecione o** template do OneLink para adicionar um link personalizado.
-3. Clique em **Adicionar link**.
+3. Clique em **Add link manually**.
 4. Selecione a [experiência](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#experiences) que você deseja criar para seus usuários:
 5. Selecione um canal de mídia ou insira um canal de mídia personalizado. Esse é o canal de mídia para o qual os dados serão exibidos na AppsFlyer. O canal de mídia é incluído em seu link como o valor do parâmetro `pid`.
 
@@ -665,4 +675,4 @@ Para resolver isso, Mark envia aos usuários um SMS contendo uma URL curta com t
 
 </Accordion>
 
-<div data-zendesk-anchors="onelink-links-and-experiences=links-e-experi%C3%AAncias-do-onelink h_01H8Y6DDT4M8XGAEJJVTHKHPKV=links-e-experi%C3%AAncias-do-onelink create-a-onelink-link=crie-um-link-do-onelink h_01H8Y6DDT41C6JYKXET0NDRB1G=crie-um-link-do-onelink h_01JRX3VWTVE77QVNG37BKPKHWW=nota h_01H8Y6DDT4C543RS2BXAGS487M=experiences h_01H8Y6DDT4WZ5FKZYBX2H08MFD=general-settings h_01KY2AWC72SCQKY3XEQGW2J269=importante enable-retargeting-for-the-app=ativar-o-retargeting-para-o-aplicativo h_01H8Y6DDT4R7785X5DRES66BKJ=ativar-o-retargeting-para-o-aplicativo h_01H8Y6DDT4JT9H0R13ZNGHJ79S=social-media-preview-og-tags h_01KY2AWC72V1JR1BBGKHPDQ7AF=nota-1 h_01H8Y6DDT4PHY2F5E3GK582P51=social-app-landing-page h_01H8Y6DDT463F5569B28DD17SV=importante-1 h_01H8Y6DDT4MMD1AW6D1PNGNX5X=observa%C3%A7%C3%A3o to-use-the-social-app-landing-page=para-usar-a-landing-page-social h_01H8Y6DDT4JB4RT438MAGNNX2S=para-usar-a-landing-page-social to-set-up-the-social-apps-landing-page=para-configurar-a-landing-page-de-aplicativos-sociais h_01H8Y6DDT4G34S3RV3ZH64XT19=para-configurar-a-landing-page-de-aplicativos-sociais h_01H8Y6DDT5XNJVYW2Y8F6JWPK2=deep-linking-and-deferred-deep-linking h_01KY2AWC73CNKHAF4HV26F132E=observa%C3%A7%C3%A3o-1 h_01H8Y6DDT5JR3B3DMR87JCBZ69=dicas h_01H8Y6DDT5KSBE00WWDGQ5R1AQ=observa%C3%A7%C3%A3o-2 h_01H8Y6DDT58FC3HMSRZBMGZZRJ=redirection h_01H8Y6DDT5AAQ3BZD8QB9H19QB=additional-parameters h_01H8Y6DDT5B6M7CETQRD9NKX8R=testing new-users-without-your-app-installed=novos-usu%C3%A1rios-sem-seu-aplicativo-instalado h_01H8Y6DDT50DH5TGVVPJPJC4MG=novos-usu%C3%A1rios-sem-seu-aplicativo-instalado existing-users-with-your-app-installed=usu%C3%A1rios-existentes-com-seu-aplicativo-instalado h_01H8Y6DDT5KDEWS40XPYGYC8HK=usu%C3%A1rios-existentes-com-seu-aplicativo-instalado additional-procedures=procedimentos-adicionais h_01H8Y6DDT5YR8JA5YMZFPMCC2X=procedimentos-adicionais h_01H8Y6DDT58EFS8S46D1AVP3T1=create-a-custom-impression-url h_01H8Y6DDT5S4NEJMNJR4K3QMNH=deep-linking-post-event h_01H8Y6DDT58Y6CS27M2W3MHYAD=deferred-deep-linking-with-ios-private-relay h_01H8Y6DDT5A7J07KNNRWCXCBH2=app-clipbased-solution flow=fluxo h_01H8Y6DDT5VDKAR89B8N6D7YMB=fluxo h_01H8Y6DDT62H71A8DPG00A3ZTN=clipboardbased-solution flow::21baf6ac=fluxo-1 h_01H8Y6DDT638T7C9HQHZ1CJ726=fluxo-1 requirements=requisitos h_01H8Y6DDT6JGP33AWFQV6Z8FF0=requisitos setup=configura%C3%A7%C3%A3o h_01H8Y6DDT61ENGJFZ1XS28GS1T=configura%C3%A7%C3%A3o additional-information=informa%C3%A7%C3%B5es-adicionais h_01H8Y6DDT679SGBTSM669F9FHV=informa%C3%A7%C3%B5es-adicionais h_01H8Y6DDT6TX4WTP2HYRF11DZ3=examples h_01H8Y6DDT6TQYRS81BMHARB62S=traits-and-limitations" />
+<div data-zendesk-anchors="onelink-links-and-experiences=links-e-experi%C3%AAncias-do-onelink h_01H8Y6DDT4M8XGAEJJVTHKHPKV=links-e-experi%C3%AAncias-do-onelink create-a-onelink-link=crie-um-link-do-onelink h_01H8Y6DDT41C6JYKXET0NDRB1G=crie-um-link-do-onelink h_01M6BKDS4H25HN73V1P9MVERM6=crie-links-onelink-com-sua-ferramenta-de-ia h_01M6BKEMS32CS07M7R2X9T811Y=crie-links-onelink-no-gerenciamento-do-onelink h_01JRX3VWTVE77QVNG37BKPKHWW=nota h_01H8Y6DDT4C543RS2BXAGS487M=experiences h_01H8Y6DDT4WZ5FKZYBX2H08MFD=general-settings h_01KY2AWC72SCQKY3XEQGW2J269=importante enable-retargeting-for-the-app=ativar-o-retargeting-para-o-aplicativo h_01H8Y6DDT4R7785X5DRES66BKJ=ativar-o-retargeting-para-o-aplicativo h_01H8Y6DDT4JT9H0R13ZNGHJ79S=social-media-preview-og-tags h_01KY2AWC72V1JR1BBGKHPDQ7AF=nota-1 h_01H8Y6DDT4PHY2F5E3GK582P51=social-app-landing-page h_01H8Y6DDT463F5569B28DD17SV=importante-1 h_01H8Y6DDT4MMD1AW6D1PNGNX5X=observa%C3%A7%C3%A3o to-use-the-social-app-landing-page=para-usar-a-landing-page-social h_01H8Y6DDT4JB4RT438MAGNNX2S=para-usar-a-landing-page-social to-set-up-the-social-apps-landing-page=para-configurar-a-landing-page-de-aplicativos-sociais h_01H8Y6DDT4G34S3RV3ZH64XT19=para-configurar-a-landing-page-de-aplicativos-sociais h_01H8Y6DDT5XNJVYW2Y8F6JWPK2=deep-linking-and-deferred-deep-linking h_01KY2AWC73CNKHAF4HV26F132E=observa%C3%A7%C3%A3o-1 h_01H8Y6DDT5JR3B3DMR87JCBZ69=dicas h_01H8Y6DDT5KSBE00WWDGQ5R1AQ=observa%C3%A7%C3%A3o-2 h_01H8Y6DDT58FC3HMSRZBMGZZRJ=redirection h_01H8Y6DDT5AAQ3BZD8QB9H19QB=additional-parameters h_01H8Y6DDT5B6M7CETQRD9NKX8R=testing new-users-without-your-app-installed=novos-usu%C3%A1rios-sem-seu-aplicativo-instalado h_01H8Y6DDT50DH5TGVVPJPJC4MG=novos-usu%C3%A1rios-sem-seu-aplicativo-instalado existing-users-with-your-app-installed=usu%C3%A1rios-existentes-com-seu-aplicativo-instalado h_01H8Y6DDT5KDEWS40XPYGYC8HK=usu%C3%A1rios-existentes-com-seu-aplicativo-instalado additional-procedures=procedimentos-adicionais h_01H8Y6DDT5YR8JA5YMZFPMCC2X=procedimentos-adicionais h_01H8Y6DDT58EFS8S46D1AVP3T1=create-a-custom-impression-url h_01H8Y6DDT5S4NEJMNJR4K3QMNH=deep-linking-post-event h_01H8Y6DDT58Y6CS27M2W3MHYAD=deferred-deep-linking-with-ios-private-relay h_01H8Y6DDT5A7J07KNNRWCXCBH2=app-clipbased-solution flow=fluxo h_01H8Y6DDT5VDKAR89B8N6D7YMB=fluxo h_01H8Y6DDT62H71A8DPG00A3ZTN=clipboardbased-solution flow::21baf6ac=fluxo-1 h_01H8Y6DDT638T7C9HQHZ1CJ726=fluxo-1 requirements=requisitos h_01H8Y6DDT6JGP33AWFQV6Z8FF0=requisitos setup=configura%C3%A7%C3%A3o h_01H8Y6DDT61ENGJFZ1XS28GS1T=configura%C3%A7%C3%A3o additional-information=informa%C3%A7%C3%B5es-adicionais h_01H8Y6DDT679SGBTSM669F9FHV=informa%C3%A7%C3%B5es-adicionais h_01H8Y6DDT6TX4WTP2HYRF11DZ3=examples h_01H8Y6DDT6TQYRS81BMHARB62S=traits-and-limitations" />

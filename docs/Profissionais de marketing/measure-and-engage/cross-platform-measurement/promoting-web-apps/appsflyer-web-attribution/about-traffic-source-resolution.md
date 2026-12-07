@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T13:46:22Z'
-  edited_at: '2026-10-20T03:44:48Z'
+  edited_at: '2026-11-30T01:13:10Z'
   id: 43518064765201
   locale: pt
   section: AppsFlyer Web Attribution
@@ -49,7 +49,7 @@ O fluxo consiste nas seguintes etapas:
 1. [Gravação de visita](#etapa-1-gravação-de-visita): Registra a chegada do usuário ao site e grava um evento de visita, mesmo quando a fonte do tráfego ainda é desconhecida. Isso garante que todas as entradas de usuários elegíveis sejam mensuradas antes que a lógica de atribuição seja aplicada.
 2. [Identificação de fontes de mídia](#etapa-2-identificação-de-fontes-de-mídia): Analisa parâmetros de URL e dados de referrer para identificar a plataforma ou o parceiro que impulsionou a visita, bem como determinar se a visita é orgânica.
 3. [Identificação de campanhas](#etapa-3-identificação-de-campanhas): Determina os detalhes granulares de campanhas associados à fonte de mídia identificada, permitindo uma análise precisa de performance.
-4. [Classificação de canais](#etapa-4-classificação-de-canais): Atribui cada visita a um canal de tráfego principal com base na fonte de mídia identificada, fornecendo uma visão padronizada para relatórios e análises.
+4. [Classificação de canais](#etapa-4-classificação-de-canais): Atribui cada visita a um canal de tráfego de alto nível com base no canal de mídia identificado e nas informações dos links de campanha e do site de referência, fornecendo uma visão padronizada para reportar e analisar.
 
 <div id="step-1-visit-recording" />
 
@@ -205,13 +205,23 @@ Se nenhum parâmetro de consulta (PID, UTMs ou IDs de clique) for encontrado na 
 
 #### **O mecanismo de análise**
 
-Para identificar a fonte, a AppsFlyer limpa a string de referrer ao:
+A AppsFlyer primeiro verifica os mapeamentos específicos de referrer abaixo. Se nenhum deles se aplicar, o canal de mídia será o domínio de referência, incluindo o sufixo completo do domínio.
 
-1. Extrair apenas o **host** da URL
-2. Remover **sufixos de domínio** (domínios de primeiro nível como `.com`, `.org` ou extensões como `.co.uk`)
-3. Remover **prefixos de domínio** (como `www.`, `m.`, `l.`, `l.`ou `lm.`)
+A AppsFlyer remove os subdomínios, o esquema, a porta, o caminho, a string de consulta e o fragmento da URL. O domínio resultante fica em letras minúsculas e não tem ponto no final.
 
-*Exemplo: Um referrer de* `www.mywebsite.com?param=example` *é associado a uma fonte de mídia de* `mywebsite`.
+| Referrer | Fonte de mídia identificada |
+| --- | --- |
+| `https://www.mywebsite.com?param=example` | mywebsite.com |
+| `https://m.facebook.com/` | facebook.com |
+| `https://www.youtube.com/watch?v=example` | youtube.com |
+| `https://shop.example.co.uk/products` | example.co.uk |
+| `https://www.example.com.br/` | example.com.br |
+| `https://facebook.example.com/` | example.com |
+| `https://example.com/facebook` | example.com |
+| `https://t.co/example` | t.co |
+| `https://x.com/example` | x.com |
+
+Sites em hospedagem compartilhada são atribuídos ao domínio do provedor. Por exemplo, `alice.github.io` é atribuído a `github.io`, e `publisher-a.s3.amazonaws.com` é atribuído a `amazonaws.com`.
 
 <div id="referrer-mapping-rules" />
 
@@ -220,7 +230,6 @@ Para identificar a fonte, a AppsFlyer limpa a string de referrer ao:
 | Se o host contiver... | Fonte de mídia identificada |
 | --- | --- |
 | `mail.` ou `outlook.` | E-mail |
-| `t.co` | twitter |
 | `googleads.g.doubleclick.net` | googleadwords\_int |
 | `tpc.googlesyndication.com` | dv360\_int |
 
@@ -299,31 +308,42 @@ A AppsFlyer extrai informações de campanha dos seguintes parâmetros de URL, e
 
 ## Etapa 4: Classificação de canais
 
-Além de identificar o canal de mídia, a AppsFlyer classifica cada visita em um canal. Essa classificação oferece uma visão geral dos tipos de tráfego nos relatórios de dados brutos e no dashboard.
+Os canais agrupam canais de mídia em categorias para simplificar seus relatórios e ajudar você a comparar a performance. Por exemplo, você pode ver Facebook Ads e TikTok juntos como tráfego social pago. Use as categorias automáticas da AppsFlyer ou defina as suas para atender às suas necessidades de relatório.
 
 <div id="overriding-the-channel-with-af_channel" />
 
 ### Substituição do canal com af\_channel
 
-Para atribuir um valor de canal personalizado, adicione o parâmetro `af_channel` à URL da página de destino. Por exemplo, `af_channel=ig` define o canal como `ig`, permitindo detalhar o tráfego em um nível que as categorias padrão não capturam, como por posicionamento do anúncio.
+Para usar suas próprias categorias de relatório, adicione `af_channel` à URL da página de destino. Por exemplo, `af_channel=Social` define o canal como `Social`.
 
-O `af_channel` é resolvido somente quando um canal de mídia também é identificado para a visita. Se a visita for orgânica (nenhuma fonte de mídia identificada), ela sempre será atribuída a `Direct`, independentemente de `af_channel` estar presente ou não.
+A AppsFlyer usa esse valor somente quando identifica um canal de mídia. Se nenhum canal de mídia for identificado, o canal será `direct`, mesmo que `af_channel` esteja presente.
 
 <div id="default-channel-classification" />
 
 ### Classificação padrão de canal
 
-Se `af_channel` não estiver presente ou se a visita não atender à condição acima, a AppsFlyer recorre à classificação automática com base no canal de mídia identificado:
+Se você não definir um canal personalizado, a AppsFlyer atribui um usando informações dos links de campanha e dos sites de referência.
 
-* **Direct:** O usuário digitou a URL diretamente ou usou um favorito. Nenhuma fonte de atribuição é identificada.
-* **Rede social:** Tráfego com origem nas plataformas sociais.
-* **E-mail:** Tráfego de campanhas de e-mail ou provedores de serviços de e-mail.
-* **Anúncio:** Tráfego gerado por publicidade paga.
-* **Referral:** Tráfego de outros sites, identificado por meio do referrer.
-* **Outro:** Tráfego que não corresponde a nenhuma das categorias acima.
-* **seo:** Tráfego não pago proveniente de mecanismos de busca.
-* **aeo:** Tráfego de mecanismos de respostas com IA.
+A AppsFlyer atribui um canal pago quando reconhece uma fonte paga ou um `utm_medium` compatível. Para `messaging`, `organic_video` e `organic_social`, a AppsFlyer corresponde nomes completos de fontes reconhecidas ou domínios reconhecidos e seus subdomínios. Por exemplo, `instagram`, `ig`, `instagram.com` e `m.instagram.com` podem corresponder a `organic_social`, mas `Instagram Bio` não. As regras dos canais pagos são avaliadas antes dessas categorias.
 
-**Observação:** Cada visita é atribuída a um canal. A classificação é automática e determinística, com base no canal de mídia identificado e no método de atribuição, a menos que seja substituída por `af_channel`.
+| Channel | Tráfego incluído |
+| --- | --- |
+| `paid_ai` | Tráfego pago de assistentes de IA compatíveis, como o ChatGPT. |
+| `paid_social` | Tráfego pago de redes sociais, como anúncios no Facebook, TikTok ou LinkedIn. |
+| `paga` | Publicidade paga, como anúncios de pesquisa, display, shopping e vídeo. |
+| `e-mail` | Tráfego de campanhas de e-mail e serviços de e-mail. |
+| `mensagens` | Tráfego de serviços de mensagens e comunicação, como WhatsApp, Telegram, Slack ou Microsoft Teams. |
+| `aeo` | Tráfego orgânico de respostas de IA, como links em respostas do ChatGPT ou do Perplexity. |
+| `seo` | Tráfego orgânico de mecanismos de busca, como Google ou Bing. |
+| `organic_video` | Tráfego orgânico de serviços de vídeo, como YouTube, Vimeo ou Twitch. |
+| `organic_social` | Tráfego orgânico de plataformas sociais, como Facebook, Instagram, TikTok ou Reddit. |
+| `referral` | Visitas encaminhadas por outros sites que não se enquadram nas categorias acima. |
+| `direto` | Visitas sem fonte de tráfego identificada, como quando alguém digita sua URL ou usa um favorito salvo. |
+| `Outro` | Tráfego de fontes de campanha personalizadas que não se enquadram em nenhuma das categorias acima. |
+
+**Atenção:**
+
+* Por padrão, o tráfego do Google Ads é agrupado em `paid`, que reúne publicidade de pesquisa, display, shopping e vídeo.
+* Para grupos de relatórios mais amplos, use <Anchor target="_blank" href="/marketers/pt/docs/my-dashboards#add-custom-dimensions-to-your-dashboard">dimensões personalizadas</Anchor> com base em canal. Por exemplo, agrupe `seo`, `aeo`, `organic_social` e `organic_video` em Orgânico.
 
 <div data-zendesk-anchors="what-is-traffic-source-resolution=o-que-%C3%A9-a-identifica%C3%A7%C3%A3o-de-fontes-de-tr%C3%A1fego h_01KGMEER6DX8W3ECBEBYP4DQV1=o-que-%C3%A9-a-identifica%C3%A7%C3%A3o-de-fontes-de-tr%C3%A1fego the-traffic-source-resolution-flow=o-fluxo-de-identifica%C3%A7%C3%A3o-de-fontes-de-tr%C3%A1fego h_01KGMEER6DA4HMSZ3TVEAG84WZ=o-fluxo-de-identifica%C3%A7%C3%A3o-de-fontes-de-tr%C3%A1fego step-1-visit-recording=etapa-1-grava%C3%A7%C3%A3o-de-visita h_01KGMEER6DV02F44C5ZPSBEQEX=etapa-1-grava%C3%A7%C3%A3o-de-visita stage-1-referrer-classification=fase-1-classifica%C3%A7%C3%A3o-do-referrer h_01KSSEM5P8RX29CD6C6ZD2DVAT=fase-1-classifica%C3%A7%C3%A3o-do-referrer stage-2-session-evaluation-and-visit-recording=fase-2-avalia%C3%A7%C3%A3o-da-sess%C3%A3o-e-grava%C3%A7%C3%A3o-de-visita h_01KSSEM5P8KBYDBCB7PAPGPX5M=fase-2-avalia%C3%A7%C3%A3o-da-sess%C3%A3o-e-grava%C3%A7%C3%A3o-de-visita step-2-media-source-resolution=etapa-2-identifica%C3%A7%C3%A3o-de-fontes-de-m%C3%ADdia h_01KGMEER6D082QTZGZYEXT6726=etapa-2-identifica%C3%A7%C3%A3o-de-fontes-de-m%C3%ADdia how-utm-logic-works=como-funciona-a-l%C3%B3gica-de-utm h_01KGMF0E1XBSJCVDWGC4R8XMPX=como-funciona-a-l%C3%B3gica-de-utm utm-mapping-rules=regras-de-mapeamento-da-utm h_01KGMF0JSBZ3WYM65R55BCDAMN=regras-de-mapeamento-da-utm the-parsing-mechanism=o-mecanismo-de-an%C3%A1lise h_01KGMEZA9ETGK6Z89GM111E64Z=o-mecanismo-de-an%C3%A1lise referrer-mapping-rules=regras-de-mapeamento-de-referrers h_01KGMEZESC451HVJT139BSXEA5=regras-de-mapeamento-de-referrers search-engine-mapping=mapeamento-de-mecanismos-de-busca h_01KGMEZKCTASMNXZG13VTVECVH=mapeamento-de-mecanismos-de-busca ai-answer-engine-referrer-mapping=mapeamento-de-referrer-do-mecanismo-de-respostas-de-ia h_01M2G7SJBDHFPEZ0WREHHD2YQF=mapeamento-de-referrer-do-mecanismo-de-respostas-de-ia android-app-referrers=referrers-de-aplicativos-android h_01KGMEZQYCDS23MVW3MQH9Q5JQ=referrers-de-aplicativos-android step-3-campaign-resolution=etapa-3-identifica%C3%A7%C3%A3o-de-campanhas h_01KGMEER6ES1AYT24MC4HZCX9X=etapa-3-identifica%C3%A7%C3%A3o-de-campanhas step-4-channel-classification=etapa-4-classifica%C3%A7%C3%A3o-de-canais h_01KGMEER6ETWGFFM3E17KHMDAF=etapa-4-classifica%C3%A7%C3%A3o-de-canais h_01_overriding-the-channel-with-af-channel=substitui%C3%A7%C3%A3o-do-canal-com-af_channel overriding-the-channel-with-af_channel=substitui%C3%A7%C3%A3o-do-canal-com-af_channel h_01_default-channel-classification=classifica%C3%A7%C3%A3o-padr%C3%A3o-de-canal default-channel-classification=classifica%C3%A7%C3%A3o-padr%C3%A3o-de-canal" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2019-07-01T13:11:37Z'
-  edited_at: '2026-08-18T00:18:21Z'
+  edited_at: '2026-11-05T03:38:58Z'
   id: 360001923697
   locale: pt
   section: Marketer onboarding
@@ -154,7 +154,7 @@ Os dispositivos migrados para a AppsFlyer com esse método têm seus eventos in-
 
 #### Estrutura CSV de migração de dispositivo atribuído
 
-| Nome da  <br />coluna | Descrição | Obrigatório | Exemplos |
+| Nome da  <br />coluna | Descrição | Obrigatoriedade | Exemplos |
 | --- | --- | --- | --- |
 | app\_id | App ID exibido no dashboard da AppsFlyer | Sim | <ul><li>Android: com.great.app1</li><li>iOS: id123456789</li></ul> |
 | platform | Plataforma do dispositivo: ios ou android | Sim | <ul><li>ios</li><li>Android</li></ul> |
@@ -195,8 +195,8 @@ Os dispositivos migrados para a AppsFlyer com esse método são registrados (mas
 
 | Opção | Colunas | Quando utilizar | Exemplo |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID | <ul><li>Se todos os usuários Android tiverem identificadores GAID.</li><li>Somente usuários do iOS</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + tipo do Device ID | <ul><li>Se alguns dos seus usuários Android tiverem apenas IMEI ou Android ID, mas não GAID (mercados fora da loja, versões Android anteriores à versão 4.4.2).</li><li>O Android ID precisa ter um formato hexadecimal.</li></ul>**Observação**:<ul><li>Use as strings específicas para a coluna de **tipo de ID**: advertiserId (também compatível com amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Se você usar android\_id ou imei e, posteriormente, a AppsFlyer receber um identificador melhor, uma nova atribuição poderá ser registrada.</li><li>`android_id` e `imei` não são coletados pelo SDK da AppsFlyer por padrão. Se você usa algum desses identificadores, certifique-se de <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/api#setandroididdata">coletá-lo na sua integração do SDK</Anchor>.</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID | <ul><li>Se todos os usuários Android tiverem identificadores GAID.</li><li>Somente usuários do iOS</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | App ID + Device ID + tipo do Device ID | <ul><li>Se alguns dos seus usuários Android tiverem apenas IMEI ou Android ID, mas não GAID (mercados fora da loja, versões Android anteriores à versão 4.4.2).</li><li>O Android ID precisa ter um formato hexadecimal.</li></ul>**Observação**:<ul><li>Use as strings específicas para a coluna de **tipo de ID**: advertiserId (também compatível com amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Se você usar android\_id ou imei e, posteriormente, a AppsFlyer receber um identificador melhor, uma nova atribuição poderá ser registrada.</li><li>`android_id` e `imei` não são coletados pelo SDK da AppsFlyer por padrão. Se você usa algum desses identificadores, certifique-se de <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/api#setandroididdata">coletá-lo na sua integração do SDK</Anchor>.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **Regras de arquivo CSV:**
 

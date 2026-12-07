@@ -269,7 +269,7 @@ O Data Locker é a solução da AppsFlyer para a transmissão de dados para arma
 **Para criar um conjunto de dados do BigQuery:**
 
 1. No BigQuery, crie um projeto ou use um projeto existente.
-2. No projeto, clique em **CREATE DATASET**. [![GCSCreateDataSEt_1_.png](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)
+2. No projeto, clique em **CREATE DATASET**. ![GCSCreateDataSEt_1_.png](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)
 3. Forneça um ID adequado para o conjunto de dados.
 
    <div id="note" />

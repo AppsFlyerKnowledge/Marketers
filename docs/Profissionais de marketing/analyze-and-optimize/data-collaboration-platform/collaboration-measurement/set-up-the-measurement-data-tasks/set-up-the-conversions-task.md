@@ -198,7 +198,7 @@ Para mapear os campos personalizados de fonte de conversão, siga estas etapas
    >
    > Se a campanha estiver combinada com uma campanha off-site e você mapear um campo (por exemplo, Event ID) que já está mapeado em um canal off-site, você receberá o prompt **Override field?** . Clique **Yes, continue** para confirmar e aplicar o mapeamento em todos os canais.
 
-4. Clique em **Salvar**. A mensagem **`{source name}` source created** é exibida.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Clique em **Salvar**. A mensagem **`{source name}` source created** é exibida.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />
 
 </Accordion>
 

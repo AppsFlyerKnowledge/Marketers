@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-07-05T13:42:23Z'
-  edited_at: '2026-10-30T03:39:01Z'
+  edited_at: '2026-12-02T01:35:20Z'
   id: 48439655791249
   locale: pt
   section: Measure paid media
@@ -99,7 +99,10 @@ O botão de alternância de Privacidade Avançada (AP) controla como os eventos 
 
 > 📘 **Note**
 >
-> A OpenAI não coleta nem compartilha o IDFA em dispositivos iOS, então a única maneira de garantir que os postbacks sem atribuição sejam enviados é desativar a privacidade avançada.
+> Como a OpenAI não coleta nem compartilha o IDFA em dispositivos iOS, a atribuição no iOS é sempre probabilística. Como resultado, quando a Privacidade Avançada está ativa:
+>
+> * Os postbacks sem atribuição não são enviados
+> * Os postbacks atribuídos são enviados como postbacks agregados da Advanced Privacy, apenas com dados de atribuição e sem identificadores de usuário ou dispositivo (click ID, device ID, endereço IP, user agent etc.). Como resultado, a OpenAI não consegue associar esses eventos em seus sistemas.
 
 <div id="advanced-matching-data-sharing" />
 
@@ -160,6 +163,12 @@ O ChatGPT Ads aceita os seguintes eventos padrão, além de um fallback **person
 | subscription\_created | Início da assinatura paga. |
 | app\_opened | O usuário abre o app mobile. |
 | personalizado | Qualquer evento não incluído na taxonomia padrão. |
+
+**Atenção**: Para cada evento enviado ao ChatGpt Ads (incluindo Aplicativo instalado e Aplicativo aberto), a Open AI exige que o anunciante crie primeiro o evento de conversão no gerenciador de anúncios. Siga esses passos:
+
+1. No O**penAI Ads Manager**, acesse **Conversões > Eventos de conversão** e selecione **Criar eventos de conversão**.
+2. Selecione a **fonte de dados da AppsFlyer** que você criou ao obter seu **Pixel ID** anteriormente
+3. Para cada evento da AppsFlyer que você pretende enviar, escolha o **evento base** correspondente no menu suspenso (por exemplo, App Installed é como enviamos instalações) e clique em "**Criar**"
 
 **Desduplicação de eventos**
 

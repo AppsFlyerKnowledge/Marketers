@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2021-07-19T09:00:10Z'
-  edited_at: '2026-08-18T00:22:45Z'
+  edited_at: '2026-12-04T01:17:12Z'
   id: 4404257169169
   locale: pt
   section: Promoting CTV apps
@@ -37,7 +37,7 @@ A Roku é uma ad network única que possui um inventário de anúncios disponív
 
 ### Fluxo de atribuição da Roku
 
-<Image align="center" alt="54525 inline.jpg" src="https://files.readme.io/5634ed65702e1d4c90250a7f7b4448c225d5f769936b2a120ddbac1a76752c09-39534517801617.jpg" width="895px" />
+<Image align="center" alt="roku-attribution-flow-mksd-423.png" src="https://files.readme.io/af6db859a935c8bbc93e5bd874e1a8cb91b5ba202d19aa7e7cd748de65ad73d6-53710333465105.png" width="2120px" />
 
 <div id="setting-up-roku-ads-integration-for-advertisers" />
 

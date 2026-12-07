@@ -106,7 +106,7 @@ Se o item a seguir não tiver sido adicionado automaticamente, adicione-o ao APP
 >
 >    Veja a captura de tela de exemplo a seguir.
 >
->    [![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
+>    ![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
 > 5. Compile o APK novamente (ele aparecerá na pasta `app_name/dist` ).
 >    `apktool b app_name`
 > 6. Assine o APK.

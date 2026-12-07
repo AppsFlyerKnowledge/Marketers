@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-06-19T07:02:43Z'
-  edited_at: '2026-09-16T00:20:38Z'
+  edited_at: '2026-12-02T01:30:24Z'
   id: 6966260647185
   locale: pt
   section: Overview
@@ -46,7 +46,11 @@ Um único template oferece suporte ao seu aplicativo em várias plataformas (o q
 
 1. Crie ou edite um <Anchor target="_blank" href="/marketers/pt/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">template do OneLink</Anchor> para atribuição entre plataformas.
 2. Em **atribuição cross-platform**, clique no **botão de editar ->** **ativar atribuição cross-platform**
-3. No menus suspenso da plataforma relevante, selecione o aplicativo desejado. **Atenção:** cada aplicativo pode ser adicionado a apenas um template do OneLink que possui a atribuição cross-platform ativada. [<Image alt="Atribuição cross-platform.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />](https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png)
+3. No menus suspenso da plataforma relevante, selecione o aplicativo desejado. **Atenção:** cada aplicativo pode ser adicionado a apenas um template do OneLink que possui a atribuição cross-platform ativada.
+
+   <Image align="center" alt="Atribuição cross-platform.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />
+     
+   **Atenção**: Os app mobile associados ao template devem estar entre os aplicativos selecionados na seção de atribuição cross-platform.
 
 <div id="set-up-cross-platform-partner-integration" />
 
@@ -90,7 +94,7 @@ Para criar um <Anchor target="_blank" href="/marketers/pt/docs/set-up-an-integra
 1. Na AppsFlyer, no menu lateral, selecione **Colaborar** > **Integrações de parceiro** > **Integrações ativas** e selecione o parceiro integrado.
 2. Em **Link de atribuição**, ao criar um <Anchor target="_blank" href="/marketers/pt/docs/set-up-an-integrated-partner#attribution-link-tab">link do OneLink</Anchor>, selecione Usar OneLink.
 3. Selecione o template do OneLink que você criou para a atribuição cross-platform.
-4. Vá até **Atribuição de view-through**.[![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
+4. Vá até **Atribuição de view-through**.![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
 5. Ative a **atribuição cross-platform**.`af_xplatform=true` Essa ação adiciona o parâmetro `af_xplatform=true` ao link de atribuição de impressão e confere ao link capacidades de atribuição cross-platform. Sem esse parâmetro, a URL funciona como uma URL de impressão regular que não pode atribuir múltiplas instalações à mesma impressão.
 6. Configure a **janela de lookback de atribuição de view-through entre plataformas**. Essa ação adiciona o parâmetro `af_xplatform_vt_lookback` ao link de atribuição e indica o número de horas (até 72h) desde que uma impressão ocorreu. Durante ese período, a instalação do aplicativo pode ser atribuída à impressão.
 7. Adicione quaisquer parâmetros de atribuição adicionais conforme necessário. Use convenções de nomenclatura que identifiquem sua campanha cross-platform. <Anchor target="_blank" href="/marketers/pt/docs/about-link-structure-and-parameters">Saiba mais</Anchor> sobre os parâmetros que você pode adicionar para dados e métricas adicionais. Link de exemplo:
@@ -142,6 +146,7 @@ Você pode atribuir **prioridade equivalente** a cliques e impressões na atribu
 | <span id="ctvto-mobile"></span>CTV-to-mobile | Fluxos de atribuição de CTV-to-mobile estão disponíveis apenas para [parceiros integrados](/docs/set-up-cross-platform-links-for-multi-device-campaigns#list-of-ad-networks) que têm autorização para realizar campanhas cross-platform. |
 | <span id="cross-platform-attribution-links-in-mobile-devices"></span>Links de atribuição cross-platform em dispositivos mobile | Quando um link de atribuição cross-platform é visualizado em um dispositivo mobile, a atribuição é determinada pela lógica padrão de modelagem probabilística, não pelo fluxo de atribuição cross-platform projetado para <Anchor target="_blank" href="/marketers/pt/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC e consoles. Consequentemente, impressões mobile não são elegíveis para a implementação da [prioridade equivalente](#step-3-enable-equal-priority-for-crossplatform-impressions), [janela de lookback estendida](#attribution-window) ou [atribuição interna](#household-attribution), que estão disponíveis para impressões genuínas entre plataformas. |
 | <span id="agency-permissions"></span>Permissões da agência | Agências não podem ativar a "prioridade de atribuição equivalente entre plataformas". Essa configuração é copiada diretamente das configurações definidas para uma ad network específica. |
+| Aplicativos do template | Os app mobile associados ao template devem estar entre os aplicativos selecionados na seção de atribuição cross-platform. |
 
 <div id="discrepancies" />
 

@@ -14,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/pt/sections/6551285343761-Eventos-in-app
 ---
+- [Gerador de eventos in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Eventos in-app – Visão geral](/docs/in-app-events-overview)
 - [Eventos in-app — Estrutura dos eventos](/docs/in-app-events-event-structure)
-- [Gerador de eventos in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API de eventos de servidor para servidor (S2S mobile) para mobile](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Campo de ID do utilizador do cliente (CUID)](/docs/customer-user-id-field-cuid)
 - [\[Legado\] Validação de recibo para compras in-app](/docs/legacy-receipt-validation-for-in-app-purchases)

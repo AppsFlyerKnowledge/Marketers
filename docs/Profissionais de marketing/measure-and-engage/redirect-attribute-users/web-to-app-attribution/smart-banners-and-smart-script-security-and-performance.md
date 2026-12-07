@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2024-01-30T14:54:37Z'
-  edited_at: '2026-08-19T00:34:44Z'
+  edited_at: '2026-11-27T02:17:35Z'
   id: 22082177372561
   locale: pt
   section: Web-to-app attribution
@@ -119,7 +119,7 @@ Implementamos várias medidas para garantir que os Smart Banners estejam seguros
 
 <Accordion title="Os Smart Banners usam cookies?">
 
-Por padrão, os Smart Banners não usam cookies. No entanto, oferecemos uma configuração opcional para usar cookies primários para clientes que preferem maior persistência (por exemplo, para lidar com a volatilidade do armazenamento no Safari no iOS 26).
+Por padrão, os Smart Banners não usam cookies. No entanto, oferecemos uma configuração opcional para usar cookies first-party para clientes que querem uma atribuição mais duradoura.
 
 O proprietário do site deve <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#set-storage-mode-optional">ativar esta opção</Anchor> explicitamente. Se essa opção estiver ativada, o proprietário do site também será responsável por atualizar o gerenciamento de consentimento de cookies e as divulgações de privacidade, conforme exigido pelas regulamentações aplicáveis.
 

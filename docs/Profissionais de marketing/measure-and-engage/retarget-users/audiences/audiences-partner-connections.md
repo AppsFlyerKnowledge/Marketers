@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-10-05T06:49:59Z'
-  edited_at: '2026-10-20T03:51:19Z'
+  edited_at: '2026-12-07T01:20:31Z'
   id: 360013960577
   locale: pt
   section: Audiences
@@ -86,9 +86,10 @@ Uma conexão de parceiro permite que você envie sua audiência para parceiros d
 | Cecom | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cecom.png?v=1" width="123px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Cherryonly | ![cherryonl4f (1).png](https://files.readme.io/ad4e693ada777a79cbcadc668a67c03272547e0641d3312349392a9ea34ffe64-35884799991185.png) | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Chartboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/chartboost.png?v=1" width="123px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Cocomob | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cocomob.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Codomeads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/codomeadsfd.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Collectcent | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/collectcent.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| CRED | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cred.png" width="62px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Collectcent | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/collectcent.png" width="135px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
+| CRED | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cred.png" width="62px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Criteo | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/criteo.png" width="135px" /> | Instruções de conexão para [Criteo](/docs/audiences-partner-connections#criteo) | <ul><li>IDFA</li><li>GAID</li><li>E-mail (hash)</li></ul> |
 | CRONBID | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cronbid.png?v=1" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Daangn | <Image alt="danggeunmx8 (1).png" src="https://files.readme.io/97d8be9cdb9f4f82efdd6ccf735c5a6f195f4d10868d107c6b29bfbe99880cbb-34192650411665.png" width="92px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -146,6 +147,7 @@ Uma conexão de parceiro permite que você envie sua audiência para parceiros d
 | Manage  <br />(adquirido pela Criteo) | <Image alt="manage_logo.png" src="https://files.readme.io/0855ecfbf1c026fdedddbedeff95c4b3cbf3663d7cf1e224b6c3e92d35bb1705-31237653520145.png" width="72px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Moiads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moiads.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | mDSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mdsp.png" width="135px" /> | ID da organização | <ul><li>IDFA</li><li>GAID</li></ul> |
+| MediaGo | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediago.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MediaSmart | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasmart.png" width="135px" /> | ID da organização | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Mediasurfer | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasurfer.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MinoAds | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/minoads.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -156,14 +158,14 @@ Uma conexão de parceiro permite que você envie sua audiência para parceiros d
 | Mobavenue | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobavenue.png?v=1" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Mobisummer (Tec-Do) | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobisummer.png" width="103px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Moboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moboostlt.png" width="103px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Mobusi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobusi.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Mobvista | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobvista.png" width="135px" /> | Advertiser ID, API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MobWonder | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobwonder.png?v=1" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| MobYoung | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobyoung.png?v=1" width="135px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| MobYoung | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobyoung.png?v=1" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MoEngage | <Image alt="moengage_logo.png" src="https://files.readme.io/a1557a6521ad6c94d5972a08f540a40cc4ec53137eabe3b1848c3696ec7a9c5f-31237648114833.png" width="98px" /> | Instruções de conexão para [MoEngage](/docs/audiences-partner-connections#moengage) | <ul><li>CLIQUE</li></ul> |
-| Moloco | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moloco.png" width="135px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3.<br /><br />**Observação:** Esta é uma chave de API dedicada para a integração do AppsFlyer Audiences. Obtenha-a com seu representante da Moloco. | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Moloco | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moloco.png" width="135px" /> | chave de API<br /><br />**Observação:** Esta é uma chave de API dedicada para a integração do AppsFlyer Audiences. Obtenha-a com seu representante da Moloco. | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MoPub Acquire | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/crossinstall.png" width="80px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MovableAD | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/movable.png" width="60px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | NAVER | <Image alt="Naver_Logotype.svg.png" src="https://files.readme.io/d236f0f4e89b68c3b4d6c085674cd2c98e397358f5e29f0f4de72b88fe3d1b12-33356334901905.png" width="131px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -201,6 +203,7 @@ Uma conexão de parceiro permite que você envie sua audiência para parceiros d
 | StartApp | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/startapp.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Superads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/superads.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Surgex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/surgex.png" width="114px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Sincronizar API | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/syncapiglbe.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Taboola | ![](https://cdn.appsflyer.com/marketplace/static/logo/taboola.png?v=1) | Faça login no Taboola para autenticar | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Tapjoy | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/tapjoy.png" width="135px" /> | Instruções de conexão para [Tapjoy](/docs/audiences-partner-connections#tapjoy) | <ul><li>IDFA</li><li>GAID</li></ul> |
 | TaurusX | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/taurus.png?v=1" width="85px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -235,16 +238,16 @@ Uma conexão de parceiro permite que você envie sua audiência para parceiros d
 | X Ads (antigo Twitter Ads) | <Image alt="logo do X.png" src="https://files.readme.io/be1e5b0210a1d7d8aaef398b8a3a6e41ddfb6d66c4e360df6294c309fa507fec-44611769729809.png" width="68px" /> | Instruções de conexão para [VK Ads](/docs/audiences-partner-connections#mytarget) | <ul><li>IDFA</li><li>GAID</li><li>E-mail (hash)</li><li>Telefone (anonimizado)</li></ul> |
 | Xapads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xapads.png?v=1" width="111px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Xiaomi Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xiaomiglobal.png?v=1" width="85px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Xtend | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xtendbw.png?v=1" width="111px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Xtend | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xtendbw.png?v=1" width="111px" /> | Token da API | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Xysea | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xysea.png" width="111px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Yandex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yandex.png" width="59px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li><li>Telefone (anonimizado)</li><li>E-mail (hash)</li></ul> |
-| Yeahmobi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yeahmobi.png" width="135px" /> | Token da API | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Yesokads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yesokads.png" width="135px" /> | chave de API | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Yandex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yandex.png" width="59px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li><li>Telefone (anonimizado)</li><li>E-mail (hash)</li></ul> |
+| Yeahmobi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yeahmobi.png" width="135px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Yesokads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yesokads.png" width="135px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
 | YouAppi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youappi.png" width="118px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Youenads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youenads.png" width="118px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Zhizhen | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/batcloud.png" width="118px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Zoneads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoneads.png" width="118px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
-| Zoomd DSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoomd.png" width="118px" /> | Insira a chave de importação de dados e o endpoint REST que você copiou da sua conta da Braze na etapa 3. | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Zhizhen | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/batcloud.png" width="118px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Zoneads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoneads.png" width="118px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Zoomd DSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoomd.png" width="118px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 
 <div id="we-love-working-with-new-audiences-partners" />
 

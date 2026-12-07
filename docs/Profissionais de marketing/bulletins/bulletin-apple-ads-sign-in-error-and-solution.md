@@ -27,5 +27,5 @@ x-zendesk:
 
 | **Data de emissão** | A partir de 5 de maio de 2021 |
 | --- | --- |
-| **Erro** | Quando você tenta fazer login no Apple Ads para a <Anchor target="_blank" href="/marketers/pt/docs/apple-ads-integration-setup#cost-tab">integração de custos</Anchor> da AppsFlyer, a seguinte mensagem de erro pode ser exibida:<br /><br />[![](https://files.readme.io/cb6b1d144ff755dec1545110e77d0a3a68aa4d8fe84d832648bf43e1962387f3-360019847618.jpg)](https://files.readme.io/cb6b1d144ff755dec1545110e77d0a3a68aa4d8fe84d832648bf43e1962387f3-360019847618.jpg) |
+| **Erro** | Quando você tenta fazer login no Apple Ads para a <Anchor target="_blank" href="/marketers/pt/docs/apple-ads-integration-setup#cost-tab">integração de custos</Anchor> da AppsFlyer, a seguinte mensagem de erro pode ser exibida:<br /><br />![](https://files.readme.io/cb6b1d144ff755dec1545110e77d0a3a68aa4d8fe84d832648bf43e1962387f3-360019847618.jpg) |
 | **solução** | <ol><li>Feche todos os navegadores que estiverem abertos.</li><li>Reinicie o dashboard da AppsFlyer.</li><li>Tente <Anchor target="_blank" href="/marketers/pt/docs/apple-ads-integration-setup#cost-tab">ativar a integração de custos do Apple Ads</Anchor> novamente.</li></ol> |

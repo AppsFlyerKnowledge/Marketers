@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-08T08:02:46Z'
-  edited_at: '2026-09-01T00:30:10Z'
+  edited_at: '2026-11-26T01:22:53Z'
   id: 4410395957521
   locale: pt
   section: Media source configuration
@@ -81,7 +81,7 @@ A aba de integrações ativas na página “Integrações de parceiros” mostra
 
 <div id="note" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
 > A lista de parceiros mostrada na aba **Integrações ativas** varia de acordo com o aplicativo selecionado. Você pode ver quais parceiros estão conectados a outros aplicativos clicando no aplicativo no canto superior esquerdo e selecionando um aplicativo diferente.
 
@@ -133,7 +133,7 @@ Pesquise e selecione o seu parceiro, em [Integrações de parceiros](/docs/set-u
 
 <div id="note-1" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
 > A etapa [Configurações gerais](#d-general-settings) na aba **Integração** é obrigatória para todos os parceiros Você também deve preencher a aba **Link de atribuição** para ad networks não-SRN. Você também deve preencher a aba **Link de Atribuição** para ad networks não SRN. As abas restantes são opcionais.
 
@@ -323,7 +323,7 @@ A tabela a seguir inclui diferentes seções da página de integração. Algumas
 
         <div id="01H80XGTBQ4MPGGKSZW0D9GG9H" />
 
-        > 📘 **Observação:**
+        > 📘 **Atenção**
         >
         > * Eventos rejeitados são eventos in-app bloqueados pelo <Anchor target="_blank" href="/marketers/pt/docs/protect360-anti-fraud-guide">Protect360</Anchor> ou eventos que não estão em conformidade com a validação de destino. No caso de eventos rejeitados, confirme com o parceiro se a integração de eventos de rejeição com a AppsFlyer foi ativada.
         > * Parceiros podem receber postbacks padrão para instalações e reengajamentos. Em alguns casos, eles também podem receber postbacks de eventos in-app.
@@ -542,7 +542,7 @@ Envie-o ao parceiro para ser ativado quando um anúncio correspondente for visto
 
 <div id="note-2" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
 > Se um anunciante usar uma agência para gerir as suas campanhas, a agência, e não o anunciante, deve integrar-se com os parceiros relevantes. Caso contrário, se tanto o anunciante como a agência se integrarem num parceiro usando as mesmas credenciais para a mesma app, os dados de custo são duplicados.
 
@@ -599,8 +599,8 @@ Se você atua como um publisher exibindo anúncios no seu aplicativo, a função
 Conceda permissões específicas para que as networks e agências acessem seus dados e realizarem várias ações.
 
 * Você não precisa que a integração com o parceiro esteja ativa para conceder permissões.
-* **Rede de anúncios configurada por uma agência:** quando a configuração do parceiro é executada por uma agência, o anunciante não consegue visualizar o status de ativação da ad network ou as permissões concedidas.
-* Se a sua associação com o parceiro for unicamente como agência, use as **Permissões da agência** em vez das **Permissões da ad network**. Ao ativar as permissões de agência, você autoriza que a agência controle as permissões da ad network. Para obter mais informações, veja <Anchor target="_blank" href="/partners/pt/docs/getting-started-agency-onboarding#o-que-significa-obter-permissão-de-um-profissional-de-marketing">O que significa obter permissão de um profissional de marketing</Anchor>.
+* **Ad network configurada por uma agência:** Quando uma agência configura o parceiro, o anunciante não consegue ver o status de ativação da ad network.
+* Se a sua associação com o parceiro for unicamente como agência, use as **Permissões da agência** em vez das **Permissões da ad network**. Ao ativar a opção **Permissões da agência**, você permite que a agência controle apenas a opção principal **Permissões da ad network**. A agência não pode visualizar nem alterar as permissões individuais, que permanecem desativadas até que você as ative. Para obter mais informações, veja <Anchor target="_blank" href="/partners/pt/docs/getting-started-agency-onboarding#o-que-significa-obter-permissão-de-um-profissional-de-marketing">O que significa obter permissão de um profissional de marketing</Anchor>.
 * As permissões são atribuídas ao aplicativo atualmente selecionado.
 
 <div id="ad-network-permissions" />
@@ -611,7 +611,7 @@ Ao ativar as **permissões da ad network**, você permite que a ad network acess
 
 <div id="note-3" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
 > Qualquer permissão de acesso está limitada aos dados pertencentes à ad network.
 
@@ -635,7 +635,7 @@ Ao ativar as **permissões da ad network**, você permite que a ad network acess
 | <span id="access-aggregate-inapp-events-data"></span>Acessar dados agregados de eventos in-app | A ad network pode:<ul><li>Acessar relatórios de dados agregados de eventos in-app. O acesso inclui todos os dados de eventos in-app do aplicativo selecionado, incluindo os do Protect360. Isso significa que eles podem acessar eventos além daqueles definidos na configuração de postback.</li><li>Acessar relatórios agregados de dados de monetização de anúncios, que podem incluir eventos de monetização de anúncios de outros canais de mídia.</li></ul> |
 | <span id="view-validation-rules"></span>Ver regras de validação | A ad network pode visualizar informações da <Anchor target="_blank" href="/marketers/pt/docs/implement-validation-rules-to-prevent-fraud">regra de validação</Anchor>. |
 | <span id="access-aggregate-revenue-data"></span>Acessar dados agregados de receita | **A ad network pode acessar** relatórios agregados de receitas de anúncios e in-app atribuídos aos usuários que eles trouxeram. **Atenção:** Essa permissão não identifica diretamente o parceiro de receita de anúncios. No entanto, se você definiu o nome do evento de monetização com o nome do parceiro, você pode revelar, sem querer, a identidade da rede de monetização. |
-| <span id="use-ad-spend-ingestion"></span>Use a ingestão de gastos com anúncios | A ad network pode:<ul><li><Anchor target="_blank" href="/partners/pt/docs/ad-revenue-signals-for-ua-ad-networks">A ad network pode</Anchor> <Anchor target="_blank" href="/partners/pt/docs/ad-revenue-signals-for-ua-ad-networks">acessar seus dados de receita de anúncios para otimizar a aquisição de usuários.<br />**Atenção**: essa permissão está disponível somente para apps com uma assinatura do</Anchor> <Anchor target="_blank" href="/marketers/pt/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>.</li><li>Envie os arquivos de gastos de anúncios para processamento.</li></ul> |
+| <span id="use-ad-spend-ingestion"></span>Usar Cost Import | Permite que o parceiro faça upload dos dados de custo deste aplicativo usando o <Anchor target="_blank" href="/marketers/pt/docs/import-cost-data">Cost Import</Anchor>. |
 | <span id="access-protect360-dashboard-raw-data"></span>Acessar o dashboard do Protect360 e dados brutos | A ad network pode:<ul><li>Acessar o dashboard do Protect360 (incluindo <Anchor target="_blank" href="/marketers/pt/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting">ProtectLITE</Anchor>).</li><li>Acessar o Protect360, Regras de Validação e dados brutos, se fizerem parte do plano de assinatura/span> O ProtectLITE não inclui acesso a dados brutos. ProtectLITE não disponibiliza acesso aos dados brutos.</li></ul>**Atenção**: quando você tem uma assinatura do <Anchor target="_blank" href="/marketers/pt/docs/protect360-anti-fraud-guide">Protect360</Anchor>, a ad network pode ver o dashboard completo. Sem uma assinatura do Protect360, eles podem ver o dashboard lite. |
 | <span id="access-ad-revenue-raw-data"></span>Acesse os dados brutos de receita de anúncios | Acessar a <Anchor target="_blank" href="/marketers/pt/docs/import-cost-data">janela Ingestão de Gastos com Anúncios. Essa janela apresenta apenas os aplicativos para os quais eles têm permissão de acesso.   <br />**Observação:** esta permissão está disponível apenas para aplicativos com uma</Anchor> <Anchor target="_blank" href="/marketers/pt/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor> assinatura. |
 
@@ -690,7 +690,7 @@ Após concluir a integração do parceiro e antes de iniciar campanhas com o nov
 
 <div id="note-4" />
 
-> 📘 **Observação:**
+> 📘 **Atenção**
 >
 > Antes de testar a integração, certifique-se de primeiro <Anchor target="_blank" href="/marketers/pt/docs/testing-the-sdk-integration-for-marketers">testar o aplicativo para integração básica do SDK,</Anchor> incluindo as instalações orgânicas e não orgânicas.
 
@@ -756,4 +756,4 @@ Se seu plano de assinatura com a AppsFlyer inclui acesso a dados brutos, eles de
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral 01H80XGTBQ6MAK3VG0X6QMAYMP=vis%C3%A3o-geral 01H80XGTBQPPZV7WR5JBHQFB0B=partner-types-in-the-ecosystem 01H80XGTBQ4CPMBRVSMM7TD4VD=partners-in-the-marketplace invite-new-partners-to-appsflyer=convide-novos-parceiros-para-a-appsflyer 01H80XGTBQRJ78XCGNZBTJVYEQ=convide-novos-parceiros-para-a-appsflyer 01H80XGTBQ8VF6V9WARZRECWVR=your-integrated-partners 01H80XGTBQJQYD3R46H95WVVM0=observa%C3%A7%C3%A3o 01H80XGTBQ5BE24X219BVZBMDG=about-the-integrated-partner-page applicable-settings-tabs-per-partner-type=abas-de-configura%C3%A7%C3%B5es-aplic%C3%A1veis-por-tipo-de-parceiro 01H80XGTBQPP74G38YNNYVXWP2=abas-de-configura%C3%A7%C3%B5es-aplic%C3%A1veis-por-tipo-de-parceiro set-up-a-partner-nonsrn=configurar-um-parceiro-n%C3%A3o-srn 01H80XGTBQXNQ7SFXZ5PBQGS1V=configurar-um-parceiro-n%C3%A3o-srn 01JDM949M75Q3BAG6M65DYMHZT=importante 01H80XGTBQZXZARZCM61CMG0K3=observa%C3%A7%C3%A3o-1 01H80XGTBQB9T22GQ7CSHS2S1X=integration-tab integration-tab-sections=se%C3%A7%C3%B5es-de-integra%C3%A7%C3%A3o 01H80XGTBQ0531M2RS3DH7E4Z0=se%C3%A7%C3%B5es-de-integra%C3%A7%C3%A3o d-general%20settings=d-general-settings default%20postbacks=default-postbacks 01H80XGTBQ4MPGGKSZW0D9GG9H=observa%C3%A7%C3%A3o-2 01H80XGTBRT41FGP5107G96TWC=attribution-link-tab attribution-link-parameters=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o 01H80XGTBRPENCTCRK8PPYSCGX=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o attribution-link-parameters::3874dfb8=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o-1 01H80XGTBR8630SEV80K9RD6V9=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o-1 retargeting-settings=configura%C3%A7%C3%B5es-de-retargeting 01H80XGTBRT57QMPRENYSS81Z3=configura%C3%A7%C3%B5es-de-retargeting clickthrough-attribution=atribui%C3%A7%C3%A3o-de-click-through 01H80XGTBREZTJ6B0Y08JCKN1E=atribui%C3%A7%C3%A3o-de-click-through viewthrough-attribution-lookback-window=janela-de-lookback-de-atribui%C3%A7%C3%A3o-de-view-through 01H80XGTBRXC1YYX4FW94NDR2Z=janela-de-lookback-de-atribui%C3%A7%C3%A3o-de-view-through 01H80XGTBRERTJ9XHGDV416T7V=cost-tab 01H80XGTBR54TQ0DNY1JR36GXN=observa%C3%A7%C3%A3o-3 enabling-cost-data-by-api=ativa%C3%A7%C3%A3o-de-dados-de-custo-por-api 01H80XGTBRV6BHWS76HWHK933M=ativa%C3%A7%C3%A3o-de-dados-de-custo-por-api cost-data-sync-status=status-de-sincroniza%C3%A7%C3%A3o-dos-dados-de-custo 01H80XGTBRPWREFYFXA0A6VD47=status-de-sincroniza%C3%A7%C3%A3o-dos-dados-de-custo 01H80XGTBRJ1AKX2Q7WPXFVA49=ad-revenue-tab enable-ad-revenue-attribution=ativar-atribui%C3%A7%C3%A3o-da-receita-de-an%C3%BAncios 01H80XGTBRHE9PPRA9X46M4TGZ=ativar-atribui%C3%A7%C3%A3o-da-receita-de-an%C3%BAncios ad-revenue-api-status-messages=mensagens-de-status-da-ad-revenue-api 01H80XGTBRNT4K4ZNPKVV25ESJ=mensagens-de-status-da-ad-revenue-api 01H80XGTBRGXS97JMG45QR4BEQ=permissions-tab ad-network-permissions=permiss%C3%B5es-da-ad-network 01H80XGTBRS9BTT2F8F95BCE9Z=permiss%C3%B5es-da-ad-network h_01HGFD78GRX9P2G58W21QZN4X7=observa%C3%A7%C3%A3o-4 agency-permissions=permiss%C3%B5es-da-ag%C3%AAncia 01H80XGTBRTVP407AAA77N090E=permiss%C3%B5es-da-ag%C3%AAncia h_01KC9MDDRPTB05PV6NCGZVFRMJ=importante-1 test-the-integration=teste-a-integra%C3%A7%C3%A3o 01H80XGTBSEWPHCPQF29XD6Y4W=teste-a-integra%C3%A7%C3%A3o 01H80XGTBSTHG2FC2M31F83RGK=observa%C3%A7%C3%A3o-5 01H80XGTBS4P06757QXHDKYAHT=test-the-attribution-link-for-nonsrns 01H80XGTBS2K9SPQ1MTAV7GP2H=test-the-srn-integration 01H80XGTBSTBV4RC3V279WNNB1=test-the-raw-data 01H80XGTBSN0VAX76XW9Y77T04=importante-2" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral 01H80XGTBQ6MAK3VG0X6QMAYMP=vis%C3%A3o-geral 01H80XGTBQPPZV7WR5JBHQFB0B=partner-types-in-the-ecosystem 01H80XGTBQ4CPMBRVSMM7TD4VD=partners-in-the-marketplace invite-new-partners-to-appsflyer=convide-novos-parceiros-para-a-appsflyer 01H80XGTBQRJ78XCGNZBTJVYEQ=convide-novos-parceiros-para-a-appsflyer 01H80XGTBQ8VF6V9WARZRECWVR=your-integrated-partners 01H80XGTBQJQYD3R46H95WVVM0=aten%C3%A7%C3%A3o 01H80XGTBQ5BE24X219BVZBMDG=about-the-integrated-partner-page applicable-settings-tabs-per-partner-type=abas-de-configura%C3%A7%C3%B5es-aplic%C3%A1veis-por-tipo-de-parceiro 01H80XGTBQPP74G38YNNYVXWP2=abas-de-configura%C3%A7%C3%B5es-aplic%C3%A1veis-por-tipo-de-parceiro set-up-a-partner-nonsrn=configurar-um-parceiro-n%C3%A3o-srn 01H80XGTBQXNQ7SFXZ5PBQGS1V=configurar-um-parceiro-n%C3%A3o-srn 01JDM949M75Q3BAG6M65DYMHZT=importante 01H80XGTBQZXZARZCM61CMG0K3=aten%C3%A7%C3%A3o-1 01H80XGTBQB9T22GQ7CSHS2S1X=integration-tab integration-tab-sections=se%C3%A7%C3%B5es-de-integra%C3%A7%C3%A3o 01H80XGTBQ0531M2RS3DH7E4Z0=se%C3%A7%C3%B5es-de-integra%C3%A7%C3%A3o d-general%20settings=d-general-settings default%20postbacks=default-postbacks 01H80XGTBQ4MPGGKSZW0D9GG9H=aten%C3%A7%C3%A3o-2 01H80XGTBRT41FGP5107G96TWC=attribution-link-tab attribution-link-parameters=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o 01H80XGTBRPENCTCRK8PPYSCGX=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o attribution-link-parameters::3874dfb8=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o-1 01H80XGTBR8630SEV80K9RD6V9=par%C3%A2metros-do-link-de-atribui%C3%A7%C3%A3o-1 retargeting-settings=configura%C3%A7%C3%B5es-de-retargeting 01H80XGTBRT57QMPRENYSS81Z3=configura%C3%A7%C3%B5es-de-retargeting clickthrough-attribution=atribui%C3%A7%C3%A3o-de-click-through 01H80XGTBREZTJ6B0Y08JCKN1E=atribui%C3%A7%C3%A3o-de-click-through viewthrough-attribution-lookback-window=janela-de-lookback-de-atribui%C3%A7%C3%A3o-de-view-through 01H80XGTBRXC1YYX4FW94NDR2Z=janela-de-lookback-de-atribui%C3%A7%C3%A3o-de-view-through 01H80XGTBRERTJ9XHGDV416T7V=cost-tab 01H80XGTBR54TQ0DNY1JR36GXN=aten%C3%A7%C3%A3o-3 enabling-cost-data-by-api=ativa%C3%A7%C3%A3o-de-dados-de-custo-por-api 01H80XGTBRV6BHWS76HWHK933M=ativa%C3%A7%C3%A3o-de-dados-de-custo-por-api cost-data-sync-status=status-de-sincroniza%C3%A7%C3%A3o-dos-dados-de-custo 01H80XGTBRPWREFYFXA0A6VD47=status-de-sincroniza%C3%A7%C3%A3o-dos-dados-de-custo 01H80XGTBRJ1AKX2Q7WPXFVA49=ad-revenue-tab enable-ad-revenue-attribution=ativar-atribui%C3%A7%C3%A3o-da-receita-de-an%C3%BAncios 01H80XGTBRHE9PPRA9X46M4TGZ=ativar-atribui%C3%A7%C3%A3o-da-receita-de-an%C3%BAncios ad-revenue-api-status-messages=mensagens-de-status-da-ad-revenue-api 01H80XGTBRNT4K4ZNPKVV25ESJ=mensagens-de-status-da-ad-revenue-api 01H80XGTBRGXS97JMG45QR4BEQ=permissions-tab ad-network-permissions=permiss%C3%B5es-da-ad-network 01H80XGTBRS9BTT2F8F95BCE9Z=permiss%C3%B5es-da-ad-network h_01HGFD78GRX9P2G58W21QZN4X7=aten%C3%A7%C3%A3o-4 agency-permissions=permiss%C3%B5es-da-ag%C3%AAncia 01H80XGTBRTVP407AAA77N090E=permiss%C3%B5es-da-ag%C3%AAncia h_01KC9MDDRPTB05PV6NCGZVFRMJ=importante-1 test-the-integration=teste-a-integra%C3%A7%C3%A3o 01H80XGTBSEWPHCPQF29XD6Y4W=teste-a-integra%C3%A7%C3%A3o 01H80XGTBSTHG2FC2M31F83RGK=aten%C3%A7%C3%A3o-5 01H80XGTBS4P06757QXHDKYAHT=test-the-attribution-link-for-nonsrns 01H80XGTBS2K9SPQ1MTAV7GP2H=test-the-srn-integration 01H80XGTBSTBV4RC3V279WNNB1=test-the-raw-data 01H80XGTBSN0VAX76XW9Y77T04=importante-2" />
