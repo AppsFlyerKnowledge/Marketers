@@ -506,6 +506,8 @@ Thiết lập không đúng cách - phân bổ không thành công.
 > Lưu ý rằng dữ liệu cấp người dùng có thể được nhận qua Liên kết Giới thiệu Cài đặt Google.
 > Hãy xem <Anchor target="_blank" href="/marketers/vi/docs/bulletin-action-required-get-meta-ads-raw-data-using-google-install-referrer">bản tin</Anchor> để biết thêm thông tin chi tiết.
 
+<div id="note-4" />
+
 <div id="ios-14-updates-relating-to-meta-ads" />
 
 ### Các bản cập nhật iOS 14 liên quan đến quảng cáo Meta

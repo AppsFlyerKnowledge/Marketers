@@ -66,6 +66,8 @@ Phân bổ doanh thu quảng cáo hỗ trợ các phương thức về mức đ�
 
 <div id="note" />
 
+<div id="tip" />
+
 <div id="implementation" />
 
 ## Thực hiện
@@ -420,6 +422,8 @@ Tính cập nhật của dữ liệu tùy thuộc vào loại tích hợp và ph
 
 </Accordion>
 
+<div id="note-3" />
+
 <div id="additional-information" />
 
 ## Thông tin bổ sung
@@ -572,13 +576,13 @@ Bạn có thể định cấu hình đăng lại doanh thu quảng cáo cho mạ
 
 | Mạng quảng cáo UA | Sự kiện ánh xạ af\_ad\_revenue tới | Ảnh chụp màn hình |
 | --- | --- | --- |
-| ironSource | adRevenue | [![](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png)](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png) |
-| Unity Ads | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| ironSource | adRevenue | ![](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png) |
+| Unity Ads | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
 | Moloco | Không cần ánh xạ |  |
 | Mintegral | Không cần ánh xạ |  |
 | Smadex | Không cần ánh xạ |  |
-| Quảng cáo Meta | fb\_mobile\_purchase | [![](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png)](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png) |
-| TikTok For Business - SRN Nâng cao | ImpressionLevelAdRevenue | [![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png)](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
+| Quảng cáo Meta | fb\_mobile\_purchase | ![](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png) |
+| TikTok For Business - SRN Nâng cao | ImpressionLevelAdRevenue | ![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
 
 5. Nhấp vào **Save integration**.
 

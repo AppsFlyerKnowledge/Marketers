@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T07:09:07Z'
-  edited_at: '2026-08-30T15:27:34Z'
+  edited_at: '2026-11-23T08:51:57Z'
   id: 46191822292113
   locale: en-us
   section: TikTok for Business
@@ -81,6 +81,10 @@ To activate the TikTok Web Ads integration:
 <Accordion title="2. Set in-app event postbacks">
 
 You can define which web conversion events AppsFlyer sends to TikTok Ads by mapping AppsFlyer events to TikTok Web Ads events. These postbacks can be viewed in TikTok Ads Manager, and TikTok uses the mapped events for campaign optimization and reporting.
+
+> 📘 **Note**
+>
+> AppsFlyer sends in-app event postbacks to TikTok Web Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes.
 
 To set in-app event postbacks:
 
@@ -189,5 +193,6 @@ Measure TikTok cost, clicks, and impressions alongside your web attribution data
 | Trait | Remarks |
 | --- | --- |
 | Re-engagement | Re-engagement postbacks via the Events API are not currently supported. |
+| Postback timing | AppsFlyer sends postbacks to TikTok Web Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes. |
 
-<div data-zendesk-anchors="h_01KQC152Q49R7P96BPMMZGVZWS=overview h_01KQC25PY3PPRTQBJ7K8NV3JWQ=see-also h_01KQC152Q42VT7XKTGCEJV7V7S=important h_01KQC152Q4A31VJ1JTXWJG6CN0=prerequisites how-to-set-up-tiktok-ads-for-your-website-app=how-to-set-up-tiktok-web-ads-for-your-website-app h_01KQC152Q4S1VTK7BGWPHHD27W=how-to-set-up-tiktok-web-ads-for-your-website-app part-1-set-up-tiktok-ads-integration-in-appsflyer=part-1-set-up-tiktok-web-ads-integration-in-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=part-1-set-up-tiktok-web-ads-integration-in-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=note h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4561EWHVKB7A1AWDX=note-1 part-2-set-up-appsflyer-integration-in-tiktok-ads=part-2-set-up-appsflyer-integration-in-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=part-2-set-up-appsflyer-integration-in-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=note-3 h_01KQC152Q4BYHRW52BYBJHBGJ4=note-4 h_01KQC152Q45QE5M5BGD4RJNFR9=view-web-attribution-data h_01KQD9Z1XY7AB3CDE4FGHTKLM=measure-cost-clicks-and-impressions h_01KQC152Q45WC7HNZ64T98JJ6Y=traits-and-limitations" />
+<div data-zendesk-anchors="h_01KQC152Q49R7P96BPMMZGVZWS=overview h_01KQC25PY3PPRTQBJ7K8NV3JWQ=see-also h_01KQC152Q42VT7XKTGCEJV7V7S=important h_01KQC152Q4A31VJ1JTXWJG6CN0=prerequisites how-to-set-up-tiktok-ads-for-your-website-app=how-to-set-up-tiktok-web-ads-for-your-website-app h_01KQC152Q4S1VTK7BGWPHHD27W=how-to-set-up-tiktok-web-ads-for-your-website-app part-1-set-up-tiktok-ads-integration-in-appsflyer=part-1-set-up-tiktok-web-ads-integration-in-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=part-1-set-up-tiktok-web-ads-integration-in-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=note h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4POSTBKDELAY1=note-1 h_01KQC152Q4561EWHVKB7A1AWDX=note-2 part-2-set-up-appsflyer-integration-in-tiktok-ads=part-2-set-up-appsflyer-integration-in-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=part-2-set-up-appsflyer-integration-in-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=note-4 h_01KQC152Q4BYHRW52BYBJHBGJ4=note-5 h_01KQC152Q45QE5M5BGD4RJNFR9=view-web-attribution-data h_01KQD9Z1XY7AB3CDE4FGHTKLM=measure-cost-clicks-and-impressions h_01KQC152Q45WC7HNZ64T98JJ6Y=traits-and-limitations" />

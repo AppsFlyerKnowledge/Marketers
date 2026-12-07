@@ -151,6 +151,8 @@ Yêu cầu các tùy chọn cài đặt sau tùy thuộc vào tình huống.
 
 <div id="retargeting-dashboard" />
 
+<div id="partner-level-retargeting-toggles" />
+
 <Accordion title="Retargeting Dashboard">
 
 Bảng điều khiển tổng quan chứa các chỉ số nhắm mục tiêu lại cũng như chỉ số thu hút người dùng. Các chỉ số này dựa trên LTV và liên quan đến những người dùng thu hút với chiến dịch nhắm mục tiêu lại.

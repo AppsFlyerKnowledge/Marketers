@@ -14,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/vi/sections/6551328497041
 ---
-- [Hướng dẫn bắt đầu nhanh &amp; Câu hỏi thường gặp về iOS 14, ATT và SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
+- [Hướng dẫn bắt đầu nhanh & Câu hỏi thường gặp về iOS 14, ATT và SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
 - [Thiết lập phân bổ Android nhiều cửa hàng  <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [Phân bổ liên kết giới thiệu tải trước AppsFlyer](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Measure attribution in the Chinese domestic market](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Measure preload campaigns with Google Play Install](/docs/measure-preload-campaigns-with-google-play-install)

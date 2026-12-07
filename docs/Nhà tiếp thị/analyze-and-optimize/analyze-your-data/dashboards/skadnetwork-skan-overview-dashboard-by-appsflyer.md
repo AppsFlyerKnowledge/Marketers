@@ -137,7 +137,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
         * Tự nhiên
         * Không tự nhiên
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/5c46dc05b4df07f3f60ff6015f115b4bc89106a6eb594f43d777af2100fdf460-360010368477.png" width="201px" />](https://files.readme.io/e30781379f0acb50d73e18e6c59ff76f8c91fa4cda6b92064310050555f826a3-360010359738.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/e30781379f0acb50d73e18e6c59ff76f8c91fa4cda6b92064310050555f826a3-360010359738.png" width="201px" />
       </td>
     </tr>
     <tr>
@@ -152,7 +152,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
           * Lượt nhấp
         * Tỷ lệ nhấp tới cài đặt
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />](https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />
       </td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
       <td>
         Các yếu tố có sẵn: Nguồn truyền thông, Chiến dịch, ID trang web, Bộ quảng cáo, Quảng cáo, Phiên bản
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />](https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />
       </td>
     </tr>
     <tr>
@@ -172,7 +172,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
       <td>
         Các yếu tố có sẵn: Nguồn truyền thông, Chiến dịch, ID trang web, Bộ quảng cáo, Quảng cáo, Phiên bản
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />](https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />
       </td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
       <td>
         Các sự kiện hàng đầu chứa cả người dùng tự nhiên và không tự nhiên. Sử dụng bộ lọc nguồn truyền thông, ở đầu trang, để phân biệt giữa người dùng tự nhiên và không tự nhiên hoặc theo nguồn truyền thông được chọn.
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />](https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />
       </td>
     </tr>
     <tr>
@@ -190,7 +190,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
         Các quốc gia hàng đầu
       </td>
       <td>
-        [<Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />](https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png)
+        <Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />
 
         Lưu ý: Biểu đồ này có sẵn cho các đại lý chứ không phải cho các nhà quảng cáo
       </td>
@@ -210,7 +210,7 @@ Các biểu đồ có sẵn phụ thuộc vào loại phép đo đã chọn.
         * Tất cả các số liệu khác trong bảng điều khiển được tính toán bằng cách sử dụng các bài đăng lại iOS được các mạng quảng cáo chuyển tiếp đến AppsFlyer hoặc từ dữ liệu được cung cấp trực tiếp bởi các SRN. Dự kiến sự khác biệt giữa số liệu sao chép đăng lại và các số liệu khác.
         * Biểu đồ sao chép đăng lại không có sẵn cho các đại lý.
 
-        [<Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />](https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png)
+        <Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />
 
         | Phương diện | Lưu ý |
         | --- | --- |

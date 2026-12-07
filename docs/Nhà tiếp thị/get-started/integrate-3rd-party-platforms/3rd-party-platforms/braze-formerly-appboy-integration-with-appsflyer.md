@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-03-30T08:39:03Z'
-  edited_at: '2026-08-14T15:06:14Z'
+  edited_at: '2026-12-02T08:45:53Z'
   id: 115001603343
   locale: en-us
   section: 3rd-party platforms
@@ -50,7 +50,7 @@ On Android, integrating with Braze requires that the Braze <Anchor target="_blan
 >
 > **Important Note**
 >
-> Make sure the lines of code are inserted at the correct place – after Braze SDK is launched and before the initialization code for AppsFlyer SDK (see the Initializing the SDK section in our Android SDK Integration Guide).
+> Make sure the lines of code are inserted at the correct place – after Braze SDK is launched and before the initialization code for AppsFlyer SDK.
 
 <Tabs>
 <Tab title="Android">
@@ -76,7 +76,6 @@ There are two Swift APIs, one with a completion handler and another using the ne
 let configuration = Braze.Configuration(
     apiKey: "<BRAZE_API_KEY>",
     endpoint: "<BRAZE_ENDPOINT>")
-configuration.useUUIDAsDeviceId = false
 let braze = Braze(configuration: configuration)
 braze.deviceId {
     brazeDeviceId in
@@ -90,7 +89,6 @@ braze.deviceId {
 let configuration = Braze.Configuration(
     apiKey: "<BRAZE_API_KEY>",
     endpoint: "<BRAZE_ENDPOINT>")
-configuration.useUUIDAsDeviceId = false
 let braze = Braze(configuration: configuration)
 let brazeDeviceId = await braze.deviceId()
 AppsFlyerLib.shared().customData = ["brazeDeviceId": brazeDeviceId]
@@ -100,7 +98,6 @@ AppsFlyerLib.shared().customData = ["brazeDeviceId": brazeDeviceId]
 
 ```objectivec
 BRZConfiguration *configurations = [[BRZConfiguration alloc] initWithApiKey:@"BRAZE_API_KEY" endpoint:@"BRAZE_END_POINT"];
-[configurations setUseUUIDAsDeviceId:NO];
 Braze *braze = [[Braze alloc] initWithConfiguration:configurations];
 [braze deviceIdWithCompletion:^(NSString * _Nonnull brazeDeviceId) {
     NSLog(@">>[BRZ]: %@", brazeDeviceId);

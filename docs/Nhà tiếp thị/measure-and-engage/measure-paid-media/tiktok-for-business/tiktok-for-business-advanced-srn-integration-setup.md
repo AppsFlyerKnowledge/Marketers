@@ -120,6 +120,8 @@ Một mã duy nhất được tạo trong Trình quản lý Quảng cáo TikTok 
 > * Khi di chuyển sang tích hợp mới (`tiktokglobal_int`), mọi giá trị từ tích hợp cũ (`bytedanceglobal_int`) đều được tự động nhập vào trường này.
 > * <Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">Tìm hiểu thêm về yêu cầu ID Ứng dụng TikTok đối với iOS 14</Anchor>
 
+<div id="share-organicnon-organic-indication" />
+
 <div id="note-4" />
 
 <div id="default-postbacks" />
@@ -311,6 +313,8 @@ Tìm hiểu thêm về <Anchor target="_blank" href="/marketers/vi/docs/set-up-a
 ## Thiết lập TikTok For Business dành cho đại lý
 
 Các đại lý làm việc thay mặt cho nhà quảng cáo có thể bật chức năng tích hợp TikTok for Business và bắt đầu nhận phân bổ cho các chiến dịch của họ. Tuy nhiên, chức năng tích hợp này có một số hạn chế đối với các đại lý.
+
+<div id="note-13" />
 
 <div id="note-12" />
 

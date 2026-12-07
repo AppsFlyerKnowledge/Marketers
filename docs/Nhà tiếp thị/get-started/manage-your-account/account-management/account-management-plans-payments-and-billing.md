@@ -367,7 +367,7 @@ Bất kể phương thức thanh toán thông thường của bạn là gì, b�
 
 <Accordion title="Thông tin thanh toán">
 
-Từ thẻ này, bạn có thể xem và cập nhật thông tin chi tiết về công ty và người liên hệ để thanh toán. [![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+Từ thẻ này, bạn có thể xem và cập nhật thông tin chi tiết về công ty và người liên hệ để thanh toán. ![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 
