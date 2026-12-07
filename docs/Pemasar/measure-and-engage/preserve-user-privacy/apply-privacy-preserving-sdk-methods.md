@@ -159,7 +159,7 @@ Sebagai gantinya, pada peluncuran pertama gunakan metode `start` dengan ***reque
 **Data dikirimkan ke AppsFlyer:**
 
 * **Saat diinstal:** Data atribusi lengkap dikirim ke AppsFlyer.
-* **Setelah instalasi**: Data in-app event dan data sesi dikirim ke AppsFlyer tanpa data atribusi. Setelah diterima, pengidentifikasi pengguna dianonimkan dan ID AppsFlyer serta alamat IP di-hash. Gambar berikut menunjukkan contoh data yang dianonimkan dan di-hash. [![DataSample_anonymized.png](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)
+* **Setelah instalasi**: Data in-app event dan data sesi dikirim ke AppsFlyer tanpa data atribusi. Setelah diterima, pengidentifikasi pengguna dianonimkan dan ID AppsFlyer serta alamat IP di-hash. Gambar berikut menunjukkan contoh data yang dianonimkan dan di-hash. ![DataSample_anonymized.png](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)
 
 > 📄 **Contoh**
 >

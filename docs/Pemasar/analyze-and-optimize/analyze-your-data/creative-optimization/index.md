@@ -15,6 +15,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/id/sections/4419063475217-Optimisasi-Materi-Iklan
 ---
+- [\[Beta\] Creative Optimization with AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Creative Optimization—onboarding guide](/docs/creative-optimization-onboarding-guide)
 - [Panduan Optimisasi Materi Iklan](/docs/creative-optimization-guide)
 - [Optimisasi Materi Iklan—Dashboard ikhtisar](/docs/creative-optimization-overview-dashboard)

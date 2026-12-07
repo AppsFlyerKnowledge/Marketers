@@ -314,7 +314,7 @@ Menguji penginstalan memungkinkan Anda unuk memastikan bahwa SDK AppsFlyer menga
      * **Untuk Android:** Dari file APK (atau Android Studio untuk pengembang)
      * **Untuk iOS:** Dari TestFlight (atau Xcode untuk pengembang)
 
-   Anda akan melihat penginstalan yang diatribusikan ke kampanye pengujian dengan sumber media yang disebut **Pengujian**. Tunggu hingga 30 menit hingga penginstalan muncul di dashboard aplikasi. [![Test_Install_Attribution_Link](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)
+   Anda akan melihat penginstalan yang diatribusikan ke kampanye pengujian dengan sumber media yang disebut **Pengujian**. Tunggu hingga 30 menit hingga penginstalan muncul di dashboard aplikasi. ![Test_Install_Attribution_Link](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)
 
 > 👍 **Tips**
 >

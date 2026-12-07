@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-07-26T11:53:06Z'
-  edited_at: '2026-09-07T13:34:12Z'
+  edited_at: '2026-11-29T11:04:51Z'
   id: 49156441281425
   locale: en-us
   section: AppsFlyer Web Attribution
@@ -47,7 +47,7 @@ This section compares PBA and Web Performance Measurement in two ways: overall c
 
 The table below compares PBA and Web Performance Measurement capabilities across data, reporting, and attribution.
 
-<table><tbody><tr><td>Capability</td><td>Description</td><td>PBA</td><td>Web Performance Measurement</td></tr><tr><td colspan="4"><strong>Data</strong></td></tr><tr><td>Data freshness</td><td>How quickly is data available for reporting</td><td><span>✗</span> Daily</td><td><span>✓</span> Hourly reports, approximately 2 hours of data freshness</td></tr><tr><td>Data model</td><td>Schema alignment with mobile attribution data</td><td><span>✗</span> Different from mobile</td><td><span>✓</span> Aligned with mobile, easy to join, and analyze</td></tr><tr><td colspan="4"><strong>Reporting</strong></td></tr><tr><td>Activity dashboard</td><td>Dashboard based on event time</td><td><span>✓</span> Supported</td><td><span>✓</span> Supported</td></tr><tr><td>Cohort dashboard</td><td>Analyze performance by acquisition cohort over time</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td>Data Locker raw data</td><td>Access to raw attribution data via Data Locker export</td><td><span>✓</span> Supported</td><td><span>✓</span> Supported</td></tr><tr><td>Ad-level granularity</td><td>Report breakdown from the campaign down to the ad level</td><td><span>✗</span> Dashboard only, not in raw data</td><td><span>✓</span> Full campaign granularity on both the dashboard and raw data</td></tr><tr><td>Cross-platform LTV</td><td>Stitch web and mobile user journeys into unified LTV</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td colspan="4"><strong>Cost and signals</strong></td></tr><tr><td>Web cost</td><td>Ingest and report on ad spend for web campaigns</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td>Optimization postbacks</td><td>Send optimization signals back to ad networks</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td colspan="4"><strong>Implementation</strong></td></tr><tr><td>Web SDK (Pixel)</td><td>Client-side SDK for measuring web visits and events</td><td><span>✓</span> Supported</td><td><span>✓</span> Same SDK, no code changes required</td></tr><tr><td>S2S support</td><td>Full server-side measurement for visits and events</td><td><span>✗</span> Events only</td><td><span>✓</span> Events and visits. Supports a full server-side implementation.</td></tr><tr><td colspan="4"><strong>Attribution engine</strong></td></tr><tr><td>Attribution windows</td><td>Configurable lookback, attribution, re-engagement, and inactivity windows</td><td><span>✗</span> Click lookback window only</td><td><span>✓</span> 5 configurable windows (full control)</td></tr><tr><td>Custom UA event</td><td>Define what event counts as a User Acquisition (UA) event beyond the first visit</td><td><span>✗</span> First visit only</td><td><span>✓</span> Any custom event (for example, sign-up, purchase)</td></tr><tr><td>UA vs. retargeting</td><td>Separate credit for new acquisition vs. re-engagement</td><td><span>✗</span> No UA concept, events attributed to last touch</td><td><span>✓</span> Dedicated UA and retargeting views with dual attribution credit</td></tr></tbody></table>
+<table><tbody><tr><td>Capability</td><td>Description</td><td>PBA</td><td>Web Performance Measurement</td></tr><tr><td colspan="4"><strong>Data</strong></td></tr><tr><td>Data freshness</td><td>How quickly is data available for reporting</td><td><span>✗</span> Daily</td><td><span>✓</span> Hourly reports, approximately 2 hours of data freshness</td></tr><tr><td>Data model</td><td>Schema alignment with mobile attribution data</td><td><span>✗</span> Different from mobile</td><td><span>✓</span> Aligned with mobile, easy to join, and analyze</td></tr><tr><td colspan="4"><strong>Reporting</strong></td></tr><tr><td>Activity dashboard</td><td>Dashboard based on event time</td><td><span>✓</span> Supported</td><td><span>✓</span> Supported</td></tr><tr><td>Cohort dashboard</td><td>Analyze performance by acquisition cohort over time</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td>Data Locker raw data</td><td>Access to raw attribution data via Data Locker export</td><td><span>✓</span> Supported</td><td><span>✓</span> Supported</td></tr><tr><td>Ad-level granularity</td><td>Report breakdown from the campaign down to the ad level</td><td><span>✗</span> Dashboard only, not in raw data</td><td><span>✓</span> Full campaign granularity on both the dashboard and raw data</td></tr><tr><td>Cross-platform LTV</td><td>Stitch web and mobile user journeys into unified LTV</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td colspan="4"><strong>Cost and signals</strong></td></tr><tr><td>Web cost</td><td>Ingest and report on ad spend for web campaigns</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td>Optimization postbacks</td><td>Send optimization signals back to ad networks</td><td><span>✗</span> Not supported</td><td><span>✓</span> Supported</td></tr><tr><td colspan="4"><strong>Implementation</strong></td></tr><tr><td>Web SDK</td><td>Client-side SDK for measuring web visits and events</td><td><span>✓</span> Supported</td><td><span>✓</span> Same SDK, no code changes required</td></tr><tr><td>S2S support</td><td>Full server-side measurement for visits and events</td><td><span>✗</span> Events only</td><td><span>✓</span> Events and visits. Supports a full server-side implementation.</td></tr><tr><td colspan="4"><strong>Attribution engine</strong></td></tr><tr><td>Attribution windows</td><td>Configurable lookback, attribution, re-engagement, and inactivity windows</td><td><span>✗</span> Click lookback window only</td><td><span>✓</span> 5 configurable windows (full control)</td></tr><tr><td>Custom UA event</td><td>Define what event counts as a User Acquisition (UA) event beyond the first visit</td><td><span>✗</span> First visit only</td><td><span>✓</span> Any custom event (for example, sign-up, purchase)</td></tr><tr><td>UA vs. retargeting</td><td>Separate credit for new acquisition vs. re-engagement</td><td><span>✗</span> No UA concept, events attributed to last touch</td><td><span>✓</span> Dedicated UA and retargeting views with dual attribution credit</td></tr></tbody></table>
 
 ### Traffic source resolution, PBA vs. Web Performance Measurement
 
@@ -61,6 +61,8 @@ If media source, channel, or campaign values differ from what PBA reported, here
 | Twitter via UTM (twitter + cpc) | X Ads | Twitter |
 
 Web Performance Measurement also remaps more PID values to display names, for example, `iossearchads_int` to Apple Search Ads, `metweb_int` to Facebook Ads, `twitterweb_int` to Twitter, `tiktokweb_int` to `tiktokglobal_int`, `snapweb_int` to `snapchat_int`. Reports built on the old raw values need to expect the new ones.
+
+Generic website referrals retain the domain suffix in Web Performance Measurement. For example, a referral from `m.facebook.com` resolves to `facebook.com`, and a referral from `shop.example.co.uk` resolves to `example.co.uk`. Specific search, AI answer, email, and advertising referrer mappings take precedence.
 
 </Accordion>
 
@@ -84,7 +86,9 @@ The custom `utm_source` + `utm_medium` mapping is broader in Web Performance Mea
 
 <Accordion title="Channel">
 
-Channel **values** also change format, from PBA's Direct / Organic search / Social media / Email / Ad / Referral / Other to the new DIRECT / ORGANIC\_SEARCH / SOCIAL\_MEDIA / EMAIL / AD / REFERRAL / OTHER. Filters and groupings keyed on the old labels need updating.
+Web Performance Measurement provides separate channels for paid and organic traffic from social platforms and AI assistants. Other categories include email, messaging, organic search, video, referrals, direct traffic, and paid advertising.
+
+You can also use your own channel names by adding `af_channel` to campaign links when a media source is identified. See the <Anchor target="_blank" href="/marketers/id/docs/about-traffic-source-resolution#step-4-channel-classification">full channel list and custom-channel instructions</Anchor>.
 
 </Accordion>
 
@@ -183,7 +187,7 @@ If you already consume PBA's Website visits and Website events raw data reports,
 | `install_time` | Most recent app install time | Deprecated | Mobile cross-platform field. The web user-acquisition (conversion) time is `event_time__conversion` a separate concept. |
 | `ip` | Visitor IP address | Renamed | `ip_address_value`, same value, plus `ip_address_type` for the hashing method. |
 | `language` | Reported by user agent (for example, "English") | Redefined | `language`, value format changes to ISO 639-1 and country code. |
-| `media_channel` | Attributed to the website visit ("Ad") | Deprecated | Can be covered by `sub_param_1-5` if needed. |
+| `media_channel` | Attributed to the website visit ("Ad") | Renamed | `channel`, values differ. |
 | `media_source` | Attributed to the website visit | Unchanged | `media_source`. |
 | `media_type` | Attributed to the website visit ("Paid") | Deprecated | Empty for web. Organic vs. paid now comes from the `is_organic` boolean. |
 | `oaid` | Advertising identifier | Deprecated | Mobile/device ID, not relevant for web. |
@@ -267,7 +271,7 @@ Status legend: Unchanged = same name and data. Renamed = same data, new column. 
 | install_time | Deprecated | Mobile field. The web user-acquisition time is event_time__conversion, a separate concept. |
 | ip | Renamed | ip_address_value (plus ip_address_type for the hashing method). |
 | language | Redefined | language, format changes to ISO 639-1 + country code (was, for example, "English"). |
-| media_channel | Deprecated | Can be covered by sub_param_1-5 if needed. |
+| media_channel | Renamed + values change | channel, values differ (see "Attributed-value changes" below). |
 | media_source | Unchanged | media_source (but see value renames below). |
 | media_type | Deprecated | Use the is_organic boolean instead. |
 | original_url | Renamed | Consolidated into event_url (on visits, event_url equals the original URL). Standalone column gone. |
@@ -282,7 +286,7 @@ Status legend: Unchanged = same name and data. Renamed = same data, new column. 
 
 The attribution engine resolves traffic sources differently, so some VALUES change even where field names don't:
 - media_source renames: doubleclick_int → dv360_int (Google display/video via UTM); "X Ads" → "Twitter" (Twitter via UTM). More PID values now remap to display names (for example, iossearchads_int → Apple Search Ads, metweb_int → Facebook Ads, tiktokweb_int → tiktokglobal_int, snapweb_int → snapchat_int).
-- Channel labels change format: Direct / Organic search / Social media / Email / Ad / Referral / Other become DIRECT / ORGANIC_SEARCH / SOCIAL_MEDIA / EMAIL / AD / REFERRAL / OTHER.
+- Channel values change: PBA's labels (Direct, Organic search, Social media, Email, Ad, Referral, Other) are replaced by Web Performance Measurement's channels (paid_ai, paid_social, paid, email, messaging, aeo, seo, organic_video, organic_social, referral, direct, other). An af_channel value is used when a media source is identified.
 - Click-ID coverage expanded (more networks resolve from click IDs); dclid alone no longer resolves; fbclid is not used.
 
 Scan the codebase for any filter, CASE, join key, or dashboard grouping keyed on these old values and update them.

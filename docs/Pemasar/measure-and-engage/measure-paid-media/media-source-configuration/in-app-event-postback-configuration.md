@@ -24,6 +24,8 @@ x-zendesk:
 ---
 > **Sekilas:** Ukur interaksi aplikasi dan kualitas pengguna Anda, dan optimalkan kampanye menggunakan data in-app event.
 
+<div id="note" />
+
 <div id="overview" />
 
 ## Ringkasan
@@ -36,14 +38,14 @@ In-app event memungkinkan pemasar untuk mengukur interaksi aplikasi dan kualitas
 
 Pemasar dapat memilih untuk in-app event mana yang ingin mereka kirimkan postback ke jaringan iklan, menggunakan setelan yang dijelaskan dalam artikel ini.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Catatan**
 >
 > * In-app event mencakup **event yang ditolak**, artinya in-app event diblokir oleh Protect360 atau event ditemukan tidak sesuai dengan aturan validasi target.
 > * Jika bagian **Postback in-app event** tidak ada di tab **Integrasi** , itu berarti mitra belum menyiapkan catatan in-app event dengan AppsFlyer dalam konfigurasi awalnya. Mitra dapat menghubungi AppsFlyer menggunakan <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget asisten mitra</Anchor> untuk menyelesaikan integrasi.
 
-<div id="note-1" />
+<div id="note-2" />
 
 <div id="in-app-event-postback-window" />
 
@@ -72,7 +74,7 @@ Postback selalu dikirim berdasarkan pengaturan jendela **saat ini** . Lihat cont
 
 Saat mulai menyiapkan postback in-app event, periode waktu default secara otomatis diatur ke enam bulan.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Catatan**
 >
@@ -97,7 +99,7 @@ Misalnya, saat pengguna membeli sesuatu melalui aplikasi, pemasar dapat menamain
 
 Untuk memastikan event pemasar cocok dengan event yang sama dengan mitra, nama event harus dipetakan.
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Catatan**
 >
@@ -113,7 +115,7 @@ Setiap mitra memutuskan metode mana yang akan digunakan untuk memetakan in-app e
 * [Pilih ID event dari daftar](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [Kirim event apa adanya (belum dipetakan)](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Catatan**
 >
@@ -127,7 +129,7 @@ Setiap mitra memutuskan metode mana yang akan digunakan untuk memetakan in-app e
 * **Event AppsFlyer**: Dari daftar event aplikasi Anda, pilih event.
 * **dipetakan ke event mitra**: Di bidang teks, masukkan ID event yang diterima dari mitra, yang sesuai dengan event aplikasi Anda (event AppsFlyer)
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Catatan**
 >
@@ -160,7 +162,7 @@ Anda dapat memilih event mana yang belum dipetakan untuk dikirim ke mitra:
 * **Tambahkan secara manual:** Pilih event tertentu.
 * **Kirim semua event (tidak termasuk uninstal dan sesi)**: Kirim semua event Anda. Ini tidak termasuk uninstal, sesi (peluncuran aplikasi), dan event `af_app_opened` .
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Catatan**
 >
@@ -201,11 +203,11 @@ Untuk setiap event, Anda dapat memilih kapan akan mengirim postback (dalam perio
 
 <div id="tip" />
 
-<div id="note-8" />
+<div id="note-9" />
 
 <div id="share-revenue" />
 
-<div id="note-7" />
+<div id="note-8" />
 
 <div id="data-to-include-in-the-postbacks" />
 
@@ -306,7 +308,7 @@ Saat mengonfigurasi persyaratan, pastikan pertimbangan berikut dipenuhi untuk ev
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **Catatan**
 >
@@ -353,7 +355,7 @@ Daftar event yang tersedia untuk pemetaan hanya menampilkan event yang telah dil
 3. Petakan event ke pengidentifikasi mitra.
 4. Klik **Simpan Integrasi** untuk memastikan pemetaan direkam.
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **Catatan**
 >
@@ -395,7 +397,7 @@ Pemasar dapat mengizinkan agensi untuk mengonfigurasi postback in-app event.
 
 <div id="h_01HDP3XHBPA5GZEVERMBN43JH0" />
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📄 **Lihat juga**
 >

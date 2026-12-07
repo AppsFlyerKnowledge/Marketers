@@ -67,7 +67,7 @@ The app owner can share any link ID with any other account, identified by its cu
 
 > 📘 **Note**
 >
-> * On the Google Ads dashboard click (3 dots) >> ***Linked accounts*** >> ***Third-party app analytics details*** [![](https://files.readme.io/3fa87bcaa7f1eecfdee20d6d7568e71bcc2ffe6ba20334fe473279ae484b2294-115016034186.png)](https://files.readme.io/3fa87bcaa7f1eecfdee20d6d7568e71bcc2ffe6ba20334fe473279ae484b2294-115016034186.png)
+> * On the Google Ads dashboard click (3 dots) >> ***Linked accounts*** >> ***Third-party app analytics details*** ![](https://files.readme.io/3fa87bcaa7f1eecfdee20d6d7568e71bcc2ffe6ba20334fe473279ae484b2294-115016034186.png)
 > * The other account needs to approve the "share".
 > * As a result, the other account is authorized to run Google Ads campaigns for the app.
 

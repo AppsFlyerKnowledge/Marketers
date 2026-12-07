@@ -15,12 +15,12 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/id/sections/6551015912465-Lindungi-lalu-lintas-Anda
 ---
+- [Panduan anti-kecurangan Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [\[Closed beta\] Validation Rules API](/docs/closed-beta-validation-rules-api)
 - [Closed Beta: Protect360 Explore insights with Val anti-fraud assistant](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Protect360 onboarding guide](/docs/protect360-onboarding-guide)
 - [\[Beta\] Fraud protection studio](/docs/beta-fraud-protection-studio)
 - [\[Closed beta\] Implementing Series of Events Rule for advanced fraud prevention](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Panduan anti-kecurangan Protect360 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Dashboard Protect360](/docs/protect360-dashboard)
 - [Basic fraud detection and insights​ with ProtectLITE dashboard and reporting](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Laporan data lengkap Protect360](/docs/protect360-raw-data-reports)

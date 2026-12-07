@@ -13,6 +13,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/id/sections/6551015977105-Kelola-aplikasi-Anda
 ---
+- [Data storage residency: choose where your app’s data is stored](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
 - [Apply settings to multiple apps at once](/docs/apply-settings-to-multiple-apps-at-once)
 - [Changing app currency settings](/docs/changing-app-currency-settings)
 - [Product Line: Group apps for cross-platform attribution](/docs/product-line-group-apps-for-cross-platform-attribution)
