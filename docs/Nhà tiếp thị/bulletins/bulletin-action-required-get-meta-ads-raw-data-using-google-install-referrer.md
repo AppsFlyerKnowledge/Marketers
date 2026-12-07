@@ -100,7 +100,7 @@ x-zendesk:
         3. Chọn ứng dụng mà bạn muốn truy cập khóa giải mã của mình.
         4. Điều hướng đến **Settings** > **Basic** ở bên trái trang.
 
-           [![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
+           ![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
         5. Cuộn xuống đến mục **Android** và bạn sẽ thấy khóa giải mã của mình được ghi nhãn **Install Referrer decryption key** bên dưới trường **Package Names**. **Lưu ý**: Đây là mục tương tự mà bạn đã cấu hình tên gói của mình và Google Play Store.
 
         **Để kích hoạt cơ chế liên kết giới thiệu trong AppsFlyer.**

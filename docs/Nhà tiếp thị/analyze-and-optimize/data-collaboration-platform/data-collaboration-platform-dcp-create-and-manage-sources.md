@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-05-02T13:56:27Z'
-  edited_at: '2026-09-22T08:22:34Z'
+  edited_at: '2026-11-25T08:45:47Z'
   id: 24740010687249
   locale: en-us
   section: Data Collaboration Platform
@@ -312,7 +312,7 @@ Why use Append?
 | **Upload cadence** | Keeps transfer cost & ops overhead low | Upload daily, or bundle 7-day folders and upload weekly |
 | **One folder per day** | Enables date filtering & avoids scanning large batches | Place each day's delta in `dt=YYYY‑MM‑DD/` |
 | **Unique file names** | Prevents accidental overwrites | Give files unique names modeled like this:`events_2025‑08‑04.parquet` `events_2025‑08‑05.parquet` |
-| **Required columns** | Enables tracking of changes | The file must include:<ul><li>A date column to associate records with a reporting timeframe.<ul><li>A version column to track data revisions.</li></ul></li></ul>**Note:** Files missing these columns will result in a loading error in DCP. |
+| **Required columns** | Enables viewing of changes | The file must include:<ul><li>A date column to associate records with a reporting timeframe.<ul><li>A version column to see data revisions.</li></ul></li></ul>**Note:** Files missing these columns will result in a loading error in DCP. |
 
 <span id="h_01K2A7MAWTV3FY1GZSXQFNX4JS"></span>**Folder anatomy:**
 

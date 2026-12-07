@@ -15,6 +15,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/vi/sections/4419063475217-Creative-Optimization
 ---
+- [\[Beta\] Creative Optimization with AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Creative Optimization—onboarding guide](/docs/creative-optimization-onboarding-guide)
 - [Hướng dẫn về Creative Optimization](/docs/creative-optimization-guide)
 - [Tối ưu hóa Quảng cáo—Bảng điều khiển tổng quan](/docs/creative-optimization-overview-dashboard)

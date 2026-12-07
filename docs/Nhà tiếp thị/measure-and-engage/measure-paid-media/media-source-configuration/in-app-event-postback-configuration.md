@@ -24,6 +24,8 @@ x-zendesk:
 ---
 > **Tổng quan:** Đo lường mức độ tương tác với ứng dụng và chất lượng của người dùng, đồng thời tối ưu hóa các chiến dịch bằng cách sử dụng dữ liệu sự kiện trong ứng dụng.
 
+<div id="note" />
+
 <div id="overview" />
 
 ## Tổng quan
@@ -36,14 +38,14 @@ Sự kiện trong ứng dụng cho phép các nhà tiếp thị đo lường lư
 
 Nhà tiếp thị có thể chọn các sự kiện trong ứng dụng mà họ muốn gửi đăng lại đến các mạng quảng cáo, bằng cách sử dụng các tùy chọn cài đặt được mô tả trong bài viết này.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Lưu ý**
 >
 > * Các sự kiện trong ứng dụng bao gồm **các sự kiện bị từ chối**, nghĩa là các sự kiện trong ứng dụng bị Protect360 chặn hoặc các sự kiện được phát hiện là không tuân thủ các quy tắc xác thực mục tiêu.
 > * Nếu phần **In-app event postbacks** không tồn tại trong tab **Integration**, thì có nghĩa là đối tác chưa thiết lập ghi nhận sự kiện trong ứng dụng với AppsFlyer trong cấu hình sơ bộ. Đối tác có thể liên hệ với AppsFlyer bằng <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">tiện ích trợ lý đối tác</Anchor> để hoàn tất quá trình tích hợp.
 
-<div id="note-1" />
+<div id="note-2" />
 
 <div id="in-app-event-postback-window" />
 
@@ -72,7 +74,7 @@ Các đăng lại luôn được gửi dựa trên phần cài đặt khung th�
 
 Khi bắt đầu thiết lập đăng lại sự kiện trong ứng dụng, thời gian mặc định sẽ tự động được đặt thành sáu tháng.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Lưu ý**
 >
@@ -97,7 +99,7 @@ Ví dụ, khi người dùng mua thứ gì đó thông qua một ứng dụng, m
 
 Để đảm bảo rằng các sự kiện của nhà tiếp thị khớp với các sự kiện giống như các sự kiện của đối tác thì tên sự kiện phải được ánh xạ.
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Lưu ý**
 >
@@ -113,7 +115,7 @@ Mỗi đối tác sẽ tự quyết định sử dụng phương thức nào tro
 * [Chọn ID sự kiện từ danh sách](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [Gửi các sự kiện như vốn có (chưa được ánh xạ)](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Lưu ý**
 >
@@ -127,7 +129,7 @@ Mỗi đối tác sẽ tự quyết định sử dụng phương thức nào tro
 * **Sự kiện AppsFlyer**: Từ danh sách các sự kiện trong ứng dụng của bạn, hãy chọn một sự kiện.
 * **được ánh xạ tới sự kiện đối tác**: Trong trường văn bản, hãy nhập ID sự kiện nhận được từ đối tác, tương ứng với sự kiện trong ứng dụng của bạn (sự kiện AppsFlyer)
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Lưu ý**
 >
@@ -160,7 +162,7 @@ Bạn có thể chọn những sự kiện chưa được ánh xạ để gửi 
 * **Thêm theo cách thủ công:** Chọn các sự kiện cụ thể.
 * **Gửi tất cả sự kiện (không bao gồm lượt gỡ cài đặt và phiên)**: Gửi tất cả sự kiện của bạn. Điều này không bao gồm lượt gỡ cài đặt, phiên (lượt khởi chạy ứng dụng) và sự kiện `af_app_opened` .
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Lưu ý**
 >
@@ -201,11 +203,11 @@ Bạn có thể chọn những sự kiện chưa được ánh xạ để gửi 
 
 <div id="tip" />
 
-<div id="note-8" />
+<div id="note-9" />
 
 <div id="share-revenue" />
 
-<div id="note-7" />
+<div id="note-8" />
 
 <div id="data-to-include-in-the-postbacks" />
 
@@ -306,7 +308,7 @@ Khi định cấu hình các điều kiện, hãy đảm bảo đáp ứng các 
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **Lưu ý**
 >
@@ -353,7 +355,7 @@ Danh sách các sự kiện có sẵn để ánh xạ chỉ hiển thị các s�
 3. Ánh xạ sự kiện với mã định danh đối tác.
 4. Hãy nhấp vào **Save Integration** để đảm bảo ánh xạ được ghi lại.
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **Lưu ý**
 >
@@ -395,7 +397,7 @@ Nhà tiếp thị có thể cho phép các đại lý định cấu hình đăng
 
 <div id="h_01HDP3XHBPA5GZEVERMBN43JH0" />
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📄 **Xem thêm**
 >
