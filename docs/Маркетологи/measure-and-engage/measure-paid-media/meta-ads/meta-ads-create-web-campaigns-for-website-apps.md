@@ -98,6 +98,8 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 6. Заполните поле **«Токен доступа»**. Чтобы получить токен доступа, следуйте<Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token">этим инструкциям.</Anchor>
 7. Включите опцию **Ограничить использование Meta Ads личной информации пользователей (CCPA)**, чтобы обеспечить соблюдение <Anchor target="_blank" href="/marketers/ru/docs/send-opendsr-api-requests">законодательных положений по защите данных</Anchor>.
 
+   <div id="note-4" />
+
    <div id="note-3" />
 
    > 📘 **Примечание**
@@ -125,9 +127,9 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
    * **Все медиаисточники, включая органические**:\n отправляйте постбэки для событий, атрибутированных любому партнеру, а также\n для органических событий.
 7. В столбце **«Включая»** выберите, будут ли события отправляться со значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">«Данные для включения в постбэки»</Anchor>.
 
-   <div id="note-5" />
+   <div id="note-6" />
 
-   <div id="note-4" />
+   <div id="note-5" />
 
    <div id="important" />
 
@@ -172,7 +174,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
    1. В Meta Ads выберите пользовательское событие, которое вы хотите установить в качестве цели кампании, и отметьте его как действие конверсии.
    2. В AppsFlyer на странице **Интеграция Meta Web** в разделе **Постбэки по событиям в приложении** сопоставьте событие AppsFlyer с пользовательским партнерским событием в столбце, **Сопоставлено с партнерским событием** и назовите его тем же именем, что и действие конверсии в Meta Ads.
 
-   <div id="note-6" />
+   <div id="note-7" />
 
    > 📘 **Примечание**
    >
@@ -220,7 +222,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Примечание**
 >

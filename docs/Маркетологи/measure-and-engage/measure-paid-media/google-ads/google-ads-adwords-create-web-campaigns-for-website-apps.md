@@ -107,6 +107,8 @@ AppsFlyer поддерживает интеграцию с Google Ads (`googlead
 
 Свяжите события на вашем сайте с действиями конверсии в Google Ads. AppsFlyer отправляет эти события в Google через OCI для оптимизации на основе конверсий.
 
+<div id="note-3" />
+
 <div id="note-2" />
 
 > 📘 **Примечание**
@@ -118,9 +120,9 @@ AppsFlyer поддерживает интеграцию с Google Ads (`googlead
 3. Нажмите **Добавить событие**.
 4. В столбце **«Событие AppsFlyer**» выберите событие веб-сайта, которое хотите отправить (например, `purchase`, `sign_up`).
 
-   <div id="note-4" />
+   <div id="note-5" />
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **Примечание**
    >
@@ -178,7 +180,7 @@ AppsFlyer поддерживает интеграцию с Google Ads (`googlead
 
 7. Введите **название конверсии** и нажмите **«Добавить**».
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **Примечание**
    >
@@ -215,7 +217,7 @@ Google <Anchor target="_blank" href="https://support.google.com/google-ads/answe
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Примечание**
 >
@@ -233,7 +235,7 @@ Google <Anchor target="_blank" href="https://support.google.com/google-ads/answe
 * **Экспорт сырых данных:** Данные веб-атрибуции также доступны на <Anchor target="_blank" href="/marketers/ru/docs/raw-data-export-page">странице «Экспорт сырых данных</Anchor>».
   * В этом`media_source`поле отображаются`googleadwords_int` веб-события, атрибутированные с Google Ads.
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Примечание**
 >

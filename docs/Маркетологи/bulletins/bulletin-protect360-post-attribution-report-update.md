@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2020-11-25T11:39:55Z'
-  edited_at: '2026-10-19T14:40:41Z'
+  edited_at: '2026-12-03T14:18:18Z'
   id: 360015900018
   locale: ru
   section: Bulletins

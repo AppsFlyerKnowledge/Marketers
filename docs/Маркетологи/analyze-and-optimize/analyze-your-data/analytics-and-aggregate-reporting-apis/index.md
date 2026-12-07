@@ -16,11 +16,11 @@ x-zendesk:
 ---
 - [Обзор агрегированной отчетности и аналитики <span class="af-star">★</span>](/docs/aggregated-and-analytics-reporting-overview)
 - [Рассчитайте количество активных пользователей за день/месяц (DAU и MAU)](/docs/calculate-daily-and-monthly-active-users-dau-and-mau)
-- [Расширенные агрегированные отчёты в Data Locker](/docs/advanced-aggregated-reports-in-data-locker)
+- [Расширенные агрегированные отчеты в Data Locker](/docs/advanced-aggregated-reports-in-data-locker)
 - [Когортная аналитика через Data Locker](/docs/cohort-analytics-via-data-locker)
 - [Доступность исторических агрегированных данных](/docs/historical-aggregate-data-availability)
 - [Изменения в названиях кампаний](/docs/campaign-name-changes)
 - [Сводная таблица — метрики пользователей](/docs/pivot-table-user-metrics)
-- [Когортный API](/docs/cohort-api)
+- [API когорт](/docs/cohort-api)
 - [Master API — метрики привлечения пользователей через API](/docs/master-api-user-acquisition-metrics-via-api)
 - [О превышенных показателях и ограничениях количества элементов](/docs/measure-exceeded-dimensions-and-cardinality-limits)

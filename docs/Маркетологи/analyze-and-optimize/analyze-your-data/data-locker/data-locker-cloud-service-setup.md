@@ -269,7 +269,7 @@ Data Locker — это решение AppsFlyer для потоковой пе�
 **Чтобы создать набор данных BigQuery:**
 
 1. В BigQuery создайте проект или используйте существующий проект
-2. В проекте нажмите **CREATE DATASET**. [![GCSCreateDataSEt_1_.png](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)
+2. В проекте нажмите **CREATE DATASET**. ![GCSCreateDataSEt_1_.png](https://files.readme.io/702b81dcff4185ce98ad82afd0a9b545f99ef49e3f6292709f3b00330821472c-4405548469521.png)
 3. Присвойте набору данных подходящий идентификатор.
 
    <div id="note" />

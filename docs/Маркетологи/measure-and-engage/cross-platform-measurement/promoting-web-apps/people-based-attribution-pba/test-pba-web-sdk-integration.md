@@ -45,7 +45,7 @@ x-zendesk:
       <td>
         <span id="page-main-view"></span>**Основной вид страницы**
 
-        [<Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />](https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg)
+        <Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />
 
         * Сначала отображаются самые последние события.
         * **Кэш событий**:
@@ -69,7 +69,7 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        **Детализированный вид**[![mceclip0.png](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)
+        **Детализированный вид**![mceclip0.png](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)
 
         Нажмите на строку события, чтобы показать ее содержимое после обработки. Дополнительную информацию см. <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">в параметрах событий веб-SDK.</Anchor>
       </td>
@@ -149,9 +149,9 @@ x-zendesk:
 
 | Шаг | Действие<br /><br />(Введите команды) | Страница тестирования интеграции веб-SDK<br /><br />(Ожидаемый результат) |
 | --- | --- | --- |
-| 1 | Откройте новую вкладку в браузере и перейдите на любую страницу вашего сайта. | PBA зарегистрирует событие `'pageLoad'` при открытии/обновлении вашего сайта:<br /><br />[![PBATestingWebSDKPageLoadEvent_en-us.png](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png)](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
-| 2 | Войдите/зарегистрируйтесь на своем сайте как пользователь, <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">чтобы вызвать событие setCustomerUserId</Anchor>. | [![mceclip3.png](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png)](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
-| 3 | <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Начните отправлять веб-события,</Anchor> чтобы убедиться, что PBA обрабатывает их правильно.<br /><br />**Примечание.**<br /><br />Если не указано иное, `eventRevenue` и `eventRevenueCurrency` заполнены значениями по умолчанию:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>[![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters | [![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png)](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
+| 1 | Откройте новую вкладку в браузере и перейдите на любую страницу вашего сайта. | PBA зарегистрирует событие `'pageLoad'` при открытии/обновлении вашего сайта:<br /><br />![PBATestingWebSDKPageLoadEvent_en-us.png](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
+| 2 | Войдите/зарегистрируйтесь на своем сайте как пользователь, <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">чтобы вызвать событие setCustomerUserId</Anchor>. | ![mceclip3.png](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
+| 3 | <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Начните отправлять веб-события,</Anchor> чтобы убедиться, что PBA обрабатывает их правильно.<br /><br />**Примечание.**<br /><br />Если не указано иное, `eventRevenue` и `eventRevenueCurrency` заполнены значениями по умолчанию:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters | ![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
 
 </Accordion>
 

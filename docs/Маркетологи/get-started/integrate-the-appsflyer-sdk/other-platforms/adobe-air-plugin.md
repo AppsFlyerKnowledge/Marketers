@@ -106,7 +106,7 @@ x-zendesk:
 >
 >    См. пример снимка экрана ниже.
 >
->    [![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
+>    ![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
 > 5. Соберите APK.back (он появится в папке `app_name/dist` folder).
 >    `apktool b app`
 > 6. Подпишите APK.

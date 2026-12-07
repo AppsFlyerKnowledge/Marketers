@@ -16,7 +16,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2021-07-20T11:47:58Z'
-  edited_at: '2026-10-19T14:40:26Z'
+  edited_at: '2026-12-03T14:18:03Z'
   id: 4404329828497
   locale: ru
   section: Bulletins

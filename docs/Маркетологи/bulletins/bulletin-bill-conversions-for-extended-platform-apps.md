@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2026-01-11T07:07:19Z'
-  edited_at: '2026-10-19T14:38:02Z'
+  edited_at: '2026-12-03T14:15:45Z'
   id: 42720965896721
   locale: ru
   section: Bulletins

@@ -39,7 +39,7 @@ x-zendesk:
 
 ## Действия
 
-[![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)В следующей таблице описаны основные шаги, необходимые для миграции. Чтобы получить точную разбивку общих задач, а также фиксировать прогресс, загрузите <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">эту электронную таблицу</Anchor>.
+![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)В следующей таблице описаны основные шаги, необходимые для миграции. Чтобы получить точную разбивку общих задач, а также фиксировать прогресс, загрузите <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">эту электронную таблицу</Anchor>.
 
 Вы можете выполнять эти действия одновременно, то есть маркетологи, разработчики и инженеры по обработке данных могут, по большей части, работать над поставленными перед ними задачами параллельно. Обратите внимание, что мы рекомендуем вам:
 
@@ -288,8 +288,8 @@ SRN отвечают партнерам по измерению эффектив
 
 | Вариант | Столбцы | Когда использовать | Например |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID/IDFV | <ul><li>Если у всех ваших пользователей Android есть идентификаторы GAID.</li><li>Только пользователи iOS</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + Device ID type | <ul><li>Если у некоторых из ваших пользователей Android есть только IMEI или Android ID, но нет GAID (независимые площадки, версии Android ниже 4.4.2).</li><li>Android ID должен иметь шестнадцатеричный формат.</li></ul>**Внимание**:<ul><li>Используйте точно эти строки для столбца **ID type**: advertiserId (также поддерживается amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Если вы используете android\_id или imei, и позднее AppsFlyer получит лучший идентификатор, может быть зарегистрирована новая атрибуция.</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID/IDFV | <ul><li>Если у всех ваших пользователей Android есть идентификаторы GAID.</li><li>Только пользователи iOS</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | App ID + Device ID + Device ID type | <ul><li>Если у некоторых из ваших пользователей Android есть только IMEI или Android ID, но нет GAID (независимые площадки, версии Android ниже 4.4.2).</li><li>Android ID должен иметь шестнадцатеричный формат.</li></ul>**Внимание**:<ul><li>Используйте точно эти строки для столбца **ID type**: advertiserId (также поддерживается amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Если вы используете android\_id или imei, и позднее AppsFlyer получит лучший идентификатор, может быть зарегистрирована новая атрибуция.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **Правила для CSV-файла:**
 
