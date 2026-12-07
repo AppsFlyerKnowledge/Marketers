@@ -1,5 +1,5 @@
 ---
-title: アプリユーザーをWeb URLにリダイレクト
+title: アプリユーザーのWebサイトへの誘導
 metadata:
   keywords:
     - OneLink
@@ -13,36 +13,39 @@ x-zendesk:
     - Marketers
     - Social-to-App
   created_at: '2022-02-22T11:45:43Z'
-  edited_at: '2026-10-14T09:34:14Z'
+  edited_at: '2026-11-26T15:00:41Z'
   id: 4460838224273
   locale: ja
   section: Owned media attribution
   section_id: 6551214397585
   url: https://support.appsflyer.com/hc/ja/articles/4460838224273
 ---
-> **概要：** 概要：アプリユーザーを、OneLinkで生成されたURLを使用して Web URLまたはソーシャルメディアページにリダイレクトします。
+> **概要：** OneLinkで生成したURLを使用して、アプリユーザーをWebページやソーシャルメディアのページへ誘導します。
 
 <div id="redirect-app-users-to-a-web-url" />
 
-## アプリユーザーをWeb URLにリダイレクト
+## アプリユーザーのWebページへの誘導
 
-広告主は、外部のWebページまたはソーシャルサイトにユーザーを誘導するOneLink URLを投稿できます。AppsFlyerは、アプリ内でリンクのクリックを計測し、それによって広告の効果を判断することができます。
+広告主は、外部のWebページやソーシャルメディアのサイトへ誘導するOneLink URLを掲載できます。 AppsFlyerでアプリ内のリンクのクリック数を計測し、広告効果を確認できます。
 
-**前提条件**：少なくとも1つのアプリが登録されたAppsFlyerアカウントを持っていること
+**前提条件**：1つ以上のアプリが登録されたAppsFlyerアカウント。
 
-**アプリからWebへのリダイレクトを設定する方法**：
+**アプリからWebサイトへのリダイレクト設定手順**：
 
-1. <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>を設定してください。
-   * **アプリがインストールされた場合**のセクションで、アプリ起動の方法（ユニバーサルリンク、アプリリンク、またはURIスキーム）を設定していないことを確認してください。
-2. <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLinkカスタムリンク</Anchor>を作成してください。
-   * **アプリがインストールされている場合**のセクションで、リダイレクトの設定が正しいWeb URLになっていることを確認してください。
-3. **注：**
+1. <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>を設定します。
+   * ［**アプリがインストールされている場合**］セクションでは、アプリを開く方法（ユニバーサルリンク、App Links、URIスキーム）を設定しないでください。
+2. <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLinkカスタムリンク</Anchor>を作成します。
+   * ［**アプリがインストールされていない場合**］セクションで、リダイレクト先に目的のWebページのURLが設定されていることを確認します。
+   * URIスキームを指定した`af_dp`パラメータは追加しないでください。
+3. 誘導先のドメインが、<Anchor target="_blank" href="/marketers/ja/docs/set-up-your-domain-redirect-allowlist">リダイレクト許可リスト</Anchor>に登録されていることを確認します。   
+   **注意：** 検証済みの信頼できるドメインにユーザーを誘導するため、ドメインのリダイレクト許可リストの設定は必須です。
 
-**リンクをテストする方法**：
+**リンクのテスト手順**：
 
-**前提条件**：
+**前提条件**：アプリがインストールされているモバイルデバイス。
 
-1. **注：** リンクを自分宛てにメールまたはWhatsAppなどのメッセンジャーアプリ経由で送信し、自分の端末でリンクを押下します。OSのメモ帳アプリや、モバイルブラウザのURLバーに直接貼り付けたりしないでください。
-2. Web URLにリダイレクトされるはずです。
+1. 短縮URLまたは長いURLを自分のスマートフォンに送信し、クリックします。  
+   **注意**：メールやWhatsAppで自分宛てにリンクを送り、スマートフォンで開いてください。 iOSのメモアプリや、モバイルブラウザのアドレスバーに直接貼り付けないでください。
+2. 指定したWebページに移動することを確認します。
 
-<div data-zendesk-anchors="redirect-app-users-to-a-web-url=%E3%82%A2%E3%83%97%E3%83%AA%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92web-url%E3%81%AB%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%83%88 01JENAXDEE8C81DN0JGPWPZQSY=%E3%82%A2%E3%83%97%E3%83%AA%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92web-url%E3%81%AB%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%83%88" />
+<div data-zendesk-anchors="redirect-app-users-to-a-web-url=%E3%82%A2%E3%83%97%E3%83%AA%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AEweb%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%B8%E3%81%AE%E8%AA%98%E5%B0%8E 01JENAXDEE8C81DN0JGPWPZQSY=%E3%82%A2%E3%83%97%E3%83%AA%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AEweb%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%B8%E3%81%AE%E8%AA%98%E5%B0%8E" />

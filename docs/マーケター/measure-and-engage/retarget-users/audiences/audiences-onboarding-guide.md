@@ -1,5 +1,5 @@
 ---
-title: オーディエンスオンボーディングガイド
+title: Audiences導入ガイド
 metadata:
   keywords:
     - Premium
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2024-08-05T11:44:00Z'
-  edited_at: '2026-10-14T09:34:28Z'
+  edited_at: '2026-11-18T18:31:27Z'
   id: 27276077637649
   locale: ja
   section: Audiences
@@ -22,36 +22,38 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **概要**：AppsFlyer Audiencesを使用して、カスタマイズされたオーディエンスセグメントを構築し、パートナーネットワークに接続することで、最も効果的なユーザー獲得およびリマーケティングキャンペーンを実施できます。
+> **概要**：AppsFlyer Audiencesで目的に合わせたオーディエンスセグメントを作成し、パートナーネットワークに接続することで、ユーザー獲得やリマーケティングのキャンペーンを効果的に実施できます。
 
 <Image align="center" alt="53010_Audiences.jpg" src="https://files.readme.io/37aa78c4e885438f7912110a424a9ddbb9ddb7842fcb7239c7e2bc893eb36a50-30778512024081.jpg" />
 
 <div id="about-audiences" />
 
-## オーディエンスについて
+## Audiencesについて
 
-AppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">Audiences</Anchor> を使用すると、オーディエンスセグメントを簡単に作成し、それを自社の広告チャネルと有料チャネルの両方に接続できるため、エンゲージメントとパフォーマンスを向上させるカスタマイズされたキャンペーンを配信できます。
+AppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/audiences-guide">Audiences</Anchor>では、オーディエンスセグメントを簡単に作成し、自社メディアと有料広告の両方のチャネルに接続できます。対象に合わせたキャンペーンで、エンゲージメントと成果を高められます。
 
-オーディエンスとは、定義した特定の基準を満たすアプリのユーザー（過去または現在）のセグメントです。基準は、個人特性、行動、アトリビューションソース、収益、地理的位置、デバイスの種類などに基づき、高度にカスタマイズされたマーケティング戦略を可能にします。
+オーディエンスとは、現在または過去のアプリユーザーのうち、設定した条件を満たすユーザーのグループです。個人の特徴、行動、アトリビューション先、収益、地域、デバイスの種類などを条件にでき、マーケティング戦略に合わせて細かく設定できます。
 
-カスタムオーディエンスを最初から作成したり、独自のデータベースからインポートしたりするほか、業界のベストプラクティスに基づいたカスタマイズ可能な「推奨オーディエンス」から選べます。その後、オーディエンスはメディアパートナーに接続され、メンバー識別子がパートナーに送信されて、パートナー側でオーディエンスが作成されます。これにより、オーディエンスに合った広告を配信することが可能になります。オーディエンスは毎日自動的に更新され、シームレスなプロセスでパートナーと共有されます。さらに、キャンペーン送信後は、Audiences内でキャンペーンのパフォーマンス指標を直接監視することができます。
+カスタムオーディエンスを一から作成する、自社データベースからインポートする、業界のベストプラクティスに基づくカスタマイズ可能な「おすすめオーディエンス」を活用して作業時間を短縮する、といった方法があります。作成したオーディエンスをメディアパートナーに接続すると、構成ユーザーの識別子が送信され、パートナー側でもオーディエンスを作成できます。これにより、オーディエンスに合った広告を配信できます。オーディエンスは日次で自動更新され、更新内容が円滑かつ継続的にパートナーに共有されます。キャンペーンの配信後は、Audiences内でパフォーマンス指標を直接確認できます。
 
 <div id="audiences-onboarding" />
 
-## オーディエンスオンボーディング
+## Audiencesの導入
 
-**オーディエンスを使用するには、以下の手順に従ってください。**
+**Audiencesを使い始めるには、以下の手順に従ってください。**
 
-| タスク | 目的 | 必要な処置 | 関係者 |
+| 作業 | 目的 | 必要な対応 | 担当者 |
 | --- | --- | --- | --- |
-| 1.オーディエンスをサブスクライブ |  | サブスクライブするには、営業担当者に連絡するか、[hello@appsflyer.com](mailto:hello@appsflyer.com) までメールを送ってください。 | マーケター |
-| 2.アカウントレベルのプライバシーポリシーを設定する | これにより、ユーザー識別子をパートナーと共有するためのアカウントレベルのポリシーが設定されます。 | プライバシーポリシーを設定します。 | マーケター |
-| 3.オーディエンスを作成する |  | 作成するオーディエンスの種類を選択します。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-suggested-audience">推奨オーディエンス</Anchor> - 業界のベストプラクティスに基づいたすぐに使用できるカスタマイズ可能なオーディエンス。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-custom-audience">カスタムオーディエンス</Anchor> - オーディエンスを一から構築します。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-import-audience-segments-from-internal-systems">インポートされたオーディエンス</Anchor> - 社内システム (BIやCRMなど) からオーディエンスをインポートします。</li></ul> | マーケター |
-| 4.オーディエンスをパートナーに接続する | これにより、オーディエンスがパートナーと接続され、パートナー側でオーディエンスが作成されます。オーディエンスは毎日更新されます。 | <ol><li>パートナーの<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-new-connection">接続</Anchor>を追加します。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#connect-an-audience-to-media-partners">オーディエンスをパートナーに</Anchor>接続します。</li></ol> | マーケター |
-| **オプションのタスク** |  | <ol><li>パートナーとコントロールグループにオーディエンスを分割することで、<Anchor target="_blank" href="/marketers/ja/docs/run-an-incrementality-for-remarketing-experiment">インクリメンタリティ</Anchor>実験を有効にします（インクリメンタリティのサブスクライバー向け）。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-create-better-audiences-with-user-attribute-data">ユーザー属性</Anchor>をインポートします。これらは、高度にパーソナライズされたオーディエンスを作成するためのユーザー特性です。</li></ol> | マーケター |
-| 5.カスタマイズしたキャンペーンを作成し、パートナー側のオーディエンスに配信します。 |  | <ol><li>オーディエンスに合わせたキャンペーンを作成します。</li><li>パートナー側でオーディエンスを選択します。</li><li>それをオーディエンスに提供してください。</li></ol> | マーケター |
-| 6.キャンペーン結果を分析します |  | キャンペーンの結果を<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#campaign-metrics">Audiences</Anchor>や他のAppsFlyerダッシュボードで確認します。 | マーケター、データアナリスト |
+| 1. Audiencesの契約 |  | 担当営業に連絡するか、[hello@appsflyer.com](mailto:hello@appsflyer.com)宛てにご連絡ください。* | マーケター |
+| 2. アカウント単位のプライバシーポリシーの設定 | パートナーに共有するユーザー識別子のポリシーを、アカウント単位で設定します。 | プライバシー<Anchor target="_blank" href="/marketers/ja/docs/audiences-user-identifier-policy">ポリシー</Anchor>を設定します。 | マーケター |
+| 3. オーディエンスの作成 |  | 作成するオーディエンスの種類を選択します。<ul><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-suggested-audience">おすすめオーディエンス</Anchor>：業界のベストプラクティスに基づく、カスタマイズ可能な既定のオーディエンス。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-custom-audience">カスタムオーディエンス</Anchor>：一からオーディエンスを作成。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-import-audience-segments-from-internal-systems">インポートオーディエンス</Anchor>：BIやCRMなどの社内システムからインポート。</li></ul> | マーケター |
+| 4. パートナーへのオーディエンスの接続 | パートナーに接続し、パートナー側にもオーディエンスを作成します。オーディエンスは日次で更新されます。 | <ol><li>パートナー<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#create-a-new-connection">接続</Anchor>を追加します。</li><li>オーディエンスをパートナーに<Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#connect-an-audience-to-media-partners">接続</Anchor>します。</li></ol> | マーケター |
+| **任意の作業** |  | <ol><li>パートナーとコントロールグループにオーディエンスを分割して、<Anchor target="_blank" href="/marketers/ja/docs/run-an-incrementality-for-remarketing-experiment">Incrementality</Anchor>の実験を有効にします（Incrementalityの契約者向け）。</li><li><Anchor target="_blank" href="/marketers/ja/docs/audiences-create-better-audiences-with-user-attribute-data">ユーザー属性</Anchor>をインポートします。ユーザーの特徴に関する情報を提供し、より個別に最適化したオーディエンスを作成できます。</li></ol> | マーケター |
+| 5. パートナー側で、オーディエンスに合わせたキャンペーンを作成・配信します。 |  | <ol><li>オーディエンスに合わせたキャンペーンを作成します。</li><li>パートナー側でオーディエンスを選択します。</li><li>オーディエンスに配信します。</li></ol> | マーケター |
+| 6. キャンペーン結果の分析 |  | <Anchor target="_blank" href="/marketers/ja/docs/audiences-guide#campaign-metrics">Audiences</Anchor>やAppsFlyerのほかのダッシュボードでキャンペーン結果を確認します。 | マーケター、データアナリスト |
 
-※ Audiences に登録後、AppsFlyer は過去 90 日間のアプリ内イベントデータを取得します。このプロセスには1～2週間かかる場合があります。完了後、通知が届きオーディエンスの作成が開始可能です。
+* Audiencesの契約後、AppsFlyerが過去90日間のすべてのアプリ内イベントデータを取得します。この処理には1〜2週間かかる場合があります。完了すると通知が届き、オーディエンスを作成できるようになります。
 
-<div data-zendesk-anchors="overview=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01J2G7RMHSPPXCWJ60W9HZASXX=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01HKHGX9JJQQCKF9SDZRSCM1XJ=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 xyz-onboarding=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A8%E3%83%B3%E3%82%B9%E3%82%AA%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0 h_01J2RJFH0B4R815CWDQNEB2C1P=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A8%E3%83%B3%E3%82%B9%E3%82%AA%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0" />
+** Audiencesは有料の追加機能です。導入に関するサポートが必要な場合は、担当営業に連絡するか、[hello@appsflyer.com](mailto:hello@appsflyer.com)宛てにご連絡ください。
+
+<div data-zendesk-anchors="overview=audiences%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01J2G7RMHSPPXCWJ60W9HZASXX=audiences%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01HKHGX9JJQQCKF9SDZRSCM1XJ=audiences%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 xyz-onboarding=audiences%E3%81%AE%E5%B0%8E%E5%85%A5 h_01J2RJFH0B4R815CWDQNEB2C1P=audiences%E3%81%AE%E5%B0%8E%E5%85%A5" />

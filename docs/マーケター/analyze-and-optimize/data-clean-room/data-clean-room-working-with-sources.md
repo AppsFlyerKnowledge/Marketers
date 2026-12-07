@@ -1,5 +1,5 @@
 ---
-title: Data Clean Room — ソースの管理
+title: Data Clean Room ｜ ソースの管理
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-03-27T10:58:23Z'
-  edited_at: '2026-10-14T09:32:24Z'
+  edited_at: '2026-11-10T18:59:50Z'
   id: 5041487011601
   locale: ja
   section: Data Clean Room
@@ -23,78 +23,89 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **概要：** 概要： データクリーンルーム (DCR) と共有するカスタムデータソースを設定して、アトリビューションデータとマッチングさせDCRレポートを作成します。
+> **At a glance:** Data Clean Room（DCR）に共有するカスタムデータソースを設定します。アトリビューションデータとの照合やDCRレポートの作成に使用します。
 
 <div id="introduction" />
 
 ## はじめに
 
-多くのDCRレポートは、 **アトリビューションデータ**と**カスタムソース**のデータを照合するよう設計されています。この記事には、次の方法を含む、カスタムソースの扱いについて知っておく必要があるすべての情報が含まれています。
+多くのDCRレポートでは、**アトリビューションデータ**と<strong>カスタムデータソースのデータを照合します。</strong>この記事では、カスタムデータソースの以下の操作について説明します。
 
-* DCR内の[ソース作成](/docs/data-clean-room-working-with-sources#ソースの作成)
-  * [ソースに名前を付けます](/docs/data-clean-room-working-with-sources#1-name-the-source)
-  * DCR がソースデータを取得する[場所を指定](/docs/data-clean-room-working-with-sources#2-specify-the-source-location)します
-  * ソースの[構造を定義](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)します（フィールドを指標、ディメンション、識別子としてラベル付けします）
-  * [ソースを保存します](/docs/data-clean-room-working-with-sources#4-save-the-source)
-* レポート処理をトリガーするための定期的な[ソースデータ更新](/docs/data-clean-room-working-with-sources#ソースを更新してレポート処理をトリガーします)
-* [既存のソースの取り扱い](/docs/data-clean-room-working-with-sources#既存のソースの取り扱い)
+* [データソースの形式の設定](/docs/data-clean-room-working-with-sources#ソースの要件)
+* DCR内での[ソースの作成](/docs/data-clean-room-working-with-sources#ソースの作成)
+  * [ソースの命名](/docs/data-clean-room-working-with-sources#1-name-the-source)
+  * DCRがデータソースを取得する[保存場所の指定](/docs/data-clean-room-working-with-sources#2-specify-the-source-location)
+  * ソースの[構造の定義](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)（フィールドを指標、ディメンション、識別子に分類）
+  * [ソースの保存](/docs/data-clean-room-working-with-sources#4-save-the-source)
+* レポート処理を開始するための[ソースデータの定期的な更新](/docs/data-clean-room-working-with-sources#ソースの更新によるレポート処理の開始)
+* [既存ソースの操作](/docs/data-clean-room-working-with-sources#既存ソースの操作)
 
-<div id="important" />
-
-> 🚧 **始める前に：**
+> 🚧 **Important**
 >
-> カスタムソースを作成する前に、まず次のことを行う必要があります。
+> **事前準備**
 >
-> * [必須] DCR がデータを取得する<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services">クラウドサービスを設定します</Anchor> 。次の 2 種類のクラウドサービスがサポートされています。
-> * [任意] AppsFlyerプラットフォームで<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-working-with-connections#受信接続を作成します">受信接続を作成</Anchor>し、これらのクラウドサービスをDCRに接続します。
->   * これらの接続がこれまでに設定されていない場合は、ソース作成時に設定するよう求められます。
+> カスタムデータソースを作成する前に、以下を実施してください。
+>
+> * ［必須］DCRがデータを取得する<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services">クラウドサービスを設定</Anchor>します。次の2種類のクラウドサービスに対応しています。
+>   * **データウェアハウス：** BigQuery、Snowflake
+>   * **クラウドストレージのバケット：** Amazon S3（AWS）、GCS
+> * ［任意］AppsFlyer上で<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-working-with-connections#入力用のデータ接続の作成">入力用のデータ接続を作成</Anchor>し、クラウドサービスをDCRに接続します。
+>   * 事前に接続を設定しなかった場合は、ソースの作成時に設定を求められます。
 
+<div id="source-requirements" />
 
-<span id="data-format"></span><span id="source-requirements"></span><span id="source-format"></span>ソースは、ソース作成およびレポート処理のエラーを防ぐために、以下の要件を満たしている必要があります。
+## ソースの要件
 
-ソース内のデータは、次の要件を満たしている必要があります：
+ソースの作成やレポート処理のエラーを防ぐため、以下の要件を満たす必要があります。
 
-* **日時：**
-  * **フォーマット:** yyyy-MMM-dd hh:mm:ss (*例*`2023-APR-18 15:30:35`2023-APR-18 15:30:352023-APR-18>)
-  * タイムゾーンUTC
-* **数値：** 小数点以下 最大2桁まで
-* **文字列の長さ：** 最大256 文字（半角）
-* **文字の制限：**
-  * **フィールド名（列ヘッダー） :** スペースや特殊文字は使用できません
-  * その他すべてのデータ: 制限なし（すべての文字が有効です）
+<div id="data-format" />
 
+<Accordion title="データ形式 （すべてのデータソースに適用）">
+
+ソース内のデータは、以下の要件を満たす必要があります。
+
+* **日付と時刻：**
+  * **形式：** yyyy-MMM-dd hh:mm:ss （*例*：`2023-APR-18 15:30:35`）
+  * **タイムゾーン：** UTC
+* **数値：** 小数点以下は最大2桁
+* **文字列の長さ：** 最大256文字
+* **使用できる文字の制限：**
+  * **フィールド名（列見出し）：** スペースや特殊文字は使用不可
+  * **その他のデータ：** 制限なし（すべての文字を使用可能）
+
+</Accordion>
 
 <div id="table-columns" />
 
-<Accordion title="表の列 （データウェアハウスのソースにのみ関連）">
+<Accordion title="テーブルの列 （データウェアハウス内のソースのみ）">
 
-BigQueryまたは Snowflakeのソース表には、処理のために共有されるデータに加えて、 **日付** 用と **バージョン**用の 2 つの追加列を含める必要があります
+BigQueryやSnowflakeのソーステーブルには、処理対象のデータに加えて、**日付**と**バージョン**を示す2つの列が必要です。
 
 * **日付：**
-  * 列のヘッダー
-  * **列タイプ:** date
-  * **データ形式:** yyyy-mm-dd (*例*、 `2023-04-18`2023-04-182023-04-18)
-  * **追加事項：** 追加： BigQuery テーブルは、この列で <Anchor target="_blank" href="https://cloud.google.com/bigquery/docs/partitioned-tables">分割</Anchor> する必要があります
+  * **列見出し：**`dt`
+  * **列の型：** date
+  * **データ形式：** yyyy-mm-dd（*例*：`2023-04-18`）
+  * **その他の要件：** BigQueryテーブルは、この列で<Anchor target="_blank" href="https://cloud.google.com/bigquery/docs/partitioned-tables">パーティション分割</Anchor>する必要があります。
 * **バージョン：**
-  * 列のヘッダー
-  * **列タイプ:** 文字列
-  * **データ形式**: 数値 （例: `1`11, `2`22, `3`33, `10`1010）
-  * <strong>重要！</strong>DCR がこの列で新しい値を検出するたびに、新しいバージョンのレポートがトリガーされます。レポートを完全なものにするには、列の値が変更されるたびに、ソースの表に完全なデータを入力するようにしてください。
+  * **列見出し：**`v`
+  * **列の型：** string
+  * **データ形式：** 数値（例：`1`、`2`、`3`、`10`）
+  * **重要：** DCRがこの列の新しい値を検出するたびに、レポートの新しいバージョンの作成が開始されます。レポートの完全性を確保するため、この列の値を変更する際は、必ずソーステーブルに一式のデータをすべて格納してください。
 
 </Accordion>
 
 <div id="file-format" />
 
-<Accordion title="ファイル名および形式（ クラウドストレージバケットのソースにのみ関連 ）">
+<Accordion title="ファイル名と形式 （クラウドストレージのバケット内のソースのみ）">
 
-Amazon S3 または GCS に保存されているソースファイルは、以下のファイル名および形式の要件を満たしている必要があります。
+Amazon S3やGCSに保存するデータソースファイルは、以下の命名・形式の要件を満たす必要があります。
 
-* ファイル名は<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCR名称設定要件</Anchor>に準拠している必要があります
-* CSV または GZIP 形式
-  * （GZIP圧縮の基になるファイルは、CSVファイルである必要があります。）
-* [データフォルダ](/docs/data-clean-room-working-with-sources#nested-subfolders-for-each-date-and-version)毎のデータソースファイル数
-  * **CSV**
-  * GZIPGZIP: 最大 1つの単一部分ファイル
+* ファイル名は<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの命名要件</Anchor>に従うこと
+* CSVまたはGZIP形式
+  * GZIPで圧縮する元のファイルは、CSVファイルであること
+* [データフォルダー](/docs/data-clean-room-working-with-sources#nested-subfolders-for-each-date-and-version)ごとのソースファイル数：
+  * **CSV：** 最大1ファイル
+  * **GZIP：** 単一パートのファイルは最大1ファイルです。分割GZIPファイルは、`filename_part01.gz`、`filename_part02.gz`などの名前であれば使用できます。
 
 </Accordion>
 
@@ -102,315 +113,337 @@ Amazon S3 または GCS に保存されているソースファイルは、以�
 
 ## ソースの作成
 
-ソースを作成するプロセスは、 <strong>以下で説明するすべてのステップで構成されます。</strong>これらは、読みやすくするためにタブに分かれています。
+ソースを作成するには、**以下の手順をすべて実施する必要があります**。読みやすさのため、手順を複数のタブに分けて説明しています。
 
-**ソースを作成するには、次の手順に従います：**
+**以下の手順に従って、ソースを作成します。**
 
 <div id="1-name-the-source" />
 
-<Accordion title="#1：ソースに名前を付けます">
+<Accordion title="手順1 ｜ ソース名の指定">
 
-1. **Data Clean Room**の **ソース** タブに移動します。
-2. [ **+ 新しいソース** ] ボタンをクリックします。  
-   **新しいソース** ページが開きます。
-3. 左上隅にソースの名前を入力します。
-   * これには、DCRプラットフォームでソースを識別するのに役立つ任意の一意の名前を指定できます。
-   * <strong>重要！</strong>ソース名がアカウント内の他のすべてのソースと異なることを確認してください。そうでない場合、ソースを保存できません。
+1. **Data Clean Room**の<strong>［ソース］</strong>タブに移動します。
+2. <strong>［+ 新しいソース］</strong>ボタンをクリックします。  
+   <strong>［新しいソース］</strong>ページが開きます。
+3. 左上にソース名を入力します。
+   * DCR上でソースを識別しやすい、一意の名前を指定してください。クラウド連携の場合、ファイル名と一致させる必要はありません。
+   * **重要：** 同じアカウント内の他のソースと異なる名前を指定してください。名前が重複していると、[ソースを保存](/docs/data-clean-room-working-with-sources#4-save-the-source)できません。
    * ソース名の要件：
-     * 文字数：2-80文字
-     * 利用可能な有効文字：
-
-       * 数字`(0-9)`（0-9）(0-9) - *最初の文字には使用できません*
-     * 無効な文字：
+     * 長さ：2～80文字
+     * 使用できる文字：
+       * 英字`(A-Z, a-z)`
+       * 数字`(0-9)`。*名前の先頭には使用できません。*
+     * 使用できない文字：
        * スペース
-       * その他すべての記号または特殊文字
+       * 上記以外の記号や特殊文字すべて
 
 </Accordion>
 
 <div id="2-specify-the-source-location" />
 
-<Accordion title="2024-02-26#2: ソースの場所を指定します">
+<Accordion title="手順2 ｜ ソースの保存場所の指定">
 
-1. ソースが作成される（または作成された）<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#概要">接続</Anchor>を選択します。
-   * アカウントに接続が定義されていない場合は、 <strong>New connection（新規接続）</strong>ダイアログが開き、接続を作成するように求められます。<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-working-with-connections#接続を完了します">こちらの手順</Anchor>に従って作成してください。
-   * こちらの手順に従って作成してください。
-2. ソースのデータの場所に基づいて、以下の関連する手順に進みます。
+**データソースの保存場所を指定する手順：**
+
+1. ソースを作成する、または作成済みの場所に対応する<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#概要">データ接続</Anchor>を選択します。
+   * アカウントにデータ接続がない場合は、<strong>［新しいデータ接続］</strong>ダイアログが開き、作成を求められます。<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-working-with-connections#接続設定の完了">こちらの手順</Anchor>に従って作成します。
+   * 既存のデータ接続があっても、新たに作成する場合は、![dcr_new_connection_button.png](https://files.readme.io/ea74c7dd6653a544216addddc5fda2a15126a6a26ba2e3ea0a954c58f4fe479e-13916096900753.png)ボタンをクリックして<strong>［新しいデータ接続］</strong>ダイアログを開きます。<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-working-with-connections#接続設定の完了">こちらの手順</Anchor>に従って作成します。
+2. ソースデータの保存場所に応じて、以下の該当する手順に進みます。
 
 <div id="source-locations-in-bigquery" />
 
-#### BigQueryにおけるソースの場所
+#### BigQueryのソースの保存場所
 
-BigQueryのソースの場所の指定を完了します
+**BigQueryのソースの保存場所を指定する手順：**
 
-1. ソースの表があるデータセットを選択します。
-2. ソースデータがある表を選択します。
+1. ソーステーブルを含むデータセットを選択します。
+2. ソースデータを含むテーブルを選択します。
 
-これらの選択を行うリストには、接続作成時に指定したBigQueryプロジェクトで使用可能なデータセットと表がそれぞれ含まれています。
+一覧には、データ接続の作成時に指定したBigQueryプロジェクトで利用可能なデータセットとテーブルが、それぞれ表示されます。
 
 <div id="source-locations-in-snowflake" />
 
-#### Snowflakeのソースの場所
+#### Snowflakeのソースの保存場所
 
-**Snowflakeのソースの場所の指定を完了します**
+**Snowflakeのソースの保存場所を指定する手順：**
 
 1. ソースデータを含む共有を選択します。
-2. ソースの表があるスキーマを選択します。
-3. ソースデータがある表を選択します。
+2. ソーステーブルを含むスキーマを選択します。
+3. ソースデータを含むテーブルを選択します。
 
-これらの選択を行うリストには、接続の作成時に指定したSnowflakeアカウントの共有、スキーマ、およびテーブルがそれぞれ含まれています。
-
-<div id="important-1" />
+一覧には、データ接続の作成時に指定したSnowflakeアカウント内の共有、スキーマ、テーブルが、それぞれ表示されます。
 
 <div id="source-locations-in-cloud-storage-buckets" />
 
-#### クラウドストレージバケット内のソースの場所
+#### クラウドストレージのバケット内のソースの保存場所
 
-Amazon S3またはGCSのソースの場所は、接続によって指定されたクラウドストレージバケットと、DCRが更新されるたびにソースファイルを読み込む基となるフォルダパスで構成されます。
+Amazon S3やGCSのソースの保存場所は、データ接続で指定したバケットと、その配下のフォルダーパスで構成されます。DCRは更新のたびに、このパスからソースファイルを読み込みます。
 
-接続を指定すると、AppsFlyerはソース作成プロセスの一部として、必要な基礎となるフォルダパスを自動生成できるようになります。
+データ接続を指定すると、ソースの作成手順の中で、必要なフォルダーパスをAppsFlyerが自動生成できます。
 
-**クラウドストレージバケット内のソースの場所の指定を完了するためにソースフォルダ名を入力します。**
+* 自動生成を利用すると、簡単に設定できます。または、<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services">こちらの手順</Anchor>に従って手動で作成することもできます。
 
-* デフォルトでは、表示されるソースフォルダ名は次のようになっています。
-  * [ソースに付けた名前](/docs/data-clean-room-working-with-sources#1-name-the-source)に基づいています。フォルダ名は、<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの名前付け要件</Anchor>に準拠している限り、必要に応じて変更できます。
-  * **input**という名前の親フォルダ内に生成されることを示します。このフォルダは、DCR にアップロードするすべてのソースの親フォルダとして利用されます。
-    * この**input**フォルダは必須ではなく、 <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCR の名前付け要件</Anchor>に準拠している限り、削除したり、別の名前を付けたりすることができます。
-    * このフォルダは必須ではありませんが、 inputフォルダ (または別の名前の同等のフォルダ) を持つことがベストプラクティスとされています。データファイルのアップロード（入力）とレポートの受信（出力）の両方に同じクラウドストレージバケットを使用している場合には、さらに強くお勧めします。
+または
 
-> 🚧 **重要！**
+* データ接続からソースファイルの試作版を直接アップロードすることもできます。
+  * この場合は、さらに以下のいずれかを選択します。
+    * AppsFlyerによるソースのフォルダー構成の自動作成
+    * ソースのフォルダー構成の手動作成
+
+AppsFlyerがフォルダーを生成する場合、追加で必要な情報は**ソースフォルダー**に付ける名前のみです。これは、新しいバージョンのレポートを実行するため、毎回ソースを更新する最上位のフォルダーです。ソースフォルダーを親フォルダーの配下に作成するかどうかも指定できます。親フォルダーには、一般に**input**という名前を付けます。
+
+**クラウドストレージのバケット内の保存場所を指定するには、ソースフォルダー名を入力します。**
+
+* デフォルトで表示されるソースフォルダー名は、以下のようになっています。
+  * [指定したソース名](/docs/data-clean-room-working-with-sources#1-name-the-source)に基づく名前です。 <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの命名要件</Anchor>を満たしていれば、フォルダー名は必要に応じて変更できます。
+  * <strong>inputという親フォルダー内に生成されることを示しています。</strong>このフォルダーは、DCRにアップロードするすべてのソースの親フォルダーになります。
+    * **input**フォルダーは必須ではありません。削除するか、<Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの命名要件</Anchor>に従う別の名前に変更することもできます。
+    * 必須ではありませんが、**input**フォルダー、または別名の同等のフォルダーを用意することをおすすめします。特に、同じバケットをデータファイルのアップロード（入力）とレポートの受信（出力）の両方に使用する場合は、この構成を強くおすすめします。
+
+> 🚧 **Important**
 >
-> フォルダパスを手動で作成した場合は、**ソースの場所**の項目に入力した接続とパスが、手動で作成したパスと一致していることを確認してください。
+> **重要**
+>
+> フォルダーパスを手動で作成した場合は、<strong>［ソースの保存場所］</strong>セクションに入力するデータ接続とパスが、作成したパスと一致していることを確認してください。
 
 </Accordion>
 
 <div id="3-define-the-source-structure" />
 
-<Accordion title="3.#3: ソース構造を定義します">
+<Accordion title="手順3 ｜ ソースの構造の定義">
 
-処理のためにDCRと共有するすべてのソースについて、AppsFlyer は、レポート作成のために、各データフィールドをどのように使用すべきかを知っておく必要があります。ソース構造の定義は以下で構成されます：
+DCRがレポートを作成するには、処理用に共有する各ソースのデータフィールドを、どのように使用するか指定する必要があります。ソースの構造の定義では、以下を行います。
 
 * [ソースフィールドの読み込み](/docs/data-clean-room-working-with-sources#ソースフィールドの読み込み)
-* [各フィールド](/docs/data-clean-room-working-with-sources#フィールドの分類) を次のいずれかのタイプとして分類します（列）：
-  * \_識別子 識別子： アプリのユニークユーザーを識別する項目（例：CUID, AppsFlyer IDなどが含まれます）/span>
-    * DCRのコンテキストにおける識別子の主な目的は、対応するユーザーレベルのデータを一致させることができるようにデータソースを結合することです。
-  * ディメンション ディメンション： アプリユーザーを分類する属性（例: 地域、インストール日、キャンペーンなど）/span>
-  * 指標メトリック： アプリユーザーに関して収集した数値データ（収益、アプリ起動数、LTV など）
-    * メトリックとして識別されるデータ項目には、 数値のみを含めることができます。
-
-<div id="important-2" />
+* 各フィールド（列）を、以下のいずれかに[分類](/docs/data-clean-room-working-with-sources#フィールドの分類)します。
+  * **識別子：** アプリユーザーを一意に特定するフィールドです（CUID、AppsFlyer IDなど）。
+    * DCRで識別子を使う主な目的は、データソースを結合し、対応するユーザーレベルのデータを照合することです。
+  * **ディメンション：** アプリユーザーを分類するための属性です（地域、インストール日、キャンペーンなど）。
+  * **指標：** アプリユーザーに関して収集した数値データです（収益、アプリの起動回数、LTVなど）。
+    * 指標に分類したフィールドには、**数値のみ**を格納できます。
 
 <div id="loading-source-fields" />
 
 #### ソースフィールドの読み込み
 
-以下の関連する手順を使用してソースフィールドを読み込みます。
+以下の該当する手順で、ソースフィールドを読み込みます。
 
 **データウェアハウスのソース**
 
-> 🚧 **重要！**
+データウェアハウス（BigQuery、Snowflake）のソースからフィールドを読み込むには、![dcr_load_fields_from_source.png](https://files.readme.io/667761e044a45e9a63bf904ada0ba07917014b5b446379213742510278b5a2dd-14986195290897.png)ボタンをクリックします。
+
+> 🚧 **Important**
 >
-> 選択したソースの表に必要な [日付とバージョンの列](/docs/data-clean-room-working-with-sources#table-columns)が含まれていない場合は、エラーが発生します。
+> **重要**
+>
+> 選択したソーステーブルに、必須の[日付列とバージョン列](/docs/data-clean-room-working-with-sources#table-columns)がない場合は、エラーになります。
 
-**クラウドストレージバケットのソース**
+**クラウドストレージのバケットのソース**
 
-クラウドストレージバケット (Amazon S3 または GCS) のソースからフィールドをロードするには、プロトタイプソースファイルをアップロードする必要があります。
+クラウドストレージのバケット（Amazon S3、GCS）のソースからフィールドを読み込むには、ソースファイルの試作版をアップロードする必要があります。
 
-ソース構造を定義するために
+ソースの構造を定義するには、以下の方法を使用できます。
 
-* ソースのプロトタイプバージョンをローカルファイルからアップロードできます。
-  * このオプションを選択すると、AppsFlyerは常にソースフォルダパスを自動で作成します。
+* データソースの試作版を、ローカルファイルからアップロードできます。
+  * この場合、AppsFlyerがソースのフォルダーパスを必ず自動作成します。
 
-                                                                - または -
+または
 
-* ソースファイルのプロトタイプバージョンをその接続から直接アップロードできます。
-  * このオプションを選択した場合は、以下を作成する選択肢が 1 つ追加されます。
-    * AppsFlyerがソースフォルダ構造を自動作成できるようにします。または
-    * ソースフォルダ構造を手動で作成します。
+* データ接続からソースファイルの試作版を直接アップロードすることもできます。
+  * この場合は、さらに以下のいずれかを選択します。
+    * AppsFlyerによるソースのフォルダー構成の自動作成
+    * ソースのフォルダー構成の手動作成
 
-**プロトタイプのソースファイルをアップロードするには、以下の関連するタブの手順に従います**
+**以下の該当するタブの手順に従って、ソースファイルの試作版をアップロードします。**
 
 <Tabs>
 <Tab title="ローカルファイル">
 
-2. 開いたウィンドウで、**[Upload a local file]（ローカルファイルのアップロード）** を選択します。
-3. アップロードするCSVまたはGZIPファイルを指定し、[OK] をクリックします。
+1. <strong>［ソースの構造］</strong>セクションで、<Image alt="DCR_load_fields_from_file.png" src="https://files.readme.io/544a069a05fd1afed0b4d9935ccea11dafae6afc78c09491b27809dd52daa373-11240944795025.png" width="125px" />ボタンをクリックします。
+2. 表示されたウィンドウで、<strong>［ローカルファイルをアップロード］</strong>を選択します。
+3. アップロードするCSVまたはGZIPファイルを指定し、［OK］をクリックします。
 
 </Tab>
 
-<Tab title="接続（自動作成）">
+<Tab title="データ接続（自動作成）">
 
-接続からファイルをロードし、AppsFlyerでソースフォルダ構造を作成できるようにします
+**データ接続からファイルを読み込み、AppsFlyerでソースのフォルダー構成を自動作成する手順：**
 
-2. 開いたウィンドウで、<strong>[Load from connection]（接続から読み込む）</strong>を選択します。
-3. <strong>[Generate folders]（フォルダの作成）</strong>リンクをクリックします。
-   * AppsFlyerは、必要なフォルダ構造とソースフォルダを自動的に作成します（指定した接続上に、指定したソースフォルダ名で作成します）。
-4. ソースフォルダ構造が作成されると、ソースフォルダへのリンクを含む確認メッセージが表示されます。提供されたリンクをクリックして、プロトタイプファイルをソースフォルダにアップロードします。
-5. ファイルのアップロードが完了したら、**OK**をクリックします。
+1. <strong>［ソースの構造］</strong>セクションで、<Image alt="DCR_load_fields_from_file.png" src="https://files.readme.io/544a069a05fd1afed0b4d9935ccea11dafae6afc78c09491b27809dd52daa373-11240944795025.png" width="125px" />ボタンをクリックします。
+2. 表示されたウィンドウで、<strong>［データ接続から読み込み］</strong>を選択します。
+3. <strong>［フォルダーを生成］</strong>リンクをクリックします。
+   * 指定したデータ接続上に、指定したソースフォルダー名を使って、必要なフォルダー構成とソースフォルダーが自動作成されます。
+4. 作成が完了すると、ソースフォルダーへのリンクを含む確認メッセージが表示されます。リンクをクリックし、ソースフォルダーに試作ファイルをアップロードします。
+5. アップロードが完了したら、<strong>［OK］</strong>をクリックします。
 
 </Tab>
 
-<Tab title="接続（手動作成）">
+<Tab title="データ接続（手動作成）">
 
-**手動で作成した構造からソースファイルをアップロードします**
+**手動で作成したフォルダー構成からソースファイルをアップロードする手順：**
 
-2. 開いたウィンドウで、<strong>[Load from connection]（接続から読み込む）</strong>を選択します。
-3. <strong>[Generate folders]（フォルダの生成）</strong>をクリック**しないでください** 。代わりに、作成したソースフォルダにファイルを直接アップロードします。
-4. ファイルのアップロードが完了したら、**OK**をクリックします。
+1. <strong>［ソースの構造］</strong>セクションで、<Image alt="DCR_load_fields_from_file.png" src="https://files.readme.io/544a069a05fd1afed0b4d9935ccea11dafae6afc78c09491b27809dd52daa373-11240944795025.png" width="125px" />ボタンをクリックします。
+2. 表示されたウィンドウで、<strong>［データ接続から読み込み］</strong>を選択します。
+3. <strong>［フォルダーを生成］</strong>は**クリックしないでください**。代わりに、作成済みのソースフォルダーにファイルを直接アップロードします。
+4. アップロードが完了したら、<strong>［OK］</strong>をクリックします。
 
 </Tab>
 </Tabs>
-
-<div id="note" />
 
 <div id="categorize-fields" />
 
 #### フィールドの分類
 
-フィールド読み込み後、AppsFlyerがファイルを分析し、すべてのデータフィールド（列）のリストが <strong>[Available fields]（使用可能な項目）</strong>のリストに表示されます。
+フィールドを読み込むと、AppsFlyerがファイルを分析し、すべてのデータフィールド（列）を<strong>［利用可能なフィールド］</strong>一覧に表示します。
 
-**フィールドを分類します**
+**フィールドを分類する手順：**
 
-1. 左側の <strong>[Available fields]（使用可能なフィールド）</strong>リストで 1 つ以上のフィールドを選択し、画面中央のボタンを使用して、 [識別子、ディメンション、またはメトリック](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)として分類します。
-   * 項目を分類すると、画面右側の関連カテゴリ一覧に表示されます。
-   * 検索バーを使用して、リスト内の項目を検索できます。
-   * 割り当てられていたカテゴリからフィールドを削除するには、関連するカテゴリリストでそのフィールドを選択し、<strong>[Remove]（削除）</strong>ボタンを使用して **[Available fields]（使用可能なフィールド）** リストに戻ります。
-2. DCR レポートに含める各項目を分類するまで、このプロセスを繰り返します。
-   * **使用可能な項目**リスト内のすべての項目を分類する必要はありません。ただし、後でレポートで使用するには、項目を分類する必要があります。
-3. [ソースを保存する](/docs/data-clean-room-working-with-sources#4-save-the-source)前にソースを編集し、その編集したソースデータのフィールドを使用する場合は、<strong>[Available fields]（使用可能なフィールド）</strong>リストの下部にある <strong>[Reload fields]（フィールドの再読み込み）</strong>リンクをクリックします。
-   * ソースを再読み込みすると、[使用可能なフィールド] リストのフィールド名が上書きされますのでご注意ください。これまでに分類したフィールドは **[Identifiers]（識別子）**、**[Dimensions]（ディメンション）** または <strong>[Metrics]（指標）</strong>リストに残ります。
-   * これまでに分類されたフィールドが再読み込みしたソースデータ中見つからない場合、関連するカテゴリリストに表示されてもエラーアイコンでマークされています。
+1. 左側の<strong>［利用可能なフィールド］</strong>一覧で1つ以上選択し、画面中央のボタンで[識別子、ディメンション、指標](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)のいずれかに分類します。
+   * 分類すると、画面右側の対応する一覧にフィールドが表示されます。
+   * 一覧内のフィールドは、検索バーで検索できます。
+   * フィールドの分類を解除するには、該当する分類の一覧で選択し、<strong>［削除］</strong>ボタンを使って<strong>［利用可能なフィールド］</strong>一覧に戻します。
+2. DCRレポートに含めたいフィールドをすべて分類するまで、この操作を繰り返します。
+   * <strong>［利用可能なフィールド］</strong>一覧のすべてを分類する必要はありません。ただし、後でレポートに使用するフィールドは、分類しておく必要があります。
+3. [ソースを保存する](/docs/data-clean-room-working-with-sources#4-save-the-source)前に元データを編集し、そのフィールドを使いたい場合は、<strong>［利用可能なフィールド］</strong>一覧の下部にある<strong>［フィールドを再読み込み］</strong>リンクをクリックします。
+   * 再読み込みすると、［利用可能なフィールド］一覧の名前が上書きされる点に注意してください。分類済みのフィールドは、<strong>［識別子］［ディメンション］</strong>または<strong>［指標］</strong>の一覧に残ります。
+   * 分類済みのフィールドが再読み込みしたデータにない場合も、対応する一覧には残りますが、エラーアイコンが付きます。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> 保存後にこのソースから追加でフィールドを使用する場合は、 [ソース構造を編集](/docs/data-clean-room-working-with-sources#editing-the-source-structure)することで使用できるようになります。
+> **注意**
+>
+> 保存後にソース内の他のフィールドも使いたい場合は、[ソースの構造を編集](/docs/data-clean-room-working-with-sources#editing-the-source-structure)して追加できます。
 
 </Accordion>
 
 <div id="4-save-the-source" />
 
-<Accordion title="4ソースを保存します">
+<Accordion title="手順4 ｜ ソースの保存">
 
-**ソースを保存します**
+**ソースを保存する手順：**
 
-2. **保存** をクリックしてソースを保存します。
+1. ［任意］<Image alt="DCR_test_source.png" src="https://files.readme.io/c8d2bb2e7062d062a2ed7ddb84472c5acd02fc93b178b2299515b2374a3ad3e3-11240865384849.png" width="43px" />をクリックし、ソースフィールドの形式や値の妥当性にエラーがないかを確認します。
+2. <strong>［保存］</strong>をクリックしてソースを保存します。
 
    ソースが作成され、確認メッセージが表示されます。
 
-   * ローカルファイルからソースをアップロードした場合、ソースを保存するとフォルダ構造が自動的に作成されます。表示される確認メッセージにはソースフォルダへのリンクが含まれます。
+   * ローカルファイルからアップロードした場合は、ソースの保存時にフォルダー構成が自動作成され、確認メッセージにソースフォルダーへのリンクが表示されます。
 
-   既存のすべてのソースのリストは、データクリーンルームの <strong>Sources（ソース）</strong>項目で確認できます。
+   Data Clean Roomの<strong>［ソース］</strong>タブにある既存ソースの一覧に、新しいソースが表示されます。
 
 </Accordion>
 
 <div id="updating-sources-to-trigger-report-processing" />
 
-## ソースを更新してレポート処理をトリガーします
+## ソースの更新によるレポート処理の開始
 
-AppsFlyer でデータソースファイルを処理し、それに基づくレポートを実行したい場合、毎回、新しいバージョンのファイルを、日付とバージョン番号が分かる一連のネスト化したサブフォルダ（さらに、AppsFlyerにデータの場所を通知する追加のサブフォルダ１つ）内のソースフォルダにアップロードします。
+データソースファイルを処理してレポートを実行するには、新しいバージョンのファイルをソースフォルダーにアップロードします。日付とバージョン番号を示す入れ子のサブフォルダー内に配置し、データの場所を示すサブフォルダーをさらに1つ設けます。
 
-AppsFlyerは、**現在の日付と２日前**のソースファイルの新しいバージョンを継続的にスキャンします。新しいバージョンのソースファイル（ [\_SUCCESSファイル](/docs/data-clean-room-working-with-sources#_success-files)を含みます。以下で詳しく説明します。）が見つかるたびに、新しいバージョンのレポートがトリガーされます。
+AppsFlyerは、**当日とその2日前まで**のソースファイルについて、新しいバージョンを継続的にスキャンします。ソースファイルの新しいバージョン（以下で説明する[\_SUCCESSファイル](/docs/data-clean-room-working-with-sources#_success-files)を含む）が見つかるたびに、レポートの新しいバージョンの作成が開始されます。
 
 <div id="nested-subfolders-for-each-date-and-version" />
 
-<Accordion title="日付とバージョンごとにネストされたサブフォルダー">
+<Accordion title="日付・バージョン別のサブフォルダー構成">
 
-ネスト化されたサブフォルダの構造は次のとおりです。
+サブフォルダーは、以下のように入れ子にします。
 
-* ソースフォルダ内 --> 各日付ごとに1つのサブフォルダ（「日付フォルダ」）
-  * 形式：
-  * <strong>`dt=2022-12-15/` dt=2022-12-15/</strong>例
-* 各日付フォルダ内に --> その日付の各バージョンごとに1つのサブフォルダ(「バージョンフォルダ」）が存在します
-  * 形式：
-  * <strong>`v=1/` v=1/</strong>例
-  * **注記：** 注意： バージョンフォルダーは、ファイルを 1日に 1回だけアップロードする場合でも必要です。
-* 各バージョンフォルダ内に --> データの場所を示す1つのサブフォルダ（「データフォルダ」）を格納します
-  * 形式：
-  * データフォルダは、ソースファイルのアップロード先です。
+* ソースフォルダー内 --> 日付ごとに1つのサブフォルダー（日付フォルダー）
+  * **形式：**`dt=yyyy-mm-dd/`
+  * **例：**`dt=2022-12-15/`
+* 日付フォルダー内 --> その日のバージョンごとに1つのサブフォルダー（バージョンフォルダー）
+  * **形式：**`v=n/`
+  * **例：**`v=1/`
+  * **注意：** ファイルを1日に1回しかアップロードしない場合も、バージョンフォルダーは必要です。
+* バージョンフォルダー内 --> データの場所を示すサブフォルダーを1つ（データフォルダー）
+  * **形式：**`data/`
+  * ソースファイルは、データフォルダーにアップロードします。
 
-ほとんどの場合、API呼び出し、またはその他のプログラムによる手段を使用して、データソースファイルがアップロードされるたびに日付 / バージョン / データフォルダを自動的に作成します。詳細については、クラウドサービスのAPIリファレンス（AWS、 GCS）を参照してください。
+通常は、API呼び出しなどのプログラム処理により、ファイルをアップロードするたびに日付・バージョン・データの各フォルダーを自動作成します。詳しくは、クラウドサービスのAPIリファレンスをご覧ください：<Anchor target="_blank" href="https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html">AWS</Anchor>、<Anchor target="_blank" href="https://cloud.google.com/storage/docs/reference/libraries">GCS</Anchor>。
 
 </Accordion>
 
 <div id="_success-files" />
 
-<Accordion title="_SUCCESS ファイル">
+<Accordion title="_SUCCESSファイル">
 
-ソースファイルのデータフォルダへのアップロードが完了したら、名前 `_SUCCESS`\_SUCCESS\_SUCCESS の空のファイルを**バージョン**フォルダにアップロードする必要があります。これにより、新しいファイルを処理できることが AppsFlyer にアラートされます。ほとんどの場合、APIスクリプトを使用して、このファイルを自動的に生成してアップロードします。
+データフォルダーへのアップロードが完了したら、**バージョン**フォルダーに`_SUCCESS`という名前の空ファイルをアップロードします。これにより、処理できる新しいファイルがあることをAppsFlyerに知らせます。通常は、APIスクリプトでこのファイルを自動生成・アップロードします。
 
-**重要！**\_SUCCESS ファイルは、データフォルダ外に存在する`_SUCCESS`バージョン\_SUCCESSフォルダにアップロードされます。
+**重要：** `_SUCCESS`ファイルは、データフォルダーの外側にある**バージョン**フォルダーにアップロードする必要があります。
 
-\_SUCCESSファイルのファイル名：
+\_SUCCESSファイルの命名要件：
 
-* すべて大文字にする必要があります
-* 前にアンダースコアを付ける必要があります `(_)`(\_) (\_)
-* ファイル拡張子は含まないでください
+* 英字はすべて大文字にする
+* 先頭にアンダースコア`(_)`を付ける
+* 拡張子を付けない
 
-マルチパートGZIPファイルの場合：
+分割GZIPファイルの場合：
 
-* `_SUCCESS`\_SUCCESS\_SUCCESS ファイルは、すべてのファイル部分のアップロードが完了した後にのみアップロードされます。
+* すべてのパートに対して、`_SUCCESS`ファイルを1つだけアップロードします。
+* すべてのパートのアップロードが完了してから、`_SUCCESS`ファイルをアップロードしてください。
 
 </Accordion>
 
 <div id="example-after-uploading-files" />
 
-<Accordion title="例（ファイルのアップロード後）">
+<Accordion title="ファイルのアップロード後の例">
 
-ソースファイルを2日間アップロードした後（および、プログラムで日付 / バージョン / データフォルダと `_SUCCESS`\_SUCCESS\_SUCCESS ファイルを作成した後)、バケット / フォルダ構造は次のようになります：
+2日間にわたり、日付・バージョン・データの各フォルダーと`_SUCCESS`ファイルをプログラムで作成してソースファイルをアップロードすると、バケット内は以下のような構成になります。
 
-<Image align="center" alt="dcr_file_structure_after_uploads.png" src="https://files.readme.io/f6e753cdf8389c0b99cad9cbf1a06261473ef87ce6f840a21ab8d9ccea20aed4-11420299723665.png" width="308px" />
+<Image align="center" alt="dcr_file_structure_after_uploads.png" src="https://files.readme.io/f6e753cdf8389c0b99cad9cbf1a06261473ef87ce6f840a21ab8d9ccea20aed4-11420299723665.png" />
 
 </Accordion>
 
-<div id="important-3" />
-
 <div id="working-with-existing-sources" />
 
-## 既存のソースの取り扱い
+## 既存ソースの操作
 
-既存のソースの取り扱い方はいくつかあります。以下のプロセスは、データクリーンルームの <strong>[Sources]（ソース）</strong>タブから開始します。
+既存ソースには、以下の操作を行えます。 Data Clean Roomの<strong>［ソース］</strong>タブから操作を開始します。
 
 * [ソース名の編集](/docs/data-clean-room-working-with-sources#editing-the-source-name)
-* [ソース構造の編集](/docs/data-clean-room-working-with-sources#editing-the-source-structure)
-* [ソースの削除](/docs/data-clean-room-working-with-sources#deleting-a-source)（レポートに使用されていない場合）
+* [ソースの構造の編集](/docs/data-clean-room-working-with-sources#editing-the-source-structure)
+* [ソースの削除](/docs/data-clean-room-working-with-sources#deleting-a-source)（レポートで使用されていない場合）
 
 <div id="editing-the-source-name" />
 
 <Accordion title="ソース名の編集">
 
-ソース名を編集するには：
+ソース名を編集する手順：
 
-1. **Data Clean Room**の **ソース** タブに移動します。
-2. ソースのリストで、編集するソースの行にカーソルを合わせます。
-4. **ソースの編集**ページで、ソースの名前を編集します。
-5. **[Save]（保存）** ボタンをクリックしてソースを新しい名前で保存するか、<strong>[Cancel]（キャンセル）</strong>で元に戻します。
+1. **Data Clean Room**の<strong>［ソース］</strong>タブに移動します。
+2. ソース一覧で、編集するソースの行にカーソルを合わせます。
+3. 行の右側に表示される編集ボタン![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png)をクリックします。
+4. <strong>［ソースを編集］</strong>ページで名前を変更します。
+5. <strong>［保存］</strong>ボタンで新しい名前を保存するか、<strong>［キャンセル］</strong>で変更を取り消します。
 
 </Accordion>
 
 <div id="editing-the-source-structure" />
 
-<Accordion title="ソース構造の編集">
+<Accordion title="ソースの構造の編集">
 
-ソース構造を編集するには：
+ソースの構造を編集する手順：
 
-1. **Data Clean Room**の **ソース** タブに移動します。
-2. ソースのリストで、編集するソースの行にカーソルを合わせます。
-4. **[Edit source]（ソースの編集）** ページでは、これまで[識別子、ディメンション、または指標](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)として分類されていたフィールドが、画面の右側にある関連するカテゴリリストに表示されます。
-5. 以前に分類した項目を別のカテゴリに移動するには、ソースファイルから項目を再読み込みする必要はありません。これを行うには、次を参照してください：
-   1. まず、関連するカテゴリリストから選択し、**削除**ボタンを使用して **使用可能な項目** リストに戻ります。
-   2. 次に、**使用可能な項目**リストから選択し、画面中央のボタンを使用して識別子、ディメンション、またはメトリックとして分類します。
-6. まだ分類されていないソースファイル内の項目を処理するには、ソースの場所またはローカルファイルから項目を再ロードする必要があります。この選択を行うには、<strong>[Available fields]（使用可能なフィールド）</strong>リストの下部にある <strong>[Reload fields]（フィールドの再読み込み）</strong>をクリックします。
-7. AppsFlyerがファイルを分析し、以前に分類されていないすべてのデータ項目（列）の一覧が **使用可能な項目**リストに表示されます。
-   * 以前に識別子、ディメンション、または指標として分類されていた項目は、画面の右側にある関連するカテゴリリストに表示されます。
-   * 以前に分類された項目がリロードされたソースファイルで見つからない場合でも、関連するカテゴリリストに表示されますが、エラーアイコンでマークされます。
-8. 左側の <strong>[Available fields]（使用可能なフィールド）</strong>リストで 1 つ以上のフィールドを選択し、画面中央のボタンを使用して、識別子、ディメンション、またはメトリックとして分類します。
-9. 必要な変更をすべて行ったら、<strong>[Save]（保存）</strong>ボタンをクリックしてソースを更新された構造で保存するか、<strong>[Cancel]（キャンセル）</strong>して元に戻します。
+1. **Data Clean Room**の<strong>［ソース］</strong>タブに移動します。
+2. ソース一覧で、編集するソースの行にカーソルを合わせます。
+3. 行の右側に表示される編集ボタン![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png)をクリックします。
+4. <strong>［ソースを編集］</strong>ページの右側に、分類済みのフィールドが[識別子、ディメンション、指標](/docs/data-clean-room-working-with-sources#3-define-the-source-structure)の各一覧に表示されます。
+5. ソースファイルからフィールドを再読み込みしなくても、分類を変更できます。以下の操作を行います。
+   1. まず、現在の分類の一覧でフィールドを選択し、<strong>［削除］</strong>ボタンで<strong>［利用可能なフィールド］</strong>一覧に戻します。
+   2. 次に、<strong>［利用可能なフィールド］</strong>一覧でそのフィールドを選択し、画面中央のボタンで識別子、ディメンション、指標のいずれかに分類します。
+6. 未分類のフィールドを使用するには、ソースの保存場所またはローカルファイルから再読み込みする必要があります。<strong>［利用可能なフィールド］</strong>一覧の下部にある<strong>［フィールドを再読み込み］</strong>リンクから、読み込み元を選択します。
+7. AppsFlyerがファイルを分析し、未分類のデータフィールド（列）をすべて<strong>［利用可能なフィールド］</strong>一覧に表示します。
+   * 分類済みのフィールドは、画面右側の識別子、ディメンション、指標の各一覧に残ります。
+   * 分類済みのフィールドが再読み込みしたファイルにない場合も、対応する一覧には残りますが、エラーアイコンが付きます。
+8. 左側の<strong>［利用可能なフィールド］</strong>一覧で1つ以上選択し、画面中央のボタンで識別子、ディメンション、指標に分類します。
+9. 必要な変更を行ったら、<strong>［保存］</strong>ボタンで新しい構造を保存するか、<strong>［キャンセル］</strong>で変更を取り消します。
 
-> 🚧 **重要！**
+> 🚧 **Important**
 >
-> このソースが使用されているレポートで、新しいソース構造を反映した対応する変更を行うことを忘れないでください。
+> **重要**
 >
-> * 削除されたフィールド、未分類、または以前のカテゴリから変更されたフィールドは、使用されているすべてのレポートから自動的に削除されます。
-> * 新しく追加または分類されたフィールドは、レポート定義を編集して含めるまで、既存のレポートに自動的には含まれません。
+> このソースを使用するレポートにも、新しいソース構造に対応する変更を反映してください。
+>
+> * 削除、分類解除、分類変更を行ったフィールドは、それを使用するすべてのレポートから自動的に除外されます。
+> * 追加・分類したフィールドは、既存レポートには自動で追加されません。レポートの定義を編集して追加する必要があります。
 
 </Accordion>
 
@@ -418,70 +451,73 @@ AppsFlyerは、**現在の日付と２日前**のソースファイルの新し�
 
 <Accordion title="ソースの削除">
 
-1. **Data Clean Room**の **ソース** タブに移動します。
-2. ソースのリストで、編集するソースの行にカーソルを合わせます。
-4. ダイアログで、ソースを削除することを確認します。
-   * レポートで使用されているソースは削除できません。この場合、ソースが使用されているレポートがメッセージにリストされます。ソースを削除するには、次のいずれかを実行します：
-     * 使用されているレポートを削除します。または、
-     * ソース項目は、それらが使用されているレポートの定義から除去します。
+1. **Data Clean Room**の<strong>［ソース］</strong>タブに移動します。
+2. ソース一覧で、削除するソースの行にカーソルを合わせます。
+3. 行の右側に表示される削除ボタン![delete_button.png](https://files.readme.io/10fbd4d4f09ddb56823a2824629f8bb9362b34c95038b3d9e747ffcde7b30381-24740010666129.png)をクリックします。
+4. ダイアログで、ソースの削除を確定します。
+   * レポートで使用されているソースは削除できません。該当する場合は、そのソースを使用しているレポートの一覧がメッセージに表示されます。ソースを削除するには、以下のいずれかを行います。
+     * そのソースを使用するレポートを削除する
+     * そのソースのフィールドを、使用しているレポートの定義から除外する
 
 </Accordion>
 
 <div id="reference" />
 
-## 参考
+## リファレンス
 
 <div id="manually-creating-a-folder-structure" />
 
-<Accordion title="ストレージバケットのフォルダ構造を手動で作成します （選択した場合にのみ関連）">
+<Accordion title="ストレージバケットのフォルダー構成の手動作成 （手動で作成する場合のみ）">
 
-一般に最も簡単な方法は、AppsFlyerがソース作成プロセスの一部として必要なフォルダ構造を自動的に生成できるようにすることです。ただし、これらのフォルダを手動で作成する場合は、次のようにすると可能です。
+通常は、ソースの作成時にAppsFlyerの自動生成を利用すると、簡単に必要なフォルダー構成を作成できます。手動で作成したい場合は、以下の手順を使用できます。
 
 <div id="create-a-dcr-key-folder" />
 
-#### DCR キーフォルダの作成
+#### DCRキーフォルダーの作成
 
-最大限のセキュリティを確保するには、バケットの直下のフォルダ （DCRキーフォルダ） に、アカウントに割り当てられた 8文字の英数字の **DCRキー** の名前を付ける必要があります。（例： `01bcc5fb`01bcc5fb01bcc5fb）*これは、AppsFlyerアカウントに関連付けられている他のパスワードやキーとは異なりますのでご注意ください。*
+セキュリティを確保するため、バケット直下のDCRキーフォルダーには、アカウントに割り当てられた8文字の英数字の**DCRキー**を名前として使用する必要があります（例：`01bcc5fb`）。 *AppsFlyerアカウントに紐づく他のパスワードやキーとは異なる点に注意してください。*
 
-DCR キーフォルダーは、通常、選択したクラウドサービスのインターフェイスを使用して手動で作成されます。
+DCRキーフォルダーは通常、使用するクラウドサービスの管理画面で手動作成します。
 
-**アカウントのDCRキーを取得するには、DCRのメインページの上部にある DCRキーボタンをクリックします。**
+**アカウントのDCRキーを取得するには、DCRメインページ上部の［DCRキー］ボタンをクリックします。**
 
 <Image align="center" alt="dcr_key_button.png" src="https://files.readme.io/8d02c129ce45b19b28523419e43ec8227a9179e3bafb2b84c0a523b247061c19-16571022734353.png" />
 
-DCRキーフォルダを作成すると、バケット/フォルダ構造は次のようになります。
+DCRキーフォルダーを作成すると、バケット内は以下のような構成になります。
 
-<Image align="center" alt="dcr_file_structure_dcr_key_folder.png" src="https://files.readme.io/a57ba8076a2af5ef1f5a8339ac6b24e1ab6f8ff60956013a0a6547320a13072f-16571304308497.png" width="308px" />
+<Image align="center" alt="dcr_file_structure_dcr_key_folder.png" src="https://files.readme.io/a57ba8076a2af5ef1f5a8339ac6b24e1ab6f8ff60956013a0a6547320a13072f-16571304308497.png" />
 
 <div id="top-level-input-folder" />
 
-#### 最上位のインプット用フォルダ
+#### 最上位の入力フォルダー
 
-必須ではありませんが、ベストプラクティスは、DCRキーフォルダーのすぐ下に最上位のインプット用フォルダーを作成することです。このフォルダは、DCRにアップロードするファイル専用です。
+必須ではありませんが、DCRキーフォルダーの直下に、入力用の最上位フォルダーを作成することをおすすめします。 DCRにアップロードするファイル専用のフォルダーです。
 
-最上位のインプット用フォルダーは、通常、選択したクラウドサービスのインターフェイスを使用して手動で作成されます。
+通常は、使用するクラウドサービスの管理画面で手動作成します。
 
-* この方法は、データファイルのアップロード (入力) とレポートの受信 (出力) の両方に同じバケットを使用している場合には、さらに強くお勧めします。
-* このフォルダーには、 <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの名称設定要件</Anchor>に準拠している限り、任意の名前を付けることができます。識別を容易にするために、通常は input/ という名前が付けられています。
+* 同じバケットをデータファイルのアップロード（入力）とレポートの受信（出力）の両方に使用する場合は、特にこの構成をおすすめします。
+* <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements">DCRの命名要件</Anchor>に従っていれば、任意の名前を指定できます。識別しやすいよう、通常は`input/`という名前にします。
 
-最上位のインプット用フォルダを作成した後、バケット/フォルダ構造は次のようになります：
+最上位の入力フォルダーを作成すると、バケット内は以下のような構成になります。
 
-<Image align="center" alt="dcr_file_structure_input_folder.png" src="https://files.readme.io/cb7249ee0cbc0b4721c701f7d735c73eb7acc0a2a9e73de102b5a5ec9a6a79fd-16571312292753.png" width="308px" />
+<Image align="center" alt="dcr_file_structure_input_folder.png" src="https://files.readme.io/cb7249ee0cbc0b4721c701f7d735c73eb7acc0a2a9e73de102b5a5ec9a6a79fd-16571312292753.png" />
 
 <div id="second-level-folder-for-each-data-source" />
 
-#### 各データソースの第2レベルのフォルダー
+#### データソースごとの第2階層のフォルダー
 
-処理のために、さまざまなデータソースファイルを定期的に DCRにアップロードできます。これらの各データソースには、個別のフォルダ（「データソースフォルダ」）を割り当てる必要があります。
+処理するデータソースファイルは、複数種類を定期的にDCRにアップロードできます。データソースごとに、個別のデータソースフォルダーを割り当てる必要があります。
 
-データソースフォルダは、通常、選択したクラウドサービスのインターフェイスを使用して手動で作成されます。
+たとえば、*BI-data.csv*と*CRM-data.gzip*の2ファイルを毎日アップロードする場合は、それぞれにフォルダーを割り当てます。フォルダー名は、たとえば`BI-data/`と`CRM-data/`とします。
 
-2つのデータソースフォルダを作成した後、バケット/フォルダ構造は次のようになります。
+データソースフォルダーは通常、使用するクラウドサービスの管理画面で手動作成します。
 
-<Image align="center" alt="dcr_file_structure_source_folders.png" src="https://files.readme.io/f4624a213b79978d8ec080551649fae72d04d2f58a78344fc9df74a859881549-16571312297361.png" width="307px" />
+データソースフォルダーを2つ作成すると、バケット内は以下のような構成になります。
 
-各データソースフォルダの下には、ソースが更新されるたびに、 [日付とバージョンによるネスト化したサブフォルダ](/docs/data-clean-room-working-with-sources#nested-subfolders-for-each-date-and-version) を作成する必要があります。
+<Image align="center" alt="dcr_file_structure_source_folders.png" src="https://files.readme.io/f4624a213b79978d8ec080551649fae72d04d2f58a78344fc9df74a859881549-16571312297361.png" />
+
+各データソースフォルダーの配下には、ソースを更新するたびに、[日付・バージョン別のサブフォルダー](/docs/data-clean-room-working-with-sources#nested-subfolders-for-each-date-and-version)を作成する必要があります。
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HPKB2ERNRQG73AFA0X7XEDEF=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HPKB2ERPGD2PS4JBSDGYW3MC=%E5%A7%8B%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB h_01HPKB2ERPANE0CAXFP9RG5YEH=source-format h_01HPKB2ERPJ5PVQ2QM5XCYZE0D=table-columns h_01HPKB2ERPWZFZN2DSCHWNXKXX=file-format creating-a-source=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERPX2T413N3T93YBBZB=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERPQMT0NKTE5NN40KG4=1-name-the-source h_01HPKB2ERQWDMYBEPDZY17T9PG=2-specify-the-source-location source-locations-in-bigquery=bigquery%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 h_01HPKB2ERQ28JQ2CK16RYZ38G6=bigquery%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 source-locations-in-snowflake=snowflake%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 h_01HPKB2ERQWFGF8MN8ZYAXWC87=snowflake%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 source-locations-in-cloud-storage-buckets=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%83%90%E3%82%B1%E3%83%83%E3%83%88%E5%86%85%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 h_01HPKB2ERQZT3Y6GNZ2WWWM0M7=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%83%90%E3%82%B1%E3%83%83%E3%83%88%E5%86%85%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%A0%B4%E6%89%80 h_01HPKB2ERQK2HFDATGKV0X7GCG=%E9%87%8D%E8%A6%81 h_01HPKB2ERQ40VTVZA5DGNR907G=3-define-the-source-structure loading-source-fields=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF h_01HPKB2ERQTJPGG68FSEBHVVJA=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF h_01HPKB2ERRZNPYVVD8GHD7PBPE=%E9%87%8D%E8%A6%81-1 categorize-fields=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E5%88%86%E9%A1%9E h_01HPKB2ERSYCFE1EYTCK550VTK=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E5%88%86%E9%A1%9E h_01HPKB2ERSNT8Y9QPN03HJKHCD=%E6%B3%A8%E6%84%8F h_01HPKB2ERS55YGWY3RMRPR02Y4=4-save-the-source uploading-source-files-to-trigger-report-processing=%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%87%A6%E7%90%86%E3%82%92%E3%83%88%E3%83%AA%E3%82%AC%E3%83%BC%E3%81%97%E3%81%BE%E3%81%99 h_01HPKB2ERSCPAPB6WE3354ECW9=%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%87%A6%E7%90%86%E3%82%92%E3%83%88%E3%83%AA%E3%82%AC%E3%83%BC%E3%81%97%E3%81%BE%E3%81%99 h_01HPKB2ERSEVBTS3DR2TB6Y1AQ=nested-subfolders-for-each-date-and-version h_01HPKB2ERSJ9KNDK6CEBRQB65C=_success-files h_01HPKB2ERSJKGVE61T6J9HXTCK=example-after-uploading-files working-with-existing-sources=%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84 h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84 h_01HPKB2ERTC48MGS0BM5SDR6XV=editing-the-source-name h_01HPKB2ERTS6DEQX0KP0EQTGSP=editing-the-source-structure h_01HPKB2ERTYP6BFAESN3MHZSQG=%E9%87%8D%E8%A6%81-2 h_01HPKB2ERVGJYJ9KW1RGX24CGV=deleting-a-source reference=%E5%8F%82%E8%80%83 h_01HPKB2ERV1KK3J8YX918GCF3M=%E5%8F%82%E8%80%83 h_01HPKB2ERVZ88MJ35JC66YDPAB=manually-creating-a-folder-structure creating-a-dcr-key-folder=dcr-%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERV7MQJ9CK44T92GK2G=dcr-%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%AE%E4%BD%9C%E6%88%90 toplevel-input-folder=%E6%9C%80%E4%B8%8A%E4%BD%8D%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%83%E3%83%88%E7%94%A8%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80 h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%E6%9C%80%E4%B8%8A%E4%BD%8D%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%83%E3%83%88%E7%94%A8%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80 secondlevel-folder-for-each-data-source=%E5%90%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E7%AC%AC2%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%E5%90%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E7%AC%AC2%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC" />
+<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HPKB2ERNRQG73AFA0X7XEDEF=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB source-format=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E8%A6%81%E4%BB%B6 h_01HPKB2ERPANE0CAXFP9RG5YEH=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E8%A6%81%E4%BB%B6 h_01HPKB2ERPQ787V0PAABP7Q2YY=data-format h_01HPKB2ERPJ5PVQ2QM5XCYZE0D=table-columns h_01HPKB2ERPWZFZN2DSCHWNXKXX=file-format creating-a-source=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERPX2T413N3T93YBBZB=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERPQMT0NKTE5NN40KG4=1-name-the-source h_01HPKB2ERQWDMYBEPDZY17T9PG=2-specify-the-source-location source-locations-in-bigquery=bigquery%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 h_01HPKB2ERQ28JQ2CK16RYZ38G6=bigquery%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 source-locations-in-snowflake=snowflake%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 h_01HPKB2ERQWFGF8MN8ZYAXWC87=snowflake%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 source-locations-in-cloud-storage-buckets=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%81%AE%E3%83%90%E3%82%B1%E3%83%83%E3%83%88%E5%86%85%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 h_01HPKB2ERQZT3Y6GNZ2WWWM0M7=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%81%AE%E3%83%90%E3%82%B1%E3%83%83%E3%83%88%E5%86%85%E3%81%AE%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E4%BF%9D%E5%AD%98%E5%A0%B4%E6%89%80 h_01HPKB2ERQ40VTVZA5DGNR907G=3-define-the-source-structure loading-source-fields=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF h_01HPKB2ERQTJPGG68FSEBHVVJA=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF categorize-fields=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E5%88%86%E9%A1%9E h_01HPKB2ERSYCFE1EYTCK550VTK=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E5%88%86%E9%A1%9E h_01HPKB2ERS55YGWY3RMRPR02Y4=4-save-the-source uploading-source-files-to-trigger-report-processing=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%82%88%E3%82%8B%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%87%A6%E7%90%86%E3%81%AE%E9%96%8B%E5%A7%8B h_01HPKB2ERSCPAPB6WE3354ECW9=%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%82%88%E3%82%8B%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%87%A6%E7%90%86%E3%81%AE%E9%96%8B%E5%A7%8B h_01HPKB2ERSEVBTS3DR2TB6Y1AQ=nested-subfolders-for-each-date-and-version h_01HPKB2ERSJ9KNDK6CEBRQB65C=_success-files h_01HPKB2ERSJKGVE61T6J9HXTCK=example-after-uploading-files working-with-existing-sources=%E6%97%A2%E5%AD%98%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E6%93%8D%E4%BD%9C h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%E6%97%A2%E5%AD%98%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%E6%93%8D%E4%BD%9C h_01HPKB2ERTC48MGS0BM5SDR6XV=editing-the-source-name h_01HPKB2ERTS6DEQX0KP0EQTGSP=editing-the-source-structure h_01HPKB2ERVGJYJ9KW1RGX24CGV=deleting-a-source reference=%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 h_01HPKB2ERV1KK3J8YX918GCF3M=%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 h_01HPKB2ERVZ88MJ35JC66YDPAB=manually-creating-a-folder-structure creating-a-dcr-key-folder=dcr%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90 h_01HPKB2ERV7MQJ9CK44T92GK2G=dcr%E3%82%AD%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90 toplevel-input-folder=%E6%9C%80%E4%B8%8A%E4%BD%8D%E3%81%AE%E5%85%A5%E5%8A%9B%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%E6%9C%80%E4%B8%8A%E4%BD%8D%E3%81%AE%E5%85%A5%E5%8A%9B%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC secondlevel-folder-for-each-data-source=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%94%E3%81%A8%E3%81%AE%E7%AC%AC2%E9%9A%8E%E5%B1%A4%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%94%E3%81%A8%E3%81%AE%E7%AC%AC2%E9%9A%8E%E5%B1%A4%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC" />

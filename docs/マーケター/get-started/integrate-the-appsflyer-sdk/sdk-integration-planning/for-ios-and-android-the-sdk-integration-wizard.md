@@ -42,7 +42,7 @@ x-zendesk:
 
 | 質問 | 詳細 |
 | --- | --- |
-| アプリIDは何ですか？（必須） | <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#アプリの詳細を入力">各ストアのアプリIDの確認方法</Anchor> |
+| アプリIDは何ですか？（必須） | <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#アプリの詳細の入力">各ストアのアプリIDの確認方法</Anchor> |
 | AppsFlyerのDev Keyは何ですか？（必須） | <Anchor target="_blank" href="/marketers/ja/docs/basic-sdk-integration-guide#devキーの取得">Dev Keyの確認方法</Anchor> |
 | どのSDKモードで実装しますか？通常モードと厳格モードのどちらですか？ | <Anchor target="_blank" href="/marketers/ja/docs/additional-sdk-integration-guide#strictmode-sdk">SDKモードについて</Anchor> |
 | SDKでコンバージョンデータを取得しますか？ | <Anchor target="_blank" href="/marketers/ja/docs/get-conversion-data-using-appsflyer-sdk-overview">SDKでのコンバージョンデータについて</Anchor> |
@@ -60,7 +60,7 @@ x-zendesk:
 
 | 質問 | 詳細 |
 | --- | --- |
-| イベント名とイベントパラメータを選択してください。 | <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#アプリの詳細を入力">利用できる定義済みイベントを確認する</Anchor>各イベントの説明には、一般的なイベントパラメータが記載されています。  <br />また、  <br />[アプリ内イベントジェネレーター](https://evgen.appsflyer.com/)も利用できます。 |
+| イベント名とイベントパラメータを選択してください。 | <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#アプリの詳細の入力">利用できる定義済みイベントを確認する</Anchor>各イベントの説明には、一般的なイベントパラメータが記載されています。  <br />また、  <br />[アプリ内イベントジェネレーター](https://evgen.appsflyer.com/)も利用できます。 |
 | アプリ内イベントがAppsFlyerに受信されたことを示す確認通知をSDKで受け取りますか？ | AppsFlyerでイベントが正常に受信されたことを確認するコードについて（<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-android#handling-event-submission-success-and-failure">Android</Anchor>、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-ios#handling-event-submission-success-and-failure">iOS</Anchor>） |
 | AppsFlyerのv2認証トークンは何ですか？（自動テストのフローを使用する場合のみ必須） | <Anchor target="_blank" href="/marketers/ja/docs/managing-appsflyer-tokens#トークンページを開く">v2トークンの取得方法</Anchor> |
 

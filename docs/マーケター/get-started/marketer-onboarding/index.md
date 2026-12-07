@@ -14,6 +14,7 @@ x-zendesk:
 ---
 - [AppsFlyerへようこそ <span class="af-star">★</span>](/docs/welcome-to-appsflyer)
 - [はじめに — マーケティング担当者向けのオンボーディング <span class="af-star">★</span>](/docs/getting-started-onboarding-for-marketers)
+- [Contact AppsFlyer through the AI Assistant](/docs/contact-appsflyer-through-the-ai-assistant)
 - [AdjustからAppsFlyerへの移行](/docs/migrate-from-adjust-to-appsflyer)
 - [カスタマーアシスタントチャットボットの活用](/docs/using-the-customer-assistant-chatbot)
 - [他社の計測サービスからAppsFlyerへの移行](/docs/migration-to-appsflyer-from-other-vendors)

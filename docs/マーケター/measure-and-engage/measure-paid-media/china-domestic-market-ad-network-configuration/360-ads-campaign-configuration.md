@@ -26,7 +26,7 @@ x-zendesk:
 
 > 📘 **注意**
 >
-> 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>して広告運用のためのアカウントを開設してください。
+> 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>して広告運用のためのアカウントを開設してください。
 
 **連携を有効にする方法：**
 

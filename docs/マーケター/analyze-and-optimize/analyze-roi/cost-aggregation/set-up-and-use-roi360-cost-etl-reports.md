@@ -239,7 +239,7 @@ AppsFlyer ROI360のコストETLでは、メディアソースごとに取得で�
   * <Anchor target="_blank" href="/marketers/ja/docs/data-locker-cloud-service-setup#snowflake">Snowflake</Anchor>ウェアハウス
 * コストETLの設定を完了するための、AppsFlyerの管理者権限と管理画面へのアクセス権。
 
-[**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) **コストETLを設定するには：**
+**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)** **コストETLを設定するには：**
 
 1. AppsFlyerのサイドメニューから<strong>［エクスポート］</strong>＞<strong>［コストETL］</strong>に移動します。
 2. <strong>［データ接続］</strong>を選択または設定します。

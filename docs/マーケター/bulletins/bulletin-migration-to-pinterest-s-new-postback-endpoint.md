@@ -1,5 +1,5 @@
 ---
-title: お知らせ：Pinterestの新しいポストバックエンドポイントへの移行
+title: お知らせ ｜ Pinterestの新しいポストバックエンドポイントへの移行
 metadata:
   keywords:
     - Marketers
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-07-23T07:26:53Z'
-  edited_at: '2026-10-14T09:24:46Z'
+  edited_at: '2026-11-18T14:57:51Z'
   id: 37418019002641
   locale: ja
   section: Bulletins
@@ -25,7 +25,7 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        セクション
+        項目
       </th>
       <th>
         詳細
@@ -36,15 +36,15 @@ x-zendesk:
   <tbody>
     <tr>
       <td>
-        **更新情報**
+        **変更内容**
       </td>
       <td>
-        Pinterestは、コンバージョンAPI（CAPI）インフラストラクチャに基づく新しいエンドポイントに移行しました。アプリイベントを引き続きPinterestに送信するには、既存の設定から新たな設定へ更新する必要があります。2025年9月30日に古いエンドポイントを廃止する予定です。
+        Pinterestは、コンバージョンAPI（CAPI）の基盤を使用する新しいエンドポイントに移行しました。 Pinterestへのアプリイベントの送信を継続するには、アップグレードが必要です。従来のエンドポイントは、2025年9月30日に廃止する予定です。
       </td>
     </tr>
     <tr>
       <td>
-        **発効日**
+        **適用日**
       </td>
       <td>
         2025年7月23日
@@ -52,36 +52,34 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        **更新内容**
+        **留意事項**
       </td>
       <td>
-        > 📘 **注意**
-        >
-        > この箇条書きには、CAPIへの移行フェーズに関する情報が含まれています。Pinterest連携に関する一般的な情報については、<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#アプリ内イベントの設定">こちらの連携ガイド</Anchor>を参照してください。
+        この記事では、CAPIへの移行期間中の対応について説明します。 Pinterest連携の全般的な情報は、<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#アプリ内イベントの設定">KB記事</Anchor>を参照してください。
 
-        新しいAPIのアプリ内イベント設定にアップデートすることで、Pinterest計測が中断されることなく継続されるようになり、次が含まれます：
+        新しいAPIのアプリ内イベント設定に更新することで、Pinterestの計測を中断せずに継続できます。また、以下の改善も含まれます。
 
-        * **さらに多くのイベントタイプ**：目標に合わせて、次のような追加イベントを追跡できるようになります - リード、検索、カテゴリ閲覧、ページ訪問など。
-          * **注：** 新しい Pinterest V5エンドポイントのイベント名は異なります。これに応じて管理画面を更新しない場合、イベントレポートには「unknown」（不明）と表示されます。以下の新しいイベント名を確認してください。
-        * **データ品質の向上：** 強化されたマッチングとより強力なアトリビューション精度
+        * **イベントタイプの追加**：リード、検索、カテゴリ閲覧、ページ訪問など、目標に合った追加のイベントを計測できます。
+          * **注意：** 新しいPinterest V5エンドポイントでは、イベント名が異なります。管理画面の設定を更新しない場合、イベントレポートに「unknown」と表示されます。以下の新しいイベント名をご確認ください。
+        * **データ品質の向上：** マッチングとアトリビューションの精度が向上します。
 
-        新しい連携には、**広告アカウントID**と**アクセストークン**の両方が必要です。ポストバック機能を維持するために、パートナーは2025年9月30日までに新しいポストバックエンドポイントに移行する必要があります。   
+        新しい連携には、**広告アカウントID**と**アクセストークン**の両方が必要です。ポストバック機能を継続するには、パートナーは2025年9月30日までに新しいエンドポイントへ移行する必要があります。   
 
-        **Pinterest AppsFlyer広告アカウントIDの見つけ方**  
-        現在のAppsFlyer Pinterestコンバージョンレポートの広告アカウントIDは、Pinterest **Business Manager**またはPinterest**コンバージョン**レポートで確認できます。
+        **AppsFlyer連携用のPinterest広告アカウントIDの確認方法**  
+        現在AppsFlyerからPinterestへのコンバージョン報告に使用している広告アカウントIDは、Pinterestの<strong>ビジネスマネージャー（Business Manager）</strong>または<strong>コンバージョン（Conversions）</strong>レポートで確認できます。
 
-        1. Pinterest ビジネスアカウントにログインします（Hub オプションを表示するには、ビジネスプロファイルにログインする必要があります）。
-        2. https://www.pinterest.com/business/hub/ をブラウザに入力または貼り付け、Enter キーを押します。
-        3. ハブの左側の暗いグレーのナビゲーション列を見てください。列が折りたたまれている場合は、左上隅にある小さな「≡」（ハンバーガー）アイコンをクリックして展開します。
-        4. 少しスクロールダウンすると「Manage business」というセクションが表示されます。
-        5. 「Manage business」傘下の「Conversion」クリックします。Conversionダッシュボードが開き、Pinterestに送信されたAppsFlyerのコンバージョンを確認できます。
-        6. 広告アカウントIDがURLに表示されます。
-        7. 複数のPinterest広告アカウントIDがAppsFlyerからクローンされたコンバージョンを受信する場合は、Pinterest Business Managerで既存のすべての広告アカウントIDをConversionsで確認してください。AppsFlyerコンバージョンの元の親広告アカウントIDが選択されていることを確認してください。
+        1. Pinterestのビジネスアカウントにログインします。ハブの項目を表示するには、ビジネスプロフィールを使用する必要があります。
+        2. ブラウザーに https://www.pinterest.com/business/hub/ を入力または貼り付け、Enterキーを押します。
+        3. ハブ左側の濃いグレーのナビゲーション列を確認します。折りたたまれている場合は、左上の小さな「≡」（ハンバーガー）アイコンをクリックして展開します。
+        4. 「ビジネスを管理（Manage business）」セクションが表示されるまで、少し下にスクロールします。
+        5. そのすぐ下にある「コンバージョン（Conversions）」をクリックします。コンバージョンダッシュボードが開き、AppsFlyerからPinterestに送信されたコンバージョンを確認できます。
+        6. URLに広告アカウントIDが含まれます。
+        7. AppsFlyerから複製されたコンバージョンを複数のPinterest広告アカウントIDで受信している場合は、Pinterestのビジネスマネージャーのコンバージョンで、既存のすべての広告アカウントIDを確認してください。 AppsFlyerのコンバージョンに使用する、元の親広告アカウントIDを必ず選択してください。
 
-        **Pinterest AppsFlyerアクセストークンの見つけ方**  
-        <Anchor target="_blank" href="https://help.pinterest.com/en/business/article/getting-started-with-the-conversions-api">Pinterestのヘルプセンターで説明されている手順</Anchor>を参照してください。Pinterest Conversions で、**Conversions API** > **Set-up API** をクリックし、アカウントの新しいアクセストークンを生成します。  
+        **AppsFlyer連携用のPinterestアクセストークンの確認方法**  
+        Pinterestヘルプセンターの<Anchor target="_blank" href="https://help.pinterest.com/en/business/article/getting-started-with-the-conversions-api">こちら</Anchor>の手順に従ってください。 Pinterestのコンバージョンで、**Conversions API** > **Set-up API**をクリックし、アカウントの新しいアクセストークンを生成します。  
 
-         重要な注意点：すでにAppsFlyer以外でPinterestのコンバージョンAPIを別途設定している場合は、AppsFlyerのコンバージョンにもここで同じアクセストークンを使用してください。
+        **重要な注意：** AppsFlyer以外でPinterestのコンバージョンAPIを既に設定している場合は、AppsFlyerのコンバージョンにも同じアクセストークンを使用してください。
       </td>
     </tr>
     <tr>
@@ -89,26 +87,26 @@ x-zendesk:
         **必要な対応**
       </td>
       <td>
-        AppsFlyer管理画面でアプリ内イベントポストバックの設定と移行を行うには、以下の手順に従ってください。
+        AppsFlyerの管理画面でアプリ内イベントのポストバックを設定・移行するには、以下の手順に従ってください。
 
-        1. **アプリ内イベントの設定と管理画面パラメータの処理**  
-           現在、AppsFlyerイベントをPinterestにマッピングするために、次の管理画面パラメーターをサポートしています。
+        1. **アプリ内イベント設定と管理画面のパラメータ**  
+           AppsFlyerのイベントとPinterestのイベントのマッピングでは、現在、以下の管理画面のパラメータを使用できます。
 
-           * **広告アカウントID**（表示）
-           * **アクセストークン**（表示）
-           * **タグID**（管理画面には表示されませんが、新しいV5バージョンへの移行を支援するためにバックエンドでサポートされています。V5エンドポイントへの移行が完全にサポートされると、タグIDもバックエンドから削除されます。)
+           * **広告アカウントID**（管理画面に表示）
+           * **アクセストークン**（管理画面に表示）
+           * **タグID**（管理画面には表示されませんが、新しいV5への移行を支援するため、バックエンドでは対応しています。 V5エンドポイントへの移行に完全に対応した後、タグIDはバックエンドからも削除されます。）
 
-           **注記：**  
-           新しいポストバック設定では、**広告アカウントID**と**アクセストークン**の両方を入力する必要があります（これらはまだ利用できない場合はPinterestから取得できます）。**これらの値のいずれかが欠けている場合、ポストバックは失敗**します。Pinterestの**AppsFlyer連携済みパートナー**画面に両方のパラメータが正しく入力されていることを確認してください。詳細：<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#アプリ内イベントの設定">こちら</Anchor>を参照  
-           スムーズな移行には、皆様のご協力が重要です。ご支援ありがとうございます。
-        2. **アプリ内イベントマッピングとポストバック設定**
-           1. <span class="af-ol-a"></span>現在の Pinterest イベント名を、**パートナーイベント名**セクションの新しい Pinterest コンバージョン API イベント名に置き換えてマッピングしてください。たとえば、パートナーイベントセクションで `pin_add_to_cart` を使用している場合は、代わりに `add_to_cart` に置き換えます。詳細：**こちら**を参照
+           **注意：**  
+           新しいポストバック設定では、**広告アカウントID**と**アクセストークン**の両方が必要です。未取得の場合は、Pinterestから取得してください。**いずれかの値がない場合、ポストバックは失敗します**。 Pinterestの**有効な連携**ページで、両方のパラメータが正しく入力されていることを確認してください。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#アプリ内イベントの設定">KB記事</Anchor>を参照してください。  
+           スムーズな移行のため、ご協力をお願いいたします。ご対応ありがとうございます。
+        2. **アプリ内イベントのマッピングとポストバックの設定**
+           1. <span class="af-ol-a"></span>**パートナー側のイベント名**で、現在のPinterestのイベント名を、新しいPinterestコンバージョンAPIのイベント名に置き換えてマッピングしてください。たとえば、現在パートナー側のイベントに`pin_add_to_cart`を使用している場合は、`add_to_cart`に置き換えます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#inapp-event-postbacks">KB記事</Anchor>を参照してください。
 
-        | event name (Legacy) | event name（新しいコンバージョンAPI） |
+        | イベント名（従来） | イベント名（新しいコンバージョンAPI） |
         | --- | --- |
         | pin\_add\_to\_cart | add\_to\_cart |
         | pin\_purchase | checkout |
-        | pin\_search | serach |
+        | pin\_search | search |
         | pin\_registration | signup |
         | pin\_sign\_up | signup |
         | pin\_category\_view | view\_category |
@@ -116,25 +114,23 @@ x-zendesk:
         | start\_checkout | checkout |
         | content\_view | view\_category |
 
-              **注記：** コンバージョンAPIの従来のイベント名を正しいイベント名で更新しないと、Pinterestのイベント名に正しいイベント名ではなく「その他」と表示されます。
-           2. **アプリ内イベントポストバック期間**を**ライフタイム**に選択すると、Pinterestは広告最適化のために最大数のコンバージョンを取得できます。
-           3. Pinterest が広告最適化のために最大数のコンバージョンを受け取れるようにするには、**送信オプション**で**オーガニックを含む全てのメディアソース**を選択します。詳細：**こちら**を参照
-        3. **問題発生時のロールバックプロセス**  
-           広告主は、PinterestでAppsFlyerアプリのコンバージョンを監視し、移行に伴う問題を検出することをお勧めします。AppsFlyerのコンバージョンデータがPinterestに表示されるまで最大30分程度の猶予期間を設け、数日間の定期的なモニタリングを行い、移行の成功を検証してください。  
+              **注意：** 従来のイベント名をコンバージョンAPIの正しいイベント名に更新しない場合、Pinterestで正しいイベント名の代わりに「Other」と表示されます。
+           2. Pinterestが広告最適化用に最大限のコンバージョンを受信できるよう、**アプリ内イベントのポストバック期間**を**ライフタイム**に設定します。
+           3. Pinterestが広告最適化用に最大限のコンバージョンを受信できるよう、**対象ユーザーの流入元**で**オーガニックを含むすべてのメディアソース**を選択します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/pinterest-create-a-mobile-app-integration#inapp-event-postbacks">KB記事</Anchor>を参照してください。
+        3. **問題が発生した場合のロールバック手順**  
+           移行に伴う問題を検出できるよう、PinterestでAppsFlyerのアプリコンバージョンを監視することをお勧めします。 PinterestにAppsFlyerのコンバージョンデータが表示されるまで最大30分ほど待ち、移行が正常に完了したことを確認するため、数日間は定期的に監視してください。  
 
-           広告主は、連携設定で `account_id` と `access_token` の一方または両方を省略することで、従来のエンドポイントに戻すことができます。 
+           連携設定で`account_id`と`access_token`の一方または両方を指定しないことで、従来のエンドポイントに戻せます。 
 
            **動作ルール：**
 
-           * `account_id` と `access_token` の両方がない → ポストバックはレガシー（古い）エンドポイントに送信されます。
-           * `account_id` のみが存在（`access_token` が空白） → ポストバックはレガシー（古い）エンドポイントに送信されます。
-           * `access_token` のみが存在（`account_id` が空白） → ポストバックはレガシー（古い）エンドポイントに送信されます。
-           * `account_id` と`access_token` の両方が存在 → ポストバックが新しいエンドポイントに送信されます。
+           * `account_id`と`access_token`の両方がない場合 → ポストバックは従来のエンドポイントに送信されます。
+           * `account_id`のみ指定されている場合（`access_token`が空） → ポストバックは従来のエンドポイントに送信されます。
+           * `access_token`のみ指定されている場合（`account_id`が空） → ポストバックは従来のエンドポイントに送信されます。
+           * `account_id`と`access_token`の両方が指定されている場合 → ポストバックは新しいエンドポイントに送信されます。
 
-           問題が発生した場合は、support@appsflyer.com 経由でAppsFlyerサポートにお問い合わせください。Pinterestに関するご質問は、api-support@pinterest.com またはPinterest担当者までお問い合わせください。
+           問題が発生した場合は、support@appsflyer.com宛てにメールでAppsFlyerサポートへお問い合わせください。 Pinterestに関する問題は、api-support@pinterest.comまたはPinterestの担当者にお問い合わせください。
       </td>
     </tr>
   </tbody>
 </Table>
-
-<div data-zendesk-anchors="h_01K0VD1AY1XVQWA6JP0WCQP8RN=%E6%B3%A8%E6%84%8F" />

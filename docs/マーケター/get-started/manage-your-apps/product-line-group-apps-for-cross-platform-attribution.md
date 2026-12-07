@@ -1,5 +1,5 @@
 ---
-title: 'Product Line: Group apps for cross-platform attribution'
+title: プロダクトライン｜クロスプラットフォームアトリビューション用のアプリのグループ化
 metadata:
   keywords:
     - Marketers
@@ -12,122 +12,138 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2025-09-30T07:06:57Z'
-  edited_at: '2026-10-01T00:17:54Z'
+  edited_at: '2026-11-26T18:59:14Z'
   id: 39524780935185
   locale: ja
   section: Manage your apps
   section_id: 6551015977105
   url: https://support.appsflyer.com/hc/ja/articles/39524780935185
 ---
-> **At a glance:** Group platform-specific apps under a single brand using Product Line. Unlock cross-platform attribution and user journey insights across mobile, web, and CTV apps using a unified Customer User ID (CUID).
+> **概要：** プロダクトラインを使用して、同じブランドの各プラットフォーム向けアプリをグループ化します。共通のカスタマーユーザーID（CUID）を使用すると、モバイル、Web、CTVアプリをまたぐアトリビューションを行い、ユーザージャーニーを把握できます。
 
-## About Product Line
+<div id="about-product-line" />
 
-Product Line lets you organize different platform versions of the same app (like Android, iOS, web, and CTV) under one brand umbrella. This simplifies app management and enables seamless cross-platform attribution based on a customer user identifier (CUID).
+## プロダクトラインについて
 
-With Product Lines, you can:
+プロダクトラインは、同じアプリの異なるプラットフォーム向けバージョン（Android、iOS、Web、CTVなど）を、1つのブランドのもとにまとめる機能です。アプリの管理を簡素化し、カスタマーユーザーID（CUID）に基づいて、プラットフォームをまたぐアトリビューションを行えます。
 
-* Measure user Lifetime Value (LTV) across devices
-* Analyze behavior across platforms
-* Internally group apps under the same brand
-* Opt in to cross-platform re-engagement measurement
+プロダクトラインでは、次のことが可能です。
 
-  Note: Cross-platform re-engagement measurement is optional. When you opt in, AppsFlyer can attribute eligible returning-user activity to the media source that re-engaged the user across platforms. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-re-engagement-attribution">Cross-platform re-engagement measurement</Anchor>.
+* デバイスをまたいだユーザーの顧客生涯価値（LTV）の計測
+* プラットフォームをまたいだ行動の分析
+* 同じブランドのアプリを社内管理用にグループ化
+* クロスプラットフォームのリエンゲージメント計測の有効化
 
-For example, if a user installs your app on iOS, logs in on the PlayStation app, and streams content via their Samsung TV, you can view their full journey as a single user.
+  注意：クロスプラットフォームのリエンゲージメント計測の利用は任意です。有効にすると、再訪ユーザーによるアトリビューション対象の行動を、プラットフォームをまたいでそのユーザーの再利用を促したメディアソースに紐づけられます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-re-engagement-attribution">クロスプラットフォームのリエンゲージメント計測</Anchor>を参照してください。
 
-For a more complete overview of Product Lines, see <Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-attribution">User-based cross-platform attribution</Anchor>.
+例えば、ユーザーがiOSでアプリをインストールし、PlayStationアプリでログインした後、Samsung TVでコンテンツをストリーミング視聴した場合、その一連の行動を1人のユーザーのジャーニーとして確認できます。
 
-## How to set up a Product Line
+プロダクトラインのより詳しい概要は、<Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-attribution">ユーザーベースのクロスプラットフォームアトリビューション</Anchor>を参照してください。
 
-### Prerequisites
+<div id="how-to-set-up-a-product-line" />
 
-* The **CUID (Customer User Identifier)** must be a consistent identifier (like a login ID or hashed email) across all platforms.
-* Implement the **CUID SDK or** [**s2s**](https://dev.appsflyer.com/hc/docs/set-customer-user-id) **setup.**
-* Ensure the app sets the CUID at every launch used to recognize the same user across devices and sessions.
+## プロダクトラインの設定方法
 
-### How to create a Product Line
+<div id="prerequisites" />
 
-1. Go to **My Apps**.
-2. From the top bar, click **Create Product Line**.
-3. Select up to 30 apps to include -> **Create**.
-4. In the new window:
-   1. Add a **Product Line name.**
-   2. Enable **Start measuring and analyzing cross-platform.**  
-      Note: without this enabled, cross-platform attribution won't work.
-   3. Select the **Inactivity window.**
-   4. Select if you want Re-engagement cross-platform measurement on.
-      1. Select the **Re-engagement window**.
-      2. Select the **Inactivity window for re-engagement.**
-5. On the right-hand side, you will see all the apps in the Product Line.
-6. Click **Create**.
-7. Send the **CUID implementation instructions** to your developer.
+### 前提条件
 
-**Note:** Cross-platform re-engagement attribution works on top of cross-platform attribution. Before you can opt in to re-engagement, you must create a Product Line, activate cross-platform attribution, and send events with a valid CUID.To learn how re-engagement attribution works across platforms, see <Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-re-engagement-attribution">Cross-platform re-engagement attribution</Anchor>.
+* <strong>CUID（カスタマーユーザーID）</strong>には、すべてのプラットフォームで共通の識別子（ログインIDやハッシュ化したメールアドレスなど）を使用する必要があります。
+* **SDKまたは**[**S2S**](https://dev.appsflyer.com/hc/docs/set-customer-user-id)**でCUIDを設定します。**
+* デバイスやセッションをまたいで同じユーザーを識別できるよう、アプリの起動ごとにCUIDが設定されることを確認してください。
+
+<div id="how-to-create-a-product-line" />
+
+### プロダクトラインの作成方法
+
+1. <strong>［マイアプリ］</strong>に移動します。
+2. 上部バーで<strong>［プロダクトラインを作成］</strong>をクリックします。
+3. 含めるアプリを最大30個選択し、<strong>［作成］</strong>をクリックします。
+4. 新しいウィンドウで、次の設定を行います。
+   1. <strong>［プロダクトライン名］</strong>を入力します。
+   2. <strong>［クロスプラットフォームでの計測と分析を開始］</strong>を有効にします。  
+      注意：有効にしないと、クロスプラットフォームアトリビューションは機能しません。
+   3. <strong>［休眠期間］</strong>を選択します。
+   4. クロスプラットフォームのリエンゲージメント計測をオンにするかどうかを選択します。
+      1. <strong>［リエンゲージメント期間］</strong>を選択します。
+      2. <strong>［リエンゲージメントの休眠期間］</strong>を選択します。
+5. 右側に、プロダクトラインに含まれるすべてのアプリが表示されます。
+6. <strong>［作成］</strong>をクリックします。
+7. **CUIDの実装手順**を開発者に送ります。
+
+**注意：** クロスプラットフォームのリエンゲージメントアトリビューションは、クロスプラットフォームアトリビューションを前提として機能します。リエンゲージメント計測を有効にするには、まずプロダクトラインを作成し、クロスプラットフォームアトリビューションを有効にして、有効なCUIDを含むイベントを送信する必要があります。プラットフォームをまたいだリエンゲージメントアトリビューションの仕組みは、<Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-re-engagement-attribution">クロスプラットフォームのリエンゲージメントアトリビューション</Anchor>を参照してください。
 
 <div id="how-to-remove-an-app-from-a-product-line" />
 
-<Accordion title="How to remove an app from a Product Line">
+<Accordion title="プロダクトラインからアプリを除外する方法">
 
-> 🚧 **Important!**
+<div id="important" />
+
+> 🚧 **重要！**
 >
-> It is not recommended to remove an app from a Product Line. When an app is removed or moved, its cross-platform attribution settings are reset, and future events will not be eligible for cross-platform attribution until a new mapping is created.
+> プロダクトラインからアプリを除外することは推奨していません。アプリを除外または移動すると、そのアプリのクロスプラットフォームアトリビューション設定がリセットされます。新しい紐づけを作成するまで、以降のイベントはクロスプラットフォームアトリビューションの対象になりません。
 
-1. Go to **My Apps**.
-2. Under the **Product Lines** section, click the Product Line you want to edit.
-3. On the right-hand side of the window, you will see all the apps in the Product Line.
-4. Hover over the app you want to remove, and then click the **X** on that app.
-5. After removing the app, click **Update** at the bottom of the window.
+1. <strong>［マイアプリ］</strong>に移動します。
+2. <strong>［プロダクトライン］</strong>セクションで、編集するプロダクトラインをクリックします。
+3. ウィンドウの右側に、プロダクトラインに含まれるすべてのアプリが表示されます。
+4. 除外するアプリにカーソルを合わせ、そのアプリの<strong>［X］</strong>をクリックします。
+5. アプリを除外した後、ウィンドウ下部の<strong>［更新］</strong>をクリックします。
 
 </Accordion>
 
 <div id="how-to-add-an-app-to-a-product-line" />
 
-<Accordion title="How to add an app to a Product Line">
+<Accordion title="プロダクトラインにアプリを追加する方法">
 
-1. Go to **My Apps**
-2. Under the **All Apps** section, hover over the app you want to add, and then select the checkbox.
-3. On the top banner ribbon, select **Add to Product Line**.
-4. Select the Product Line you want to add the app to.
-5. Confirm everything is correct in the Product Line window, and then click **Update** at the bottom of the window.
+1. <strong>［マイアプリ］</strong>に移動します。
+2. <strong>［すべてのアプリ］</strong>セクションで、追加するアプリにカーソルを合わせ、チェックボックスを選択します。
+3. 上部のバナーで<strong>［プロダクトラインに追加］</strong>を選択します。
+4. アプリを追加するプロダクトラインを選択します。
+5. プロダクトラインのウィンドウで内容に間違いがないことを確認し、ウィンドウ下部の<strong>［更新］</strong>をクリックします。
 
 </Accordion>
 
 <div id="how-to-delete-a-product-line" />
 
-<Accordion title="How to delete a Product Line">
+<Accordion title="プロダクトラインの削除方法">
 
-> 🚧 **Important!**
+<div id="important-1" />
+
+> 🚧 **重要！**
 >
-> It is not recommended to delete a Product Line. When a Product Line is removed, its cross-platform attribution settings are reset, and future events will not be eligible for cross-platform attribution until a new mapping is created.
+> プロダクトラインを削除することは推奨していません。プロダクトラインを削除すると、そのクロスプラットフォームアトリビューション設定がリセットされます。新しい紐づけを作成するまで、以降のイベントはクロスプラットフォームアトリビューションの対象になりません。
 
-1. Go to **My Apps**.
-2. Under the **Product Lines** section, click the three dots on the Product Line you want to remove.
-3. Select **Delete product line**.
+1. <strong>［マイアプリ］</strong>に移動します。
+2. <strong>［プロダクトライン］</strong>セクションで、削除するプロダクトラインの3点メニューをクリックします。
+3. <strong>［プロダクトラインを削除］</strong>を選択します。
 
 </Accordion>
 
-## Traits and limitations
+<div id="traits-and-limitations" />
 
-| Trait | Description |
+## 仕様と制限事項
+
+| 項目 | 説明 |
 | --- | --- |
-| App grouping | Apps must belong to the same brand |
-| Maximum apps | Up to 30 apps per Product Line |
-| One Product Line only | An app can belong to only one Product Line at a time |
-| CUID requirement | Required only for cross-platform attribution |
-| Inactivity restoration window | 14–390 days (default: 90 days) |
-| App removal impact | Removing an app resets attribution settings<br /><br />Removing an app from a Product Line affects cross-platform attribution from that point forward.<br /><br />• Future in-app events from the removed app are not eligible for cross-platform attribution under that Product Line, because events must come from apps that belong to the Product Line.<br /><br />• Historical results aren’t retroactively reprocessed |
+| アプリのグループ化 | 同じブランドのアプリである必要があります。 |
+| アプリ数の上限 | プロダクトラインごとに最大30個 |
+| 所属できるプロダクトラインは1つのみ | 1つのアプリが同時に所属できるプロダクトラインは1つのみです。 |
+| CUIDの要否 | クロスプラットフォームアトリビューションを行う場合にのみ必須 |
+| 休眠からの復帰判定期間 | 14～390日（デフォルト：90日） |
+| アプリ除外の影響 | アプリを除外すると、アトリビューション設定がリセットされます。<br /><br />プロダクトラインからアプリを除外すると、それ以降のクロスプラットフォームアトリビューションに影響します。<br /><br />• イベントはプロダクトラインに所属するアプリから送信される必要があるため、除外したアプリで今後発生するアプリ内イベントは、そのプロダクトラインでのクロスプラットフォームアトリビューションの対象になりません。<br /><br />• 過去の結果がさかのぼって再処理されることはありません。 |
 
-## FAQs
+<div id="faqs" />
 
-**Can I use Product Lines just for organizing apps?**  
-Yes. Leave the cross-platform toggle **off** to group apps for management only.
+## よくある質問
 
-**What happens if I remove an app from a Product Line?**  
-It is not recommended to remove an app from a Product Line. When an app is removed or moved, its cross-platform attribution settings are reset, and future events will not be eligible for cross-platform attribution until a new mapping is created.
+**アプリの整理だけを目的に、プロダクトラインを使用できますか？**  
+はい。クロスプラットフォームのトグルを<strong>［オフ］</strong>にしておけば、管理目的でのみアプリをグループ化できます。
 
-**Does creating a Product Line have any impact about classic AppsFlyer attribution results?**
+**プロダクトラインからアプリを除外するとどうなりますか？**  
+プロダクトラインからアプリを除外することは推奨していません。アプリを除外または移動すると、そのアプリのクロスプラットフォームアトリビューション設定がリセットされます。新しい紐づけを作成するまで、以降のイベントはクロスプラットフォームアトリビューションの対象になりません。
 
-No, creating a Product Line does not impact classic AppsFlyer device-level attribution results
+**プロダクトラインを作成すると、従来のAppsFlyerのアトリビューション結果に影響しますか？**
 
-<div data-zendesk-anchors="h_01K6CQ3YXD9QGGMM08WJWNKX65=about-product-line h_01K6CQ3YXHBXVHE2V0WATR74T5=how-to-set-up-a-product-line h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=prerequisites h_01K6CQ3YXKBMS7NZSH0GSJMTBM=how-to-create-a-product-line h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=important h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=important-1 h_01K6CQ3YXZM5F0DVGTAQNHHN9B=traits-and-limitations h_01K6CQD81T4VNMMNVH0X9SZ1TT=faqs" />
+いいえ。プロダクトラインを作成しても、従来のAppsFlyerのデバイス単位のアトリビューション結果には影響しません。
+
+<div data-zendesk-anchors="about-product-line=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01K6CQ3YXD9QGGMM08WJWNKX65=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 how-to-set-up-a-product-line=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95 h_01K6CQ3YXHBXVHE2V0WATR74T5=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95 prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 how-to-create-a-product-line=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95 h_01K6CQ3YXKBMS7NZSH0GSJMTBM=%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95 h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=%E9%87%8D%E8%A6%81 h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=%E9%87%8D%E8%A6%81-1 traits-and-limitations=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01K6CQ3YXZM5F0DVGTAQNHHN9B=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 faqs=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F h_01K6CQD81T4VNMMNVH0X9SZ1TT=%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F" />

@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551310453393-Apple-Ads
 ---
-- [Apple Ads（検索広告）統合設定](/docs/apple-ads-integration-setup)
-- [Adquant by Kenshoo Apple Ads marketing partner—campaign configuration](/docs/adquant-by-kenshoo-apple-ads-marketing-partner-campaign-configuration)
-- [Bidalgo Apple Ads marketing partner—campaign configuration](/docs/bidalgo-apple-ads-marketing-partner-campaign-configuration)
-- [MobileAction による SearchAds.com の設定](/docs/searchads-com-by-mobileaction-setup)
-- [SplitMetrics Acquire (formerly SearchAdsHQ) setup](/docs/splitmetrics-acquire-formerly-searchadshq-setup)
+- [Apple Ads ｜ 連携設定](/docs/apple-ads-integration-setup)
+- [Adquant by Kenshoo（Apple Adsマーケティングパートナー） ｜ キャンペーンの設定](/docs/adquant-by-kenshoo-apple-ads-marketing-partner-campaign-configuration)
+- [Bidalgo（Apple Adsマーケティングパートナー） ｜ キャンペーンの設定](/docs/bidalgo-apple-ads-marketing-partner-campaign-configuration)
+- [SearchAds.com（MobileAction） ｜ 連携設定](/docs/searchads-com-by-mobileaction-setup)
+- [SplitMetrics Acquire（旧SearchAdsHQ） ｜ 連携設定](/docs/splitmetrics-acquire-formerly-searchadshq-setup)

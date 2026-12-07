@@ -483,7 +483,7 @@ AppsFlyerアカウントにアクセスし、テスト対象のアプリのダ�
 
 その場合は、メディアソース名が、AppsFlyerで設定されているメディアソースのpidと一致していることを確認してください。
 
-例えば、market\_nameと連携している場合、そのpidはmarket\_name\_intです。 pidは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#クリックスルー計測">連携済みパートナーのアトリビューションリンク</Anchor>で確認できます。
+例えば、market\_nameと連携している場合、そのpidはmarket\_name\_intです。 pidは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#クリックスルーアトリビューション">連携済みパートナーのアトリビューションリンク</Anchor>で確認できます。
 
 </Accordion>
 

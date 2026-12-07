@@ -33,7 +33,7 @@ x-zendesk:
 >
 > 全てのインストールデータを受信できるネットワークとして、ironSourceはオーガニックを含む全てのメディアソースに紐づく新規インストールについてポストバックを受信することを希望しています。そのためには、**全てのパートナーに紐づくイベント**を選択し、全てのインストールポストバックをironSourceに送信することを推奨します。
 
-**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -147,7 +147,7 @@ ironSourceは、ユニークなadvertiser ID (6桁の数値) を使用してApps
 
 > 📘 **注意**
 >
-> * iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を介してパートナーと共有されるデータのコントロールは、**高度なプライバシー（ iOS 14.5 以降）**<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#高プライバシーポストバック">の切り替え状態</Anchor>によって異なります。
+> * iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を介してパートナーと共有されるデータのコントロールは、**高度なプライバシー（ iOS 14.5 以降）**<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">の切り替え状態</Anchor>によって異なります。
 > * Meta広告に広告収益のポストバックを送信すると、 <Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution#ad-revenue-event-postbacks-for-ad-networks">広告収益</Anchor> データを使用してキャンペーンを最適化できます。
 >   * **イベント名：** af\_ad\_revenue
 
@@ -225,7 +225,7 @@ AppsFlyerはコストの詳細をAPIで取得します。サポートされて�
 * **オーガニック集計データへのアクセスを許可します。**
 * **アプリ内イベントのポストバック設定を許可する**：代理店に連携タブでアプリ内イベントのポストバックをマッピングする権限を許可します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
 
 </Accordion>
 

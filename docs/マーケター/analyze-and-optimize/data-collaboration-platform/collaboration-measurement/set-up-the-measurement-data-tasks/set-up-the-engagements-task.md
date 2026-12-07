@@ -1,5 +1,5 @@
 ---
-title: Set up the Engagements task
+title: 「エンゲージメント」タスクの設定
 metadata:
   keywords:
     - Marketers
@@ -12,137 +12,145 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T10:19:20Z'
-  edited_at: '2026-10-01T00:06:59Z'
+  edited_at: '2026-11-18T15:00:27Z'
   id: 38188042548113
   locale: ja
   section: Set up the measurement data tasks
   section_id: 38035061674769
   url: https://support.appsflyer.com/hc/ja/articles/38188042548113
 ---
-> **At a glance:** Learn how to configure engagement events for on-site and combined campaigns (on-site and off-site campaigns).
+> **概要：** オンサイトキャンペーンと、オンサイト・オフサイトを併用するキャンペーンのエンゲージメントイベントを設定する方法を説明します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#engagements">Engagement events</Anchor> capture user interactions—such as ad views or clicks—that occur before a conversion. They are configured only for on-site campaigns, either alone or combined with off-site campaigns. (For off-site campaigns, engagement data is provided directly by external partners such as Meta or Google. This article explains how to configure engagements by campaign type.
+<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#engagements">エンゲージメントイベント</Anchor>は、コンバージョンの前に発生した広告の表示やクリックなどのユーザー操作を記録します。オンサイトキャンペーンを単独で実施する場合、またはオフサイトキャンペーンと併用する場合にのみ設定します。オフサイトキャンペーンのエンゲージメントデータは、MetaやGoogleなどの外部パートナーから直接提供されます。この記事では、キャンペーンの種類に応じてエンゲージメントを設定する方法を説明します。
 
-## Prerequisites
+<div id="prerequisites" />
 
-Before the Engagements task can be set up, the collaboration owner needs to assign it to the collaborator who owns the platform where the engagement events are generated. For more information, see Assign configuration tasks
+## 前提条件
 
-## Set up engagements for on-site or combined campaigns
+「エンゲージメント」タスクを設定する前に、コラボレーションのオーナーが、エンゲージメントイベントの発生元となるプラットフォームを所有するコラボレーターにタスクを割り当てる必要があります。詳しくは、設定タスクの割り当てを参照してください。
 
-In the context of on-site and combined campaigns, all engagement events originate from the collaborator’s owned properties—such as their app, website, or in-store systems. These engagement events are typically collected using the AppsFlyer SDK or submitted via custom data sources and are attributed solely to on-site user activity.
+<div id="set-up-engagements-for-on-site-or-combined-campaigns" />
+
+## オンサイトキャンペーンまたは併用キャンペーンのエンゲージメント設定
+
+オンサイトキャンペーンと併用キャンペーンでは、すべてのエンゲージメントイベントが、連携相手のアプリ、Webサイト、店舗内システムなどの自社環境で発生します。これらのエンゲージメントイベントは、通常、AppsFlyer SDKで収集するか、カスタムデータソースを介して送信し、オンサイトのユーザー行動のみに紐付けます。
 
 <div id="1-prepare-engagement-data" />
 
-<Accordion title="1. Prepare engagement data">
+<Accordion title="1. エンゲージメントデータの準備">
 
-Before you set up the custom engagement source in DCP, you can provide engagement data in one of two ways:
+DCPでカスタムエンゲージメントソースを設定する前に、次のいずれかの方法でエンゲージメントデータを用意します。
 
-* **Custom source file:** Create an engagement source file and upload it to your cloud service. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Prepare custom source files for engagements</Anchor>.
-* **AppsFlyer SDK:** Integrate the AppsFlyer SDK into your app to automatically send in-app engagement events to DCP. For more information, see <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-engagement-inapp-events">Prepare in-app events for engagements</Anchor>.
+* **カスタムソースファイル：** エンゲージメントソースファイルを作成し、クラウドサービスにアップロードします。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">エンゲージメント用カスタムソースファイルの準備</Anchor>を参照してください。
+* **AppsFlyer SDK：** アプリにAppsFlyer SDKを実装し、アプリ内のエンゲージメントイベントをDCPに自動送信します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-engagement-inapp-events">エンゲージメント用アプリ内イベントの準備</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="2-open-engagement-settings" />
 
-<Accordion title="2. Open engagement settings">
+<Accordion title="2. エンゲージメント設定を開く">
 
-The **Measurement settings** page is where you configure, as part of the collaboration measurement setup, how engagements are collected and attributed.
+<strong>「計測設定」</strong>ページでは、コラボレーション計測の設定の一環として、エンゲージメントの収集方法とアトリビューションを設定します。
 
-To open the **Measurement settings** page, follow these steps:
+<strong>「計測設定」</strong>ページを開くには、次の手順に従います。
 
-1. In AppsFlyer, from the side menu, go to **Collaborate** > **Data Clean Room**.
-2. On the **Data Collaboration Platform** page, select the collaboration you want to set.
-3. At the bottom of the collaboration page, click **Set up measurement.**
-   * If the link is grayed out, set up the collaboration's <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">data sources</Anchor> and <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">audiences</Anchor>.
-4. On the **Measurement Setting** page, click the **Engagements** pane to open the **Engagements** dialog.
+1. AppsFlyerのサイドメニューで、**連携** > **Data Clean Room**を開きます。
+2. <strong>「データコラボレーションプラットフォーム」</strong>ページで、設定するコラボレーションを選択します。
+3. コラボレーションページの下部で、<strong>「計測の設定」</strong>をクリックします。
+   * リンクがグレー表示されている場合は、コラボレーションの<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">データソース</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンス</Anchor>を設定してください。
+4. <strong>「計測設定」</strong>ページで、<strong>「エンゲージメント」</strong>パネルをクリックし、<strong>「エンゲージメント」</strong>ダイアログを開きます。
 
-   > 📘 **Note**
+   <div id="note" />
+
+   > 📘 **注意**
    >
-   > * If the **Engagements** dialog is locked, it means that the Engagements task has been assigned to your collaborator and that you cannot view its content. If you are the collaboration owner, you can unlock it by reassigning the task to yourself. However, any previous settings will be deleted, and the task will be reset.
-   > * If the **Engagements** pane is grayed out, ask the collaboration owner to assign you the Engagements task.
+   > * <strong>「エンゲージメント」</strong>ダイアログがロックされている場合、「エンゲージメント」タスクは連携相手に割り当てられており、内容を表示できません。コラボレーションのオーナーであれば、タスクを自分に割り当て直すことでロックを解除できます。ただし、それまでの設定は削除され、タスクはリセットされます。
+   > * <strong>「エンゲージメント」</strong>パネルがグレー表示されている場合は、コラボレーションのオーナーに「エンゲージメント」タスクの割り当てを依頼してください。
 
 
 </Accordion>
 
 <div id="3-set-data-provision-method" />
 
-<Accordion title="3. Set data provision method">
+<Accordion title="3. データの提供方法の設定">
 
-Engagement data is provided to DCP either via in-app events, custom source, or both:
+エンゲージメントデータは、アプリ内イベント、カスタムソース、またはその両方でDCPに提供します。
 
-* **In-app events** — The origin of the engagement event data is the AppsFlyer SDK integrated into your mobile app. The SDK sends engagement events in real time from your app whenever the user performs a defined action.
-* **Custom source** — The origin of the engagement events is a custom source file stored in your cloud.
+* **アプリ内イベント**：モバイルアプリに実装したAppsFlyer SDKが、エンゲージメントイベントデータの提供元です。ユーザーが定義済みの操作を行うたびに、SDKがアプリからエンゲージメントイベントをリアルタイムで送信します。
+* **カスタムソース**：クラウドに保存したカスタムソースファイルが、エンゲージメントイベントの提供元です。
 
-To set up the engagement provision method in DCP, follow these steps:
+DCPでエンゲージメントの提供方法を設定するには、次の手順に従います。
 
-1. In the **Engagements** dialog, select the engagement provisioning type: in-app events, custom source file, or both.
-2. Depending on your provisioning method, enter the following details:
-   * **In-app events:**
-     1. Select the app that sends the in-app events containing the engagement data.
-     2. In the **Select ad engagement event** list, select which of the in-app events sent by the AppsFlyer SDK is the engagement event.
-     3. In the **Select advertised item (SKU)** list, select the parameter in the in-app event that contains the SKU value.
-   * **Custom source:**
-     1. Click + **New engagement source**.
-     2. In the **New engagement source** dialog, enter the engagement source's name in the **Source name** field according to the <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">requirements and guidelines</Anchor>.
-3. Click **Next**.
+1. <strong>「エンゲージメント」</strong>ダイアログで、エンゲージメントの提供方法として、アプリ内イベント、カスタムソースファイル、またはその両方を選択します。
+2. 提供方法に応じて、次の情報を入力します。
+   * **アプリ内イベント：**
+     1. エンゲージメントデータを含むアプリ内イベントを送信するアプリを選択します。
+     2. <strong>「広告エンゲージメントイベントを選択」</strong>リストで、AppsFlyer SDKが送信するアプリ内イベントのうち、エンゲージメントイベントに該当するものを選択します。
+     3. <strong>「広告対象の商品（SKU）を選択」</strong>リストで、アプリ内イベントのSKU値を含むパラメータを選択します。
+   * **カスタムソース：**
+     1. + <strong>「新しいエンゲージメントソース」</strong>をクリックします。
+     2. <strong>「新しいエンゲージメントソース」</strong>ダイアログの<strong>「ソース名」</strong>フィールドに、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#要件とガイドライン">要件とガイドライン</Anchor>に従ってエンゲージメントソースの名前を入力します。
+3. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="4-set-source-location" />
 
-<Accordion title="4. Set source location">
+<Accordion title="4. ソースの保存場所の設定">
 
-If a custom source is used to provide engagement events to DCP, set the details that enable DCP to access it in your cloud service.
+カスタムソースでDCPにエンゲージメントイベントを提供する場合は、DCPがクラウドサービス内のソースにアクセスするための情報を設定します。
 
-1. In the **Set source location** step, select the connection from which the source is accessed.
-   * If your account does not have connections defined, the **New connection** dialog will open, prompting you to create one.
-   * If you have existing connections but want to use a new one, open the **Select connection** list and select **+ New connection.**
-2. Set the source access details according to your cloud service:
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソース保存場所">BigQuery</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソース保存場所">Snowflake</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージバケットのソース保存場所">Amazon S3 and GCS</Anchor>
-   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルをソースとして使用する">Local file system</Anchor>
-3. Select how new data should be handled. For more information, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Set source sync method</Anchor>.
-4. Click **Next**.
+1. <strong>「ソースの保存先を設定」</strong>ステップで、ソースへのアクセスに使用する接続を選択します。
+   * アカウントに接続が設定されていない場合は、<strong>「新しい接続」</strong>ダイアログが開き、接続の作成を求められます。
+   * 既存の接続があっても新しい接続を使用する場合は、<strong>「接続の選択」</strong>リストを開き、<strong>「+ 新しい接続」</strong>を選択します。
+2. クラウドサービスに応じて、ソースへのアクセス情報を設定します。
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#bigqueryのソースの保存場所">BigQuery</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#snowflakeのソースの保存場所">Snowflake</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#クラウドストレージのバケット内のソースの保存場所">Amazon S3とGCS</Anchor>
+   * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルを使用するソースの保存場所">ローカルファイルシステム</Anchor>
+3. 新しいデータの処理方法を選択します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">ソースの同期方法の設定</Anchor>を参照してください。
+4. <strong>「次へ」</strong>をクリックします。
 
 </Accordion>
 
 <div id="5-map-engagement-source-fields" />
 
-<Accordion title="5. Map engagement source fields">
+<Accordion title="5. エンゲージメントソースフィールドのマッピング">
 
-If a custom source is used to provide engagement events to DCP, map your custom engagement source fields to their corresponding DCP fields.
+カスタムソースでDCPにエンゲージメントイベントを提供する場合は、カスタムエンゲージメントソースのフィールドを、対応するDCPフィールドにマッピングします。
 
-> 📘 **Note**
+<div id="note-1" />
+
+> 📘 **注意**
 >
-> The **DCP conversion events database** stores all the conversion events of the current collaboration under a unitary scheme, including conversion events originating from **in-app events** or **off-site campaigns** (if you’re running a combined on-site off-site campaign).
+> **DCPのコンバージョンイベントデータベース**には、現在のコラボレーションのすべてのコンバージョンイベントが統一スキーマで保存されます。**アプリ内イベント**や、オンサイト・オフサイトを併用するキャンペーンの場合は**オフサイトキャンペーン**のコンバージョンイベントも含まれます。
 
-**Load engagement source fields**
+**エンゲージメントソースのフィールドの読み込み**
 
-If the engagement source fields are not already loaded, you might have to load them manually to have them mapped to DCP fields.
+エンゲージメントソースのフィールドがまだ読み込まれていない場合、DCPフィールドにマッピングするために、手動で読み込む必要がある場合があります。
 
-To load engagement source fields, follow these steps:
+エンゲージメントソースのフィールドを読み込むには、次の手順に従います。
 
-1. In the **Map source fields** step, click **Load fields from source**.
-2. For information about how to manually load fields, see: <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1ソースフィールドを読み込む">Load your source fields</Anchor>.
+1. <strong>「ソースフィールドをマッピング」</strong>ステップで、<strong>「ソースから項目を読み込む」</strong>をクリックします。
+2. 手動でのフィールドの読み込みについては、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-ソースフィールドの読み込み">ソースフィールドの読み込み</Anchor>を参照してください。
 
-**Auto-map engagement fields**
+**エンゲージメントフィールドの自動マッピング**
 
-When engagement source fields are loaded, DCP automatically maps them to their corresponding DCP fields. Auto mapping can take up to 10 seconds. A banner displays the mapping result, showing how many fields were mapped and listing any source columns that could not be matched.
+エンゲージメントソースのフィールドを読み込むと、DCPが対応するDCPフィールドに自動でマッピングします。自動マッピングには最大10秒かかる場合があります。マッピング結果がバナーに表示されます。マッピングされたフィールド数と、一致するフィールドが見つからなかったソース列を確認できます。
 
-To re-trigger auto mapping, click **Update mapping**.
+自動マッピングを再実行するには、<strong>「マッピングを更新」</strong>をクリックします。
 
-**Map engagement fields**
+**エンゲージメントフィールドのマッピング**
 
-If the engagement source fields are loaded, you can map them to the DCP fields.
+エンゲージメントソースのフィールドが読み込まれていれば、DCPフィールドにマッピングできます。
 
-To map the engagement custom source fields, follow these steps
+エンゲージメントのカスタムソースフィールドをマッピングするには、次の手順に従います。
 
-1. If you are setting a combined **On-site and Off-site campaign**, in the **Map source fields** step, expand the **Data for on-site attribution;** else, skip to the step below.
-2. Map all required fields under **Required**.
-3. (Optional) Expand **Optional enrichment data** to map additional fields.
-4. Click **Save**. The **`{source name}` source created** message is displayed.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+1. **オンサイトとオフサイトを併用するキャンペーン**を設定する場合は、<strong>「ソースフィールドをマッピング」</strong>ステップで、<strong>「オンサイトアトリビューション用データ」</strong>を展開します。それ以外<strong>は、</strong>次のステップに進みます。
+2. <strong>「必須」</strong>にあるフィールドをすべてマッピングします。
+3. （任意）<strong>「追加データ（任意）」</strong>を展開し、追加のフィールドをマッピングします。
+4. <strong>「保存」</strong>をクリックします。 **`{source name}`ソースを作成しました**というメッセージが表示されます。<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K3EFVGA56P7FB605JY1BQ34M=prerequisites set-up-engagements-for-onsite-or-combined-campaigns=set-up-engagements-for-on-site-or-combined-campaigns h_01K3EFVGA6GT10BXJYE9SFM9TE=set-up-engagements-for-on-site-or-combined-campaigns h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=note h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=note-1" />
+<div data-zendesk-anchors="prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K3EFVGA56P7FB605JY1BQ34M=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 set-up-engagements-for-onsite-or-combined-campaigns=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%BE%E3%81%9F%E3%81%AF%E4%BD%B5%E7%94%A8%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A h_01K3EFVGA6GT10BXJYE9SFM9TE=%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%BE%E3%81%9F%E3%81%AF%E4%BD%B5%E7%94%A8%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=%E6%B3%A8%E6%84%8F h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=%E6%B3%A8%E6%84%8F-1" />

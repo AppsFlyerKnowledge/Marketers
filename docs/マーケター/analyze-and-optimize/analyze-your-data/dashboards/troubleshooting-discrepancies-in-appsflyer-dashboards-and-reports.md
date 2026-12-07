@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting discrepancies in AppsFlyer dashboards and reports
+title: AppsFlyerのダッシュボードとレポートのデータ差異の解消
 metadata:
   keywords:
     - dashboard
@@ -21,189 +21,209 @@ x-zendesk:
     - Marketing Analytics
     - Agencies
   created_at: '2017-11-07T12:42:27Z'
-  edited_at: '2026-10-13T00:09:35Z'
+  edited_at: '2026-11-26T18:36:49Z'
   id: 115005600889
   locale: ja
   section: Dashboards
   section_id: 6550925337873
   url: https://support.appsflyer.com/hc/ja/articles/115005600889
 ---
-> **At a glance:** Understand why there can be differences and discrepancies when comparing data from different dashboards and reports. Often, this may be because data in one place is lifetime value (LTV) data and in another it's activity data. LTV data is related to installs that occurred during a specified date range. Activity data is events that occurred during a specified date range.
+> **概要：** 異なるダッシュボードやレポートのデータを比較したときに、差異が生じる理由を説明します。多くの場合、一方が生涯価値（LTV）データ、もう一方がアクティビティデータであることが原因です。 LTVデータは、指定した日付範囲内に発生したインストールに紐づくデータです。アクティビティデータは、指定した日付範囲内に発生したイベントのデータです。
 
-## About data differences and discrepancies
+<div id="about-data-differences-and-discrepancies" />
 
-When comparing data from different dashboards and reports, the general reason for discrepancies is that you may not be comparing the same data to the same data. The following is a quick checklist to help you make sure you're comparing same to same:
+## データの違いと差異について
 
-* Are the app platforms the same (Android, iOS, CTV, etc.)?
-* Are the app IDs the same?
-* Are the dashboard/data filters the same?
-* Are the currencies the same?
-* Are the timezones the same?
-* Is the <Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support">data freshness</Anchor> the same?
-* Is the data <Anchor target="_blank" href="/marketers/ja/docs/aggregated-and-analytics-reporting-overview#toolapi-comparison">aggregate data</Anchor> or <Anchor target="_blank" href="/marketers/ja/docs/raw-data-reporting-overview">raw data</Anchor>?
-* Is the data LTV or activity?
+異なるダッシュボードやレポートを比較した際の差異は、一般に、同じ条件のデータを比較していないことによって生じます。以下を確認し、比較条件が揃っているかをチェックしてください。
 
-One of the most common reasons for differences in data is due to comparing an LTV dashboard or report to an activity dashboard or report. See the following sections to learn more about LTV vs activity.
+* アプリのプラットフォーム（Android、iOS、CTVなど）は同じか？
+* アプリIDは同じか？
+* ダッシュボードやデータのフィルターは同じか？
+* 通貨は同じか？
+* タイムゾーンは同じか？
+* <Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support">データの更新頻度</Anchor>は同じか？
+* 比較しているのは<Anchor target="_blank" href="/marketers/ja/docs/aggregated-and-analytics-reporting-overview#toolapi-comparison">集計データ</Anchor>か、<Anchor target="_blank" href="/marketers/ja/docs/raw-data-reporting-overview">ローデータ</Anchor>か？
+* データはLTVベースか、アクティビティベースか？
 
-## LTV vs. Activity
+特に多い原因の1つが、LTVベースのダッシュボードやレポートを、アクティビティベースのものと比較していることです。 LTVとアクティビティの違いについては、以下をご覧ください。
 
-There are two methods for analyzing user event data. Event data relates to actions performed by users post-installation, such as in-app purchases, registrations, and level completions. In AppsFlyer, event data is available grouped by the user acquisition date or the event date.
+<div id="ltv-vs-activity" />
 
-* Post-install event data grouped by user acquisition date is referred to as lifetime value (LTV).
-* Post-install event data grouped by event date is referred to as activity.
+## LTVとアクティビティの違い
 
-**Note**: Installs are neither LTV nor activity.
+ユーザーのイベントデータを分析する方法には、2種類あります。イベントデータとは、アプリ内購入、登録、レベルのクリアなど、インストール後にユーザーが行ったアクションに関するデータです。 AppsFlyerでは、ユーザー獲得日またはイベント発生日でグループ化したイベントデータを利用できます。
 
-Advertisers find both types of data useful but for different purposes. For this reason, both are available.
+* ユーザー獲得日でグループ化したインストール後のイベントデータを、生涯価値（LTV）データと呼びます。
+* イベント発生日でグループ化したインストール後のイベントデータを、アクティビティデータと呼びます。
 
-### LTV data
+**注意**：インストール自体は、LTVとアクティビティのどちらにも該当しません。
 
-* LTV data are the events performed during the lifetime of a user who converted/installed the app in a specific date range. The date range refers to users who installed during the time period and shows how valuable they are during their time as customers. If a user converted/installed the app before the specified date, then even if events occurred during the specified date range, they don't show in LTV dashboards and reports.
-* LTV data is a tool that shows the **quality of users** from different media sources. Campaign optimization depends on LTV data.
+どちらも広告主に役立つデータですが、用途が異なります。そのため、両方を利用できます。
 
-### Activity data
+<div id="ltv-data" />
 
-* Activity data shows what users did during a specified date range. meaning what events were performed by active app users during a specified date range. It doesn't matter if the users converted/installed the app outside of the date range.
-* Because activity data shows a breakdown of chronological events, it's useful for measuring the overall performance of media sources during specific date ranges. For example, use activity data to see how many purchase events were performed by all app users during a specific month.
-* Use activity data to compare user behavior in the current month relative to a previous month.
+### LTVデータ
 
-> 📄 **The train analogy**
+* LTVデータは、指定した日付範囲内にコンバージョンまたはインストールしたユーザーが、その後の利用期間全体で実行したイベントのデータです。日付範囲はユーザーがインストールした期間を指し、そのユーザーが顧客としてどの程度の価値をもたらしたかを示します。指定した日付より前にコンバージョンまたはインストールしたユーザーの場合、指定した日付範囲内にイベントを実行していても、LTVベースのダッシュボードやレポートには表示されません。
+* LTVデータでは、メディアソースごとに**獲得したユーザーの質**を確認できます。キャンペーンの最適化には、LTVデータが欠かせません。
+
+<div id="activity-data" />
+
+### アクティビティデータ
+
+* アクティビティデータは、指定した日付範囲内のユーザー行動を示します。つまり、指定した日付範囲内に、アプリのアクティブユーザーがどのイベントを実行したかを示すデータです。ユーザーのコンバージョン日やインストール日が、指定した日付範囲外であっても対象となります。
+* アクティビティデータでは、発生したイベントを時系列で確認できるため、特定の日付範囲内のメディアソース全体の成果を計測するのに役立ちます。例えば、特定の月に、アプリの全ユーザーが実行した購入イベントの数を確認できます。
+* 当月と過去の月のユーザー行動を比較する際にも利用できます。
+
+<div id="the-train-analogy" />
+
+> 📄 **列車に例えた説明**
 >
-> This analogy will help you understand the difference between activity and LTV data.
+> 列車に例えると、アクティビティデータとLTVデータの違いを理解しやすくなります。
 >
-> **Activity:** Imagine you're watching a passing train. As the train passes, you see only the actions performed by the passengers on the train as they pass by. This is activity data.
+> **アクティビティ：** 目の前を列車が通り過ぎる場面を想像してください。列車が通り過ぎる間だけ、乗客が行うアクションを観察できます。これがアクティビティデータです。
 >
 > <Image align="center" alt="activity_data.jpg" src="https://files.readme.io/70a37d5dc16f0817d137f9011be9af5360bd7c4d2469a8abf9430fe69b2671c3-360002436957.jpg" width="400px" />
 >
-> **LTV**: Now imagine, that you board a train as an observer. The train is divided into railroad cars.
+> **LTV**：今度は、観察者として列車に乗り込む場面を想像してください。列車は複数の車両に分かれています。
 >
-> * You board the car with other passengers at the departure platform. This is the install.
-> * During the journey, you're able to observe all the actions performed by the passengers in the car. You observe the actions of these passengers until a passenger deboards the train, this is an uninstall.
-> * You aren't able to view the actions of passengers in other railroad cars because they boarded the train before or after you. This then is LTV.
+> * 始発駅のホームから、他の乗客と一緒に1つの車両に乗り込みます。これがインストールにあたります。
+> * 移動中、その車両の乗客が行うすべてのアクションを観察できます。乗客が列車を降りるまで、その人の行動を観察し続けます。降車がアンインストールにあたります。
+> * 別の車両の乗客は、自分より前または後に乗車したため、その行動は観察できません。これがLTVデータです。
 >
 > <Image align="center" alt="ltv_data.jpg" src="https://files.readme.io/78925644f263b6d5ea5630a09e0b2155d153ce2c4b3060be5c8d7cb9ba0ce4e6-360002436977.jpg" width="400px" />
 
-### AppsFlyer dashboards and reports—LTV or activity?
+<div id="appsflyer-dashboards-and-reportsltv-or-activity" />
 
-The dashboards enable marketers to optimize their non-organic traffic. Most of the dashboards are LTV-based, as marketers typically measure performance on an LTV basis. All aggregated data reports are LTV-based, and all raw data reports are activity-based.
+### AppsFlyerの各ダッシュボード・レポートのデータ種別
 
-The following table shows which dashboards and reports are LTV and which are activity.
+ダッシュボードでは、非オーガニックトラフィックを最適化できます。マーケターは一般にLTVベースで成果を計測するため、ほとんどのダッシュボードがLTVベースになっています。すべての集計データレポートはLTVベース、すべてのローデータレポートはアクティビティベースです。
 
-| Data source | Data type |
+各ダッシュボードとレポートのデータ種別は、以下のとおりです。
+
+| データソース | データ種別 |
 | --- | --- |
-| Overview dashboard | LTV |
-| My Dashboards | LTV |
-| SKAN Overview | LTV |
-| Protect360 installs | LTV |
-| Protect360 in-app events | Activity |
-| Activity dashboard | Activity |
-| Events dashboard | LTV |
-| Custom dashboard | LTV |
-| Retention | LTV |
-| Cohort | LTV |
-| Aggregate data performance reports | LTV |
-| Raw data reports | Activity |
-| Retargeting reports | LTV |
-| Protect360 fraud prevention reports | Activity |
-| Master API—campaign performance KPIs | Both |
-| Pivot table | Both |
+| オーバービューダッシュボード | LTV |
+| マイダッシュボード | LTV |
+| SKANオーバービュー | LTV |
+| Protect360のインストール | LTV |
+| Protect360のアプリ内イベント | アクティビティ |
+| アクティビティダッシュボード | アクティビティ |
+| イベントダッシュボード | LTV |
+| カスタムダッシュボード | LTV |
+| リテンション | LTV |
+| コホート | LTV |
+| 集計データのパフォーマンスレポート | LTV |
+| ローデータレポート | アクティビティ |
+| リターゲティングレポート | LTV |
+| Protect360の不正防止レポート | アクティビティ |
+| Master API｜キャンペーンの成果KPI | 両方 |
+| Pivotテーブル | 両方 |
 
-## Compare data between different dashboards and reports
+<div id="compare-data-between-different-dashboards-and-reports" />
 
-The following sections explain how you can compare data between different dashboards and reports while effectively mitigating and troubleshooting the reasons why you might see differences or discrepancies in the data.
+## 異なるダッシュボード・レポート間のデータ比較
+
+以下では、異なるダッシュボードやレポートのデータを比較する方法と、差異の原因を特定・解消して、効果的に比較条件を揃える方法を説明します。
 
 <div id="compare-ltv-and-activity-data-in-appsflyer" />
 
-<Accordion title="Compare LTV and activity data in AppsFlyer">
+<Accordion title="AppsFlyerのLTVデータとアクティビティデータの比較">
 
-When comparing AppsFlyer data, consider that when comparing LTV data and activity data, there are 2 differences to consider:
+AppsFlyerのLTVデータとアクティビティデータを比較する際は、以下の2つの違いを考慮する必要があります。
 
-1. Activity data includes events from **installs that happened before** the date range.
-2. LTV data includes **events that happened after** the date range.
+1. アクティビティデータには、**日付範囲より前に発生したインストール**に紐づくイベントが含まれます。
+2. LTVデータには、**日付範囲より後に発生したイベント**が含まれます。
 
-To compare the two types of data correctly we need to neutralize the differences. This can be achieved by retrieving LTV data from activity data or vice versa. **Note**: Minor differences between similar sources are still possible due to differences in report generation time.
+正しく比較するには、この2つの違いを解消する必要があります。アクティビティデータからLTVデータを取り出すか、逆にLTVデータからアクティビティデータを取り出すことで、比較条件を揃えられます。**注意**：同様のデータソースであっても、レポートの生成時刻の違いによって、わずかな差異が生じる場合があります。
 
-#### To retrieve LTV data out of raw activity data:
+<div id="to-retrieve-ltv-data-out-of-raw-activity-data" />
 
-1. In AppsFlyer, from the side menu, select **Report** > **Raw Data Export.**
-2. Set the **current day as the last day** of the date range (difference 2 solved).
-3. Download the raw in-app events report.
-4. Use the **Install time** column to filter out installs prior to the first day of the date range (difference 1 solved).
+#### アクティビティのローデータからLTVデータを取り出すには：
 
-#### To retrieve activity data out of LTV data:
+1. AppsFlyerのサイドメニューで、**レポート** > **ローデータ出力**を選択します。
+2. 日付範囲の**終了日を当日に設定**します。これにより、違い2を解消できます。
+3. アプリ内イベントのローデータレポートをダウンロードします。
+4. **Install time**列で絞り込み、日付範囲の開始日より前に発生したインストールを除外します。これにより、違い1を解消できます。
 
-1. **Select media sources that started sending installs within the specified date range in AppsFlyer** (difference 1 solved).  
-   This ensures the activity data does not include events performed within the date range that belong to installs that happened prior to the date range.
-2. **Set the current day as the last day of the date range** (difference 2 solved).  
-   This ensures the LTV data does not include events performed after the date range that belong to installs that happened within the date range.
+<div id="to-retrieve-activity-data-out-of-ltv-data" />
+
+#### LTVデータからアクティビティデータを取り出すには：
+
+1. **AppsFlyerで、指定した日付範囲内にインストールの送信を開始したメディアソースを選択**します。これにより、違い1を解消できます。  
+   これにより、指定した日付範囲より前のインストールに紐づく、期間内のイベントをアクティビティデータから除外できます。
+2. **日付範囲の終了日を当日に設定**します。これにより、違い2を解消できます。  
+   これにより、指定した日付範囲内のインストールに紐づく、期間終了後のイベントがLTVデータに含まれなくなります。
 
 </Accordion>
 
 <div id="compare-different-appsflyer-aggregated-data-dashboards-and-reports" />
 
-<Accordion title="Compare different AppsFlyer aggregated data dashboards and reports">
+<Accordion title="AppsFlyerの異なる集計データダッシュボード・レポートの比較">
 
-When comparing data between different AppsFlyer aggregated data dashboards and reports, LTV vs, activity may be the reason for discrepancies.
+AppsFlyerの異なる集計データダッシュボードやレポートのデータを比較する際も、LTVとアクティビティの違いが差異の原因になることがあります。
 
-If you're aggregating data by geo, another reason for discrepancies could be that in AppsFlyer dashboards, aggregating by geo means the geo where the install occurred, while in raw data reports, it means the geo where the event occurred.
+地域別に集計する場合は、地域の基準が差異の原因になることもあります。AppsFlyerのダッシュボードではインストールが発生した地域、ローデータレポートではイベントが発生した地域を基準に集計するためです。
 
-However, consider that there may be other reasons as well. <Anchor target="_blank" href="/marketers/ja/docs/aggregated-and-analytics-reporting-overview#toolapi-comparison">See the aggregated reporting method comparison for more information</Anchor>
+ただし、それ以外の原因がある場合もあります。<Anchor target="_blank" href="/marketers/ja/docs/aggregated-and-analytics-reporting-overview#toolapi-comparison">詳細は、集計レポートの方式の比較をご覧ください。</Anchor>
 
 </Accordion>
 
 <div id="compare-appsflyer-data-with-external-data" />
 
-<Accordion title="Compare AppsFlyer data with external data">
+<Accordion title="AppsFlyerデータと外部データの比較">
 
-The vast majority of data sources, including Google and Apple, display activity data, that aren't LTV data. Therefore, to compare data from external sources with AppsFlyer data, you would usually use AppsFlyer activity data available in the raw data reports.
+GoogleやAppleなど、大半のデータソースが表示するのは、LTVデータではなくアクティビティデータです。そのため、外部データとAppsFlyerデータを比較する場合は、通常、AppsFlyerのローデータレポートで利用できるアクティビティデータを使用します。
 
-Consider that Meta Ads offers partial LTV data, limited to 28 days following the install.
+Meta Adsでは、インストール後28日間に限ったLTVデータが提供されている点に留意してください。
 
-There may also be other reasons for discrepancies between AppsFlyer data and external data. See also:
+AppsFlyerデータと外部データの差異には、他の原因がある場合もあります。関連情報：
 
-* <Anchor target="_blank" href="/marketers/ja/docs/google-analytics-integration-discrepancies">Google analytics discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-discrepancies">Meta Ads discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/snapchat-integration-discrepancies">Snapchat discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-faq-and-discrepancies">Google Ads discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-faq-and-discrepancies">X Ads discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/attribution-discrepancies-between-tiktok-for-business-and-appsflyer">TikTok discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/resolve-appsflyer-app-stores-discrepancies">App store discrepancies</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/discrepancies-between-appsflyer-and-third-party-platforms">Third-party platform discrepancies</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/google-analytics-integration-discrepancies">Google Analyticsとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-discrepancies">Meta Adsとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/snapchat-integration-discrepancies">Snapchatとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-faq-and-discrepancies">Google Adsとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-faq-and-discrepancies">X Adsとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/attribution-discrepancies-between-tiktok-for-business-and-appsflyer">TikTokとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/resolve-appsflyer-app-stores-discrepancies">アプリストアとのデータ差異</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/discrepancies-between-appsflyer-and-third-party-platforms">サードパーティプラットフォームとのデータ差異</Anchor>
 
 </Accordion>
 
 <div id="compare-inapp-event-raw-data-with-the-activity-view" />
 
-<Accordion title="Compare in-app event raw data with the Activity view">
+<Accordion title="アプリ内イベントのローデータとアクティビティビューの比較">
 
-In-app events appear in both the LTV and Activity view in the dashboard. However, each employs a different counting logic.  
-When reconciling event counts with raw data, always compare them against the Activity dashboard or the Activity view in My Dashboards, as these views represent event occurrences on the day they occurred.
+アプリ内イベントは、ダッシュボードのLTVビューとアクティビティビューの両方に表示されます。ただし、それぞれのカウント方法が異なります。  
+ローデータとイベント数を照合する際は、必ずアクティビティダッシュボードまたはマイダッシュボードのアクティビティビューと比較してください。これらのビューでは、イベントが発生した日の実行回数を確認できます。
 
-Differences often arise when raw data isn’t filtered correctly, especially for retargeting events.
+ローデータの絞り込みが不適切な場合、特にリターゲティングイベントで差異が生じやすくなります。
 
-#### **Reconcile raw data with Activity event metrics**
+<div id="reconcile-raw-data-with-activity-event-metrics" />
 
-To compare in-app event totals:
+#### **ローデータとアクティビティのイベント指標の照合**
 
-1. **Extract the required raw data reports:**
+アプリ内イベントの合計を比較するには：
 
-* Non-organic in-app events
-* Retargeting in-app events
-* Organic in-app events
+1. **必要なローデータレポートを抽出します。**
 
-2. **Filter retargeting events to avoid double-counting.**  
-   In retargeting scenarios, double attribution occurs. An in-app event will be attributed to both:
+* 非オーガニックのアプリ内イベント
+* リターゲティングのアプリ内イベント
+* オーガニックのアプリ内イベント
 
-* The retargeting media source (**primary attribution**)
-* The media source that drove the original install (**secondary attribution**)
+2. **リターゲティングイベントを絞り込み、重複カウントを防ぎます。**  
+   リターゲティングでは、二重アトリビューションが発生します。 1つのアプリ内イベントが、以下の両方にアトリビューションされます。
 
-To avoid counting the same event twice across your reports, filter the field **Is primary attribution = True** in your raw data.  
-Apply this filter before aggregating the UA reports so that only the primary attribution instance is included. This prevents duplicated retargeting events from inflating totals.
+* リターゲティングのメディアソース（**プライマリアトリビューション**）
+* 最初のインストールを促したメディアソース（**セカンダリアトリビューション**）
 
-3. **Aggregate the event totals.**  
-   Sum the events across the filtered sets.
-4. **Compare the aggregated total** with the event count displayed in the **Activity dashboard**.
+レポート間で同じイベントを重複してカウントしないよう、ローデータで**Is primary attribution = True**を条件に絞り込みます。  
+UAレポートを集計する前にこのフィルターを適用し、プライマリアトリビューションのレコードだけを含めます。これにより、リターゲティングイベントの重複によって合計値が過大になるのを防げます。
+
+3. **イベントの合計を集計します。**  
+   フィルター適用後の各データセットのイベント数を合計します。
+4. **集計した合計値**を、**アクティビティダッシュボード**に表示されるイベント数と比較します。
 
 </Accordion>
 
-<div data-zendesk-anchors="ltv-vs-activity=about-data-differences-and-discrepancies h_01HKA0R42YZMAM5Y20B7T2JCDZ=about-data-differences-and-discrepancies h_01J5WGZ13WPMNSB1NA0SMA77WJ=ltv-vs-activity h_01HKA0R42YQ2CJS67MDQSJHKEW=ltv-data h_01HKA0R42Y987PJRM70M7DFJ98=activity-data h_01J5WGZ13W5W8NJ1CRZQPHY939=the-train-analogy appsflyer-dashboards%E2%80%94ltv-or-activity=appsflyer-dashboards-and-reportsltv-or-activity h_01HKA0R42Y558BQ45Y9MFZHZM0=appsflyer-dashboards-and-reportsltv-or-activity h_01J5WKA06A7XYFN07V60VQ4FY5=compare-data-between-different-dashboards-and-reports h_01J5WHVQSNEA2WK83RBRDM1GT3=compare-ltv-and-activity-data-in-appsflyer retrieving-ltv-data-out-of-raw-activity-data=to-retrieve-ltv-data-out-of-raw-activity-data h_01HKA0R42Z3ZSMEM7T5F0V3VM7=to-retrieve-ltv-data-out-of-raw-activity-data retrieving-activity-data-out-of-ltv-data=to-retrieve-activity-data-out-of-ltv-data h_01HKA0R42ZHFM4RHG78GE51XK3=to-retrieve-activity-data-out-of-ltv-data h_01J5WK0AEN2N6J4P06CC3DMWPJ=compare-different-appsflyer-aggregated-data-dashboards-and-reports h_01J5WHVQSNZW66CQ4VGQGAKZB1=compare-appsflyer-data-with-external-data h_01KCNZWKFAWQ3KBJPCXP4BP8RM=compare-inapp-event-raw-data-with-the-activity-view h_01KCNZXRJKTGPH104H5Y1QNTM9=reconcile-raw-data-with-activity-event-metrics" />
+<div data-zendesk-anchors="ltv-vs-activity=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E5%B7%AE%E7%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01HKA0R42YZMAM5Y20B7T2JCDZ=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E5%B7%AE%E7%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01J5WGZ13WPMNSB1NA0SMA77WJ=ltv%E3%81%A8%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E9%81%95%E3%81%84 ltv-data=ltv%E3%83%87%E3%83%BC%E3%82%BF h_01HKA0R42YQ2CJS67MDQSJHKEW=ltv%E3%83%87%E3%83%BC%E3%82%BF activity-data=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%83%87%E3%83%BC%E3%82%BF h_01HKA0R42Y987PJRM70M7DFJ98=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%83%87%E3%83%BC%E3%82%BF h_01J5WGZ13W5W8NJ1CRZQPHY939=%E5%88%97%E8%BB%8A%E3%81%AB%E4%BE%8B%E3%81%88%E3%81%9F%E8%AA%AC%E6%98%8E appsflyer-dashboards%E2%80%94ltv-or-activity=appsflyer%E3%81%AE%E5%90%84%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A8%AE%E5%88%A5 h_01HKA0R42Y558BQ45Y9MFZHZM0=appsflyer%E3%81%AE%E5%90%84%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%A8%AE%E5%88%A5 compare-data-between-different-dashboards-and-reports=%E7%95%B0%E3%81%AA%E3%82%8B%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E9%96%93%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%AF%94%E8%BC%83 h_01J5WKA06A7XYFN07V60VQ4FY5=%E7%95%B0%E3%81%AA%E3%82%8B%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E9%96%93%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E6%AF%94%E8%BC%83 h_01J5WHVQSNEA2WK83RBRDM1GT3=compare-ltv-and-activity-data-in-appsflyer retrieving-ltv-data-out-of-raw-activity-data=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8B%E3%82%89ltv%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99%E3%81%AB%E3%81%AF h_01HKA0R42Z3ZSMEM7T5F0V3VM7=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8B%E3%82%89ltv%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99%E3%81%AB%E3%81%AF retrieving-activity-data-out-of-ltv-data=ltv%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8B%E3%82%89%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99%E3%81%AB%E3%81%AF h_01HKA0R42ZHFM4RHG78GE51XK3=ltv%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8B%E3%82%89%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99%E3%81%AB%E3%81%AF h_01J5WK0AEN2N6J4P06CC3DMWPJ=compare-different-appsflyer-aggregated-data-dashboards-and-reports h_01J5WHVQSNZW66CQ4VGQGAKZB1=compare-appsflyer-data-with-external-data h_01KCNZWKFAWQ3KBJPCXP4BP8RM=compare-inapp-event-raw-data-with-the-activity-view reconcile-raw-data-with-activity-event-metrics=%E3%83%AD%E3%83%BC%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%8C%87%E6%A8%99%E3%81%AE%E7%85%A7%E5%90%88 h_01KCNZXRJKTGPH104H5Y1QNTM9=%E3%83%AD%E3%83%BC%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%8C%87%E6%A8%99%E3%81%AE%E7%85%A7%E5%90%88" />

@@ -1,5 +1,5 @@
 ---
-title: Adquant (Meta campaign management partner) configuration
+title: Adquant（Metaキャンペーン管理パートナー）の設定
 metadata:
   keywords:
     - Facebook
@@ -17,43 +17,49 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-21T08:20:24Z'
-  edited_at: '2026-10-01T00:31:33Z'
+  edited_at: '2026-11-18T18:28:04Z'
   id: 360001425369
   locale: ja
   section: Meta campaign management partners
   section_id: 6551188365457
   url: https://support.appsflyer.com/hc/ja/articles/360001425369
 ---
-> **At a glance:** Adquant, an AppsFlyer integrated partner (formerly known as Facebook Marketing Partners), is a leading provider of Artificial Intelligence solutions to help app marketers scale their growth.
+> **概要：** Metaキャンペーン管理パートナー（旧称：Facebook Marketing Partners）のAdquantは、AppsFlyerの連携済みパートナーです。アプリマーケターの成長を支援するAIソリューションの主要プロバイダーです。
 
-## Setting up Adquant
+<div id="setting-up-adquant" />
 
-**Prerequisite:** An account with the partner. If you don't have an account, contact the partner to open one before setting up the integration.
+## Adquant連携の設定
 
-**New integration:**
+**前提条件：** パートナーのアカウントが必要です。アカウントがない場合は、連携を設定する前にパートナーへ連絡し、開設してください。
 
-1. In AppsFlyer, go to **Collaborate > Partner Integrations > Marketplace** tab.
-2. Select the relevant app.
-3. Search for Adquant and select **Integrate**.
-4. In the **Integration** tab, turn on the **Activate partner** toggle. Keep it on as long as you work with Adquant.
-5. Configure remaining tabs as needed.
+**新しい連携の設定：**
 
-**Edit existing integration:**
+1. AppsFlyerで、**連携 > パートナー連携 > Marketplace**タブに移動します。
+2. 対象のアプリを選択します。
+3. Adquantを検索し、**連携**を選択します。
+4. **連携**タブで、<strong>「パートナーを有効化」</strong>のトグルをオンにします。 Adquantとの連携中は、オンのままにしてください。
+5. 必要に応じて、その他のタブを設定します。
 
-In AppsFlyer, go to **Collaborate > Partner Integrations > Active integrations** tab, search for the partner, and make your changes.
+**既存の連携の編集：**
 
-Learn more about <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">partner integrations</Anchor>.
+AppsFlyerで、**連携 > パートナー連携 > 有効な連携**タブに移動し、パートナーを検索して設定を変更します。
 
-### In-app events
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner">パートナー連携</Anchor>の詳細をご確認ください。
 
-1. To send in-app event postbacks to Bidalgo, turn on **In-app event postbacks**.
-2. Set the configuration according to the guidelines <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#定義済みイベントのマッピング">here</Anchor>.
-3. Click **Save**.
+<div id="in-app-events" />
+
+### アプリ内イベント
+
+1. Adquantにアプリ内イベントのポストバックを送信するには、**アプリ内イベントのポストバック**を有効にします。
+2. <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#定義済みイベントのマッピング">こちら</Anchor>のガイドラインに従って設定します。
+3. <strong>「保存」</strong>をクリックします。
 
 <Image align="center" alt="meta_campaign_management_partner_settings.png" src="https://files.readme.io/776ce8b6017e1f39186df6a9e1614b6eeed7585327156369c9650d2f9645f42b-14238309599121.png" />
 
-## Configuring on Adquant
+<div id="configuring-on-adquant" />
 
-When you configure your campaigns on Kenshoo the campaign name must begin with "**adquant\_**".
+## Adquant側の設定
 
-<div data-zendesk-anchors="h_01HKA16FBVZFPFYAYCEP9Z5EGS=setting-up-adquant inapp-events=in-app-events h_01HKA16FBVM6Z921JKWR7Y0RJG=in-app-events h_01HKA16FBVZFMZ5CGGQW49E7R4=configuring-on-adquant" />
+Adquantでキャンペーンを設定する際は、キャンペーン名の先頭に「**adquant\_**」を付ける必要があります。
+
+<div data-zendesk-anchors="setting-up-adquant=adquant%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HKA16FBVZFPFYAYCEP9Z5EGS=adquant%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A inapp-events=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 h_01HKA16FBVM6Z921JKWR7Y0RJG=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 configuring-on-adquant=adquant%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HKA16FBVZFMZ5CGGQW49E7R4=adquant%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A" />

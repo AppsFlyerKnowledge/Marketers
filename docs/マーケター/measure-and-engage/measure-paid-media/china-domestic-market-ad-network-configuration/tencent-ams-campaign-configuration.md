@@ -79,7 +79,7 @@ In this section, you can configure in-app event postbacks that are sent to Tence
 **To configure in-app event postbacks**,
 
 1. Turn **In-app event postback** on.
-2. Set the **In-app event postback window**, if required (read more about <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">in-app event postback window configuration</Anchor>).
+2. Set the **In-app event postback window**, if required (read more about <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">in-app event postback window configuration</Anchor>).
 3. Click **Add event** to add an SDK Event to the list.
 4. Fill in the following parameters in the table below
 

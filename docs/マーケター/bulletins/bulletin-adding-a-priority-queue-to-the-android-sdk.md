@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Adding a priority queue to the Android SDK'
+title: お知らせ ｜ Android SDKに優先キューを追加
 metadata:
   keywords:
     - Marketers
@@ -13,14 +13,13 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-06-19T13:46:02Z'
-  edited_at: '2026-08-18T09:13:22Z'
+  edited_at: '2026-11-18T14:56:24Z'
   id: 6971914107025
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/6971914107025-Bulletin-Adding-a-priority-queue-to-the-Android-SDK
+  url: https://support.appsflyer.com/hc/ja/articles/6971914107025
 ---
-| **What's new** | In version 6.7.0 we introduced some changes to the way the SDK is handling the various requests to the AppsFlyer servers.<br /><br />We've noticed that there are apps that try and send in-app events before they have started the SDK. By introducing this change, we're making sure things are executed in the right order. |
+| **変更内容** | バージョン6.7.0で、SDKがAppsFlyerサーバーへの各種リクエストを処理する方法を変更しました。<br /><br />SDKを起動する前に、アプリ内イベントを送信しようとするアプリがあることが確認されたためです。この変更により、正しい順序で処理が実行されるようになります。 |
 | --- | --- |
-| **What's changing** | **Before the change**: In earlier versions of the SDK, the app could send in-app events to AppsFlyer before calling the SDK’s `start` method (which means before the conversion was sent to the server).<br /><br />**After the change**: Starting with this version, the conversion request is prioritized and all the in-app events that take place before calling `start` are stored and wait for the conversion request to be sent. |
+| **変更点** | **変更前**：以前のSDKバージョンでは、SDKの`start`メソッドを呼び出す前、つまりコンバージョンがサーバーに送信される前に、アプリからAppsFlyerへアプリ内イベントを送信できました。<br /><br />**変更後**：このバージョン以降、コンバージョンのリクエストが優先されます。`start`の呼び出し前に発生したすべてのアプリ内イベントは保存され、コンバージョンのリクエストが送信されるまで待機します。 |

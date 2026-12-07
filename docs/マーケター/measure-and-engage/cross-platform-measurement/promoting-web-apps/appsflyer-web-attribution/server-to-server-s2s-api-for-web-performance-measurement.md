@@ -1,5 +1,5 @@
 ---
-title: Web Performance Measurement向けのServer-to-Server（S2S）API
+title: Web Performance Measurement用サーバー間（S2S）API
 metadata:
   keywords:
     - Web Attribution
@@ -13,58 +13,58 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-04-12T15:09:07Z'
-  edited_at: '2026-10-14T09:23:09Z'
+  edited_at: '2026-11-18T18:25:29Z'
   id: 45670116601617
   locale: ja
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/ja/articles/45670116601617
 ---
-> **概要：** Web Performance Measurement向けS2S APIを使用すると、広告ブロッカーやCookie制限などのブラウザによる制約を回避し、Webサイトへの訪問とイベントをサーバーからAppsFlyerへ直接送信できます。Web SDKと併用することも、単独で使用することもでき、より網羅的で品質の高いアトリビューションデータを取得できます。
+> **At a glance:** Web Performance MeasurementのS2S APIでは、Webへの訪問やイベントを、自社サーバーからAppsFlyerに直接送信できます。広告ブロッカーやCookieの制限など、ブラウザによる制約を回避できます。 Web SDKと併用することも、単独で使用することもでき、より網羅的で質の高いアトリビューションデータを取得できます。
 
 <div id="about-the-s2s-api-for-web-attribution" />
 
-## Webアトリビューション向けS2S APIについて
+## Webアトリビューション用S2S APIについて
 
-AppsFlyerでは、Webデータをアトリビューションのために送信する方法として、Web SDK（クライアントサイド）とS2S API（Server-to-Server）の2種類を提供しています。これらは、それぞれ単独で利用することも、運用環境や要件に応じて組み合わせて利用することもできます。
+AppsFlyerは、Webデータをアトリビューション用に送信する方法として、Web SDK（クライアント側）とS2S API（サーバー間通信）の2つに対応しています。構成やニーズに応じて、それぞれを単独で使用することも、併用することもできます。
 
-Web SDKはブラウザ上で動作します。一方、S2S APIでは同じデータをお客様のバックエンドから直接送信できます。この違いは非常に重要です。Safari ITP、Firefox ETP、Braveなどのプライバシー保護を重視したブラウザや広告ブロッカーは、ブラウザ上で行われる計測を制限またはブロックする場合があります。業界では、このようなブラウザレベルでの制限の影響を受けるユーザーはWebユーザー全体の25～40%程度と推定されています。S2S APIによるリクエストはお客様のサーバーから直接送信され、ブラウザを経由しないため、これらの制限の影響を受けません。
+Web SDKはブラウザ上で動作します。 S2S APIを使うと、同じデータを自社のバックエンドから送信できます。この違いが重要なのは、SafariのITP、FirefoxのETP、Braveなど、プライバシーを重視するブラウザや広告ブロッカーによって、クライアント側の計測がブロック・制限される場合があるためです。業界の推計では、Webユーザーの25〜40%がブラウザレベルでのブロックの対象とされています。 S2Sの呼び出しは自社サーバーから送信され、ブラウザを経由しないため、これらの制限の影響を受けません。
 
 <div id="how-it-works" />
 
 ### 仕組み
 
-1. ユーザーがウェブサイユーザーがWebサイトへアクセスする、またはブラウザ上でイベントを発生させます。
-2. お客様のサーバーがそのイベントを受信します。
-3. お客様のサーバーからAppsFlyerサーバーへイベントを直接送信し、アトリビューションを行います。
+1. ユーザーがブラウザでWebサイトにアクセスするか、イベントを発生させます。
+2. 自社サーバーがイベントを受信します。
+3. 自社サーバーからAppsFlyerのサーバーにイベントを直接送信し、アトリビューションを行います。
 
 <div id="why-use-s2s" />
 
 ### S2Sを使用するメリット
 
-S2S APIを利用することで、以下のようなメリットがあります：
+S2S APIを使用する主なメリットは、以下のとおりです。
 
-* **サーバー側で発生するイベントを計測できる：** 一部のコンバージョンはブラウザを経由しません。例えば、バックエンドで処理されるサブスクリプション更新や、CRMシステムで発生するイベントなどが該当します。これらのイベントをAppsFlyerへ送信し、適切なキャンペーンへアトリビューションできるのは、S2S APIのみです。
-* **計測対象を拡大できる：** S2S APIによるリクエストはブラウザではなくサーバーから送信されるため、広告ブロッカー、Safari ITPによるCookie制限、その他ブラウザレベルの制限の影響を受けません。その結果、クライアントサイド計測だけでは取得できない訪問やコンバージョンも計測できます。
-* **バックエンドのデータを追加できる：** S2S APIでは、イベント送信前にバックエンド側で追加情報を付与できます。 例えば、以下の情報を追加できます： ・Customer User ID ・ハッシュ化したメールアドレス ・ハッシュ化した電話番号 ・CRM属性 ・サブスクリプションステータス ・社内システムの識別子これにより、ユーザー識別の精度が向上し、アトリビューションの品質も高まります。
-* **セキュリティを強化できる：** Dev Key、ユーザー識別子、および追加したデータはすべてお客様のサーバー内で管理され、安全な通信を通じてAppsFlyerへ送信されます。そのため、お客様はインフラストラクチャの外部へ送信する情報を完全に管理できます。
+* **サーバー側のイベントを計測：** バックエンドで処理するサブスクリプションの更新や、CRMシステムで発生するイベントなど、ブラウザを一切経由しないコンバージョンもあります。これらをAppsFlyerに取り込み、適切なキャンペーンに紐付けるには、S2Sを使用する必要があります。
+* **計測範囲の拡大：** S2Sの呼び出しはブラウザではなく自社サーバーから送信するため、広告ブロッカー、Safari ITPのCookie制限、その他のブラウザレベルの制約を受けません。クライアント側の計測だけでは把握できない訪問やコンバージョンを記録できます。
+* **バックエンドの情報によるデータの補完：** S2Sでは、カスタマーユーザーID、ハッシュ化したメールアドレスや電話番号、CRMの属性、サブスクリプションのステータス、その他の内部識別子などを、サーバー上でイベントに追加してから送信できます。これにより、ユーザーの識別精度とシグナルの品質が向上します。
+* **セキュリティ：** Dev Key、ユーザー識別子、追加データは自社サーバーで管理され、安全な接続で送信されます。自社のインフラから外部に送信する情報を完全に制御できます。
 
 <div id="api-specification" />
 
 ## API仕様
 
-Base URL：`https://events.appsflyer.com`
+ベースURL：`https://events.appsflyer.com`
 
 <div id="authentication" />
 
 ### 認証
 
-すべてのリクエストには、有効なS2S APIトークンおよび適切なContent-Typeをリクエストヘッダーに含める必要があります。
+すべてのリクエストで、リクエストヘッダーに有効なS2S APIトークンと正しいコンテンツタイプを含める必要があります。
 
-| Header | 型 | 説明 |
+| ヘッダー | 型 | 説明 |
 | --- | --- | --- |
-| `Authorization` | APIトークン | S2S APIトークンを以下の形式で指定します。<br /><br />`Authorization: Bearer {s2s-token}` |
-| `Content-Type` | string | `application/json`を指定します。すべてのリクエストで必要です。 |
+| `Authorization` | APIトークン | S2S APIトークンは、以下の形式でヘッダーに含めます。<br /><br />`Authorization: Bearer {s2s-token}` |
+| `Content-Type` | 文字列 | `application/json`である必要があります。すべてのリクエストで必須です。 |
 
 <div id="note" />
 
@@ -78,256 +78,334 @@ Base URL：`https://events.appsflyer.com`
 
 `POST /v2.0/s2s/inapps/app/web/{appId}`
 
-指定したアプリに対して、購入、会員登録、カスタムアクションなどのWebイベントを計測します。
-
-<div id="path-parameter" />
+指定したアプリのWebイベント（購入、新規登録、カスタム操作など）を計測します。
 
 <Accordion title="パスパラメータ">
 
 | パラメータ | 必須 | 説明 |
 | --- | --- | --- |
-| `appId` | 必須 | AppsFlyerで定義されている`unified_app_id`。例：`website-www.example.com` |
+| `appId` | 必須 | AppsFlyerで定義した`unified_app_id`。例：`website-www.example.com` |
 
 </Accordion>
-
-<div id="request-body" />
 
 <Accordion title="リクエスト本文">
 
-| 項目 | 型 | 必須 | 説明 |
+| フィールド | 型 | 必須 | 説明 |
 | --- | --- | --- | --- |
-| `user_id` | object | 必須 | ユーザー識別子。`customer_user_id`または`appsflyer_id`のいずれかを少なくとも1つ含める必要があります。 |
-| `event_name` | string | 必須 | イベント名。1～64文字で指定します。`@ = + -`を含めることはできません。例：`af_purchase` |
-| `event_revenue` | number（double） | 任意 | 購入イベントまたは収益化イベントの売上金額。 |
-| `event_revenue_currency` | string (ISO-4217) | 任意 | 売上金額の通貨コード。例：`USD` , `EUR` |
-| `event_value` | object | 任意 | 自由形式のイベントパラメータ。`custom_parameters` のサブオブジェクトに対応しています。 |
-| `event_url` | string | 任意 | イベントが発生したページのURL。有効なHTTP URLで、最大4,096文字まで指定できます。 |
-| `timestamp` | integer (int64) | 任意 | Unix時間（ミリ秒、UTC）。省略した場合、AppsFlyerは受信時刻を使用します。遅延イベントの受付期限：イベントは、アプリのタイムゾーンにおける翌暦日の00:30までに到着している必要があります。 |
-| `ip` | string | 任意 | デバイスのIPアドレス（IPv4またはIPv6）。最大46文字まで指定できます。 |
-| `user_agent` | string | 任意 | ブラウザから取得した完全なユーザーエージェント文字列。最大1,024文字まで指定できます。 |
-| `http_referrer` | string | 任意 | 現在のページのリファラURL。 |
-| `customer_dedup_id` | string | 任意 | お客様側で指定する重複排除用の識別子。 |
-| `email_hashed` | string | 任意 | 正規化されたメールアドレス（小文字化・前後の空白削除済み）のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `phone_number_hashed` | string | 任意 | 電話番号のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `phone_number_e164_hashed` | string | 任意 | E.164形式の電話番号（例：`+14155552671`）のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `first_name_hashed` | string | 任意 | 正規化された名のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `last_name_hashed` | string | 任意 | 正規化された姓のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
+| `user_id` | オブジェクト | 必須 | ユーザー識別子。 `customer_user_id`または`appsflyer_id`の少なくとも一方を含める必要があります。 |
+| `event_name` | 文字列 | 必須 | イベント名。 1〜64文字。 `@ = + -`は使用できません。例：`af_purchase` |
+| `event_revenue` | 数値（double） | 任意 | 購入や収益化イベントの収益額。 |
+| `event_revenue_currency` | 文字列（ISO-4217） | 任意 | 収益額の通貨コード。例：`USD`、`EUR`。 |
+| `event_value` | オブジェクト | 任意 | 自由形式のイベントパラメータ。 `custom_parameters`サブオブジェクトに対応します。 |
+| `event_url` | 文字列 | 任意 | イベントが発生したページのURL。有効なHTTP URL。最大4,096文字。 |
+| `timestamp` | 整数（int64） | 任意 | Unix時間。単位はミリ秒（UTC）。省略した場合、AppsFlyerは受信時刻を使用します。遅延データの受付期限：イベントは、アプリのタイムゾーンで翌日の00:30までに届く必要があります。 |
+| `ip` | 文字列 | 任意 | デバイスのIPアドレス（IPv4またはIPv6）。最大46文字。 |
+| `user_agent` | 文字列 | 任意 | ブラウザのユーザーエージェント文字列全体。最大1,024文字。 |
+| `http_referrer` | 文字列 | 任意 | 現在のページのリファラURL。 |
+| `af_customer_event_id` | 文字列 | 任意 | アドネットワークのプラットフォームでコンバージョンの重複を排除するために使用する、自社で発行したイベントごとの一意のID。 AppsFlyerは、この値をイベントIDとしてアドネットワークに転送します。<br /><br />以下のいずれかに該当する場合に送信してください。<ul><li>AppsFlyerの計測と並行して、サイトでアドネットワークのピクセルを使用している。</li><li>同じイベントをWeb SDKとこのAPIの両方で送信している。</li></ul>送信する場合は、アドネットワーク自身のピクセルイベント（例：`fbq()`の`eventID`）にも同じ値を設定してください。これにより、アドネットワークがコンバージョンを二重計上せず、1件として数えられます。<br /><br />省略するとAppsFlyerが独自のIDを生成するため、アドネットワークはピクセルイベントと照合できません。<br /><br />**制限：** 最大256文字。照合は完全一致で、大文字と小文字を区別します。 |
+| `email_hashed` | 文字列 | 任意 | 正規化したメールアドレス（小文字に変換し、前後の空白を削除）のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `phone_number_hashed` | 文字列 | 任意 | 電話番号のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `phone_number_e164_hashed` | 文字列 | 任意 | E.164形式の電話番号（例：`+14155552671`）のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `first_name_hashed` | 文字列 | 任意 | 正規化した名のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `last_name_hashed` | 文字列 | 任意 | 正規化した姓のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
 
 </Accordion>
-
-<div id="example-request" />
 
 <Accordion title="リクエスト例">
 
 ```json
-{"user_id":{"customer_user_id":"15667737-366d-4994-ac8b-653fe6b2be4a"},"event_name":"af_purchase","event_revenue":49.99,"event_revenue_currency":"USD","event_value":{"af_content_id":"SKU-001","af_quantity":2,"custom_parameters":{"promo_code":"SUMMER10"}},"event_url":"https://example.com/checkout/success","timestamp":1712000000000,"ip":"35.244.183.10","user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ...","email_hashed":"a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"}
+{"user_id":{"customer_user_id":"15667737-366d-4994-ac8b-653fe6b2be4a"},"event_name":"af_purchase","event_revenue":49.99,"event_revenue_currency":"USD","af_customer_event_id": "550e8400-e29b-41d4-a716-446655440000","event_value":{"af_content_id":"SKU-001","af_quantity":2,"custom_parameters":{"promo_code":"SUMMER10"}},"event_url":"https://example.com/checkout/success","timestamp":1712000000000,"ip":"35.244.183.10","user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ...","email_hashed":"a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"}
 ```
 
 </Accordion>
-
-<div id="responses" />
 
 <Accordion title="レスポンス">
 
 | ステータス | 説明 |
 | --- | --- |
-| 202 Accepted | リクエストが受け付けられました。status、message、および任意で`messageId`が返されます。 |
-| 400 Bad Request | フィールドが無効、または不足しています。 |
-| 401 Unauthorized | アプリが存在しない、または認証に失敗しました。 |
+| 202 Accepted | リクエストを受け付けました。ステータス、メッセージ、および任意の`messageId`を返します。 |
+| 400 Bad Request | フィールドが無効または不足しています。 |
+| 401 Unauthorized | アプリが存在しないか、認証に失敗しました。 |
 | 403 Forbidden | アプリのトラフィックがブロックされています。 |
-| 415 Unsupported Media Type | `Content-Type` は `application/json` である必要があります。 |
+| 415 Unsupported Media Type | `Content-Type`は`application/json`である必要があります。 |
 
 </Accordion>
 
 <div id="measure-a-visit" />
 
-### Web訪問の計測
+### 訪問の計測
 
 `POST /v2.0/s2s/visits/app/web/{appId}`
 
-指定したWebアプリのページ訪問を計測します。このエンドポイントは、イベント計測エンドポイントと共通の基本フィールドを使用しますが、以下の2点が異なります。 ・`event_url` は必須です。 ・event\_nameおよび収益関連のフィールドは使用しません。
-
-<div id="path-parameter::d8a9ef62" />
+指定したWebアプリのページ訪問を計測します。このエンドポイントの基本フィールドはイベント用エンドポイントと共通ですが、重要な違いが2つあります。`event_url`は必須で、イベント名と収益のフィールドは使用しません。
 
 <Accordion title="パスパラメータ">
 
 | パラメータ | 必須 | 説明 |
 | --- | --- | --- |
-| `appId` | 必須 | AppsFlyerで定義されている`unified_app_id`。例：`website-www.example.com` |
+| `appId` | 必須 | AppsFlyerで定義した`unified_app_id`。例：`website-www.example.com` |
 
 </Accordion>
-
-<div id="request-body::f7fb791b" />
 
 <Accordion title="リクエスト本文">
 
-| 項目 | 型 | 必須 | 説明 |
+| フィールド | 型 | 必須 | 説明 |
 | --- | --- | --- | --- |
-| `user_id` | object | 必須 | ユーザー識別子。`customer_user_id`または`appsflyer_id`のいずれかを少なくとも1つ含める必要があります。 |
-| `event_url` | string | 必須 | 訪問したページのURL。有効なHTTP URLで、最大4,096文字まで指定できます。 |
-| `timestamp` | integer (int64) | 任意 | Unix時間（ミリ秒、UTC）。省略した場合、AppsFlyerは受信時刻を使用します。遅延イベントの受付期限：訪問データは、アプリのタイムゾーンにおける翌日の00:30までに到着している必要があります。 |
-| `ip` | string | 任意 | デバイスのIPアドレス（IPv4またはIPv6）。最大46文字まで指定できます。 |
-| `user_agent` | string | 任意 | ブラウザから取得した完全なユーザーエージェント文字列。最大1,024文字まで指定できます。 |
-| `http_referrer` | string | 任意 | 現在のページのリファラURL。 |
-| `event_value` | object | 任意 | 自由形式のイベントパラメータ。`custom_parameters`のサブオブジェクトを含めることができます。 |
-| `customer_dedup_id` | string | 任意 | お客様側で指定する重複排除用の識別子。 |
-| `email_hashed` | string | 任意 | 正規化されたメールアドレスのSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `phone_number_hashed` | string | 任意 | 電話番号のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `phone_number_e164_hashed` | string | 任意 | E.164形式の電話番号のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `first_name_hashed` | string | 任意 | 正規化された名のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
-| `last_name_hashed` | string | 任意 | 正規化された姓のSHA256ハッシュ値。64文字の16進数文字列である必要があります。 |
+| `user_id` | オブジェクト | 必須 | ユーザー識別子。 `customer_user_id`または`appsflyer_id`の少なくとも一方を含める必要があります。 |
+| `event_url` | 文字列 | 必須 | 訪問したページのURL。有効なHTTP URL。最大4,096文字。 |
+| `timestamp` | 整数（int64） | 任意 | Unix時間。単位はミリ秒（UTC）。省略した場合、AppsFlyerは受信時刻を使用します。遅延データの受付期限：訪問は、アプリのタイムゾーンで翌日の00:30までに届く必要があります。 |
+| `ip` | 文字列 | 任意 | デバイスのIPアドレス（IPv4またはIPv6）。最大46文字。 |
+| `user_agent` | 文字列 | 任意 | ブラウザのユーザーエージェント文字列全体。最大1,024文字。 |
+| `http_referrer` | 文字列 | 任意 | 現在のページのリファラURL。 |
+| `event_value` | オブジェクト | 任意 | `custom_parameters`サブオブジェクトを含む、自由形式のイベントパラメータ。 |
+| `af_customer_event_id` | 文字列 | 任意 | アドネットワークのプラットフォームでコンバージョンの重複を排除するために使用する、自社で発行したイベントごとの一意のID。 AppsFlyerは、この値をイベントIDとしてアドネットワークに転送します。<br /><br />以下のいずれかに該当する場合に送信してください。<ul><li>AppsFlyerの計測と並行して、サイトでアドネットワークのピクセルを使用している。</li><li>同じイベントをWeb SDKとこのAPIの両方で送信している。</li></ul>送信する場合は、アドネットワーク自身のピクセルイベント（例：`fbq()`の`eventID`）にも同じ値を設定してください。これにより、アドネットワークがコンバージョンを二重計上せず、1件として数えられます。<br /><br />省略するとAppsFlyerが独自のIDを生成するため、アドネットワークはピクセルイベントと照合できません。<br /><br />**制限：** 最大256文字。照合は完全一致で、大文字と小文字を区別します。 |
+| `email_hashed` | 文字列 | 任意 | 正規化したメールアドレスのSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `phone_number_hashed` | 文字列 | 任意 | 電話番号のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `phone_number_e164_hashed` | 文字列 | 任意 | E.164形式の電話番号のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `first_name_hashed` | 文字列 | 任意 | 正規化した名のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
+| `last_name_hashed` | 文字列 | 任意 | 正規化した姓のSHA256ハッシュ。 64文字の16進数文字列である必要があります。 |
 
 </Accordion>
-
-<div id="example-request::6283854b" />
 
 <Accordion title="リクエスト例">
 
 ```json
-{"user_id":{"appsflyer_id":"1234567890abcdef","customer_user_id":"15667737-366d-4994-ac8b-653fe6b2be4a"},"event_url":"https://example.com/products/sneakers","timestamp":1712000000000,"ip":"35.244.183.10","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) ...","http_referrer":"https://www.google.com/","email_hashed":"a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"}
+{"user_id":{"appsflyer_id":"1234567890abcdef","customer_user_id":"15667737-366d-4994-ac8b-653fe6b2be4a"},"af_customer_event_id": "550e8400-e29b-41d4-a716-446655440000","event_url":"https://example.com/products/sneakers","timestamp":1712000000000,"ip":"35.244.183.10","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) ...","http_referrer":"https://www.google.com/","email_hashed":"a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"}
 ```
 
 </Accordion>
-
-<div id="responses::5cfbc5cc" />
 
 <Accordion title="レスポンス">
 
 | ステータス | 説明 |
 | --- | --- |
-| 202 Accepted | リクエストが受け付けられました。status、message、および任意で`messageId`が返されます。 |
-| 400 Bad Request | フィールドが無効、または不足しています。 |
-| 401 Unauthorized | アプリが存在しない、または認証に失敗しました。 |
+| 202 Accepted | リクエストを受け付けました。ステータス、メッセージ、および任意の`messageId`を返します。 |
+| 400 Bad Request | フィールドが無効または不足しています。 |
+| 401 Unauthorized | アプリが存在しないか、認証に失敗しました。 |
 | 403 Forbidden | アプリのトラフィックがブロックされています。 |
-| 415 Unsupported Media Type | `Content-Type` は `application/json` である必要があります。 |
+| 415 Unsupported Media Type | `Content-Type`は`application/json`である必要があります。 |
 
 </Accordion>
 
 <div id="set-up-a-fully-server-side-integration" />
 
-## 完全なサーバーサイド連携を設定する
+## すべてをサーバー側で実装する方法
 
-Web SDKとS2Sを併用している場合は、このセクションではなく、[Web SDKのafUserIDを取得する](#extracting-the-web-sdk-afuserid)を参照してください。このセクションは、SDKを一切使用しない連携のみを対象としています。
+Web SDKとS2Sを併用する場合は、代わりに[Web SDKのafUserIDの取得](#extracting-the-web-sdk-afuserid)を参照してください。このセクションは、SDKを使用しない実装のみを対象としています。
 
-WebサイトでWeb SDKをまったく使用しない場合は、通常Web SDKが処理するすべての作業を自社で行う必要があります。これには、ユーザーCookieの設定、適切な識別子の送信、各イベントペイロードに必要な情報を不足なく含めることが含まれます。正しく設定すれば、[S2Sを使用する理由](#s2sを使用するメリット)で説明したすべてのメリットを得られますが、そのためには以下の詳細を正しく設定する必要があります。
+サイトでWeb SDKを使用しない場合は、通常SDKが行うすべての処理を自社で担う必要があります。ユーザーのCookieの発行、適切な識別子の送信、各イベントのペイロードに必要な情報をすべて含めることが求められます。これらを正しく実装すると、[S2Sを使用するメリット](#s2sを使用するメリット)で説明した利点をすべて得られます。
 
-<div id="h_01KZS2SFULLSVR02" />
+<Accordion title="イベントだけでなく訪問も送信">
 
-<Accordion title="イベントだけでなく訪問も送信する">
-
-訪問データには、それ以降のすべてのイベントが参照するアトリビューションパラメーターが含まれています。また、システムでは、同じユーザーからイベントを受信する前に、訪問データを受信することを前提としています。訪問データより先にイベントを送信した場合、そのイベントはオーガニックとして分類されます。
+訪問には、後続のすべてのイベントの基準となるアトリビューションパラメータが含まれます。このシステムは、ユーザーのイベントに先立って訪問があることを前提としています。訪問より先にイベントを送信すると、オーガニックに分類されます。
 
 </Accordion>
 
-<div id="h_01KZS2SFULLSVR03" />
+<Accordion title="HTTP経由でファーストパーティCookieを発行">
 
-<Accordion title="HTTP経由でファーストパーティCookieを設定する">
+Web SDKが`afUserId` Cookieを設定しないため、自社で発行・管理する必要があります。JavaScriptで書き込むクライアント側のCookieではなく、レスポンスの`Set-Cookie`ヘッダーで設定するHTTP Cookieとして発行してください。
 
-`afUserId`を設定するWeb SDKがないため、Cookieを自社で設定して管理する必要があります。JavaScriptで書き込むクライアントサイドCookieではなく、`Set-Cookie`レスポンスヘッダーで設定するHTTP Cookieとして実装してください。
+クライアント側で`document.cookie`を使って設定したCookieは、有効期間が短く、Safariでは最短7日、ITPの対象ドメインでは24時間で失効します。失効すると識別子がリセットされ、再訪問者が新規ユーザーとして扱われます。サーバーが設定するCookieは、この制限の対象外で、ブラウザの上限まで保持できます（Chromeでは最大400日）。 `HttpOnly`を付けることもでき、その場合はページのスクリプトや広告ブロッカーによる読み取り・削除を防げます。また、ページ上でスクリプトを実行する必要もありません。
 
-この違いが重要である理由は、クライアントサイドCookie（`document.cookie`を使用して設定したCookie）の有効期限が短いためです。Safariでは最短7日間、ITPの対象となるドメインでは24時間で期限切れになる場合があります。Cookieの有効期限が切れると識別子がリセットされるため、再訪問したユーザーが新規ユーザーとして認識されます。一方、サーバーで設定したCookieにはこの上限が適用されず、ブラウザが許容する最大期間まで保持できます。たとえば、Chromeでは最大400日間保持できます。また、`HttpOnly`を指定すれば、ページ上のスクリプトや広告ブロッカーによるCookieの読み取りや削除を防ぐことができます。さらに、ページ上でスクリプトを実行する必要もありません。
+設定と読み取りの手順：
 
-Cookieを設定して読み取る手順は、次のとおりです。
-
-1. Cookieを持たない訪問者から最初のリクエストを受信した際に、サーバー側で永続的かつ一意のID（UUIDなど）を生成します。
-2. そのIDをファーストパーティCookieとして返します：
+1. Cookieを持たない訪問者からの最初のリクエスト時に、自社サーバーで安定した一意のID（UUIDなど）を生成します。
+2. そのIDをファーストパーティCookieで返します。
 
    ```
    Set-Cookie: af_web_id=<generated-id>; Max-Age=34128000; Path=/; Secure; HttpOnly; SameSite=Lax
    ```
-3. それ以降のすべてのリクエストでは、受信したCookieヘッダーから値を読み取り、同じ値を再利用します。新しい値を生成しないでください。
-4. AppsFlyerへのすべてのリクエストで、その値をリクエスト内の`user_id`オブジェクトに`appsflyer_id`として含めて送信します。
+3. 以降のすべてのリクエストでは、受信したCookieヘッダーから値を読み取り、再利用します。 IDを再生成しないでください。
+4. その値を、すべての呼び出しでリクエストの`user_id`オブジェクト内の`appsflyer_id`としてAppsFlyerに送信します。
 
-Cookieには任意の名前を付けることができます。AppsFlyerが読み取るのは送信された値であり、Cookieの名前ではありません。ただし、必ず自社のファーストパーティドメインからCookieを設定してください。
-
-</Accordion>
-
-<div id="h_01KZS2SFULLSVR04" />
-
-<Accordion title="各リクエストで適切な識別子を送信する">
-
-すべてのリクエストに`user_id`オブジェクトを含め、少なくとも`appsflyer_id`（Cookieの値）または`customer_user_id`（自社の内部ユーザーID）のいずれかを指定する必要があります。両方の値を利用できる場合は、両方を送信することでユーザー識別の精度が向上します。
-
-留意すべき点は、Webサイトへの訪問時点では、ほとんどのユーザーが匿名であるということです。そのため、訪問データには必ず`customer_user_id`の値を含めてください。Webサイト上で発生するイベントについては、ユーザーを識別できた時点でcustomer\_user\_idを追加し、それ以降もCookieの値と併せて送信してください。ブラウザ以外で発生するイベントについては、以前に識別済みのセッションを通じてAppsFlyerがそのユーザーをすでに認識している場合に限り、`customer_user_id`のみを送信することもできます。
+Cookie名は任意です。AppsFlyerが読み取るのは送信された値であり、Cookie名ではありません。必ず自社のファーストパーティドメインから設定してください。
 
 </Accordion>
 
-<div id="option-2-destination-function" />
+<Accordion title="各呼び出しで適切な識別子を送信">
 
-<div id="option-1-webhooks-actions-destination" />
+すべての呼び出しで、`user_id`オブジェクトに`appsflyer_id`（Cookieの値）または`customer_user_id`（自社の内部ユーザーID）の少なくとも一方を含める必要があります。両方の値がある場合は、両方を送信するとユーザーの識別精度が向上します。
 
-<div id="note-1" />
+訪問時のユーザーはほとんどが匿名のため、Cookieの値は常に送信してください。サイト内のイベントでは、ユーザーを識別できた時点で`customer_user_id`を追加し、Cookieの値も引き続き送信します。ブラウザ以外で発生したイベントでは、過去の識別済みセッションでAppsFlyerがすでにそのユーザーを認識していれば、`customer_user_id`だけで十分です。
 
-<div id="send-events-via-segment-cdp" />
+</Accordion>
 
 <div id="things-to-consider" />
 
 ## 考慮事項
 
-<div id="user-identification" />
+<Accordion title="ユーザーの識別">
 
-<Accordion title="ユーザー識別">
+`user_id`オブジェクトは、すべてのリクエストで必須です。以下の識別子の少なくとも一方を指定する必要があります。
 
-すべてのリクエストで`user_id`のオブジェクトを指定する必要があります。以下のいずれかの識別子を必ず含めてください。
-
-| 項目 | 型 | 説明 |
+| フィールド | 型 | 説明 |
 | --- | --- | --- |
-| `customer_user_id` | string（1～64文字） | お客様のシステムで設定している内部ユーザー識別子です。 |
-| `appsflyer_id` | string（1文字以上） | AppsFlyerがWebユーザーに付与する内部識別子です。AppsFlyer Web SDKを利用している場合は、`appsflyer_id`はWeb SDKのCookieから取得できます。`afUserId`を参照してください。詳しくは「[Web SDKの afUserID の抽出](#extracting-the-web-sdk-afuserid)」を参照してください。 |
+| `customer_user_id` | 文字列（1〜64文字） | 自社システムで設定した内部ユーザー識別子。 |
+| `appsflyer_id` | 文字列（1文字以上） | Webユーザーに対するAppsFlyerの内部識別子。 AppsFlyer Web SDKを使用する場合は、Web SDKのCookieから`appsflyer_id`の値を取得します。 `afUserId`から抽出してください。 [Web SDKのafUserIdの取得](#extracting-the-web-sdk-afuserid)を参照してください。 |
 
 </Accordion>
 
-<div id="late-acceptance-windows" />
+<Accordion title="遅延データの受付期限">
 
-<Accordion title="遅延イベントの受付期間">
-
-イベントおよびWeb訪問は、アプリのタイムゾーンにおける翌日の00:30までにAppsFlyerへ到着する必要があります。この期限を過ぎて受信したイベントは、イベントに含まれるタイムスタンプではなく、AppsFlyerが受信した時刻が使用されます。
+イベントと訪問は、アプリのタイムゾーンで翌日の00:30までに受信される必要があります。遅れたイベントは、サーバーの受信時刻を使用します。
 
 </Accordion>
 
-<div id="hashed-pii-fields" />
+<Accordion title="ハッシュ化する個人情報（PII）のフィールド">
 
-<Accordion title="ハッシュ化された個人情報（PII）項目">
+すべての個人情報フィールドは、送信前にSHA256でハッシュ化する必要があります。ハッシュ化する前に、テキストを正規化してください（小文字に変換し、前後の空白を削除）。各ハッシュ値は、ちょうど64文字の16進数である必要があります（大文字と小文字は区別しません）。
 
-すべての個人情報（PII）項目は、送信前にSHA256でハッシュ化する必要があります。ハッシュ化する前に、文字列は小文字へ変換し、前後の空白を削除して正規化してください。各ハッシュ値は、大文字・小文字を区別しない64文字の16進数文字列である必要があります。
-
-* すべてのハッシュフィールドで使用するパターンは以下のとおりです：`^[a-fA-F0-9]{64}$`
-* `phone_number_e164_hashed` を使用する場合は、電話番号をE.164形式（例：`+14155552671`）へ変換してからハッシュ化してください。
+* すべてのハッシュ化フィールドのパターン：`^[a-fA-F0-9]{64}$`
+* `phone_number_e164_hashed`フィールドの電話番号は、ハッシュ化前にE.164形式（例：`+14155552671`）に揃える必要があります。
 
 </Accordion>
 
-<div id="extracting-the-web-sdk-afuserid" />
+<Accordion title="Web SDKのafUserIDの取得">
 
-<Accordion title="Web SDKの afUserID の抽出">
+* `afUserId`パラメータは、ユーザーのサイトへの初回訪問時にWeb SDKが設定する一意の識別子です。
+* `afUserId`が必要な場合は、以下のいずれかの方法で取得してください。
 
-* `afUserId` は、ユーザーが初めてWebサイトへアクセスした際に、Web SDKによって設定される一意の識別子です。
-* `afUserId` が必要な場合は、以下のいずれかの方法で取得できます。
+<span id="h_01HKW2YAW5FK04C3AWCXGP1XAW"></span>**HTTP CookieヘッダーからのafUserIdの取得**
 
-<div id="h_01HKW2YAW5FK04C3AWCXGP1XAW" />
+* `afUserId`は、訪問者のブラウザからサイトへのリクエストで送信されます。
+* 必要に応じて、HTTP Cookieヘッダーから抽出してください。
 
-#### **HTTP CookieヘッダーからafUserIdを取得する**
+<span id="h_01HKW2YAW5CT2WZ229KJD2FWYK"></span>**訪問者のブラウザでのafUserIdの表示**
 
-* `afUserId`は、ユーザーのブラウザからWebサイトへ送信されるHTTP Cookieヘッダーに含まれています。
-* 必要に応じてHTTP Cookieヘッダーから取得してください。
+* トラブルシューティングやデバッグのために、訪問者のブラウザで`afUserId`を確認します。
+* 表示するには、訪問者がWeb SDKを実装したページに1回以上アクセスしている必要があります。
+* `afUserId`を含むCookieは、自社ドメインに対するファーストパーティCookieです。
+* 以下の手順はChrome 81で作成したものです。ブラウザやOSによって異なる場合があります。
 
-<div id="h_01HKW2YAW5CT2WZ229KJD2FWYK" />
-
-#### **ブラウザでafUserIdを確認する**
-
-* トラブルシューティングやデバッグを行う場合は、ブラウザ上で`afUserId`を確認できます。
-* afUserIdを確認するには、ユーザーがWeb SDKを組み込んだページへ少なくとも1回アクセスしている必要があります。
-* `afUserId` を含むCookieは、お客様のドメインに対するファーストパーティCookieとして保存されます。
-* 以下の手順はChrome 81を使用して作成しています。ブラウザやOSによって表示や操作方法が異なる場合があります。
-
-**ブラウザからafUserIdを取得する：**
+**訪問者のブラウザからafUserIdを取得するには、以下の手順に従います。**
 
 1. ブラウザでWebサイトを開きます。
-2. ページ上で右クリックし、***Inspect***を選択します。ブラウザの開発者ツールが表示されます。
-3. (A) ***Application***タブを開きます。
-4. サイドメニューにて、(B)［Cookie］を開きます。
-5. お客様のWebサイトを選択します。表示されない場合はブラウザを更新してください。
-6. (C) ***フィルター欄***に`afUserId`と入力すると、afUserIdの値が表示されます。
+2. 右クリックし、［***Inspect***］を選択します。ブラウザの要素検証ウィンドウが開きます。
+3. （A）［***Application***］タブを開きます。
+4. サイドメニューで（B）［Cookies］を展開します。
+5. Webサイトを選択します。表示されない場合は、ブラウザを再読み込みしてください。
+6. （C）［***filter***］欄に`afUserId`を入力します。 afUserIDの値が表示されます。
 
 </Accordion>
 
-<div data-zendesk-anchors="about-the-s2s-api-for-web-attribution=web%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%90%91%E3%81%91s2s-api%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KP13TF66KEZ7F1TGAA7RGQ6G=web%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%90%91%E3%81%91s2s-api%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 how-it-works=%E4%BB%95%E7%B5%84%E3%81%BF h_01KP13TF66W8V5A40YT2XYWQ5K=%E4%BB%95%E7%B5%84%E3%81%BF why-use-s2s=s2s%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88 h_01KP13TF671CF85KMYXFZE6W9D=s2s%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88 api-specification=api%E4%BB%95%E6%A7%98 h_01KP13TF67N1FVEAD1C7RV25TY=api%E4%BB%95%E6%A7%98 authentication=%E8%AA%8D%E8%A8%BC h_01KP13TF67MHPEQ5J3H69RTQH5=%E8%AA%8D%E8%A8%BC h_01KT98N5SBW812PVXP165FCWR3=%E6%B3%A8%E6%84%8F measure-an-event=%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF67QQC3F1YP9RZRNMTK=%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF67Z0TZVNYPDYR2SXA6=path-parameter h_01KP13TF67PVQFVAAG5SYP7DPG=request-body h_01KP13TF68J9BT3SFGQKXFSM60=example-request h_01KP13TF68PX70V0K94WSHCX76=responses measure-a-visit=web%E8%A8%AA%E5%95%8F%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF68HMD8GSR6GSY95WYF=web%E8%A8%AA%E5%95%8F%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF681639XH9DBQYVX7SS=path-parameter::d8a9ef62 h_01KP13TF68ETEEM3ZX7JMFRXSD=request-body::f7fb791b h_01KP13TF68CDH9MB888HWA11JC=example-request::6283854b h_01KP13TF68FCDABJC64XC4V6EG=responses::5cfbc5cc h_01KZS2SFULLSVR01=%E5%AE%8C%E5%85%A8%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E9%80%A3%E6%90%BA%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B set-up-a-fully-server-side-integration=%E5%AE%8C%E5%85%A8%E3%81%AA%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E9%80%A3%E6%90%BA%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B send-visits-not-just-events=h_01KZS2SFULLSVR02 assign-a-first-party-cookie-via-http=h_01KZS2SFULLSVR03 send-the-right-identifiers-on-each-call=h_01KZS2SFULLSVR04 things-to-consider=%E8%80%83%E6%85%AE%E4%BA%8B%E9%A0%85 h_01KP13TF68F2T3P7P56A5EG2HW=%E8%80%83%E6%85%AE%E4%BA%8B%E9%A0%85 h_01KP13TF68GMKHGV9A34D98SYH=user-identification h_01KP13TF68JP8MFSFTZ1RP2Q3N=late-acceptance-windows h_01KP13TF68VD15WYQHBQK4YS0X=hashed-pii-fields h_01HKW2YAW52T0KME7P2CRQ6WBR=extracting-the-web-sdk-afuserid get-afuserid-from-the-http-cookie-header=http-cookie%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E3%81%8B%E3%82%89afuserid%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B h_01HKW2YAW5FK04C3AWCXGP1XAW=http-cookie%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E3%81%8B%E3%82%89afuserid%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B viewing-afuserid-in-the-visitors-browser=%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7afuserid%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B h_01HKW2YAW5CT2WZ229KJD2FWYK=%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7afuserid%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B" />
+<div id="send-events-via-segment-cdp" />
+
+## Segment（CDP）経由でのイベント送信
+
+**Segmentを使って、S2S APIにイベントを送信できます。** （Segmentは、顧客イベントを収集し、設定した送信先に送るためのカスタマーデータプラットフォームです。）
+
+Web SDKとSegmentは、一方から他方にデータを渡すのではなく、AppsFlyerにデータを送る2つの独立した経路です。Web SDKはアトリビューションパラメータを含む訪問を送り、SegmentはSDKを実装していないプロパティのイベントを送ります。両方の経路は互いに独立しています。AppsFlyerが、両方で送信された識別子を使って訪問とイベントを紐付けます。
+
+```mermaid
+flowchart LR
+  sdk["Web SDK：訪問を送信"] --> join["紐付けに使用： appsflyer_id または customer_user_id"]
+  seg["Segment：イベントを送信"] --> s2s["S2S API"] --> join
+  join --> af["AppsFlyer：訪問とイベントを紐付け"]
+  classDef src fill:#e8f1fb,stroke:#7ea6d8,color:#1f3b5c
+  classDef mid fill:#ececec,stroke:#c8c8c8,color:#333333
+  classDef dst fill:#d6f5dd,stroke:#5cb874,color:#14532d
+  class sdk,seg,s2s src
+  class join mid
+  class af dst
+```
+
+Web SDKとSegmentは、共通の識別子で紐付けられる、AppsFlyerへの2つの独立したデータ送信経路です。
+
+<div id="note-1" />
+
+> 📘 **注意**
+>
+> ここでは、Segmentのカスタム送信先からS2S経由で送信する**Web**イベントを説明します。アプリのインストールやアプリ内イベントをAppsFlyerのモバイルSDKに連携する、SegmentのモバイルSDKラッパーについては、<Anchor target="_blank" href="/marketers/ja/docs/segment-integration">Segment連携</Anchor>を参照してください。対象プラットフォームも連携方法も異なります。
+
+<Accordion title="Segmentでの送信先の設定">
+
+AppsFlyerには、S2S API用の構築済みSegment送信先がまだありません。そのため、各イベントをS2Sエンドポイントに送信するカスタム送信先をSegmentで設定する必要があります。データ形式をどの程度制御する必要があるかに応じて、2つの方法があります。
+
+<div id="option-1-webhooks-actions-destination" />
+
+#### 方法1：Webhooks（Actions）送信先
+
+まずはこの方法を推奨します。コードは不要で、すべてSegmentのUIで設定できます。
+
+設定手順：
+
+1. Segmentの送信先カタログからWebhooks送信先を追加します。
+2. 送信したいイベントを収集しているソースに接続します。
+3. イベントの種類ごとにマッピングを作成します。AppsFlyerのURLを指定し、メソッドをPOSTに設定して、必要なヘッダーを追加し、イベントのフィールドからJSONペイロードを構築します。
+
+<div id="option-2-destination-function" />
+
+#### 方法2：Destination Function
+
+WebhooksのマッピングでAppsFlyerに必要なペイロード形式を作成できない場合にのみ、この方法を使用してください。 Destination Functionは、Segment内で実行される小規模なJavaScript関数です。各イベントを受信し、fetchを使ってAppsFlyerのエンドポイントに送信します。
+
+以下の場合に使用します。
+
+* `user`オブジェクト内に`user_id`を入れるなど、WebhooksのマッピングUIでは作成できないネスト構造がペイロードに必要な場合。
+* タイムスタンプの形式変換など、送信前にイベントデータの変換が必要な場合。
+
+</Accordion>
+
+<Accordion title="AppsFlyerのエンドポイント">
+
+どちらの設定でも、以下のエンドポイントに送信してください。
+
+```
+POST https://events.appsflyer.com/v2.0/s2s/inapps/app/web/website-{your_domain}
+
+Authorization: Bearer {s2s-token}
+Content-Type: application/json
+```
+
+AppsFlyerのトークン管理ページからS2S APIキーを取得します（[認証](#認証)を参照）。パスには、アプリ設定ページにある［**Web SDK ID**］のUUIDではなく、WebアプリID（例：`website-www.your_domain`）を使用してください。
+
+</Accordion>
+
+<Accordion title="イベントごとのペイロード">
+
+マッピングしたイベントごとに、以下のフィールドを含むJSON本文を作成します。
+
+```json
+{
+  "user_id": {
+    "customer_user_id": "<your internal user ID>",
+    "appsflyer_id": "<afUserId cookie value, when available>"
+  },
+  "event_name": "signup",
+  "event_url": "<page URL where the event happened>",
+  "ip": "<end-user IP>",
+  "user_agent": "<end-user user agent>",
+  "af_customer_event_id": "<Segment messageId>"
+}
+```
+
+</Accordion>
+
+<Accordion title="アトリビューションを行うための2つのルール">
+
+1. マーケティングサイトではWeb SDKを引き続き使用してください。訪問はWeb SDKが記録し、イベントはSegmentが送信します。このセクションの冒頭で説明したとおり、イベントの前にユーザーの訪問が必要です。訪問がない場合、イベントはオーガニックにアトリビューションされます。 Web SDKを一切使わず、すべてをサーバー側で実装する場合は、[すべてをサーバー側で実装する方法](#すべてをサーバー側で実装する方法)に従ってください。
+2. 各呼び出しには適切な識別子も必要です。「[各呼び出しで適切な識別子を送信](#af-accordion-11)」で説明したとおり、同じ`appsflyer_id`または`customer_user_id`の組み合わせを送信してください。
+
+</Accordion>
+
+<Accordion title="設定の検証">
+
+送信先とペイロードの設定ができたら、以下の3段階で導入を進めます。
+
+1. Segmentで1〜2個のイベントをマッピングし（まずは新規登録イベントを推奨）、マッピングのテスト機能からテストイベントを送信します。
+2. ローデータレポートに正しく届き、マーケティングサイトの訪問と紐付いていることを確認します。
+3. 確認できたら、残りのイベントにもマッピングを広げます。
+
+</Accordion>
+
+<Accordion title="推奨する導入手順">
+
+送信先とペイロードの設定ができたら、以下の3段階で導入を進めます。
+
+1. Segmentで1〜2個のイベントをマッピングし（まずは新規登録イベントを推奨）、マッピングのテスト機能からテストイベントを送信します。
+2. ローデータレポートに正しく届き、マーケティングサイトの訪問と紐付いていることを確認します。
+3. 確認できたら、残りのイベントにもマッピングを広げます。
+
+</Accordion>
+
+<div data-zendesk-anchors="about-the-s2s-api-for-web-attribution=web%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8s2s-api%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KP13TF66KEZ7F1TGAA7RGQ6G=web%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8s2s-api%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 how-it-works=%E4%BB%95%E7%B5%84%E3%81%BF h_01KP13TF66W8V5A40YT2XYWQ5K=%E4%BB%95%E7%B5%84%E3%81%BF why-use-s2s=s2s%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88 h_01KP13TF671CF85KMYXFZE6W9D=s2s%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88 api-specification=api%E4%BB%95%E6%A7%98 h_01KP13TF67N1FVEAD1C7RV25TY=api%E4%BB%95%E6%A7%98 authentication=%E8%AA%8D%E8%A8%BC h_01KP13TF67MHPEQ5J3H69RTQH5=%E8%AA%8D%E8%A8%BC h_01KT98N5SBW812PVXP165FCWR3=%E6%B3%A8%E6%84%8F measure-an-event=%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF67QQC3F1YP9RZRNMTK=%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E8%A8%88%E6%B8%AC measure-a-visit=%E8%A8%AA%E5%95%8F%E3%81%AE%E8%A8%88%E6%B8%AC h_01KP13TF68HMD8GSR6GSY95WYF=%E8%A8%AA%E5%95%8F%E3%81%AE%E8%A8%88%E6%B8%AC h_01KZS2SFULLSVR01=%E3%81%99%E3%81%B9%E3%81%A6%E3%82%92%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%81%B4%E3%81%A7%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95 set-up-a-fully-server-side-integration=%E3%81%99%E3%81%B9%E3%81%A6%E3%82%92%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E5%81%B4%E3%81%A7%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95 things-to-consider=%E8%80%83%E6%85%AE%E4%BA%8B%E9%A0%85 h_01KP13TF68F2T3P7P56A5EG2HW=%E8%80%83%E6%85%AE%E4%BA%8B%E9%A0%85 h_01M2T6JS6CPED929FVJS4P4CEG=segmentcdp%E7%B5%8C%E7%94%B1%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%80%81%E4%BF%A1 h_01M2T6JS6CJ75PG72RSRYTCV9N=%E6%B3%A8%E6%84%8F-1 h_01M2T6JS6C08V4WZCC9EP724ZG=%E6%96%B9%E6%B3%951webhooksactions%E9%80%81%E4%BF%A1%E5%85%88 h_01M2T6JS6CZVH4PVH6MK7X5VTZ=%E6%96%B9%E6%B3%952destination-function" />

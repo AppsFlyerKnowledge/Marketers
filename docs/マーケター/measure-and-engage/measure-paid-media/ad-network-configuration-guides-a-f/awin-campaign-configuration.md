@@ -27,7 +27,7 @@ awin icon.png
 
 ## パートナーの有効化
 
-**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>し、アカウントを開設してください。
 
 **連携を有効化または編集する方法：**
 
@@ -70,7 +70,7 @@ Awinとの統合により、クリックスルーアトリビューションが�
 
 #### 連携設定
 
-連携を設定するには、まず**パートナーを有効にする**トグルを<Anchor target="_blank" href="/marketers/ja/docs/amazon-ads-campaign-configuration#連携設定">オン</Anchor>にする必要があります。詳細：パートナー連携追加情報については、<Anchor target="_blank" href="https://developer.awin.com/docs/appsflyer">Awin統合ページ</Anchor>を参照できます。
+連携を設定するには、まず**パートナーを有効にする**トグルを<Anchor target="_blank" href="/marketers/ja/docs/amazon-ads-campaign-configuration#パートナーを有効化">オン</Anchor>にする必要があります。詳細：パートナー連携追加情報については、<Anchor target="_blank" href="https://developer.awin.com/docs/appsflyer">Awin統合ページ</Anchor>を参照できます。
 
 <div id="advanced-privacy" />
 
@@ -129,7 +129,7 @@ Awin 加盟店 IDを追加します。
 | **送信データ** | <ul><li>**データなし（デフォルト）：** イベント値なしでイベント自体のみを送信します。</li><li>**イベント値と収益：** 収益の額を**含む**（存在する場合）、すべてのイベント値を送信します。</li><li>**収益を除いたイベント値：** 収益の額を**含まない**、すべてのイベント値を送信します。</li></ul> |
 
 3. [オプション] イベントの<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件を設定</Anchor>するには、**条件を追加**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />をクリックします。
-4. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
+4. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
 5. **連携を保存**をクリックします。
 6. [オプション] 連携を保存した後、設定画面に留まりつつ、ほかのアプリ / OSの設定へ進みます。
    1. 左上隅のパートナー名下にあるアプリ名をクリックし、アプリ一覧を開きます。
@@ -140,7 +140,7 @@ Awin 加盟店 IDを追加します。
 
 > 📘 **注意**
 >
-> iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータのコントロールは、 **<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#高プライバシーポストバック">高プライバシー</Anchor>** （iOS 14.5以降）のトグル状態によって決まります。
+> iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータのコントロールは、 **<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">高プライバシー</Anchor>** （iOS 14.5以降）のトグル状態によって決まります。
 
 </Accordion>
 

@@ -134,7 +134,7 @@ Meta Webに送信するアプリ内イベントポストバックのマッピン
 | **送信データ** | **イベント値と収益：** 収益値がイベントに含まれる場合、その収益値を含むすべてのイベントパラメータをポストバックで送信します。 |
 
 3. ［任意］**［条件を追加］**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />アイコンをクリックして、イベントの<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件を設定します</Anchor>。
-4. 必要に応じて、**アプリ内イベントポストバック期間**を設定します（詳細は、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
+4. 必要に応じて、**アプリ内イベントポストバック期間**を設定します（詳細は、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
 5. <strong>［連携を保存］</strong>をクリックします。
 6. ［任意］連携を保存した後、設定ページを開いたまま、同じパートナーに他のアプリも連携できます。
    1. 左上のパートナー名の下にあるアプリ名をクリックし、アプリの一覧を開きます。

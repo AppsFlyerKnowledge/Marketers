@@ -226,7 +226,7 @@ AppsFlyerにアプリ内イベントを送信するには、いくつかの方�
 | 1 | マーケター | 計測するアプリ内イベントを決定します。<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-event-structure#定義済みのイベント名">イベント名</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-event-structure#定義済みのイベントパラメータ">イベントパラメータ</Anchor>を[定義](/docs/in-app-events-overview#defining-an-inapp-event)し、開発者に伝えます。 | 購入、登録、共有など、ユーザーの質を評価するKPIとして利用できる3～5個のイベントから始めることを推奨します。イベントパラメータは任意で、どのイベント名にも任意のイベントパラメータを使用できます。<br /><br />代表的なアプリ内イベントについては、[業種別の推奨イベント](/docs/in-app-events-overview#recommended-events-by-business-vertical)を参照してください。 |
 | 2 | 開発者 | アプリ内の該当箇所にコードを実装します。 | 開発者向けドキュメントは<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk">こちら</Anchor>です。 |
 | 3（任意） | マーケター | 開発者と協力して、<Anchor target="_blank" href="/marketers/ja/docs/customer-user-id-field-cuid">カスタマーユーザーID（CUID）フィールド</Anchor>を設定します。 | CUIDをキーとしてAppsFlyerのアトリビューションデータと他のデータを照合することで、アプリ内イベントデータに情報を補足できます。 |
-| 4（任意） | マーケター | ダッシュボードで、AppsFlyerのイベントを該当するパートナー側のイベントに<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#イベントマッピング">対応付けます</Anchor>。 | 連携するパートナーに応じて、継続的に行う作業です。 |
+| 4（任意） | マーケター | ダッシュボードで、AppsFlyerのイベントを該当するパートナー側のイベントに<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#イベントのマッピング">対応付けます</Anchor>。 | 連携するパートナーに応じて、継続的に行う作業です。 |
 
 <Accordion title="アプリ内イベントの定義">
 
@@ -474,7 +474,7 @@ AppsFlyerは、連携の種類とパートナーの要件に基づいて、ユ�
 
 保持期間は、メディアソースや配信方法（Data Locker、Pull APIなど）によって異なり、法律、契約、パートナーに対する義務により変更される場合があります。
 
-ユーザーレベルデータの削除後は、そのユーザーに関連するイベントがオーガニックとして表示されます。過去の集計データは変更されません。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention#データの保持および削除に関する義務">データの保持と削除義務</Anchor>を参照してください。
+ユーザーレベルデータの削除後は、そのユーザーに関連するイベントがオーガニックとして表示されます。過去の集計データは変更されません。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/user-level-data-retention#データの保持と削除に関する義務">データの保持と削除義務</Anchor>を参照してください。
 
 </Accordion>
 

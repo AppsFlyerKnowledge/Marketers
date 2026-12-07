@@ -1,5 +1,5 @@
 ---
-title: Data Collaboration Platform (DCP) sharing permissions
+title: Data Collaboration Platform（DCP） ｜ 共有権限
 metadata:
   keywords:
     - Marketers
@@ -12,49 +12,57 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2025-12-17T10:36:33Z'
-  edited_at: '2026-10-01T00:08:03Z'
+  edited_at: '2026-11-18T15:03:39Z'
   id: 42009477902353
   locale: ja
   section: Data Collaboration Platform
   section_id: 26230608274065
   url: https://support.appsflyer.com/hc/ja/articles/42009477902353
 ---
-> **At a glance:** Define the DCP collaboration permissions that determine how your collaborator can use your shared data.
+> **概要：** DCPのコラボレーションで、共有データの利用範囲を定める権限を設定します。
 
-This article describes the permissions available when sharing data in a Data Collaboration Platform (DCP) collaboration. Sharing permissions are defined by the **Collaboration policy** you set when <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-a-collaboration">creating a collaboration</Anchor> and specify what collaborators can do with your data and which resources or activation partners they can use. In addition to this default policy, custom data permissions can also be set per source. The Collaboration policy defines the:
+この記事では、Data Collaboration Platform（DCP）のコラボレーションでデータを共有する際に設定できる権限について説明します。共有権限は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-a-collaboration">コラボレーションの作成</Anchor>時に設定する「**コラボレーションポリシー**」によって定義されます。このポリシーにより、連携相手がデータを使って行える操作や、利用できるリソース・配信先パートナーが決まります。このデフォルトのポリシーに加え、ソースごとに独自のデータ権限を設定することもできます。コラボレーションポリシーでは、以下を定義します。
 
-* [Data permissions](#data-permissions)
-* [Access permissions](#access-permissions)
+* [データ権限](#データ権限)
+* [アクセス権限](#アクセス権限)
 
-## Data permissions
+<div id="data-permissions" />
 
-The data permissions you select define how your collaborator can use your associated data and apply to all sources you associate with the collaboration. Permissions can also be modified individually per source.
+## データ権限
+
+データ権限では、関連付けたデータを連携相手がどのように利用できるかを定義します。設定した権限は、コラボレーションに関連付けるすべてのソースに適用されます。権限はソースごとに個別に変更することもできます。
 
 <Image align="center" alt="Data permissions Dec 2025.png" src="https://files.readme.io/1e33caebbe4a8ff14fe84be6ba7f50b82a5fe7c268ba186db0250c7084718d54-42009477892241.png" width="704px" />
 
-### Data permissions include:
+<div id="data-permissions-include" />
 
-| Permission | Description |
+### データ権限には、以下の項目があります。
+
+| 権限 | 説明 |
 | --- | --- |
-| **Make visible to collaborator** | Allows the collaborator to view and use the sources you associate with the collaboration, according to the other permissions you grant. When disabled, your sources will only be visible to you. |
-| **Query data** | Allows the collaborator to query the data and create aggregated reports. You can specify whether the collaborator:<ul><li>**Can query only intersecting data** (Overlapping dataset) - Refers to the common users of both parties.<br />**Note:** When this option is selected, the source size is not available.</li><li>**Can query all data** (Universal dataset) - Refers to all data you associate with the collaboration.</li></ul> |
-| **Build audiences** | Allows the collaborator to use the data when building their <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-add-connections">audiences</Anchor>. You can specify whether the collaborator:<ul><li>**Can use only intersecting data** (Overlapping dataset) - Refers to the common users of both parties.<br />**Note:** When this option is selected, the source size is not available.</li><li>**Can use all data** (Universal dataset) - Refers to all data you associate with the collaboration.</li></ul> |
-| **Partner connections** | Allows the collaborator to send the audiences created from your sources to partner connections for activation. When enabling this option, you can grant export permission for:<ul><li>**All connected partners** - When selecting this option, you can also **Allow future partner connections**, which automatically allows audience export to all media partners that AppsFlyer DCP partners with.</li><li>**Specific partners only**<ul><li>When selecting specific partners, you can further specify whether you allow your collaborator to use only their activation connections or yours (e.g., only their Meta connection or your Meta connection).</li><li>If you select your connections, you’ll need to choose which of your connected accounts the collaborator can use (e.g., only your Meta connection A but none of your other Meta connections).</li></ul></li></ul>**Important notes:**<ul><li>When your collaborators are ready to <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences#オーディエンスを送信してアクティベーションを行う">activate audiences</Anchor> based on your sources, only the partner connections that you granted permissions for will be available to them.</li><li>If you haven’t granted the collaborator permission to publish or export audiences, then when they attempt to activate an audience, the activation request is sent to you to complete.</li></ul> |
-| **File export** | Allows the collaborator to export audience files to their cloud bucket. |
+| **コラボレーターに表示** | コラボレーションに関連付けたソースを、付与された他の権限の範囲内で連携相手が閲覧・利用できるようにします。無効にした場合、ソースを閲覧できるのは自社だけです。 |
+| **データのクエリ** | 連携相手がデータに対してクエリを実行し、集計レポートを作成できるようにします。連携相手に許可する範囲として、以下を指定できます。<ul><li>**共通データのみクエリ可能**（重複データセット）：双方に共通するユーザーのデータを指します。<br />**注意：** このオプションを選択すると、ソースのサイズは表示されません。</li><li>**すべてのデータをクエリ可能**（全体データセット）：コラボレーションに関連付けたすべてのデータを指します。</li></ul> |
+| **オーディエンスの作成** | 連携相手が<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-add-connections">オーディエンス</Anchor>を作成する際に、データを利用できるようにします。連携相手に許可する範囲として、以下を指定できます。<ul><li>**共通データのみ利用可能**（重複データセット）：双方に共通するユーザーのデータを指します。<br />**注意：** このオプションを選択すると、ソースのサイズは表示されません。</li><li>**すべてのデータを利用可能**（全体データセット）：コラボレーションに関連付けたすべてのデータを指します。</li></ul> |
+| **パートナー接続** | 連携相手が、共有したソースから作成したオーディエンスをパートナー接続に送信し、広告配信に活用できるようにします。このオプションを有効にすると、以下の範囲で出力を許可できます。<ul><li>**接続済みのすべてのパートナー**：このオプションを選択すると、**今後のパートナー接続を許可**も選択できます。これにより、AppsFlyer DCPと連携するすべてのメディアパートナーへのオーディエンス出力が自動的に許可されます。</li><li>**特定のパートナーのみ**<ul><li>特定のパートナーを選択した場合は、連携相手自身の配信用接続と自社の配信用接続のどちらを利用できるかも指定できます。例えば、連携相手のMeta接続のみ、または自社のMeta接続のみを許可できます。</li><li>自社の接続を選択した場合は、連携相手が利用できる接続済みアカウントを選択する必要があります。例えば、自社のMeta接続Aのみを許可し、他のMeta接続は許可しないように設定できます。</li></ul></li></ul>**重要な注意事項：**<ul><li>連携相手が、共有したソースに基づいて<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences#広告配信への活用に向けたオーディエンスの送信">オーディエンスを広告配信に活用</Anchor>する際は、利用を許可したパートナー接続のみを選択できます。</li><li>連携相手にオーディエンスの公開または出力を許可していない場合、相手が配信への活用を試みると、そのリクエストが自社に送られます。自社の側で処理を完了する必要があります。</li></ul> |
+| **ファイル出力** | 連携相手が、自身のクラウドバケットにオーディエンスファイルを出力できるようにします。 |
 
-## Access permissions
+<div id="access-permissions" />
 
-The access permissions define the resources your collaborator can access. This includes the option to grant your collaborator access to your <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-add-connections#create-data-identity-connections">Data & Identity (data resolution) connections</Anchor>, enabling them to use these connections to enrich their sources.
+## アクセス権限
 
-**Note:** To grant access, the relevant Data & Identity connection must be active.
+アクセス権限では、連携相手がアクセスできるリソースを定義します。 <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-add-connections#create-data-identity-connections">Data & Identity（識別子の照合）接続</Anchor>へのアクセスを連携相手に許可することもできます。相手はその接続を使用して、自身のソースにデータを付加できます。
 
-## Traits and limitations
+**注意：** アクセスを許可するには、対象のData & Identity接続が有効になっている必要があります。
 
-This section outlines some key traits and limitations of DCP permissions.
+<div id="traits-and-limitations" />
 
-| Trait or limitation | Details |
+## 仕様と制限事項
+
+DCPの権限に関する主な仕様と制限事項は、以下のとおりです。
+
+| 仕様または制限事項 | 詳細 |
 | --- | --- |
-| **Audience behavior** | <ul><li>If an audience is built from a single source → the source’s partner permissions determine which activation partners are available.</li><li>If an audience is built from multiple sources with different partner permissions →<br />The lowest common denominator applies.<br />**Example:** Source A allows all partners, Source B allows only Meta → Only Meta will be available for activation.</li></ul> |
-| **Changes in permissions** | **Removing activation permissions entirely:**<ul><li>Any existing audience using the affected source will expire.</li><li>New audiences using the source will behave as today (require new activation permissions).</li></ul>**Removing a specific partner:**<ul><li>If an existing audience is connected only to that removed partner → the audience will expire.</li><li>If the audience is connected to multiple partners →<br />The audience remains active, but activation with the removed partner will no longer be available.</li></ul> |
+| **オーディエンスの動作** | <ul><li>単一のソースからオーディエンスを作成した場合 → そのソースのパートナー権限によって、利用できる配信先パートナーが決まります。</li><li>パートナー権限が異なる複数のソースからオーディエンスを作成した場合 →<br />すべてのソースで共通して許可されている範囲が適用されます。<br />**例：** ソースAはすべてのパートナーを許可し、ソースBはMetaのみを許可している場合 → 配信への活用先として選択できるのはMetaのみです。</li></ul> |
+| **権限の変更** | **配信への活用に関する権限をすべて削除した場合：**<ul><li>対象のソースを使用している既存のオーディエンスは、すべて期限切れになります。</li><li>そのソースを使用する新規オーディエンスには、従来どおり、配信への活用に関する権限を新たに付与する必要があります。</li></ul>**特定のパートナーを削除した場合：**<ul><li>削除したパートナーにのみ接続されている既存のオーディエンス → 期限切れになります。</li><li>複数のパートナーに接続されているオーディエンス →<br />オーディエンスは引き続き有効ですが、削除したパートナーでは広告配信に活用できなくなります。</li></ul> |
 
-<div data-zendesk-anchors="h_01KCKFQH3AVZY9V2KGZE06K3VT=data-permissions h_01KCKJHVQ9EGTGAJ9NP021P42Q=data-permissions-include h_01KCKFQH3AFBDA50FJ0ZW9Q8J1=access-permissions h_01KCKFQH3AEM9WR95S2ZZ6NNNC=traits-and-limitations" />
+<div data-zendesk-anchors="data-permissions=%E3%83%87%E3%83%BC%E3%82%BF%E6%A8%A9%E9%99%90 h_01KCKFQH3AVZY9V2KGZE06K3VT=%E3%83%87%E3%83%BC%E3%82%BF%E6%A8%A9%E9%99%90 data-permissions-include=%E3%83%87%E3%83%BC%E3%82%BF%E6%A8%A9%E9%99%90%E3%81%AB%E3%81%AF%E4%BB%A5%E4%B8%8B%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99 h_01KCKJHVQ9EGTGAJ9NP021P42Q=%E3%83%87%E3%83%BC%E3%82%BF%E6%A8%A9%E9%99%90%E3%81%AB%E3%81%AF%E4%BB%A5%E4%B8%8B%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99 access-permissions=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%A8%A9%E9%99%90 h_01KCKFQH3AFBDA50FJ0ZW9Q8J1=%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%A8%A9%E9%99%90 traits-and-limitations=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01KCKFQH3AEM9WR95S2ZZ6NNNC=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85" />

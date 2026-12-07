@@ -47,9 +47,9 @@ AppsFlyerは、設定されたメディアソースのインストールとイ�
 * **SKAN（iOSアプリの場合）：**
   1. <Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio#disable-skan-measurement">SKAN計測を無効にします</Anchor>。
   2. SKANデータの記録を停止するには、<Anchor target="_blank" href="/marketers/ja/docs/get-skan-postback-data-from-google-ads#turning-off-the-skan-integration">Google広告</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads#turning-off-the-skan-integration">Meta広告</Anchor>では、SKAN連携も解除する必要があります。
-* **SRN：** <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携を無効にする">パートナー連携を無効にします</Anchor>。
+* **SRN：** <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の無効化">パートナー連携を無効にします</Anchor>。
 * **非SRN：**  
-  1. <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携を無効にする">パートナー連携を無効にします</Anchor>。
+  1. <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の無効化">パートナー連携を無効にします</Anchor>。
   2. 広告内のAppsFlyer計測リンク経由のクリックとインストールは、引き続き記録・計測されます。見込みユーザーに表示される広告に、AppsFlyer計測リンクが含まれないようにしてください。
 * **自社メディア：**
   * 該当するOneLinkカスタムリンクの使用を停止します。
@@ -70,7 +70,7 @@ AppsFlyerは、設定されたメディアソースのインストールとイ�
 
 > 📘 **注意**
 >
-> アプリの削除は、1件ずつ行います。ただし、<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#api経由でアプリを一括管理">APIを使うと複数のアプリを削除できます</Anchor>。
+> アプリの削除は、1件ずつ行います。ただし、<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#apiによるアプリの一括管理">APIを使うと複数のアプリを削除できます</Anchor>。
 
 **アプリを削除するには、次の手順に従います。**
 

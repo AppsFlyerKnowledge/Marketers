@@ -1,5 +1,5 @@
 ---
-title: Master API — APIによるユーザー獲得メトリック
+title: Master API ｜ APIによるユーザー獲得指標の取得
 metadata:
   keywords:
     - Master API
@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2016-09-27T15:10:38Z'
-  edited_at: '2026-10-14T09:39:21Z'
+  edited_at: '2026-11-26T18:53:20Z'
   id: 213223166
   locale: ja
   section: Analytics and aggregate reporting/APIs
@@ -27,42 +27,42 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **概要：** 選択された LTV、アクティビティ、リテンション、コホート、および Protect360 キャンペーンのパフォーマンス KPI を API別に、CSVまたは JSON形式で指定します。データ対象のアプリは1つ以上選択可能です。
+> **概要：** LTV、アクティビティ、リテンション、コホート、Protect360のキャンペーンパフォーマンスKPIから選択したものを、APIでCSVまたはJSON形式で取得します。アプリを1つ以上選択します。
 
 <div id="master-apiuser-acquisition-metrics-via-api" />
 
-## Master API — APIによるユーザー獲得メトリック
+## Master API ｜ APIによるユーザー獲得指標の取得
 
-マスターAPI：
+Master APIの特長：
 
-* 選択した LTV、アクティビティ、リテンション、コホート、Protect360 キャンペーンのパフォーマンス KPI を取得できます。使用可能な KPI は、概要、アクティビティ、リテンション、コホート、および Protect360 ダッシュボードにある KPI と同等の KPI です。
-* デイリーで計算処理されます（リアルタイムではありません）。更新されたデータは、アプリ固有のタイムゾーンに応じて、24 ~ 48 時間以内に利用できます。
-* AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボットテーブル</Anchor> で構築されるインフラストラクチャです。
+* LTV、アクティビティ、リテンション、コホート、Protect360のキャンペーンパフォーマンスKPIから選択して取得できます。オーバービュー、アクティビティ、リテンション、コホート、Protect360の各ダッシュボードと同等のKPIを利用できます。
+* データは日次で計算されます。更新後のデータは、アプリ固有のタイムゾーンに応じて24〜48時間以内に取得できるようになります。
+* AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボットテーブル</Anchor>を支える基盤です。
 
-マスターAPI を使用するには、表示するデータを定義します ( <Anchor target="_blank" href="/marketers/ja/docs/pull-api-aggregate-data">Pull API</Anchor>の実装と同様)。結果は CSV ファイルまたは JSON ファイルとして返されます。
+Master APIを使用するには、<Anchor target="_blank" href="/marketers/ja/docs/pull-api-aggregate-data">Pull API</Anchor>と同様に、確認したいデータを指定します。結果はCSVまたはJSONファイルで返されます。
 
-**Master APIを使用する**：
+**Master APIを使用するには**：
 
-1. ![](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) alt<Anchor target="_blank" href="/marketers/ja/docs/managing-appsflyer-tokens">AppsFlyerAdmin\_us-en.png</Anchor> APIトークンを取得します。管理者はトークンをダッシュボードで取得する必要があります。
-2. 認証ヘッダーで使用するためにAPIトークンをデベロッパーに渡します。
-3. 次のセクションで説明するように、APIコールを行うときに入力するパラメーターを開発者へ渡してください。パラメーターは、レポートが何に焦点を当て、どのように編成されるかを決定し、レポートの時間枠を定義します。
-4. AppsFlyer公式デベロッパーハブの <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-9">Master APIの手順</Anchor> に従うように開発者に伝えます。
+1. ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)<Anchor target="_blank" href="/marketers/ja/docs/managing-appsflyer-tokens">APIトークン</Anchor>を取得します。トークンは管理者が取得する必要があります。
+2. 開発者にAPIトークンを渡し、認証ヘッダーで使用してもらいます。
+3. 以下の各セクションに従い、API呼び出し時に指定するパラメータを開発者に伝えます。パラメータによって、レポートの対象、構成、対象期間が決まります。
+4. 開発者には、デベロッパーハブの<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-9">Master APIの手順</Anchor>に従うよう伝えてください。
 5.
    <div id="api-parameters" />
 
-   <Accordion title="API パラメータ">
+   <Accordion title="APIのパラメータ">
 
    | パラメータ | 値 | 必須 |
    | --- | --- | --- |
-   | app\_id | * AppsFlyerに表示されるアプリ識別子<br />* AppsFlyerに表示されているとおりにアプリIDを挿入します。<br />* iOSアプリの先頭に **id** を付けます。<br />* **すべてのアプリ ID** を使用してすべてのアプリを照会する | はい |
-   | 開始 | LTVアトリビューション日付期間の下限<br /><br />* 形式：String yyyy-mm-dd<br />* 例： `from: 2020-01-02` | はい |
-   | 終了 | LTVアトリビューション期間の上限<br /><br />* 範囲内の日数：1～31日1-180日<br />* 形式： yyyy-mm-dd | はい |
-   | [グループ化](/docs/master-api-user-acquisition-metrics-via-api#groupings) | パラメーターでグループ化し、コンマで区切ります。使用可能なリストについては、グループ化の表を参照してください。<br /><br />例：`groupings=pid,geo` | はい |
-   | [KPI](/docs/master-api-user-acquisition-metrics-via-api#kpis) | 含めるKPIのリスト（それぞれをコンマで区切って指定）KPIリストについては、以下の KPI表を参照してください。<br /><br />例： `kpis=installs,clicks, impressions,sessions,retention_day_7` | はい |
-   | [フィルタ](/docs/master-api-user-acquisition-metrics-via-api#filters-optional) | データは、1つ以上のフィルターオプションを使用してフィルター処理できます。 | いいえ |
-   | [通貨設定](/docs/master-api-user-acquisition-metrics-via-api#localization) | アプリ固有の通貨を設定するには currency=preferred とセットしてください。 | いいえ |
-   | [タイムゾーン](/docs/master-api-user-acquisition-metrics-via-api#localization) | アプリ固有のタイムゾーンを使用してデータを返すには、timezone=preferred を設定します。   参照：[ローカリゼーションルール](/docs/master-api-user-acquisition-metrics-via-api#localization) | いいえ |
-   | 形式 | デフォルト設定で、レスポンスデータはすべてCSVファイル形式となります。 | いいえ |
+   | app\_id | * AppsFlyerに表示されるアプリの識別子。<br />* AppsFlyerに表示されるとおりに、アプリIDを正確に入力してください。<br />* iOSアプリのIDの先頭には、**id**を付けます。<br />* すべてのアプリを照会するには、**すべてのアプリID**を使用します。 | はい |
+   | from | LTVアトリビューションの日付範囲の開始日。<br /><br />* 形式：yyyy-mm-dd形式の文字列<br />* 例：`from: 2020-01-02` | はい |
+   | to | LTVアトリビューションの日付範囲の終了日。<br /><br />* 指定できる期間：1〜31日間<br />* 1日分を指定する場合、`from`と`to`を同じ値にします。<br />* 形式：yyyy-mm-dd<br />* 例：`from: 2021-01-01, to: 2021-01-31`は31日間です。 | はい |
+   | [グループ化](/docs/master-api-user-acquisition-metrics-via-api#groupings) | グループ化に使用するパラメータをカンマ区切りで指定します。指定できる項目は、グループ化の表を参照してください。 <br /><br />例：`groupings=pid,geo` | はい |
+   | [KPI](/docs/master-api-user-acquisition-metrics-via-api#kpis) | 含めるKPIをカンマ区切りで指定します。 KPIの一覧は、以下のKPIの表を参照してください。<br /><br />例：`kpis=installs,clicks, impressions,sessions,retention_day_7` | はい |
+   | [フィルター](/docs/master-api-user-acquisition-metrics-via-api#filters-optional) | 1つ以上のフィルターオプションでデータを絞り込めます。 | いいえ |
+   | [通貨](/docs/master-api-user-acquisition-metrics-via-api#localization) | アプリ固有の通貨でデータを返すには、currency=preferredを設定します。 | いいえ |
+   | [タイムゾーン](/docs/master-api-user-acquisition-metrics-via-api#localization) | アプリ固有のタイムゾーンでデータを返すには、timezone=preferredを設定します。  [通貨とタイムゾーンの設定ルール](/docs/master-api-user-acquisition-metrics-via-api#localization)を参照してください。 | いいえ |
+   | 形式 | デフォルトでは、応答データはCSVファイル形式で返されます。 JSON形式で取得する場合は、`format=json`を選択します。 | いいえ |
 
    </Accordion>
 
@@ -70,9 +70,9 @@ x-zendesk:
 
    <Accordion title="グループ化">
 
-   これらのディメンションを使うことで、データをグループで表示し、情報をより簡単に、より正確に精査することが可能になります。詳細は<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">こちら</Anchor>をご覧ください。
+   これらのディメンションでデータをグループ化し、情報をより簡単かつ正確に確認できます。各フィールドの説明は<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">こちら</Anchor>を参照してください。
 
-   <table><thead><tr><th>グループ化<br/>API名</th><th>表示名でグループ化</th><th>LTV KPI</th><th>リテンションKPI</th><th>アクティビティKPI</th><th>Protect360</th><th>コホート</th></tr></thead><tbody><tr><td>app_id</td><td>App ID</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>pid</td><td>Media source</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_prt</td><td>代理店</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>c</td><td>Campaign</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_adset</td><td>Adset</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_ad</td><td>Ad</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_channel</td><td>Channel</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_siteid</td><td>パブリッシャーID</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_keywords</td><td>Keywords</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>is_primary</td><td>プライマリアトリビューション</td><td>はい</td><td>いいえ</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_c_id</td><td>Campaign ID</td><td>はい</td><td>いいえ</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_adset_id</td><td>Adset ID</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_ad_id</td><td>Ad ID</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>install_time</td><td>インストール時刻</td><td>はい</td><td>はい</td><td>はい\*</td><td>はい</td><td>はい</td></tr><tr><td>attributed_touch_type</td><td>タッチタイプ</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>geo</td><td>地理</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td colspan="7">\* アクティビティKPIのコンテキストでは、インストール時間をイベント時間と見なします。 </td></tr></tbody></table>
+   <table><thead><tr><th>グループ化の<br/>API名</th><th>グループ化の表示名</th><th>LTVのKPI</th><th>リテンションのKPI</th><th>アクティビティのKPI</th><th>Protect360</th><th>コホート</th></tr></thead><tbody><tr><td>app_id</td><td>アプリID</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>pid</td><td>メディアソース</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_prt</td><td>代理店</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>c</td><td>キャンペーン</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_adset</td><td>広告セット</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_ad</td><td>広告</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_channel</td><td>チャネル</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_siteid</td><td>パブリッシャーID</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td>af_keywords</td><td>キーワード</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>is_primary</td><td>プライマリアトリビューションかどうか</td><td>はい</td><td>いいえ</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_c_id</td><td>キャンペーンID</td><td>はい</td><td>いいえ</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>af_adset_id</td><td>広告セットID</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>af_ad_id</td><td>広告ID</td><td>はい</td><td>いいえ</td><td>はい</td><td>いいえ</td><td>いいえ</td></tr><tr><td>install_time</td><td>インストール時刻</td><td>はい</td><td>はい</td><td>はい\*</td><td>はい</td><td>はい</td></tr><tr><td>attributed_touch_type</td><td>接触の種類</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>いいえ</td></tr><tr><td>geo</td><td>地域</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr><tr><td colspan="7">\* アクティビティKPIでは、インストール時刻をイベント時刻として扱ってください。 </td></tr></tbody></table>
 
    </Accordion>
 
@@ -80,33 +80,33 @@ x-zendesk:
 
    <Accordion title="KPI">
 
-   KPIはアプリの状況を確認するための指標となります。
+   KPIは、アプリの動向を把握するための指標です。以下の各セクションでは、KPIを種類別に説明します。
 
    <div id="ltv" />
 
-   <Accordion title="LTV（顧客生涯価値）">
+   <Accordion title="LTV">
 
-   生涯価値 - インストールされた日から本日までのイベント集計値
+   ライフタイムバリュー：インストール日でユーザーを分類し、当日までのイベントを集計します。
 
-   | KPI API名 | 説明 |
+   | KPIのAPI名 | 説明 |
    | --- | --- |
-   | Impressions | 選択した期間におけるインプレッション数 |
-   | clicks | 選択した期間におけるクリック数 |
-   | installs | 選択した期間におけるインストール数 |
+   | impressions | 選択した期間内のインプレッション数 |
+   | clicks | 選択した期間内のクリック数 |
+   | installs | 選択した期間内のインストール数 |
    | cr | コンバージョン率 |
-   | sessions | 選択した期間にインストールしたユーザーのセッション数 |
-   | ロイヤルユーザー | 選択した期間にインストールしたロイヤルユーザー数 |
-   | loyal\_users\_rate | ロイヤルユーザー率（ロイヤルユーザー数 ÷ インストール数） |
-   | cost | 選択した期間の総コスト*制限事項を参照 |
-   | revenue | 選択した期間にインストールしたユーザーの生涯収益 |
-   | ROI | 選択した期間における投資対効果 |
-   | arpu\_ltv | 選択した期間にインストールしたユーザーの１ユーザーあたりの平均収益 |
-   | average\_ecpi | 特定の期間におけるeCPIコストとインストールがコールに含まれている場合にのみ使用できます。 |
-   | uninstalls | 特定の期間にアンイストールしたユーザー |
+   | sessions | 選択した期間内にインストールしたユーザーが発生させたセッション数 |
+   | loyal\_users | 選択した期間内にインストールしたロイヤルユーザーの数 |
+   | loyal\_users\_rate | ロイヤルユーザー数 / インストール数 |
+   | cost | 選択した期間内の総コスト。[制限事項](/docs/master-api-user-acquisition-metrics-via-api#limitations)を参照してください。 |
+   | revenue | 選択した期間内にインストールしたユーザーから発生したライフタイム収益 |
+   | roi | 指定した期間の投資収益率 |
+   | arpu\_ltv | 選択した期間内にインストールしたユーザーの、ユーザーあたりの平均収益 |
+   | average\_ecpi | 指定した期間の実効インストール単価（eCPI）。呼び出しにcostとinstallsの両方を含めた場合のみ取得できます。 |
+   | uninstalls | 選択した期間内にインストールし、その後アンインストールしたユーザーの数 |
    | uninstalls\_rate | アンインストール率 |
-   | event\_counter\_[event\_name] | イベントの発生数 |
-   | unique\_users\_[event\_name] | イベントが発生したユニークユーザー数 |
-   | sales\_in\_usd\_[event\_name] | レポートされたイベントの収益 |
+   | event\_counter\_[event\_name] | イベントの発生回数 |
+   | unique\_users\_[event\_name] | イベントを実行したユニークユーザーの数 |
+   | sales\_in\_usd\_[event\_name] | イベントデータとして報告された収益 |
 
    </Accordion>
 
@@ -114,17 +114,17 @@ x-zendesk:
 
    <Accordion title="リテンション">
 
-   リテンションとは、アクティブなユーザー数を把握する指標です。
+   リテンションは、既存ユーザーのうち、アプリをアクティブに利用しているユーザーがどれだけいるかを示す指標です。
 
-   **注記：**
+   **注意：**
 
-   * 最大リテンション日数はインストール後 30日で、0日はインストール日です。つまり、値 [x] は 30 を超えることはできません。
-   * retention\_day\_1 をリクエストすると、その日のデータが利用可能になる前に、返されるメトリックは前日にインストールしたユーザーに関連しています。たとえば、1月2日に、1月1日にインストールしたユーザーの retention\_day\_1 をリクエストします。メトリックはまだ使用できないため、返されるメトリックは 12月31日にインストールしたユーザーに関連しています。
+   * リテンション日数の上限は、インストール後30日です。インストール当日を0日目とします。 [x]の値は30以下にする必要があります。
+   * その日のデータを取得できるようになる前にretention\_day\_1をリクエストすると、1日前にインストールしたユーザーの指標が返されます。たとえば、1月2日に、1月1日にインストールしたユーザーのretention\_day\_1をリクエストしたとします。この指標はまだ取得できないため、12月31日にインストールしたユーザーの指標が返されます。
 
    | KPI | 説明 |
    | --- | --- |
-   | retention\_day\_[x] | X日後のアクティブユーザー数 |
-   | retention\_rate\_day\_[x] | インストールしたユーザーのうち、X日後のアクティブユーザー数 |
+   | retention\_day\_[x] | X日目に継続利用しているユーザーの数 |
+   | retention\_rate\_day\_[x] | インストールしたユーザーのうち、X日目に継続利用しているユーザーの割合 |
 
    </Accordion>
 
@@ -132,19 +132,19 @@ x-zendesk:
 
    <Accordion title="アクティビティ">
 
-   選択した期間におけるアプリ内アクティビティ　**注：**
+   選択した日付範囲に発生した、アプリ内のアクティビティ。**注意**：アクティビティKPIには、UAとリターゲティングを合わせた統合データが含まれます。
 
    | KPI | 説明 |
    | --- | --- |
-   | activity\_average\_dau | 選択した期間における平均DAU |
-   | activity\_average\_mau | 選択した期間における平均MAU（1MAU日：過去30日におけるユニークユーザー数） |
-   | activity\_average\_dau\_mau\_rate | 平均DAU/MAU率 |
-   | activity\_average\_arpdau | 1DAUあたりの平均収益：その1日のすべてのユニークユーザーあたりの平均収益 |
-   | activity\_sessions | 選択した期間におけるセッション数 |
-   | activity\_revenue | 選択した期間における収益 |
-   | activity\_event\_counter\_[event\_name] | 選択した期間におけるユーザーによるイベント数 |
-   | activity\_sales\_in\_usd\_[event\_name] | 選択した期間における収益イベントからの収益 |
-   | activity\_average\_unique\_users\_[event\_name] | 選択した期間における特定のイベントを実施した平均ユニークユーザー数 |
+   | activity\_average\_dau | 選択した期間内の平均日次アクティブユーザー数（DAU） |
+   | activity\_average\_mau | 選択した期間内の平均月次アクティブユーザー数（MAU）。MAUの各日の値は、その前の30日間のユニークユーザー数を表します。 |
+   | activity\_average\_dau\_mau\_rate | DAU / MAU比率の平均 |
+   | activity\_average\_arpdau | 日次アクティブユーザーあたりの平均収益。その日の総収益を、その日のユニークユーザー数で割った平均値。 |
+   | activity\_sessions | 選択した期間内に発生したセッション数 |
+   | activity\_revenue | 選択した期間内に報告された収益 |
+   | activity\_event\_counter\_[event\_name] | 選択した期間内にユーザーが発生させたイベント数 |
+   | activity\_sales\_in\_usd\_[event\_name] | 選択した期間内のイベントデータとして報告された収益 |
+   | activity\_average\_unique\_users\_[event\_name] | 選択した期間内に特定のイベントを実行したユニークユーザー数の平均 |
 
    </Accordion>
 
@@ -152,39 +152,39 @@ x-zendesk:
 
    <Accordion title="コホート">
 
-   AppsFlyerのコホートレポートでは、異なる期間の複数のコホートレポートを異なる指標を使って比較することが可能です。
+   AppsFlyerのコホートでは、さまざまな期間にわたる複数のコホートの指標を確認・比較できます。
 
-   **注記：**
+   **注意：**
 
-   * 1ユーザーあたりの収益は 9 ÷ 100000=0.00009 です。値は0と表示されます。
-   * コホート日数：コホート日の最大数は、インストール後 90日で、0日がインストール日です。コホートの日の値 [x] は、1 ~ 90 の範囲である必要があります。  注： cohort\_day\_0 は、コホートダッシュボードでサポートされていますが、Mater API ではサポートされていません。
-   * Master API V2
+   * **丸め誤差：** コホートのユーザーあたりのKPIは、小数点以下4桁で計算します。計算したユーザーあたりの値が0.0001未満の場合は、0と表示されます。たとえば、ユーザー数が100,000、総収益が$9の場合です。ユーザーあたりの収益は9 / 100000 = 0.00009となります。 0.00009は0.0001未満のため、表示される値は0です。
+   * **コホート日数**：コホート日数の上限はインストール後90日です。インストール当日を0日目とします。コホート日の値[x]は、1〜90の範囲で指定する必要があります。  **注意**：コホートダッシュボードではcohort\_day\_0を使用できますが、Master APIでは使用できません。
+   * **Master APIと、Cohort APIおよび**<Anchor target="_blank" href="/marketers/ja/docs/cohort-and-retention-dashboard">**コホートダッシュボードの違い：**</Anchor>再インストールの処理やタイミングの違いにより、結果が異なる場合があります。
 
    **セッション**
 
    | KPI | 説明 |
    | --- | --- |
-   | cohort\_day\_[x]\_total\_sessions\_per\_user | コホート X日：X日目までのユーザー毎の累積セッション数（X日目を含む） |
-   | cohort\_day\_[x]\_sessions\_per\_user | コホート X日：X日目のみのセッション数 |
-   | cohort\_[x]\_days\_total\_sessions\_per\_user | X日目までのセッション数を日別で取得できます。 |
+   | cohort\_day\_[x]\_total\_sessions\_per\_user | コホートx日目：x日目まで（x日目を含む）のユーザーあたりの累積セッション数 |
+   | cohort\_day\_[x]\_sessions\_per\_user | コホートx日目：コホートのユーザーがx日目に発生させた、当日のユーザーあたりのセッション数 |
+   | cohort\_[x]\_days\_total\_sessions\_per\_user | URLでCohort\_day\_1\_total\_sessions\_per\_userからCohort\_day\_x\_total\_sessions\_per\_userまでを個別に指定する代わりに使用します。<br /><br />例：URLにcohort\_3\_days\_total\_sessions\_per\_userを指定すると、レポートに次の3列が生成されます。  <br />Cohort\_day\_1\_total\_sessions\_per\_user+ Cohort\_day\_2\_total\_sessions\_per\_user+Cohort\_day\_3\_total\_sessions\_per\_user |
 
    **収益**
 
    | KPI | 説明 |
    | --- | --- |
-   | cohort\_day\_[x]\_total\_revenue\_per\_user | コホートX日： ユーザーあたりの累積収益 (X日目を含む) |
-   | cohort\_day\_[x]\_revenue\_per\_user | コホートX日：X日目のみのARPU |
-   | cohort\_[x]\_days\_total\_revenue\_per\_user | 指定した KPI Cohort\_day\_1\_total\_revenue\_per\_user を Cohort\_day\_x\_total\_revenue\_per\_userに置き換えます。 |
-   | cohort\_day\_[x]\_total\_event\_[eventname]\_revenue\_per\_user | コホートの Day Xの特定のアプリ内イベントに応じたユーザーあたりの累積収益 |
-   | cohort\_day\_[x]\_event\_[eventname]\_revenue\_per\_user | コホートの Day Xの特定のアプリ内イベントに応じたユーザーあたりの収益 |
+   | cohort\_day\_[x]\_total\_revenue\_per\_user | コホートx日目：x日目まで（x日目を含む）のユーザーあたりの累積収益 |
+   | cohort\_day\_[x]\_revenue\_per\_user | コホートx日目：コホートのユーザーからx日目に発生した、当日のユーザーあたりの平均収益（ARPU） |
+   | cohort\_[x]\_days\_total\_revenue\_per\_user | Cohort\_day\_1\_total\_revenue\_per\_userからCohort\_day\_x\_total\_revenue\_per\_userまでを個別に指定する代わりに使用します。<br /><br />例：URLにcohort\_3\_days\_total\_revenue\_per\_userを指定すると、レポートに次の3列が生成されます。  <br />Cohort\_day\_1\_total\_revenue\_per\_user+ Cohort\_day\_2\_total\_revenue\_per\_user+Cohort\_day\_3\_total\_revenue\_per\_user |
+   | cohort\_day\_[x]\_total\_event\_[eventname]\_revenue\_per\_user | コホートx日目：特定のアプリ内イベントによる、ユーザーあたりの累積収益 |
+   | cohort\_day\_[x]\_event\_[eventname]\_revenue\_per\_user | コホートx日目：特定のアプリ内イベントによる、当日のユーザーあたりの収益 |
 
    **イベント**
 
    | KPI | 説明 |
    | --- | --- |
-   | cohort\_day\_[x]\_total\_event\_[eventname]\_per\_user | コホートX日：X日目までのユーザーあたりの累積イベント数 (X日目を含む) |
-   | cohort\_day\_[x]\_event\_[eventname]\_per\_user | コホートX日：X日目のみのイベント数 |
-   | cohort\_[x]\_days\_total\_event\_[eventname]\_per\_user | 指定したKPIイベントを Cohort\_day\_x\_total\_events\_per\_user に置き換えます。 |
+   | cohort\_day\_[x]\_total\_event\_[eventname]\_per\_user | コホートx日目：x日目まで（x日目を含む）のユーザーあたりの累積イベント数 |
+   | cohort\_day\_[x]\_event\_[eventname]\_per\_user | コホートx日目：コホートのユーザーがx日目に発生させた、当日のユーザーあたりのイベント数 |
+   | cohort\_[x]\_days\_total\_event\_[eventname]\_per\_user | イベントのKPIをCohort\_day\_x\_total\_events\_per\_userまで個別に指定する代わりに使用します。<br /><br />例：URLにcohort\_3\_days\_total\_events\_per\_userを指定すると、レポートに次の3列が生成されます。  <br />Cohort\_day\_1\_total\_events\_per\_user+ Cohort\_day\_2\_total\_events\_per\_user+Cohort\_day\_3\_total\_events\_per\_user |
 
    </Accordion>
 
@@ -192,96 +192,94 @@ x-zendesk:
 
    <Accordion title="Protect360">
 
-   **Protect360 KPI**
+   **Protect360のKPI**
 
    | 説明 | KPI |
    | --- | --- |
    | **インストール** |  |
    | 合計 | protect360\_total\_installs |
-   | ブロックされます。 | blocked\_installs |
+   | ブロック | blocked\_installs |
    | ブロック率 | blocked\_installs\_rate |
-   | ポストアトリビューション不正 | post\_attribution\_installs |
-   | ポストアトリビューション不正率 | post\_attribution\_installs\_rate |
-   | 不正インストールの合計 | total\_fraudulent\_installs |
-   | 不正インストール | fraudulent\_installs\_rate |
-   | **フェイクインストール** |  |
+   | ポストアトリビューション | post\_attribution\_installs |
+   | ポストアトリビューションの割合 | post\_attribution\_installs\_rate |
+   | 不正インストール総数 | total\_fraudulent\_installs |
+   | 不正インストール率 | fraudulent\_installs\_rate |
+   | **偽インストール** |  |
    | リアルタイムブロック | real\_time\_fake\_installs |
    | ポストアトリビューション不正 | post\_attribution\_fake\_installs |
-   | **ハイジャックされたインストール** |  |
+   | **インストールハイジャック** |  |
    | リアルタイムブロック | real\_time\_hijacked\_installs |
    | ポストアトリビューション不正 | post\_attribution\_installs\_hijacked\_installs |
    | **検証ルール** |  |
-   | ブロック済みインストール | validation\_rules\_blocked\_installs |
-   | ブロック済みアトリビューション | validation\_rules\_blocked\_attribution |
-   | **フェイクインストール ブロックの内訳** |  |
-   | ブロック済みサイトIDブラックリスト | blocked\_installs\_siteid\_blacklist |
-   | ポストアトリビューションサイトIDブラックリスト | post\_attribution\_installs\_siteid\_blacklist |
-   | ブロック済みボット | blocked\_installs\_bots |
-   | ポストアトリビューションボット | post\_attribution\_installs\_bots |
-   | ブロック済み異常行動 | blocked\_installs\_behavioral\_anomalies |
-   | ポストアトリビューション行動異常 | post\_attribution\_installs\_behavioral\_anomalies |
-   | バリデーションルールによりブロックしたインストール数 | blocked\_installs\_install\_validation |
-   | **ハイジャックされたインストールのブロック内訳** |  |
-   | ブロック済みインストールハイジャック数 | blocked\_installs\_install\_hijacking |
-   | ポストアトリビューション インストールハイジャック | post\_attribution\_installs\_installs\_hijacking |
-   | ブロック済みCTIT異常の数 | blocked\_installs\_ctit\_anomalies |
-   | ポストアトリビューション CTIT異常 | post\_attribution\_installs\_ctit\_anomalies |
-   | ブロック済みクリック洪水 | blocked\_installs\_click\_flood |
-   | ポストアトリビューションクリック洪水 | post\_attribution\_installs\_click\_flood |
+   | ブロックされたインストール | validation\_rules\_blocked\_installs |
+   | ブロックされたアトリビューション | validation\_rules\_blocked\_attribution |
+   | **偽インストールのブロック理由別内訳** |  |
+   | サイトIDの拒否リストによるブロック | blocked\_installs\_siteid\_blacklist |
+   | サイトIDの拒否リストによるポストアトリビューション検出 | post\_attribution\_installs\_siteid\_blacklist |
+   | ボットとしてブロックされたインストール | blocked\_installs\_bots |
+   | ポストアトリビューションで検出されたボット | post\_attribution\_installs\_bots |
+   | 異常な行動によるブロック | blocked\_installs\_behavioral\_anomalies |
+   | ポストアトリビューションで検出された異常な行動 | post\_attribution\_installs\_behavioral\_anomalies |
+   | インストール検証によるブロック | blocked\_installs\_install\_validation |
+   | **インストールハイジャックのブロック理由別内訳** |  |
+   | ブロックされたインストールハイジャック | blocked\_installs\_install\_hijacking |
+   | ポストアトリビューションで検出されたインストールハイジャック | post\_attribution\_installs\_installs\_hijacking |
+   | CTITの異常によるブロック | blocked\_installs\_ctit\_anomalies |
+   | ポストアトリビューションで検出されたCTITの異常 | post\_attribution\_installs\_ctit\_anomalies |
+   | クリック洪水によるブロック | blocked\_installs\_click\_flood |
+   | ポストアトリビューションで検出されたクリック洪水 | post\_attribution\_installs\_click\_flood |
    | **クリック** |  |
    | 合計 | protect360\_total\_clicks |
-   | ブロックされます。 | blocked\_clicks |
+   | ブロック | blocked\_clicks |
    | % | blocked\_clicks\_rate |
    | **アプリ内イベント** |  |
    | 合計 | protect360\_total\_in\_apps |
-   | ブロックされます。 | blocked\_in-app-events |
+   | ブロック | blocked\_in-app-events |
    | % | blocked\_in-app-events\_rate |
-   | デバイスファームの指標 - 新規端末 |  |
+   | デバイスファームの指標 ｜ 新規デバイス |  |
    | インストール | install\_fraud\_new\_devices\_total |
    | インストール率 | install\_fraud\_new\_devices\_total\_installs\_rate |
-   | ロイヤルユーザー率 % | install\_fraud\_new\_devices\_total\_loyal\_user\_rate |
-   | **デバイスファームの指標 - LAT端末** |  |
+   | ロイヤルユーザー率 | install\_fraud\_new\_devices\_total\_loyal\_user\_rate |
+   | **デバイスファームの指標 ｜ LATデバイス** |  |
    | インストール | install\_fraud\_lat\_devices\_total |
    | インストール率 | install\_fraud\_lat\_devices\_total\_installs\_rate |
-   | ロイヤルユーザー率 % | install\_fraud\_lat\_devices\_total\_loyal\_user\_rate |
+   | ロイヤルユーザー率 | install\_fraud\_lat\_devices\_total\_loyal\_user\_rate |
    | **クリック洪水の指標** |  |
    | コンバージョン率 | conversion\_rate |
-   | **クリック洪水の指標 - CTIT** |  |
-   | 60分以上 | click\_flood\_over\_1\_hour\_rate |
-   | 5時間以上 | click\_flood\_over\_5\_hours\_rate |
+   | **クリック洪水の指標 ｜ CTIT** |  |
+   | 60分超 | click\_flood\_over\_1\_hour\_rate |
+   | 5時間超 | click\_flood\_over\_5\_hours\_rate |
 
    </Accordion>
 
    <div id="calculated-kpis" />
 
-   #### 算出KPI
+   #### 計算KPI
 
-   Master APIレポートでは、上記のKPIに加え、算出KPIを追加することが可能です。これにより、独自の計算レポートをMaster API レポートに含めることができます。
+   前述のKPIに加えて、Master APIレポートには計算KPIを追加できます。独自に計算した指標を、Master APIレポートに含められます。
 
-   KPI計算式の中には、いくつでもKPIを挿入いただいても構いません。各計算 KPI オブジェクトには、キーと値が含まれます。キーは KPI に付ける名前で、値は KPI の式です。
+   計算KPIの数式には、組み込みのKPIオブジェクトを任意の数だけ使用できます。各計算KPIオブジェクトは、キーと値で構成されます。キーはKPIに付ける名前、値はそのKPIの計算式です。
 
-   標準の算術演算子がサポートされています：％2bとしてエンコードされた加算（+）、減算（-）、乗算（*）、％2fとしてエンコードされた除算（/）。
+   標準的な四則演算を使用できます。加算（+）は%2b、除算（/）は%2fにエンコードします。減算（-）と乗算（*）も使用できます。
 
-   計算式を挿入するKPIは、小目名は**必ず** "calculated\_kpi\_" から始め、そのあとに有用な文字列で続けてください。例："calculated\_kpi\_purchaserate"
+   計算KPIのフィールドキーは、**必ず**「calculated\_kpi\_」で始め、その後に有効な文字列を続けてください。例：「calculated\_kpi\_purchaserate」。
 
    <div id="example" />
 
    > 📄 **例**
-   >
-   > 最初の３日間の合算リテンション
    >
    > ```http
    > kpis=installs,loyal_users_rate&calculated_kpi_3days_retention=
    > retention_day_1%2Bretention_day_2%2Bretention_day_3
    > ```
    >
-   > インプレッション毎の平均収益
+   > **インプレッションあたりの平均収益**
    >
    > ```http
    > kpis=installs&calculated_kpi_rev_per_impression=revenue%2Fimpression
    > ```
    >
-   > コホート7日目のROI
+   > **コホート7日目のROI**
    >
    > ```http
    > kpis=installs,roi,arpu_ltv,cost,revenue&calculated_kpi_roi_day_7=
@@ -292,36 +290,36 @@ x-zendesk:
 
    <div id="filters-optional" />
 
-   <Accordion title="フィルター（オプション）">
+   <Accordion title="フィルター（任意）">
 
-   | パラメータ | 説明 | 例 | 必須? |
+   | パラメータ | 説明 | 例 | 必須 |
    | --- | --- | --- | --- |
-   | pid | * メディアソースの絞り込みに利用します。<br />* カンマ区切りで複数指定可能です。 | pid=organic,applovin\_int | いいえ |
-   | c | * キャンペーン名のフィルターに使用されます。<br />* カンマ区切りで複数指定可能です。 | c=my\_sample\_campaign | いいえ |
-   | af\_prt | * 代理店名のフィルターに使用されます。<br />* カンマ区切りで複数指定可能です。 | af\_prt=moburst | いいえ |
-   | af\_channel | * チャネル名のフィルターに使用されます。<br />* カンマ区切りで複数指定可能です。 | af\_channel=Instagram | いいえ |
-   | af\_siteid | * パブリッシャーIDのフィルターに使用されます。<br />* カンマ区切りで複数指定可能です。 | af\_siteid=12345678 | いいえ |
-   | geo | * 国ごとのフィルターに使用されます。<br />* カンマ区切りで複数指定可能です。 | geo=US,DE | いいえ |
+   | pid | * 指定したメディアソースが表示される行を選択します。<br />* カンマ区切りで複数指定できます。 | pid=organic,applovin\_int | いいえ |
+   | c | * キャンペーン名で絞り込みます。<br />* カンマ区切りで複数指定できます。 | c=my\_sample\_campaign | いいえ |
+   | af\_prt | * 代理店名で絞り込みます。<br />* カンマ区切りで複数指定できます。 | af\_prt=moburst | いいえ |
+   | af\_channel | * チャネル名で絞り込みます。<br />* カンマ区切りで複数指定できます。 | af\_channel=Instagram | いいえ |
+   | af\_siteid | * パブリッシャーIDで絞り込みます。<br />* カンマ区切りで複数指定できます。 | af\_siteid=12345678 | いいえ |
+   | geo | * 国で絞り込みます。<br />* カンマ区切りで複数指定できます。 | geo=US,DE | いいえ |
 
    </Accordion>
 
    <div id="localization" />
 
-   <Accordion title="ローカライゼーション">
+   <Accordion title="通貨とタイムゾーンの設定">
 
-   現地通貨とアプリ固有のタイムゾーンは、 <Anchor target="_blank" href="/marketers/ja/docs/app-settings">アプリ設定</Anchor>ページから設定します。Master APIのデータは、システムの既定の通貨とタイムゾーン、またはアプリ固有のタイムゾーンと通貨を使用してデータを抽出できます。
+   現地通貨とアプリ固有のタイムゾーンは、<Anchor target="_blank" href="/marketers/ja/docs/app-settings">アプリ設定ページ</Anchor>で設定します。 Master APIでは、システムのデフォルトの通貨・タイムゾーン、またはアプリ固有の通貨・タイムゾーンでデータを取得できます。
 
-   以下が適用されます：
+   次のルールが適用されます。
 
-   * アプリ固有のタイムゾーン/通貨の使用は、すべてのアプリが同じタイムゾーン/通貨を持つ場合にのみサポートされます。それ以外の場合は、UTC と USD が使用されます。タイムゾーンと通貨は別々です。つまり、すべてのアプリの通貨が同じでタイムゾーンが同じでない場合は、アプリ固有の通貨を使用できますが、アプリ固有のタイムゾーンは使用できません。
-   * リクエストされた時間範囲内にダッシュボードでリクエストされたタイムゾーンが変更された場合、生成されたレポートには、最新のタイムゾーンの変更から始まる値が含まれます。
+   * アプリ固有のタイムゾーンや通貨を使用できるのは、対象のすべてのアプリで、それぞれの設定が同じ場合のみです。それ以外の場合は、UTCとUSDを使用します。タイムゾーンと通貨は、個別に判定されます。たとえば、すべてのアプリの通貨が同じでもタイムゾーンが異なる場合、アプリ固有の通貨は使用できますが、アプリ固有のタイムゾーンは使用できません。
+   * リクエストした期間内に管理画面で優先タイムゾーンを変更した場合、生成されるレポートには、最後にタイムゾーンを変更した時点以降の値が含まれます。
 
-   次のパラメーターを使用して、アプリ固有の設定を選択します。　**注：** 注意：preferredパラメーターを使用しない場合は、通貨の場合は USD、タイムゾーンの場合は UTCという既定の設定が適用されます。
+   以下のパラメータで、アプリ固有の設定を選択します。**注意**：preferredを指定しない場合、通貨はUSD、タイムゾーンはUTCというデフォルト設定になります。
 
-   | パラメータ | 説明 | 例 | 必須? |
+   | パラメータ | 説明 | 例 | 必須 |
    | --- | --- | --- | --- |
-   | currency | 金額はアプリ設定画面で設定された通貨です。 | currency=preferred | いいえ |
-   | timezone | 使用されるタイムゾーンは、アプリ設定画面で設定されたタイムゾーンに従います。 | timezone=preferred | いいえ |
+   | currency | 金額をアプリ固有の通貨で表します。 | currency=preferred | いいえ |
+   | timezone | アプリ固有のタイムゾーンを使用します。 | timezone=preferred | いいえ |
 
    </Accordion>
 
@@ -331,21 +329,22 @@ x-zendesk:
 
 <div id="limitations" />
 
-<Accordion title="特性と制限">
+<Accordion title="仕様と制限">
 
-| 特性 | 備考 |
+| 項目 | 補足 |
 | --- | --- |
-| コストデータ | <ul><li>さまざまなコストディメンションが利用可能であることから、広告セット、広告、地域、チャンネル、サイトIDは <Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">広告ネットワークによって異なります</Anchor>。</li><li>eCPIを取得するには：コストデータが利用可能な場合は、インストールとコストの両方をコールに含めます。</li><li>基本的に、オウンドメディアを含むAppsFlyerのURLを使う全てのメディアソースで、リクエストするディメンションに関わらずコストデータが提供可能です。ただし、URLにコストパラメータが存在する必要があります。独自のAPIをもつセルフレポーティングネットワークは一部のディメンションのコストデータのみに対応しています。 たとえば、 <Anchor target="_blank" href="/marketers/ja/docs/meta-ads-faq#what-are-the-limitations-of-facebook-cost-data-in-master-api">Meta広告</Anchor> では、同じコールでの地域とチャネルによるグループ化はサポートされていません。これらのいずれかによる個別のグループ化がサポートされています。</li><li>コストデータはあるが、最近のインストールデータがないキャンペーン（約7日間）はマスターAPIではご利用いただけません。</li></ul> |
-| グループ化 | 特定のグルーピングはLTV、アクティビティ、リテンションのKPIでのみ利用可能です。特定のKPIが利用不可の場合、”N/A” とAPIから返答されます。例えば、retention\_rate\_day\_7 を af\_channel でグループするようにリクエストをすると、“N/A” と返します。 |
-| レポートあたりの最大行数 | 200K |
-| 複数のイベント名 | Master API は現在、スラッシュ `/`// を含むイベント名をサポートしていません。この制限を克服するには、イベント名に含まれる / を避けます。 |
+| コストデータ | <ul><li>広告セット、広告、地域、チャネル、サイトIDといったコストのディメンションを取得できるかどうかは、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークによって異なります</Anchor>。</li><li>eCPIを取得するには、コストデータが取得可能な場合に、呼び出しにinstallsとcostの両方を含めてください。</li><li>通常、オウンドメディアを含め、AppsFlyerのリンクを使用し、リンクにコストパラメータを設定しているソースは、リクエストしたディメンションにかかわらず、コストデータに完全に対応しています。独自のAPIを持つセルフレポーティングネットワークでは、通常、取得可能なディメンションのうち一部のみでコストデータに対応しています。 たとえば、<Anchor target="_blank" href="/marketers/ja/docs/meta-ads-faq#what-are-the-limitations-of-facebook-cost-data-in-master-api">Meta Ads</Anchor>では、1回の呼び出しで地域とチャネルの両方を使用してグループ化することはできません。それぞれを個別に使用してグループ化することは可能です。</li><li>コストデータがあっても、直近の約7日間にインストールデータがないキャンペーンは、Master APIでは取得できません。</li></ul> |
+| グループ化 | 一部のグループ化項目は、LTV、アクティビティ、リテンションの特定のKPIでのみ使用できます。特定のKPIのデータがない場合、APIはN/Aを返します。たとえば、af\_channelでグループ化してretention\_rate\_day\_7をリクエストすると、N/Aが返されます。 |
+| ディメンション | コホートデータでは、アトリビューションに代理店が関与している場合、メディアソースとして代理店名が返されます。 |
+| レポートごとの最大行数 | 20万行 |
+| イベント名 | Master APIは現在、スラッシュ`/`を含むイベント名に対応していません。この制限を回避するには、イベント名に`/`を使用しないでください。 |
 | 処理時間 | 複数のアプリを選択すると、処理時間が長くなり、応答に時間がかかる場合があります。 |
-| データ期間 | 時間枠の粒度はデイリー（各日）です。 |
-| 代理店 | Master APIではご利用いただけません |
-| アドネットワーク | Master APIではご利用いただけません |
-| 過去データ | <ul><li>LTVデータ5年</li><li>2年</li><li>アクティビティデータ：3年</li></ul> |
-| リターゲティング | <ul><li>いいえ：</li></ul> |
+| 日付範囲 | 対象期間の粒度は日次です。 |
+| 代理店 | Master APIは利用不可 |
+| アドネットワーク | Master APIは利用不可 |
+| 過去データ | <ul><li>LTVデータ：25か月（2年1か月）</li><li>コホートデータ（日次コホート）：2年間</li><li>アクティビティデータ：3年間</li></ul> |
+| リターゲティング | <ul><li>未対応。</li><li>例外：2025年2月1日以降のトラフィックに関するアクティビティKPIには、UAとリターゲティングを合わせた統合データが含まれます。</li></ul> |
 
 </Accordion>
 
-<div data-zendesk-anchors="master-api%E2%80%94user-acquisition-metrics-via-api=master-api--api%E3%81%AB%E3%82%88%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E7%8D%B2%E5%BE%97%E3%83%A1%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF h_01JJVMXKACJ2V4YZFGYXVB8FQF=master-api--api%E3%81%AB%E3%82%88%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E7%8D%B2%E5%BE%97%E3%83%A1%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF h_01JJVMXKACZDXPQG4271HFYWCE=api-parameters h_01JJVMXKAEXMKQQRT0RT6N8P74=groupings h_01JJVMXKAEHM0871GBQHZENRXA=kpis h_01JK2ZEH32Y92Y553540XDYZFA=ltv h_01JK2ZEH32A08EEDZEWFSX3ZFS=retention h_01JK2ZEH3219694E4PFPZ8ZXZF=activity h_01JK2ZEH32NCWZWKTDS0J6DFS2=cohort h_01JK2ZEH32Q7B6RCQYXNHM8KGK=protect360 calculated-kpis=%E7%AE%97%E5%87%BAkpi h_01JJVMXKAFW1TEE35GK9B20TRP=%E7%AE%97%E5%87%BAkpi h_01JJVMXKAFZDPNXKAZCBQ27DBD=%E4%BE%8B h_01JJVMXKAFWA4D47MH7VSXKN14=filters-optional h_01JJVMXKAFSBXJ9EJJ16BF8H7Q=localization additional-information=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01JJVMXKAFFW2G3N7188DHYCB8=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01JJVMXKAF25YX092NE9DV9862=limitations" />
+<div data-zendesk-anchors="master-api%E2%80%94user-acquisition-metrics-via-api=master-api--api%E3%81%AB%E3%82%88%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E7%8D%B2%E5%BE%97%E6%8C%87%E6%A8%99%E3%81%AE%E5%8F%96%E5%BE%97 h_01JJVMXKACJ2V4YZFGYXVB8FQF=master-api--api%E3%81%AB%E3%82%88%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E7%8D%B2%E5%BE%97%E6%8C%87%E6%A8%99%E3%81%AE%E5%8F%96%E5%BE%97 h_01JJVMXKACZDXPQG4271HFYWCE=api-parameters h_01JJVMXKAEXMKQQRT0RT6N8P74=groupings h_01JJVMXKAEHM0871GBQHZENRXA=kpis h_01JK2ZEH32Y92Y553540XDYZFA=ltv h_01JK2ZEH32A08EEDZEWFSX3ZFS=retention h_01JK2ZEH3219694E4PFPZ8ZXZF=activity h_01JK2ZEH32NCWZWKTDS0J6DFS2=cohort h_01JK2ZEH32Q7B6RCQYXNHM8KGK=protect360 calculated-kpis=%E8%A8%88%E7%AE%97kpi h_01JJVMXKAFW1TEE35GK9B20TRP=%E8%A8%88%E7%AE%97kpi h_01JJVMXKAFZDPNXKAZCBQ27DBD=%E4%BE%8B h_01JJVMXKAFWA4D47MH7VSXKN14=filters-optional h_01JJVMXKAFSBXJ9EJJ16BF8H7Q=localization additional-information=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01JJVMXKAFFW2G3N7188DHYCB8=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01JJVMXKAF25YX092NE9DV9862=limitations" />

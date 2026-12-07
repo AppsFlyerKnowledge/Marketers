@@ -1,5 +1,5 @@
 ---
-title: お知らせ：アクティビティとリテンションダッシュボードの廃止
+title: お知らせ ｜ アクティビティ・リテンションダッシュボードの提供終了
 metadata:
   keywords:
     - Marketers
@@ -13,16 +13,16 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2025-08-06T13:20:51Z'
-  edited_at: '2026-10-14T09:21:52Z'
+  edited_at: '2026-11-18T14:56:14Z'
   id: 37857170718481
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/37857170718481
 ---
-| セクション | 詳細 |
+| 項目 | 詳細 |
 | --- | --- |
-| **更新情報** | アクティビティおよびリテンションのレガシーダッシュボードは、2025年10月1日以降利用できなくなります。これは、強化された柔軟なセルフサービスのアナリティクスプラットフォームを提供するための継続的な努力の一環で、<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>内に強力な新機能として導入されています。 |
-| **発効日** | 2025年10月1日 |
-| **更新内容** | <Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>を使用して、現在アクティビティまたはリテンションダッシュボードに基づいて保存されているビューまたはレポートを再作成します。<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>は、高度なカスタマイズと可視化のオプションを提供し、インサイトを向上させます。<br /><br />この変更は、より強力で柔軟なアナリティクス体験を提供するための継続的な取り組みの一環です。<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>には、次のような拡張機能が含まれています：<ul><li>カスタマイズ可能なウィジェットのレイアウト</li><li>柔軟なフィルターと保存可能なビュー</li><li>改善されたチャートオプション</li></ul> |
-| **必要な対応** | <Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>に移動して、パフォーマンスとリテンションの傾向の分析を続けてください。 |
+| **変更内容** | 2025年10月1日以降、以下の変更が適用されます。<ul><li>**リテンションダッシュボード**の提供を終了します。</li><li>**アクティビティダッシュボード**から、<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>の新しい**アクティビティビュー**ページへリダイレクトされるようになります。</li></ul>必要に応じて、<strong>「従来のアクティビティに戻る」</strong>をクリックすると、以前のアクティビティダッシュボードに引き続きアクセスできます。 |
+| **適用日** | 2025年10月1日 |
+| **留意事項** | アクティビティダッシュボードからアクティビティビューへの移行にあたり、移行期間中もスムーズにご利用いただけるよう、アクセス手順を変更します。<br /><br />**分析**タブの**アクティビティダッシュボード**をクリックすると、**アクティビティビュー**にリダイレクトされます。従来のアクティビティダッシュボードにアクセスするには、<strong>「従来のアクティビティに戻る」</strong>をクリックしてください。<br /><br />アクティビティまたはリテンションダッシュボードに保存したビューやレポートは、<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>で再作成してください。<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>には、分析を深めるための高度なカスタマイズ機能と可視化オプションが用意されています。<br /><br />この変更は、より強力で柔軟な分析環境を提供するための継続的な取り組みの一環です。<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>では、次のような機能が強化されています。<ul><li>ウィジェットのレイアウトのカスタマイズ</li><li>絞り込み・保存が可能なビュー</li><li>チャートオプションの拡充</li></ul> |
+| **必要な対応** | パフォーマンスとリテンションの傾向を引き続き分析できるよう、<Anchor target="_blank" href="/marketers/ja/docs/my-dashboards">マイダッシュボード</Anchor>へ移行してください。 |

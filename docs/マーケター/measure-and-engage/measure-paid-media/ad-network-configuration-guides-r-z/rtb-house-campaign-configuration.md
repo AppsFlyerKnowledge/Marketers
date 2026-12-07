@@ -27,7 +27,7 @@ x-zendesk:
 
 ## RTB Houseの連携設定
 
-**前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡</Anchor>してRTB Houseアカウントを開設してください。
+**前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡</Anchor>してRTB Houseアカウントを開設してください。
 
 **連携を有効化または編集する：**
 

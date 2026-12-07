@@ -107,6 +107,8 @@ WebアプリのキャンペーンでGoogle Ads連携を有効にする前に、�
 
 WebサイトのイベントをGoogle Adsのコンバージョンアクションにマッピングします。 AppsFlyerは、コンバージョンに基づく最適化を可能にするため、OCIを通じてこれらのイベントをGoogleに送信します。
 
+<div id="note-3" />
+
 <div id="note-2" />
 
 > 📘 **注意**
@@ -118,9 +120,9 @@ WebサイトのイベントをGoogle Adsのコンバージョンアクション�
 3. ［**イベントを追加**］をクリックします。
 4. ［**AppsFlyerイベント**］列で、送信するWebサイトのイベント（`purchase`、`sign_up`など）を選択します。
 
-   <div id="note-4" />
+   <div id="note-5" />
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **注意**
    >
@@ -178,7 +180,7 @@ AppsFlyerでマッピングしたWebサイトの各イベントに対応する�
 
 7. ［**コンバージョン名**］を入力し、［**追加**］をクリックします。
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **注意**
    >
@@ -215,7 +217,7 @@ Googleは<Anchor target="_blank" href="https://support.google.com/google-ads/ans
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **注意**
 >
@@ -233,7 +235,7 @@ Google AdsキャンペーンのWebの計測データは、クロスプラット�
 * **ローデータのエクスポート：** Webの計測データは、<Anchor target="_blank" href="/marketers/ja/docs/raw-data-export-page">ローデータのエクスポートページ</Anchor>でも確認できます。
   * Google Adsに成果が紐づくWebイベントの`media_source`フィールドには、`googleadwords_int`が表示されます。
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **注意**
 >

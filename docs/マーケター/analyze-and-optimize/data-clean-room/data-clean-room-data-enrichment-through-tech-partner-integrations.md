@@ -1,5 +1,5 @@
 ---
-title: Data Clean Room—テックパートナーとの連携によるデータ拡張
+title: Data Clean Room ｜ テクノロジーパートナー連携によるデータの拡充
 metadata:
   keywords:
     - Premium
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2023-03-26T08:07:17Z'
-  edited_at: '2026-10-14T09:34:30Z'
+  edited_at: '2026-11-10T18:56:11Z'
   id: 14035927509137
   locale: ja
   section: Data Clean Room
@@ -22,44 +22,48 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-ベータ機能
+<Image align="center" alt="［Beta機能］" src="https://files.readme.io/d57432ddeb4d168760f9acd97f4287473658a8528edc1114ecee8ee2f8e9c9b2-16484830033425.png" />
 
-> **概要：** 概要： データを充実させ、連携されたテックパートナーからのデータを使用してデータクリーンルーム(DCR)レポートを強化します。
+> **概要：** 連携済みテクノロジーパートナーのデータで自社データを拡充し、Data Clean Room（DCR）レポートの分析に役立てます。
 
 <div id="try-out-this-new-feature" />
 
-> 📘 **この新機能をお試しください！**
+> 📘 **新機能をお試しください**
 >
-> テックパートナーとの連携機能は現在オープンベータ版です。利用可能な連携のいずれかの有効化に興味がある場合は、CSMにご連絡ください。皆様からのご意見をお待ちしております！
+> テクノロジーパートナー連携機能は、現在オープンベータとして提供しています。利用可能な連携の有効化をご希望の場合は、担当のCSMにお問い合わせください。皆様からのフィードバックをお待ちしています。
 
 <div id="overview" />
 
 ## 概要
 
-コンバージョンデータとカスタムソースデータのマッチングはDCRの中心ですが、可能性はそれだけではありません。テックパートナーとの連携により、焦点を絞り、キャンペーンのパフォーマンスを向上させることができます。
+DCRの中心となる機能はコンバージョンデータとカスタムソースデータの照合ですが、活用の幅はそれだけにとどまりません。テクノロジーパートナーとの連携により、分析の焦点を絞り、キャンペーンの成果向上に役立てられます。
 
 <div id="cost-considerations" />
 
-> 📘 **コストに関する考慮事項**
+> 📘 **費用に関する注意事項**
 >
-> テックパートナーの連携を利用するには、主に2つのコストに関する考慮事項があります：
+> テクノロジーパートナー連携を利用する際は、主に次の2つの費用を考慮する必要があります。
 >
-> * <span id="data-access"></span>データアクセスデータアクセス： 料金はパートナーによって異なります（詳細については以下のタブで説明します）。多くの場合、検証できるよう無料のデータアクセス試用期間を提供しています。
-> * **DCRクレジット：** この機能はベータ版です。テックパートナーから利用されたデータは、レポート実行の処理された行数に追加されず 、使用済みクレジットの計算には影響しません。レポート実行ごとのクレジットは、引き続き通常どおり課金されます（無料のデータアクセス試用期間中も同様です）。
+<div id="data-access" />
+
+> * **データへのアクセス：** 費用はパートナーによって異なります。詳細は以下の各タブで説明します。追加料金がかかるデータについても、多くの場合は無料トライアル期間を設けており、試してから利用を検討できます。
+> * **DCRクレジット：**
+>
+>    ベータ期間中は、テクノロジーパートナーのデータはレポート実行時の処理行数に**加算されず**、クレジット使用量の計算にも影響しません。レポート実行ごとのクレジットは、通常どおり消費されます。データアクセスの無料トライアル期間中も同様です。
 
 <div id="available-integrations" />
 
 ## 利用可能な連携
 
-アクティベーションの詳細については、パートナー名をクリックしてください。
+パートナー名をクリックすると、有効化の詳細を確認できます。
 
-<table><thead><tr><th colspan="2">Partner</th><th>データタイプとビジネス価値</th></tr></thead><tbody><tr><td><a href="#braze">Braze</a></td><td><img alt="braze_logo.png" src="https://files.readme.io/bbe30eb298ddc9c70bd993ca88bcd100cb02f3eecf7dc4563b2ef9b5e3c394d1-14036503933841.png"/></td><td><p>Brazeを使用すると、広告主はアプリのインストール後にユーザーエンゲージメントとコンバージョンを管理および測定できます。</p><p>DCRをBrazeデータに接続すると、メール、プッシュ通知、アプリ内メッセージなどのオウンドメディアチャネルとのユーザーインタラクションに照らして、キャンペーンの成功を分析できます。</p><p>例：特定のキャンペーンで獲得したユーザーは、プッシュ通知を受け取った後、購入を続けたり、サブスクライバーになったりしているかどうか？</p><p><strong>注記：</strong>注意： <strong>プッシュ通知起動</strong>イベントをサポートするベータ版を公開しましたが、測定している他のBrazeイベントのサポートをすぐに追加できます。ご興味があればご連絡ください！</p></td></tr><tr><td><a href="#startio">Start.io</a></td><td><img alt="start.io_logo.png" src="https://files.readme.io/3aa0db6ddf43d1999bf7014648aa163aa5c535da4d289b039be35a44b97b5aef-14036504920081.png"/></td><td><p><span>Start.ioは、</span><span>ユーザーの関心に関する情報を含むユーザープロファイルの大規模なデータベース</span>を維持しています。</p><p><span>DCRをこのデータベースに接続すると、獲得したユーザーの関心に関する貴重な洞察が得られ、実行中のキャンペーンの潜在的な成功を分析できます。</span></p><p>例：カジノゲームアプリで獲得したユーザーは、通常、カジノゲームに興味を示していますか？それとも、彼らは主にロールプレイングゲームに興味を示していますか？彼らがカジノゲームのヘビーユーザーでない場合、キャンペーンのROIはあなたの期待に応えるものですか？</p><p><font>備考</font></p><ul><li>利用可能なユーザーの関心トピックの種類については、 <font>Start.ioのWebサイト</font>を確認してください。</li><li>Start.io データは、米国のユーザーのみが利用できます。</li></ul></td></tr><tr><td><a href="#techsalerator">Techsalerator</a></td><td>techsalerator</td><td><p>Techsaleratorは、人口統計プロフィール、ライフスタイル、行動など、144カ国で現地調達した消費者データの広範なデータベースを保持しています。</p><p>DCRをこのデータベースに接続することで、キャンペーンを通じて獲得したユーザーやリエンゲージメントしたユーザーに関する貴重なインサイトを得ることができます。その後、このインサイトを使用してキャンペーンを最適化することができます。</p><p>例えば、キャンペーンで獲得したユーザーやリエンゲージメントされたユーザーのほとんどは、キャンペーンのリーチ対象とは異なる年齢層に属しているのでしょうか？キャンペーンのリーチ範囲を拡大し、ターゲットとなる年齢層を広げることに関心がありますか？</p><p><span>備考</span></p><ul><li>関連する利用可能なデータフィールドについては、Techsaleratorの <span>データカタログ</span> の <span>Individual（個人）</span>タブをご覧ください。</li><li> <span></span><span>国別のデータフィールドの可用性については、 <span>国ベースのデータマーケットプレイス</span>をご覧ください。</span> </li></ul></td></tr><tr><td><a href="#evorra">Evorra</a></td><td><img alt="evorra.png" src="https://files.readme.io/4b45749fb072fef75ddccec4be35f6231a6d28fee2614d58244fe3e071aa7126-17613191508241.png"/></td><td><p>Evorraは、世界中の35を超えるプロバイダーによる10億人以上のユーザーのIDを含む、クッキーレスのデータマーケットプレイスです。すべてのデータは同意されたもので、プライバシーに準拠しています。</p><p>Evorraは、ほとんどの主要地域でハッシュ化された電子メールに基づいて高いマッチ率のリターンが可能です。人口統計、社会経済、小売、関心/意図、エンターテインメント、スポーツ、ビジネス、テクノロジー、自動車などのタイプの属性でユーザーデータを充実させることができます。<span></span><br/></p><p>次に、このユーザーデータを利用して、キャンペーンが意図したオーディエンスにリーチしているかどうかに基づいてキャンペーンを評価および最適化できます。例：例：家族旅行の航空券を購入する予定のユーザーを対象としたリターゲティングキャンペーンを実施しました。それは実際にその対象ユーザーにエンゲージしましたか?それとも、その代わりに、一人でクルーズを予約しようとしているユーザーにリーチしましたか?</p><p><span> </span>注意</p><ul><li>CSM または <a href="mailto:hello@appsflyer.com">hello@appsflyer.com</a> に連絡して <font>Evorraを通じて利用可能なユーザー属性の広範なリスト</font>の詳細をご確認ください。 </li></ul></td></tr></tbody></table>
+<table><thead><tr><th colspan="2">パートナー</th><th>データの種類と活用上のメリット</th></tr></thead><tbody><tr><td><a href="#braze">Braze</a></td><td><img alt="braze_logo.png" src="https://files.readme.io/bbe30eb298ddc9c70bd993ca88bcd100cb02f3eecf7dc4563b2ef9b5e3c394d1-14036503933841.png"/></td><td><p>Brazeを使うと、アプリのインストール後のユーザーエンゲージメントとコンバージョンを管理・計測できます。</p><p>DCRとBrazeのデータを接続することで、メール、プッシュ通知、アプリ内メッセージなどのオウンドメディアでのユーザー行動を踏まえ、キャンペーンの成果を分析できます。</p><p>たとえば、あるキャンペーンで獲得したユーザーが、プッシュ通知を受け取った後に商品を購入したり、サブスクリプションに登録したりしているかを確認できます。</p><p><strong>注意：</strong>ベータ版では<strong>プッシュ通知の開封</strong>イベントに対応しています。計測している他のBrazeイベントへの対応も、すぐに追加できます。お気軽にご相談ください。</p></td></tr><tr><td><a href="#startio">Start.io</a></td><td><img alt="start.io_logo.png" src="https://files.readme.io/3aa0db6ddf43d1999bf7014648aa163aa5c535da4d289b039be35a44b97b5aef-14036504920081.png"/></td><td><p><span>Start.ioは、ユーザーの興味・関心に関する情報を含む、大規模なプロフィールデータベースを保有しています。</span></p><p><span>DCRをこのデータベースに接続すると、獲得したユーザーの興味・関心を把握し、実施中のキャンペーンで期待する成果を得られるかを分析できます。</span></p><p><span>たとえば、カジノゲームアプリで獲得したユーザーは、主にカジノゲームに関心を持っているでしょうか？それとも、ロールプレイングゲームへの関心が高いでしょうか？カジノゲームをあまり利用しないユーザーであれば、キャンペーンのROIは期待に届くでしょうか？</span></p><p><span><strong>注意：</strong></span></p><ul><li> <span>利用できる興味・関心の分類は、</span><a href="https://www.start.io/syndicated-segments/" target="_blank"><span>Start.ioのWebサイト</span></a><span>をご覧ください。</span> </li><li><span>Start.ioのデータは、米国のユーザーについてのみ利用できます。</span></li></ul></td></tr><tr><td><a href="#techsalerator">Techsalerator</a></td><td><img alt="techsalerator" src="https://files.readme.io/072a1b27e4121f8edc15ad478ca16fc35f3e090f110b7761055bd44b14522b0d-16487439752849.png"/></td><td><p><span>Techsaleratorは、144か国で現地から収集した消費者データの広範なデータベースを保有しています。人口統計属性、ライフスタイル、行動などの情報が含まれます。</span></p><p>DCRをこのデータベースに接続すると、キャンペーンで獲得したユーザーや、リエンゲージメントしたユーザーについて詳しく把握できます。得られた知見をキャンペーンの最適化に活用できます。</p><p>たとえば、キャンペーンで獲得したユーザーやリエンゲージメントしたユーザーの多くが、想定していたターゲットとは異なる年齢層に属していないでしょうか？他の年齢層にもターゲットを広げたいとお考えでしょうか？</p><p><span><strong>注意：</strong></span></p><ul><li> <span>利用可能なデータフィールドは、Techsaleratorの</span><a href="https://www.techsalerator.com/data-catalog" target="_blank"><span>データカタログ</span></a><span>の<strong>［Individual］</strong>タブをご覧ください。</span> </li><li> <span>国別のデータフィールドの提供状況は、</span><a href="https://www.techsalerator.com/data-marketplace" target="_blank"><span>国別のデータマーケットプレイス</span></a><span>をご覧ください。</span> </li></ul></td></tr><tr><td><a href="#evorra">Evorra</a></td><td><img alt="evorra.png" src="https://files.readme.io/4b45749fb072fef75ddccec4be35f6231a6d28fee2614d58244fe3e071aa7126-17613191508241.png"/></td><td><p><span>Evorraは、世界の35を超えるプロバイダーから、10億人を超えるユーザーのIDを集めた、Cookieを使用しないデータマーケットプレイスです。すべてのデータは同意を取得済みで、プライバシー要件に準拠しています。</span></p><p><span>Evorraは、主要な地域の多くで、ハッシュ化したメールアドレスによる高いマッチ率を実現しています。人口統計、社会経済的属性、小売、興味・関心や意向、エンターテインメント、スポーツ、ビジネス、テクノロジー、自動車などの属性を、自社のユーザーデータに追加できます。</span><br/> </p><p><span>このデータを使い、キャンペーンが想定したオーディエンスに届いているかを評価・最適化できます。たとえば、家族旅行の航空券を購入しようとしているユーザーを対象に、リターゲティングキャンペーンを実施したとします。実際にそのユーザーに接触できたでしょうか？それとも、一人旅向けのクルーズを予約しようとしているユーザーに届いていたでしょうか？</span></p><p><span><strong>注意：</strong></span></p><ul><li> <span>Evorraで利用できる幅広いユーザー属性</span>について詳しくは、担当のCSMまたは<a href="mailto:hello@appsflyer.com">hello@appsflyer.com</a>にお問い合わせください。 </li></ul></td></tr></tbody></table>
 
 <div id="getting-started" />
 
-## はじめよう
+## はじめに
 
-以下のタブの指示に従って、連携を有効化します：
+以下の各タブの手順に従って、利用する連携を有効にしてください。
 
 <div id="braze" />
 
@@ -69,24 +73,24 @@ x-zendesk:
 
 > 🚧 **前提条件**
 >
-> Braze連携は、Snowflakeを介したデータ共有を利用します。連携を利用するには、次のものが必要です：
+> Braze連携は、Snowflake経由のデータ共有を利用します。利用には以下が必要です。
 >
-> * Snowflakeとの安全なデータ共有を含むBrazeサブスクリプション
-> * Braze SDKとAppsFlyer SDKの両方がアプリに実装されている必要があります。
+> * SnowflakeとのSecure Data Sharingを含むBrazeの契約
+> * アプリへのBraze SDKとAppsFlyer SDKの両方の実装
 
 <div id="activating-the-integration" />
 
 #### 連携の有効化
 
-**Braze連携を有効にするには：**
+**Braze連携を有効にする手順：**
 
-1. Brazeチームと調整して（Brazeのドキュメントで詳しく説明されています）、1つ以上の<Anchor target="_blank" href="https://www.braze.com/docs/partners/data_and_infrastructure_agility/data_warehouses/snowflake/#integration">Braze</Anchor>アプリグループからAppsFlyer Snowflakeアカウントにデータ共有をプロビジョニングします： `AEJUPNV.DCR_AWS_US_EAST_1_QA`AEJUPNV.DCR\_AWS\_US\_EAST\_1\_QAAEJUPNV.DCR\_AWS\_US\_EAST\_1\_QA
-2. AppsFlyer SDKが各ユーザーの<Anchor target="_blank" href="/marketers/ja/docs/customer-user-id-field-cuid">CUID</Anchor>を AppsFlyerに送信するように設定されていることを確認するか、 <Anchor target="_blank" href="/marketers/ja/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S API</Anchor> を使用して CUID を送信します。
-   * 重要！
-3. 担当のCSM または [hello@appsflyer.com](mailto:hello@appsflyer.com) へ、連携有効のリクエストをご連絡ください。
-   * データ共有のプロビジョニング元の Braze `app_group_id`app\_group\_idapp\_group\_id (1つ以上) を提供します。
+1. <Anchor target="_blank" href="https://www.braze.com/docs/partners/data_and_infrastructure_agility/data_warehouses/snowflake/#integration">Brazeのドキュメント</Anchor>に従ってBrazeチームと調整し、1つ以上のBrazeアプリグループから、AppsFlyerのSnowflakeアカウント`AEJUPNV.DCR_AWS_US_EAST_1_QA`へのデータ共有を設定します。
+2. AppsFlyer SDKからユーザーごとの<Anchor target="_blank" href="/marketers/ja/docs/customer-user-id-field-cuid">CUID</Anchor>を送信するよう設定するか、<Anchor target="_blank" href="/marketers/ja/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S API</Anchor>でCUIDを送信してください。
+   * 重要： CUIDは、Brazeの`external_user_id`と同じ値にする必要があります。
+3. 担当のCSMまたは[hello@appsflyer.com](mailto:hello@appsflyer.com)に、連携を有効にしたい旨をお知らせください。
+   * データ共有元のBrazeの`app_group_id`を1つ以上お知らせください。
 
-Braze側で必要な手配を済ませると、AppsFlyer側からの追加の [データアクセス](#コストに関する考慮事項)料金は発生しません。
+Braze側で必要な設定を完了すれば、AppsFlyer側で追加の[データアクセス](#費用に関する注意事項)料金は発生しません。
 
 </Accordion>
 
@@ -98,10 +102,10 @@ Braze側で必要な手配を済ませると、AppsFlyer側からの追加の [�
 
 #### 連携の有効化
 
-**Start.io 連携を有効にするには、私たちへご連絡いただくだけです。**
+**Start.io連携を有効にするには、AppsFlyerにご連絡ください。**
 
-* Start.io データを使用するレポートを最初に実行した日から 30 日間無料でアクセスできます。
-* 30日が経過すると、Start.ioと直接サブスクリプションを手配しない限り、このデータを使用するレポートはすべて失敗します。
+* このデータを使用するレポートを初めて実行した日から、30日間無料でStart.ioのデータにアクセスできます。
+* 30日が経過すると、Start.ioと直接契約しない限り、このデータを使用するレポートは失敗します。担当のCSMまたは[hello@appsflyer.com](mailto:hello@appsflyer.com)にお問い合わせいただければ、手続きをサポートします。
 
 </Accordion>
 
@@ -113,11 +117,11 @@ Braze側で必要な手配を済ませると、AppsFlyer側からの追加の [�
 
 #### 連携の有効化
 
-**Techsalerator連携を有効にするには、私たちへご連絡いただくだけです。**
+**Techsalerator連携を有効にするには、AppsFlyerにご連絡ください。**
 
-* レポートにTechsalerator のデータを使用するには、まずTechsaleratorと直接サブスクリプションを手配する必要があります。
-  * Techsaleratorのデータにアクセスするトライアル期間はありません。
-* DCR内でTechsaleratorデータをアクティブ化するには時間がかかる場合がありますので、開始予定日の少なくとも1週間前に必ずご連絡ください。
+* レポートでTechsaleratorのデータを使用するには、事前にTechsaleratorと直接契約する必要があります。担当のCSMまたは[hello@appsflyer.com](mailto:hello@appsflyer.com)にお問い合わせいただければ、手続きをサポートします。
+  * Techsaleratorのデータアクセスには、トライアル期間はありません。
+* DCRでTechsaleratorのデータを有効にするまでに時間がかかる場合があります。利用開始予定日の少なくとも1週間前までにご連絡ください。
 
 </Accordion>
 
@@ -129,12 +133,12 @@ Braze側で必要な手配を済ませると、AppsFlyer側からの追加の [�
 
 #### 連携の有効化
 
-**Evora連携を有効にするには、私たちへご連絡いただくだけです。**
+**Evorra連携を有効にするには、AppsFlyerにご連絡ください。**
 
-* レポートにEvorraのデータを使用するには、まずEvorraと直接サブスクリプションを手配する必要があります。
-  * Evorraのデータにアクセスするトライアル期間はありません。
-* DCR内でEvorraデータをアクティブ化するには時間がかかる場合がありますので、開始予定日の少なくとも1週間前に必ずご連絡ください。
+* レポートでEvorraのデータを使用するには、事前にEvorraと直接契約する必要があります。担当のCSMまたは[hello@appsflyer.com](mailto:hello@appsflyer.com)にお問い合わせいただければ、手続きをサポートします。
+  * Evorraのデータアクセスには、トライアル期間はありません。
+* DCRでEvorraのデータを有効にするまでに時間がかかる場合があります。利用開始予定日の少なくとも1週間前までにご連絡ください。
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 cost-considerations=%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%80%83%E6%85%AE%E4%BA%8B%E9%A0%85 available-integrations=%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E9%80%A3%E6%90%BA getting-started=%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86 activating-the-integration-braze=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 activating-the-integration-startio=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-1 activating-the-integration-techsalerator=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-2" />
+<div data-zendesk-anchors="h_01KSYY4VF60H3EYKV0W2B444SZ=%E6%96%B0%E6%A9%9F%E8%83%BD%E3%82%92%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84 overview=%E6%A6%82%E8%A6%81 h_01KSYY4VF6T66N55BTPY0M4H3H=%E6%A6%82%E8%A6%81 cost-considerations=%E8%B2%BB%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85 h_01KSYY4VF6EBH1JN8FQS1VSBB9=%E8%B2%BB%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85 available-integrations=%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E9%80%A3%E6%90%BA h_01KSYY4VF6W8RV27NNFF6NBB6S=%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E9%80%A3%E6%90%BA getting-started=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01KSYY4VF76KGFP82NER6VB0JB=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01KSYY4VF7PBN61GXX05HRFWBB=braze h_01KSYY4VF7CTZ4RYC69YP4NVX1=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 activating-the-integration-braze=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 h_01KSYY4VF7EV5AEADD4F5XEGRG=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 h_01KSYY4VF7DYKA6JQH02EG2NPD=startio activating-the-integration-startio=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-1 h_01KSYY4VF7J7SX4X40P9RD60W4=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-1 h_01KSYY4VF7BE2NAVWTM7XM1W64=techsalerator activating-the-integration-techsalerator=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-2 h_01KSYY4VF79H4J722SX3TFAK8F=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-2 h_01KSYY4VF76D2NMDVR710P0MFS=evorra h_01KSYY4VF7V0DRRJZ6Q6DNDS8Q=%E9%80%A3%E6%90%BA%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96-3" />

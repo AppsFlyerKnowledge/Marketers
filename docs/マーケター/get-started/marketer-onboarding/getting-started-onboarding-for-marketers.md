@@ -76,7 +76,7 @@ x-zendesk:
 | ステップ | 時間 | 備考 |
 | --- | --- | --- |
 | AppsFlyerアカウントに<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">アプリを追加</Anchor> | 1分 | アプリが追加できない場合、大抵の場合、既に別のアカウントに追加されていることが原因です（他のアカウントや代理店が以前アプリを登録済の場合など）。<Anchor target="_blank" href="/marketers/ja/docs/transferring-apps-between-accounts">アプリ移管</Anchor>に関しては、担当CSMまたは hello@appsflyer.com までお問合せください。<br /><br />アプリの追加に関してその他の<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#トラブルシューティング">トラブルシューティングの手順</Anchor>を参照してください。 |
-| アプリの<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#追加情報を入力しますwebアプリには該当しません">タイムゾーン、通貨</Anchor>、子ども向けかどうかを設定します | 1分 |  |
+| アプリの<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#追加情報の入力webアプリは対象外">タイムゾーン、通貨</Anchor>、子ども向けかどうかを設定します | 1分 |  |
 | アプリ設定：  <br /><Anchor target="_blank" href="/marketers/ja/docs/set-up-re-attribution-window">リアトリビューション期間</Anchor>（<Anchor target="_blank" href="/marketers/ja/docs/app-settings#reattribution-window">アプリ設定</Anchor>画面） | 1分 | リアトリビューション期間は、初回インストール計測後に、**再インストールが発生しても新規インストールとして計測しない**期間のことを指します。デフォルトの期間は90日で、必要に応じて変更できます。 |
 | [オプション] 既存のユーザーデバイスをAppsFlyerに移行 | 2時間 | 既にアプリに相当数のユーザーがいる場合は、二重課金を避けるためにも、<Anchor target="_blank" href="/marketers/ja/docs/migration-to-appsflyer-from-other-vendors#デバイスidの移行任意">AppsFlyerへのユーザー移行</Anchor>を検討してください。<br /><br />**注記：** アカウントアドミン<strong>（AppsFlyer CSMまたは [hello@appsflyer.com](mailto:hello@appsflyer.com)) のサポートチームまでお問合せください）</strong> |
 

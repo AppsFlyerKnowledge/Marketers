@@ -154,7 +154,7 @@ AndroidでOneSignalと連携するには、OneSignal Player ID（OneSignalでユ
 ### パートナーを有効化
 
 このパートナーと連携している間は、有効のままにしてください。  
-詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">パートナーの有効化</Anchor>を参照してください。
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">パートナーの有効化</Anchor>を参照してください。
 
 <div id="general-settings" />
 

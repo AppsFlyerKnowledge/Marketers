@@ -48,7 +48,7 @@ The ***Integration Tab*** is divided into different sections:
 
 #### Activate partners
 
-To enable the configuration, <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">activate the partner</Anchor>.
+To enable the configuration, <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">activate the partner</Anchor>.
 
 #### Advanced Privacy
 

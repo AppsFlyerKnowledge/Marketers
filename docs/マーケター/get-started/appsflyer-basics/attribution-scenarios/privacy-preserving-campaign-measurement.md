@@ -1,5 +1,5 @@
 ---
-title: Privacy-preserving campaign measurement
+title: プライバシーに配慮したキャンペーン計測
 metadata:
   keywords:
     - Agencies
@@ -16,96 +16,100 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-11-28T07:10:15Z'
-  edited_at: '2026-10-13T00:26:05Z'
+  edited_at: '2026-11-18T16:44:56Z'
   id: 20489739742609
   locale: ja
   section: Attribution scenarios
   section_id: 6551328497041
   url: https://support.appsflyer.com/hc/ja/articles/20489739742609
 ---
-> **At a glance:** Get answers to common FAQ about privacy-preserving campaign measurement methods, the networks involved, and their implications on retargeting, view-through, and child-directed app limitations.
+> **概要：** プライバシーに配慮したキャンペーン計測の方法、対応するアドネットワーク、リターゲティングやビュースルー計測への影響、子ども向けアプリの制限に関するよくある質問に回答します。
 
-## Overview
+<div id="overview" />
 
-In today's privacy-conscious era, platforms and technologies are increasingly limiting the use of advertiser IDs, driving the industry toward measurement methods that align with privacy requirements while still enabling effective campaign measurement. For such cases, AppsFlyer supports multiple privacy-preserving campaign measurement methods for both SRN and non-SRN ad networks, as described below.
+## 概要
+
+プライバシーが重視される現在、さまざまなプラットフォームや技術で広告IDの利用制限が進んでいます。これに伴い、業界では、プライバシー要件を満たしながらキャンペーンの成果を効果的に計測できる方法への移行が進んでいます。 AppsFlyerは、こうした状況に対応するため、SRNと非SRNのアドネットワークの両方で、以下のようなプライバシーに配慮した複数のキャンペーン計測方法を提供しています。
 
 <div id="what-methods-of-attribution-dont-require-collecting-device-ids" />
 
-<Accordion title="How does AppsFlyer measure campaign performance when advertiser IDs are unavailable?">
+<Accordion title="広告IDを利用できない場合、AppsFlyerはどのようにキャンペーンの成果を計測しますか？">
 
-AppsFlyer provides the following measurement methods:
+AppsFlyerでは、次の計測方法を提供しています。
 
-* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#install-referrer-android-only">Install referrer matching</Anchor> (for Android only)
-* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">Probabilistic modeling</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#deep-link">Deep linking</Anchor> (for retargeting only)
+* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#install-referrer-android-only">インストールリファラマッチング</Anchor>（Androidのみ）
+* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">確率論的モデリング</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#deep-link">ディープリンク</Anchor>（リターゲティングのみ）
 
 </Accordion>
 
 <div id="what-networks-can-be-attributed-without-using-a-device-id" />
 
-<Accordion title="What attribution methods do ad networks support?">
+<Accordion title="アドネットワークは、どのアトリビューション計測方法に対応していますか？">
 
-**Non-SRN ad networks** can be measured using the additional privacy-preserving attribution methods described in the [FAQ above](#what-methods-of-attribution-dont-require-collecting-device-ids).
+**非SRNのアドネットワーク**では、[上記のよくある質問](#what-methods-of-attribution-dont-require-collecting-device-ids)で説明した、プライバシーに配慮したその他のアトリビューション計測方法を使用できます。
 
-**Most** <Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">**SRNs**</Anchor> require an advertising ID for measurement; however, a few, as specified below, support other privacy-preserving methods.
+**ほとんどの**<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">**SRN**</Anchor>では、計測に広告IDが必要です。ただし、以下の一部のSRNは、プライバシーに配慮した別の方法にも対応しています。
 
-| SRN | Method |
+| SRN | 計測方法 |
 | --- | --- |
-| Advanced SRNs (such as Tiktok and Snapchat) | Based on clicks and impressions from the Advanced SRN |
-| Meta ads | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#iosの合算イベント測定aem">Using AEM for iOS devices</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Using the following parameters for Android devices:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
-| Google Ads | Using the `gbraid` parameter for iOS devices |
-| Apple Search Ads (ASA) | Using <Anchor target="_blank" href="/marketers/ja/docs/apple-ads-integration-setup#asa-attribution">ASA attribution</Anchor> |
+| アドバンスSRN（TikTok、Snapchatなど） | アドバンスSRNからのクリックとインプレッションに基づく計測 |
+| Meta ads | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#iosの合算イベント測定aem">iOSデバイスではAEMを使用</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Androidデバイスでは、次のパラメータを使用：</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
+| Google Ads | iOSデバイスでは`gbraid`パラメータを使用 |
+| Apple Search Ads（ASA） | <Anchor target="_blank" href="/marketers/ja/docs/apple-ads-integration-setup#asa-attribution">ASAアトリビューション</Anchor>を使用 |
 | <ul><li>Google Ads</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok</li><li>X ads</li><li>Yahoo! Japan</li></ul> | <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKAN</Anchor> |
 
 </Accordion>
 
 <div id="can-i-measure-retargeting-without-using-the-device-id" />
 
-<Accordion title="What retargeting measurement options does AppsFlyer support?">
+<Accordion title="AppsFlyerは、どのリターゲティング計測方法に対応していますか？">
 
-Retargeting attribution can be used with the methods mentioned [above](#what-methods-of-attribution-dont-require-collecting-device-ids).   
-**Note:** Install referrer attribution (for Android) is for re-attributions only, not for re-engagements.
+リターゲティングのアトリビューション計測には、[上記の方法](#what-methods-of-attribution-dont-require-collecting-device-ids)を使用できます。   
+**注意：** インストールリファラによるアトリビューション計測（Android）は、リアトリビューションにのみ対応し、リエンゲージメントには対応していません。
 
 </Accordion>
 
 <div id="can-i-measure-viewthrough" />
 
-<Accordion title="Is view-through measurement supported by the above methods?">
+<Accordion title="上記の方法は、ビュースルー計測に対応していますか？">
 
-View-through is supported using <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">probabilistic modeling</Anchor>. Other methods, such as referrer and deep linking, support click measurement but not view-through.
+<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">確率論的モデリング</Anchor>を使用したビュースルー計測に対応しています。リファラやディープリンクなどの他の方法は、クリック計測には対応していますが、ビュースルー計測には対応していません。
 
-Learn more about <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#viewthrough-attribution">view-through attribution</Anchor>.
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#viewthrough-attribution">ビュースルーアトリビューション</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="can-deep-linking-be-done-without-a-device-id" />
 
-<Accordion title="Does deep linking require an advertising ID?">
+<Accordion title="ディープリンクには広告IDが必要ですか？">
 
-Deep linking users from a campaign to a specific activity in your app can occur in different scenarios, depending on whether the app is already installed.
+キャンペーンからアプリ内の特定の画面にユーザーを誘導するディープリンクは、アプリがすでにインストールされているかどうかによって、動作が異なります。
 
-The availability of an advertising ID may affect deep linking behavior depending on the following scenarios:
+以下のケースでは、広告IDの利用可否がディープリンクの動作に影響する場合があります。
 
-* **Direct deep linking:** **no impact**.   
-  The deep link sends existing users directly to a specific activity in your app. As specified in the <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#アトリビューション方法">table of attribution methods</Anchor>, attribution is done using details on the deep link URL, which is directly fed into the SDK.
-* **Indirect deep linking:** **works only if attribution is successful**.   
-  The deep link sends existing users to a specific activity in your app, but the app fails to open directly. When the user opens the app again later, a re-engagement is recorded, and **indirect deep linking is performed. However, this happens only if the attribution is successful** (using the attribution methods [described above](#what-methods-of-attribution-dont-require-collecting-device-ids)). Therefore, if attribution is successful, deep linking will also work.
-* **Deferred deep linking:** **works only if attribution is successful**.  
-  The deep link sends new users to the app store. After the install, the app opens at a specific activity. **This happens only if the attribution is successful** (using the attribution methods [described above](#what-methods-of-attribution-dont-require-collecting-device-ids)). Therefore, if the lack of an advertiser ID still allows attribution, deep linking will also work.
+* **直接ディープリンク：影響はありません**。   
+  既存ユーザーを、アプリ内の特定の画面に直接誘導します。<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#アトリビューション方法">アトリビューション計測方法の表</Anchor>に記載されているとおり、SDKに直接渡されるディープリンクURLの情報を使用してアトリビューションを行います。
+* **間接ディープリンク：アトリビューションが成功した場合にのみ機能します**。   
+  既存ユーザーをアプリ内の特定の画面に誘導しようとしますが、リンクから直接アプリが開かないケースです。ユーザーが後からアプリを再度起動すると、リエンゲージメントが記録され、**間接ディープリンクが実行されます。ただし、これはアトリビューションが成功した場合に限られます**（[上記のアトリビューション計測方法](#what-methods-of-attribution-dont-require-collecting-device-ids)を使用）。したがって、アトリビューションが成功すれば、ディープリンクも機能します。
+* **ディファードディープリンク：アトリビューションが成功した場合にのみ機能します**。  
+  新規ユーザーをアプリストアに誘導します。インストール後にアプリを起動すると、特定の画面が開きます。**この動作は、アトリビューションが成功した場合に限られます**（[上記のアトリビューション計測方法](#what-methods-of-attribution-dont-require-collecting-device-ids)を使用）。そのため、広告IDがなくてもアトリビューション計測が可能であれば、ディープリンクも機能します。
 
 </Accordion>
 
 <div id="what-are-the-implications-of-childdirected-app-limitations-on-attribution" />
 
-<Accordion title="How does measurement differ when an advertising ID is unavailable?">
+<Accordion title="広告IDを利用できない場合、計測にはどのような違いが生じますか？">
 
-In certain privacy-restricted scenarios, measurement coverage may be more limited. AppsFlyer continues to provide meaningful campaign measurement while preserving user privacy.
+プライバシー上の制限がある一部の状況では、計測できる範囲が狭まる場合があります。 AppsFlyerは、ユーザーのプライバシーを守りながら、キャンペーンの成果を把握するために役立つ計測を提供します。
 
 </Accordion>
 
-> 📄 **See also**
->
-> * <Anchor target="_blank" href="/marketers/ja/docs/preserve-user-privacy">Preserving user privacy</Anchor>
-> * <Anchor target="_blank" href="/marketers/ja/docs/additional-sdk-integration-guide#ユーザーのプライバシー">User privacy on the SDK level</Anchor>
+<div id="see-also" />
 
-<div data-zendesk-anchors="eeee=overview h_01HMBEZD0P31S8N9ZERB17ZHPT=overview h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=see-also" />
+> 📄 **関連情報**
+>
+> * <Anchor target="_blank" href="/marketers/ja/docs/preserve-user-privacy">ユーザーのプライバシー保護</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/additional-sdk-integration-guide#ユーザーのプライバシー">SDKでのユーザープライバシー保護</Anchor>
+
+<div data-zendesk-anchors="eeee=%E6%A6%82%E8%A6%81 h_01HMBEZD0P31S8N9ZERB17ZHPT=%E6%A6%82%E8%A6%81 h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

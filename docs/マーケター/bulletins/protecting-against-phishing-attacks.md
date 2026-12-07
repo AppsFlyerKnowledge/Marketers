@@ -1,5 +1,5 @@
 ---
-title: Protecting against phishing attacks
+title: フィッシング攻撃への対策
 metadata:
   keywords:
     - Marketers
@@ -12,83 +12,93 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-07-16T09:39:30Z'
-  edited_at: '2026-10-01T00:21:56Z'
+  edited_at: '2026-11-18T14:59:18Z'
   id: 37207216165905
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/37207216165905
 ---
-Phishing is a deceptive tactic used by cybercriminals to obtain sensitive information such as login credentials, financial details, or personal data. These attacks typically involve fraudulent emails, messages, or websites that impersonate legitimate organizations or individuals, with the intention of manipulating recipients into disclosing confidential information.
+フィッシングは、サイバー犯罪者がログイン認証情報、金融情報、個人データなどの機密情報を入手するために用いる詐欺の手口です。正規の組織や個人になりすましたメール、メッセージ、Webサイトを使い、受信者をだまして機密情報を開示させる攻撃が一般的です。
 
-At AppsFlyer, we are committed to maintaining the security and integrity of our digital environment. This article outlines how to identify phishing attempts and protect yourself from malicious activity, with particular emphasis on verifying the legitimacy of communications related to AppsFlyer.
+AppsFlyerは、デジタル環境のセキュリティと完全性の維持に取り組んでいます。この記事では、フィッシングを見分け、悪意ある行為から身を守る方法を説明します。特に、AppsFlyerに関する連絡が正規のものか確認する方法に重点を置いています。
 
-## **Official AppsFlyer domain**
+<div id="official-appsflyer-domain" />
 
-The only official AppsFlyer domain is: [https://www.appsflyer.com](https://www.appsflyer.com)
+## **AppsFlyerの公式ドメイン**
 
-Any other domain is not affiliated with AppsFlyer and may be used as part of a phishing scheme. Users are strongly advised to exercise caution when accessing websites or clicking on links purporting to represent AppsFlyer.
+AppsFlyerの公式ドメインは、以下のみです：[https://www.appsflyer.com](https://www.appsflyer.com)
 
-Always verify that the domain in use is accurate and corresponds exactly to our official website.
+その他のドメインはAppsFlyerとは関係がなく、フィッシングに使用されている可能性があります。 AppsFlyerを名乗るWebサイトへのアクセスやリンクのクリックには、十分に注意してください。
 
-## **Identifying a phishing attempt**
+ドメインが正しく、公式Webサイトと完全に一致していることを必ず確認してください。
 
-Phishing attempts can be highly sophisticated. The following guidelines can assist in recognizing suspicious activity:
+<div id="identifying-a-phishing-attempt" />
 
-1. Verify the URL
+## **フィッシングの見分け方**
 
-Phishing websites often use URLs that are intentionally misleading, including:
+フィッシングの手口は、非常に巧妙な場合があります。不審な行為を見分けるため、以下をご確認ください。
 
-* Minor misspellings (e.g., appsflyerr.com)
-* Similar-looking or hyphenated variants (e.g., appflyer-login.com)
+1. URLの確認
 
-Before interacting with a link, hover over it to preview the destination and ensure it aligns with the legitimate domain.
+フィッシングサイトでは、以下のように、誤認を誘うURLがよく使われます。
 
-2. Confirm Website Authenticity
+* わずかにスペルが違うURL（例：appsflyerr.com）
+* 見た目が似ている、またはハイフンを使ったURL（例：appflyer-login.com）
 
-Always confirm that you are accessing AppsFlyer services through the official domain:[https://www.appsflyer.com](https://www.appsflyer.com). Bookmarking the official site can help prevent unintentional navigation to illegitimate domains.
+リンクを開く前に、マウスポインターを重ねてリンク先を確認し、正規のドメインと一致することを確かめてください。
 
-3. Check Domain Registration
+2. Webサイトの正当性の確認
 
-If you encounter an unfamiliar domain, services such as WHOIS can be used to review the domain’s registration details. Domains that are newly registered, anonymized, or exhibit unusual structures should be treated with suspicion.
+AppsFlyerのサービスには、必ず公式ドメインからアクセスしていることを確認してください： [https://www.appsflyer.com](https://www.appsflyer.com)。公式サイトをブックマークすると、誤って不正なドメインにアクセスするのを防ぎやすくなります。
 
-4. Unusual Requests
+3. ドメイン登録情報の確認
 
-If you encounter unusual requests for information, actions or upfront fees be very wary and avoid collaborating with such requests. It is recommended that you first check online to see if such request fits with known common scams so you can avoid them. 
+見慣れないドメインを見つけた場合は、WHOISなどのサービスで登録情報を確認できます。新しく登録されたドメイン、登録者情報が匿名化されているドメイン、不自然な構造のドメインには注意してください。
 
-5. Communication via Messaging Apps
+4. 不自然な依頼
 
-If you encounter requests to communicate via messaging apps, such as WhatsApp, Telegram etc. you should view such requests as very suspicious and avoid such requests. 
+情報の提供、特定の行動、前払いの手数料などを不自然に求められた場合は、十分に警戒し、応じないでください。詐欺を避けるため、まずインターネットで調べ、よく知られた詐欺の手口に該当しないかを確認することをお勧めします。 
 
-## **Be aware of employment scams**
+5. メッセージアプリでの連絡
 
-A recent common scam is an employment scam in which scammers pretend to  be employers or recruiters in order to trick people into giving personal information, paying for fake job offers, or other forms of financial exploitation.   
-Therefore, you should be aware of the following warning signs:
+WhatsAppやTelegramなどのメッセージアプリでの連絡を求められた場合は、強く疑い、応じないでください。 
 
-* Unsolicited Job Offers: Receiving a job offer without applying for the position is a common red flag.
-* Request for Upfront Fees: Legitimate employers never ask for money to process applications, training, for the work or equipment.
-* Vague Job Descriptions: Scammers often provide unclear or overly broad job descriptions.
-* Requests for Personal Information: Legitimate employers do not ask for sensitive personal information (like Social Security numbers or bank account details) early in the hiring process.
+<div id="be-aware-of-employment-scams" />
 
-## **Reporting suspicious activity**
+## **求人詐欺への注意**
 
-If you receive a communication or encounter a website that appears to be affiliated with AppsFlyer but does not use the official domain, please proceed as follows:
+近年よく見られるのが、雇用主や採用担当者を装う求人詐欺です。個人情報を提供させたり、架空の仕事の紹介料を支払わせたりして、金銭などをだまし取ります。   
+以下のような兆候に注意してください。
 
-* Do not engage with or respond to the communication.
-* Avoid clicking on any links or downloading attachments.
-* Document the incident by capturing a screenshot or saving the message.
-* Report the activity promptly to our security team at: security@appsflyer.com.
+* 応募していない仕事の紹介：応募していないのに仕事のオファーが届く場合は、注意が必要です。
+* 前払い料金の請求：正規の雇用主が、応募手続き、研修、仕事、機材のために金銭を要求することはありません。
+* 曖昧な仕事内容：詐欺では、仕事内容が不明確だったり、漠然としすぎていたりすることがよくあります。
+* 個人情報の要求：正規の雇用主は、採用の初期段階で、社会保障番号や銀行口座情報などの機密性の高い個人情報を求めません。
 
-Your proactive reporting enables us to respond swiftly and helps protect the wider community.
+<div id="reporting-suspicious-activity" />
 
-## **Best practices for online safety**
+## **不審な行為の報告**
 
-To further safeguard your digital interactions, we recommend the following best practices:
+AppsFlyerに関係しているように見えても、公式ドメインを使用していない連絡やWebサイトを見つけた場合は、以下の対応を行ってください。
 
-* Utilize strong, unique passwords for all accounts and consider using a reputable password manager.
-* Enable two-factor authentication (2FA) wherever possible.
-* Regularly update your software, operating systems, and web browsers.
-* Remain cautious of unsolicited requests for personal or financial information, regardless of how credible the source may appear.
-* Do not transfer or pay any fees for “work” offered.
+* 連絡に応じたり、返信したりしないでください。
+* リンクのクリックや、添付ファイルのダウンロードを避けてください。
+* スクリーンショットを撮る、メッセージを保存するなどして、記録を残してください。
+* AppsFlyerのセキュリティチーム（security@appsflyer.com）に、速やかに報告してください。
 
-<div data-zendesk-anchors="h_01K099JNN6S9KNFCS0QHGPV7EA=official-appsflyer-domain h_01K099KBRJ33VYPHP5RNQJM1G8=identifying-a-phishing-attempt h_01K099KZPWS68VWEYYHMWH3SQ8=be-aware-of-employment-scams h_01K099MBMXZQYVC91PAB4THG9Z=reporting-suspicious-activity h_01K099MGCZP8X97A1852N35FTG=best-practices-for-online-safety" />
+皆様からの報告により、迅速な対応が可能になり、他のユーザーの保護にもつながります。
+
+<div id="best-practices-for-online-safety" />
+
+## **インターネットを安全に利用するための推奨事項**
+
+オンラインでのやり取りをより安全に行うため、以下をお勧めします。
+
+* アカウントごとに異なる強固なパスワードを使用し、信頼できるパスワード管理ツールの利用も検討してください。
+* 利用できる場合は、2要素認証（2FA）を有効にしてください。
+* ソフトウェア、OS、Webブラウザーを定期的に更新してください。
+* 相手が信頼できそうに見えても、突然、個人情報や金融情報を求められた場合は注意してください。
+* 紹介された「仕事」のために、手数料などを送金・支払わないでください。
+
+<div data-zendesk-anchors="official-appsflyer-domain=appsflyer%E3%81%AE%E5%85%AC%E5%BC%8F%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 h_01K099JNN6S9KNFCS0QHGPV7EA=appsflyer%E3%81%AE%E5%85%AC%E5%BC%8F%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3 identifying-a-phishing-attempt=%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0%E3%81%AE%E8%A6%8B%E5%88%86%E3%81%91%E6%96%B9 h_01K099KBRJ33VYPHP5RNQJM1G8=%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0%E3%81%AE%E8%A6%8B%E5%88%86%E3%81%91%E6%96%B9 be-aware-of-employment-scams=%E6%B1%82%E4%BA%BA%E8%A9%90%E6%AC%BA%E3%81%B8%E3%81%AE%E6%B3%A8%E6%84%8F h_01K099KZPWS68VWEYYHMWH3SQ8=%E6%B1%82%E4%BA%BA%E8%A9%90%E6%AC%BA%E3%81%B8%E3%81%AE%E6%B3%A8%E6%84%8F reporting-suspicious-activity=%E4%B8%8D%E5%AF%A9%E3%81%AA%E8%A1%8C%E7%82%BA%E3%81%AE%E5%A0%B1%E5%91%8A h_01K099MBMXZQYVC91PAB4THG9Z=%E4%B8%8D%E5%AF%A9%E3%81%AA%E8%A1%8C%E7%82%BA%E3%81%AE%E5%A0%B1%E5%91%8A best-practices-for-online-safety=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%92%E5%AE%89%E5%85%A8%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%8E%A8%E5%A5%A8%E4%BA%8B%E9%A0%85 h_01K099MGCZP8X97A1852N35FTG=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%92%E5%AE%89%E5%85%A8%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%8E%A8%E5%A5%A8%E4%BA%8B%E9%A0%85" />

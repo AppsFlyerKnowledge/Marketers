@@ -1,5 +1,5 @@
 ---
-title: '[Beta] SKAN interoperation with Amazon'
+title: ［Beta機能］AmazonとのSKAN連携
 metadata:
   keywords:
     - Marketers
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2024-08-15T09:36:46Z'
-  edited_at: '2026-10-01T00:31:55Z'
+  edited_at: '2026-11-12T11:58:55Z'
   id: 27548444974353
   locale: ja
   section: SKAN interoperation
@@ -22,78 +22,94 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
-> **At a glance:** SKAN interoperability enables Amazon to share SKAN postbacks with AppsFlyer and enables AppsFlyer to share your conversion value measurement mapping with Amazon.
+> **概要：** SKAN連携により、AmazonからAppsFlyerにSKANポストバックを共有し、AppsFlyerからAmazonにコンバージョン値の計測マッピングを共有できます。
 
-> 📘 **Note**
+<div id="note" />
+
+> 📘 **注意**
 >
-> To participate in this closed beta, notify your Amazon representative.
+> このクローズドベータへの参加を希望する場合は、Amazonの担当者にお知らせください。
 
-## SKAN interoperability: AppsFlyer &lt;-> Amazon
+<div id="skan-interoperability-appsflyer---amazon" />
 
-If you work with multiple ad network partners, the best practice is to set it up in AppsFlyer. By doing so, SKAN performance metrics, enriched with other metrics like cost, are available via the AppsFlyer platform.
+## AppsFlyerとAmazonのSKAN連携
 
-### Scope of SKAN interoperability with Amazon
+複数のアドネットワークパートナーを利用している場合は、AppsFlyerでSKAN連携を設定することをおすすめします。これにより、コストなどの指標を組み合わせたSKANのパフォーマンス指標を、AppsFlyer上で確認できます。
 
-The interoperation allows AppsFlyer and Amazon to share the SKAN conversion value mapping (set in AppsFlyer). This enables both sides to provide performance metrics. See the <Anchor target="_blank" href="/marketers/ja/docs/skan-integrated-partners-list">list of enrichment fields</Anchor> supported by Amazon.
+<div id="scope-of-skan-interoperability-with-amazon" />
 
-### Amazon DSP app install ads guidance
+### AmazonとのSKAN連携でできること
 
-The Amazon DSP iOS Alpha Program empowers AppsFlyer users to run iOS app download campaigns, leveraging Amazon’s platform and Apple’s SKAdNetwork for privacy-focused performance measurement. This program is designed for advertisers seeking to effectively acquire and engage iOS app users. To configure:
+この連携により、AppsFlyerで設定したSKANコンバージョン値のマッピングを、AppsFlyerとAmazonの間で共有できます。そのため、両方のプラットフォームでパフォーマンス指標を確認できます。 Amazonが対応している項目については、<Anchor target="_blank" href="/marketers/ja/docs/skan-integrated-partners-list">付加情報の項目一覧</Anchor>をご覧ください。
 
-**Prerequisites**
+<div id="amazon-dsp-app-install-ads-guidance" />
 
-* Make sure that the <Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">AppsFlyer SDK</Anchor> is up to date.
-* Set Up SKAdNetwork in AppsFlyer
-  * Integrate the AppsFlyer SDK into your app.
-  * Configure your SKAdNetwork conversion value schema in the AppsFlyer Conversion Studio.
-  * Verify that SKAdNetwork is enabled and your conversion schema is properly configured.
-* Accept Amazon Advertiser Terms and Conditions
+### Amazon DSPのアプリインストール広告に関するガイダンス
 
-  * **Managed Service Clients:** Your Amazon representative will assist you in accepting the Advertiser Audience Agreement.
-  * **Self-Service Clients:**
-    * Log in to your Amazon Ads account.
-    * Navigate to Amazon DSP > Campaign Manager > Events Manager > Conversions tab.
-    * If prompted, accept the terms to proceed.
+Amazon DSPのiOSアルファプログラムでは、AppsFlyerのユーザーがAmazonのプラットフォームとAppleのSKAdNetworkを活用して、iOSアプリのダウンロードキャンペーンを実施できます。プライバシーに配慮したパフォーマンス計測が可能です。このプログラムは、iOSアプリのユーザーを効果的に獲得し、エンゲージメントを促進したい広告主を対象としています。設定手順は次のとおりです。
 
-  **Onboarding steps**
-* Register Your App with Amazon Ads
-  * **Managed Service Clients:** Provide your app’s iTunes App ID and name to your Amazon representative.
-  * **Self-Service Clients:**
-    * Log in to advertising.amazon.com.
-    * Go to Amazon DSP > Campaign Manager > Events Manager > Apps tab.
-    * Click **Add App**, select **AppsFlyer** as your mobile measurement partner, and provide the following details:
-      * Platform: iOS
-      * App Name: Your app’s name
-      * iTunes App ID: Found in the app’s URL on the Apple App Store (e.g. 123456789).
-  * Enable **SKAdNetwork measurement** and save.
-  * Check the Conversions tab to confirm that Amazon recognizes your conversion schema. If any events are missing, contact your Amazon representative.
+**前提条件**
 
-**Next steps**
+* <Anchor target="_blank" href="/marketers/ja/docs/sdk-integration-overview">AppsFlyer SDK</Anchor>が最新バージョンであることを確認してください。
+* AppsFlyerでのSKAdNetworkの設定
+  * アプリにAppsFlyer SDKを実装します。
+  * AppsFlyerのConversion Studioで、SKAdNetworkのコンバージョン値スキーマを設定します。
+  * SKAdNetworkが有効で、コンバージョンスキーマが正しく設定されていることを確認します。
+* Amazonの広告主向け利用規約への同意
 
-* Managed Clients: Notify your Amazon representative once onboarding is complete.
-* Self-Service Clients: Follow Amazon’s campaign setup guide to start creating campaigns
+  * **運用代行サービスを利用する場合：** Amazonの担当者がAdvertiser Audience Agreement（広告主向けオーディエンス契約）への同意手続きをサポートします。
+  * **セルフサービスを利用する場合：**
+    * Amazon Adsアカウントにログインします。
+    * Amazon DSP > Campaign Manager（キャンペーンマネージャー）> Events Manager（イベントマネージャー）> Conversions（コンバージョン）タブに移動します。
+    * 規約への同意を求められた場合は、同意して次に進みます。
 
-**Key Program Features**
+  **利用開始の手順**
+* Amazon Adsへのアプリの登録
+  * **運用代行サービスを利用する場合：** アプリのiTunes App IDとアプリ名をAmazonの担当者に伝えます。
+  * **セルフサービスを利用する場合：**
+    * advertising.amazon.comにログインします。
+    * Amazon DSP > Campaign Manager（キャンペーンマネージャー）> Events Manager（イベントマネージャー）> Apps（アプリ）タブに移動します。
+    * <strong>［Add App（アプリを追加）］</strong>をクリックし、モバイル計測パートナーとして<strong>［AppsFlyer］</strong>を選択して、次の情報を入力します。
+      * Platform（プラットフォーム）：iOS
+      * App Name（アプリ名）：対象アプリの名前
+      * iTunes App ID：Apple App StoreのアプリURLに含まれるID（例：123456789）。
+  * <strong>［SKAdNetwork measurement（SKAdNetwork計測）］</strong>を有効にして保存します。
+  * Conversions（コンバージョン）タブで、Amazonがコンバージョンスキーマを認識していることを確認します。表示されないイベントがある場合は、Amazonの担当者にお問い合わせください。
 
-* Campaign Type: iOS app user acquisition campaigns.
-* Measurement Framework: SKAdNetwork 2.0–4.0.
-* Ad Environment: In-app ads on Amazon properties and select third-party exchanges.
-* Reporting: Real-time campaign insights through AppsFlyer.
+**次のステップ**
 
-### Enabling interoperation
+* 運用代行サービスを利用する場合：利用開始の手続きが完了したら、Amazonの担当者にお知らせください。
+* セルフサービスを利用する場合：Amazonのキャンペーン設定ガイドに沿って、キャンペーンの作成を開始します。
 
-Interoperation is achieved via settings in the AppsFlyer and Amazon dashboards. No interoperation or changes are required in the app itself.
+**プログラムの主な特徴**
 
-**To enable AppsFlyer SKAN interoperation with** **Amazon:**
+* キャンペーンの種類：iOSアプリのユーザー獲得キャンペーン。
+* 計測の仕組み：SKAdNetwork 2.0～4.0。
+* 広告の配信先：Amazonのサービス、および一部の外部広告エクスチェンジにおけるアプリ内広告枠。
+* レポート：AppsFlyerを通じて、キャンペーンの状況をリアルタイムで把握できます。
 
-| Step | Action | Details |
+<div id="3" />
+
+<div id="2" />
+
+<div id="1" />
+
+<div id="enabling-interoperation" />
+
+### 連携の有効化
+
+AppsFlyerとAmazonの管理画面で設定すると、連携が有効になります。アプリ自体で連携のための作業や変更を行う必要はありません。
+
+**AppsFlyerとAmazonのSKAN連携を有効にする手順：**
+
+| 手順 | 設定項目 | 詳細 |
 | --- | --- | --- |
-| <span id="1"></span>1 | App prerequisites | <ul><li>Integrate the latest AppsFlyer SDK into your app.</li></ul> |
-| <span id="2"></span>2 | SKAN settings review | Set up and turn on AppsFlyer <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKAN solution.</Anchor><br /><br />**To view SKAN settings**:<ol><li>In AppsFlyer, go to **Settings** > **SKAN Conversion Studio**.</li><li>Click options (⋮), and make sure that **SKAN measurement** is on.<br />![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)</li><li>Select your preferred measurement mode.<br />Learn more about <Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.</li><li>Make a note of the exact event names set. You'll need them in the next step.</li></ol> |
-| <span id="3"></span>3 | In-app event mapping | Review, and if necessary, make changes to your Amazon in-app event mappings. **At least one in-app event must be mapped to Amazon** for Amazon to retrieve the schema and complete the integration.<br /><br />**To view and set in-app event mappings**:<ol><li>In AppsFlyer, Go to **Settings** > **Active Integrations**.</li><li>Search for and select **Amazon Ads**.</li><li>In the **In-app events postback section:**<ol><li>[Mandatory] If not on, turn on **In-app events postback**.</li><li>Verify that the in-app events you set in <Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN conversion studio</Anchor> are mapped to Amazon event names or to the events in your <Anchor target="_blank" href="/marketers/ja/docs/skan-cv-decode-map-your-cv-to-events">custom conversion map</Anchor>.<br />**Note:** Map `af_skad_revenue` to Amazon's event name `OFF_AMAZON_purchases`</li></ol></li><li>Click **Save integration**.</li></ol> |
+| 1 | アプリの前提条件 | <ul><li>アプリに最新のAppsFlyer SDKを実装します。</li></ul> |
+| 2 | SKAN設定の確認 | AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">SKANソリューション</Anchor>を設定し、有効にします。<br /><br />**SKAN設定を確認する手順**：<ol><li>AppsFlyerで、**［設定］** > <strong>［SKAN Conversion Studio］</strong>に移動します。</li><li>オプション（⋮）をクリックし、<strong>［SKAN計測］</strong>がオンになっていることを確認します。<br />![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)</li><li>使用する計測モードを選択します。<br />詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>をご覧ください。</li><li>設定したイベント名を、表記を変えずに正確に控えておきます。次の手順で使用します。</li></ol> |
+| 3 | アプリ内イベントのマッピング | Amazon向けのアプリ内イベントのマッピングを確認し、必要に応じて変更します。 Amazonがスキーマを取得して連携を完了できるようにするには、**少なくとも1つのアプリ内イベントをAmazonにマッピングする必要があります**。<br /><br />**アプリ内イベントのマッピングを確認・設定する手順**：<ol><li>AppsFlyerで、**［設定］** > <strong>［有効な連携］</strong>に移動します。</li><li><strong>［Amazon Ads］</strong>を検索して選択します。</li><li><strong>［アプリ内イベントのポストバック］</strong>セクションで、次の設定を行います。<ol><li>［必須］<strong>［アプリ内イベントのポストバック］</strong>がオフの場合は、オンにします。</li><li><Anchor target="_blank" href="/marketers/ja/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>で設定したアプリ内イベントが、Amazonのイベント名、または<Anchor target="_blank" href="/marketers/ja/docs/skan-cv-decode-map-your-cv-to-events">カスタムコンバージョンマップ</Anchor>内のイベントにマッピングされていることを確認します。<br />**注意：**`af_skad_revenue`を、Amazonのイベント名`OFF_AMAZON_purchases`にマッピングします。</li></ol></li><li><strong>［連携を保存］</strong>をクリックします。</li></ol> |
 
-> 📄 **See also**
+<div id="see-also" />
+
+> 📄 **関連情報**
 >
-> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">AppsFlyer SKAN solution guide</Anchor>
-
-<div data-zendesk-anchors="01JEBXBFKGN066TY78WKH0VEXC=note skan-interoperability-appsflyer-tiktok=skan-interoperability-appsflyer---amazon h_01HDNYZ0CT1MGCRSSP3MXTJK5V=skan-interoperability-appsflyer---amazon scope-of-skan-interoperability-with-tiktok=scope-of-skan-interoperability-with-amazon h_01HDNYZ0CT5NZHDHDBDSCFG911=scope-of-skan-interoperability-with-amazon tiktok-for-business-guidance=amazon-dsp-app-install-ads-guidance 01HR1TPFCSXRGYC610AR7KMTS5=amazon-dsp-app-install-ads-guidance h_01HDNYZ0CTJGY3GPC9F907NEPT=enabling-interoperation h_01HDNZ1BW5EBP0JCX84MTYPQ6K=see-also" />
+> * <Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-solution-guide">AppsFlyer SKANソリューションガイド</Anchor>

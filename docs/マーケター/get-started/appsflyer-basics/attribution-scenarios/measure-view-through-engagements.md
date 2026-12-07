@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-20T07:38:24Z'
-  edited_at: '2026-10-21T18:44:01Z'
+  edited_at: '2026-11-18T16:44:53Z'
   id: 210084473
   locale: ja
   section: Attribution scenarios
@@ -31,6 +31,8 @@ x-zendesk:
 <div id="view-through-attribution-flow" />
 
 ### ビュースルーアトリビューションの流れ
+
+<Image align="center" alt="Retargeting_-_View-through__1_.png" src="https://files.readme.io/86d32778a8a0966499a0c5c91c1b2d8aed6d5bb24214b1a32fd484779c105a98-4412917609489.png" />
 
 <div id="terminology" />
 

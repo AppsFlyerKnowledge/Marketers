@@ -27,7 +27,7 @@ x-zendesk:
 
 ## Persona.ly RTBの設定
 
-**前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡し</Anchor>、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡し</Anchor>、アカウントを開設してください。
 
 **統合をアクティブ化または編集するには：**
 
@@ -59,7 +59,7 @@ Persona.ly RTB との統合により、クリックスルー アトリビュー�
 
 #### 連携設定
 
-連携を設定するには、まず**パートナーを有効にする**トグルを<Anchor target="_blank" href="/marketers/ja/docs/amazon-ads-campaign-configuration#連携設定">オン</Anchor>にする必要があります。詳細：パートナーのアクティブ化と非アクティブ化のページを参照してください。
+連携を設定するには、まず**パートナーを有効にする**トグルを<Anchor target="_blank" href="/marketers/ja/docs/amazon-ads-campaign-configuration#パートナーを有効化">オン</Anchor>にする必要があります。詳細：パートナーのアクティブ化と非アクティブ化のページを参照してください。
 
 <div id="note-1" />
 
@@ -116,7 +116,7 @@ Persona.ly RTB からのビュースルーインストールをアトリビュ�
 | **送信データ** | <ul><li>**データなし（デフォルト）：** イベント値なしでイベント自体のみを送信します。</li><li>**イベント値と収益：** 収益値を含む全てのイベントパラメーターを送信します（イベント内にある場合）。</li><li>**収益を除いたイベント値：** 収益値以外のすべてのパラメーターを送信します。</li></ul> |
 
 3. [オプション] イベントの<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件を設定</Anchor>するには、<Image alt="conditional-iae-postbacks-icon.png条件を追加" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />アイコンをクリックします。
-4. 必要に応じて、**アプリ内イベントのポストバック期間**を設定します。（詳細：<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間"> アプリ内イベントのポストバックウィンドウの設定</Anchor>）
+4. 必要に応じて、**アプリ内イベントのポストバック期間**を設定します。（詳細： <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントのポストバックウィンドウの設定</Anchor>）
 5. **連携を保存**をクリックします。
 6. [オプション] 連携を保存した後、設定画面に留まりつつ、ほかのアプリ / OSの設定へ進みます。
    1. 左上隅のパートナー名下にあるアプリ名をクリックし、アプリ一覧を開きます。
@@ -127,7 +127,7 @@ Persona.ly RTB からのビュースルーインストールをアトリビュ�
 
 > 📘 **注意**
 >
-> iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を介してパートナーと共有されるデータのコントロールは、**高度なプライバシー（ iOS 14.5 以降）**<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#高プライバシーポストバック">の切り替え状態</Anchor>によって異なります。
+> iOS アプリの場合のみ:ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を介してパートナーと共有されるデータのコントロールは、**高度なプライバシー（ iOS 14.5 以降）**<Anchor target="_blank" href="/marketers/ja/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">の切り替え状態</Anchor>によって異なります。
 
 </Accordion>
 

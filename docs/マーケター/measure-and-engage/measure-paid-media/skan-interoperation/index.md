@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6552115163153
 ---
-- [\[Beta\] SKAN interoperation with Amazon](/docs/beta-skan-interoperation-with-amazon)
+- [［Beta機能］AmazonとのSKAN連携](/docs/beta-skan-interoperation-with-amazon)
 - [Google AdsとのSKAN連携](/docs/get-skan-postback-data-from-google-ads)
-- [SKAN統合済みパートナー一覧](/docs/skan-integrated-partners-list)
-- [Meta AdsとのSKAN連携](/docs/skadnetwork-skan-interoperation-with-meta-ads)
-- [SKAN interoperation with Snapchat](/docs/skan-interoperation-with-snapchat)
+- [SKAN連携済みパートナー一覧](/docs/skan-integrated-partners-list)
+- [Meta adsとのSKAN連携](/docs/skadnetwork-skan-interoperation-with-meta-ads)
+- [SnapchatとのSKAN連携](/docs/skan-interoperation-with-snapchat)
 - [TikTok for BusinessとのSKAN連携](/docs/skan-interoperation-with-tiktok-for-business)

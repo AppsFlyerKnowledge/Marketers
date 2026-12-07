@@ -13,5 +13,5 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/ja/sections/6551212604305-Google-Marketing-Platform-GMP
 ---
-- [Google Marketing Platform - Display &amp; Video 360（DV360）の統合](/docs/google-marketing-platform-display-video-360-dv360-integration)
-- [GMPユースケース：CMP360でのサードパーティによるトラフィック計測](/docs/gmp-use-case-of-traffic-measurement-from-3rd-parties-in-cmp360)
+- [Google Marketing Platform ｜ Display & Video 360（DV360）連携](/docs/google-marketing-platform-display-video-360-dv360-integration)
+- [GMP ｜ CM360を使用したサードパーティトラフィックの計測例](/docs/gmp-use-case-of-traffic-measurement-from-3rd-parties-in-cmp360)

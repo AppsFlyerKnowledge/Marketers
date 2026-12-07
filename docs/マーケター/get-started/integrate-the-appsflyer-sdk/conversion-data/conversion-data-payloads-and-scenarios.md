@@ -139,7 +139,7 @@ Meta広告でキャンペーンを実施する場合、Metaの利用規約に同
 | --- | --- | --- |
 | `match_type` | &lt;0>srn0>, &lt;0>gp\_referrer0>, &lt;0>probabilistic0> | AF |
 | `media_source` | 常に`Facebook Ads` | AF |
-| `agency` | `null`、または<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srn-構成">Meta広告のキャンペーンを代理店が運用する場合</Anchor>は代理店名 | Meta広告 |
+| `agency` | `null`、または<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srnの設定">Meta広告のキャンペーンを代理店が運用する場合</Anchor>は代理店名 | Meta広告 |
 | `http_referrer` | 常に`null` | Meta広告 |
 | `retargeting_conversion_type` |  | AF |
 | `af_channel` |  | Meta広告（publisher\_platform） |

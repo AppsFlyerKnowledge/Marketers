@@ -503,9 +503,9 @@ AppsFlyer SDKを導入する前から、Facebook SDKをアプリに実装して�
 
 代理店やMetaキャンペーン管理パートナーは、AppsFlyer上で、広告主に代わってMeta広告キャンペーンを運用し、アトリビューションを行えます。また、広告主自身が運用するMeta広告キャンペーンと並行して実施することもできます。代理店のキャンペーンを代理店にアトリビューションするには、キャンペーン名の先頭に必ず代理店名を付ける必要があります。
 
-iOS 14ユーザーについては、特定の広告アカウントでキャンペーンを運用できる代理店は**1社のみ**です。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads#skan連携--appsflyer---meta-ads">Meta広告とAppsFlyerのSKAdNetwork連携</Anchor>を参照してください。
+iOS 14ユーザーについては、特定の広告アカウントでキャンペーンを運用できる代理店は**1社のみ**です。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/skadnetwork-skan-interoperation-with-meta-ads#skan-interoperability-appsflyer-facebook">Meta広告とAppsFlyerのSKAdNetwork連携</Anchor>を参照してください。
 
-代理店とMeta広告のインストールアトリビューションについては、<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srn-構成">こちら</Anchor>を参照してください。
+代理店とMeta広告のインストールアトリビューションについては、<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srnの設定">こちら</Anchor>を参照してください。
 
 また、**代理店はMeta広告のルックバック期間やリターゲティング設定を変更できません**。変更が必要な場合は、広告主に対応を依頼する必要があります。
 

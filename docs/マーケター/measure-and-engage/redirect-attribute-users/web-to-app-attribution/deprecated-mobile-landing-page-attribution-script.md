@@ -216,7 +216,7 @@ Google広告からの訪問を検出し、OneLinkを生成する処理の詳細�
 
 #### 説明：
 
-SnapchatやTwitterなどの他の<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srn媒体">SRN</Anchor>は、Meta adsのようなクロスプラットフォームのアトリビューションに対応していないため、モバイルユーザーの成果を紐づけるには追加の対応が必要です。
+SnapchatやTwitterなどの他の<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#appsflyerと連携しているsrn">SRN</Anchor>は、Meta adsのようなクロスプラットフォームのアトリビューションに対応していないため、モバイルユーザーの成果を紐づけるには追加の対応が必要です。
 
 他のSRNのキャンペーンでは、ユーザーをランディングページへ誘導し、その後モバイルアプリのユーザーになったかどうかにかかわらず、見込み顧客のクリックに基づいて課金されます。
 

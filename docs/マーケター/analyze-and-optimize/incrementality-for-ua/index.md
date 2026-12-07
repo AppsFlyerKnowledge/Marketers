@@ -13,4 +13,4 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/ja/sections/40761623209873-Incrementality-for-UA
 ---
-- [Incrementality for UAのガイド](/docs/incrementality-for-ua-guide)
+- [Incrementality for UAガイド](/docs/incrementality-for-ua-guide)

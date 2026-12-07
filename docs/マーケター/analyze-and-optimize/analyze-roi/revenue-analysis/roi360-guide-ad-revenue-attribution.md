@@ -62,6 +62,8 @@ x-zendesk:
 
 </Accordion>
 
+<div id="tip" />
+
 <div id="implementation" />
 
 ## 実装
@@ -408,6 +410,8 @@ Overview dashboardでは、次のように表示されます。
 
 </Accordion>
 
+<div id="note-3" />
+
 <div id="additional-information" />
 
 ## 補足情報
@@ -439,7 +443,7 @@ Overview dashboardでは、次のように表示されます。
 | アカウントユーザーのアクセス権 | 対応 |
 | SKAN | 広告表示単位の広告収益SDK APIで対応しています。 |
 | 国・地域 | コホートダッシュボードで国・地域が不明（N/A）の場合、国・地域別に集計するとN/Aのデータは表示されません。 |
-| アプリ内イベントのポストバック | <ul><li>パートナーへのポストバックは、［このパートナーのみ］または［オーガニックを含むすべてのメディアソース］を選択できます。<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#ポストバック送信のオプション">詳細はこちら</Anchor></li><li>アドネットワークへの広告収益イベントのポストバックに対応するのは、SDKによる広告表示単位の連携と、広告表示単位（SDK経由）・端末単位（S2S API経由）の併用のみです。</li></ul> |
+| アプリ内イベントのポストバック | <ul><li>パートナーへのポストバックは、［このパートナーのみ］または［オーガニックを含むすべてのメディアソース］を選択できます。<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#ポストバックの送信対象">詳細はこちら</Anchor></li><li>アドネットワークへの広告収益イベントのポストバックに対応するのは、SDKによる広告表示単位の連携と、広告表示単位（SDK経由）・端末単位（S2S API経由）の併用のみです。</li></ul> |
 | CTV・PC・ゲーム機のアプリ | <ul><li>Android・iOSアプリに対応しています。</li><li>VungleはWindowsプラットフォーム（UWP）に対応しています。</li><li>その他のプラットフォームには対応していません。</li></ul> |
 | カスタマーユーザーID（CUID） | SDK連携と端末単位の連携の両方に対応しています。 |
 | ダッシュボードのイベント数 | 当日のデータは、過去のデータよりもイベント数が多くなる傾向があります。過去のデータでは、端末・アドネットワーク・広告ユニット・掲載位置が同じインプレッションをまとめて集計するため、イベント数が少なくなります。 |

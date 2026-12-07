@@ -12,13 +12,13 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6550976670225
 ---
-- [集計レポートの概要 <span class="af-star">★</span>](/docs/aggregated-and-analytics-reporting-overview)
-- [日次アクティブユーザー数（DAU）と月次アクティブユーザー数（MAU）の計算方法](/docs/calculate-daily-and-monthly-active-users-dau-and-mau)
-- [Data Lockerアドバンス集計レポート](/docs/advanced-aggregated-reports-in-data-locker)
+- [集計・分析レポートの概要 <span class="af-star">★</span>](/docs/aggregated-and-analytics-reporting-overview)
+- [日次・月次アクティブユーザー（DAU・MAU）の算出](/docs/calculate-daily-and-monthly-active-users-dau-and-mau)
+- [Data Lockerのアドバンス集計レポート](/docs/advanced-aggregated-reports-in-data-locker)
 - [Data Lockerでのコホート分析](/docs/cohort-analytics-via-data-locker)
-- [過去の集計データの可用性](/docs/historical-aggregate-data-availability)
+- [過去の集計データの取得可能期間](/docs/historical-aggregate-data-availability)
 - [キャンペーン名の変更](/docs/campaign-name-changes)
-- [ピボットテーブル—ユーザーメトリクス](/docs/pivot-table-user-metrics)
-- [コホートAPI](/docs/cohort-api)
-- [Master API — APIによるユーザー獲得メトリック](/docs/master-api-user-acquisition-metrics-via-api)
-- [exceededと記載されたデータとカーディナリティ上限について](/docs/measure-exceeded-dimensions-and-cardinality-limits)
+- [ピボットテーブル ｜ ユーザー指標](/docs/pivot-table-user-metrics)
+- [Cohort API](/docs/cohort-api)
+- [Master API ｜ APIによるユーザー獲得指標の取得](/docs/master-api-user-acquisition-metrics-via-api)
+- [ディメンション値の種類数の上限と、上限超過時のデータ表示](/docs/measure-exceeded-dimensions-and-cardinality-limits)
