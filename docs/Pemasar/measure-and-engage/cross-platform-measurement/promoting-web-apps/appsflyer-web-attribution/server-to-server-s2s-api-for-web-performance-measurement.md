@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-04-12T15:09:07Z'
-  edited_at: '2026-10-15T07:58:25Z'
+  edited_at: '2026-11-25T09:19:13Z'
   id: 45670116601617
   locale: en-us
   section: AppsFlyer Web Attribution
@@ -21,13 +21,13 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/45670116601617-Server-to-Server-S2S-API-for-Web-Performance-Measurement
 ---
-> **At a glance:** The S2S API for Web Performance Measurement lets you send web visits and events to AppsFlyer directly from your server, bypassing browser limitations like ad blockers and cookie restrictions. Use it alongside the Web SDK or on its own to get more complete, higher-quality attribution data.
+> **At a glance:** The S2S API for Web Performance Measurement lets you send web visits and events to AppsFlyer directly from your server, independent of browser-sidestorage. Use it alongside the Web SDK or on its own to get more complete, higher-quality attribution data.
 
 ## About the S2S API for web attribution
 
 AppsFlyer supports two ways to send web data for attribution: the Web SDK (client-side) and the S2S API (server-to-server, or S2S). You can use either method independently or combine them depending on your setup and needs.
 
-The Web SDK runs in the browser. The S2S API lets you send the same data from your own backend instead. Here's why that matters: privacy-focused browsers and ad blockers, including Safari ITP, Firefox ETP, and Brave, can block or limit client-side measurement. Industry estimates put browser-level blocking at 25–40% of web users. Because S2S calls originate from your server and never pass through the browser, they're not affected by these restrictions at all.
+The Web SDK sends data from the browser. The S2S API sends visits and events directly from your backend, including subscription renewals and CRM events. You can also enrich events with relevant backend data before sending them to AppsFlyer for attribution.
 
 ### How it works
 
@@ -40,8 +40,10 @@ The Web SDK runs in the browser. The S2S API lets you send the same data from yo
 Here's what using the S2S API means for you, broken down by benefit:
 
 * **Measure server-side events:** Some conversions never touch the browser at all, for example, subscription renewals processed on the backend or events originating in a CRM system. S2S is the only way to get these into AppsFlyer and tie them back to the right campaign.
-* **Increased measurement coverage:** S2S calls come from your server, not the browser, so ad blockers, Safari ITP cookie limits, and other browser-level restrictions don't apply. You can capture visits and conversions that client-side measurement alone would miss.
-* **Data enrichment from the backend:** With S2S, your server can add extra data to events before sending them, including Customer User IDs, hashed email or phone numbers, CRM attributes, subscription status, or any internal identifiers. This improves identity resolution and strengthens signal quality.
+* **Increased measurement coverage:** S2S calls come from your server, not the browser. You can capture visits and conversions  
+  that client-side measurement alone would miss.
+* **Data enrichment from the backend:** With S2S, your server can add extra data to events before sending them, including Customer User IDs, hashed email or phone numbers, CRM attributes, subscription status, or any internal identifiers. Adding this data strengthens signal quality. Hashed  
+  identifiers are optional, supplied by you, and used only in your account.
 * **Security:** Dev keys, user identifiers, and any added data stay on your server and are sent over a secure connection, giving you full control over what leaves your infrastructure.
 
 ## API specification
@@ -188,7 +190,7 @@ A visit carries the attribution parameters that every subsequent event relies on
 
 Because there's no Web SDK to set the `afUserId` cookie for you, you need to assign and manage it yourself, as an HTTP cookie set in the `Set-Cookie` response header, not a client-side cookie written in JavaScript.
 
-Here's why that matters: a client-side cookie (set via `document.cookie`) expires quickly, as fast as 7 days on Safari, or 24 hours on domains under ITP. Once it expires, the identifier resets, and a returning visitor looks new. A cookie your server sets isn't subject to that cap and can persist up to the browser maximum (Chrome allows up to 400 days). It can also be marked `HttpOnly`, so page scripts and ad blockers can't read or strip it, and it doesn't rely on any script running on the page at all.
+A first-party cookie lets your server associate visits and events from the same browser for attribution. Set it on your own domain through the HTTP response, and reuse its value in subsequent API calls. Cookie lifetime remains subject to applicable browser restrictions. Configure cookie settings according to your consent and privacy requirements.
 
 To set and read it:
 

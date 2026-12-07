@@ -164,7 +164,7 @@ Bagian ini membahas cara mengatur aplikasi Anda untuk mendukung Tautan Universal
 #### Mengaitkan domain klik di Xcode
 
 1. Di Xcode, klik proyek Anda.
-2. Klik di ***Kemampuan***.[![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
+2. Klik di ***Kemampuan***.![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
 3. Aktifkan ***Domain Terkait*** .
 4. Klik tanda + dan tambahkan domain klik Anda. Misalnya, applinks:click.example.com.
 

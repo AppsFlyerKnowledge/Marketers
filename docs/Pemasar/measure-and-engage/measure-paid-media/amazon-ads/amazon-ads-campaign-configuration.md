@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-09-09T13:03:19Z'
+  edited_at: '2026-11-25T13:54:26Z'
   id: 11904659502737
   locale: id
   section: Amazon Ads
@@ -188,6 +188,8 @@ Pilih izin mana yang akan diberikan kepada Amazon DSP untuk mengakses data Anda 
 > * Pelajari lebih banyak tentang <Anchor target="_blank" href="/marketers/id/docs/set-up-an-integrated-partner#permissions-tab">pemberian izin</Anchor>.
 
 </Accordion>
+
+<div id="note-6" />
 
 <div id="traits-and-limitations" />
 

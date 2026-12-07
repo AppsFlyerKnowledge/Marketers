@@ -14,6 +14,7 @@ x-zendesk:
 ---
 - [Selamat datang di AppsFlyer <span class="af-star">★</span>](/docs/welcome-to-appsflyer)
 - [Memulai—Orientasi untuk pemasar <span class="af-star">★</span>](/docs/getting-started-onboarding-for-marketers)
+- [Contact AppsFlyer through the AI Assistant](/docs/contact-appsflyer-through-the-ai-assistant)
 - [Migrate from Adjust to AppsFlyer](/docs/migrate-from-adjust-to-appsflyer)
 - [Using the Customer Assistant Chatbot](/docs/using-the-customer-assistant-chatbot)
 - [Bermigrasi ke AppsFlyer dari vendor lain](/docs/migration-to-appsflyer-from-other-vendors)

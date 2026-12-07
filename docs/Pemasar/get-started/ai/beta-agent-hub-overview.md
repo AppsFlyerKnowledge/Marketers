@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Agent Hub
   created_at: '2025-11-16T10:18:23Z'
-  edited_at: '2026-10-26T09:09:52Z'
+  edited_at: '2026-12-07T11:35:33Z'
   id: 40967933109649
   locale: en-us
   section: AI
@@ -30,7 +30,7 @@ x-zendesk:
 
 ## About Agent Hub
 
-Each agent takes on a marketing job end to end: it works through your data, reaches its findings, and delivers them where your team works. Agent Hub gives you access to a variety of AppsFlyer-built agents designed to help you optimize marketing activity and uncover growth opportunities, plus Custom Agent, which takes on a job you define yourself. Every agent operates with integrity to support your team's decision-making.
+Each agent takes on a marketing job end to end: it works through your data, reaches its findings, and delivers them where your team works. Agent Hub gives you access to a variety of AppsFlyer-built agents designed to help you optimize marketing activity and uncover growth opportunities, plus **Create an Agent**, which takes on a job you define yourself. Every agent operates with integrity to support your team's decision-making.
 
 ## Agent Hub page
 
@@ -194,26 +194,26 @@ Keep the following in mind when using the **Activity** tab and **Analyze activit
 
 ## Agent types
 
-Agent Hub includes two kinds of agents: Custom Agent, which you configure yourself for a job you define, and ready-to-use agents you deploy as they are.
+Agent Hub includes two kinds of agents: **Create an Agent**, which you configure yourself for a job you define, and ready-to-use agents you deploy as they are.
 
 <div id="h_01M3PDTFQDFQNMHTWKP23JV1A8" />
 
-<Accordion title="[Closed beta] Custom Agent">
+<Accordion title="Create an Agent">
 
-While ready-to-use agents in Agent Hub carry out specific, predefined tasks, Custom Agent executes a job you tailor to your specific requirements. Write the task in plain language, pick the app, review the plan the agent drafts, and choose how and when you want results delivered. The agent then does the work end to end, on demand or on a schedule, and sends you the output.
+While ready-to-use agents in Agent Hub carry out specific, predefined tasks, **Create an Agent** executes a job you tailor to your specific requirements. Write the task in plain language, pick the app, review the plan the agent drafts, and choose how and when you want results delivered. The agent then does the work end to end, on demand or on a schedule, and sends you the output.
 
 It analyzes the data, executes the specified task, and delivers the requested results. That could be a ranked list, a weekly performance summary, a root-cause investigation, a recommendation with the evidence behind it, or a complex ad hoc analysis. The output takes whatever shape the job needs.
 
 You brief it the way you'd brief an analyst on your team, and it works the same way: it confirms what it understood, shows you how it plans to approach the job and how it defines each term, and only runs once you've agreed.
 
-#### Create a Custom Agent
+#### How to make an Agent
 
 Three steps: define the agent, review the plan, then configure and deploy.
 
 ##### Step 1: Define the agent
 
 1. In AppsFlyer, go to **Agent Hub** in the left-hand menu.
-2. On the Custom Agent card, click **Create**.
+2. On the **Create an Agent** card, click **Create**.
 3. Under **Select your app**, select the app. One app per agent.
 4. (Optional) Set **Geo** and **Media source** filters. Leave them empty to include everything.
 5. In **Task**, describe the job, or click a ready-to-use prompt and edit it to suit your needs.
@@ -251,11 +251,11 @@ The agent appears under **My Agents**. The card shows the latest run status. Com
 
 <div id="h_01M3PDTFQESQY349XK0SNH5NB8" />
 
-<Accordion title="What data Custom Agent works on">
+<Accordion title="What data Create an Agent works on">
 
-Custom Agent has two data sources, event-level and aggregated data, and picks between them based on the task; you don't need to specify. For some tasks, the agent uses both sources in a single run. In those rare cases, the same metric can show slightly different values across the two parts of a run. To understand which source the agent used during a run, explore the agent's reasoning using the **Analyze activity** feature.
+**Create an Agent** has two data sources, event-level and aggregated data, and picks between them based on the task; you don't need to specify. For some tasks, the agent uses both sources in a single run. In those rare cases, the same metric can show slightly different values across the two parts of a run. To understand which source the agent used during a run, explore the agent's reasoning using the **Analyze activity** feature.
 
-**Event-level data.** Raw events across the funnel, from engagement to in-app activity. This is what makes Custom Agent different from a dashboard: you can define your own metrics and ratios, work at the individual-user level, and trace event sequences.
+**Event-level data.** Raw events across the funnel, from engagement to in-app activity. This is what makes **Create an Agent** different from a dashboard: you can define your own metrics and ratios, work at the individual-user level, and trace event sequences.
 
 | Included | Details |
 | --- | --- |
@@ -278,7 +278,7 @@ Custom Agent has two data sources, event-level and aggregated data, and picks be
 
 Aggregated data is in USD and your account currency. Cohorted aggregated data has daily granularity.
 
-**Current limitations.** These limitations are temporary and will evolve as Custom Agent moves out of beta.
+**Current limitations.** These limitations are temporary and will evolve as **Create an Agent** moves out of beta.
 
 * Engagement and cost live in different sources. Clicks and impressions exist only in event-level data; cost exists only in aggregated data. The agent can't join the two, so metrics that combine them, such as CPC, CPM, CTR, IPM, and CPA, return no results. Cost-based metrics that don't need engagement data (spend, eCPI, ROAS, ROI) work as expected.
 * Missing data: data generated by Audiences, SKAdNetwork, SSOT, Protect360, Creative, and Incrementality; ad revenue and subscription revenue (revenue covers in-app purchases only).
@@ -330,7 +330,7 @@ See [Agent Hub page](#agent-hub-page) and [Analyze activity with AI Assistant](#
 
 <div id="h_01M3PDTFQE2XA949N4GPBSHVKY" />
 
-<Accordion title="Manage a Custom Agent">
+<Accordion title="Manage an agent made with Create an Agent">
 
 From the agent card under **My Agents**, you can run the agent now, edit its configuration (name, delivery, schedule), or delete it.
 
@@ -371,7 +371,7 @@ Ready-to-use agents are ready to deploy as they are: pick one, configure it, and
 
 <div id="h_01M3PDTFQE2WB2SNWBCS81C2DE" />
 
-<Accordion title="Custom Executive Summaries">
+<Accordion title="Build performance snapshots">
 
 **Job.** Writes the performance update you'd otherwise assemble by hand for managers and stakeholders. The agent reads your aggregated analytics, identifies the trends, top performers, and changes that matter for the period, and turns them into a summary with recommendations, ready to forward.
 
@@ -485,13 +485,56 @@ Ready-to-use agents are ready to deploy as they are: pick one, configure it, and
 
 </Accordion>
 
+<div id="h_01M6A3KZ7XQ4N8RW5TB2VD9HYC" />
+
+<Accordion title="Monitor plan consumption">
+
+**Job.** Stay ahead of your subscription usage without manually checking your plan status. The agent flags if you've exceeded your plan, forecasts whether you're about to, and highlights unusual week-over-week changes, so you can act before overage costs add up.
+
+**What it works on.** Your **My plan** quota and usage, measured the way your plan is billed, plus consumption by app and media source. Available to users with the **Plan, Payment & Billing** permission. No premium subscription required.
+
+**What a run delivers.** Every run delivers your usage status and the apps and media sources driving consumption. When something needs attention, such as a projected overage or a sharp weekly spike, you also get an overage forecast with a recommended next step, and a summary of what changed. Delivered to Slack or email.
+
+**Cadence.** Configurable via the standard schedule options or on demand.
+
+</Accordion>
+
+<div id="h_01M7Q5QW46FVQHD1FN20GK3R6V" />
+
+<Accordion title="Monitor Audience Health">
+
+**Job.** Monitors your audience uploads and alerts you to any that failed. The agent checks the latest uploads for your selected apps and media sources, and sends a daily alert for any upload that failed, including the error details and a recommended fix.
+
+**What it works on.** The upload statuses of all active audiences over the past seven days. Requires <Anchor target="_blank" href="/marketers/id/docs/audiences-guide">Audiences</Anchor>.
+
+**What a run delivers.** A list of all new failures, with the reason for each failure, the affected audiences, a recommended fix, and a link to the relevant page. The agent also sends an alert when it finds no new failures, or when you have no active audiences. Delivered to Slack or email.
+
+**Cadence.** Designed to run daily. You select the run hour in UTC from a list of options. Weekly and monthly schedules are also available, and you can run the agent on demand.
+
+**Set up.** Select the apps and media sources to monitor. Then select a delivery channel (Slack, email, or both) and a run schedule. See [Set up an agent](#set-up-an-agent) for the full steps.
+
+**Good to know.** The agent alerts on a specific failure no more than seven times in a row.
+
+</Accordion>
+
 <div id="h_01M5VP47MCYYQVP89CJN9KZ4BP" />
 
 <Accordion title="[Closed beta] Optimize Apple Ads Share of Voice">
 
 **Job.** Keeps your Apple Ads Share of Voice (SoV) on your key keywords inside the range you set, without overpaying. SoV, also called impression share, is the percentage of eligible searches for a keyword where your ad appeared. When a keyword is off target, the agent recommends a bid change: raise the maximum cost-per-tap (max CPT) bid to recover share, or lower it to stop overpaying.
 
-**How the agent checks your SoV.** Apple reports SoV with a one-day delay, but the auction changes during the day. To close the gap, the agent estimates your SoV every hour from today's delivery data. It calibrates the estimate against Apple's official SoV from the day before. You hear about changes within hours.
+**How the agent checks your SoV.** Apple reports SoV with a one-day delay, but the auction changes during the day. Under **Off-target duration**, choose how long you stay off target before the agent recommends a bid change:
+
+| Off-target duration | Based on | When you get a recommendation |
+| --- | --- | --- |
+| Intraday | The agent's hourly SoV estimate, calibrated against Apple's official SoV from the day before | Within hours |
+| 1 day | Apple's official daily SoV | When yesterday was off target |
+| 2 days | Apple's official daily SoV | After two days in a row off target |
+| 3 days | Apple's official daily SoV | After three days in a row off target |
+| 5 days | Apple's official daily SoV | After five days in a row off target |
+| 7 days | Apple's official daily SoV | After seven days in a row off target |
+
+With daily durations, the agent checks once a day, when Apple's data is ready.
 
 **What it works on.** Hourly keyword-level Apple Ads data (impressions, taps, spend, and current max CPT bid) and Apple's daily impression share report. The agent pulls both through your Apple Ads connection in **Cost Settings** and uses the last 30 days as history. Requires ROI360.
 
@@ -500,6 +543,7 @@ Ready-to-use agents are ready to deploy as they are: pick one, configure it, and
 * Apple's latest SoV range and whether the keyword is above or below target.
 * The recommended bid change in %.
 * The exact current and recommended max CPT bid for each campaign and ad group where the keyword runs.
+* With daily durations, how many days in a row the keyword has been off target.
 
 Keywords that are on target or have no recommendation yet are listed at the end. Delivered to Slack or email, and to the **Activity** tab.
 
@@ -507,7 +551,7 @@ Keywords that are on target or have no recommendation yet are listed at the end.
 
 **Cadence.** The run schedule options are:
 
-* **On trigger:** The agent sends a message only when there's a new or changed recommendation. How often it checks depends on how the agent checks your SoV. See **How the agent checks your SoV** in this section.
+* **On trigger:** The agent sends a message only when there's a new or changed recommendation. How often it checks depends on the off-target duration you select. See **How the agent checks your SoV** in this section.
 * **No schedule:** The agent runs only when you run it manually.
 
 **Set up. To deploy the agent:**
@@ -524,9 +568,10 @@ Keywords that are on target or have no recommendation yet are listed at the end.
 5. Under **Keywords**, enter at least one and up to three keywords, as they're set up in your Apple Ads campaigns.
 6. Under **Apple Ads geo**, select up to five geos.
 7. Under **Target Share of Voice range**, select the range, for example 81-90%.
-8. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
-9. Under **Run Schedule**, select **On trigger** or **No schedule**.
-10. Click **Deploy Agent**.
+8. Under **Off-target duration**, select how long you stay off target before the agent recommends a bid change.
+9. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
+10. Under **Run Schedule**, select **On trigger** or **No schedule**.
+11. Click **Deploy Agent**.
 
 **No recommendation yet.** A keyword and geo can show this status in two cases:
 
@@ -549,7 +594,7 @@ Keywords that are on target or have no recommendation yet are listed at the end.
 
 <Accordion title="Can I create my own agents?">
 
-Yes. Custom Agent lets you define the job you want done. See **Custom Agent** above.
+Yes. **Create an Agent** lets you define the job you want done. See [**Create an Agent**](#h_01M3PDTFQDFQNMHTWKP23JV1A8) above.
 
 </Accordion>
 
@@ -601,4 +646,4 @@ No. AppsFlyer doesn't use your data to train any AI models. AI can produce inacc
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01KA62R2NX6YEFMVG0SN0Y7NQ9=about-agent-hub h_01KQF6P3ED1KB47THJP8J3KAE5=agent-hub-page h_01KQF8YAEDQW52YMK3W4FE2KE1=prerequisites-and-permissions h_01KQF8H9A6FPB3VVBWAAXM257W=slack-optional h_01KQF8HEEMRBFK1K54VH2YDPSC=email-optional h_01KQF8T91KTZ01YKJD8JT6G0ZJ=set-up-an-agent h_01KQF6P3EJMJDMF0BWWXQA091K=view-activity-output h_01KQF6P3EMCX0HQKPVQ89S9VGF=analyze-activity-with-ai-assistant h_01KQF6P3EPWHV7J742F3S4Q0GY=supported-and-unsupported-questions h_01KQF7NTQYDGA17KCCMTNYY72H=notes h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=agent-types h_01M3PDTFQEJA8GAE579P1AZG0E=create-a-custom-agent h_01M3PDTFQECPBKDEXMQMPZJTCS=step-1-define-the-agent h_01M3PDTFQEF9QCN15FKMRST3GW=step-2-review-the-agent-plan h_01M3PDTFQE7FN9GPTJ5GEKSNVG=step-3-configure-and-deploy h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=note h_01M3PDTFQENS64JZYT2Y56QMXQ=note-1 h_01M5VP47MCS7HM339EW9AT6NGG=note-2" />
+<div data-zendesk-anchors="h_01KA62R2NX6YEFMVG0SN0Y7NQ9=about-agent-hub h_01KQF6P3ED1KB47THJP8J3KAE5=agent-hub-page h_01KQF8YAEDQW52YMK3W4FE2KE1=prerequisites-and-permissions h_01KQF8H9A6FPB3VVBWAAXM257W=slack-optional h_01KQF8HEEMRBFK1K54VH2YDPSC=email-optional h_01KQF8T91KTZ01YKJD8JT6G0ZJ=set-up-an-agent h_01KQF6P3EJMJDMF0BWWXQA091K=view-activity-output h_01KQF6P3EMCX0HQKPVQ89S9VGF=analyze-activity-with-ai-assistant h_01KQF6P3EPWHV7J742F3S4Q0GY=supported-and-unsupported-questions h_01KQF7NTQYDGA17KCCMTNYY72H=notes h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=agent-types create-a-custom-agent=how-to-make-an-agent h_01M3PDTFQEJA8GAE579P1AZG0E=how-to-make-an-agent h_01M3PDTFQECPBKDEXMQMPZJTCS=step-1-define-the-agent h_01M3PDTFQEF9QCN15FKMRST3GW=step-2-review-the-agent-plan h_01M3PDTFQE7FN9GPTJ5GEKSNVG=step-3-configure-and-deploy h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=note h_01M3PDTFQENS64JZYT2Y56QMXQ=note-1 h_01M5VP47MCS7HM339EW9AT6NGG=note-2" />
