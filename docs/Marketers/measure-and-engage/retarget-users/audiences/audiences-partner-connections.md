@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-10-05T06:49:59Z'
-  edited_at: '2026-10-20T03:51:18Z'
+  edited_at: '2026-12-07T01:41:24Z'
   id: 360013960577
   locale: es
   section: Audiences
@@ -86,6 +86,7 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | Cecom | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cecom.png?v=1" width="123px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Cherryonly | ![cherryonl4f (1).png](https://files.readme.io/ad4e693ada777a79cbcadc668a67c03272547e0641d3312349392a9ea34ffe64-35884799991185.png) | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Chartboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/chartboost.png?v=1" width="123px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Cocomob | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cocomob.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Codomeads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/codomeadsfd.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Collectcent | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/collectcent.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | CRED | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cred.png" width="62px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
@@ -146,6 +147,7 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | Manage  <br />(adquirida por Criteo) | <Image alt="manage_logo.png" src="https://files.readme.io/0855ecfbf1c026fdedddbedeff95c4b3cbf3663d7cf1e224b6c3e92d35bb1705-31237653520145.png" width="72px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Moiads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moiads.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | mDSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mdsp.png" width="135px" /> | ID de la organización | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| MediaGo | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediago.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MediaSmart | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasmart.png" width="135px" /> | ID de la organización | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mediasurfer | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasurfer.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MinoAds | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/minoads.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
@@ -156,14 +158,14 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | Mobavenue | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobavenue.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobisummer (Tec-Do) | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobisummer.png" width="103px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Moboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moboostlt.png" width="103px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobusi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobusi.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobvista | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobvista.png" width="135px" /> | ID del anunciante, clave API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MobWonder | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobwonder.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| MobYoung | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobyoung.png?v=1" width="135px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| MobYoung | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobyoung.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MoEngage | <Image alt="moengage_logo.png" src="https://files.readme.io/a1557a6521ad6c94d5972a08f540a40cc4ec53137eabe3b1848c3696ec7a9c5f-31237648114833.png" width="98px" /> | Instrucciones de conexión para [MoEngage](/docs/audiences-partner-connections#moengage) | <ul><li>CUID</li></ul> |
-| Moloco | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moloco.png" width="135px" /> | Clave de API<br /><br />**Nota:** Esta es una clave de API dedicada para la integración de Audiences de AppsFlyer. Pídeselo a tu representante de Moloco. | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Moloco | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moloco.png" width="135px" /> | Clave de la API<br /><br />**Nota:** Esta es una clave de API dedicada para la integración de Audiences de AppsFlyer. Pídeselo a tu representante de Moloco. | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MoPub Acquire | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/crossinstall.png" width="80px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MovableAD | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/movable.png" width="60px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | NAVER | <Image alt="Naver_Logotype.svg.png" src="https://files.readme.io/d236f0f4e89b68c3b4d6c085674cd2c98e397358f5e29f0f4de72b88fe3d1b12-33356334901905.png" width="131px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
@@ -201,6 +203,7 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | Startapp | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/startapp.png" width="135px" /> | Token API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Superads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/superads.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Surgex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/surgex.png" width="114px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| API para sincronizar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/syncapiglbe.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Taboola | ![](https://cdn.appsflyer.com/marketplace/static/logo/taboola.png?v=1) | Inicia sesión en Taboola para autenticarte | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Tapjoy | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/tapjoy.png" width="135px" /> | Instrucciones de conexión para [Tapjoy](/docs/audiences-partner-connections#tapjoy) | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | TaurusX | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/taurus.png?v=1" width="85px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
@@ -231,10 +234,10 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | VYBS | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/vybsafl.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Whistle Feed | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wvaluemarjqg.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Wider Planet | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/widerplanet.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| WingsApps | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wingsapps.png?v=1" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| X Ads (anteriormente Twitter Ads) | <Image alt="x logo.png" src="https://files.readme.io/be1e5b0210a1d7d8aaef398b8a3a6e41ddfb6d66c4e360df6294c309fa507fec-44611769729809.png" width="68px" /> | Instrucciones de conexión para [X Ads](/docs/audiences-partner-connections#x-formerly-twitter) | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li><li>Correo electrónico (con hash)</li><li>Teléfono (hash)</li></ul> |
-| Xapads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xapads.png?v=1" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| Xiaomi Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xiaomiglobal.png?v=1" width="85px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| WingsApps | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wingsapps.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| X Ads (anteriormente Twitter Ads) | <Image alt="x logo.png" src="https://files.readme.io/be1e5b0210a1d7d8aaef398b8a3a6e41ddfb6d66c4e360df6294c309fa507fec-44611769729809.png" width="68px" /> | Instrucciones de conexión para [X Ads](/docs/audiences-partner-connections#x-formerly-twitter) | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li><li>Correo electrónico (con hash)</li><li>Teléfono (hash)</li></ul> |
+| Xapads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xapads.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
+| Xiaomi Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xiaomiglobal.png?v=1" width="85px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
 | Xtend | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xtendbw.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
 | Xysea | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xysea.png" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
 | Yandex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yandex.png" width="59px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li><li>Teléfono (hash)</li><li>Correo electrónico (con hash)</li></ul> |

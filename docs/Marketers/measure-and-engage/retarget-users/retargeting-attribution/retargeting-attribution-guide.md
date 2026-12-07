@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-09-30T13:18:26Z'
-  edited_at: '2026-08-12T12:26:34Z'
+  edited_at: '2026-11-17T04:08:30Z'
   id: 207033786
   locale: es
   section: Retargeting attribution
@@ -84,7 +84,7 @@ Las tablas a continuación contienen información de referencia relacionada con 
 | --- | --- |
 | Tiempo mínimo entre conversiones de re-engagement | No registres un re-engagement durante la ventana de exclusión.<br /><br />**Tiempo mínimo entre conversiones de re-engagement**<ul><li>Durante un re-engagement, se abre una ventana en la que los eventos in-app se atribuyen tanto a las campañas de retargeting (primaria) como a las de UA (no primaria).</li><li>Esto permite medir el rendimiento de la campaña de retargeting.</li><li>Si otra red o campaña trae un re-engagement durante esta ventana:<ul><li>[Por defecto] se cierra la ventana de re-engagement existente, se registra otro re-engagement y los eventos posteriores en la aplicación se atribuyen al re-engagement más reciente.</li><li>Para impedir esto, establece el Tiempo mínimo entre conversiones de re-engagement. En este caso, solo después del tiempo mínimo transcurrido se puede registrar un nuevo re-engagement.</li></ul></li><li>Esta configuración no tiene impacto en los casos donde la ventana de re-engagement es más corta que la duración de esta configuración. Ejemplo: Si la ventana de re-engagement es de 1 día, y esta configuración es de 4 días, entonces esta configuración no tiene impacto alguno.</li><li>Estas configuraciones no afectan la duración entre la instalación y el re-engagement.</li></ul>**Dónde se establece**: Página de configuración de la aplicación<br /><br />**Duración**:<ul><li>Por defecto: Ninguno</li><li>Rango: 1-23 horas/1-30 días</li></ul> |
 | <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window">Período mínimo de inactividad</Anchor> | No registres un re-engagement o una reatribución durante la ventana de exclusión.<br /><br />**Dónde se establece:** Página de configuración de partners integrados en la pestaña de Integración.<br /><br />**Duración**:<ul><li>Por defecto: Ninguno</li><li>0-30 días</li></ul>**Comentarios de la SRN**: Considera que las SRNs suelen tener sus propias reglas de período de inactividad. Si tu configuración difiere de la del SRN, esto puede causar discrepancias. |
-| <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window">Reatribución</Anchor> | La ventana de reatribución afecta las reatribuciones pero no los re-engagements.<br /><br />Los usuarios que reinstalan durante la ventana de reatribución después de interactuar con una campaña de retargeting se atribuyen a las fuentes de medios de retargeting. Lectura complementaria: <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#reinstalls">Reinstalaciones</Anchor><br /><br />**Dónde se establece:** Configuración de la aplicación |
+| <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window">Reatribución</Anchor> | La ventana de reatribución afecta las reatribuciones pero no los re-engagements.<br /><br />Los usuarios que reinstalan durante la ventana de reatribución después de interactuar con una campaña de retargeting se atribuyen a las fuentes de medios de retargeting. Para registrar las conversiones por reatribución, debe estar activado el selector **Atribución de reinstalaciones de retargeting (reatribución)** del partner. Lectura complementaria: <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#reinstalls">Reinstalaciones</Anchor><br /><br />**Dónde se establece:** Configuración de la aplicación |
 
 <div id="example-flow-implementing-the-rules" />
 
@@ -96,7 +96,7 @@ Lista de comprobación de reglas de re-engagement para click-through y view-thro
 
 | Regla | Regla |
 | --- | --- |
-| A | El usuario interactuó con una campaña de retargeting, lo que significa que vio o hizo clic en un anuncio definido como de retargeting. |
+| A | El usuario interactuó con una campaña de retargeting, lo que significa que vio o hizo clic en un anuncio definido como de retargeting. Deben estar activados tanto el selector **Atribución de re-engagement** del partner como **Atribución de re-engagement** en **Configuración de la aplicación**. |
 | B | La interacción ocurrió **durante** una ventana de lookback o view-through. |
 | C | El usuario estuvo inactivo más tiempo del periodo mínimo de inactividad. |
 | D | En el caso de eventos in-app, ocurren durante la ventana de re-engagement. |
@@ -126,8 +126,10 @@ Las siguientes configuraciones son necesarias según el escenario.
 
 | Tipo de conversión | nombres de SRN reservados | No-SRN |
 | --- | --- | --- |
-| Reengagement | <ol><li>En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.</li><li>Verifica que la **Atribución de re-engagement** esté activada.</li><li>Para SRN:</li><li>En el menú lateral, selecciona **Colaborar** > **Integraciones activas** y selecciona el SRN.</li><li>Activa la **Atribución de re-engagement**.</li></ol> | <ol><li>En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.</li><li>Verifica que la **atribución** de **Re-engagement** esté activada.</li><li>Para no-SRN: Añade el parámetro de retargeting a los enlaces de atribución como se detalla en esta sección</li></ol> |
-| Re-atribución | <ol><li>Desde el menú lateral, selecciona **Colaborar** > **Integraciones activas** y</li><li>Activa **Reinstalar atribución**.</li></ol> | <ol><li>No se requieren configuraciones explícitas.</li><li>Añade el parámetro de retargeting a los enlaces de atribución como se detalla en esta sección.</li></ol> |
+| Reengagement | <ol><li>En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.</li><li>Verifica que la **Atribución de re-engagement** esté activada.</li><li>Para SRN:</li><li>En el menú lateral, selecciona **Colaborar** > **Integraciones activas** y selecciona el SRN.</li><li>Activa la **Atribución de re-engagement**.</li></ol> | <ol><li>En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.</li><li>Verifica que la **atribución** de **Re-engagement** esté activada.</li><li>En el menú lateral, selecciona **Colaborar** > **Integraciones activas** y, después, selecciona el partner integrado. Activa la **Atribución de re-engagement**.</li><li>Para no-SRN: Añade el parámetro de retargeting a los enlaces de atribución como se detalla en esta sección</li></ol> |
+| Re-atribución | <ol><li>En el menú lateral, selecciona **Colaborar** > **Integraciones activas** y, después, selecciona el SRN.</li><li>Activa **Atribución de reinstalaciones de retargeting (reatribución)**.</li></ol> | <ol><li>En el menú lateral, selecciona **Colaborar** > **Integraciones activas** y, después, selecciona el partner integrado.</li><li>Activa **Atribución de reinstalaciones de retargeting (reatribución)**.</li><li>Añade el parámetro de retargeting a los enlaces de atribución como se detalla en esta sección.</li></ol> |
+
+**Nota**: Los selectores solo aparecen para los partners compatibles con el retargeting.
 
 <div id="non-srn-settings" />
 
@@ -140,12 +142,37 @@ Las siguientes configuraciones son necesarias según el escenario.
 3. Activa las **configuraciones de habilitación** **para el retargeting**. Esto modifica el enlace de atribución a una URL de retargeting, añadiendo `is_retargeting=true` al enlace.
 
    <Image align="center" alt="" src="https://files.readme.io/68b8939885439a4f0e6d1ec6601552185905d1afc817da9fb88ccfe043a83364-33563511582609.png" />
-4. Selecciona una de las siguientes opciones:
+4. Activa los selectores de los tipos de atribución que quieras: **Atribución de re-engagement**, **Atribución de reinstalaciones de retargeting (reatribución)** o ambos.
+5. Selecciona una de las siguientes opciones:
    * **Utiliza un enlace de atribución estándar** para enlaces de una sola plataforma (específicos de la aplicación).
    * **Utiliza OneLink**.
      * Introduce una **URL de deep linking**, si es necesario (consulta la guía de <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Deep Linking</Anchor>).
-5. Copia la URL generada y entrégasela a la ad network para usarla en tu campaña de retargeting.  
+6. Copia la URL generada y entrégasela a la ad network para usarla en tu campaña de retargeting.  
    Nota : La URL no se conserva ni se puede guardar.
+
+</Accordion>
+
+<div id="partner-level-retargeting-toggles" />
+
+<Accordion title="Selectores de retargeting por partner">
+
+Puedes controlar la atribución de retargeting de cada partner integrado que sea compatible con el retargeting. Las SRN solo muestran los selectores para los tipos de atribución que admiten.
+
+Están disponibles los siguientes selectores:
+
+* **Atribución de reinstalaciones de retargeting (reatribución):** Permite atribuir las reatribuciones al partner. Este selector no depende de la configuración de la aplicación.
+* **Atribución de re-engagement:** Permite atribuir los re-engagements al partner. La opción **Atribución de re-engagement** debe estar activada en **Configuración de la aplicación**.
+
+El estado del selector **Atribución de re-engagement** depende de la configuración de la aplicación:
+
+| Configuración de la aplicación | Selector del partner | Qué se muestra |
+| --- | --- | --- |
+| Encendido | Encendido | La sección de re-engagement está visible y se puede editar. |
+| Encendido | Apagado | El selector se puede editar. La sección de re-engagement está cerrada. |
+| Apagado | Encendido | La sección de re-engagement aparece atenuada y es de solo lectura. Se muestra activada, con una advertencia. La configuración del partner se guarda, pero no está activa hasta que actives la configuración de la aplicación. |
+| Apagado | Apagado | El interruptor está desactivado y aparece atenuado. La sección de re-engagement está oculta y se muestra una advertencia. |
+
+**Nota**: Al desactivar la configuración de la aplicación, se conserva la configuración de cada partner. La configuración de cada partner vuelve a estar activa cuando activas de nuevo la configuración de la aplicación. El interruptor **Atribución de reinstalaciones por retargeting (reatribución)** nunca aparece atenuado.
 
 </Accordion>
 
@@ -172,6 +199,8 @@ El dashboard general incluye métricas tanto de retargeting como de adquisición
 * Créalos para:
   * No SRN que admiten retargeting.
   * Medios propios, usando la página de <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">gestión de enlaces</Anchor>.
+
+En el caso de los partners integrados, AppsFlyer solo atribuye un enlace de retargeting como re-engagement o re-attribution si el interruptor correspondiente está activado en la integración.
 
 Parámetros de enlaces de atribución de retargeting
 
@@ -261,7 +290,10 @@ Para ejecutar campañas de retargeting, la aplicación debe cumplir con los sigu
 
 | **Clics de retargeting:**<ul><li>Los clics de retargeting incluyen usuarios de retargeting que interactúan con un enlace de atribución de AppsFlyer.</li><li>Los clics provenientes de SRNs o de <Anchor target="_blank" href="/marketers/es/docs/measuring-push-notification-re-engagement-campaigns">push notifications</Anchor> no se incluyen en el recuento.</li><li>Algunos clics resultan en nuevas instalaciones que se atribuyen como adquisición de usuarios. Esto ocurre cuando personas que no son usuarios, o usuarios anteriores después de haber expirado la <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window">ventana de reatribución</Anchor>, interactúan con un enlace de retargeting e instalan la app.</li><li>Si un clic de retargeting lleva a una apertura de app a través de Universal Links o Android App Links, pero el re-engagement no se contabiliza por motivos como las ventanas de inactividad, el clic no se medirá.</li></ul> |
 | --- |
-| **¿Cuándo es el tiempo de toque atribuido idéntico al tiempo de instalación?**<ul><li>Cuando los usuarios de Universal Links o Android App Links realizan un deep linking, son dirigidos directamente a la aplicación, sin pasar antes por AppsFlyer.</li><li>Cuando la app se inicia y el SDK reporta un nuevo re-engagement, AppsFlyer reproduce los datos del clic utilizando la misma marca de tiempo del lanzamiento. Esto hace que el tiempo de interacción y el de lanzamiento sean idénticos.</li></ul> |
+| **¿Cuándo es el tiempo de toque atribuido idéntico al tiempo de instalación?**<ul><li>Cuando los usuarios de enlaces universales o enlaces de aplicaciones de Android usan deep linking, acceden directamente a la aplicación sin pasar antes por AppsFlyer.</li><li>Cuando la app se inicia y el SDK reporta un nuevo re-engagement, AppsFlyer reproduce los datos del clic utilizando la misma marca de tiempo del lanzamiento. Esto hace que el tiempo de interacción y el de lanzamiento sean idénticos.</li></ul> |
+| **¿Por qué aparece atenuado el interruptor de re-engagement?**<br /><br />La **Atribución de re-engagement** está desactivada en **Configuración de la aplicación**.<ul><li>Anunciantes: En el menú lateral, selecciona **Configuración** > **Configuración de la aplicación** y activa **Atribución de re-engagement**.</li><li>Agencias: El propietario de la aplicación gestiona esta configuración.</li></ul> |
+| **¿Por qué el interruptor de re-engagement aparece activado, pero no está activo?**<br /><br />El interruptor del partner está activado, pero la **Atribución de re-engagement** está desactivada en **Configuración de la aplicación**. El interruptor del partner no tiene efecto hasta que actives la configuración de la aplicación. |
+| **¿Por qué no veo los interruptores de un partner?**<br /><br />Los interruptores solo están disponibles para los partners compatibles con el retargeting. |
 
 </Accordion>
 
@@ -272,4 +304,4 @@ Para ejecutar campañas de retargeting, la aplicación debe cumplir con los sigu
 > * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">Modelo de atribución de AppsFlyer</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Guía de Audiences</Anchor>
 
-<div data-zendesk-anchors="retargeting-fundamentals=fundamentos-del-retargeting h_01HCFJHC85VK0A05X5F69E2WKT=fundamentos-del-retargeting h_01HCFJHC851PV0VR42H07VQAXF=consejo h_01HCFJHC85EW8MBQ8MBXBVPF03=reengagement-rules-and-windows inclusion-windows=ventanas-de-inclusi%C3%B3n h_01HCFJHC85FRFJ531Y08DW03Y2=ventanas-de-inclusi%C3%B3n exclusion-windows=ventanas-de-exclusi%C3%B3n h_01HCFJHC85ECS3PJV80D943TVY=ventanas-de-exclusi%C3%B3n example-flow-implementing-the-rules=ejemplo-de-flujo-que-implementa-las-reglas h_01HCFJHC8529NW0ABMQ0RB3E8R=ejemplo-de-flujo-que-implementa-las-reglas h_01HCFJHC85E1SWGYN0BH603BV9=example-retargeting-scenarios retargeting-operations=operaciones-de-retargeting h_01HCFJHC863XPHNWRHJ60JPSRF=operaciones-de-retargeting h_01HCFJHC86XNCT5AQP48R9ZDC4=retargeting-settings nonsrn-settings=configuraciones-para-no-srn h_01HCFJHC865V36R3H58D5PWXYY=configuraciones-para-no-srn h_01HCFJHC860BS9YJM99G437G24=retargeting-dashboard h_01HCFJHC860Y5HZN66DRNN2Q89=retargeting-attribution-links retargeting-viewthrough-lookback-period=periodo-de-lookback-de-view-through-de-retargeting h_01HCFJHC863CSP03AYBXFSNC37=periodo-de-lookback-de-view-through-de-retargeting h_01HCFJHC86MNFRGYMN776FYHJV=retargeting-reports-and-raw-data additional-information=informaci%C3%B3n-adicional h_01HCFJHC86RKKPPMBYEZV4Q3X9=informaci%C3%B3n-adicional h_01HCFJHC862E6C46Q7645VJ6CZ=app-requirements h_01HCFJHC86SMKZ1HT5KHQNQS1N=retargeting-limitations h_01HCFJHC86BVSVRNAGJEKZFCJP=faq h_01HE7TPR7928SF2W8ZJS55Y5BG=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="retargeting-fundamentals=fundamentos-del-retargeting h_01HCFJHC85VK0A05X5F69E2WKT=fundamentos-del-retargeting h_01HCFJHC851PV0VR42H07VQAXF=consejo h_01HCFJHC85EW8MBQ8MBXBVPF03=reengagement-rules-and-windows inclusion-windows=ventanas-de-inclusi%C3%B3n h_01HCFJHC85FRFJ531Y08DW03Y2=ventanas-de-inclusi%C3%B3n exclusion-windows=ventanas-de-exclusi%C3%B3n h_01HCFJHC85ECS3PJV80D943TVY=ventanas-de-exclusi%C3%B3n example-flow-implementing-the-rules=ejemplo-de-flujo-que-implementa-las-reglas h_01HCFJHC8529NW0ABMQ0RB3E8R=ejemplo-de-flujo-que-implementa-las-reglas h_01HCFJHC85E1SWGYN0BH603BV9=example-retargeting-scenarios retargeting-operations=operaciones-de-retargeting h_01HCFJHC863XPHNWRHJ60JPSRF=operaciones-de-retargeting h_01HCFJHC86XNCT5AQP48R9ZDC4=retargeting-settings nonsrn-settings=configuraciones-para-no-srn h_01HCFJHC865V36R3H58D5PWXYY=configuraciones-para-no-srn h_01M706PH4TMCR8MWC8XTFG79WK=partner-level-retargeting-toggles h_01HCFJHC860BS9YJM99G437G24=retargeting-dashboard h_01HCFJHC860Y5HZN66DRNN2Q89=retargeting-attribution-links retargeting-viewthrough-lookback-period=periodo-de-lookback-de-view-through-de-retargeting h_01HCFJHC863CSP03AYBXFSNC37=periodo-de-lookback-de-view-through-de-retargeting h_01HCFJHC86MNFRGYMN776FYHJV=retargeting-reports-and-raw-data additional-information=informaci%C3%B3n-adicional h_01HCFJHC86RKKPPMBYEZV4Q3X9=informaci%C3%B3n-adicional h_01HCFJHC862E6C46Q7645VJ6CZ=app-requirements h_01HCFJHC86SMKZ1HT5KHQNQS1N=retargeting-limitations h_01HCFJHC86BVSVRNAGJEKZFCJP=faq h_01HE7TPR7928SF2W8ZJS55Y5BG=v%C3%A9ase-tambi%C3%A9n" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-05-02T13:56:27Z'
-  edited_at: '2026-09-24T00:03:12Z'
+  edited_at: '2026-11-26T01:12:03Z'
   id: 24740010687249
   locale: es
   section: Data Collaboration Platform
@@ -338,7 +338,7 @@ Usa este método para subir solo los datos que cambiaron o se añadieron desde l
 | **Frecuencia de carga** | Mantiene bajos el costo de transferencia & la sobrecarga operativa | Carga a diario o agrupa carpetas de 7 días y cárgalas semanalmente |
 | **Una carpeta por día** | Permite filtrar por fecha & evita analizar grandes lotes | Coloca el delta de cada día en `dt=YYYY‑MM‑DD/` |
 | **Nombres de archivo únicos** | Evita sobrescrituras accidentales | Asigna a los archivos nombres únicos siguiendo este modelo:`events_2025‑08‑04.parquet` `events_2025‑08‑05.parquet` |
-| **Columnas obligatorias** | Permite el tracking de los cambios | El archivo debe incluir:<ul><li>Una columna de fecha para asociar los registros a un periodo de reportes.<ul><li>Una columna de versión para trackear las revisiones de los datos.</li></ul></li></ul>**Nota:** Si faltan estas columnas en los archivos, se producirá un error de carga en DCP. |
+| **Columnas obligatorias** | Permite ver los cambios | El archivo debe incluir:<ul><li>Una columna de fecha para asociar los registros a un periodo de reportes.<ul><li>Una columna de versiones para ver las revisiones de los datos.</li></ul></li></ul>**Nota:** Si faltan estas columnas en los archivos, se producirá un error de carga en DCP. |
 
 <span id="h_01K2A7MAWTV3FY1GZSXQFNX4JS"></span>**Estructura de la carpeta:**
 
@@ -427,20 +427,20 @@ Para asignar los campos de la fuente a los campos de DCP:
 
 1. En la sección **Asignar campos de la fuente**, haz clic en **Cargar campos desde la fuente**.
 2. En la ventana que se abre, selecciona **Cargar un archivo local.**
-3. Especifica el archivo CSV o GZIP que deseas cargar y, a continuación, haz clic en Aceptar.
+3. Indica el archivo CSV o GZIP que quieres cargar y, a continuación, haz clic en Aceptar.
 
 </Tab>
 
 <Tab title="Conexión (creación automática)">
 
-**Para cargar el archivo desde el cloud bucket conectado y permitir que AppsFlyer genere la carpeta en la nube para el archivo fuente:**
+**Para cargar el archivo desde el cloud bucket conectado y permitir que AppsFlyer genere la carpeta fuente en la nube:**
 
 1. En la sección **Asignar campos de la fuente**, haz clic en **Cargar campos desde la fuente**.
 2. En la ventana que se abre, selecciona **Cargar desde cloud bucket.**
-3. Haz clic en el enlace **Generar carpetas**.
-   * AppsFlyer genera automáticamente la estructura de carpetas requerida y la carpeta de la fuente en la nube (en la conexión que especificaste, con el nombre de la carpeta de la fuente que especificaste).
-4. Después de que se haya creado la estructura de carpetas de la fuente, se muestra un mensaje de confirmación que incluye un enlace a la carpeta de la fuente. Haz clic en el enlace proporcionado para subir tu archivo de prototipo a la carpeta de la fuente.
-5. Una vez que el archivo haya terminado de cargarse, haz clic en **Aceptar.**
+3. Haz clic en el enlace **Generar carpetas** .
+   * AppsFlyer genera automáticamente la estructura de carpetas necesaria y la carpeta fuente en la nube (en la conexión que has indicado, con el nombre de carpeta fuente que has indicado).
+4. Una vez creada la estructura de carpetas fuente, se muestra un mensaje de confirmación que incluye un enlace a la carpeta fuente. Haz clic en el enlace proporcionado para cargar tu archivo de prototipo en la carpeta fuente.
+5. Cuando termine de cargarse el archivo, haz clic en **Aceptar.**
 
 </Tab>
 
@@ -450,8 +450,8 @@ Para asignar los campos de la fuente a los campos de DCP:
 
 1. En la sección **Asignar campos de la fuente**, haz clic en **Cargar campos desde la fuente**.
 2. En la ventana que se abre, selecciona **Cargar desde cloud bucket.**
-3. **NO** hagas clic en **Generar carpetas.** En su lugar, sube el archivo directamente a [la carpeta de la fuente que creaste para él](#h_01HPKB2ERVZ88MJ35JC66YDPAB).
-4. Una vez que el archivo haya terminado de cargarse, haz clic en **Aceptar.**
+3. **NO** hagas clic en **Generar carpetas.** En su lugar, carga el archivo directamente en [la carpeta fuente que has creado para él](#h_01HPKB2ERVZ88MJ35JC66YDPAB).
+4. Cuando termine de cargarse el archivo, haz clic en **Aceptar.**
 
 </Tab>
 </Tabs>
@@ -466,8 +466,8 @@ Después de cargar los campos de la fuente, cada campo de la fuente (columna) se
 
 > 📘 **Nota:**
 >
-> * Cuando ambas party comparten sus datos fuente, **al menos un campo debe configurarse como identificador** para que los datos a nivel de usuario coincidan entre las fuentes correspondientes. Un identificador es un campo que identifica de forma única a un usuario de la aplicación (por ejemplo, CUID, AppsFlyer ID o correo electrónico con hash).
-> * Aunque no es obligatorio configurar cada uno de los campos fuente (columnas) cargados, es importante para la categorización, la interpretación eficaz de los datos, ayudar a la creación de audiencias, sugerir insights y facilitar de forma eficaz las validaciones.
+> * Cuando ambas party comparten los datos de sus fuentes, **al menos un campo debe configurarse como identificador** para que los datos a nivel de usuario coincidan entre las fuentes correspondientes. Un identificador es un campo que identifica de forma única a un usuario de la aplicación (por ejemplo, un CUID, un AppsFlyer ID o un correo electrónico hashed).
+> * Aunque no es obligatorio configurar todos los campos (columnas) de la fuente cargada, hacerlo es importante para categorizar e interpretar correctamente los datos, facilitar la creación de audiencias, sugerir insights y facilitar las validaciones.
 
 <div id="ai-assisted-field-type-detection" />
 
@@ -497,7 +497,7 @@ Cada campo queda en uno de estos estados:
 
 > 🚧 **Importante:**
 >
-> Igual que con los campos añadidos manualmente, si una asignación sugerida por IA usa un [tipo Lista de...](#importante-2), el archivo fuente debe cargarse o conectarse como Parquet. Los archivos CSV y GZIP no son compatibles con columnas de tipo array.
+> Al igual que con los campos añadidos manualmente, si una asignación sugerida por IA utiliza un [tipo Lista de...](#importante-2), el archivo fuente debe cargarse o conectarse en formato Parquet. Los archivos CSV y GZIP no son compatibles con columnas de tipo array.
 
 **Para eliminar un campo:**
 
@@ -576,7 +576,7 @@ Los tipos de identificador contienen un único valor por fila (por ejemplo, un c
 
 > 🚧 **Importante:**
 >
-> Si una fuente incluye algún campo asignado a **Lista de...** tipo (Lista de identificadores, Lista de números o Lista de texto), el archivo fuente debe subirse o conectarse como Parquet. Los archivos CSV y GZ no admiten columnas de tipo matriz, por lo que es posible que los campos de lista no se ingieran correctamente desde esos formatos.
+> Si una fuente incluye algún campo asignado a **Lista de...** tipo (Lista de identificadores, Lista de números o Lista de texto), el archivo de la fuente debe cargarse o conectarse en formato Parquet. Los archivos CSV y GZ no son compatibles con columnas de tipo array, por lo que es posible que los campos de lista no se ingieran correctamente desde esos formatos.
 
 <div id="reload-source-fields" />
 
@@ -588,7 +588,7 @@ Si la configuración de uno de tus archivos de datos ha cambiado, puedes actuali
 
 > 📘 **Nota:**
 >
-> Al recargar la fuente, los nombres de las columnas de la fuente se restablecen para que coincidan con los nombres actualizados del archivo. Esto sobrescribirá cualquiera de los nombres de campo de la lista y su tipo.
+> Al volver a cargar la fuente, los nombres de sus columnas se restablecen para que coincidan con los nombres de archivo actualizados. Esto sobrescribirá los nombres de los campos de la lista y su tipo.
 
 **Para recargar los campos actualizados desde un archivo:**
 

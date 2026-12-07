@@ -16,7 +16,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T15:07:53Z'
-  edited_at: '2026-09-19T00:21:14Z'
+  edited_at: '2026-11-24T01:45:35Z'
   id: 43521734577809
   locale: es
   section: AppsFlyer Web Attribution
@@ -49,10 +49,10 @@ Si actualmente usas <Anchor target="_blank" href="/marketers/es/docs/people-base
 
 El flujo de Web Performance Measurement sigue una secuencia estructurada de pasos que transforma las visitas sin procesar al sitio en insights de marketing prácticos.
 
-1. [Recopilación de datos](#1-data-collection): El sistema captura los datos de interacción de los usuarios a través del SDK web (Pixel) o de una API de servidor a servidor (S2S).
+1. [Recopilación de datos](#1-data-collection): el sistema captura datos sobre las interacciones de los usuarios mediante el SDK web o una API Server-to-Server.
 2. [Registro de visitas](#2-visit-recording)[:](/docs/web-performance-measurement-overview#2-visit-recording) Captura la llegada del usuario al sitio web y registra un evento de visita, incluso cuando todavía no se conoce la fuente de tráfico.
 3. [Resolución de la fuente de medios](#3-media-source-resolution): Identifica la fuente de medios analizando los parámetros de la URL en un orden de prioridad definido.
-4. [Retraso de identidad de 30 minutos](#4-the-30minute-identity-delay): Retrasa la decisión de atribución durante 30 minutos para permitir la resolución de identidad mediante el login del Usuario.
+4. [Retraso de 30 minutos en la identidad](#4-the-30minute-identity-delay): espera hasta 30 minutos antes de determinar la atribución para poder asociar un evento de login con la visita.
 5. [Vinculación y resolución de identidad](#5-stitching-and-identity-resolution): Enlaza la Sesión actual con un Customer User ID (CUID) persistente o con una cookie del navegador.
 6. [Evento de adquisición de usuarios](#6-user-acquisition-ua-event): Registra el evento que define la adquisición (por ejemplo, `first_visit` o un evento de adquisición personalizado) dentro de la ventana de lookback de UA.
 7. [Periodo previo a la adquisición](#7-preacquisition-period): Atribuye los eventos intermedios que se producen entre la primera visita y el evento de UA.
@@ -72,7 +72,7 @@ En las siguientes secciones se explica cada paso en detalle.
 Una vez que el Usuario llega a la página de destino, AppsFlyer debe capturar esa interacción mediante un listener integrado.
 
 * **SDK web (píxel)**: Un fragmento del lado del cliente <Anchor target="_blank" href="/marketers/es/docs/integrate-appsflyer-web-sdk">implementado directamente en el sitio web o mediante Google Tag Manager (GTM)</Anchor>.
-* **API de servidor a servidor (S2S)**: Una integración robusta del lado del servidor que te ayuda a evitar la prevención de la medición en el navegador y los bloqueadores de anuncios, al tiempo que te permite enriquecer los datos antes de que lleguen a AppsFlyer. La integración S2S puede hacerse directamente desde un servidor del cliente o mediante Google Tag Manager Server Side.
+* **Server-to-Server (S2S) API**: una integración sólida del lado del servidor que funciona independientemente del almacenamiento del navegador y te permite enriquecer los datos antes de que lleguen a AppsFlyer. La integración S2S puede hacerse directamente desde un servidor del cliente o mediante Google Tag Manager Server Side.
 
 </Accordion>
 
@@ -113,7 +113,7 @@ Como la mayoría de los usuarios inician sesión en los 30 minutos posteriores a
 
 <div id="5-stitching-and-identity-resolution" />
 
-<Accordion title="5. Stitching y resolución de identidad">
+<Accordion title="5. ID de usuario de cliente (CUID)">
 
 Una vez identificada la fuente y completado el retraso de 30 minutos, el sistema pasa a "stitching" las sesiones fragmentadas del usuario en un único viaje.
 

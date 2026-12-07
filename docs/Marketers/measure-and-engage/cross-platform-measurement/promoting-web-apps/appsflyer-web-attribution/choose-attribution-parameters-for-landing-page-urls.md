@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T16:46:08Z'
-  edited_at: '2026-08-12T12:10:51Z'
+  edited_at: '2026-11-30T01:34:15Z'
   id: 43525434385809
   locale: es
   section: AppsFlyer Web Attribution
@@ -55,8 +55,11 @@ Web Performance Measurement admite los siguientes parámetros.
 | 6 | `af_anuncio` | Nombre de anuncio | PID no integrados. | Sí | `ad_name` |
 | 7 | `id_del_anuncio_af` | ID de anuncio | PID no integrados. | Sí | `id_adset` |
 | 8 | `utm_source` | Nombre de la app | UTM | Sí | `fuente_de_medios` |
-| 9 | `utm_medium` | Media Type | UTM | No | `media_type` |
+| 9 | `utm_medium` | Ayuda a identificar la fuente de medios y asignar un canal | UTM | No como dimensión independiente | No se exporta como campo independiente. El valor se puede extraer de `event_url` cuando la URL contiene `utm_medium`. |
 | 10 | `utm_campaign` | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. | UTM | Sí | `campaign_name` |
+| 11 | `af_channel` | Canal personalizado que se utiliza cuando se identifica una fuente de medios | PID no integrados. | Sí | `channel` |
+
+Puedes usar `utm_medium` junto con `pid` para ayudar a AppsFlyer a asignar un canal. Para definir el canal por tu cuenta, usa `af_channel`. Tu valor personalizado se usa cuando se identifica una fuente de medios. Consulta <Anchor target="_blank" href="/marketers/es/docs/about-traffic-source-resolution#paso-4-clasificación-de-canales">Clasificación de canales</Anchor>.
 
 <div id="choose-the-right-attribution-parameters" />
 

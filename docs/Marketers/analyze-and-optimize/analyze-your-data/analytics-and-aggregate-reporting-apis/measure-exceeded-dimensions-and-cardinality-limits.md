@@ -103,7 +103,7 @@ La siguiente tabla muestra los límites de cardinalidad por día y por aplicaci�
 
 <Accordion title="Exceeded_Campaign_Limit">
 
-**[![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
+**![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
 
 * Hay disponibles hasta 3000 nombres de campaña únicos por día.
   * En un día, la información de la campaña número 3001 y posteriores se agrupa en la fuente **Exceeded\_Campaign\_Limit**.

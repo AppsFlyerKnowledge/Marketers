@@ -255,7 +255,7 @@ Usa el botón de alternancia que divide la audiencia entre los partners y un gru
 1. En el panel izquierdo de AppsFlyer, ve a **Engage** > **Audiences**.
 2. En la pestaña **Audiences**, selecciona la audiencia.
 3. Ve a la pestaña **Conectar**.  
-   [![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png)](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) La configuración actual muestra:
+   ![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) La configuración actual muestra:
    * El panel superior derecho muestra la audiencia total estimada y los tamaños de carga (para todos los partners).
    * La parte inferior derecha presenta una visualización de:
      * Tamaño de carga estimado para cada partner

@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-03-30T08:39:03Z'
-  edited_at: '2026-08-22T00:10:52Z'
+  edited_at: '2026-12-03T01:47:08Z'
   id: 115001603343
   locale: es
   section: 3rd-party platforms
@@ -51,7 +51,7 @@ En Android, la integración con Braze requiere que el <Anchor target="_blank" hr
 >
 > **Nota Importante**
 >
-> Asegúrate de que las líneas de código se inserten en el lugar correcto: después de iniciar Braze SDK y antes del código de inicialización de AppsFlyer SDK (consulta la sección Inicialización del SDK en nuestra Guía de integración de Android SDK).
+> Asegúrate de insertar las líneas de código en el lugar correcto: después de iniciar Braze SDK y antes del código de inicialización de AppsFlyer SDK.
 
 <Tabs>
 <Tab title="Android">
@@ -77,7 +77,6 @@ Hay dos API de Swift, una con un controlador de finalización y otra que utiliza
 let configuration = Braze.Configuration(
     apiKey: "<BRAZE_API_KEY>",
     endpoint: "<BRAZE_ENDPOINT>")
-configuration.useUUIDAsDeviceId = false
 let braze = Braze(configuration: configuration)
 braze.deviceId {
     brazeDeviceId in
@@ -88,10 +87,9 @@ braze.deviceId {
 **En espera de Swift**
 
 ```swift
-let configuration = Braze. Configuration(
+let configuration = Braze.Configuration(
     apiKey: "<BRAZE_API_KEY>",
     endpoint: "<BRAZE_ENDPOINT>")
-configuration.useUUIDAsDeviceId = false
 let braze = Braze(configuration: configuration)
 let brazeDeviceId = await braze.deviceId()
 AppsFlyerLib.shared().customData = ["brazeDeviceId": brazeDeviceId]
@@ -101,7 +99,6 @@ AppsFlyerLib.shared().customData = ["brazeDeviceId": brazeDeviceId]
 
 ```objectivec
 BRZConfiguration *configurations = [[BRZConfiguration alloc] initWithApiKey:@"BRAZE_API_KEY" endpoint:@"BRAZE_END_POINT"];
-[configurations setUseUUIDAsDeviceId: NO];
 Braze *braze = [[Braze alloc] initWithConfiguration:configurations];
 [braze deviceIdWithCompletion:^(NSString * _Nonnull brazeDeviceId) {
     NSLog(@">>[BRZ]: %@", brazeDeviceId);
@@ -141,15 +138,15 @@ AppsFlyer.setAdditionalData(customData);
    **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>.
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de integración">
 
-La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
+La pestaña Integración está dividida en diferentes secciones, tal como se describe a continuación.
 
 <div id="activate-partner" />
 
 ### Activar partner
 
-En la **primera visita** aquí, debes ***Activar el Partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
+En tu **primera visita** aquí, debes ***Activar el partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El interruptor DEBE estar ENCENDIDO mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -160,17 +157,21 @@ Braze se conecta con AppsFlyer a través de una clave API única y un punto fina
 
 **Para obtener la clave API y el punto final REST de Braze:**
 
-1. En tu cuenta de Braze, en **Technology Partners,** ve a **Atribución**.
-2. Selecciona**AppsFlyer**.  ![Selecciona AppsFlyer como partner tecnológico en Braze](https://files.readme.io/db96e8b5e2363f5250c6c1146a1f7a15e1ed6457fe4543dbe649f8818bb5db78-360017328637.png)
-3. En **Data Import for Install Attribution**, haz clic en Generate API Key.
-4. ¡Importante!
-5. En AppsFlyer, inserta la clave API de Braze y el punto final REST.  ![Introduce la clave API y el endpoint REST de Braze en AppsFlyer](https://files.readme.io/b13aba84c394c0b4603e0aad2edd723525dadf204250349620b571bc47b0ba9d-360001907229.png)
-6. Haz clic en **Guardar y Cerrar**.
+1. En tu cuenta de Braze, ve a **Atribución** dentro de **Partners tecnológicos**.
+2. Selecciona **AppsFlyer**.
+
+   <Image align="center" alt="Selecciona AppsFlyer como partner tecnológico en Braze" src="https://files.readme.io/db96e8b5e2363f5250c6c1146a1f7a15e1ed6457fe4543dbe649f8818bb5db78-360017328637.png" />
+3. En **Importación de datos para atribución de instalación**, haz clic en Generar clave API.
+4. Copia la clave API generada y el punto final REST.
+5. En AppsFlyer, inserta la clave API de Braze y el punto final REST.
+
+   <Image align="center" alt="Introduce la clave de la API de Braze y el endpoint REST en AppsFlyer" src="https://files.readme.io/b13aba84c394c0b4603e0aad2edd723525dadf204250349620b571bc47b0ba9d-360001907229.png" />
+6. Haz clic en **Guardar y Cerrar**
 
 Una vez que haya guardado la configuración, AppsFlyer envía los siguientes datos a Braze para cada instalación orgánica y no orgánica:
 
 * Identificación de desarrollador de Braze
-* Fuente de medios
+* Media Source
 * Nombre de la campaña
 * Nombre adgroup
 * Nombre de anuncio
@@ -181,11 +182,11 @@ Una vez que haya guardado la configuración, AppsFlyer envía los siguientes dat
 
 AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de Braze. Usa esta sección para definir el envío de estos postbacks.
 
- <Image align="center" alt="Sección de postbacks predeterminados" src="https://files.readme.io/0144ced7a8f0e6eec2a4847971c1d058efde9bdb0efbef961c6451a4c7e81ccf-18274450980753.png" />
+<Image align="center" alt="Sección de postbacks predeterminada" src="https://files.readme.io/0144ced7a8f0e6eec2a4847971c1d058efde9bdb0efbef961c6451a4c7e81ccf-18274450980753.png" />
 
-Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks a Braze para cualquier usuario que descargue la aplicación.
+Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks a Braze por cada usuario que descargue la aplicación.
 
-Haz clic en **Save** (Guardar).
+Haz clic en **Guardar.**
 
 > 📘 **Note**
 >
@@ -195,7 +196,7 @@ Haz clic en **Save** (Guardar).
 
 </Accordion>
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Los enlaces de atribución no están disponibles para Braze.
 
@@ -225,10 +226,10 @@ Los permisos no están disponibles para Braze.
 
 Su base de usuarios se puede segmentar por datos de atribución en el panel de Braze utilizando los filtros de atribución de instalación.
 
- <Image align="center" alt="Filtros de atribución de instalación en el dashboard de Braze" src="https://files.readme.io/7289491d4d301eb38618298536ac5b895a610024bf162c733409d3f50b10b8f4-360001908045.png" />
+<Image align="center" alt="Filtros de atribución de instalación en el dashboard de Braze" src="https://files.readme.io/7289491d4d301eb38618298536ac5b895a610024bf162c733409d3f50b10b8f4-360001908045.png" />
 
 Además, los datos de atribución de un usuario en particular están disponibles en el perfil de cada usuario en el panel de control de Braze.
 
- <Image align="center" alt="Datos de atribución en un perfil de usuario de Braze" src="https://files.readme.io/d9ee5206a8bf3c092c5297c361cf38b2c77717fbb9638b282032e4fc4c31091e-360001907289.png" />
+<Image align="center" alt="Datos de atribución en un perfil de usuario de Braze" src="https://files.readme.io/d9ee5206a8bf3c092c5297c361cf38b2c77717fbb9638b282032e4fc4c31091e-360001907289.png" />
 
 <div data-zendesk-anchors="integration-overview=resumen-general-de-la-integraci%C3%B3n h_01H9FK453A9W5DCPR4X8PR06MZ=resumen-general-de-la-integraci%C3%B3n setting-up-braze=configuraci%C3%B3n-de-braze h_01H9FK453AWXF006KEVKD797QF=configuraci%C3%B3n-de-braze activate-partner=activar-partner h_01H9FK453AVK4YKF41FEP0YRJN=activar-partner general-settings=configuraci%C3%B3n-general h_01H9FK453AG6AXA7J43X6NGZT1=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01H9FK453ASAKVHT7GV8BG56YS=postbacks-predeterminados viewing-user-attribution-data-in-braze=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze h_01H9FK453AQXG7NNT2841686MJ=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze" />

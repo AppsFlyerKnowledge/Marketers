@@ -13,5 +13,5 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/15173289016593-Visi%C3%B3n-general
 ---
-- [Guía ROI360: datos de costos e ingresos](/docs/roi360-guide-cost-and-revenue-data)
-- [Guía de onboarding de ROI360](/docs/roi360-onboarding-guide)
+- [Guía de ROI360: datos de costos e ingresos](/docs/roi360-guide-cost-and-revenue-data)
+- [ROI360: guía de onboarding](/docs/roi360-onboarding-guide)

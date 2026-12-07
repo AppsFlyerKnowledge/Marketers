@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-07-05T13:42:23Z'
-  edited_at: '2026-10-30T03:39:00Z'
+  edited_at: '2026-12-02T01:35:20Z'
   id: 48439655791249
   locale: es
   section: Measure paid media
@@ -99,7 +99,10 @@ El interruptor de Privacidad avanzada (AP) controla cómo se envían los eventos
 
 > 📘 **Note**
 >
-> OpenAI no recopila ni comparte el IDFA en dispositivos iOS, por lo que la única forma de garantizar que se envíen postbacks sin atribuir es desactivar la privacidad avanzada.
+> OpenAI no recopila ni comparte el IDFA en los dispositivos iOS, por lo que la atribución en iOS siempre es probabilística. Como resultado, cuando la privacidad avanzada está activada:
+>
+> * Los postbacks sin atribuir no se envían en ningún caso
+> * Los postbacks atribuidos se envían como postbacks agregados de Advanced Privacy, solo con datos de atribución y sin ningún identificador de usuario ni de dispositivo (click ID, ID de dispositivo, dirección IP, agente de usuario, etc.). Como resultado, OpenAI no puede vincular estos eventos por su parte.
 
 <div id="advanced-matching-data-sharing" />
 
@@ -160,6 +163,12 @@ ChatGPT Ads admite los siguientes eventos estándar, además de una alternativa 
 | subscription\_created | Comienza la suscripción de pago. |
 | app\_opened | El usuario abre la app móvil. |
 | custom | Cualquier evento que no esté contemplado en la taxonomía estándar. |
+
+**Nota**: Para cada evento que se envíe a ChatGpt Ads (incluidos «App instalada» y «App abierta»), Open AI exige que el anunciante cree primero el evento de conversión en su administrador de anuncios. Por favor, sigue estos pasos:
+
+1. En O**penAI Ads Manager**, ve a **Conversiones > Eventos de conversión** y selecciona **Crear eventos de conversión**.
+2. Selecciona la **fuente de datos de AppsFlyer** que creaste al obtener tu **ID de píxel** anteriormente
+3. Para cada evento de AppsFlyer que tengas previsto enviar, elige en el menú desplegable el **evento base** correspondiente (por ejemplo, enviamos las instalaciones como «Aplicación instalada») y haz clic en «**Crear**»
 
 **Desduplicación de eventos**
 

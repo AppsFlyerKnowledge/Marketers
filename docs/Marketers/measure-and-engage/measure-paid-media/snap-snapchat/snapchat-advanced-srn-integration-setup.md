@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-06-13T12:28:59Z'
-  edited_at: '2026-10-09T00:15:00Z'
+  edited_at: '2026-11-26T01:23:34Z'
   id: 211011983
   locale: es
   section: Snap (Snapchat)
@@ -343,5 +343,13 @@ Las agencias que trabajan en nombre de los anunciantes pueden activar la integra
 Snapchat exige que los proveedores de atribución eliminen sus datos de nivel de usuario 12 meses después de la instalación. Esto significa que los eventos efectuados por estos usuarios 12 meses después de que hayan instalado la aplicación se cuentan como orgánicos.
 
 Los datos agregados anteriores permanecen iguales.
+
+> 📘 **Note**
+>
+> **Tipo de engagement enriquecido:**
+>
+> * Como parte de la integración con Snapchat, Snapchat reporta a AppsFlyer las visualizaciones comprometidas y los clics comprometidos
+> * Las visualizaciones comprometidas y los clics comprometidos tienen la misma prioridad que un clic y utilizan la ventana de lookback de los clics
+> * Saber más <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">AQUÍ</Anchor>
 
 <div data-zendesk-anchors="overview=resumen 01H8F1RWVPTHBDGF3830DY7G7M=resumen setting-up-snapchat-integration=configura-la-integraci%C3%B3n-de-snapchat 01H7WQ47ECTZHPKMG5Z5ZPAND5=configura-la-integraci%C3%B3n-de-snapchat activate-partner=activar-partner 01H7WQ47ECZB5GNCQ0XH68N1DK=activar-partner general-settings=configuraci%C3%B3n-general 01H7WQ47ECQSQPP63H398NTQ6M=configuraci%C3%B3n-general h_01_advanced-privacy=privacidad-avanzada advanced-privacy=privacidad-avanzada h_01_advanced-matching-data-sharing=uso-compartido-de-datos-de-advanced-matching advanced-matching-data-sharing=uso-compartido-de-datos-de-advanced-matching install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-retargeting inapp-event-postback-settings=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app 01H7WQ47ED1HYEBHFJDHTB6HJH=cost-data-sync-status 01H7WQ47ED3P53B269W93Z341E=stop-snapchat-cost-sync web-to-app-measuring-app-activity-for-nonapp-campaigns=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones h_01JJMAS0W9WMEPJCQWD9BXAEZ2=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones deep-linking-with-snapchat=enlaces-profundos-con-snapchat 01H7WQ47EDC973V7CPE38QAQE7=enlaces-profundos-con-snapchat how-to-set-up-deep-links-on-snap-platform=configura-enlaces-profundos-en-la-plataforma-snap 01H7WQ47EDJAX2DW7A2JJ4XVJN=configura-enlaces-profundos-en-la-plataforma-snap deferred-deep-linking-with-snapchat=enlaces-profundos-diferidos-con-snapchat 01H7WQ47EDS3MYRN9A9ZPHXG9Z=enlaces-profundos-diferidos-con-snapchat setting-up-snapchat-for-agencies=configuraci%C3%B3n-de-snapchat-para-agencias 01H7WQ47EDARK9SSP47V5MGX18=configuraci%C3%B3n-de-snapchat-para-agencias agency-limitations=limitaciones-para-agencias h_01HHVGS94CB9XC0T63VFDZ18JS=limitaciones-para-agencias raw-data-restrictions=restricciones-de-raw-data h_01HA3XZPWSKVRX7VTRXT1WQ1EZ=restricciones-de-raw-data keeping-snapchat-data=retenci%C3%B3n-de-datos-de-snapchat 01H7WQ47ED9STKS1CVW5EXYX0Z=retenci%C3%B3n-de-datos-de-snapchat" />

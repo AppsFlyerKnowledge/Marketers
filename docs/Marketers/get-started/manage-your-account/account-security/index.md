@@ -1,6 +1,8 @@
 ---
 title: Seguridad de la cuenta
-excerpt: Conecta de forma segura los usuarios de tu cuenta y sistemas de BI con servicios de AppsFlyer
+excerpt: >-
+  Conecta de forma segura los usuarios de tu cuenta y sistemas de BI con
+  servicios de AppsFlyer
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -15,7 +17,7 @@ x-zendesk:
 ---
 - [Autenticación SSO](/docs/sso-authentication)
 - [Centro de Seguridad <span class="af-star">★</span>](/docs/security-center)
-- [Gestión de Dev Key](/docs/dev-key-management)
+- [Gestión de Dev Keys](/docs/dev-key-management)
 - [Paquete de seguridad de nivel empresarial](/docs/enterprise-grade-security-package)
 - [Implementando y usando el inicio de sesión 2FA](/docs/implementing-and-using-2fa-login)
 - [Gestión de tokens de AppsFlyer](/docs/managing-appsflyer-tokens)

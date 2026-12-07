@@ -13,14 +13,14 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-04-12T15:09:07Z'
-  edited_at: '2026-10-20T03:44:58Z'
+  edited_at: '2026-11-26T01:19:20Z'
   id: 45670116601617
   locale: es
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/es/articles/45670116601617
 ---
-> **At a glance:** La API S2S para la Medición del performance web te permite enviar visitas web y eventos a AppsFlyer directamente desde tu Servidor, eludiendo las limitaciones del navegador, como los bloqueadores de anuncios y las restricciones de cookies. Úsala junto con el SDK web o por sí sola para obtener Datos de atribución más completos y de mayor calidad y mejor recursos.
+> **At a glance:** La API S2S para la medición del performance web te permite enviar visitas web y eventos a AppsFlyer directamente desde tu servidor, sin depender del almacenamiento del navegador. Úsala junto con el SDK web o por sí sola para obtener Datos de atribución más completos y de mayor calidad y mejor recursos.
 
 <div id="about-the-s2s-api-for-web-attribution" />
 
@@ -28,7 +28,7 @@ x-zendesk:
 
 AppsFlyer admite dos formas de enviar datos web para la Atribución: el SDK web (del lado del cliente) y la API S2S (server-to-server, o S2S). Puedes usar cualquiera de los dos métodos de forma independiente o combinarlos según tu configuración y tus necesidades.
 
-El SDK web se ejecuta en el navegador. La API S2S te permite enviar los mismos datos desde tu propio backend. Aquí es donde entra en juego: los navegadores centrados en la privacidad y los bloqueadores de anuncios, como Safari ITP, Firefox ETP y Brave, pueden bloquear o limitar la medición del lado del cliente. Las estimaciones del sector sitúan el bloqueo a nivel de navegador entre el 25 y el 40% de los usuarios web. Como las llamadas S2S se originan en tu servidor y nunca pasan por el navegador, no se ven afectadas en absoluto por estas restricciones.
+El SDK web envía datos desde el navegador. La API S2S envía visitas y eventos directamente desde tu backend, incluidas las renovaciones de suscripciones y los eventos del CRM. También puedes añadir datos relevantes del backend a los eventos antes de enviarlos a AppsFlyer para su atribución.
 
 <div id="how-it-works" />
 
@@ -45,8 +45,10 @@ El SDK web se ejecuta en el navegador. La API S2S te permite enviar los mismos d
 Esto es lo que implica para ti usar la API S2S, desglosado por ventaja:
 
 * **Medir eventos del lado del servidor:** Algunas conversiones nunca pasan por el navegador, por ejemplo, las renovaciones de suscripciones procesadas en el backend o los eventos que se originan en un sistema CRM. S2S es la única forma de incorporarlos a AppsFlyer y vincularlos a la campaña correcta.
-* **Mayor cobertura de medición:** Las llamadas S2S provienen de tu servidor, no del navegador, por lo que los bloqueadores de anuncios, los límites de cookies de Safari ITP y otras restricciones a nivel del navegador no se aplican. Puedes registrar visitas y conversiones que la medición del lado del cliente por sí sola no detectaría.
-* **Enriquecimiento de datos desde el backend:** Con S2S, tu Servidor puede añadir datos adicionales a los eventos antes de enviarlos, incluidos los ID de Usuario del cliente, el correo electrónico hashed o los números de teléfono hashed, los atributos de CRM, el estado de suscripción o cualquier identificador interno. Esto mejora la resolución de identidades y fortalece la calidad de la señal.
+* **Mayor cobertura de medición:** las llamadas S2S se realizan desde tu servidor, no desde el navegador. Puedes registrar visitas y conversiones  
+  que la medición del lado del cliente por sí sola no detectaría.
+* **Enriquecimiento de datos desde el backend:** Con S2S, tu Servidor puede añadir datos adicionales a los eventos antes de enviarlos, incluidos los ID de Usuario del cliente, el correo electrónico hashed o los números de teléfono hashed, los atributos de CRM, el estado de suscripción o cualquier identificador interno. Añadir estos datos mejora la calidad de la señal. Los identificadores hashed  
+  son opcionales, los proporcionas tú y solo se utilizan en tu cuenta.
 * **Seguridad:** Las claves de desarrollador, los identificadores de usuario y cualquier dato adicional permanecen en tu servidor y se envían a través de una conexión segura, lo que te brinda un control total sobre lo que sale de tu infraestructura.
 
 <div id="api-specification" />
@@ -205,7 +207,7 @@ Una visita incluye los parámetros de atribución de los que depende cada evento
 
 Como no hay ningún SDK web que configure por ti la cookie `afUserId`, debes asignarla y gestionarla tú mismo como una cookie HTTP configurada en la cabecera de respuesta `Set-Cookie`, no como una cookie del lado del cliente escrita en JavaScript.
 
-Por eso es importante: una cookie del lado del cliente (configurada mediante `document.cookie`) caduca rápidamente, en tan solo 7 días en Safari o 24 horas en dominios bajo ITP. Cuando caduca, el identificador se restablece y un visitante recurrente parece nuevo. Una cookie configurada por tu servidor no está sujeta a ese límite y puede mantenerse hasta el máximo permitido por el navegador (Chrome permite hasta 400 días). También se puede marcar como `HttpOnly`, por lo que los scripts de la página y los bloqueadores de anuncios no pueden leerla ni eliminarla, y además no depende en absoluto de que se ejecute ningún script en la página.
+Una cookie de origen permite a tu servidor asociar las visitas y los eventos de un mismo navegador para la atribución. Establécela en tu propio dominio mediante la respuesta HTTP y reutiliza su valor en las llamadas posteriores a la API. La duración de la cookie sigue sujeta a las restricciones aplicables del navegador. Configura los ajustes de la cookie según tus requisitos de consentimiento y privacidad.
 
 Para configurarla y leerla:
 

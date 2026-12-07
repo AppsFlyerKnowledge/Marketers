@@ -1,17 +1,15 @@
 - airship-integration-with-appsflyer
-- appcharge-integration-with-appsflyer
-- apptweak-integration-with-appsflyer
 - amplitude-integration-with-appsflyer
+- apptweak-integration-with-appsflyer
+- appcharge-integration-with-appsflyer
 - batch-integration-with-appsflyer
 - braze-formerly-appboy-integration-with-appsflyer
 - clevertap-integration-with-appsflyer
 - convertro-integration-with-appsflyer
-- deltadna-integration-with-appsflyer
 - eulerian-integration-with-appsflyer
 - gameanalytics-integration-with-appsflyer
 - ibm-ubx-integration-guide-with-appsflyer
 - insider-integration-with-appsflyer
-- itunes-app-analytics-integration-with-appsflyer
 - kahuna-integration-with-appsflyer
 - leanplum-integration-with-appsflyer
 - liquid-integration-with-appsflyer
@@ -20,7 +18,6 @@
 - medialyzer-integration-with-appsflyer
 - mixpanel-integration-with-appsflyer
 - moengage-campaign-configuration
-- mparticle-integration-with-appsflyer
 - onesignal-integration-with-appsflyer
 - rockerbox-integration-with-appsflyer
 - salesforce-marketing-cloud-mobilepush-integration-setup
@@ -32,3 +29,6 @@
 - webengage-integration-with-appsflyer
 - winclap-analytics-integration-with-appsflyer
 - xsolla-integration-with-appsflyer
+- deltadna-integration-with-appsflyer
+- itunes-app-analytics-integration-with-appsflyer
+- mparticle-integration-with-appsflyer

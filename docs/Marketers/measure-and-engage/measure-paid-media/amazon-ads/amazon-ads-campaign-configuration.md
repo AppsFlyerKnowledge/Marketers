@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-09-11T00:25:45Z'
+  edited_at: '2026-11-26T01:21:21Z'
   id: 11904659502737
   locale: es
   section: Amazon Ads
@@ -53,8 +53,6 @@ Actualmente, esta integración está abierta a un grupo beta cerrado.
 ## Configuración de Amazon Ads
 
 La integración con Amazon Ads admite la atribución de clics e impresiones. La ventana de configuración incluye las siguientes pestañas: Integración, enlace de atribución, coste, ingresos por publicidad y permisos. Las pestañas disponibles para Amazon Ads son Integración y Permisos.
-
-<div id="note" />
 
 > 📘 **Nota:**
 >
@@ -288,5 +286,15 @@ Actualmente, AppsFlyer admite dos métodos para compartir el consentimiento DMA:
 | Reinstalación y reatribuciones | La reinstalación y la reatribución no son compatibles con esta integración. |
 | Atribución de precarga | La medición de precarga no es compatible como parte de esta integración, pero se puede conseguir mediante la integración heredada amazon\_int. |
 | Limitación del postback | En Android, cuando el campo `advertiserIdEnabled` se establece en "false", la instalación o el re-engagement no se enviará a Amazon aunque el ID del anunciante esté disponible. |
+
+<div id="note-6" />
+
+> 📘 **Note**
+>
+> **Tipo de engagement enriquecido:**
+>
+> * Como parte de la integración con Amazon Ads, Amazon reporta visualizaciones con engagement a AppsFlyer.
+> * Las visualizaciones con engagement tienen la misma prioridad que un clic y usan la ventana de lookback de clics.
+> * Saber más <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">aquí</Anchor>.
 
 <div data-zendesk-anchors="activate-partner=activar-socio 01H88VAJH3B5ESK12D3ATMMVZ8=activar-socio complete-the-setup-in-amazon-ads=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela h_01KMG57HR62CC9TX495SG3WSRD=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela setting-up-amazon-dsp-integration=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=nota 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=activar-socio-1 01H88VAJH34GP7FK1KTJGRDPM7=activar-socio-1 general-settings=configuraci%C3%B3n-general 01H88VAJH3F2FJK5YP3M2V7RWD=configuraci%C3%B3n-general install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H88VAJH3SSG6ZNV7XQ46W5CX=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-reengagement h_01J4RC3GR8B04RNFSD61QK45C0=atribuci%C3%B3n-de-reengagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-retargeting h_01HMXNJVHK9C3FT8E04RE0TH99=nota-1 inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01JEXXHXMEC5M7N1BDSGS3ZZ51=nota-2 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=nota-3 h_01HDNZ59NQEDFC3D8JYGENR1NR=v%C3%A9ase-tambi%C3%A9n deferred-deep-linking=enlaces-profundos-diferidos 01J9G5FQGB0219RGWVW06BQPG7=enlaces-profundos-diferidos raw-data-restrictions=restricciones-de-datos-en-bruto 01JBY7HD39BA9ZNR2N2TYYPBW3=restricciones-de-datos-en-bruto ctvtomobile-attribution=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil h_01JZG6S5TB1888XG9560MKEBF3=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil support-amazon-eu-consent-policy=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73P9FRX51SR3RS4YWVP=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73PDB7FM1RG0VV99707=nota-4 dma-consent-methods=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PNPYT0TRWF089VE9R=nota-5 h_01KP0DJ73PC4ABGRPRDAR7BW5B=v%C3%A9ase-tambi%C3%A9n-1 traits-and-limitations=especificaciones-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=especificaciones-y-limitaciones" />

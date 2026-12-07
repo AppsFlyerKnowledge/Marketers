@@ -1,5 +1,5 @@
 ---
-title: Guía de onboarding de ROI360
+title: 'ROI360: guía de onboarding'
 metadata:
   keywords:
     - ROI
@@ -15,26 +15,26 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-05-23T08:36:31Z'
-  edited_at: '2026-09-11T00:01:07Z'
+  edited_at: '2026-11-20T01:03:44Z'
   id: 25301111725329
   locale: es
   section: Overview
   section_id: 15173289016593
   url: https://support.appsflyer.com/hc/es/articles/25301111725329
 ---
-> **Resumen**: Sigue las instrucciones de esta guía para activar ROI360 para el manejo de datos de costos e ingresos.
+> **Resumen**: Sigue las instrucciones de onboarding de este artículo para poner en marcha ROI360 y obtener datos de costos e ingresos.
 
 <Image align="center" alt="" src="https://files.readme.io/fa3644980702d735f81d7243f91cb0f0d454bd971e83685ab9759ff7bd925e93-26137252926097.png" />
 
 <div id="about-roi360" />
 
-## Sobre ROI360
+## Acerca de ROI360
 
-ROI360 es un conjunto de herramientas únicas para reportes de costos e ingresos que te ofrece datos precisos y actualizados. Gracias a la combinación de datos de costos e ingresos, podrás obtener una visión completa de tu retorno publicitario (ROAS) y de inversión (ROI), permitiéndote optimizar y mejorar.
+ROI360 es un conjunto exclusivo de herramientas de reporte de costos e ingresos que te ofrece los datos más precisos y actualizados. Al combinar los insights de costos e ingresos, obtienes una visión completa de tu retorno de la inversión publicitaria (ROAS) y de tu retorno de la inversión (ROI), y puedes optimizar y mejorar en consecuencia.
 
-Sigue las instrucciones a continuación para activar las herramientas de ROI360 para reportes de costos, ingresos por publicidad e ingresos por compras y suscripciones in-app. El onboarding debe ser completado por marketers, desarrolladores de aplicaciones y desarrolladores de BI.
+Sigue las instrucciones de onboarding que encontrarás a continuación para poner en marcha las herramientas de ROI360 de reporte de costos, ingresos publicitarios e ingresos (compras in-app e ingresos por suscripciones). Para completar el onboarding, tienen que participar los marketers, los desarrolladores de la app y los desarrolladores de BI.
 
-**¡Consejo!** Para incorporarse de manera rápida, prioriza una aplicación y completa todos los pasos para que ROI360 esté activo. Puedes enfocarte en costos, ingresos por publicidad o compras y suscripciones in-app, pero asegúrarte de completar primero el onboarding de una aplicación.
+**¡Consejo!** Para completar el onboarding rápidamente, prioriza una app y completa todos los pasos para que ROI360 esté operativo. Puedes centrarte en los costos, en los ingresos publicitarios o en los ingresos por compras in-app y suscripciones, pero asegúrate de terminar primero el onboarding de una app.
 
 <div id="cost-onboarding" />
 
@@ -42,67 +42,67 @@ Sigue las instrucciones a continuación para activar las herramientas de ROI360 
 
 <Image align="center" alt="" src="https://files.readme.io/0e7102766b3b7cdba3f301ca89c51edf8e4bd2ec88e09bc912ce3c1436c43fcb-26137252929681.png" />
 
-Con la solución de costos de ROI360, obtendrás datos detallados sobre costos y ROI, actualizados varias veces al día. Esto te permitirá gestionar eficazmente los costos de campaña y examinar las asignaciones de presupuesto en distintas fuentes de medios, ya sean ad networks, medios propios o agencias.
+Con la solución de costos de ROI360, obtendrás insights detallados de costos y ROI que se actualizan varias veces al día. Así podrás gestionar de forma eficaz el costo de las campañas y ver cómo se reparte el presupuesto entre las distintas fuentes de medios (ad networks), campañas y geolocalizaciones, tanto si trabajas con ad networks como con medios propios o agencias.
 
-Después de finalizar el onboarding de costos, podrás:
+Cuando completes el onboarding de costos, podrás:
 
-* Conseguir vistas generales completas y actualizadas de los costos de campaña con consolidación automática de todas las fuentes de medios.
-* Basar tu análisis de datos en información de costos precisa, actualizada después de la instalación.
-* Los usuarios avanzados de ROI360 pueden transmitir datos de costos detallados a tu sistema de BI hasta 4 veces al día.
-* Gestionar las tarifas de la agencia y medir con precisión los costos totales de la campaña para asegurar la supervisión y transparencia financiera.
+* Obtener una visión general completa y actualizada de los costos de las campañas, con la consolidación automática de todas las fuentes de medios.
+* Basar tus análisis en los datos de costos más precisos, actualizados después de la instalación.
+* Si usas ROI360 Advanced, enviar datos de costos detallados a tu sistema de BI hasta 4 veces al día.
+* Gestionar las comisiones de agencia y medir con precisión el costo total de las campañas para tener control financiero y transparencia.
 
 | Tarea | Objetivo | Acciones requeridas | ¿Quiénes están involucrados? |
 | --- | --- | --- | --- |
-| Conecta las integraciones de la API de costos para todas las ad networks con las que trabajas. | Obtén datos de costos de cada fuente vinculada a la atribución al nivel más detallado. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">Habilita la API de costos</Anchor> para cada ad network en la interfaz de AppsFlyer. **Nota:** Antes de integrar, debes obtener las credenciales o información para iniciar sesión en cada ad network. | Comercializador |
-| Configura reportes ETL de costos. (Disponible para suscriptores de ROI360 Advanced) | Visualiza datos de costos de campaña con la mejor granularidad disponible por fuente de medios, actualizados hasta 4 veces al día. | Configura reportes ETL de costos para <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl-for-aws-s3">AWS S3</Anchor> o <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl-for-gcs">GCS</Anchor>. | Marketer / Desarrollador de BI |
-| Sube datos de costos mediante Importación de costos. | Obtén datos de costos:<ul><li>Para ad networks que no reportan costos a través de la API o clics.</li><li>Al utilizar enlaces de OneLink para anuncios a través de influencers, etc.</li><li>Cuando necesitas corregir datos de costos.</li></ul> | Sube o envía por correo archivos de datos de costos usando <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Importar costos</Anchor>. | Comercializador |
-| Configura las tarifas de la agencia. | Si trabajas con agencias, obtén el costo total de campaña, incluyendo el porcentaje de tarifas que cobran por tráfico. | Crea <Anchor target="_blank" href="/marketers/es/docs/incorporate-agency-fees-into-campaign-costs">reglas de tarifas de agencia</Anchor> para cada agencia con la que trabajes. | Comercializador |
+| Conecta las integraciones de costos por API de todas las ad networks con las que trabajas. | Obtener datos de costos de todas las fuentes, vinculados a la atribución con el máximo nivel de granularidad. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">Activa la API de costo</Anchor> de cada ad network en la interfaz de AppsFlyer. **Nota**: Antes de hacer la integración, necesitas las credenciales o los datos de inicio de sesión de cada ad network. | Marketer |
+| Configura los reportes de Cost ETL. (Disponible para los suscriptores de ROI360 Advanced) | Ver los datos de costos de las campañas con la mejor granularidad disponible para cada fuente de medios, actualizados hasta 4 veces al día. | Configura los reportes de Cost ETL para <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl-for-aws-s3">AWS S3</Anchor> o <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl-for-gcs">GCS</Anchor>. | Marketer/Desarrollador de BI |
+| Sube los datos de costos con la importación de costos | Obtener datos de costos:<ul><li>De las ad networks que no reportan el costo por API ni por clic.</li><li>Cuando usas enlaces de OneLink para hacer publicidad con influencers, etc.</li><li>Cuando necesitas corregir datos de costos.</li></ul> | Sube los archivos de datos de costos o envíalos por correo electrónico con <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Importar costos</Anchor>. | Marketer |
+| Configura las comisiones de agencia. | Si trabajas con agencias, obtener el costo total de las campañas, incluido el porcentaje de comisión que cobran las agencias por el tráfico. | Crea <Anchor target="_blank" href="/marketers/es/docs/incorporate-agency-fees-into-campaign-costs">reglas de comisiones de agencia</Anchor> para cada agencia con la que trabajas. | Marketer |
 
 </Accordion>
 
 <div id="ad-revenue-onboarding" />
 
-<Accordion title="Onbaording de ingresos publicitarios">
+<Accordion title="Onboarding de ingresos publicitarios">
 
 <Image align="center" alt="" src="https://files.readme.io/877e4abddd466bbe7dfa31f7fffb2f17fe3e6419f3bf6345e9d619253126b0e6-26137252932369.png" />
 
-La solución de ingresos publicitarios de ROI360 te proporcionará datos detallados sobre ingresos publicitarios, actualizados varias veces al día.
+Con la solución de ingresos publicitarios de ROI360, recibirás datos de ingresos publicitarios valiosos y granulares que se actualizan varias veces al día.
 
-Una vez completado el onboarding de ingresos publicitarios, incluyendo la conexión a plataformas de mediación o redes de monetización, la implementación de la API a nivel de impresión y el intercambio de datos con partners de UA, podrás:
+Cuando completes el onboarding de ingresos publicitarios, lo que incluye conectarte a las plataformas de mediación o redes de monetización con las que trabajas, implementar la API del SDK de ingresos publicitarios a nivel de impresión y compartir los datos con los partners de UA, podrás:
 
-* Acceder a datos precisos y actualizados sobre ingresos publicitarios en todos los dashboards y reportes de AppsFlyer.
-* Transmitir datos a tu sistema de BI con el nivel de detalle y actualización que requiera.
-* Mejorar el rendimiento de la campaña al permitir que las redes de UA optimicen según las métricas de ingresos publicitarios.
+* Obtener datos de ingresos publicitarios precisos y actualizados en todos los dashboards y reportes de AppsFlyer.
+* Enviar datos a tu sistema de BI con la granularidad y la frecuencia de actualización que necesites.
+* Mejorar la performance de las campañas haciendo que las redes de UA optimicen en función de las métricas de ingresos publicitarios.
 
 | Tarea | Objetivo | Acciones requeridas | ¿Quiénes están involucrados? |
 | --- | --- | --- | --- |
-| Decide tu tipo de integración para la atribución de ingresos publicitarios. | Conoce los beneficios de cada tipo de integración y elige el que mejor se adapta a tus necesidades empresariales. | Infórmate sobre los distintos <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#integration-types-for-ad-revenue-attribution">tipos de integración de ingresos publicitarios</Anchor> y elige uno. | Comercializador |
-| Conéctate a todas las redes de mediación y monetización de ingresos publicitarios con las que colaboras. | Obtén datos de ingresos publicitarios de tus redes de mediación o monetización. | <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">Conecta las integraciones de ingresos publicitarios</Anchor> en la interfaz de AppsFlyer. | Comercializador |
-| Implementa la API del SDK de ingresos publicitarios a nivel de impresión. | <ul><li>Relevante para tipos de integración a nivel de SDK.</li><li>Obtén datos de ingresos publicitarios con una actualización casi en tiempo real.</li></ul> | <ol><li>Integra la <Anchor target="_blank" href="/marketers/es/docs/integrate-the-roi360-ad-revenue-sdk-api">API del SDK de ingresos publicitarios de ROI360 de AppsFlyer</Anchor>.</li><li>Para visualizar los ingresos publicitarios en el dashboard de SKAN, activa la <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#report-events-by-servertoserver-api">compatibilidad de servidor a servidor de SKAdNetwork</Anchor>.</li></ol> | Desarrollador/Marketer |
-| Comparte datos de ingresos publicitarios con partners de adquisición de usuarios (UA). | Las ad networks de UA pueden utilizar estos datos de ingresos para optimizar sus campañas. | <ol><li>Aprende sobre los 2 <Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#sobre-el-uso-compartido-de-datos-de-ingresos-publicitarios-con-partners">métodos para compartir datos de ingresos publicitarios con partners de UA</Anchor>.</li><li><Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#procedimientos">Implementa el método</Anchor> que elijas.</li></ol> | Comercializador |
-| Configura reportes ETL de ingresos. (Disponible para suscriptores de ROI360 Advanced) | Transmite y visualiza datos de ingresos publicitarios en tu BI con la mejor granularidad posible, actualizándose varias veces al día. | Configura <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes ETL de ingresos publicitarios</Anchor>. | Marketer / Desarrollador de BI |
+| Decide el tipo de integración de atribución de ingresos publicitarios. | Conocer las ventajas de cada tipo de integración y decidir cuál se adapta mejor a las necesidades de tu negocio. | Infórmate sobre los distintos <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#integration-types-for-ad-revenue-attribution">tipos de integración de ingresos publicitarios</Anchor> y elige 1. | Marketer |
+| Conéctate a todas las redes de mediación y monetización de ingresos publicitarios con las que trabajas. | Obtener los datos de ingresos publicitarios de tus redes de mediación o monetización. | <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">Conecta las integraciones de ingresos publicitarios</Anchor> en la interfaz de AppsFlyer. | Marketer |
+| Implementa la API del SDK de ingresos publicitarios a nivel de impresión. | <ul><li>Se aplica a los tipos de integración a nivel de SDK.</li><li>Obtener datos de ingresos publicitarios actualizados casi en tiempo real.</li></ul> | <ol><li>Integra la <Anchor target="_blank" href="/marketers/es/docs/integrate-the-roi360-ad-revenue-sdk-api">API del SDK de ingresos publicitarios de AppsFlyer ROI360</Anchor>.</li><li>Para ver los datos de ingresos publicitarios en el dashboard de SKAN, activa la <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#report-events-by-servertoserver-api">compatibilidad servidor a servidor de SKAdNetwork</Anchor>.</li></ol> | Desarrollador/Marketer |
+| Comparte los datos de ingresos publicitarios con los partners de UA. | Las ad networks de UA pueden usar los datos de ingresos publicitarios para optimizar sus campañas de UA. | <ol><li>Infórmate sobre los 2 <Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#sobre-el-uso-compartido-de-datos-de-ingresos-publicitarios-con-partners">métodos para compartir los datos de ingresos publicitarios con los partners de UA</Anchor>.</li><li><Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#procedimientos">Implementa el método</Anchor> que elijas.</li></ol> | Marketer |
+| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos publicitarios en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos publicitarios</Anchor>. | Marketer / Desarrollador de BI |
 
 </Accordion>
 
 <div id="revenue-onboarding" />
 
-<Accordion title="Introducción a ingresos por compras y suscripciones in-app.">
+<Accordion title="Onboarding de ingresos por compras in-app y suscripciones">
 
 <Image align="center" alt="" src="https://files.readme.io/811c90ec42465994455fe42be8400b4ebb94ab6d1a5703bc9a77251aba95ed3b-26137252934545.png" />
 
-Con la solución de ingresos de ROI360, obtienes un control proactivo sobre tus flujos de ingresos.
+Con la solución de ingresos de ROI360, controlas de forma proactiva tus fuentes de ingresos.
 
-Al completar el onboarding de ingresos, incluyendo la configuración de notificaciones de la tienda y la implementación de las APIs del SDK para compras en Android e iOS, podrás:
+Cuando completes el onboarding de ingresos, lo que incluye configurar las notificaciones de las tiendas e implementar las API del SDK de compras para Android e iOS, podrás:
 
-* Establecer validación y medición automática para transacciones en App Store y Google Play.
-* Disfrutar de reportes de ingresos precisos sin necesidad de esfuerzos adicionales del desarrollador; ROI360 se encargará de registrar todos los eventos de ingresos in-app por ti.
-* Obtener mediciones de ingresos precisas para gestionar iniciativas de crecimiento estratégico en toda tu cartera.
+* Establecer la validación y la medición automáticas de las transacciones de App Store y Google Play.
+* Disfrutar de un reporte de ingresos preciso y sin complicaciones, sin que tus desarrolladores tengan que hacer nada más: ROI360 se encarga de registrar por ti todos los eventos in-app de ingresos.
+* Obtener mediciones precisas de los ingresos para gestionar de forma eficaz las iniciativas estratégicas de crecimiento de todo tu portfolio.
 
 | Tarea | Objetivo | Acciones requeridas | ¿Quiénes están involucrados? |
 | --- | --- | --- | --- |
-| Implementa la solución de ingresos por suscripciones y compras in-app de ROI360. | Valida y mide automáticamente los ingresos de compras in-app, suscripciones auto renovables y eventos relacionados que llegan a través de App Store (iOS) o Google Play (Android). | Sigue <Anchor target="_blank" href="/marketers/es/docs/purchase-and-subscription-validation-overview">estas instrucciones</Anchor> para:<ol><li>Configurar la integración con Google Play.</li><li>Configurar la integración con iOS App Store.</li><li>Integrar el conector del SDK de compra de AppsFlyer.</li><li>Probar la medición de las compras in-app y los ingresos por suscripción.</li><li>Lanzar las versiones de la aplicación con el conector SDK.</li></ol> | Desarrollador/Marketer |
-| Configura reportes ETL de ingresos. (Disponible para suscriptores de ROI360 Advanced) | Transmite y visualiza datos de ingresos en tu BI con la mejor granularidad, actualizándose varias veces al día. | Configura <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes ETL de ingresos</Anchor>. | Marketer / Desarrollador de BI |
+| Implementa la solución de ingresos por compras in-app y suscripciones de ROI360. | Validar y medir automáticamente los ingresos de las compras in-app, las suscripciones con renovación automática y los eventos relacionados que llegan a través de App Store (iOS) o Google Play (Android). | Sigue <Anchor target="_blank" href="/marketers/es/docs/purchase-and-subscription-validation-overview">estas instrucciones</Anchor> para:<ol><li>Configurar la integración con Google Play.</li><li>Configurar la integración con App Store para iOS.</li><li>Integrar el conector del SDK de compras de AppsFlyer.</li><li>Probar la medición de los ingresos por compras in-app y suscripciones.</li><li>Publicar las versiones de la app con el conector del SDK.</li></ol> | Desarrollador/Marketer |
+| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos</Anchor>. | Marketer / Desarrollador de BI |
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=sobre-roi360 h_01HKHGX9JJQQCKF9SDZRSCM1XJ=sobre-roi360 h_01HYJ8PSPTFR6QH329TBR73AXM=cost-onboarding h_01HYJ8PSPTKBZ60TF7T0EMSCXW=ad-revenue-onboarding h_01HYJ8PSPTWK4SEGVJWG5J86E2=revenue-onboarding" />
+<div data-zendesk-anchors="overview=acerca-de-roi360 h_01HKHGX9JJQQCKF9SDZRSCM1XJ=acerca-de-roi360 h_01HYJ8PSPTFR6QH329TBR73AXM=cost-onboarding h_01HYJ8PSPTKBZ60TF7T0EMSCXW=ad-revenue-onboarding h_01HYJ8PSPTWK4SEGVJWG5J86E2=revenue-onboarding" />

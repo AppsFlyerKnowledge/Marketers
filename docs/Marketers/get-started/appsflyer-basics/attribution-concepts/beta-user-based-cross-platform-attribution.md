@@ -12,7 +12,7 @@ x-zendesk:
     - Cross-Platform Measurement
     - pm-gil-bouchnik
   created_at: '2025-09-16T13:58:09Z'
-  edited_at: '2026-08-17T11:49:09Z'
+  edited_at: '2026-11-24T01:39:07Z'
   id: 39104189339793
   locale: es
   section: Attribution concepts
@@ -25,7 +25,7 @@ x-zendesk:
 
 ## ¿Qué es la atribución basada en usuarios?
 
-Es un modelo multiplataforma que se basa en un <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario cliente (CUID)</Anchor> persistente para vincular eventos de conversión entre plataformas. Mediante el uso del CUID, el modelo atribuye toda la actividad a la fuente de medios original que impulsó el primer evento de conversión del usuario.
+Es un modelo multiplataforma que se basa en un <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario cliente (CUID)</Anchor> persistente para vincular eventos de conversión entre plataformas. Proporcionas el CUID y solo enlaza la actividad de tus propios usuarios dentro de tu cuenta. Mediante el uso del CUID, el modelo atribuye toda la actividad a la fuente de medios original que impulsó el primer evento de conversión del usuario.
 
 > 📘 **Note**
 >
@@ -117,7 +117,7 @@ Es el período (de 1-4 horas) durante el cual AppsFlyer procesa los eventos in-a
 
 > 👍 **Tip**
 >
-> Para maximizar la coincidencia entre plataformas, siempre incluye un CUID en cada evento in-app enviado.
+> Para maximizar la coincidencia entre plataformas, siempre incluye un CUID en cada evento in-app enviado. Proporcionas el CUID y su uso se limita a tu cuenta. Eres responsable de obtener cualquier consentimiento de los usuarios que requiera su uso.
 
 <div id="set-up-cross-platform-attribution" />
 

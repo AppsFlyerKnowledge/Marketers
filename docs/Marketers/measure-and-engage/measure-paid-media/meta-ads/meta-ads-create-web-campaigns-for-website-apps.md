@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-28T14:18:14Z'
-  edited_at: '2026-10-20T03:48:33Z'
+  edited_at: '2026-11-24T01:49:06Z'
   id: 46172666260241
   locale: es
   section: Meta ads
@@ -107,6 +107,12 @@ Para activar la integración de Meta Ads:
 
 Puedes definir qué eventos de conversión web envía AppsFlyer a Meta Ads asociando los eventos de AppsFlyer con los eventos de Meta Ads. Estos postbacks pueden consultarse en el <Anchor target="_blank" href="https://www.facebook.com/business/help/1541268312717919?id=818859032317965">Administrador de eventos de Meta</Anchor>. Meta utiliza los eventos asociados para optimizar las campañas y generar reportes.
 
+<div id="note-4" />
+
+> 📘 **Nota**
+>
+> AppsFlyer envía los postbacks de eventos in-app a Meta Ads una vez finalizada la atribución. De media, la atribución tarda entre 1 h 40 min y 2 h 40 min.
+
 Para configurar los postbacks de eventos in-app:
 
 1. Activa **postbacks de eventos in-app**.
@@ -128,13 +134,13 @@ Para configurar los postbacks de eventos in-app:
 8. [Opcional] Haz clic en el icono **Agregar condición** para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 9. Haz clic en **Guardar integración**.
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Note**
 >
 > Si también ejecutas el Meta Pixel en tu sitio web, envía el mismo ID de evento tanto a AppsFlyer como a Meta para que AppsFlyer pueda deduplicar los eventos:
 >
-> * Incluye `af_customer_event_id` en el payload del evento que envías a AppsFlyer. En el caso del SDK web, envíalo dentro de `eventValue`. En la API S2S (server-to-server), envíalo como un campo de nivel superior o dentro de `event_value`.
+> * Incluye `af_customer_event_id` en el payload del evento que envías a AppsFlyer. En el SDK de web, envíalo dentro de `eventValue`. En la API S2S (server-to-server), envíalo como un campo de nivel superior o dentro de `event_value`.
 > * Envía el mismo valor en el evento de Pixel correspondiente.
 >
 > AppsFlyer reenvía este valor a Meta como ID del evento. Meta lo utiliza después para deduplicar el evento del servidor que recibe de AppsFlyer con el evento de Pixel, de modo que AppsFlyer cuente la conversión una sola vez.
@@ -143,7 +149,7 @@ Para configurar los postbacks de eventos in-app:
 >
 > Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/integrate-appsflyer-web-sdk">[beta] Integrate AppsFlyer Web SDK</Anchor>.
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Nota**
 >
@@ -170,7 +176,7 @@ Completa los siguientes pasos en Meta Ads Manager.
    1. En Meta Ads, selecciona el evento personalizado que quieras establecer como objetivo de la campaña y márcalo como acción de conversión.
    2. En AppsFlyer, en la página **integración de Meta Web**, en **Postback de eventos in-app**, asigna un evento de AppsFlyer a un evento de partner personalizado en la columna **Mapped to partner event**. Asígnale el mismo nombre que la acción de conversión en Meta Ads.
 
-   <div id="note-6" />
+   <div id="note-7" />
 
    > 📘 **Nota**
    >
@@ -218,9 +224,9 @@ Ejemplo de una URL resultante:
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-7" />
+<div id="note-8" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Meta añade automáticamente `fbclid={{fbclid}}` a la URL de destino cuando el usuario hace clic en el anuncio.
 
@@ -265,7 +271,7 @@ Esto es lo que puedes esperar al revisar los datos de atribución después de la
 
 ## Medir datos de atribución web con costo web
 
-Puedes obtener una vista completa del rendimiento de los datos de atribución web y los datos de costo de Meta Ads en el dashboard y en los <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">reportes de Cost ETL</Anchor>. Para hacerlo, asegúrate de tener <Anchor target="_blank" href="/marketers/es/docs/roi360-onboarding-guide#sobre-roi360">el paquete ROI360</Anchor> y completa la siguiente configuración:
+Puedes obtener una vista completa del rendimiento de los datos de atribución web y los datos de costo de Meta Ads en el dashboard y en los <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">reportes de Cost ETL</Anchor>. Para hacerlo, asegúrate de tener <Anchor target="_blank" href="/marketers/es/docs/roi360-onboarding-guide#acerca-de-roi360">el paquete ROI360</Anchor> y completa la siguiente configuración:
 
 1. Conecta el costo a tu aplicación web mediante `facebook_int` (no mediante `metaweb_int`) desde la pestaña **Costo** o la página **Configuración de costos**. Para más información sobre cómo conectar el costo, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enabling-cost-api">Configurar la API de costos de ROI360 para medir los datos de costos</Anchor>.
 2. Incluye el ID de la campaña (`af_c_id`) en la URL de la landing page. Asegúrate de que la URL incluya la jerarquía completa de la campaña para ver los costos, clics e impresiones asociados a la atribución web con el mayor nivel de detalle posible.
@@ -278,6 +284,8 @@ Puedes obtener una vista completa del rendimiento de los datos de atribución we
 | --- | --- |
 | Clics e impresiones | Los clics y las impresiones de las campañas web requieren una <Anchor target="_blank" href="/marketers/es/docs/roi360-onboarding-guide">suscripción a ROI360</Anchor>. |
 | Reengagement | Actualmente no se admite el envío de postbacks de re-engagement a través de CAPI. |
+| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor de LTV previsto en el objeto `event_value` o `custom_data` del evento. |
+| Envío de postbacks | AppsFlyer envía los postbacks a Meta Ads una vez finalizada la atribución. De media, la atribución tarda entre 1 h 40 min y 2 h 40 min. |
 
 <div id="see-also-1" />
 
@@ -285,4 +293,4 @@ Puedes obtener una vista completa del rendimiento de los datos de atribución we
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/web-performance-measurement-overview">Medición del rendimiento web: descripción general</Anchor>
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01KQA78RE9FRENQAK31Q641C0N=descripci%C3%B3n-general h_01KQA78RE9F82ZBVF4YZHZTEEX=nota prerequisites=requisitos-previos h_01KQA78RE93B09A9YH2FRB3XRR=requisitos-previos set-up-meta-ads-web-campaigns=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web h_01KQA78RE9J681CJ8DQNWJC37H=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web part-1-set-up-meta-ads-integration-in-appsflyer=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE93JYCV2P0DDZC0A4B=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=nota-1 h_01KQA78REANHAQ88N4MXWM832D=nota-2 h_01KQA78REA08SNB0BKCJDJZ2R0=nota-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REA1EB5ZHX4HKJSW7ZD=importante h_01M520Y7YQYY70W2S24N2AXRG4=nota-4 part-2-set-up-appsflyer-integration-in-meta-ads=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REAEZQPDSKZ0GRNKEJJ=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=nota-5 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=importante-1 h_01KQA78REARWGQDCJ4KN3FM120=nota-6 h_01KQA78REA7MZSG5JZ1XX2C65P=consejo h_01KQA78REA3ZW7W9M3VFSQASB6=consulta-tambi%C3%A9n h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=importante-2 view-web-attribution-data=ver-datos-de-atribuci%C3%B3n-web h_01KQA78REBK1PWXNA1PM9118TA=ver-datos-de-atribuci%C3%B3n-web measure-web-attribution-data-with-web-cost=medir-datos-de-atribuci%C3%B3n-web-con-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=medir-datos-de-atribuci%C3%B3n-web-con-costo-web traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones h_01KQC27K5KWP3A6HMM2W7N3MVB=consulta-tambi%C3%A9n-1" />
+<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01KQA78RE9FRENQAK31Q641C0N=descripci%C3%B3n-general h_01KQA78RE9F82ZBVF4YZHZTEEX=nota prerequisites=requisitos-previos h_01KQA78RE93B09A9YH2FRB3XRR=requisitos-previos set-up-meta-ads-web-campaigns=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web h_01KQA78RE9J681CJ8DQNWJC37H=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web part-1-set-up-meta-ads-integration-in-appsflyer=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE93JYCV2P0DDZC0A4B=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=nota-1 h_01KQA78REANHAQ88N4MXWM832D=nota-2 h_01KQA78REA08SNB0BKCJDJZ2R0=nota-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REAPOSTBKDELAY01=nota-4 h_01KQA78REA1EB5ZHX4HKJSW7ZD=importante h_01M520Y7YQYY70W2S24N2AXRG4=nota-5 part-2-set-up-appsflyer-integration-in-meta-ads=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REAEZQPDSKZ0GRNKEJJ=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=nota-6 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=importante-1 h_01KQA78REARWGQDCJ4KN3FM120=nota-7 h_01KQA78REA7MZSG5JZ1XX2C65P=consejo h_01KQA78REA3ZW7W9M3VFSQASB6=consulta-tambi%C3%A9n h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=importante-2 view-web-attribution-data=ver-datos-de-atribuci%C3%B3n-web h_01KQA78REBK1PWXNA1PM9118TA=ver-datos-de-atribuci%C3%B3n-web measure-web-attribution-data-with-web-cost=medir-datos-de-atribuci%C3%B3n-web-con-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=medir-datos-de-atribuci%C3%B3n-web-con-costo-web traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones h_01KQC27K5KWP3A6HMM2W7N3MVB=consulta-tambi%C3%A9n-1" />

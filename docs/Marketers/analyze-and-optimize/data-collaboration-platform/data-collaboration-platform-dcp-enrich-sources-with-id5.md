@@ -12,27 +12,26 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-01-08T07:53:48Z'
-  edited_at: '2026-08-12T11:53:51Z'
+  edited_at: '2026-11-26T01:12:07Z'
   id: 42626850533137
   locale: es
   section: Data Collaboration Platform
   section_id: 26230608274065
   url: https://support.appsflyer.com/hc/es/articles/42626850533137
 ---
-> **De un vistazo:** Enriquece tus datos first-party con identificadores de ID5 para unificar los datos fragmentados de los usuarios y mejorar las tasas de coincidencia con partners de activación, lo que se traduce en audiencias más amplias.
+> **Resumen:** Enriquece tus datos de first-party con <Anchor target="_blank" href="https://id5.io/">identificadores de ID5</Anchor> para unificar los datos fragmentados de los usuarios y mejorar las tasas de coincidencia con los partners de activación, con el resultado de crear audiencias más amplias.
 
 <div id="about-id5-enrichment" />
 
 ## Sobre el enriquecimiento con ID5
 
-La Plataforma de Colaboración de Datos de AppsFlyer se integra con ID5, un proveedor líder de soluciones de identidad para la web abierta. ID5 conecta identificadores dispares, como direcciones IP, correos electrónicos con hash (HEM) e ID de publicidad móvil (MAID), en un ID unificado, con la privacidad como prioridad. Esto aumenta las tasas de coincidencia entre los conjuntos de datos de los colaboradores, lo que permite reconocer, vincular y activar a más usuarios en las audiencias. Esta guía explica cómo funciona el enriquecimiento con ID5 en DCP, cómo configurarlo y cómo usarlo para colaboraciones y activación.
+La Plataforma de Colaboración de Datos de AppsFlyer se integra con ID5, un proveedor líder de soluciones de identidad para la web abierta. Esta guía explica cómo funciona el enriquecimiento con ID5 en DCP, cómo configurarlo y cómo usarlo para colaboraciones y activación.
 
 **El enriquecimiento con ID5 te ayuda a:**
 
 * Aumentar las tasas de coincidencia entre tus datos first-party y partners de medios o colaboradores
 * Maximizar el tamaño de la audiencia objetivo
 * Vincular identificadores como HEM, MAID e IP + marca de tiempo en una identidad unificada
-* Preparar tu activación para el futuro a medida que desaparecen las cookies de terceros
 
 **Los casos de uso comunes incluyen:**
 

@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-08T08:02:46Z'
-  edited_at: '2026-09-02T00:28:44Z'
+  edited_at: '2026-11-26T01:22:41Z'
   id: 4410395957521
   locale: es
   section: Media source configuration
@@ -599,8 +599,8 @@ Si actúa como editor mostrando anuncios en su aplicación, la función de ingre
 Otorga a las ad networks y agencias permisos específicos para acceder a tus datos y realizar diversas acciones.
 
 * No es necesario que la integración con un partner esté activada para otorgarle permisos.
-* **Ad network configurada por una agencia:** Cuando una agencia realiza la configuración del partner, el anunciante no puede ver el estado de activación de la ad network ni los permisos otorgados.
-* Si tu asociación con el partner es únicamente como agencia, utiliza los **permisos de agencia** en lugar de los **permisos de ad network**. Al activar la opción "Permisos de la agencia", permites que la agencia controle los permisos de la ad network. Para más información, consulta la nota en <Anchor target="_blank" href="/partners/es/docs/getting-started-agency-onboarding#qué-significa-obtener-el-permiso-de-un-marketer">¿Qué significa obtener el permiso de un marketer</Anchor>?
+* **Ad network configurada por una agencia:** Cuando una agencia configura el partner, el anunciante no puede ver el estado de activación de la ad network.
+* Si tu asociación con el partner es únicamente como agencia, utiliza los **permisos de agencia** en lugar de los **permisos de ad network**. Al activar el interruptor **Permisos de la agencia**, la agencia solo puede controlar el interruptor principal **Permisos de Ad network**. La agencia no puede ver ni modificar los permisos individuales, que permanecen desactivados hasta que los actives. Para más información, consulta la nota en <Anchor target="_blank" href="/partners/es/docs/getting-started-agency-onboarding#qué-significa-obtener-el-permiso-de-un-marketer">¿Qué significa obtener el permiso de un marketer</Anchor>?
 * Se otorgan permisos para la aplicación actualmente seleccionada.
 
 <div id="ad-network-permissions" />
@@ -635,7 +635,7 @@ Al activar los **permisos de ad network**, la ad network puede acceder a tu dash
 | <span id="access-aggregate-inapp-events-data"></span>Acceso a datos agregados de eventos in-app | La ad network puede:<ul><li>Acceso a reportes agregados de datos de eventos in-app. El acceso incluye todos los datos de eventos in-app seleccionada, incluidos los datos de eventos in-app Protect360. Esto significa que pueden acceder no solo a los eventos mapeados en la configuración del postback.</li><li>Acceder a reportes agregados de datos de monetización de anuncios, que pueden incluir eventos de monetización de anuncios de otras fuentes de medios.</li></ul> |
 | <span id="view-validation-rules"></span>Ver reglas de validación | La ad network puede ver <Anchor target="_blank" href="/marketers/es/docs/implement-validation-rules-to-prevent-fraud">los detalles de las reglas de validación</Anchor>. |
 | <span id="access-aggregate-revenue-data"></span>Acceder a los datos de ingresos agregados | La ad network puede acceder a reportes agregados de datos de ingresos, tanto publicitarios como in-app, atribuidos a los usuarios traídos por la ad network. **Nota:** Este permiso no identifica directamente al partner de ingresos publicitarios. Sin embargo, si has configurado el nombre del evento de monetización para incluir el nombre del partner, podrías revelar inadvertidamente la identidad de la red de monetización. |
-| <span id="use-ad-spend-ingestion"></span>Utilizar la ingestión de gasto publicitario | La ad network puede:<ul><li>Acceder a la ventana de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Ingestión de Gasto Publicitario</Anchor>. Esta ventana muestra únicamente las aplicaciones para las que tienen permisos.</li><li>Enviar archivos de gasto publicitario para su ingestión.</li></ul> |
+| <span id="use-ad-spend-ingestion"></span>Usar importación de costos | Permite al partner cargar datos de costo para esta aplicación mediante la <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">importación de costos</Anchor>. |
 | <span id="access-protect360-dashboard-raw-data"></span>Accede a la consola Protect360 y raw data | La ad network puede:<ul><li>Acceder a su dashboard de Protect360 (incluyendo <Anchor target="_blank" href="/marketers/es/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting">ProtectLITE</Anchor>).</li><li>Accede a Protect360, Reglas de Validación, y raw data si forman parte del plan de suscripción. ProtectLITE no incluye acceso a raw data.</li></ul>**Nota:** Cuando tienes una suscripción a <Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">Protect360</Anchor>, la ad network puede ver el dashboard completo. Sin una suscripción a Protect360, solo pueden ver el dashboard Lite. |
 | <span id="access-ad-revenue-raw-data"></span>Acceder a los raw data de los ingresos por publicidad | La ad network puede acceder a sus <Anchor target="_blank" href="/partners/es/docs/ad-revenue-signals-for-ua-ad-networks">datos de ingresos publicitarios para utilizarlos en la optimización de UA</Anchor>.   <br />**Nota:** Este permiso solo está disponible para aplicaciones con una suscripción a <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>. |
 
