@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-08T08:02:46Z'
-  edited_at: '2026-08-31T11:29:22Z'
+  edited_at: '2026-11-25T09:34:56Z'
   id: 4410395957521
   locale: en-us
   section: Media source configuration
@@ -513,8 +513,8 @@ If you act as a publisher displaying ads in your app, the ad revenue function en
 Grant ad networks and agencies specific permissions to access your data and perform various actions.
 
 * You don't need the integration with a partner to be turned on to grant them permissions.
-* **Ad network set up by an agency:** When partner setup is performed by an agency, the advertiser can view neither the ad network activation status nor the permissions granted.
-* If your association with the partner is solely as an agency, use the **Agency permissions** instead of the **Ad network permissions**. By turning on the Agency permissions toggle, you allow the agency to control the Ad network permissions. For more information, see the note in <Anchor target="_blank" href="/partners/docs/getting-started-agency-onboarding#what-does-it-mean-to-get-permission-from-a-marketer">What does it mean to get permission from a marketer</Anchor>.
+* **Ad network set up by an agency:** When partner setup is performed by an agency, the advertiser can’t view the ad network activation status.
+* If your association with the partner is solely as an agency, use the **Agency permissions** instead of the **Ad network permissions**. Turning on the **Agency permissions** toggle lets the agency control only the main **Ad network permissions** toggle. The agency can’t see or change the individual permissions, and they stay off unless you turn them on. For more information, see the note in <Anchor target="_blank" href="/partners/docs/getting-started-agency-onboarding#what-does-it-mean-to-get-permission-from-a-marketer">What does it mean to get permission from a marketer</Anchor>.
 * Permissions are granted for the currently selected app.
 
 <div id="ad-network-permissions" />
@@ -549,7 +549,7 @@ Turning on **Ad network permissions** allows the ad network access to your dashb
 | <span id="access-aggregate-inapp-events-data"></span>Access aggregate in-app events data | The ad network can:<ul><li>Access in-app event data aggregate reports. The access includes all in-app events data of the selected app, including Protect360 in-app events data. This means they can access not just the events mapped in the postback configuration.</li><li>Access ad monetization data aggregate reports,  which may include ad monetization events from other media sources.</li></ul> |
 | <span id="view-validation-rules"></span>View validation rules | The ad network can view <Anchor target="_blank" href="/marketers/docs/implement-validation-rules-to-prevent-fraud">validation rule</Anchor> details. |
 | <span id="access-aggregate-revenue-data"></span>Access aggregate revenue data | The ad network can access aggregate reports of in-app and ad revenue data attributed to users brought by the ad network. **Note:** This permission doesn't directly identify the ad revenue partner. However, if you've set the monetization event name to include the partner name, you may inadvertently disclose the identity of the monetization network. |
-| <span id="use-ad-spend-ingestion"></span>Use ad spend ingestion | The ad network can:<ul><li>Access the <Anchor target="_blank" href="/marketers/docs/import-cost-data">Ad Spend Ingestion</Anchor> window. This window displays only the apps they have permissions for.</li><li>Send ad spend files for ingestion.</li></ul> |
+| <span id="use-ad-spend-ingestion"></span>Use Cost Import | Allows the partner to upload cost data for this app using <Anchor target="_blank" href="/marketers/docs/import-cost-data">Cost Import</Anchor>. |
 | <span id="access-protect360-dashboard-raw-data"></span>Access Protect360 dashboard & raw data | The ad network can:<ul><li>Access their Protect360 dashboard (including <Anchor target="_blank" href="/marketers/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting">ProtectLITE</Anchor>).</li><li>Access Protect360, Validation Rules, and raw data if they are part of the subscription plan. ProtectLITE doesn't include access to raw data.</li></ul>**Note:** When you have a <Anchor target="_blank" href="/marketers/docs/protect360-anti-fraud-guide">Protect360</Anchor> subscription, the ad network can see the full dashboard. Without a Protect360 subscription, they can see the lite dashboard. |
 | <span id="access-ad-revenue-raw-data"></span>Access ad revenue raw data | The ad network can access their <Anchor target="_blank" href="/partners/docs/ad-revenue-signals-for-ua-ad-networks">ad revenue data to use for UA optimization</Anchor>.   <br />**Note:** This permission is only available for apps with an <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor> subscription. |
 

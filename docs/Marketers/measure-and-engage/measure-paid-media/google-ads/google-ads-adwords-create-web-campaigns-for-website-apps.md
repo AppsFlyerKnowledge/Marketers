@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2026-04-07T12:46:10Z'
-  edited_at: '2026-10-16T09:34:25Z'
+  edited_at: '2026-11-19T10:38:24Z'
   id: 45498975339537
   locale: en-us
   section: Google Ads
@@ -107,12 +107,18 @@ Map your website events to Google Ads conversion actions. AppsFlyer sends these 
 >
 > For website apps, all events are web events. There are no install events. Each event you want Google to optimize for must be mapped to a corresponding Google Ads conversion action ID.
 
+<div id="note-3" />
+
+> 📘 **Note**
+>
+> AppsFlyer sends in-app event postbacks to Google Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes.
+
 1. Turn on **In-app event postbacks**.
 2. Set the **In-app event postback window** if needed. The window is opened at the time of the user's first website conversion event (the web equivalent of the mobile install date).
 3. Click **Add event**.
 4. In the **AppsFlyer event** column, select the website event you want to send (for example, `purchase`, `sign_up`).
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **Note**
    >
@@ -126,7 +132,7 @@ Map your website events to Google Ads conversion actions. AppsFlyer sends these 
 7. In the **Including** column, select whether to include revenue values in the postback.
 8. Click **Save integration**.
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Note**
 >
@@ -175,7 +181,7 @@ For each website event you mapped in AppsFlyer, create a corresponding conversio
    > To use the Offline Conversions API with GBRAID/WBRAID (in addition to GCLID), make sure the **Count** field in the conversion action is set to **Every** (default) and not **One**.
 
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **Note**
    >
@@ -212,7 +218,7 @@ Google <Anchor target="_blank" href="https://support.google.com/google-ads/answe
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Note**
 >
@@ -230,7 +236,7 @@ Web attribution data for Google Ads campaigns is available in the cross-platform
 * **Raw data exports:** Web attribution data is also available in the <Anchor target="_blank" href="/marketers/docs/raw-data-export-page">Raw data exports page</Anchor>.
   * The `media_source` field shows `googleadwords_int` for web events attributed to Google Ads.
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Note**
 >
@@ -288,6 +294,7 @@ Make sure the postback in-app events are mapped to the correct conversion action
 | Trait | Remarks |
 | --- | --- |
 | Clicks and impressions | Clicks and impressions for web campaigns require an <Anchor target="_blank" href="/marketers/docs/roi360-onboarding-guide">ROI360 subscription</Anchor>. |
+| Postback timing | AppsFlyer sends postbacks to Google Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes. |
 
 <div id="see-also" />
 
@@ -295,4 +302,4 @@ Make sure the postback in-app events are mapped to the correct conversion action
 >
 > * <Anchor target="_blank" href="/marketers/docs/web-performance-measurement-overview">Web Performance Measurement - Overview</Anchor>
 
-<div data-zendesk-anchors="h_01KNM00RR7V9BAA2BSPDECHC9F=overview h_01KNM00RR7H7A9CE06APEZSXKR=prerequisites h_01KNM00RR77P8VD2YJ2R7DZBVX=how-to-set-up-a-google-ads-web-campaign h_01KNM00RR7E8MFSTGYKFEJDS1C=set-up-the-google-ads-integration-in-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=note h_01KNM00RR86C5VKBVTA9X6QRAS=note-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=note-2 h_01KNM00RR89XJ0BZKFDXVC4860=note-3 h_01M520ZTQ1QT2F03TMY9TZBPSY=note-4 h_01KNM00RR8SAS3TM1NG5DC58TF=set-up-a-web-conversion-campaign-in-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=important h_01KNM00RR8N96SNP1YK0CTN6YZ=note-5 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=important-1 h_01KNM00RR8A704MKGVVC6MQ2KN=note-6 view-web-attribution-data=view-web-performance-measurement-data h_01KNM00RR8EYJAX2KRGCM65E9M=view-web-performance-measurement-data h_01KNM00RR86Q2GTHVNC505KCXZ=note-7 measure-web-attribution-data-with-web-cost=measure-web-performance-data-with-web-cost h_01KNM00RR9TF8JRTJXWN23MF1S=measure-web-performance-data-with-web-cost h_01KNM00RR9Z0BM5EE62M17EE0F=troubleshooting-in-app-event-postbacks h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id h_01KQAE3JKMQ6ZEATDAEXBC4PT6=traits-and-limitations h_01KQC2B644Y44631ZQKC1HPEF4=see-also" />
+<div data-zendesk-anchors="h_01KNM00RR7V9BAA2BSPDECHC9F=overview h_01KNM00RR7H7A9CE06APEZSXKR=prerequisites h_01KNM00RR77P8VD2YJ2R7DZBVX=how-to-set-up-a-google-ads-web-campaign h_01KNM00RR7E8MFSTGYKFEJDS1C=set-up-the-google-ads-integration-in-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=note h_01KNM00RR86C5VKBVTA9X6QRAS=note-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=note-2 h_01KNM00RR8POSTBKDELAY01=note-3 h_01KNM00RR89XJ0BZKFDXVC4860=note-4 h_01M520ZTQ1QT2F03TMY9TZBPSY=note-5 h_01KNM00RR8SAS3TM1NG5DC58TF=set-up-a-web-conversion-campaign-in-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=important h_01KNM00RR8N96SNP1YK0CTN6YZ=note-6 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=important-1 h_01KNM00RR8A704MKGVVC6MQ2KN=note-7 view-web-attribution-data=view-web-performance-measurement-data h_01KNM00RR8EYJAX2KRGCM65E9M=view-web-performance-measurement-data h_01KNM00RR86Q2GTHVNC505KCXZ=note-8 measure-web-attribution-data-with-web-cost=measure-web-performance-data-with-web-cost h_01KNM00RR9TF8JRTJXWN23MF1S=measure-web-performance-data-with-web-cost h_01KNM00RR9Z0BM5EE62M17EE0F=troubleshooting-in-app-event-postbacks h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id h_01KQAE3JKMQ6ZEATDAEXBC4PT6=traits-and-limitations h_01KQC2B644Y44631ZQKC1HPEF4=see-also" />

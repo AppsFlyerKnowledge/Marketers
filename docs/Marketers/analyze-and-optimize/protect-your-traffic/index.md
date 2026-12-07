@@ -15,12 +15,12 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/sections/6551015912465-Protect-your-traffic
 ---
+- [Protect360 anti-fraud guide <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [\[Closed beta\] Validation Rules API](/docs/closed-beta-validation-rules-api)
 - [Closed Beta: Protect360 Explore insights with Val anti-fraud assistant](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Protect360 onboarding guide](/docs/protect360-onboarding-guide)
 - [\[Beta\] Fraud protection studio](/docs/beta-fraud-protection-studio)
 - [\[Closed beta\] Implementing Series of Events Rule for advanced fraud prevention](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Protect360 anti-fraud guide <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Protect360 dashboard](/docs/protect360-dashboard)
 - [Basic fraud detection and insights​ with ProtectLITE dashboard and reporting](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Protect360 raw data reports](/docs/protect360-raw-data-reports)

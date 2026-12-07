@@ -19,7 +19,8 @@ x-zendesk:
   locale: en-us
   section: Audiences
   section_id: 6551336428945
-  url: https://support.appsflyer.com/hc/en-us/articles/360009775517-Audiences-Create-better-audiences-with-user-attribute-data
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360009775517-Audiences-Create-better-audiences-with-user-attribute-data
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -190,7 +191,7 @@ User-attribute field list
 
 User-attribute data is added or removed via a CSV file. The figure and example CSV file that follows, match the scenario describing the feature in this article.
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1N_QhyE0hle4VVCNze14ukaHmg90aR0yy/view?usp=drive_link">User-attribute-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1N_QhyE0hle4VVCNze14ukaHmg90aR0yy">User-attribute-example.csv</Anchor>
 
 <Image align="center" alt="FileForAttributes.png" src="https://files.readme.io/2a9075ab7f900648aeebe3b5fca807c6b931ba5295f35708ee6c48d345f681b9-33375704847633.png" />
 

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-06-19T07:02:43Z'
-  edited_at: '2026-09-15T11:16:51Z'
+  edited_at: '2026-12-07T11:43:12Z'
   id: 6966260647185
   locale: en-us
   section: Overview
@@ -47,7 +47,11 @@ A single template supports your app across multiple platforms (meaning one templ
 
 1. Create or edit a <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">OneLink template</Anchor> for cross-platform attribution.
 2. In the **Cross-platform attribution** section, click the **edit button ->** **Enable cross-platform attribution**
-3. From the relevant platform drop-downs, select the relevant app. **Note**: Each app can only be added to one OneLink template with cross-platform attribution enabled. [<Image alt="Cross-platform attribution.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />](https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png)
+3. From the relevant platform drop-downs, select the relevant app. **Note**: Each app can only be added to one OneLink template with cross-platform attribution enabled.
+
+   <Image align="center" alt="Cross-platform attribution.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />
+     
+   **Note**: The mobile apps associated with the template must be among the apps selected in the cross-platform attribution section.
 
 <div id="set-up-cross-platform-partner-integration" />
 
@@ -91,7 +95,7 @@ To Create an <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated
 1. In AppsFlyer, from the side menu, select **Collaborate** > **Partner Integrations** > **Active Integrations** and select the integrated partner.
 2. In the **Attribution link** tab, when creating a <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#attribution-link-tab">OneLink link</Anchor>, select Use OneLink.
 3. In the **Select OneLink template** list, select the [OneLink template you created for cross-platform](#create-a-onelink-templatefor-cross-platform-attribution) attribution.
-4. Scroll down to **View-through attribution**.[![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
+4. Scroll down to **View-through attribution**.![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
 5. Turn on **Cross-platform attribution**. This adds the `af_xplatform=true` parameter to the impression attribution link and gives the link cross-platform attribution capabilities. Without this parameter, the URL functions as a regular impression URL that can't attribute multiple installs to the same impression.
 6. Set the **Cross-platform view-through attribution lookback window**. This adds the `af_xplatform_vt_lookback` parameter to the impression attribution link and indicates the number of hours (up to 72) following the impression during which the app install can be attributed to the impression.
 7. Add any additional attribution parameters as needed. Use naming conventions that identify your cross-platform app campaign. <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters">Learn more</Anchor> about the parameters you can add for additional data and metrics. Sample link:
@@ -141,8 +145,9 @@ You can optionally assign **equal priority** to clicks and impressions in cross-
 | <span id="reporting"></span>Reporting | <ul><li>Cross-platform installs are available in regular AppsFlyer dashboards and reports:<ul><li>Aggregate data <Anchor target="_blank" href="/marketers/docs/getting-started-with-appsflyer-dashboards">dashboards</Anchor> and <Anchor target="_blank" href="/marketers/docs/aggregated-and-analytics-reporting-overview">reports</Anchor></li><li>Raw data <Anchor target="_blank" href="/marketers/docs/raw-data-reporting-overview">reports</Anchor></li></ul></li><li>Cross-platform impressions don't display in app-level dashboards. However, they are available in the <Anchor target="_blank" href="/marketers/docs/data-locker-advertiser-reports#user-journey">Cross-platform engagements report</Anchor> via Data Locker.</li><li>Make sure you use parameter naming conventions that easily identify your cross-platform campaign.</li></ul> |
 | <span id="ip-masking"></span>IP masking | IP masking for cross-platform engagements is not supported since it is an app-level trait. If `ip_masking` is configured, the install won't be attributed to the cross-platform engagement. |
 | <span id="ctvto-mobile"></span>CTV-to mobile | CTV-to-mobile attribution flows are available only to [integrated partners](/docs/set-up-cross-platform-links-for-multi-device-campaigns#list-of-ad-networks) who have the authorization to conduct cross-platform campaigns. |
-| <span id="cross-platform-attribution-links-in-mobile-devices"></span>Cross-platform attribution links in mobile devices | When a cross-platform attribution link is viewed on a mobile device, attribution is determined by the standard mobile probabilistic modeling logic, not by the cross-platform attribution flow designed for <Anchor target="_blank" href="/marketers/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC, and consoles. Consequently, mobile impressions will not be eligible for the [equal priority](#step-3-enable-equal-priority-for-crossplatform-impressions), [extended lookback window](#attribution-window), or [household attribution](#household-attribution) that is available for genuine cross-platform impressions. |
+| <span id="cross-platform-attribution-links-in-mobile-devices"></span>Cross-platform attribution links in mobile devices | When a cross-platform attribution link is viewed on a mobile device, attribution is determined by the standard mobile probabilistic modeling logic, not by the cross-platform attribution flow designed for <Anchor target="_blank" href="/marketers/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC, and consoles. Consequently, mobile impressions will not be eligible for the [equal priority](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#step-3-enable-equal-priority-for-crossplatform-impressions), [extended lookback window](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#attribution-window), or [household attribution](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#household-attribution) that is available for genuine cross-platform impressions. Re-engagement attribution is not supported for cross-platform attribution links. This applies to all flows, including mobile-to-mobile. |
 | <span id="agency-permissions"></span>Agency permissions | Agencies cannot toggle “Cross-platform equal attribution priority” on their end. This configuration is directly copied from the advertiser’s settings for the specific ad network. |
+| Template apps | The mobile apps associated with the template must be among the apps selected in the cross-platform attribution section. |
 
 <div id="discrepancies" />
 

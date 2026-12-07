@@ -20,7 +20,8 @@ x-zendesk:
   locale: en-us
   section: China market
   section_id: 6552042145425
-  url: https://support.appsflyer.com/hc/en-us/articles/115004639203-Android-app-promotion-in-China
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/115004639203-Android-app-promotion-in-China
 ---
 > **At a glance:** Best practices to promote your Android app in the Chinese market.
 

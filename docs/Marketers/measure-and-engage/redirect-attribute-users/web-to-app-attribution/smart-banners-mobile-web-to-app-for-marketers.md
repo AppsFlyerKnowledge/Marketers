@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2019-01-14T12:33:07Z'
-  edited_at: '2026-02-23T14:37:29Z'
+  edited_at: '2026-11-18T08:11:14Z'
   id: 360000764837
   locale: en-us
   section: Web-to-app attribution
@@ -90,8 +90,6 @@ Approximately 20 minutes.
 
 ---
 
----
-
 <div id="example" />
 
 > 📄 **Example**
@@ -105,12 +103,6 @@ Approximately 20 minutes.
 > Smart Banners are powered by OneLink. When mobile website visitors click the CTA button, it **automatically directs them to the appropriate app store or landing page**, where it's easy for them to install the app. When existing mobile users click the CTA button, it launches the app.
 >
 > AppsFlyer then **attributes the click/install to Mark's defined media source and campaign**.
-
-<div id="important" />
-
-> 🚧 **Important!**
->
-> Use either AppsFlyer Smart Banner or iOS Safari smart app banner, but not both. Using both may cause display issues on your mobile website, and result in attribution discrepancies.
 
 <div id="setup" />
 
@@ -202,7 +194,7 @@ Banner groups contain one or more banners. Here you can:
 9. [Recommended] Set the default attribution parameter **Channel name** to attribute all installs coming from the Smart Banner to the specified channel. This enables you to aggregate information from multiple media sources under the same channel in the **Cohort report**, **Overview dashboard**, **Retention report**, and more.
 10. <span id="2-banner-group-setup-step10"></span>[Optional] Turn on **Retargeting** if you plan to use the banner group to record re-engagements performed by users clicking on the banner. To learn more on Retargeting see the <Anchor target="_blank" href="/marketers/docs/retargeting-attribution-guide">Retargeting attribution guide</Anchor>.
 
-    <div id="important-1" />
+    <div id="important" />
 
     > 🚧 **Important**
     >
@@ -228,11 +220,25 @@ Banner groups contain one or more banners. Here you can:
 15. [Optional] Set which **Operating system** to show the banners on:
     * All mobile operating systems.
     * Just Android or just iOS.
-16. [Optional] **Schedule** the banner group's activation: start immediately (default) or set a time-limited campaign.
-17. [Optional] Set **Locations** where the banner group is activated for.
+16. [Optional] Set which **Browser** to show the banners on. By default, banners show on all browsers.
+
+    **To hide the banners on specific browsers:**
+
+    1. <span class="af-ol-a"></span>Click **Exclude browsers**.
+    2. Select one or more browsers:
+       * Safari
+       * Chrome
+       * Samsung Internet
+       * Firefox
+
+    The setting then reads "Shows on all browsers except for", followed by the browsers you excluded. To show the banners on a browser again, click the **X** next to its name.
+
+    **Note**: Use either AppsFlyer Smart Banners or the iOS Safari smart app banner, but not both. Using both can cause display issues and attribution discrepancies. To keep using the iOS Safari banner, exclude Safari in every banner group.
+17. [Optional] **Schedule** the banner group's activation: start immediately (default) or set a time-limited campaign.
+18. [Optional] Set **Locations** where the banner group is activated for.
     1. <span class="af-ol-a"></span>Select **Worldwide** to display this banner group to all users. If needed, exclude visitors coming from different regions, countries, or states.
     2. Select **Pick specific location** option to display this banner group to users from one or more specific locations.
-18. [Optional] Set **Show on pages**, meaning, on which pages the banner group can be displayed to visitors:
+19. [Optional] Set **Show on pages**, meaning, on which pages the banner group can be displayed to visitors:
     * [Default] **Show on all pages** of the website. **Note**: We recommend defining at least one banner group for all pages as a fallback.
     * **Show on specific pages**: Specify what the page or URL should or should not contain in order to display banners.
       * You can choose either:
@@ -273,7 +279,7 @@ Banner groups contain one or more banners. Here you can:
 
 #### Targeting & behavior
 
-The Targeting & behavior panel shows you the settings you configured for that banner group. To edit these settings click on the edit icon.
+The Targeting & behavior panel shows you the settings you configured for that banner group. This includes the **Browser** setting, if you excluded any browsers. To edit these settings click on the edit icon.
 
 </Accordion>
 
@@ -411,7 +417,7 @@ You can view performance data for the past 7 days for any given banner.
 
 AppsFlyer takes the following into consideration when determining if/what Smart Banner to display:
 
-* Are there rules (dismissal behavior, frequency capping, locations, show on pages, etc.) set for the banner groups?
+* Are there rules (dismissal behavior, frequency capping, browser, locations, show on pages, etc.) set for the banner groups?
 * Does the end-user meet the rule conditions and qualify to see a banner?
 
 If the answer to both questions is yes, meaning there are rules, and the user qualifies to see a banner, AppsFlyer chooses a banner to display as explained in the table that follows.
@@ -420,7 +426,7 @@ If the answer to both questions is yes, meaning there are rules, and the user qu
 | --- | --- | --- |
 | Single banner group | AppsFlyer evenly splits the display of all active banners in all your banner groups between all eligible users. | • Example 1: There is 1 active banner. It displays to all users.<br /><br />• Example 2: There are 2 banners. 50% of users see banner 1, and the other 50% see banner 2.<br /><br />• Example 3: There are 3 banners, 1/3 of eligible users see each banner.<br /><br />• Example 4: There are no active banners. Nothing displays. |
 | Multiple banner groups with identical rules | AppsFlyer evenly splits the display of all active banners in all your banner groups between all eligible users. | There are 2 banner groups (A and B), each with 3 banners (for a total of 6 banners). 1/6 of eligible users see each banner. |
-| Multiple banner groups with multiple rules | AppsFlyer evenly splits the display of all active banners *from the banner group with rules that most specifically describes and match the users*. If the banner groups are equally specific in different ways, banners from all these banner groups display. | • Example 1: There are 2 banner groups, A and B. Banner group A is set to show worldwide, and Banner group B is set to show in Japan. Banner group B is more specific, so only the banners from that group display to users in Japan. If the group has no active banners, nothing displays.<br /><br />• Example 2: There are 2 banner groups, A and B. Banner group A is set to show worldwide, and Banner group B is set to show everywhere except Ukraine. Banner group B is more specific, so only the banners from that group display to worldwide users (except users in Ukraine). If Banner group B has no active banners, nothing displays. Banner group A displays in Ukraine.<br /><br />• Example 3: There are 2 banner groups, A and B. Banner group A is set to show in Japan, and Banner group B is set to show in April. Both banner groups are equally specific, but in different ways. Therefore, in Japan, in April, banners from both banner groups display, as neither banner group has priority over the other. |
+| Multiple banner groups with multiple rules | AppsFlyer evenly splits the display of all active banners *from the banner group with rules that most specifically describes and match the users*. If the banner groups are equally specific in different ways, banners from all these banner groups display. | • Example 1: There are 2 banner groups, A and B. Banner group A is set to show worldwide, and Banner group B is set to show in Japan. Banner group B is more specific, so only the banners from that group display to users in Japan. If the group has no active banners, nothing displays.<br /><br />• Example 2: There are 2 banner groups, A and B. Banner group A is set to show worldwide, and Banner group B is set to show everywhere except Ukraine. Banner group B is more specific, so only the banners from that group display to worldwide users (except users in Ukraine). If Banner group B has no active banners, nothing displays. Banner group A displays in Ukraine.<br /><br />• Example 3: There are 2 banner groups, A and B. Banner group A is set to show in Japan, and Banner group B is set to show in April. Both banner groups are equally specific, but in different ways. Therefore, in Japan, in April, banners from both banner groups display, as neither banner group has priority over the other.<br /><br />• Example 4: There are 2 banner groups, A and B. Banner group A is set to show on all browsers, and Banner group B is set to show on all browsers except Safari. Banner group B is more specific, so only the banners from that group display on all browsers except Safari. If Banner group B has no active banners, nothing displays. Banner group A displays on Safari. |
 
 </Accordion>
 
@@ -441,6 +447,8 @@ You can A/B test banners by comparing their performance in the performance dashb
 <Accordion title="Why does my banner not display?">
 
 This is due to the frequency cap set in your banner group. Frequency capping determines how many times the banner is shown to a unique user. For example, if frequency capping is set to three, and a user visits the site four times, the user sees the banner on the first 3 visits but not on the fourth and onward. Frequency capping can be disabled. Select a frequency capping value or disable frequency capping.
+
+Another possible reason is the **Browser** setting. If the browser you're using is excluded in the banner group, banners from that group don't display on it. To check, open the banner group's **Targeting & behavior** panel and review the **Browser** setting.
 
 </Accordion>
 
@@ -543,4 +551,4 @@ No. Attribution data is not deleted if a smart banner is deleted.
 | Tablets | • Smart Banners are designed for mobile devices and their resolutions may not be optimized for tablets with large screens. • Browsers on tablets may not be recognized as mobile devices. |
 | The banner displays alongside a vacant area | When encountering this behavior, assess its cause using the following criteria:<ul><li>Verify that the SDK code snippet has not been implemented more than once on the webpage.</li><li>Ensure that the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#showbanner">`showBanner`</Anchor> function has not been invoked multiple times.</li></ul> |
 
-<div data-zendesk-anchors="h_01HB5W700P3GP7JS4PFDF65EWT=note h_01HB5W700PWY5G45BYNWPKAC52=smart-banners h_01HB5W700QQMYSEFBBXVJ97M0M=example h_01HB5W700QGWTWDXBNB2GAPQ3B=important h_01HB5W700QVNYJT48VAP9Y7HQS=setup h_01HB5W700Q7G5E98V0DBN9P5VZ=1-website-workplace-setup h_01HB5W700QE7MDBSN5GH4E7ABR=prepare-your-mobile-site-to-display-smart-banners-for-the-first-time h_01HB5W700Q57WXKFSWXNF22QZ1=to-create-website-workplaces-after-the-first-time h_01HB5W700QY1FH2SYX6DM4HDEQ=2-banner-group-setup h_01HDH1BQSXCQV9QCJGZ4VNXGPQ=important-1 h_01HB5W700QYJ9NR5F4VT59NG2Q=example-1 targeting-behavior=targeting--behavior h_01HB5W700QYC48YTJY9B8JT0XM=targeting--behavior h_01HB5W700QG54YYQFHGA2J41RY=3-banner-setup h_01HB5W700QD0WKNAP5X6T9E6DQ=example-2 h_01HB5W700QX5J59BBK1AV7VFV6=4-testing h_01HB5W700Q6WHMVFNSVM2E9JXN=view-banner-performance h_01HB5W700QEP46WV78KEYD1RT1=performance-page h_01HB5W700QZ705H5EE0PFHB1KY=performance-cards h_01HB5W700Q9XD8MGEK0B3ZZJS3=additional-information h_01HB5W700QHW078W3RRCB81AWM=banner-group-display-logic h_01HB5W700QNYT482FR0FRHP2DC=ab-testing-banner-performance h_01HB5W700Q90F1KMASF94EZWEM=faq h_01HB5W700Q1ZP3RAR94T41SXK2=why-does-my-banner-not-display h_01HB5W700QKBVFQHH9D8WD36R2=can-i-use-my-own-font-for-my-banner h_01HB5W700R2AJC2C1PRT5PTH8G=can-i-add-parameters-to-the-url-of-my-smart-banners h_01HB5W700RAVG10QZDBPXWT14G=do-smart-banners-support-deep-linking h_01HB5W700R12DSA6HF4HVWGW9P=can-smart-banners-show-different-content-based-on-whether-or-not-users-have-the-app-installed h_01HB5W700RT122T2M6NXFPSXDV=do-original-incoming-url-parameters-remain-available-for-the-smart-banner-url-when-users-navigate-away-from-and-then-return-to-the-banners-landing-page h_01HB5W700RH40FGHWVJ9J31R9F=can-i-set-my-banners-to-display-on-my-mobile-site-but-not-on-my-wrapperhybrid-app h_01HB5W700R11SHAKV5W21MXCX8=do-smart-banners-support-web-accessibility h_01JSVH17EH97S8B7EBCD4QHS1Q=if-a-smart-banner-is-deleted-from-a-banner-group-will-the-data-associated-with-that-banner-group-also-be-removed traits-and-limitations=troubleshooting--traits-and-limitations h_01HB5W700RXHC22QGXDX4GG1AR=troubleshooting--traits-and-limitations" />
+<div data-zendesk-anchors="h_01HB5W700P3GP7JS4PFDF65EWT=note h_01HB5W700PWY5G45BYNWPKAC52=smart-banners h_01HB5W700QQMYSEFBBXVJ97M0M=example h_01HB5W700QVNYJT48VAP9Y7HQS=setup h_01HB5W700Q7G5E98V0DBN9P5VZ=1-website-workplace-setup h_01HB5W700QE7MDBSN5GH4E7ABR=prepare-your-mobile-site-to-display-smart-banners-for-the-first-time h_01HB5W700Q57WXKFSWXNF22QZ1=to-create-website-workplaces-after-the-first-time h_01HB5W700QY1FH2SYX6DM4HDEQ=2-banner-group-setup h_01HDH1BQSXCQV9QCJGZ4VNXGPQ=important h_01HB5W700QYJ9NR5F4VT59NG2Q=example-1 targeting-behavior=targeting--behavior h_01HB5W700QYC48YTJY9B8JT0XM=targeting--behavior h_01HB5W700QG54YYQFHGA2J41RY=3-banner-setup h_01HB5W700QD0WKNAP5X6T9E6DQ=example-2 h_01HB5W700QX5J59BBK1AV7VFV6=4-testing h_01HB5W700Q6WHMVFNSVM2E9JXN=view-banner-performance h_01HB5W700QEP46WV78KEYD1RT1=performance-page h_01HB5W700QZ705H5EE0PFHB1KY=performance-cards h_01HB5W700Q9XD8MGEK0B3ZZJS3=additional-information h_01HB5W700QHW078W3RRCB81AWM=banner-group-display-logic h_01HB5W700QNYT482FR0FRHP2DC=ab-testing-banner-performance h_01HB5W700Q90F1KMASF94EZWEM=faq h_01HB5W700Q1ZP3RAR94T41SXK2=why-does-my-banner-not-display h_01HB5W700QKBVFQHH9D8WD36R2=can-i-use-my-own-font-for-my-banner h_01HB5W700R2AJC2C1PRT5PTH8G=can-i-add-parameters-to-the-url-of-my-smart-banners h_01HB5W700RAVG10QZDBPXWT14G=do-smart-banners-support-deep-linking h_01HB5W700R12DSA6HF4HVWGW9P=can-smart-banners-show-different-content-based-on-whether-or-not-users-have-the-app-installed h_01HB5W700RT122T2M6NXFPSXDV=do-original-incoming-url-parameters-remain-available-for-the-smart-banner-url-when-users-navigate-away-from-and-then-return-to-the-banners-landing-page h_01HB5W700RH40FGHWVJ9J31R9F=can-i-set-my-banners-to-display-on-my-mobile-site-but-not-on-my-wrapperhybrid-app h_01HB5W700R11SHAKV5W21MXCX8=do-smart-banners-support-web-accessibility h_01JSVH17EH97S8B7EBCD4QHS1Q=if-a-smart-banner-is-deleted-from-a-banner-group-will-the-data-associated-with-that-banner-group-also-be-removed traits-and-limitations=troubleshooting--traits-and-limitations h_01HB5W700RXHC22QGXDX4GG1AR=troubleshooting--traits-and-limitations" />

@@ -22,7 +22,8 @@ x-zendesk:
   locale: en-us
   section: Dashboards
   section_id: 6550925337873
-  url: https://support.appsflyer.com/hc/en-us/articles/211490886-Advanced-filter-and-group-by-options-in-events-and-activity-dashboards
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/211490886-Advanced-filter-and-group-by-options-in-events-and-activity-dashboards
 ---
 > **At a glance**: Use advanced filter and group by options in events and activity dashboards.
 

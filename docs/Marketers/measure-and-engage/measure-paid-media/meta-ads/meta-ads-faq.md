@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-09T10:04:49Z'
-  edited_at: '2026-05-06T12:58:42Z'
+  edited_at: '2026-11-11T14:22:31Z'
   id: 4410472805649
   locale: en-us
   section: Meta ads
@@ -67,7 +67,7 @@ For example, a new ad has generated 100 clicks with no installs, and is not show
 
 <Accordion title="How can I get more installs from Meta ads?">
 
-If you have activated retargeting for Meta ads you can get up to 100% more installs in your user acquisition campaigns, for free!  
+If you have activated re-engagement attribution for Meta ads you can get up to 100% more installs in your user acquisition campaigns, for free!  
 How? Read <Anchor target="_blank" href="/marketers/docs/self-reporting-networks-srns#what-is-srn-mistargeting">here</Anchor>.
 
 </Accordion>
@@ -117,7 +117,7 @@ Both referrer types require a decryption key from your Meta developer account. Y
 1. Log into your Meta developer portal.
 2. Navigate to **My Apps** and select the relevant app.
 3. Go to **Settings > Basic** and locate the "Install Referrer decryption key."
-4. In AppsFlyer, navigate to **Collaborate > Active Integrations > Meta ads**.
+4. In AppsFlyer, navigate to **Collaborate > Partner Integrations > Meta ads**.
 5. Paste the key into the **Install Referrer Decryption Key** field and save.
 
 </Accordion>
@@ -126,7 +126,7 @@ Both referrer types require a decryption key from your Meta developer account. Y
 
 <Accordion title="Do you make Meta ads raw data available to agencies?">
 
-No. We are not allowed to provide Meta ads raw data to agencies, this is because agencies are regarded as third parties in terms of Meta terms of services.
+No. We are not allowed to provide Meta ads raw data to agencies; this is because agencies are regarded as third parties in terms of Meta's Terms of Service.
 
 </Accordion>
 
@@ -153,7 +153,7 @@ However, when you download performance reports ONLY for Meta ads, AppsFlyer adds
 
 <Accordion title="Can I work with Meta campaign management partners and measure performance with AppsFlyer?">
 
-Yes. AppsFlyer is integrated with dozens of Meta campaign management partners. These partners can be set up for attribution on the Active Integrations page in the dashboard.
+Yes. AppsFlyer is integrated with dozens of Meta campaign management partners. These partners can be set up for attribution on the Partner Integrations page in the dashboard.
 
 For details about setting up attribution with Meta campaign management partners, click <Anchor target="_blank" href="/marketers/docs/configuring-meta-campaign-management-partners">here</Anchor>.
 
@@ -166,7 +166,7 @@ For details about setting up attribution with Meta campaign management partners,
 <Image align="center" alt="" src="https://files.readme.io/ad1d07250ae23a0f4d5e145b615ac09a81990e6d46b50a2795c26b4e2be21297-4411045335185.png" />
 
 * Verify the Facebook App ID and check if you have any geo or age restrictions on their Facebook App ID.
-* If attribution is already working, this indicates that app is already publicly available in the Meta Developer Portal and you can safely ignore this error message.
+* If attribution is already working, this indicates that the app is already publicly available in the Meta Developer Portal, and you can safely ignore this error message.
 
 </Accordion>
 
@@ -178,7 +178,7 @@ For details about setting up attribution with Meta campaign management partners,
 
 Configuring shorter windows on AppsFlyer decreases Meta ad attribution on AppsFlyer. Conversely, configuring longer windows on AppsFlyer results in more attribution on AppsFlyer’s side than on Meta’s.
 
-Therefore, to minimize discrepancies, the recommendation is to configure the Meta ads lookback windows in AppsFlyer to 7 day clicks and 1 day views.
+Therefore, to minimize discrepancies, the recommendation is to configure the Meta ads lookback windows in AppsFlyer to 7-day clicks and 1-day views.
 
 </Accordion>
 
@@ -207,7 +207,7 @@ In some AppsFlyer APIs, Meta parameters have different names than displayed on t
 
 <Accordion title="How long do you keep Meta ads user-level data?">
 
-Meta ads requires attribution providers to delete its user-level data 6 months after the install. This means that the events performed by these users 6 months after they install the app are counted as organic.  
+Meta ads requires attribution providers to delete their user-level data 6 months after the install. This means that the events performed by these users 6 months after they install the app are counted as organic.  
 Past aggregate data remains the same.  
 This is relevant for all Meta ads channels (Facebook app, Instagram, Messenger, and AudienceNetwork).
 
@@ -219,7 +219,7 @@ This is relevant for all Meta ads channels (Facebook app, Instagram, Messenger, 
 
 iOS Universal Links and Android App Links are supported and can be used in Meta ads. For more information, see the <Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">Meta help center</Anchor>.
 
-* For Static ads (non-catalog) iOS Universal Links and Android App Links are only supported in campaigns where **App** is selected as a destination.
+* For Static ads (non-catalog), iOS Universal Links and Android App Links are only supported in campaigns where **App** is selected as a destination.
 * For Dynamic ads, iOS Universal Links, Android App Links, and URI schemes can be used as outlined [here](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads).
 
 **Note:** iOS Universal Links and Android App Links are only supported in paid ads.
@@ -254,7 +254,7 @@ Yes. OneLink links with App Links, Universal Links, or URI schemes configured ar
 
 <Accordion title="Conversion events are not sent to Meta Ads">
 
-You might be on a Zero package which doesn't include attribution.
+You might be on a Zero package, which doesn't include attribution.
 
 </Accordion>
 
@@ -313,7 +313,7 @@ The cost information is provided by Meta ads to AppsFlyer. The number of **insta
 
 Upon performing the first Meta ads admin login described above AppsFlyer receives Meta ads cost data up to 7 days retroactively for existing campaigns. Cost data from beforehand isn't available.
 
-In subsequent syncs, AppsFlyer also receives data from the last 7 days. This means that cost, clicks, and impressions data is collected for all campaigns, which have at least 1 conversion during the last 7 days.
+In subsequent syncs, AppsFlyer also receives data from the last 7 days. This means that cost, clicks, and impressions data are collected for all campaigns that have at least 1 conversion during the last 7 days.
 
 </Accordion>
 
@@ -329,9 +329,9 @@ To stop cost data sync with Meta ads, <Anchor target="_blank" href="https://www.
 
 <Accordion title="Cost data was fine for a few months, but it stopped displaying">
 
-Meta ads may reset this permission to get the cost data every few months. If you notice the cost data stopped appearing on the dashboard please repeat the Meta ads admin login steps again.
+Meta ads may reset this permission to get the cost data every few months. If you notice the cost data stopped appearing on the dashboard, please repeat the Meta ads admin login steps again.
 
-If the Meta ads admin user changes their Meta ads password the login steps must be repeated as well.
+If the Meta ads admin user changes their Meta ads password, the login steps must be repeated as well.
 
 </Accordion>
 
@@ -339,7 +339,7 @@ If the Meta ads admin user changes their Meta ads password the login steps must 
 
 <Accordion title="I clicked on my Facebook ad 5 minutes ago. Why don't I see the click in AppsFlyer?">
 
-AppsFlyer gets aggregated clicks, impressions, and cost data from Meta ads periodically every few hours. Therefore, it may take a few hours before these actions are displayed on AppsFlyer's dashboard.
+AppsFlyer gets aggregated clicks, impressions, and cost data from Meta ads periodically, every few hours. Therefore, it may take a few hours before these actions are displayed on AppsFlyer's dashboard.
 
 </Accordion>
 
@@ -417,13 +417,13 @@ Cost and ROI data for retargeting campaigns can be found in the **unified** vie
 
 <Accordion title="Why does the Meta ads cost configuration window close before login?">
 
-If you're signed in to Meta ads on the same browser that you're performing the configuration, the window automatically connects to Meta ads using those credentials. If access has already been granted to AppsFlyer, then there's nothing to do and so the window closes.
+If you're signed in to Meta ads on the same browser that you're performing the configuration, the window automatically connects to Meta ads using those credentials. If access has already been granted to AppsFlyer, then there's nothing to do, and so the window closes.
 
 </Accordion>
 
 <div id="why-is-there-a-discrepancy-in-cost-data-for-apps-in-the-amazon-app-store" />
 
-<Accordion title="Why is there a discrepancy in cost data for apps in the Amazon app store?">
+<Accordion title="Why is there a discrepancy in cost data for apps in the Amazon Appstore?">
 
 Contrary to AppsFlyer's data, Meta ads doesn't distinguish between cost data from Android apps as opposed to Amazon apps—which are Android-based. Therefore, the cost data of Amazon users may be attributed to campaigns targeting other Android users instead of the original Amazon campaigns.
 
@@ -435,11 +435,11 @@ Contrary to AppsFlyer's data, Meta ads doesn't distinguish between cost data fro
 
 If you want to switch to a new ad account but your Meta ads cost is already linked via AppsFlyer with your old ad account, you need to disconnect the ad account via Meta ads and then connect the new ad account in AppsFlyer.
 
-1. On Meta ads, go to **Settings** > **Business Integration**.
+1. In Meta ads, go to **Settings** > **Business Integration**.
 2. On the **Active** tab, remove the AppsFlyer integration.  
 
    <Image align="center" alt="" src="https://files.readme.io/8dc7c577d4497aac2206dc46db683c2de9a48f4b23674f81560b04b82a3cf44f-4411031030033.png" />
-3. Go to AppsFlyer dashboard and connect the cost with the new ad account.
+3. Go to the AppsFlyer dashboard and connect the cost with the new ad account.
 
 </Accordion>
 
@@ -451,16 +451,16 @@ If you want to switch to a new ad account but your Meta ads cost is already link
 
 <Accordion title="Who needs the Facebook SDK?">
 
-Your app may already have the Facebook SDK integrated into it, before the AppsFlyer SDK. Even if not, you may wonder whether you really need Facebook SDK in addition to AppsFlyer SDK. And if you do, can the two co-exist without duplicate reporting?
+Your app may already have the Facebook SDK integrated into it before the AppsFlyer SDK. Even if not, you may wonder whether you really need the Facebook SDK in addition to the AppsFlyer SDK. And if you do, can the two co-exist without duplicate reporting?
 
 Your app does not require the Facebook SDK for the following:
 
-* **User acquisition**: Generally, the AppsFlyer SDK takes care of all mobile user acquisition attribution purposes of your Meta ads users, including engagements, installs, sessions, and post-install events.
-* **Deep linking**: To open the app when the link is clicked and deep link users to a specific page or activity in the app, you can use OneLink, without the Facebook SDK. You can use iOS Universal Links, Android App Links, and URI schemes to do this. For more information, see the<Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595"> Meta help center</Anchor>.  
+* **User acquisition**: Generally, the AppsFlyer SDK takes care of all mobile user acquisition attribution purposes for your Meta ads users, including engagements, installs, sessions, and post-install events.
+* **Deep linking**: To open the app when the link is clicked and deep link users to a specific page or activity in the app, you can use OneLink without the Facebook SDK. You can use iOS Universal Links, Android App Links, and URI schemes to do this. For more information, see the<Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595"> Meta Help Center</Anchor>.  
 
   **Note:**   
-  For Static ads (non-catalog) iOS Universal Links and Android App Links are only supported in campaigns where **App** is selected as a destination.  
-  For example, if you set up an awareness campaign in Meta - as this campaign does not allow **App** to be selected as a destination, iOS Universal Links and Android App Links are not supported.  
+  For Static ads (non-catalog), iOS Universal Links and Android App Links are only supported in campaigns where **App** is selected as a destination.  
+  For example, if you set up an awareness campaign in Meta, as this campaign does not allow **App** to be selected as a destination, iOS Universal Links and Android App Links are not supported.  
 
   For Dynamic ads, iOS Universal Links, Android App Links, and URI schemes can be used as outlined [here](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads).  
 
@@ -507,15 +507,15 @@ Agencies and Meta campaign management partners can run and attribute Meta ads ca
 
 Note that for iOS 14 users, only **one** agency can run campaigns for a specific ad account. See more about <Anchor target="_blank" href="/marketers/docs/skadnetwork-skan-interoperation-with-meta-ads#skan-interoperability-appsflyer---meta-ads">Meta ads and AppsFlyer SKAdNetwork interoperability</Anchor>.
 
-For more details about agencies and Meta ads install attribution please <Anchor target="_blank" href="/partners/docs/about-agency-accounts#srn-configurations">go here</Anchor>.
+For more details about agencies and Meta ads install attribution, please <Anchor target="_blank" href="/partners/docs/about-agency-accounts#srn-configurations">go here</Anchor>.
 
-In addition, **agencies can't alter Meta ads lookback windows and retargeting control**. Rather, they need to ask the advertiser to perform these changes if they're needed.
+In addition, **agencies can't alter Meta ads lookback windows, re-engagement control, and data sharing**. Rather, they need to ask the advertiser to perform these changes if they're needed.
 
 Besides, agencies can't modify any in-app event postbacks sent to Meta ads. The reason for that is a Meta ads requirement to receive information about all installs, including those that are not attributed to it (and therefore may not be brought by the agency).
 
 The image below shows all settings that need to be configured by the advertiser for the agency to be able to manage its Meta ads campaigns:
 
-<Image align="center" alt="advertiser-vs-agency-facebook-int-new.png" src="https://files.readme.io/c07ed13221c23223f99442a52a643004447361f1a7b48c2a2735507039ef350c-14238179231377.png" />
+<Image align="center" alt="Meta ads integration settings the advertiser configures for agencies" src="https://files.readme.io/30d123ffc0a0ad122bf5f2bc55fb8ba280eb132ea455a336b7f6f981ec55a57a-52916124772369.png" />
 
 </Accordion>
 
@@ -523,7 +523,7 @@ The image below shows all settings that need to be configured by the advertiser 
 
 <Accordion title="Attribution for Meta ads for out-of-store Android apps">
 
-Meta ads doesn't allow creating mobile apps install campaigns for Android apps that are in out-of-store markets, for example, Baidu.
+Meta ads doesn't allow creating mobile app install campaigns for Android apps that are in out-of-store markets, for example, Baidu.
 
 However, you can advertise and record installs for out-of-store apps on Meta ads following these instructions:
 

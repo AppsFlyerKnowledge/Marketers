@@ -100,7 +100,7 @@ The promoted app's dashboard enables you to determine which source apps send the
 
 1. Go to **Overview**.
 2. Select the **af\_cross\_promotion** media source (or your custom media source).
-3. Group by **Site ID** to view the list of source apps.[![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
+3. Group by **Site ID** to view the list of source apps.![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
 
 <div id="analysis" />
 

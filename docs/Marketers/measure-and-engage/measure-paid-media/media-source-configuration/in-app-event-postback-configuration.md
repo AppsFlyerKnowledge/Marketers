@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-11T08:47:14Z'
-  edited_at: '2026-09-27T06:37:38Z'
+  edited_at: '2026-11-23T08:58:54Z'
   id: 208439256
   locale: en-us
   section: Media source configuration
@@ -31,13 +31,19 @@ x-zendesk:
 
 In-app events enable marketers to measure app engagement and user quality from different sources and to build an appropriate user acquisition strategy. Ad networks use in-app event information to optimize campaigns and run cost-per-action/event campaigns. Ad networks receive in-app event data via postbacks, which are sent in real time. <Anchor target="_blank" href="/marketers/docs/in-app-events-overview">Learn more about rich in-app events</Anchor>.
 
+<div id="note" />
+
+> 📘 **Note**
+>
+> For website apps, AppsFlyer sends in-app event postbacks to the partner after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes.
+
 <div id="postback-in-app-event-selection" />
 
 ## Postback in-app event selection
 
 Marketers can select which in-app events they want to send postbacks to ad networks, using the settings described in this article.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Note**
 >
@@ -65,7 +71,7 @@ The postbacks are always sent based on the **current** window setting. See the f
 | January 15 | The window is changed to 20 days. |
 | January 18 | The user makes another purchase.<br /><br />This time the postback is sent, because the event falls within the current window (20 days). |
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **Note**
 >
@@ -77,7 +83,7 @@ The postbacks are always sent based on the **current** window setting. See the f
 
 When starting to set up in-app event postbacks, the default window is automatically set to six months.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Note**
 >
@@ -104,7 +110,7 @@ For example, when a user purchases something through an app, one marketer may na
 
 To make sure that the marketer's events match the same events as the partners', event names must be mapped.
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Note**
 >
@@ -120,7 +126,7 @@ Each partner decides which of the following methods are to be used for mapping t
 * [Select the event ID from the list](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [Send events as they are (unmapped)](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **Note**
 >
@@ -132,7 +138,7 @@ Each partner decides which of the following methods are to be used for mapping t
 * **AppsFlyer event**: From the list of your app events, select an event.
 * **mapped to partner event**: In the text field, enter the event ID as received from the partner that corresponds to your app event (AppsFlyer event)
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Note**
 >
@@ -161,7 +167,7 @@ You can choose which unmapped events to send to the partner:
 * **Add manually:** Select specific events.
 * **Send all events (excluding uninstalls and sessions)**. This doesn't include uninstalls, sessions (app launches), and the `af_app_opened` event.
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Note**
 >
@@ -211,7 +217,7 @@ You can choose which kind of event data to share with the partner in the postbac
 * **Values & revenue**: Send all the event parameters, **including** the revenue value (if it exists in the event).
 * **Values, revenue & net revenue**: Send all event parameters, including the revenue and net revenue values (if they exist in the event).
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **Note**
 >
@@ -235,7 +241,7 @@ When the **Values, revenue & net revenue** option is selected, `af_net_revenue` 
 https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-monetary=(net-monetary)&content_id=(af_content_id)
 ```
 
-<div id="note-8" />
+<div id="note-9" />
 
 > 📘 **Note**
 >
@@ -324,7 +330,7 @@ When configuring conditions, make sure the following considerations are met for 
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **Note**
 >
@@ -370,7 +376,7 @@ The list of events available for mapping shows only the events already reported 
 4. Map the event to the partner identifier.
 5. Click **Save Integration** to make sure the mapping is recorded.
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **Note**
 >
@@ -402,7 +408,7 @@ Once the ad network has received the permissions, it can map the events by follo
 
 Marketers can allow agencies to configure in-app event postbacks.
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📘 **Note**
 >
@@ -422,4 +428,4 @@ Marketers can allow agencies to configure in-app event postbacks.
 * <Anchor target="_blank" href="/marketers/docs/in-app-events-overview">Rich in-app events, Overview</Anchor>
 * <Anchor target="_blank" href="/marketers/docs/in-app-events-event-structure">Rich in-app events, Event structure</Anchor>
 
-<div data-zendesk-anchors="h_01HE0FQ1AB6NQCTKFTDW22SRYC=overview postback-inapp-event-selection=postback-in-app-event-selection h_01HBZCRNKGH1PAK8RC846PPRTS=postback-in-app-event-selection h_01HBZCRNKGQTJ4VJ00TVTS14N2=note inapp-event-postback-window=in-app-event-postback-window h_01HBZCRNKGS71QGK5506N07K84=in-app-event-postback-window h_01K9MBNYC6PPHXSZ3KNVNSDASJ=note-1 h_01HBZCRNKGV5CREN5K0RBDMBH6=default-postback-window h_01HBZCRNKGVXN233AFFHG42NW9=note-2 h_01HBZCRNKG7AECFSBXV2WDD9AR=who-can-configure-postback-windows h_01HBZCRNKG7SZ4T41BY60BAJZN=event-mapping h_01HBZCRNKGT64TE2XYK9VS4ATD=note-3 h_01HBZCRNKG4EF9MSY696SD5VQ9=mapping-methods h_01HBZCVAGPSNDJMWRWENEP45N7=note-4 h_01HBZCRNKG1E63DZRSDWTB8CJN=note-5 h_01HBZCRNKGXJ683VHFTE277ER9=note-6 h_01HBZCRNKG1VN7E6TVCPDW7M73=options-for-sending-postbacks h_01HBZCRNKGESY50NSZGTVPT25M=data-to-include-in-the-postbacks h_01KRKDVVV246YZYGM5G2ZJR63W=note-7 sharing-revenue=share-revenue 01J9Y0T400M5Z62Q9CKF8M75WR=share-revenue h_01KRKDVVV2YF4XMKNCVEG1FFSG=note-8 h_01KRKDVVV242YPHP2W8EWTBSMD=tip conditional-inapp-event-postbacks=conditional-in-app-event-postbacks h_01HBZCRNKG5X3B2NJZZP6ER2CX=conditional-in-app-event-postbacks h_01HBZCRNKHBR57YVHZQP7NJBAP=considerations h_01HBZCRNKHF6TFP0N302D7DCMD=note-9 h_01HBZCRNKHHD3WC4GTJT9NSJ4C=editing-multiple-events h_01HBZCRNKH754PANWSZ4FMXJVQ=custom-events h_01HBZCRNKH4PVR3FEMTMERW3M1=note-10 h_01HBZCRNKH1GCZY17R04WTZ0MQ=event-mapping-by-ad-networks h_01HBZCRNKHHF3E6CZNQQG0Q4VS=event-mapping-by-agencies h_01K5B6QS6YXKMJSEWE2WFT5AQC=note-11" />
+<div data-zendesk-anchors="h_01HE0FQ1AB6NQCTKFTDW22SRYC=overview h_01HE0FQ1ABPOSTBKDELAY1=note postback-inapp-event-selection=postback-in-app-event-selection h_01HBZCRNKGH1PAK8RC846PPRTS=postback-in-app-event-selection h_01HBZCRNKGQTJ4VJ00TVTS14N2=note-1 inapp-event-postback-window=in-app-event-postback-window h_01HBZCRNKGS71QGK5506N07K84=in-app-event-postback-window h_01K9MBNYC6PPHXSZ3KNVNSDASJ=note-2 h_01HBZCRNKGV5CREN5K0RBDMBH6=default-postback-window h_01HBZCRNKGVXN233AFFHG42NW9=note-3 h_01HBZCRNKG7AECFSBXV2WDD9AR=who-can-configure-postback-windows h_01HBZCRNKG7SZ4T41BY60BAJZN=event-mapping h_01HBZCRNKGT64TE2XYK9VS4ATD=note-4 h_01HBZCRNKG4EF9MSY696SD5VQ9=mapping-methods h_01HBZCVAGPSNDJMWRWENEP45N7=note-5 h_01HBZCRNKG1E63DZRSDWTB8CJN=note-6 h_01HBZCRNKGXJ683VHFTE277ER9=note-7 h_01HBZCRNKG1VN7E6TVCPDW7M73=options-for-sending-postbacks h_01HBZCRNKGESY50NSZGTVPT25M=data-to-include-in-the-postbacks h_01KRKDVVV246YZYGM5G2ZJR63W=note-8 sharing-revenue=share-revenue 01J9Y0T400M5Z62Q9CKF8M75WR=share-revenue h_01KRKDVVV2YF4XMKNCVEG1FFSG=note-9 h_01KRKDVVV242YPHP2W8EWTBSMD=tip conditional-inapp-event-postbacks=conditional-in-app-event-postbacks h_01HBZCRNKG5X3B2NJZZP6ER2CX=conditional-in-app-event-postbacks h_01HBZCRNKHBR57YVHZQP7NJBAP=considerations h_01HBZCRNKHF6TFP0N302D7DCMD=note-10 h_01HBZCRNKHHD3WC4GTJT9NSJ4C=editing-multiple-events h_01HBZCRNKH754PANWSZ4FMXJVQ=custom-events h_01HBZCRNKH4PVR3FEMTMERW3M1=note-11 h_01HBZCRNKH1GCZY17R04WTZ0MQ=event-mapping-by-ad-networks h_01HBZCRNKHHF3E6CZNQQG0Q4VS=event-mapping-by-agencies h_01K5B6QS6YXKMJSEWE2WFT5AQC=note-12" />

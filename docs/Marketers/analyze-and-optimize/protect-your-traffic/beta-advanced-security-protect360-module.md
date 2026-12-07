@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2025-09-17T15:23:22Z'
-  edited_at: '2026-11-01T11:13:44Z'
+  edited_at: '2026-11-11T07:07:41Z'
   id: 39145848948625
   locale: en-us
   section: Protect your traffic
@@ -49,7 +49,7 @@ This solution is especially valuable for apps facing discrepancies between app s
 
 **How it works**
 
-The module is triggered after the first app launch (logged by the SDK) but before the install is attributed. To use the Advanced Security Module, you must be using the Android SDK v6.15.2 or later.
+The module is triggered after the first app launch (logged by the SDK) but before the install is attributed. To use the Advanced Security Module, you must be using the Android SDK v6.17.4 or later.
 
 <div id="prerequisites" />
 
@@ -57,7 +57,7 @@ The module is triggered after the first app launch (logged by the SDK) but befor
 
 Before you begin, make sure you have the following:
 
-* **Android SDK v6.15.2 or later** integrated in your app.
+* **Android SDK v6.17.4 or later** integrated in your app.
 * **An API V2 token** — required for Maven repository authentication when your developer integrates the Security Module dependency. See <Anchor target="_blank" href="/marketers/docs/managing-appsflyer-tokens#applications-of-the-api-v2-token">Managing AppsFlyer tokens</Anchor> for how to retrieve or generate one.
 * **All certificate hashes (SHA-256)** for every certificate used to sign your app (debug and release). See <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint">Generating a SHA256 fingerprint</Anchor>.
 
@@ -97,13 +97,20 @@ Set up the Advanced Security Module to validate that in-app traffic is coming fr
 
 Note: Ask your developer for all the [certificate hashes](https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint) used to sign the app. The Security Module uses these certificates to validate that traffic is coming from your app, so all relevant hashes should be included.
 
-<div id="step-3-excluded-app-versions-from-detection" />
+<div id="step-3-keep-your-excluded-app-versions-up-to-date" />
 
-#### **Step 3: Excluded app versions from detection**
+#### **Step 3: Keep your excluded app versions up to date**
 
-* Add app versions that should be excluded from Advanced Security detection. Typically, these would be:
-  * Versions released before the Advanced Security Module was integrated.
-  * Test or legacy builds that don’t include the module.
+Excluded versions are skipped by the Advanced Security Module. Their traffic isn’t checked or blocked. Keep this list accurate:
+
+* **Exclude versions that don’t include the module.** Older versions that are still live and deliver legitimate traffic, but have no active build, need to be excluded. Otherwise, their valid traffic may be flagged or blocked.
+* **Review the list regularly and remove versions you no longer need.** Excluded traffic isn’t protected. Once your users have moved to the current version, clear the older ones from the list.
+
+<div id="note" />
+
+> 📘 **Note**
+>
+> If a version shows 100% tagged traffic in Tagged mode, it likely has no active build. Add it to the excluded list, unless you’re sure no valid traffic should come from that version.
 
 <div id="step-4-build-activation" />
 
@@ -113,11 +120,41 @@ Note: Ask your developer for all the [certificate hashes](https://dev.appsflyer.
 2. Your build will go into **In progress** until the build is complete. This may take 10-15 minutes.
 3. Once complete, copy the code by clicking the **Copy code** button on the build and send it to your developer for integration into the app SDK.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **Note**
 >
-> After you build, the detection mode is set to **Tagged** by default. In this mode, AppsFlyer flags suspicious traffic but doesn't block it. After the secured version is live, switch to **Implemented** mode to block spoofed traffic. For more information about the Tagged and Implemented modes, see <Anchor target="_blank" href="/marketers/docs/beta-fraud-protection-studio#fps-modes">FPS Modes</Anchor>.
+> After you build, the detection mode is set to **Tagged** by default. In this mode, AppsFlyer flags suspicious traffic but doesn't block it. After the secured version is live, continue checking your data in **Tagged** mode until you confirm that the integration is correct and the expected data is tagged. Once you move to **Implemented** mode, the data that was first under **Tagged** will be blocked. You can return to **Tagged** mode, but data that was blocked under Implemented mode can’t be restored. Implemented mode data contains the aggregate number of blocked installs, reinstalls, and reattributions. For more information about the Tagged and Implemented modes, see <Anchor target="_blank" href="/marketers/docs/beta-fraud-protection-studio#fps-modes">FPS Modes</Anchor>.
+
+<div id="move-from-tagged-to-implemented-mode" />
+
+#### **Move from Tagged to Implemented mode**
+
+After you validate your data in Fraud Protection Studio and the Protect360 dashboard, send a request to your CSM or [Support@appsflyer.com](mailto:Support@appsflyer.com) to move to **Implemented** mode and start blocking spoofed traffic.
+
+Implemented mode applies to live traffic, so AppsFlyer reviews your traffic before you can switch. Switching back to **Tagged** mode is available to all customers.
+
+**To move to Implemented mode:**
+
+1. In the **Advanced Security Module**, go to the **Detection status** section and click **Implement**. A pop-up opens with information about Implemented mode.
+2. Read the message, and then click **Ok**.
+3. Send your request to your CSM or [Support@appsflyer.com](mailto:Support@appsflyer.com).
+4. Wait for AppsFlyer to review your traffic. AppsFlyer shares the approval or decline status with your CSM within 24 to 48 hours.
+
+When the review is complete:
+
+* **Approved:** The **Implemented** button is enabled.
+* **Declined:** Your CSM contacts you with next steps.
+
+<div id="what-to-expect-in-implemented-mode" />
+
+#### **What to expect in Implemented mode**
+
+After you move to Implemented mode:
+
+* Install candidates detected as spoofed are blocked before attribution. They don’t proceed and aren’t counted as installs. Your AppsFlyer install count may drop and move closer to your app store numbers.
+* Blocked traffic appears as **Implemented attribution spoofing** in the Protect360 dashboard, and as **Blocked** in the **Top app versions by detection status** chart in Fraud Protection Studio.
+* Reports show aggregated data only. App-level breakdown is available.
 
 </Accordion>
 
@@ -291,4 +328,4 @@ Detection results are visible in the Protect360 dashboard and Fraud Protection S
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K5EBZV8BY54H332WTWEMYVSA=important h_01KH8MPFJBSN67PSQXX25NG6ZZ=what-is-sdk-spoofing h_01K5C4BCNRE8JWQ9DA20DJ3A07=about-the-advanced-security-module h_01K9PRQNEWSECTION0001AB=prerequisites h_01K9PRQNEWSECTION0002AB=important-1 h_01KHK6M3CTY4YSCRTSMS707S5Z=set-the-advanced-security-module h_01KH8XDACWA2C46MEEGFMM6J8M=step-1-open-and-select-an-app h_01KH8XDACYBFZJWHZZCD0JSNGJ=step-2-add-certificate h_01KH8XDAD08E1JJVVSV9GY4RAB=step-3-excluded-app-versions-from-detection h_01KH8XDAD122D7PWP2367YVNP2=step-4-build-activation h_01KH8XJXN717M3GDJNPPMWDBHY=note h_01KH8XDAD3M4RARMK7DS7RA08X=when-to-update-the-configuration h_01KH8XDAD46P524Z2H8BBZRAR1=what-you-can-update h_01KH8XDAD5PVKNPW37PMG3NKHH=best-practices h_01K5C4BCNTBVDQX8DGTGEAN01T=data-visibility h_01K5C4BCNZBS424A4PMS7AR8XG=how-to-access h_01K5C4BCP14ARR3JMDPMRWZPTT=the-advanced-security-module-page h_01K5C4BVN5CQVP8HJG1MBV72AW=detection-status h_01K5C4BVN69SK4TBNWPFPWYXPN=top-app-versions-by-detection-status h_01K5C4BVN6XA4SNP4TK9SSRHS9=insights h_01KH9HERVW7QE2JXCGBBC206VW=what-is-advanced-security h_01KH9HERVX8V537KQBSMAR31T8=what-problem-does-advanced-security-solve h_01KH9HERVY5G1J5KQV9ZKTHGXX=what-is-attribution-spoofing h_01KH9HERVZAT11WNX99R2EQCPB=how-does-advanced-security-prevent-attribution-spoofing h_01KH9HERW0XFEGCKGJZA6C44HY=does-advanced-security-affect-the-app-or-user-experience h_01KH9HERW00N9M05DSF8998JE0=who-should-use-advanced-security h_01KH9HERW13WYZYBAGA9XXKW1B=is-advanced-security-available-for-all-platforms h_01KH9HERW2CQ76W33ERFTP0FS9=how-do-i-know-advanced-security-is-working" />
+<div data-zendesk-anchors="h_01K5EBZV8BY54H332WTWEMYVSA=important h_01KH8MPFJBSN67PSQXX25NG6ZZ=what-is-sdk-spoofing h_01K5C4BCNRE8JWQ9DA20DJ3A07=about-the-advanced-security-module h_01K9PRQNEWSECTION0001AB=prerequisites h_01K9PRQNEWSECTION0002AB=important-1 h_01KHK6M3CTY4YSCRTSMS707S5Z=set-the-advanced-security-module h_01KH8XDACWA2C46MEEGFMM6J8M=step-1-open-and-select-an-app h_01KH8XDACYBFZJWHZZCD0JSNGJ=step-2-add-certificate step-3-excluded-app-versions-from-detection=step-3-keep-your-excluded-app-versions-up-to-date h_01KH8XDAD08E1JJVVSV9GY4RAB=step-3-keep-your-excluded-app-versions-up-to-date h_01KQ2M8B3N6P0R2T4V7XZ9AD5F=note h_01KH8XDAD122D7PWP2367YVNP2=step-4-build-activation h_01KH8XJXN717M3GDJNPPMWDBHY=note-1 h_01KQ2M7TZ4W9R8XD3VBN5C6HJE=move-from-tagged-to-implemented-mode h_01KQ2M8C9D1F3H5K7M0P2R4SXW=what-to-expect-in-implemented-mode h_01KH8XDAD3M4RARMK7DS7RA08X=when-to-update-the-configuration h_01KH8XDAD46P524Z2H8BBZRAR1=what-you-can-update h_01KH8XDAD5PVKNPW37PMG3NKHH=best-practices h_01K5C4BCNTBVDQX8DGTGEAN01T=data-visibility h_01K5C4BCNZBS424A4PMS7AR8XG=how-to-access h_01K5C4BCP14ARR3JMDPMRWZPTT=the-advanced-security-module-page h_01K5C4BVN5CQVP8HJG1MBV72AW=detection-status h_01K5C4BVN69SK4TBNWPFPWYXPN=top-app-versions-by-detection-status h_01K5C4BVN6XA4SNP4TK9SSRHS9=insights h_01KH9HERVW7QE2JXCGBBC206VW=what-is-advanced-security h_01KH9HERVX8V537KQBSMAR31T8=what-problem-does-advanced-security-solve h_01KH9HERVY5G1J5KQV9ZKTHGXX=what-is-attribution-spoofing h_01KH9HERVZAT11WNX99R2EQCPB=how-does-advanced-security-prevent-attribution-spoofing h_01KH9HERW0XFEGCKGJZA6C44HY=does-advanced-security-affect-the-app-or-user-experience h_01KH9HERW00N9M05DSF8998JE0=who-should-use-advanced-security h_01KH9HERW13WYZYBAGA9XXKW1B=is-advanced-security-available-for-all-platforms h_01KH9HERW2CQ76W33ERFTP0FS9=how-do-i-know-advanced-security-is-working" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2017-01-02T15:08:07Z'
-  edited_at: '2026-11-01T10:05:43Z'
+  edited_at: '2026-11-25T09:41:02Z'
   id: 115000171743
   locale: en-us
   section: Owned media attribution
@@ -67,13 +67,13 @@ Before implementing iOS App Banners consider:
    ```http
    https://app.appsflyer.com/123456789?pid=ios_smart_banner&c=ios_campaign
    ```
-3. Insert the generated attribution link inside an image pixel. Your image pixel with the measurement URL is formatted as illustrated.
+3. Insert the generated attribution link inside an image tag. Your image tag with the measurement URL is formatted as illustrated.
 
    ```html Markup
    <img src="https://app.appsflyer.com/123456789?pid=ios_smart_banner&c=ios_campaign" height="1" width="1" border ="0" />
    ```
 
-   The final HTML page with the image pixel should appear as shown in the following HTML example.
+   The final HTML page with the image tag should appear as shown in the following HTML example.
 
    ```html Markup
    <html>

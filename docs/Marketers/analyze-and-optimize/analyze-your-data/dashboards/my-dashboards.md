@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2024-03-19T14:29:53Z'
-  edited_at: '2026-10-28T08:56:09Z'
+  edited_at: '2026-12-07T12:17:37Z'
   id: 23461861877009
   locale: en-us
   section: Dashboards
@@ -293,17 +293,19 @@ Click **Save**.
 
 <div id="order-table-data-by-metric" />
 
-<Accordion title="Order table data by metric">
+<Accordion title="Top results by specific metric">
 
-In table widgets, you can order data by a specific metric to control which rows are shown first. This helps you focus on the highest-performing campaigns, media sources, apps, or other selected group-by dimensions based on the metric that matters most to your analysis.  
+In table widgets, you can use **Top results by** to choose the metric that determines which rows are shown first. This helps you focus on the highest-performing campaigns, media sources, apps, or other selected group-by dimensions, based on the metric that matters most to your analysis.  
 
-By default, My Dashboards orders table data using the default table ordering logic. When you choose a metric to order by, AppsFlyer fetches and displays the top rows based on the selected metric.
+By default, My Dashboards ranks table rows by Installs. When you choose a metric in **Top results by**, AppsFlyer ranks all rows that match your filters and date range by that metric, then fetches and displays the top results. The table can display the top 50, 100, or 200 rows.
+
+Because the ranking happens before the rows are displayed, changing the metric can change which rows appear in the table, not only their order. This is different from sorting a column, which only reorders the rows already shown. If a campaign, media source, or app you expect is missing from the table, it might fall outside the top results for the selected metric. Select a different metric or filter by that dimension.
 
 <div id="limitations" />
 
 #### Limitations
 
-Some metrics don't support ordering. Ordering isn't currently supported for:
+Some metrics aren't supported in **Top results by**. The following metrics aren't currently supported:
 
 * Custom metrics
 * Calculated metrics
@@ -477,6 +479,7 @@ Here's what to keep in mind when analyzing web data in this dashboard:
 | --- | --- |
 | Cohort aggregation | Cohort aggregation is limited to daily. |
 | Retargeting and re-engagement | Starting May 1st, 2026, cross-platform cohorts can also be based on the user's re-engagement date, the date of a new conversion attributed to the user after their initial acquisition.<br /><br />This is in addition to the existing cohort based on the user's acquisition date (the first time AppsFlyer records their CUID within the Product Line). |
+| Platform group | Grouping and filtering by Platform group isn't supported + for the Cost, Clicks, and Impressions metrics. |
 | Data availability | Data is available from November 1, 2025 or the date you create your Product Line and opt in to cross-platform attribution. |
 | Data freshness | Daily. Data can take up to 8 hours after midnight UTC to be available. |
 
@@ -1236,22 +1239,13 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
     </tr>
     <tr>
       <td>
-        Activity metrics
-      </td>
-      <td>
-        * Activity metrics are supported in Unified view types only.
-        * A date range of up to 60 days can be chosen.
-      </td>
-    </tr>
-    <tr>
-      <td>
         Cohort metrics
       </td>
       <td>
         * Organic data of unique users and retention metrics doesn't include unattributed events. This can cause lower values for cohort metrics than for LTV metrics.
         * For weekly and monthly time granularity, 4 cohort metrics can be added per table. If more are needed, they can be added in a separate table.
           * There's no limit on cohort metrics when the time granularity is Daily
-        * A date range of up to 62 days can be chosen.
+        * A date range of up to 90 days can be chosen.
       </td>
     </tr>
     <tr>
@@ -1330,11 +1324,11 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
           * 3 years for daily metrics
           * 1 year for monthly metrics
         * Cohort metrics include data starting from October 1, 2024.
+        * Uninstalls metrics for the D0-D180 period include data starting from November 2026.
         * Date range has up to:
 
           * 3 years for Impressions, clicks, cost, attributions, and LTV metrics
         * Activity and Cohort metrics:
-          * 60 days for Daily
           * Up to 12 months for monthly
         * Weekly and monthly data is displayed in UTC timezone.
       </td>
@@ -1344,7 +1338,15 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
         Data freshness
       </td>
       <td>
-        Real-time data is not available for weekly and monthly cohorts, and for grouping or filtering by App version and OS version. Real-time is also not available for Web, CTV, or PC and console apps for Cohort and Activity metrics. This doesn't apply to LTV metrics for CTV and PC and console apps, which remain available in real-time.
+        Real-time data is not available for weekly and monthly cohorts, and for grouping or filtering by App version and OS version. Real-time is also not available for Web, CTV, or PC and console apps for Cohort metrics. This doesn't apply to LTV metrics for CTV and PC and console apps, which remain available in real-time.
+
+        Activity metrics (Classic attribution) have the following data freshness:
+
+        * **Web apps:** Up to 3.5 hours
+        * **CTV, PC, and console apps:** Up to 50 minutes
+        * **Mobile apps:** Up to 70 minutes
+
+        The update applies to Classic attribution only. Cross-platform data freshness remains daily.
 
         **Note**: For Web, CTV, and PC and console apps, the Installs, re-engagements, and re-attributions metrics are now served from our AI-ready data pipeline (migrated between July 21 and August 10, 2026). This means these metrics for these platforms now show up with a delay instead of continuously.
 
@@ -1410,7 +1412,7 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
         Multiple apps
       </td>
       <td>
-        * Up to 10 apps can be selected. However, if more than 5 apps are selected, only the following dimensions are available to group by and filter:
+        * Up to 100 apps can be selected. However, if more than 5 apps are selected, only the following dimensions are available to group by and filter:
           * Attribution type
           * Media source
           * Campaign
@@ -1519,7 +1521,7 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
         Export table data
       </td>
       <td>
-        Limited up to top 1000 rows
+        Limited up to top 100,000 rows
       </td>
     </tr>
     <tr>

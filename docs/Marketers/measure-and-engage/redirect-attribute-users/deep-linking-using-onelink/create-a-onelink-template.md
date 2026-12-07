@@ -54,7 +54,7 @@ A OneLink template:
 
 1. In AppsFlyer, from the side menu, select **Engage** > **OneLink management**.  
    The OneLink suite is an account-level feature, which lets you create OneLink templates and their custom links for all your apps.  
-   [![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png)](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **Note**: If you don't have any templates created, an onboarding wizard opens. Follow the directions in the wizard and disregard the rest of this procedure.
+   ![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **Note**: If you don't have any templates created, an onboarding wizard opens. Follow the directions in the wizard and disregard the rest of this procedure.
 2. Click the menu icon > **Add OneLink template**.  
    The OneLink template setup page opens.  
    <Image align="center" alt="OneLink_template_page_en-us.png" src="https://files.readme.io/d773d60cd2febcf6a8389e9586e8ca23a1515fc853e4d42d0db98661cacb387a-360009665478.png" />
@@ -137,7 +137,7 @@ For the best user experience, security, and device coverage, we recommend enabli
 1. In AppsFlyer, from the side menu, select **Engage** > **OneLink management**.
 2. Select the OneLink template you want to edit.
 3. Click the menu icon (⋮), then click **Edit OneLink template**.
-4. Scroll down to **When app is installed**. [![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
+4. Scroll down to **When app is installed**. ![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
 5. Follow the instructions for iOS, Android, and fallback setup:
 
    <Tabs>

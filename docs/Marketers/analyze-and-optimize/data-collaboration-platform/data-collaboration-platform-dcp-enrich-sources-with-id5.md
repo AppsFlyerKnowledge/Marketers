@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-01-08T07:53:48Z'
-  edited_at: '2026-01-15T11:49:48Z'
+  edited_at: '2026-11-25T09:23:06Z'
   id: 42626850533137
   locale: en-us
   section: Data Collaboration Platform
@@ -20,20 +20,19 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/42626850533137-Data-Collaboration-Platform-DCP-Enrich-sources-with-ID5
 ---
-> **At a glance:** Enrich your first-party data with ID5 identifiers to unify fragmented user data and improve match rates with activation partners, resulting in larger audiences.
+> **At a glance:** Enrich your first-party data with <Anchor target="_blank" href="https://id5.io/">ID5 identifiers</Anchor> to unify fragmented user data and improve match rates with activation partners, resulting in larger audiences.
 
 <div id="about-id5-enrichment" />
 
 ## About ID5 enrichment
 
-AppsFlyer’s Data Collaboration Platform integrates with ID5, a leading identity solution provider for the open web. ID5 connects disparate identifiers such as IP addresses, hashed emails (HEM), and mobile advertising IDs (MAIDs) into a unified, privacy-first ID. This increases match rates across collaborators’ datasets, enabling more users to be recognized, joined, and activated in audiences. This guide explains how ID5 enrichment works in DCP, how to set it up, and how to use it for collaborations and activation.
+AppsFlyer’s Data Collaboration Platform integrates with ID5, a leading identity solution provider for the open web. This guide explains how ID5 enrichment works in DCP, how to set it up, and how to use it for collaborations and activation.
 
 **ID5 enrichment helps you:**
 
 * Increase match rates between your first-party data and media partners or collaborators
 * Maximize target audience size
 * Bridge identifiers such as HEM, MAID, and IP + timestamp into a unified identity
-* Future-proof your activation as third-party cookies phase out
 
 **Common use cases include:**
 

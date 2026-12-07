@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T16:46:08Z'
-  edited_at: '2026-08-03T08:32:26Z'
+  edited_at: '2026-11-29T11:02:30Z'
   id: 43525434385809
   locale: en-us
   section: AppsFlyer Web Attribution
@@ -56,8 +56,11 @@ Web Performance Measurement supports the following parameters.
 | 6 | `af_ad` | Ad name | PID | Yes | `ad_name` |
 | 7 | `af_ad_id` | Ad ID | PID | Yes | `ad_id` |
 | 8 | `utm_source` | Media source | UTM | Yes | `media_source` |
-| 9 | `utm_medium` | Media type | UTM | No | `media_type` |
+| 9 | `utm_medium` | Helps identify the media source and assign a channel | UTM | Not as a separate dimension | Not exported as a separate field. The value can be extracted from `event_url` when the URL contains `utm_medium`. |
 | 10 | `utm_campaign` | Campaign name | UTM | Yes | `campaign_name` |
+| 11 | `af_channel` | Custom channel, used when a media source is identified | PID | Yes | `channel` |
+
+You can use `utm_medium` alongside `pid` to help AppsFlyer assign a channel. To set the channel yourself, use `af_channel`. Your custom value is used when a media source is identified. See <Anchor target="_blank" href="/marketers/docs/about-traffic-source-resolution#step-4-channel-classification">Channel classification</Anchor>.
 
 <div id="choose-the-right-attribution-parameters" />
 

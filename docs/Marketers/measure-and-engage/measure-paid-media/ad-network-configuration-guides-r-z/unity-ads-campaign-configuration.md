@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-03-06T10:05:52Z'
-  edited_at: '2026-09-09T13:06:37Z'
+  edited_at: '2026-12-02T08:29:55Z'
   id: 208005086
   locale: en-us
   section: Ad network configuration guides (R-Z)
