@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-09-30T13:18:26Z'
-  edited_at: '2026-03-28T16:48:19Z'
+  edited_at: '2026-11-16T07:08:08Z'
   id: 207033786
   locale: en-us
   section: Retargeting attribution
@@ -85,7 +85,7 @@ The tables that follow contain reference information related to windows related 
 | --- | --- |
 | Minimum time between re-engagement conversions | Don't record a re-engagement during the exclusion window.<br /><br />**Minimum time between re-engagement conversions**<ul><li>On re-engagement, a window during which in-app events are attributed to both the retargeting (primary) and UA (non-primary) campaigns is opened.</li><li>This enables the measurement of retargeting campaign performance.</li><li>If another network or campaign brings a re-engagement during this window:<ul><li>[Default] the existing re-engagement window is closed, another re-engagement recorded, and subsequent in-app events are attributed to the most recent re-engagement.</li><li>To prevent this, set the Minimum time between re-engagement conversions. In this case, only after the minimum elapsed time can a further re-engagement be recorded.</li></ul></li><li>This setting has no impact in cases where the re-engagement window is shorter than the duration of this setting. Example: If the re-engagement window is 1 day, and this setting is 4 days then this setting has no impact whatsoever.</li><li>These settings do not affect the duration between install and re-engagement.</li></ul>**Where set**: App settings page<br /><br />**Duration**:<ul><li>Default: None</li><li>Range: 1-23 hours/1-30 days</li></ul> |
 | <Anchor target="_blank" href="/marketers/docs/set-retargeting-inactivity-window">Minimum inactivity period</Anchor> | Don't record a re-engagement or re-attribution during the exclusion window.<br /><br />**Where set:** Integrated partners settings page in the Integration tab.<br /><br />**Duration**:<ul><li>Default: None</li><li>0-30 days</li></ul>**SRN remarks**: Consider that SRNs usually have their own inactivity period rules. If your setting differs from that of the SRN this can cause discrepancies. |
-| <Anchor target="_blank" href="/marketers/docs/set-up-re-attribution-window">Re-attribution</Anchor> | The re-attribution window impacts re-attributions but not re-engagements.<br /><br />Users reinstalling during the re-attribution window after engaging with a retargeting campaign are attributed to the retargeting media sources. Related reading: <Anchor target="_blank" href="/marketers/docs/appsflyer-attribution-model#reinstalls">Reinstalls</Anchor><br /><br />**Where set:** App settings |
+| <Anchor target="_blank" href="/marketers/docs/set-up-re-attribution-window">Re-attribution</Anchor> | The re-attribution window impacts re-attributions but not re-engagements.<br /><br />Users reinstalling during the re-attribution window after engaging with a retargeting campaign are attributed to the retargeting media sources. To record re-attribution conversions, the partner's **Retargeting reinstall attribution (re-attribution)** toggle must be turned on. Related reading: <Anchor target="_blank" href="/marketers/docs/appsflyer-attribution-model#reinstalls">Reinstalls</Anchor><br /><br />**Where set:** App settings |
 
 <div id="example-flow-implementing-the-rules" />
 
@@ -97,7 +97,7 @@ Re-engagement rules checklist for click-through and view-through attribution:
 
 | Rule | Rule |
 | --- | --- |
-| A | The user engaged with a retargeting campaign, meaning the user viewed or clicked on an ad defined as a retargeting ad. |
+| A | The user engaged with a retargeting campaign, meaning the user viewed or clicked on an ad defined as a retargeting ad. The partner's **Re-engagement attribution** toggle and **Re-engagement attribution** in **App settings** must be turned on. |
 | B | The engagement occurred **during** a click-lookback or view-through window. |
 | C | The user was inactive for longer than the minimum inactivity period. |
 | D | In the case of in-app events, they take place during the re-engagement window. |
@@ -127,8 +127,10 @@ The following settings are required depending on the scenario.
 
 | Conversion type | SRN | Non-SRN |
 | --- | --- | --- |
-| Re-engagement | <ol><li>In AppsFlyer, from the side menu, select **Settings** > **App settings**.</li><li>Verify that **Re-engagement attribution** is on.</li><li>Per SRN:</li><li>From the side menu, select **Collaborate** > **Active integrations**, and select the SRN.</li><li>Turn on **Re-engagement attribution**.</li></ol> | <ol><li>In AppsFlyer, from the side menu, select **Settings** > **App settings**.</li><li>Verify that **Re-engagement attribution** is on.</li><li>Per non-SRN: Append the retargeting parameter to attribution links as detailed in this section</li></ol> |
-| Re-attribution | <ol><li>From the side menu, select **Collaborate** > **Active integrations**, and</li><li>Turn on **Reinstall attribution**.</li></ol> | <ol><li>No explicit settings are required.</li><li>Append the retargeting parameter to attribution links as detailed in this section.</li></ol> |
+| Re-engagement | <ol><li>In AppsFlyer, from the side menu, select **Settings** > **App settings**.</li><li>Verify that **Re-engagement attribution** is on.</li><li>Per SRN:</li><li>From the side menu, select **Collaborate** > **Active integrations**, and select the SRN.</li><li>Turn on **Re-engagement attribution**.</li></ol> | <ol><li>In AppsFlyer, from the side menu, select **Settings** > **App settings**.</li><li>Verify that **Re-engagement attribution** is on.</li><li>From the side menu, select **Collaborate** > **Active integrations**, and select the integrated partner. Turn on **Re-engagement attribution**.</li><li>Per non-SRN: Append the retargeting parameter to attribution links as detailed in this section</li></ol> |
+| Re-attribution | <ol><li>From the side menu, select **Collaborate** > **Active integrations**, and select the SRN.</li><li>Turn on **Retargeting reinstall attribution (re-attribution)**.</li></ol> | <ol><li>From the side menu, select **Collaborate** > **Active integrations**, and select the integrated partner.</li><li>Turn on **Retargeting reinstall attribution (re-attribution)**.</li><li>Append the retargeting parameter to attribution links as detailed in this section.</li></ol> |
+
+**Note**: The toggles appear only for partners that support retargeting.
 
 <div id="non-srn-settings" />
 
@@ -141,12 +143,37 @@ The following settings are required depending on the scenario.
 3. Turn on **Enable** **retargeting settings**. This modifies the attribution link to a retargeting URL, by appending `is_retargeting=true` to the link.
 
    <Image align="center" alt="" src="https://files.readme.io/68b8939885439a4f0e6d1ec6601552185905d1afc817da9fb88ccfe043a83364-33563511582609.png" />
-4. Select one of the following:
+4. Turn on the toggles for the attribution types you want: **Re-engagement attribution**, **Retargeting reinstall attribution (re-attribution)**, or both.
+5. Select one of the following:
    * **Use a standard attribution link** for single-platform (app-specific) links.
    * **Use OneLink**.
      * Enter a **Deep link URL**, if needed (see <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Deep linking</Anchor> guide).
-5. Copy the URL generated and give it to the ad network to use with your retargeting campaign.  
+6. Copy the URL generated and give it to the ad network to use with your retargeting campaign.  
    **Note**: The URL does not persist and can't be saved.
+
+</Accordion>
+
+<div id="partner-level-retargeting-toggles" />
+
+<Accordion title="Partner-level retargeting toggles">
+
+For partners that support retargeting, you control retargeting attribution per integrated partner. SRNs show only the toggles for the attribution types they support.
+
+The following toggles are available:
+
+* **Retargeting reinstall attribution (re-attribution):** Allows the partner to be credited with re-attributions. This toggle doesn't depend on app settings.
+* **Re-engagement attribution:** Allows the partner to be credited with re-engagements. **Re-engagement attribution** must be turned on in **App settings**.
+
+The state of the **Re-engagement attribution** toggle depends on the app-level setting:
+
+| App setting | Partner toggle | What you see |
+| --- | --- | --- |
+| On | On | The re-engagement section is visible and editable. |
+| On | Off | The toggle is editable. The re-engagement section is closed. |
+| Off | On | The re-engagement section is grayed out and read-only, and shown as on, with a warning. The partner setting is saved but isn't active until you turn on the app setting. |
+| Off | Off | The toggle is off and grayed out. The re-engagement section is hidden, with a warning. |
+
+**Note**: Turning off the app setting keeps your partner-level settings. They become active again when you turn the app setting back on. The **Retargeting reinstall attribution (re-attribution)** toggle is never grayed out.
 
 </Accordion>
 
@@ -173,6 +200,8 @@ The Overview dashboard contains retargeting metrics as well as user acquisition 
 * Create them for:
   * Non-SRNs that support retargeting.
   * Owned media, using the <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">link management</Anchor> page.
+
+For integrated partners, AppsFlyer attributes a retargeting link as a re-engagement or re-attribution only if the matching toggle is turned on for the integration.
 
 Retargeting attribution link parameters
 
@@ -262,7 +291,10 @@ To run retargeting campaigns the app must meet the following minimum requirement
 
 | **What constitutes retargeting clicks?**<ul><li>Retargeting clicks include retargeted users engaging with an AppsFlyer attribution link.</li><li>Clicks from SRNs or from <Anchor target="_blank" href="/marketers/docs/measuring-push-notification-re-engagement-campaigns">push notifications</Anchor> are not included in the count.</li><li>Some clicks result in new installs which are attributed as user acquisition. This happens when non-users, or past users after the expiry of the <Anchor target="_blank" href="/marketers/docs/set-up-re-attribution-window">re-attribution window</Anchor>, engage with a retargeting link and install.</li><li>If a retargeting click leads to an app open via Universal Links or Android App Links, but the re-engagement is not counted due to reasons such as inactivity windows, the click will not be measured.</li></ul> |
 | --- |
-| **When is the attributed touch time identical to the install time?**<ul><li>When users of universal links, or Android app links, perform deep linking, they are directed into the app without going through AppsFlyer first.</li><li>When the app launches and the SDK reports a new re-engagement, AppsFlyer reproduces the click data using the same timestamp of the launch. This makes engagement and launch time identical.</li></ul> |
+| **When is the attributed touch time identical to the install time?**<ul><li>When users of Universal Links, or Android app links, perform deep linking, they are directed into the app without going through AppsFlyer first.</li><li>When the app launches and the SDK reports a new re-engagement, AppsFlyer reproduces the click data using the same timestamp of the launch. This makes engagement and launch time identical.</li></ul> |
+| **Why is the re-engagement toggle grayed out?**<br /><br />**Re-engagement attribution** is turned off in **App settings**.<ul><li>Advertisers: From the side menu, select **Settings** > **App settings**, and turn on **Re-engagement attribution**.</li><li>Agencies: The app owner manages this setting.</li></ul> |
+| **Why does the re-engagement toggle show as on but not active?**<br /><br />The partner-level toggle is turned on, but **Re-engagement attribution** is turned off in **App settings**. The partner toggle has no effect until you turn on the app setting. |
+| **Why don't I see the toggles for a partner?**<br /><br />The toggles are available only for partners that support retargeting. |
 
 </Accordion>
 
@@ -273,4 +305,4 @@ To run retargeting campaigns the app must meet the following minimum requirement
 > * <Anchor target="_blank" href="/marketers/docs/appsflyer-attribution-model">AppsFlyer attribution model</Anchor>
 > * <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences guide</Anchor>
 
-<div data-zendesk-anchors="h_01HCFJHC85VK0A05X5F69E2WKT=retargeting-fundamentals h_01HCFJHC851PV0VR42H07VQAXF=tip h_01HCFJHC85EW8MBQ8MBXBVPF03=reengagement-rules-and-windows h_01HCFJHC85FRFJ531Y08DW03Y2=inclusion-windows h_01HCFJHC85ECS3PJV80D943TVY=exclusion-windows h_01HCFJHC8529NW0ABMQ0RB3E8R=example-flow-implementing-the-rules h_01HCFJHC85E1SWGYN0BH603BV9=example-retargeting-scenarios h_01HCFJHC863XPHNWRHJ60JPSRF=retargeting-operations h_01HCFJHC86XNCT5AQP48R9ZDC4=retargeting-settings nonsrn-settings=non-srn-settings h_01HCFJHC865V36R3H58D5PWXYY=non-srn-settings h_01HCFJHC860BS9YJM99G437G24=retargeting-dashboard h_01HCFJHC860Y5HZN66DRNN2Q89=retargeting-attribution-links retargeting-viewthrough-lookback-period=retargeting-view-through-lookback-period h_01HCFJHC863CSP03AYBXFSNC37=retargeting-view-through-lookback-period h_01HCFJHC86MNFRGYMN776FYHJV=retargeting-reports-and-raw-data h_01HCFJHC86RKKPPMBYEZV4Q3X9=additional-information h_01HCFJHC862E6C46Q7645VJ6CZ=app-requirements h_01HCFJHC86SMKZ1HT5KHQNQS1N=retargeting-limitations h_01HCFJHC86BVSVRNAGJEKZFCJP=faq h_01HE7TPR7928SF2W8ZJS55Y5BG=see-also" />
+<div data-zendesk-anchors="h_01HCFJHC85VK0A05X5F69E2WKT=retargeting-fundamentals h_01HCFJHC851PV0VR42H07VQAXF=tip h_01HCFJHC85EW8MBQ8MBXBVPF03=reengagement-rules-and-windows h_01HCFJHC85FRFJ531Y08DW03Y2=inclusion-windows h_01HCFJHC85ECS3PJV80D943TVY=exclusion-windows h_01HCFJHC8529NW0ABMQ0RB3E8R=example-flow-implementing-the-rules h_01HCFJHC85E1SWGYN0BH603BV9=example-retargeting-scenarios h_01HCFJHC863XPHNWRHJ60JPSRF=retargeting-operations h_01HCFJHC86XNCT5AQP48R9ZDC4=retargeting-settings nonsrn-settings=non-srn-settings h_01HCFJHC865V36R3H58D5PWXYY=non-srn-settings h_01M706PH4TMCR8MWC8XTFG79WK=partner-level-retargeting-toggles h_01HCFJHC860BS9YJM99G437G24=retargeting-dashboard h_01HCFJHC860Y5HZN66DRNN2Q89=retargeting-attribution-links retargeting-viewthrough-lookback-period=retargeting-view-through-lookback-period h_01HCFJHC863CSP03AYBXFSNC37=retargeting-view-through-lookback-period h_01HCFJHC86MNFRGYMN776FYHJV=retargeting-reports-and-raw-data h_01HCFJHC86RKKPPMBYEZV4Q3X9=additional-information h_01HCFJHC862E6C46Q7645VJ6CZ=app-requirements h_01HCFJHC86SMKZ1HT5KHQNQS1N=retargeting-limitations h_01HCFJHC86BVSVRNAGJEKZFCJP=faq h_01HE7TPR7928SF2W8ZJS55Y5BG=see-also" />

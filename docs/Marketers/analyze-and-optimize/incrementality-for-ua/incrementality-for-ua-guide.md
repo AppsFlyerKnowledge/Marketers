@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2025-11-18T06:58:45Z'
-  edited_at: '2026-07-30T09:04:57Z'
+  edited_at: '2026-12-03T14:18:33Z'
   id: 41021758795025
   locale: en-us
   section: Incrementality for UA
@@ -42,7 +42,7 @@ User acquisition teams today face complex challenges, including fragmented user 
 **With Incrementality for UA, you can:**
 
 * **Focus on true performance:** Get additional insights beyond ad engagement and attributed conversions. Understand which campaigns truly drive growth—extending the view provided by attribution.
-* **Perform head-to-head comparisons:** Test multiple campaigns or media sources simultaneously with automated test/control group allocation and native support from major ad platforms like Meta, Google Ads, and TikTok.
+* **Perform head-to-head comparisons:** Test multiple campaigns or media sources simultaneously with automated test/control group allocation. Measure any AppsFlyer-integrated paid-media partner, with native holdout enforcement on Meta, Google Ads and TikTok.
 * **Optimize budget allocation:** Shift spend away from low-impact campaigns and reinvest in those that drive real user growth.
 * **Automate experiment workflows:** Skip the manual setup and avoid BI dependencies. AppsFlyer automates experiment design, execution, and analysis.
 * **Measure with privacy in mind:** Experiments run on aggregated geo-level data, compliant with privacy regulations like GDPR and Apple's ATT.
@@ -69,11 +69,11 @@ Incrementality for UA uses geo-based experimentation to measure true campaign im
 
 * **Pretest:** Both groups are equally exposed to ads from the measured campaigns. During this time, we collect baseline data and build a model that captures the historical relationship between the exposed and holdout regions.
 * **Intervention (the experiment):** Campaigns are activated in the exposed regions only. Holdout regions are prevented from viewing ads from the measured campaigns.
-* **Causal effect calculation**: The difference between the observed outcomes in the holdout regions and the exposed regions during the experiment is summed over time and used to determine the cumulative impact.
+* **Causal effect calculation**: The difference between the observed outcomes in the holdout regions and their predicted outcomes during the experiment is summed over time and used to determine the cumulative impact.
 
 **Time-Based Regression (TBR)**
 
-At the heart of our geo-experimentation is Time-Based Regression (TBR). TBR is used to calculate the marketing lift by predicting what would have happened in the absence of a marketing intervention. This involves comparing the observed outcomes in an exposed region (where the intervention is made) with the predicted outcomes based on the historical relationship between a holdout region (not exposed to the intervention) and the exposed region.
+At the heart of our geo-experimentation is Time-Based Regression (TBR). TBR is used to calculate the marketing lift by predicting what would have happened in the absence of a marketing intervention. This involves comparing the observed outcomes in a holdout region (where the campaign is paused) with the predicted outcomes based on the historical relationship between the holdout region and an exposed region (where the campaign keeps running).
 
 **How it works:**
 
@@ -85,7 +85,7 @@ At the heart of our geo-experimentation is Time-Based Regression (TBR). TBR is u
 * Prediction of counterfactuals:
   * Using the model developed in the pretest period, the expected outcomes for the holdout region (if no intervention occurred) are predicted during the test period. These are called "counterfactuals".
 * Test period:
-  * For the campaigns that are part of the Incrementality experiment, the predetermined holdout regions are automatically excluded from viewing ads for the duration of the experiment.
+  * For the campaigns that are part of the Incrementality experiment, the predetermined holdout regions are excluded from viewing ads for the duration of the experiment. On Meta, Google Ads and TikTok, AppsFlyer applies the exclusion automatically. On other partners, you apply it in the partner's platform before launch. See [Measure other partners with a manual holdout](#measure-other-partners-with-a-manual-holdout).
 * Causal effect calculation:
   * The causal effect of the intervention at each time point is the difference between the observed outcome in the holdout region and its counterfactual prediction.
 * Cumulative effects:
@@ -229,7 +229,7 @@ The first step is creating the experiment.
    <Image align="center" alt="Click Inc for UA new.png" src="https://files.readme.io/4170287cc98e038272fd91ee36cbf775a33b8a418920c7fabe54e32cff5789cd-41021731857041.png" width="254px" />
 2. Click **+ New experiment**.
 3. **Fill out the experiment form:**
-   1. **Enter experiment name** - Create a descriptive name for the experiment, then click **Next**.
+   1. <span class="af-ol-a"></span> **Enter experiment name** - Create a descriptive name for the experiment, then click **Next**.
    2. **Define your geo design** — Select the app, country, and main metric you want to measure. AppsFlyer uses this to calculate the optimal allocation of exposed and holdout regions for your experiment.
 
       <Image align="center" alt="step 2 geo design.png" src="https://files.readme.io/3a901bd4dcccb788b1d0cc8f118cbdb0c682b570b470d13deba4f6ce0f852c3b-41021758781713.png" width="335px" />
@@ -259,43 +259,92 @@ The first step is creating the experiment.
       * **Select country** - Then, select the country where you want to run the experiment. Click **Next**.
       * Select the **Main metric** you want to measure. This can be installs or an in-app event.
    3. **Set campaign details:**
+      * For each experiment cell, select the media source where your campaign runs:
+        * **Facebook, Google or TikTok:** Select a media source connection. If there are no connections, you can create a new connection. AppsFlyer applies the holdout automatically when the experiment launches.
+        * **Any other integrated paid-media partner:** Click **Other**, then select the media source from the list. These cells use a manual holdout: you apply the holdout regions in the partner's platform before launch. See [Measure other partners with a manual holdout](#measure-other-partners-with-a-manual-holdout).
+      * Then select the relevant campaigns to measure in the experiment.  
+        Incrementality experiments can be set to measure individual campaigns (for example, "How is the Google campaign performing vs. the Meta campaign") or the entire media source by selecting multiple campaigns within a single experiment cell (for example, "How is Google performing vs. Meta?").  
 
-* You'll need to select a **Media source** connection for each experiment cell. This is the media source where your campaign runs. If there are no connections, you can [create a new connection.](#Connections)
-* Then select the relevant campaigns to measure in the experiment.  
-  Incrementality experiments can be set to measure individual campaigns (for example, "How is the Google campaign performing vs. the Meta campaign") or the entire media source by selecting multiple campaigns within a single experiment cell (for example, "How is Google performing vs. Meta?").  
+        Choose between:  
+        **Campaign level:** to measure the impact of a single campaign within a media source  
+        **Channel level:** to measure the joint impact of multiple campaigns within a media source
 
-  Choose between:  
-  **Campaign level:** to measure the impact of a single campaign within a media source  
-  **Channel level:** to measure the joint impact of multiple campaigns within a media source
+        <div id="note-2" />
 
-  **Note:** If multiple campaigns are selected within one cell:
+        > 📘 **Note**
+        >
+        > If multiple campaigns are selected within one cell:
+        >
+        > * All selected campaigns will share the same holdout regions.
+        > * Incrementality insights will be presented at the cell level, and not at the individual campaign level.
 
-  * All selected campaigns will share the same holdout regions.
-  * Incrementality insights will be presented at the cell level, and not at the individual campaign level.
 
-    <Image align="center" alt="Inc for UA - Set campaign details .png" src="https://files.readme.io/c92c2b785ea80d2c89fd06033b008a3618e04d88a3cc286e923acf88b5924261-45947468030097.png" width="64.57%" />
-* Once a geo design is approved, you’ll see the experiment breakdown:
-  * **Holdout regions** - The regions held out from exposure to your campaigns during the experiment
-  * **Exposed regions** - The regions exposed to your campaigns, used as the measurement baseline
-  * **Geo design rules** - Your active rules and the regions they cover. [Learn more](#h_01_geo-design-policy)
-* When selecting a campaign name, below you'll see the minimum number of incremental installs or events (based on your selected main metric) required to measure your campaign's positive impact with high statistical confidence. This is known as the "Minimum Detectable Effect" of the experiment. Make sure the selected campaign is expected to generate at least this number of conversions.
+        <Image align="center" alt="Inc for UA - Set campaign details .png" src="https://files.readme.io/c92c2b785ea80d2c89fd06033b008a3618e04d88a3cc286e923acf88b5924261-45947468030097.png" width="64.57%" />
+      * Once a geo design is approved, you’ll see the experiment breakdown:
+        * **Holdout regions** - The regions held out from exposure to your campaigns during the experiment
+        * **Exposed regions** - The regions exposed to your campaigns, used as the measurement baseline
+        * **Geo design rules** - Your active rules and the regions they cover. [Learn more](#h_01_geo-design-policy)
+      * When selecting a campaign name, below you'll see the minimum number of incremental installs or events (based on your selected main metric) required to measure your campaign's positive impact with high statistical confidence. This is known as the "Minimum Detectable Effect" of the experiment. Make sure the selected campaign is expected to generate at least this number of conversions.
 
-  **Tip:** Choose a campaign that regularly meets or exceeds this minimum to ensure reliable, statistically valid results.
-* You can add additional experiment cells if you want. To add: Click **+ Experiment cell** and select the relevant connection and campaign. A cell consists of an exposed and holdout group pair that are structured to be similar to each other and to the entire country. You can use multiple cells in one experiment for a head-to-head comparison of different campaigns across media sources.  
+        <div id="tip" />
 
-  After setting up the cells, click **Next**.
+        > 👍 **Tip**
+        >
+        > Choose a campaign that regularly meets or exceeds this minimum to ensure reliable, statistically valid results.
 
-4. **Review summary** - Check that the experiment summary looks good, then click **Launch experiment**.  
+      * You can add additional experiment cells if you want. To add: Click **+ Experiment cell** and select the relevant connection and campaign. A cell consists of an exposed and holdout group pair that are structured to be similar to each other and to the entire country. You can use multiple cells in one experiment for a head-to-head comparison of different campaigns across media sources.
+      * After setting up the cells, click **Next**.
+
+<div id="measure-other-partners-with-a-manual-holdout" />
+
+#### Measure other partners with a manual holdout
+
+If an experiment cell measures a partner other than Meta, Google Ads or TikTok, you apply the holdout yourself. AppsFlyer still designs the experiment, chooses the holdout regions and measures the results, just as for any other cell. The cell is marked **Manual holdout** in the experiment summary.
+
+**Requirements**
+
+* The partner is a paid-media partner integrated with AppsFlyer, and its campaigns are measured in AppsFlyer attribution.
+* Each measured campaign records a campaign ID in AppsFlyer.
+* Each measured campaign has at least one attributed install in the last 30 days.
+* The partner's platform lets you exclude (or avoid targeting) specific regions at the campaign level, at the region granularity used in the experiment's country. See [Key traits and limitations](#key-traits-and-limitations).
+
+**To apply the holdout:**
+
+1. After setting up the cells, click **Next**. The **Campaign setting** step lists each manual-holdout cell, its campaigns, and the holdout regions for each campaign.
+2. In the partner's platform, exclude the listed holdout regions from each campaign's location targeting. Click a region name to copy it.
+3. Back in AppsFlyer, click **Mark as done** on the cell.
+4. Repeat for every manual-holdout cell. **Launch experiment** becomes available once every manual-holdout cell is marked as done.
+
+**After launch:** In the days after the experiment launches, AppsFlyer monitors attributed events from the holdout regions and alerts you if the holdout isn't enforced properly. This applies to every cell, including Meta, Google Ads and TikTok.
+
+**When the experiment ends:** Restore each campaign's original location targeting in the partner's platform. AppsFlyer reminds you in the platform, with a notification and by email.
+
+<div id="note-3" />
+
+> 📘 **Note**
+>
+> Apple Ads (Apple Search Ads) isn't recommended for manual-holdout experiments. See [Key traits and limitations](#key-traits-and-limitations).
+
+<div id="tip-1" />
+
+> 👍 **Tip**
+>
+> You can combine manual-holdout cells and Meta, Google Ads or TikTok cells in the same experiment for a head-to-head comparison.
+
+5. **Review summary** - Check that the experiment summary looks good, then click **Launch experiment**.  
    The experiment begins. Initial results will display within 24 hours.
 
-   <div id="note-2" />
+   <div id="note-4" />
 
    > 📘 **Note**
    >
-   > Once the experiment is over, the connected campaigns will return to their previous geo-targeting settings. This ensures campaign continuity and consistency and lets you resume UA activities without needing to reconfigure targeting manually.
+   > Once the experiment is over, campaigns on Meta, Google Ads and TikTok return to their previous geo-targeting settings automatically. This ensures campaign continuity and consistency and lets you resume UA activities without reconfiguring targeting. For manual-holdout cells, restore the original targeting in the partner's platform. AppsFlyer reminds you when the experiment ends.
    >
    > **Example**  
-   > Let's say you ran an experiment in the United States using three designated exposed cities. During the experiment, your campaign was restricted to only those cities. When the experiment ends, the campaign will automatically resume its original targeting—such as "United States (all locations)"—as it was configured before the experiment began.
+   > Let’s say you ran an experiment in the United States with three DMAs in the holdout. During the experiment, those three DMAs were excluded from your campaign’s targeting, and the campaign kept running everywhere else. When the experiment ends:
+   >
+   > * **Meta, Google Ads or TikTok campaign:** the exclusion is removed automatically, and the campaign returns to its original targeting, such as “United States (all locations)“, as it was configured before the experiment began.
+   > * **Manual-holdout campaign (any other partner):** remove the three DMAs from the campaign’s excluded locations in the partner’s platform, so the campaign returns to the targeting it had before the experiment.
 
 
 </Accordion>
@@ -335,7 +384,7 @@ The middle section of the dashboard displays the **Experiment KPIs** by campaign
 * **Incrementality factor -** The ratio between incremental installs (measured by the experiment) to classic attribution installs. For example, a 110% rate means incremental installs are 10% higher than installs measured using classic attribution.
 * **Classic attribution cost per install -** The average cost of every attributed install, based on the campaign's ad spend.
 * **Incrementality cost per install -** The average cost of every incremental install, based on the campaign's ad spend.
-* **Lift** - How many more installs occurred because of your campaign, compared to what would have happened without it. Calculated as: Lift (%) = (actual performance in exposed group (excluded regions) - predicted performance in exposed group) / predicted performance in exposed group * 100 * -1.
+* **Lift** - How many more installs occurred because of your campaign, compared to what would have happened without it. Calculated as: Lift (%) = (actual performance in holdout group (excluded regions) - predicted performance in holdout group) / predicted performance in holdout group * 100 * -1.
 * **Confidence** - The level of statistical confidence that the lift is greater than zero.  
 
   For guidance on how to read the results, see [Understanding experiment results and using the insights.](#understanding-experiment-results)
@@ -361,7 +410,7 @@ This section explains how to manage your connections, geo design policy, and exp
 
 <Accordion title="Connections">
 
-Connections refer to the integration between Incrementality for UA and your media partners. They make it possible to link campaigns and run experiments with connected platforms.
+Connections refer to the integration between Incrementality for UA and your media partners. They make it possible to link campaigns and run experiments with connected platforms. Connections are needed for Meta, Google Ads and TikTok. Other integrated partners don't need a connection; select them with **Other** when you set up an experiment cell.
 
 **To add media source connections:**
 
@@ -424,7 +473,7 @@ The rule is now active and will be applied to all geo designs calculated for the
 2. Open the actions menu and select **Delete**.
 3. Confirm in the **Delete rule?** dialog.
 
-<div id="note-3" />
+<div id="note-5" />
 
 > 📘 **Note**
 >
@@ -540,11 +589,31 @@ This section outlines some key traits and limitations of Incrementality for UA.
 
 | Trait | Description |
 | --- | --- |
-| Supported countries | Incrementality for UA currently supports experiments in the United States, India, Mexico, Brazil, Japan, and Germany. Additional countries will be added as they become available. |
+| Supported countries | Incrementality for UA currently supports experiments in the United States, India, Mexico, Brazil, Japan, Germany, Indonesia, Thailand, Turkey, Spain, South Korea, and France. Additional countries will be added as they become available. |
 | Supported campaign geo-targeting | Incrementality for UA supports campaigns that target a single, entire country. Campaigns that target multiple countries or specific regions within a country (for example, states or cities) aren't supported. |
 | Historical app engagement data | The app must have at least 120 days of install and/or in-app event data available. |
 | Minimum monthly non-organic installs | Each measured app must generate at least 10,000 non-organic installs per month to run a valid experiment. |
+| Supported media sources | Meta, Google Ads and TikTok, with the holdout applied automatically, plus any other AppsFlyer-integrated paid-media partner with a manual holdout. For other partners, the partner's platform must let you exclude (or avoid targeting) specific regions at the campaign level, at the country's region granularity (see below). Their campaigns must also record a campaign ID in AppsFlyer and have at least one attributed install in the last 30 days. |
+| Region granularity | Holdout regions are defined per country at the level below. Partners measured with a manual holdout must support location exclusion at this level. |
+| Apple Ads (Apple Search Ads) | Not recommended for manual-holdout experiments. Apple Ads location targeting can only include regions, so a holdout means including every region except the holdout ones, and refining location narrows the campaign's audience beyond the excluded regions. Apple Ads also doesn't support DMA-level targeting, which US experiments use for holdout regions. |
+
+**Region granularity by country**
+
+| Country | Region granularity | Example region |
+| --- | --- | --- |
+| United States | DMA | Tri-Cities, TN-VA (531) |
+| Brazil | State | São Paulo (SP) |
+| Germany | State | Bavaria (BY) |
+| Spain | Autonomous community | Catalonia (CT) |
+| France | Region | Île-de-France (IDF) |
+| Indonesia | Province | Jakarta (JK) |
+| India | State | Maharashtra (MH) |
+| Japan | Prefecture | Tokyo (13) |
+| South Korea | Region | Seoul (11) |
+| Mexico | State | Jalisco (JAL) |
+| Thailand | Province | Bangkok (10) |
+| Turkey | Province | Istanbul (34) |
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=about-incrementality-for-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=about-incrementality-for-ua get-started=experiment-design-and-insights h_01JZQ4N4PEKTP1TZTDQ191ZDM3=experiment-design-and-insights h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=get-started h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=note h_01KVA5SPC58YXP67G86Z2CHGDF=note-1 h_01K2F1FQ0NN5YPWK5026Y7935D=note-2 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results access-the-experiment-dashboard=zd-access-the-experiment-dashboard h_01JZJ70C1C0ZRD8WMCKZBHKCEP=access-the-experiment-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=a-tour-of-the-dashboard h_01JZ88Y5TQJCYQ2057RASHCP9D=manage h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy h_01KVA5SPC5PCR7BAK971PGHMCW=geo-design-rule-types h_01KVA5SPC5X3VRK60AJ74TJFCS=set-up-a-geo-design-rule h_01KVA5SPC54N4ECEMHJW2PV9K7=delete-a-geo-design-rule h_01KVA5SPC5GY7SVPT8BAFF1BPT=note-3 h_01KVA5SPC5K7M0AEYVGVCAMY4W=view-geo-design-rules-in-an-experiment geo-design-policy-traits-and-limitations=traits-and-limitations h_01KVA5SPC61N9H7PEKYRX01M9Y=traits-and-limitations h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments h_01K9VPG89HGV9BK8W94WC7WH8Q=status-column h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=traits-and-limitations-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=traits-and-limitations-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />
+<div data-zendesk-anchors="overview=about-incrementality-for-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=about-incrementality-for-ua get-started=experiment-design-and-insights h_01JZQ4N4PEKTP1TZTDQ191ZDM3=experiment-design-and-insights h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=get-started h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=note h_01KVA5SPC58YXP67G86Z2CHGDF=note-1 h_01M8RDPNAQJAHC4WNP3YBQST86=note-2 h_01M8RDPNAQP17ADNQBFXZC1BS0=tip h_01M8PA1V0AWY2RYMFZX2M25R80=measure-other-partners-with-a-manual-holdout h_01M8RDPNAQERNT5S5T03BAD0RE=note-3 h_01M8RDPNAQXQNSCS795V1WP6A5=tip-1 h_01K2F1FQ0NN5YPWK5026Y7935D=note-4 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results access-the-experiment-dashboard=zd-access-the-experiment-dashboard h_01JZJ70C1C0ZRD8WMCKZBHKCEP=access-the-experiment-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=a-tour-of-the-dashboard h_01JZ88Y5TQJCYQ2057RASHCP9D=manage h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy h_01KVA5SPC5PCR7BAK971PGHMCW=geo-design-rule-types h_01KVA5SPC5X3VRK60AJ74TJFCS=set-up-a-geo-design-rule h_01KVA5SPC54N4ECEMHJW2PV9K7=delete-a-geo-design-rule h_01KVA5SPC5GY7SVPT8BAFF1BPT=note-5 h_01KVA5SPC5K7M0AEYVGVCAMY4W=view-geo-design-rules-in-an-experiment geo-design-policy-traits-and-limitations=traits-and-limitations h_01KVA5SPC61N9H7PEKYRX01M9Y=traits-and-limitations h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments h_01K9VPG89HGV9BK8W94WC7WH8Q=status-column h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=traits-and-limitations-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=traits-and-limitations-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />

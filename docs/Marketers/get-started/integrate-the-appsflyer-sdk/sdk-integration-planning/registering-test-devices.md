@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-03-10T08:19:35Z'
-  edited_at: '2026-08-28T10:04:49Z'
+  edited_at: '2026-11-06T14:34:39Z'
   id: 207031996
   locale: en-us
   section: SDK integration planning
@@ -42,7 +42,7 @@ Registering a test device includes selecting the device's operating system (Andr
 
 You can use one of the following methods to register:
 
-* [Download and install the My Device ID by AppsFlyer app:](#register-a-device-using-the-appsflyer-device-id-app-admin-only) Once you install the app on the test device, you can automatically register the device and share device ID details to your AppsFlyer account. The device will be automatically listed on the **Test devices** page.
+* [Download and install the My Device ID by AppsFlyer app:](#managing-test-device-registration) Once you install the app on the test device, you can automatically register the device and share device ID details to your AppsFlyer account. The device will be automatically listed on the **Test devices** page.
 
 <div id="note" />
 
@@ -51,7 +51,7 @@ You can use one of the following methods to register:
 > * In iOS 14+ test devices you can use this registration method only when AppTransparency Tracking (ATT) was implemented on your app and you want to run tests as a consenting user. When this is not the case use the manual method.
 > * If your AppsFlyer account has two-factor authentication (2FA) enabled, you cannot register test devices using the app, because the app does not support 2FA authentication. In this case, use the manual method to register test devices.
 
-* [Manually add the test device:](#register-a-device-manually) Any account user can directly register a test device by adding the device identifier to the **Test devices** page.
+* [Manually add the test device:](#managing-test-device-registration) Any account user can directly register a test device by adding the device identifier to the **Test devices** page.
 
 Keep in mind the following:
 
@@ -164,7 +164,7 @@ Account users can manually register a device:
 
      How to obtain the IDFA or IDFV identifiers:
 
-     * **IDFA:** To obtain the IDFA install the AppsFlyer device ID app on your test device. To learn how see: [Add a device](#register-a-device-manually) using the AppsFlyer device ID app (admin only) above.
+     * **IDFA:** To obtain the IDFA install the AppsFlyer device ID app on your test device. To learn how see: [Add a device](#managing-test-device-registration) using the AppsFlyer device ID app (admin only) above.
      * **IDFV:** To obtain the IDFV get your developer to install the IDFV test tool app on your test device. Once installed and launched the tool app will display the IDFV. **Note:** The test tool can be installed only after the developer performed preliminary steps in X-Code.
 
      To learn when to use IDFA or IDFV see [Registering an iOS test device](#registering-an-ios-test-device).
@@ -258,7 +258,7 @@ When IDFA is not accessible, IDFV is your only option. In the following scenario
 
 1. Before you can register the test device with an IDFV, your developer has to install the IDFV test tool app on your test device. For developer instructions you can refer your developer to <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-the-idfv-test-tool-app">this article</Anchor>.
 2. After your developer installed the IDFV test tool app, launch it and copy the IDFV displayed.
-3. [Register the test device manually](#register-a-device-manually) using the IDFV.
+3. [Register the test device manually](#managing-test-device-registration) using the IDFV.
 
 <div id="note-3" />
 

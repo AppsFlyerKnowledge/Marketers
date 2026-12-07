@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-11-18T11:55:22Z'
-  edited_at: '2026-09-10T17:02:50Z'
+  edited_at: '2026-11-23T08:27:10Z'
   id: 207032016
   locale: en-us
   section: In-app events
@@ -33,7 +33,7 @@ x-zendesk:
 
 ## What is CUID?
 
-The Customer User ID (CUID) is a unique user identifier. The app owner usually generates and sets it at the time of user registration. The CUID lets app owners follow user journeys across different devices.
+The Customer User ID (CUID) is a unique user identifier. The app owner usually generates and sets it at the time of user registration. The CUID lets app owners connect a user’s activity across the customer’s own app and web properties.
 
 <div id="example" />
 

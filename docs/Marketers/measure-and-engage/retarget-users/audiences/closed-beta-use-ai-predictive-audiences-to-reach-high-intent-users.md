@@ -1,5 +1,5 @@
 ---
-title: '[Closed beta] Use AI Predictive Audiences to reach high-intent users'
+title: Use Predictive Audiences to reach high-intent users
 metadata:
   keywords:
     - Premium
@@ -14,56 +14,77 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2026-04-15T09:20:36Z'
-  edited_at: '2026-04-27T10:30:56Z'
+  edited_at: '2026-11-08T12:38:16Z'
   id: 45762246838801
   locale: en-us
   section: Audiences
   section_id: 6551336428945
   url: >-
-    https://support.appsflyer.com/hc/en-us/articles/45762246838801--Closed-beta-Use-AI-Predictive-Audiences-to-reach-high-intent-users
+    https://support.appsflyer.com/hc/en-us/articles/45762246838801-Use-Predictive-Audiences-to-reach-high-intent-users
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **At a glance:** Predictive Audiences uses AI to create an audience of users most likely to take a key action, such as purchasing, so you can reach high-intent users, reduce wasted spend, and maximize campaign impact.
-
-<Embed title="[Closed beta] Use AI Predictive Audiences to reach high-intent users" typeOfEmbed="youtube" url="https://www.youtube.com/embed/LuEJrfARo5g" providerUrl="https://www.youtube.com" />
+> **At a glance:** Predictive Audiences uses AI to create audiences of users most likely to perform a selected behavior, such as a purchase or a conversion so you can focus spend on high-intent users and maximize your campaign impact.
 
 <div id="about-predictive-audiences" />
 
 ## About Predictive Audiences
 
-Predictive Audiences, part of AppsFlyer <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor>, helps you create AI-powered audiences of users most likely to take a key action. Use it to predict who is most likely to purchase within the next 7 days, so you can focus your campaigns on high-intent users and improve campaign efficiency.
+Predictive Audiences, part of AppsFlyer <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor>, helps you create AI-powered audiences of users most likely to perform a key behavior on one or more target events, such as making a first purchase or a repeating conversion, within the next 7 days. Use it to focus your campaigns on high-intent users and improve campaign efficiency and impact.
 
-You can adjust the likelihood range to create a narrower audience of higher-intent users or a broader audience with greater reach, then connect the audience to your partners for activation. Once created, the audience refreshes daily and is automatically and continuously sent to your connected partners.
+You can adjust the probability range to create a narrower audience of higher-intent users or a broader audience with greater reach, then connect the audience to your partners for activation. Once created, the audience refreshes daily and is automatically and continuously sent to your connected partners.
+
+The prediction behavior you select defines the audience that Predictive Audiences creates, and determines which target events you can choose. options include an audience of users who are:
+
+* Likely to make a purchase
+* Likely to make a first purchase
+* Likely to make a repeating purchase
+* Likely to make a conversion
+* Likely to make a first conversion
+* Likely to make a repeating conversion
+* Likely to make a one-time conversion (users likely to make a conversion that happens only once in their journey)
 
 <div id="create-a-predictive-audience" />
 
 ## Create a predictive audience
 
-<div id="prerequisites" />
+**To get started using Predictive Audiences, follow the steps below:**
 
-### Prerequisites
-
-To get started using Predictive Audiences, follow the steps below:
-
-* **Prerequisite:** An AppsFlyer <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor> subscription. Predictive Audiences is currently in beta and is enabled per account. To gain access, contact your CSM.
+**Prerequisite:** An AppsFlyer <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor> subscription. Predictive Audiences is enabled per account. To get access, contact your CSM.
 
 <div id="step-1-define-the-goal" />
 
 <Accordion title="Step 1: Define the goal">
 
-In this step, you define what you want Predictive Audiences to predict by selecting the app, target event, and prediction goal for the audience.
+In this step, you define what you want Predictive Audiences to predict by selecting a prediction behavior, an app, and one or more target events.
 
 **To define the goal:**
 
-1. Access Audiences by clicking **Engage > Audiences** in the AppsFlyer side menu.
+1. Go to **Engage > Audiences**.
 2. In **Audiences**, click **New predictive audience**.
 3. Enter an audience name.
+4. Select a prediction behavior. The list of behaviors includes:
 
-   <Image align="center" alt="Define goal (values entered).png" src="https://files.readme.io/9dd260c4552be231e2f313db451d92501b6090664e6f7010c660357f9af71efb-45796747476497.png" width="1666px" />
-4. Select an app.
-5. Select a target event.
-6. Select a prediction goal (**Likely to purchase**).
+| Group | Behavior | Description | Available target events |
+| --- | --- | --- | --- |
+| Likely to purchase | Likely to make a purchase | Users likely to make a purchase | Revenue events |
+| Likely to purchase | Likely to make a first purchase | Users likely to make their first purchase | Revenue events |
+| Likely to purchase | Likely to make a repeating purchase | Users who made a previous purchase and are likely to purchase again | Revenue events |
+| Likely to convert | Likely to make a conversion | Users likely to make a conversion | Non-revenue events |
+| Likely to convert | Likely to make a first conversion | Users likely to make their first conversion | Non-revenue events |
+| Likely to convert | Likely to make a repeating conversion | Users who made a previous conversion and are likely to convert again | Non-revenue events |
+| Likely to convert | Likely to make a one-time conversion | Users likely to make a conversion that happens only once in their journey | Non-revenue events |
+
+   **Note: App** and **Target event** become available only after you select a behavior.
+5. Select an app. The list shows the top 10 eligible apps by number of users. To find another app, use the search.
+6. Select one or more target events. The list shows the top 10 eligible events by number of events, filtered by the behavior you selected. To find another event, use the search. When you select several events, Predictive Audiences predicts the likelihood that a user performs at least one of them.
+
+   <div id="warning" />
+
+   > ❗️ **Warning**
+   >
+   > Select more than one target event only when the events represent the same action.
+
 7. Click **Continue**.
 
 </Accordion>
@@ -110,7 +131,7 @@ In this step, you connect the predictive audience to your partners so it can be 
 2. Review your selections in the **Summary** on the right.
 3. Click **Connect and finish**.
 
-Your first predictive audience will be ready within 24 hours and automatically activated with your partners.
+Each new combination of app, target events, and behavior requires a new prediction model, which can take up to 24 hours to build. When the model is ready, Predictive Audiences automatically activates the audience with your partners. If an existing model already uses the same combination, Predictive Audiences creates the audience immediately.
 
 After creation, your new predictive audience will appear in the **Audiences** table.
 
@@ -122,11 +143,12 @@ After creation, your new predictive audience will appear in the **Audiences** ta
 
 | Trait | Description |
 | --- | --- |
-| Availability | Beta feature enabled per account and requires explicit opt-in. Available currently for ecommerce apps only. |
-| Prediction window | Predicts the likelihood of purchase within 7 days. |
+| Availability | Enabled per account. Available for all verticals. |
+| Prediction window | Predicts the likelihood of the selected behavior within 7 days. |
 | One app per audience | Multi-app predictive audiences aren’t supported. |
-| Eligibility-based selection & data limitations | Only eligible apps and events with a minimum amount of data will appear in selection drop-downs (e.g., 1000 active users in the last 30 days). |
+| Eligibility-based selection & data limitations | Eligible apps and target events depend on the selected behavior. Only eligible apps and events with a minimum amount of data appear in the dropdowns (for example, 1,000 active users in the last 30 days). |
+| Locked fields | After you create an audience, you can't edit its app, target events, or behavior. A duplicated audience keeps the same app, target events, and behavior. To use a different combination, create a new audience. |
 | Data protection | Your audience data may be processed to support AI-powered Audiences capabilities. Your account data is never shared and is used only to improve internal models and predictions. |
 | Daily refresh | The audience is refreshed and uploaded to partners daily. |
 
-<div data-zendesk-anchors="h_01KP871KNVB69BFATSZYVK9SMM=about-predictive-audiences h_01KP871KNVC3W8WNA9XVCFYCMA=create-a-predictive-audience h_01KP871KNVHD2VK8BQMGQ42QX0=prerequisites h_01KP8835A2Z5QRHGJKR7BH6H1W=step-1-define-the-goal h_01KP8835A2746F64JRHCF9CVF2=step-2-set-the-probability-range h_01KPJJH00TMZ2NQKPDN07RW1B1=compare-audiences-optional h_01KP8835A203NTEVCS3VPQDB0D=step-3-connect-to-partners h_01KP871KNVWVAQMXYXNT6Q0D0P=traits-and-limitations" />
+<div data-zendesk-anchors="h_01KP871KNVB69BFATSZYVK9SMM=about-predictive-audiences h_01KP871KNVC3W8WNA9XVCFYCMA=create-a-predictive-audience h_01KP8835A2Z5QRHGJKR7BH6H1W=step-1-define-the-goal h_01M5F5SC79ESQWR8FJ7FFPCJW0=warning h_01KP8835A2746F64JRHCF9CVF2=step-2-set-the-probability-range h_01KPJJH00TMZ2NQKPDN07RW1B1=compare-audiences-optional h_01KP8835A203NTEVCS3VPQDB0D=step-3-connect-to-partners h_01KP871KNVWVAQMXYXNT6Q0D0P=traits-and-limitations" />

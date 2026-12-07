@@ -154,12 +154,35 @@ Any account, user, or app information used to generate answers is restricted and
 
 </Accordion>
 
-<Accordion title="Feedback">
+<Accordion title="Feedback and opening a ticket">
 
-Your feedback helps us improve the AI Assistant. If a response is unclear, incomplete, or incorrect:
+<div id="feedback-and-improvements" />
 
-* Use the thumbs up/down options, or add a custom comment.
-* Continue the conversation directly in chat to refine the answer.
+### Feedback and improvements
+
+Your feedback is essential for improving the AI Assistant. If a response is unclear, incomplete, or incorrect, you can share feedback using the thumbs up/down options or by adding a custom comment. You can also continue the conversation directly in chat to refine the answer. Every piece of feedback helps us enhance the assistant’s accuracy and effectiveness.
+
+<div id="open-a-ticket-from-the-ai-assistant" />
+
+### Open a ticket from the AI Assistant
+
+You can contact AppsFlyer through the AI Assistant or from the top menu, **Help > Contact our team**. When you click **Contact our team**, the AI Assistant opens and asks how it can help. Enter your question to get an AI-generated answer first.
+
+If the answer doesn’t resolve your issue, try asking in a different way and share more details about what you need. If several attempts don’t help, you can escalate to the AppsFlyer team.
+
+You can ask the AI Assistant to route your request to the relevant team, for example:
+
+* “Open a ticket to Support.”
+* “Open a ticket to my CSM.”
+* “Open a billing ticket.”
+* “I need help from the Fraud team.”
+* “Reach out to my Partners Solution representative.”
+
+The AI Assistant reviews your request and routes the ticket to the relevant team, such as Support, Customer Success, Billing, or Fraud. It might ask follow-up questions before opening the ticket to make sure the team has the details needed to help you.
+
+Only one ticket can be opened per AI Assistant session.
+
+For the full list of teams and limitations, see <Anchor target="_blank" href="/marketers/docs/contact-appsflyer-through-the-ai-assistant">Contact AppsFlyer through the AI Assistant</Anchor>.
 
 </Accordion>
 
@@ -203,4 +226,4 @@ To turn on or off the AI Assistant:
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K3JQZ60KZ1FFE56BJ8VE6H33=about-ai-assistant h_01K3JQZWVFBRAQJJSA4JE4G9MS=what-you-can-do h_01K3JQZWVKJC9M6WTMD99BVHF3=where-to-open-it h_01K4A6BP6WXBFRH4BX53CDFSB9=tip h_01K4A7VTJF5KD1MDFTPJD515WE=other-features h_01KC3F9H3IYBC7E8F0A1B2C3D4=conversation-history h_01K3JQZWVTFZH26J2C14D1RCTM=other-information" />
+<div data-zendesk-anchors="h_01K3JQZ60KZ1FFE56BJ8VE6H33=about-ai-assistant h_01K3JQZWVFBRAQJJSA4JE4G9MS=what-you-can-do h_01K3JQZWVKJC9M6WTMD99BVHF3=where-to-open-it h_01K4A6BP6WXBFRH4BX53CDFSB9=tip h_01K4A7VTJF5KD1MDFTPJD515WE=other-features h_01KC3F9H3IYBC7E8F0A1B2C3D4=conversation-history h_01K3JQZWVTFZH26J2C14D1RCTM=other-information h_01M6GHC6N2JE2W5FN825DW9GBJ=feedback-and-improvements h_01M6GHC6N3WY65VBTS1MVZYSKW=open-a-ticket-from-the-ai-assistant" />

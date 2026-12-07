@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-03T15:23:52Z'
-  edited_at: '2026-08-30T17:19:30Z'
+  edited_at: '2026-11-25T09:35:09Z'
   id: 43485611331473
   locale: en-us
   section: AppsFlyer Web Attribution
@@ -23,7 +23,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/43485611331473-Integrate-AppsFlyer-Web-SDK
 ---
-> **At a glance:** Install the AppsFlyer Web SDK (also known as the pixel) on your website to report user visits and events to AppsFlyer, and set a persistent customer user ID (CUID) to unify journeys across platforms.
+> **At a glance:** Install the AppsFlyer Web SDK on your website to report user visits and events to AppsFlyer, and set a persistent customer user ID (CUID) to unify journeys across platforms.
 
 <div id="overview" />
 
@@ -75,7 +75,7 @@ Copy the prompt below into an AI coding tool that can edit your project (Cursor,
   - <WEB_SDK_ID> - in AppsFlyer, go to My Apps, select your web app (your domain with the website- prefix), and copy the Web SDK ID (also called Web Dev Key) from SDK authentication.
   - <PRODUCTION_URL> - your live site URL, used for post-deploy verification.
 
-Implement the AppsFlyer Web SDK (web attribution pixel) on this website, including the events that matter for my marketing measurement.
+Implement the AppsFlyer Web SDK on this website, including the events that matter for my marketing measurement.
 
 My Web SDK ID: <WEB_SDK_ID>
 
@@ -430,7 +430,7 @@ The Advanced SDK Verification:
 * Adds an extra layer of security against CDN compromise, DNS hijacking, and man-in-the-middle attacks.
 * Adds approximately 250ms to the SDK loading time.
 
-Advanced SDK Verification is optional. The standard integration remains fully supported and is the market standard for third-party analytics pixels. Advanced SDK Verification provides an additional layer of protection beyond that standard.
+Advanced SDK Verification is optional. The standard integration remains fully supported and is the market standard for third-party analyticss. Advanced SDK Verification provides an additional layer of protection beyond that standard.
 
 If your website enforces a Content Security Policy (CSP) using a nonce, see [Content Security Policy (CSP)](#content-security-policy-csp) in the Manage privacy section for the nonce-extended variant of this snippet.
 
@@ -876,7 +876,7 @@ To make sure data accuracy and successful transmission, keep the following techn
 * **Load order:** Make sure the Web SDK functions tag is fully loaded in the page scope before any event calls are made.
 * **Data formatting:** Do not include special characters in event values. For example, use numeric values for revenue rather than including currency symbols (use `10.50` instead of `$10.50`).
 * **String limits:** Keep your `eventValue` strings concise; values longer than 3000 characters will be truncated.
-* **Event deduplication:** We recommend sending `af_customer_event_id` in `eventValue`, with a unique value per event. This matters most when you send the same event through both the Web SDK and the server-to-server (S2S) API. AppsFlyer forwards this value to the ad network, which uses it to deduplicate the server-side event it receives from AppsFlyer against the same event it received from its own pixel.
+* **Event deduplication:** We recommend sending `af_customer_event_id` in `eventValue`, with a unique value per event. This matters most when you send the same event through both the Web SDK and the server-to-server (S2S) API. AppsFlyer forwards this value to the ad network, which uses it to deduplicate the server-side event it receives from AppsFlyer against the same event it received.
 * **Revenue placement:** Populate `eventRevenue` only on events where money actually moved, such as a purchase or a confirmed subscription. For events that carry a monetary value but aren't realized revenue (e.g., add to cart, initiated checkout, or content view), use af\_price and af\_currency in eventValue instead. Sending `eventRevenue` on both the checkout and the purchase double-counts revenue in every report.
 * **Event naming:** Don't add platform suffixes such as `_web` to event names. Platform is already a dimension in the dashboard and in raw data. Use the same event names as in your mobile app to keep cross-platform reporting unified.
 
@@ -894,6 +894,7 @@ After the implementation of event measurement, set a persistent identity to link
 * **Timing:** You can send CUID at any stage (for example, after login or signup). Set the CUID as early as possible, once you have access to it. Most of the time, this means you need to wait for the user to identify via login or sign-up.
 * **Syntax:** Send the value as a string (enclosed in quotation marks). **Example:** `AF('pba', 'setCustomerUserId', '663274')`
 * **Privacy:** Do not include personally identifiable information (PII) such as email addresses or phone numbers.
+* **Scope:** You supply the CUID, and it's used only within your account. It isn't shared across customers.
 
 <Accordion title="Example: Setting CUID after signup (native)">
 

@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-01-24T20:13:58Z'
-  edited_at: '2026-09-09T13:34:51Z'
+  edited_at: '2026-11-30T15:57:37Z'
   id: 207033826
   locale: en-us
   section: Meta ads
@@ -123,7 +123,7 @@ Starting June 17, 2025, Meta has re-enabled **Advanced Mobile Measurement (AMM)*
 
 <Image align="center" alt="" src="https://files.readme.io/82b59d3460ea0487de932b7e49be7de10a8f4eaca151afaca281724f85d0c325-30354145601681.png" />
 
-* To match with the click-through lookback window of Meta ads, set it to 7 days.  
+* To match the click-through lookback window of Meta ads, set it to 7 days.  
   (Note that [there are some specific cases where the default is different](https://www.facebook.com/business/help/395050428485124?id=428636648170202).)
 * To match Meta ads' view-through lookback window, set it to one day.
 * The **Reinstall attribution** toggle is turned on by default for new integrations. Reinstall attribution lets you measure users who reinstall your app during their re-attribution window. No separate lookback window configuration is needed, as reinstall attribution uses the values from your install attribution settings. For more information, see <Anchor target="_blank" href="/marketers/docs/measure-reinstalls">Measure reinstalls</Anchor>.
@@ -144,7 +144,7 @@ With basic attribution already set up for Meta ads, it's time for some quick adv
 
 #### Google Play Install Referrer API
 
-Meta ads share campaign metadata with advertisers for Android app ads that direct users to the Google Play Store. In this case, attribution fields are available to advertisers in the Google Play Install Referrer API, which must be <Anchor target="_blank" href="/marketers/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrated into your app.</Anchor> The fields provided via the Google Play install referrer API populate AppsFlyer raw data reports with the match type `gp_referrer`. This is only available once the decryption key is submitted and an install is attributed to Meta ads. This enables AppsFlyer to attribute users who don't have an advertising ID (LAT-enabled).
+Meta ads share campaign metadata with advertisers for Android app ads that direct users to the Google Play Store. In this case, attribution fields are available to advertisers in the Google Play Install Referrer API, which must be <Anchor target="_blank" href="/marketers/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrated into your app.</Anchor> The fields provided via the Google Play Install Referrer API populate AppsFlyer raw data reports with the match type `gp_referrer`. This is only available once the decryption key is submitted and an install is attributed to Meta ads. This enables AppsFlyer to attribute users who don't have an advertising ID (LAT-enabled).
 
 <div id="meta-install-referrer" />
 
@@ -244,29 +244,27 @@ Note that if the key is not provided or was deleted, there are some cases in whi
 
 <Accordion title="Cost, clicks, and impressions">
 
-<Image align="center" alt="meta_cost_tab.png" src="https://files.readme.io/5c840dbce9c019a8655e8b7b54b8d8e29f3128a8e7115065d0f4083b703b80c0-30354101895185.png" />
+This integration let you measure aggregated data on cost, clicks, and impressions for your Meta campaigns, adsets, ads, and geos/countries. See the <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">ad network cost integration table</Anchor> for full details on the supported dimensions, metrics, and features.
 
-This integration provides aggregated data on cost, clicks, and impressions for your campaigns, adsets, ads, and geos/countries. See the <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">ad network cost integration table</Anchor> for full details on the supported dimensions, metrics, and features.
+To enable the cost integration with Meta see the <Anchor target="_blank" href="/marketers/docs/set-up-roi360-cost-api-to-measure-cost-data#view-cost-api-status">Set up ROI360 cost API to measure cost data</Anchor> guidelines.
 
-**Note:** Data on clicks and impressions is included in the integration. However, **cost data requires an** <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> **subscription**.
+**Note:** Data of clicks and impressions is included in the SRN integration in the marketplace. However, **cost data requires an** <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> **subscription.**
 
-**To enable the cost API**:
-
-1. Make sure you are logged into the Meta ads user account, which is enabled to handle the account's campaigns on Meta ads. The user signing in must have permission to run all the campaigns in Meta Business Manager.
-2. Go to the **Cost** tab.
-3. Turn on **Get Cost, Clicks and Impressions Data**.
-4. Click the **f login** button. You can log in with a Meta ads business or admin account.
-5. When prompted, allow AppsFlyer to access your Meta ads campaign data.  
-   **Note**: In the first data sync after integration, as well as subsequent syncs, AppsFlyer receives Meta ads cost data for up to the last 7 days retroactively.
-
-**To delete a connected Meta ads account:** In the actions column, hover over an account and click **Delete connection.**
+To delete cost integration for Meta, use the following guidelines: <Anchor target="_blank" href="/marketers/docs/set-up-roi360-cost-api-to-measure-cost-data#h_01M43Y9WQ89XKB2CN2EY4TG2AD">Set up ROI360 cost API to measure cost data</Anchor>
 
 <div id="notes" />
 
 > 📘 **Notes**
 >
-> * If you are already logged into Meta ads, when you click the **f login** button, the window immediately opens and closes. This is regular behavior.
+> * If you are already logged into Meta ads, when you click the **Login with Meta ads** button, the window immediately opens and closes. This is regular behaviour.
 > * If you have several users with permissions to Meta ads, the best practice is to perform the login for all of them to <Anchor target="_blank" href="/marketers/docs/meta-ads-faq#why-doesnt-cost-data-include-data-from-all-campaigns">avoid getting partial data</Anchor>.
+> * When you set up the Meta cost integration, AppsFlyer pulls cost only for campaigns tied to ad accounts that the logged-in user in Meta has direct access to.
+>   Campaigns tied to ad accounts shared with your business through an agency or partner relationship can be missing from cost reporting in AppsFlyer, even if you see them in Meta Ads Manager.
+>   To fix this, a Business Manager admin should:
+>   * Open **Meta Business Settings**.
+>   * Go to **People** and select the Meta user connected to AppsFlyer.
+>   * Assign the ad account to that user with **View performance** access.
+>   * Cost data for the missing campaigns will appear after the next data pull, which runs every four hours. For more details, see: [Add People to a Business Portfolio and Assign a Business Asset | Meta Business Help Center](https://www.facebook.com/business/help/2169003770027706)
 
 <div id="cost-data-sync-status" />
 
@@ -383,7 +381,7 @@ When **Advanced Matching data sharing** is turned on, Advanced Matching fields, 
 
 <Accordion title="Use deep links in Meta Ads campaigns">
 
-When running Meta Ads campaigns, you can use deep links to send users directly to a specific in-app page or experience. The sections below describe how to set up ,AppsFlyer deep linking in Meta Ads
+When running Meta Ads campaigns, you can use deep links to send users directly to a specific in-app page or experience. The sections below describe how to set up AppsFlyer deep linking in Meta Ads
 
 Before selecting a campaign objective, make sure your app uses one of the following supported deep link (DL) formats:
 
@@ -543,6 +541,16 @@ Incorrect set-up - attribution fails.
 ### iOS 14 updates relating to Meta ads
 
 AppsFlyer confirms that our MMP integration with Meta ads always implements the *Advertiser Tracking Enabled* flag. Meaning, no action is required of you in AppsFlyer. This information is provided pursuant to the Meta ads app guidance iOS 14 checklist dated February 2021.
+
+<div id="note-4" />
+
+> 📘 **Note**
+>
+> **Enriched engagement type:**
+>
+> * As part of the integration with Meta, Meta reports engaged views and engaged clicks to AppsFlyer.
+> * Engaged views and engaged clicks have the priority of a click and use the click lookback window.
+> * Learn more about <Anchor target="_blank" href="/marketers/docs/about-enriched-engagement-types">enriched engagement types</Anchor>.
 
 <div id="see-also-1" />
 

@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T14:53:41Z'
-  edited_at: '2026-10-22T09:41:15Z'
+  edited_at: '2026-11-27T11:20:10Z'
   id: 50431751712529
   locale: en-us
   section: Email service providers
@@ -198,9 +198,10 @@ Create a separate attribution link for each campaign.
 3. Enter a name in the **Link name** field. Consider:
    * Choose an easily identifiable name.
    * The link name will be used when applying OneLinks to email campaigns.
-4. In the **Base URL** field, enter the long-version OneLink URL copied from the **AppsFlyer OneLink custom links** page.
+4. In the **Base URL** field, enter the long-version OneLink URL copied from the **AppsFlyer OneLink custom links** page. For example, `https://example.onelink.me/ABcd`.
    * Use a long-version URL to make sure the app analyzes and sets link parameters.
    * Learn how to <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#testing">copy an existing link URL</Anchor> or <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">create a new OneLink link</Anchor>.
+   * Make sure the `pid` parameter in your OneLink link is set to `sfmcemail_int` (`pid=sfmcemail_int`). Without it, [postbacks](#advanced-sfmc-in-app-events-data-sync) don't work.
 5. [Optional] To add more parameters, click **Add parameter**. See the <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters#attribution-link-parameters">list of recommended parameters</Anchor>.
 6. [Optional] To set an internal SalesForce marketing cloud macro, click the icon located to the right of a parameter.
    * It is recommended to set a **Subscriber key** for each **OneLink** parameter.
@@ -254,14 +255,6 @@ Create a separate attribution link for each campaign.
 
 </Accordion>
 
-<div id="dynamic-emails" />
-
-## Dynamic Emails
-
-If you need to generate links dynamically to represent dynamic content per user, use the OneLink API.
-
-To do this, use an Automation Studio script activity in SFMC's Journey Builder that calls the OneLink API before the send, writes the generated deep link into a field on the send Data Extension for each contact, then have the email pull that field with a simple AMPscript lookup.
-
 <div id="advanced-sfmc-in-app-events-data-sync" />
 
 ## Advanced SFMC in-app events data sync
@@ -284,7 +277,13 @@ When a user performs an in-app event (for example, completing a purchase), AppsF
 2. Select the app you want to configure and click **Set up integration**.
 3. In the **Integration** tab, make sure the **Activate partner** toggle is on.
 4. Scroll to **In-app event postbacks** and turn the toggle on.
-5. Click **Add event** and map the AppsFlyer events you want to send to SFMC. For each event, select it from your app's event list and set the sending condition: **This partner only** (sends only events attributed to SFMC traffic) or **All media sources, including organic** (recommended for audience building, since it sends every occurrence of the event regardless of attribution).
+5. Click **Add event** and map the AppsFlyer events you want to send to SFMC. For each event, select it from your app's event list and set the sending condition:
+
+| Setting | Who it captures | Main use case |
+| --- | --- | --- |
+| **This partner only** | New users acquired via SFMC email click | Email-driven acquisition, install confirmation, post-install journeys |
+| **All media sources including organic** | All users regardless of acquisition source | Lifecycle marketing, audience building, retargeting journeys based on app behavior |
+
 6. Click **Save integration**.
 
 <div id="note-1" />
@@ -393,4 +392,4 @@ All install fields above, plus:
 * **Events appearing but no matching contacts**: Make sure you're passing af\_sub1=%%\_subscriberkey%% in your OneLinks, so postbacks can match to SFMC contacts.
 * **Data Extension not created**: Contact your CSM or AppsFlyer support to confirm the connector is correctly provisioned for your account.
 
-<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=about-the-integration h_01M1EKQ4FWVTQ3R02AE6QREKKK=comparison-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=prerequisites h_01M1EKQ4FW115929RS4BR442QF=set-up-standard-sfmc-email-deep-linking h_01HE7RCE5NE25563AAGBH0EPZC=example h_01HE7RCE5N1WQA3XEN9W1QY29K=note h_01M1EKQ4FW5Q23VEPA4YJK9MQF=send-emails-with-standard-sfmc-email-deep-linking h_01M1EKQ4FW91474YRH5GZ0K805=set-up-the-advanced-sfmc-app-exchange-integration h_01HA51F56HX6VQDYNAQAADKBHJ=example-1 h_01M1EKQ4FW48QWSZ9W5J80AZVZ=dynamic-emails h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=advanced-sfmc-in-app-events-data-sync h_01M1EKQ4FWVP1A3J89BGQBV8A8=how-it-works h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=postback-data-fields h_01M1EKQ4FW366GDCCXJS7TDEQS=troubleshooting" />
+<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=about-the-integration h_01M1EKQ4FWVTQ3R02AE6QREKKK=comparison-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=prerequisites h_01M1EKQ4FW115929RS4BR442QF=set-up-standard-sfmc-email-deep-linking h_01HE7RCE5NE25563AAGBH0EPZC=example h_01HE7RCE5N1WQA3XEN9W1QY29K=note h_01M1EKQ4FW5Q23VEPA4YJK9MQF=send-emails-with-standard-sfmc-email-deep-linking h_01M1EKQ4FW91474YRH5GZ0K805=set-up-the-advanced-sfmc-app-exchange-integration h_01HA51F56HX6VQDYNAQAADKBHJ=example-1 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=advanced-sfmc-in-app-events-data-sync h_01M1EKQ4FWVP1A3J89BGQBV8A8=how-it-works h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=postback-data-fields h_01M1EKQ4FW366GDCCXJS7TDEQS=troubleshooting" />

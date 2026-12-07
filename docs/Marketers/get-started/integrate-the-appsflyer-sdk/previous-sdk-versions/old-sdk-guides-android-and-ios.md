@@ -19,7 +19,8 @@ x-zendesk:
   locale: en-us
   section: Previous SDK versions
   section_id: 6551300280977
-  url: https://support.appsflyer.com/hc/en-us/articles/360000699617-Old-SDK-guides-Android-and-iOS
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360000699617-Old-SDK-guides-Android-and-iOS
 ---
 > **At a glance:** Find the SDK integration guides of AppsFlyer SDKs from 2016 and onwards, in PDF form.
 

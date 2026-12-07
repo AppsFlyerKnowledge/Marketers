@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2025-06-23T14:26:18Z'
-  edited_at: '2025-07-28T11:12:52Z'
+  edited_at: '2026-11-09T09:12:45Z'
   id: 36467082193553
   locale: en-us
   section: Protect your traffic
@@ -72,11 +72,12 @@ Note: Once an insight is dismissed, it won’t appear again for the current week
 ## How to access and use Explore Insights (Val)
 
 1. To access Explore Insights, click the **Explore Insights** button at the top right of the Protect360 page.
-2. <Image align="center" alt="Screenshot 2025-07-27 at 15.51.34.png" src="https://files.readme.io/7fafbd4b22ac860913ff452b81c659cff77170fc400ec8e1f4939e0e2fe1410c-37563710382225.png" width="1962px" />
-3. Click the **Take action** button to take user action on the insight.  
+
+   <Image align="center" alt="Screenshot 2025-07-27 at 15.51.34.png" src="https://files.readme.io/7fafbd4b22ac860913ff452b81c659cff77170fc400ec8e1f4939e0e2fe1410c-37563710382225.png" width="1962px" />
+2. Click the **Take action** button to take user action on the insight.  
    The actions you can perform are listed in [Insight type](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant#insight-types).
-4. The arrows on the left and right will move you to the next or previous action item.
-5. The widgets below the action item provide information that assists you in making a decision.
+3. The arrows on the left and right will move you to the next or previous action item.
+4. The widgets below the action item provide information that assists you in making a decision.
 
 <Image align="center" alt="image (11).png" src="https://files.readme.io/0b3d88e18897b7f38c1f70c779e7e5cdcf09565fb5cb7bdc6d9d72309d58e6ad-37563710384529.png" width="1060px" />
 

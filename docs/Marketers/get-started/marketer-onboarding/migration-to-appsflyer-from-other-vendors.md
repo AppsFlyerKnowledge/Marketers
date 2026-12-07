@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2019-07-01T13:11:37Z'
-  edited_at: '2026-06-16T12:04:07Z'
+  edited_at: '2026-11-04T12:23:54Z'
   id: 360001923697
   locale: en-us
   section: Marketer onboarding
@@ -153,7 +153,7 @@ Devices migrated to AppsFlyer with this method have their in-app events, and ses
 
 #### Attributed device migration CSV structure
 
-| Column  <br />name | Description | Mand-atory | Examples |
+| Column  <br />name | Description | Mandatory | Examples |
 | --- | --- | --- | --- |
 | app\_id | App ID as it appears in AppsFlyer dashboard | Yes | <ul><li>Android: com.great.app1</li><li>iOS: id123456789</li></ul> |
 | platform | Device platform: ios or android | Yes | <ul><li>ios</li><li>android</li></ul> |

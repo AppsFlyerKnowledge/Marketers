@@ -16,12 +16,13 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-02-14T16:23:45Z'
-  edited_at: '2026-08-14T00:01:08Z'
+  edited_at: '2026-11-23T08:24:16Z'
   id: 360017807278
   locale: en-us
   section: Audiences
   section_id: 6551336428945
-  url: https://support.appsflyer.com/hc/en-us/articles/360017807278-Audiences-Configure-additional-identifiers-for-partner-audience-creation
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360017807278-Audiences-Configure-additional-identifiers-for-partner-audience-creation
 ---
 > **At a glance:** Configure additional user identifiers for sending custom audiences to advertising partners.
 
@@ -37,7 +38,7 @@ AppsFlyer Audiences automatically supports the following device identifiers for 
 
 Some advertising partners also support custom audience matching based on additional user identifiers. Audiences offers you the option to use these identifiers if you specifically configure them through the AppsFlyer SDK or S2S-mobile API.
 
-Such additional identifiers can include phone numbers and emails, but can **only be used if encrypted with SHA256 hashing**.  Your use of such additional identifiers is subject to the [Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
+Such additional identifiers can include phone numbers and emails, but can **only be used if hashed with SHA256.** Your use of such additional identifiers is subject to the [Additional Identifiers Terms of Use](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
 
 <div id="next-steps" />
 
@@ -59,7 +60,7 @@ You can elect to configure one or more identifiers, shown in the table below.
 
 <Accordion title="Additional identifiers — parameters and formatting">
 
-<table><tbody><tr><td>Identifier</td><td>Parameter name</td><td>Format</td><td>Example value (before hashing)</td></tr><tr><td>Email address</td><td>email_sha256</td><td><p><strong>SDK v7.0.0 and earlier:</strong></p><ul><li>Lowercase</li><li>No white spaces</li><li>Client-hashed (SHA256) before passing in</li></ul><p><strong>SDK v7.0.1 and later:</strong> Plain text. The SDK normalizes and hashes it automatically.</p></td><td>name@domain.com</td></tr><tr><td>Phone number<br/>(see note below)</td><td><p><strong>v7.0.0 and earlier (or S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 and later:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong></p><ul><li>No symbols, letters, or leading zeroes</li><li>Include country code</li><li>SHA256 hashed</li></ul><p><strong>v7.0.1 and later:</strong> Plain text. The SDK concatenates the country code and number, normalizes, and hashes it automatically.</p></td><td>442070313000</td></tr><tr><td><p>Phone number E164</p><p>(see note below)</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 and later:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong></p><ul><li>E164 phone number</li><li>SHA256 hashed</li></ul><p><strong>v7.0.1 and later:</strong> Plain text. The SDK concatenates the country code and number, normalizes, and hashes it automatically.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p><strong><span id="h_01HNZNWZ9XSY47T58Z5YR7Q65S"></span>Note</strong></p><p>Different advertising partners support different phone number formats. So, if you choose to use phone number, configure both identifiers: <em>Phone number</em> and <em>Phone number E164.</em></p></td></tr></tbody></table>
+<table><tbody><tr><td>Identifier</td><td>Parameter name</td><td>Format</td><td>Example value (before hashing)</td></tr><tr><td>Email address</td><td>email_sha256</td><td><p><strong>SDK v7.0.0 and earlier:</strong></p><ul><li>Lowercase</li><li>No white spaces</li><li>Client-hashed (SHA256) before passing in</li></ul><p><strong>SDK v7.0.1 and later:</strong> Plain text. The SDK normalizes and hashes it automatically.</p></td><td>name@domain.com</td></tr><tr><td>Phone number<br/>(see note below)</td><td><p><strong>v7.0.0 and earlier (or S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 and later:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong></p><ul><li>No symbols, letters, or leading zeroes</li><li>Include country code</li><li>SHA256 hashed</li></ul><p><strong>v7.0.1 and later:</strong> Plain text. The SDK concatenates the country code and number, normalizes, and hashes it automatically.</p></td><td>442070313000</td></tr><tr><td><p>Phone number E164</p><p>(see note below)</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 and later:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 and earlier (or S2S):</strong></p><ul><li>E164 phone number</li><li>SHA256 hashed</li></ul><p><strong>v7.0.1 and later:</strong> Plain text. The SDK concatenates the country code and number, normalizes, and hashes it automatically.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p><strong>Note</strong></p><p>Different advertising partners support different phone number formats. So, if you choose to use phone number, configure both identifiers: <em>Phone number</em> and <em>Phone number E164.</em></p></td></tr></tbody></table>
 
 </Accordion>
 

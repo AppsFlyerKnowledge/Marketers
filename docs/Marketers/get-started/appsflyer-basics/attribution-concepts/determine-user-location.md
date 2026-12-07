@@ -28,7 +28,8 @@ x-zendesk:
   locale: en-us
   section: Attribution concepts
   section_id: 6551394235409
-  url: https://support.appsflyer.com/hc/en-us/articles/360000847378-Determine-user-location
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360000847378-Determine-user-location
 ---
 > **At a glance:** User location is determined using the device IP address which is mapped to the general location of the user (city, state, country, and so on). User location impacts creatives selection, campaign cost, engagement, and user quality.
 

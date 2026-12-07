@@ -17,6 +17,7 @@ x-zendesk:
 ---
 - [Welcome to AppsFlyer <span class="af-star">★</span>](/docs/welcome-to-appsflyer)
 - [Getting started—Onboarding for marketers <span class="af-star">★</span>](/docs/getting-started-onboarding-for-marketers)
+- [Contact AppsFlyer through the AI Assistant](/docs/contact-appsflyer-through-the-ai-assistant)
 - [Migrate from Adjust to AppsFlyer](/docs/migrate-from-adjust-to-appsflyer)
 - [Using the Customer Assistant Chatbot](/docs/using-the-customer-assistant-chatbot)
 - [Migration to AppsFlyer from other vendors](/docs/migration-to-appsflyer-from-other-vendors)

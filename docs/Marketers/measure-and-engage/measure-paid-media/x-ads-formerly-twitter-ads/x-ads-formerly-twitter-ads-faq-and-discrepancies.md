@@ -18,7 +18,8 @@ x-zendesk:
   locale: en-us
   section: X Ads (formerly Twitter Ads)
   section_id: 6551370375569
-  url: https://support.appsflyer.com/hc/en-us/articles/4410464352017-X-Ads-formerly-Twitter-Ads-FAQ-and-discrepancies
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/4410464352017-X-Ads-formerly-Twitter-Ads-FAQ-and-discrepancies
 ---
 > **At a glance:** Resolve X Ads FAQs and understand discrepancies.
 

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2021-07-15T11:30:45Z'
-  edited_at: '2026-10-14T12:13:28Z'
+  edited_at: '2026-11-25T09:14:12Z'
   id: 4404083608849
   locale: en-us
   section: Overview
@@ -93,7 +93,7 @@ Examples:
 * CTV-to-mobile. The user sees the mobile-app ad on a Roku device. They then install or open the Android or iOS app.
 * Desktop-web-to-console. The user sees the game ad on desktop web. They then continue on a PC or console platform, such as PlayStation, Xbox, or Steam.
 
-Cross-platform OneLink links only support the probabilistic modeling attribution method (based on IP address). For this reason, multiple installs by multiple users can be attributed to the same impression. The attribution flow is illustrated in the diagram that follows.
+Cross-platform OneLink links only support the probabilistic modeling attribution method. For this reason, multiple installs by multiple users can be attributed to the same impression. The attribution flow is illustrated in the diagram that follows.
 
 All possible app destinations/platforms are configured in the OneLink template. To that end, cross-platform OneLink links don't contain a specific app ID or specific platform information in the URL. Instead, the URL includes the template ID, which contains all the possible app destinations/platforms that are configured.
 

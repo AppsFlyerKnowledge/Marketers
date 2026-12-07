@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-05-17T19:16:15Z'
-  edited_at: '2026-11-01T12:35:09Z'
+  edited_at: '2026-11-30T08:09:25Z'
   id: 115002504686
   locale: en-us
   section: Google Ads
@@ -160,7 +160,7 @@ When AppsFlyer sends conversion data for any event that isn’t set up in your G
 **To verify your app conversions:**
 
 1. In Google Ads, go to the **Conversions** > **Summary** page.
-2. Make sure that the `first_open` event appears in the list of third-party conversion events for all your apps. This event is required for install measurement.
+2. Make sure that the `first_open` event appears in the list of third-party conversion events for all your apps. This event must be in the list for install measurement. In most cases, Google Ads adds it automatically. If it doesn't appear, import it manually using the steps below.
 3. If you plan to measure re-engagements with Google, make sure that the `session_start` event appears in the list as well.
 4. Make sure that each in-app event you want to measure with Google appears in the list.
 
@@ -314,7 +314,7 @@ The following table describes the parameter mapping between Google Ads and AppsF
 | Campaign (`c`) | Yes | Yes | Yes |
 | Campaign ID (`af_c_id`) | Yes | Yes | Yes |
 | Adset (`af_adset`)  <br />Populated by the `ad_group_name` parameter.  <br />If this parameter is null, AF populates `af_adset` with `ad_group_id`. | Yes | Yes | Yes |
-| Adset ID (`af_adset_id`) populated by Google `ad_group_id` parameter | Yes | Yes | Yes |
+| Adset ID (`af_adset_id`) populated by Google `ad_group_id` parameter. For Performance Max campaigns, where `ad_group_id` isn't available, AppsFlyer maps the `asset_group_id` into the Adset ID field. | Yes | Yes | Yes |
 | Ad (`af_ad`). | N/A | N/A | N/A |
 | Ad ID (`af_ad_id`)  <br />Populated by Google's `creative_id` parameter. | Yes | Yes | Yes |
 | Ad Type (`af_ad_type`) | Yes* | Yes* | Yes* |

@@ -13,6 +13,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/en-us/sections/6551161473041-Bulletins
 ---
+- [Bulletin: Cost ETL consolidated reports with unattributed cost](/docs/bulletin-cost-etl-consolidated-reports-with-unattributed-cost)
 - [Bulletin: Full cost reporting for Meta non-mobile campaigns in ROI360](/docs/bulletin-full-cost-reporting-for-meta-non-mobile-campaigns-in-roi360)
 - [Bulletin: Data freshness update for Activity metrics in My Dashboards](/docs/bulletin-data-freshness-update-for-activity-metrics-in-my-dashboards)
 - [Bulletin: Digital Turbine migration to unified AppsFlyer integration](/docs/bulletin-digital-turbine-migration-to-unified-appsflyer-integration)

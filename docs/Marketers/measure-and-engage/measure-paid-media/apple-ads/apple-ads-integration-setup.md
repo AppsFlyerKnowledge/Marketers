@@ -21,7 +21,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-31T09:04:38Z'
-  edited_at: '2026-10-28T13:52:15Z'
+  edited_at: '2026-11-08T10:56:39Z'
   id: 213747963
   locale: en-us
   section: Apple Ads
@@ -263,6 +263,60 @@ If you enable the cost API, AppsFlyer receives cost, click, and impression data 
 
 </Accordion>
 
+<div id="skadnetwork-and-adattributionkit-integration" />
+
+## SKAdNetwork and AdAttributionKit integration
+
+<Accordion title="Get started with SKAN and AAK measurement">
+
+Apple Ads measurement through SKAdNetwork (SKAN) and AdAttributionKit (AAK) in AppsFlyer relies on postback copies. This measurement is separate from AdServices attribution for App Store ads.
+
+Apple News uses AAK on devices running iOS 26.2 or later. AAK attribution for Apple News is available only when the ad uses the app's App Store URL. Apple News attribution isn't available through AdServices.
+
+</Accordion>
+
+<Accordion title="Set up SKAN and AAK postback copies">
+
+Ask your iOS developer to configure your app to send SKAdNetwork (SKAN) and AdAttributionKit (AAK) postback copies to AppsFlyer. See <Anchor target="_blank" href="/marketers/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">Send SKAN and AdAttributionKit postback copies directly to AppsFlyer</Anchor> and the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#send-skan-and-adattributionkit-postback-copies-to-appsflyer">Dev Hub instructions</Anchor> for details.
+
+<div id="skan-and-aak-interoperability" />
+
+#### SKAN and AAK interoperability
+
+When your app calls the SKAdNetwork update conversion value APIs, SKAdNetwork mirrors the call into AdAttributionKit. As a result, AAK postbacks carry the same conversion values as SKAN postbacks. See <Anchor target="_blank" href="https://developer.apple.com/documentation/adattributionkit/adattributionkit-skadnetwork-interoperability">AdAttributionKit and SKAdNetwork interoperability</Anchor> for details.
+
+</Accordion>
+
+<Accordion title="SKAN and AAK data and reporting">
+
+AppsFlyer processes Apple Ads SKAN and AAK postback copies through its standard SKAN reporting pipeline. Data is available in SKAN dashboards, APIs, Data Locker exports, and Single Source of Truth (SSOT).
+
+The media source is **Apple Search Ads**, and the ad network identifier is `com.apple.ads`.
+
+Apple Ads uses placement identifiers instead of advertiser campaign IDs. The placement mapping is available in SKAN raw data reports, where `skad_campaign_id` identifies the placement:
+
+| Placement identifier | Placement |
+| --- | --- |
+| 10 | Search Results |
+| 20 | Search Tab |
+| 30 | Today Tab |
+| 40 | Product Pages |
+| 90 | Apple News and Apple Stocks |
+
+In AAK postbacks, `publisher-item-identifier` is `1066498020` for Apple News and `1069512882` for Apple Stocks. It's available as **Site ID** in the SKAN dashboard and as `skad_source_app_id` in SKAN raw data and postback copy reports.
+
+</Accordion>
+
+<Accordion title="SKAN and AAK limitations">
+
+* Actual campaign IDs and campaign-level reporting aren't available through this integration. Campaign, adset, ad, geo, and creative enrichment fields aren't populated.
+* Ads on the App Store are registered in SKAN versions 1.0–3.0 for devices and apps running iOS 11.3 or later, with click-through attribution only.
+* Apple News AAK measurement supports downloads and redownloads. It doesn't support re-engagement measurement.
+* Apple Ads cost data isn't available in the SKAN dashboard or SKAN Pull API. SSOT can include cost retrieved through the classic Apple Ads integration.
+* Apple News isn't included in the <Anchor target="_blank" href="https://developer.apple.com/documentation/apple-ads-platform-api">Apple Ads Platform API v1</Anchor> (formerly Campaign Management API). Apple News cost data isn't available through that integration.
+
+</Accordion>
+
 <div id="additional-information" />
 
 ## Additional information
@@ -354,8 +408,8 @@ Tips to help you maximize the benefits of using Apple Ads:
 | <span id="get-keyword-data"></span>Get keyword data | Apple Ads shares keyword data with AppsFlyer. You can view the keyword data in raw data and analytics tools like Pivot, Retention, and Cohort.<br /><br />**Note:**<ul><li>Obtaining keyword data may be delayed for 8-12 hours, and in some cases, may only include the keyword ID without the keyword term</li><li>To obtain keyword data, the Cost toggle must be turned on. Keyword data is provided as part of the [Cost integration](/docs/apple-ads-integration-setup#cost-tab), without the need for an ROI360 subscription.</li></ul>If keyword data is missing in AppsFlyer, this can be caused by:<ul><li>**Package type:** Keyword data is shared by Apple Ads with advertisers, that have the Apple Ads [advanced](https://searchads.apple.com/advanced/) package.</li><li>**Campaign type:** You can configure different campaign keyword matching types in Apple Ads. Based on match type, Apple Ads shares the keywords as follows:<ul><li>**Exact match**: The exact keywords searched for by the user</li><li>**Broad match**: The keywords Apple used to perform the search. These are similar to the user's actual search terms.</li><li>**Search match**: Apple does **not** share these keywords with advertisers.</li></ul></li></ul>**Use only exact or broad match** search campaigns to receive complete keyword data. |
 | <span id="compare-the-quality-of-users-based-on-keyword-data"></span>Compare the quality of users based on keyword data | Not all keywords are equal meaning that while different keywords may cost the same the quality of users attracted could be different. Use the Retention or <Anchor target="_blank" href="/marketers/docs/pivot-table-user-metrics">Pivot</Anchor> reports to identify the keywords that maximize your ROI. |
 | <span id="analyze-keyword-cost"></span>Analyze keyword cost | The platform contains aggregate keyword cost data when Apple Ads keyword campaigns are configured as an [exact match or broad match](/docs/apple-ads-integration-setup#get-keyword-data). Keyword cost data has the following characteristics:<ul><li>Historical data is available starting October 13, 2019.</li><li>Dimensions:<ul><li>Date</li><li>Campaign</li><li>Adset</li></ul></li><li>Analysis tools:<ul><li><Anchor target="_blank" href="/marketers/docs/cohort-and-retention-dashboard">Cohort</Anchor></li><li><Anchor target="_blank" href="/marketers/docs/pivot-table-user-metrics">Pivot</Anchor></li><li><Anchor target="_blank" href="/marketers/docs/master-api-user-acquisition-metrics-via-api">Master API</Anchor></li></ul></li></ul>**Limitations**<ul><li>Only use the noted dimensions to filter and group cost data queries. For example, don't filter or group using Geo.</li></ul>**<span id="h_01M0YZYCC5S0E3HA296KAA0SDZ"></span>Examples**<br /><br />**<span id="cohort-example"></span>Cohort Example**<br /><br />The following example displays how to set up Cohort to view cost and ROI information.<br /><br />**Cohort setup**<br /><br /><Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" /><br /><br />**Cohort result table**<br /><br />In the table that follows, the total cost and Cohort ROI is displayed<br /><br /><Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" /><br /><br />**<span id="pivot-example"></span>Pivot example**<br /><br />**Pivot setup**<br /><br /><Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" /><br /><br />**Pivot result table**<br /><br /><Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" /> |
-| <span id="find-the-best-performing-creative-set"></span>Find the best performing creative set | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png)<br /><br />It's good practice to test how leads respond to different creative sets you use. The best-performing creative sets have the highest conversion rates. In addition, the best creative sets convert users with a higher level of engagement.<br /><br />This impacts all your iOS leads, not only Apple Ads leads, for they all reach your app page in the app store. However, with Apple Ads installs, AppsFlyer indicates the creative set ID in the <Anchor target="_blank" href="/marketers/docs/raw-data-field-dictionary">raw data</Anchor> **Ad ID** parameter, enabling you to compare the performance of different creative sets. |
-| <span id="target-redownloaders"></span>Target re-downloaders | Your past users are possibly the best audience for you to target using Apple Ads.<br /><br />A user, who uninstalled your app, and as a result of your Apple Ads retargeting campaign installs again, is called a Re-Downloader by Apple Ads. If the re-install is performed during the <Anchor target="_blank" href="/marketers/docs/set-up-re-attribution-window">re-attribution window</Anchor>, AppsFlyer calls this a Re-Attribution. In all other cases, it is treated as a new install.<br /><br />![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
+| <span id="find-the-best-performing-creative-set"></span>Find the best performing creative set | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png) <br /><br />It's good practice to test how leads respond to different creative sets you use. The best-performing creative sets have the highest conversion rates. In addition, the best creative sets convert users with a higher level of engagement.<br /><br />This impacts all your iOS leads, not only Apple Ads leads, for they all reach your app page in the app store. However, with Apple Ads installs, AppsFlyer indicates the creative set ID in the <Anchor target="_blank" href="/marketers/docs/raw-data-field-dictionary">raw data</Anchor> **Ad ID** parameter, enabling you to compare the performance of different creative sets. |
+| <span id="target-redownloaders"></span>Target re-downloaders | Your past users are possibly the best audience for you to target using Apple Ads.<br /><br />A user, who uninstalled your app, and as a result of your Apple Ads retargeting campaign installs again, is called a Re-Downloader by Apple Ads. If the re-install is performed during the <Anchor target="_blank" href="/marketers/docs/set-up-re-attribution-window">re-attribution window</Anchor>, AppsFlyer calls this a Re-Attribution. In all other cases, it is treated as a new install.<br /><br /> ![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
 
 </Accordion>
 
@@ -364,7 +418,7 @@ Tips to help you maximize the benefits of using Apple Ads:
 | Effective date | Update/change |
 | --- | --- |
 | <span id="20260901"></span>2026-09-01 | As of September 1, 2026:<ul><li>Apple's AdServices API adds an engagement timestamp to all iOS attribution claims, regardless of ATT status. AppsFlyer uses this timestamp to apply the advertiser's configured lookback window and last-touch attribution rules to these claims.</li><li>For ad groups with age or gender targeting, Apple will return an attribution payload of false, meaning no SRN measurement can be applied for that targeted cohort.</li></ul>See Apple's AdServices developer documentation for details. |
-| <span id="20230207"></span>2023-02-07 | The enriched attribution parameters `Campaign name`, `Adset name`, and `Keywords` are available only when the Cost tab is enabled, irrespective of your subscription plan.  <br />**This means that for your dashboards and raw data reports to show campaign names, adset names, or keywords, you must have the Cost tab enabled.** |
+| <span id="20230207"></span>2023-02-07 | The enriched attribution parameters `Campaign name`, `Adset name`, and `Keywords` are available only when the Cost tab is enabled, irrespective of your subscription plan.  <br /> **This means that for your dashboards and raw data reports to show campaign names, adset names, or keywords, you must have the Cost tab enabled.** |
 | <span id="20220216"></span>2022-02-16 | Keywords are available via Cost API. You must enable the API in the Apple Ads integration page. Note! The API is available to all advertisers irrespective of your subscription plan. |
 | <span id="20210407"></span>2021-04-07 | Apple Ads integration: Apple Ads functions independently of SKAdNetwork and deterministically attributes users. This means that for users attributed to Apple Ads you have the full range of features and measurements provided by our <Anchor target="_blank" href="/marketers/docs/appsflyer-attribution-model">LTV attribution model.</Anchor> |
 | <span id="20210307"></span>2021-03-07 | Apple Ads is rolling out Campaign Management API V4.0. The API relates to cost and other campaign-related data. It has no impact on attribution. We are in the process of adopting the updated API. No action is required from you. |
@@ -424,4 +478,4 @@ Click/impression time availability, the lookback window, and data availability d
 * <Anchor target="_blank" href="/marketers/docs/apply-aggregated-advanced-privacy-framework">Aggregated Advanced Privacy framework</Anchor>
 * <Anchor target="_blank" href="/marketers/docs/set-up-lookback-windows">Lookback windows explained</Anchor>
 
-<div data-zendesk-anchors="set-up-asa-integration=set-up-apple-ads-integration h_01HDPCGMP2CY4B37VM3AT2P114=set-up-apple-ads-integration set-up-agencies-and-asa-marketing-partners=set-up-agencies-and-apple-ads-marketing-partners h_01HDPCGMP3D96BG496G7H97YWP=set-up-agencies-and-apple-ads-marketing-partners h_01HDPCGMP3YGJEA942DF2YC9P1=agency-vs-marketing-partner h_01HDPCGMP3NQQ76SC32SEC8TS4=configuring-agencies-and-marketing-partners h_01HDPCGMP39HE117X4MP25M77W=configuration-steps-checklist h_01HDPCGMP3S3PHHH3F6KZE3SEV=advertiser-actions h_01HDPCGMP3MK61YRMCQA2KA5X2=agency-actions h_01HDPCGMP3AVYYK2X03RF057FN=cost-clicks-and-impressions-data h_01HDPCGMP3BXVASH2YJ9G8AS2C=additional-information h_01M0YZYCC477D5MMBC6D5BD3MG=after-september-1-2026 h_01M0YZYCC4RRSRWBDAKN6ECV7N=before-september-1-2026 h_01HDPCGMP4Z9M3QR6QGRR7A8BM=retargeting-related-discrepancies h_01HDPCGMP4QJ3HYEP7EAYMHRQQ=additional-reasons-for-discrepancies h_01HDPCGMP4MF9FBP4WDRHVZ4BR=cohort-example h_01HDPCGMP4EFMZ4FHZ8WBWW9R2=pivot-example h_01M0YZYCC5H6FBKYNEHZA91BSZ=after-september-1-2026-1 h_01M0YZYCC5QK9A6T9KV2XDSK8P=before-september-1-2026-1 h_01M0YZYCC5V5N4Z3M3327W2XFT=see-also" />
+<div data-zendesk-anchors="set-up-asa-integration=set-up-apple-ads-integration h_01HDPCGMP2CY4B37VM3AT2P114=set-up-apple-ads-integration set-up-agencies-and-asa-marketing-partners=set-up-agencies-and-apple-ads-marketing-partners h_01HDPCGMP3D96BG496G7H97YWP=set-up-agencies-and-apple-ads-marketing-partners h_01HDPCGMP3YGJEA942DF2YC9P1=agency-vs-marketing-partner h_01HDPCGMP3NQQ76SC32SEC8TS4=configuring-agencies-and-marketing-partners h_01HDPCGMP39HE117X4MP25M77W=configuration-steps-checklist h_01HDPCGMP3S3PHHH3F6KZE3SEV=advertiser-actions h_01HDPCGMP3MK61YRMCQA2KA5X2=agency-actions h_01HDPCGMP3AVYYK2X03RF057FN=cost-clicks-and-impressions-data h_01M6XCV1TAD9ZR8QVZYV5N7RGV=skadnetwork-and-adattributionkit-integration h_01M6XCV1TAVKNW9FEPM6J063VE=skan-and-aak-interoperability h_01HDPCGMP3BXVASH2YJ9G8AS2C=additional-information h_01M0YZYCC477D5MMBC6D5BD3MG=after-september-1-2026 h_01M0YZYCC4RRSRWBDAKN6ECV7N=before-september-1-2026 h_01HDPCGMP4Z9M3QR6QGRR7A8BM=retargeting-related-discrepancies h_01HDPCGMP4QJ3HYEP7EAYMHRQQ=additional-reasons-for-discrepancies h_01HDPCGMP4MF9FBP4WDRHVZ4BR=cohort-example h_01HDPCGMP4EFMZ4FHZ8WBWW9R2=pivot-example h_01M0YZYCC5H6FBKYNEHZA91BSZ=after-september-1-2026-1 h_01M0YZYCC5QK9A6T9KV2XDSK8P=before-september-1-2026-1 h_01M0YZYCC5V5N4Z3M3327W2XFT=see-also" />

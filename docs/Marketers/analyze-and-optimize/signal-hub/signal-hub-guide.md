@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Signal Hub
   created_at: '2025-09-16T10:56:07Z'
-  edited_at: '2026-08-19T09:03:23Z'
+  edited_at: '2026-11-23T08:28:26Z'
   id: 39096485642001
   locale: en-us
   section: Signal Hub
@@ -33,7 +33,7 @@ x-zendesk:
 
 The AppsFlyer Signal Hub is an advanced, privacy-safe solution empowering brands to gain access to high-value first-party data of leading brands, including leading finance companies, to unlock user insights far beyond their own data. By enriching audiences with real-world purchase signals, marketers can identify high-value users earlier, personalize campaigns based on proven spending behavior, and activate audiences instantly across major media platforms, such as Meta, Google, and TikTok.
 
-Using AppsFlyer clean room infrastructure and integrations with identity resolution providers, everything is privacy-safe, requires no custom setup, and is fully measurable through omnichannel attribution.
+Using AppsFlyer clean room infrastructure and integrations with identity partners requires no custom setup, and is fully measurable through omnichannel attribution.
 
 **With Signal Hub, you can:**
 

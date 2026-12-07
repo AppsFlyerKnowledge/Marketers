@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2021-10-17T11:54:49Z'
-  edited_at: '2026-09-20T12:12:52Z'
+  edited_at: '2026-12-03T14:23:13Z'
   id: 4409128270481
   locale: en-us
   section: Account management
@@ -577,7 +577,7 @@ The following AppsFlyer dashboards are **not available** to users whose access i
 * Protect360
 * Retention
 * People-Based Attribution
-* Incrementality
+* Incrementality: UA and Remarketing (also not available to users whose access is limited to specific apps)
 
 Additionally, the following AppsFlyer features are **not available** to these users:
 

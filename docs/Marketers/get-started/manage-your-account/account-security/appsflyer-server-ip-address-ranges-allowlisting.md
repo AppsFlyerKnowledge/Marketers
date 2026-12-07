@@ -23,7 +23,8 @@ x-zendesk:
   locale: en-us
   section: Account security
   section_id: 6551173202065
-  url: https://support.appsflyer.com/hc/en-us/articles/207447093-AppsFlyer-server-IP-address-ranges-allowlisting
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/207447093-AppsFlyer-server-IP-address-ranges-allowlisting
 ---
 > **At a glance:** AppsFlyer IP addresses used for outgoing API requests.
 

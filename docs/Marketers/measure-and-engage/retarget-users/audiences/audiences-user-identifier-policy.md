@@ -21,7 +21,8 @@ x-zendesk:
   locale: en-us
   section: Audiences
   section_id: 6551336428945
-  url: https://support.appsflyer.com/hc/en-us/articles/360016791118-Audiences-user-identifier-policy
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360016791118-Audiences-user-identifier-policy
 ---
 > **At a glance:** Configure your user identifier policy to exercise account-level control over the identifiers you send to advertising partners via Audiences.
 
