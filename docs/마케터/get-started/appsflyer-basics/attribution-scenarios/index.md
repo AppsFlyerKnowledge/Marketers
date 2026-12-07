@@ -13,8 +13,8 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ko/sections/6551328497041
 ---
 - [iOS 14, ATT 및 SKAN에 대한 빠른 시작 안내서 및 FAQ <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [멀티 스토어 안드로이드 어트리뷰션 설정 <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [앱스플라이어 프리로드 리퍼러 어트리뷰션](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Measure attribution in the Chinese domestic market](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Google Play 자동 설치를 사용한 사전 로드 어트리뷰션](/docs/measure-preload-campaigns-with-google-play-install)

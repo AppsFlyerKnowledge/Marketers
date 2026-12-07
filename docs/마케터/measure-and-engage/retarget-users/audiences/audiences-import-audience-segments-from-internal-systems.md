@@ -147,8 +147,8 @@ CSV 파일을 업로드하거나 오디언스 가져오기 API를 사용하여 �
 
 **CSV 파일 예시:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**CSV 파일을 사용하여 새 오디언스를 만들고 가져오기:**
 

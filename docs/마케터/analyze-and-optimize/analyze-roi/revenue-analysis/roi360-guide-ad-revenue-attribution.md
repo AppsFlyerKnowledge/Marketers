@@ -66,6 +66,8 @@ x-zendesk:
 
 <div id="note" />
 
+<div id="tip" />
+
 <div id="implementation" />
 
 ## 구현하기
@@ -414,6 +416,8 @@ S2S API 연동의 경우 데이터를 사용할 수 있는 가장 빠른 시기�
 </Accordion>
 
 </Accordion>
+
+<div id="note-3" />
 
 <div id="additional-information" />
 

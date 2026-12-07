@@ -101,9 +101,9 @@ Apple Search Ads는 SRN으로 앱스플라이어와 API를 통해 연동되기 �
 
 **비용, 클릭 수, 노출 수, 보강된 데이터를 활성화하는 방법:**
 
-* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#비용-api-활성화">다음 연동 지침</Anchor>을 따르십시오.
+* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">다음 연동 지침</Anchor>을 따르십시오.
 
-<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">비용 API 상태</Anchor> 와 앱스플라이어가 마지막으로 일치하는 비용 데이터를 가져온 시간은 비용(및 광고 수익) 연동 상태 대시보드 또는 각 애드 네트워크별 대시보드에서 확인할 수 있습니다.
+<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-상태">비용 API 상태</Anchor> 와 앱스플라이어가 마지막으로 일치하는 비용 데이터를 가져온 시간은 비용(및 광고 수익) 연동 상태 대시보드 또는 각 애드 네트워크별 대시보드에서 확인할 수 있습니다.
 
 </Accordion>
 
@@ -221,6 +221,10 @@ Apple Search Ads는 SRN으로 앱스플라이어와 API를 통해 연동되기 �
 
 <div id="additional-information" />
 
+<div id="skan-and-aak-interoperability" />
+
+<div id="skadnetwork-and-adattributionkit-integration" />
+
 <div id="note-4" />
 
 <div id="cost-clicks-and-impressions-data" />
@@ -231,12 +235,12 @@ Apple Search Ads는 SRN으로 앱스플라이어와 API를 통해 연동되기 �
 
 **비용 API를 활성화 하려면**:
 
-* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#비용-api-활성화">이 연동 지침</Anchor>을 따르세요. **권한 선택** 단계에서 Apple Search Ads 계정에 로그인하라는 메시지가 표시되면 다음 중 하나를 선택해야 합니다.
+* <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">이 연동 지침</Anchor>을 따르세요. **권한 선택** 단계에서 Apple Search Ads 계정에 로그인하라는 메시지가 표시되면 다음 중 하나를 선택해야 합니다.
   * **계정 읽기 및 쓰기**
   * **계정 읽기 전용**  
      **참고**: Limited Access(제한된 접근)와 특정 캠페인 그룹을 선택하는 경우 데이터 오류가 발생할 수 있습니다.
 
-<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">비용 API 상태</Anchor>, 그리고 앱스플라이어가 매칭되는 비용 데이터를 최근에 언제 가져왔는지는 비용(및 광고 수익) 연동 상태 대시보드나 개별 광고 네트워크 대시보드를 통해 조회 가능합니다.
+<Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-상태">비용 API 상태</Anchor>, 그리고 앱스플라이어가 매칭되는 비용 데이터를 최근에 언제 가져왔는지는 비용(및 광고 수익) 연동 상태 대시보드나 개별 광고 네트워크 대시보드를 통해 조회 가능합니다.
 
 > 📘 **참고**
 >
@@ -392,7 +396,7 @@ Apple Search Ads를 활용하면 고가치의 마케팅 데이터를 수집할 �
 | --- | --- |
 | 키워드 데이터 가져오기 | Apple Search Ads는 앱스플라이어와 키워드 데이터를 공유합니다. 로데이터 및 피봇, 리텐션 및 코호트와 같은 분석 도구에서 키워드 데이터를 볼 수 있습니다.<br /><br />**참고:**<ul><li>키워드 데이터 가져오기가 8-12시간 동안 지연될 수 있으며 경우에 따라 키워드 용어 없이 키워드 ID만 포함할 수 있습니다.</li><li>키워드 데이터를 가져오려면 비용 토글을 켜야 합니다. 키워드 데이터는 [비용 연동](/docs/apple-ads-integration-setup#cost-tab)에 포함되어 제공되며, ROI360 구독 없이도 확인할 수 있습니다.</li></ul>키워드 데이터가 앱스플라이어에서 누락된 경우, 다음과 같은 상황이 원인일 수 있습니다.<ul><li>**패키지 유형:** 키워드 데이터는 Apple Search Ads의 [Advanced](https://searchads.Apple.com/advanced/) 패키지를 사용하는 광고주에게 제공됩니다.</li><li>**캠페인 유형** Apple Search Ads에서 다양한 캠페인 키워드 매칭 유형을 설정할 수 있습니다. 매칭 유형에 따라 Apple Search Ads는 키워드를 다음과 같이 공유합니다.<ul><li>**정확한 일치(Exact match)**: 사용자가 검색한 정확한 키워드</li><li>**확장 일치(Broad match)**: Apple이 검색을 수행하는 데 사용한 키워드. 유저의 실제 검색 용어와 유사합니다.</li><li>**검색 일치(Search match)**: Apple은 이 키워드를 광고주와 공유하지 **않습니다**.</li></ul></li></ul>완전한 키워드 데이터를 수신하려면, **정확한 일치(exact match) 또는 확장 일치(broad match) 검색 캠페인만 사용**하십시오. |
 | 키워드 데이터에 기반한 유저 품질 비교하기 | 모든 키워드가 동일한 가치를 가지는 것은 아닙니다. 즉, 비용은 같더라도 각 키워드로 유입되는 사용자의 품질은 다를 수 있습니다. 리텐션 또는 <Anchor target="_blank" href="/marketers/ko/docs/pivot-table-user-metrics">피봇</Anchor> 리포트를 이용하여 ROI를 극대화하는 키워드를 파악하십시오. |
-| 키워드 비용 분석 | 플랫폼에는 ASA 키워드 캠페인이 [정확한 일치(Exact Match) 또는 \*\*확장 일치(Broad Match)](/docs/apple-ads-integration-setup#get-keyword-data)로 설정된 경우, 키워드 비용의 집계 데이터가 포함되어 있습니다. 키워드 비용 데이터는 아래와 같은 특징을 가지고 있습니다.<ul><li>과거 데이터는 2019년 10월 13일부터 확인할 수 있습니다.</li><li>데이터 기준:<ul><li>날짜</li><li>캠페인</li><li>광고세트</li></ul></li><li>분석 툴:<ul><li><Anchor target="_blank" href="/marketers/ko/docs/cohort-and-retention-dashboard">코호트</Anchor></li><li><Anchor target="_blank" href="/marketers/ko/docs/pivot-table-user-metrics">피봇</Anchor></li><li><Anchor target="_blank" href="/marketers/ko/docs/master-api-user-acquisition-metrics-via-api">마스터 API</Anchor></li></ul></li></ul>**제한 사항**<ul><li>비용 데이터 쿼리를 필터하고 그룹화하려면 위에 표시된 데이터 기준만 사용하십시오. 예를 들어, 지역별로 필터하거나 그룹화 하지 마십시오.</li></ul>**코호트 예시**<br />다음 예시는 비용 및 ROI 정보를 보기 위해 코호트를 설정하는 방법을 보여줍니다.<br /><br />**코호트 설정**<br /><br />[<Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" />](https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png)<br /><br />**코호트 결과 표**<br /><br />다음 표에 총 비용 및 코호트 ROI가 표시됩니다.<br /><br />[<Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" />](https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png)<br /><br />**피봇 예시**<br /><br />**피봇 설정**<br /><br />[<Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" />](https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png)<br /><br />**피봇 결과 표**<br /><br />[<Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" />](https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png) |
+| 키워드 비용 분석 | 플랫폼에는 ASA 키워드 캠페인이 [정확한 일치(Exact Match) 또는 \*\*확장 일치(Broad Match)](/docs/apple-ads-integration-setup#get-keyword-data)로 설정된 경우, 키워드 비용의 집계 데이터가 포함되어 있습니다. 키워드 비용 데이터는 아래와 같은 특징을 가지고 있습니다.<ul><li>과거 데이터는 2019년 10월 13일부터 확인할 수 있습니다.</li><li>데이터 기준:<ul><li>날짜</li><li>캠페인</li><li>광고세트</li></ul></li><li>분석 툴:<ul><li><Anchor target="_blank" href="/marketers/ko/docs/cohort-and-retention-dashboard">코호트</Anchor></li><li><Anchor target="_blank" href="/marketers/ko/docs/pivot-table-user-metrics">피봇</Anchor></li><li><Anchor target="_blank" href="/marketers/ko/docs/master-api-user-acquisition-metrics-via-api">마스터 API</Anchor></li></ul></li></ul>**제한 사항**<ul><li>비용 데이터 쿼리를 필터하고 그룹화하려면 위에 표시된 데이터 기준만 사용하십시오. 예를 들어, 지역별로 필터하거나 그룹화 하지 마십시오.</li></ul>**코호트 예시**<br />다음 예시는 비용 및 ROI 정보를 보기 위해 코호트를 설정하는 방법을 보여줍니다.<br /><br />**코호트 설정**<br /><br /><Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" /><br /><br />**코호트 결과 표**<br /><br />다음 표에 총 비용 및 코호트 ROI가 표시됩니다.<br /><br /><Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" /><br /><br />**피봇 예시**<br /><br />**피봇 설정**<br /><br /><Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" /><br /><br />**피봇 결과 표**<br /><br /><Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" /> |
 | 가장 좋은 성과를 낸 크리에이티브 조합 찾기 | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png)<br /><br />잠재 고객이 다양한 크리에이티브 조합에 어떻게 반응하는지 테스트해보는 것은 좋은 마케팅 전략입니다. 성과가 가장 좋은 크리에이티브 조합은 전환율이 가장 높습니다. 또한, 성과가 뛰어난 크리에이티브 조합은 인게이지먼트가 높은 사용자를 끌어들입니다.<br /><br />이는 ASA 잠재 고객 뿐 아니라, 앱 스토어의 앱 페이지에 도달하는 모든 iOS 잠재 고객에게 영향을 미칩니다. 하지만 ASA 인스톨의 경우, 앱스플라이어는 <Anchor target="_blank" href="/marketers/ko/docs/raw-data-field-dictionary">로데이터</Anchor>의 **Ad ID** 파라미터에 크리에이티브 세트 ID를 표시하므로, 서로 다른 크리에이티브 세트의 성과를 비교할 수 있습니다. |
 | 재설치 유저(Re-Downloader) 타겟팅하기 | 과거에 앱을 사용했던 사용자들은 ASA를 활용한 타겟팅에서 가장 효과적인 오디언스가 될 수 있습니다.<br /><br />사용자가 앱을 삭제한 후, ASA 리타겟팅 캠페인을 통해 다시 설치하게 되면, ASA에서는 이러한 사용자를 Re-Downloader라고 부릅니다. 이 재설치가 <Anchor target="_blank" href="/marketers/ko/docs/set-up-re-attribution-window">리어트리뷰션 윈도우</Anchor> 내에 이루어진 경우, 앱스플라이어에서는 이를 리어트리뷰션(Re-Attribution)이라고 정의합니다. 다른 모든 경우에는 신규 인스톨로 처리됩니다.<br /><br />![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
 

@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551026275217
 ---
-- [비용 집계](/docs/cost-aggregation)
 - [개요](/docs/overview-analyze-roi)
+- [비용 집계](/docs/cost-aggregation)
 - [매출 분석](/docs/revenue-analysis)

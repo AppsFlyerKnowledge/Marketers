@@ -53,7 +53,7 @@ x-zendesk:
 
 1. 앱스플라이어의 사이드 메뉴에서 **참여** > **원링크 관리**를 선택합니다.  
    원링크는 앱스플라이어 계정 수준 기능으로, 모든 앱에 대한 원링크 템플릿과 해당 사용자 지정 커스텀 링크를 만들 수 있습니다.  
-   [![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png)](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **참고**: 생성된 템플릿이 없는 경우, 온보딩 마법사가 열립니다. 마법사의 지침을 따르고 나머지 절차는 무시하십시오.
+   ![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **참고**: 생성된 템플릿이 없는 경우, 온보딩 마법사가 열립니다. 마법사의 지침을 따르고 나머지 절차는 무시하십시오.
 2. 메뉴 아이콘 > **원링크 템플릿 추가**를 클릭합니다.  
    원링크 템플릿 설정 페이지가 열립니다.  
    <Image align="center" alt="OneLink_template_page_en-us.png" src="https://files.readme.io/d773d60cd2febcf6a8389e9586e8ca23a1515fc853e4d42d0db98661cacb387a-360009665478.png" />
@@ -138,7 +138,7 @@ x-zendesk:
 1. 앱스플라이어의 사이드 메뉴에서 **참여** > **원링크 관리**를 선택합니다.
 2. 편집할 원링크 템플릿을 선택합니다.
 3. 메뉴 아이콘(⋮)을 클릭한 후 **Edit OneLink Template(원링크 템플릿 편집)** 을 클릭합니다.
-4. 아래로 스크롤하여 **When app is installed(앱이 설치된 경우)** 로 이동합니다. [![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
+4. 아래로 스크롤하여 **When app is installed(앱이 설치된 경우)** 로 이동합니다. ![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
 5. 다음 지침에 따라 iOS, 안드로이드 및 대체 옵션을 설정합니다.
 
    <Tabs>

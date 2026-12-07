@@ -16,5 +16,5 @@ x-zendesk:
 - [광고주 API 소개](/docs/about-advertiser-apis)
 - [광고주, 에이전시, 애드 네트워크에 의한 데이터 액세스](/docs/manage-data-access-permissions)
 - [데이터 최신성 및 시간대 지원](/docs/about-data-freshness-and-timezone-support)
-- [AppsFlyer 모바일 앱](/docs/about-the-appsflyer-mobile-app)
+- [About the AppsFlyer mobile app](/docs/about-the-appsflyer-mobile-app)
 - [Navigate AppsFlyer with the launchpad](/docs/navigate-appsflyer-with-the-launchpad)

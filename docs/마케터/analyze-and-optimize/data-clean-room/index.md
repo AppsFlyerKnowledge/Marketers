@@ -14,9 +14,9 @@ x-zendesk:
 ---
 - [데이터 클린룸 개요 <span class="af-star">★</span>](/docs/data-clean-room-overview)
 - [Data Clean Room - 클라우드 서비스 설정](/docs/data-clean-room-setting-up-cloud-services)
-- [(Data Clean Room - 연결 작업 참조).](/docs/data-clean-room-working-with-connections)
+- [Data Clean Room—Working with connections](/docs/data-clean-room-working-with-connections)
 - [Data Clean Room - 소스 작업](/docs/data-clean-room-working-with-sources)
-- [Data Clean Room - 소스 작업](/docs/data-clean-room-working-with-reports)
+- [Data Clean Room—Working with reports](/docs/data-clean-room-working-with-reports)
 - [데이터 클린룸 - 어트리뷰션 데이터 리포트 생성](/docs/data-clean-room-creating-attribution-data-reports)
 - [데이터 클린룸 - 인앱 이벤트 리포트 생성](/docs/data-clean-room-creating-in-app-event-reports)
 - [Data Clean Room - 동적 쿼리](/docs/data-clean-room-dynamic-query)

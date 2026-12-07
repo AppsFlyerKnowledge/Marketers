@@ -45,7 +45,7 @@ x-zendesk:
       <td>
         <span id="page-main-view"></span>**페이지 주 화면**
 
-        [<Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />](https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg)
+        <Image alt="TestScreen_us-en.jpg" src="https://files.readme.io/345bb7bfffcb7756c0a61d05daadd8a355df5a7b7a07adaeeef203a64adc79bf-360011199758.jpg" width="338px" />
 
         * 최신 이벤트가 먼저 나타납니다.
         * **이벤트 캐시**:
@@ -69,7 +69,7 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        **세부 내용 보기**[![mceclip0.png](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)
+        **세부 내용 보기**![mceclip0.png](https://files.readme.io/893f2654c8a3d4f9e8bce43728c65723d9fe1583825b2ae8c2276afc33612511-360011199738.png)
 
         이벤트 열을 클릭하여 처리된 이후의 내용을 확인합니다. 추가 정보는 <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">웹 SDK 이벤트 파라미터</Anchor>를 참조하세요
       </td>
@@ -149,9 +149,9 @@ x-zendesk:
 
 | 단계 | 작업<br /><br />(명령 입력) | 웹 SDK 테스트 통합 페이지<br /><br />(예정된 결과) |
 | --- | --- | --- |
-| 1 | 브라우저에서 새 탭을 열고 귀사 웹사이트의 아무 페이지나 방문하세요. | 웹사이트를 열거나 새로고침할 때마다 PBA가 `'pageLoad'` 이벤트를 기록합니다:<br /><br />[![PBATestingWebSDKPageLoadEvent_en-us.png](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png)](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
-| 2 | 귀사의 웹사이트에 사용자로 로그인하거나 등록해서 <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">setCustomerUserId 이벤트를 발생시키세요&lt;1>.</Anchor> | [![mceclip3.png](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png)](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
-| 3 | <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#recording-event-scenarios">웹 이벤트를 전송해</Anchor> PBA 처리 상태를 확인해 보세요.<br /><br />**참고:**<br /><br />별도로 설정하지 않은 경우, `eventRevenue`와 `eventRevenueCurrency`는 기본값으로 설정됩니다:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>[![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />더 자세한 정보는 <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">웹 SDK 이벤트 파라미터</Anchor>를 참조하세요. | [![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png)](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
+| 1 | 브라우저에서 새 탭을 열고 귀사 웹사이트의 아무 페이지나 방문하세요. | 웹사이트를 열거나 새로고침할 때마다 PBA가 `'pageLoad'` 이벤트를 기록합니다:<br /><br />![PBATestingWebSDKPageLoadEvent_en-us.png](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
+| 2 | 귀사의 웹사이트에 사용자로 로그인하거나 등록해서 <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">setCustomerUserId 이벤트를 발생시키세요&lt;1>.</Anchor> | ![mceclip3.png](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
+| 3 | <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#recording-event-scenarios">웹 이벤트를 전송해</Anchor> PBA 처리 상태를 확인해 보세요.<br /><br />**참고:**<br /><br />별도로 설정하지 않은 경우, `eventRevenue`와 `eventRevenueCurrency`는 기본값으로 설정됩니다:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />더 자세한 정보는 <Anchor target="_blank" href="/marketers/ko/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">웹 SDK 이벤트 파라미터</Anchor>를 참조하세요. | ![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
 
 </Accordion>
 

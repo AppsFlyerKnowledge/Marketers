@@ -12,13 +12,13 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551285343761
 ---
+- [인앱이벤트 생성기 <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [인앱 이벤트 - 개요](/docs/in-app-events-overview)
 - [인앱 이벤트 - 이벤트 구조](/docs/in-app-events-event-structure)
-- [인앱이벤트 생성기 <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [모바일용 서버-투-서버 이벤트 API (S2S-mobile)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [고객 유저 ID 필드(CUID)](/docs/customer-user-id-field-cuid)
 - [인앱구매 영수증 검증 기능](/docs/legacy-receipt-validation-for-in-app-purchases)
-- [하이브리드 앱 용 인앱 이벤트](/docs/in-app-events-for-hybrid-apps)
+- [하이브리드 앱용 인앱 이벤트](/docs/in-app-events-for-hybrid-apps)
 - [추천 게임 앱 이벤트](/docs/recommended-gaming-app-events)
 - [추천 이커머스 앱 이벤트](/docs/recommended-ecommerce-app-events)
 - [추천 엔터테인먼트 앱 이벤트](/docs/recommended-entertainment-app-events)

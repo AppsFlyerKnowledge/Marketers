@@ -94,7 +94,7 @@ iOS 자격 증명을 설정하려면, 다음 단계를 따르십시오:
 <Accordion title="1.2 AppsFlyer에 App Store Connect 키 설정하기">
 
 1. <Anchor target="_blank" href="/marketers/ko/docs/about-roi360-store-revenue#roi360-스토어-수익-활성화">ROI360 스토어 수익 활성화</Anchor>하십시오.
-2. **App Store Connect 키** 단계에서 [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **업로드**를 클릭하여 **인앱 구매 키** 필드에 p8 파일을 업로드하십시오.
+2. **App Store Connect 키** 단계에서 <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" /> **업로드**를 클릭하여 **인앱 구매 키** 필드에 p8 파일을 업로드하십시오.
 3. **App Store Connect 키** 제목의 섹션에서 App Store Connect에서 복사한 값을 붙여넣으십시오.
 
    * **키 ID**
@@ -196,7 +196,7 @@ iOS 자격 증명을 설정하려면, 다음 단계를 따르십시오:
 3. **권한** 섹션에서 **계정 권한** 탭으로 이동하여 다음 두 가지를 모두 선택합니다.
 
    * 재무 데이터, 주문 및 취소 설문 응답을 확인하십시오.
-   * 주문 및 구독 관리.[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * 주문 및 구독 관리.![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. **앱 권한** 탭에서 **앱 추가**를 클릭한 다음 귀하의 앱을 선택하십시오. 필요한 경우 여러 앱을 추가하십시오.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -220,7 +220,7 @@ iOS 자격 증명을 설정하려면, 다음 단계를 따르십시오:
 **서비스 계정 개인 키를 AppsFlyer에 업로드하려면 다음 단계를 따르십시오**:
 
 1. <Anchor target="_blank" href="/marketers/ko/docs/about-roi360-store-revenue#roi360-스토어-수익-활성화">ROI360 스토어 수익 활성화</Anchor>하십시오.
-2. **서비스 계정 키 및 권한** 단계에서 **Google JSON 키 업로드** 필드에 [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **(업로드 아이콘).** 을 클릭하십시오.
+2. **서비스 계정 키 및 권한** 단계에서 **Google JSON 키 업로드** 필드에 <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" /> **(업로드 아이콘).** 을 클릭하십시오.
 3. [1.2단계](#12-configure-your-service-account-in-the-google-cloud-platform)에서 다운로드한 JSON 파일을 업로드하십시오.
 4. **키 검증** **참고:**
    * 서비스 계정 자격 증명 및 권한을 설정한 후, 이를 사용할 수 있게 되기까지 최대 24시간이 소요될 수 있습니다. 이로 인해 키를 검증하거나 검증 테스트를 수행할 때 오류가 발생할 수 있습니다.
@@ -616,7 +616,7 @@ SDK 커넥터가 포함된 앱이 출시되면, <Anchor target="_blank" href="/m
 
 영수증 검증을 위한 온보딩을 완료했지만 ROI360 스토어 수익 제품을 활성화하려면 다음을 수행하십시오:
 
-1. AppsFlyer에서 사이드 메뉴에서 [<Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" />](https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png) **설정**을 열고 **ROI360** 아래에서 **수익 설정**을 선택합니다.
+1. AppsFlyer에서 사이드 메뉴에서 <Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" /> **설정**을 열고 **ROI360** 아래에서 **수익 설정**을 선택합니다.
 2. **구매 및 구독** 탭을 엽니다. ROI360이 사용 가능하지만 활성화되지 않았다는 배너가 나타납니다.
 3. **제품 비교 보기**를 클릭하여 환불 귀속, 순수익 보고 및 전체 구독 생애 주기 측정을 포함한 이점을 이해합니다.
 4. **ROI360 활성화.** 를 클릭합니다.

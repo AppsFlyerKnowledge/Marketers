@@ -179,7 +179,7 @@ Smart Script는 다음과 같은 방식으로 이를 수행합니다:
 | --- | --- |
 | 브라우저 | 오가닉 검색 어트리뷰션은 다음에서 지원되지 않습니다.<ul><li>Android의 FireFox</li><li>iOS의 Safari를 제외한 모든 브라우저.</li></ul> |
 | SwiftUI 앱(iOS) | SwiftUI로 빌드된 iOS 앱에서는 오가닉 검색 어트리뷰션이 지원되지 않습니다. |
-| 리인게이지먼트 기간 | 오가닉 검색의 리인게이지먼트 기간은 30일로 고정되어 있습니다. 기간은 변경할 수 없습니다. 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/retargeting-attribution-guide#포함-기간">리타겟팅 어트리뷰션 가이드</Anchor>를 참조하세요. |
+| 리인게이지먼트 기간 | 오가닉 검색의 리인게이지먼트 기간은 30일로 고정되어 있습니다. 기간은 변경할 수 없습니다. 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/retargeting-attribution-guide#포함-윈도우">리타겟팅 어트리뷰션 가이드</Anchor>를 참조하세요. |
 
 </Accordion>
 

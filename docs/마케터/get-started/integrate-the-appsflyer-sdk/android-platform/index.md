@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551190827921
 ---
-- [앱스플라이어 안드로이드 SDK 릴리스 정보](/docs/appsflyer-android-sdk-release-notes)
+- [앱스플라이어 Android SDK 릴리스 정보](/docs/appsflyer-android-sdk-release-notes)
 - [SDK에서 안드로이드 OAID 구현](/docs/android-oaid-implementation-in-the-sdk)
 - [매니페스트를 사용한 앱스플라이어 공장 사전 설치(안드로이드)](/docs/appsflyer-factory-preinstall-using-manifest-android)
 - [TWA와 함께 앱스플라이어 사용하기](/docs/using-appsflyer-with-twa)

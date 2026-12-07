@@ -51,7 +51,7 @@ x-zendesk:
 
 ### 잠재 고객 업로딩
 
-방화벽 및 프록시 서버와 같은 네트워크 경계 디바이스를 사용하는 경우 보안팀에 [잠재 고객용 IP 허용 목록](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk)에 나열된 앱스플라이어 IP 주소를 허용하도록 요청해야 합니다.
+방화벽 및 프록시 서버와 같은 네트워크 경계 디바이스를 사용하는 경우 보안팀에 [잠재 고객용 IP 허용 목록](https://drive.google.com/uc?export=download&id=1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479)에 나열된 앱스플라이어 IP 주소를 허용하도록 요청해야 합니다.
 
 <Anchor target="_blank" href="/marketers/ko/docs/audiences-guide">잠재고객</Anchor>에 대해 자세히 알아보세요.
 

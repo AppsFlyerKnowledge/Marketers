@@ -435,7 +435,7 @@ GA4에 전송하는 포스트백의 이벤트가 Google Analytics에 등록되�
 * [GA4 Explorations](https://support.google.com/analytics/answer/7579450?hl=en&ref_topic=12153537,12153943,2986333,&sjid=20462331341270448-EU&visit_id=638532662145815538-1056226594&rd=1#access-analysis&zippy=%2Cin-this-article)을 사용하면 모든 관련 매개변수와 함께 원시 이벤트 데이터를 탐색할 수 있습니다. **전제 조건:** [Big Query export](https://support.google.com/analytics/answer/9823238)는 귀하의 속성에서 설정해야 합니다.)
 * **The Events report**는 광고주가 포스트백 이벤트를 볼 수 있게 해줍니다. 보고서는 하나 이상의 보고서 컬렉션에서 찾을 수 있습니다.  
   예를 들어, 이벤트 보고서는 [Life cycle](https://support.google.com/analytics/answer/12924233?hl=en) 또는 [Games reporting](https://support.google.com/analytics/answer/12925133?hl=en&sjid=5454549956257318969-NC) 컬렉션에서 **Engagement** > **Events** 아래에서 찾을 수 있습니다.   
-  이벤트 보고서에 대한 자세한 내용은 [Google 문서](https://support.google.com/analytics/answer/12926615?sjid=5454549956257318969-NC)을 참조하십시오. [![](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)
+  이벤트 보고서에 대한 자세한 내용은 [Google 문서](https://support.google.com/analytics/answer/12926615?sjid=5454549956257318969-NC)을 참조하십시오. ![](https://files.readme.io/01625878b13a46b8a87c34bf465c0ef6494a0f528960d62ce5535b69b29e7d0a-25707728713745.png)
 * **The Traffic acquisition report**는 웹사이트 및 앱 방문자가 어디에서 오는지 이해하는 데 도움이 됩니다.
 
   [Life cycle collection](https://support.google.com/analytics/answer/12924233?hl=en) 아래에서 **Acquisition** > **Traffic Acquisition**으로 이동하십시오.)

@@ -451,13 +451,43 @@ AppsFlyer MCP는 한 번에 하나의 AppsFlyer 계정에 연결됩니다.
 
 앱스플라이어 MCP는 마케팅 분석 정보 및 성과 인사이트를 불러오고 설정 작업을 수행할 수 있도록 툴과 리소스를 제공합니다.
 
+<div id="h_break-down-integrations-by-partner-type" />
+
+<div id="h_audit-forgotten-configurations" />
+
+<div id="h_verify-a-partner-before-launch" />
+
+<div id="h_watch-for-new-integrations" />
+
+<div id="h_check-configuration-consistency-across-apps" />
+
+<div id="h_check-portfolio-integration-hygiene" />
+
+<div id="h_automate-partner-integration-checks" />
+
 <div id="h_01M6DQ8W2JQ9ECH5VEZPRT7221" />
+
+<div id="h_protect360-detection-analytics" />
 
 <div id="h_analyze-incrementality-experiments" />
 
 <div id="h_analyze-creative-performance" />
 
+<div id="h_analyze-web-performance" />
+
 <div id="note-6" />
+
+<div id="attribution-spoofing" />
+
+<div id="tagged-detections" />
+
+<div id="validation-rules-outcomes" />
+
+<div id="biggest-movers" />
+
+<div id="concentration-by-source" />
+
+<div id="fraud-composition" />
 
 <div id="note-5" />
 

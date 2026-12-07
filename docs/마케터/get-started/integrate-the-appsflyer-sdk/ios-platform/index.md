@@ -13,7 +13,7 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ko/sections/6551263106577
 ---
 - [앱스플라이어 iOS SDK 릴리스 정보](/docs/appsflyer-ios-sdk-release-notes)
-- [iOS SDK V6로 업데이트하기 &amp; 플러그인](/docs/updating-to-ios-sdk-v6-and-plugins)
+- [iOS SDK V6로 업데이트하기 & 플러그인](/docs/updating-to-ios-sdk-v6-and-plugins)
 - [Apple App Clip 연동 가이드](/docs/apple-app-clips-integration-guide)
 - [Apple 번들 ID 찾기](/docs/finding-the-apple-bundle-id)
 - [Testing tvOS integration before publishing](/docs/testing-tvos-integration-before-publishing)

@@ -147,8 +147,8 @@ x-zendesk:
 | 섹션 | 설명 |
 | --- | --- |
 | 앱 | 피봇에 포함할 1개 이상의 앱을 선택합니다. |
-| 디멘션 | [<Image alt="" src="https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png" width="221px" />](https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png)<br /><br />기준을 사용하여 피봇 리포트를 그룹화하고 구조화하며 정렬합니다.<br /><br />**기준을 선택하는 방법**:<ol><li>**기준**을 클릭합니다.</li><li>기준을 선택하고 섹션으로 끌어옵니다. 기준은 피봇에 다음과 같은 영향을 줍니다.<ul><li>5행 행: 행에 배치된 기준은 그룹별 계층을 결정합니다.</li><li>열 열: 열에 배치된 기준은 기준 값에 따라 전체 테이블 결과를 곱합니다.</li></ul></li></ol> |
-| KPI | [<Image alt="" src="https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png" width="294px" />](https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png)<br /><br />KPI는 다음 유형에 따라 그룹화됩니다.<ul><li>LTV</li><li><Anchor target="_blank" href="/marketers/ko/docs/activity-dashboard#사양-및-제한-사항">액티비티(Activity)</Anchor></li><li>잔존율 유지일, 유지율. **참고**: 일러두기: 리텐션 섹션에서 아래로 스크롤하여 리텐션 비율 및 Protect360을 선택합니다(Protect360이 활성화된 계정의 경우).</li><li><Anchor target="_blank" href="/marketers/ko/docs/master-api-user-acquisition-metrics-via-api#kpis">지표 소개.</Anchor></li></ul>대부분의 경우 값 섹션에 KPI를 배치합니다. 필요한 경우 KPI를 기준으로 사용할 수 있습니다.<br /><br />KPI를 관련 섹션으로 끌어다 놓습니다. |
+| 디멘션 | <Image alt="" src="https://files.readme.io/9b0fda106b5de3401a71ceaeb45bac5cc4215b164e263a1422bf6097a9320553-360002246845.png" width="221px" /><br /><br />기준을 사용하여 피봇 리포트를 그룹화하고 구조화하며 정렬합니다.<br /><br />**기준을 선택하는 방법**:<ol><li>**기준**을 클릭합니다.</li><li>기준을 선택하고 섹션으로 끌어옵니다. 기준은 피봇에 다음과 같은 영향을 줍니다.<ul><li>5행 행: 행에 배치된 기준은 그룹별 계층을 결정합니다.</li><li>열 열: 열에 배치된 기준은 기준 값에 따라 전체 테이블 결과를 곱합니다.</li></ul></li></ol> |
+| KPI | <Image alt="" src="https://files.readme.io/6b210b1bdc38ee96ef8b73dcacbac3389b914aaef76a680604e41d4becbad807-360000640109.png" width="294px" /><br /><br />KPI는 다음 유형에 따라 그룹화됩니다.<ul><li>LTV</li><li><Anchor target="_blank" href="/marketers/ko/docs/activity-dashboard#사양-및-제한-사항">액티비티(Activity)</Anchor></li><li>잔존율 유지일, 유지율. **참고**: 일러두기: 리텐션 섹션에서 아래로 스크롤하여 리텐션 비율 및 Protect360을 선택합니다(Protect360이 활성화된 계정의 경우).</li><li><Anchor target="_blank" href="/marketers/ko/docs/master-api-user-acquisition-metrics-via-api#kpis">지표 소개.</Anchor></li></ul>대부분의 경우 값 섹션에 KPI를 배치합니다. 필요한 경우 KPI를 기준으로 사용할 수 있습니다.<br /><br />KPI를 관련 섹션으로 끌어다 놓습니다. |
 | 값 | 각 KPI에 대해 연산자를 선택하여 계산 방법을 설정합니다.<ul><li>합계 (Sum)</li><li>횟수</li><li>최대</li><li>최소</li><li>평가</li><li>평균</li></ul> |
 | 필터 | 필터 섹션에 필요한 필터를 배치합니다. 필터 설정 방법을 구성합니다.<ul><li>텍스트</li><li>다중 선택</li></ul> |
 
@@ -169,7 +169,7 @@ x-zendesk:
 | --- | --- |
 | (1) 선택된 기준 | 첫 번째 열에는 보고서를 그룹화해서 조회하려고 선택한 디멘션이 표시됩니다. 기준은 피봇 편집 페이지에서 정해진 순서에 따라 그룹화됩니다. 위의 예시에서, 기본 기준은 앱 이름이며, 그 다음 미디어소스가 표시되며 마지막은 각 인스톨 날짜입니다. |
 | (2) 지표 | 나머지 열은 피봇 편집 페이지에서 **값**에 선택한 KPI입니다. 위의 예시에서, 첫 KPI는 노출 수이며, 클릭 수, 인스톨 수 등으로 이어집니다. |
-| (3) 필터 | 피봇 편집 페이지에서 설정한 필터가 여기 표시됩니다. 필터링 문자열을 타이핑하거나 드롭 다운 상자에서 여러 항목을 선택할 수 있습니다.<br /><br />[**![](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png)**](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png) |
+| (3) 필터 | 피봇 편집 페이지에서 설정한 필터가 여기 표시됩니다. 필터링 문자열을 타이핑하거나 드롭 다운 상자에서 여러 항목을 선택할 수 있습니다.<br /><br />**![](https://files.readme.io/e7f16a6e848b8e9f6942615dd14257b3c0e358cefabbdcfe86c498612fcaae26-115004149786.png)** |
 | (4) 선택한 날짜 | 날짜 선택기를 사용하여 특정 날짜로 검색 범위를 좁힐 수 있습니다. 커스텀 기간을 선택하거나 미리 설정된 날짜 범위 버튼 중 하나를 사용할 수 있습니다. |
 | (5) 액션 | [피봇 리포트 목록](/docs/pivot-table-user-metrics#view-a-pivot-report)에서와 동일한 피봇 리포트 별 액션을 수행할 수 있습니다. |
 

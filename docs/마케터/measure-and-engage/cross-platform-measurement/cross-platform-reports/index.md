@@ -12,4 +12,4 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ko/sections/50467263168657
 ---
 - [Conversions cross-platform report](/docs/conversions-cross-paltform-report)
-- [\[베타\] 데이터 락커에서 크로스 플랫폼 엔드 유저 이벤트 리포트](/docs/end-user-events-cross-platform-report-in-data-locker)
+- [Data Locker의 사용자 이벤트 크로스 플랫폼 리포트](/docs/end-user-events-cross-platform-report-in-data-locker)

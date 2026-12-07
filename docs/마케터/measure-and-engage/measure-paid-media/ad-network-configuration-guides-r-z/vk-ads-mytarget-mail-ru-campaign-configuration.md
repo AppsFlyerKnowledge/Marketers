@@ -108,7 +108,7 @@ AppsFlyer gets cost details by API. See the <Anchor target="_blank" href="/marke
 
 **To enable the cost API**:
 
-* Follow <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#비용-api-활성화">these integration instructions</Anchor>.
+* Follow <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">these integration instructions</Anchor>.
 
 <div id="cost-data-sync-status" />
 

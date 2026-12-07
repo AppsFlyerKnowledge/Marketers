@@ -106,6 +106,8 @@ x-zendesk:
 
 웹사이트 이벤트를 Google Ads 전환 작업에 매핑하십시오. AppsFlyer는 이러한 이벤트를 OCI를 통해 Google에 전송하여 전환 기반 최적화를 지원합니다.
 
+<div id="note-3" />
+
 <div id="note-2" />
 
 > 📘 **참고**
@@ -117,9 +119,9 @@ x-zendesk:
 3. **이벤트 추가**를 클릭하세요.
 4. **AppsFlyer 이벤트** 열에서 전송할 웹사이트 이벤트를 선택하십시오(예: `purchase`, `sign_up`).
 
-   <div id="note-4" />
+   <div id="note-5" />
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **참고**
    >
@@ -177,7 +179,7 @@ AppsFlyer에서 매핑한 각 웹사이트 이벤트에 대해 Google Ads에서 
 
 7. **전환 이름**을 입력하고 **추가**를 클릭하십시오.
 
-   <div id="note-5" />
+   <div id="note-6" />
 
    > 📘 **참고**
    >
@@ -214,7 +216,7 @@ Google은 <Anchor target="_blank" href="https://support.google.com/google-ads/an
    > ```
 
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **참고**
 >
@@ -232,7 +234,7 @@ Google Ads 캠페인에 대한 웹 귀속 데이터는 크로스 플랫폼 대�
 * 로데이터 내보내기   웹 귀속 데이터는 <Anchor target="_blank" href="/marketers/ko/docs/raw-data-export-page">원시 데이터 내보내기 페이지</Anchor>에서도 사용할 수 있습니다.
   * `media_source` 필드는 Google Ads에 귀속된 웹 이벤트에 대한 `googleadwords_int`를 보여줍니다.
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **참고**
 >
@@ -244,7 +246,7 @@ Google Ads 캠페인에 대한 웹 귀속 데이터는 크로스 플랫폼 대�
 
 Google Ads의 웹 귀속 데이터와 웹 비용 데이터에 대한 완전한 성과 뷰를 얻으려면 대시보드와 <Anchor target="_blank" href="/marketers/ko/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">비용 ETL 보고서</Anchor>에서 <Anchor target="_blank" href="/marketers/ko/docs/roi360-onboarding-guide#roi360-소개">ROI360 패키지</Anchor>를 보유하고 다음 설정을 완료해야 합니다:
 
-1. `googleadwords_int` ( `googleads_int`를 통해서가 아니라)에서 **비용** 탭 또는 **비용 설정** 페이지를 통해 웹사이트 앱에 비용을 연결하십시오. 비용 연결 방법에 대한 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enabling-cost-api">비용 데이터 측정을 위한 ROI360 비용 API 설정</Anchor>을 참조하십시오.
+1. `googleadwords_int` ( `googleads_int`를 통해서가 아니라)에서 **비용** 탭 또는 **비용 설정** 페이지를 통해 웹사이트 앱에 비용을 연결하십시오. 비용 연결 방법에 대한 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-활성화">비용 데이터 측정을 위한 ROI360 비용 API 설정</Anchor>을 참조하십시오.
 2. 랜딩 페이지 URL에 캠페인 ID (`af_c_id`)를 포함하십시오. URL에 비용, 클릭 및 노출을 웹 귀속에 가장 세분화된 수준으로 보기 위해 전체 캠페인 계층이 포함되어 있는지 확인하십시오.
 
 <div id="troubleshooting-in-app-event-postbacks" />

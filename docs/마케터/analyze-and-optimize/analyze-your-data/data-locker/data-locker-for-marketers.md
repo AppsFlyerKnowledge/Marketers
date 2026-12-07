@@ -693,7 +693,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 
 1. Cyberduck에서 Action을 클릭합니다.
 2. **New Bookmark(새 북마크)** 를 선택하면, 창이 열립니다.
-3. 첫 번째 필드(아래 스크린샷에서 [1]로 표시됨)에서 **Amazon S3.** [![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)를 선택합니다.
+3. 첫 번째 필드(아래 스크린샷에서 [1]로 표시됨)에서 **Amazon S3.** ![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)를 선택합니다.
 4. 다음과 같이 필드를 완성합니다.
    * **닉네임:** 자유 텍스트
    * **서버:** s3.amazonaws.com
@@ -718,7 +718,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 **Amazon S3 Browser를 설정하려면**:
 
 1. S3 브라우저에서 **계정** > **새 계정 추가**를 클릭합니다.  
-   새 계정 추가 창이 열립니다. [![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
+   새 계정 추가 창이 열립니다. ![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
 2. 다음과 같이 필드를 완성합니다.
    * **계정 이름**: 자유 텍스트.
    * **액세스 키 ID:** 앱스플라이어 인증 정보 창에 표시된 AWS Access Key를 복사합니다.

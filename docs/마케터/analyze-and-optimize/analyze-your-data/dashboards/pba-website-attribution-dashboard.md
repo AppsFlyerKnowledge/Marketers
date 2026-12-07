@@ -87,7 +87,7 @@ x-zendesk:
       <td>
         **어트리뷰션속성 테이블**
 
-        [![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
+        ![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
 
         * 지표는 전환 이벤트별 분석과 함께 웹사이트 전체에 대해 사용할 수 있습니다.
         * 미디어소스에서 광고 수준까지 드릴다운하여 웹사이트로 트래픽을 유도하는 특정 미디어소스와 광고를 찾아냅니다.
