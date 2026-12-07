@@ -137,7 +137,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
         * Organique
         * Non organique
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/5c46dc05b4df07f3f60ff6015f115b4bc89106a6eb594f43d777af2100fdf460-360010368477.png" width="201px" />](https://files.readme.io/e30781379f0acb50d73e18e6c59ff76f8c91fa4cda6b92064310050555f826a3-360010359738.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer2_us-en.png" src="https://files.readme.io/e30781379f0acb50d73e18e6c59ff76f8c91fa4cda6b92064310050555f826a3-360010359738.png" width="201px" />
       </td>
     </tr>
     <tr>
@@ -152,7 +152,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
           * Clics
         * Taux de clic par installation
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />](https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />
       </td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
       <td>
         Éléments disponibles : Source média, Campagne, ID du site, Adset, Publicité, Version
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />](https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer4_us-en.png" src="https://files.readme.io/a9b80aaeb0f34a3054bfb97bb72ff2ab549ff88ae4f6af43bf1c5e1ab604d3d3-360010368537.png" width="206px" />
       </td>
     </tr>
     <tr>
@@ -172,7 +172,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
       <td>
         Éléments disponibles : Source média, Campagne, ID de site, Adset, Publicité, Version
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />](https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />
       </td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
       <td>
         Les principaux événements contiennent à la fois les utilisateurs organiques et non organiques. Utilisez le filtre de source média (en haut de la page) pour séparer les utilisateurs organiques et non organiques, ou par voir la source média sélectionnée.
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />](https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />
       </td>
     </tr>
     <tr>
@@ -190,7 +190,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
         Principaux pays
       </td>
       <td>
-        [<Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />](https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png)
+        <Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />
 
          Remarque : Ce tableau est disponible pour les agences mais pas pour les annonceurs
       </td>
@@ -210,7 +210,7 @@ Les diagrammes proposés dépendent du type de mesure sélectionné.
         * Toutes les autres mesures du tableau de bord sont calculés d’après les postbacks iOS transmis par les réseaux publicitaires à AppsFlyer, ou d’après les données envoyées directement par les SRN. Il peut donc y avoir des différences de résultat entre les copies de postback et les autres métriques.
         * Le tableau des copies de postback n’est pas disponible pour les agences.
 
-        [<Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />](https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png)
+        <Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />
 
         | Dimension | Remarques |
         | --- | --- |

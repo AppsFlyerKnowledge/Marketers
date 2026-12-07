@@ -120,6 +120,8 @@ L'ID d'app TikTok est un code unique généré dans TikTok Ads Manager et utilis
 > * Après la migration vers la nouvelle intégration (`tiktokglobal_int`), toutes les valeurs de l'ancienne intégration (`bytedanceglobal_int`) sont automatiquement remplies.
 > * <Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">En savoir plus sur les conditions relatives à l'ID d'app TikTok pour iOS 14</Anchor>
 
+<div id="share-organicnon-organic-indication" />
+
 <div id="note-4" />
 
 <div id="default-postbacks" />
@@ -310,6 +312,8 @@ En savoir plus sur <Anchor target="_blank" href="/marketers/fr/docs/set-up-an-in
 ## Configuration de TikTok for Business pour les agences
 
 Les agences travaillant pour le compte d'annonceurs peuvent activer l'intégration de TikTok for Business et obtenir les attributions pour leurs campagnes. Toutefois, cette intégration présente certaines limites en ce qui concerne les agences.
+
+<div id="note-13" />
 
 <div id="note-12" />
 

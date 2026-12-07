@@ -47,9 +47,9 @@ L’adresse IP est convertie par AppsFlyer en informations de géolocalisation �
 * Les informations de géolocalisation peuvent inclure :
   * Territoire (pays) : codes ISO 3166 (alpha-2), ou UE (Europe) ou AS (Asie) si aucune information spécifique au territoire n’est disponible.
   * Ville : cela peut être corrélé à un quartier ou à un quartier de la ville sans être directement lié aux limites réelles de la ville.
-  * DMA (zone de marché, régions ou zones géographiques désignées pour l’écoute de la télévision, mesurées par le <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> compagnie. <Anchor target="_blank" href="https://drive.google.com/file/d/11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj/view?usp=drivesdk">Codes de métro dans le fichier CSV.</Anchor>
+  * DMA (zone de marché, régions ou zones géographiques désignées pour l’écoute de la télévision, mesurées par le <Anchor target="_blank" href="https://www.nielsen.com/us/en/solutions/nielsen-global-connect/">Nielsen</Anchor> compagnie. <Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=11-yBgLbHOtgAbvMpK6-dwYW1Ea9GxPsj">Codes de métro dans le fichier CSV.</Anchor>
   * Région : La région géographique ou le continent.
-  * État ou province : Voir le tableau des <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/edit?usp=drivesdk">noms d’état localisés dans le fichier CSV</Anchor>. Nous utilisons le champ de la région dans cette table. Il se compose d’un maximum de 3 lettres ou chiffres.
+  * État ou province : Voir le tableau des <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/1F_7yH9NNcFeWaJ2gWquoHJGFI2SiwlgcJLxznlN6cSM/export?format=xlsx">noms d’état localisés dans le fichier CSV</Anchor>. Nous utilisons le champ de la région dans cette table. Il se compose d’un maximum de 3 lettres ou chiffres.
   * Code postal.
 * Les tables d’adresses IP et de géolocalisation sont mises à jour à intervalles réguliers, généralement toutes les semaines.
 

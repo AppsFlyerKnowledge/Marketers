@@ -504,6 +504,8 @@ Configuration incorrecte - échec de l'attribution.
 > Notez que les données relatives aux utilisateurs peuvent être reçues via le référent Google Install.
 > Consultez notre <Anchor target="_blank" href="/marketers/fr/docs/bulletin-action-required-get-meta-ads-raw-data-using-google-install-referrer">bulletin d'informations</Anchor> pour plus de détails.
 
+<div id="note-4" />
+
 <div id="ios-14-updates-relating-to-meta-ads" />
 
 ### Mises à jour d'iOS 14 relative à Meta Ads

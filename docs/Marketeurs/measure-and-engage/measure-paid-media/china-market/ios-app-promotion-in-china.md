@@ -23,7 +23,8 @@ x-zendesk:
   locale: en-us
   section: China market
   section_id: 6552042145425
-  url: https://support.appsflyer.com/hc/en-us/articles/115004641383-iOS-app-promotion-in-China
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/115004641383-iOS-app-promotion-in-China
 ---
 > **At a glance:** Learn about marketing your iOS apps in China.
 

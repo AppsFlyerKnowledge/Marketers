@@ -78,7 +78,7 @@ Using the Website Attribution dashboard advertisers gain an insight as to the me
         Table
       </td>
       <td>
-        **Attribution table**<br /><br />[![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)<ul><li>Metrics are available for the website as a whole with a breakdown per conversion event.</li><li>Drill down from the media source to the ad level to uncover specific media sources and ads driving traffic to the website.</li><li>Compare ad performance in driving traffic and generating conversions.</li></ul>
+        **Attribution table**<br /><br />![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)<ul><li>Metrics are available for the website as a whole with a breakdown per conversion event.</li><li>Drill down from the media source to the ad level to uncover specific media sources and ads driving traffic to the website.</li><li>Compare ad performance in driving traffic and generating conversions.</li></ul>
 
         | Total metrics | Description |
         | --- | --- |

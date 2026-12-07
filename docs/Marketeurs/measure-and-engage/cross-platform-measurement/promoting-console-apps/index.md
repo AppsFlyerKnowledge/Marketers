@@ -15,7 +15,6 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/fr/sections/15329052471057-Promouvoir-les-applications-de-console
 ---
-- [PlayStation integration with AppsFlyer](/docs/playstation-integration-with-appsflyer)
 - [Nintendo Switch integration with AppsFlyer](/docs/nintendo-switch-integration-with-appsflyer)
 - [Intégration de Meta Quest (Oculus) avec AppsFlyer](/docs/meta-quest-oculus-integration-with-appsflyer)
 - [Intégration de la Xbox avec AppsFlyer](/docs/xbox-integration-with-appsflyer)

@@ -12,7 +12,7 @@ x-zendesk:
     - Cross-Platform Measurement
     - pm-gil-bouchnik
   created_at: '2025-09-16T13:58:09Z'
-  edited_at: '2026-08-12T11:16:09Z'
+  edited_at: '2026-11-23T08:25:31Z'
   id: 39104189339793
   locale: en-us
   section: Attribution concepts
@@ -24,7 +24,7 @@ x-zendesk:
 
 ## What is user-based attribution?
 
-User-based attribution is a cross-platform model that relies on a persistent <Anchor target="_blank" href="/marketers/fr/docs/customer-user-id-field-cuid">Customer User ID (CUID)</Anchor> to link conversion events across platforms. Using the CUID, the model attributes all activity to the media source that drove the user’s first conversion or re-engagement event.
+User-based attribution is a cross-platform model that relies on a persistent <Anchor target="_blank" href="/marketers/fr/docs/customer-user-id-field-cuid">Customer User ID (CUID)</Anchor> to link conversion events across platforms. You supply the CUID, and it links activity only for your own users, within your own account. Using the CUID, the model attributes all activity to the media source that drove the user’s first conversion or re-engagement event.
 
 > 📘 **Note**
 >
@@ -106,7 +106,7 @@ The CUID enrichment processing window is the period (1–4 hours) during which A
 
 > 👍 **Tip**
 >
-> To maximize cross-platform matching, always include a CUID in every in-app event sent.
+> To maximize cross-platform matching, always include a CUID in every in-app event sent. You supply the CUID, and it’s used only within your account. You’re responsible for any user consent that using it requires.
 
 ## Set up cross-platform attribution
 

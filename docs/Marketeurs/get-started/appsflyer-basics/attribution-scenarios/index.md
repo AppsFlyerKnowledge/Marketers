@@ -16,8 +16,8 @@ x-zendesk:
     https://support.appsflyer.com/hc/fr/sections/6551328497041-Sc%C3%A9narios-d-attribution
 ---
 - [Guide de démarrage rapide et FAQ pour iOS 14, ATT et SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [Mise en place de l'attribution mutli-stores Android   <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [Attribution du référent de préchargement AppsFlyer](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Measure attribution in the Chinese domestic market](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Attribution des préchargements via Google Play Auto Install](/docs/measure-preload-campaigns-with-google-play-install)

@@ -9,10 +9,11 @@ x-zendesk:
   category_id: 6550444307985
   content_tags:
     - pm-yael-sharabi
+    - pm-inbar-agassi
     - Marketers
     - Data Clean Room
   created_at: '2024-04-25T12:55:13Z'
-  edited_at: '2026-07-28T11:30:35Z'
+  edited_at: '2026-12-02T11:20:19Z'
   id: 24522739719057
   locale: en-us
   section: Data Collaboration Platform
@@ -24,24 +25,87 @@ x-zendesk:
 
 ## About DCP audiences
 
-Build audiences in a DCP collaboration by combining datasets to create enriched audience segments and reach specific consumer groups. Audiences can be based on one collaborator's data or on intersecting users across both collaborators' datasets, based on the permissions defined by the data source owner. After an audience is built, it can be sent to media partners for activation or to a cloud storage bucket.
+Reach more consumer groups by building enriched audiences in a DCP collaboration. Audiences can draw on one collaborator's data or on users who appear in both collaborators' datasets, subject to the permissions the data source owner sets. You can build an audience manually or describe the audience you want in a chat, and the AI Audience Builder creates it. After you build an audience, send it to media partners for activation or to a cloud storage bucket.
 
 ## Build an audience
 
 The following tools are available for building your audiences:
 
+* [AI Audience Builder](#ai-audience-builder) - Describe your audience goal in a chat, and the AI builds an audience for you.
 * [Visual audience builder](/docs/data-collaboration-platform-dcp-build-and-activate-audiences#visual-audience-builder) - The visual audience builder is a user-friendly tool that allows non-technical users to create audience segments without needing SQL skills. It allows for advanced audience segmentation using a graphical interface.
 * [SQL audience builder](#sql-audience-builder) (requires SQL expertise) - An SQL query that allows querying the data without restrictions. Requires SQL expertise.
 
 #### Key features
 
-| Visual audience builder | SQL audience builder |
-| --- | --- |
-| <span id="supports-using-one-source-from-each-collaborating-party"></span>Supports using either one source from each collaborating party or multiple sources from one collaborator | Supports multiple sources from both parties |
-| <span id="supports-using-overlapping-data-only"></span>For one source for each collaborator, supports using overlapping data only | Supports querying all the data |
-| <span id="supports-retrieving-values-within-the-selected-attribute-range"></span>Supports retrieving values within the selected attribute range. | Supports querying values beyond the attribute range |
+|  | **Visual Audience Builder** | **SQL Audience Builder** | **AI Builder** |
+| --- | --- | --- | --- |
+| <span id="supports-using-one-source-from-each-collaborating-party"></span>**Best for** | Self-serve users, no SQL | Technical users writing SQL | Self-serve users, AI-assisted query generation |
+| <span id="supports-using-overlapping-data-only"></span>**Sources** | A single source, or a join between two sources | One or more sources | One or more sources |
+| <span id="supports-retrieving-values-within-the-selected-attribute-range"></span>**Combining sources** | Overlap (inner join) or exclusion (left/right anti-join) | Any SQL logic, subject to query validation | Any logic, subject to privacy and security validation |
+| **Transactional data** | Blocked by default; aggregate it in a Data View first | Allowed only if the query aggregates it; raw transactional joins are blocked | Inherits Builder validation and can't bypass it |
 
 Learn how to <Anchor target="_blank" href="/marketers/fr/docs/data-collaboration-platform-dcp-prepare-source-data-for-ingestion">prepare source data</Anchor> to maximize match rates between collaborator datasets.
+
+<div id="ai-audience-builder" />
+
+<Accordion title="AI Audience Builder">
+
+Create an audience by chatting with AI in natural language. Describe your goal, answer the AI's questions when it asks, and review the audience it proposes before you send it to activation.
+
+**To create an audience with the AI Audience Builder:**
+
+> 📘 **Note**
+>
+> Make sure you have the **Build audiences** <Anchor target="_blank" href="/marketers/fr/docs/data-collaboration-platform-dcp-sharing-permissions">permission</Anchor> to create an audience.
+
+1. In AppsFlyer, from the side menu, select **Collaborate** > **Data Clean Room**.
+
+   <Image align="center" alt="Click Data Clean Room.png" src="https://files.readme.io/2c1d9c18f9b28619e3e24cd4743ae0b98c7f04924baa2b915ec6323452a75088-42800679689105.png" width="245px" />
+2. From the **Collaborations** tab, click the relevant collaboration.
+
+   <Image align="center" alt="Click the relevant collaboration.png" src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
+3. In the collaboration, click **New audience** > **AI Audience Builder**.
+
+   The **Let's build an audience together** page opens.  
+   <Image align="center" alt="Screenshot 2026-11-19 at 4.24.14 PM.png" src="https://files.readme.io/67aa06ae6d8d76ca296ff830fb090991378a35543b53e62f02b41b4d65621f3f-53633001368081.png" width="506px" />
+4. Start the chat in one of these ways:
+   * Enter your audience goal in the **Type your question or goal** field.
+   * Select an example question. See [Example questions](#example-prompts).  
+     <Image align="center" alt="Screenshot 2026-11-19 at 9.24.29 PM.png" src="https://files.readme.io/5fc22423d54a3a8f0b56075501cc251979a12c72e6422a2cf9d119d0206a30d5-53633001368593.png" width="1496px" />
+5. If the AI asks clarifying questions, answer them in the chat.
+6. Review the proposed audience. The AI shows the audience name, a plain-language description, and the audience size.
+7. [Optional] To see how the AI created the audience, expand **Reasoning**, **Clarification answers**, or **SQL**.
+8. Click **Next** to continue to activation, then go to [Send an audience for activation](#send-an-audience-for-activation).
+
+#### Example prompts
+
+Select an example question to start the chat:
+
+| Example prompts | Description |
+| --- | --- |
+| **Grow my category share** | Consumers who purchased from the category but not from my brand. |
+| **Engage My Loyal Buyers** | Find consumers who purchased from the category and from my brand. |
+| **Expand Into New Categories** | Identify my current customers who haven't purchased in this new category. |
+| **Attract New Customers** | Find competitor customers who haven't engaged in my category yet. |
+
+#### Summary panel
+
+The **Summary** panel on the right fills in as you create the audience:
+
+| Section | What it shows |
+| --- | --- |
+| **Data Sources** | The source used to create the audience. |
+| **Audience estimate** | The audience **Name**, **Description**, and **Max audience size**. |
+| **Generated query** | The SQL the AI created. |
+
+#### Supported sources and transactional data
+
+The AI Audience Builder supports these source combinations:
+
+* **One-sided collaboration:** one or more of your own sources, or one or more of your collaborator's sources.
+* **Two-sided collaboration:** sources from both you and your collaborator, combined with any supported query logic, such as overlap or exclusion.
+
+</Accordion>
 
 <div id="visual-audience-builder" />
 
@@ -415,4 +479,4 @@ Click the dropdown next to the specific audience and select **View history**.
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=about-dcp-audiences h_01HWG1P909NHBXC5VF23BDVVPH=about-dcp-audiences key-features=build-an-audience h_01HWG5B2MEJH7M8E9BWA3FQFQ2=build-an-audience 01KFDX0R4BYSTE1V5G7ATQ6FZS=key-features h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=note step-1-join-sources=step-1-details-and-sources h_01HWFRRGP99KKGBSQ6QB10RD26=step-1-details-and-sources h_01KT94AC4N81MBE0DAT7TX2QA7=note-1 step-2-build-audiences=step-2-define-the-audience h_01HWFRRPFTCFGEHY1AW8G4VMY4=step-2-define-the-audience h_01JSEPSRF3FFJJ4S20GJJPJVWF=note-2 summary-rightside-preview-pane=summary-right-side-preview-pane h_01KBMPR7BHCTTVE8DR1TCRYAHJ=summary-right-side-preview-pane h_01KBMPK2HXMZ6YNQMJTST9BD8Y=note-3 h_transactional-data-visual-builder=working-with-transactional-data-sources h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=note-4 step-1-set-details=set-details h_01HWG9VX0QB3GFZDARAT5QKHV0=set-details step-2-build-query=build-query h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=build-query h_01KT6SCS53699DZXE4EF92WC44=note-5 h_01HZM9P2GNCPGJDEA51HCV1Y99=the-sql-audience-builder h_transactional-data-sql-patterns=transactional-data-in-sql-queries send-audience-for-activation=send-an-audience-for-activation h_01HZMCHKMVXRWK7RXZ7NN65JQX=send-an-audience-for-activation h_01HZMCRJBBXFEV6JXEHGFXZDZW=note-6 h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=note-7 h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=note-8 h_01HZPWTG23YQ5Y1GAPXT65DK07=manage-audiences h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />
+<div data-zendesk-anchors="overview=about-dcp-audiences h_01HWG1P909NHBXC5VF23BDVVPH=about-dcp-audiences key-features=build-an-audience h_01HWG5B2MEJH7M8E9BWA3FQFQ2=build-an-audience 01KFDX0R4BYSTE1V5G7ATQ6FZS=key-features h_01M7T8P8671QTRPQ8VYRT5B2PP=ai-audience-builder h_01M7T8P867E8WVRJ1S6HZ8HWCY=note example-questions=example-prompts h_01M7T8P867PHSZ8XBNBX6W9P9Y=example-prompts h_01M7T8P867J4MNAGKAR2Q1C6B8=summary-panel h_01M7T8P867A07MSXTH6SPSQJ69=supported-sources-and-transactional-data h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=note-1 step-1-join-sources=step-1-details-and-sources h_01HWFRRGP99KKGBSQ6QB10RD26=step-1-details-and-sources h_01KT94AC4N81MBE0DAT7TX2QA7=note-2 step-2-build-audiences=step-2-define-the-audience h_01HWFRRPFTCFGEHY1AW8G4VMY4=step-2-define-the-audience h_01JSEPSRF3FFJJ4S20GJJPJVWF=note-3 summary-rightside-preview-pane=summary-right-side-preview-pane h_01KBMPR7BHCTTVE8DR1TCRYAHJ=summary-right-side-preview-pane h_01KBMPK2HXMZ6YNQMJTST9BD8Y=note-4 h_transactional-data-visual-builder=working-with-transactional-data-sources h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=note-5 step-1-set-details=set-details h_01HWG9VX0QB3GFZDARAT5QKHV0=set-details step-2-build-query=build-query h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=build-query h_01KT6SCS53699DZXE4EF92WC44=note-6 h_01HZM9P2GNCPGJDEA51HCV1Y99=the-sql-audience-builder h_transactional-data-sql-patterns=transactional-data-in-sql-queries send-audience-for-activation=send-an-audience-for-activation h_01HZMCHKMVXRWK7RXZ7NN65JQX=send-an-audience-for-activation h_01HZMCRJBBXFEV6JXEHGFXZDZW=note-7 h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=note-8 h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=note-9 h_01HZPWTG23YQ5Y1GAPXT65DK07=manage-audiences h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />
