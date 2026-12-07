@@ -92,7 +92,7 @@ Pour demander le transfert d'une ou plusieurs apps vers un autre compte AppsFlye
 7. Lisez et signez les conditions générales.
    * Le destinataire et vous-même êtes informés (par e-mail) que la demande a bien été envoyée.
    * Vous serez notifié (par pop-up) si la demande nécessite l'intervention d'AppsFlyer.
-   * Les apps s'affichent dans votre page **Mes apps** avec le statut «en attente de transfert vers `<receiver email>`. A ce stade, il est encore possible de supprimer la demande.[![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
+   * Les apps s'affichent dans votre page **Mes apps** avec le statut «en attente de transfert vers `<receiver email>`. A ce stade, il est encore possible de supprimer la demande.![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
 
 </Accordion>
 

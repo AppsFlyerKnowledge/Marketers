@@ -199,8 +199,6 @@ Le groupe de bannières contient une ou plusieurs bannières. De là, vous pouve
 
     <div id="dismissal-behaviour" />
 
-    <div id="important-1" />
-
     > 🚧 **Important**
     >
     > Pour que le retargeting fonctionne, vous devez également :

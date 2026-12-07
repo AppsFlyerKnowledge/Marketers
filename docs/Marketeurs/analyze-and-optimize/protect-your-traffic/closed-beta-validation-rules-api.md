@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2026-07-02T09:03:27Z'
-  edited_at: '2026-09-27T13:16:32Z'
+  edited_at: '2026-12-06T09:04:03Z'
   id: 48341412127249
   locale: en-us
   section: Protect your traffic
@@ -185,7 +185,7 @@ Yes. Rules created via the API are visible in the AppsFlyer UI, but they're flag
 
 <Accordion title="Can I manage some rules via the API and others via the UI?">
 
-Yes. API-managed and UI-created rules coexist in the same account. API-managed rules appear as read-only in the UI. UI-created rules aren't accessible via the API.
+Yes. Both can be managed in the same account. Rules managed by the API are read-only in the UI, and updating a UI rule via the API converts it to an API-managed rule.
 
 </Accordion>
 
@@ -229,6 +229,6 @@ Install events only. In-app events aren't supported in this version.
 
 > 📄 **See also**
 >
-> * Implement validation rules to prevent fraud
+> * <Anchor target="_blank" href="/marketers/fr/docs/implement-validation-rules-to-prevent-fraud">Implement validation rules to prevent fraud</Anchor>
 
 <div data-zendesk-anchors="h_01KWH1NW583T8SPZFF5REMQC6V=note h_01KWH1NW58A3YK7FKR1C4WBRF3=about-the-validation-rules-api h_01KWH1NW58P5AB47847E99YG6G=how-it-works h_01KWH1NW594YT5S9FT8VWX77SG=note-1 h_01KWH1NW594XM03VQKNJPY37B7=scope-and-supported-configurations h_01KWH1NW59J9QHP37KMMK18JBG=faq h_01KWH1NW59G3WG3KHVRGY9TMV4=see-also" />

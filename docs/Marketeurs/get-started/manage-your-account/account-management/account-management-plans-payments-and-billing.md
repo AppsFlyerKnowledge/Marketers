@@ -342,7 +342,7 @@ Quelle que soit votre méthode de paiement instituée, vous pouvez payer les fac
 
 <Accordion title="Éléments de facturation">
 
-Cet onglet vous permet de consulter et mettre à jour les coordonnées de votre entreprise et celles des contacts de facturation. [![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+Cet onglet vous permet de consulter et mettre à jour les coordonnées de votre entreprise et celles des contacts de facturation. ![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 

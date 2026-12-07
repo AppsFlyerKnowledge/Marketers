@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-09-20T09:54:52Z'
-  edited_at: '2026-09-15T09:42:21Z'
+  edited_at: '2026-11-16T20:21:55Z'
   id: 18704273772689
   locale: en-us
   section: Meta ads
@@ -73,7 +73,7 @@ To configure the integration, you must first turn on the **Activate partner** to
   2. From the **Events Manager** side menu, select **Data sources**. You'll see a list of your pixels. If you don’t have a pixel for the selected business, you can create one through the same view.
   3. Copy the pixel ID showing under the pixel name and paste it into the Pixel ID field of the AppsFlyer integration.  
      <Image align="center" alt="pixel id3.png" src="https://files.readme.io/77969160b04357d056f2eee435a61314b95225f43e03cb31dd21a80dceef0dae-20748699506193.png" width="283px" />
-* **Access token:** Enter the access token. To retrieve it, follow [these instructions](https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token)
+* **Access token:** Enter the access token. To retrieve it, follow [these instructions](https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token).
 * **Limit Meta ads use of users’ personal information (CCPA):** Turn on this toggle to enable compliance with <Anchor target="_blank" href="/marketers/fr/docs/send-opendsr-api-requests">data protection laws</Anchor>.  
   **Note:** Complying with CCPA privacy regulations limits the data coming from Meta ads users based in California.
 
@@ -132,16 +132,18 @@ Generating an attribution link in the AppsFlyer UI isn't currently available. Ho
 
 | Option | Actions | Who's involved |
 | --- | --- | --- |
-| Cross-platform landing page | **Recommended**: For when your campaign promotes an app that's also available on multiple platforms, like Epic and Steam.<br /><br /><Anchor target="_blank" href="/marketers/fr/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Learn about cross-platform landing pages</Anchor><br /><br /><Anchor target="_blank" href="/marketers/fr/docs/cross-platform-landing-pages-with-smart-script">Learn how to set up a cross-platform landing page</Anchor><ul><li>Make sure all relevant URL parameters (that are later captured by the Smart Script) are appended to the ad URL</li><li>Make sure the script takes FBCLID from the incoming URL and adds it to the generated link. Meaning, map the outgoing FBCLID URL param `fbclid` to the incoming URL param `fbclid`. **Note**! To display in AppsFlyer raw data reports, the incoming `fbclid` param must also mapped to one of the outgoing params  `af_sub[1-5]`.</li><li>Optional: Use Meta’s dynamic URL macros instead of hard-coding the values manually. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Learn more</Anchor></li></ul> | Marketer (may require developer assistance) |
+| Cross-platform landing page | **Recommended**: For when your campaign promotes an app that's also available on multiple platforms, like Epic and Steam.<br /><br /><Anchor target="_blank" href="/marketers/fr/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Learn about cross-platform landing pages</Anchor><br /><br /><Anchor target="_blank" href="/marketers/fr/docs/cross-platform-landing-pages-with-smart-script">Learn how to set up a cross-platform landing page</Anchor><ul><li>Make sure all relevant URL parameters (that are later captured by the Smart Script) are appended to the ad URL</li><li>Make sure the script takes FBCLID from the incoming URL and adds it to the generated link. Meaning, map the outgoing FBCLID URL param `fbclid` to the incoming URL param `fbclid`. **Note**! To display in AppsFlyer raw data reports, the incoming `fbclid` param must also be mapped to one of the outgoing params  `af_sub[1-5]`.</li><li>Optional: Use Meta’s dynamic URL macros instead of hard-coding the values manually. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Learn more</Anchor></li></ul> | Marketer (may require developer assistance) |
 | Direct attribution link | If you don't use a cross-platform landing page, because you only have 1 app on 1 platform, you can create direct attribution links to place behind ads.<br /><br /><Anchor target="_blank" href="/marketers/fr/docs/ctv-pc-and-console-platform-direct-attribution-links">Learn how to create direct attribution links</Anchor><ul><li>Make sure the mandatory parameters are included in your link:<ul><li>af\_media\_source</li><li>af\_campaign\_id</li><li>af\_r</li></ul></li></ul>Template to use for Meta Web ad link:<br /><br />`https://engagements.appsflyer.com/v1.0/c2s/click/app/{platform}/{app_id}?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r={encoded landing page and URL params}`<br /><br />Sample link of a Meta Web ad link leading to Steam: `https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/123456?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F440%2FTest_app2%2F%3Futm_term%3Dhello`<br /><br />**Note**: The template includes some dynamic URL parameters supported by Meta. If you prefer, you can replace them with real values manually. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Learn more about Meta dynamic URL parameters</Anchor> | Marketer |
 
 </Accordion>
 
 <div id="cost-tab" />
 
-<Accordion title="Cost tab">
+<Accordion title="Cost, clicks and impressions">
 
-Cost isn't available for Meta Web.
+**Cost:** Cost is supported for PC and console apps for ROI360 customers. To get cost data, configure the cost integration with Meta ads in **Cost settings** or in the **Cost** tab. For more information, see <Anchor target="_blank" href="/marketers/fr/docs/set-up-roi360-cost-api-to-measure-cost-data">Set up ROI360 cost API to measure cost data</Anchor>.
+
+**Clicks and impressions:** Clicks and impressions are supported for non-ROI360 customers. To get them, configure the SRN integration with Meta ads via the **Cost** tab of Meta Web.
 
 </Accordion>
 
@@ -179,7 +181,7 @@ Currently, permissions aren't granted to Meta Web.
 
 Although web-based conversion events are sent to Meta under the original `metaweb_int` PID, they are reported in the AppsFlyer dashboard and raw data reports under the `Facebook Ads` PID. This applies to both primary conversion events and conversion assist events.
 
-This unified reporting view lets you analyze both web and app campaigns performance in one place, including full web and mobile cost reporting.
+This unified reporting view lets you analyze both web and app campaign performance in one place, including cost reporting for ROI360 customers.
 
 ### View in the dashboard
 
@@ -192,8 +194,8 @@ All Meta web-to-app attributions appear under `Facebook Ads` in the Overview and
 
 ## Traits and limitations
 
-| Trait | Description |
+| Trait | Remarks |
 | --- | --- |
-| Clicks and impressions (Temporary limitation) | Clicks and impressions for campaigns targeting PC & Console apps are temporarily not available from Meta SRN (`Facebook Ads`). |
+| Predicted LTV | To send `predicted_ltv` to Meta’s Conversions API, include a field named `af_predicted_ltv`, which carries the predicted LTV value, in the event’s `event_value` or `custom_data` object. |
 
-<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=important h_01HK4QHRJG6WTN9P6ZG83XQ6AY=overview h_01HFXV8HPGCRGYPEW0NPJ0NR0S=prerequisite activate-partner=activating-partner-in-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activating-partner-in-appsflyer setting-up-metaweb-in-appsflyer=setting-up-meta-web-in-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=setting-up-meta-web-in-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activate-partner h_01HFXV8HPH6X92YETNAGZ910AV=activate-partner transaction-id=general-settings h_01HARQDVEDA206D0BBXBC6WEHH=general-settings enable-viewthrough-attribution=enable-view-through-attribution h_01ZXVWB1ZYKK4DP38QY1RMEY6M=enable-view-through-attribution 01H88VAJH3WE9Z0971WMBRBJRS=default-postbacks inapp-event-postbacks=in-app-event-postbacks 01H88VAJH3AS37MVF75GANWX4B=in-app-event-postbacks 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab h_01HK4S03KVAN99YKXTHAKCT420=setting-up-campaigns-in-meta-web-for-pc-and-console-apps meta%20view=view-web-to-app-attribution-data view-webtoapp-attribution-data-from-november-2-2025=view-web-to-app-attribution-data h_01K88J8JFNEYBZNR18133NMRP9=view-web-to-app-attribution-data h_01K88J8JFNMHCVZ0C34E3D7AST=view-in-the-dashboard h_01K88J8JFN8W2572N92466YFZQ=view-in-raw-data-and-api-reports h_01KB503RDVWPSFBAPAPW4CNZXM=traits-and-limitations" />
+<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=important h_01HK4QHRJG6WTN9P6ZG83XQ6AY=overview h_01HFXV8HPGCRGYPEW0NPJ0NR0S=prerequisite activate-partner=activating-partner-in-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activating-partner-in-appsflyer setting-up-metaweb-in-appsflyer=setting-up-meta-web-in-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=setting-up-meta-web-in-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activate-partner h_01HFXV8HPH6X92YETNAGZ910AV=activate-partner transaction-id=general-settings h_01HARQDVEDA206D0BBXBC6WEHH=general-settings enable-viewthrough-attribution=enable-view-through-attribution h_01ZXVWB1ZYKK4DP38QY1RMEY6M=enable-view-through-attribution 01H88VAJH3WE9Z0971WMBRBJRS=default-postbacks inapp-event-postbacks=in-app-event-postbacks 01H88VAJH3AS37MVF75GANWX4B=in-app-event-postbacks 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab h_01HK4S03KVAN99YKXTHAKCT420=setting-up-campaigns-in-meta-web-for-pc-and-console-apps meta%20view=view-web-to-app-attribution-data view-webtoapp-attribution-data-from-november-2-2025=view-web-to-app-attribution-data h_01K88J8JFNEYBZNR18133NMRP9=view-web-to-app-attribution-data h_01K88J8JFNMHCVZ0C34E3D7AST=view-in-the-dashboard h_01K88J8JFN8W2572N92466YFZQ=view-in-raw-data-and-api-reports h_01KQAE3JKMQ6ZEATDAEXBC4PT6=traits-and-limitations" />

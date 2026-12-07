@@ -185,6 +185,14 @@ Pour chaque événement, vous pouvez choisir dans quel cas envoyer les postbacks
 * **Ce partenaire uniquement** : envoi de postbacks uniquement lorsque l'événement est attribué à ce partenaire, c'est-à-dire lorsque l'utilisateur qui l'effectue provient de ce partenaire.
 * **Toutes les sources média, y compris organiques** : envoi de postbacks pour les événements attribués à n'importe quel partenaire, ainsi que pour les événements organiques (soit tout utilisateur qui réalise l'événement depuis n'importe quelle source média).
 
+<div id="tip" />
+
+<div id="note-9" />
+
+<div id="share-revenue" />
+
+<div id="note-8" />
+
 <div id="data-to-include-in-the-postbacks" />
 
 ### Données à inclure dans les postbacks
@@ -284,7 +292,7 @@ Lors de la configuration des conditions, assurez-vous que les points suivants so
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **Note**
 >
@@ -379,7 +387,7 @@ Les marketeurs peuvent autoriser les agences à configurer les postbacks d'évé
 
 <div id="h_01HDP3XHBPA5GZEVERMBN43JH0" />
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📄 **À consulter également**
 >

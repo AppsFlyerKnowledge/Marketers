@@ -151,6 +151,8 @@ Les réglages suivants sont requis en fonction des différents cas.
 
 <div id="retargeting-dashboard" />
 
+<div id="partner-level-retargeting-toggles" />
+
 <Accordion title="Tableau de bord de retargeting">
 
 Le tableau de bord général contient des mesures de retargeting ainsi que des métriques d'acquisition d'utilisateurs. Les mesures sont basées sur la LTV et concernent les utilisateurs qui s'engagent dans une campagne de retargeting.
