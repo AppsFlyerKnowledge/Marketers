@@ -1,5 +1,5 @@
 ---
-title: Test new page
+title: Test new page 2
 deprecated: false
 hidden: false
 metadata:
