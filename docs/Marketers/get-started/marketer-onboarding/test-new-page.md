@@ -5,80 +5,66 @@ hidden: false
 metadata:
   robots: index
 ---
-<div id="callouts-new" />
+<Callout icon="far fa-circle-info" theme="info">
 
-## Callouts in the component form
+**Note (far)**
 
-<Callout theme="info">
-
-Note callout, `theme="info"`.
+Callout body.
 
 </Callout>
 
-<Callout theme="okay">
+<Callout icon="fas fa-circle-info" theme="info">
 
-Tip callout, `theme="okay"`.
+**Note (fas)**
 
-</Callout>
-
-<Callout theme="warn">
-
-Important callout, `theme="warn"`.
+Callout body.
 
 </Callout>
 
-<Callout theme="error">
+<Callout icon="far fa-lightbulb" theme="okay">
 
-Warning callout, `theme="error"`.
+**Tip (far)**
+
+Callout body.
 
 </Callout>
 
-<div id="tabs-test" />
+<Callout icon="fas fa-lightbulb" theme="okay">
 
-## Tabs
+**Tip (fas)**
 
-<Tabs>
-  <Tab title="Tab 1">
+Callout body.
 
-  Text in tab 1.
+</Callout>
 
-  </Tab>
+<Callout icon="far fa-triangle-exclamation" theme="warn">
 
-  <Tab title="Tab 2">
+**Important (far)**
 
-  Text in tab 2, with an accordion inside:
+Callout body.
 
-  <Accordion title="Accordion inside a tab">
+</Callout>
 
-  Accordion text.
+<Callout icon="fas fa-triangle-exclamation" theme="warn">
 
-  </Accordion>
+**Important (fas)**
 
-  </Tab>
-</Tabs>
+Callout body.
 
-<div id="cards-columns-test" />
+</Callout>
 
-## Cards and columns
+<Callout icon="far fa-circle-exclamation" theme="error">
 
-<Cards>
-  <Card title="Card one" icon="fa-rocket" href="/marketers/docs/user-management">
+**Warning (far)**
 
-  One-line description.
+Callout body.
 
-  </Card>
-</Cards>
+</Callout>
 
-<Columns layout="fixed">
-  <Column>
+<Callout icon="fas fa-circle-exclamation" theme="error">
 
-  Column one text.
+**Warning (fas)**
 
-  </Column>
+Callout body.
 
-  <Column>
-
-  Column two text.
-
-  </Column>
-</Columns>
+</Callout>
