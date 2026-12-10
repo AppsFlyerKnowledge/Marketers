@@ -50,8 +50,6 @@ Turn on the **Contacts** toggle to choose how marketers can contact you from the
 <Callout icon="far fa-circle-info" theme="info">
   ### Note
 
-  **Note**
-
   When a landing page is used, AppsFlyer won't send email introductions, even if a sales contact is provided.
 </Callout>
 
