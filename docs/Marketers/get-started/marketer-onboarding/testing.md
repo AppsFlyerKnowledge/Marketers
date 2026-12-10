@@ -48,11 +48,11 @@ Turn on the **Contacts** toggle to choose how marketers can contact you from the
 - **Link to your landing page**: Enter your landing page URL (required). Advertisers see a **Contact Partner** button instead of **Introduce me**, and clicking it opens your URL.
 
 <Callout icon="far fa-circle-info" theme="info">
+  ### Note
 
-**Note**
+  **Note**
 
-When a landing page is used, AppsFlyer won't send email introductions, even if a sales contact is provided.
-
+  When a landing page is used, AppsFlyer won't send email introductions, even if a sales contact is provided.
 </Callout>
 
 <Callout icon="far fa-lightbulb" theme="okay">
