@@ -66,6 +66,8 @@ L'attribution des revenus publicitaires prend en charge différentes méthodes d
 
 <div id="note" />
 
+<div id="tip" />
+
 <div id="implementation" />
 
 ## Implémentation
@@ -419,6 +421,8 @@ Pour les intégrations héritées (antérieures à ROI360), les données sont ac
 
 </Accordion>
 
+<div id="note-3" />
+
 <div id="additional-information" />
 
 ## Informations supplémentaires
@@ -571,14 +575,14 @@ Pour envoyer des postbacks aux réseaux publicitaires UA, vous devez avoir une i
 
 | Réseau publicitaire UA | Événement à associer à af\_ad\_revenue | Capture d'écran |
 | --- | --- | --- |
-| ironSource | adRevenue | [![](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png)](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png) |
-| Unity Ads | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| ironSource | adRevenue | ![](https://files.readme.io/fd902115e177e02ad96e20f2e0a81bbebbc324f5cc02b7e504e26ddd4f840897-17566964074257.png) |
+| Unity Ads | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
 | Moloco | Aucun mappage n'est nécessaire |  |
 | Mintegral | Aucun mappage n'est nécessaire |  |
 | Smadex | Aucun mappage n'est nécessaire |  |
-| Meta Ads | fb\_mobile\_purchase | [![](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png)](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png) |
-| TikTok for Business - SRN avancé | ImpressionLevelAdRevenue | [![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png)](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
-| Aura par Unity | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Meta Ads | fb\_mobile\_purchase | ![](https://files.readme.io/fa62ae03002f9989482f8cb2b2d1628529110dbb8d17041d6ad865e381ee0361-17566964080145.png) |
+| TikTok for Business - SRN avancé | ImpressionLevelAdRevenue | ![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
+| Aura par Unity | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
 
 5. Cliquez sur **Enregistrer l'intégration**.
 

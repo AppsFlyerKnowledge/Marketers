@@ -120,7 +120,7 @@ L'interopérabilité se définit dans les paramètres des tableaux de bord AppsF
         4. Vérifiez et, si nécessaire, mettez à jour l'ID d'app Snap qui s'affiche dans AppsFlyer avec l'ID d'app qui s'affiche dans le <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">tableau de bord Snapchat</Anchor>.
         5. S’ils sont désactivés, activez les **postbacks d'événements in-app**.  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png" width="432px" />](https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/7dd29ac3be914e9c1b29761d9be525c8945e3ae298274f95f82ede1f548617f6-360017154137.png" width="432px" />
 
            Vérifiez que les **noms d'événements SDK d'événements** in-app que vous définissez dans la mesure SKAN sont mappés aux **identifiants d'événements partenaires,** c'est-à-dire aux noms d'événements Snapchat. Vous devez mapper les événements du type de mesure SKAN sélectionné, ou les événements de votre <Anchor target="_blank" href="/marketers/fr/docs/skan-cv-decode-map-your-cv-to-events">map de conversion personnalisée</Anchor>. **Important !** Le type de mesure par défaut est le revenu.
 
@@ -151,7 +151,7 @@ L'interopérabilité se définit dans les paramètres des tableaux de bord AppsF
         1. Ouvrez votre tableau de bord Snapchat.
         2. Dans la section **Partager les postbacks avec ce MMP**, sélectionnez AppsFlyer.
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
         3. Cliquez sur **Mettre à jour**.
       </td>
     </tr>
@@ -168,7 +168,7 @@ L'interopérabilité se définit dans les paramètres des tableaux de bord AppsF
 
 | Écart | Détails |
 | --- | --- |
-| Filtres du tableau de bord | **Cause de la divergence**<ul><li>AppsFlyer : Le tableau de bord SKAN contient les installations relatives aux postbacks iOS reçus.</li><li>Snapchat : Par défaut, le tableau de bord et le rapport Snapchat incluent à la fois SKAN et les installations attribuées classiquement (IDFA). Filtrez le rapport Snapchat pour obtenir uniquement les installations SKAN.</li></ul>**Solution**<br /><br />Choisissez les filtres du tableau de bord Snapchat pour afficher uniquement les installations SKAN, comme indiqué dans cette capture d'écran.<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| Filtres du tableau de bord | **Cause de la divergence**<ul><li>AppsFlyer : Le tableau de bord SKAN contient les installations relatives aux postbacks iOS reçus.</li><li>Snapchat : Par défaut, le tableau de bord et le rapport Snapchat incluent à la fois SKAN et les installations attribuées classiquement (IDFA). Filtrez le rapport Snapchat pour obtenir uniquement les installations SKAN.</li></ul>**Solution**<br /><br />Choisissez les filtres du tableau de bord Snapchat pour afficher uniquement les installations SKAN, comme indiqué dans cette capture d'écran.<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
 | Différences dans les dates d'installation | **Cause de la divergence**<br /><br />Les dates d'installation entre AppsFlyer et Snapchat peuvent différer comme suit :<ul><li>AppsFlyer - définit la date d'installation avec la formule suivante : Heure d'arrivée du postback - 24 heures - fenêtre de mesure (par défaut 24 heures). Le réglage par défaut est donc de 48 heures. Toutes les heures sont en UTC. <Anchor target="_blank" href="/marketers/fr/docs/about-data-freshness-and-timezone-support#skan">Actualisation des données SKAN.</Anchor></li><li>Snapchat - utilise généralement l’heure d’arrivée du postback iOS pour définir le moment de l’installation, sans rien modifier.</li></ul>**Solution**<br /><br />Tenez compte des éléments précédents lorsque vous comparez les résultats. |
 
 </Accordion>

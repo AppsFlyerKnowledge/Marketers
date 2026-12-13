@@ -164,7 +164,7 @@ Cette section explique comment configurer votre app pour qu'elle prenne en charg
 #### Étape 1 : Associer des domaines de clics dans Xcode
 
 1. Dans Xcode, cliquez sur votre projet.
-2. Cliquez sur ***Capacités***.[![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
+2. Cliquez sur ***Capacités***.![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
 3. Activez les ***Domaines associés**.*
 4. Cliquez sur le signe + et ajoutez votre domaine de clics. Par exemple, applinks:click.example.com.
 

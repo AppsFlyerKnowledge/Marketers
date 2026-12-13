@@ -930,8 +930,8 @@ Le code utilise l’API fetch. Il envoie au serveur l’adresse e-mail saisie pa
    L’envoi de l’e-mail au serveur a pour but de recevoir un CUID unique.  
    Le serveur répond avec un CUID unique qui est envoyé à l’aide de la méthode setCustomerUserId().  
    Continuez cette procédure pour créer le déclencheur et l’onglet.
-3. Ajoutez une nouvelle balise pour attribuer les abonnements après le chargement de la page de remerciement.[![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
-4. Donnez un nom distinct à la balise et sélectionnez l’option de type de balise « HTML personnalisé » [![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
+3. Ajoutez une nouvelle balise pour attribuer les abonnements après le chargement de la page de remerciement.![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
+4. Donnez un nom distinct à la balise et sélectionnez l’option de type de balise « HTML personnalisé » ![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
 
    ```html
    <script>

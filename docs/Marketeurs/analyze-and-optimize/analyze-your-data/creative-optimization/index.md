@@ -16,6 +16,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/fr/sections/4419063475217-Optimisation-des-cr%C3%A9ations
 ---
+- [\[Beta\] Creative Optimization with AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Creative Optimization—onboarding guide](/docs/creative-optimization-onboarding-guide)
 - [Guide de l'Optimisation créative](/docs/creative-optimization-guide)
 - [Optimisation des créations - Tableau de bord général](/docs/creative-optimization-overview-dashboard)

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-04T16:08:28Z'
-  edited_at: '2026-09-15T10:56:07Z'
+  edited_at: '2026-11-16T20:21:04Z'
   id: 25646834966033
   locale: en-us
   section: Meta ads
@@ -136,7 +136,7 @@ Perform the next steps in Meta Ads Manager.
 <Accordion title="1. Set the campaign type, objective, and goals">
 
 1. Log in to Meta Ads and create a campaign.
-2. In **Campaign objective** select one of the following: [![](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)
+2. In **Campaign objective** select one of the following: ![](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)
    * **Sales**: This lets Meta optimize towards a specific event (your main KPI).
    * **Traffic**: This lets Meta optimize towards ad clicks. This should only be used if you don't have other KPIs or if the volume of other KPI events is too low.
 3. [Optional] If you want to add a custom objective to the above options perform the following:
@@ -147,7 +147,7 @@ Perform the next steps in Meta Ads Manager.
       >
       > To learn more about the Meta Campaign objectives, see the [Meta documentation](https://www.facebook.com/business/help/175683976191028).
 
-4. In **Conversion location** select **Website**. [![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
+4. In **Conversion location** select **Website**. ![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
 5. In **Pixel** enter the same pixel ID you entered for `metaweb_int` in the AppsFlyer Partner Marketplace. To learn more about the Meta Pixel, see the [Meta documentation](https://www.facebook.com/business/help/742478679120153) (a login is required).
 6. Click **Next**.
 
@@ -393,5 +393,6 @@ All Meta web-to-app attributions appear under `Facebook Ads` in the Overview and
 | Trait | Remarks |
 | --- | --- |
 | Cost, clicks, and impressions data | Cost, clicks, and impressions data for Meta Ads Web (`metaweb_int`) is supported through the Meta Ads integration (`Facebook Ads`).<ul><li>To get the data, make sure to connect the ad network account to the main PID (`Facebook Ads`):<ul><li>ROI360 subscribers: in the **Cost Settings** page,</li><li>ROI360 non-subscribers: in the **Active Integration** page (**Cost** tab).</li></ul></li><li>To view cost, clicks, and impressions data for Meta Ads Web campaigns, make sure the campaign ID (<Anchor target="_blank" href="/marketers/fr/docs/about-link-structure-and-parameters#af_c_id">af\_c\_id</Anchor>) is included in the attribution link.</li><li>The attribution link must include the full campaign hierarchy to view cost, clicks, and impressions data tied to attribution at the most granular level.</li></ul> |
+| Predicted LTV | To send `predicted_ltv` to Meta’s Conversions API, include a field named `af_predicted_ltv`, which carries the predicted LTV value, in the event’s `event_value` or `custom_data` object. |
 
 <div data-zendesk-anchors="h_01HZKNS17JYFQ3F5TKNE5Q5TJ4=overview h_01J8CYG29BETYPZ03A1X54M3ZF=note prerequisite=prerequisites h_01HZKNS17JTCXE4JMZ64NEVPS6=prerequisites how-to-create-a-meta-ads-campaign=how-to-create-a-meta-web-ads-campaign h_01HZKNS17JERCAKZHK43ZQWARJ=how-to-create-a-meta-web-ads-campaign set-up-meta-ads-integration-in-appsflyer=set-up-meta-web-ads-integration-in-appsflyer h_01HZKNS17J284R2MAN42WV7F0S=set-up-meta-web-ads-integration-in-appsflyer h_01HZKNS17JGQBENY2X8S5PHFVH=a-activate-the-meta-ads-integration h_01ZXVWB1ZYKK4DP38QY1RMEY6M=d-enable-view-through-attribution-for-meta-web h_01HZKNS17JH2ZJKATV1AP6JDWP=b-set-inapp-event-postbacks 01JJ4MGS84WXEVG4FWQ0YQ7GN6=note-1 h_01_s2s_metaweb_ua_ip=note-2 h_01HZKNS17JJWX7N9W6BN05B57C=set-up-appsflyer-integration-in-meta-ads h_01HZKNS17JTVX8N5CKTKVGH0QB=a-set-the-campaign-type-objective-and-goals h_01HZKNS17JHHS7GYPBT441ND7A=note-3 h_01HZKNS17KT8TRD2TGDBRGKBZ3=b-set-destination-url h_01HZKNS17KCNKS4YY4JHMQRM1Z=important h_01J2V9WF300WDY0PWV68TDR9TT=note-4 h_01K88MSNRX9QFQ49FN2MXPMADX=tip 01J2V903C36X5K6VRPGQQGWFMW=note-5 h_01HZKNS17K07CENP8GG7MQRKHK=c-select-tracked-events h_01HZKNS17KARAENYPMVJSM1ARQ=important-1 create-landing-page-with-onelink-smart-script=create-a-landing-page-with-onelink-smart-script h_01HZKNS17KPJMP74HQKWY022T2=create-a-landing-page-with-onelink-smart-script h_01HZKNS17K5PRRXSD2JMJ54NTN=end-to-end-data-flow h_01HZKNS17KA8VAK5TDFG1NV9YN=set-up-smart-script-landing-page h_01HZKNS17K6DPA6E9CTM5F3X1A=note-9 h_01HZKNS17K2W4XJB0BH87RZYTJ=note-8 h_01HZKNS17K5RRAFFTNA6QT7AKJ=set-up-smart-script-crossplatform-landing-page h_01HZKNS17K03S4B3ZRQ62TRFRE=note-8 create-landing-page-with-onelink-smart-banners=create-a-landing-page-with-onelink-smart-banners h_01HZKNS17KH8NQ68RPZGMEAQTV=create-a-landing-page-with-onelink-smart-banners h_01HZKNS17K4Y7WSM14EEJ2G5NC=end-to-end-data-flow::4f887e1c h_01HZKNS17KZ3YKS5R52SRKR9P2=set-up-smart-banners-landing-page h_01HZKNS17K3W3GPV6TM5RQS1WP=note-9 meta%20view=view-web-to-app-attribution-data view-webtoapp-attribution-data-from-november-2-2025=view-web-to-app-attribution-data h_01K88J8JFNEYBZNR18133NMRP9=view-web-to-app-attribution-data h_01K88J8JFNMHCVZ0C34E3D7AST=view-in-the-dashboard h_01K88J8JFN8W2572N92466YFZQ=view-in-raw-data-and-api-reports 01JEZXJNF1C932KGAEFS4P5D51=traits-and-limitations" />

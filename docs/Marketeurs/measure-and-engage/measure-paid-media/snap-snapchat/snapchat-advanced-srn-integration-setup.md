@@ -351,7 +351,7 @@ Pour terminer la configuration, deux étapes sont nécessaires :
 
 1. L'annonceur doit activer **Activer le partenaire** pour Snapchat pour permettre la configuration des paramètres de l'onglet d'intégration.  
    Pour plus de détails sur l'activation des partenaires, cliquez sur <Anchor target="_blank" href="/marketers/fr/docs/partner-activation-deactivation">ici</Anchor>.
-2. Sur le tableau de bord de l'agence, sur la page de configuration de Snapchat, la zone de texte de l'identifiant du compte Snapchat est activée comme indiqué ci-dessous. Les agences peuvent saisir jusqu'à 50 identifiants de comptes Snapchat différents dans la zone de texte. Toutes les données d'attribution provenant de ces comptes sont ensuite visibles dans le tableau de bord de l'agence uniquement.[![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
+2. Sur le tableau de bord de l'agence, sur la page de configuration de Snapchat, la zone de texte de l'identifiant du compte Snapchat est activée comme indiqué ci-dessous. Les agences peuvent saisir jusqu'à 50 identifiants de comptes Snapchat différents dans la zone de texte. Toutes les données d'attribution provenant de ces comptes sont ensuite visibles dans le tableau de bord de l'agence uniquement.![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
 
 > ❗️ **Avertissement**
 >
@@ -369,6 +369,8 @@ Pour terminer la configuration, deux étapes sont nécessaires :
   * Type de touch attribué (impression)
   * Date de touch attribué (date uniquement - « jj/mm/aaaa »)
   * La campagne est marquée comme « restreinte »
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

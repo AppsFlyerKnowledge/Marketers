@@ -265,7 +265,7 @@ Sur la page Importation des coûts, vous pouvez effectuer les actions suivantes.
 
 **Pour consulter l'état de l'importation au niveau du fichier :**
 
-* Dans AppsFlyer, dans le menu latéral, sélectionnez **Paramètres** > Importation des **coûts.** La page Cost Import affiche la liste des fichiers chargés. [![](https://files.readme.io/04de9ba6a135c94e852c266082050029a6378139b0da17c9bbb43087121b4b0c-360005029737.png)](https://files.readme.io/04de9ba6a135c94e852c266082050029a6378139b0da17c9bbb43087121b4b0c-360005029737.png)
+* Dans AppsFlyer, dans le menu latéral, sélectionnez **Paramètres** > Importation des **coûts.** La page Cost Import affiche la liste des fichiers chargés. ![](https://files.readme.io/04de9ba6a135c94e852c266082050029a6378139b0da17c9bbb43087121b4b0c-360005029737.png)
 * Si vous êtes autorisé à accéder à toutes les applications contenues dans le fichier, utilisez la commande **Action** pour :  
   * Télécharger le fichier CSV Il s'agit d'une copie du fichier CSV qui a été chargé.
   * **Téléchargez un rapport inégalé** pour toutes les applications du fichier.

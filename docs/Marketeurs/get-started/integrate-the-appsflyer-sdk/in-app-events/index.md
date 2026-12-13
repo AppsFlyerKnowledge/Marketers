@@ -15,9 +15,9 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/fr/sections/6551285343761-%C3%89v%C3%A8nement-in-app
 ---
+- [Générateur d'événements in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Les événements in-app riches : aperçu](/docs/in-app-events-overview)
 - [Événements in-app riches—Structure des événements](/docs/in-app-events-event-structure)
-- [Générateur d'événements in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API d'événements de serveur à serveur pour mobile (S2S mobile)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Champ ID utilisateur du client (CUID)](/docs/customer-user-id-field-cuid)
 - [Validation de Reçu pour iOS](/docs/legacy-receipt-validation-for-in-app-purchases)

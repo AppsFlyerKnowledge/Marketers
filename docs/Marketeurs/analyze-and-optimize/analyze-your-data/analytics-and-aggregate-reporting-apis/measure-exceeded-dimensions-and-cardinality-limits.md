@@ -103,7 +103,7 @@ Le tableau ci-dessous détaille les limites de cardinalité par jour et par appl
 
 <Accordion title="Exceeded_Campaign_Limit">
 
-**[![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
+**![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
 
 * Jusqu'à 3000 noms de campagne uniques par jour sont possibles.
   * Un jour donné, les informations des campagnes au delà de la 3001ième sont regroupées dans la source **Exceeded\_Campaign\_Limit.**

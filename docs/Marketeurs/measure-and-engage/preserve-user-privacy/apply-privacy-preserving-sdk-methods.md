@@ -159,7 +159,7 @@ Au premier lancement, utilisez plutôt la méthode `start` avec ***requestListen
 **Données envoyées à AppsFlyer :**
 
 * **Au moment de l'installation :** les données d'attribution intégrales sont envoyées à AppsFlyer.
-* **Après l'installation** : les données des événements in-app et les données de session sont envoyées à AppsFlyer sans les données d'attribution. Dès réception, l'ID de l'utilisateur est anonymisé et l'identifiant AppsFlyer et l'adresse IP sont hachés. L'image suivante montre un exemple de données anonymisées et hachées. [![DataSample_anonymized.png](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)
+* **Après l'installation** : les données des événements in-app et les données de session sont envoyées à AppsFlyer sans les données d'attribution. Dès réception, l'ID de l'utilisateur est anonymisé et l'identifiant AppsFlyer et l'adresse IP sont hachés. L'image suivante montre un exemple de données anonymisées et hachées. ![DataSample_anonymized.png](https://files.readme.io/71af1933aee76c2f7a77d24d941ef1976a15f35821448d50eb97db684ed9723c-360018851737.png)
 
 > 📄 **Exemple**
 >

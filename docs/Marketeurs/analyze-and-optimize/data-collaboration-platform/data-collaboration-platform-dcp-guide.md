@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-06-25T07:41:51Z'
-  edited_at: '2025-12-18T10:57:39Z'
+  edited_at: '2026-11-25T09:37:19Z'
   id: 26183285566353
   locale: en-us
   section: Data Collaboration Platform
@@ -40,7 +40,7 @@ With access to a collaborative ecosystem of over 14,000 global brands and thousa
 * Create profitable new revenue streams by empowering non-technical brand-side marketers to build audiences from your data independently and advertise on your site or elsewhere.
 * Measure the performance of campaigns based on collaborative data across all retail media scenarios, with SKU-level granularity, to confidently drive marketing campaign investments for you and the brands you collaborate with.
 * Restructure and normalize data for multiple collaborations and protect sensitive information—all without data specialists.
-* Create and maintain seamless integrations with IDR providers, other clean rooms, and platforms so you can scale, adapt, and collaborate across ecosystems while safeguarding data privacy.
+* Maintain multiple identifiers and integrate with identity partners and platforms so you can scale, adapt, and collaborate across ecosystems while safeguarding data privacy.
 * Feel secure, knowing you’re growing your business aligned with global and local privacy regulations. Secure and compliant data collaboration is assured across all collaborations.
 
 ## Use cases

@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-07-05T13:42:23Z'
-  edited_at: '2026-10-29T13:37:02Z'
+  edited_at: '2026-12-01T08:05:37Z'
   id: 48439655791249
   locale: en-us
   section: Measure paid media
@@ -88,7 +88,10 @@ The Advanced Privacy (AP) toggle controls how events are sent to OpenAI for iOS 
 
 > 📘 **Note**
 >
-> OpenAI doesn’t collect or share IDFA on iOS devices, so the only way to ensure unattributed postbacks are being sent is to turn advanced privacy OFF.
+> OpenAI doesn’t collect or share IDFA on iOS devices, so iOS attribution is always probabilistic. As a result, when Advanced Privacy is ON:
+>
+> * Unattributed postbacks are not being sent at all
+> * Attributed postbacks are being sent as Advanced Privacy aggregated postbacks, with attribution data only and without any user or device identifiers (click ID, device ID, IP address, user agent etc). As a result, Open AI cannot match these events on their end.
 
 ##### **Advanced Matching Data Sharing**
 
@@ -141,6 +144,12 @@ ChatGPT Ads supports the following standard events, plus a **Custom** fallback f
 | subscription\_created | Paid subscription starts. |
 | app\_opened | Mobile app open. |
 | custom | Any event not covered by the standard taxonomy. |
+
+**Note**: For every event sent to ChatGpt Ads (including App installed and App Opened), Open AI require the advertiser to create the conversion event in their ads manager first. Please follow these steps:
+
+1. In O**penAI Ads Manager**, navigate to **Conversions > Conversion Events** and select **Create conversion events**.
+2. Select the **AppsFlyer data source** you created when retrieving your **Pixel ID** earlier
+3. For each AppsFlyer Event you plan to send, choose the matching **Base Event** from the dropdown (for example, App Installed is how we send Installs) and click "**Create**"
 
 **Event deduplication**
 

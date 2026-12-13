@@ -189,6 +189,8 @@ Sélectionnez les autorisations données à Amazon DSP pour accéder à vos donn
 
 </Accordion>
 
+<div id="note-6" />
+
 <div id="traits-and-limitations" />
 
 <div id="see-also-1" />

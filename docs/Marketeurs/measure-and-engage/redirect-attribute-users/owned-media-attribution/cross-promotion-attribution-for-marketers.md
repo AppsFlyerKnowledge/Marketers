@@ -99,7 +99,7 @@ Le tableau de bord de l'application mise en avant vous permet de déterminer que
 
 1. Accédez à la **vue d'ensemble**.
 2. Sélectionnez la source média **af\_cross\_promotion** (ou votre source média personnalisée).
-3. Regroupez par **ID de site** pour afficher la liste des apps sources. [![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
+3. Regroupez par **ID de site** pour afficher la liste des apps sources. ![CrossPromo_SiteID](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
 
 <div id="analysis" />
 

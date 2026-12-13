@@ -15,10 +15,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/fr/sections/6551947798801-Mesures-multiplateformes
 ---
+- [Vue d'ensemble](/docs/overview)
+- [Cross platform reports](/docs/cross-platform-reports)
+- [Plateformes](/docs/platforms)
 - [Promotion des applications CTV](/docs/promoting-ctv-apps)
 - [Promouvoir les applications de console](/docs/promoting-console-apps)
 - [Promouvoir les applications de bureau](/docs/promoting-desktop-apps)
 - [Promoting Web apps](/docs/promoting-web-apps)
-- [Vue d'ensemble](/docs/overview)
-- [Cross platform reports](/docs/cross-platform-reports)
-- [Plateformes](/docs/platforms)
