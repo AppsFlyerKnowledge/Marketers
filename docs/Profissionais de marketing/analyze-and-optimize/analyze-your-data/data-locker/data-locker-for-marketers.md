@@ -695,7 +695,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 
 1. No Cyberduck, clique em Action.
 2. Selecione **New Bookmark**. A janela será aberta.
-3. No primeiro campo (marcado como [1] na captura de tela abaixo) selecione **Amazon S3**. [![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
+3. No primeiro campo (marcado como [1] na captura de tela abaixo) selecione **Amazon S3**. ![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
 4. Preencha os campos da seguinte maneira:
    * **Nickname:** texto livre
    * **Servidor:** s3.amazonaws.com
@@ -720,7 +720,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 **Para configurar o navegador Amazon S3**:
 
 1. No navegador S3, clique em **Accounts** > **Add** **New Account**.  
-   A janela Add New Account é aberta. [![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
+   A janela Add New Account é aberta. ![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
 2. Preencha os campos da seguinte maneira:
    * **Account Name**: texto livre.
    * **Access Key ID**: copie a chave de acesso da AWS conforme exibida no painel de credenciais.

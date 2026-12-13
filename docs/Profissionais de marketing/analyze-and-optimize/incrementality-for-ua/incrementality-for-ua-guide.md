@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2025-11-18T06:58:45Z'
-  edited_at: '2026-08-19T00:07:14Z'
+  edited_at: '2026-12-04T01:10:32Z'
   id: 41021758795025
   locale: pt
   section: Incrementality for UA
@@ -41,7 +41,7 @@ Hoje, equipes de aquisição de usuários enfrentam desafios complexos, incluind
 **Com a Incrementalidade para UA, você pode:**
 
 * **Focar na performance real:** acesse insights adicionais para além do engajamento com anúncios e das conversões atribuídas. Entenda quais campanhas realmente impulsionam seu crescimento, conquistando uma visão mais completa da sua atribuição.
-* **Fazer comparações diretas:** teste várias campanhas ou fontes de mídia simultaneamente com a distribuição automática de grupos de teste/grupos de controle e o suporte nativo das principais plataformas de anúncios, como Meta, Google Ads e TikTok.
+* **Faça comparações diretas:** teste várias campanhas ou canais de mídia ao mesmo tempo com a distribuição automática entre grupos de teste e de controle. Mensure qualquer parceiro de mídia paga integrado à AppsFlyer, com aplicação nativa de holdout na Meta, no Google Ads e no TikTok.
 * **Otimizar a distribuição de orçamento:** pare de investir em campanhas de baixo impacto e foque naquelas que impulsionam um aumento real no número de usuários.
 * **Automatizar fluxos de trabalho nos experimentos:** pule a configuração manual e evite dependências de BI. A AppsFlyer automatiza o design, execução e análise de experimentos.
 * **Mensurar com foco na privacidade:** os experimentos são realizados em dados agregados em nível de geolocalização, seguindo regulamentos de privacidade como a GDPR e a ATT da Apple.
@@ -68,11 +68,11 @@ A Incrementalidade para UA usa experiências baseadas em geolocalização para m
 
 * **Antes do experimento:** ambos os grupos são igualmente expostos a anúncios das campanhas mensuradas. Durante esse tempo, coletamos dados de base e criamos um modelo que captura a relação histórica entre as regiões de teste e as regiões de controle.
 * **Intervenção (o experimento):** as campanhas são ativadas apenas nas regiões de teste. As regiões restantes são impedidas de visualizar anúncios das campanhas mensuradas.
-* **Cálculo do efeito causal**: a diferença entre os resultados observados nas regiões de controle e nas regiões teste durante o experimento é somada ao longo do tempo, sendo usada para determinar o impacto cumulativo.
+* **Cálculo do efeito causal**: a diferença entre os resultados observados nas regiões de controle e os resultados previstos para essas regiões durante o experimento é somada ao longo do tempo para determinar o impacto cumulativo.
 
 **Regressão baseada em tempo (TBR)**
 
-No centro do nosso experimento geográfico está a regressão baseada em tempo (TBR, do inglês Time-Based Regression). A TBR é usada para calcular aumentos, prevendo o que teria acontecido na ausência de uma intervenção de marketing. Ou seja, comparamos os resultados observados em uma região de teste (onde a intervenção é feita) com os resultados previstos com base na relação histórica entre uma região de controle (não exposta à intervenção) e uma região de teste.
+No centro do nosso experimento geográfico está a regressão baseada em tempo (TBR, do inglês Time-Based Regression). A TBR é usada para calcular aumentos, prevendo o que teria acontecido na ausência de uma intervenção de marketing. Isso envolve comparar os resultados observados em uma região de controle (onde a campanha é pausada) com os resultados previstos com base na relação histórica entre a região de controle e uma região de teste (onde a campanha continua em execução).
 
 **Como funciona**
 
@@ -84,7 +84,7 @@ No centro do nosso experimento geográfico está a regressão baseada em tempo (
 * Previsão de contradições:
   * Usando o modelo desenvolvido no período pré-teste, os resultados esperados para a região de controle (se nenhuma intervenção ocorreu) são previstos durante o período de teste. Eles são chamados de “contra-factuais”.
 * Período de teste:
-  * Para as campanhas que fazem parte do experimento de incrementalidade, as regiões de retenção predeterminadas são automaticamente excluídas da visualização de anúncios durante a duração do experimento.
+  * Nas campanhas que fazem parte do experimento de incrementalidade, as regiões de holdout predeterminadas são excluídas da visualização de anúncios durante o experimento. Na Meta, no Google Ads e no TikTok, a AppsFlyer aplica essa exclusão automaticamente. Para os demais parceiros, você aplica a exclusão na plataforma do parceiro antes do lançamento. Consulte [Mensure outros parceiros com holdout manual](#mensure-outros-parceiros-com-exclusão-manual).
 * Cálculo do efeito causal:
   * O efeito causal da intervenção em cada ponto de tempo é a diferença entre o resultado observado na região de controle e sua previsão contra-factual.
 * Efeitos cumulativos:
@@ -228,7 +228,7 @@ O primeiro passo é criar um experimento.
    <Image align="center" alt="Click Inc for UA new.png" src="https://files.readme.io/4170287cc98e038272fd91ee36cbf775a33b8a418920c7fabe54e32cff5789cd-41021731857041.png" width="254px" />
 2. Clique em **+ Novo experimento**
 3. **Preencha o formulário do experimento:**
-   1. **Insira o nome do experimento:** Crie um nome descritivo para o experimento e clique em **Próximo**.
+   1. <span class="af-ol-a"></span> **Insira o nome do experimento:** Crie um nome descritivo para o experimento e clique em **Próximo**.
    2. **Defina seu geodesign:** Selecione o aplicativo, o país e a métrica principal que você deseja mensurar. A AppsFlyer usa isso para calcular a distribuição ideal entre as regiões expostas e as regiões de holdout do seu experimento.
 
       <Image align="center" alt="etapa 2 design de geolocalização.png" src="https://files.readme.io/3a901bd4dcccb788b1d0cc8f118cbdb0c682b570b470d13deba4f6ce0f852c3b-41021758781713.png" width="335px" />
@@ -258,43 +258,92 @@ O primeiro passo é criar um experimento.
       * **Selecionar um país** - selecione o país onde você deseja executar o experimento. Clique em **Próximo**.
       * Selecione a **métrica principal** que você deseja mensurar. Pode ser uma instalação ou um evento in-app.
    3. **Configure os detalhes da campanha:**
+      * Para cada célula do experimento, selecione o canal de mídia em que sua campanha está em execução:
+        * **Facebook, Google ou TikTok:** selecione uma conexão de canal de mídia. Se não houver conexões, você poderá criar uma nova conexão. A AppsFlyer aplica automaticamente a exclusão do grupo de controle quando o experimento começa.
+        * **Qualquer outro parceiro de mídia paga integrado à AppsFlyer:** clique em **Outro** e selecione o canal de mídia na lista. Essas células usam holdout manual: você aplica as regiões de holdout na plataforma do parceiro antes do lançamento. Consulte [Mensure outros parceiros com holdout manual](#mensure-outros-parceiros-com-exclusão-manual).
+      * Em seguida, selecione as campanhas correspondentes para mensurar no experimento.  
+        Os experimentos de incrementalidade podem ser configurados para mensurar campanhas individuais (por exemplo, “Como está a campanha do Google em comparação à campanha da Meta”) ou a fonte de mídia ao selecionar várias campanhas em uma única célula do experimento (por exemplo, “Como está a performance do Google em comparação com a performance da Meta?”).  
 
-* Você precisará selecionar uma conexão de **fonte de mídia** para cada célula do experimento. Esse é a fonte de mídia onde a sua campanha é executada. Se não houver conexões, você poderá [criar uma nova conexão](#Connections).
-* Em seguida, selecione as campanhas correspondentes para mensurar no experimento.  
-  Os experimentos de incrementalidade podem ser configurados para mensurar campanhas individuais (por exemplo, “Como está a campanha do Google em comparação à campanha da Meta”) ou a fonte de mídia ao selecionar várias campanhas em uma única célula do experimento (por exemplo, “Como está a performance do Google em comparação com a performance da Meta?”).  
+        Escolha entre:  
+        **Nível de campanha:** para mensurar o impacto de uma única campanha dentro de uma fonte mídia  
+        **Nível de canal:** para mensurar o impacto conjunto de várias campanhas dentro de uma fonte de mídia
 
-  Escolha entre:  
-  **Nível de campanha:** para mensurar o impacto de uma única campanha dentro de uma fonte mídia  
-  **Nível de canal:** para mensurar o impacto conjunto de várias campanhas dentro de uma fonte de mídia
+        <div id="note-2" />
 
-  **Atenção:** Se forem selecionadas várias campanhas em uma célula:
+        > 📘 **Observação**
+        >
+        > Se várias campanhas forem selecionadas em uma mesma célula:
+        >
+        > * Todas as campanhas selecionadas irão compartilhar as mesmas regiões de holdout.
+        > * Os insights de incrementalidade serão apresentados a nível de célula, e não a nível de campanha individual.
 
-  * Todas as campanhas selecionadas irão compartilhar as mesmas regiões de holdout.
-  * Os insights de incrementalidade serão apresentados a nível de célula, e não a nível de campanha individual.
 
-    <Image align="center" alt="Inc para UA - Definir detalhes da campanha.png" src="https://files.readme.io/c92c2b785ea80d2c89fd06033b008a3618e04d88a3cc286e923acf88b5924261-45947468030097.png" width="64.57%" />
-* Assim que um geodesign for aprovado, você verá a análise do experimento:
-  * **Regiões de holdout:** As regiões que não foram expostas às suas campanhas durante o experimento
-  * **Regiões expostas:** As regiões expostas às suas campanhas, usadas como base de mensuração
-  * **Regras de geodesign:** Suas regras ativas e as regiões que elas abrangem. [Saiba mais](#h_01_geo-design-policy)
-* Ao selecionar o nome da campanha, você verá o número mínimo de instalações ou eventos incrementais (com base na métrica principal selecionada) necessários para mensurar o impacto positivo da sua campanha com alta confiança estatística. Isso é conhecido como o “efeito detectável mínimo” do experimento. Certifique-se de que a campanha selecionada gere pelo menos esse número de conversões.
+        <Image align="center" alt="Inc para UA - Definir detalhes da campanha.png" src="https://files.readme.io/c92c2b785ea80d2c89fd06033b008a3618e04d88a3cc286e923acf88b5924261-45947468030097.png" width="64.57%" />
+      * Assim que um geodesign for aprovado, você verá a análise do experimento:
+        * **Regiões de holdout:** As regiões que não foram expostas às suas campanhas durante o experimento
+        * **Regiões expostas:** As regiões expostas às suas campanhas, usadas como base de mensuração
+        * **Regras de geodesign:** Suas regras ativas e as regiões que elas abrangem. [Saiba mais](#h_01_geo-design-policy)
+      * Ao selecionar o nome da campanha, você verá o número mínimo de instalações ou eventos incrementais (com base na métrica principal selecionada) necessários para mensurar o impacto positivo da sua campanha com alta confiança estatística. Isso é conhecido como o “efeito detectável mínimo” do experimento. Certifique-se de que a campanha selecionada gere pelo menos esse número de conversões.
 
-  **Dica** Escolha uma campanha que atenda ou exceda esse mínimo para garantir resultados confiáveis e estatisticamente válidos.
-* Você pode adicionar células de experimento adicionais, se desejar. Para adicionar: Clique em **+ Célula de experimento** e selecione a conexão e a campanha correspondentes. Uma célula é constituída por um par de grupos de teste e de controle, estruturados de forma a serem semelhantes entre si e para todo o país. Você pode usar várias células em um experimento para uma comparação direta de diferentes campanhas nas fontes de mídia ou usá-las individualmente em experimentos separados.  
+        <div id="tip" />
 
-  Depois de configurar as células, clique em **Próximo**.
+        > 👍 **Atenção**
+        >
+        > Escolha uma campanha que atenda ou exceda esse mínimo para garantir resultados confiáveis e estatisticamente válidos.
 
-4. **Revise a configuração** - verifique se o resumo do experimento está certo e, em seguida, clique em **iniciar experimento**.  
+      * Você pode adicionar células de experimento adicionais, se desejar. Para adicionar: Clique em **+ Célula de experimento** e selecione a conexão e a campanha correspondentes. Uma célula é constituída por um par de grupos de teste e de controle, estruturados de forma a serem semelhantes entre si e para todo o país. Você pode usar várias células em um experimento para uma comparação direta de diferentes campanhas nos canais de mídia ou usá-las individualmente em experimentos separados.
+      * Depois de configurar as células, clique em **Próximo**.
+
+<div id="measure-other-partners-with-a-manual-holdout" />
+
+#### Mensure outros parceiros com exclusão manual
+
+Se uma célula do experimento mensurar um parceiro diferente de Meta, Google Ads ou TikTok, você mesmo aplicará a exclusão. A AppsFlyer continua a planejar o experimento, escolher as regiões de controle e mensurar os resultados, como faz com qualquer outra célula. A célula é marcada como **Exclusão manual** no resumo do experimento.
+
+**Requisitos**
+
+* O parceiro é um parceiro de mídia paga integrado à AppsFlyer, e suas campanhas são mensuradas na atribuição da AppsFlyer.
+* Cada campanha mensurada registra um ID de campanha na AppsFlyer.
+* Cada campanha mensurada tem pelo menos uma instalação atribuída nos últimos 30 dias.
+* A plataforma do parceiro permite excluir regiões específicas (ou evitar segmentá-las) no nível da campanha, com o mesmo nível de detalhamento regional usado no país do experimento. Consulte [Principais características e limitações](#key-traits-and-limitations).
+
+**Para excluir as regiões de controle:**
+
+1. Depois de configurar as células, clique em **Próximo**. A etapa **Configuração da campanha** mostra cada célula com exclusão manual, suas campanhas e as regiões de controle de cada campanha.
+2. Na plataforma do parceiro, exclua as regiões de controle listadas da segmentação por localização de cada campanha. Clique no nome de uma região para copiá-lo.
+3. De volta na AppsFlyer, clique em **Marcar como concluído** na célula.
+4. Repita o processo para cada célula com exclusão manual. **Iniciar experimento** fica disponível quando todas as células com exclusão manual forem marcadas como concluídas.
+
+**Após o início:** Nos dias seguintes ao lançamento do experimento, a AppsFlyer monitora os eventos atribuídos das regiões de controle e avisa você se a exclusão não for aplicada corretamente. Isso se aplica a todas as células, inclusive às de Meta, Google Ads e TikTok.
+
+**Quando o experimento terminar:** Restaure a segmentação por localização original de cada campanha na plataforma do parceiro. A AppsFlyer envia um lembrete na plataforma, por meio de uma notificação, e por e-mail.
+
+<div id="note-3" />
+
+> 📘 **Observação**
+>
+> Apple Ads (Apple Search Ads) não é recomendado para experimentos com exclusão manual das regiões de controle. Consulte [Principais características e limitações](#key-traits-and-limitations).
+
+<div id="tip-1" />
+
+> 👍 **Atenção**
+>
+> Você pode combinar células de controle manual com células da Meta, do Google Ads ou do TikTok no mesmo experimento para compará-las diretamente.
+
+5. **Revise a configuração** - verifique se o resumo do experimento está certo e, em seguida, clique em **iniciar experimento**.  
    O experimento começa. Os resultados iniciais serão exibidos dentro de 24 horas.
 
-   <div id="note-2" />
+   <div id="note-4" />
 
    > 📘 **Observação**
    >
-   > Quando o experimento terminar, as campanhas conectadas retornarão às suas configurações de direcionamento anteriores. Isso garante a continuidade e consistência da campanha e permite que você retome suas atividades de UA sem precisar reconfigurar o direcionamento manualmente.
+   > Quando o experimento terminar, as campanhas da Meta, do Google Ads e do TikTok voltarão automaticamente às configurações anteriores de segmentação geográfica. Isso garante a continuidade e a consistência das campanhas e permite que você retome as atividades de UA sem reconfigurar a segmentação. Para células de controle manual, restaure a segmentação original na plataforma do parceiro. A AppsFlyer lembra você quando o experimento termina.
    >
    > **Exemplo**  
-   > Vamos supor que você realizou um experimento nos Estados Unidos usando três cidades designadas. Durante o experimento, sua campanha estava restrita apenas a essas cidades. Quando o experimento terminar, a campanha retomará automaticamente seu direcionamento original — como “Estados Unidos (todos os locais)” — conforme foi configurado antes do experimento ter ocorrido.
+   > Vamos supor que você executou um experimento nos Estados Unidos com três DMAs no grupo de controle. Durante o experimento, esses três DMAs foram excluídos da segmentação da campanha, e a campanha continuou em execução em todos os outros locais. Quando o experimento terminar:
+   >
+   > * **Campanha da Meta, do Google Ads ou do TikTok:** a exclusão é removida automaticamente, e a campanha volta à segmentação original, como "Estados Unidos (todos os locais)", configurada antes do início do experimento.
+   > * **Campanha com grupo de controle manual (qualquer outro parceiro):** remova os três DMAs dos locais excluídos da campanha na plataforma do parceiro para que ela volte à segmentação anterior ao experimento.
 
 
 </Accordion>
@@ -318,7 +367,7 @@ O primeiro passo é criar um experimento.
 
 #### Conhecendo o dashboard
 
-[**![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)
+**![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**
 
 **A parte superior do dashboard exibe 2 gráficos visuais:**
 
@@ -332,7 +381,7 @@ A seção central do dashboard exibe os **KPIs de experimento** por célula de c
 * **Fator de incrementalidade:** A proporção entre instalações incrementais (mensuradas pelo experimento) e instalações/eventos na atribuição clássica. Por exemplo, uma taxa de 110% significa que as instalações incrementais são 10% mais altas do que as instalações mensuradas usando a atribuição clássica.
 * **Custo de atribuição clássico por instalação:** O custo médio de cada instalação atribuída, com base no investimento em anúncios da campanha.
 * **Custo de incrementalidade por instalação:** O custo médio de cada instalação incremental, com base no investimento em anúncios da campanha.
-* **Aumento** - Quantas instalações/eventos adicionais ocorreram por causa da sua campanha, em comparação com o resultado que seria obtido sem ela. Calculado como: Aumento (%) = (performance real no grupo de teste (regiões excluídas - performance prevista no grupo de teste) / performance prevista no grupo de teste x 100 x -1.
+* **Aumento** - Quantas instalações/eventos adicionais ocorreram por causa da sua campanha, em comparação com o resultado que seria obtido sem ela. Calculado como: Aumento (%) = (performance real no grupo de holdout (regiões excluídas) - performance prevista no grupo de holdout) / performance prevista no grupo de holdout * 100 * -1.
 * **Confiança:** O nível de confiança estatística de que o aumento é maior que zero.  
 
   Para saber mais sobre como ler os resultados, consulte [Entendendo os resultados do experimento e usando os insights](#understanding-experiment-results).
@@ -358,7 +407,7 @@ Essa seção explica como gerenciar suas conexões, a política de geodesign e o
 
 <Accordion title="Conexões">
 
-Conexões se referem à integração entre a Incrementalidade para UA e seus parceiros de mídia. Elas possibilitam a vinculação de campanhas e a execução de experimentos em plataformas conectadas.
+Conexões se referem à integração entre a Incrementalidade para UA e seus parceiros de mídia. Elas possibilitam a vinculação de campanhas e a execução de experimentos em plataformas conectadas. Conexões são necessárias para a Meta, o Google Ads e o TikTok. Outros parceiros integrados não precisam de conexão. Ao configurar uma célula do experimento, selecione-os em **Outros**.
 
 **Para adicionar conexões de fonte de mídia:**
 
@@ -421,7 +470,7 @@ Agora a regra está ativa e será aplicada a todos os geodesigns calculados para
 2. Abra o menu de ações e selecione **Excluir**.
 3. Confirme no diálogo **Excluir regra?** .
 
-<div id="note-3" />
+<div id="note-5" />
 
 > 📘 **Observação**
 >
@@ -537,11 +586,31 @@ Esta seção descreve algumas das principais características e limitações da 
 
 | Caraterística | Descrição |
 | --- | --- |
-| País | Atualmente, a Incrementalidade para UA é compatível com testes feitos nos Estados Unidos, Índia, México, Brasil, Japão e Alemanha. Outros países serão adicionados à medida que eles se tornam disponíveis. |
+| País | Atualmente, a Incrementalidade para UA é compatível com experimentos nos Estados Unidos, na Índia, no México, no Brasil, no Japão, na Alemanha, na Indonésia, na Tailândia, na Turquia, na Espanha, na Coreia do Sul e na França. Outros países serão adicionados à medida que eles se tornam disponíveis. |
 | Geossegmentação de campanhas disponível | A Incrementalidade para UA é compatível com campanhas que visam um único país. Campanhas que visam vários países ou regiões específicas dentro de um país (por exemplo, estados ou cidades) não são compatíveis. |
 | Histórico de dados de engajamento de aplicativos | O aplicativo deve ter pelo menos 120 dias de dados de instalação e/ou eventos in-app disponíveis. |
 | Instalações não orgânicas mensais mínimas | Cada aplicativo mensurado deve gerar pelo menos 10.000 instalações não orgânicas por mês para executar um experimento válido. |
+| Canais de mídia compatíveis | Meta, Google Ads e TikTok, com aplicação automática do grupo de controle, além de qualquer outro parceiro de mídia paga integrado à AppsFlyer com grupo de controle manual. Para outros parceiros, a plataforma precisa permitir que você exclua regiões específicas (ou evite segmentá-las) no nível da campanha, com a granularidade de regiões do país (veja abaixo). As campanhas desses parceiros também precisam ter um ID de campanha registrado na AppsFlyer e pelo menos uma instalação atribuída nos últimos 30 dias. |
+| Granularidade das regiões | As regiões do grupo de controle são definidas por país no nível indicado abaixo. Os parceiros mensurados com um grupo de controle manual precisam permitir a exclusão de locais nesse nível. |
+| Apple Ads (Apple Search Ads) | Não recomendado para experimentos com grupo de controle manual. A segmentação por local no Apple Ads só permite incluir regiões. Por isso, para criar um grupo de controle, é preciso incluir todas as regiões, exceto as desse grupo. Esse refinamento da segmentação por local restringe a audiência da campanha para além das regiões excluídas. O Apple Ads também não é compatível com a segmentação no nível de DMA, usada para definir as regiões do grupo de controle em experimentos nos Estados Unidos. |
+
+**Granularidade das regiões por país**
+
+| Country | Granularidade das regiões | Região de exemplo |
+| --- | --- | --- |
+| Estados Unidos | DMA | Tri-Cities, TN-VA (531) |
+| Brasil | Sequência de caracteres | São Paulo (SP) |
+| Alemanha | Sequência de caracteres | Baviera (BY) |
+| Espanha | Comunidade autônoma | Catalunha (CT) |
+| França | Region | Île-de-France (IDF) |
+| Indonésia | Província | Jacarta (JK) |
+| Índia | Sequência de caracteres | Maharashtra (MH) |
+| Japão | Prefeitura | Tóquio (13) |
+| South Korea | Region | Seul (11) |
+| México | Sequência de caracteres | Jalisco (JAL) |
+| Tailândia | Província | Bangkok (10) |
+| Turquia | Província | Istambul (34) |
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=sobre-a-incrementalidade-para-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=sobre-a-incrementalidade-para-ua get-started=design-e-insights-do-experimento h_01JZQ4N4PEKTP1TZTDQ191ZDM3=design-e-insights-do-experimento h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=iniciar h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=aten%C3%A7%C3%A3o h_01KVA5SPC58YXP67G86Z2CHGDF=observa%C3%A7%C3%A3o h_01K2F1FQ0NN5YPWK5026Y7935D=observa%C3%A7%C3%A3o-1 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results h_01JZJ70C1C0ZRD8WMCKZBHKCEP=acessar-o-dashboard-do-experimento a-tour-of-the-dashboard=conhecendo-o-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=conhecendo-o-dashboard manage=gerenciar h_01JZ88Y5TQJCYQ2057RASHCP9D=gerenciar h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy geo-design-rule-types=tipos-de-regras-de-geodesign h_01KVA5SPC5PCR7BAK971PGHMCW=tipos-de-regras-de-geodesign set-up-a-geo-design-rule=configure-uma-regra-de-geodesign h_01KVA5SPC5X3VRK60AJ74TJFCS=configure-uma-regra-de-geodesign delete-a-geo-design-rule=exclua-uma-regra-de-geodesign h_01KVA5SPC54N4ECEMHJW2PV9K7=exclua-uma-regra-de-geodesign h_01KVA5SPC5GY7SVPT8BAFF1BPT=observa%C3%A7%C3%A3o-2 view-geo-design-rules-in-an-experiment=veja-as-regras-de-geodesign-em-um-experimento h_01KVA5SPC5K7M0AEYVGVCAMY4W=veja-as-regras-de-geodesign-em-um-experimento geo-design-policy-traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KVA5SPC61N9H7PEKYRX01M9Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments status-column=coluna-de-status h_01K9VPG89HGV9BK8W94WC7WH8Q=coluna-de-status h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />
+<div data-zendesk-anchors="overview=sobre-a-incrementalidade-para-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=sobre-a-incrementalidade-para-ua get-started=design-e-insights-do-experimento h_01JZQ4N4PEKTP1TZTDQ191ZDM3=design-e-insights-do-experimento h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=iniciar h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=aten%C3%A7%C3%A3o h_01KVA5SPC58YXP67G86Z2CHGDF=observa%C3%A7%C3%A3o h_01M8RDPNAQJAHC4WNP3YBQST86=observa%C3%A7%C3%A3o-1 h_01M8RDPNAQP17ADNQBFXZC1BS0=aten%C3%A7%C3%A3o-1 h_01M8PA1V0AWY2RYMFZX2M25R80=mensure-outros-parceiros-com-exclus%C3%A3o-manual h_01M8RDPNAQERNT5S5T03BAD0RE=observa%C3%A7%C3%A3o-2 h_01M8RDPNAQXQNSCS795V1WP6A5=aten%C3%A7%C3%A3o-2 h_01K2F1FQ0NN5YPWK5026Y7935D=observa%C3%A7%C3%A3o-3 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results h_01JZJ70C1C0ZRD8WMCKZBHKCEP=acessar-o-dashboard-do-experimento a-tour-of-the-dashboard=conhecendo-o-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=conhecendo-o-dashboard manage=gerenciar h_01JZ88Y5TQJCYQ2057RASHCP9D=gerenciar h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy geo-design-rule-types=tipos-de-regras-de-geodesign h_01KVA5SPC5PCR7BAK971PGHMCW=tipos-de-regras-de-geodesign set-up-a-geo-design-rule=configure-uma-regra-de-geodesign h_01KVA5SPC5X3VRK60AJ74TJFCS=configure-uma-regra-de-geodesign delete-a-geo-design-rule=exclua-uma-regra-de-geodesign h_01KVA5SPC54N4ECEMHJW2PV9K7=exclua-uma-regra-de-geodesign h_01KVA5SPC5GY7SVPT8BAFF1BPT=observa%C3%A7%C3%A3o-4 view-geo-design-rules-in-an-experiment=veja-as-regras-de-geodesign-em-um-experimento h_01KVA5SPC5K7M0AEYVGVCAMY4W=veja-as-regras-de-geodesign-em-um-experimento geo-design-policy-traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KVA5SPC61N9H7PEKYRX01M9Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments status-column=coluna-de-status h_01K9VPG89HGV9BK8W94WC7WH8Q=coluna-de-status h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-21T13:45:23Z'
-  edited_at: '2026-08-18T00:09:05Z'
+  edited_at: '2026-11-26T01:13:15Z'
   id: 21837486015889
   locale: pt
   section: Attribution concepts
@@ -71,38 +71,38 @@ A tabela abaixo lista as network qualificadas pela AppsFlyer para relatar `engag
 
 | **Ad network** | **Visualizações engajadas** | **Engaged clicks** |
 | --- | --- | --- |
-| facebook\_int | Sim |  |
+| facebook\_int | Sim | Sim |
 | googleadwords\_int | Sim |  |
-| tiktokglobal\_int* | Sim | Sim |
-| twitter\_int | Sim | Sim |
-| "snapchat\_int" | Sim | Sim |
-| bytedanceglobal\_int | Sim | Sim |
-| aarki\_int | Sim | Sim |
+| tiktokglobal\_int* | Yes | Sim |
+| twitter\_int | Yes | Sim |
+| amazondsp\_int | Sim |  |
+| "snapchat\_int" | Yes | Yes |
+| aarki\_int | Yes | Yes |
 | adjoe\_int |  | Sim |
-| appier\_int | Sim | Sim |
-| appnext\_int | Sim |  |
+| appier\_int | Yes | Yes |
+| appnext\_int | Yes |  |
 | bidease\_int | Sim | Sim |
-| bigabid\_int | Sim | Sim |
-| inmobidsp\_int | Sim | Sim |
-| ironsource\_int | Sim |  |
+| bigabid\_int | Yes | Yes |
+| inmobidsp\_int | Yes | Yes |
+| ironsource\_int | Yes |  |
 | lap\_int | Sim |  |
 | liftoff\_int | Sim | Sim |
-| mdsp\_int | Sim | Sim |
-| mintegral\_int | Sim | Sim |
-| onedigitalturbine\_int | Sim |  |
+| mdsp\_int | Yes | Yes |
+| mintegral\_int | Yes | Yes |
+| onedigitalturbine\_int | Yes |  |
 | personalyrtb\_int | Sim | Sim |
-| pinterest\_int | Sim |  |
+| pinterest\_int | Yes |  |
 | remerge\_int | Sim | Sim |
-| revx\_int | Sim | Sim |
-| rtbhouse\_int | Sim | Sim |
-| smadex\_int | Sim | Sim |
-| trademob\_int | Sim | Sim |
-| unityads\_int | Sim | Sim |
-| vungle\_int | Sim |  |
+| revx\_int | Yes | Yes |
+| rtbhouse\_int | Yes | Yes |
+| smadex\_int | Yes | Yes |
+| trademob\_int | Yes | Yes |
+| unityads\_int | Yes | Yes |
+| vungle\_int | Yes |  |
 | yahoojapan\_int | Sim |  |
 | yandexdirect\_int | Sim | Sim |
-| youappi\_int | Sim | Sim |
-| jampp\_int | Sim | Sim |
+| youappi\_int | Yes | Yes |
+| jampp\_int | Yes | Yes |
 
 * O TikTok é compatível com o engajamento enriquecido, mas suas engaged views não foram devidamente refletidas nos relatórios. A AppsFlyer está trabalhando com o TikTok para resolver esse problema.
 

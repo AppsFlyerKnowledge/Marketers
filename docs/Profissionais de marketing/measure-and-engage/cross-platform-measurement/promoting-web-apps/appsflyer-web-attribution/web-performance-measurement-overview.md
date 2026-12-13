@@ -16,7 +16,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T15:07:53Z'
-  edited_at: '2026-09-18T00:21:38Z'
+  edited_at: '2026-11-24T01:45:38Z'
   id: 43521734577809
   locale: pt
   section: AppsFlyer Web Attribution
@@ -49,10 +49,10 @@ Se você usa <Anchor target="_blank" href="/marketers/pt/docs/people-based-attri
 
 O fluxo de mensuração da performance web segue uma sequência de etapas, onde dados brutos de visitas ao site se transformam em insights de marketing acionáveis.
 
-1. [Coleta de dados](#1-data-collection): o sistema captura dados de interação do usuário por meio do Web SDK (Pixel) ou da Server-to-Server (S2S) API.
+1. [Coleta de dados](#1-data-collection): o sistema captura dados de interação do usuário por meio do Web SDK ou da API Server-to-Server.
 2. [Gravação de visita](#2-visit-recording)[:](/docs/web-performance-measurement-overview#2-visit-recording) registra a chegada do usuário ao site e grava um evento de visita, mesmo quando a fonte do tráfego ainda é desconhecida.
 3. [Identificação de fontes de mídia](#3-media-source-resolution): identifica a fonte de mídia através da análise dos parâmetros da URL, usando uma ordem de prioridade definida.
-4. [Identidade - atraso de 30 minutos](#4-the-30minute-identity-delay): adia a decisão de atribuição por 30 minutos para permitir a resolução de identidade por meio do login do usuário.
+4. [Atraso de 30 minutos na resolução de identidade](#4-the-30minute-identity-delay): o sistema espera até 30 minutos antes de definir a atribuição para que um evento de login possa ser associado à visita.
 5. [Resolução de identidade](#5-stitching-and-identity-resolution): conecta a sessão atual a um Customer User ID (CUID) persistente ou um cookie de navegador.
 6. [Evento de aquisição de usuários](#6-user-acquisition-ua-event): registra o evento que define o que é uma aquisição (por exemplo, `first_visit` ou um evento personalizado) dentro da janela de lookback.
 7. [Período pré-aquisição](#7-preacquisition-period): atribui eventos intermediários que ocorrem entre a primeira visita e o evento de aquisição.
@@ -72,7 +72,7 @@ As seções a seguir explicam cada etapa em detalhes.
 Assim que o usuário chega à landing page, a AppsFlyer captura essa interação por meio de um listener integrado.
 
 * **Web SDK (Pixel)**: um snippet do lado do cliente <Anchor target="_blank" href="/marketers/pt/docs/integrate-appsflyer-web-sdk">implementado diretamente no site ou através do Google Tag Manager (GTM)</Anchor>.
-* **Server-to-Server (S2S) API**: uma integração do lado do servidor que ajuda a contornar problemas de mensuração no navegador e bloqueadores de anúncios, permitindo que você enriqueça seus dados antes que eles cheguem à AppsFlyer. A integração S2S pode ser feita diretamente do servidor do cliente ou via Google Tag Manager.
+* **API Server-to-Server (S2S)**: uma integração robusta do lado do servidor que funciona independentemente do armazenamento no navegador e permite que você enriqueça os dados antes que cheguem à AppsFlyer. A integração S2S pode ser feita diretamente do servidor do cliente ou via Google Tag Manager.
 
 </Accordion>
 
@@ -113,7 +113,7 @@ Como a maioria dos usuários faz login em 30 minutos após uma visita, a AppsFly
 
 <div id="5-stitching-and-identity-resolution" />
 
-<Accordion title="5. Resolução de identidade">
+<Accordion title="5. Customer User ID (CUID)">
 
 Após o atraso de 30 minutos, e com a fonte identificada, o sistema conecta sessões fragmentadas em uma única jornada.
 

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2026-01-26T12:08:32Z'
-  edited_at: '2026-08-18T00:07:16Z'
+  edited_at: '2026-11-26T01:12:23Z'
   id: 43205325114897
   locale: pt
   section: Data Collaboration Platform
@@ -27,7 +27,7 @@ x-zendesk:
 
 ## Sobre a preparação de dados
 
-A <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-guide">plataforma de colaboração de dados (DCP)</Anchor> da AppsFlyer foi concebida para ingerir e processar dados em grande escala: transacionais, no nível do usuário ou uma combinação de ambos, proveniente de vários colaboradores. Depois da ingestão, a DCP pode fazer a correspondência de usuários entre conjuntos de dados por meio de identificadores compartilhados (por exemplo, e-mails com hash ou números de telefone com hash) e permitir fluxos de trabalho de colaboração baseados em dados.
+A <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-guide">plataforma de colaboração de dados (DCP)</Anchor> da AppsFlyer foi concebida para ingerir e processar dados em grande escala: transacionais, no nível do usuário ou uma combinação de ambos, proveniente de vários colaboradores. Depois da ingestão, a DCP pode fazer a correspondência de usuários entre conjuntos de dados por meio de identificadores compartilhados (por exemplo, e-mails com hash ou números de telefone com hash) e permitir fluxos de trabalho de colaboração baseados em dados. **A correspondência entre conjuntos de dados ocorre apenas em uma colaboração configurada pelos proprietários dos dados em uma clean room.**
 
 Este artigo descreve:
 
@@ -412,9 +412,9 @@ Estruturar previamente uma visualização pronta para colaboração (especialmen
 
 | Plataforma | É possível enviar vários IDs por usuário? | É possível fazer a correspondência com qualquer um deles? | É possível combinar vários IDs? | Modelo de correspondência (prático) | Observações |
 | --- | --- | --- | --- | --- | --- |
-| Meta | Sim | Sim | Sim | Determinístico, qualquer ID / combinação | E-mail, número de telefone, MAID, fbp/fbc: todos avaliados; comportamento mais robusto de correspondência |
+| Meta | Sim | Sim | Yes | Determinístico, qualquer ID / combinação | E-mail, número de telefone, MAID, fbp/fbc: todos avaliados; comportamento mais robusto de correspondência |
 | Google | Sim | Com limitação | Não | Determinístico e priorizado | Um ID já identifica o usuário; os IDs não são combinados para formar uma correspondência |
-| Tiktok | Sim | Sim | Sim | Determinístico, qualquer ID / combinação | Muito semelhante à Meta; ttclid: alta eficácia para eventos |
+| Tiktok | Sim | Sim | Yes | Determinístico, qualquer ID / combinação | Muito semelhante à Meta; ttclid: alta eficácia para eventos |
 | Pinterest | Sim | Parcial | Com limitação | Determinístico e centrado no ID | Principalmente e-mail + MAID; reforço limitado entre IDs |
 | The Trade Desk (TTD) | Sim | Via grafo de IDs | Sim (via grafo) | Determinístico via grafo de identidade | UID2 + MAID+ cookies identificados por meio de grafos EUID/UID2 |
 | Infillion | Sim | Via grafo de IDs | Sim (via grafo) | Determinístico via grafo do parceiro | Depende do OmniID/da resolução de identidade do parceiro |

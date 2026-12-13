@@ -14,7 +14,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2025-09-09T10:46:09Z'
-  edited_at: '2026-08-18T00:03:38Z'
+  edited_at: '2026-11-12T03:26:29Z'
   id: 38874924986001
   locale: pt
   section: Dashboards
@@ -160,24 +160,20 @@ Você pode agrupar e filtrar métricas de atividade usando:
 
 | **Especificações** | **Observação** |
 | --- | --- |
-| Atualização dos dados | O tempo real não tem suporte para aplicativos web, CTV ou PC e console nas métricas de cohort e atividade.<br /><br />**Observação:** as métricas de LTV para aplicativos CTV e PC e console estão disponíveis em tempo real — essa limitação se aplica apenas aos dados de atividade e cohort. |
 | Granularidade de tempo | Para aplicativos web, CTV e PC e console, os dados de cohort e atividade estão disponíveis apenas com granularidade diária. Detalhamentos semanais e mensais não têm suporte nessas plataformas. |
 | Receita de anúncios | Dados em tempo real não possuem suporte. |
 | Métricas de receita líquida - períodos | Com suporte para métricas de atividade e cohort. Não tem suporte para LTV. |
-| Métricas de receita líquida - atualização dos dados | A análise em tempo real não está disponível. Os dados ficam disponíveis a partir do dia seguinte. |
 | Métricas de receita líquida - receita de anúncios | Os eventos de receita de anúncios não estão incluídos nas métricas de receita líquida.<br /><br />**Dica:** Para ver a receita líquida que inclui a receita de anúncios, crie uma métrica personalizada que adicione a receita de anúncios à receita líquida, por exemplo: Receita líquida + Receita (evento: af\_ad\_revenue). Consulte <Anchor target="_blank" href="/marketers/pt/docs/beta-set-up-custom-metrics-in-my-dashboards">Configure métricas personalizadas no My Dashboards</Anchor>. |
 | Métricas de receita líquida - fonte de atribuição | Não tem suporte para SKAN e SSOT. |
 | Métricas de receita líquida - plataformas | Somente Android e iOS (mobile). |
 | Fusos horários | Todas as métricas estão disponíveis nos fusos horários locais, exceto aquelas que são apenas UTC:<ul><li>Usuários ativos nos últimos 31 dias</li><li>DAU/MAU</li><li>Usuários ativos com agrupamento mensal (MAU)</li></ul> |
 | Gráficos | Atualmente, apenas o **DAU** está disponível em formato de linha ou coluna |
 | Widgets | KPI e widgets de tabela estão disponíveis para todas as métricas de atividade. |
-| Intervalo de dados diário | Limitado a 62 dias por visualização |
+| Intervalo de dados diário | Limitado a 90 dias por visualização |
 | Eventos de desinstalação | Não incluído nos dados de atividade |
 | Histórico de dados | Até 3 anos (diários) |
 | Agrupamento geográfico | Com base na geolocalização no momento da instalação; limitado a 62 geos |
-| Métricas de sessão | <ul><li>Os dados de atividade passaram a ser unificados para UA e retargeting a partir de 1 de fevereiro de 2025</li><li>Você pode visualizar o retargeting filtrando os valores de**tipo de atribuição** por **reengajamentos** e **reatribuições**.</li></ul> |
-| Métricas de visualização unificada | Todas as métricas estão disponíveis apenas na visualização unificada |
+| Métricas de sessão | <ul><li>Os dados de atividade passaram a ser unificados para UA e retargeting a partir de 1 de fevereiro de 2025</li></ul> |
 | Utilizadores únicos em eventos in-app e usuários ativos | As métricas de **usuários únicos em eventos in-app** e **usuários ativos** no My Dashboards se baseiam em um algoritmo de estimativa estatística que reduz duplicatas e oferece uma visão consistente da atividade do usuário. |
-| A análise em tempo real não está disponível. | Se o intervalo de datas selecionado incluir hoje e dias anteriores, e o widget não estiver agrupado por data, os dados de hoje não serão exibidos. |
 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=aten%C3%A7%C3%A3o about-activity-metrics=sobre-as-m%C3%A9tricas-de-atividade h_01K4Q11V7F3KCHT69SC90J54Q6=sobre-as-m%C3%A9tricas-de-atividade dashboard-information=informa%C3%A7%C3%B5es-sobre-o-dashboard h_01K4Q11V7MV95K09VC3D0190V3=informa%C3%A7%C3%B5es-sobre-o-dashboard available-activity-metrics=m%C3%A9tricas-de-atividade-dispon%C3%ADveis h_01K4Q11V7QY8DB1FNRG3AJBDWR=m%C3%A9tricas-de-atividade-dispon%C3%ADveis available-inapp-metrics=m%C3%A9tricas-dispon%C3%ADveis-no-aplicativo h_01K4Q11V7Z4Y4TWT5E2J0354JA=m%C3%A9tricas-dispon%C3%ADveis-no-aplicativo supported-filter-and-group-by-dimensions=dimens%C3%B5es-de-filtro-e-agrupar-por-dispon%C3%ADveis h_01K4Q11V86S336QH6ZG5XS5AWG=dimens%C3%B5es-de-filtro-e-agrupar-por-dispon%C3%ADveis specifications-and-limitations=especifica%C3%A7%C3%B5es-e-limita%C3%A7%C3%B5es h_01K4Q11V8DCBT4CY5MJZ44X7SX=especifica%C3%A7%C3%B5es-e-limita%C3%A7%C3%B5es" />

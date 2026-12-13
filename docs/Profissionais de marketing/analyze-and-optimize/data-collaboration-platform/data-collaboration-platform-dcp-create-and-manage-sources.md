@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-05-02T13:56:27Z'
-  edited_at: '2026-09-23T00:03:18Z'
+  edited_at: '2026-11-26T01:12:15Z'
   id: 24740010687249
   locale: pt
   section: Data Collaboration Platform
@@ -338,7 +338,7 @@ Por que usar Append?
 | **Cadência de upload** | Mantém baixo o custo de transferência & a sobrecarga operacional | Faça upload diariamente ou agrupe pastas de 7 dias e faça upload semanalmente |
 | **Uma pasta por dia** | Permite filtrar por data & evita a varredura de grandes lotes | Coloque o delta de cada dia em `dt=YYYY‑MM‑DD/` |
 | **Nomes de arquivo exclusivos** | Evita substituições acidentais | Dê aos arquivos nomes exclusivos neste modelo:`events_2025‑08‑04.parquet` `events_2025‑08‑05.parquet` |
-| **Colunas obrigatórias** | Permite o rastreamento de alterações | O arquivo deve incluir:<ul><li>Uma coluna de data para associar registros a um período de referência.<ul><li>Uma coluna de versão para rastrear revisões dos dados.</li></ul></li></ul>**Atenção:** Arquivos sem essas colunas resultarão em um erro de carregamento na DCP. |
+| **Colunas obrigatórias** | Permite visualizar alterações | O arquivo deve incluir:<ul><li>Uma coluna de data para associar registros a um período de referência.<ul><li>Uma coluna de versão para visualizar as revisões dos dados.</li></ul></li></ul>**Atenção:** Arquivos sem essas colunas resultarão em um erro de carregamento na DCP. |
 
 <span id="h_01K2A7MAWTV3FY1GZSXQFNX4JS"></span>**Estrutura da pasta:**
 
@@ -427,20 +427,20 @@ Para mapear os campos da fonte para os campos da DCP:
 
 1. Na seção **Mapear campos da fonte**, clique em **Carregar campos da fonte**.
 2. Na janela que se abre, selecione **Carregar um arquivo local.**
-3. Especifique o arquivo CSV ou GZIP que você deseja carregar e, em seguida, clique em OK.
+3. Especifique o arquivo CSV ou GZIP que você deseja carregar, depois clique em OK.
 
 </Tab>
 
 <Tab title="Conexão (criação automática)">
 
-**Para carregar o arquivo do cloud bucket conectado e permitir que a AppsFlyer gere a pasta na nuvem para o arquivo de fonte:**
+**Para carregar o arquivo do cloud bucket conectado e permitir que a AppsFlyer gere a pasta na nuvem do arquivo da fonte:**
 
 1. Na seção **Mapear campos da fonte**, clique em **Carregar campos da fonte**.
 2. Na janela que se abre, selecione **Carregar do cloud bucket.**
 3. Clique no link **Gerar pastas**.
-   * A AppsFlyer gera automaticamente a estrutura de pastas necessária e a pasta de fonte na nuvem (na conexão que você especificou, com o nome da pasta de fonte que você especificou).
-4. Após a estrutura da pasta de fonte ter sido criada, uma mensagem de confirmação é exibida, incluindo um link para a pasta de fonte. Clique no link fornecido para carregar seu arquivo protótipo na pasta de fonte.
-5. Quando o arquivo tiver terminado de carregar, clique em **OK.**
+   * A AppsFlyer gera automaticamente a estrutura de pastas necessária e a pasta da fonte na nuvem (na conexão que você especificou, com o nome da pasta da fonte que você especificou).
+4. Depois que a estrutura de pastas da fonte for criada, uma mensagem de confirmação será exibida, incluindo um link para a pasta da fonte. Clique no link fornecido para carregar seu arquivo protótipo na pasta da fonte.
+5. Quando o arquivo terminar de carregar, clique em **OK.**
 
 </Tab>
 
@@ -450,8 +450,8 @@ Para mapear os campos da fonte para os campos da DCP:
 
 1. Na seção **Mapear campos da fonte**, clique em **Carregar campos da fonte**.
 2. Na janela que se abre, selecione **Carregar do cloud bucket.**
-3. **NÃO** clique em **Gerar pastas.** Em vez disso, carregue o arquivo diretamente para [a pasta de fonte que você criou para ele](#h_01HPKB2ERVZ88MJ35JC66YDPAB).
-4. Quando o arquivo tiver terminado de carregar, clique em **OK.**
+3. **NÃO** clique em **Gerar pastas.** Em vez disso, carregue o arquivo diretamente na [pasta da fonte que você criou para ele](#h_01HPKB2ERVZ88MJ35JC66YDPAB).
+4. Quando o arquivo terminar de carregar, clique em **OK.**
 
 </Tab>
 </Tabs>
@@ -466,8 +466,8 @@ Depois de carregar os campos de fonte, cada campo de fonte (coluna) é apresenta
 
 > 📘 **Importante!**
 >
-> * Quando ambas as parties compartilham seus dados de fonte, **pelo menos um campo deve ser definido como identificador** para permitir que os dados em nível de usuário correspondam entre as fontes correspondentes. Um identificador é um campo que identifica exclusivamente um usuário do aplicativo (por exemplo, CUID, AppsFlyer ID ou e-mail com hash).
-> * Embora não seja obrigatório configurar cada um dos campos de fonte (colunas) carregados, isso é importante para categorização, interpretação eficaz dos dados, apoio à criação de audiências, sugestão de insights e facilitação eficaz de validações.
+> * Quando ambas as party compartilham os dados de suas fontes, **pelo menos um campo deve ser definido como identificador** para permitir a correspondência dos dados no nível do usuário entre as respectivas fontes. Um identificador é um campo que identifica de forma exclusiva um usuário do aplicativo (por exemplo, CUID, AppsFlyer ID ou e-mail com hash).
+> * Embora não seja obrigatório configurar cada um dos campos (colunas) da fonte carregada, isso é importante para categorizar e interpretar os dados com eficácia, ajudar na criação de audiências, sugerir insights e facilitar as validações.
 
 <div id="ai-assisted-field-type-detection" />
 
@@ -497,7 +497,7 @@ Cada campo fica em um destes estados:
 
 > 🚧 **Importante!**
 >
-> Assim como acontece com campos adicionados manualmente, se um mapeamento sugerido por IA usar um [tipo Lista de...](#importante-7), o arquivo de fonte deve ser carregado ou conectado como Parquet. Arquivos CSV e GZIP não oferecem suporte a colunas do tipo array.
+> Assim como ocorre com os campos adicionados manualmente, se um mapeamento sugerido por IA usar um [tipo Lista de...](#importante-7), o arquivo da fonte deverá ser carregado ou conectado no formato Parquet. Arquivos CSV e GZIP não são compatíveis com colunas do tipo array.
 
 **Para remover um campo:**
 
@@ -576,7 +576,7 @@ Os tipos de identificador contêm um único valor por linha (por exemplo, um e-m
 
 > 🚧 **Importante!**
 >
-> Se uma fonte incluir qualquer campo mapeado para um tipo de **Lista de...** tipo (Lista de identificadores, Lista de números ou Lista de texto), o arquivo de fonte deve ser carregado ou conectado como Parquet. Arquivos CSV e GZ não oferecem suporte a colunas do tipo matriz, portanto os campos de lista podem não ser ingeridos corretamente nesses formatos.
+> Se uma fonte incluir algum campo mapeado para o tipo **Lista de...** tipo (Lista de identificadores, Lista de números ou Lista de texto), o arquivo da fonte deve ser carregado ou conectado como Parquet. Como os arquivos CSV e GZ não são compatíveis com colunas do tipo array, os campos de lista podem não ser importados corretamente desses formatos.
 
 <div id="reload-source-fields" />
 
@@ -588,7 +588,7 @@ Se a configuração de um dos seus arquivos de dados tiver mudado, você poderá
 
 > 📘 **Importante!**
 >
-> Recarregar a fonte redefine os nomes das colunas na fonte para corresponder aos nomes atualizados do arquivo. Isso substituirá qualquer um dos nomes de campo na lista e o tipo deles.
+> Ao recarregar a fonte, os nomes das colunas são redefinidos para corresponder aos nomes atualizados no arquivo. Isso substituirá os nomes dos campos da lista e seus respectivos tipos.
 
 **Para recarregar campos atualizados de um arquivo:**
 

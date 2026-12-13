@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T07:09:07Z'
-  edited_at: '2026-08-31T12:32:28Z'
+  edited_at: '2026-11-24T01:49:59Z'
   id: 46191822292113
   locale: pt
   section: TikTok for Business
@@ -93,6 +93,12 @@ Para ativar a integração do TikTok Web Ads:
 
 A AppsFlyer permite a integração com o TikTok Web Ads (`tiktokweb_int`) para campanhas de aplicativos de site. Com essa integração, você gera relatórios de dados de atribuição e conversão diretamente pela Events API do TikTok. Esses postbacks podem ser visualizados no TikTok Ads Manager e os eventos são mapeados pelo TikTok para otimizar campanhas e relatórios.
 
+<div id="note-1" />
+
+> 📘 **Atenção**
+>
+> A AppsFlyer envia postbacks de eventos in-app para TikTok Web Ads após a conclusão da atribuição. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos.
+
 Para configurar postbacks de eventos in-app:
 
 1. Ative **Postbacks de eventos in-app**.
@@ -105,17 +111,17 @@ Para configurar postbacks de eventos in-app:
    * **Todos os canais de mídia, incluindo orgânico**, para enviar todos os eventos independentemente da fonte de atribuição.
 7. Na coluna **Incluindo**, selecione se os eventos serão enviados com os respectivos valores de receita. Veja <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#dados-a-incluir-nos-postbacks">Dados a incluir nos postbacks</Anchor>.
 
-   <div id="note-1" />
+   <div id="note-2" />
 
    > 📘 **Atenção**
    >
-   > * Se você estiver configurando um evento de compra, defina a coluna **Incluindo** como **Valores e receita**. Selecionar qualquer outra opção fará com que o postback falhe.
+   > * Se você estiver configurando um evento de compra, defina a coluna **Incluindo** para **Valores e receita**. Selecionar qualquer outra opção fará com que o postback falhe.
    > * Atualmente, apenas o evento de compra pode ser configurado para incluir receita.
 
 8. [Opcional] Clique no ícone **Adicionar condição** para <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#postbacks-condicionais-de-eventos-in-app">definir condições</Anchor> para um evento.
 9. Clique em **Salvar integração**.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Note**
 >
@@ -168,7 +174,7 @@ Você pode escolher qualquer evento in-app padrão enviado pela AppsFlyer como s
 | `af_ad` | `__cid_name__` |
 | `af_ad_id` | `__cid__` |
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **Atenção**
    >
@@ -183,9 +189,9 @@ Você pode escolher qualquer evento in-app padrão enviado pela AppsFlyer como s
    https://www.example.com?pid=tiktokweb_int&c=__campaign_name__&af_c_id=__campaign_id__&af_adset=__aid_name__&af_adset_id=__aid__&af_ad=__cid_name__&af_ad_id=__cid__
    ```
 
-   <div id="note-4" />
+   <div id="note-5" />
 
-   > 📘 **Atenção**
+   > 📘 **Importante!**
    >
    > O TikTok anexa automaticamente `ttclid={{ttclid}}` ao URL de destino quando o anúncio é clicado.
 
@@ -216,5 +222,6 @@ Meça custo, cliques e impressões do TikTok juntamente com seus dados de atribu
 | Caraterística | Observações |
 | --- | --- |
 | Reengajamento | Os postbacks de reengajamento pela Events API não estão disponíveis atualmente. |
+| Momento do postback | A AppsFlyer envia postbacks para TikTok Web Ads após a conclusão da atribuição. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos. |
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KQC152Q49R7P96BPMMZGVZWS=vis%C3%A3o-geral h_01KQC25PY3PPRTQBJ7K8NV3JWQ=veja-tamb%C3%A9m h_01KQC152Q42VT7XKTGCEJV7V7S=importante prerequisites=pr%C3%A9-requisitos h_01KQC152Q4A31VJ1JTXWJG6CN0=pr%C3%A9-requisitos how-to-set-up-tiktok-ads-for-your-website-app=como-configurar-o-tiktok-web-ads-para-aplicativos-de-site h_01KQC152Q4S1VTK7BGWPHHD27W=como-configurar-o-tiktok-web-ads-para-aplicativos-de-site part-1-set-up-tiktok-ads-integration-in-appsflyer=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-tiktok-web-ads-na-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-tiktok-web-ads-na-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=aten%C3%A7%C3%A3o h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4561EWHVKB7A1AWDX=aten%C3%A7%C3%A3o-1 part-2-set-up-appsflyer-integration-in-tiktok-ads=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=aten%C3%A7%C3%A3o-2 h_01KQC152Q4BYHRW52BYBJHBGJ4=aten%C3%A7%C3%A3o-3 view-web-attribution-data=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQC152Q45QE5M5BGD4RJNFR9=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQD9Z1XY7AB3CDE4FGHTKLM=me%C3%A7a-custo-cliques-e-impress%C3%B5es measure-cost-clicks-and-impressions=me%C3%A7a-custo-cliques-e-impress%C3%B5es traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC152Q45WC7HNZ64T98JJ6Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KQC152Q49R7P96BPMMZGVZWS=vis%C3%A3o-geral h_01KQC25PY3PPRTQBJ7K8NV3JWQ=veja-tamb%C3%A9m h_01KQC152Q42VT7XKTGCEJV7V7S=importante prerequisites=pr%C3%A9-requisitos h_01KQC152Q4A31VJ1JTXWJG6CN0=pr%C3%A9-requisitos how-to-set-up-tiktok-ads-for-your-website-app=como-configurar-o-tiktok-web-ads-para-aplicativos-de-site h_01KQC152Q4S1VTK7BGWPHHD27W=como-configurar-o-tiktok-web-ads-para-aplicativos-de-site part-1-set-up-tiktok-ads-integration-in-appsflyer=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-tiktok-web-ads-na-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-tiktok-web-ads-na-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=aten%C3%A7%C3%A3o h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4POSTBKDELAY1=aten%C3%A7%C3%A3o-1 h_01KQC152Q4561EWHVKB7A1AWDX=aten%C3%A7%C3%A3o-2 part-2-set-up-appsflyer-integration-in-tiktok-ads=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=aten%C3%A7%C3%A3o-3 h_01KQC152Q4BYHRW52BYBJHBGJ4=importante-1 view-web-attribution-data=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQC152Q45QE5M5BGD4RJNFR9=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQD9Z1XY7AB3CDE4FGHTKLM=me%C3%A7a-custo-cliques-e-impress%C3%B5es measure-cost-clicks-and-impressions=me%C3%A7a-custo-cliques-e-impress%C3%B5es traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC152Q45WC7HNZ64T98JJ6Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />

@@ -101,7 +101,7 @@ Em sua **primeira visita**, você terá que selecionar as seguintes opções. Cl
 
 **Chave secreta da Kahuna, Staging e Production**
 
-A Kahuna se conecta com a AppsFlyer por meio de uma chave secreta exclusiva. Se você ainda não tiver essa chave, deverá obtê-la com a Kahuna para continuar com a integração ou seguir as etapas abaixo. [![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
+A Kahuna se conecta com a AppsFlyer por meio de uma chave secreta exclusiva. Se você ainda não tiver essa chave, deverá obtê-la com a Kahuna para continuar com a integração ou seguir as etapas abaixo. ![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
 
 <div id="obtaining-the-kahuna-secret-key" />
 

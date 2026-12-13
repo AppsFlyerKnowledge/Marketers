@@ -51,7 +51,7 @@ Os endereços na lista de permissão usam os seguintes blocos CIDR:
 
 ### Fazendo upload do Audiences
 
-Se você usar dispositivos de perímetro de rede, como firewalls e servidores proxy, deverá pedir à sua equipe de segurança para permitir endereços IP da AppsFlyer conforme listados nesta [lista de permissões de IP para Audiences](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk).
+Se você usar dispositivos de perímetro de rede, como firewalls e servidores proxy, deverá pedir à sua equipe de segurança para permitir endereços IP da AppsFlyer conforme listados nesta [lista de permissões de IP para Audiences](https://drive.google.com/uc?export=download&id=1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479).
 
 Saiba mais sobre o <Anchor target="_blank" href="/marketers/pt/docs/audiences-guide">Audiences</Anchor>.
 

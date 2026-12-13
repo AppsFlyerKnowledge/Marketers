@@ -9,10 +9,11 @@ x-zendesk:
   category_id: 6550444307985
   content_tags:
     - pm-yael-sharabi
+    - pm-inbar-agassi
     - Marketers
     - Data Clean Room
   created_at: '2024-04-25T12:55:13Z'
-  edited_at: '2026-08-18T00:06:57Z'
+  edited_at: '2026-12-03T01:45:18Z'
   id: 24522739719057
   locale: pt
   section: Data Collaboration Platform
@@ -25,7 +26,7 @@ x-zendesk:
 
 ## Sobre as audiências do DCP
 
-O processo de criar audiências a partir de um amplo conjunto de dados envolve a combinação de diferentes conjuntos de dados para gerar dados enriquecidos, que podem ser usados para alcançar exatamente os consumidores que você deseja. A audiência pode ser criada usando conjuntos de dados combinados de mais de uma parte ou fornecidos apenas por uma parte. Em ambos os casos, o colaborador que fornece os dados concede permissões e direitos de acesso de acordo com os termos acordados. Depois de criar uma audiência, você pode enviá-la para seus parceiros de mídia para ativação ou para seu serviço de nuvem.
+Alcance mais grupos de consumidores criando audiências enriquecidas em uma colaboração da DCP. As audiências podem usar dados de um colaborador ou de usuários presentes nos conjuntos de dados dos dois colaboradores, conforme as permissões definidas pelo proprietário da fonte de dados. Você pode criar uma audiência manualmente ou descrever em um chat a audiência que deseja, e o AI Audience Builder a cria. Depois de criar uma audiência, você pode enviá-la a parceiros de mídia para ativação ou a um bucket de armazenamento em nuvem.
 
 <div id="build-an-audience" />
 
@@ -33,6 +34,7 @@ O processo de criar audiências a partir de um amplo conjunto de dados envolve a
 
 As seguintes ferramentas estão disponíveis:
 
+* [AI Audience Builder](#ai-audience-builder) - Descreva o objetivo da sua audiência em um chat, e a IA cria a audiência para você.
 * **Audience builder visual:** uma ferramenta fácil de usar que permite que usuários sem conhecimentos técnicos criem segmentos de audiências sem precisar de SQL. Permite a segmentação avançada de audiências usando uma interface gráfica.
 * **Audience builder com SQL:** uma consulta de SQL que permite consultar os dados sem restrições. Requer experiência com SQL.
 
@@ -40,21 +42,89 @@ As seguintes ferramentas estão disponíveis:
 
 #### Principais características
 
-| Audience builder visual | Audience builder com SQL |
-| --- | --- |
-| <span id="supports-using-one-source-from-each-collaborating-party"></span>Suporte a uma fonte de cada colaborador ou várias fontes de um único colaborador | Suporte a várias fontes de ambas as partes |
-| <span id="supports-using-overlapping-data-only"></span>No caso de uma fonte para cada colaborador, somente é possível usar dados sobrepostos | Suporte a consultas de todos os dados |
-| <span id="supports-retrieving-values-within-the-selected-attribute-range"></span>Suporte à recuperação de valores dentro do intervalo de atributos selecionado | Suporte a consultas de valores além do intervalo selecionado |
+|  | **Audience builder visual** | **Audience builder com SQL** | **AI Builder** |
+| --- | --- | --- | --- |
+| <span id="supports-using-one-source-from-each-collaborating-party"></span>**Ideal para** | Usuários que criam audiências por conta própria, sem SQL | Usuários técnicos que escrevem consultas SQL | Usuários que criam audiências por conta própria, com ajuda da IA para gerar consultas |
+| <span id="supports-using-overlapping-data-only"></span>**Fonte** | Uma única fonte ou uma junção entre duas fontes | Uma ou mais fontes | Uma ou mais fontes |
+| <span id="supports-retrieving-values-within-the-selected-attribute-range"></span>**Combinação de fontes** | Sobreposição (junção interna) ou exclusão (antijunção à esquerda ou à direita) | Qualquer lógica SQL, sujeita à validação da consulta | Qualquer lógica, sujeita à validação de privacidade e segurança |
+| **Dados transacionais** | Bloqueados por padrão; primeiro, agregue-os em uma Data View | Permitidos somente se a consulta agregar os dados; junções de dados transacionais brutos são bloqueadas | Herda a validação do Builder e não pode ignorá-la |
 
 Saiba como <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-prepare-source-data-for-ingestion">preparar dados de fonte</Anchor> para maximizar as taxas de correspondência entre conjuntos de dados de colaboradores.
+
+<div id="ai-audience-builder" />
+
+<Accordion title="AI Audience Builder">
+
+Crie uma audiência conversando com a IA em linguagem natural. Descreva seu objetivo, responda às perguntas da IA quando ela as fizer e revise a audiência proposta antes de enviá-la para ativação.
+
+**Para criar uma audiência com o AI Audience Builder:**
+
+<div id="note" />
+
+> 📘 **Nota**
+>
+> Verifique se você tem a permissão **Build audiences** <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-sharing-permissions">permission</Anchor> para criar uma audiência.
+
+1. Na AppsFlyer, no menu lateral, vá para **Colaborar** > **Data Clean Room.**
+
+   <Image align="center" alt="Clique em Data Clean Room.png" src="https://files.readme.io/2dc54e035b17aafa17b7eb4c526643284aa7979919f8caa0add13b7e6ae19e0c-41945704690065.png" width="245px" />
+2. Em **Colaborações**, clique na colaboração relevante.
+
+   <Image align="center" alt="Click the relevant collaboration.png" src="https://files.readme.io/6a23e891cad8929b084759a83773943905fda8d6d0ef262ac6d8f0c3475eb062-32455804434449.png" width="947px" />
+3. Na colaboração, clique em **Nova audiência** > **AI Audience Builder**.
+
+   A página **Vamos criar uma audiência juntos** é aberta.  
+   <Image align="center" alt="Screenshot 2026-11-19 at 4.24.14 PM.png" src="https://files.readme.io/12048fbb3ef81b32a321895184e1b38634afe076041a60a7ff989f561ccc41b1-53669473951505.png" width="506px" />
+4. Inicie o chat de uma destas formas:
+   * Digite o objetivo da sua audiência no campo **Digite sua pergunta ou objetivo**.
+   * Selecione um exemplo de pergunta. Consulte [Exemplos de perguntas](#exemplos-de-prompts).  
+     <Image align="center" alt="Screenshot 2026-11-19 at 9.24.29 PM.png" src="https://files.readme.io/33b476019405ecc2e450aa9a1c9ad5a00dc5d43401e530cc36ad9351e8075e45-53669473952017.png" width="1496px" />
+5. Se a IA fizer perguntas para esclarecer algum ponto, responda no chat.
+6. Revise a audiência proposta. A IA mostra o nome da audiência, uma descrição em linguagem simples e o tamanho da audiência.
+7. [Opcional] Para ver como a IA criou a audiência, expanda **Raciocínio**, **Respostas às perguntas de esclarecimento** ou **SQL**.
+8. Clique em **Avançar** para continuar até a ativação e, depois, acesse [Enviar uma audiência para ativação](#enviar-audiência-para-ativação).
+
+<div id="example-prompts" />
+
+#### Exemplos de prompts
+
+Selecione um exemplo de pergunta para iniciar o chat:
+
+| Exemplos de prompts | Descrição |
+| --- | --- |
+| **Aumentar a minha participação no mercado** | Consumidores que compraram produtos dessa categoria, mas não da minha marca. |
+| **Engajar clientes fidelizados** | Identificar consumidores que compraram produtos dessa categoria e da minha marca. |
+| **Expandir para novas categorias** | Identificar meus clientes atuais que ainda não compraram nessa nova categoria. |
+| **Atrair novos clientes** | Identificar clientes da concorrência que ainda não demonstraram engajamento na minha categoria. |
+
+<div id="summary-panel" />
+
+#### Painel de resumo
+
+O painel **Resumo**, à direita, se preenche conforme você cria a audiência:
+
+| Seção | O que mostra |
+| --- | --- |
+| **Fontes de dados** | A fonte usada para criar a audiência. |
+| **Estimativa da audiência** | O **Nome**, a **Descrição** e o **Tamanho máximo da audiência**. |
+| **Consulta gerada** | O SQL criado pela IA. |
+
+<div id="supported-sources-and-transactional-data" />
+
+#### Fontes compatíveis e dados transacionais
+
+O AI Audience Builder é compatível com estas combinações de fontes de dados:
+
+* **Colaboração unilateral:** uma ou mais fontes suas ou uma ou mais fontes do seu colaborador.
+* **Colaboração bilateral:** fontes suas e do seu colaborador, combinadas com qualquer lógica de consulta compatível, como sobreposição ou exclusão.
+
+</Accordion>
 
 <div id="visual-audience-builder" />
 
 <Accordion title="Audience builder visual">
 
 **Siga as etapas abaixo para criar audiências usando o Audience builder visual:**
-
-<div id="note" />
 
 > 📘 **Nota**
 >
@@ -85,7 +155,7 @@ A audiência pode ser criada usando dados de um único colaborador ou mesclando 
    * Para uma colaboração unilateral: selecione sua própria fonte ou a fonte do seu colaborador.
    * Select a media partner connection.png
 
-     <div id="note-1" />
+     <div id="note-2" />
 
      > 📘 **Atenção**
      >
@@ -116,7 +186,7 @@ Depois que as fontes de dados forem selecionadas, você deve escolher quais atri
    * Os **atributos de texto** podem ser filtrados com os operadores:  
      Equals ou Non-equals
 
-     <div id="note-2" />
+     <div id="note-3" />
 
      > 📘 **Atenção**
      >
@@ -183,7 +253,7 @@ O tamanho estimado da audiência reflete o intervalo esperado de usuários únic
 
 <Image align="center" alt="image (20).png" src="https://files.readme.io/0ba94f26978e2d3f984bd0c8c2fa8e60159420f5765cff358cdd80d6f05e271c-43432443225489.png" />
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Atenção**
 >
@@ -212,7 +282,9 @@ Para usar dados transacionais na criação de audiências, primeiro você deve a
 
 Siga as etapas abaixo para criar uma audiência usando o Audience builder com SQL.
 
-<div id="note-4" />
+<div id="note-5" />
+
+<div id="note-1" />
 
 > 📘 **Nota**
 >
@@ -242,7 +314,7 @@ Dê um nome à audiência e clique em **próximo**.
 1. Clique no editor para abrir o [SQL builder](#sql-audience-builder).
 2. Escreva sua consulta SQL para criar sua audiência. Você pode usar fontes combinadas ou unilaterais.
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **Atenção**
 >
@@ -258,7 +330,7 @@ Dê um nome à audiência e clique em **próximo**.
 
 Use o SQL builder para consultar os dados e criar uma audiência. A tabela a seguir descreve as diferentes seções da ferramenta:
 
-| Seção | Descrição |
+| Etapa | Visão geral |
 | --- | --- |
 | <span id="left-pane"></span>Painel esquerdo | Apresenta todas as fontes disponíveis para criar uma audiência. Isso pode incluir as suas fontes e aquelas compartilhadas com você. Você só poderá visualizar fontes que podem ser incluídas quando você for <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">**criar uma audiência**</Anchor>.<br /><br />Ao selecionar uma fonte, suas informações se expandem e mostram diferentes colunas. |
 | <span id="topmiddle-section-text-editor"></span>Seção no meio superior (editor de consultas) | Use o editor de consultas para escrever suas declarações SQL. |
@@ -273,7 +345,7 @@ Ao trabalhar com fontes de dados transacionais no SQL Builder, os seguintes padr
 
 **Padrões de consulta compatíveis**
 
-| Padrão | Visão geral |
+| Padrão | Preencha as informações necessárias |
 | --- | --- |
 | <span id="single-transactional-source-with-aggregation"></span>Fonte transacional única com agregação | Uma consulta que agrega uma fonte transacional em uma linha por usuário. Por exemplo, agregar registros de compra para gerar uma contagem total de compras por usuário. |
 | <span id="transactional-source-joined-to-a-profileuserlevel-source"></span>Fonte transacional unida a uma fonte no nível de perfil/usuário | Permitido quando o lado transacional é agregado antes da junção. Por exemplo, agregar o histórico de compras por usuário e, em seguida, unir o resultado a um conjunto de dados de perfil do cliente. |
@@ -281,7 +353,7 @@ Ao trabalhar com fontes de dados transacionais no SQL Builder, os seguintes padr
 
 **Padrões de consulta não compatíveis**
 
-| Padrão | Preencha as informações necessárias |
+| Padrão | A descrição |
 | --- | --- |
 | <span id="transactional-source-joined-directly-to-another-transactional-source"></span>Fonte transacional unida diretamente a outra fonte transacional | Junções diretas entre dois conjuntos de dados transacionais, como compras unidas a pedidos, não são suportadas. Essas junções são bloqueadas antes da execução porque podem multiplicar registros, gerar resultados incorretos de audiências e criar expansão transacional. |
 | <span id="nonaggregated-transactional-query"></span>Consulta transacional não agregada | Consultas que usam registros transacionais diretamente, sem agregação, não são suportadas. |
@@ -297,7 +369,7 @@ Depois que uma audiência for criada, ative-a onde ela puder impulsionar resulta
 * [**Conectar a audiência a parceiros de mídia**](#h_01J8HNKQ08EVKXA75C9MZB7AW9) - as plataformas de parceiros de mídia incluem Meta Ads, Google Ads e muitos outros. Conectar sua audiência a parceiros de mídia quando quiser realizar campanhas pagas, remarketing ou expansão de lookalike.
 * Conectar sua audiência a serviços de nuvem quando precisar do arquivo em modelos de BI, CDPs ou pipelines de enriquecimento interno.
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **Nota**
 >
@@ -310,9 +382,9 @@ Depois que uma audiência for criada, ative-a onde ela puder impulsionar resulta
 
 Envie a audiência para ativação diretamente nas plataformas de parceiros de mídia preferidas, como Meta Ads e <Anchor target="_blank" href="https://support.google.com/google-ads/answer/10010286?hl=en">Google Ads</Anchor>. O sistema envia um CSV com user IDs, com anonimização automática se o parceiro precisar.
 
-<div id="note-7" />
+<div id="note-8" />
 
-> 📘 **Nota**
+> 📘 **Atenção**
 >
 > * Quando você cria uma audiência usando os dados da fonte do seu colaborador, as opções de ativação exibidas dependem das <Anchor target="_blank" href="/marketers/pt/docs/data-collaboration-platform-dcp-sharing-permissions">permissões</Anchor> concedidas pelo seu colaborador. Somente os parceiros de ativação que eles permitiram para essa fonte estarão disponíveis para você durante a ativação.
 > * Se você não tiver permissão para ativar a audiência, a audiência será enviada ao seu colaborador para ativação por parte dele. Nesse caso, sua solicitação de ativação é enviada ao seu colaborador para ativação do lado dele.
@@ -342,7 +414,7 @@ Envie a audiência para ativação diretamente nas plataformas de parceiros de m
 
 Envie a audiência diretamente para seu bucket de armazenamento em nuvem. A cada atualização da audiência, o DCP exporta automaticamente a versão mais recente para o destino selecionado. Você também pode fazer download da audiência como um arquivo CSV a qualquer momento.
 
-<div id="note-8" />
+<div id="note-9" />
 
 > 📘 **Atenção**
 >
@@ -457,4 +529,4 @@ Clique no menu suspenso ao lado de uma audiência específica e selecione **Visu
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=sobre-as-audi%C3%AAncias-do-dcp h_01HWG1P909NHBXC5VF23BDVVPH=sobre-as-audi%C3%AAncias-do-dcp key-features=crie-sua-audi%C3%AAncia h_01HWG5B2MEJH7M8E9BWA3FQFQ2=crie-sua-audi%C3%AAncia 01KFDX0R4BYSTE1V5G7ATQ6FZS=principais-caracter%C3%ADsticas h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=nota step-1-join-sources=passo-1-detalhes-e-fontes h_01HWFRRGP99KKGBSQ6QB10RD26=passo-1-detalhes-e-fontes h_01KT94AC4N81MBE0DAT7TX2QA7=aten%C3%A7%C3%A3o step-2-build-audiences=passo-2-definir-uma-audi%C3%AAncia h_01HWFRRPFTCFGEHY1AW8G4VMY4=passo-2-definir-uma-audi%C3%AAncia h_01JSEPSRF3FFJJ4S20GJJPJVWF=aten%C3%A7%C3%A3o-1 summary-rightside-preview-pane=resumo-painel-de-visualiza%C3%A7%C3%A3o-%C3%A0-direita h_01KBMPR7BHCTTVE8DR1TCRYAHJ=resumo-painel-de-visualiza%C3%A7%C3%A3o-%C3%A0-direita h_01KBMPK2HXMZ6YNQMJTST9BD8Y=aten%C3%A7%C3%A3o-2 h_transactional-data-visual-builder=trabalhar-com-fontes-de-dados-transacionais working-with-transactional-data-sources=trabalhar-com-fontes-de-dados-transacionais h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=nota-1 step-1-set-details=preencha-as-informa%C3%A7%C3%B5es-necess%C3%A1rias h_01HWG9VX0QB3GFZDARAT5QKHV0=preencha-as-informa%C3%A7%C3%B5es-necess%C3%A1rias step-2-build-query=criar-consulta h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=criar-consulta h_01KT6SCS53699DZXE4EF92WC44=aten%C3%A7%C3%A3o-3 the-sql-audience-builder=audience-builder-com-sql h_01HZM9P2GNCPGJDEA51HCV1Y99=audience-builder-com-sql h_transactional-data-sql-patterns=dados-transacionais-em-consultas-sql transactional-data-in-sql-queries=dados-transacionais-em-consultas-sql send-audience-for-activation=enviar-audi%C3%AAncia-para-ativa%C3%A7%C3%A3o h_01HZMCHKMVXRWK7RXZ7NN65JQX=enviar-audi%C3%AAncia-para-ativa%C3%A7%C3%A3o h_01HZMCRJBBXFEV6JXEHGFXZDZW=nota-2 h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=nota-3 h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=aten%C3%A7%C3%A3o-4 manage-audiences=gerenciar-audi%C3%AAncias h_01HZPWTG23YQ5Y1GAPXT65DK07=gerenciar-audi%C3%AAncias h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />
+<div data-zendesk-anchors="overview=sobre-as-audi%C3%AAncias-do-dcp h_01HWG1P909NHBXC5VF23BDVVPH=sobre-as-audi%C3%AAncias-do-dcp key-features=crie-sua-audi%C3%AAncia h_01HWG5B2MEJH7M8E9BWA3FQFQ2=crie-sua-audi%C3%AAncia 01KFDX0R4BYSTE1V5G7ATQ6FZS=principais-caracter%C3%ADsticas h_01M7T8P8671QTRPQ8VYRT5B2PP=ai-audience-builder h_01M7T8P867E8WVRJ1S6HZ8HWCY=nota example-questions=exemplos-de-prompts h_01M7T8P867PHSZ8XBNBX6W9P9Y=exemplos-de-prompts summary-panel=painel-de-resumo h_01M7T8P867J4MNAGKAR2Q1C6B8=painel-de-resumo supported-sources-and-transactional-data=fontes-compat%C3%ADveis-e-dados-transacionais h_01M7T8P867A07MSXTH6SPSQJ69=fontes-compat%C3%ADveis-e-dados-transacionais h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=nota-2 step-1-join-sources=passo-1-detalhes-e-fontes h_01HWFRRGP99KKGBSQ6QB10RD26=passo-1-detalhes-e-fontes h_01KT94AC4N81MBE0DAT7TX2QA7=aten%C3%A7%C3%A3o step-2-build-audiences=passo-2-definir-uma-audi%C3%AAncia h_01HWFRRPFTCFGEHY1AW8G4VMY4=passo-2-definir-uma-audi%C3%AAncia h_01JSEPSRF3FFJJ4S20GJJPJVWF=aten%C3%A7%C3%A3o-1 summary-rightside-preview-pane=resumo-painel-de-visualiza%C3%A7%C3%A3o-%C3%A0-direita h_01KBMPR7BHCTTVE8DR1TCRYAHJ=resumo-painel-de-visualiza%C3%A7%C3%A3o-%C3%A0-direita h_01KBMPK2HXMZ6YNQMJTST9BD8Y=aten%C3%A7%C3%A3o-2 h_transactional-data-visual-builder=trabalhar-com-fontes-de-dados-transacionais working-with-transactional-data-sources=trabalhar-com-fontes-de-dados-transacionais h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=nota-2 step-1-set-details=preencha-as-informa%C3%A7%C3%B5es-necess%C3%A1rias h_01HWG9VX0QB3GFZDARAT5QKHV0=preencha-as-informa%C3%A7%C3%B5es-necess%C3%A1rias step-2-build-query=criar-consulta h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=criar-consulta h_01KT6SCS53699DZXE4EF92WC44=aten%C3%A7%C3%A3o-3 the-sql-audience-builder=audience-builder-com-sql h_01HZM9P2GNCPGJDEA51HCV1Y99=audience-builder-com-sql h_transactional-data-sql-patterns=dados-transacionais-em-consultas-sql transactional-data-in-sql-queries=dados-transacionais-em-consultas-sql send-audience-for-activation=enviar-audi%C3%AAncia-para-ativa%C3%A7%C3%A3o h_01HZMCHKMVXRWK7RXZ7NN65JQX=enviar-audi%C3%AAncia-para-ativa%C3%A7%C3%A3o h_01HZMCRJBBXFEV6JXEHGFXZDZW=nota-3 h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=aten%C3%A7%C3%A3o-4 h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=aten%C3%A7%C3%A3o-5 manage-audiences=gerenciar-audi%C3%AAncias h_01HZPWTG23YQ5Y1GAPXT65DK07=gerenciar-audi%C3%AAncias h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />

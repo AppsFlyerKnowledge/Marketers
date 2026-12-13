@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-04T16:08:28Z'
-  edited_at: '2026-09-16T00:28:43Z'
+  edited_at: '2026-11-17T13:25:42Z'
   id: 25646834966033
   locale: pt
   section: Meta ads
@@ -151,7 +151,7 @@ Execute as próximas etapas no Meta Ads Manager.
 <Accordion title="1. Defina o tipo, o objetivo e as metas da campanha">
 
 1. Faça login no Meta Ads e crie uma campanha.
-2. Em **Objetivo da campanha**, selecione uma das seguintes opções: [![](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)
+2. Em **Objetivo da campanha**, selecione uma das seguintes opções: ![](https://files.readme.io/a0cdd42ddf3bc69106de5137e5c842468178bd1dcd76805ea77ead750ba1e9bb-25646834955921.png)
    * **Vendas**: Isso permite que o Meta faça a otimização visando um evento específico (seu principal KPI).
    * **Tráfego**: Isso permite que o Meta faça a otimização visando cliques em anúncios. Essa opção só deve ser usada se você não possui outros KPIs, ou se o volume de outros eventos de KPI for muito baixo.
 3. [Opcional] Se você quiser adicionar um objetivo personalizado às opções acima, faça o seguinte:
@@ -164,7 +164,7 @@ Execute as próximas etapas no Meta Ads Manager.
       >
       > Para saber mais sobre os objetivos da campanha no Meta, consulte a [documentação da Meta](https://www.facebook.com/business/help/175683976191028).
 
-4. Em **Local de conversão**, selecione **Website**. [![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
+4. Em **Local de conversão**, selecione **Website**. ![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
 5. Em **Pixel**, insira o mesmo ID de pixel que você inseriu para `metaweb_int` no Marketplace de parceiros da AppsFlyer. Para saber mais sobre o Meta Pixel, consulte a [documentação do Meta](https://www.facebook.com/business/help/742478679120153) (é necessário fazer login).
 6. Clique em **Próximo**.
 
@@ -440,5 +440,6 @@ Todas as atribuições de web-to-app do Meta aparecem sob `Facebook Ads` nos das
 | Caraterística | Observações |
 | --- | --- |
 | Custo, cliques e dados de impressões | Dados de custo, cliques e impressões para Meta Ads Web (`metaweb_int`) estão disponíveis através da integração do Meta Ads (`Facebook Ads`).<ul><li>Para obter os dados, certifique-se de conectar a conta da ad network ao PID principal (`Facebook Ads`):<ul><li>Com assinatura do ROI360: na página **Configurações de Custo**.</li><li>Sem assinatura do ROI360: na página **Integração Ativa** (aba **Custos**).</li></ul></li><li>Para visualizar dados de custo, cliques e impressões para campanhas de Meta Ads Web, certifique-se de que o campaign ID (<Anchor target="_blank" href="/marketers/pt/docs/about-link-structure-and-parameters#af_c_id">af\_c\_id</Anchor>) tenha sido incluído no link de atribuição.</li><li>O link de atribuição deve incluir toda a hierarquia da campanha para visualizar dados de custo, cliques e impressões vinculados à atribuição em um nível mais granular.</li></ul> |
+| LTV previsto | Para enviar `predicted_ltv` à API de Conversões da Meta, inclua no objeto `event_value` ou `custom_data` do evento um campo chamado `af_predicted_ltv`, que contém o valor do LTV previsto. |
 
 <div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01HZKNS17JYFQ3F5TKNE5Q5TJ4=vis%C3%A3o-geral h_01J8CYG29BETYPZ03A1X54M3ZF=nota prerequisite=pr%C3%A9-requisitos h_01HZKNS17JTCXE4JMZ64NEVPS6=pr%C3%A9-requisitos how-to-create-a-meta-ads-campaign=como-criar-uma-campanha-web-no-meta-ads h_01HZKNS17JERCAKZHK43ZQWARJ=como-criar-uma-campanha-web-no-meta-ads set-up-meta-ads-integration-in-appsflyer=configurar-a-integra%C3%A7%C3%A3o-do-meta-web-ads-na-appsflyer h_01HZKNS17J284R2MAN42WV7F0S=configurar-a-integra%C3%A7%C3%A3o-do-meta-web-ads-na-appsflyer h_01HZKNS17JGQBENY2X8S5PHFVH=a-activate-the-meta-ads-integration h_01ZXVWB1ZYKK4DP38QY1RMEY6M=d-enable-view-through-attribution-for-meta-web h_01HZKNS17JH2ZJKATV1AP6JDWP=b-set-inapp-event-postbacks 01JJ4MGS84WXEVG4FWQ0YQ7GN6=nota-1 h_01_s2s_metaweb_ua_ip=aten%C3%A7%C3%A3o set-up-appsflyer-integration-in-meta-ads=configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-meta-ads h_01HZKNS17JJWX7N9W6BN05B57C=configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-meta-ads h_01HZKNS17JTVX8N5CKTKVGH0QB=a-set-the-campaign-type-objective-and-goals h_01HZKNS17JHHS7GYPBT441ND7A=nota-2 h_01HZKNS17KT8TRD2TGDBRGKBZ3=b-set-destination-url h_01HZKNS17KCNKS4YY4JHMQRM1Z=importante h_01J2V9WF300WDY0PWV68TDR9TT=nota-3 h_01K88MSNRX9QFQ49FN2MXPMADX=dica 01J2V903C36X5K6VRPGQQGWFMW=aten%C3%A7%C3%A3o-1 h_01HZKNS17K07CENP8GG7MQRKHK=c-select-tracked-events h_01HZKNS17KARAENYPMVJSM1ARQ=importante-1 create-landing-page-with-onelink-smart-script=crie-uma-landing-page-com-o-onelink-smart-script h_01HZKNS17KPJMP74HQKWY022T2=crie-uma-landing-page-com-o-onelink-smart-script h_01HZKNS17K5PRRXSD2JMJ54NTN=end-to-end-data-flow h_01HZKNS17KA8VAK5TDFG1NV9YN=set-up-smart-script-landing-page h_01HZKNS17K6DPA6E9CTM5F3X1A=nota-7 h_01HZKNS17K2W4XJB0BH87RZYTJ=nota-6 h_01HZKNS17K5RRAFFTNA6QT7AKJ=set-up-smart-script-crossplatform-landing-page h_01HZKNS17K03S4B3ZRQ62TRFRE=nota-6 create-landing-page-with-onelink-smart-banners=crie-uma-p%C3%A1gina-inicial-com-os-smart-banners-do-onelink h_01HZKNS17KH8NQ68RPZGMEAQTV=crie-uma-p%C3%A1gina-inicial-com-os-smart-banners-do-onelink h_01HZKNS17K4Y7WSM14EEJ2G5NC=end-to-end-data-flow::4f887e1c h_01HZKNS17KZ3YKS5R52SRKR9P2=set-up-smart-banners-landing-page h_01HZKNS17K3W3GPV6TM5RQS1WP=nota-7 meta%20view=veja-os-dados-de-atribui%C3%A7%C3%A3o-de-web-to-app view-webtoapp-attribution-data-from-november-2-2025=veja-os-dados-de-atribui%C3%A7%C3%A3o-de-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=veja-os-dados-de-atribui%C3%A7%C3%A3o-de-web-to-app view-in-the-dashboard=ver-no-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-no-dashboard view-in-raw-data-and-api-reports=ver-em-dados-brutos-e-relat%C3%B3rios-da-api h_01K88J8JFN8W2572N92466YFZQ=ver-em-dados-brutos-e-relat%C3%B3rios-da-api traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es 01JEZXJNF1C932KGAEFS4P5D51=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />

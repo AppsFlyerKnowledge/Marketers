@@ -100,7 +100,7 @@ x-zendesk:
         3. Selecione o aplicativo para o qual você gostaria de acessar sua chave de descriptografia.
         4. Navegue até **Configurações** > **Básico** no lado esquerdo da página.
 
-           [![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+           ![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
         5. Vá até a seção **Android** e você verá sua chave de descriptografia chamada **Chave de descriptografia do referenciador da instalação** abaixo do campo **Nomes do pacote**. **Observação**: essa é a mesma seção na qual você configurou o nome do pacote e a Google Play Store.
 
         **Para ativar o mecanismo de referência na AppsFlyer.**

@@ -255,7 +255,7 @@ Use a alternância que divide a audiência entre parceiros e um grupo de control
 1. No dashboard esquerdo da AppsFlyer, acesse **engajamento**>**Audiences**.
 2. Na guia **Audiences**, selecione a audiência.
 3. Acesse a aba **Conectar**.  
-   [![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png)](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) As configurações atuais exibem:
+   ![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) As configurações atuais exibem:
    * O painel superior direito exibe a audiência total estimada e os tamanhos de upload (para todos os parceiros)
    * O lado inferior direito apresenta uma visualização de:
      * Tamanho estimado do upload para cada parceiro

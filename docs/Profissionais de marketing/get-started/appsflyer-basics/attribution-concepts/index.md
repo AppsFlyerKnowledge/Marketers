@@ -22,7 +22,7 @@ x-zendesk:
 - [\[Beta\] Atribuição cross-platform e user-based de reengajamento](/docs/beta-user-based-cross-platform-re-engagement-attribution)
 - [Compartilhamento avançado de dados de correspondência avançada](/docs/advanced-matching-data-sharing)
 - [Usuários únicos](/docs/unique-users)
-- [\[WIP\] Sobre a atribuição de pesquisa orgânica e de respostas orgânicas de IA](/docs/about-organic-search-and-organic-ai-answers-attribution)
+- [Sobre a atribuição da busca orgânica e das respostas orgânicas de IA](/docs/about-organic-search-and-organic-ai-answers-attribution)
 - [Configure a atribuição de reengajamento da busca orgânica (SEO) e das respostas orgânicas de IA (AEO)](/docs/set-up-organic-search-seo-and-organic-ai-answers-aeo-re-engagement-attribution)
 - [Glossário da base de conhecimento da AppsFlyer](/docs/appsflyer-knowledge-base-glossary)
 - [Configurar janelas de lookback](/docs/set-up-lookback-windows)

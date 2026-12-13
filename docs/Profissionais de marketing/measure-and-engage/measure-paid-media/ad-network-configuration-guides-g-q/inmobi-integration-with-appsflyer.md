@@ -117,7 +117,7 @@ Nesta seção, você pode mapear seus eventos da AppsFlyer com a InMobi por meio
 
 <Accordion title="Separador de Links de Atribuição">
 
-Nesta guia, você pode criar os links de atribuição que deseja enviar à InMobi para atribuir as campanhas, os conjuntos de anúncios ou até mesmo os anúncios individuais da InMobi. Observe que a AppsFlyer NÃO salva seus links de atribuição gerados pelo parceiro. [![](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)
+Nesta guia, você pode criar os links de atribuição que deseja enviar à InMobi para atribuir as campanhas, os conjuntos de anúncios ou até mesmo os anúncios individuais da InMobi. Observe que a AppsFlyer NÃO salva seus links de atribuição gerados pelo parceiro. ![](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)
 
 <Image align="center" alt="" src="https://files.readme.io/03371cdc64826e77cee3bd0adb90280aa59ebddd34ec85d8946ae9646ce86ce8-360001866409.png" />
 

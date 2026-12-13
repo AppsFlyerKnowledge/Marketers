@@ -13,14 +13,14 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-06-28T19:34:39Z'
-  edited_at: '2026-09-09T00:29:27Z'
+  edited_at: '2026-11-13T15:59:33Z'
   id: 4403215779857
   locale: pt
   section: SKAN interoperation
   section_id: 6552115163153
   url: https://support.appsflyer.com/hc/pt/articles/4403215779857
 ---
-> **Visão geral:** permita que o Google compartilhe o conteúdo dos postbacks do seu aplicativo SKAdNewtork (SKAN) para iOS com a AppsFlyer.
+> **Resumo:** Permita que o Google compartilhe o conteúdo dos postbacks do seu aplicativo SKAdNetwork (SKAN) para iOS com a AppsFlyer.
 
 <div id="get-skan-postback-data-from-google-ads" />
 
@@ -56,7 +56,7 @@ Para configurar a interoperação com o Google Ads, siga as etapas nas abas a se
 | Etapa | Action | Atenção |
 | --- | --- | --- |
 | 1 | Revisão das definições do SKAN | Verifique se a <Anchor target="_blank" href="/marketers/pt/docs/skadnetwork-skan-solution-guide">solução SKAN</Anchor> da AppsFlyer está configurada e funcionando. Isso permite que o SDK da AppsFlyer chame as APIs do SKAN e defina o valor de conversão.<br /><br />**Para revisar as configurações do SKAN**:<ol><li>Na AppsFlyer, aceda a **Definições** > **SKAN Conversion Studio**.</li><li>Clique nas opções (⋮) e verifique se **a métrica SKAN** está ativada.</li></ol>![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)<ol><li>Selecione o modo de medição que prefere.<br />Saiba mais sobre o <Anchor target="_blank" href="/marketers/pt/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.</li><li>Registe os nomes exatos dos eventos definidos. Você precisará deles na próxima etapa. **Nota**! Os nomes diferenciam maiúsculas de minúsculas.</li></ol> |
-| 2 | Mapeamento de eventos in-app na AppsFlyer | **Para visualizar e definir mapeamentos de eventos in-app**:<ol><li>Na AppsFlyer, aceda a **Colaborar** > **Integrações Ativas**.</li><li>Selecione **Google Ads**</li><li>Na aba **Integração**, verifique se **Ativar parceiro** está ativado. Caso contrário, você deverá primeiro concluir a <Anchor target="_blank" href="/marketers/pt/docs/google-ads-adwords-integration-setup-for-advertisers">integração com o Google Ads</Anchor>.</li><li>Na **seção Postbacks de eventos in-app:**<ol><li>Se não estiver ativada, ative a opção **Postbacks de eventos in-app**.</li><li>A prática recomendada é mapear os eventos relacionados ao tipo de métrica atualmente selecionado. Nota! No caso de métrica de receita, mapeie af\_skad\_revenue para o evento de receita apropriado do Google</li></ol></li><li>Vá até o final da página.</li><li>Clique em **Guardar integração**.</li></ol> |
+| 2 | Mapeamento de eventos in-app na AppsFlyer | **Para visualizar e definir mapeamentos de eventos in-app**:<ol><li>Na AppsFlyer, acesse **Colaborar** > **Integrações ativas** > **Integrações ativas**.</li><li>Selecione **Google Ads**</li><li>Na aba **Integração**, verifique se **Ativar parceiro** está ativado. Caso contrário, você deverá primeiro concluir a <Anchor target="_blank" href="/marketers/pt/docs/google-ads-adwords-integration-setup-for-advertisers">integração com o Google Ads</Anchor>.</li><li>Na **seção Postbacks de eventos in-app:**<ol><li>Se não estiver ativada, ative a opção **Postbacks de eventos in-app**.</li><li>A prática recomendada é mapear os eventos relacionados ao tipo de métrica atualmente selecionado. Nota! No caso de métrica de receita, mapeie af\_skad\_revenue para o evento de receita apropriado do Google</li></ol></li><li>Vá até o final da página.</li><li>Clique em **Guardar integração**.</li></ol> |
 
 </Accordion>
 
@@ -67,7 +67,7 @@ Para ver as instalações SKAN atribuídas ao Google Ads no painel SKAN da AppsF
 **Para conceder permissão ao Google Ads para compartilhar dados da SKAN com a AppsFlyer:**
 
 1. O procedimento a seguir deve ser realizado pelo anunciante. No caso de uma agência, tanto a agência quanto o anunciante precisam ativar a mensuração do SKAN.
-2. Na AppsFlyer, aceda a **Colaborar** > **Integrações Ativas**.
+2. Na AppsFlyer, acesse **Colaborar** > **Integrações ativas** > **Integrações ativas**.
 3. Pesquise e selecione **Google Ads**.
 4. Vá para a aba **SKAN**. <Image alt="mceclip0.png" src="https://files.readme.io/ba8d881ca8430bfdcf67a37e862ad3e31a9af522f2f877d3fba30bc2e13006a6-4404428381457.png" width="309px" />
 5. Se a **mensagem temporariamente indisponível for exibida**, na maioria das vezes, isso significa que um bloqueador de anúncios está ativo. Nesse caso, desative seu bloqueador de anúncios e recarregue a página. Se esse não for o caso, entre em contato com o suporte da AppsFlyer.  ![mceclip1.png](https://files.readme.io/e86b868f71e11ad347ff7557a793090d9d6adb8fe4df4f9010c8d770b373ac6a-4404428420497.png)
@@ -76,7 +76,7 @@ Para ver as instalações SKAN atribuídas ao Google Ads no painel SKAN da AppsF
    * Se a conta do Google estiver associada a vários aplicativos, faça login uma vez e todos os aplicativos serão autorizados. Em outras palavras, não há necessidade de autorização por aplicativo.
    * A AppsFlyer extrai dados de todos os aplicativos iOS da AppsFlyer aos quais sua conta do Google está associada, independentemente da configuração de ativação de parceiro do aplicativo.
 7. Siga as instruções na interface do usuário.
-8. Em alguns casos, pode ser que você tenha que conceder permissão à AppsFlyer para **gerenciar suas campanhas do AdWords.** Nesse caso, você deve ativar a permissão. Não se preocupe, não faremos alterações nas configurações da sua campanha. [<Image alt="GoogleManageAdWords.png" src="https://files.readme.io/bf327f152f937cdbea0b71cca72cc989aa83de6cef83677fca1f687b71aa8606-4405185007121.png" width="182px" />](https://files.readme.io/bf327f152f937cdbea0b71cca72cc989aa83de6cef83677fca1f687b71aa8606-4405185007121.png)
+8. Em alguns casos, pode ser que você tenha que conceder permissão à AppsFlyer para **gerenciar suas campanhas do AdWords.** Nesse caso, você deve ativar a permissão. Não se preocupe, não faremos alterações nas configurações da sua campanha. <Image alt="GoogleManageAdWords.png" src="https://files.readme.io/bf327f152f937cdbea0b71cca72cc989aa83de6cef83677fca1f687b71aa8606-4405185007121.png" width="182px" />
 9. Verifique se o status da conta **Aguardando sincronização** aparece.  
    Esta mensagem persiste até recebermos dados do Google Ads (até 24 horas).
 10. Espere até depois das 02:00 UTC do dia seguinte, depois verifique se o status mudou para **ativo.**  
@@ -95,7 +95,7 @@ Ao desativar a integração do Google Ads, não basta desativar o botão **Ativ
 
 **Para desativar a integração da SKAN:**
 
-1. Na AppsFlyer, acesse **colaborar**  >  **integrações ativas**.
+1. Na AppsFlyer, acesse **Colaborar** > **Integrações ativas** > **Integrações ativas**.
 2. Pesquise e selecione Google Ads.
 3. Vá para a aba **SKAN**.
 4. Clique no ícone de exclusão para a conta que você deseja remover.
@@ -128,7 +128,7 @@ Ao desativar a integração do Google Ads, não basta desativar o botão **Ativ
 | Especificação | Descrição |
 | --- | --- |
 | Visualizações engajadas | As visualizações engajadas são contadas como cliques e os postbacks são enviados para elas, assim como para qualquer atribuição de clique. |
-| Atualização dos dados | <ul><li>Coletamos dados SKAN do Google Ads diariamente a partir da 01h UTC.</li><li>Dashboards e atualização de dados agregados 7 horas depois.</li><li>O Google ocasionalmente sofre atrasos no pipeline do SKAN, portanto os dados podem chegar mais tarde do que o habitual e os dados do Single Source of Truth (SSOT) também podem ser afetados.<ul><li>Quando o Google entrega os dados atrasados, eles são atualizados retroativamente.</li></ul></li></ul> |
+| Atualização dos dados | <ul><li>Coletamos dados SKAN do Google Ads diariamente a partir da 01h UTC.</li><li>Dashboards e atualização de dados agregados 7 horas depois.</li><li>Os dados de um determinado dia geralmente ficam disponíveis dois dias depois.</li><li>O Google ocasionalmente sofre atrasos no pipeline do SKAN, portanto os dados podem chegar mais tarde do que o habitual e os dados do Single Source of Truth (SSOT) também podem ser afetados.<ul><li>Quando o Google entrega os dados atrasados, eles são atualizados retroativamente.</li></ul></li></ul> |
 | Relatórios disponíveis | Os dados do Google Ads estão disponíveis no painel SKAN, nos relatórios agregados e de dados brutos. Consulte <Anchor target="_blank" href="/marketers/pt/docs/skadnetwork-skan-solution-guide#reporting-options">as opções de relatórios SKAN.</Anchor> |
 | Agências | Se a agência tiver um papel de usuário Administrador na conta do anunciante no Google Ads, ela pode realizar o procedimento neste artigo para permitir a interoperação Google SKAN em nome do anunciante. Os anunciantes não precisam fazer login em sua conta do Facebook Ads também. O login da agência será indicado na conta do anunciante. |
 

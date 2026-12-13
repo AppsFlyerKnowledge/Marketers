@@ -12,27 +12,26 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-01-08T07:53:48Z'
-  edited_at: '2026-08-18T00:07:10Z'
+  edited_at: '2026-11-26T01:12:19Z'
   id: 42626850533137
   locale: pt
   section: Data Collaboration Platform
   section_id: 26230608274065
   url: https://support.appsflyer.com/hc/pt/articles/42626850533137
 ---
-> **Em resumo:** Enriqueça seus dados party com identificadores ID5 para unificar dados fragmentados de usuários e melhorar as taxas de correspondência com parceiros de ativação, resultando em audiências maiores.
+> **Resumo:** Enriqueça seus dados first-party com <Anchor target="_blank" href="https://id5.io/">identificadores ID5</Anchor> para unificar os dados fragmentados dos usuários, melhorar as taxas de correspondência com os parceiros de ativação e aumentar o tamanho das audiências.
 
 <div id="about-id5-enrichment" />
 
 ## Sobre o enriquecimento com ID5
 
-A plataforma de colaboração de dados da AppsFlyer se integra ao ID5, um provedor líder de soluções de identidade para a web aberta. O ID5 conecta identificadores distintos, como endereços IP, e-mails com hash (HEM) e IDs de anúncios mobile (MAIDs), em um ID unificado com foco em privacidade. Isso aumenta as taxas de correspondência entre os conjuntos de dados dos colaboradores, permitindo que mais usuários sejam reconhecidos, vinculados e ativados em audiências. Este guia explica como funciona o enriquecimento com ID5 no DCP, como configurá-lo e como usá-lo para colaborações e ativação.
+A plataforma de colaboração de dados da AppsFlyer se integra ao ID5, um provedor líder de soluções de identidade para a web aberta. Este guia explica como funciona o enriquecimento com ID5 no DCP, como configurá-lo e como usá-lo para colaborações e ativação.
 
 **O enriquecimento com ID5 ajuda você a:**
 
 * Aumentar as taxas de correspondência entre seus dados first-party e parceiros de mídia ou colaboradores
 * Maximizar o tamanho das audiências-alvo
 * Unificar identificadores como HEM, MAID e IP + carimbo de data/hora em uma identidade única
-* Preparar sua ativação para o futuro à medida que os cookies third-party deixam de ser usados
 
 **Casos de uso comuns incluem:**
 

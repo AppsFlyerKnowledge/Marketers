@@ -12,30 +12,30 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T14:32:24Z'
-  edited_at: '2026-08-19T00:01:28Z'
+  edited_at: '2026-11-20T01:03:52Z'
   id: 42136725767569
   locale: pt
   section: Purchase and subscription validation
   section_id: 42227328788241
   url: https://support.appsflyer.com/hc/pt/articles/42136725767569
 ---
-> **At a glance:** **Resumo:** Saiba como a validação de recibos mensura as receitas de assinaturas e compras in-app e as verifica junto às lojas de aplicativos, garantindo uma mensuração precisa.
+> **At a glance:** Saiba como a validação de recibos mensura as receitas de assinaturas e compras in-app e as verifica junto às lojas de aplicativos, garantindo uma mensuração precisa.
 
-Os anunciantes podem usar a validação de recibos para validar e mensurar compras e assinaturas realizadas dentro do aplicativo a partir da Play Store e da App Store.
+Os anunciantes podem validar e mensurar assinaturas e compras in-app a partir das lojas de aplicativos.
 
-Esse tipo de validação é gratuito para todos os planos de conta.
+Esse tipo de validação é gratuito para todos os planos.
 
 > 📘 **Note**
 >
-> Considere usar nossa solução premium de receitas da loja do ROI360 para aproveitar o cálculo da receita líquida, a cobertura completa do funil de assinatura, o processamento de reembolsos e a detecção e desduplicação de compras automáticas. Para obter mais informações e comparar as duas soluções, leia o artigo: <Anchor target="_blank" href="/marketers/pt/docs/purchase-and-subscription-validation-overview#duas-soluções-para-validação-de-compras-e-assinaturas">Duas soluções para compra e validação de assinaturas</Anchor>.
+> Usse nossa solução premium da loja do ROI360 para aproveitar os recursos de cálculo da receita líquida, acompanhamento de todas as etapas do funil de assinaturas, gerenciamento de reembolsos e detecção e desduplicação automáticas de compras. Para obter mais informações e comparar as duas soluções, leia o artigo "Duas soluções para compra e validação de assinaturas".
 
 <div id="how-does-receipt-validation-work" />
 
 ## Como funciona a validação de recibos?
 
-Este é o fluxo da validação de recibos:
+Veja o processo da validação de recibos:
 
-1. O usuário realiza uma compra dentro do aplicativo.
+1. O usuário realiza uma compra in-app.
 2. A loja de aplicativos notifica o aplicativo sobre a compra bem-sucedida.
 3. O desenvolvedor do aplicativo chama o método de validação de recibos do SDK: `validateAndLogInAppPurchase`
 4. O SDK chama o serviço de validação da AppsFlyer.
@@ -49,11 +49,11 @@ Este é o fluxo da validação de recibos:
 
 ## Ativando a validação de recibos
 
-Para ativar a validação de recibos, siga estas etapas:
+Para ativar a validação de recibos, siga as etapas abaixo:
 
-1. No AppsFlyer, no menu lateral, abra **Configurações** e, em **ROI360** selecione **Configurações de receita**.
+1. Na AppsFlyer, no menu lateral, abra **Configurações** e, em **ROI360**, selecione **Configurações de receita**.
 2. Abra a aba **Compras e assinaturas**.
-3. Embaixo de **1 Escolher o tipo de produto**, selecione **Validação de recibos**.
+3. Em **1 Escolher o tipo de produto**, selecione **Validação de recibos**.
 4. Clique em **Salvar e continuar** para configurar a validação de recibos.
 
 <div id="set-up-receipt-validation" />
@@ -66,14 +66,14 @@ Para obter mais informações, veja como <Anchor target="_blank" href="/marketer
 
 ## Eventos de compras in-app e parâmetros para a validação de recibos
 
-Todos os eventos pré-definidos têm as mesmas propriedades:
+Todos os eventos predefinidos têm as mesmas propriedades:
 
 * São processados como eventos S2S.
 * Estão disponíveis nos dashboards e relatórios de dados brutos como eventos in-app orgânicos ou não orgânicos.
 * Podem ser enviados por postbacks para parceiros.
 * Podem ser usados no SKAN Conversion Studio.
 
-**Os eventos registrados para compras dentro do aplicativo são:**
+**Os eventos registrados para compras in-app são:**
 
 * `af_purchase` - Produção
 * `af_purchase_sandbox_sdk` - Sandbox
@@ -84,7 +84,7 @@ Todos os eventos pré-definidos têm as mesmas propriedades:
 * `af_ars_subscriptions_started` - Início da assinatura paga (sem período de avaliação), produção
 * `af_ars_sandbox_sdk` - Início do período de avaliação ou da assinatura paga, sandbox
 
-**O evento inclui os seguintes parâmetros pré-definidos:**
+**O evento inclui os seguintes parâmetros predefinidos:**
 
 * `af_product_id`
 * `af_transaction_id` (exclusivo para iOS)
@@ -103,9 +103,9 @@ Todos os eventos pré-definidos têm as mesmas propriedades:
 
 ## Transição da receita da loja do ROI360 para a validação de recibos
 
-Se você está usando a receita da loja do ROI360 e deseja mudar para a validação de recibos, siga estas etapas:
+Se você está usando a receita da loja do ROI360 e deseja mudar para a validação de recibos, siga as etapas abaixo:
 
-1. Na AppsFlyer, no menu lateral, abra <Image alt="settings-roi.png" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.02%" /> **Configurações** e, em **ROI360**, selecione **Configurações de receita.**
+1. Na AppsFlyer, no menu lateral, abra **Configurações** e, em **ROI360**, selecione **Configurações de receita**.
 2. Na aba **Compras e assinaturas**, confirme se o **Tipo de produto** está definido para **ROI360**.
 3. Clique em <Image alt="Untitled 3.png" src="https://files.readme.io/c27f864253e6749f883047b4529ad292153500db5aebd452568a6aa04407472e-34623601366033.png" width="2.07%" />.
 4. Você verá uma mensagem com os impactos da mudança para a validação de recibos:

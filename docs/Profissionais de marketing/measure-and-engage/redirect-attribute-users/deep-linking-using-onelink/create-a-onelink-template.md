@@ -134,7 +134,7 @@ Para oferecer a melhor experiência, segurança e cobertura aos seus usuários, 
 1. Na AppsFlyer, no menu lateral, selecione **Engajamento** > **gerenciar o OneLink**.
 2. Selecione o template do OneLink que você quer editar.
 3. Clique no ícone do menu (⋮) e depois clique em **editar template do OneLink**.
-4. Role para baixo até **Quando o aplicativo está instalado**. [![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
+4. Role para baixo até **Quando o aplicativo está instalado**. ![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
 5. Siga as instruções para iOS, Android e configuração de fallback:
 
    <Tabs>

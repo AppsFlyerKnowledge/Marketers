@@ -2,29 +2,28 @@
 title: Combine os relatórios de Cost ETL e de cohort via Data Locker
 metadata:
   keywords:
-    - Profissionais de marketing
-    - Análise de marketing
+    - Marketers
+    - Marketing Analytics
 x-zendesk:
   category: Marketers
   category_id: 6550444307985
   content_tags:
     - pm-nohar-avigal
     - Marketers
-    - Análise de marketing
+    - Marketing Analytics
   created_at: '2024-08-13T11:05:26Z'
-  edited_at: '2026-08-19T00:00:58Z'
+  edited_at: '2026-11-12T03:25:21Z'
   id: 27494360719505
-  locale: "\n        int\n      "
+  locale: pt
   section: Cost aggregation
   section_id: 6551029483281
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/27494360719505-Combine-Cost-ETL-and-cohort-reports-via-Data-Locker
+  url: https://support.appsflyer.com/hc/pt/articles/27494360719505
 ---
-> **Visão geral:** Combine o Cost ETL e os relatórios de coorte através do Data Locker (agregados regulares e avançados) para obter a imagem completa das suas campanhas de marketing com a melhor atualidade, precisão e granularidade disponíveis.
+> **Resumo:** combine os relatórios de Cost ETL e de cohort através do Data Locker (agregados avançados e regulares) para ter uma visão completa das suas campanhas de marketing, com dados sempre atualizados, precisos e detalhados.
 
-<span style="font-weight: 400;"><Image align="center" alt="" src="https://files.readme.io/46f3cd4c2cfd6ba97caafb788c92ce967d8f304abd7b620968f49095275edf1a-27497862728465.png" /></span>
+<Image align="center" alt="" src="https://files.readme.io/46f3cd4c2cfd6ba97caafb788c92ce967d8f304abd7b620968f49095275edf1a-27497862728465.png" />
 
-<span style="font-weight: 400;"><div id="about-combining-cost-etl-and-cohort-reports" /></span>
+<div id="about-combining-cost-etl-and-cohort-reports" />
 
 ## Sobre a combinação de relatórios de Cost ETL e de cohort
 
@@ -34,36 +33,36 @@ A prática recomendada é que, após receber e carregar os relatórios de Cost E
 
 Quando combinados, eles:
 
-- Oferecem uma visão completa da performance das suas campanhas de marketing, com dados sempre atualizados, precisos e detalhados.
-- Associam sua própria ferramenta de BI aos dados que você vê nos dashboards da AppsFlyer.
-- Permitem que você calcule métricas importantes, como o ROAS e o CPA.
+* Oferecem uma visão completa da performance das suas campanhas de marketing, com dados sempre atualizados, precisos e detalhados.
+* Associam sua própria ferramenta de BI aos dados que você vê nos dashboards da AppsFlyer.
+* Permitem que você calcule métricas importantes, como o ROAS e o CPA.
 
-<span style="font-weight: 400;"><div id="queries-to-combine-reports" /></span>
+<div id="queries-to-combine-reports" />
 
 ## Consultas para combinar relatórios
 
 As seções a seguir apresentam as consultas e os aspectos que você deve considerar ao combinar os relatórios de Cost ETL com:
 
-- [Relatórios avançados agregados de coortes](/docs/combine-cost-etl-and-cohort-reports-via-data-locker#query-to-combine-cost-etl-and-advanced-aggregated-cohort-report)
-- [Relatórios de coortes via Data Locker](/docs/combine-cost-etl-and-cohort-reports-via-data-locker#query-to-combine-cost-etl-and-cohort-report)
+* [Relatórios agregados avançados de cohort](/docs/combine-cost-etl-and-cohort-reports-via-data-locker#query-to-combine-cost-etl-and-advanced-aggregated-cohort-report)
+* [Relatórios de cohort via Data Locker](/docs/combine-cost-etl-and-cohort-reports-via-data-locker#query-to-combine-cost-etl-and-cohort-report)
 
-<span style="font-weight: 400;"><div id="query-to-combine-cost-etl-and-advanced-aggregated-cohort-report" /></span>
+<div id="query-to-combine-cost-etl-and-advanced-aggregated-cohort-report" />
 
-<Accordion title="Query to combine Cost ETL and Advanced aggregated cohort report">
+<Accordion title="Consulta para combinar Cost ETL com os relatórios agregados avançados de cohort">
 
-**Para combinar o ETL de custos e os relatórios de coorte, o programador de BI deve**:
+**Para combinar os relatórios de Cost ETL com os de cohort, o programador de BI deve**:
 
-- Usar a consulta abaixo como um guia, personalizando-a para se adequar à sua própria ferramenta de BI.
-- **Considerações importantes**:
-  - Ajustando a consulta:
-    - Personalize as datas de início e fim.
-    - Personalize os nomes dos seus relatórios.
-    - Selecione as dimensões e métricas no seu esquema específico de Cost ETL.
-  - Existem diferenças na atualização dos relatórios. Por exemplo, o Cost ETL é atualizado até quatro vezes por dia e os relatórios agregados avançados de cohort são atualizados várias vezes ao dia.
-  - Os relatórios agregados avançados de cohort incluem usuários convertidos nos últimos 1095 dias. Se eles se converteram antes disso, não são considerados.
-  - Os relatórios de Cost ETL usam o fuso horário dos dados conforme eles são armazenados pela AppsFlyer. Os relatórios avançados agregados de cohort incluem relatórios versionados em UTC e relatórios versionados por fuso horário. **Prática recomendada**: Combinar ETL de custos e relatórios com versões de fuso horário de coorte.
+* Usar a consulta abaixo como um guia, personalizando-a para se adequar à sua própria ferramenta de BI.
+* **Considerações importantes**:
+  * Ajustando a consulta:
+    * Personalize as datas de início e fim.
+    * Personalize os nomes dos seus relatórios.
+    * Selecione as dimensões e métricas no seu esquema específico de Cost ETL.
+  * Existem diferenças na atualização dos relatórios. Por exemplo, o Cost ETL é atualizado até quatro vezes por dia e os relatórios agregados avançados de cohort são atualizados várias vezes ao dia.
+  * Os relatórios agregados avançados de cohort incluem usuários convertidos nos últimos 1095 dias. Se eles se converteram antes disso, não são considerados.
+  * Os relatórios de Cost ETL usam o fuso horário dos dados conforme eles são armazenados pela AppsFlyer. Os relatórios avançados agregados de cohort incluem relatórios versionados em UTC e relatórios versionados por fuso horário. **Prática recomendada**: combine relatórios de Cost ETL com relatórios de cohort versionados por fuso horário.
 
-<span style="font-weight: 400;"><div id="query" /></span>
+<div id="query" />
 
 #### Consulta
 
@@ -149,22 +148,22 @@ select ag.app_id,
 
 </Accordion>
 
-<span style="font-weight: 400;"><div id="query-to-combine-cost-etl-and-cohort-report" /></span>
+<div id="query-to-combine-cost-etl-and-cohort-report" />
 
-<Accordion title="Query to combine Cost ETL and cohort report">
+<Accordion title="Consulta para combinar Cost ETL com relatórios de cohort">
 
-**Para combinar o ETL de custos e os relatórios de coorte, o programador de BI deve**:
+**Para combinar os relatórios de Cost ETL com os de cohort, o programador de BI deve**:
 
-- Usar a consulta abaixo como um guia, personalizando-a para se adequar à sua própria ferramenta de BI.
-- **Considerações importantes**:
-  - Ajustando a consulta:
-    - Personalize as datas de início e fim.
-    - Personalize os nomes dos seus relatórios.
-    - Selecione as dimensões e métricas no seu esquema específico de Cost ETL.
-  - Existem diferenças na atualização dos relatórios. Por exemplo, o Cost ETL é atualizado até quatro vezes por dia e os relatórios de cohort via Data Locker são atualizados uma vez por dia.
-  - Os relatórios de Cost ETL usam o fuso horário dos dados conforme eles são armazenados pela AppsFlyer. Os relatórios de cohort via Data Locker utilizam UTC.
+* Usar a consulta abaixo como um guia, personalizando-a para se adequar à sua própria ferramenta de BI.
+* **Considerações importantes**:
+  * Ajustando a consulta:
+    * Personalize as datas de início e fim.
+    * Personalize os nomes dos seus relatórios.
+    * Selecione as dimensões e métricas no seu esquema específico de Cost ETL.
+  * Existem diferenças na atualização dos relatórios. Por exemplo, o Cost ETL é atualizado até quatro vezes por dia e os relatórios de cohort via Data Locker são atualizados uma vez por dia.
+  * Os relatórios de Cost ETL usam o fuso horário dos dados conforme eles são armazenados pela AppsFlyer. Os relatórios de cohort via Data Locker utilizam UTC.
 
-<span style="font-weight: 400;"><div id="query-1" /></span>
+<div id="query-1" />
 
 #### Consulta
 
@@ -249,12 +248,12 @@ select dl.app_id,
 
 </Accordion>
 
-<span style="font-weight: 400;"><div id="see-also" /></span>
+<div id="see-also" />
 
-> 📄 **Consulte também**
+> 📄 **Veja também**
 >
-> - <Anchor target="_blank" href="/marketers/pt/docs/set-up-and-use-roi360-cost-etl-reports">ETL de custos</Anchor>
-> - <Anchor target="_blank" href="/marketers/pt/docs/advanced-aggregated-reports-in-data-locker">Relatórios agregados avançados no Data Locker</Anchor>
-> - <Anchor target="_blank" href="/marketers/pt/docs/cohort-analytics-via-data-locker">Relatórios de cohort via Data Locker</Anchor>
+> * <Anchor target="_blank" href="/marketers/pt/docs/set-up-and-use-roi360-cost-etl-reports">Cost ETL</Anchor>
+> * <Anchor target="_blank" href="/marketers/pt/docs/advanced-aggregated-reports-in-data-locker">Relatórios agregados avançados no Data Locker</Anchor>
+> * <Anchor target="_blank" href="/marketers/pt/docs/cohort-analytics-via-data-locker">Relatórios de cohort via Data Locker</Anchor>
 
-<span style="font-weight: 400;"><div data-zendesk-anchors="h_01J55PCC5MJ3MJBESDVEFHT796=about-combining-cost-etl-and-cohort-reports h_01J55TR3SRXQPRBYRX6G3EJ7D9=queries-to-combine-reports h_01J55VAQ804JWE6WT552GY98JF=query-to-combine-cost-etl-and-advanced-aggregated-cohort-report h_01J55W908AAPQ6YRT4P1R4CA58=query h_01J55VAQ80PQX00GA9D516ST2Z=query-to-combine-cost-etl-and-cohort-report query::84619524=query-1 h_01J55WCKZFA2JWV0MP72WVK7Y2=query-1 h_01HDNZ24ZDXSAPJ1F5QCB9X1EN=see-also" /></span>
+<div data-zendesk-anchors="about-combining-cost-etl-and-cohort-reports=sobre-a-combina%C3%A7%C3%A3o-de-relat%C3%B3rios-de-cost-etl-e-de-cohort h_01J55PCC5MJ3MJBESDVEFHT796=sobre-a-combina%C3%A7%C3%A3o-de-relat%C3%B3rios-de-cost-etl-e-de-cohort queries-to-combine-reports=consultas-para-combinar-relat%C3%B3rios h_01J55TR3SRXQPRBYRX6G3EJ7D9=consultas-para-combinar-relat%C3%B3rios h_01J55VAQ804JWE6WT552GY98JF=query-to-combine-cost-etl-and-advanced-aggregated-cohort-report query=consulta h_01J55W908AAPQ6YRT4P1R4CA58=consulta h_01J55VAQ80PQX00GA9D516ST2Z=query-to-combine-cost-etl-and-cohort-report query::84619524=consulta-1 h_01J55WCKZFA2JWV0MP72WVK7Y2=consulta-1 h_01HDNZ24ZDXSAPJ1F5QCB9X1EN=veja-tamb%C3%A9m" />

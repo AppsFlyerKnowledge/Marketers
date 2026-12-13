@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2020-10-27T11:26:30Z'
-  edited_at: '2026-09-15T00:32:10Z'
+  edited_at: '2026-11-10T01:44:05Z'
   id: 360014821438
   locale: pt
   section: Deep linking using OneLink
@@ -545,6 +545,12 @@ A tabela a seguir resume quando o OneLink pode ser usado nos aplicativos sociais
 
 </Accordion>
 
+<Accordion title="Posso usar o OneLink em aplicativos sociais (pagos)?">
+
+A AppsFlyer é compatível com o Google Parallel Tracking e com apps sociais pagos dinâmicos da Meta.
+
+</Accordion>
+
 <Accordion title="Posso usar o OneLink com ad networks (pagas)?">
 
 **Sim,** mas lembre-se que o OneLink é usado principalmente com mídias próprias, não com ad networks. Isso se deve ao fato de que as ad networks geralmente anunciam em aplicativos (o que significa que eles conhecem a plataforma do usuário, o ID do dispositivo, etc.), links de atribuição específicos de aplicativos e plataformas bastam - por isso, usar o OneLink não é necessário. No entanto, para casos em que as ad networks não conhecem a plataforma do usuário com antecedência (por exemplo, quando executam campanhas de e-mail ou SMS), o OneLink pode ser a solução.
@@ -590,7 +596,7 @@ Se você não deseja usar social app landing pages, você pode usar esquemas URI
 | --- | --- | --- |
 | Não | Yes | O clique abre a app store |
 | Não | Não | O clique abre a app store |
-| Sim | Sim | O clique abre o aplicativo |
+| Sim | Yes | O clique abre o aplicativo |
 | Sim | Não | O clique abre a app store |
 
 </Accordion>

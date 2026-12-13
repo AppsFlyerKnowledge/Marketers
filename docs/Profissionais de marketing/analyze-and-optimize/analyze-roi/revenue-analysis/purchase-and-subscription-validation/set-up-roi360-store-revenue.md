@@ -100,7 +100,7 @@ Para definir as credenciais do iOS, siga esta etapa:
 <Accordion title="1.2 Defina a chave do App Store Connect no AppsFlyer">
 
 1. <Anchor target="_blank" href="/marketers/pt/docs/about-roi360-store-revenue#ativar-a-receita-da-loja-do-roi360">Habilite a receita de loja do ROI360</Anchor>.
-2. Na etapa **App Store Connect keys** , clique em [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **Upload** no **In-App Purchase key** campo para fazer upload do arquivo p8.
+2. Na etapa **App Store Connect keys** , clique em <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" /> **Upload** no **In-App Purchase key** campo para fazer upload do arquivo p8.
 3. Na seção **App Store Connect keys**, cole os valores que você copiou do App Store Connect.
 
    * **ID da chave**
@@ -202,7 +202,7 @@ Obtenha as seguintes credenciais do App Store Connect e insira-as na página de 
 3. Na seção **Permissions** , vá para a aba **Account permissions** e selecione as duas opções:
 
    * Visualizar dados financeiros, pedidos e respostas à pesquisa de cancelamento.
-   * Gerenciar pedidos e assinaturas[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * Gerenciar pedidos e assinaturas![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. Na aba **App permissions** , clique **Add app,** then select your app. Adicione vários aplicativos, se necessário.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -226,7 +226,7 @@ Faça o upload e valide a chave JSON do Google que você baixou na [etapa 1.2](
 **Para fazer o upload da Service Account Private Key para a AppsFlyer, siga estas etapas**:
 
 1. <Anchor target="_blank" href="/marketers/pt/docs/about-roi360-store-revenue#ativar-a-receita-da-loja-do-roi360">Ative a receita da loja do ROI360</Anchor>.
-2. Na etapa **Service Account Key and Permissions** , no campo **Upload Google JSON key** , clique [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)  **(Upload icon).**
+2. Na etapa **Service Account Key and Permissions** , no campo **Upload Google JSON key** , clique <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />  **(Upload icon).**
 3. Faça o upload do arquivo JSON que você baixou em [step 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 4. Clique **Validate Key.** **Observação:**
    * após definir as credenciais e permissões da conta de serviço, pode levar até 24 horas para que você possa usá-las. Isso pode fazer com que você receba mensagens de erro ao tentar validar a chave ou realizar um teste de validação.
@@ -631,7 +631,7 @@ Depois que o aplicativo com o conector do SDK for lançado, os <Anchor target="
 
 Se você concluiu o Onboarding da Validação de recibos, mas quer ativar o produto de receita da loja do ROI360, faça o seguinte:
 
-1. Na AppsFlyer, no menu lateral, abra [<Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" />](https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png) **Configurações** e, em **ROI360** selecione **Configurações de receita**.
+1. Na AppsFlyer, no menu lateral, abra <Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" /> **Configurações** e, em **ROI360** selecione **Configurações de receita**.
 2. Abra a aba **Compras e assinaturas**. Um banner é exibido informando que o ROI360 está disponível, mas não está ativo.
 3. Clique em **View product comparison** para entender os benefícios, incluindo atribuição de reembolsos, reportar receita líquida e mensuração completa do ciclo de vida de assinaturas.
 4. Clique em **Activate ROI360.**

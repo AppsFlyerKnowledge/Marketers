@@ -39,7 +39,7 @@ Ao considerar a migração, recomendamos que você compare as mensurações de a
 
 ## Tarefas
 
-[![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png) A tabela a seguir descreve as principais etapas necessárias para a migração. Para ver uma análise detalhada das tarefas gerais, bem como registrar seu progresso, faça o download <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">desta planilha</Anchor>.
+![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png) A tabela a seguir descreve as principais etapas necessárias para a migração. Para ver uma análise detalhada das tarefas gerais, bem como registrar seu progresso, faça o download <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">desta planilha</Anchor>.
 
 Você pode fazer essas tarefas simultaneamente, o que significa que os profissionais de marketing, desenvolvedores e engenheiros de dados podem, na maioria das vezes, trabalhar em suas tarefas simultaneamente. Recomendamos que você:
 
@@ -286,8 +286,8 @@ Os dispositivos migrados para a AppsFlyer com esse método são registrados (mas
 
 | Opção | Colunas | Quando utilizar | Exemplo |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID/IDFV | <ul><li>Se todos os usuários Android tiverem identificadores GAID.</li><li>Somente usuários do iOS</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + tipo do Device ID | <ul><li>Se alguns dos seus usuários Android tiverem apenas IMEI ou Android ID, mas não GAID (mercados fora da loja, versões Android anteriores à versão 4.4.2).</li><li>O Android ID precisa ter um formato hexadecimal.</li></ul>**Observação**:<ul><li>Use as strings específicas para a coluna de **tipo de ID**: advertiserId (também compatível com amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Se você usar android\_id ou imei e, posteriormente, a AppsFlyer receber um identificador melhor, uma nova atribuição poderá ser registrada.</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID/IDFV | <ul><li>Se todos os usuários Android tiverem identificadores GAID.</li><li>Somente usuários do iOS</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | App ID + Device ID + tipo do Device ID | <ul><li>Se alguns dos seus usuários Android tiverem apenas IMEI ou Android ID, mas não GAID (mercados fora da loja, versões Android anteriores à versão 4.4.2).</li><li>O Android ID precisa ter um formato hexadecimal.</li></ul>**Observação**:<ul><li>Use as strings específicas para a coluna de **tipo de ID**: advertiserId (também compatível com amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Se você usar android\_id ou imei e, posteriormente, a AppsFlyer receber um identificador melhor, uma nova atribuição poderá ser registrada.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **Regras de arquivo CSV:**
 

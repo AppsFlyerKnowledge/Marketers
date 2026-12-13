@@ -17,7 +17,7 @@ x-zendesk:
 ---
 - [Autenticação SSO](/docs/sso-authentication)
 - [Centro de Segurança <span class="af-star">★</span>](/docs/security-center)
-- [Gerenciamento de Dev Key](/docs/dev-key-management)
+- [Gerenciamento da Dev Key](/docs/dev-key-management)
 - [Pacote de segurança nível enterprise](/docs/enterprise-grade-security-package)
 - [Como implementar a autenticação de dois fatores](/docs/implementing-and-using-2fa-login)
 - [Gerenciando tokens da AppsFlyer](/docs/managing-appsflyer-tokens)

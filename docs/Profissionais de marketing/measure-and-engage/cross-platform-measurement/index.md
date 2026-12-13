@@ -15,10 +15,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/pt/sections/6551947798801-Mensura%C3%A7%C3%A3o-entre-plataformas
 ---
+- [Visão geral](/docs/overview)
+- [Relatórios multiplataforma](/docs/cross-platform-reports)
+- [Plataformas](/docs/platforms)
 - [Promover aplicativos de CTV](/docs/promoting-ctv-apps)
 - [Promover aplicativos de console](/docs/promoting-console-apps)
 - [Promover aplicativos de desktop](/docs/promoting-desktop-apps)
 - [Promover aplicativos da web](/docs/promoting-web-apps)
-- [Visão geral](/docs/overview)
-- [Relatórios multiplataforma](/docs/cross-platform-reports)
-- [Plataformas](/docs/platforms)

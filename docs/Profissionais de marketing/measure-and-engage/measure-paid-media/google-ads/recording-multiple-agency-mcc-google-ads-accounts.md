@@ -82,7 +82,7 @@ O proprietário de app pode compartilhar qualquer ID de link com qualquer outra 
 
 > 📘 **Nota**
 >
-> * No painel de controle do Google Ads, clique em (3 pontos) >> ***Contas associadas*** >> ***Detalhes da análise de apps de terceiros*** [![](https://files.readme.io/d3b59e7e4a46e8ae4c075c02a652faed58c3b48340e2f0d253a1330694bdad93-49929446651665.png)](https://files.readme.io/d3b59e7e4a46e8ae4c075c02a652faed58c3b48340e2f0d253a1330694bdad93-49929446651665.png)
+> * No painel de controle do Google Ads, clique em (3 pontos) >> ***Contas associadas*** >> ***Detalhes da análise de apps de terceiros*** ![](https://files.readme.io/d3b59e7e4a46e8ae4c075c02a652faed58c3b48340e2f0d253a1330694bdad93-49929446651665.png)
 > * A outra conta precisa aprovar o "compartilhamento".
 > * Assim, a outra conta estará autorizada a executar campanhas do Google Ads para o app.
 

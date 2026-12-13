@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T09:02:24Z'
-  edited_at: '2026-10-20T03:49:19Z'
+  edited_at: '2026-11-24T01:49:52Z'
   id: 46196482479249
   locale: pt
   section: Snap (Snapchat)
@@ -80,6 +80,10 @@ Para ativar a integração do Snapchat Ads:
 
 Você pode definir quais eventos de conversão web a AppsFlyer envia para o Snapchat Ads mapeando eventos da AppsFlyer para eventos do Snapchat Ads. Esses postbacks podem ser visualizados no Snapchat Ads Manager. O Snapchat usa os eventos mapeados para otimizar campanhas e relatórios.
 
+> 📘 **Atenção**
+>
+> A AppsFlyer envia postbacks de eventos in-app para Snapchat Ads após a atribuição ser concluída. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos.
+
 Para configurar postbacks de eventos in-app:
 
 1. Ative **Postbacks de eventos in-app**.
@@ -93,6 +97,8 @@ Para configurar postbacks de eventos in-app:
 7. Na coluna **Incluindo**, selecione se você quer enviar eventos com os respectivos valores de receita. Veja <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#dados-a-incluir-nos-postbacks">Dados a incluir nos postbacks</Anchor>.
 8. [Opcional] Clique no ícone **Adicionar condição** para <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#postbacks-condicionais-de-eventos-in-app">definir condições</Anchor> para um evento.
 
+   <div id="note-1" />
+
    > 📘 **Atenção**
    >
    > * Se você estiver configurando um evento de compra, defina a coluna **incluindo** como **Valores e receita**. Selecionar qualquer outra opção faz com que o postback falhe.
@@ -100,13 +106,13 @@ Para configurar postbacks de eventos in-app:
 
 9. Clique em **Salvar integração**.
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **Note**
 >
 > Se você também executar o Snap Pixel no seu site, envie o mesmo ID de evento para a AppsFlyer e para o Snapchat, para que a AppsFlyer possa desduplicar os eventos:
 >
-> * Inclua `af_customer_event_id` no payload do evento que você envia para a AppsFlyer. No SDK web, envie-o dentro de `eventValue`. Na API S2S (server-to-server), envie-o como um campo de nível superior ou dentro de `event_value`.
+> * Inclua `af_customer_event_id` no payload do evento que você envia para a AppsFlyer. Para o SDK web, envie dentro de `eventValue`. Na API S2S (server-to-server), envie-o como um campo de nível superior ou dentro de `event_value`.
 > * Envie o mesmo valor no evento do Pixel correspondente.
 >
 > A AppsFlyer encaminha esse valor ao Snapchat como o ID do evento. O Snapchat então o usa para desduplicar o evento do lado do servidor que recebe da AppsFlyer em relação ao evento do Pixel, para que a AppsFlyer conte a conversão uma única vez.
@@ -115,7 +121,7 @@ Para configurar postbacks de eventos in-app:
 >
 > Para mais informações, consulte <Anchor target="_blank" href="/marketers/pt/docs/integrate-appsflyer-web-sdk">[beta] Integrar o SDK web da AppsFlyer</Anchor>.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **Atenção**
 >
@@ -168,9 +174,9 @@ Você pode escolher qualquer evento in-app padrão enviado pela AppsFlyer como s
    https://www.example.com?pid=snapweb_int&c={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adSet.name}}&af_adset_id={{adSet.id}}&af_ad={{creative.name}}&af_ad_id={{ad.id}}&af_channel={{site_source_name}}
    ```
 
-<div id="note-3" />
+<div id="note-4" />
 
-> 📘 **Atenção**
+> 📘 **Importante!**
 >
 > O Snapchat adiciona automaticamente `ScCid={{ScCid}}` ao URL de destino quando o anúncio é clicado.
 
@@ -202,6 +208,7 @@ Você pode ter uma visão completa da performance dos dados de atribuição web 
 | --- | --- |
 | Cliques e impressões | Cliques e impressões para campanhas na web exigem uma <Anchor target="_blank" href="/marketers/pt/docs/roi360-onboarding-guide">assinatura do ROI360</Anchor>. |
 | Reengajamento | Os postbacks de reengajamento pela Conversions API não estão disponíveis atualmente. |
+| Tempo do postback | A AppsFlyer envia postbacks para Snapchat Ads após a atribuição ser concluída. Em média, a atribuição leva de 1 hora e 40 minutos a 2 horas e 40 minutos. |
 
 <div id="see-also" />
 
@@ -209,4 +216,4 @@ Você pode ter uma visão completa da performance dos dados de atribuição web 
 >
 > * <Anchor target="_blank" href="/marketers/pt/docs/web-performance-measurement-overview">Mensuração da performance web - visão geral</Anchor>
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KQC7RA5R1PS69N3015WY4QRY=vis%C3%A3o-geral h_01KQC7RA5RAY6R70GNHCYWAMRC=importante prerequisites=pr%C3%A9-requisitos h_01KQC7RA5R02QV60T81NX055DM=pr%C3%A9-requisitos how-to-set-up-snapchat-ads-for-your-website-app=como-configurar-o-snapchat-ads-para-o-aplicativo-do-seu-site h_01KQC7RA5RPWP0X927ENN6KJ9V=como-configurar-o-snapchat-ads-para-o-aplicativo-do-seu-site part-1-set-up-snapchat-ads-integration-in-appsflyer=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-snapchat-ads-na-appsflyer h_01KQC7RA5RY1HF9VHC332FVBFR=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-snapchat-ads-na-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RZVTM2X3N6WXRTAT8=aten%C3%A7%C3%A3o h_01M520TA4E64EARM6R1EV9QPSR=aten%C3%A7%C3%A3o-1 part-2-set-up-appsflyer-integration-in-snapchat-ads=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-snapchat-an%C3%BAncios h_01KQC7RA5REPX0WDDHT7YWDHMC=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-snapchat-an%C3%BAncios h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=aten%C3%A7%C3%A3o-2 view-web-attribution-data=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQC7RA5SKRWGGCKV71MV8J56=visualizar-dados-de-atribui%C3%A7%C3%A3o-web measure-web-attribution-data-with-web-cost=mensurar-os-dados-de-atribui%C3%A7%C3%A3o-web-com-os-custos-da-web h_01KQC7XYSWPTHVDY5R3EG8H4K2=mensurar-os-dados-de-atribui%C3%A7%C3%A3o-web-com-os-custos-da-web traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC7RA5SSZB8M8G00NTXG71K=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC80MBB1KCVVNDSFSJHG5ZT=veja-tamb%C3%A9m" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01KQC7RA5R1PS69N3015WY4QRY=vis%C3%A3o-geral h_01KQC7RA5RAY6R70GNHCYWAMRC=importante prerequisites=pr%C3%A9-requisitos h_01KQC7RA5R02QV60T81NX055DM=pr%C3%A9-requisitos how-to-set-up-snapchat-ads-for-your-website-app=como-configurar-o-snapchat-ads-para-o-aplicativo-do-seu-site h_01KQC7RA5RPWP0X927ENN6KJ9V=como-configurar-o-snapchat-ads-para-o-aplicativo-do-seu-site part-1-set-up-snapchat-ads-integration-in-appsflyer=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-snapchat-ads-na-appsflyer h_01KQC7RA5RY1HF9VHC332FVBFR=parte-1-configurar-a-integra%C3%A7%C3%A3o-do-snapchat-ads-na-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RPOSTBKDELAY1=aten%C3%A7%C3%A3o h_01KQC7RA5RZVTM2X3N6WXRTAT8=aten%C3%A7%C3%A3o-1 h_01M520TA4E64EARM6R1EV9QPSR=aten%C3%A7%C3%A3o-2 part-2-set-up-appsflyer-integration-in-snapchat-ads=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-snapchat-an%C3%BAncios h_01KQC7RA5REPX0WDDHT7YWDHMC=parte-2-configurar-a-integra%C3%A7%C3%A3o-da-appsflyer-no-snapchat-an%C3%BAncios h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=importante-1 view-web-attribution-data=visualizar-dados-de-atribui%C3%A7%C3%A3o-web h_01KQC7RA5SKRWGGCKV71MV8J56=visualizar-dados-de-atribui%C3%A7%C3%A3o-web measure-web-attribution-data-with-web-cost=mensurar-os-dados-de-atribui%C3%A7%C3%A3o-web-com-os-custos-da-web h_01KQC7XYSWPTHVDY5R3EG8H4K2=mensurar-os-dados-de-atribui%C3%A7%C3%A3o-web-com-os-custos-da-web traits-and-limitations=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC7RA5SSZB8M8G00NTXG71K=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01KQC80MBB1KCVVNDSFSJHG5ZT=veja-tamb%C3%A9m" />

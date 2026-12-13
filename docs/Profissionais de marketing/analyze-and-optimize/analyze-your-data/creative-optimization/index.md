@@ -15,10 +15,11 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/pt/sections/4419063475217-Otimiza%C3%A7%C3%A3o-de-criativos
 ---
-- [Guia de Onboarding da Otimização de criativos](/docs/creative-optimization-onboarding-guide)
+- [\[Beta\] Otimização de criativos com o MCP da AppsFlyer](/docs/beta-creative-optimization-with-appsflyer-mcp)
+- [Guia de onboarding da otimização de criativos](/docs/creative-optimization-onboarding-guide)
 - [Guia para a otimização de criativos](/docs/creative-optimization-guide)
-- [Dashboard de visão geral: otimização de criativos](/docs/creative-optimization-overview-dashboard)
-- [Otimização de criativos: dashboard Discovery](/docs/creative-optimization-discovery-ai-dashboard)
+- [Dashboard Overview: otimização de criativos](/docs/creative-optimization-overview-dashboard)
+- [Otimização de criativos: dashboard Discovery AI](/docs/creative-optimization-discovery-ai-dashboard)
 - [Otimização de criativos — integrações de parceiros](/docs/creative-optimization-partner-integrations)
-- [Gerenciar criativos](/docs/creative-management)
-- [Creative Optimization—ETL relatórios](/docs/creative-optimization-etl-reporting)
+- [Gestão de criativos](/docs/creative-management)
+- [Relatórios Creative Optimization ETL](/docs/creative-optimization-etl-reporting)

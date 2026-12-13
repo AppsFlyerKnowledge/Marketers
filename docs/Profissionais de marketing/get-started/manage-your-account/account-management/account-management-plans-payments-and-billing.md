@@ -512,7 +512,7 @@ O pagamento de contas com o [status](/docs/account-management-plans-payments-and
 
 <Accordion title="Detalhes de cobrança">
 
-Nessa aba, você pode visualizar e atualizar os detalhes da sua empresa e as pessoas responsáveis por lidar com a cobrança.[![Atenção](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+Nessa aba, você pode visualizar e atualizar os detalhes da sua empresa e as pessoas responsáveis por lidar com a cobrança.![Atenção](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 
