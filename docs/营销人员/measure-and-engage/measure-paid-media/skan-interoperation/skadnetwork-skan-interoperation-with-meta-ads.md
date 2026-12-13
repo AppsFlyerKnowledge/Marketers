@@ -168,7 +168,7 @@ x-zendesk:
 
         1. 从AppsFlyer后台进入**配置** > **SKAN转化值操作台**。
         2. **点击选项图标⋮** ，确认SKAN衡量已开启。  
-           [![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
+           ![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
         3. 选择适合您需求的衡量模式。  
            详情请见<Anchor target="_blank" href="/marketers/zh/docs/skan-conversion-studio">SKAN转化值操作台</Anchor>。
         4. 记下应用内事件的准确名称，在下一步流程中会用到。**请注意：** 事件名称区分大小写。
@@ -224,13 +224,13 @@ x-zendesk:
       <td>
         1. 在Meta ads后台打开events manager（事件管理器），然后 进入**Settings**（设置）选项卡。
 
-           [<Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />](https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg)
+           <Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />
         2. 点击“Settings”选项卡中的**Configure events**（配置事件）。
 
-           [<Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />](https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg)
+           <Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />
         3. 在Events Manager中选择**Import from Partner App**（导入MMP的CV映射构架） 。
 
-           [<Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />](https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png)
+           <Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />
         4. 界面会显示**MMP Connection URL**（MMP对接链接）字段，请将相关链接复制粘贴到该字段中。   
            这是为了向Meta发送CV映射信息，并**让广告主应用中的Facebook SDK停止设置CV**。如果“Import from partner app”（导入MMP的CV映射构架）显示为不可用，请参考[问题排查部分](/docs/skadnetwork-skan-interoperation-with-meta-ads#import-from-partner-app-is-disabled)。
         5. 请按照Meta用户界面中的说明进行操作。完成操作后会出现以下两种结果：
@@ -258,7 +258,7 @@ x-zendesk:
 
         您可以在设置页面的**New App installs Campaign**（新建应用安装广告）部分查看该设置。
 
-        [![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
+        ![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
       </td>
     </tr>
   </tbody>

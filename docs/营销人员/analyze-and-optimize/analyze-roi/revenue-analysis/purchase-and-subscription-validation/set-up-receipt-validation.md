@@ -88,7 +88,7 @@ x-zendesk:
 <Accordion title="1.2 设置 App Store Connect 密钥">
 
 1. 启用收据验证。#enable-receipt-validation
-2. 在 **App Store Connect 密钥** 步骤下，点击 [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **上传** 在 **应用内购买密钥** 字段中上传 p8 文件。
+2. 在 **App Store Connect 密钥** 步骤下，点击 <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" /> **上传** 在 **应用内购买密钥** 字段中上传 p8 文件。
 3. 在名为**App Store Connect密钥**的部分，粘贴您从App Store Connect复制的值。
 
    * **Key ID**
@@ -153,7 +153,7 @@ x-zendesk:
    4. 在**创建私钥**窗口中，
    5. 在**私钥类型**下，选择**JSON**，
 
-      然后单击**创建**。[![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)点击[Create](https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png)，下载JSON格式的密钥文件。[![](https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png)](https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png)
+      然后单击**创建**。![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)点击[Create](https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png)，下载JSON格式的密钥文件。![](https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png)
    6. 保存 JSON 密钥文件，稍后您将上传到 AppsFlyer。 **请注意**：请务必保存密钥，关闭窗口后将无法再次获取。如果您不保存它，您必须创建一个全新的密钥。
 
 </Accordion>
@@ -201,7 +201,7 @@ x-zendesk:
 **要将账户私钥上传到 AppsFlyer，请按照以下步骤操作**:
 
 1. 启用收据验证
-2. 在**服务账户密钥和权限**步骤中，在**上传Google JSON密钥**字段中，点击[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)**上传**。
+2. 在**服务账户密钥和权限**步骤中，在**上传Google JSON密钥**字段中，点击<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />**上传**。
 3. 上传您在[步骤 1.2](#12-configure-your-service-account-in-the-google-cloud-platform)中下载的JSON文件。
 4. 点击**验证密钥。** **请注意：**
 

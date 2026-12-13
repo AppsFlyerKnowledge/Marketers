@@ -109,11 +109,11 @@ x-zendesk:
 
    <Accordion title="Windows">
 
-   p [<Image alt="" src="https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png" width="233px" />](https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png)
+   p <Image alt="" src="https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png" width="233px" />
 
    </Accordion>
 
-2. 如果您想要收集iOS 14.5+设备的IDFA，请在界面弹出ATT授权弹窗时点击**允许**。[![](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
+2. 如果您想要收集iOS 14.5+设备的IDFA，请在界面弹出ATT授权弹窗时点击**允许**。![](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
 3. 在安卓/iOS/Windows界面中点击**Register**，为测试设备加白：
 
    <div id="android::db8cc168" />

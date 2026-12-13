@@ -103,7 +103,7 @@ AppsFlyer支持针对应用和购物广告系列的动态再营销，这类广�
 * 要了解购物广告系列，请点击<Anchor target="_blank" href="https://support.google.com/google-ads/answer/2454022?hl=en">这里</Anchor>。
 * 要了解有关Google再营销广告的更多信息，请点击<Anchor target="_blank" href="https://support.google.com/google-ads/answer/9234180">这里</Anchor> 。
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
 ### 对非应用程序活动（需求生成和搜索引擎营销）的支持
 

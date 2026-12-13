@@ -94,7 +94,7 @@ x-zendesk:
 <Accordion title="1.2 在AppsFlyer中设置App Store Connect密钥">
 
 1. <Anchor target="_blank" href="/marketers/zh/docs/about-roi360-store-revenue#启用-roi360-店铺收入">启用 ROI360 商店收入</Anchor>。
-2. 在 **“App Store Connect 密钥**”步骤下，点击[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)**“应用内购买”密钥**字段中的 **“上传**”按钮，上传 p8 文件。
+2. 在 **“App Store Connect 密钥**”步骤下，点击<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />**“应用内购买”密钥**字段中的 **“上传**”按钮，上传 p8 文件。
 3. 在名为**App Store Connect密钥**的部分，粘贴您从App Store Connect复制的值。
 
    * **Key ID**
@@ -196,7 +196,7 @@ x-zendesk:
 3. 在**Permissions**（权限）部分，进入**Account permissions**（账号权限）选项卡，然后同时勾选以下两项：
 
    * View financial data, orders, and cancellation survey responses（查看财务数据、订单和取消订阅问卷答复）
-   * Manage orders and subscriptions（管理订单和订阅）[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * Manage orders and subscriptions（管理订单和订阅）![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. 在**App permissions**（应用权限）标签页中，点击**Add app**（添加应用），然后选择应用。如有需要可添加多个应用。
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />

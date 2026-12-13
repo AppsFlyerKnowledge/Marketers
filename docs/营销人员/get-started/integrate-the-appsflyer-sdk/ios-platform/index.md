@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551263106577
 ---
-- [AppsFlyer iOS SDK版本说明](/docs/appsflyer-ios-sdk-release-notes)
+- [AppsFlyer iOS SDK 版本说明](/docs/appsflyer-ios-sdk-release-notes)
 - [Updating to iOS SDK V6 and plugins](/docs/updating-to-ios-sdk-v6-and-plugins)
 - [Apple App Clips integration guide](/docs/apple-app-clips-integration-guide)
 - [Apple Bundle ID查询指南](/docs/finding-the-apple-bundle-id)

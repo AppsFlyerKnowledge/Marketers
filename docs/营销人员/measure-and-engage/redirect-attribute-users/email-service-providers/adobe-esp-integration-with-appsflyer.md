@@ -59,7 +59,7 @@ It consists of a subdomain and your main domain, such as mail.yourbrand.com. Dif
 
 <Accordion title="Step 2. Use a OneLink template for your email campaign">
 
-Create a <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor> and configure Universal Links/App Links under "When app is installed". This template will be used later to create OneLink links for your email campaigns.
+Create a <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor> and configure Universal Links/App Links under "When app is installed". This template will be used later to create OneLink links for your email campaigns.
 
 *If you already have an existing OneLink template configured that enables Universal Links/App Links, you can use it.
 

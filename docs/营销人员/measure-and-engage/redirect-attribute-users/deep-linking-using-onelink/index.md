@@ -16,7 +16,7 @@ x-zendesk:
 - [원링크 커스텀 링크 : 네이버검색광고 키워드 치환변수 활용법](/docs/ko-21679541887633)
 - [OneLink指南](/docs/onelink-guide)
 - [OneLink Standalone Deep Linking Suite](/docs/onelink-standalone-deep-linking-suite)
-- [创建OneLink模板](/docs/create-a-onelink-template)
+- [创建 OneLink 模板](/docs/create-a-onelink-template)
 - [为您的广告系列创建 OneLink 链接](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink)
 - [导出OneLink URL：](/docs/export-onelink-urls)
 - [OneLink问题排查及疑难解答](/docs/onelink-troubleshooting-and-faq)

@@ -81,7 +81,7 @@ AppsFlyer 通过 ESP 集成解决方案解决了这个问题，使 AppsFlyer 能
 
 <Accordion title="第2步：为您的电子邮件活动使用OneLink模板">
 
-创建一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板</Anchor>并在"**应用安装时**"下配置通用链接/应用链接。此模板将在稍后用于为您的电子邮件活动创建OneLink链接。
+创建一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板</Anchor>并在"**应用安装时**"下配置通用链接/应用链接。此模板将在稍后用于为您的电子邮件活动创建OneLink链接。
 
 *如果您已经配置了一个现有的OneLink模板以启用通用链接/应用链接，您可以使用它。
 

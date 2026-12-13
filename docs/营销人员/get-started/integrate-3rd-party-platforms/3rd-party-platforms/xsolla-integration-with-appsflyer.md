@@ -87,6 +87,14 @@ iOS应用的面板中会显示<Anchor target="_blank" href="/marketers/zh/docs/a
 
 <Image align="center" alt="default_postbacks.png" src="https://files.readme.io/d78c2e8335e80c3a1b18b57ba3b2974ffd5622a3728c85b6ecd89569b48e905b-14963640623505.png" />
 
+<div id="migrating-an-existing-pba-integration" />
+
+<div id="setting-up-the-web-sdk-integration" />
+
+<div id="important-1" />
+
+<div id="setting-up-the-web-integration" />
+
 <div id="in-app-event-postbacks" />
 
 #### 应用内事件回传
@@ -142,8 +150,6 @@ Xsolla的渠道对接不支持广告收入数据。
 
 </Accordion>
 
-<div id="setting-up-the-pba-web-sdk-integration" />
-
 ## 设置PBA Web SDK对接
 
 对接后，您可以在PBA面板中查看LTV（数据与相关洞察，分析应用表现。
@@ -165,8 +171,6 @@ Xsolla的渠道对接不支持广告收入数据。
    5. 在**AppsFlyer Dev Key**字段中，输入 AppsFlyer 网络开发者密钥。请参见下文了解如何[在 AppsFlyer 中获取密钥](/docs/xsolla-integration-with-appsflyer#在appsflyer中查找网络开发者密钥)。
    6. 点击**连接**。
 
-<div id="finding-the-web-dev-key-in-appsflyer" />
-
 #### 在AppsFlyer中查找网络开发者密钥
 
 1. 在**我的应用**页面，点击**查看品牌套件**。
@@ -178,6 +182,8 @@ Xsolla的渠道对接不支持广告收入数据。
 
 ## 在AppsFlyer中识别Xsolla的事件
 
+<div id="web-performance-measurement-integration" />
+
 <div id="tech-partner-s2s-integration" />
 
 ### 技术合作伙伴 (S2S) 对接方式：
@@ -188,8 +194,6 @@ Xsolla会向AppsFlyer发送2类应用内事件：
 * **xsolla-billing-refund** - 代表用户发起了购买退款
 
 这两个事件都会作为应用内事件出现在AppsFlyer中。
-
-<div id="web-sdk-integration" />
 
 ### Web SDK对接方式：
 

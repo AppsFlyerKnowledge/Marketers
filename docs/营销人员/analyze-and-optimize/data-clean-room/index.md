@@ -14,9 +14,9 @@ x-zendesk:
 ---
 - [数据净室简介 <span class="af-star">★</span>](/docs/data-clean-room-overview)
 - [数据净室——云存储工具设置指南](/docs/data-clean-room-setting-up-cloud-services)
-- [（参见数据净室——数据连接使用指南）。](/docs/data-clean-room-working-with-connections)
+- [Data Clean Room—Working with connections](/docs/data-clean-room-working-with-connections)
 - [数据净室——数据源使用指南](/docs/data-clean-room-working-with-sources)
-- [数据净室——数据源使用指南](/docs/data-clean-room-working-with-reports)
+- [Data Clean Room—Working with reports](/docs/data-clean-room-working-with-reports)
 - [Data Clean Room—Creating Attribution data reports](/docs/data-clean-room-creating-attribution-data-reports)
 - [Data Clean Room—Creating In-app event reports](/docs/data-clean-room-creating-in-app-event-reports)
 - [Data Clean Room—Dynamic Query](/docs/data-clean-room-dynamic-query)

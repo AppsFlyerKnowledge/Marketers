@@ -13,7 +13,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/zh-cn/sections/12192554266385-TikTok-for-Business
 ---
-- [TikTok for Business高级SRN对接设置](/docs/tiktok-for-business-advanced-srn-integration-setup)
+- [TikTok for Business 高级 SRN 对接设置](/docs/tiktok-for-business-advanced-srn-integration-setup)
 - [TikTok商业版—为网站应用创建网络广告活动](/docs/tiktok-for-business-create-web-campaigns-for-website-apps)
 - [TikTok for Business—Create web-based campaigns](/docs/tiktok-for-business-create-web-based-campaigns)
 - [TikTok for Business—Web integration setup for PC and console apps](/docs/tiktok-for-business-web-integration-setup-for-pc-and-console-apps)

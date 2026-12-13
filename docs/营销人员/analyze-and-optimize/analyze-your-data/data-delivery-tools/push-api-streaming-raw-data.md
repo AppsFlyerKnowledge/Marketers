@@ -158,9 +158,9 @@ x-zendesk:
 | --- | --- | --- | --- |
 | 1 | 方法 | POST 或者 GET |  |
 | 2 | 端点URL | - |  |
-| 3 | 事件消息类型 | <ul><li>选择至少一种事件消息类型。</li><li>必须要先记录到至少一个应用内事件后，您才能勾选对应的应用内事件消息，否则该选项将显示为不可用。</li></ul>[![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png)](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
+| 3 | 事件消息类型 | <ul><li>选择至少一种事件消息类型。</li><li>必须要先记录到至少一个应用内事件后，您才能勾选对应的应用内事件消息，否则该选项将显示为不可用。</li></ul>![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
 | 4 | <ul><li>字段</li><li>字段列表是所有消息类型共有的</li></ul> | **<span id="01H8E8DET2PBGQAKHJY40R1P9Z"></span>重要提示**<br />选择全部并不会自动包含将来添加的消息字段。要包含新字段，您必须手动更新选择。<br /><br /><br /><br />选择所需的字段。<ul><li>最常用的字段是默认勾选的</li><li>空/null的字段不会被发送</li></ul> |  |
-| 5 | 应用内事件类型 | 您可以按应用内事件进行筛选，以控制发送到端点的流量。<ul><li>您可以选择一个、多个或所有应用内事件。请注意：如果事件未显示在列表中，请直接搜索该事件。</li><li>应用内事件必须至少被记录到一次，相应的消息选项才会显示为可选。 必要情况下可使用<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor>来发送事件。</li><li>[![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
+| 5 | 应用内事件类型 | 您可以按应用内事件进行筛选，以控制发送到端点的流量。<ul><li>您可以选择一个、多个或所有应用内事件。请注意：如果事件未显示在列表中，请直接搜索该事件。</li><li>应用内事件必须至少被记录到一次，相应的消息选项才会显示为可选。 必要情况下可使用<Anchor target="_blank" href="/marketers/zh/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor>来发送事件。</li><li>![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
 
 </Accordion>
 
@@ -181,7 +181,7 @@ x-zendesk:
 5. 选择一种或多种事件类型。**请注意**：如果应用内事件消息显示为不可用，说明尚未记录到任何应用内事件。
 6. 选择Push API消息中需要包含的字段。请注意：
    * 消息中始终包含必填字段：应用ID、事件名称、事件时间、IDFA（iOS）或Advertising ID（安卓）
-   * 使用下图中描绘的控件选择可选字段。[![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
+   * 使用下图中描绘的控件选择可选字段。![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
      * 最常用的字段是默认勾选的您可以手动取消这些选项。
      * 根据需要选择可选字段。
      * 点击**清除全部**，清除所有可选字段。

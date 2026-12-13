@@ -62,7 +62,7 @@ AppsFlyer的SDK支持多种功能，包括：追踪激活与卸载、referral、
 
 1. **Dev key：** 用于配置SDK的唯一标识符和身份验证令牌，同时用于加密信息、验证客户端账号或调用API程序。  
    同一账户下多个应用的dev key通常相同。了解更多关于<Anchor target="_blank" href="/marketers/zh/docs/app-settings#sdk-authentication-dev-key">dev key</Anchor>的信息。
-2. **OneLink template ID：** 用于生成OneLink链接的模板ID。了解更多关于<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">创建OneLink模板</Anchor>的信息。  
+2. **OneLink template ID：** 用于生成OneLink链接的模板ID。了解更多关于<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">创建OneLink模板</Anchor>的信息。  
    **要获取特定模板的ID，请按以下步骤操作：**  
    1. 从AppsFlyer后台进入**用户体验与深度链接** > **OneLink 自定义链接。**
    2. 在**OneLink 模板**菜单中，选择所需的模板。

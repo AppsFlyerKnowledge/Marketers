@@ -102,7 +102,7 @@ AppsFlyer会收集您的激活和事件数据并对其进行汇总。数据汇�
 
 <Accordion title="Exceeded_Campaign_Limit">
 
-**[![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
+**![](https://files.readme.io/6b96713b7a7ef6dc781fdd6d8b61507788bf79b452cfe2a3aa6fd80d7be71e0b-115016680246.png)**
 
 * 一天内独立广告系列名称的数量上限为3000个。
   * 也就是说任意一天内，从第3001个开始的所有广告系列都会被归到名为**Exceeded\_Campaign\_Limit**的渠道分组中。

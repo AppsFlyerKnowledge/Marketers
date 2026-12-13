@@ -34,7 +34,7 @@ Movable Ink is a dynamic content optimization partner that provides personalized
 * For email campaigns, you'll need to have your email service provider (ESP) integration in place.  
   A list of AppsFlyer-supported ESPs can be found <Anchor target="_blank" href="/marketers/zh/docs/email-service-provider-esp-integration-guide">here.</Anchor>
 * Integration of the AppsFlyer <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-urlresolver-client">URL Resolver code</Anchor> snippet into your mobile apps (it is responsible for resolving the Movable Ink wrapped link).
-* OneLink is set up and supports Universal Links/App Links. <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">Learn more</Anchor>
+* OneLink is set up and supports Universal Links/App Links. <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">Learn more</Anchor>
 
 **To set up the integration:**
 
@@ -81,6 +81,6 @@ Movable Ink is a dynamic content optimization partner that provides personalized
 
 ## Traits and limitations
 
-See additional <Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#特点与局限性">attribution link traits and limitations</Anchor>.
+See additional <Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#特性与限制">attribution link traits and limitations</Anchor>.
 
 <div data-zendesk-anchors="h_01J8HQFV2ZYYN7G1FDA1DH1GV3=about-the-integration h_01J8HX53FVT1N4MG2HPE743RTS=about-the-integration h_01J710N8QBFHSX9BS6H0NFY918=set-up-the-integration 01J9GSWGHBA01N227MCEV91YMV=note h_01J9GAS3T6STFKHD4C6Z6GYFMF=traits-and-limitations" />

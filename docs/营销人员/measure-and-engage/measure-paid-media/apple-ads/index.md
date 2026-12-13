@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551310453393-Apple-Ads
 ---
-- [Apple Ads（搜索广告）对接设置](/docs/apple-ads-integration-setup)
+- [Apple Ads 对接设置](/docs/apple-ads-integration-setup)
 - [Adquant by Kenshoo Apple Ads marketing partner—campaign configuration](/docs/adquant-by-kenshoo-apple-ads-marketing-partner-campaign-configuration)
 - [Bidalgo Apple Ads marketing partner—campaign configuration](/docs/bidalgo-apple-ads-marketing-partner-campaign-configuration)
 - [SearchAds.com (by MobileAction) setup](/docs/searchads-com-by-mobileaction-setup)

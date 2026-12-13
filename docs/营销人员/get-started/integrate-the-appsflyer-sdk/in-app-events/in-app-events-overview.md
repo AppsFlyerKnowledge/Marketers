@@ -318,7 +318,7 @@ AppsFlyer使用<Anchor target="_blank" href="https://openexchangerates.org/">Ope
 
 > 📘 **注意**
 >
-> 应用内事件的参数值仅可在<Anchor target="_blank" href="/marketers/zh/docs/raw-data-reporting-overview#应用内事件">原始数据的应用内事件报告</Anchor>中查看。它们不会显示在概览、事件或活动面板中，也不会出现在汇总数据报表中。
+> 应用内事件的参数值仅可在<Anchor target="_blank" href="/marketers/zh/docs/raw-data-reporting-overview#in-app-events应用内事件">原始数据的应用内事件报告</Anchor>中查看。它们不会显示在概览、事件或活动面板中，也不会出现在汇总数据报表中。
 
 </Accordion>
 

@@ -651,7 +651,7 @@ AppsFlyer provides a variety of social media apps landing page templates. Elemen
 
 If you haven't implemented OneLink for your app:
 
-1. Configure <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor>.
+1. Configure <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor>.
 2. Create a <Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink URL</Anchor> based on the template.
 3. In the script, replace https://yourapp.onelink.me/abcd with your OneLink URL.
 

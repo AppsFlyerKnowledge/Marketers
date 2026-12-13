@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551190827921
 ---
-- [AppsFlyer安卓SDK版本说明](/docs/appsflyer-android-sdk-release-notes)
+- [AppsFlyer 安卓 SDK 版本说明](/docs/appsflyer-android-sdk-release-notes)
 - [在安卓SDK中集成OAID](/docs/android-oaid-implementation-in-the-sdk)
 - [基于Manifest的AppsFlyer出厂预装归因（安卓）](/docs/appsflyer-factory-preinstall-using-manifest-android)
 - [Using AppsFlyer with TWA](/docs/using-appsflyer-with-twa)

@@ -105,8 +105,6 @@ x-zendesk:
 >
 > 然后，AppsFlyer**会将点击/激活归因到Mark指定的媒体渠道和广告**。
 
-<div id="important" />
-
 > 🚧 **重要提示！**
 >
 > AppsFlyer的智能横幅和iOS Safari的Smart App Banner两者之间只能选择一种，切勿同时使用，否则会使移动端网页无法正常显示，并造成归因差异。
@@ -200,7 +198,7 @@ x-zendesk:
 9. 【推荐】建议设置默认归因参数**Channel name**（流量入口名称），这样就能将所有来自智能横幅的激活归因到具体的流量入口，并能在**群组报告**、**数据总览面板**、**留存报告**等多种报告中将同一个流量入口下多个媒体渠道的数据进行汇总。
 10. <span id="2-banner-group-setup-step10"></span>【可选】如果您想要使用该横幅组来记录用户点击横幅后的再互动情况，请打开**再营销**开关。如需进一步了解再营销解决方案，请参阅<Anchor target="_blank" href="/marketers/zh/docs/retargeting-attribution-guide">再营销归因指南</Anchor>。
 
-    <div id="important-1" />
+    <div id="important" />
 
     > 🚧 **重要提示！**
     >

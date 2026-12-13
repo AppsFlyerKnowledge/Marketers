@@ -98,7 +98,7 @@ x-zendesk:
         3. 选择相关应用，获取其解密密钥。
         4. 从页面左侧进入**Settings** > **Basic**。
 
-           [![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+           ![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
         5. 向下滚动至**Android**板块，您就会在**Package Names**字段下的**Install Referrer decryption key**中看到您的解密密钥。**请注意**： 这个板块就是您之前配置包名和Google Play Store的地方。
 
         **请按以下步骤在AppsFlyer后台启用Referrer机制：**

@@ -100,6 +100,8 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 6. 填写**访问令牌**字段。您可以按照这里的说明来获取该token信息。
 7. 打开<strong>限制Meta Ads对用户个人信息的使用（CCPA）</strong>开关，以确保数据的使用方式符合相关的<Anchor target="_blank" href="/marketers/zh/docs/send-opendsr-api-requests">数据保护法</Anchor>规定。
 
+   <div id="note-4" />
+
    <div id="note-3" />
 
    > 📘 **注意**
@@ -127,9 +129,9 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
    * **所有媒体渠道，包括自然流量**：回传所有带量渠道以及自然量的事件。
 7. 在**包括**列中，选择是否将事件与其收入值一起发送。请见<Anchor target="_blank" href="/marketers/zh/docs/in-app-event-postback-configuration#回传内容">回传中包含的数据</Anchor>。
 
-   <div id="note-5" />
+   <div id="note-6" />
 
-   <div id="note-4" />
+   <div id="note-5" />
 
    <div id="important" />
 
@@ -161,7 +163,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
    1. 在Meta Ads中选择一个要作为投放目标的自定义事件，并将其标记为转化行为（conversion action）。
    2. 进入AppsFlyer面板，在**Meta Web**对接页面中的**应用内事件**部分选择一个AppsFlyer事件，将其映射到渠道侧的自定义事件（在**渠道映射事件**一列中选择CUSTOM），并使用Meta Ads中的转化行为名称（conversion action）为其命名。
 
-   <div id="note-6" />
+   <div id="note-7" />
 
    > 📘 **注意**
    >
@@ -209,7 +211,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **注意**
 >
@@ -262,7 +264,7 @@ https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_sou
 
 要在控制面板和<Anchor target="_blank" href="/marketers/zh/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">成本 ETL 报告</Anchor>中查看 Meta Ads 的网络归因数据和网络成本数据的完整性能视图，请确保您拥有<Anchor target="_blank" href="/marketers/zh/docs/roi360-onboarding-guide#roi360简介">ROI360 软件包</Anchor>，并完成以下设置：
 
-1. 通过以下方式将成本连接到您的网站应用程序`facebook_int`（并非通过）`metaweb_int` ）从 **“成本”** 选项卡或 **“成本设置”** 页面。有关如何连接成本的更多信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用cost-api">设置 ROI360 成本 API 以测量成本数据</Anchor>。
+1. 通过以下方式将成本连接到您的网站应用程序`facebook_int`（并非通过）`metaweb_int` ）从 **“成本”** 选项卡或 **“成本设置”** 页面。有关如何连接成本的更多信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/set-up-roi360-cost-api-to-measure-cost-data#启用-cost-api">设置 ROI360 成本 API 以测量成本数据</Anchor>。
 2. 请提供活动 ID（`af_c_id` ）在着陆页 URL 中。确保 URL 包含完整的广告系列层级结构，以便以最精细的级别查看与网络归因匹配的成本、点击次数和展示次数。
 
 <div id="traits-and-limitations" />

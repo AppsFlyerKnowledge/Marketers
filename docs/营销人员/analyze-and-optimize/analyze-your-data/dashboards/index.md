@@ -14,7 +14,7 @@ x-zendesk:
 ---
 - [Getting started with AppsFlyer dashboards <span class="af-star">★</span>](/docs/getting-started-with-appsflyer-dashboards)
 - [My Dashboards](/docs/my-dashboards)
-- [My Dashboards中的活跃维度指标](/docs/activity-metrics-in-my-dashboards)
+- [My Dashboards 中的活跃数据指标](/docs/activity-metrics-in-my-dashboards)
 - [【Beta】在My Dashboards中设置自定义指标](/docs/beta-set-up-custom-metrics-in-my-dashboards)
 - [群组与留存面板](/docs/cohort-and-retention-dashboard)
 - [数据总览面板中的iOS指标（SKAN与AppsFlyer指标并列显示）](/docs/ios-metrics-in-the-overview-dashboard-skan-and-appsflyer-metrics-side-by-side)
@@ -26,5 +26,5 @@ x-zendesk:
 - [自定义控制面板](/docs/custom-dashboards)
 - [Using PBA dashboards](/docs/using-pba-dashboards)
 - [PBA网页端归因面板](/docs/pba-website-attribution-dashboard)
-- [网页助攻激活](/docs/pba-web-assisted-installs)
+- [PBA Web-Assisted Installs](/docs/pba-web-assisted-installs)
 - [SDK information (version & consent) dashboard](/docs/sdk-information-version-consent-dashboard)

@@ -65,7 +65,7 @@ OneLink 智能脚本 有两个版本：
 **前期准备**
 
 * 拥有一个 AppsFlyer 账户，且账户中至少有一个应用。
-* 一个用作 [OneLinkURL 参数](/docs/set-up-smart-script-to-convert-web-visitors#arguments)的值的 <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink 模板</Anchor>。
+* 一个用作 [OneLinkURL 参数](/docs/set-up-smart-script-to-convert-web-visitors#arguments)的值的 <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink 模板</Anchor>。
 
 <div id="how-to-create-a-onelink-smart-script" />
 
@@ -381,7 +381,7 @@ Web referrer 映射可帮助您了解用户是从哪个页面进入您的网站�
 
 为桌面用户设置脚本：
 
-* 在您的 <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink 模板</Anchor>中，为**在桌面设备上点击链接时**设置目标 URL。该 URL 应重定向到专用的网页/落地页。该落地页可包含一个 Web 表单，用户可填写其详细信息，以接收包含应用下载链接的短信或 email。您需要自行创建网页表单，并在脚本中提供其 URL。
+* 在您的 <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink 模板</Anchor>中，为**在桌面设备上点击链接时**设置目标 URL。该 URL 应重定向到专用的网页/落地页。该落地页可包含一个 Web 表单，用户可填写其详细信息，以接收包含应用下载链接的短信或 email。您需要自行创建网页表单，并在脚本中提供其 URL。
 
 **结果**：脚本会检测用户所使用的设备或平台。如果是桌面端，脚本会生成一个传出 OneLink URL，将用户重定向到您专用的网页/落地页。
 

@@ -140,7 +140,7 @@ x-zendesk:
 
 > 📘 **注意事项**
 >
-> 仅适用于iOS应用：仅适用于iOS应用：通过回传和<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">报告</Anchor>与共享渠道数据时，您对这些数据的控制范围取决于**高级隐私模式（用于iOS14.5+）**<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#高级隐私保护">的启用状态</Anchor>：
+> 仅适用于iOS应用：仅适用于iOS应用：通过回传和<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions">报告</Anchor>与共享渠道数据时，您对这些数据的控制范围取决于**高级隐私模式（用于iOS14.5+）**<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#advanced-privacy">的启用状态</Anchor>：
 
 </Accordion>
 

@@ -1,5 +1,5 @@
 ---
-title: Changing app currency settings
+title: 更改应用配置中的币种设置
 metadata:
   keywords:
     - Marketers
@@ -12,82 +12,92 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-12-24T08:22:42Z'
-  edited_at: '2026-10-13T00:45:07Z'
+  edited_at: '2026-11-12T12:59:55Z'
   id: 42223406543249
   locale: zh-cn
   section: Manage your apps
   section_id: 6551015977105
   url: https://support.appsflyer.com/hc/zh-cn/articles/42223406543249
 ---
-> **At a glance:** Easily manage your app’s currency settings to align your revenue reporting with your business needs. This article clarifies how currency changes impact your historical and future data, helps you understand who can make changes, and outlines the required approval steps.
+> **概览：** 轻松管理应用的币种设置，让收入报告符合业务需求。本文说明更改币种将如何影响历史数据和未来数据、谁有权更改币种，以及更改币种所需的审批步骤。
 
-## **About changing app currency settings**
+<div id="about-changing-app-currency-settings" />
 
-By default, your AppsFlyer dashboards display data using your selected local currency. You can easily switch to USD view at any time without changing the actual currency settings of your app.
+## **关于更改应用币种设置**
 
-If you're viewing data from multiple apps with different local currencies, the dashboard defaults to USD automatically.
+默认情况下，AppsFlyer 数据面板会使用您选择的本地币种显示数据。您可以随时切换到美元视图，无需更改应用的实际币种设置。
 
-## **Who can change the app currency?**
+如果您查看了来自多个应用的数据，且这些应用使用不同的本地币种，数据面板会自动默认以美元显示。
 
-Currency changes depend on your app's existing data:
+<div id="who-can-change-the-app-currency" />
 
-* **Apps without revenue or cost:** You can change the currency directly.
-* **Apps with revenue or cost:** Only an **AppsFlyer admin** can perform the change.  
-  To request a currency change:
+## **谁可以更改应用币种？**
 
-1. Contact your AppsFlyer representative or submit a support ticket.
-2. Provide your app details.
-3. Attach written approval acknowledging the impact on reporting.
+币种更改取决于您应用中的现有数据：
 
-## **How currency changes impact your data**
+* **没有收入或成本数据的应用：** 您可以直接更改币种。
+* **有收入或成本数据的应用：** 只有 **AppsFlyer 管理员**可以更改币种。  
+  如需申请更改币种：
 
-Changing your app currency impacts revenue data display and accuracy:
+1. 联系您的 AppsFlyer 代表或提交支持工单。
+2. 提供您的应用详情。
+3. 附上书面批准文件，确认已知悉更改对报告的影响。
+
+<div id="how-currency-changes-impact-your-data" />
+
+## **更改币种如何影响数据**
+
+更改应用币种会影响收入数据的显示和准确性：
 
 <div id="future-data" />
 
-<Accordion title="Future data">
+<Accordion title="未来数据">
 
-Once the currency changes, all future events with the af\_revenue parameter use the new currency. Reports after the change will reflect this, but reports spanning the change date may show mixed currencies.
+币种更改后，今后所有包含 af\_revenue 参数的事件均使用新币种。更改后的报告会反映新币种，但时间范围跨越更改日期的报告可能包含不同币种的数据。
 
 </Accordion>
 
 <div id="historical-data-accuracy" />
 
-<Accordion title="Historical data accuracy">
+<Accordion title="历史数据的准确性">
 
-Historical data remains, but becomes inaccurate:
+历史数据仍会保留，但可能存在准确性问题：
 
-* Revenue events before the change remain in the old currency.
-* Revenue events after the change use the new currency.
-* This mixture causes inaccuracies in metrics like LTV and ROAS.
+* 更改前的收入事件仍使用原币种。
+* 更改后的收入事件使用新币种。
+* 币种混用会导致 LTV 和 ROAS 等指标不准确。
 
-The impact varies:
+影响如下：
 
-* **Extensive revenue history:** Significant discrepancies.
-* **Minimal revenue history:** Lesser impact.
+* **历史收入数据较多：** 差异较大。
+* **历史收入数据较少：** 影响较小。
 
 </Accordion>
 
-### **Example**
+<div id="example" />
+
+### **示例**
 
 <div id="reporting-impacts" />
 
-<Accordion title="Reporting impacts">
+<Accordion title="报告影响">
 
-If you change your app currency on **October 1**, here's how revenue reporting methods are affected:
+如果您在 **10/1** 更改应用货币，收入报告方法将受到以下影响：
 
-| **Reporting method** | **Before Oct 1** | **Spanning Oct 1** | **After Oct 1** |
+| **报表类型** | **10/1 之前** | **跨 10/1** | **10/1 之后** |
 | --- | --- | --- | --- |
-| **LTV & Cohort (D0–180)** | Mixed currencies (inaccurate) | Mixed currencies (inaccurate) | Accurate |
-| **Activity** | Shows previous currency | Mixed currencies (inaccurate) | Accurate |
-| **SSOT** | Accurate up to 7 days before the change | Mixed currencies (inaccurate) | Accurate |
+| **LTV & 群组（D0–180）** | 混用不同货币（数据不准确） | 混用不同货币（数据不准确） | 准确 |
+| **活动** | 显示更改前的货币 | 混用不同货币（数据不准确） | 准确 |
+| **SSOT** | 截至更改前 7 天的数据准确 | 混用不同货币（数据不准确） | 准确 |
 
 </Accordion>
 
-> 🚧 **Important!**
->
-> * Currency changes are **permanent**.
-> * Historical data **cannot be converted or restored**.
-> * Confirm all implications with your AppsFlyer account manager before making changes.
+<div id="important" />
 
-<div data-zendesk-anchors="h_01KD7Q6FR8VKG3HGXDJC6YB5J3=about-changing-app-currency-settings h_01KD7Q6FR96NRV4SBRQ8YEW12X=who-can-change-the-app-currency h_01KD7Q6FRB9TCV2N0KT2N4599A=how-currency-changes-impact-your-data h_01KD7QJQ4FF197R69RAD5Q6KKT=future-data h_01KD7QM57R8TJY5T10R36EB1P9=historical-data-accuracy h_01KD7QW856FFEQ779153KNCYW6=example h_01KD7QG6CB2KFGXE6D4M46B65H=reporting-impacts h_01KD7QS7EYS21KX0Q9WB7ETV99=important" />
+> 🚧 **重要提示！**
+>
+> * 货币更改是**永久性的**。
+> * 历史数据**无法转换或恢复**。
+> * 更改前，请与您的 AppsFlyer 客户经理确认所有影响。
+
+<div data-zendesk-anchors="about-changing-app-currency-settings=%E5%85%B3%E4%BA%8E%E6%9B%B4%E6%94%B9%E5%BA%94%E7%94%A8%E5%B8%81%E7%A7%8D%E8%AE%BE%E7%BD%AE h_01KD7Q6FR8VKG3HGXDJC6YB5J3=%E5%85%B3%E4%BA%8E%E6%9B%B4%E6%94%B9%E5%BA%94%E7%94%A8%E5%B8%81%E7%A7%8D%E8%AE%BE%E7%BD%AE who-can-change-the-app-currency=%E8%B0%81%E5%8F%AF%E4%BB%A5%E6%9B%B4%E6%94%B9%E5%BA%94%E7%94%A8%E5%B8%81%E7%A7%8D h_01KD7Q6FR96NRV4SBRQ8YEW12X=%E8%B0%81%E5%8F%AF%E4%BB%A5%E6%9B%B4%E6%94%B9%E5%BA%94%E7%94%A8%E5%B8%81%E7%A7%8D how-currency-changes-impact-your-data=%E6%9B%B4%E6%94%B9%E5%B8%81%E7%A7%8D%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E6%95%B0%E6%8D%AE h_01KD7Q6FRB9TCV2N0KT2N4599A=%E6%9B%B4%E6%94%B9%E5%B8%81%E7%A7%8D%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E6%95%B0%E6%8D%AE h_01KD7QJQ4FF197R69RAD5Q6KKT=future-data h_01KD7QM57R8TJY5T10R36EB1P9=historical-data-accuracy example=%E7%A4%BA%E4%BE%8B h_01KD7QW856FFEQ779153KNCYW6=%E7%A4%BA%E4%BE%8B h_01KD7QG6CB2KFGXE6D4M46B65H=reporting-impacts h_01KD7QS7EYS21KX0Q9WB7ETV99=%E9%87%8D%E8%A6%81%E6%8F%90%E7%A4%BA" />

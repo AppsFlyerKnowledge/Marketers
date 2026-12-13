@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Full cost reporting for Meta non-mobile campaigns in ROI360'
+title: 公告：ROI360 新增 Meta 非移动端广告完整成本数据报告
 deprecated: false
 hidden: false
 metadata:
@@ -14,79 +14,80 @@ x-zendesk:
   content_tags:
     - Marketers
   created_at: '2026-11-01T08:56:35Z'
-  edited_at: '2026-11-02T08:47:17Z'
+  edited_at: '2026-11-04T13:13:42Z'
   id: 52545079276561
-  locale: en-us
+  locale: zh-cn
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/52545079276561-Bulletin-Full-cost-reporting-for-Meta-non-mobile-campaigns-in-ROI360
+  url: https://support.appsflyer.com/hc/zh-cn/articles/52545079276561
 ---
-| **Section** | **Details** |
+| **栏目** | **详情** |
 | --- | --- |
-| **What's new** | After this update, ROI360 now reports the full cost of Meta non-mobile campaigns in the Channel and Geo reports, and the number of reported Meta clicks has increased. This change resolves the known discrepancy between Meta's dashboard and the Geo and Channel reports.<br /><br />Meta reports the cost of non-mobile campaigns without app IDs. ROI360 attributes this cost to apps that have attribution in AppsFlyer and splits it across those apps in proportion to each app's conversions. This approach applies to both the Geo and Channel reports. After the update:<ul><li>The cost at the campaign level is the same in the Geo and Channel reports because both reports include all costs Meta reports.</li><li>The app-level cost can differ between the Geo and Channel reports. ROI360 splits the cost across apps by matching the cost breakdown to the conversion breakdown. Because the two reports use different granularity (geo and channel), the conversion breakdown per app differs, so the cost allocated to each app differs too.</li></ul> |
-| **Effective date** | November 9, 2026<br /><br />The changes go live gradually. They apply to new data going forward and backfill historical data for the last 7 days. |
-| **What you need to do** | If you apply in-house logic to complete the cost from Meta in the Channel and Geo reports, remove this logic after the update goes live to avoid over-reporting the cost. |
-| **What you should know** | **Channel report**<ul><li>Change: Today, ROI360 measures only the cost that clearly maps to a mobile app (iOS or Android). After this update, ROI360 reports the total cost of Meta non-mobile campaigns and resolves the apps using attribution data and cost-split logic. This closes the known discrepancy with Meta.</li><li>Impact: The total cost in the Channel report increases at the campaign and app levels to match your actual Meta spend.</li></ul>For an example, see the [Channel report example](#REPLACE_CHANNEL_EXAMPLE_ID).<br /><br />**Geo report**<ul><li>Change: Today, geo-level cost for Meta non-mobile campaigns is available only to beta customers. After this update, geo-level cost is available to all customers in the dashboard and in the Cost ETL Geo report. ROI360 allocates costs across geos and attributed apps using cost-split logic.</li><li>Impact: The total cost measured from Meta with Geo granularity increases at the campaign and app levels.</li></ul>For an example, see the [Geo report example](#REPLACE_GEO_EXAMPLE_ID).<br /><br />**Clicks metric**<ul><li>Change: **After this update, ROI360 uses a different Meta metric for clicks.** Today, ROI360 uses Meta's Inline clicks metric, which measures only the number of clicks on links to selected destinations or experiences, on or off Meta-owned properties. After this update, ROI360 uses Meta's clicks metric, which measures the total number of ad clicks. This can include inline link clicks, page likes, post comments, and event responses.</li><li>Impact: Reported clicks from Meta increase.</li></ul> |
+| **更新内容** | 本次更新后，ROI360 将在「渠道」和「地理位置」报告中完整报告 Meta 非移动端营销活动的成本数据，报告中的 Meta 点击量会有所增加。此次调整解决了 Meta 后台与「地理位置」和「渠道」报告之间已知的数据差异。<br /><br />Meta 不会在非移动端营销活动的成本数据中提供应用 ID。 ROI360 会将这部分成本归因到在 AppsFlyer 中有归因数据的应用，并根据各应用的转化量占比拆分成本。这一处理方式同时适用于「地理位置」和「渠道」报告。更新后：<ul><li>由于两份报告均纳入 Meta 报告的全部成本，因此「地理位置」和「渠道」报告中的广告系列层级成本将保持一致。</li><li>「地理位置」和「渠道」报告中的应用层级成本可能有所不同。 ROI360 会根据转化量的分布比例，将成本分配到各个应用。由于两份报告采用不同的统计维度（地理位置和渠道），各应用的转化量分布也会有所不同，因此分配到各应用的成本也会不同。</li></ul> |
+| **生效日期** | 2026 年 11 月 9 日<br /><br />本次更新将逐步上线。适用于后续新增数据，并会回填过去 7 天的历史数据。 |
+| **您需要做什么** | 如果您目前通过内部逻辑补全 Meta 在「渠道」和「地理位置」报告中的成本数据，请在本次更新上线后移除相关逻辑，以免成本数据重复计算。 |
+| **注意事项** | **「渠道」报告**<ul><li>变更内容：目前，ROI360 仅衡量能够明确对应到移动应用（iOS 或 Android）的成本。本次更新后，ROI360 将报告 Meta 非移动端营销活动的全部成本，并根据归因数据和成本拆分逻辑确定相关应用。此次调整将解决 ROI360 与 Meta 之间已知的数据差异。</li><li>影响：「渠道」报告中的广告系列层级和应用层级总成本将增加，与 Meta 的实际广告支出保持一致。</li></ul>示例请参阅[「渠道」报告示例](#REPLACE_CHANNEL_EXAMPLE_ID)。<br /><br />**「地理位置」报告**<ul><li>变更内容：目前，Meta 非移动端营销活动的地理位置维度成本仅向 Beta 版客户开放。本次更新后，所有客户均可在面板和 Cost ETL Geo 报告中查看地理位置维度的成本。 ROI360 会根据成本拆分逻辑，将成本分配到不同地理位置及获得归因的应用。</li><li>影响：按地理位置维度衡量的 Meta 总成本将在广告系列层级和应用层级增加。</li></ul>示例请参阅[「地理位置」报告示例](#REPLACE_GEO_EXAMPLE_ID)。<br /><br />**点击量指标**<ul><li>变更内容：<strong>本次更新后，ROI360 将采用 Meta 的另一项点击量指标。</strong>目前，ROI360 使用 Meta 的 Inline clicks（内嵌链接点击量）指标，该指标仅统计用户点击指向特定目的地或体验的链接的次数，无论这些目的地或体验位于 Meta 自有平台内还是平台外。本次更新后，ROI360 将改用 Meta 的 Clicks（点击量）指标，统计广告获得的总点击次数。其中包括内嵌链接点击、主页赞、帖子评论和活动回复等。</li><li>影响：报告中的 Meta 点击量将增加。</li></ul> |
 
 <div id="examples" />
 
-## Examples
+## 示例
 
 <div id="channel-report-example" />
 
-### Channel report example
+### 「渠道」报告示例
 
-**When the Meta dashboard shows cost by impression device:**
+**Meta 后台按展示设备显示成本时：**
 
-| **Impression device** | **Cost** |
+| **展示设备** | **成本** |
 | --- | --- |
 | iPhone | $100 |
 | Android | $200 |
-| Desktop | $50 |
-| **Total** | **$350** |
+| 桌面设备 | $50 |
+| **总计** | **$350** |
 
-**Before the update, ROI360 reports partial cost:**
+**更新前，ROI360 仅报告部分成本：**
 
-| **App ID** | **Cost** |
+| **应用 ID** | **成本** |
 | --- | --- |
 | id12345 | $100 |
 | android.com | $200 |
-| **Total** | **$300** |
+| **总计** | **$300** |
 
-ROI360 reports only the cost that clearly maps to mobile apps. It doesn't report the rest. In this example, that's the $50 that Meta returned with impression device = desktop.
+ROI360 仅报告能够明确对应到移动应用的成本，其余成本不会纳入报告。在此示例中，未报告的部分为 $50，即 Meta 返回的展示设备为 desktop（桌面设备）所对应的成本。在此示例中，未报告的部分为 $50，即 Meta 返回的展示设备为 desktop（桌面设备）所对应的成本。
 
-**After the update, ROI360 reports all costs:**
+**更新后，ROI360 将报告全部成本：**
 
-| **App ID** | **Ratio** | **Cost** |
+| **应用 ID** | **占比** | **成本** |
 | --- | --- | --- |
 | id12345 | 0.3 | $105 |
 | android.com | 0.6 | $210 |
 | www.test.com | 0.1 | $35 |
-| **Total** |  | **$350** |
+| **总计** |  | **$350** |
 
-ROI360 reports all the cost at the campaign level, aligned with Meta reporting. It splits the cost across the attributed apps (mobile and non-mobile).
+ROI360 将报告广告系列层级的全部成本，与 Meta 的报告数据保持一致，并将成本分配到获得归因的应用，包括移动应用和非移动应用。 ROI360 将报告广告系列层级的全部成本，与 Meta 的报告数据保持一致，并将成本分配到获得归因的应用，包括移动应用和非移动应用。
 
 <div id="geo-report-example" />
 
-### Geo report example
+<div id="geo-report-example" />
 
-**When the Meta dashboard shows cost by geo:**
+### 「地理位置」报告示例
 
-| **Geo** | **Cost** |
+**Meta 后台按地理位置显示成本时：**
+
+| **地理位置** | **成本** |
 | --- | --- |
 | UK | $200 |
 | BE | $150 |
-| **Total** | **$350** |
+| **总计** | **$350** |
 
-**After the update, ROI360 reports cost by geo and app:**
+**更新后，ROI360 将按地理位置和应用报告成本：**
 
-| **Geo** | **App ID** | **Cost** |
+| **地理位置** | **应用 ID** | **成本** |
 | --- | --- | --- |
 | UK | id12345 | $50 |
 | UK | android.com | $150 |
 | BE | id12345 | $50 |
 | BE | android.com | $100 |
-| **Total** |  | **$350** |
+| **总计** |  | **$350** |
 
-<div data-zendesk-anchors="h_01M6BT1WAPZBCJQMGSFEYNX4D4=examples h_01M6BT1WAPJHDGF5N5SACGDWAX=channel-report-example h_01M6BT1WAP2PW79ZZPM4WD7SKK=geo-report-example" />
+<div data-zendesk-anchors="h_01M6BT1WAPZBCJQMGSFEYNX4D4=%E7%A4%BA%E4%BE%8B h_01M6BT1WAPJHDGF5N5SACGDWAX=%E6%B8%A0%E9%81%93%E6%8A%A5%E5%91%8A%E7%A4%BA%E4%BE%8B h_01M6BT1WAP2PW79ZZPM4WD7SKK=%E5%9C%B0%E7%90%86%E4%BD%8D%E7%BD%AE%E6%8A%A5%E5%91%8A%E7%A4%BA%E4%BE%8B" />

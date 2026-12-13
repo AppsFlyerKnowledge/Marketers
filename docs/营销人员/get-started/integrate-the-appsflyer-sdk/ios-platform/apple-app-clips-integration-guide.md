@@ -117,7 +117,7 @@ Send the following links to your iOS developer and tell them to follow the instr
 
 **Prerequisites**:
 
-* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor> for your full app with iOS Universal Links configured.
+* <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor> for your full app with iOS Universal Links configured.
 * <Anchor target="_blank" href="/marketers/zh/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#创建onelink链接">OneLink link</Anchor>.
 * **Recommendation**: The template and link invocation you use for the App Clip sends all users without your full app to the App Clip. Therefore, consider having a separate template and custom link for cases in which you want to send those users to the App Store, instead of the App Clip.
 

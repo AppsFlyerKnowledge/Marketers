@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551026275217
 ---
-- [成本汇总](/docs/cost-aggregation)
 - [概览](/docs/overview-analyze-roi)
+- [成本汇总](/docs/cost-aggregation)
 - [收入分析](/docs/revenue-analysis)

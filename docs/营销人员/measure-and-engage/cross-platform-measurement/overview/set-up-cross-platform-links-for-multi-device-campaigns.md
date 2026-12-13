@@ -40,7 +40,7 @@ x-zendesk:
 
 1. 创建或编辑<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">OneLink模板</Anchor>，用于跨平台归因。
 2. 进入**跨平台归因**板块，点击**编辑按钮 ->** **启用跨平台归因**。
-3. 在相关系统平台的下拉菜单中，选择需要使用跨平台归因的应用。**注意**： 每个应用只能添加到一个启用跨平台归因的 OneLink 模板中。[<Image alt="跨平台归因.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />](https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png)
+3. 在相关系统平台的下拉菜单中，选择需要使用跨平台归因的应用。**注意**： 每个应用只能添加到一个启用跨平台归因的 OneLink 模板中。<Image alt="跨平台归因.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />
 
 <div id="set-up-cross-platform-partner-integration" />
 
@@ -84,7 +84,7 @@ x-zendesk:
 1. 从AppsFlyer后台左侧的菜单栏中选择**协作** > **活跃对接**，然后选择相关渠道。
 2. 进入**归因链接**选项卡，在创建<Anchor target="_blank" href="/marketers/zh/docs/set-up-an-integrated-partner#attribution-link-tab">OneLink链接</Anchor>时选择“使用OneLink”。
 3. 选择要用于跨平台归因所的OneLink模板。
-4. 向下滚动到**浏览型归因**。[![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
+4. 向下滚动到**浏览型归因**。![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
 5. 打开**跨平台归因**开关。该操作会在展示归因链接中添加`af_xplatform=true`参数，为该链接赋以跨平台归因功能。如果不添加这个参数，则相关URL仅能用作常规的展示链接，无法将多个激活归因到同一个广告展示。
 6. 设置**跨平台浏览型归因回溯窗口**。该操作会将`af_xplatform_vt_lookback`参数添加到展示归因链接中，代表从广告展示到应用激活之间的归因时限，最多72小时。
 7. 根据实际需求添加其它归因参数。使用有助于识别跨平台应用广告的方式来命名相关广告系列。 如需进一步了解其他可用参数及其对应的数据和指标，请参考<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters">此文档</Anchor>。示例链接：

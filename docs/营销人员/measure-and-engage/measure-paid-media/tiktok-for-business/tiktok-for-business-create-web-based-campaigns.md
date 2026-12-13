@@ -135,7 +135,7 @@ You can choose any pre-defined INAPP event sent from Appsflyer as your campaign 
 
 > ❗️ **Warning**
 >
-> If you want to ensure that your web-to-app-triggered conversion events are sent via the TikTok Events API, skip <Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#网页到应用衡量非应用广告带来的应用流量">these steps</Anchor> when creating the campaign; otherwise, TikTok will claim those conversions through the SRN API, which can cause reporting and optimization misalignments.
+> If you want to ensure that your web-to-app-triggered conversion events are sent via the TikTok Events API, skip <Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#measuring-app-activity-for-nonapp-campaigns">these steps</Anchor> when creating the campaign; otherwise, TikTok will claim those conversions through the SRN API, which can cause reporting and optimization misalignments.
 
 </Accordion>
 
@@ -249,7 +249,7 @@ You can choose any pre-defined INAPP event sent from Appsflyer as your campaign 
 
 To set up your smart script TikTok Ads campaigns, perform the following:
 
-1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">How to create OneLink templates</Anchor>.
+1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">How to create OneLink templates</Anchor>.
 2. Create a smart script. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">How to create a OneLink Smart Script</Anchor>.
 
    > 📘 **Note**
@@ -277,7 +277,7 @@ To set up your smart script TikTok Ads campaigns, perform the following:
 
 To set up your smart script TikTok Ads campaigns for cross-platform landing pages, perform the following:
 
-1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">How to create OneLink templates</Anchor>.
+1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">How to create OneLink templates</Anchor>.
    * Enable your OneLink template for cross-platform attribution, see <Anchor target="_blank" href="/marketers/zh/docs/set-up-cross-platform-links-for-multi-device-campaigns#创建或编辑onelink模板用于跨平台归因">here</Anchor>.
 2. Make sure all relevant URL parameters are appended to the incoming URL. To review the parameters appended to the incoming URL, open TikTok Ads Manager and examine the URL parameters you set when you built the destination URL. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/meta-ads-create-web-based-campaigns#b-set-destination-url">Set destination URL</Anchor>.
 3. Decide for each incoming parameter the outgoing parameter to which it will be mapped. for example, the incoming `af_site_id` parameter in the incoming URL will be mapped to the  `af_site_id` parameter in the outgoing URL.
@@ -325,7 +325,7 @@ To set up your smart script TikTok Ads campaigns for cross-platform landing page
 
 To set up your Smart Banners TikTok Ads campaigns, perform the following:
 
-1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">How to create OneLink templates</Anchor>.
+1. Set up the template for the campaign’s OneLink attribution links. For more information, see <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">How to create OneLink templates</Anchor>.
 2. Create a Smart Banner.
 
    > 📘 **Note**

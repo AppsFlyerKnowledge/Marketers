@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551029483281
 ---
-- [ROI360—成本汇总解决方案](/docs/roi360-cost-aggregation-overview)
-- [设置ROI360 Cost API以衡量成本数据](/docs/set-up-roi360-cost-api-to-measure-cost-data)
+- [ROI360 成本汇总概览](/docs/roi360-cost-aggregation-overview)
+- [设置 ROI360 成本 API，衡量成本数据](/docs/set-up-roi360-cost-api-to-measure-cost-data)
 - [Cost ETL——投放成本深度数据“桶”统解决](/docs/set-up-and-use-roi360-cost-etl-reports)
 - [合并Cost ETL和群组报告](/docs/combine-cost-etl-and-cohort-reports-via-data-locker)
 - [导入成本数据](/docs/import-cost-data)

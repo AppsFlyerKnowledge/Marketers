@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551205645457-Google-Ads
 ---
-- [广告主的Google Ads（AdWords）对接设置指南](/docs/google-ads-adwords-integration-setup-for-advertisers)
+- [广告主的 Google Ads（AdWords）对接设置](/docs/google-ads-adwords-integration-setup-for-advertisers)
 - [Google Ads（AdWords）—为网站应用创建网络广告活动](/docs/google-ads-adwords-create-web-campaigns-for-website-apps)
-- [Google Ads（AdWords）网页广告的投放配置说明](/docs/google-ads-adwords-create-web-based-campaigns)
+- [Google Ads（AdWords）——为移动应用创建网页广告活动](/docs/google-ads-adwords-create-web-based-campaigns)
 - [PC与主机端的Google Ads Web对接](/docs/google-ads-web-integration-for-pc-and-console-apps)
 - [广告主的Google Ads（AdWords）对接设置指南](/docs/google-ads-adwords-integration-setup-for-agencies)
 - [Google Ads（AdWords）— 常见问题及数据差异](/docs/google-ads-adwords-faq-and-discrepancies)

@@ -47,7 +47,7 @@ x-zendesk:
 * **说明**
   * 某些字段会根据具体事件产生的场景不同而带有不同的含义，比如由UA和再营销广告带来的事件之间会有所区分。
 * **格式：** 字段类型和长度。
-  * <span id="wYXz"></span>**字符串**：即字符串长度上限。建议字符串不要超过<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#归因链接参数拉新及再营销">此处</Anchor>所列的长度上限。
+  * <span id="wYXz"></span>**字符串**：即字符串长度上限。建议字符串不要超过<Anchor target="_blank" href="/marketers/zh/docs/about-link-structure-and-parameters#归因链接参数获客及再营销">此处</Anchor>所列的长度上限。
   * 日期时间
     * 格式为`yyyy-mm-dd hh:mm:ss`的字符串。如`2019-09-17 00:09:25`，其时区取决于数据传输工具，具体如下：
       * Export Data（导出数据）页面：在应用层级设置的时区。
@@ -60,6 +60,8 @@ x-zendesk:
       * 以指定时区显示的时间戳字段，格式为`yyyy-mm-dd hh:mm:ss.sss±th:tm`。比如：`2019-01-20 04:51:16.000+0000`
   * **n字符枚举**：枚举字段仅可包含特定的值。比如成本的货币单位只能由指定的3字符货币代码组成。
   * **5字符布尔式枚举：** 这类字段的值只有`TRUE`或`FALSE`两种。
+
+<div id="attribution::owu00001" />
 
 <div id="event-2" />
 

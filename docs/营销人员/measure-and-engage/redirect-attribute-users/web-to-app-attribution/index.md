@@ -15,7 +15,7 @@ x-zendesk:
 - [Convert your mobile web visitors to app users](/docs/convert-your-mobile-web-visitors-to-app-users)
 - [智能横幅——移动端网页到应用解决方案（市场人员专用）](/docs/smart-banners-mobile-web-to-app-for-marketers)
 - [市场人员专用的智能横幅网页代码添加指南](/docs/smart-banners-website-code-implementation-for-marketers)
-- [开发人员专用的智能横幅网页代码添加指南](/docs/smart-banners-website-code-implementation-for-developers)
+- [Smart Banners website code implementation for developers](/docs/smart-banners-website-code-implementation-for-developers)
 - [Smart Banners and Smart Script security and performance](/docs/smart-banners-and-smart-script-security-and-performance)
 - [Onelink智能脚本简介](/docs/onelink-smart-script-overview)
 - [设置智能脚本，将网页访客转化为用户](/docs/set-up-smart-script-to-convert-web-visitors)

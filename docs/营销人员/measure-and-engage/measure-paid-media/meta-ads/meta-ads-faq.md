@@ -1,5 +1,5 @@
 ---
-title: Meta ads常见问题解答
+title: Meta ads 常见问题解答
 metadata:
   keywords:
     - Facebook
@@ -16,130 +16,130 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-09T10:04:49Z'
-  edited_at: '2026-10-14T10:10:01Z'
+  edited_at: '2026-12-06T09:43:13Z'
   id: 4410472805649
   locale: zh-cn
   section: Meta ads
   section_id: 6551109855761
   url: https://support.appsflyer.com/hc/zh-cn/articles/4410472805649
 ---
-> **概要：** 本文主要解答了广告主在AppsFlyer中使用Meta ads时经常会碰到的一些问题。
+> **概览：** 查找有关在 AppsFlyer 中使用 Meta ads 的常见问题解答。
 
 <div id="meta-ads-faq" />
 
-## Meta ads常见问题解答
+## Meta ads 常见问题解答
 
 <div id="i-dont-see-facebook-campaign-clicks-in-appsflyers-dashboard" />
 
-<Accordion title="为什么在AppsFlyer面板上看不到Meta ads广告系列的点击？">
+<Accordion title="为什么在 AppsFlyer 数据面板上看不到 Meta ads 广告系列的点击？">
 
-默认情况下，Meta ads仅发送转化和互动数据。但要<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#cost-clicks-and-impressions">获取Meta ads投放的点击、展示和成本数据</Anchor>也很容易。
+默认情况下，Meta ads 仅发送转化和互动数据。不过，您也可以轻松开始获取 <Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#cost-clicks-and-impressions">Meta ads 广告系列的点击、展示和成本数据</Anchor>。
 
 </Accordion>
 
 <div id="can-appsflyer-show-the-campaign-level-and-ad-groups" />
 
-<Accordion title="AppsFlyer可以显示广告系列级别和广告组吗？">
+<Accordion title="AppsFlyer 可以显示广告系列级别和广告组吗？">
 
-安全。AppsFlyer还可以呈现广告级别的数据。也就是说，您可以在Meta ads下按广告系列>>广告组>>广告3个维度逐层切入查看数据。
+是的。实际上，AppsFlyer 还会显示单个广告层级，因此 Meta ads 有 3 层下钻：广告系列 >> 广告组 >> 广告。
 
 </Accordion>
 
 <div id="is-facebook-data-shown-in-realtime" />
 
-<Accordion title="AppsFlyer中的Meta ads数据是实时的吗？">
+<Accordion title="AppsFlyer 中的 Meta ads 数据是实时的吗？">
 
-是的，所有激活和后续的应用内事件均实时显示。但是，AppsFlyer仅能获取汇总的Meta ads点展消数据，这些汇总数据是每隔几个小时定时发送的，因此不能实时显示在AF后台。
+是的，所有激活及后续应用内事件都会实时显示。不过，AppsFlyer 从 Meta ads 获取的点击、展示和成本数据是汇总形式的，每隔几小时定期到达。
 
 </Accordion>
 
 <div id="when-can-i-see-a-new-campaigns-data-on-appsflyer" />
 
-<Accordion title="我什么时候可以在AppsFlyer上看到新广告系列的数据？">
+<Accordion title="我什么时候可以在 AppsFlyer 上看到新广告系列的数据？">
 
-在Meta ads上投放的广告、广告组和广告系列只有在带来激活之后才能被AppsFlyer记录到。
+要在 AppsFlyer 中查看 Meta ads 上新广告、广告组和广告系列的数据，它们必须至少产生一次激活。
 
-假设您新投了两则广告，其中一则广告产生了100次点击，但是没有带来任何激活，该广告就不会显示在AppsFlyer面板或报告中。另一则广告只有1次点击和1次安装，却会显示在AppsFlyer上。
+例如，某个新广告产生了 100 次点击但没有激活，则不会显示在 AppsFlyer 数据面板和数据中。另一个广告只有 1 次点击和 1 次激活，但会显示在 AppsFlyer 上。
 
 </Accordion>
 
 <div id="how-can-i-get-more-installs-from-facebook" />
 
-<Accordion title="如何充分利用Meta ads拉动更多激活？">
+<Accordion title="如何从 Meta ads 获得更多激活？">
 
-如果您启用了Meta ads的再营销，就能免费让拉新广告的激活数翻一倍！  
-详情请见<Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#what-is-srn-mistargeting">此文档</Anchor>。
+如果您已为 Meta ads 启用再互动归因，您的获客广告系列最多可免费多获得 100% 的激活！  
+如何获得？请阅读<Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#what-is-srn-mistargeting">此处</Anchor>。
 
 </Accordion>
 
 <div id="how-can-i-get-device-level" />
 
-<Accordion title="我如何使用Google Play和Meta安装引用获取设备级Android安装数据？">
+<Accordion title="如何使用 Google Play 和 Meta Install Referrer 获取设备层级的 Android 激活数据？">
 
 #### Google Play Install Referrer API
 
-Google Play安装引用API允许广告商检索来自Google Play商店的安装的归因数据，例如活动信息。此API必须<Anchor target="_blank" href="/marketers/zh/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">集成到您的应用中</Anchor>，并通过在安装后首次打开应用时传递引用数据来工作。在提交所需的解密密钥后，归因字段将在AppsFlyer原始数据报告中以匹配类型`gp_referrer`可用。
+Google Play Install Referrer API 允许广告主获取源自 Google Play 商店的激活的归因数据，例如广告系列信息。此 API 必须<Anchor target="_blank" href="/marketers/zh/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">集成到您的应用中</Anchor>，其工作原理是在安装后首次打开应用时传递 referrer 数据。提交所需的解密密钥后，归因字段将出现在匹配类型为 `gp_referrer` 的 AppsFlyer 原始数据报告中。
 
-#### Meta install referrer
+#### Meta Install Referrer
 
-Meta安装引用提供存储在设备本地的额外活动元数据。这可以通过[AppsFlyer SDK](https://dev.appsflyer.com/hc/docs/install-android-sdk#meta-install-referrer)访问。它通过启用更丰富的数据（包括点击和展示数据）来补充Google Play安装引用，并可能跨多个会话。通过Meta安装引用的归因使用匹配类型，如`fb_referrer`（Facebook）和`ig_referrer`（Instagram）。
+Meta install referrer 提供存储在设备本地的额外广告系列元数据。可通过 [AppsFlyer SDK](https://dev.appsflyer.com/hc/docs/install-android-sdk#meta-install-referrer) 访问。它是对 Google Play Install Referrer 的补充，可提供更丰富的数据，包括点击和展示数据，并可能跨越多个会话。通过 Meta install referrer 进行的归因使用 `fb_referrer`（Facebook）和 `ig_referrer`（Instagram）等匹配类型。
 
 <div id="campaign-attribution-fields" />
 
-#### 活动归因字段
+#### 广告系列归因字段
 
-* Ad ID
-* Ad name（广告名称）
-* Adset ID（广告组 ID）
-* Adset name（广告组名称）
+* 广告 ID
+* 广告名称
+* 广告组 ID
+* 广告组名称
 * 广告系列 ID
-* Campaign name（广告系列名称）
-* Account ID（账户ID）
-* Channel（流量入口）
+* 广告系列名称
+* 账号 ID
+* 渠道
 
 <div id="sdk-and-setup-notes" />
 
-#### SDK和设置说明
+#### SDK 和设置说明
 
-* Google Play引用数据需要AppsFlyer SDK版本5.4.0及以上。
-* Meta引用支持取决于正确的SDK配置。请参见<Anchor target="_blank" href="/marketers/zh/docs/bulletin-get-meta-ads-attribution-in-raw-data-reports-with-the-meta-install-refe">此公告</Anchor>以获取实施细节。
+* Google Play referrer 数据需要 AppsFlyer SDK 5.4.0 及以上版本。
+* Meta referrer 支持取决于正确的 SDK 配置。实施详情请参阅<Anchor target="_blank" href="/marketers/zh/docs/bulletin-get-meta-ads-attribution-in-raw-data-reports-with-the-meta-install-refe">此公告</Anchor>。
 
 <div id="submitting-the-decryption-key" />
 
 #### 提交解密密钥
 
-两种引用类型都需要来自您的Meta开发者帐户的解密密钥。您只需为每个应用提供一次此密钥。步骤包括：
+两种 referrer 类型都需要来自您 Meta 开发者账号的解密密钥。每个应用只需提供一次此密钥。步骤包括：
 
-1. 登录Meta开发者平台。
-2. 导航到**我的应用**并选择相关应用。
-3. 转到**设置 > 基本**并找到"安装引用解密密钥。"
-4. 在 AppsFlyer 中，导航到 **协作 > 活跃集成 > Meta 广告**。
-5. 将密钥粘贴到 **安装引用解密密钥** 字段中并保存。
+1. 登录您的 Meta 开发者门户。
+2. 前往**我的应用**并选择相关应用。
+3. 前往**设置 > 基本**，找到「Install Referrer decryption key」。
+4. 在 AppsFlyer 中，前往**协作 > 渠道对接 > Meta ads**。
+5. 将密钥粘贴到 **Install Referrer 解密密钥**字段并保存。
 
 </Accordion>
 
 <div id="do-you-make-facebook-raw-data-available-to-agencies" />
 
-<Accordion title="代理可以获取Meta ads的原始数据吗？">
+<Accordion title="代理可以获取 Meta ads 的原始数据吗？">
 
-不提供。AF不能向代理提供Meta ads的原始数据，这是因为Meta的服务条款中将代理商界定为第三方。
+否。我们不得向代理提供 Meta ads 原始数据，因为根据 Meta 的服务条款，代理被视为第三方。
 
 </Accordion>
 
 <div id="i-dont-see-facebook-raw-data-in-the-installation-and-inapp-events-reports" />
 
-<Accordion title="激活和应用内事件报告中没有Meta ads原始数据">
+<Accordion title="激活和应用内事件报告中没有 Meta ads 原始数据">
 
-默认情况下，Meta 广告不允许分发带有无限制归因信息的设备级数据。但是，如果您接受 Meta 高级移动测量 (AMM) 条款，您将能够无障碍访问 Meta 广告的设备级归因数据。启用Meta广告设备层级数据
+默认情况下，Meta ads 不允许分发带有不受限制归因信息的设备层级数据。不过，如果您接受 Meta 高级移动衡量（AMM）条款，您将能够不受限制地访问 Meta ads 的设备层级归因数据。请参阅<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#enable-meta-ads-device-level-data">启用 Meta ads 设备层级数据。</Anchor>
 
 </Accordion>
 
 <div id="any-specific-columns-for-facebook-in-appsflyers-performance-reports" />
 
-<Accordion title="AppsFlyer的效果报告中是否有Meta ads的专用字段？">
+<Accordion title="AppsFlyer 的表现报告中是否有 Meta ads 的专用列？">
 
-安全。无论您在效果报告中选择哪些媒体渠道的组合，报告的字段结构都是不变的，其中的数据可一直细分到广告系列层级。  
-但是如果您仅选择Meta ads，AppsFlyer就会在报告中添加4个字段，其中包含的信息可一直深入到广告级别。新增的列包括广告组名称、广告组 ID、广告组（即单个广告）名称和广告组 ID。
+是的。在所选媒体渠道的任意组合下，表现报告都具有固定的列结构，信息最细可呈现到广告系列层级。  
+不过，仅下载 Meta ads 的表现报告时，AppsFlyer 会为其添加 4 列，呈现细化到单个广告层级的信息！新增的列为 Adset Name、Adset ID、Adgroup（即单个广告）Name 和 Adgroup ID。
 
 <Image align="center" alt="" src="https://files.readme.io/fe0c08fc17a6060bfdfa0e9c8b21eee755a7a868ee1b4b60a16808e126281dc4-4411036714001.png" />
 
@@ -147,11 +147,11 @@ Meta安装引用提供存储在设备本地的额外活动元数据。这可以�
 
 <div id="can-i-work-with-facebook-fmps-and-measure-performance-with-appsflyer" />
 
-<Accordion title="我可以使用AppsFlyer来衡量Meta投放管理合作平台的投放效果吗？">
+<Accordion title="我可以与 Meta 广告管理合作伙伴合作，并使用 AppsFlyer 衡量表现吗？">
 
-可以。AppsFlyer已与数十个Meta投放管理合作平台形成对接，您可以在AF面板的“活跃对接”页中启用并设置这些渠道的归因。
+是的。 AppsFlyer 已与数十家 Meta 广告管理合作伙伴对接。这些合作伙伴可在数据面板的渠道对接页面中设置归因。
 
-如需进一步了解Meta投放管理合作平台的归因设置，请点击<Anchor target="_blank" href="/marketers/zh/docs/configuring-meta-campaign-management-partners">此处</Anchor>。
+有关为 Meta 广告管理合作伙伴设置归因的详情，请点击<Anchor target="_blank" href="/marketers/zh/docs/configuring-meta-campaign-management-partners">此处</Anchor>。
 
 </Accordion>
 
@@ -161,420 +161,420 @@ Meta安装引用提供存储在设备本地的额外活动元数据。这可以�
 
 <Image align="center" alt="" src="https://files.readme.io/ad1d07250ae23a0f4d5e145b615ac09a81990e6d46b50a2795c26b4e2be21297-4411045335185.png" />
 
-* 请检查您的FacebookApp ID是否正确无误，并检查该ID是否受地理或年龄限制。
-* 如果归因已正常生效，就表示该应用已在Meta Developer Portal中上架，您可以忽略上述报错消息。
+* 请核实 Facebook App ID，并检查该 Facebook App ID 是否有任何地理或年龄限制。
+* 如果归因已正常运行，说明该应用已在 Meta 开发者门户中公开发布，您可以放心忽略此错误消息。
 
 </Accordion>
 
 <div id="what-happens-with-different-lookback-windows-than-on-facebook" />
 
-<Accordion title="如果在AF中使用的归因窗口期与Meta ads不同会发生什么情况？">
+<Accordion title="如果 AppsFlyer 中的回溯窗口与 Meta ads 不同，会发生什么？">
 
-Meta ads中默认的点击归因窗口期是7天，浏览归因窗口期是1天，这也是Meta ads中最长的可用窗口期。
+7 天点击和 1 天浏览是 Meta ads 的最长和默认回溯窗口。
 
-在 AppsFlyer 上配置较短的窗口会减少 Meta 广告在 AppsFlyer 上的归因。相反，在 AppsFlyer 上配置较长的窗口会导致 AppsFlyer 侧的归因多于 Meta 侧。
+在 AppsFlyer 中配置较短的窗口会减少 AppsFlyer 上的 Meta 广告归因。相反，在 AppsFlyer 中配置较长的窗口会使 AppsFlyer 侧的归因多于 Meta 侧。
 
-因此，为了尽量减少数据差异，建议您在AppsFlyer中为Meta ads设置点击7天、浏览1天的回溯窗口。
+因此，为尽量减少差异，建议将 AppsFlyer 中的 Meta ads 回溯窗口配置为 7 天点击和 1 天浏览。
 
 </Accordion>
 
 <div id="what-are-the-facebook-api-parameters" />
 
-<Accordion title="哪些是Meta API中的专用参数？">
+<Accordion title="Meta API 参数有哪些？">
 
-为了确保向后兼容，部分AppsFlyer API中的Meta参数名称与面板上显示的名称有所不同。具体请见下表：
+出于向后兼容的原因，在部分 AppsFlyer API 中，Meta 参数的名称与数据面板中显示的不同。具体请见下表：
 
-| 转化数据 | AppsFlyer原始数据 | Meta |
+| 转化数据 | AppsFlyer 原始数据 | Meta |
 | --- | --- | --- |
 | campaign | campaign | campaign\_group\_name |
-| campaign\_id | Campaign ID | campaign\_group\_id |
-| adgroup | Ad | adgroup\_name |
-| adgroup\_id | Ad ID | adgroup\_id |
-| adset | Adset | campaign\_name |
-| adset\_id | Adset ID（广告组 ID） | campaign\_id |
-| agency | Partner | N/A |
-| is\_fb | Media Source | is\_fb |
-| af\_channel | Channel | publisher\_platform |
-| af\_siteid | Site ID（子渠道ID） | 当`publisher_platform`值不等于`facebook` else `null`时，Publisher\_platform。 |
+| campaign\_id | 广告系列 ID | campaign\_group\_id |
+| adgroup | 广告 | adgroup\_name |
+| adgroup\_id | 广告 ID | adgroup\_id |
+| adset | 广告组 | campaign\_name |
+| adset\_id | 广告组 ID | campaign\_id |
+| agency | 合作伙伴 | 不适用 |
+| is\_fb | 媒体渠道 | is\_fb |
+| af\_channel | 渠道 | publisher\_platform |
+| af\_siteid | 子渠道 ID | 当 `publisher_platform` 值不等于 `facebook` 时为 publisher\_platform，否则为 `null`。 |
 
 </Accordion>
 
 <div id="how-long-do-you-keep-facebook-s-userlevel-data" />
 
-<Accordion title="Meta ads的用户级数据会在AF中保留多长时间？">
+<Accordion title="Meta ads 的用户层级数据会保留多长时间？">
 
-Meta ads要求归因服务商在用户激活应用后的6个月内删除其设备级数据。6个月后用户产生的事件将被视为自然行为，  
-但历史汇总数据不受影响。  
-上述规则适用于所有的Meta ads流量入口（Facebook应用、Instagram、Messenger和AudienceNetwork）。
+Meta ads 要求归因服务商在激活 6 个月后删除其用户层级数据。这意味着这些用户在安装应用 6 个月后执行的事件会被计为自然事件。  
+过去的汇总数据保持不变。  
+这适用于所有 Meta ads 渠道（Facebook 应用、Instagram、Messenger 和 AudienceNetwork）。
 
 </Accordion>
 
 <div id="are-ios-universal-links-and-android-app-links-supported-in-meta-ads" />
 
-<Accordion title="Meta Ads是否支持iOS Universal Link和Android App Link？">
+<Accordion title="Meta Ads 是否支持 iOS Universal Links 和 Android App Links？">
 
-Meta Ads支持iOS Universal Link和Android App Link，可以在该平台中使用。详情请见<Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">Meta帮助中心</Anchor>。
+Meta ads 支持并可使用 iOS Universal Links 和 Android App Links。如需了解更多信息，请参阅 <Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">Meta 帮助中心</Anchor>。
 
-* 对于静态广告（非catalog），仅在跳转终点设为**App**的广告系列中支持iOS Universal Link和Android App Link。
-* 对于动态广告，您可以按照[这部分](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads)的说明使用iOS Universal Link、Android App Link和URI scheme。
+* 对于静态广告（非目录），仅在**应用**被选为目的地的广告系列中支持 iOS Universal Links 和 Android App Links。
+* 对于动态广告，可按[此处](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads)所述使用 iOS Universal Links、Android App Links 和 URI scheme。
 
-**请注意：** iOS Universal Link和Android App Link仅可在付费广告中使用。
+**注意：** iOS Universal Links 和 Android App Links 仅支持付费广告。
 
 </Accordion>
 
 <div id="are-ios-universal-links-and-android-app-links-supported-in-metas-non-paid-content" />
 
-<Accordion title="Meta 的非付费内容是否支持 iOS 通用链接和 Android 应用链接？">
+<Accordion title="Meta 的非付费内容是否支持 iOS Universal Links 和 Android App Links？">
 
-iOS Universal Link和Android App Link仅可在付费广告中使用。在非付费社交应用内容中，可能需要设置社交应用着陆页或 URI 方案以重定向或深度链接用户。
+iOS Universal Links 和 Android App Links 仅支持付费广告。在非付费社交应用内容中，可能需要设置社交应用落地页或 URI scheme，以跳转或深度链接用户。
 
 </Accordion>
 
 <div id="aem-attribution-is-not-working" />
 
-<Accordion title="AEM归因未生效">
+<Accordion title="AEM 归因不生效">
 
-如果**高级数据共享**开关一打开，但您未收到Meta的归因数据，请检查这些事件是否符合Meta的共享标准。详情请见[Meta提供的说明文档](https://www.facebook.com/business/help/716239976391518?id=1877298665783613)。
+如果**高级数据共享**开关已开启，但您没有收到 Meta 的归因，请检查共享的事件是否符合 Meta 的资格标准。请参阅 [Meta 文档](https://www.facebook.com/business/help/716239976391518?id=1877298665783613)。
 
 </Accordion>
 
 <div id="can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads" />
 
-<Accordion title="可以在动态产品广告中使用OneLink打开应用并进行深度链接吗？">
+<Accordion title="动态产品广告中可以使用 OneLink 链接打开应用和进行深度链接吗？">
 
-可以。配置了应用链接、通用链接或 URI 方案的 OneLink 链接在动态产品广告中受支持。您可以在数据源中使用 OneLink 链接，用于动态广告中在 **applink.ios\_url** 和 **applink.android\_url** 字段.中使用的目录。
+是的。动态产品广告支持配置了 App Links、Universal Links 或 URI scheme 的 OneLink 链接。您可以在动态广告所用目录的数据源中，通过 **applink.ios\_url** 和 **applink.android\_url** 字段使用 OneLink 链接。
 
 </Accordion>
 
 <div id="conversion-events-are-not-sent-to-meta-ads" />
 
-<Accordion title="转换事件不会发送到 Meta 广告。">
+<Accordion title="转化事件未发送到 Meta Ads">
 
-您可能处于不包括归因的零套餐中。
+您可能使用的是 Zero 套餐，该套餐不包含归因功能。
 
 </Accordion>
 
 <div id="can-i-use-get" />
 
-<Accordion title="能否使用Get Conversion Data（GCD）从Meta拉取转化数据？">
+<Accordion title="我可以使用 Get Conversion Data（GCD）从 Meta 获取转化数据吗？">
 
-<strong>支持。</strong>您可以继续使用**GCD**从Meta拉取转化数据，具体取决于您的应用配置和AMM协议状态：
+<strong>可以。</strong>您可以继续使用 **GCD** 从 Meta 获取转化数据，具体取决于您的应用设置和 AMM 协议状态：
 
-* **如果您的应用中接入了Facebook SDK：**
+* **如果您的应用中已集成 Facebook SDK：**
 
-  如<Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#deferred-deep-linking">延迟深度链接（DDL</Anchor>）文档中所述，您可以通过GCD获取并使用DDL数据。
-* **如果您的应用中未接入Facebook SDK：**
+  如<Anchor target="_blank" href="/marketers/zh/docs/self-reporting-networks-srns#deferred-deep-linking">延迟深度链接（DDL）文档</Anchor>所述，您可以获取 DDL 数据并通过 GCD 使用。
+* **如果您的应用中未集成 Facebook SDK：**
 
-  您仍可以通过GCD拉取**广告系列、广告**组和广告名称，但需要<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions#meta-ads">签署高级</Anchor>移动衡量（AMM）。在这种情况下，您可以使用这些值来应用您自己的**自定义深度链接逻辑**。
+  您仍可通过 GCD 获取**广告系列、广告组和广告名称**，前提是<Anchor target="_blank" href="/marketers/zh/docs/about-raw-data-identifier-restrictions#meta-ads">已签署高级移动衡量（AMM）协议</Anchor>。在这种情况下，您可以使用这些值来应用自己的**自定义深度链接逻辑**。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> Meta的数据共享政策会影响GCD的数据可用性。请确保对AMM进行签名，以充分利用广告系列层级的数据。
+> Meta 的数据共享政策可能会影响通过 GCD 可获取的详细程度。请确保已签署 AMM，以最大限度地获取广告系列层级的数据。
 
 </Accordion>
 
 <div id="meta-ads-cost-faq" />
 
-## Meta ads成本的常见问题解答
+## Meta ads 成本常见问题解答
 
 <div id="getting-facebook-cost-data-in-the-appsflyer-dashboard" />
 
-<Accordion title="在AppsFlyer面板中查看Meta ads的成本数据">
+<Accordion title="在 AppsFlyer 数据面板中获取 Meta ads 成本数据">
 
-AppsFlyer可以获取Meta ads上的广告消耗数据（包括点击和展示），但前提是相关广告系列在过去7天中必须至少拉动一次激活。
+如果前 7 天内发生了一次或多次激活，AppsFlyer 会从 Meta ads 广告系列获取花费数据（包括点击和展示）。
 
-如果您在多个平台（安卓、iOS、PC端等）上投放Meta ads广告，面板会呈现分平台的成本，这些成本数据是由Meta ads计算的。
+如果一个 Meta ads 广告系列覆盖多个平台（Android、iOS、桌面端等），数据面板中的成本按平台区分，并由 Meta ads 计算。
 
-详情请见<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#cost-clicks-and-impressions">包含点击和展示的Meta ads成本数据</Anchor>。
+<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-integration-setup#cost-clicks-and-impressions">获取包括点击和展示的 Meta ads 成本</Anchor>。
 
 </Accordion>
 
 <div id="facebook-cost-example" />
 
-<Accordion title="Meta ads成本数据示例">
+<Accordion title="Meta ads 成本示例">
 
-如果广告主使用Meta投放广告，就会在AppsFlyer后台看到以下信息：
+广告主使用 Meta ads 投放广告系列。在 AppsFlyer 中，广告主会看到以下内容：
 
 <Image align="center" alt="mceclip2.png" src="https://files.readme.io/a1aa5847db5c0b873b34b1d4de43ade7d4109608371e05a84342122e56d0ce08-4411031032081.png" />
 
-The cost information is provided by Meta ads to AppsFlyer.而**激活**数据则是由AppsFlyer基于我们自己的归因逻辑计算得出的，因此Meta ads和AppsFlyer后台的eCPI数据一般都会有一定差异。
+成本信息由 Meta ads 提供给 AppsFlyer。**激活**数量由 AppsFlyer 按照 AppsFlyer 归因规则计算。因此，Meta ads 和 AppsFlyer 计算的 eCPI 通常不同。
 
 </Accordion>
 
 <div id="i-cant-see-old-facebook-cost-data-in-the-appsflyer-dashboard" />
 
-<Accordion title="为什么AppsFlye面板上没有Meta ads成本的历史数据？">
+<Accordion title="为什么在 AppsFlyer 数据面板中看不到旧的 Meta ads 成本数据？">
 
-完成首次Meta ads管理员登录之后，AppsFlyer就会收到正在投放中的Meta ads广告系列在过去7天内产生的历史成本数据。超过7天之前的成本数据不可用。
+完成上述首次 Meta ads 管理员登录后，AppsFlyer 会追溯接收现有广告系列最多 7 天的 Meta ads 成本数据。此前的成本数据不可用。
 
-后续同步数据时，AppsFlyer也会接收最近7天的数据。也就是说AppsFlyer会收集所有广告系列的成本、点击和展示数据，前提是这些广告系列在过去7天中至少带来过1次转化。
+在后续同步中，AppsFlyer 也会接收过去 7 天的数据。这意味着会收集过去 7 天内至少有 1 次转化的所有广告系列的成本、点击和展示数据。
 
 </Accordion>
 
 <div id="can-i-stop-cost-data-sync" />
 
-<Accordion title="我可以停止费用数据同步吗？">
+<Accordion title="我可以停止成本数据同步吗？">
 
-如需停止与Meta ads同步成本数据，请<Anchor target="_blank" href="https://www.facebook.com/help/405094243235242">进入相关Meta ads帐户的Business Integration（业务对接）部分，然后删除AppsFlyer</Anchor> 。
+要停止与 Meta ads 的成本数据同步，请<Anchor target="_blank" href="https://www.facebook.com/help/405094243235242">在您的 Meta ads 账号中从 Business Integration 中移除 AppsFlyer</Anchor>。
 
 </Accordion>
 
 <div id="cost-data-was-fine-for-a-few-months-but-it-stopped-displaying" />
 
-<Accordion title="成本数据可以使用几个月，但它停止显示">
+<Accordion title="成本数据正常显示了几个月，但现在不再显示">
 
-Meta ads可能会每隔几个月重置该权限。如果您发现面板停止显示成本数据，请重新完成Meta ads管理员登录操作。
+Meta ads 可能每隔几个月就会重置获取成本数据的此项权限。如果您发现成本数据不再显示在数据面板上，请再次重复 Meta ads 管理员登录步骤。
 
-如果Meta ads管理员用户更改了Meta ads密码，则也必须重复登录操作。
+如果 Meta ads 管理员用户更改了其 Meta ads 密码，也必须重复登录步骤。
 
 </Accordion>
 
 <div id="i-clicked-on-my-facebook-ad-5-minutes-ago-why-dont-i-see-the-click-in-appsflyer" />
 
-<Accordion title="我5分钟前点击了我的Facebook广告。为什么在AppsFlyer中看不到点击？">
+<Accordion title="我 5 分钟前点击了我的 Facebook 广告。为什么我在 AppsFlyer 中看不到点击？">
 
-AppsFlyer会每隔几个小时定时从Meta ads拉取汇总的点击、展示和成本数据。因此，可能需要几个小时才能将这些操作显示在AppsFlyer面板上。
+AppsFlyer 每隔几小时定期从 Meta ads 获取汇总的点击、展示和成本数据。因此，这些操作可能需要几个小时才会显示在 AppsFlyer 数据面板上。
 
 </Accordion>
 
 <div id="can-i-get-raw-data-on-clicks-and-impressions-from-facebook" />
 
-<Accordion title="是否能从Meta ads拉取到点击和展示的原始数据？">
+<Accordion title="我可以从 Meta ads 获取点击和展示的原始数据吗？">
 
-AppsFlyer只能从Meta ads获取汇总的点击和展示数据，因此无法提供完整的点击和展示原始数据。只有带来过激活的点击和展示才会出现在原始数据报告中。
+由于 AppsFlyer 只从 Meta ads 获取汇总的点击和展示数据，因此无法获得完整的原始点击和展示数据。原始报告中仅提供带来激活的原始点击和展示。
 
 </Accordion>
 
 <div id="are-there-limitations-of-facebook-cost-data-by-geo" />
 
-<Accordion title="Meta ads的成本数据有没有地理位置维度的限制？">
+<Accordion title="Meta ads 成本数据在地理位置方面有限制吗？">
 
-在AppsFlyer面板上按地理位置筛选数据时，可以查看Meta ads成本数据的总结和明细。
+在 AppsFlyer 数据面板上按地理位置筛选数据时，可以查看 Meta ads 成本数据的总结和明细。
 
-地理位置维度仅适用于Meta ads上的“Mobile App Install Campaigns”（移动应用激活广告）。
+此数据仅适用于 Meta ads 上的「Mobile App Install Campaigns」。
 
-此外，按地理位置分组的成本数据仅适用于单平台的广告系列。也就是说，如果一个广告系列下既有投放给安卓用户的广告组，又有投放给iOS用户的广告组，您就不能分地理位置查看其成本数据。**如需获取完整的成本数据，请分平台投放专用的广告系列** 。
+此外，按地理位置划分的成本数据仅适用于单平台广告系列。这意味着同时包含面向 Android 的广告组和面向 iOS 的广告组的广告系列，无法获得按地理位置划分的成本数据。**要获得完整的成本数据，请为每个平台单独设置一个广告系列**。
 
 </Accordion>
 
 <div id="what-are-the-limitations-of-facebook-cost-data-in-master-api" />
 
-<Accordion title="Master API的Meta ads成本数据有什么限制？">
+<Accordion title="Master API 中的 Meta ads 成本数据有哪些限制？">
 
-Meta ads不支持在<Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api">Master API报告</Anchor>中同时按地理位置（Geo）和流量入口（Channel）来分组显示成本数据。
+Meta ads 不支持在 <Anchor target="_blank" href="/marketers/zh/docs/master-api-user-acquisition-metrics-via-api">Master API 报告</Anchor>中同时按地理位置和渠道对成本数据分组。
 
-如需拉取完整的成本数据报告，请仅选择其中的一个维度对其进行分组。
+要创建包含完整成本数据的报告，请仅按其中一个维度分组。
 
 </Accordion>
 
 <div id="the-total-cost-doesnt-match" />
 
-<Accordion title="为什么Meta和AppsFlyer中显示的总成本不匹配？">
+<Accordion title="为什么 Meta 和 AppsFlyer 中显示的总成本不一致？">
 
-由于Meta ads和AppsFlyer的归因模型有所不同，因此会使两者的成本数据之间出现差异：
+Meta ads 与 AppsFlyer 的归因模型存在差异。这些差异可能导致 Meta ads 成本数据出现偏差：
 
-* **Meta ads跨设备归因：** 如果某次激活及其相应的成本数据分别出现在不同平台（iOS/安卓）的广告系列下，就会造成数据差异问题。
-* **Meta ads非移动端广告系列**：在这些广告系列（如Meta ads的链接点击广告）中，用户可能会在PC端与广告互动后在移动端安装应用。对于这些跨设备广告系列，AppsFlyer不显示成本。但是，如果链接单击是由安装该应用程序的同一设备执行的，则会收到费用数据。  
-  例如，Facebook用户在台式计算机上单击指向广告客户登录页面的广告。一周后，同一位Facebook用户在iPhone设备上安装了广告客户的iOS应用。在这类场景中，AppsFlyer面板上会显示该用户的激活及其归因信息，但没有该次跨设备激活的成本数据。
-* **过去7天内未带来转化的广告系列** - AppsFlyer仅同步过去7天内带来过激活/转化的广告系列的成本。如果您刚刚启用Meta ads的成本对接，则对于此前7天内转化为0的广告系列AF不会显示其成本数据。
-* **已删除和归档的广告**：Meta 不会向 AppsFlyer 报告已删除和归档广告的成本，但该成本会反映在 Meta 仪表板中。这可能导致在按活动级别比较数据时，Meta 和 AppsFlyer 报告之间存在差异。
+* **Meta ads 跨设备归因：** 这有时可能导致一个平台（iOS/Android）的广告系列显示了另一个平台的激活及其成本。
+* **Meta ads 非移动广告系列：** 在这些广告系列（如 Meta ads 链接点击广告系列）中，桌面端用户最终可能会安装移动应用。对于这些跨设备广告系列，AppsFlyer 不显示成本。不过，如果链接点击是由安装该应用的同一设备完成的，则会收到成本数据。  
+  例如，Facebook 用户在桌面电脑上点击了指向广告主落地页的广告。一周后，同一 Facebook 用户在 iPhone 设备上安装了广告主的 iOS 应用。虽然该激活已被归因并显示在 AppsFlyer 数据面板上，但这次跨平台激活的成本不会显示。
+* **过去 7 天结果为 0 的广告系列** - AppsFlyer 仅同步过去 7 天内有激活/转化的广告系列的成本。如果刚刚设置 Meta ads 成本，此前 7 天以上处于不活跃状态的广告系列将不会显示成本。
+* **已删除和已归档的广告**：Meta 不会向 AppsFlyer 上报已删除和已归档广告的成本，但该成本会反映在 Meta 数据面板中。这可能导致在广告系列层级比较数据时，Meta 与 AppsFlyer 的报告之间出现差异。
 
 </Accordion>
 
 <div id="why-is-the-appsflyer-calculation-for-ecpi-different-from-the-cost-calculated-by-facebook-while-the-total-cost-is-identical" />
 
-<Accordion title="为什么在总成本相同的情况下，AppsFlyer计算出的eCPI和Meta ads不一样？">
+<Accordion title="为什么在总成本相同的情况下，AppsFlyer 计算的 eCPI 与 Meta ads 计算的不同？">
 
-平均激活成本的计算方式是将总成本除以激活数量。由于<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-discrepancies">AppsFlyer与Meta ads统计激活的方式不同</Anchor> ，因此两者的eCPI通常也会有所差异。
+每激活成本的计算方式是用总成本除以激活数。由于 <Anchor target="_blank" href="/marketers/zh/docs/meta-ads-discrepancies">AppsFlyer 与 Meta ads 对激活的统计方式不同</Anchor>，两者的 eCPI 通常会有差异。
 
 </Accordion>
 
 <div id="why-doesnt-cost-data-include-data-from-all-campaigns" />
 
-<Accordion title="为什么成本数据不包含部分广告系列？">
+<Accordion title="为什么成本数据不包含所有广告系列的数据？">
 
-如果完成Meta ads登录（见上文）的用户在Meta ads中没有某些广告系列的权限，那么AppsFlyer面板虽然会这些广告系列，但部分成本、点击和展示数据会有所缺失。
+如果执行 Meta ads 登录（如上所述）的用户无权访问某些正在运行的广告系列，这些广告系列会显示在 AppsFlyer 数据面板上，但缺少部分成本、点击和展示数据。
 
-**注意：** 即使有多个用户有权限在Meta Business Manager中投放广告，仍仅需一名用户完成Meta ads登录。
+**注意：** 虽然多个 Meta ads 用户可能有权在 Meta Business Manager 中投放广告系列，但只需其中一人执行 Meta ads 登录。
 
 </Accordion>
 
 <div id="is-facebook-cost-data-displayed-for-retargeting-campaigns" />
 
-<Accordion title="Meta ads的再营销广告有没有对应的成本数据？">
+<Accordion title="再营销广告系列是否会显示 Meta ads 成本数据？">
 
-您可以在群组分析报告的**统一**视图中查看<Anchor target="_blank" href="/marketers/zh/docs/cohort-and-retention-dashboard">成本和ROI数据</Anchor>。
+再营销广告系列的成本和 ROI 数据可在<Anchor target="_blank" href="/marketers/zh/docs/cohort-and-retention-dashboard">群组报告</Anchor>的**统一**视图中找到。
 
 </Accordion>
 
 <div id="why-does-the-facebook-cost-configuration-window-close-before-login" />
 
-<Accordion title="为什么我还没登录到Meta ads，成本配置窗口就自动关闭了？">
+<Accordion title="为什么 Meta ads 成本配置窗口在登录前就关闭了？">
 
-如果您使用同一个浏览器进行Meta ads登录和配置操作，则该窗口会使用相关的登录认证信息自动连接到Meta ads，而此时如果您已向AppsFlyer授权，则无需再执行任何操作，因此该窗口就会自动关闭。
+如果您在执行配置的同一浏览器中已登录 Meta ads，窗口会自动使用这些凭据连接到 Meta ads。如果已向 AppsFlyer 授予访问权限，则无需任何操作，窗口会自行关闭。
 
 </Accordion>
 
 <div id="why-is-there-a-discrepancy-in-cost-data-for-apps-in-the-amazon-app-store" />
 
-<Accordion title="对于在Amazon应用商店中上架的应用，其成本数据为何会出现差异？">
+<Accordion title="为什么 Amazon Appstore 中应用的成本数据存在差异？">
 
-与AppsFlyer不同，Meta ads不会区分安卓应用和Amazon应用（以安卓系统为基础）的成本数据。因此，Amazon用户的成本数据可能会被归到投放给安卓用户的广告系列，而归不到原本的Amazon广告。
+与 AppsFlyer 的数据不同，Meta ads 不区分 Android 应用与 Amazon 应用（二者均基于 Android）的成本数据。因此，Amazon 用户的成本数据可能被归因到面向其他 Android 用户的广告系列。
 
 </Accordion>
 
 <div id="how-to-connect-cost-data-of-a-new-facebook-ad-account-while-my-old-account-is-linked" />
 
-<Accordion title="如果我的旧账户仍处于关联状态，要如何将成本数据连接到新的Meta ads广告帐户？">
+<Accordion title="旧账号仍处于关联状态时，如何连接新 Meta 广告账号的成本数据？">
 
-如果您的成本数据仍通过AppsFlyer与老账户关联，但想要切换到新账户，必须先通过Meta ads断开老账户的连接，然后在AppsFlyer中连接新账户。
+如果您想切换到新的广告账号，但 Meta ads 成本已通过 AppsFlyer 与旧广告账号关联，则需要先通过 Meta ads 断开该广告账号，然后在 AppsFlyer 中连接新的广告账号。
 
-1. 从Meta ads后台进入**Settings** > **Business Integration**。
-2. 在**Active**选项卡中删除AppsFlyer对接。  
+1. 在 Meta ads 中，前往**设置** > **Business Integration**。
+2. 在 **Active** 选项卡中，移除 AppsFlyer 对接。  
 
    <Image align="center" alt="" src="https://files.readme.io/8dc7c577d4497aac2206dc46db683c2de9a48f4b23674f81560b04b82a3cf44f-4411031030033.png" />
-3. 进入AppsFlyer面板，然后使用新账户连接成本数据。
+3. 前往 AppsFlyer 数据面板，将成本与新的广告账号关联。
 
 </Accordion>
 
 <div id="facebook-sdk-faq" />
 
-## Facebook SDK疑难解答
+## Facebook SDK 常见问题解答
 
 <div id="who-needs-facebooks-sdk" />
 
-<Accordion title="哪些场景中需要Facebook SDK？">
+<Accordion title="谁需要 Facebook SDK？">
 
-在接入AppsFlyer SDK之前，您可能已经在应用中安装了Facebook的SDK。如果尚未安装，那么您除了AppsFlyer SDK之外，是否还需要Facebook SDK？如果这样做，那么可以在没有重复报告的情况下将两者并存吗？
+您的应用可能在集成 AppsFlyer SDK 之前就已经集成了 Facebook SDK。即使没有，您也可能想知道除了 AppsFlyer SDK 之外是否真的需要 Facebook SDK。如果需要，两者能否共存而不产生重复上报？
 
-以下场景中无需使用Facebook SDK：
+在以下情况下，您的应用不需要 Facebook SDK：
 
-* **用户获取**：一般来说，AppsFlyer SDK可以对所有来自Meta ads的流量进行移动端的用户获取归因，归因范围覆盖广告互动、激活、应用打开（session）以及激活后的事件。
-* **深度链接**：如果您想让用户点击链接后打开应用，并通过深度链接将用户引导至应用中的具体页面或内容，可以直接使用OneLink实现，无需用到Facebook SDK。您可以使用 iOS 通用链接、Android 应用链接和 URI 方案来做到这一点。详情请见**Meta帮助中心**。  
+* **用户获取**：通常，AppsFlyer SDK 负责处理 Meta ads 用户的所有移动端获客归因，包括互动、激活、会话和激活后事件。
+* **深度链接**：要在点击链接时打开应用并将用户深度链接到应用中的特定页面或 activity，您无需 Facebook SDK，使用 OneLink 即可。您可以使用 iOS Universal Links、Android App Links 和 URI scheme 来实现。更多信息请参阅 <Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">Meta 帮助中心</Anchor>。  
 
-  请注意：  
-  对于静态广告（非catalog），仅在跳转终点设为**App**的广告系列中支持iOS Universal Link和Android App Link。  
-  例如，如果您在 Meta 中设置了一个意识活动 - 由于该活动不允许选择 **应用** 作为目标，因此不支持 iOS 通用链接和 Android 应用链接。  
+  **注意：**   
+  对于静态广告（非目录），仅在**应用**被选为目的地的广告系列中支持 iOS Universal Links 和 Android App Links。  
+  例如，如果您在 Meta 中设置了品牌认知广告系列，由于该广告系列不允许将**应用**选为目的地，因此不支持 iOS Universal Links 和 Android App Links。  
 
-  对于动态广告，您可以按照[这部分](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads)的说明使用iOS Universal Link、Android App Link和URI scheme。  
+  对于动态广告，可按[此处](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads)所述使用 iOS Universal Links、Android App Links 和 URI scheme。  
 
-  Meta ads会抓取OneLink链接，并以其为基础创建Meta ads App Link，用于打开应用并对用户进行深度链接。
+  Meta ads 会抓取 OneLink URL，并用它创建用于打开应用和深度链接用户的 Meta ads App Link。
 
-以下场景中需要同时接入Facebook SDK和AppsFlyer SDK：
+在以下情况下，除 AppsFlyer SDK 外，您的应用还需要 Facebook SDK：
 
 * **延迟深度链接**：  
-  Meta 广告 DDL 值在转换数据中不可用。客户必须与Meta协调，通常需要Facebook SDK来访问这些数据。
-* **动态产品广告活动数据**:您只能通过Facebook SDK获取动态产品广告的数据。
-* **其他Meta广告功能**:其他Facebook功能 您可能需要Facebook SDK是出于与归属无关的原因，例如身份验证，广告获利，社交共享，用户邀请等。
+  Meta Ads 的 DDL 值在转化数据中不可用。客户必须与 Meta 协调，通常需要 Facebook SDK 才能获取这些数据。
+* **动态产品广告系列数据**：您只能通过 Facebook SDK 获取动态产品广告的数据。
+* **其他 Meta ads 功能**：您可能出于与归因无关的原因需要 Facebook SDK，例如身份验证、广告变现、社交分享、用户邀请等。
 
 <div id="note-1" />
 
 > 📘 **注意**
 >
-> 上述关于深度链接和延迟深度链接的信息及建议是基于AF对Facebook广告的全面测试得出的，在这些测试中我们使用的是Meta ads的演示/预览工具，其机制与实际投放的广告并不完全一致。
+> 上述有关深度链接和延迟深度链接的信息和建议，基于我们使用 Meta ads 提供的演示/预览工具进行的全面测试，这些工具使用的机制与正式投放的广告不同。
 
 </Accordion>
 
 <div id="avoiding-duplicates-with-facebook-sdk" />
 
-<Accordion title="使用Facebook SDK避免数据重复">
+<Accordion title="避免与 Facebook SDK 重复">
 
-如果您的<Anchor target="_blank" href="https://developers.facebook.com/docs/app-events/faq#faq_593792547454717">应用中同时接入了AppsFlyer SDK和Facebook SDK</Anchor>，Facebook SDK会上报激活和应用内事件，然后再通过AppsFlyer回传到Meta ads服务器。在这种情况下，您可以通过以下方式来避免数据的重复上报。
+如果您的应用中<Anchor target="_blank" href="https://developers.facebook.com/docs/app-events/faq#faq_593792547454717">同时集成了 AppsFlyer SDK 和 Facebook SDK</Anchor>，激活和应用内事件会通过 Facebook SDK 上报，然后通过 AppsFlyer 以回传方式发送到 Meta ads 服务器。如何避免这种重复上报？
 
-* Meta会对**激活**数据去重。也就是说每个激活只记录一次，因此激活数据**不会出现重复**。
-* **对于应用内事件**，Meta广告不会去重应用内事件，这可能导致双重计数和不准确的应用内事件报告。为了避免Meta广告中的这种重复，请考虑以下任一选项：
-  * 不要在Facebook SDK中配置事件
-  * 对于安卓应用，您也可以停用AppsFlyer侧的<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-in-app-event-mapping">Meta ads应用内事件映射</Anchor>。  
-    请注意：如要启用iOS 14.5+的SKAN归因，必须<Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-interoperation-with-meta-ads#in-app-event-mapping">将应用内事件映射到Meta ads。</Anchor>
+* **对于激活**，Meta 会对激活去重。这意味着**不会重复**，每次激活只计一次。
+* **对于应用内事件**，Meta ads 不会对应用内事件去重，可能导致重复计数，使应用内事件的报告不准确。为避免 Meta ads 中出现此类重复，请考虑以下任一方式：
+  * 不要在 Facebook SDK 中配置事件
+  * 对于 Android，请在 AppsFlyer 中停用 <Anchor target="_blank" href="/marketers/zh/docs/meta-ads-in-app-event-mapping">Meta ads 应用内事件映射</Anchor>。  
+    请注意，要为 iOS 14.5+ 启用 SKAN 归因，您需要<Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-interoperation-with-meta-ads#in-app-event-mapping">将应用内事件映射到 Meta ads</Anchor>。
 
 </Accordion>
 
 <div id="meta-ads-attribution-faq" />
 
-## Meta ads归因的常见问题解答
+## Meta ads 归因常见问题解答
 
 <div id="attributing-agencies-with-facebook" />
 
-<Accordion title="对代理投放的Meta ads广告进行归因">
+<Accordion title="对代理的 Meta ads 进行归因">
 
-代理和Meta投放管理合作平台可以为AppsFlyer上的广告主代投Meta ads广告或与广告主并行投放Meta ads广告，并对其进行归因。为确保能将代理带来的流量准确归因到代理，代理投放的广告系列在命名时必须以代理名称开头。
+代理和 Meta 广告管理合作伙伴可以在 AppsFlyer 上代表广告主投放并归因 Meta ads 广告系列，甚至可以与广告主自己的 Meta ads 广告系列同时进行。为使代理的广告系列归因到该代理，广告系列名称必须以代理的名称开头。
 
-请注意：对于iOS 14流量，一个广告账户下只能有**一个**代理投放广告。详情请见<Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-interoperation-with-meta-ads#skan互通appsflyer---meta-ads">Meta ads和AppsFlyer之间的SKAN互通设置</Anchor>。
+请注意，对于 iOS 14 用户，一个广告账号只能由**一个**代理投放广告系列。进一步了解 <Anchor target="_blank" href="/marketers/zh/docs/skadnetwork-skan-interoperation-with-meta-ads#skan互通appsflyer---meta-ads">Meta ads 与 AppsFlyer SKAdNetwork 的互操作性</Anchor>。
 
-如需进一步了解代理账户和Meta ads激活归因，请参阅<Anchor target="_blank" href="/partners/zh/docs/about-agency-accounts#srn配置">此文档</Anchor>。
+有关代理和 Meta ads 激活归因的更多详情，请<Anchor target="_blank" href="/partners/zh/docs/about-agency-accounts#srn配置">前往此处</Anchor>。
 
-此外，**代理无法更改Meta ads的归因窗口期以及再营销配置**。如有需要，代理需请广告主代为更改相关设置。
+此外，**代理无法更改 Meta ads 回溯窗口、再互动控制和数据共享**。他们需要在有需要时请广告主进行这些更改。
 
-另外，代理也无法更改向Meta ads发送的任何应用内事件回传。这是因为Meta ads要求回传所有的激活信息，包括没有归因到Meta ads的激活（即不是由代理带来的流量）。
+此外，代理无法修改发送到 Meta ads 的任何应用内事件回传。原因是 Meta ads 要求接收所有激活的信息，包括未归因给它的激活（因此可能不是由代理带来的）。
 
-广告主需完成下图所示的所有配置后，代理才能管理其Meta ads上的广告投放：
+广告主需完成下图所示的所有配置后，代理才能管理其 Meta ads 上的广告投放：
 
-<Image align="center" alt="advertiser-vs-agency-facebook-int-new.png" src="https://files.readme.io/c07ed13221c23223f99442a52a643004447361f1a7b48c2a2735507039ef350c-14238179231377.png" />
+<Image align="center" alt="广告主为代理配置的 Meta ads 对接设置" src="https://files.readme.io/b1a9dae9aee62602bf30327026814e03a643a237c155910fa0e5e63491fafa6f-52933224501521.png" />
 
 </Accordion>
 
 <div id="attribution-for-facebook-for-outofstore-android-apps" />
 
-<Accordion title="第三方安卓应用商店的Meta ads广告归因">
+<Accordion title="商店外 Android 应用的 Meta ads 归因">
 
-Meta ads不允许广告主为第三方应用商店（如百度等）中的安卓应用投放应用激活广告。
+Meta ads 不允许为处于商店外市场（例如百度）的 Android 应用创建移动应用安装广告系列。
 
-但是，您可以按照以下说明在Meta ads上宣传第三方商店的应用并记录其激活：
+不过，您可以按照以下说明在 Meta ads 上为商店外应用投放广告并记录激活：
 
-1. 开发人员必须给每个第三方应用商店准备一个单独的APK包。详情请见<Anchor target="_blank" href="/marketers/zh/docs/set-up-multi-store-android-attribution">此文档</Anchor>。
-2. 在Meta ads中创建一个**Traffic**（流量）或**Conversion**（转化）广告系列，并启用移动归因，让潜在用户跳转到相关落地页。
-3. 落地页中必须设计一个**下载应用**按钮，直接链接到APK包所在的第三方商店。
-4. 潜在用户点击按钮后跳转到第三方商店，并完成应用激活。然后AppsFlyer会通过MMP API将该用户归因到Meta ads。
+1. 开发者必须为您用于推广应用的每个商店外市场准备单独的 APK。更多<Anchor target="_blank" href="/marketers/zh/docs/set-up-multi-store-android-attribution">详情请见此处</Anchor>。
+2. 在 Meta ads 上创建启用移动归因的**流量**或**转化**广告系列，将潜在用户引导至落地页。
+3. 落地页应包含**下载应用**按钮，直接链接到存放 APK 的商店外市场。
+4. 潜在用户点击按钮后，会被跳转到商店外市场。安装完成后，AppsFlyer 通过其 MMP API 将用户归因到 Meta ads。
 
 <div id="note-2" />
 
 > 📘 **注意**
 >
-> 上述解决方案也适用于Google Play和App Store中的应用，用户需要先跳转到相关的<Anchor target="_blank" href="/marketers/zh/docs/set-up-smart-script-to-convert-web-visitors#facebook-click-id">落地页</Anchor>，然后才能进入商店。
+> 同样的解决方案也适用于 Google Play 和 App Store 中的应用，它们在跳转到应用商店之前<Anchor target="_blank" href="/marketers/zh/docs/set-up-smart-script-to-convert-web-visitors#facebook-click-id">需要落地页</Anchor>。
 
-如需进一步了解Amazon应用的归因，请参考<Anchor target="_blank" href="/marketers/zh/docs/set-up-multi-store-android-attribution#driving-users-to-the-amazon-app-store-from-facebook">此文档</Anchor>。
+有关 Amazon 中应用归因的具体说明，请点击<Anchor target="_blank" href="/marketers/zh/docs/set-up-multi-store-android-attribution#driving-users-to-the-amazon-app-store-from-facebook">此处</Anchor>。
 
 </Accordion>
 
 <div id="what-is-facebook-android-and-ios-crossattribution" />
 
-<Accordion title="Meta ads的安卓与iOS跨平台归因是如何实现的？">
+<Accordion title="什么是 Meta ads 的 Android 与 iOS 跨平台归因？">
 
-Meta Ads是通过Meta ads账号来识别用户的，而有些用户会将同一个Meta ads账户同时关联到其iOS和安卓设备。
+Meta ads 根据 Meta ads 账号识别用户。部分用户的 iOS 和 Android 设备都与同一个 Meta ads 账号关联。
 
-如果此类用户在其安卓设备上点击或浏览了相关应用的广告，然后在iOS设备上激活了该应用，Meta ads会将该次激活归因给自己。这种情况就会导致iOS应用的面板中出现安卓广告系列的名称。
+如果此类用户在 Android 设备上点击或浏览了您应用的广告，但在 iOS 设备上安装了应用，Meta ads 会认为是自己带来了该激活。因此，iOS 数据面板中会出现 Android 广告系列名称。
 
 <div id="example" />
 
 > 📄 **示例**
 >
-> Andrew Josef在使用其安卓设备时点击了一则Meta广告，该广告向其推广了一个名为**Bubbles**的安卓应用，但他当下没有下载该应用。
+> Andrew Josef 正在使用他的 Android 设备。使用时，他点击了一款名为 **Bubbles** 的应用的 Android Meta 广告系列广告。他没有下载该应用。
 >
-> 过了一天，Andrew Josef决定在其iOS设备上直接下载并打开（即自然激活）**Bubbles**。
+> 一天后，Andrew Josef 决定在其 iOS 设备上自然下载 **Bubbles** 应用并启动它。
 >
-> 在该场景中，AppsFlyer会在iOS版Bubbles（即Andrew Josef最终下载并打开的应用）的面板上展示最初的那个安卓Meta ads广告系列。
+> 在这种情况下，AppsFlyer 归因会从 Meta ads 获取该 Android Meta ads 广告系列，并将其显示在 Andrew Josef 下载并启动应用的 iOS 数据面板中。
 
 </Accordion>
 
 <div id="what-are-facebook-ads-channels" />
 
-<Accordion title="Meta ads的流量入口有哪些？">
+<Accordion title="什么是 Meta ads 渠道？">
 
-对于Meta ads的数据，您可以使用的细分维度包括广告系列、广告组、广告以及Meta ads流量入口（在Meta ads中称为Placements）。
+使用 Meta ads，您不仅可以查看按广告系列、广告组和广告细分的数据，还可以查看按 Meta ads 渠道（称为 Placements）细分的数据：
 
-* **Facebook**——来自Facebook应用的用户
-* **Instagram**——来自Instagram应用的用户
-* **Messenger**——来自Facebook Messenger应用的用户
-* **AudienceNetwork**——Meta ads旗下其他应用的用户
-* **线程** - 来自线程应用程序的用户
-* **WhatsApp** - 来自WhatsApp应用的用户
+* **Facebook** - 来自 Facebook 应用的用户
+* **Instagram** - 来自 Instagram 应用的用户
+* **Messenger** - 来自 Facebook Messenger 应用的用户
+* **AudienceNetwork** - 来自属于 Meta ads 或与其有关联的其他应用的用户
+* **Threads** - 来自 Threads 应用的用户
+* **WhatsApp** - 来自 WhatsApp 应用的用户
 
-您可以使用流量入口维度来比较各流量入口的用户质量。
+使用这些数据比较您从不同渠道获得的用户质量。
 
 <Image align="center" alt="Facebook_channels.png" src="https://files.readme.io/f6b51baf3056f42ee32ac9709b1e4b3661580ce6148acfa36fc2bad102e7bfd8-4411036713745.png" />
 
 </Accordion>
 
-<div data-zendesk-anchors="facebook-ads-faq=meta-ads%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EP1MY3DD9136E9CHC=meta-ads%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EN36V9SHH11283Y3A=i-dont-see-facebook-campaign-clicks-in-appsflyers-dashboard h_01HD1JTW2EJE0K034KSV8B3WZQ=can-appsflyer-show-the-campaign-level-and-ad-groups h_01HD1JTW2EFKCJMNBXBK2C55DN=is-facebook-data-shown-in-realtime h_01HD1JTW2E4SVC1Z9C3K6XJB2G=when-can-i-see-a-new-campaigns-data-on-appsflyer h_01HD1JTW2ECWSXFKQC1YBP1592=how-can-i-get-more-installs-from-facebook h_01K8B4YFDKKYP25V6NR12CE9RF=how-can-i-get-device-level h_google_play_referrer=google-play-install-referrer-api h_meta_install_referrer=meta-install-referrer h_attribution_fields=%E6%B4%BB%E5%8A%A8%E5%BD%92%E5%9B%A0%E5%AD%97%E6%AE%B5 campaign-attribution-fields=%E6%B4%BB%E5%8A%A8%E5%BD%92%E5%9B%A0%E5%AD%97%E6%AE%B5 h_sdk_requirements=sdk%E5%92%8C%E8%AE%BE%E7%BD%AE%E8%AF%B4%E6%98%8E sdk-requirements=sdk%E5%92%8C%E8%AE%BE%E7%BD%AE%E8%AF%B4%E6%98%8E h_decryption=%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%AF%86%E5%AF%86%E9%92%A5 decryption-key=%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%AF%86%E5%AF%86%E9%92%A5 h_01HD1JTW2ED762B3K1QS6QC38M=do-you-make-facebook-raw-data-available-to-agencies h_01HD1JTW2EWQGK4QA9W8DFZTMH=i-dont-see-facebook-raw-data-in-the-installation-and-inapp-events-reports h_01HD1JTW2EYSBJ38WNS1HP5MCE=any-specific-columns-for-facebook-in-appsflyers-performance-reports h_01HD1JTW2ETTXQAP7ZSTMVGA8K=can-i-work-with-facebook-fmps-and-measure-performance-with-appsflyer h_01HD1JTW2EPY8W5Z84PBWSM86G=what-should-i-do-when-i-receive-the-following-warning h_01HD1JTW2ED2DNPTXAFYJTTGV3=what-happens-with-different-lookback-windows-than-on-facebook h_01HD1JTW2EXF1R0MA91ZSW7QG4=what-are-the-facebook-api-parameters how-long-do-you-keep-facebook%E2%80%99s-userlevel-data=how-long-do-you-keep-facebook-s-userlevel-data h_01HD1JTW2EPDNSY30J45JB443A=how-long-do-you-keep-facebook-s-userlevel-data h_01HD1JTW2EN8THFCRNZ0EBQ2M3=are-ios-universal-links-and-android-app-links-supported-in-meta-ads h_01JJVVX9NCSTVQKG2ENTGDRDK9=are-ios-universal-links-and-android-app-links-supported-in-metas-non-paid-content 01H7YJVNMVBRVTT9HH7KM8P33B=aem-attribution-is-not-working h_01HD1JTW2ETG739TWQVTKPCM2R=can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads h_01JTG2474VHWAD8EK8ASPWZY0W=conversion-events-are-not-sent-to-meta-ads h_01K8B4AKSHSMP18MM0GAAZEQMF=can-i-use-get h_01K8B4AKSH7E8TBEG024NAV1A5=%E6%B3%A8%E6%84%8F facebook-ads-cost-faq=meta-ads%E6%88%90%E6%9C%AC%E7%9A%84%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EEVD1PDPFW15K45CE=meta-ads%E6%88%90%E6%9C%AC%E7%9A%84%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EE0WQ90J431Z8NQ8Q=getting-facebook-cost-data-in-the-appsflyer-dashboard h_01HD1JTW2ESVMMPK32W34PA54T=facebook-cost-example h_01HD1JTW2EVFXAET26WK2KSHTV=i-cant-see-old-facebook-cost-data-in-the-appsflyer-dashboard h_01HD1JTW2EJQHKVJF4XHWGVASJ=can-i-stop-cost-data-sync h_01HD1JTW2EYJTA2TRY7EE75KXA=cost-data-was-fine-for-a-few-months-but-it-stopped-displaying h_01HD1JTW2EYXZW2QCMQH5CRFSK=i-clicked-on-my-facebook-ad-5-minutes-ago-why-dont-i-see-the-click-in-appsflyer h_01HD1JTW2EYE2ZDNVRT5BCRXZJ=can-i-get-raw-data-on-clicks-and-impressions-from-facebook h_01HD1JTW2EG11RRBYHJ5BMJM5M=are-there-limitations-of-facebook-cost-data-by-geo h_01HD1JTW2E3RMV2TMPNZZ86HG5=what-are-the-limitations-of-facebook-cost-data-in-master-api h_01HD1JTW2EKVSAQ3706NC8JV9M=the-total-cost-doesnt-match h_01HD1JTW2EMJQJHBBB9SRJ6MZN=why-is-the-appsflyer-calculation-for-ecpi-different-from-the-cost-calculated-by-facebook-while-the-total-cost-is-identical h_01HD1JTW2E2S79FC9VAHA12X93=why-doesnt-cost-data-include-data-from-all-campaigns h_01HD1JTW2ET6Y2EHG29AQS09NA=is-facebook-cost-data-displayed-for-retargeting-campaigns h_01HD1JTW2EXTS1GDZHN8PAMV8C=why-does-the-facebook-cost-configuration-window-close-before-login h_01HD1JTW2FC0NJK00HZ76SFH30=why-is-there-a-discrepancy-in-cost-data-for-apps-in-the-amazon-app-store how-to-connect-cost-data-of%C2%A0a-new-facebook-ad-account-while-my-old-account-is-linked=how-to-connect-cost-data-of-a-new-facebook-ad-account-while-my-old-account-is-linked h_01HD1JTW2F401DA2NHBSPTKATB=how-to-connect-cost-data-of-a-new-facebook-ad-account-while-my-old-account-is-linked facebook-ads-sdk-faq=facebook-sdk%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94 h_01HD1JTW2FPRCVGBF7CG7ZMKXF=facebook-sdk%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94 h_01HD1JTW2F03XQSEVTFBW8JCX3=who-needs-facebooks-sdk h_01HD1JTW2FB09HM2CC83GMT901=%E6%B3%A8%E6%84%8F-1 h_01HD1JTW2FNNHPZQARZNCCP7ER=avoiding-duplicates-with-facebook-sdk facebook-ads-attribution-faq=meta-ads%E5%BD%92%E5%9B%A0%E7%9A%84%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2F2JV2BMDS40HFG6K0=meta-ads%E5%BD%92%E5%9B%A0%E7%9A%84%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2FK1ZTPTA8B8A4N64Z=attributing-agencies-with-facebook h_01HD1JTW2F63AT1NGBY96Y6CCE=attribution-for-facebook-for-outofstore-android-apps h_01HD1JTW2FMKYDHNSM7G182EY0=%E6%B3%A8%E6%84%8F-2 h_01HD1JTW2F8JT69CSN04GCZ91V=what-is-facebook-android-and-ios-crossattribution h_01HD1JTW2F5PY7A8T5NMHBZ87B=%E7%A4%BA%E4%BE%8B h_01HD1JTW2FX3QWC9BKWQ65E5B8=what-are-facebook-ads-channels" />
+<div data-zendesk-anchors="facebook-ads-faq=meta-ads-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EP1MY3DD9136E9CHC=meta-ads-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EN36V9SHH11283Y3A=i-dont-see-facebook-campaign-clicks-in-appsflyers-dashboard h_01HD1JTW2EJE0K034KSV8B3WZQ=can-appsflyer-show-the-campaign-level-and-ad-groups h_01HD1JTW2EFKCJMNBXBK2C55DN=is-facebook-data-shown-in-realtime h_01HD1JTW2E4SVC1Z9C3K6XJB2G=when-can-i-see-a-new-campaigns-data-on-appsflyer h_01HD1JTW2ECWSXFKQC1YBP1592=how-can-i-get-more-installs-from-facebook h_01K8B4YFDKKYP25V6NR12CE9RF=how-can-i-get-device-level h_google_play_referrer=google-play-install-referrer-api h_meta_install_referrer=meta-install-referrer h_attribution_fields=%E5%B9%BF%E5%91%8A%E7%B3%BB%E5%88%97%E5%BD%92%E5%9B%A0%E5%AD%97%E6%AE%B5 campaign-attribution-fields=%E5%B9%BF%E5%91%8A%E7%B3%BB%E5%88%97%E5%BD%92%E5%9B%A0%E5%AD%97%E6%AE%B5 h_sdk_requirements=sdk-%E5%92%8C%E8%AE%BE%E7%BD%AE%E8%AF%B4%E6%98%8E sdk-requirements=sdk-%E5%92%8C%E8%AE%BE%E7%BD%AE%E8%AF%B4%E6%98%8E h_decryption=%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%AF%86%E5%AF%86%E9%92%A5 decryption-key=%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%AF%86%E5%AF%86%E9%92%A5 h_01HD1JTW2ED762B3K1QS6QC38M=do-you-make-facebook-raw-data-available-to-agencies h_01HD1JTW2EWQGK4QA9W8DFZTMH=i-dont-see-facebook-raw-data-in-the-installation-and-inapp-events-reports h_01HD1JTW2EYSBJ38WNS1HP5MCE=any-specific-columns-for-facebook-in-appsflyers-performance-reports h_01HD1JTW2ETTXQAP7ZSTMVGA8K=can-i-work-with-facebook-fmps-and-measure-performance-with-appsflyer h_01HD1JTW2EPY8W5Z84PBWSM86G=what-should-i-do-when-i-receive-the-following-warning h_01HD1JTW2ED2DNPTXAFYJTTGV3=what-happens-with-different-lookback-windows-than-on-facebook h_01HD1JTW2EXF1R0MA91ZSW7QG4=what-are-the-facebook-api-parameters how-long-do-you-keep-facebook%E2%80%99s-userlevel-data=how-long-do-you-keep-facebook-s-userlevel-data h_01HD1JTW2EPDNSY30J45JB443A=how-long-do-you-keep-facebook-s-userlevel-data h_01HD1JTW2EN8THFCRNZ0EBQ2M3=are-ios-universal-links-and-android-app-links-supported-in-meta-ads h_01JJVVX9NCSTVQKG2ENTGDRDK9=are-ios-universal-links-and-android-app-links-supported-in-metas-non-paid-content 01H7YJVNMVBRVTT9HH7KM8P33B=aem-attribution-is-not-working h_01HD1JTW2ETG739TWQVTKPCM2R=can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads h_01JTG2474VHWAD8EK8ASPWZY0W=conversion-events-are-not-sent-to-meta-ads h_01K8B4AKSHSMP18MM0GAAZEQMF=can-i-use-get h_01K8B4AKSH7E8TBEG024NAV1A5=%E6%B3%A8%E6%84%8F facebook-ads-cost-faq=meta-ads-%E6%88%90%E6%9C%AC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EEVD1PDPFW15K45CE=meta-ads-%E6%88%90%E6%9C%AC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2EE0WQ90J431Z8NQ8Q=getting-facebook-cost-data-in-the-appsflyer-dashboard h_01HD1JTW2ESVMMPK32W34PA54T=facebook-cost-example h_01HD1JTW2EVFXAET26WK2KSHTV=i-cant-see-old-facebook-cost-data-in-the-appsflyer-dashboard h_01HD1JTW2EJQHKVJF4XHWGVASJ=can-i-stop-cost-data-sync h_01HD1JTW2EYJTA2TRY7EE75KXA=cost-data-was-fine-for-a-few-months-but-it-stopped-displaying h_01HD1JTW2EYXZW2QCMQH5CRFSK=i-clicked-on-my-facebook-ad-5-minutes-ago-why-dont-i-see-the-click-in-appsflyer h_01HD1JTW2EYE2ZDNVRT5BCRXZJ=can-i-get-raw-data-on-clicks-and-impressions-from-facebook h_01HD1JTW2EG11RRBYHJ5BMJM5M=are-there-limitations-of-facebook-cost-data-by-geo h_01HD1JTW2E3RMV2TMPNZZ86HG5=what-are-the-limitations-of-facebook-cost-data-in-master-api h_01HD1JTW2EKVSAQ3706NC8JV9M=the-total-cost-doesnt-match h_01HD1JTW2EMJQJHBBB9SRJ6MZN=why-is-the-appsflyer-calculation-for-ecpi-different-from-the-cost-calculated-by-facebook-while-the-total-cost-is-identical h_01HD1JTW2E2S79FC9VAHA12X93=why-doesnt-cost-data-include-data-from-all-campaigns h_01HD1JTW2ET6Y2EHG29AQS09NA=is-facebook-cost-data-displayed-for-retargeting-campaigns h_01HD1JTW2EXTS1GDZHN8PAMV8C=why-does-the-facebook-cost-configuration-window-close-before-login h_01HD1JTW2FC0NJK00HZ76SFH30=why-is-there-a-discrepancy-in-cost-data-for-apps-in-the-amazon-app-store how-to-connect-cost-data-of%C2%A0a-new-facebook-ad-account-while-my-old-account-is-linked=how-to-connect-cost-data-of-a-new-facebook-ad-account-while-my-old-account-is-linked h_01HD1JTW2F401DA2NHBSPTKATB=how-to-connect-cost-data-of-a-new-facebook-ad-account-while-my-old-account-is-linked facebook-ads-sdk-faq=facebook-sdk-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2FPRCVGBF7CG7ZMKXF=facebook-sdk-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2F03XQSEVTFBW8JCX3=who-needs-facebooks-sdk h_01HD1JTW2FB09HM2CC83GMT901=%E6%B3%A8%E6%84%8F-1 h_01HD1JTW2FNNHPZQARZNCCP7ER=avoiding-duplicates-with-facebook-sdk facebook-ads-attribution-faq=meta-ads-%E5%BD%92%E5%9B%A0%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2F2JV2BMDS40HFG6K0=meta-ads-%E5%BD%92%E5%9B%A0%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94 h_01HD1JTW2FK1ZTPTA8B8A4N64Z=attributing-agencies-with-facebook h_01HD1JTW2F63AT1NGBY96Y6CCE=attribution-for-facebook-for-outofstore-android-apps h_01HD1JTW2FMKYDHNSM7G182EY0=%E6%B3%A8%E6%84%8F-2 h_01HD1JTW2F8JT69CSN04GCZ91V=what-is-facebook-android-and-ios-crossattribution h_01HD1JTW2F5PY7A8T5NMHBZ87B=%E7%A4%BA%E4%BE%8B h_01HD1JTW2FX3QWC9BKWQ65E5B8=what-are-facebook-ads-channels" />

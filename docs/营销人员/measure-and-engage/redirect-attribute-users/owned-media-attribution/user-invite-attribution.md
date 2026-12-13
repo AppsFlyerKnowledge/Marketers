@@ -79,7 +79,7 @@ x-zendesk:
 
 **请按以下方式创建用户邀请链接**：
 
-1. 创建一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板</Anchor>。
+1. 创建一个<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板</Anchor>。
 2. 设定流量入口和媒体渠道参数的值。详见[参数说明](/docs/user-invite-attribution#parameters)。
 3. 设定这些链接的使用场景。常见的场景包括：
    * 让新用户通过深度链接进入应用中的某个具体页面。

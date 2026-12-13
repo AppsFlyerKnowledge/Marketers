@@ -153,7 +153,7 @@ The impression attribution link contains similar attribution data to the click r
 
 Nativex automatically sends encrypted CPI cost data on the attribution link for all installs.
 
-For the full list of partners supporting cost data, click <Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#补充信息">here</Anchor>.
+For the full list of partners supporting cost data, click <Anchor target="_blank" href="/marketers/zh/docs/roi360-cost-aggregation-overview#更多信息">here</Anchor>.
 
 </Accordion>
 

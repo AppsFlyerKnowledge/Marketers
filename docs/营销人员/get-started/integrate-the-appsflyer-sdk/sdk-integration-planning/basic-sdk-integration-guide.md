@@ -42,7 +42,7 @@ x-zendesk:
 在开发人员安装并接入SDK之前，您必须先获取dev key，
 
 1. 从AppsFlyer后台的侧边栏中选择**配置** > **应用配置**。
-2. 复制dev key，并发送给您的移动端开发人员。[![](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)
+2. 复制dev key，并发送给您的移动端开发人员。![](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)
 
 <div id="provide-the-dev-key-to-your-developer" />
 

@@ -45,7 +45,7 @@ Define the redirection behavior for users who already have your app installed.
 
 **To define redirection behavior:**
 
-1. <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">Create a OneLink template</Anchor> and configure Universal Links/App Links. This template will be used later to create OneLink links for your email campaigns.
+1. <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">Create a OneLink template</Anchor> and configure Universal Links/App Links. This template will be used later to create OneLink links for your email campaigns.
 2. If you already have an existing OneLink template configured that enables Universal Links/App Links, you can use it.
 
 #### Hosting and SSL

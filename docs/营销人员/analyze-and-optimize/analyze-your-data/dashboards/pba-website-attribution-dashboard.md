@@ -92,7 +92,7 @@ x-zendesk:
       <td>
         **归因表**
 
-        [![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
+        ![WebsiteAttributionTable_us-en.jpg](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
 
         * 网页端的可用指标包括总体指标和分转化事件的细分指标。
         * 查看数据时，您可以从媒体渠道层级切入到广告层级，考察具体的带量渠道和广告。

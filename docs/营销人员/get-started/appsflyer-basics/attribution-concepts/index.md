@@ -13,7 +13,7 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551394235409
 ---
 - [AppsFlyer归因模型 <span class="af-star">★</span>](/docs/appsflyer-attribution-model)
-- [链接的结构和参数 <span class="af-star">★</span>](/docs/about-link-structure-and-parameters)
+- [关于链接结构和参数 <span class="af-star">★</span>](/docs/about-link-structure-and-parameters)
 - [扩展广告交互类型](/docs/about-enriched-engagement-types)
 - [\[Beta\] 基于用户的跨平台归因](/docs/beta-user-based-cross-platform-attribution)
 - [\[Beta\]基于用户的跨平台再互动归因](/docs/beta-user-based-cross-platform-re-engagement-attribution)

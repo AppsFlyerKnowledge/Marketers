@@ -277,6 +277,8 @@ AppsFlyer目前支持以下两种DMA用户同意信息传递方式：
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/send-consent-for-dma-compliance">通过AppsFlyer SDK发送DMA用户同意信息</Anchor>
 > * `consent_data`<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/s2s-events-api3-overview">通过AppsFlyer S2S发送DMA用户同意信息</Anchor>（搜索 ）
 
+<div id="note-6" />
+
 <div id="traits-and-limitations" />
 
 ## 特点与局限性

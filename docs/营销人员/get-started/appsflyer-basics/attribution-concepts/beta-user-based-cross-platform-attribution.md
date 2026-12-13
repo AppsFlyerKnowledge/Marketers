@@ -12,134 +12,155 @@ x-zendesk:
     - Cross-Platform Measurement
     - pm-gil-bouchnik
   created_at: '2025-09-16T13:58:09Z'
-  edited_at: '2026-10-14T10:01:29Z'
+  edited_at: '2026-12-02T10:07:18Z'
   id: 39104189339793
   locale: zh-cn
   section: Attribution concepts
   section_id: 6551394235409
   url: https://support.appsflyer.com/hc/zh-cn/articles/39104189339793
 ---
-> **概要：** 了解什么是基于用户的跨平台归因，它是如何运作的，以及如何在 AppsFlyer 中设置它。
-
-<div id="note" />
+> **At a glance:** 了解什么是基于用户的跨平台归因、其运作方式，以及如何在 AppsFlyer 中进行配置。
 
 <div id="what-is-user-based-attribution" />
 
 ## 什么是基于用户的归因？
 
-基于用户的归因是一种跨平台模型，依赖于持久的 <Anchor target="_blank" href="/marketers/zh/docs/customer-user-id-field-cuid">客户用户 ID (CUID)</Anchor> 来链接跨平台的转化事件。使用 CUID，该模型将所有活动归因于驱动用户首次转化事件的原始媒体来源。
+基于用户的归因是一种跨平台归因模型，依靠持续有效的<Anchor target="_blank" href="/marketers/zh/docs/customer-user-id-field-cuid">客户用户 ID（CUID）</Anchor>关联不同平台上的转化事件。您提供 CUID，系统据此关联您账户内用户的跨平台活动。借助 CUID，系统可将所有活动归因于促成用户首次转化或再互动事件的媒体渠道。
+
+> 📘 **Note**
+>
+> 如果您希望启用跨平台再互动，请继续阅读本文，了解其基础归因模型。然后，您可以阅读「基于用户归因中的跨平台再互动」，了解具体操作方法。
 
 <div id="a-cross-platform-user-journey-example" />
 
-### 跨平台用户旅程示例
+### 跨平台用户路径示例
 
-例如，用户点击 Google 网页广告，注册并在桌面浏览器上完成购买。后来，同一用户点击 Instagram 移动广告，安装移动应用，并进行另一次应用内购买。一周后，用户安装品牌的 CTV 应用，使用相同的 CUID 登录，并在此处开始付费订阅。
+例如，用户点击一则 Google 网页广告，然后在桌面浏览器中注册并完成购买。之后，同一用户点击了一则 Instagram 移动端广告，安装移动应用，并再次在应用内购买。一周后，该用户安装了该品牌的 CTV 应用，使用相同的 CUID 登录，并在该应用中开通付费订阅。
 
-因为 CUID 一致地识别跨平台的用户，而 Google 网页活动是与该 CUID 相关的第一个非有机启动事件，所以所有后续活动 - 包括移动应用购买和 CTV 订阅 - 都归因于 Google 活动。
+由于 CUID 能够在不同平台上持续识别该用户，而 Google 网页广告系列是与该 CUID 关联的首次非自然启动事件，因此后续所有活动 - 包括移动应用内购买和 CTV 订阅 - 都归因于 Google 广告系列。
 
 <div id="user-based-vs-device-based-attribution" />
 
 ### 基于用户的归因与基于设备的归因
 
-该模型解决了 **基于设备的归因** 的一个关键限制，该模型将每个设备视为单独的用户，并在平台之间碎片化用户旅程。相比之下，**以用户为中心的归因** 使用持久的 CUID 链接跨设备事件，使得一致的测量、准确的活动归因和对整个产品线的生命周期价值的真实理解成为可能。
+该模型解决了**基于设备的归因的局限性，即**将每台设备视为不同用户，导致跨平台的用户路径被割裂。**以用户为中心的归因**可使用持续有效的 CUID 关联不同设备上的事件，从而在整个产品线中统一衡量用户活动、准确归因广告系列贡献，并了解用户的真实生命周期价值。
 
-以下用户旅程示例说明了以设备为中心的归因与以用户为中心的归因之间的区别：
+以下用户路径示例说明了基于用户和基于设备的归因差异：
 
 <Image align="center" alt="user-journey.png" src="https://files.readme.io/892efd3cdcaa15848baefdd50e65dcdc9448d423e4b6787c067dcbdd5c801dd0-39104359761169.png" width="2048px" />
 
-用户在网页上点击 Meta 广告，被重定向到广告主的网站，注册并创建账户。后来，同一用户安装广告主的 iOS 应用，登录并进行 50 美元的购买。几天后，用户看到 YouTube 广告，安装广告主的 PC 应用，再次登录，并进行 100 美元的购买。
+用户点击一则 Meta 网页广告，被引导至广告主的网站，然后注册并创建账户。之后，这位用户安装了广告主的 iOS 应用，登录并完成一笔 $50 的购买。几天后，该用户看到一则 YouTube 广告，安装了广告主的 PC 应用，再次登录并完成一笔 $100 的购买。
 
-基于设备的归因将 0 美元归因于 Meta 广告，而基于用户的归因将 150 美元归因于此。下表显示了在每个模型下如何归因此旅程：
+基于设备的归因将 $0 归因于 Meta Ads，而基于用户的归因则将 $150 归因于 Meta Ads。下表展示了两种模型分别如何对这一路径进行归因：
 
-| 应用内购买事件 | **设备中心归因** | **用户中心归因 (CUID)** |
+| 应用内购买事件 | **以设备为中心的归因** | **基于用户的归因（CUID）** |
 | --- | --- | --- |
-| **iOS 应用购买** ($50) | 归因于 **自然流量** (设备上未执行过广告点击) | 归因于 **Meta** (来自初始网页广告) |
-| 应用内购买 | 归因于 **YouTube** (基于最近的设备级交互) | 归因于 **Meta** (通过 CUID 识别的同一用户) |
-| **总购买额** ($150) | **$50 归因于自然流量**, **$100 归因于 YouTube** (在多个活动中分配) | **$150 总计** 归因于 Meta (单一统一来源) |
+| **iOS 应用购买**（$50） | 归因于**自然流量**（该设备此前未点击过广告） | 归因于 **Meta**（来自最初的网页广告） |
+| **PC 应用购买**（$100） | 归因至 **YouTube**（基于近期的设备层级互动） | 归因至 **Meta**（通过 CUID 识别为同一用户） |
+| **购买总计**（$150） | **$50 归因于自然**，**$100 归因于 YouTube**（拆分到不同广告系列） | **总计 $150** 归因于 Meta（统一归于单一来源） |
 
 <div id="what-makes-an-event-a-candidate-for-cross-platform-attribution" />
 
-### 什么使事件成为跨平台归因的候选？
+### 什么样的事件可以成为跨平台归因的候选事件？
 
-如果事件满足 **所有** 以下条件，则该事件被视为 **跨平台归因的候选**：
+事件必须满足以下**所有**条件，才会被视为**跨平台归因的候选事件**：
 
-* **CUID 存在：** 事件必须包含有效的 <Anchor target="_blank" href="/marketers/zh/docs/customer-user-id-field-cuid">客户用户 ID (CUID)</Anchor> — 一个持久的、广告商提供的标识符 (例如，登录 ID 或哈希电子邮件)，可以在设备和平台之间唯一标识用户。
-  * 如果事件缺少 CUID，但共享相同的 `appsflyer_id`，AppsFlyer 可以在短处理窗口内填补 CUID — 最长可达在第一个到达的 CUID 事件之前的 4 小时。有关更多信息，请参见下面的 [CUID 丰富处理窗口](#cuid-丰富处理窗口)。
-  * 没有 CUID 的事件且无法通过 CUID 丰富过程进行丰富的事件仍然包含在跨平台归因中。在这些情况下，归因是通过其设备级（经典）归因方法确定的。
-* **属于产品线：** 生成事件的应用必须是 **产品线** 的一部分 — 一组相关应用（例如，iOS、Android、CTV）在同一品牌下，归因范围和配置是集体的。有关更多信息，请参见 <Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution#产品线简介">跨平台归因的组应用程序</Anchor>。
-* **在非活动恢复窗口内：** 事件必须在 **非活动窗口** 内发生——这是一个可配置的时间段（例如，7到390天），在此期间，CUID 仍被视为活跃并有资格在特定产品线内进行归因。如果在此窗口内未见到 CUID，则其先前的归因映射将被丢弃。
-* **设备级归因字段存在：** 事件必须已经包含有效的 **设备级归因参数**（例如，媒体来源、活动 ID），这些参数源自 AppsFlyer 的经典基于设备的归因模型。
-
-<div id="note-1" />
+* **包含 CUID：** 事件必须包含有效的<Anchor target="_blank" href="/marketers/zh/docs/customer-user-id-field-cuid">客户用户 ID（CUID）</Anchor>——这是由广告主提供的持久标识符（例如登录 ID 或已进行哈希处理的 email），用于跨设备和平台唯一标识用户。
+  * 如果事件缺少 CUID，但具有相同的 `appsflyer_id`，AppsFlyer 可以在较短的处理窗口内为其回填 CUID，回填范围最早可追溯至首个携带 CUID 的事件传入前 4 小时。如需了解更多信息，请参阅下文的 [CUID 补充流程窗口](#cuid-补充处理窗口)。
+  * 未携带 CUID、且无法通过 CUID 补充流程补充 CUID 的事件，仍会纳入跨平台归因。在这些情况下，归因将通过其设备层级（传统）归因方法确定。
+* **属于某个产品线：** 生成事件的应用必须属于某个**产品线**。产品线是同一品牌下相关应用（例如 iOS、Android 和 CTV 应用）的组合，其归因范围和配置统一管理。如需了解更多信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution#产品线简介">将应用分组以进行跨平台归因</Anchor>。
+* **处于非活跃恢复窗口内：** 事件必须发生在**非活跃窗口**内。该窗口是可配置的时段（例如 7 至 390 天），在此期间，CUID 在指定产品线内仍被视为活跃，并符合归因条件。如果在此窗口内未看到该 CUID，则会丢弃其先前的归因映射。
+* **包含设备层级归因字段：** 事件必须已包含有效的**设备层级归因参数**（例如媒体渠道、广告系列 ID），这些参数来自 AppsFlyer 的传统设备型归因模型。
 
 <div id="how-is-the-attribution-source-determined" />
 
 ### 如何确定归因来源？
 
-该模型将给定用户（CUID）的所有事件归因于驱动用户首次转化的 **原始媒体来源**。
+此模型将指定用户（CUID）的所有事件归因于推动该用户首次转化的**初始媒体渠道**。
 
-归因的原始媒体来源是使用以下逻辑确定的：
+初始媒体渠道按以下逻辑确定归因：
 
-* 对于产品线中具有 CUID 的每个应用内事件，AppsFlyer 确定该 CUID 的 **最早** 启动事件（即具有有效媒体来源的启动事件）。
-* 经典设备中心归因所归因的媒体来源被视为该应用内事件的归因来源。
-* 该媒体来源被用作与该 CUID 和产品线相关的所有后续事件的 **用户获取跨平台归因来源**。
-* 如果应用内事件缺少 CUID，AppsFlyer 会在 1-4 小时的 [丰富处理窗口](#cuid-丰富处理窗口) 内尝试填补它。
-* 如果没有 CUID 的事件在定义的 CUID [丰富窗口](#cuid-丰富处理窗口) 之外到达，它仍将包含在跨平台归因中。这些事件使用其设备级（经典）归因方法进行归因。
+* 对于产品线中每个带有 CUID 的应用内事件，AppsFlyer 会查找该 CUID 对应的**最早**启动事件（即具有有效媒体渠道的启动事件）。
+* 通过传统的设备中心型归因归因给该启动事件的媒体渠道，会被视为该应用内事件的归因来源。
+* 对于此后与该 CUID 和产品线关联的所有事件，此媒体渠道均作为**跨平台获客归因来源**。
+* 如果应用内事件缺少 CUID，AppsFlyer 会尝试在 1–4 小时的[补充处理窗口](#cuid-补充处理窗口)内回填。
+* 如果未携带 CUID 的事件在规定的 CUID [补充窗口](#cuid-补充处理窗口)之外传入，仍会纳入跨平台归因。这些事件采用其设备层级（传统）归因方式进行归因。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> AppsFlyer 仅在 **同一产品线内** 匹配相同的 CUID。我们不尝试在不同的产品线或客户之间匹配、推断或共享 CUID。这确保了严格的隐私优先方法，使每个客户的数据保持孤立和独立。
-
-<div id="tip" />
+> AppsFlyer 仅在**同一产品线内**匹配相同的 CUID。我们不会跨不同产品线或客户匹配、推断或共享 CUID。这可以确保严格遵循隐私优先原则，使每位客户的数据相互隔离并保持独立。
 
 <div id="the-cuid-enrichment-processing-window" />
 
-#### CUID 丰富处理窗口
+#### CUID 补充处理窗口
 
-CUID 丰富处理窗口是一个时间段（1-4 小时），在此期间，AppsFlyer 处理新到达的应用内事件，以填补缺失的客户用户 ID（CUID）。这使得跨平台归因成为可能，即使某些应用内事件在没有CUID的情况下到达。
+CUID 补充处理窗口是指 AppsFlyer 在（1–4 小时）期间处理新传入的应用内事件，以回填缺失的客户用户 ID（CUID）的时段。因此，即使部分应用内事件传入时未携带 CUID，仍可进行跨平台归因。
 
-**CUID丰富化是如何工作的**
+**CUID 补充机制的工作原理**
 
-* 每1-4小时，AppsFlyer会运行一个处理作业。
-* 如果一个事件在没有CUID的情况下到达，但与另一个有CUID的事件共享相同的`appsflyer_id`，AppsFlyer会补充缺失的CUID。
-* 这种拼接仅适用于在处理窗口期间接收到的事件。
+* AppsFlyer 每 1–4 小时运行一次处理任务。
+* 如果未具有 CUID 的事件与另一条具有 CUID 的事件具有相同的 `appsflyer_id`，AppsFlyer 会回填缺失的 CUID。
+* 此串联操作仅适用于处理窗口内收到的事件。
 
-**CUID丰富化示例**
+**CUID 补充示例**
 
-* 02一个*首次打开应用*事件被记录，带有`appsflyer_id = XYZ`。
-* 02一个*注册*事件被记录，带有`cuid = 123`和`appsflyer_id = XYZ`。
-* 024小时的处理窗口结束。AppsFlyer追溯性地将`cuid = 123`拼接到*首次打开应用*事件。
-* 02一个*购买*事件被记录，带有`appsflyer_id = XYZ`但没有CUID。因为事件在窗口关闭后到达，AppsFlyer不会将`cuid = 123`拼接到它。
+* **8:01**：记录了一次*首次打开应用*事件，其 `appsflyer_id = XYZ`。
+* **9:00**：记录了一次*注册*事件，其 `cuid = 123`，`appsflyer_id = XYZ`。
+* **12:00**：4 小时的处理窗口结束。 AppsFlyer 将 `cuid = 123` 追溯串联到*首次打开应用*事件。
+* **12:30**：记录了一次*购买*事件，其 `appsflyer_id = XYZ`  ，但该事件
+* 没有 CUID。由于事件在窗口关闭后才传入，AppsFlyer 不会将 `cuid = 123` 与该事件关联。
 
-**CUID丰富化的限制**
+**CUID 补全限制**
 
-* 在**1-4小时处理窗口外**到达的没有CUID的事件，使用经典的AppsFlyer归因进行归因，并添加到跨平台归因方法的结果中。
-* CUID拼接在处理窗口之外**不适用追溯**。
+* 未携带 CUID 且**在 1–4 小时处理窗口之外传入**的事件，会使用传统 AppsFlyer 归因方法进行归因，并计入跨平台归因方法的结果。
+* 超过处理窗口后，**不会追溯应用** CUID 拼接。
 
-> 👍 **提示**
+> 👍 **Tip**
 >
-> 为了最大化跨平台匹配，始终在每个发送的应用内事件中包含CUID。
+> 为尽可能提高跨平台匹配率，请确保发送的每个应用内事件都包含 CUID。 CUID 由您提供，仅在您的账户内使用。您有责任取得使用它所需的任何用户同意。
 
 <div id="set-up-cross-platform-attribution" />
 
-## 跨平台归因的设置方式
+## 设置跨平台归因
 
-要设置跨平台归因，您需要在AppsFlyer中应用一些设置，并在您的应用代码中实现特定的SDK功能。
+要设置跨平台归因，您需要在 AppsFlyer 中完成几项设置，并在应用代码中实现特定的 SDK 功能。
 
-* **在AppsFlyer中**，将您的应用分配到一个产品线，选择加入跨平台归因，并指定不活动恢复窗口。有关更多信息，请参见<Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution#如何设置产品线">设置产品线</Anchor>。
-* **在您的应用中**，设置AppsFlyer SDK以发送带有CUID的事件。有关开发者说明，请参见[设置客户用户 ID](https://dev.appsflyer.com/hc/docs/set-customer-user-id)。
-
-<div id="different-attribution-date" />
-
-<div id="different-attribution-logic" />
-
-<div id="frequently-asked-questions-faqs" />
+* **在 AppsFlyer 中**，将应用分配到产品线，启用跨平台归因，并指定非活跃状态恢复窗口。如需了解详情，请参阅<Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution#如何设置产品线">设置产品线</Anchor>。
+* **在应用中**，配置 AppsFlyer SDK 发送包含 CUID 的事件。如需查看开发者说明，请参阅[设置客户用户 ID](https://dev.appsflyer.com/hc/docs/set-customer-user-id)。
 
 <div id="view-cross-platform-attribution-results" />
 
 ## 查看跨平台归因结果
 
-* 要查看跨平台归因结果，请参见<Anchor target="_blank" href="/marketers/zh/docs/end-user-events-cross-platform-report-in-data-locker">数据锁定终端用户事件跨平台报告</Anchor>。
-* （规划中）在我的仪表板中提供了一种新的归因方法
+* **报告：** 如需查看跨平台归因结果，请参阅<Anchor target="_blank" href="/marketers/zh/docs/end-user-events-cross-platform-report-in-data-locker">Data Locker 终端用户事件跨平台报告</Anchor>。
+* **My Dashboards：** 可通过「跨平台」模板查看。如需了解如何选择数据面板模板，请参阅<Anchor target="_blank" href="/marketers/zh/docs/my-dashboards#create-dashboard">创建自定义数据面板</Anchor>。
 
-<div data-zendesk-anchors="what-is-userbased-attribution=%E4%BB%80%E4%B9%88%E6%98%AF%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0 h_01K59D3JXN9P5ZN40WX957CHKC=%E4%BB%80%E4%B9%88%E6%98%AF%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0 a-crossplatform-user-journey-example=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B7%E6%97%85%E7%A8%8B%E7%A4%BA%E4%BE%8B h_01K59D3JXN4WJ3HN0AXN58N877=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B7%E6%97%85%E7%A8%8B%E7%A4%BA%E4%BE%8B userbased-vs-devicebased-attribution=%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0%E4%B8%8E%E5%9F%BA%E4%BA%8E%E8%AE%BE%E5%A4%87%E7%9A%84%E5%BD%92%E5%9B%A0 h_01K59D3JXN3EXS90N2AX7DXV3B=%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0%E4%B8%8E%E5%9F%BA%E4%BA%8E%E8%AE%BE%E5%A4%87%E7%9A%84%E5%BD%92%E5%9B%A0 what-makes-an-event-a-candidate-for-crossplatform-attribution=%E4%BB%80%E4%B9%88%E4%BD%BF%E4%BA%8B%E4%BB%B6%E6%88%90%E4%B8%BA%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E5%80%99%E9%80%89 h_01K59D3JXNNYZHYFAPRH50E4Z4=%E4%BB%80%E4%B9%88%E4%BD%BF%E4%BA%8B%E4%BB%B6%E6%88%90%E4%B8%BA%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E5%80%99%E9%80%89 how-is-the-attribution-source-determined=%E5%A6%82%E4%BD%95%E7%A1%AE%E5%AE%9A%E5%BD%92%E5%9B%A0%E6%9D%A5%E6%BA%90 h_01K59D3JXNGNZYAYPG13SZ98V1=%E5%A6%82%E4%BD%95%E7%A1%AE%E5%AE%9A%E5%BD%92%E5%9B%A0%E6%9D%A5%E6%BA%90 h_01K59D3JXNG9KDQ11QPNK3Z0EW=%E6%B3%A8%E6%84%8F the-cuid-enrichment-processing-window=cuid-%E4%B8%B0%E5%AF%8C%E5%A4%84%E7%90%86%E7%AA%97%E5%8F%A3 h_01K59D3JXN5CYVB6F84DTRBZS9=cuid-%E4%B8%B0%E5%AF%8C%E5%A4%84%E7%90%86%E7%AA%97%E5%8F%A3 h_01K6ZF1RRQ47HAFZNP4RK083W9=%E6%8F%90%E7%A4%BA set-up-crossplatform-attribution=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E8%AE%BE%E7%BD%AE%E6%96%B9%E5%BC%8F h_01K59D3JXNH84WMZ6PQ4BVF44B=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E8%AE%BE%E7%BD%AE%E6%96%B9%E5%BC%8F view-crossplatform-attribution-results=%E6%9F%A5%E7%9C%8B%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%BB%93%E6%9E%9C h_01K59D3JXNGGG4AKEXM9Q9KA6A=%E6%9F%A5%E7%9C%8B%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%BB%93%E6%9E%9C" />
+<div id="frequently-asked-questions-faqs" />
+
+## 常见问题 (FAQs)
+
+<Accordion title="为什么跨平台归因结果与传统 AppsFlyer 归因结果不同？">
+
+造成这种差异的原因有以下几种。
+
+<div id="different-attribution-logic" />
+
+#### 归因逻辑不同
+
+* <strong>跨平台归因以用户为中心。</strong>它使用 CUID 关联用户活动，并将该用户后续的所有活动归因到产品线内该用户所属的广告系列群组中。
+* **传统 AppsFlyer 归因以设备为基础**（每台设备对应一个 AppsFlyer ID）。因此，同一真实用户使用多台设备或多个平台时，可能被计为不同用户，并归因于不同触点。
+
+**影响：** 即使总收入相近，按媒体渠道或广告系列划分的收入也可能出现显著变化。
+
+<div id="different-attribution-date" />
+
+#### 归因日期不同
+
+* 在经典群组和 LTV 结果中，归因日期为用户首次打开应用的日期；对于网页，则为用户首次获客的日期。
+* 在跨平台获客视图中，归因日期为用户跨平台首次获客的日期。启用跨平台再互动后，归因日期为最近一次非自然渠道带来的应用打开日期。
+
+因此，与经典归因相比，跨平台归因中的部分指标可能会被归因至更早的日期。
+
+</Accordion>
+
+<div data-zendesk-anchors="what-is-userbased-attribution=%E4%BB%80%E4%B9%88%E6%98%AF%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0 h_01K59D3JXN9P5ZN40WX957CHKC=%E4%BB%80%E4%B9%88%E6%98%AF%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0 a-crossplatform-user-journey-example=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B7%E8%B7%AF%E5%BE%84%E7%A4%BA%E4%BE%8B h_01K59D3JXN4WJ3HN0AXN58N877=%E8%B7%A8%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B7%E8%B7%AF%E5%BE%84%E7%A4%BA%E4%BE%8B userbased-vs-devicebased-attribution=%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0%E4%B8%8E%E5%9F%BA%E4%BA%8E%E8%AE%BE%E5%A4%87%E7%9A%84%E5%BD%92%E5%9B%A0 h_01K59D3JXN3EXS90N2AX7DXV3B=%E5%9F%BA%E4%BA%8E%E7%94%A8%E6%88%B7%E7%9A%84%E5%BD%92%E5%9B%A0%E4%B8%8E%E5%9F%BA%E4%BA%8E%E8%AE%BE%E5%A4%87%E7%9A%84%E5%BD%92%E5%9B%A0 what-makes-an-event-a-candidate-for-crossplatform-attribution=%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%8F%AF%E4%BB%A5%E6%88%90%E4%B8%BA%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E5%80%99%E9%80%89%E4%BA%8B%E4%BB%B6 h_01K59D3JXNNYZHYFAPRH50E4Z4=%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%8F%AF%E4%BB%A5%E6%88%90%E4%B8%BA%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%9A%84%E5%80%99%E9%80%89%E4%BA%8B%E4%BB%B6 how-is-the-attribution-source-determined=%E5%A6%82%E4%BD%95%E7%A1%AE%E5%AE%9A%E5%BD%92%E5%9B%A0%E6%9D%A5%E6%BA%90 h_01K59D3JXNGNZYAYPG13SZ98V1=%E5%A6%82%E4%BD%95%E7%A1%AE%E5%AE%9A%E5%BD%92%E5%9B%A0%E6%9D%A5%E6%BA%90 the-cuid-enrichment-processing-window=cuid-%E8%A1%A5%E5%85%85%E5%A4%84%E7%90%86%E7%AA%97%E5%8F%A3 h_01K59D3JXN5CYVB6F84DTRBZS9=cuid-%E8%A1%A5%E5%85%85%E5%A4%84%E7%90%86%E7%AA%97%E5%8F%A3 set-up-crossplatform-attribution=%E8%AE%BE%E7%BD%AE%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0 h_01K59D3JXNH84WMZ6PQ4BVF44B=%E8%AE%BE%E7%BD%AE%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0 view-crossplatform-attribution-results=%E6%9F%A5%E7%9C%8B%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%BB%93%E6%9E%9C h_01K59D3JXNGGG4AKEXM9Q9KA6A=%E6%9F%A5%E7%9C%8B%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BD%92%E5%9B%A0%E7%BB%93%E6%9E%9C frequently-asked-questions-faqs=%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-faqs h_01KNSGZXB1EFD78QSA8B28XCN9=%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-faqs different-attribution-logic=%E5%BD%92%E5%9B%A0%E9%80%BB%E8%BE%91%E4%B8%8D%E5%90%8C h_01KNSG79PE8RFRSHYWGTGWN4VV=%E5%BD%92%E5%9B%A0%E9%80%BB%E8%BE%91%E4%B8%8D%E5%90%8C different-attribution-date=%E5%BD%92%E5%9B%A0%E6%97%A5%E6%9C%9F%E4%B8%8D%E5%90%8C h_01KNSG79PEBXX0H14B9SQZ0W83=%E5%BD%92%E5%9B%A0%E6%97%A5%E6%9C%9F%E4%B8%8D%E5%90%8C" />

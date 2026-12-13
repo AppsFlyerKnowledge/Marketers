@@ -160,7 +160,7 @@ AppsFlyer支持通过启用[智能脚本](#set-up-smart-script-crossplatform-lan
       >
       > 如需进一步了解Meta的投放目标（Campaign Objectives），请参阅[Meta提供的相关说明](https://www.facebook.com/business/help/175683976191028)。
 
-4. 将<strong>转化位置（conversion location）</strong>设置为**Website**。[![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
+4. 将<strong>转化位置（conversion location）</strong>设置为**Website**。![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
 5. 请确保**Pixel**字段的值与您在AppsFlyer中为Meta Web对接（`metaweb_int`）所配置的Pixel ID完全一致。如需进一步了解Meta Pixel，请参阅[Meta提供的相关说明](https://www.facebook.com/business/help/742478679120153)（需登录）。
 6. 点击**Next**。
 
@@ -311,7 +311,7 @@ AppsFlyer支持通过启用[智能脚本](#set-up-smart-script-crossplatform-lan
 
 如需在您的Meta Ads广告投放中使用智能脚本，请按以下方式操作：
 
-1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板的创建方式</Anchor>说明。
+1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板的创建方式</Anchor>说明。
 2. 创建一个智能脚本。详情请见<Anchor target="_blank" href="/marketers/zh/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">OneLink智能脚本的创建方式</Anchor>说明。
 
    <div id="note-9" />
@@ -345,7 +345,7 @@ AppsFlyer支持通过启用[智能脚本](#set-up-smart-script-crossplatform-lan
 
 如需在您的Meta Ads广告投放中使用带有智能脚本的跨平台落地页，请按以下方式操作：
 
-1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板的创建方式</Anchor>说明。
+1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板的创建方式</Anchor>说明。
    * 请参考<Anchor target="_blank" href="/marketers/zh/docs/set-up-cross-platform-links-for-multi-device-campaigns#创建或编辑onelink模板用于跨平台归因">此文档</Anchor>中的说明，将您的OneLink模板应用于跨平台归因。
 2. 请确保所有相关的URL参数都已添加到传入链接末尾。如需查看附加在传入链接末尾的参数，请打开Meta Ads Manager，检查您在创建目标网址（Destination URL）时设置的URL参数。详情请见[目标网址（destination URL）的设置说明](#b-set-destination-url)部分。
 3. 请列出各传入参数在传出链接中的对应参数。例如将传入链接中的`af_site_id`参数映射到传出链接中的`af_site_id`参数。
@@ -396,7 +396,7 @@ AppsFlyer支持通过启用[智能脚本](#set-up-smart-script-crossplatform-lan
 
 如需在您的Meta Ads广告投放中使用智能横幅，请按以下方式操作：
 
-1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink模板的创建方式</Anchor>说明。
+1. 为您要投放的广告系列设置一个OneLink模板，用于生成相关的OneLink归因链接。详情请见<Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink模板的创建方式</Anchor>说明。
 2. 创建一个智能横幅。
 
    > 📘 **注意**

@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/36348470056081-AI
 ---
-- [\[Beta\] Agent Hub概览](/docs/beta-agent-hub-overview)
+- [\[Beta\] Agent Hub 概览](/docs/beta-agent-hub-overview)
 - [AI 助手](/docs/ai-assistant)
 - [\[Beta\] AppsFlyer MCP](/docs/beta-appsflyer-mcp)

@@ -39,7 +39,7 @@ x-zendesk:
 
 ## 创建预测受众
 
-<div id="prerequisites" />
+<div id="warning" />
 
 ### 前期准备
 

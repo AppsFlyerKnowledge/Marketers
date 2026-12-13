@@ -51,7 +51,7 @@ x-zendesk:
 
 **To create a OneLink long URL outside the AppsFlyer UI:**
 
-1. Create a <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建onelink模板">OneLink template</Anchor>.
+1. Create a <Anchor target="_blank" href="/marketers/zh/docs/create-a-onelink-template#创建-onelink-模板">OneLink template</Anchor>.
 2. Record the OneLink base URL, meaning the OneLink template domain + template ID.  
    Example:
    * OneLink template domain: `yourbrand.onelink.me`

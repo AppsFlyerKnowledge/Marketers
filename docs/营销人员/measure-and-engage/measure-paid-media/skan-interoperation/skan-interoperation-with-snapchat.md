@@ -118,7 +118,7 @@ x-zendesk:
         4. 确认AppsFlyer中显示的Snap App ID与<Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/snap-app-id?language=en_US">Snapchat面板</Anchor>中的应用ID完全一致。
         5. 确认**应用内事件回传**开关已打开。  
 
-           [<Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />](https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png)
+           <Image alt="mceclip0.png" src="https://files.readme.io/9df3455b102ff280e8b0fae4bfc006fa87f8830d74064eb955fc829d06708165-23458868914577.png" width="432px" />
 
            确认SKAN衡量中设置的**SDK事件名称**正确对应到**渠道事件标识符**（即Snapchat的事件名称）。请务必根据当前选定的SKAN衡量模式或您<Anchor target="_blank" href="/marketers/zh/docs/skan-cv-decode-map-your-cv-to-events">自定义的转化映射</Anchor>构架进行事件映射。**请注意**：默认的衡量模式为收入模式。
 
@@ -149,7 +149,7 @@ x-zendesk:
         1. 进入Snapchat面板。
         2. 在Please share postbacks with this MMP（与该MMP共享回传数据）中选择AppsFlyer。
 
-           [<Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />](https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png)
+           <Image alt="SnapchatSelectAppsFlyer.png" src="https://files.readme.io/e142c4bf54019e8587722af4c5cf5aa95ca49a76948f66e3fb584b003aaacdd6-360017154717.png" width="268px" />
         3. 点击**更新**。
       </td>
     </tr>
@@ -166,7 +166,7 @@ x-zendesk:
 
 | 数据差异 | 说明 |
 | --- | --- |
-| 面板筛选条件 | **数据差异原因**<ul><li>AppsFlyer：AppsFlyer：SKAN面板中包含来自iOS回传的激活数据。</li><li>SnapchatSnapchat：默认情况下，Snapchat面板及报告中同时包含由SKAN和传统模式（IDFA）归因到的数据。您可以使用筛选条件使Snapchat报告仅呈现SKAN激活。</li></ul>**解决方法**<br /><br />在Snapchat面板中使用筛选条件，使其仅显示SKAN激活，从而与AppsFlyer面板显示的内容一致，具体请见下图示：<br /><br />[![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png)](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
+| 面板筛选条件 | **数据差异原因**<ul><li>AppsFlyer：AppsFlyer：SKAN面板中包含来自iOS回传的激活数据。</li><li>SnapchatSnapchat：默认情况下，Snapchat面板及报告中同时包含由SKAN和传统模式（IDFA）归因到的数据。您可以使用筛选条件使Snapchat报告仅呈现SKAN激活。</li></ul>**解决方法**<br /><br />在Snapchat面板中使用筛选条件，使其仅显示SKAN激活，从而与AppsFlyer面板显示的内容一致，具体请见下图示：<br /><br />![SnapchatFilter.png](https://files.readme.io/6e067557aabe899df48454aaf4b7be7f466da55e41b7cd3c68db802e48df7d07-360019782137.png) |
 | 激活日期差异 | **数据差异原因**<br /><br />AppsFlyer与Snapchat的激活日期差异如下：<ul><li>AppsFlyer：也就是说，AF中默认的调整幅度为48小时（均以UTC时间为准）。<Anchor target="_blank" href="/marketers/zh/docs/about-data-freshness-and-timezone-support#skan">详情请见SKAN数据时效性。</Anchor></li><li>SnapchatSnapchat：通常将iOS回传接收时间直接作为激活日期，不加调整。</li></ul>**解决方法**<br /><br />对比两个平台的数据时请注意上述差异。 |
 
 </Accordion>

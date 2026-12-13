@@ -9,6 +9,7 @@ x-zendesk:
   category_id: 6550444307985
   content_tags:
     - pm-yael-sharabi
+    - pm-inbar-agassi
     - Marketers
     - Data Clean Room
   created_at: '2024-04-25T12:55:13Z'
@@ -38,6 +39,16 @@ x-zendesk:
 * **可视化受众构建器:** 可视化受众构建器是一个用户友好的工具，允许非技术用户在不需要 SQL 技能的情况下创建受众细分。它允许使用图形界面进行高级受众细分。
 * **受众构建智能体**： 一个允许无限制查询数据的 SQL 查询。需要 SQL 专业知识。
 
+<div id="ai-audience-builder" />
+
+<div id="supported-sources-and-transactional-data" />
+
+<div id="summary-panel" />
+
+<div id="example-prompts" />
+
+<div id="note" />
+
 <div id="key-features" />
 
 <div id="build-an-audience" />
@@ -63,7 +74,7 @@ x-zendesk:
 
 **按照以下步骤使用可视化受众构建器构建你的受众：**
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **注意**
 >
@@ -80,7 +91,7 @@ x-zendesk:
    <Image align="center" alt="新受众可视化受众构建器.png" src="https://files.readme.io/31458edec870140b9c4eb0805aef0175ca5f3c698b6faa380f979398046eb58b-32455804445201.png" width="355px" />
 4. 继续进行以下**受众构建器**的逐步指导：
 
-<div id="note-1" />
+<div id="note-2" />
 
 <div id="step-1-details-and-sources" />
 
@@ -120,11 +131,11 @@ x-zendesk:
 
      <div id="working-with-transactional-data-sources" />
 
-     <div id="note-3" />
+     <div id="note-4" />
 
      <div id="summary-right-side-preview-pane" />
 
-     <div id="note-2" />
+     <div id="note-3" />
 
      > 📘 **注意事项**
      >
@@ -146,7 +157,7 @@ x-zendesk:
 
 按照以下步骤使用 SQL 受众构建器构建您的受众。
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **注意**
 >
@@ -168,7 +179,7 @@ x-zendesk:
 
 命名受众，然后点击 **下一步**。
 
-<div id="note-5" />
+<div id="note-6" />
 
 <div id="build-query" />
 
@@ -218,7 +229,7 @@ x-zendesk:
 
 <div id="connect-an-audience-to-media-partners" />
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **注意**
 >
@@ -231,9 +242,9 @@ x-zendesk:
 
 <div id="export-to-cloud-storage" />
 
-<div id="note-8" />
+<div id="note-9" />
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **注意**
 >
