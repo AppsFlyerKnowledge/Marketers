@@ -106,7 +106,7 @@ Si lo siguiente no se ha añadido automáticamente, añádelo a APP\_NAME-app.xm
 >
 >    Mira la captura de pantalla de ejemplo que aparece a continuación.
 >
->    [![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
+>    ![](https://files.readme.io/6bacbb55e5b1a7739034db8cc03313459ad6d048313a51ef6bf1e07500165cc0-360010933018.png)
 > 5. Compila de nuevo el APK (aparecerá en la carpeta `app_name/dist` ).
 >    `apktool b app`
 > 6. Firma el APK.

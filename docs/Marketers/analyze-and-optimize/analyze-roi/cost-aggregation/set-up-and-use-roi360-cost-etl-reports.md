@@ -239,7 +239,7 @@ La configuración de Cost ETL requiere:
   * Almacén de <Anchor target="_blank" href="/marketers/es/docs/data-locker-cloud-service-setup#snowflake">Snowflake</Anchor>
 * Privilegios de administrador de AppsFlyer y acceso a la interfaz de usuario de AppsFlyer para completar la configuración de Cost ETL.
 
-[**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) **Para configurar Cost ETL:**
+**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)** **Para configurar Cost ETL:**
 
 1. En AppsFlyer, desde el menú lateral, ve a **Exportar** > **Cost ETL**.
 2. Selecciona o configura una **conexión de datos**:

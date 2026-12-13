@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-09-20T09:54:52Z'
-  edited_at: '2026-09-17T00:28:28Z'
+  edited_at: '2026-11-17T13:46:30Z'
   id: 18704273772689
   locale: es
   section: Meta ads
@@ -25,7 +25,7 @@ x-zendesk:
 
 > 🚧 **¡Importante!**
 >
-> Esta integración solo está disponible para aplicaciones de PC y consola, como Steam, Epic o Native PC. Para aplicaciones móviles, consulta la página de <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">configuración de la integración de Meta Ads</Anchor>.
+> Esta integración solo está disponible para aplicaciones de PC y consola, como Steam, Epic o Native PC. Para las aplicaciones móviles, consulta la página <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">Configuración de la integración de Meta Ads</Anchor>.
 
 <div id="overview" />
 
@@ -151,16 +151,18 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
 
 | Opción | Acciones | ¿Quiénes están involucrados? |
 | --- | --- | --- |
-| Landing page multiplataforma | **Recomendado**: Para cuando tu campaña promociona una aplicación que también está disponible en múltiples plataformas, como Epic y Steam.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Más información sobre las landing pages multiplataforma</Anchor><br /><br /><Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Más información sobre cómo configurar una landing page multiplataforma</Anchor><ul><li>Asegúrate de que todos los parámetros de URL relevantes (que luego son capturados por Smart Script) se anexen a la URL del anuncio.</li><li>Asegúrate de que el script tome FBCLID de la URL entrante y lo agregue al enlace generado. Es decir, asignar el parámetro de URL saliente de FBCLID `fbclid` al parámetro de URL entrante `fbclid`.<br />[Práctica recomendada]: ¡**Importante**! Para mostrarlo en los reportes de raw data de AppsFlyer, el parámetro de entrada `fbclid` también debe asignarse a uno de los parámetros de salida `af_sub[1-5]`.</li><li>Opcional: Utiliza las macros de URL dinámicas de Meta en lugar de codificar manualmente los valores. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Saber más</Anchor></li></ul> | Marketer (puede requerir la asistencia del desarrollador) |
+| Landing page multiplataforma | **Recomendado**: Para cuando tu campaña promociona una aplicación que también está disponible en múltiples plataformas, como Epic y Steam.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Más información sobre las landing pages multiplataforma</Anchor><br /><br /><Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Más información sobre cómo configurar una landing page multiplataforma</Anchor><ul><li>Asegúrate de que todos los parámetros de URL relevantes (que luego son capturados por Smart Script) se anexen a la URL del anuncio.</li><li>Asegúrate de que el script tome FBCLID de la URL entrante y lo agregue al enlace generado. Es decir, asignar el parámetro de URL saliente de FBCLID `fbclid` al parámetro de URL entrante `fbclid`.<br />[Práctica recomendada]: Para que aparezca en los reportes de raw data de AppsFlyer, el parámetro de entrada `fbclid` también debe asignarse a uno de los parámetros de salida  `af_sub[1-5]`.</li><li>Opcional: Utiliza las macros de URL dinámicas de Meta en lugar de codificar manualmente los valores. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Saber más</Anchor></li></ul> | Marketer (puede requerir la asistencia del desarrollador) |
 | Enlace de atribución directa | Si no utilizas una landing page multiplataforma porque solo tienes 1 aplicación en 1 plataforma, puedes crear enlaces de atribución directa para colocarlos detrás de los anuncios.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor><ul><li>Asegúrate de que los parámetros obligatorios estén incluidos en tu enlace:<ul><li>media\_source</li><li>af\_campaign\_id</li><li>af\_r</li></ul></li></ul>Plantilla a utilizar para el enlace del anuncio de Meta Web:<br /><br />`https://engagements.appsflyer.com/v1.0/c2s/click/app/{platform}/{app_id}?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r={encoded landing page and URL params}`<br /><br />Enlace de muestra de un enlace de anuncio de Meta Web que conduce a Steam: `https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/123456?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F440%2FTest_app2%2F%3Futm_term%3Dhello`<br /><br />**Nota**: La plantilla incluye algunos parámetros de URL dinámicos admitidos por Meta. Si lo prefieres, puedes reemplazarlos por valores reales manualmente. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Aprender más sobre los parámetros de URL dinámicos de Meta</Anchor> | Comercializador |
 
 </Accordion>
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Costos, clics e impresiones">
 
-El costo no está disponible para Meta Web.
+**Costo:** El costo es compatible con las aplicaciones para PC y consola de los clientes de ROI360. Para obtener datos de costo, configura la integración de costos con Meta Ads en **Configuración de costos** o en la pestaña **Costo**. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data">Configurar la API de costos de ROI360 para medir los datos de costo</Anchor>.
+
+**Clics e impresiones:** Los clics y las impresiones son compatibles con los clientes que no tienen ROI360. Para obtenerlos, configura la integración de SRN con Meta Ads desde la pestaña **Costo** de Meta Web.
 
 </Accordion>
 
@@ -202,7 +204,7 @@ Actualmente, no se otorgan permisos a Meta Web.
 
 Aunque los eventos de conversión basados en web se envían a Meta con el PID de `metaweb_int` original, se reportan en el dashboard de AppsFlyer y en los reportes de raw data con el PID de `Facebook Ads`. Esto se aplica tanto a los eventos de conversión primarios como a los eventos de asistencia a la conversión.
 
-Esta vista unificada de reportes te permite analizar el rendimiento de las campañas web y app en un solo lugar, incluidos reportes completos de costos web y móvil.
+Esta vista de reportes unificada te permite analizar en un mismo lugar la performance de las campañas web y app, incluidos los reportes de costos para los clientes de ROI360.
 
 <div id="view-in-the-dashboard" />
 
@@ -219,10 +221,10 @@ Todas las atribuciones web-to-app de Meta aparecen en `Facebook Ads` en los dash
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Características y limitaciones
 
-| Caducado | Nota |
+| Característica | Comentarios |
 | --- | --- |
-| Clics e impresiones (limitación temporal) | Los clics y las impresiones de las campañas orientadas a apps de PC & consola no están disponibles temporalmente en Meta SRN (`Facebook Ads`). |
+| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor del LTV previsto en el objeto `event_value` o `custom_data` del evento. |
 
-<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=importante overview=general h_01HK4QHRJG6WTN9P6ZG83XQ6AY=general prerequisite=requisito-previo h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisito-previo activate-partner=activaci%C3%B3n-del-partner-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activaci%C3%B3n-del-partner-en-appsflyer setting-up-metaweb-in-appsflyer=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-partner h_01HFXV8HPH6X92YETNAGZ910AV=activar-partner transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB1ZYKK4DP38QY1RMEY6M=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=especificaciones-y-limitaciones h_01KB503RDVWPSFBAPAPW4CNZXM=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=importante overview=general h_01HK4QHRJG6WTN9P6ZG83XQ6AY=general prerequisite=requisito-previo h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisito-previo activate-partner=activaci%C3%B3n-del-partner-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activaci%C3%B3n-del-partner-en-appsflyer setting-up-metaweb-in-appsflyer=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-partner h_01HFXV8HPH6X92YETNAGZ910AV=activar-partner transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB1ZYKK4DP38QY1RMEY6M=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones" />

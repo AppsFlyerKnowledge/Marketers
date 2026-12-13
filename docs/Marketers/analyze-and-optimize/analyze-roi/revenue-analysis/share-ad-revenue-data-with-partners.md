@@ -108,18 +108,18 @@ Puedes configurar los postbacks de los ingresos por publicidad para las ad netwo
 | Red publicitaria | Evento para asignar af\_ad\_revenue a | Captura de pantalla |
 | --- | --- | --- |
 | Anuncios de Google | ad\_impression | <Image alt="Asignación del evento ad_impression de Google Ads" src="https://files.readme.io/883dd04563027d722e7e8e76a50f813c8a955db827cbb92e94cdc650ab7b234d-50421403523601.png" width="238px" /> |
-| Unity Ads | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Unity Ads | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
 | Moloco | No es necesario asignarlo |  |
 | Mintegral | No es necesario asignarlo |  |
 | Smadex | No es necesario asignarlo |  |
 | Mistplay | No es necesario asignarlo |  |
-| Anuncios de Meta | fb\_mobile\_purchase, para apps de iOS  <br />o  <br />Adimpression, para apps de Android  <br /><Anchor target="_blank" href="/marketers/es/docs/meta-ads-in-app-event-mapping#mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimización-de-campañas">Guía de asignación de eventos in-app de Meta Ads</Anchor>. | [<Image alt="revenue-mapping-meta2.jpg" src="https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg" width="230px" />](https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg) |
-| TikTok for Business: SRN avanzada | ImpressionLevelAdRevenue | [![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png)](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
-| Aura de Unity | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| Digital Turbine | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| SingleTap de Digital Turbine | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| Persona.ly RTB | ad-revenue | [![](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png)](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png) |
-| Bigo | ad\_watch | [![](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png)](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png) |
+| Anuncios de Meta | fb\_mobile\_purchase, para apps de iOS  <br />o  <br />Adimpression, para apps de Android  <br /><Anchor target="_blank" href="/marketers/es/docs/meta-ads-in-app-event-mapping#mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimización-de-campañas">Guía de asignación de eventos in-app de Meta Ads</Anchor>. | <Image alt="revenue-mapping-meta2.jpg" src="https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg" width="230px" /> |
+| TikTok for Business: SRN avanzada | ImpressionLevelAdRevenue | ![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
+| Aura de Unity | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Digital Turbine | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| SingleTap de Digital Turbine | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Persona.ly RTB | ad-revenue | ![](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png) |
+| Bigo | ad\_watch | ![](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png) |
 | Appier | No es necesario asignarlo |  |
 | Bidease | No es necesario asignarlo |  |
 | MAF | No es necesario asignarlo |  |

@@ -198,7 +198,7 @@ Para mapear los campos de fuente personalizados de conversión, sigue estos paso
    >
    > Si la campaña está combinada con una campaña fuera del sitio, y mapeas un campo (por ejemplo, ID de evento) que ya está mapeado en un canal fuera del sitio, se te mostrará un **¿Sobrescribir campo?** mensaje. Haz clic **Sí, continuar** para confirmar y aplicar el mapeo en todos los canales.
 
-4. Haz clic en **Guardar**. Se muestra el **`{source name}` source created** mensaje.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Haz clic en **Guardar**. Se muestra el **`{source name}` source created** mensaje.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />
 
 </Accordion>
 

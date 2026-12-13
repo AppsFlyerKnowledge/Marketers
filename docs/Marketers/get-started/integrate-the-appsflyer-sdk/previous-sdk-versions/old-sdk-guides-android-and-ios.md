@@ -47,18 +47,18 @@ En este artículo, puedes encontrar las guías de integración del SDK de AppsFl
 
 A continuación se muestran los enlaces a las guías de integración anteriores del SDK para Android:
 
-* [Guía de integración del SDK de AppsFlyer para Android V.2.3.18](https://drive.google.com/file/d/1QPSqO3k922kG_eOMCqqUdA4agexn6I6h/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.3.3.0](https://drive.google.com/file/d/1RJsTNBOsab5bS-WDfnq1Io4VoogySB4E/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.1](https://drive.google.com/file/d/1sey1iXZjcWW7GiNkL0zr47yYL0C4IIKX/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.2](https://drive.google.com/file/d/13jc_QLaNLJA5i89GwNGzFs6voxmm14xa/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.3](https://drive.google.com/file/d/1TBm5UgYn3abtqtAv7cHjertcay2Ep-lw/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.4](https://drive.google.com/file/d/1CIL2uP9jBF0vWYf-bZlYkp5Iwu6xo0xa/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.5](https://drive.google.com/file/d/19UTCLmbAufQdD4IqUvX18nPEKYwilKfC/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.3.8](https://drive.google.com/file/d/1yo1FhaRW2XRMZDKF5jrEmCBCNeOUqKOy/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.4.1](https://drive.google.com/file/d/1DlnBlrUFDCHyWsgGYcaMcPTrRmtlONV0/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.5.0](https://drive.google.com/file/d/1Bux0mN46ipbGzWzY_QBHy6ctqmXeoRmm/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.5.1](https://drive.google.com/file/d/1FPDWB9fPEl8-r3rxqnKWPwLPRhk0KyQR/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para Android V.4.6.0](https://drive.google.com/file/d/1rZPguWsNQtJCajHdX3aBw0v0KV4pC4sD/view?usp=drivesdk)
+* [Guía de integración del SDK de AppsFlyer para Android V.2.3.18](https://drive.google.com/uc?export=download&id=1QPSqO3k922kG_eOMCqqUdA4agexn6I6h)
+* [Guía de integración del SDK de AppsFlyer para Android V.3.3.0](https://drive.google.com/uc?export=download&id=1RJsTNBOsab5bS-WDfnq1Io4VoogySB4E)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.1](https://drive.google.com/uc?export=download&id=1sey1iXZjcWW7GiNkL0zr47yYL0C4IIKX)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.2](https://drive.google.com/uc?export=download&id=13jc_QLaNLJA5i89GwNGzFs6voxmm14xa)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.3](https://drive.google.com/uc?export=download&id=1TBm5UgYn3abtqtAv7cHjertcay2Ep-lw)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.4](https://drive.google.com/uc?export=download&id=1CIL2uP9jBF0vWYf-bZlYkp5Iwu6xo0xa)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.5](https://drive.google.com/uc?export=download&id=19UTCLmbAufQdD4IqUvX18nPEKYwilKfC)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.3.8](https://drive.google.com/uc?export=download&id=1yo1FhaRW2XRMZDKF5jrEmCBCNeOUqKOy)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.4.1](https://drive.google.com/uc?export=download&id=1DlnBlrUFDCHyWsgGYcaMcPTrRmtlONV0)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.5.0](https://drive.google.com/uc?export=download&id=1Bux0mN46ipbGzWzY_QBHy6ctqmXeoRmm)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.5.1](https://drive.google.com/uc?export=download&id=1FPDWB9fPEl8-r3rxqnKWPwLPRhk0KyQR)
+* [Guía de integración del SDK de AppsFlyer para Android V.4.6.0](https://drive.google.com/uc?export=download&id=1rZPguWsNQtJCajHdX3aBw0v0KV4pC4sD)
 
 <div id="ios" />
 
@@ -70,19 +70,19 @@ Haz clic <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overvi
 
 A continuación se incluyen enlaces a las guías de integración del SDK anteriores para iOS:
 
-* [Guía de integración del SDK de AppsFlyer para iOS V.3.3.3](https://drive.google.com/file/d/1u3yQQTL9Ng0UO21WnlvfCTwblMe5T_gF/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.7](https://drive.google.com/file/d/1_ZCygw-AjaiI0n0Fes6EHmOaAtF12GSR/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.8](https://drive.google.com/file/d/1bqAC8U569rv0goWkUFnMapUTSuPgUhPZ/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.9](https://drive.google.com/file/d/1ohedQRR3CzqhPZhoWH06Sbfv2fKSedsL/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.4.0](https://drive.google.com/file/d/184MB1Qj5UdDweTfGBgNaypzzcZ05wqyT/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.4.1](https://drive.google.com/file/d/1XeAK5JpG5dDtEguZrVXMjjzg5wxwuD38/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.5.2](https://drive.google.com/file/d/1eI-k5Xn8-0c9Dhh7A4xTjTvC9ceSERmS/view?usp=drivesdk)
-* [Guía de integración del SDK de AppsFlyer para iOS V.4.5.3](https://drive.google.com/file/d/16XmmO0cHw_LMfTl7dZrQIYADm9QknfZA/view?usp=drivesdk)
+* [Guía de integración del SDK de AppsFlyer para iOS V.3.3.3](https://drive.google.com/uc?export=download&id=1u3yQQTL9Ng0UO21WnlvfCTwblMe5T_gF)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.7](https://drive.google.com/uc?export=download&id=1_ZCygw-AjaiI0n0Fes6EHmOaAtF12GSR)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.8](https://drive.google.com/uc?export=download&id=1bqAC8U569rv0goWkUFnMapUTSuPgUhPZ)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.3.9](https://drive.google.com/uc?export=download&id=1ohedQRR3CzqhPZhoWH06Sbfv2fKSedsL)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.4.0](https://drive.google.com/uc?export=download&id=184MB1Qj5UdDweTfGBgNaypzzcZ05wqyT)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.4.1](https://drive.google.com/uc?export=download&id=1XeAK5JpG5dDtEguZrVXMjjzg5wxwuD38)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.5.2](https://drive.google.com/uc?export=download&id=1eI-k5Xn8-0c9Dhh7A4xTjTvC9ceSERmS)
+* [Guía de integración del SDK de AppsFlyer para iOS V.4.5.3](https://drive.google.com/uc?export=download&id=16XmmO0cHw_LMfTl7dZrQIYADm9QknfZA)
 
 ## Windows Phone
 
 <Image align="center" alt="windows_phone_logo.jpg" src="https://files.readme.io/19886494c67468d413342f829e68194a9128e44f70a92efbc840319765575c13-360001324197.jpg" />
 
-* [Guía de integración del SDK de AppsFlyer para Windows Phone V.2.0](https://drive.google.com/file/d/1ST8iwzefem4_Zr3otqfnD_MM3x1jHQtX/view?usp=drivesdk)
+* [Guía de integración del SDK de AppsFlyer para Windows Phone V.2.0](https://drive.google.com/uc?export=download&id=1ST8iwzefem4_Zr3otqfnD_MM3x1jHQtX)
 
 <div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HHVZD51JXAER240EV5XNFV0R=visi%C3%B3n-general h_01HHVZC42ETEG1RRSXMFBVV4T0=consejo h_01HHVZF1STRF4399VNMHWA1T6M=android ios=apps-de-ios h_01HHVZFV4NJBFQ0N77PP76EWWP=apps-de-ios h_01HHVZG8SX1GVBG1JH0VQTYYSX=windows-phone" />

@@ -12,6 +12,8 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/43560690387729-Atribuci%C3%B3n-web-de-AppsFlyer
 ---
+- [Vincula la actividad en el sitio web con un usuario de la aplicación móvil antes de que inicie sesión](/docs/connect-website-activity-to-a-mobile-app-user-before-sign-in)
+- [Integraciones web: postbacks y medición de costo, clics e impresiones](/docs/web-integrations-postbacks-and-cost-clicks-and-impressions-measurement)
 - [Medición del rendimiento web: información general](/docs/web-performance-measurement-overview)
 - [Migra de PBA a medición del rendimiento web](/docs/migrate-from-pba-to-web-performance-measurement)
 - [Incorpora la medición del rendimiento web](/docs/onboard-web-performance-measurement)

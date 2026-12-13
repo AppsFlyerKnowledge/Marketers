@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2020-10-27T11:26:30Z'
-  edited_at: '2026-09-16T00:32:24Z'
+  edited_at: '2026-11-10T02:11:58Z'
   id: 360014821438
   locale: es
   section: Deep linking using OneLink
@@ -543,6 +543,12 @@ Lamentablemente, las limitaciones y restricciones de los Universal Links de iOS 
 La siguiente tabla resume cuándo se pueden utilizar OneLinks en las aplicaciones sociales más populares de la actualidad:
 
 <table><tbody><tr><td>Aplicación de red social</td><td>Usuarios de Android sin la aplicación instalada</td><td>Deep linking en Android</td><td>Usuarios de iOS sin la aplicación instalada</td><td>Deep linking en iOS</td></tr><tr><td> <strong>Facebook</strong> (incluidas las publicaciones impulsadas)</td><td><span>✓\*\*†† </span></td><td><span>✓\*\*††</span></td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>Facebook Messenger</strong></td><td><span>✓\*\*†† </span></td><td> <span>✓\*\*</span> </td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>Snapchat</strong></td><td><span>✓†† </span></td><td> <span>✓\*</span> </td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>Instagram</strong></td><td><span>✓†† </span></td><td><span>✓††</span></td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>LinkedIn</strong></td><td><span>✓</span></td><td><span>✓\*\*</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td><strong>Reddit</strong></td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td><strong>Slack</strong></td><td><span>✓</span></td><td> <span>✓\*</span> </td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>X (antiguo Twitter)</strong></td><td><span>✓</span></td><td> <span>✓\*</span> </td><td><span>✓</span></td><td> <span>✓\*</span> </td></tr><tr><td><strong>WeChat</strong></td><td><span>✓† </span></td><td><span>✓† </span></td><td><span>✓\*</span></td><td><span>✓\*† </span></td></tr><tr><td><strong>WhatsApp</strong></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td colspan="5"><p>\*Si se configura un <a href="./onelink-troubleshooting-and-faq#which-operating-systems-allow-uri-schemes-to-open-the-app">esquema URI</a> o una <a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page" target="_blank">landing page de la aplicación de red social</a>. <strong>Nota</strong>: Para Facebook y Facebook Messenger, si se configuran tanto el esquema URI como la landing page de una aplicación social, la landing page de la aplicación social no se muestra.</p><p>\*\* Debe tener un esquema URI.</p><p>^ Debes tener una página de destino de la app social con Universal Links configurados.</p><p><span>†</span> Es posible que se le pida al usuario que abra el enlace en un navegador externo.</p><p><span>††Aplicaciones sociales de Android, limitación de redireccionamiento de deep linking WebView. Ver más detalles </span><a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#android-social-apps-webview-deep-linking-redirection" target="_blank"><span>aquí</span></a><span>.</span></p></td></tr></tbody></table>
+
+</Accordion>
+
+<Accordion title="¿Puedo usar OneLink en aplicaciones de redes sociales (pagado)?">
+
+AppsFlyer es compatible con Google Parallel Tracking y las aplicaciones sociales pagadas de Meta Dynamic.
 
 </Accordion>
 

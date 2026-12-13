@@ -1,6 +1,8 @@
 ---
 title: Conceptos de atribución
-excerpt: Comprende el modelo de atribución de AppsFlyer, términos, paneles de control y pruebas A/B
+excerpt: >-
+  Comprende el modelo de atribución de AppsFlyer, términos, paneles de control y
+  pruebas A/B
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -20,7 +22,7 @@ x-zendesk:
 - [\[Beta\] Atribución de re-engagement multiplataforma basada en usuarios](/docs/beta-user-based-cross-platform-re-engagement-attribution)
 - [Compartición avanzada de datos de Advanced Matching](/docs/advanced-matching-data-sharing)
 - [Usuarios únicos](/docs/unique-users)
-- [\[WIP\] Acerca de la atribución de la búsqueda orgánica y de las respuestas orgánicas de IA](/docs/about-organic-search-and-organic-ai-answers-attribution)
+- [Acerca de la atribución de búsqueda orgánica y de respuestas orgánicas de IA](/docs/about-organic-search-and-organic-ai-answers-attribution)
 - [Configura la atribución de re-engagement de búsqueda orgánica (SEO) y respuestas orgánicas de IA (AEO)](/docs/set-up-organic-search-seo-and-organic-ai-answers-aeo-re-engagement-attribution)
 - [Glosario del Centro de ayuda de AppsFlyer](/docs/appsflyer-knowledge-base-glossary)
 - [Configuración de las ventanas de lookback](/docs/set-up-lookback-windows)

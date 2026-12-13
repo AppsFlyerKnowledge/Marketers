@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-21T13:45:23Z'
-  edited_at: '2026-08-12T11:56:33Z'
+  edited_at: '2026-11-26T01:13:04Z'
   id: 21837486015889
   locale: es
   section: Attribution concepts
@@ -71,12 +71,12 @@ La tabla a continuación enumera las redes que están calificadas por AppsFlyer 
 
 | **Ad network** | **Vistas involucradas** | **Engaged clicks** |
 | --- | --- | --- |
-| facebook\_int | Sí |  |
+| facebook\_int | Sí | Sí |
 | googleadwords\_int | Sí |  |
 | tiktokglobal\_int* | Sí | Sí |
 | twitter\_int | Sí | Sí |
+| amazondsp\_int | Sí |  |
 | "snapchat\_int" | Sí | Sí |
-| bytedanceglobal\_int | Sí | Sí |
 | aarki\_int | Sí | Sí |
 | adjoe\_int |  | Sí |
 | appier\_int | Sí | Sí |

@@ -13,7 +13,7 @@ x-zendesk:
     https://support.appsflyer.com/hc/es/sections/42227328788241-Validaci%C3%B3n-de-compras-y-suscripciones
 ---
 - [Validación de compras y suscripciones - General](/docs/purchase-and-subscription-validation-overview)
-- [Sobre la validación de recibos](/docs/about-receipt-validation)
+- [Acerca de la validación de recibos](/docs/about-receipt-validation)
 - [Configurar la validación de recibos](/docs/set-up-receipt-validation)
 - [Sobre Store Revenue de ROI360](/docs/about-roi360-store-revenue)
 - [Configuración de Store Revenue de ROI360](/docs/set-up-roi360-store-revenue)

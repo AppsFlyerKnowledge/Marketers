@@ -1,6 +1,8 @@
 ---
 title: Promoción de aplicaciones de CTV
-excerpt: Cómo promover y medir la atribución de tus aplicaciones de CTV desde cualquier lugar
+excerpt: >-
+  Cómo promover y medir la atribución de tus aplicaciones de CTV desde cualquier
+  lugar
 table_of_contents: false
 x-zendesk:
   category: Marketers

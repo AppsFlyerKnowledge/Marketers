@@ -93,7 +93,7 @@ Verifica  las versiones del SDK móvil de AppsFlyer:
 
 ### Paso 2: Configura el enlace de atribución
 
-1. Ve a la pestaña Enlace de atribución y copia únicamente los parámetros del enlace en **Click attribution link** , tal como se resalta a continuación.[![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
+1. Ve a la pestaña Enlace de atribución y copia únicamente los parámetros del enlace en **Click attribution link** , tal como se resalta a continuación.![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
 2. Añade los parámetros copiados a tu enlace de marca.
 
    <div id="example" />

@@ -183,22 +183,22 @@ En el paso 1, obtén las siguientes credenciales de *Google Play* y *Google C
 
 1. Crea o localiza la **cuenta de servicio**:
 
-   1. <span class="af-ol-a"></span>Ve a la sección **Cuentas de servicio** de Google Cloud platform y haz clic **CREATE SERVICE ACCOUNT**.[![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
-   2. Rellena los datos de la cuenta de servicio.[![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
-   3. Copia la dirección de correo electrónico.[![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
-   4. Haz clic en **Create and continue**.[![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
-   5. En el paso **Otorgar a esta cuenta de servicio acceso al proyecto** , selecciona el rol de **Pub/Sub** suscriptor.[![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
+   1. <span class="af-ol-a"></span>Ve a la sección **Cuentas de servicio** de Google Cloud platform y haz clic **CREATE SERVICE ACCOUNT**.![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
+   2. Rellena los datos de la cuenta de servicio.![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
+   3. Copia la dirección de correo electrónico.![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
+   4. Haz clic en **Create and continue**.![](https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png)
+   5. En el paso **Otorgar a esta cuenta de servicio acceso al proyecto** , selecciona el rol de **Pub/Sub** suscriptor.![](https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png)
    6. Haz clic **Continuar** > **Hecho**.
 
       <Image align="center" alt="" src="https://files.readme.io/27406f405e31a7ad613b49c92c304e39366b0aee313f6b9eb8c109c5bf5f4a33-42144934524049.png" />
 2. Descarga la clave privada de la cuenta de servicio:
 
    1. <span class="af-ol-a"></span>En Google Cloud platform, ve a la sección **Cuentas de servicio** , busca en la lista la cuenta que quieres (la que acabas de crear) y haz clic en el icono **More actions** .
-   2. Haz clic en **Manage keys**.[![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
+   2. Haz clic en **Manage keys**.![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
    3. Haz clic en **Agregar clave** > **Crear nueva clave**.
 
       <Image align="center" alt="" src="https://files.readme.io/01b244c8fb818b9b479e154876de2a3a5ff258b2d7e83a91a2ea804791cd3e26-42144939182097.png" />
-   4. En la ventana emergente **Crear clave privada** para **Tipo de clave**, selecciona **JSON**, y haz clic **Crear**.[![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
+   4. En la ventana emergente **Crear clave privada** para **Tipo de clave**, selecciona **JSON**, y haz clic **Crear**.![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
    5. Haz clic **Crear**. Se descarga el archivo JSON de la clave privada.
 
       <Image align="center" alt="" src="https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png" />
@@ -226,7 +226,7 @@ En el paso 1, obtén las siguientes credenciales de *Google Play* y *Google C
 3. En la sección **Permisos** , ve a la pestaña **Permisos de cuenta** y selecciona ambas opciones:
 
    * Ver los datos financieros, los pedidos y las respuestas a la encuesta de cancelación.
-   * Gestionar los pedidos y las suscripciones.[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * Gestionar los pedidos y las suscripciones.![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. En la pestaña **Permisos de la aplicación** , haz clic en **Agregar aplicación,** luego selecciona tu aplicación. Agrega varias aplicaciones si es necesario.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -250,7 +250,7 @@ Carga y valida la clave JSON de Google que descargaste en [el paso 1.2](#12-conf
 **Para cargar la clave privada de la cuenta de servicio en AppsFlyer, sigue estos pasos**:
 
 1. <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#activar-la-validación-de-recibos">Activar la validación de recibos</Anchor><Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#activar-la-validación-de-recibos">.</Anchor>
-2. En el paso **Service Account Key and Permissions**, en el campo **Upload Google JSON key** , haz clic [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **Upload**.
+2. En el paso **Service Account Key and Permissions**, en el campo **Upload Google JSON key** , haz clic <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" /> **Upload**.
 3. Carga el archivo JSON que descargaste en [el paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 4. Haz clic **Validar clave**. **Nota:**
 
@@ -357,12 +357,12 @@ Con todo lo de los pasos anteriores configurado y la API validateAndLog del SDK 
 
 Antes de que los desarrolladores publiquen la nueva versión de la aplicación, asegúrate de que:
 
-* Los eventos in-app que quieres capturar como <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#eventos-y-parámetros-de-compra-in-app-para-la-validación-de-recibos">compra in-app o suscripción</Anchor> no están bloqueados por ninguna de las reglas de validación que has configurado en AppsFlyer.
+* Los eventos in-app que quieres capturar como <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#eventos-y-parámetros-de-compras-in-app-para-la-validación-de-recibos">compra in-app o suscripción</Anchor> no están bloqueados por ninguna de las reglas de validación que has configurado en AppsFlyer.
 * Tus desarrolladores tienen todas las marcas de sandbox configuradas como `false`.
 
 <Image align="center" alt="" src="https://files.readme.io/eda1b7d22391e763dc6e6e4bf7e0046f39bb6ebff815b93721601a96fc3d7e42-42138012409105.png" width="512px" />
 
-Una vez que se lance la aplicación con la API validateAndLog del SDK, <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#eventos-y-parámetros-de-compra-in-app-para-la-validación-de-recibos">los eventos de compra in-app y de suscripción</Anchor> se generarán y estarán disponibles en todos los dashboards de AppsFlyer, así como en los reportes de datos agregados y de raw data.
+Una vez que se lance la aplicación con la API validateAndLog del SDK, <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation#eventos-y-parámetros-de-compras-in-app-para-la-validación-de-recibos">los eventos de compra in-app y de suscripción</Anchor> se generarán y estarán disponibles en todos los dashboards de AppsFlyer, así como en los reportes de datos agregados y de raw data.
 
 Los eventos solo se generan para los usuarios que han actualizado a una versión de la aplicación que incluye la API validateAndLog del SDK. Como resultado, es normal que haya una discrepancia entre los datos de ingresos de la aplicación y los datos de la tienda hasta que la versión actualizada de la aplicación se adopte por completo.
 

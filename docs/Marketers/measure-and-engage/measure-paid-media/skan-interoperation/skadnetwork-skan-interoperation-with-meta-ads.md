@@ -168,7 +168,7 @@ Para la atribución de eventos in-app:
 
         1. En AppsFlyer, ve a **Settings** > **SKAN Conversion Studio**.
         2. Haz clic en el ícono de opciones ⋮ y verifica que **medición de SKAN** esté activado.  
-           [![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
+           ![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
         3. Selecciona tu modo de medición preferido.  
            Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
         4. Toma nota de los nombres exactos de los eventos configurados. Los necesitarás en el siguiente paso. **Nota:** Los nombres distinguen entre mayúsculas y minúsculas.
@@ -224,13 +224,13 @@ Para la atribución de eventos in-app:
       <td>
         1. En Meta ads, abre el administrador de eventos y ve a la pestaña **Configuración**.
 
-           [<Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />](https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg)
+           <Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />
         2. En configuración, haz clic en **Configurar eventos**.
 
-           [<Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />](https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg)
+           <Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />
         3. En el Administrador de eventos, selecciona **Importar desde la aplicación de partner**. **Paso 1**:
 
-           [<Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />](https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png)
+           <Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />
         4. Se mostrará un campo para pegar la **URL de conexión MMP**.   
            Esto actualiza Meta con el mapeo de CV y **le indica al SDK de Facebook de tu app que deje de configurar el CV**. Si la importación desde la aplicación asociada está deshabilitada—[Solucionar problemas](/docs/skadnetwork-skan-interoperation-with-meta-ads#import-from-partner-app-is-disabled).
         5. Sigue las instrucciones de la interfaz de usuario de Meta ads. Ocurrirá una de las siguientes situaciones:
@@ -258,7 +258,7 @@ Para la atribución de eventos in-app:
 
         Esta configuración se encuentra en la página de configuración de **Campañas de nuevas instalaciones de la app**.
 
-        [![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
+        ![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
       </td>
     </tr>
   </tbody>

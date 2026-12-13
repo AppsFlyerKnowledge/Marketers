@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2026-07-02T09:03:27Z'
-  edited_at: '2026-09-29T00:03:37Z'
+  edited_at: '2026-12-07T01:28:30Z'
   id: 48341412127249
   locale: es
   section: Protect your traffic
@@ -184,7 +184,7 @@ Sí. Las reglas creadas mediante la API son visibles en la interfaz de usuario d
 
 <Accordion title="¿Puedo gestionar algunas reglas mediante la API y otras mediante la interfaz de usuario?">
 
-Sí. Las reglas gestionadas mediante la API y las creadas en la interfaz de usuario coexisten en la misma cuenta. Las reglas gestionadas mediante la API aparecen como de solo lectura en la interfaz de usuario. No se puede acceder a las reglas creadas en la interfaz de usuario a través de la API.
+Sí. Ambos tipos de reglas se pueden gestionar en la misma cuenta. Las reglas gestionadas mediante la API son de solo lectura en la interfaz de usuario. Si actualizas una regla de la interfaz de usuario mediante la API, pasa a ser una regla gestionada mediante la API.
 
 </Accordion>
 
@@ -228,6 +228,6 @@ Solo eventos de instalación. Los eventos in-app no tienen soporte en esta versi
 
 > 📄 **Véase también**
 >
-> * Implementa reglas de validación para evitar el fraude
+> * <Anchor target="_blank" href="/marketers/es/docs/implement-validation-rules-to-prevent-fraud">Implementa reglas de validación para evitar el fraude</Anchor>
 
 <div data-zendesk-anchors="h_01KWH1NW583T8SPZFF5REMQC6V=advertencia about-the-validation-rules-api=acerca-de-la-api-de-reglas-de-validaci%C3%B3n h_01KWH1NW58A3YK7FKR1C4WBRF3=acerca-de-la-api-de-reglas-de-validaci%C3%B3n how-it-works=c%C3%B3mo-funciona h_01KWH1NW58P5AB47847E99YG6G=c%C3%B3mo-funciona h_01KWH1NW594YT5S9FT8VWX77SG=advertencia-1 scope-and-supported-configurations=alcance-y-configuraciones-compatibles h_01KWH1NW594XM03VQKNJPY37B7=alcance-y-configuraciones-compatibles faq=preguntas-frecuentes h_01KWH1NW59J9QHP37KMMK18JBG=preguntas-frecuentes h_01KWH1NW59G3WG3KHVRGY9TMV4=v%C3%A9ase-tambi%C3%A9n" />

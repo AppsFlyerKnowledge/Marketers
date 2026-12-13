@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-06-19T07:02:43Z'
-  edited_at: '2026-09-17T00:20:23Z'
+  edited_at: '2026-12-02T01:30:26Z'
   id: 6966260647185
   locale: es
   section: Overview
@@ -46,7 +46,11 @@ Una sola plantilla admite tu aplicación en múltiples plataformas (lo que signi
 
 1. Crea o edita una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">plantilla de OneLink</Anchor> para la atribución multiplataforma.
 2. En la sección **atribución multiplataforma**, haz clic en el **botón de editar ->** **Habilitar atribución multiplataforma**
-3. Desde los menús desplegables de la plataforma relevante, selecciona la aplicación correspondiente. **Nota**: Cada aplicación solo puede añadirse a una plantilla de OneLink con la atribución multiplataforma habilitada. [<Image alt="Atribución multiplataforma.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />](https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png)
+3. Desde los menús desplegables de la plataforma relevante, selecciona la aplicación correspondiente. **Nota**: Cada aplicación solo puede añadirse a una plantilla de OneLink con la atribución multiplataforma habilitada.
+
+   <Image align="center" alt="Atribución multiplataforma.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />
+     
+   **Nota**: Las aplicaciones móviles asociadas a la plantilla deben estar entre las aplicaciones seleccionadas en la sección de atribución multiplataforma.
 
 <div id="set-up-cross-platform-partner-integration" />
 
@@ -90,7 +94,7 @@ Para crear un <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integra
 1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de Partners** > **Integraciones activas** y elige el partner integrado.
 2. En la pestaña **Enlace de atribución**, al crear un <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">enlace de OneLink</Anchor>, selecciona Usar OneLink.
 3. Selecciona la plantilla de OneLink que has creado para la atribución multiplataformas.
-4. Desplázate hacia abajo hasta **Atribución view-through**.[![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
+4. Desplázate hacia abajo hasta **Atribución view-through**.![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
 5. Activa la **Atribución multiplataformas**. Esto añade el parámetro `af_xplatform=true` al enlace de atribución de impresión y le da al enlace capacidades de atribución multiplataforma. Sin este parámetro, la URL funciona como una URL de impresión normal que no puede atribuir varias instalaciones a la misma impresión.
 6. Configura la **ventana de lookback de atribución view-through multiplataforma**. Esto agrega el parámetro `af_xplatform_vt_lookback` al enlace de atribución de impresiones e indica la cantidad de horas (hasta 72) después de la impresión durante la cual la instalación de la aplicación se puede atribuir a la impresión.
 7. Agrega cualquier parámetro de atribución adicional según sea necesario. Utiliza convenciones de nomenclatura que identifiquen tu campaña de aplicación multiplataforma. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más</Anchor> sobre los parámetros que puedes agregar para obtener datos y métricas adicionales. Enlace de muestra:
@@ -142,6 +146,7 @@ Opcionalmente, puedes asignar la **misma prioridad** a los clics e impresiones e
 | <span id="ctvto-mobile"></span>CTV-to-mobile | Los flujos de atribución de CTV-to-mobile están disponibles solo para [partners integrados](/docs/set-up-cross-platform-links-for-multi-device-campaigns#list-of-ad-networks) que tienen la autorización para realizar campañas multiplataforma. |
 | <span id="cross-platform-attribution-links-in-mobile-devices"></span>Enlaces de atribución multiplataforma en dispositivos móviles | Cuando se visualiza un enlace de atribución multiplataforma en un dispositivo móvil, la atribución se determina por la lógica estándar de modelado probabilístico móvil, no por el flujo de atribución multiplataforma diseñado para <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC y consolas. En consecuencia, las impresiones móviles no serán elegibles para la [misma prioridad](#step-3-enable-equal-priority-for-crossplatform-impressions), [ventana de lookback extendida](#attribution-window) o [atribución por hogar](#household-attribution) que está disponible para impresiones genuinas multiplataforma. |
 | <span id="agency-permissions"></span>Permisos de la agencia | Las agencias no pueden activar ni desactivar la "Misma prioridad de atribución multiplataforma" desde su lado. Esta configuración se copia directamente de la configuración del anunciante para la ad network específica. |
+| Aplicaciones de la plantilla | Las aplicaciones móviles asociadas a la plantilla deben estar entre las aplicaciones seleccionadas en la sección de atribución multiplataforma. |
 
 <div id="discrepancies" />
 

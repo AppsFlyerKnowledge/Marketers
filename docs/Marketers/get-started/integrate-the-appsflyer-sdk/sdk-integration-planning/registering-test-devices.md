@@ -18,13 +18,12 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-03-10T08:19:35Z'
-  edited_at: '2026-08-30T00:14:36Z'
+  edited_at: '2026-11-07T14:02:30Z'
   id: 207031996
   locale: es
   section: SDK integration planning
   section_id: 6551182964369
-  url: >-
-    https://support.appsflyer.com/hc/es/articles/207031996
+  url: https://support.appsflyer.com/hc/es/articles/207031996
 ---
 > **At a glance:** Cuando realices pruebas de atribución, registra tu dispositivo de prueba para asegurarte de que cada instalación se anote como nueva. Un dispositivo de prueba registrado impide que las instalaciones se atribuyan como reinstalaciones.
 
@@ -42,36 +41,32 @@ Registrar un dispositivo de prueba implica seleccionar el sistema operativo del 
 
 Puedes utilizar uno de los siguientes métodos para registrarte:
 
-- [Descarga e instala la aplicación My Device ID by AppsFlyer:](#register-a-device-using-the-appsflyer-device-id-app-admin-only) Una vez que instales la app en el dispositivo de prueba, podrás registrar el dispositivo automáticamente y compartir los detalles del ID de dispositivo con tu cuenta de AppsFlyer. El dispositivo aparecerá automáticamente en la página de **Dispositivos de prueba**.
-
-<div id="note" />
+* [Descarga e instala la aplicación My Device ID by AppsFlyer:](#gestión-del-registro-de-dispositivos-de-prueba) Una vez que instales la aplicación en el dispositivo de prueba, puedes registrar automáticamente el dispositivo y compartir los detalles del ID del dispositivo en tu cuenta de AppsFlyer. El dispositivo aparecerá automáticamente en la página de **Dispositivos de prueba**.
 
 > 📘 **Note**
 >
-> - En dispositivos de prueba con iOS 14+, puedes usar este método de registro solo si se implementó AppTransparencyTracking (ATT) en tu aplicación y deseas realizar pruebas como usuario que da su consentimiento. Si este no es el caso, utiliza el método manual.
-> - Si tu cuenta de AppsFlyer tiene activada la autenticación de dos factores (2FA), no puedes registrar dispositivos de prueba mediante la aplicación porque la aplicación no admite la autenticación 2FA. En este caso, usa el método manual para registrar dispositivos de prueba.
+> * En dispositivos de prueba con iOS 14+, puedes usar este método de registro solo si se implementó AppTransparency Tracking (ATT) en tu aplicación y deseas realizar pruebas como usuario que da su consentimiento. Si este no es el caso, utiliza el método manual.
+> * Si tu cuenta de AppsFlyer tiene activada la autenticación de dos factores (2FA), no podrás registrar dispositivos de prueba mediante la aplicación porque esta no es compatible con la autenticación 2FA. En ese caso, usa el método manual para registrar los dispositivos de prueba.
 
-- [Agregar manualmente el dispositivo de prueba:](#register-a-device-manually) Cualquier usuario de la cuenta puede registrar directamente un dispositivo de prueba añadiendo el identificador del dispositivo a la página de **Dispositivos de prueba**.
+* [Agrega manualmente el dispositivo de prueba:](#gestión-del-registro-de-dispositivos-de-prueba) Cualquier usuario de la cuenta puede registrar directamente un dispositivo de prueba añadiendo el identificador del dispositivo en la página **Dispositivos de prueba**.
 
 Ten en cuenta lo siguiente:
 
-- Los dispositivos de prueba registrados están disponibles para todas las aplicaciones que pertenecen a la cuenta.
-- Las ad networks deben pedir al anunciante que añada dispositivos; las agencias pueden añadir sus propios dispositivos.
+* Los dispositivos de prueba registrados están disponibles para todas las aplicaciones que pertenecen a la cuenta.
+* Las ad networks deben pedir al anunciante que añada dispositivos; las agencias pueden añadir sus propios dispositivos.
 
-<Accordion title="Supported device identifiers">
+<Accordion title="Identificadores de dispositivos compatibles">
 
-Los identificadores de dispositivos incluyen lo siguiente:
+Los identificadores de dispositivo incluyen los siguientes:
 
-- **Android:** AID (GAID u OAID), IMEI, ID de Android
-
-<div id="note-1" />
+* **Android:** AID (GAID u OAID), IMEI, ID de Android
 
 > 📘 **Note**
 >
-> Al registrar un dispositivo de prueba, debes agregar identificadores de dispositivo IMEI o Android ID solo si tu aplicación recopila y utiliza estos identificadores.
+> Al registrar un dispositivo de prueba, debes agregar identificadores de dispositivo IMEI o ID de Android solo si tu aplicación recopila y usa estos identificadores.
 
-- **iOS:** IDFA, IDFV
-- **Windows Phone:** ID de publicidad de Windows
+* **iOS:** IDFA, IDFV
+* **Windows Phone:** ID de publicidad de Windows
 
 </Accordion>
 
@@ -79,7 +74,7 @@ Los identificadores de dispositivos incluyen lo siguiente:
 
 ## Gestión del registro de dispositivos de prueba
 
-<Accordion title="Register a device using the AppsFlyer device ID app">
+<Accordion title="Registrar un dispositivo usando la aplicación de ID de dispositivo de AppsFlyer">
 
 **Para descargar la aplicación de ID de dispositivo de AppsFlyer:**
 
@@ -91,7 +86,7 @@ Los identificadores de dispositivos incluyen lo siguiente:
 
    <Image align="center" alt="kb_qr_code.png" src="https://files.readme.io/e9b6e2c498b76b5d673d750b4721b2b428603d9e8fdc941ebb6e106274b93bba-49173115688593.png" width="50%" />
 
-   **Enlaces:** [Google Play](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid&hl=en) y [Tienda out-of-market](https://apkpure.com/my-device-id-by-appsflyer/com.appsflyer.android.deviceid)
+   **Enlaces:** [Google Play](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid&hl=en) y [tienda fuera del mercado](https://apkpure.com/my-device-id-by-appsflyer/com.appsflyer.android.deviceid)
 
    </Accordion>
 
@@ -111,8 +106,8 @@ Los identificadores de dispositivos incluyen lo siguiente:
 
    </Accordion>
 
-2. En un dispositivo iOS 14.5+, si deseas permitir la recopilación de IDFA, selecciona **Permitir** cuando aparezca la solicitud de la ATT. [<Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
-3. En la pantalla de Android/iOS/Windows, selecciona **Registrar** para registrar el dispositivo.
+2. En un dispositivo iOS 14.5+, si quieres permitir la recopilación de IDFA, toca **Permitir** cuando aparezca la solicitud de ATT. <Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />
+3. En la pantalla de Android/iOS/Windows, selecciona **Registrar** para registrar el dispositivo:
 
    <div id="android::db8cc168" />
 
@@ -139,35 +134,35 @@ Los identificadores de dispositivos incluyen lo siguiente:
    </Accordion>
 
 4. Introduce tus credenciales de inicio de sesión de AppsFlyer. El dispositivo ya está registrado.
-5. Toca **Compartir** detalles para compartir la información de ID del dispositivo.
+5. Toca **Compartir** detalles para compartir la información de ID del dispositivo.
 
 </Accordion>
 
-<Accordion title="Register a device manually">
+<Accordion title="Registrar un dispositivo manualmente">
 
 Los usuarios de la cuenta pueden registrar un dispositivo manualmente:
 
 1. En AppsFlyer, desde el menú lateral, selecciona **Configuración** -> **Dispositivos de prueba**.
-2. Selecciona **Dispositivos de prueba**.
-3. Haz clic en **+ Agregar dispositivo**.
+2. Selecciona **Dispositivos de prueba**.
+3. Haz clic en **+ Agregar dispositivo**.
 
    <Image align="center" alt="" src="https://files.readme.io/e28ef06002e423d4cf7863d4c7fd2b269a0ede5c4b996a50cee25ffbedfcd9d1-31773630618769.png" width="50%" />
 4. Completa lo siguiente:
-   - **Nombre (solo utiliza letras en inglés):** Introduce un nombre de identificación único para el dispositivo.
-   - **Sistema operativo:** Selecciona un sistema operativo.
-   - **Tipo de ID de dispositivo:** Selecciona un identificador de dispositivo.
-   - **Identificador del dispositivo:** Proporciona el ID del dispositivo según el sistema operativo:
+   * **Nombre (usa solo letras en inglés):** introduce un nombre de identificación único para el dispositivo.
+   * **SO:** selecciona un sistema operativo.
+   * **Tipo de ID de dispositivo:** selecciona un identificador de dispositivo.
+   * **ID de dispositivo:** proporciona el ID del dispositivo según el sistema operativo:
 
      <div id="ios::41efa11e" />
 
-     <Accordion title="iOS">
+     <Accordion title="apps de iOS,">
 
      Cómo obtener los identificadores IDFA o IDFV:
 
-     - **IDFA:** Para obtener el IDFA, instala la aplicación de ID de dispositivo AppsFlyer en tu dispositivo de prueba. Para saber cómo, consulta: [Agrega un dispositivo](#register-a-device-manually) usando la aplicación de ID de dispositivo de AppsFlyer (solo admin) más arriba.
-     - **IDFV:** Para obtener el IDFV, pide a tu desarrollador que instale la herramienta de prueba de IDFV en tu dispositivo de prueba. Una vez instalada y ejecutada, la herramienta mostrará el IDFV. **Nota:** La herramienta de prueba se puede instalar solo después de que el desarrollador haya realizado los pasos preliminares en X-Code.
+     * **IDFA:** para obtener el IDFA, instala la aplicación de ID de dispositivo de AppsFlyer en tu dispositivo de prueba. Para saber cómo, consulta: [Agregar un dispositivo](#gestión-del-registro-de-dispositivos-de-prueba) usando la aplicación ID de dispositivo de AppsFlyer (solo administrador) anterior.
+     * **IDFV:** para obtener el IDFV, pide al desarrollador que instale la aplicación de la herramienta de prueba IDFV en tu dispositivo de prueba. Una vez instalada y ejecutada, la herramienta mostrará el IDFV. **Nota:** La herramienta de prueba solo se puede instalar después de que el desarrollador haya realizado los pasos preliminares en X-Code.
 
-     Para saber cuándo usar IDFA o IDFV, consulta [Registro de un dispositivo de prueba iOS](#registro-de-un-dispositivo-de-prueba-ios).
+     Para saber cuándo usar el IDFA o el IDFV, consulta [Registrar un dispositivo de prueba iOS](#registro-de-un-dispositivo-de-prueba-ios).
 
      </Accordion>
 
@@ -177,40 +172,38 @@ Los usuarios de la cuenta pueden registrar un dispositivo manualmente:
 
      Obtén los identificadores utilizando la aplicación AppsFlyer Device ID o marcando los códigos en el dispositivo:
 
-     | Identificador     | Método de recuperación                                                                                                | Google Play  | Otro                                                                                                                                                                                                                        |
-     | ----------------- | --------------------------------------------------------------------------------------------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-     | AID (GAID o OAID) | Usa la aplicación [AppsFlyer Device ID](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid) | Obligatorio  |                                                                                                                                                                                                                             |
-     | IMEI              | _#06#_                                                                                                                | No aplicable | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectimei">setCollectImei</Anchor> para recopilar el ID.           |
-     | ID de Android     | _#_#8255#_#_ (puede que no funcione en dispositivos más recientes)                                                    | No aplicable | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectandroidid">setCollectAndroidID</Anchor> para recopilar el ID. |
+     | Identificador | Método de recuperación | Google Play | Otro |
+     | --- | --- | --- | --- |
+     | AID (GAID u OAID) | Usa la aplicación [AppsFlyer Device ID](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid) | Obligatorio |  |
+     | IMEI | *#06#* | No correponde | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectimei">setCollectImei</Anchor> para recopilar el ID. |
+     | ID de Android | *#*#8255#*#* (puede que no funcione en dispositivos más recientes) | No correponde | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectandroidid">setCollectAndroidID</Anchor> para recopilar el ID. |
 
      </Accordion>
 
-5. Haz clic en **Guardar**.El dispositivo aparece en la lista de dispositivos registrados.**Nota**: Aunque el dispositivo aparece inmediatamente en la lista de dispositivos registrados, puede tardar unos minutos en registrarse en el sistema y funcionar como se espera.
-
-<div id="note-2" />
+5. Haz clic en **Guardar**. El dispositivo aparece en la lista de dispositivos registrados. **Nota**: Aunque el dispositivo se muestra en la lista de dispositivos registrados de inmediato, es posible que tarde unos minutos en registrarse en el sistema y funcionar según lo previsto.
 
 > 📘 **Note**
 >
 > **Agregar más de un identificador**
 >
-> Puede haber ocasiones en las que quieras agregar más de un identificador a tu dispositivo de prueba; por ejemplo, querrás tanto IDFA como IDFV en el mismo dispositivo.
+> Puede haber casos en los que quieras agregar más de un identificador a tu dispositivo de prueba, por ejemplo, si quieres tanto el IDFA como el IDFV en el mismo dispositivo.
 >
 > **Para agregar un identificador adicional:**
 >
-> 1. Haz clic en **Agregar dispositivo**.
-> 2. Usa el mismo nombre para el dispositivo de prueba y añade el segundo identificador.
-> 3. Haz clic en **Guardar**.
+> 1. Haz clic en **Agregar dispositivo**.
+> 2. Utiliza el mismo nombre para el dispositivo de prueba y agrega el segundo identificador.
+> 3. Haz clic en **Guardar**.
 
 </Accordion>
 
-<Accordion title="Unregister a device">
+<Accordion title="Dar de baja un dispositivo">
 
 Se pueden registrar hasta un máximo de 200 dispositivos por cuenta.
 
 **Para eliminar un dispositivo de la lista:**
 
 1. En AppsFlyer, en la parte superior derecha, haz clic en tu dirección de correo electrónico.
-2. Selecciona **Dispositivos de prueba**.
+2. Selecciona **Dispositivos de prueba**.
 3. Haz clic en el icono de eliminar para quitar dispositivos.
 
 </Accordion>
@@ -225,60 +218,58 @@ El diagrama de flujo a continuación ilustra los posibles cursos de acción al r
 
 Selecciona entre las siguientes opciones al registrar tu dispositivo de prueba iOS:
 
-<Accordion title="Register your test device with IDFA">
+<Accordion title="Registrar tu dispositivo de prueba con el IDFA">
 
 <div id="when-to-use-idfa-for-test-device-registration" />
 
-#### **¿Cómo registrar tu dispositivo de prueba con un IDFA?**
+#### **¿Cuándo utilizar IDFA para el registro del dispositivo de prueba?**
 
-Puedes registrarte con IDFA si tu aplicación ha implementado AppTransparencyTracking (ATT) y quieres realizar pruebas como un usuario que da su consentimiento. Al iniciar la aplicación probada por primera vez, asegúrate de hacer clic en **Permitir** en el aviso de ATT.
+Puedes registrarte con IDFA si tu aplicación ha implementado AppTransparencyTracking (ATT) y quieres realizar pruebas como un usuario que da su consentimiento. Cuando inicies la aplicación por primera vez, asegúrate de hacer clic en **Permitir** en el aviso de ATT.
 
 <div id="how-to-register-your-test-device-with-an-idfa" />
 
-#### **¿Cuándo utilizar IDFA para el registro del dispositivo de prueba?**
+#### **¿Cómo registrar tu dispositivo de prueba con un IDFA?**
 
 Para registrarte con IDFA, utiliza la aplicación de ID del dispositivo AppsFlyer para registrar un dispositivo.
 
 </Accordion>
 
-<Accordion title="Register your test device with IDFV">
+<Accordion title="Registra tu dispositivo de prueba con IDFV">
 
 <div id="when-to-use-idfv-for-test-device-registration" />
 
 #### **¿Cuándo usar IDFV para el registro de un dispositivo de prueba?**
 
-Cuando IDFA no está disponible, IDFV es tu única opción. En los siguientes escenarios **debes usar IDFV:**
+Cuando IDFA no está disponible, IDFV es tu única opción. En los siguientes escenarios **debes usar el IDFV**:
 
-- **Se implementó ATT,** pero quieres realizar pruebas como un usuario sin consentimiento. Al iniciar la aplicación por primera vez, asegúrate de hacer clic en **No permitir** en el aviso de la ATT.
-- **La ATT no fue implementada** en absoluto.
+* **Se implementó ATT**, pero quieres realizar pruebas como un usuario sin consentimiento. Al iniciar la aplicación por primera vez, asegúrate de hacer clic en **No permitir** en el aviso de la ATT.
+* La **ATT no se implementó** en absoluto.
 
 <div id="how-to-register-your-device-with-idfv" />
 
 #### **Cómo registrar tu dispositivo con IDFV**
 
-1. Antes de que puedas registrar el dispositivo de prueba con un IDFV, tu desarrollador debe instalar la aplicación de herramienta de prueba IDFV en tu dispositivo de prueba. Para instrucciones del desarrollador, puedes remitir a tu desarrollador a <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-the-idfv-test-tool-app">este artículo</Anchor>.
+1. Antes de que puedas registrar el dispositivo de prueba con un IDFV, tu desarrollador debe instalar la aplicación de herramienta de prueba IDFV en tu dispositivo de prueba. Si tu desarrollador necesita instrucciones, remítelo a <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-the-idfv-test-tool-app">este artículo</Anchor>.
 2. Después de que tu desarrollador instale la aplicación de herramienta de prueba IDFV, ábrela y copia el IDFV que se muestra.
-3. [Registra el dispositivo de prueba manualmente](#register-a-device-manually) usando el IDFV.
-
-<div id="note-3" />
+3. [Registra manualmente el dispositivo de prueba](#gestión-del-registro-de-dispositivos-de-prueba) mediante el IDFV.
 
 > 📘 **Note**
 >
 > **¿Cuáles son las razones para instalar la aplicación de herramienta de prueba IDFV?**
 >
-> - La aplicación de herramienta de prueba IDFV se utiliza para obtener el IDFV que necesitas para registrar el dispositivo de prueba.
-> - Cuando no tienes ninguna otra aplicación de tu cuenta de desarrollador instalada en tu dispositivo de prueba. En este caso, iOS asigna un nuevo ID de proveedor cada vez que reinstalas la app. Dado que muchas pruebas implican reinstalar la app, cada reinstalación provoca que iOS restablezca el IDFV. **La aplicación de utilidad, al hacerse pasar por el proveedor, evita que iOS cree un nuevo IDFV cada vez que se reinstala la app en el dispositivo de prueba.**
+> * La herramienta de prueba de IDFV se utiliza para obtener el IDFV que necesitas para registrar el dispositivo de prueba.
+> * Cuando no tienes ninguna otra aplicación de tu cuenta de desarrollador instalada en tu dispositivo de prueba. En este caso, iOS asigna un nuevo ID de proveedor cada vez que reinstalas la app. Dado que muchas pruebas implican reinstalar la app, cada reinstalación provoca que iOS restablezca el IDFV. **La aplicación de utilidad, al hacerse pasar por el proveedor, evita que iOS cree un nuevo IDFV cada vez que se reinstala la app en el dispositivo de prueba.**
 
 </Accordion>
 
-<Accordion title="Testing with a non-registered device">
+<Accordion title="Pruebas con un dispositivo no registrado">
 
-Utiliza esta opción solo si no puedes registrar un dispositivo de prueba con IDFA o IDFV. En este caso se utiliza el modelado probabilístico para la atribución. Cada instalación se registra como una nueva instalación en el dispositivo de prueba. Este método puede ser útil para registrar instalaciones de prueba repetidas en el mismo dispositivo si se cumple al menos una de las siguientes condiciones:
+Utiliza esta opción solo si no puedes registrar un dispositivo de prueba con IDFA o IDFV. En este caso se utiliza el modelado probabilístico para la atribución. Cada instalación se registra como una nueva instalación en el dispositivo de prueba. Este método puede ayudar a registrar instalaciones de prueba repetidas para el mismo dispositivo si ocurre al menos una de las siguientes cosas:
 
-- El SDK de iOS de AppsFlyer es la versión 6.8.0 o inferior.
-- La detección de reinstalación está desactivada para la aplicación (no se recomienda para aplicaciones en producción).
-- El enlace de atribución de prueba contiene `is_retargeting="true"`. En este caso, las instalaciones se consideran como reatribuciones y están disponibles en el dashboard y los reportes de raw data de retargeting.
-- Solo para iOS: Para evitar que Protect360 marque los clics como fraudulentos, añada el parámetro de consulta `pid="ios_testing"` a tu enlace de atribución de prueba.
+* El SDK de iOS de AppsFlyer es la versión 6.8.0 o inferior.
+* La detección de reinstalación está desactivada para la aplicación (no se recomienda para aplicaciones en producción).
+* El enlace de atribución de prueba contiene `is_retargeting="true"`. En este caso, las instalaciones se consideran como reatribuciones y están disponibles en el dashboard y los reportes de raw data de retargeting.
+* Solo para iOS: Para evitar que Protect360 marque los clics como fraudulentos, añade el parámetro de consulta `pid="ios_testing"` a tu enlace de atribución de prueba.
 
 </Accordion>
 

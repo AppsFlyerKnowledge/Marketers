@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-07-26T11:53:06Z'
-  edited_at: '2026-09-09T00:21:43Z'
+  edited_at: '2026-11-30T01:34:10Z'
   id: 49156441281425
   locale: es
   section: AppsFlyer Web Attribution
@@ -52,7 +52,7 @@ En esta sección se comparan PBA y Web Performance Measurement de dos formas: la
 
 La tabla de abajo compara las capacidades de PBA y Web Performance Measurement en datos, reportes y atribución.
 
-<table><tbody><tr><td>Capacidad</td><td>Description</td><td>PBA</td><td>Medición del rendimiento web</td></tr><tr><td colspan="4"><strong>Tus datos</strong></td></tr><tr><td>Datos actualizados</td><td>¿Con qué rapidez están disponibles los datos para reportar</td><td> <span>✗</span> A diario</td><td> <span>✓</span> Reportes por hora, aproximadamente 2 horas de frescura de los datos</td></tr><tr><td>Modelo de datos</td><td>Alineación del esquema con los datos de atribución móvil</td><td> <span>✗</span> Diferente de Móvil</td><td> <span>✓</span> Alineado con Móvil, fácil de unir y analizar</td></tr><tr><td colspan="4"><strong>Reportes</strong></td></tr><tr><td>Panel de actividades</td><td>Dashboard basado en el tiempo del evento</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Panel de control de la cohorte</td><td>Analiza el rendimiento por cohorte de adquisición a lo largo del tiempo</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Raw data de Data Locker</td><td>Acceso a los Datos de atribución sin procesar mediante la exportación de Data Locker</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Granularidad a nivel de anuncio</td><td>Desglose del reporte desde la campaña hasta el nivel de Anuncio</td><td> <span>✗</span> Solo en el dashboard, no en raw data</td><td> <span>✓</span> Granularidad completa de campaña tanto en el dashboard como en raw data</td></tr><tr><td>LTV cross-platform</td><td>Unifica los viajes del Usuario web y Móvil en un solo LTV</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Costo y señales</strong></td></tr><tr><td>Costo web</td><td>Recopila y crea reportes sobre el gasto en anuncios de campañas web</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Postbacks de optimización</td><td>Envía señales de optimización de vuelta a las ad networks</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Implementación</strong></td></tr><tr><td>SDK web (Pixel)</td><td>SDK del lado del cliente para medir visitas web y eventos</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> El mismo SDK, sin cambios de código necesarios</td></tr><tr><td>Soporte de S2S</td><td>Medición completa del lado del servidor para visitas y eventos</td><td> <span>✗</span> Solo eventos</td><td> <span>✓</span> Eventos y visitas. Con soporte para una implementación completa del lado del servidor.</td></tr><tr><td colspan="4"><strong>Motor de atribución</strong></td></tr><tr><td>Ventanas de atribución</td><td>Ventanas configurables de lookback, atribución, re-engagement e inactividad</td><td> <span>✗</span> Solo ventana de lookback de clics</td><td> <span>✓</span> 5 ventanas configurables (control total)</td></tr><tr><td>Evento de UA personalizado</td><td>Define qué evento cuenta como un evento de adquisición de usuarios (UA) más allá de la primera visita</td><td> <span>✗</span> Solo la primera visita</td><td> <span>✓</span> Cualquier evento personalizado (por ejemplo, registro, compra)</td></tr><tr><td>UA vs. retargeting</td><td>Crédito independiente para la nueva adquisición vs. re-engagement</td><td> <span>✗</span> No existe el concepto de UA; los eventos se atribuyen al último Toque</td><td> <span>✓</span> Vistas específicas de UA y retargeting con crédito de atribución dual</td></tr></tbody></table>
+<table><tbody><tr><td>Capacidad</td><td>Description</td><td>PBA</td><td>Medición del rendimiento web</td></tr><tr><td colspan="4"><strong>Tus datos</strong></td></tr><tr><td>Datos actualizados</td><td>¿Con qué rapidez están disponibles los datos para reportar</td><td> <span>✗</span> A diario</td><td> <span>✓</span> Reportes por hora, aproximadamente 2 horas de frescura de los datos</td></tr><tr><td>Modelo de datos</td><td>Alineación del esquema con los datos de atribución móvil</td><td> <span>✗</span> Diferente de Móvil</td><td> <span>✓</span> Alineado con Móvil, fácil de unir y analizar</td></tr><tr><td colspan="4"><strong>Reportes</strong></td></tr><tr><td>Panel de actividades</td><td>Dashboard basado en el tiempo del evento</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Panel de control de la cohorte</td><td>Analiza el rendimiento por cohorte de adquisición a lo largo del tiempo</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Raw data de Data Locker</td><td>Acceso a los Datos de atribución sin procesar mediante la exportación de Data Locker</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Granularidad a nivel de anuncio</td><td>Desglose del reporte desde la campaña hasta el nivel de Anuncio</td><td> <span>✗</span> Solo en el dashboard, no en raw data</td><td> <span>✓</span> Granularidad completa de campaña tanto en el dashboard como en raw data</td></tr><tr><td>LTV cross-platform</td><td>Unifica los viajes del Usuario web y Móvil en un solo LTV</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Costo y señales</strong></td></tr><tr><td>Costo web</td><td>Recopila y crea reportes sobre el gasto en anuncios de campañas web</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Postbacks de optimización</td><td>Envía señales de optimización de vuelta a las ad networks</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Implementación</strong></td></tr><tr><td>SDK web</td><td>SDK del lado del cliente para medir visitas web y eventos</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> El mismo SDK, sin cambios de código necesarios</td></tr><tr><td>Soporte de S2S</td><td>Medición completa del lado del servidor para visitas y eventos</td><td> <span>✗</span> Solo eventos</td><td> <span>✓</span> Eventos y visitas. Con soporte para una implementación completa del lado del servidor.</td></tr><tr><td colspan="4"><strong>Motor de atribución</strong></td></tr><tr><td>Ventanas de atribución</td><td>Ventanas configurables de lookback, atribución, re-engagement e inactividad</td><td> <span>✗</span> Solo ventana de lookback de clics</td><td> <span>✓</span> 5 ventanas configurables (control total)</td></tr><tr><td>Evento de UA personalizado</td><td>Define qué evento cuenta como un evento de adquisición de usuarios (UA) más allá de la primera visita</td><td> <span>✗</span> Solo la primera visita</td><td> <span>✓</span> Cualquier evento personalizado (por ejemplo, registro, compra)</td></tr><tr><td>UA vs. retargeting</td><td>Crédito independiente para la nueva adquisición vs. re-engagement</td><td> <span>✗</span> No existe el concepto de UA; los eventos se atribuyen al último Toque</td><td> <span>✓</span> Vistas específicas de UA y retargeting con crédito de atribución dual</td></tr></tbody></table>
 
 <div id="traffic-source-resolution-pba-vs-web-performance-measurement" />
 
@@ -67,7 +67,9 @@ Si los valores de fuente de medios, canal o campaña difieren de los que notific
 | Google display/video (utm\_source=Google + utm\_medium= cpm / display/banner/video/listing) | `doubleclick_int` | `dv360_int` |
 | Twitter mediante UTM (twitter + cpc) | Anuncios X | Twitter |
 
-Web Performance Measurement también reasigna más valores de PID a nombres para mostrar; por ejemplo, `iossearchads_int` a Apple Search Ads, `metweb_int` a Facebook Ads, `twitterweb_int` a Twitter, `tiktokweb_int` a `tiktokglobal_int` y `snapweb_int` a `snapchat_int`. Los reportes basados en los valores sin procesar antiguos deben contemplar los nuevos.
+Medición del performance web también asigna más valores de PID a nombres para mostrar. Por ejemplo, `iossearchads_int` a Apple Search Ads, `metweb_int` a Facebook Ads, `twitterweb_int` a Twitter, `tiktokweb_int` a `tiktokglobal_int` y `snapweb_int` a `snapchat_int`. Los reportes creados con los valores sin procesar anteriores deben tener en cuenta los nuevos.
+
+Las referencias genéricas de sitios web conservan el sufijo del dominio en Medición del performance web. Por ejemplo, una referencia de `m.facebook.com` se resuelve en `facebook.com`, y una referencia de `shop.example.co.uk` se resuelve en `example.co.uk`. Tienen prioridad las asignaciones específicas de referentes de búsqueda, respuestas de IA, correo electrónico y anuncios.
 
 </Accordion>
 
@@ -91,7 +93,9 @@ La asignación personalizada de `utm_source` + `utm_medium` es más amplia en We
 
 <Accordion title="Ejemplo">
 
-Los **valores** de canal también cambian de formato: de Direct / Organic search / Social media / Email / Ad / Referral / Other en PBA a los nuevos DIRECT / ORGANIC\_SEARCH / SOCIAL\_MEDIA / EMAIL / AD / REFERRAL / OTHER. Los filtros y las agrupaciones basados en las etiquetas antiguas deben actualizarse.
+Medición del performance web ofrece canales separados para el tráfico pagado y orgánico procedente de plataformas sociales y asistentes de IA. Otras categorías incluyen correo electrónico, mensajería, búsqueda orgánica, vídeo, referencias, tráfico directo y anuncios pagados.
+
+También puedes usar tus propios nombres de canal si añades `af_channel` a los enlaces de campaña cuando se identifica una fuente de medios. Consulta la <Anchor target="_blank" href="/marketers/es/docs/about-traffic-source-resolution#paso-4-clasificación-de-canales">lista completa de canales y las instrucciones para configurar canales personalizados</Anchor>.
 
 </Accordion>
 
@@ -181,7 +185,7 @@ Si ya consumes los reportes de raw data de visitas al sitio web y eventos del si
 | `appsflyer_id` | ID de AppsFlyer (instalación) | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de instalación móvil. El nuevo `appsflyer_id_value` es la cookie web (`af_web_id`), un identificador distinto. |
 | `Se establece como TRUE o FALSE.` | Marca temporal de la visita web (atribuida) | Renombrado | `event_time__attribution`, la hora del toque (engagement) atribuido. |
 | `tipo_táctil_atribuido` | Tipo de punto de contacto, siempre «visita web» | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Valor constante en PBA. La distinción entre visita y evento ahora está en `end_user_event_type` (SESSION / IN\_APP). |
-| `id_paquete` | ID de paquete de PBA | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Sustituido por la agrupación de línea de producto (web + aplicaciones móviles) en el reporte multiplataforma. |
+| `id_paquete` | ID de paquete de PBA | Obsoleto | Sustituido por la agrupación de línea de producto (web + aplicaciones móviles) en el reporte multiplataforma. |
 | `campaña única` | Atribuido a la visita al sitio web | Renombrado | `campaign_name`. |
 | `id_campaña` | Atribuido a la visita al sitio web | Sin cambios | `campaign_id`. |
 | `Ingresos por eventos en USD` | Resuelto utilizando la dirección IP | Sin cambios | `city`. |
@@ -194,24 +198,24 @@ Si ya consumes los reportes de raw data de visitas al sitio web y eventos del si
 | `moneda_ingresos_evento` | Código de moneda de 3 dígitos de `event_revenue` | Renombrado | `revenue_currency_original`. |
 | `ingresos_evento_usd` | `event_revenue` convertido a USD | Renombrado | `revenue_usd`. |
 | `fuente_del_evento` | O bien el SDK web o servidor a servidor | Sin cambios | `event_source`. |
-| `event_time` | Visitas: hora de la visita. Eventos: hora del evento | Sin cambios | `event_time`. |
+| `event_time` | Visitas: hora de la visita. Eventos: hora del evento | Sin modificar | `event_time`. |
 | `tipo_de_evento` | Evento estándar/evento de conversión/visita al sitio web | Redefinido | La marcación de evento de conversión ya no existe. La distinción entre visita y evento está en `end_user_event_type` (SESSION / IN\_APP). |
 | `event_url` | URL de la página web donde se produjo el evento (equivale a la URL original en las visitas) | Sin cambios | `event_url`, ahora también es el lugar principal para leer los parámetros de consulta de la URL (UTM, etc.). |
-| `event_value` | Eventos: detalles del evento como JSON. Visitas: null | Sin cambios | `event_value`. |
+| `event_value` | Eventos: detalles del evento como JSON. Visitas: null | Sin modificar | `event_value`. |
 | `idfa` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
 | `idfv` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
 | `imei` | Identificador de dispositivo | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
 | `hora_de_instalación` | Hora de instalación de la app más reciente | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Campo móvil multiplataforma. La hora de adquisición de usuarios web (conversión) es `event_time__conversion` un concepto independiente. |
 | `ip` | Dirección IP del visitante | Se ha cambiado el nombre | `ip_address_value`, mismo valor, además de `ip_address_type` para el método de hashing. |
 | `Indicador de atribución AF` | Notificado por el agente de usuario (por ejemplo, «English») | Redefinido | `language`, el formato del valor cambia a ISO 639-1 y código de país. |
-| `media_channel` | Atribuido a la visita al sitio web («Anuncio») | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Se puede cubrir con `sub_param_1-5` si es necesario. |
+| `media_channel` | Atribuido a la visita al sitio web («Anuncio») | Se ha cambiado el nombre | `channel`, los valores difieren. |
 | `fuente_de_medios` | Atribuido a la visita al sitio web | Sin cambios | `media_source`. |
 | `media_type` | Atribuido a la visita al sitio web («Pagado») | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Vacío para la web. La distinción entre orgánico y pagado ahora procede del valor booleano `is_organic`. |
 | `oaid` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
-| `original_url` | URL que redirigió al usuario en la visita atribuida | Se ha cambiado el nombre | Consolidado en `event_url` (en las visitas, `event_url` equivale a la URL original). La columna independiente ha desaparecido. |
+| `original_url` | URL que redirigió al usuario en la visita atribuida | Renombrado | Consolidado en `event_url` (en las visitas, `event_url` equivale a la URL original). La columna independiente ha desaparecido. |
 | `Identificador de origen` | La plataforma («macOS», «Windows») | Redefinido | La plataforma siempre es «WEBSITE». El SO se ha trasladado a `os_version` / `user_agent`. |
 | `postal_code` | Resuelto utilizando la dirección IP | Sin cambios | `postal_code`. |
-| `query_params` | Parámetros de consulta en la URL de redireccionamiento, en formato JSON | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | La cadena de consulta sin procesar está en `event_url`. La columna de JSON analizado ya no existe. |
+| `query_params` | Parámetros de consulta en la URL de redireccionamiento, en formato JSON | Obsoleto | La cadena de consulta sin procesar está en `event_url`. La columna de JSON analizado ya no existe. |
 | `referrer` | Referente HTTP de la visita al sitio web atribuida | Renombrado | `http_referrer`. |
 | `Información del dispositivo` | Resuelto mediante la dirección IP («NA») | Renombrado | `continent`, código de continente, por ejemplo, «NA». |
 | `state` | Resuelto utilizando la dirección IP | Sin cambios | `state`. |
@@ -280,7 +284,7 @@ Preséntame este inventario y espera mi confirmación antes de continuar.
 | install_time | Obsoleto | Campo móvil. El tiempo de adquisición del usuario web es event_time__conversion, un concepto distinto. |
 | ip | Renombrado | ip_address_value (más ip_address_type para el método de hashing). |
 | language | Redefinido | language, el formato cambia a ISO 639-1 + código de país (antes era, por ejemplo, "English"). |
-| media_channel | Obsoleto | Se puede cubrir con sub_param_1-5 si es necesario. |
+| media_channel | Renombrado + cambian los valores | channel, los valores difieren (consulta «Cambios en los valores atribuidos» más abajo). |
 | media_source | Sin cambios | media_source (pero consulta los cambios de nombre de valores más abajo). |
 | media_type | Obsoleto | Usa el booleano is_organic en su lugar. |
 | original_url | Renombrado | Consolidado en event_url (en las visitas, event_url equivale a la URL original). La columna independiente ha desaparecido. |
@@ -295,7 +299,7 @@ Preséntame este inventario y espera mi confirmación antes de continuar.
 
 El motor de atribución resuelve las fuentes de tráfico de forma diferente, por lo que algunos valores cambian incluso cuando los nombres de los campos no:
 - cambios de nombre de media_source: doubleclick_int → dv360_int (display/vídeo de Google mediante UTM); "X Ads" → "Twitter" (Twitter mediante UTM). Ahora, más valores de PID se reasignan a nombres para mostrar (por ejemplo, iossearchads_int → Apple Search Ads, metweb_int → Facebook Ads, tiktokweb_int → tiktokglobal_int, snapweb_int → snapchat_int).
-- Las etiquetas de canal cambian de formato: Direct / Organic search / Social media / Email / Ad / Referral / Other pasan a ser DIRECT / ORGANIC_SEARCH / SOCIAL_MEDIA / EMAIL / AD / REFERRAL / OTHER.
+- Cambian los valores de canal: las etiquetas de PBA (Directo, búsqueda orgánica, redes sociales, correo electrónico, anuncio, referencia, otros) se sustituyen por los canales de Medición del performance web (paid_ai, paid_social, paid, email, messaging, aeo, seo, organic_video, organic_social, referral, direct, other). Se utiliza un valor de af_channel cuando se identifica una fuente de medios.
 - Se ha ampliado la cobertura de ID de clic (más redes se resuelven a partir de ID de clic); dclid por sí solo ya no se resuelve; fbclid no se usa.
 
 Busca en el repositorio de código cualquier filtro, CASE, clave de join o agrupación de dashboard basada en estos valores antiguos y actualízalos.

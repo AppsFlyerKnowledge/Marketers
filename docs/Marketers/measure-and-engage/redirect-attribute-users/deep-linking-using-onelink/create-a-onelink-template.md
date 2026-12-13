@@ -53,7 +53,7 @@ Plantilla de OneLink:
 
 1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **Administración de OneLink**.  
    El paquete de OneLink es una función a nivel de cuenta que te permite crear plantillas de OneLink y sus enlaces personalizados para todas tus aplicaciones.  
-   [![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png)](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **Nota**: Si no has creado ninguna plantilla, se abre un asistente de onboarding. Sigue las instrucciones del asistente e ignora el resto de este procedimiento.
+   ![](https://files.readme.io/c5aacf61d1d1dc75ac7f0b9b6f681bb00e6521f6436fad3d2f073a42d4b0153f-4406696125713.png) **Nota**: Si no has creado ninguna plantilla, se abre un asistente de onboarding. Sigue las instrucciones del asistente e ignora el resto de este procedimiento.
 2. Haz clic en el icono del menú > **Agregar plantilla de OneLink**.  
    Se abre la página de configuración de la plantilla de OneLink.  
    <Image align="center" alt="OneLink_template_page_en-us.png" src="https://files.readme.io/d773d60cd2febcf6a8389e9586e8ca23a1515fc853e4d42d0db98661cacb387a-360009665478.png" />
@@ -136,7 +136,7 @@ Para obtener la mejor experiencia de usuario, seguridad y cobertura de dispositi
 1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **Administración de OneLink**.
 2. Selecciona la plantilla de OneLink que deseas editar.
 3. Haz clic en el icono de menú (⋮) y, luego, haz clic en **Editar plantilla de OneLink**.
-4. Desplázate hacia abajo hasta **Cuando la aplicación está instalada**. [![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
+4. Desplázate hacia abajo hasta **Cuando la aplicación está instalada**. ![](https://files.readme.io/c0e8e5364f0b184f33d72e33f28df131d5a8bb6c377dc74f0ec190bcc6e63e75-18363965490833.png)
 5. Sigue las instrucciones para iOS, Android y la configuración alternativa:
 
    <Tabs>

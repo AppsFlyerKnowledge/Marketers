@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2026-01-26T12:08:32Z'
-  edited_at: '2026-08-12T11:53:57Z'
+  edited_at: '2026-11-26T01:12:11Z'
   id: 43205325114897
   locale: es
   section: Data Collaboration Platform
@@ -27,7 +27,7 @@ x-zendesk:
 
 ## Acerca de la preparación de datos
 
-La <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-guide">Plataforma de Colaboración de Datos (DCP)</Anchor> de AppsFlyer está diseñada para ingerir y procesar datos transaccionales a gran escala, datos a nivel de usuario o una combinación de ambos de varios colaboradores. Una vez ingeridos los datos, la DCP puede hacer coincidir usuarios entre conjuntos de datos mediante identificadores compartidos (por ejemplo, correo electrónico con hash o teléfono con hash) y habilitar flujos de trabajo de colaboración basados en esos datos.
+La <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-guide">Plataforma de Colaboración de Datos (DCP)</Anchor> de AppsFlyer está diseñada para ingerir y procesar datos transaccionales a gran escala, datos a nivel de usuario o una combinación de ambos de varios colaboradores. Una vez ingeridos los datos, la DCP puede hacer coincidir usuarios entre conjuntos de datos mediante identificadores compartidos (por ejemplo, correo electrónico con hash o teléfono con hash) y habilitar flujos de trabajo de colaboración basados en esos datos. **La coincidencia entre conjuntos de datos solo se produce dentro de una colaboración que los propietarios de los datos configuran en una clean room.**
 
 En este artículo se explica lo siguiente:
 

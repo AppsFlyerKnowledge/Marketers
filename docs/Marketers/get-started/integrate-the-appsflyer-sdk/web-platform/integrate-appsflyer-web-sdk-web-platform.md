@@ -6,14 +6,14 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-15T09:07:44Z'
-  edited_at: '2026-09-17T00:39:08Z'
+  edited_at: '2026-11-26T01:28:00Z'
   id: 50896216552337
   locale: es
   section: Web platform
   section_id: 50896333547281
   url: https://support.appsflyer.com/hc/es/articles/50896216552337
 ---
-**Resumen:** Instala el SDK web de AppsFlyer (también conocido como el píxel) en tu sitio web para reportar las visitas y los eventos de los usuarios a AppsFlyer, y configura un Customer User ID (CUID) persistente para unificar recorridos entre plataformas.
+**Resumen:** Instala AppsFlyer Web SDK en tu sitio web para reportar visitas y eventos de usuarios a AppsFlyer, y configura un Customer User ID (CUID) persistente para unificar recorridos entre plataformas.
 
 <div id="overview" />
 
@@ -63,7 +63,7 @@ Copia el prompt de abajo en una herramienta de programación con IA que pueda ed
   - <WEB_SDK_ID> - en AppsFlyer, ve a Mis aplicaciones, selecciona tu aplicación web (tu dominio con el prefijo website-) y copia el ID del SDK web (también llamado Web Dev Key) desde Autenticación del SDK.
   - <PRODUCTION_URL> - la URL de tu sitio en producción, que se usa para la verificación posterior a la implementación.
 
-Implementa el SDK web de AppsFlyer (píxel de atribución web) en este sitio web, incluidos los eventos que importan para mi medición de marketing.
+Implementa AppsFlyer Web SDK en este sitio web e incluye los eventos relevantes para mi medición de marketing.
 
 Mi ID del SDK web: <WEB_SDK_ID>\n\nMi URL de producción: <PRODUCTION_URL>\n\n## Paso 0 - Bloqueo de configuración\n\nSi falta el ID del SDK web anterior o sigue siendo un marcador de posición, responde SOLO con una breve solicitud para que te lo proporcionen (en AppsFlyer: Mis aplicaciones > la aplicación con prefijo "website-" > autenticación del SDK > ID del SDK web) y detente. No escribas ningún código hasta que se te proporcione. Si falta la URL de producción, solicítala en la misma respuesta: es necesaria para la verificación posterior a la implementación.
 
@@ -350,20 +350,20 @@ Usa este fragmento para implementar la integración estándar del SDK web. Péga
 
 ```html
 <script>
-  // Cola — almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola — almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
   };
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };
   window.AF.plugins = {};
 
-  // Insertar el SDK
+  // Inserta el SDK
   var o = document.createElement("script"),
       p = document.getElementsByTagName("script")[0];
   o.async = 1;
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   o.src = "https://websdk.appsflyersdk.com?" + "st=pba&af_id=WEB_DEV_KEY";
   p.parentNode.insertBefore(o, p);
 </script>
@@ -375,20 +375,20 @@ Usa este fragmento para implementar la integración estándar del SDK web. Péga
 
 ```html
 <script>
-  // Cola — almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola — almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
   };
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };
   window.AF.plugins = {};
 
-  // Insertar el SDK
+  // Inserta el SDK
   var o = document.createElement("script"),
       p = document.getElementsByTagName("script")[0];
   o.async = 1;
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   o.src = "https://websdk.appsflyersdk.com?" + "st=pba,banners&af_id=WEB_DEV_KEY";
   p.parentNode.insertBefore(o, p);
   AF('banners', 'showBanner');
@@ -406,7 +406,7 @@ Advanced SDK Verification:
 * Agrega una capa adicional de seguridad contra compromisos de CDN, DNS hijacking y ataques de intermediarios.
 * Agrega aproximadamente 250 ms al tiempo de carga del SDK.
 
-Advanced SDK Verification es opcional. La integración estándar sigue siendo totalmente compatible y es el estándar del mercado para los píxeles de análisis de terceros. Advanced SDK Verification proporciona una capa adicional de protección más allá de ese estándar.
+Advanced SDK Verification es opcional. La integración estándar sigue siendo totalmente compatible y es el estándar del mercado para el análisis de terceros. Advanced SDK Verification proporciona una capa adicional de protección más allá de ese estándar.
 
 Si tu sitio web aplica una Política de Seguridad de Contenido (CSP) mediante un nonce, consulta [Política de Seguridad de Contenido (CSP)](#política-de-seguridad-de-contenido-csp) en la sección Gestionar privacidad para ver la variante de este fragmento ampliada con nonce.
 
@@ -414,22 +414,22 @@ Si tu sitio web aplica una Política de Seguridad de Contenido (CSP) mediante un
 
 ```html
 <script>
-  // Cola — almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola — almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
   };
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };
   window.AF.plugins = {};
 
-  // Configuración del cargador de manifiesto
+  // Configuración del cargador del manifiesto
   window.AF_LOADER_CONFIG = {
     baseUrl: "https://websdk.appsflyersdk.com",
     plugins: ["pba"]
   };
 
-  // Insertar el cargador de manifiesto
+  // Inserta el cargador del manifiesto
   var loaderScript = document.createElement("script");
   loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";
   loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";
@@ -445,22 +445,22 @@ Si tu sitio web aplica una Política de Seguridad de Contenido (CSP) mediante un
 
 ```html
 <script>
-  // Cola — almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola — almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
   };
-  // Sustituye WEB_DEV_KEY por tu ID del SDK web
+  // Sustituye WEB_DEV_KEY por tu ID del Web SDK
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };
   window.AF.plugins = {};
 
-  // Configuración del cargador de manifiesto
+  // Configuración del cargador del manifiesto
   window.AF_LOADER_CONFIG = {
     baseUrl: "https://websdk.appsflyersdk.com",
     plugins: ["banners", "pba"]
   };
 
-  // Insertar el cargador de manifiesto
+  // Inserta el cargador del manifiesto
   var loaderScript = document.createElement("script");
   loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";
   loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";
@@ -478,12 +478,12 @@ Si tu sitio web aplica una Política de Seguridad de Contenido (CSP) mediante un
 
 Implementa el snippet que seleccionaste en el Paso 2 utilizando uno de los siguientes métodos. Asegúrate de que el SDK se cargue una sola vez por carga de página.
 
-<Accordion title="Opción A: Añadir directamente a tu sitio web">
+<Accordion title="Opción A: Agrega directamente a tu sitio web">
 
 Repite esto en todas las páginas:
 
-1. En el fragmento del PASO 2, sustituye `WEB_DEV_KEY` por tu ID del SDK web (y `YOUR_BANNER_KEY` si corresponde).
-2. Pega el fragmento cerca de la parte superior de la etiqueta `<head>` del sitio web.
+1. En el snippet del Paso 2, sustituye `WEB_DEV_KEY` por tu Web SDK ID (y `YOUR_BANNER_KEY` si corresponde).
+2. Pega el snippet cerca del principio de la etiqueta `<head>` del sitio web.
 
 </Accordion>
 
@@ -495,14 +495,14 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 2. Crea una nueva etiqueta para AppsFlyer Web SDK.
 3. Selecciona el tipo de etiqueta **HTML personalizado**.
 4. Asigna un nombre descriptivo a la etiqueta.
-5. Pega el fragmento del Paso 2 en **Configuración de la etiqueta**.
+5. Pega el snippet del Paso 2 en **Configuración de la etiqueta**.
 6. Haz clic en **Guardar**.
 7. Agrega un activador:
    * Para todas las páginas:
-     1. Haz clic en **Añadir activador**.
+     1. Haz clic en **Agregar activador**.
      2. Selecciona **Todas las páginas**.
      3. Haz clic en **Guardar**.
-     4. Introduce un nombre de etiqueta y, luego, haz clic en **Guardar**.
+     4. Introduce un nombre para la etiqueta y, a continuación, haz clic en **Guardar**.
    * Para páginas específicas:
      1. Haz clic en **Guardar etiqueta**.
      2. En la ventana principal de GTM, selecciona **Activadores**. Haz clic en **Nuevo**.
@@ -520,7 +520,7 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 
 > 📘 **Note**
 >
-> Las plantillas personalizadas de GTM no son compatibles con Advanced SDK Verification, ya que su entorno aislado no permite configurar el atributo de integridad necesario para la verificación. Utiliza en su lugar el tipo de etiqueta **HTML personalizado**.
+> Las plantillas personalizadas de GTM no son compatibles con Advanced SDK Verification porque su entorno aislado no permite configurar el atributo de integridad necesario para la verificación. Utiliza en su lugar el tipo de etiqueta **HTML personalizado**.
 
 </Accordion>
 
@@ -531,7 +531,7 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 #### Crear una propiedad en Adobe Experience Cloud
 
 1. Abre Adobe Experience Cloud > Launch.
-2. En Adobe Experience Cloud Launch, haz clic en **Go to Launch**.
+2. En Adobe Experience Cloud Launch, haz clic en **Ir a Launch**.
 3. Haz clic en **Nueva propiedad**.
 4. Asigna un nombre a la propiedad.
 5. En **Plataforma**, selecciona **Web**.
@@ -542,14 +542,14 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 
 #### Agregar el snippet a la propiedad de Adobe Launch
 
-1. En la página **Mi propiedad web**, selecciona la pestaña **Reglas**.
+1. En la página **My web property**, selecciona la pestaña **Rules**.
 2. Asigna un nombre a la regla. Recomendado: Cargar SDK web.
-3. En la sección **SI**, dentro de **Eventos**, haz clic en **Agregar**.
-   * En **Tipo de evento**, selecciona **Core – DOM Ready**.
+3. En la sección **IF**, dentro de **Events**, haz clic en **Add**.
+   * En **Event Type**, selecciona **Core – DOM Ready**.
    * Haz clic en **Keep Changes**.
-4. En la sección **ENTONCES**, dentro de **Acciones**, haz clic en **Agregar**.
+4. En la sección **THEN**, dentro de **Actions**, haz clic en **Add**.
    * En **Tipo de acción**, selecciona **Código personalizado**.
-   * Selecciona **JavaScript** > **Abrir editor** y pega el fragmento del paso 2 (sin ninguna línea contenedora).
+   * Selecciona **JavaScript** > **Open Editor** y pega el snippet del paso 2 (sin ninguna línea contenedora).
    * Haz clic en **Mantener cambios** para cerrar el editor de código.
 5. Haz clic en **Guardar**.
 
@@ -557,9 +557,9 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 
 #### Agregar la etiqueta de Adobe Launch al sitio web
 
-1. En la página **Mi propiedad web**, selecciona la pestaña **Entornos**.
+1. En la página **My web property**, selecciona la pestaña **Environments**.
 2. Busca la fila correspondiente al entorno que deseas publicar (desarrollo o producción).
-3. En la columna **Instalar**, haz clic en el icono de cuadro de la fila correspondiente.
+3. En la columna **Instalación**, haz clic en el icono de la caja de la fila correspondiente.
 4. En el cuadro de diálogo **Instrucciones de instalación web**, copia el snippet de código del script y cierra el cuadro de diálogo.
 5. Pega el snippet de código en la sección head del sitio web.
 
@@ -569,17 +569,17 @@ Asegúrate de que el SDK se cargue una sola vez por carga de página y configúr
 
 1. En la página **Mi propiedad web**, ve a la pestaña **Publicación**.
 2. En la sección **Desarrollo**, haz clic en **Agregar nueva biblioteca**.
-   * Asigna un nombre a la biblioteca y elige un entorno.
+   * Asigna un nombre a la biblioteca y selecciona un entorno.
    * En **CAMBIOS DE RECURSOS**, haz clic en **Agregar un recurso**.
-   * Haz clic en **Reglas** > **Cargar SDK web** > **Más reciente** > **Seleccionar & crear una nueva revisión**.
+   * Haz clic en **Rules** > **Load web SDK** > **Latest** > **Select & Create a New Revision**.
    * Haz clic en **Guardar**.
 3. En la sección **Desarrollo**:
    * Junto a la biblioteca recién creada, haz clic en el menú de acciones (3 puntos) > selecciona **Crear para desarrollo**.
    * Haz clic de nuevo en el menú de acciones > selecciona **Enviar para aprobación**.
-4. En la sección **Enviado**:
-   * Haz clic en el menú de acciones > selecciona **Crear para escenario**.
+4. En la sección **Submitted**:
+   * Haz clic en el menú de acciones > selecciona **Compilar para staging**.
    * Haz clic de nuevo en el menú de acciones > selecciona **Aprobar para publicar**.
-5. En la sección **Aprobado**:
+5. En la sección **Approved**:
    * Haz clic en el menú de acciones > selecciona **Compilar & publicar en producción**.
 
 </Accordion>
@@ -611,7 +611,7 @@ Después de la instalación, verifica que el SDK envíe solicitudes revisando la
 
 > 📘 **Note**
 >
-> Para confirmar en tiempo real y de forma visual la instalación del SDK web y validar que tus eventos se activen correctamente, utiliza la página de prueba del SDK web.
+> Para confirmar visualmente y en tiempo real la instalación del SDK web y validar que tus eventos se activan correctamente, usa la página de prueba del SDK web.
 
 <div id="5-set-and-record-events" />
 
@@ -633,13 +633,13 @@ AF('pba', 'event', {eventType: 'EVENT', eventName: 'purchase', eventRevenue: 12,
 
 <Accordion title="Tabla de parámetros de eventos de Web SDK">
 
-| Nombre del parámetro | Obligatorio | Description |
+| Nombre del parámetro | Obligatorio | Nota |
 | --- | --- | --- |
 | `eventType` | Sí | Tipo de evento. Formato: cadena. Completa siempre este parámetro con `EVENT`. Ejemplo: `eventType: "EVENT"` |
 | `eventName` | Sí | Nombre del evento. Formato: cadena. Ejemplo: Compra, suscripción |
 | `eventRevenue` | No | Ingresos asignados a un evento de conversión. Formato: Float |
 | `eventRevenueCurrency` | No | Moneda de ingresos. Código de divisa ISO 4217 de 3 caracteres. Predeterminado: USD. Formato: Secuencia |
-| `valor del evento` | No | Asignación de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos enriquecidos, como SKU de productos y precios de artículos. Formato: JSON. Ejemplo: `{"sku": "ABC123", "color": "blue", "unit_price": 3.99, "currency": "USD"}` Limitación: 3000 caracteres (se trunca si se supera). |
+| `valor del evento` | No | Asignación de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos enriquecidos, como SKU de productos y precios de artículos. Formato: JSON. Ejemplo: `{"sku": "ABC123", "color": "blue", "unit_price": 3.99, "currency": "USD"}` Límite: 3.000 caracteres (el contenido se trunca si se supera). |
 
 </Accordion>
 
@@ -647,9 +647,9 @@ AF('pba', 'event', {eventType: 'EVENT', eventName: 'purchase', eventRevenue: 12,
 
 <Accordion title="Registrar eventos al cargar la página">
 
-Este es el enfoque estándar para conversiones que terminan con una redirección, como una página de **Gracias** o de confirmación.
+Este es el enfoque estándar para las conversiones que terminan con una redirección, como una página de **Gracias** o de confirmación.
 
-Puedes implementar este activador añadiendo un método de carga de ventana a tu **JavaScript nativo** o configurando un activador de vista de página en **Google Tag Manager**.
+Puedes implementar este activador añadiendo un método de carga de la ventana a tu **JavaScript nativo** o configurando un activador de vista de página en **Google Tag Manager**.
 
 > 🚧 **Important**
 >
@@ -661,7 +661,7 @@ Puedes implementar este activador añadiendo un método de carga de ventana a tu
 
 Este enfoque es ideal para registrar conversiones que ocurren mediante redirecciones, como una página de agradecimiento para una suscripción a un boletín.
 
-**Caso de uso:** Un usuario completa el registro en el boletín y es redirigido a una página de confirmación. Deseas registrar el evento de suscripción tan pronto como esa página sea visible.
+**Caso de uso:** Un usuario se suscribe a un boletín y es redirigido a una página de confirmación. Deseas registrar el evento de suscripción tan pronto como esa página sea visible.
 
 **Ejemplo de carga de página nativa:**
 
@@ -689,7 +689,7 @@ Este enfoque se utiliza para registrar conversiones exitosas, como una suscripci
 
 #### 1. Configurar una página de Gracias
 
-La siguiente estructura HTML carga GTM, que a su vez carga Web SDK. También muestra cómo los datos pueden ponerse a disposición de GTM mediante funciones o `localStorage`.
+La siguiente estructura HTML carga GTM, que a su vez carga Web SDK. También muestra cómo poner los datos a disposición de GTM mediante funciones o `localStorage`.
 
 ```html
 <html>
@@ -710,7 +710,7 @@ La siguiente estructura HTML carga GTM, que a su vez carga Web SDK. También mue
     </script>
 </head>
 <body>
-    <h1>Gracias por suscribirte a nuestro boletín informativo</h1>
+    <h1>Gracias por suscribirte a nuestro boletín</h1>
 </body>
 </html>
 ```
@@ -727,7 +727,7 @@ La siguiente estructura HTML carga GTM, que a su vez carga Web SDK. También mue
    AF('pba', 'event', {eventType: 'EVENT', eventValue: {'category' : 'holiday_promotion'}, eventName: 'subscription'});
    ```
 4. Expande **Configuración avanzada** > **Secuenciación de etiquetas**. Asegúrate de que esté configurada para activarse después de la etiqueta principal de inicialización de Web SDK.
-5. Configura un activador para que esta etiqueta se active en la **vista de página** de tu página de "Gracias".
+5. Configura un activador para que esta etiqueta se active en la **Vista de página** de tu página de «Gracias».
 
 </Accordion>
 
@@ -735,9 +735,9 @@ La siguiente estructura HTML carga GTM, que a su vez carga Web SDK. También mue
 
 <Accordion title="Registrar eventos mediante la interacción del usuario">
 
-Usa esto para medir acciones sin recargar la página (clics en botones, descargas, añadir al carrito).
+Utiliza este método para medir acciones que no recargan la página (clics en botones, descargas y adiciones al carrito).
 
-Estas interacciones suelen gestionarse vinculando un listener de clic a un **elemento HTML nativo** o utilizando variables de **Google Tag Manager** para identificar y medir los ID de elementos o selectores CSS específicos.
+Estas interacciones suelen gestionarse vinculando un listener de clics a un **elemento HTML nativo** o utilizando variables de **Google Tag Manager** para identificar y medir ID de elementos específicos o selectores CSS.
 
 > 🚧 **Important**
 >
@@ -747,9 +747,9 @@ Estas interacciones suelen gestionarse vinculando un listener de clic a un **ele
 
 <Accordion title="Ejemplo: Registrar evento mediante AF Web SDK">
 
-Utiliza este método para medir acciones específicas que los usuarios realizan en una página, como hacer clic en un botón de **Checkout** o **Descarga**.
+Utiliza este método para medir acciones concretas que los usuarios realizan en una página, como hacer clic en un botón de **checkout** o **descarga**.
 
-**Caso de uso:** Gestionas un sitio de ecommerce y quieres capturar un **evento checkout** en el momento en que un usuario hace clic en el botón **Checkout** de su carrito de compras.
+**Caso de uso:** Gestionas un sitio de ecommerce y quieres registrar un evento **checkout** en el momento en que un usuario hace clic en el botón **checkout** de su carrito de la compra.
 
 **Ejemplo de interacción nativa del usuario:**
 
@@ -765,7 +765,7 @@ Utiliza este método para medir acciones específicas que los usuarios realizan 
     </script>
 </head>
 <body>
-    <h1>Carrito de compras</h1>
+    <h1>Carrito de la compra</h1>
     <button id='checkout'>Checkout</button>
 </body>
 </html>
@@ -773,10 +773,10 @@ Utiliza este método para medir acciones específicas que los usuarios realizan 
 
 **Cómo funciona:**
 
-1. Cuando se carga la página, el script adjunta un listener del evento de **clic** al elemento con el ID `checkout`.
+1. Cuando se carga la página, el script añade un listener de evento **clic** al elemento con el ID `checkout`.
 2. Cuando el usuario hace clic en el botón, se ejecuta la función callback.
-3. La función puede obtener datos relevantes (por ejemplo, de `localStorage`) y pasarlos al método `AF()`.
-4. Luego, el SDK transmite el **evento checkout** a la plataforma AppsFlyer.
+3. La función puede obtener los datos pertinentes (por ejemplo, de `localStorage`) y pasarlos al método `AF()`.
+4. A continuación, el SDK transmite el evento **checkout** a la plataforma AppsFlyer.
 
 </Accordion>
 
@@ -784,7 +784,7 @@ Utiliza este método para medir acciones específicas que los usuarios realizan 
 
 <Accordion title="Ejemplo: Registrar evento mediante GTM">
 
-Este método captura acciones específicas, como hacer clic en un botón de **Checkout**, utilizando las variables y los activadores integrados de GTM.
+Este método captura acciones concretas, como hacer clic en un botón **Checkout**, mediante las variables y los activadores integrados de GTM.
 
 <div id="1-set-up-a-checkout-page" />
 
@@ -802,7 +802,7 @@ Este método captura acciones específicas, como hacer clic en un botón de **Ch
     </script>
 </head>
 <body>
-    <h1>Carrito de compras</h1>
+    <h1>Carrito de la compra</h1>
     <button id='checkout'>Checkout</button>
 </body>
 </html>
@@ -814,7 +814,7 @@ Este método captura acciones específicas, como hacer clic en un botón de **Ch
 
 1. <span class="af-ol-a"></span>En GTM, haz clic en **Variables** > **Configurar** y habilita **Elemento de clic** en la lista de variables integradas.
 2. Crea una nueva variable definida por el usuario (tipo: **Todos los elementos**).
-3. Crea un nuevo **Activador**:
+3. Crea un nuevo **activador**:
    * Tipo de activador: **Clic - Todos los elementos**.
    * Este activador se activa con: **Algunos clics**.
    * Condición: **Elemento de clic** coincide con el selector CSS `#checkout`.
@@ -841,12 +841,12 @@ Este método captura acciones específicas, como hacer clic en un botón de **Ch
 
 Para garantizar la precisión de los datos y una transmisión exitosa, ten en cuenta los siguientes requisitos técnicos:
 
-* **Orden de carga:** Asegúrate de que la etiqueta de funciones de Web SDK esté completamente cargada en el ámbito de la página antes de realizar cualquier llamada de evento.
-* **Formato de datos:** No incluyas caracteres especiales en los valores de los eventos. Por ejemplo, utiliza valores numéricos para los ingresos en lugar de incluir símbolos de moneda (usa `10.50` en lugar de `$10.50`).
-* **Límites de string:** Mantén las cadenas de `eventValue` concisas; los valores de más de 3000 caracteres se truncarán.
-* **Deduplicación de eventos:** Recomendamos enviar `af_customer_event_id` en `eventValue`, con un valor único por evento. Esto es especialmente importante cuando envías el mismo evento a través del SDK web y de la Server-to-Server (S2S) API. AppsFlyer reenvía este valor a la ad network, que lo utiliza para deduplicar el evento del lado del Servidor que recibe de AppsFlyer con respecto al mismo evento que recibió de su propio píxel.
-* **Ubicación de los ingresos:** Rellena `eventRevenue` solo en los eventos en los que realmente se haya movido dinero, como una compra o una suscripción confirmada. En los eventos que tienen un valor monetario pero no son ingresos reales (por ejemplo, añadir al carrito, iniciar el checkout o ver contenido), usa en su lugar af\_price y af\_currency en eventValue. Enviar `eventRevenue` tanto en el checkout como en la compra duplica los ingresos en cada reporte.
-* **Nomenclatura de eventos:** No añadas sufijos de plataforma como `_web` a los nombres de los eventos. La plataforma ya es una dimensión en el dashboard y en raw data. Usa los mismos nombres de evento que en tu aplicación móvil para mantener unificados los reportes entre plataformas.
+* **Orden de carga:** Asegúrate de que la etiqueta de funciones del Web SDK esté completamente cargada en el ámbito de la página antes de realizar cualquier llamada de evento.
+* **Formato de los datos:** No incluyas caracteres especiales en los valores de los eventos. Por ejemplo, usa valores numéricos para los ingresos en lugar de incluir símbolos de moneda (usa `10,50` en vez de `$10.50`).
+* **Límites de los strings:** Mantén concisos los strings de `eventValue`; los valores de más de 3.000 caracteres se truncarán.
+* **Deduplicación de eventos:** Recomendamos enviar `af_customer_event_id` en `eventValue`, con un valor único para cada evento. Esto es especialmente importante cuando envías el mismo evento tanto a través del Web SDK como de la Server-to-Server (S2S) API. AppsFlyer envía este valor a la ad network, que lo utiliza para deduplicar el evento del servidor que recibe de AppsFlyer frente al mismo evento que ya había recibido.
+* **Asignación de ingresos:** Rellena `eventRevenue` solo en los eventos en los que realmente se haya movido dinero, como una compra o una suscripción confirmada. Si un evento tiene un valor monetario, pero no representa ingresos obtenidos (por ejemplo, añadir un producto al carrito, iniciar el checkout o ver contenido), usa af\_price y af\_currency en eventValue en su lugar. Si envías `eventRevenue` tanto en el checkout como en la compra, los ingresos se contabilizan dos veces en todos los reportes.
+* **Nombres de eventos:** No añadas sufijos de plataforma como `_web` a los nombres de los eventos. La plataforma ya es una dimensión en el dashboard y en los raw data. Usa los mismos nombres de evento que en tu aplicación móvil para mantener unificados los reportes entre plataformas.
 
 </Accordion>
 
@@ -862,12 +862,13 @@ Después de implementar la medición de eventos, configura una identidad persist
 * **Momento:** Puedes enviar el CUID en cualquier etapa (por ejemplo, después del inicio de sesión o del registro). Configura el CUID tan pronto como sea posible, una vez que tengas acceso a él. La mayoría de las veces, esto significa que debes esperar a que el usuario se identifique mediante inicio de sesión o registro.
 * **Sintaxis:** Envía el valor como un string (entre comillas). **Ejemplo:** `AF('pba', 'setCustomerUserId', '663274')`
 * **Privacidad:** No incluyas información de identificación personal (PII), como direcciones de correo electrónico o números de teléfono.
+* **Ámbito:** Proporcionas el CUID y solo se usa en tu cuenta. No se comparte entre clientes.
 
 <Accordion title="Ejemplo: Configuración de CUID después del registro (nativo)">
 
 El código proporcionado en estos ejemplos es solo de referencia. No utilices este código tal cual. Si no estás seguro de cómo utilizar este código, consulta con tu desarrollador web.
 
-Supuesto: el SDK web ya está cargado en la página antes de enviar el evento; no lo vuelvas a cargar.
+Supuesto: el SDK web ya está cargado en la página antes de enviar el evento; no lo cargues de nuevo.
 
 Situación del usuario:
 
@@ -875,7 +876,7 @@ Situación del usuario:
 * El código del sitio web recopila los datos del usuario y los envía a tu servidor.
 * El servidor genera un CUID único para el usuario.
 * En la página de agradecimiento posterior al registro, consultas al servidor para obtener el nuevo CUID.
-* Mediante la respuesta del servidor, configuras el CUID de AppsFlyer con el método `setCustomerUserId()` del SDK web.
+* Mediante la respuesta del servidor, configuras el CUID de AppsFlyer mediante el método `setCustomerUserId()` del SDK web.
 
 <div id="a-sign-up-form-example" />
 
@@ -901,7 +902,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
     </script>
 </head>
 <body>
-    <h1>Registrarse</h1>
+    <h1>Regístrate</h1>
     <form onsubmit="storeUserEmail()" action="/signup" method="post">
         <div><label>Nombre</label><input type="text" name="name" id="name"></div>
         <br/>
@@ -917,7 +918,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
 
 #### Ejemplo de página de agradecimiento
 
-El código utiliza la API Fetch. Envía al servidor la dirección de correo electrónico ingresada por el usuario. Suponiendo que el servidor crea un usuario con un CUID único al registrarse, enviar la dirección de correo electrónico al servidor devuelve un CUID único. El servidor responde con un CUID único, y ese CUID único es el valor que se pasa con el método `setCustomerUserId`.
+El código utiliza la API Fetch. Envía al servidor la dirección de correo electrónico ingresada por el usuario. Suponiendo que el servidor crea un usuario con un CUID único al registrarse, enviar la dirección de correo electrónico al servidor devuelve un CUID único. El servidor responde con un CUID único y este CUID único es el valor que se transmite con el método `setCustomerUserId`.
 
 ```html
 <html>
@@ -949,7 +950,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
 
 </Accordion>
 
-<Accordion title="Ejemplo: Configuración de CUID después del registro (Google Tag Manager)">
+<Accordion title="Ejemplo: configuración del CUID después del registro (Google Tag Manager)">
 
 1. Configura una página de registro.
 
@@ -973,7 +974,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
        </script>
    </head>
    <body>
-       <h1>Registrarse</h1>
+       <h1>Regístrate</h1>
        <form onsubmit="storeUserEmail()" action="/signup" method="post">
            <div><label>Nombre</label><input type="text" name="name" id="name"></div>
            <br />
@@ -984,7 +985,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    </body>
    </html>
    ```
-2. Configura una página de agradecimiento para los usuarios que se registran. El siguiente código corresponde a una página de agradecimiento con un activador de GTM que envía al servidor la dirección de correo electrónico proporcionada por el usuario en el formulario de registro. Suponiendo que el servidor crea un usuario con un CUID único al registrarse, enviar el correo electrónico al servidor devuelve un CUID único. El servidor responde con un CUID único, que se envía mediante el método `setCustomerUserId()`.
+2. Configura una página de agradecimiento para los usuarios que se registran. El siguiente código corresponde a una página de agradecimiento con un activador de GTM que envía al servidor la dirección de correo electrónico proporcionada por el usuario en el formulario de registro. Suponiendo que el servidor crea un usuario con un CUID único al registrarse, enviar el correo electrónico al servidor devuelve un CUID único. El servidor responde con un CUID único que se envía mediante el método `setCustomerUserId()`.
 
    ```html
    <script>
@@ -1001,10 +1002,10 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    ```
 3. Agrega una nueva etiqueta para atribuir suscripciones después de que se cargue la página de agradecimiento.
 
-   <Image align="center" alt="Adición de una nueva etiqueta de GTM para el evento de conversión de CUID" src="https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png" />
+   <Image align="center" alt="Añadir una nueva etiqueta de GTM para el evento de conversión de CUID" src="https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png" />
 4. Dale a la etiqueta un nombre distintivo y selecciona la opción de tipo de etiqueta **Custom HTML**.
 
-   <Image align="center" alt="Asignación de nombre a la etiqueta y selección del tipo de etiqueta Custom HTML en GTM" src="https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg" />
+   <Image align="center" alt="Asignar un nombre a la etiqueta y seleccionar el tipo de etiqueta Custom HTML en GTM" src="https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg" />
 
    ```html
    <script>
@@ -1019,7 +1020,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    ```
 5. Expande **Configuración avanzada** y luego **Secuenciación de etiquetas** debajo del área de texto, y asegúrate de que esté configurado para activar la conversión después de que se ejecute la etiqueta.
 
-   <Image align="center" alt="Configuración de la secuenciación de etiquetas de GTM para la etiqueta de conversión" src="https://files.readme.io/67ab225ab5ddfe97da782fe6a0d659b609d930d3cd5e2b4478a19c250968f676-360002902065.png" />
+   <Image align="center" alt="Configurar la secuenciación de etiquetas de GTM para la etiqueta de conversión" src="https://files.readme.io/67ab225ab5ddfe97da782fe6a0d659b609d930d3cd5e2b4478a19c250968f676-360002902065.png" />
 6. Configura un activador para la etiqueta de conversión que indique cuándo debe ejecutarse (en el ejemplo siguiente, se ejecuta al cargar la página de "Gracias").
 
    <Image align="center" alt="Configurar el activador de GTM para que active la etiqueta de conversión al cargar la página de agradecimiento" src="https://files.readme.io/25fd3944971abc811cbe6192cec8c73bb31b3b3c3715a1b8918a71d7f8bf72b1-360002902185.png" />
@@ -1047,7 +1048,7 @@ Determina si el SDK envía eventos cuando la página web se carga por primera ve
 
 > 📘 **Note**
 >
-> Si measurementStatus está vacío o es NULL, AppsFlyer lo considera como si fuera measurementStatus:true.
+> Si measurementStatus está vacío o es NULL, AppsFlyer lo interpreta como si fuera measurementStatus:true.
 
 <div id="explicit-control" />
 
@@ -1061,7 +1062,7 @@ El control explícito tiene prioridad sobre la configuración del estado inicial
 
 **Comandos**
 
-* Empezar a enviar eventos (opt-in): `window.AF_SDK.PLUGINS.PBA.enableMeasurement()`
+* Empieza a enviar eventos (opt-in): `window.AF_SDK.PLUGINS.PBA.enableMeasurement()`
 * Dejar de enviar eventos (opt-out): `window.AF_SDK.PLUGINS.PBA.disableMeasurement()`
 
 </Accordion>
@@ -1076,8 +1077,8 @@ Si tu sitio web requiere estrictos protocolos de seguridad o privacidad de datos
 
 Si tu sitio web requiere que JavaScript esté protegido mediante una CSP, Web SDK admite dos enfoques según tu configuración de CSP y el snippet que seleccionaste en el Paso 2.
 
-* **CSP con self**: Añade `https://websdk.appsflyersdk.com` a tu lista de permitidos de `script-src`. Esto funciona tanto para Standard Web SDK como para Advanced SDK Verification.
-* **CSP con nonce**: Si tu política usa `script-src 'nonce-...'`, utiliza la variante de Advanced SDK Verification ampliada con nonce que aparece a continuación. Esto reenvía el nonce a las tres etiquetas script que requiere el proceso de verificación. Sustituye `{{CSP_NONCE}}` por el valor de nonce, generado por el servidor, para cada solicitud.
+* **CSP con self**: Añade `https://websdk.appsflyersdk.com` a la lista de permitidos de `script-src`. Esto funciona tanto para Standard Web SDK como para Advanced SDK Verification.
+* **CSP con nonce**: Si tu política utiliza `script-src 'nonce-...'`, usa la variante de Advanced SDK Verification extendida con nonce que aparece a continuación. Esto reenvía el nonce a las tres etiquetas script que requiere el proceso de verificación. Reemplaza `{{CSP_NONCE}}` por el valor nonce que genera tu servidor para cada solicitud.
 
 La siguiente tabla muestra qué políticas de CSP son compatibles con la variante nonce-extended.
 
@@ -1086,7 +1087,7 @@ La siguiente tabla muestra qué políticas de CSP son compatibles con la variant
 | `script-src 'self'` | No | No se permite el origen de CDN externo; el script en línea también se bloquea. |
 | `script-src 'self' https://websdk.appsflyersdk.com` | Parcial | Permite el loader y el SDK, pero el script de configuración en línea sigue bloqueado. |
 | `script-src 'nonce-...' https://websdk.appsflyersdk.com` | Sí | Nonce cubre el script en línea y el loader; la etiqueta del SDK es reenviada por el loader. |
-| `script-src 'nonce-...' 'strict-dynamic'` | Sí (recomendado) | El nonce cubre el script en línea y el cargador; `strict-dynamic` propaga la confianza a la etiqueta del SDK inyectada dinámicamente. No se necesita origen de CDN en la lista de permitidos. |
+| `script-src 'nonce-...' 'strict-dynamic'` | Sí (recomendado) | El nonce cubre el script en línea y el cargador; `strict-dynamic` extiende la confianza a la etiqueta del SDK insertada dinámicamente. No se necesita origen de CDN en la lista de permitidos. |
 
 Compatibilidad con políticas de CSP
 
@@ -1100,7 +1101,7 @@ Compatibilidad con políticas de CSP
 
 ```html
 <script nonce="{{CSP_NONCE}}">
-  // Cola: almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola: almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
@@ -1109,14 +1110,14 @@ Compatibilidad con políticas de CSP
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };
   window.AF.plugins = {};
 
-  // Configuración del cargador de manifiesto: el nonce se reenvía a la etiqueta <script> del SDK inyectada
+  // Configuración del cargador del manifiesto: el nonce se pasa a la etiqueta <script> del SDK insertada
   window.AF_LOADER_CONFIG = {
     baseUrl: "https://websdk.appsflyersdk.com",
     plugins: ["pba"],
     nonce: "{{CSP_NONCE}}"
   };
 
-  // Inyecta el cargador de manifiesto
+  // Inserta el cargador del manifiesto
   var loaderScript = document.createElement("script");
   loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";
   loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";
@@ -1135,7 +1136,7 @@ Compatibilidad con políticas de CSP
 
 ```html
 <script nonce="{{CSP_NONCE}}">
-  // Cola: almacena en búfer las llamadas a AF() hasta que el SDK esté listo
+  // Cola: almacena las llamadas a AF() hasta que el SDK esté listo
   window.AppsFlyerSdkObject = "AF";
   window.AF = window.AF || function() {
     (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
@@ -1144,14 +1145,14 @@ Compatibilidad con políticas de CSP
   window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };
   window.AF.plugins = {};
 
-  // Configuración del cargador de manifiesto: el nonce se reenvía a la etiqueta <script> del SDK inyectada
+  // Configuración del cargador del manifiesto: el nonce se pasa a la etiqueta <script> del SDK insertada
   window.AF_LOADER_CONFIG = {
     baseUrl: "https://websdk.appsflyersdk.com",
     plugins: ["banners", "pba"],
     nonce: "{{CSP_NONCE}}"
   };
 
-  // Inyecta el cargador de manifiesto
+  // Inserta el cargador del manifiesto
   var loaderScript = document.createElement("script");
   loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";
   loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";
@@ -1168,7 +1169,7 @@ Compatibilidad con políticas de CSP
 
 #### Descartar parámetros de consulta
 
-Si los parámetros de consulta de tu URL contienen información sensible, indica a AppsFlyer que los descarte (URLs, referentes y `header_referer`).
+Si los parámetros de consulta de tu URL contienen información sensible, indica a AppsFlyer que los descarte (URL, referentes y `header_referer`).
 
 * Descarta **todos** los parámetros de consulta: añade `af_url=true`
 * Descarta parámetros **específicos**: usa `af_url_mask=param` (separa varios parámetros con `;`)

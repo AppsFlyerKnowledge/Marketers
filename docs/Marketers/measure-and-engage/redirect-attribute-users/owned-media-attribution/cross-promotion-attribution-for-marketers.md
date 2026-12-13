@@ -99,7 +99,7 @@ Te permite determinar qué aplicaciones nativas envían el mejor tráfico a la a
 
 1. Ve a **General**.
 2. Selecciona la fuente de medios **af\_cross\_promotion** (o tu fuente de medios personalizada).
-3. Agrupa por **ID de sitio** para ver la lista de aplicaciones nativas.[![CrossPromo_IDDelSitio](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
+3. Agrupa por **ID de sitio** para ver la lista de aplicaciones nativas.![CrossPromo_IDDelSitio](https://files.readme.io/e057085e90a4a8e56e6769a0af332785488d7757cb5430418e8db6b3cfa67210-4404613179025.png)
 
 <div id="analysis" />
 

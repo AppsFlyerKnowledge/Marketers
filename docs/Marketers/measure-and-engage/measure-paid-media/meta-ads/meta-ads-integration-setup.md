@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-01-24T20:13:58Z'
-  edited_at: '2026-09-11T00:28:44Z'
+  edited_at: '2026-12-01T13:36:28Z'
   id: 207033826
   locale: es
   section: Meta ads
@@ -122,7 +122,7 @@ A partir del 17 de junio de 2025, Meta ha reactivado el reporte de **Medición M
 
 <Image align="center" alt="" src="https://files.readme.io/82b59d3460ea0487de932b7e49be7de10a8f4eaca151afaca281724f85d0c325-30354145601681.png" />
 
-* Para que coincida con la ventana de lookback por click-through de Meta Ads, configúrala en 7 días.  
+* Para que coincida con la ventana de lookback por clic de los anuncios de Meta, configúrala en 7 días.  
   (Ten en cuenta que [hay algunos casos específicos en los que el valor predeterminado es diferente](https://www.facebook.com/business/help/395050428485124?id=428636648170202)).
 * Para que coincida con la ventana de lookback por view-through de Meta Ads, configúrala en un día.
 * Para habilitar la atribución de reinstalación, activa el interruptor de **Atribución de reinstalación**. La atribución de reinstalaciones te permite medir a los usuarios que reinstalan tu app durante su ventana de reatribución. No es necesario activar la atribución por impresiones o configurar ventanas de lookback para la atribución de reinstalaciones, ya que toma la configuración de la atribución de instalaciones. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
@@ -141,11 +141,9 @@ Con la atribución básica ya configurada para los Meta Ads, es momento de una r
 
 #### Google Play Install Referrer API
 
-Los Meta Ads comparten metadatos de campaña con anunciantes para anuncios de aplicaciones de Android que dirigen a los usuarios a Google Play Store. En este caso, los campos de atribución están disponibles para los anunciantes en la Google Play Install Referrer API, que debe <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrarse en tu aplicación.</Anchor> Los campos proporcionados a través de la Google Play install referrer API rellenan los reportes de raw data de AppsFlyer con el tipo de coincidencia `gp_referrer`. Esto solo está disponible una vez que se envía la clave de descifrado y se atribuye una instalación a los Meta Ads. Esto permite a AppsFlyer atribuir a los usuarios que no tienen un ID de publicidad (habilitado para LAT).
+Los Meta Ads comparten metadatos de campaña con anunciantes para anuncios de aplicaciones de Android que dirigen a los usuarios a Google Play Store. En este caso, los campos de atribución están disponibles para los anunciantes en la Google Play Install Referrer API, que debe <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrarse en tu aplicación.</Anchor> Los campos proporcionados a través de Google Play Install Referrer API rellenan los reportes de raw data de AppsFlyer con el tipo de coincidencia `gp_referrer`. Esto solo está disponible una vez que se envía la clave de descifrado y se atribuye una instalación a los Meta Ads. Esto permite a AppsFlyer atribuir a los usuarios que no tienen un ID de publicidad (habilitado para LAT).
 
 #### **Meta install referrer**
-
-<div id="note" />
 
 > 📘 **Nota:**
 >
@@ -203,7 +201,7 @@ Para recibir los datos de instalaciones por impresiones se requiere un targeting
 * Ubicación: Se admiten grupos de países y países. **Nota:** Para ubicaciones más específicas (como ciudades o códigos postales), las campañas que utilicen el targeting por inclusión deben configurarse como relajadas.
 * Targeting detallado: Los segmentos de interés, los comportamientos y los datos demográficos avanzados se establecen de forma relajada.
 * Audiencias personalizadas: Configurar como relajado.
-* Para la opción "relajada", debe seleccionarse la casilla "Targeting detallado Advantage" para las campañas publicitarias: [![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
+* Para la opción "relajada", debe seleccionarse la casilla "Targeting detallado Advantage" para las campañas publicitarias: ![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -222,14 +220,14 @@ Ten en cuenta que si la clave no se proporciona o se eliminó, hay algunos casos
 1. Inicia sesión en tu portal de desarrollador de Meta.
 2. Dirígete a **Mis Aplicaciones** en la esquina superior derecha.
 3. Selecciona la aplicación para la que deseas acceder a tu clave de descifrado.
-4. Ve a **Configuración** > **Básico** en el lado izquierdo de la página. [![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+4. Ve a **Configuración** > **Básico** en el lado izquierdo de la página. ![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
 5. Desplázate hacia abajo hasta la sección Android y verás tu clave de descifrado con la etiqueta clave de descifrado de referente de instalación debajo del campo “Nombres de paquete”. Nota: Esta es la misma sección en la que configuraste el nombre de tu paquete y Google Play Store.
 
 **Para configurar la clave de descifrado en AppsFlyer:**
 
 1. [Obligatorio] Verifica que AppsFlyer SDK V5.4+ esté adoptado en tu aplicación. No confíes en versiones anteriores.
 2. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas**.
-3. Selecciona **Meta Ads**. [![](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
+3. Selecciona **Meta Ads**. ![](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
 4. En la pestaña **Integración**, pega la clave en **Install Referrer Decryption Key**. Esto debe hacerse solo una vez por aplicación.
 5. Haz clic en **Guardar integración**.
 
@@ -239,29 +237,27 @@ Ten en cuenta que si la clave no se proporciona o se eliminó, hay algunos casos
 
 <Accordion title="Costos, clics e impresiones">
 
-<Image align="center" alt="meta_cost_tab.png" src="https://files.readme.io/5c840dbce9c019a8655e8b7b54b8d8e29f3128a8e7115065d0f4083b703b80c0-30354101895185.png" />
+Esta integración te permite medir datos agregados sobre costo, clics e impresiones de tus campañas, adsets, anuncios y geolocalizaciones/países de Meta. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad network</Anchor> para obtener todos los detalles sobre las dimensiones, métricas y funciones compatibles.
 
-Esta integración proporciona datos agregados sobre costos, clics e impresiones de tus campañas, anuncios y geolocalizaciones/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad networks</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.
+Para activar la integración de costos con Meta, consulta las directrices de <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Configurar la API de costo de ROI360 para medir datos de costo</Anchor>.
 
-**Nota:** Los datos sobre clics e impresiones se incluyen en la integración. Sin embargo, los datos de costos requieren **requieren una** suscripción **a** <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> .
+**Nota:** Los datos de clics e impresiones se incluyen en la integración de SRN en el marketplace. Sin embargo, **los datos de costo requieren una suscripción a** <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> . .
 
-**Para habilitar la API de costos**:
-
-1. Asegúrate de haber iniciado sesión en la cuenta de usuario de Meta Ads habilitada para administrar las campañas de la cuenta de Meta Ads. El usuario que se haya registrado debe tener permiso para ejecutar todas las campañas en Meta Business Manager.
-2. Ve a la pestaña **Costo**.
-3. Activa **Obtener datos de costo, clics e impresiones**.
-4. Haz clic en el botón **f de inicio de sesión**. Puedes iniciar sesión con una cuenta de negocio o administrador de Meta ads.
-5. Cuando se te indique, habilita el acceso a los datos de tu campaña de Meta Ads para AppsFlyer.  
-   **Nota**: En la primera sincronización de datos después de la integración, así como en las sincronizaciones posteriores, AppsFlyer recibe los datos de costos de Meta Ads hasta los últimos 7 días de manera retroactiva.
-
-**Para eliminar una cuenta de Meta Ads conectada:** En la columna acciones, desplaza el cursor sobre una cuenta y haz clic en **Eliminar conexión.**
+Para eliminar la integración de costos de Meta, consulta las siguientes directrices: <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#h_01M43Y9WQ89XKB2CN2EY4TG2AD">Configurar la API de costo de ROI360 para medir datos de costo</Anchor>
 
 <div id="notes" />
 
 > 📘 **Notas**
 >
-> * Si ya iniciaste sesión en Meta Ads, al hacer clic en el botón **f de inicio de sesión de Facebook**, la ventana se abrirá y se cerrará inmediatamente. Este es el comportamiento normal.
+> * Si ya has iniciado sesión en Meta Ads, al hacer clic en el botón **Iniciar sesión con Meta Ads**, la ventana se abre y se cierra inmediatamente. Este comportamiento es normal.
 > * Si tienes varios usuarios con permisos para Meta Ads, lo mejor es iniciar sesión con todos ellos, para <Anchor target="_blank" href="/marketers/es/docs/meta-ads-faq#why-doesnt-cost-data-include-data-from-all-campaigns">evitar obtener datos parciales</Anchor>.
+> * Cuando configuras la integración de costos de Meta, AppsFlyer solo obtiene datos de costo de las campañas vinculadas a cuentas publicitarias a las que tiene acceso directo el usuario que ha iniciado sesión en Meta.
+>   Es posible que las campañas vinculadas a cuentas publicitarias compartidas con tu empresa a través de una agencia o una relación con un partner no aparezcan en los informes de costo de AppsFlyer, aunque las veas en Meta Ads Manager.
+>   Para solucionarlo, un administrador de Business Manager debe:
+>   * Accede a **Configuración del negocio de Meta**.
+>   * Ve a **Personas** y selecciona el usuario de Meta conectado a AppsFlyer.
+>   * Asigna la cuenta publicitaria a ese usuario con acceso de **Ver performance**.
+>   * Los datos de costo de las campañas que faltan aparecerán tras la siguiente extracción de datos, que se realiza cada cuatro horas. Para obtener más información, consulta: [Añadir personas a un porfolio empresarial y asignarles un activo empresarial | Servicio de ayuda para empresas de Meta](https://www.facebook.com/business/help/2169003770027706)
 
 <div id="cost-data-sync-status" />
 
@@ -326,7 +322,7 @@ La atribución de retargeting de AppsFlyer para Meta Ads permite a los anunciant
    Selecciona una ventana de lookback (en horas o días) y configura el control deslizante en el valor deseado.  
    <Image align="center" alt="" src="https://files.readme.io/86e0bb7d4dfa8e55720ed67d1ff8ea34f0e71df9df12382996bb7ea8817da4ba-30354101904785.png" />
 4. Habilita **la atribución de re-engagement view-through**.
-5. Establece el **control deslizante de la ventana de lookback de re-engagement por view-through** al valor deseado (hasta 24 horas). Este es el período de tiempo a partir de una impresión de un anuncio, durante el cual se debe iniciar la aplicación para que la impresión se registre como un re-engagement.[![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
+5. Establece el **control deslizante de la ventana de lookback de re-engagement por view-through** al valor deseado (hasta 24 horas). Este es el período de tiempo a partir de una impresión de un anuncio, durante el cual se debe iniciar la aplicación para que la impresión se registre como un re-engagement.![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
 6. Configura la **Ventana de re-engagement**.  
    Ese es el período en el que los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting como fuente principal.  
    Puedes configurar el valor en días (1-90), horas (hasta 23) o incluso de por vida. El valor predeterminado es de 30 días.  
@@ -378,7 +374,7 @@ Cuando el **uso compartido de datos de Advanced Matching** está activado, los c
 
 <Accordion title="Usa deep links en campañas de Meta Ads">
 
-Cuando ejecutas campañas de Meta Ads, puedes usar deep links para enviar a los usuarios directamente a una página o experiencia específica dentro de la aplicación. En las secciones siguientes se describe cómo configurar el Deep Linking de AppsFlyer en Meta Ads
+Cuando ejecutas campañas de Meta Ads, puedes usar deep links para enviar a los usuarios directamente a una página o experiencia específica dentro de la aplicación. En las siguientes secciones se explica cómo configurar el deep linking de AppsFlyer en Meta Ads
 
 Antes de seleccionar un objetivo de campaña, asegúrate de que tu aplicación use uno de los siguientes formatos de deep link (DL) compatibles:
 
@@ -538,6 +534,16 @@ Configuración incorrecta: no se logra la atribución.
 ### Actualizaciones de iOS 14 relacionadas con Meta Ads
 
 AppsFlyer confirma que nuestra integración MMP con Meta Ads siempre implementa la bandera *Seguimiento de Anunciantes Activado*. Esto significa que no necesita realizar ninguna acción en AppsFlyer. Esta información se proporciona siguiendo la lista de verificación de la guía de Meta Ads para iOS 14, de febrero de 2021.
+
+<div id="note-4" />
+
+> 📘 **Note**
+>
+> **Tipo de engagement enriquecido:**
+>
+> * Como parte de la integración con Meta, Meta reporta a AppsFlyer las visualizaciones con engagement y los clics con engagement.
+> * Las visualizaciones con engagement y los clics con engagement tienen la prioridad de un clic y usan la ventana de lookback de clic.
+> * Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">tipos de engagement enriquecidos</Anchor>.
 
 <div id="see-also-1" />
 

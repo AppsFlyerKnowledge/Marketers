@@ -14,7 +14,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2025-09-09T10:46:09Z'
-  edited_at: '2026-08-12T11:50:24Z'
+  edited_at: '2026-11-12T03:59:30Z'
   id: 38874924986001
   locale: es
   section: Dashboards
@@ -160,24 +160,20 @@ Puede agrupar y filtrar métricas de actividad usando:
 
 | **Especificaciones** | **Nota** |
 | --- | --- |
-| Actualización de los datos | El tiempo real no es compatible con las aplicaciones web, de CTV o de PC y consola para las métricas de cohorte y actividad.<br /><br />**Nota:** Las métricas de LTV para aplicaciones de CTV y de PC y consola están disponibles en tiempo real; esta limitación solo se aplica a los datos de actividad y cohorte. |
 | Granularidad temporal | En las aplicaciones web, CTV y de PC y consola, los datos de cohorte y actividad solo están disponibles con granularidad diaria. Los desgloses semanales y mensuales no son compatibles con estas plataformas. |
 | Ingresos de anuncios | Los datos en tiempo real no son compatibles. |
 | Métricas de ingresos netos: periodos | Compatible con las métricas de actividad y cohorte. No es compatible con LTV. |
-| Métricas de ingresos netos: actualización de los datos | El tiempo real no es compatible. Los datos están disponibles a partir del día siguiente. |
 | Métricas de ingresos netos: ingresos por publicidad | Los eventos de ingresos por publicidad no se incluyen en las métricas de ingresos netos.<br /><br />**Consejo:** Para ver los ingresos netos que incluyen ingresos por anuncios, crea una métrica personalizada que añada los ingresos por anuncios a los ingresos netos, por ejemplo: Ingresos netos + Ingresos (evento: af\_ad\_revenue). Consulta <Anchor target="_blank" href="/marketers/es/docs/beta-set-up-custom-metrics-in-my-dashboards">Configurar métricas personalizadas en My Dashboards</Anchor>. |
 | Métricas de ingresos netos - fuente de atribución | No es compatible con SKAN ni con SSOT. |
 | Métricas de ingresos netos - plataformas | Solo Android e iOS (móvil). |
 | Zonas horarias | Todas las métricas son compatibles en zonas horarias locales excepto las que son solo UTC:<ul><li>Usuarios activos en los últimos 31 días</li><li>DAU/MAU</li><li>Usuarios activos con agrupación mensual (MAU)</li></ul> |
 | Gráficos | Actualmente soporta **DAU** en formato de línea o columna |
 | Widgets | KPI y los widgets de tabla soportan todas las métricas de actividad. |
-| Rango de datos diario | Limitado a 62 días por vista |
+| Rango de datos diario | Limitado a 90 días por vista |
 | Eventos de desinstalación | No incluido en los datos de actividad |
 | Datos históricos | Hasta 3 años (diariamente) |
 | Agrupación geográfica | Basado en la geolocalización en el momento de la instalación; limitado a las 62 principales geolocalizaciones |
-| Métricas de sesión | <ul><li>Los datos de actividad están unificados para UA y retargeting a partir del 1 de febrero de 2025</li><li>Puedes ver una vista de Retargeting filtrando los valores de **Tipo de atribución** por **Re-engagements** y **Reatribuciones**.</li></ul> |
-| Métricas de vista unificada | Todas las métricas son compatibles solo en vista unificada |
+| Métricas de sesión | <ul><li>Los datos de actividad están unificados para UA y retargeting a partir del 1 de febrero de 2025</li></ul> |
 | Usuarios únicos de eventos en la aplicación y Usuarios activos | **Usuarios únicos de eventos en la aplicación** y **Usuarios activos** en Mis Tableros se basan en un algoritmo de estimación estadística que reduce el conteo duplicado y proporciona una vista consistente de la actividad del usuario. |
-| El tiempo real no es compatible. | Si el intervalo de fechas seleccionado incluye hoy y días anteriores, y el widget no está agrupado por fecha, los datos de hoy no se muestran. |
 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=advertencia about-activity-metrics=acerca-de-las-m%C3%A9tricas-de-actividad h_01K4Q11V7F3KCHT69SC90J54Q6=acerca-de-las-m%C3%A9tricas-de-actividad dashboard-information=informaci%C3%B3n-del-dashboard h_01K4Q11V7MV95K09VC3D0190V3=informaci%C3%B3n-del-dashboard available-activity-metrics=m%C3%A9tricas-de-actividad-disponibles h_01K4Q11V7QY8DB1FNRG3AJBDWR=m%C3%A9tricas-de-actividad-disponibles available-inapp-metrics=m%C3%A9tricas-disponibles-en-la-aplicaci%C3%B3n h_01K4Q11V7Z4Y4TWT5E2J0354JA=m%C3%A9tricas-disponibles-en-la-aplicaci%C3%B3n supported-filter-and-group-by-dimensions=dimensiones-de-filtro-y-agrupaci%C3%B3n-soportadas h_01K4Q11V86S336QH6ZG5XS5AWG=dimensiones-de-filtro-y-agrupaci%C3%B3n-soportadas specifications-and-limitations=especificaciones-y-limitaciones h_01K4Q11V8DCBT4CY5MJZ44X7SX=especificaciones-y-limitaciones" />

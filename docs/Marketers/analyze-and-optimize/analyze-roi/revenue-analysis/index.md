@@ -1,6 +1,8 @@
 ---
 title: Analíticas de ingresos
-excerpt: Mide los ingresos generados por compras in-app, visualizaciones de anuncios y suscripciones
+excerpt: >-
+  Mide los ingresos generados por compras in-app, visualizaciones de anuncios y
+  suscripciones
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -14,7 +16,7 @@ x-zendesk:
     https://support.appsflyer.com/hc/es/sections/6551069075089-Anal%C3%ADticas-de-ingresos
 ---
 - [Validación de compras y suscripciones](/docs/purchase-and-subscription-validation)
-- [ROI360 - vista general de atribución de ingresos](/docs/roi360-revenue-attribution-overview)
+- [ROI360 - Descripción general de la atribución de ingresos](/docs/roi360-revenue-attribution-overview)
 - [Guía de atribución de ingresos por publicidad](/docs/roi360-guide-ad-revenue-attribution)
 - [Editar mediciones de ingresos netos mediante la Tax API](/docs/set-up-tax-and-store-commission-rates-with-the-net-revenue-api)
 - [Guía de integración de la API del SDK de ingresos publicitarios a nivel de impresiones de ROI360](/docs/integrate-the-roi360-ad-revenue-sdk-api)

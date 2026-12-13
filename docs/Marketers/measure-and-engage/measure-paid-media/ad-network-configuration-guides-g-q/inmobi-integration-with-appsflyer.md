@@ -119,7 +119,7 @@ En esta sección puedes asignar tus eventos de AppsFlyer a inMobi mediante postb
 
 <Accordion title="Pestaña de enlaces de atribución">
 
-En esta pestaña, puedes crear los enlaces de atribución que quieres enviar a inMobi para atribuir las campañas, los conjuntos de anuncios o incluso los anuncios individuales de inMobi. Ten en cuenta que AppsFlyer NO guarda los enlaces de atribución generados para el partner. [![](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)
+En esta pestaña, puedes crear los enlaces de atribución que quieres enviar a inMobi para atribuir las campañas, los conjuntos de anuncios o incluso los anuncios individuales de inMobi. Ten en cuenta que AppsFlyer NO guarda los enlaces de atribución generados para el partner. ![](https://files.readme.io/1f198f652bc960ea8d20c58d4bf704b8aff1361d105d9ed72c52c070eb88d2ce-360002187398.png)
 
 <Image align="center" alt="" src="https://files.readme.io/03371cdc64826e77cee3bd0adb90280aa59ebddd34ec85d8946ae9646ce86ce8-360001866409.png" />
 

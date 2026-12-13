@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-02-14T16:23:45Z'
-  edited_at: '2026-08-22T00:34:46Z'
+  edited_at: '2026-11-24T01:51:35Z'
   id: 360017807278
   locale: es
   section: Audiences
@@ -39,7 +39,7 @@ AppsFlyer Audiences admite automáticamente los siguientes identificadores de di
 
 Algunos socios publicitarios también admiten la coincidencia de audiencias personalizadas basándose en identificadores de usuario adicionales. Audiences le ofrece la opción de utilizar estos identificadores si los configura específicamente a través del SDK de AppsFlyer o la API S2S-mobile.
 
-Estos identificadores adicionales pueden incluir números de teléfono y correos electrónicos, pero **solo se pueden utilizar si están cifrados con el hash SHA256**.  El uso de dichos identificadores adicionales está sujeto a los [Términos de uso de identificadores adicionales](https://drive.google.com/file/d/1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm/view?usp=drive_link).
+Estos identificadores adicionales pueden incluir números de teléfono y correos electrónicos, pero **solo pueden utilizarse si se les ha aplicado hashing con SHA256.** El uso de dichos identificadores adicionales está sujeto a los [Términos de uso de identificadores adicionales](https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm).
 
 <div id="next-steps" />
 
@@ -61,7 +61,7 @@ Puede optar por configurar uno o más identificadores, que se muestran en la sig
 
 <Accordion title="Identificadores adicionales — parámetros y formato">
 
-<table><tbody><tr><td>Identificador</td><td>Nombre del parámetro</td><td>Formato</td><td>Valor de ejemplo (antes del hash)</td></tr><tr><td>Correo electrónico</td><td>correo electrónico_sha256</td><td><p><strong>SDK v7.0.0 y versiones anteriores:</strong></p><ul><li>Minúsculas</li><li>Sin espacios en blanco</li><li>Con hash en el cliente (SHA256) antes de enviarlo</li></ul><p><strong>SDK v7.0.1 y versiones posteriores:</strong> Texto sin formato. El SDK lo normaliza y aplica Hashing automáticamente.</p></td><td>name@domain.com</td></tr><tr><td>Número de teléfono<br/>(ver nota a continuación)</td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 y versiones posteriores:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong></p><ul><li>Sin símbolos, letras ni ceros iniciales</li><li>Incluir código de país</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 y versiones posteriores:</strong> Texto sin formato. El SDK concatena el código de país y el número, lo normaliza y aplica Hashing automáticamente.</p></td><td>442070313000</td></tr><tr><td><p>Número de teléfono E164</p><p>(ver nota a continuación)</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 y versiones posteriores:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong></p><ul><li>Número de teléfono E164</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 y versiones posteriores:</strong> Texto sin formato. El SDK concatena el código de país y el número, lo normaliza y aplica Hashing automáticamente.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p><strong><span id="h_01HNZNWZ9XSY47T58Z5YR7Q65S"></span>Nota</strong></p><p>Diferentes socios publicitarios admiten distintos formatos de números de teléfono. Por tanto, si eliges usar el número de teléfono, configura ambos identificadores: <em>Número de teléfono</em> y <em>Número de teléfono E164</em></p></td></tr></tbody></table>
+<table><tbody><tr><td>Identificador</td><td>Nombre del parámetro</td><td>Formato</td><td>Valor de ejemplo (antes del hash)</td></tr><tr><td>Configuración del correo electrónico</td><td>correo electrónico_sha256</td><td><p><strong>SDK v7.0.0 y versiones anteriores:</strong></p><ul><li>Minúsculas</li><li>Sin espacios en blanco</li><li>Hasheado en el cliente (SHA256) antes de enviarlo</li></ul><p><strong>SDK v7.0.1 y versiones posteriores:</strong> texto sin formato. El SDK lo normaliza y lo hashea automáticamente.</p></td><td>name@domain.com</td></tr><tr><td>Número de teléfono<br/>(consulta la nota a continuación)</td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong> phone_number_sha256</p><p><strong>v7.0.1 y versiones posteriores:</strong> phone_number_hashed</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong></p><ul><li>Sin símbolos, letras ni ceros iniciales</li><li>Incluir código de país</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 y versiones posteriores:</strong> texto sin formato. El SDK concatena el código de país y el número, normaliza el resultado y lo hashea automáticamente.</p></td><td>442070313000</td></tr><tr><td><p>Número de teléfono E164</p><p>(ver nota a continuación)</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong> phone_number_e164_sha256</p><p><strong>v7.0.1 y versiones posteriores:</strong> phone_number_e164_hashed</p></td><td><p><strong>v7.0.0 y versiones anteriores (o S2S):</strong></p><ul><li>Número de teléfono E164</li><li>Hash SHA256</li></ul><p><strong>v7.0.1 y versiones posteriores:</strong> texto sin formato. El SDK concatena el código de país y el número, normaliza el resultado y lo hashea automáticamente.</p></td><td>+442070313000</td></tr><tr><td colspan="4"><p><br /><br /><strong>Note</strong><br /></p><p><strong>Nota:</strong></p><p>Diferentes socios publicitarios admiten distintos formatos de números de teléfono. Por tanto, si decides usar un número de teléfono, configura ambos identificadores: <em>Número de teléfono</em> y <em>Número de teléfono E164.</em></p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -81,12 +81,12 @@ Al enviar identificadores para audiencias mediante el SDK:
 
 > 📘 **Note**
 >
-> **Advertencia**
+> **Nota:**
 >
 > Recuerda los siguientes cambios según la versión:
 >
-> * **Correo electrónico:** A partir del SDK v7.0.1, setUserEmails (iOS/Android) se ha eliminado por completo y se ha sustituido por setUserEmail. Este es un cambio incompatible, no una descontinuación. Las apps en v7.0.0 y anteriores deben seguir usando setUserEmails. Las apps en v7.0.1 y posteriores deben cambiar a setUserEmail. Comprueba qué versión del SDK tienes integrada antes de elegir qué ejemplo seguir.
-> * **Teléfono:** A partir del SDK v7.0.1, hay disponible una API específica setUserPhone. Es la forma recomendada de enviar identificadores de número de teléfono para Advanced Matching. Este no es un cambio disruptivo: setAdditionalData sigue funcionando. Para las nuevas integraciones y para los clientes que actualicen a la versión 7.0.1 y posteriores, recomendamos migrar a setUserPhone. Las aplicaciones con la versión 7.0.0 y anteriores deben seguir usando setAdditionalData, porque setUserPhone no existe en esas versiones del SDK.
+> * **Correo electrónico:** a partir del SDK v7.0.1, setUserEmails (iOS/Android) se ha eliminado por completo y se ha sustituido por setUserEmail. Se trata de un cambio incompatible, no de un desuso. Las aplicaciones con la versión v7.0.0 o una anterior deben seguir usando setUserEmails. Las aplicaciones con la versión v7.0.1 o una posterior deben pasar a usar setUserEmail. Comprueba la versión del SDK integrado antes de elegir qué ejemplo seguir.
+> * **Teléfono:** A partir de la versión v7.0.1 del SDK, está disponible la API específica setUserPhone. Es la forma recomendada de enviar identificadores de número de teléfono para Advanced Matching. No se trata de un cambio incompatible: setAdditionalData sigue funcionando. Para las nuevas integraciones y los clientes que actualicen a la versión v7.0.1 o posterior, recomendamos migrar a setUserPhone. Las aplicaciones que utilicen la versión v7.0.0 o una anterior deben seguir usando setAdditionalData, porque setUserPhone no existe en esas versiones del SDK.
 
 <div id="ios-sdk-configuration" />
 
@@ -124,9 +124,9 @@ número de teléfono_sha256
 
 > 📘 **Note**
 >
-> **Audiencias: identificadores adicionales**
+> **Nota:**
 >
-> Debes aplicar un hash previo a ambos valores (SHA-256) antes de pasarlos.
+> Debes aplicar hash a ambos valores (SHA-256) antes de pasarlos.
 
 <div id="sdk-v701-and-later--setuserphone-recommended" />
 
@@ -165,9 +165,9 @@ AppsFlyerLib.shared().setUserPhone(countryCode: "1", phoneNumber: "(650) 555-121
 
 > 📘 **Note**
 >
-> **Hash SHA256**
+> **Nota:**
 >
-> Pasa el prefijo telefónico del país y el número local como texto sin formato. Se permiten símbolos y espacios en el número local. El SDK concatena, normaliza y aplica hash a ambos valores localmente (SHA-256). No apliques hash previamente.
+> Pasa el prefijo telefónico del país y el número local como texto sin formato. El número local puede contener símbolos y espacios. El SDK concatena y normaliza ambos valores y les aplica hash localmente (SHA-256). No apliques hash previamente.
 
 Para establecer una dirección de correo electrónico codificada como un identificador de usuario adicional:
 
@@ -244,9 +244,9 @@ AppsFlyerLib.shared().setUserEmail("name@domain.com")
 
 > 📘 **Note**
 >
-> **Advertencia**
+> **Nota:**
 >
-> Pasa el correo electrónico en texto sin formato. El SDK lo normaliza y aplica hashing localmente (SHA-256). No apliques hashing previamente. Solo se acepta un único correo electrónico por llamada: si vuelves a llamar a setUserEmail, se sobrescribe el valor establecido anteriormente en lugar de añadirse.
+> Pasa la dirección de correo electrónico como texto sin formato. El SDK normaliza la dirección y le aplica hash localmente (SHA-256). No apliques hash previamente. Solo se acepta una dirección de correo electrónico por llamada: si vuelves a llamar a setUserEmail, el nuevo valor sustituye al anterior en lugar de añadirse a él.
 
 <div id="android-sdk-configuration" />
 
@@ -288,9 +288,9 @@ AppsFlyerLib.getInstance().setAdditionalData(customDataMap)
 
 > 📘 **Note**
 >
-> **Advertencia**
+> **Nota:**
 >
-> Debes aplicar hashing previamente a ambos valores (SHA-256) antes de pasarlos.
+> Debes aplicar hash a ambos valores (SHA-256) antes de pasarlos.
 
 <div id="sdk-v701-and-later--setuserphone-recommended-1" />
 
@@ -330,7 +330,7 @@ AppsFlyerLib.getInstance().setUserPhone("1", "(650) 555-1212")
 >
 > **Nota:**
 >
-> Pasa el código de marcación del país y el número local en texto sin formato. El SDK concatena, normaliza y aplica hashing a ambos valores localmente (SHA-256). No les apliques hashing previamente.
+> Pasa el prefijo telefónico del país y el número local como texto sin formato. El SDK concatena y normaliza ambos valores y les aplica hash localmente (SHA-256). No apliques hash previamente.
 
 Para establecer una dirección de correo electrónico codificada como un identificador de usuario adicional:
 
@@ -403,7 +403,7 @@ AppsFlyerLib.getInstance().setUserEmail("name@domain.com");
 >
 > **Nota:**
 >
-> Solo se acepta un único correo electrónico por llamada en la versión 7.0.1 y posteriores. No se admiten varios correos electrónicos: si vuelves a llamar a setUserEmail, se sobrescribe el valor establecido anteriormente en lugar de añadirse.
+> En la versión v7.0.1 y posteriores, solo se acepta una dirección de correo electrónico por llamada. No se admiten varias direcciones de correo electrónico: si vuelves a llamar a setUserEmail, el nuevo valor sustituye al anterior en lugar de añadirse a él.
 
 <div id="s2s-reference-and-code-samples" />
 
@@ -423,8 +423,8 @@ Formato:
 Formato genérico:
 
 ```json
-"custom_data" : {   
-      \"audiences\" : { 
+"custom_data" : { 
+      \"audiencias\" : { 
           \"parameter_name_a\" : \"hashed_identifer_a\",
           \"parameter_name_a\" : \"hashed_identifer_b\",
           \"parameter_name_c\" : \"hashed_identifer_c\" 
@@ -435,11 +435,11 @@ Formato genérico:
 Ejemplo con valores para el *número de teléfono* codificado y la *dirección de correo electrónico* codificada:
 
 ```json
-"custom_data" : {  
-     \"audiences\" : { 
+"custom_data" : {
+     \"audiencias\" : { 
          \"phone_number_sha256\" : \"6C91C4C640F6EF0162833260DB4F13DEC0DF2B683092F4DBA7E874BEF1ACEA37\",
          \"phone_number_e164_sha256\" : \"F3D7E96C73FB0DE1B66ACFCE541D7AF758FBD4F3FA3AF0EA4E10110000D3625E\",
-         \"email_sha256\"         : \"34D31BE18022626DE6B311D6A76E791176D2691B6EEF406F524D8F56364C187A\"
+         \"correo electrónico_sha256\"         : \"34D31BE18022626DE6B311D6A76E791176D2691B6EEF406F524D8F56364C187A\"
      }
 }
 ```
@@ -448,7 +448,7 @@ Ejemplo con valores para el *número de teléfono* codificado y la *dirección d
 
 > 📘 **Note**
 >
-> **Véase también**
+> **Ver también**
 >
 > * Conexiones de partners de audiencias
 > * Política de identificador de usuario de Audiencias

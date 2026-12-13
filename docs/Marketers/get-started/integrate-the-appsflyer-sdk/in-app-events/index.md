@@ -1,6 +1,8 @@
 ---
 title: Eventos in-app
-excerpt: Campos de eventos in-app, ID de usuario de cliente y eventos in-app para cada vertical
+excerpt: >-
+  Campos de eventos in-app, ID de usuario de cliente y eventos in-app para cada
+  vertical
 table_of_contents: false
 x-zendesk:
   category: Marketers
@@ -12,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/es/sections/6551285343761-Eventos-in-app
 ---
+- [Generador de eventos in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Eventos in-app: general](/docs/in-app-events-overview)
 - [Eventos in-app: estructura del evento](/docs/in-app-events-event-structure)
-- [Generador de eventos in-app <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API de eventos de servidor a servidor para móviles (S2S-mobile)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Campo de identificación de usuario del cliente (CUID)](/docs/customer-user-id-field-cuid)
 - [\[Versión anterior\] Validación de recibo de compras in-app](/docs/legacy-receipt-validation-for-in-app-purchases)

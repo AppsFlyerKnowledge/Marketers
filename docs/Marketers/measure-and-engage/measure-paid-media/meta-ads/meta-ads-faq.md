@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-09T10:04:49Z'
-  edited_at: '2026-08-12T12:20:09Z'
+  edited_at: '2026-11-12T04:11:47Z'
   id: 4410472805649
   locale: es
   section: Meta ads
@@ -67,7 +67,7 @@ Por ejemplo, un anuncio nuevo ha generado 100 clics y ninguna instalación, y n
 
 <Accordion title="¿Cómo puedo obtener más instalaciones de Meta Ads?">
 
-Si has activado la función de retargeting para Meta Ads, puedes obtener hasta un 100% más de instalaciones en tus campañas de adquisición de usuarios, de manera gratuita.  
+Si has activado la atribución de re-engagement para Meta Ads, puedes obtener hasta un 100% más de instalaciones en tus campañas de adquisición de usuarios, ¡gratis!  
 ¿Cómo? ¿Cómo? Descúbrelo <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#what-is-srn-mistargeting">aquí</Anchor>.
 
 </Accordion>
@@ -113,7 +113,7 @@ Ambos tipos de referrer requieren una clave de descifrado de tu cuenta de desarr
 1. Inicia sesión en tu portal de desarrollador de Meta.
 2. Ve a **My Apps** y selecciona la aplicación correspondiente.
 3. Ve a **Settings > Basic** y localiza la «Install Referrer decryption key».
-4. En AppsFlyer, ve a **Collaborate > Active Integrations > Meta ads**.
+4. En AppsFlyer, ve a **Colaborar > Integraciones de partners > Meta Ads**.
 5. Pega la clave en el campo **Install Referrer Decryption Key** y guarda los cambios.
 
 </Accordion>
@@ -149,7 +149,7 @@ No obstante, cuando descargas reportes de rendimiento SOLO para Meta Ads, AppsFl
 
 <Accordion title="¿Puedo trabajar con partners de administración de campañas de Meta y medir el rendimiento con AppsFlyer?">
 
-Sí. AppsFlyer está integrado con docenas de partners de administración de campañas de Meta. Estos partners se pueden configurar para la atribución desde la página de integraciones activas en el dashboard.
+Sí. AppsFlyer está integrado con docenas de partners de administración de campañas de Meta. Estos partners se pueden configurar para la atribución desde la página de integraciones de partners del dashboard.
 
 Para conocer más detalles sobre cómo configurar la atribución con los partners de administración de campañas de Meta, haz clic <Anchor target="_blank" href="/marketers/es/docs/configuring-meta-campaign-management-partners">aquí</Anchor>.
 
@@ -162,7 +162,7 @@ Para conocer más detalles sobre cómo configurar la atribución con los partner
 <Image align="center" alt="" src="https://files.readme.io/ad1d07250ae23a0f4d5e145b615ac09a81990e6d46b50a2795c26b4e2be21297-4411045335185.png" />
 
 * Verifica el ID de aplicación de Facebook y verifica si tienes alguna restricción de geolocalización o edad en tu ID de aplicación de Facebook.
-* Si la atribución ya está funcionando, esto quiere decir que la aplicación ya está disponible públicamente en el portal para desarrolladores de Meta y que puedes ignorar este mensaje de error con tranquilidad.
+* Si la atribución ya funciona, significa que la aplicación ya está disponible públicamente en el portal para desarrolladores de Meta y puedes ignorar este mensaje de error.
 
 </Accordion>
 
@@ -203,7 +203,7 @@ En algunas APIs de AppsFlyer, los parámetros de Meta tienen nombres diferentes 
 
 <Accordion title="¿Cuánto tiempo conservan los datos de nivel de usuario de Meta Ads?">
 
-Meta Ads exige que los proveedores de atribución eliminen sus datos a nivel de usuario 6 meses después de la instalación. Esto significa que los eventos efectuados por estos usuarios 6 meses después de que hayan instalado la aplicación se cuentan como orgánicos.  
+Meta Ads exige que los proveedores de atribución eliminen los datos a nivel de usuario 6 meses después de la instalación. Esto significa que los eventos efectuados por estos usuarios 6 meses después de que hayan instalado la aplicación se cuentan como orgánicos.  
 Los datos agregados anteriores permanecen iguales.  
 Esto es pertinente para todos los canales de Meta Ads (aplicación de Facebook, Instagram, Messenger y AudienceNetwork).
 
@@ -215,7 +215,7 @@ Esto es pertinente para todos los canales de Meta Ads (aplicación de Facebook, 
 
 Los Universal Links de iOS y los App Links de Android son compatibles y se pueden usar en Meta Ads. Para más información, consulta el <Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">centro de ayuda de Meta</Anchor>.
 
-* Para los anuncios estáticos (no catalogados), los Universal Links de iOS y App Links de Android solo se admiten en campañas en las que se selecciona **App** como destino.
+* En los anuncios estáticos (no de catálogo), los Universal Links de iOS y los App Links de Android solo son compatibles con las campañas en las que se selecciona **Aplicación** como destino.
 * Para los anuncios dinámicos, los Universal Links de iOS, los App Links de Android y los esquemas URI se pueden usar como se indica [aquí](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads).
 
 **Nota:** Los Universal Links de iOS y los App Links de Android solo se admiten en anuncios de pago.
@@ -250,7 +250,7 @@ Sí. Los enlaces de OneLink con App Links, Universal Links o esquemas URI config
 
 <Accordion title="Los eventos de conversión no se envían a Meta Ads">
 
-Puede que tengas un paquete Zero que no incluya Atribución.
+Puede que tengas un paquete Zero, que no incluye atribución.
 
 </Accordion>
 
@@ -309,7 +309,7 @@ Meta Ads proporciona a AppsFlyer la información de costos. AppsFlyer calcula la
 
 Tras el primer inicio de sesión como administrador en Meta Ads, tal como se describiera anteriormente, AppsFlyer comenzará a recibir datos de costos de Meta Ads con carácter retroactivo de hasta 7 días anteriores para las campañas existentes. Los datos de costos no están disponibles de antemano.
 
-En sincronizaciones posteriores, AppsFlyer recibe los datos de los últimos 7 días. Esto significa que los datos de costos, clics e impresiones se recopilan para todas las campañas que tengan al menos 1 conversión durante los últimos 7 días.
+En sincronizaciones posteriores, AppsFlyer recibe los datos de los últimos 7 días. Esto significa que se recopilan datos de costo, clics e impresiones para todas las campañas que hayan tenido al menos 1 conversión en los últimos 7 días.
 
 </Accordion>
 
@@ -325,9 +325,9 @@ Para detener la sincronización de datos de costos con Meta Ads, <Anchor target=
 
 <Accordion title="Por unos meses no hubo problema con la visualización de los datos de costos, pero ya no se muestran.">
 
-Meta Ads puede restablecer este permiso para obtener los datos de costos cada pocos meses. Si notas que los datos de costos dejaron de aparecer en el dashboard, repite los pasos de inicio de sesión como administrador de Meta Ads.
+Meta Ads puede restablecer este permiso para obtener los datos de costos cada pocos meses. Si los datos de costo dejan de aparecer en el dashboard, repite los pasos para iniciar sesión como administrador de Meta Ads.
 
-Si el usuario administrador de Meta Ads cambiara su contraseña de Meta Ads, también deberían repetirse los pasos de inicio de sesión.
+Si el usuario administrador de Meta Ads cambia su contraseña de Meta Ads, también debes repetir los pasos de inicio de sesión.
 
 </Accordion>
 
@@ -335,7 +335,7 @@ Si el usuario administrador de Meta Ads cambiara su contraseña de Meta Ads, tam
 
 <Accordion title="Hice clic en mi anuncio de Facebook, hace apenas 5 minutos. ¿Por qué no veo el clic en AppsFlyer?">
 
-AppsFlyer obtiene datos totales de clics, impresiones y costos de Meta Ads periódicamente con intervalos de pocas horas. Por lo tanto, es posible que transcurran horas sin que estas acciones se muestren en el dashboard de AppsFlyer.
+AppsFlyer obtiene datos agregados de clics, impresiones y costo de Meta Ads periódicamente, cada pocas horas. Por lo tanto, es posible que transcurran horas sin que estas acciones se muestren en el dashboard de AppsFlyer.
 
 </Accordion>
 
@@ -413,13 +413,13 @@ Los datos de costo y ROI para campañas de retargeting se pueden encontrar en l
 
 <Accordion title="¿Por qué se cierra la ventana de configuración de costos de Meta Ads antes de iniciar sesión?">
 
-Si has iniciado sesión en Meta Ads en el mismo navegador en el que estás realizando la configuración, la ventana se conecta automáticamente a Meta Ads usando esas credenciales. Si ya se ha otorgado acceso a AppsFlyer, entonces no hay nada que hacer y se cierra la ventana.
+Si has iniciado sesión en Meta Ads en el mismo navegador en el que estás realizando la configuración, la ventana se conecta automáticamente a Meta Ads usando esas credenciales. Si AppsFlyer ya tiene acceso, no hay que hacer nada y la ventana se cierra.
 
 </Accordion>
 
 <div id="why-is-there-a-discrepancy-in-cost-data-for-apps-in-the-amazon-app-store" />
 
-<Accordion title="¿Por qué hay una discrepancia en los datos de costos para las aplicaciones en la tienda de aplicaciones de Amazon?">
+<Accordion title="¿Por qué hay una discrepancia en los datos de costo de las aplicaciones de Amazon Appstore?">
 
 Contrariamente a los datos de AppsFlyer, Meta Ads no distingue entre los datos de costos de las aplicaciones de Android en lugar de las aplicaciones de Amazon, que están basadas en Android. Por lo tanto, los datos de costos de los usuarios de Amazon pueden atribuirse a las campañas dirigidas a otros usuarios de Android y no a las campañas originales de Amazon.
 
@@ -435,7 +435,7 @@ Si deseas cambiar a una nueva cuenta de anuncios, pero tu costo de Meta Ads ya e
 2. En la pestaña **Activar**, elimina la integración con AppsFlyer.  
 
    <Image align="center" alt="" src="https://files.readme.io/8dc7c577d4497aac2206dc46db683c2de9a48f4b23674f81560b04b82a3cf44f-4411031030033.png" />
-3. Ve al dashboard de AppsFlyer y conecta el costo con la nueva cuenta de anuncios.
+3. Ve al dashboard de AppsFlyer y conecta los datos de costo con la nueva cuenta de anuncios.
 
 </Accordion>
 
@@ -447,16 +447,16 @@ Si deseas cambiar a una nueva cuenta de anuncios, pero tu costo de Meta Ads ya e
 
 <Accordion title="¿Quién necesita el SDK de Facebook?">
 
-Es posible que la aplicación ya tenga el SDK de Facebook integrado en ella, antes del SDK de AppsFlyer. Incluso si no es así, tal vez te preguntes si realmente necesitas el SDK de Facebook además del SDK de AppsFlyer. Y si es así, ¿pueden coexistir los dos sin reportes duplicados?
+Es posible que tu aplicación ya tuviera integrado el SDK de Facebook antes de integrar el SDK de AppsFlyer. Aunque no sea así, quizá te preguntes si realmente necesitas el SDK de Facebook además del SDK de AppsFlyer. Y si es así, ¿pueden coexistir los dos sin reportes duplicados?
 
 Tu aplicación no requiere el SDK de Facebook para lo siguiente:
 
-* **Adquisición de usuarios**: En general, el SDK de AppsFlyer se encarga de todos los fines de atribución de adquisición de usuarios móviles de tus usuarios de Meta Ads, incluidos los engagements, las instalaciones, las sesiones y los eventos post-instalación.
-* **Deep linking**: Para abrir la aplicación cuando se hace clic en el enlace y enlazar a los usuarios a una página o actividad específica en la aplicación, puedes usar OneLink sin el SDK de Facebook. Puedes usar los Universal Links de iOS, los App Links de Android y los esquemas URI para hacerlo. Para más información, consulta el <Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595">centro de ayuda de Meta</Anchor>.  
+* **Adquisición de usuarios**: por lo general, el SDK de AppsFlyer se encarga de toda la atribución de adquisición de usuarios móviles de tus usuarios de Meta Ads, incluidos los engagements, las instalaciones, las sesiones y los eventos posteriores a la instalación.
+* **Deep linking**: para abrir la aplicación cuando se hace clic en el enlace y dirigir a los usuarios a una página o actividad concreta de la aplicación mediante deep linking, puedes usar OneLink sin el SDK de Facebook. Puedes usar los Universal Links de iOS, los App Links de Android y los esquemas URI para hacerlo. Para obtener más información, consulta el<Anchor target="_blank" href="https://www.facebook.com/business/help/1627795160837067?id=1858550721111595"> centro de ayuda de Meta</Anchor>.  
 
   **Nota:**   
-  Para los anuncios estáticos (no catalogados), los Universal Links de iOS y los App Links de Android solo se admiten en campañas en las que se selecciona **Aplicación** como destino.  
-  Por ejemplo, si configuras una campaña de concientización en Meta, ya que esta campaña no permite seleccionar la **aplicación** como destino, no se admiten los Universal Links de iOS ni los App Links de Android.  
+  En los anuncios estáticos (no de catálogo), los Universal Links de iOS y los App Links de Android solo son compatibles con las campañas en las que se selecciona **Aplicación** como destino.  
+  Por ejemplo, si configuras una campaña de reconocimiento en Meta, los Universal Links de iOS y los App Links de Android no son compatibles porque esa campaña no permite seleccionar **Aplicación** como destino.  
 
   Para los anuncios dinámicos, los Universal Links de iOS, los App Links de Android y los esquemas URI se pueden usar como se indica [aquí](/docs/meta-ads-faq#can-onelink-links-be-used-for-app-opening-and-deep-linking-in-facebook-dynamic-product-ads).  
 
@@ -503,15 +503,15 @@ Las agencias y los partners de administración de campañas de Meta pueden ejecu
 
 Ten en cuenta que para los usuarios de iOS 14, solo **una** agencia puede ejecutar campañas para una cuenta de anuncios específica. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads#interoperabilidad-skan-appsflyer---meta-ads">interoperabilidad de SKAdNetwork de AppsFlyer y Meta Ads</Anchor>.
 
-Más información sobre la atribución de instalaciones de agencias y Meta Ads <Anchor target="_blank" href="/partners/es/docs/about-agency-accounts#configuraciones-de-srn">aquí</Anchor>.
+Para obtener más información sobre las agencias y la atribución de instalaciones de Meta Ads, consulta <Anchor target="_blank" href="/partners/es/docs/about-agency-accounts#configuraciones-de-srn">esta página</Anchor>.
 
-Además, las **agencias no pueden modificar las ventanas de lookback de Meta Ads ni el control de retargeting**. De ser necesario, deben solicitar al anunciante que realice los cambios requeridos.
+Además, **las agencias no pueden modificar las ventanas de lookback de Meta Ads, el control de re-engagement ni el intercambio de datos**. De ser necesario, deben solicitar al anunciante que realice los cambios requeridos.
 
 Además, las agencias no pueden modificar los postbacks de eventos in-app enviados a Meta Ads. Esto se debe a que Meta Ads exige recibir información sobre todas las instalaciones, incluidas las no atribuidas a Meta Ads (y, por lo tanto, no podrán ser aportadas por la agencia).
 
 La siguiente imagen muestra todos los parámetros que deberá configurar el anunciante para que la agencia pueda administrar sus campañas de Meta Ads:
 
-<Image align="center" alt="advertiser-vs-agency-facebook-int-new.png" src="https://files.readme.io/c07ed13221c23223f99442a52a643004447361f1a7b48c2a2735507039ef350c-14238179231377.png" />
+<Image align="center" alt="Configuración de la integración de Meta Ads que el anunciante establece para las agencias" src="https://files.readme.io/b1a9dae9aee62602bf30327026814e03a643a237c155910fa0e5e63491fafa6f-52933224501521.png" />
 
 </Accordion>
 
@@ -519,7 +519,7 @@ La siguiente imagen muestra todos los parámetros que deberá configurar el anun
 
 <Accordion title="Atribución de aplicaciones Android out-of-store para Meta Ads">
 
-Meta Ads no permite crear campañas de instalación de aplicaciones móviles para aplicaciones Android de mercados fuera de la tienda; por ejemplo, Baidu.
+Meta Ads no permite crear campañas de instalación de aplicaciones móviles para aplicaciones Android que están en mercados fuera de la tienda, como Baidu.
 
 Sin embargo, puedes anunciar y registrar instalaciones para aplicaciones out-of-store en Meta Ads siguiendo estas instrucciones:
 

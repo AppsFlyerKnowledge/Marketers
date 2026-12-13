@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/es/sections/6551026275217-Analiza-el-ROI
 ---
-- [Agregación de costos](/docs/cost-aggregation)
 - [Visión general](/docs/overview-analyze-roi)
+- [Agregación de costos](/docs/cost-aggregation)
 - [Analíticas de ingresos](/docs/revenue-analysis)

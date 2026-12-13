@@ -93,7 +93,7 @@ Usando el panel de control de atribución del sitio web, los anunciantes obtiene
       <td>
         **Tabla de atribución**
 
-        [![WebsiteAttributionTable](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
+        ![WebsiteAttributionTable](https://files.readme.io/46f03ee216dc23f3f184663aeef7d6b64ae6fb9a64e7a161ff0482e4d2eab204-360013057757.jpg)
 
         * Las métricas están disponibles para el sitio web en su conjunto con un desglose por evento de conversión.
         * Baja de nivel desde la fuente de medios hasta el nivel de anuncio para descubrir fuentes de medios y anuncios específicos que impulsan el tráfico al sitio web.

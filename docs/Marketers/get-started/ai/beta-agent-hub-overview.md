@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Agent Hub
   created_at: '2025-11-16T10:18:23Z'
-  edited_at: '2026-10-27T03:37:20Z'
+  edited_at: '2026-11-20T01:06:50Z'
   id: 40967933109649
   locale: es
   section: AI
@@ -31,7 +31,7 @@ x-zendesk:
 
 ## Sobre el Agent Hub
 
-Cada agente se encarga de un trabajo de marketing de principio a fin: analiza tus datos, extrae sus conclusiones y las entrega allí donde trabaja tu equipo. Agent Hub te da acceso a una variedad de agentes creados por AppsFlyer, diseñados para ayudarte a optimizar la actividad de marketing y descubrir oportunidades de crecimiento, además de Custom Agent, que se encarga de un trabajo que tú mismo defines. Todos los agentes operan con integridad para respaldar la toma de decisiones de tu equipo.
+Cada agente se encarga de un trabajo de marketing de principio a fin: analiza tus datos, extrae sus conclusiones y las entrega allí donde trabaja tu equipo. Agent Hub te da acceso a diversos agentes creados por AppsFlyer para ayudarte a optimizar tu actividad de marketing y descubrir oportunidades de crecimiento. También tienes la función **Crear agente**, que realiza una tarea definida por ti. Todos los agentes operan con integridad para respaldar la toma de decisiones de tu equipo.
 
 <div id="agent-hub-page" />
 
@@ -215,21 +215,21 @@ Ten en cuenta lo siguiente al utilizar la pestaña **Actividad** y **Analizar ac
 
 ## Tipos de agentes
 
-Agent Hub incluye dos tipos de agentes: Custom Agent, que configuras tú mismo para un trabajo que defines, y agentes listos para usar, que implementas tal como están.
+Agent Hub incluye dos tipos de agentes: **Crear agente**, que configuras tú mismo para la tarea que definas, y agentes listos para usar, que implementas tal cual.
 
 <div id="h_01M3PDTFQDFQNMHTWKP23JV1A8" />
 
-<Accordion title="[Beta cerrada] Agente personalizado">
+<Accordion title="Crear agente">
 
-Mientras que los agentes listos para usar de Agent Hub realizan tareas específicas y predefinidas, Custom Agent ejecuta un trabajo que adaptas a tus necesidades concretas. Describe la tarea en lenguaje sencillo, elige la aplicación, revisa el plan que redacta el agente y decide cómo y cuándo quieres recibir los resultados. Después, el agente hace el trabajo de principio a fin, bajo demanda o según una programación, y te envía el resultado.
+Mientras que los agentes listos para usar de Agent Hub realizan tareas específicas predefinidas, la función **Crear agente** ejecuta una tarea que adaptas a tus necesidades específicas. Describe la tarea en lenguaje sencillo, elige la aplicación, revisa el plan que redacta el agente y decide cómo y cuándo quieres recibir los resultados. Después, el agente hace el trabajo de principio a fin, bajo demanda o según una programación, y te envía el resultado.
 
 Analiza los datos, ejecuta la tarea especificada y entrega los resultados solicitados. Puede ser una lista clasificada, un resumen semanal de performance, una investigación de la causa raíz, una recomendación con las pruebas que la respaldan o un análisis ad hoc complejo. El resultado adopta la forma que necesite el trabajo.
 
 Le das instrucciones igual que se las darías a un analista de tu equipo, y funciona del mismo modo: confirma lo que ha entendido, te muestra cómo piensa abordar el trabajo y cómo define cada término, y solo se ejecuta cuando das tu visto bueno.
 
-<div id="create-a-custom-agent" />
+<div id="how-to-make-an-agent" />
 
-#### Crear un agente personalizado
+#### Cómo crear un agente
 
 Tres pasos: define el agente, revisa el plan y luego configura e implementa.
 
@@ -238,7 +238,7 @@ Tres pasos: define el agente, revisa el plan y luego configura e implementa.
 ##### Paso 1: Define el agente
 
 1. En AppsFlyer, ve a **Agent Hub** en el menú de la izquierda.
-2. En la tarjeta Agente personalizado, haz clic en **Crear**.
+2. En la tarjeta **Crear agente**, haz clic en **Crear**.
 3. En **Selecciona tu aplicación**, selecciona la aplicación. Una aplicación por agente.
 4. (Opcional) Configura los filtros de **Geolocalización** y **Fuente de medios**. Déjalos vacíos para incluirlo todo.
 5. En **Tarea**, describe el trabajo o haz clic en un prompt listo para usar y edítalo según tus necesidades.
@@ -280,11 +280,11 @@ El agente aparece en **Mis agentes**. La tarjeta muestra el estado de la última
 
 <div id="h_01M3PDTFQESQY349XK0SNH5NB8" />
 
-<Accordion title="Con qué datos trabaja el agente personalizado">
+<Accordion title="Con qué datos trabaja la función Crear agente">
 
-El agente personalizado tiene dos fuentes de datos, datos a nivel de evento y datos agregados, y elige entre ellas según la tarea; no necesitas especificarlo. Para algunas tareas, el agente usa ambas fuentes en una sola ejecución. En esos casos poco frecuentes, la misma métrica puede mostrar valores ligeramente diferentes entre las dos partes de una ejecución. Para entender qué fuente usó el agente durante una ejecución, explora el razonamiento del agente con la función **Analyze activity**.
+**Crear agente** dispone de dos fuentes de datos, datos a nivel de evento y datos agregados, y elige cuál utilizar según la tarea; no tienes que indicárselo. Para algunas tareas, el agente usa ambas fuentes en una sola ejecución. En esos casos poco frecuentes, la misma métrica puede mostrar valores ligeramente diferentes entre las dos partes de una ejecución. Para entender qué fuente usó el agente durante una ejecución, explora el razonamiento del agente con la función **Analyze activity**.
 
-**Datos a nivel de evento.** Eventos sin procesar en todo el funnel, desde el engagement hasta la actividad in-app. Esto es lo que hace que el agente personalizado sea diferente de un dashboard: puedes definir tus propias métricas y ratios, trabajar a nivel de usuario individual y rastrear secuencias de eventos.
+**Datos a nivel de evento.** Eventos sin procesar en todo el funnel, desde el engagement hasta la actividad in-app. Esto es lo que diferencia a **Crear agente** de un dashboard: puedes definir tus propias métricas y ratios, trabajar a nivel de usuario individual y seguir secuencias de eventos.
 
 | Incluidos | Detalles |
 | --- | --- |
@@ -307,7 +307,7 @@ El agente personalizado tiene dos fuentes de datos, datos a nivel de evento y da
 
 Los datos agregados están en USD y en la moneda de tu cuenta. Los datos agregados por cohorte tienen granularidad diaria.
 
-**Limitaciones actuales.** Estas limitaciones son temporales y evolucionarán a medida que el agente personalizado deje la beta.
+**Limitaciones actuales.** Estas limitaciones son temporales y cambiarán a medida que **Crear agente** deje de estar en fase beta.
 
 * El engagement y el costo están en fuentes distintas. Los clics y las impresiones solo existen en los datos a nivel de evento; el costo solo existe en los datos agregados. El agente no puede unir ambos, así que las métricas que los combinan, como CPC, CPM, CTR, IPM y CPA, no devuelven resultados. Las métricas basadas en costo que no necesitan datos de engagement (gasto, eCPI, ROAS, ROI) funcionan según lo esperado.
 * Datos faltantes: datos generados por audiencias, SKAdNetwork, SSOT, Protect360, creatividades e incrementalidad; ingresos por anuncios e ingresos por suscripciones (los ingresos cubren solo las compras in-app).
@@ -363,7 +363,7 @@ Consulta la [página de Agent Hub](#página-de-agent-hub) y [Analizar actividad 
 
 <div id="h_01M3PDTFQE2XA949N4GPBSHVKY" />
 
-<Accordion title="Gestionar un agente personalizado">
+<Accordion title="Gestionar un agente creado con la función Crear agente">
 
 Desde la tarjeta del agente, en **Mis agentes**, puedes ejecutar el agente ahora, editar su configuración (nombre, entrega, programación) o eliminarlo.
 
@@ -518,21 +518,65 @@ Los agentes listos para usar están preparados para implementarse tal cual: elig
 
 </Accordion>
 
+<div id="h_01M6A3KZ7XQ4N8RW5TB2VD9HYC" />
+
+<Accordion title="Monitorea el consumo de tu plan">
+
+**Trabajo.** Mantente al tanto del uso de tu suscripción sin tener que consultar manualmente el estado de tu plan. El agente te avisa si has superado el límite de tu plan, prevé si estás a punto de hacerlo y destaca cambios semanales inusuales para que puedas actuar antes de que se acumulen los costes por exceso de uso.
+
+**Con qué funciona.** La cuota y el uso de **My plan**, medidos según cómo se factura tu plan, además del consumo por aplicación y fuente de medios. Disponible para usuarios con el permiso **Plan, Payment & Billing**. No se requiere suscripción premium.
+
+**Qué ofrece una ejecución.** En cada ejecución recibes el estado de uso y las aplicaciones y fuentes de medios que generan el consumo. Si algo requiere atención, como un exceso de uso previsto o un aumento semanal pronunciado, también recibes una previsión del exceso de uso con una recomendación sobre qué hacer a continuación y un resumen de lo que ha cambiado. Se envía a Slack o por correo electrónico.
+
+**Frecuencia.** Configurable mediante las opciones habituales de programación o bajo demanda.
+
+</Accordion>
+
+<div id="h_01M7Q5QW46FVQHD1FN20GK3R6V" />
+
+<Accordion title="Supervisa el estado de las audiencias">
+
+**Tarea.** Supervisa las cargas de tus audiencias y te avisa si alguna ha fallado. El agente comprueba las últimas cargas de las apps y fuentes de medios que selecciones y envía una alerta diaria por cada carga fallida, con los detalles del error y una solución recomendada.
+
+**En qué funciona.** Los estados de carga de todas las audiencias activas durante los últimos siete días. Requiere <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor>.
+
+**Qué aporta una ejecución.** Una lista de todos los fallos nuevos, con el motivo de cada uno, las audiencias afectadas, una solución recomendada y un enlace a la página correspondiente. El agente también envía una alerta si no encuentra fallos nuevos o si no tienes audiencias activas. Se envía a Slack o por correo electrónico.
+
+**Frecuencia.** Diseñada para ejecutarse a diario. Selecciona la hora de ejecución en UTC entre las opciones disponibles. También puedes programar ejecuciones semanales o mensuales y ejecutar el agente cuando lo necesites.
+
+**Configuración.** Selecciona las apps y las fuentes de medios que quieres supervisar. Después, selecciona un canal de entrega (Slack, correo electrónico o ambos) y un horario de ejecución. Consulta [Configurar un agente](#configurar-un-agente) para ver todos los pasos.
+
+**Conviene saberlo.** El agente envía un máximo de siete alertas consecutivas por un mismo fallo.
+
+</Accordion>
+
 <div id="h_01M5VP47MCYYQVP89CJN9KZ4BP" />
 
 <Accordion title="[Beta cerrada] Optimiza la cuota de voz en Apple Ads">
 
-**Trabajo.** Mantiene tu cuota de voz (SoV) en Apple Ads para tus palabras clave principales dentro del rango que defines, sin pagar de más. La SoV, también llamada cuota de impresiones, es el porcentaje de búsquedas aptas para una palabra clave en las que apareció tu anuncio. Cuando una palabra clave se sale del objetivo, el agente recomienda un cambio de puja: subir la puja máxima de coste por toque (CPT máx.) para recuperar cuota, o bajarla para dejar de pagar de más.
+**Tarea.** Mantiene tu cuota de voz (SoV) en Apple Ads para tus palabras clave principales dentro del rango que defines, sin pagar de más. La SoV, también llamada cuota de impresiones, es el porcentaje de búsquedas aptas para una palabra clave en las que apareció tu anuncio. Cuando una palabra clave se sale del objetivo, el agente recomienda un cambio de puja: subir la puja máxima de coste por toque (CPT máx.) para recuperar cuota, o bajarla para dejar de pagar de más.
 
-**Cómo comprueba el agente tu SoV.** Apple informa de la SoV con un día de retraso, pero la subasta cambia durante el día. Para cerrar esa brecha, el agente estima tu SoV cada hora a partir de los datos de entrega de hoy. Calibra la estimación con la SoV oficial de Apple del día anterior. Te enteras de los cambios en cuestión de horas.
+**Cómo comprueba el agente tu SoV.** Apple informa de la SoV con un día de retraso, pero la subasta cambia durante el día. En **Duración fuera del objetivo**, elige cuánto tiempo puedes estar fuera del objetivo antes de que el agente recomiende un cambio de puja:
 
-**Con qué funciona.** Datos horarios de Apple Ads a nivel de palabra clave (impresiones, toques, gasto y puja CPT máx. actual) y el reporte diario de cuota de impresiones de Apple. El agente obtiene ambos a través de tu conexión de Apple Ads en **Configuración de costos** y usa los últimos 30 días como histórico. Requiere ROI360.
+| Duración fuera del objetivo | Basado en | Cuándo recibes una recomendación |
+| --- | --- | --- |
+| Intraday | La estimación horaria de SoV del agente, ajustada según el SoV oficial de Apple del día anterior | En cuestión de horas |
+| 1 día | El SoV diario oficial de Apple | Si ayer estuviste fuera del objetivo |
+| 2 días | El SoV diario oficial de Apple | Tras dos días consecutivos fuera del objetivo |
+| 3 días. | El SoV diario oficial de Apple | Tras tres días consecutivos fuera del objetivo |
+| 5 días | El SoV diario oficial de Apple | Tras cinco días consecutivos fuera del objetivo |
+| 7 días | SoV diario oficial de Apple | Tras siete días consecutivos fuera del objetivo |
+
+Con las duraciones diarias, el agente comprueba una vez al día, cuando los datos de Apple están disponibles.
+
+**En qué funciona.** Datos horarios de Apple Ads a nivel de palabra clave (impresiones, toques, gasto y puja CPT máx. actual) y el reporte diario de cuota de impresiones de Apple. El agente obtiene ambos a través de tu conexión de Apple Ads en **Configuración de costos** y usa los últimos 30 días como histórico. Requiere ROI360.
 
 **Qué ofrece una ejecución.** Para cada palabra clave y geolocalización que quede fuera del rango objetivo, una ejecución ofrece:
 
 * El rango de SoV más reciente de Apple y si la palabra clave está por encima o por debajo del objetivo.
 * El cambio de puja recomendado en %.
 * La puja CPT máx. exacta, actual y recomendada para cada campaña y grupo de anuncios en los que se ejecuta la palabra clave.
+* Con las duraciones diarias, cuántos días seguidos la palabra clave ha estado fuera del objetivo.
 
 Las palabras clave que están dentro del objetivo o que aún no tienen recomendación se muestran al final. Se envía a Slack o por correo electrónico, y a la pestaña **Actividad**.
 
@@ -540,7 +584,7 @@ Las palabras clave que están dentro del objetivo o que aún no tienen recomenda
 
 **Frecuencia.** Las opciones de programación de ejecución son:
 
-* **Al activarse:** El agente envía un mensaje solo cuando hay una recomendación nueva o modificada. La frecuencia de comprobación depende de cómo el agente comprueba tu SoV. Consulta **Cómo comprueba el agente tu SoV** en esta sección.
+* **Al activarse:** El agente envía un mensaje solo cuando hay una recomendación nueva o modificada. La frecuencia de las comprobaciones depende de la duración fuera del objetivo que selecciones. Consulta **Cómo comprueba el agente tu SoV** en esta sección.
 * **Sin programación:** El agente se ejecuta solo cuando lo ejecutas manualmente.
 
 **Configuración. Para desplegar el agente:**
@@ -559,9 +603,10 @@ Las palabras clave que están dentro del objetivo o que aún no tienen recomenda
 5. En **Palabras clave**, introduce al menos una y hasta tres palabras clave, tal como están configuradas en tus campañas de Apple Ads.
 6. En **Geolocalización de Apple Ads**, selecciona hasta cinco geolocalizaciones.
 7. En **Rango objetivo de Share of Voice**, selecciona el rango, por ejemplo, 81-90%.
-8. En **Selecciona cómo quieres recibir los resultados**, elige **Slack**, **correo electrónico** o ambos.
-9. En **Programación de ejecución**, selecciona **Al activarse** o **Sin programación**.
-10. Haz clic en **Desplegar agente**.
+8. En **Duración fuera del objetivo**, selecciona cuánto tiempo debes permanecer fuera del objetivo antes de que el agente recomiende cambiar la puja.
+9. En **Selecciona cómo quieres recibir los resultados**, elige **Slack**, **correo electrónico** o ambos.
+10. En **Programación de ejecución**, selecciona **Al activarse** o **Sin programación**.
+11. Haz clic en **Desplegar agente**.
 
 **Aún no hay recomendaciones.** Una palabra clave y una geolocalización pueden mostrar este estado en dos casos:
 
@@ -576,7 +621,7 @@ Las palabras clave que están dentro del objetivo o que aún no tienen recomenda
 * **Usa campañas de una sola geolocalización.** Apple Ads establece una puja por palabra clave y grupo de anuncios para todos los países a los que se dirige la campaña. Si una campaña se dirige a varios países, un cambio de puja para una geolocalización también lo cambia para las demás. Puede que la recomendación no sea precisa.
 * **Alcance por agente.** Una aplicación, hasta tres palabras clave y hasta cinco geolocalizaciones. Crea más agentes si necesitas más palabras clave o geolocalizaciones.
 
-**Conviene saberlo.** El agente nunca cambia una puja por sí solo. Apruebas cada cambio. Como con cualquier resultado de salida de la IA, valida las recomendaciones antes de aplicarlas.
+**Bueno saberlo.** El agente nunca cambia una puja por sí solo. Apruebas cada cambio. Como con cualquier resultado de salida de la IA, valida las recomendaciones antes de aplicarlas.
 
 </Accordion>
 
@@ -584,7 +629,7 @@ Las palabras clave que están dentro del objetivo o que aún no tienen recomenda
 
 <Accordion title="¿Puedo crear mis propios agentes?">
 
-Sí. El agente personalizado te permite definir la tarea que quieres que se realice. Consulta **Agente personalizado** más arriba.
+Sí. Con **Crear agente**, puedes definir la tarea que quieres que se realice. Consulta la sección [**Crear agente**](#h_01M3PDTFQDFQNMHTWKP23JV1A8) más arriba.
 
 </Accordion>
 
@@ -636,4 +681,4 @@ N.º AppsFlyer no usa tus datos para entrenar ningún modelo de IA. La IA puede 
 
 </Accordion>
 
-<div data-zendesk-anchors="about-agent-hub=sobre-el-agent-hub h_01KA62R2NX6YEFMVG0SN0Y7NQ9=sobre-el-agent-hub agent-hub-page=p%C3%A1gina-de-agent-hub h_01KQF6P3ED1KB47THJP8J3KAE5=p%C3%A1gina-de-agent-hub prerequisites-and-permissions=requisitos-previos-y-permisos h_01KQF8YAEDQW52YMK3W4FE2KE1=requisitos-previos-y-permisos h_01KQF8H9A6FPB3VVBWAAXM257W=slack-opcional h_01KQF8HEEMRBFK1K54VH2YDPSC=correo-electr%C3%B3nico-opcional set-up-an-agent=configurar-un-agente h_01KQF8T91KTZ01YKJD8JT6G0ZJ=configurar-un-agente view-activity-output=ver-resultados-de-actividad h_01KQF6P3EJMJDMF0BWWXQA091K=ver-resultados-de-actividad analyze-activity-with-ai-assistant=analizar-la-actividad-con-el-asistente-de-ia h_01KQF6P3EMCX0HQKPVQ89S9VGF=analizar-la-actividad-con-el-asistente-de-ia h_01KQF6P3EPWHV7J742F3S4Q0GY=preguntas-compatibles-y-no-compatibles notes=notas h_01KQF7NTQYDGA17KCCMTNYY72H=notas agent-types=tipos-de-agentes h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=tipos-de-agentes create-a-custom-agent=crear-un-agente-personalizado h_01M3PDTFQEJA8GAE579P1AZG0E=crear-un-agente-personalizado step-1-define-the-agent=paso-1-define-el-agente h_01M3PDTFQECPBKDEXMQMPZJTCS=paso-1-define-el-agente step-2-review-the-agent-plan=paso-2-revisa-el-plan-del-agente h_01M3PDTFQEF9QCN15FKMRST3GW=paso-2-revisa-el-plan-del-agente step-3-configure-and-deploy=paso-3-configura-y-despliega h_01M3PDTFQE7FN9GPTJ5GEKSNVG=paso-3-configura-y-despliega h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=nota h_01M3PDTFQENS64JZYT2Y56QMXQ=nota-1 h_01M5VP47MCS7HM339EW9AT6NGG=nota-2" />
+<div data-zendesk-anchors="about-agent-hub=sobre-el-agent-hub h_01KA62R2NX6YEFMVG0SN0Y7NQ9=sobre-el-agent-hub agent-hub-page=p%C3%A1gina-de-agent-hub h_01KQF6P3ED1KB47THJP8J3KAE5=p%C3%A1gina-de-agent-hub prerequisites-and-permissions=requisitos-previos-y-permisos h_01KQF8YAEDQW52YMK3W4FE2KE1=requisitos-previos-y-permisos h_01KQF8H9A6FPB3VVBWAAXM257W=slack-opcional h_01KQF8HEEMRBFK1K54VH2YDPSC=correo-electr%C3%B3nico-opcional set-up-an-agent=configurar-un-agente h_01KQF8T91KTZ01YKJD8JT6G0ZJ=configurar-un-agente view-activity-output=ver-resultados-de-actividad h_01KQF6P3EJMJDMF0BWWXQA091K=ver-resultados-de-actividad analyze-activity-with-ai-assistant=analizar-la-actividad-con-el-asistente-de-ia h_01KQF6P3EMCX0HQKPVQ89S9VGF=analizar-la-actividad-con-el-asistente-de-ia h_01KQF6P3EPWHV7J742F3S4Q0GY=preguntas-compatibles-y-no-compatibles notes=notas h_01KQF7NTQYDGA17KCCMTNYY72H=notas agent-types=tipos-de-agentes h_01M3PDTFQDAEVRHJYK4ZJXQ3DH=tipos-de-agentes create-a-custom-agent=c%C3%B3mo-crear-un-agente h_01M3PDTFQEJA8GAE579P1AZG0E=c%C3%B3mo-crear-un-agente step-1-define-the-agent=paso-1-define-el-agente h_01M3PDTFQECPBKDEXMQMPZJTCS=paso-1-define-el-agente step-2-review-the-agent-plan=paso-2-revisa-el-plan-del-agente h_01M3PDTFQEF9QCN15FKMRST3GW=paso-2-revisa-el-plan-del-agente step-3-configure-and-deploy=paso-3-configura-y-despliega h_01M3PDTFQE7FN9GPTJ5GEKSNVG=paso-3-configura-y-despliega h_01M3PDTFQEZJGPZ0AY4ZWRDR8D=nota h_01M3PDTFQENS64JZYT2Y56QMXQ=nota-1 h_01M5VP47MCS7HM339EW9AT6NGG=nota-2" />

@@ -15,10 +15,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6551947798801-Medici%C3%B3n-multiplataforma
 ---
+- [Visión general](/docs/overview)
+- [Reportes entre plataformas](/docs/cross-platform-reports)
+- [Plataformas](/docs/platforms)
 - [Promoción de aplicaciones de CTV](/docs/promoting-ctv-apps)
 - [Promoción de aplicaciones de consola](/docs/promoting-console-apps)
 - [Promoción de aplicaciones de escritorio](/docs/promoting-desktop-apps)
 - [Promoción de aplicaciones web](/docs/promoting-web-apps)
-- [Visión general](/docs/overview)
-- [Reportes entre plataformas](/docs/cross-platform-reports)
-- [Plataformas](/docs/platforms)

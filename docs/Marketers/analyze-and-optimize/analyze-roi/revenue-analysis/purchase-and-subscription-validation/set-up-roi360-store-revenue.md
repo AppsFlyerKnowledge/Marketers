@@ -100,7 +100,7 @@ Para configurar las credenciales de iOS, sigue estos pasos:
 <Accordion title="1.2 Configura la clave de App Store Connect en AppsFlyer">
 
 1. <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue#activa-los-ingresos-de-tienda-de-roi360">Activa los ingresos de tienda de ROI360</Anchor>.
-2. En el paso **Claves de App Store Connect** , haz clic en [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **Cargar** en el campo **Clave de compra in-app** para cargar el archivo p8.
+2. En el paso **Claves de App Store Connect** , haz clic en <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" /> **Cargar** en el campo **Clave de compra in-app** para cargar el archivo p8.
 3. En la sección titulada **Claves de App Store Connect**, pega los valores que copiaste de App Store Connect.
 
    * **ID de clave**
@@ -203,7 +203,7 @@ En el paso 1, puedes obtener las siguientes credenciales de App Store Connect e 
 3. En la sección **Permisos** , ve a la pestaña **Permisos de cuenta** y selecciona ambas opciones:
 
    * Ver los datos financieros, los pedidos y las respuestas a la encuesta de cancelación.
-   * Gestionar los pedidos y las suscripciones.[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * Gestionar los pedidos y las suscripciones.![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. En la pestaña **Permisos de la aplicación** , haz clic **Agregar aplicación,** y, a continuación, selecciona tu aplicación. Agrega varias aplicaciones si es necesario.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -227,7 +227,7 @@ Carga y valida la clave JSON de Google que descargaste en el [paso 1.2](#12-con
 **Para cargar la clave privada de la cuenta de servicio en AppsFlyer, sigue estos pasos**:
 
 1. <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue#activa-los-ingresos-de-tienda-de-roi360">Activa Store Revenue de ROI360</Anchor>.
-2. En el paso **Clave de cuenta de servicio y permisos** , en el campo **Cargar clave JSON de Google** , haz clic [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)  **(icono de carga).**
+2. En el paso **Clave de cuenta de servicio y permisos** , en el campo **Cargar clave JSON de Google** , haz clic <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />  **(icono de carga).**
 3. Carga el archivo JSON que descargaste en el [paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 4. Haz clic en **Validar clave.** **Nota:**
    * Después de configurar las credenciales y los permisos de la cuenta de servicio, puede pasar algún tiempo (a veces incluso 24 horas) hasta que se puedan utilizar. Esto puede hacer que recibas errores al intentar validar la clave o realizar una prueba de validación.
@@ -632,7 +632,7 @@ Una vez lanzada la aplicación con el conector SDK, se generarán y estarán dis
 
 Si has completado el onboarding de Validación de recibos, pero quieres activar el producto ROI360 Store revenue, haz lo siguiente:
 
-1. En AppsFlyer, desde el menú lateral, abre [<Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" />](https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png) **Configuración** y en **ROI360** selecciona **Configuración de ingresos**.
+1. En AppsFlyer, desde el menú lateral, abre <Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" /> **Configuración** y en **ROI360** selecciona **Configuración de ingresos**.
 2. Abre la pestaña **Compras y suscripciones**. Aparece un banner que indica que ROI360 está disponible, pero no activo.
 3. Haz clic en **View product comparison** para entender las ventajas, incluida la atribución de reembolsos, el reporte de ingresos netos y la medición completa del ciclo de vida de las suscripciones.
 4. Haz clic en **Activate ROI360.**
