@@ -100,7 +100,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 <Accordion title="1.2 AppsFlyerでのApp Store Connectのキーの設定">
 
 1. <Anchor target="_blank" href="/marketers/ja/docs/about-roi360-store-revenue#roi360ストア収益の有効化">ROI360ストア収益を有効にします</Anchor>。
-2. <strong>［App Store Connectのキー］</strong>の手順で、<strong>［アプリ内課金キー］</strong>フィールドの[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)<strong>［アップロード］</strong>をクリックし、p8ファイルをアップロードします。
+2. <strong>［App Store Connectのキー］</strong>の手順で、<strong>［アプリ内課金キー］</strong>フィールドの<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" /><strong>［アップロード］</strong>をクリックし、p8ファイルをアップロードします。
 3. <strong>［App Store Connectのキー］</strong>セクションに、App Store Connectでコピーした値を貼り付けます。
 
    * **キーID**
@@ -202,7 +202,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 3. <strong>［権限］</strong>セクションの<strong>［アカウントの権限］</strong>タブで、次の両方を選択します。
 
    * 財務データ、注文、解約に関するアンケートの回答の閲覧。
-   * 注文と定期購入の管理。[![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
+   * 注文と定期購入の管理。![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
 4. <strong>［アプリの権限］</strong>タブで、<strong>［アプリを追加］</strong>をクリックし、対象のアプリを選択します。必要に応じて複数のアプリを追加します。
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
@@ -226,7 +226,7 @@ iOSの認証情報を設定するには、次の手順を実行します。
 **サービスアカウントの秘密鍵をAppsFlyerにアップロードするには、次の手順を実行します**。
 
 1. <Anchor target="_blank" href="/marketers/ja/docs/about-roi360-store-revenue#roi360ストア収益の有効化">ROI360ストア収益を有効にします</Anchor>。
-2. <strong>［サービスアカウントのキーと権限］</strong>の手順で、<strong>［GoogleのJSONキーをアップロード］</strong>フィールドの[<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png)**アップロードアイコン**をクリックします。
+2. <strong>［サービスアカウントのキーと権限］</strong>の手順で、<strong>［GoogleのJSONキーをアップロード］</strong>フィールドの<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />**アップロードアイコン**をクリックします。
 3. [手順1.2](#12-configure-your-service-account-in-the-google-cloud-platform)でダウンロードしたJSONファイルをアップロードします。
 4. <strong>［キーを検証］</strong>をクリックします。**注意：**
    * サービスアカウントの認証情報と権限の設定が反映されるまで、最大24時間かかる場合があります。そのため、キーの検証や検証テストの実行時にエラーが発生する場合があります。
@@ -631,7 +631,7 @@ SDK Connectorを実装したアプリが公開されると、<Anchor target="_bl
 
 レシート検証の導入が完了していて、ROI360ストア収益を有効にする場合は、次の手順を実行します。
 
-1. AppsFlyerのサイドメニューから[<Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" />](https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png)<strong>［設定］</strong>を開き、<strong>［ROI360］</strong>の<strong>［収益設定］</strong>を選択します。
+1. AppsFlyerのサイドメニューから<Image alt="" src="https://files.readme.io/23e5d6ac29cfd14f1c34247e6a19cdb86a364c3dbe1122e5fde43bb27902b864-42137277590289.png" width="2.54%" /><strong>［設定］</strong>を開き、<strong>［ROI360］</strong>の<strong>［収益設定］</strong>を選択します。
 2. <strong>［購入・サブスクリプション］</strong>タブを開きます。 ROI360が利用可能ですが、有効になっていないことを示すバナーが表示されます。
 3. <strong>［製品の比較を表示］</strong>をクリックし、返金のアトリビューション、純収益のレポート、サブスクリプションのライフサイクル全体の計測などの利点を確認します。
 4. <strong>［ROI360を有効にする］</strong>をクリックします。

@@ -1,5 +1,5 @@
 ---
-title: People-based Attribution (PBA)Google Analytics
+title: People-Based AttributionとGoogle Analyticsの比較
 metadata:
   keywords:
     - Google Analytics
@@ -17,131 +17,131 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-03-28T07:22:04Z'
-  edited_at: '2026-10-14T09:25:45Z'
+  edited_at: '2026-11-18T18:25:56Z'
   id: 360001305617
   locale: ja
   section: People Based Attribution (PBA)
   section_id: 43560588808721
   url: https://support.appsflyer.com/hc/ja/articles/360001305617
 ---
-> **概要：** 概要 ：ピープルベースドアトリビューション（PBA）とGoogleアナリティクスの違いについて
+> **概要：** People-Based Attribution（PBA）とGoogle Analyticsの違いを説明します。
 
 <div id="pba-compared-to-google-analytics" />
 
-## Google Analyticsと比較した場合のPBA
+## PBAとGoogle Analyticsの比較
 
-PBAはこれに追加した価値を提供しています。
+PBAとGoogle Analyticsは、Web分析とコンバージョン計測のためのソリューションです。それぞれ、計測で重視する点が異なります。 PBAには、さらに以下のようなメリットがあります。
 
-* PBAは、アトリビューション計測に焦点を当てた、独立した、偏りのないツールです。PBAはユーザーをウェブサイトに導いてくれるメディアソースやキャンペーンにコンバージョンや収益の成果を紐づけます。
-* Google Analyticsはウェブ分析に重点をおいています。ユーザー行動に関連するデータを収集、分析、集計します。Google Analyticsを使用すると、例えば、ユーザーの行動、ファネル、ウェブイベントを分析することができます。
+* PBAは、アトリビューション計測を専門とする、独立した中立的なアトリビューション基盤です。 PBAは、Webサイトにユーザーを誘導したメディアソースやキャンペーンに、コンバージョンと収益をアトリビューションします。
+* Google Analyticsは、Web分析に重点を置いています。ユーザー行動に関するデータを収集、分析、集計します。 Google Analyticsでは、たとえばユーザー行動、ファネル、Webイベントなどを分析できます。
 
 <div id="benefits-of-pba-over-google-analytics" />
 
-### Googleアナリティクスと比較時のPBAの利点
+### Google Analyticsと比較したPBAのメリット
 
-Googleアナリティクスと比較した場合のPBAの利点は次のとおりです。
+Google Analyticsと比較したPBAのメリットは、以下のとおりです。
 
-* PBAには以下が含まれます；
-  * Web-to-app計測。この指標は、ウェブサイトからアプリに移動したユーザー数を示します。また、どのメディアソースやキャンペーンが Web サイトにユーザーを誘導し、その後アプリをインストールしたかがわかります。
-  * <Anchor target="_blank" href="/marketers/ja/docs/pba-raw-data-reports">コンバージョンやイベントのローデータ</Anchor>を活用して、独自のBIツールにデータを取り込むことができます。これにより、柔軟に分析を実行することが可能になります。
+* PBAでは、以下を利用できます。
+  * Web-to-App計測。この指標から、Webサイトからアプリに移行したユーザー数がわかります。また、Webサイト訪問後にアプリをインストールしたユーザーを、どのメディアソースやキャンペーンがWebサイトに誘導したのかも把握できます。
+  * 自社のBIシステムに取り込める、<Anchor target="_blank" href="/marketers/ja/docs/pba-raw-data-reports">コンバージョンとイベントのローデータ</Anchor>。これにより、独自の分析を柔軟に行えます。
 
 <div id="reasons-for-differences" />
 
-### 乖離の理由
+### データに差異が生じる原因
 
-PBAとGoogle Analyticsを比較した場合の乖離については、以下をご参照ください。
+PBAとGoogle Analyticsのデータを比較する際は、以下に示すデータ差異の原因を確認してください。
 
 <div id="sdk-implementation" />
 
-#### SDKの実装例
+#### SDKの実装
 
-PBAとGoogle Analyticsの実装方法は、データ収集に影響を与える可能性があります。
+PBAとGoogle Analyticsの実装方法によって、収集されるデータが異なる場合があります。
 
 <div id="google-analytics-shows-more-sessions-and-visitors" />
 
-<Accordion title="Google Analyticsの方が、セッションと訪問者が多い">
+<Accordion title="Google Analyticsのセッション数と訪問者数が多い">
 
 <div id="cause" />
 
 #### 原因
 
-Google Analyticsが Web SDK よりも前に読み込まれた場合、離脱したユーザー、またはウェブサイトに短期間滞在したユーザーは PBA ではカウントされません。これにより、セッションと訪問者のデータに乖離が生じます。
+Google AnalyticsがWeb SDKより先に読み込まれると、すぐに離脱したユーザーや滞在時間が短いユーザーが、PBAでは計上されない場合があります。そのため、セッション数と訪問者数に差異が生じます。
 
 <div id="solution" />
 
-#### 解決策
+#### 解決方法
 
-Web SDK は、できるだけ早期に読み込まれるように配置することを強くお勧めします。
+Web SDKができるだけ早く読み込まれるように配置することを強く推奨します。
 
-<Anchor target="_blank" href="/marketers/ja/docs/pba-web-sdk-integration-guide#web-sdkのwebサイトへの実装">SDKが直接設置されている、またはGoogleタグマネージャを使用して設置されている</Anchor>かに関わらず、SDKのロード遅延によって大きな乖離が生じる可能性があります。
+<Anchor target="_blank" href="/marketers/ja/docs/pba-web-sdk-integration-guide#webサイトへのweb-sdkの実装">SDKを直接読み込む場合も、Google Tag Manager経由で読み込む場合も</Anchor>、読み込みの遅れによって大きな差異が生じる可能性があります。
 
 </Accordion>
 
 <div id="google-analytics-shows-more-data-for-sessions-campaign-and-conversions" />
 
-<Accordion title="Google Analyticsの方がセッション、キャンペーン、コンバージョン数が多い">
+<Accordion title="Google Analyticsのセッション、キャンペーン、コンバージョンのデータが多い">
 
 <div id="cause-1" />
 
 #### 原因
 
-AppsFlyerのPBA Web SDK は、特定のページにのみ存在します。Googleアナリティクスはすべてのページに存在します。結果として、Google Analyticsはウェブサイト全体のデータ収集をするのに対し、Web SDKは特定のページのデータのみを収集します。これにより、セッション、アクセスユーザー、キャンペーン、コンバージョンに乖離が生じます。
+Web SDKが一部のページにしか実装されていません。一方、Google Analyticsはすべてのページに実装されています。この場合、Google AnalyticsはWebサイト全体のデータを収集しますが、Web SDKは一部のページのデータしか収集しません。そのため、セッション、訪問者、キャンペーン、コンバージョンのデータに差異が生じます。
 
 <div id="solution-1" />
 
-#### 解決策
+#### 解決方法
 
-Web SDKをウェブサイトのすべてのページに実装してください。
+WebサイトのすべてのページにWeb SDKを実装してください。
 
 </Accordion>
 
 <div id="dashboard-settings" />
 
-### 管理画面の設定
+### ダッシュボードの設定
 
-タイムゾーンやデータフィルタなどの管理画面の設定は、データの表示方法に影響する可能性があります。
+タイムゾーンやデータフィルターなどのダッシュボード設定によって、データの表示が異なる場合があります。
 
 <div id="timezone-settings-discrepancies-in-data" />
 
-<Accordion title="タイムゾーンの設定：データの乖離">
+<Accordion title="タイムゾーン設定によるデータの差異">
 
 <div id="cause-2" />
 
 #### 原因
 
-Google Analyticsのタイムゾーン設定が PBA ダッシュボードの設定と異なる場合は、乖離が発生する可能性があります。
+Google AnalyticsとPBAダッシュボードのタイムゾーン設定が異なると、データに差異が生じる場合があります。
 
 <div id="example" />
 
 > 📄 **例**
 >
-> これは、アプリの管理画面がGAの管理画面より1日進んでいることを意味します。
+> AppsFlyerダッシュボードがUTC、Google Analytics（GA）ダッシュボードがUTC+13に設定されているとします。この場合、GAダッシュボードはAppsFlyerダッシュボードより1日先の日付になります。
 >
-> すなわち、3月2日のAppsFlyer管理画面に表示されるデータは、GA管理画面で3月3日を選択しないと表示されません。
+> そのため、AppsFlyerダッシュボードで3月2日に表示されるデータをGAダッシュボードで表示するには、期間フィルターで3月3日を選択する必要があります。
 
 <div id="solution-2" />
 
-#### 解決策
+#### 解決方法
 
-AppsFlyerとGoogleアナリティクスの両方でタイムゾーン設定が同じであることを確認してください。
+AppsFlyerとGoogle Analyticsのタイムゾーン設定を揃えてください。
 
 </Accordion>
 
 <div id="data-filters--discrepancies-in-data" />
 
-<Accordion title="データフィルタ：データの乖離">
+<Accordion title="データフィルターによるデータの差異">
 
 <div id="issue" />
 
 #### 問題
 
-AppsFlyerとGoogle Analyticsの両方とも日付、アトリビューションされたメディアソース、キャンペーン、イベントに応じてデータをフィルタできます。AppsFlyerとGoogle Analyticsでの異なるフィルタ設定は、同じデータに対して異なる見え方を生成することになります。
+AppsFlyerとGoogle Analyticsはどちらも、日付、アトリビューション先のメディアソース、キャンペーン、イベントでデータを絞り込めます。 AppsFlyerとGoogle Analyticsで異なるフィルターを適用すると、同じデータでも表示内容が異なる場合があります。
 
 <div id="solution-3" />
 
-#### 解決策
+#### 解決方法
 
-2 つの管理画面のデータを比較する場合は、フィルターが適用されていないことを確認してください。
+2つのダッシュボードのデータを比較する際は、データにフィルターが適用されていないことを確認してください。
 
 </Accordion>
 
@@ -149,41 +149,41 @@ AppsFlyerとGoogle Analyticsの両方とも日付、アトリビューション�
 
 ### コンバージョンとイベント
 
-計測モデルやルックバック期間、イベント送信方法、クッキー設定は全てデータ収集と処理に影響します。
+アトリビューションモデル、ルックバック期間、イベントの送信方法、Cookie設定の違いは、いずれもデータの収集や処理に影響する場合があります。
 
 <div id="lookback-window-discrepancies-in-conversion-measurement" />
 
-<Accordion title="ルックバック期間：コンバージョン計測における乖離">
+<Accordion title="ルックバック期間によるコンバージョン計測の差異">
 
 <div id="cause-3" />
 
 #### 原因
 
-ルックバック期間が、Google AnalyticsとPBAで異なる場合、計測データに乖離が生じる可能性があります。
+Google AnalyticsとPBAでルックバック期間が異なると、アトリビューションデータに差異が生じる場合があります。
 
 <div id="solution-4" />
 
-#### 解決策
+#### 解決方法
 
-PBAのルックバック期間は常に30日です。Google Analyticsにおいて、<Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189">計測モデルを選択する際は</Anchor>、ルックバック期間を30日に設定するようにお願いします。
+PBAのルックバック期間は、常に30日です。 Google Analyticsで<Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189">アトリビューションモデルを選択する</Anchor>際は、ルックバック期間を30日に設定してください。
 
 </Accordion>
 
 <div id="attribution-model--discrepancies-in-conversion-measurement" />
 
-<Accordion title="計測モデル：コンバージョン計測における乖離">
+<Accordion title="アトリビューションモデルによるコンバージョン計測の差異">
 
 <div id="cause-4" />
 
 #### 原因
 
-PBAとGoogle Analyticsで異なる計測モデルを設定している場合は、計測データに乖離が生じる可能性があります。
+PBAとGoogle Analyticsでアトリビューションモデルが異なると、アトリビューションデータに差異が生じる場合があります。
 
 <div id="solution-5" />
 
-#### 解決策
+#### 解決方法
 
-Google Analyticsでは<Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189?hl=en">デフォルト計測モデル</Anchor>を選択できます。しかし、PBAは、ラスト間接タッチ、30日間ルックバック期間計測モデルとなります。Google アナリティクスでも、ラスト間接タッチ計測モデルを選択してください。
+Google Analyticsでは、複数の<Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189?hl=en">デフォルトのアトリビューションモデル</Anchor>から選択できます。一方、PBAは、直接流入を除く最後のタッチを採用し、ルックバック期間を30日とするアトリビューションモデルを使用します。 Google Analyticsでも、直接流入を除く最後のタッチを採用するアトリビューションモデルを選択してください。
 
 </Accordion>
 
@@ -195,69 +195,69 @@ Google Analyticsでは<Anchor target="_blank" href="https://support.google.com/a
 
 #### 問題
 
-Google Analytics SDKとWebSDKの両方とも、イベントを送信することができます。Google Analyticsへのイベント送信ロジックを実装し、別にPBAへのイベント送信ロジックを実装すると、乖離が発生する可能性があります。
+Google Analytics SDKとWeb SDKは、どちらもイベントを送信できます。 Google AnalyticsとPBAでイベント送信のロジックが異なると、差異が生じる場合があります。
 
 <div id="solution-6" />
 
-#### 解決策
+#### 解決方法
 
-イベントを送信する場合は、次のことをご確認ください。
+イベントの送信時は、以下を確認してください。
 
-* 同じトリガーが両方に適用されているか
-* Google Analyticsと PBA の両方にイベントが送信されているか
+* 両方に同じトリガーを適用していること。
+* Google AnalyticsとPBAの両方にイベントを送信していること。
 
-Web SDK を使用してイベントを送信する方法については、 <Anchor target="_blank" href="/marketers/ja/docs/pba-web-sdk-integration-guide#イベント記録の原則">ここ</Anchor> をクリックしてください。
+Web SDKでイベントを送信する方法は、<Anchor target="_blank" href="/marketers/ja/docs/pba-web-sdk-integration-guide#イベント記録の仕組み">こちら</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="cookies" />
 
-<Accordion title="クッキー">
+<Accordion title="Cookie">
 
-PBAとGoogle Analyticsのいづれも、ユーザーを認識するためにクッキーを使用しています。
+PBAとGoogle Analyticsは、どちらもCookieを使用してユーザーを識別します。
 
 <div id="cookie-settings-in-google-analytics" />
 
-#### Google Analyticsのクッキー設定
+#### Google AnalyticsのCookie設定
 
-Google Analytics SDKが自動的にクッキーの設定を処理できるようにすることをお勧めしていますが、 <Anchor target="_blank" href="https://developers.google.com/analytics/devguides/collection/analyticsjs/cookies-user-id">クッキー設定を変更</Anchor> することは可能です。クッキー設定のいかなる変更も、乖離の生じる要因となります。
+Cookie設定はGoogle Analytics SDKに自動管理させることを推奨しますが、<Anchor target="_blank" href="https://developers.google.com/analytics/devguides/collection/analyticsjs/cookies-user-id">設定を手動で変更する</Anchor>こともできます。 Cookie設定を変更すると、差異が生じる場合があります。
 
 <div id="setting-cookie-expiration" />
 
-#### クッキーの有効期限の設定
+#### Cookieの有効期限の設定
 
-Google Analyticsでは、クッキーの有効期限を設定できます。Google Analyticsのクッキー有効期限をWeb SDKの有効期限よりも前に設定した場合は、乖離が発生する可能性がございます。
+Google Analyticsでは、Cookieの有効期限を設定できます。 Google AnalyticsのCookieがWeb SDKのCookieより早く期限切れになるように設定すると、差異が生じる場合があります。
 
 <div id="example-1" />
 
 > 📄 **例**
 >
-> マークは、あなたのウェブサイトに1年以上頻繁に訪問しているユーザーです。現在、プレミアムコンテンツへの購読を検討しています。
+> Markさんは1年以上にわたりWebサイトを継続的に訪問しており、有料コンテンツへの登録を検討しています。
 >
-> あなたの開発者がGoogle Analyticsのクッキー有効期限を1 年に設定しました。一方で、Web SDKのクッキー有効期限は2年となります。
+> 開発者は、Google AnalyticsのCookieの有効期限を1年に設定しています。一方、Web SDKのCookieの有効期限は2年です。
 >
-> マークが最終的に購読することを決め、コンバージョンが登録されると、Google Analyticsのクッキー有効期限は切れており、別のものが設定されています。
+> Markさんが登録してコンバージョンが記録される時点では、Google AnalyticsのCookieはすでに期限切れとなり、新しいCookieが設定されます。
 >
-> その結果、Google Analyticsは2人のユーザーを表示しますが、いづれもマークです。そのうち1人のみがコンバージョンに関連づけられています。一方で、PBAではマークを1人のユーザーとして表示され、この同じユーザーにコンバージョンが関連づけられています。
+> その結果、Google Analyticsでは、どちらもMarkさんである2人のユーザーが記録され、そのうち1人にだけコンバージョンが関連付けられます。一方、PBAではMarkさんを1人のユーザーとして記録し、そのユーザーにコンバージョンを関連付けます。
 >
-> つまり、Google Analyticsのコンバージョン率がPBAのコンバージョン率よりも低くなります。
+> このため、Google Analyticsのコンバージョン率は、PBAより低くなります。
 
 <div id="setting-cookie-subdomain" />
 
-#### クッキーのサブドメインの設定
+#### Cookieのサブドメイン設定
 
-Google Analyticsではサブドメインにクッキーを設定できますが、PBAではトップレベルドメインにのみクッキーを設定します。
+Google AnalyticsではサブドメインにCookieを設定できますが、PBAではトップレベルのドメインにのみCookieを設定します。
 
 <div id="example-2" />
 
 > 📄 **例**
 >
-> サブドメイン **store.mywebsite.com** にクッキーを設定したとします。シャロンはあなたのウェブサイトを訪問し、あなたのオンラインストア **store.mywebsite.com** に行きました。Google Analyticsは、彼女を**2 つの異なるユーザー** とみなします。
+> サブドメイン**store.mywebsite.com**にCookieを設定しているとします。 SharonさんがWebサイトを訪問した後、**store.mywebsite.com**のオンラインストアに移動します。 Google Analyticsでは、Sharonさんを**2人の異なるユーザー**として扱います。
 >
-> PBAはトップレベルドメイン **mywebsite.com** にのみクッキーを設定しているため、 **mywebsite.com** と **store.mywebsite.com** を訪問したシャロンを同一ユーザーとみなします。
+> PBAはトップレベルのドメイン**mywebsite.com**にのみCookieを設定するため、**mywebsite.com**と**store.mywebsite.com**のSharonさんを同一ユーザーとして扱います。
 >
-> その結果、Google Analyticsでは 2 人のユーザー、PBA では 1 人のユーザーになります。
+> その結果、Google Analyticsでは2人、PBAでは1人のユーザーとして計上されます。
 
 </Accordion>
 
-<div data-zendesk-anchors="pba-compared-to-google-analytics=google-analytics%E3%81%A8%E6%AF%94%E8%BC%83%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AEpba benefits-of-pba-over-google-analytics=google%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9%E3%81%A8%E6%AF%94%E8%BC%83%E6%99%82%E3%81%AEpba%E3%81%AE%E5%88%A9%E7%82%B9 reasons-for-differences=%E4%B9%96%E9%9B%A2%E3%81%AE%E7%90%86%E7%94%B1 sdk-implementation=sdk%E3%81%AE%E5%AE%9F%E8%A3%85%E4%BE%8B cause=%E5%8E%9F%E5%9B%A0 solution=%E8%A7%A3%E6%B1%BA%E7%AD%96 cause::49d3e519=%E5%8E%9F%E5%9B%A0-1 solution::447e7ac9=%E8%A7%A3%E6%B1%BA%E7%AD%96-1 dashboard-settings=%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%AE%E8%A8%AD%E5%AE%9A cause::30244d2c=%E5%8E%9F%E5%9B%A0-2 solution::f1a0e066=%E8%A7%A3%E6%B1%BA%E7%AD%96-2 data-filters-%C2%A0discrepancies-in-data=data-filters--discrepancies-in-data issue=%E5%95%8F%E9%A1%8C solution::df8f3921=%E8%A7%A3%E6%B1%BA%E7%AD%96-3 conversions-and-events=%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 cause::b346571c=%E5%8E%9F%E5%9B%A0-3 solution::4bb14ac9=%E8%A7%A3%E6%B1%BA%E7%AD%96-4 attribution-model%C2%A0-discrepancies-in-conversion-measurement=attribution-model--discrepancies-in-conversion-measurement cause::2296f6c1=%E5%8E%9F%E5%9B%A0-4 solution::b2be4a33=%E8%A7%A3%E6%B1%BA%E7%AD%96-5 issue::b412f5ba=%E5%95%8F%E9%A1%8C-1 solution::39b4d7d6=%E8%A7%A3%E6%B1%BA%E7%AD%96-6 cookie-settings-in-google-analytics=google-analytics%E3%81%AE%E3%82%AF%E3%83%83%E3%82%AD%E3%83%BC%E8%A8%AD%E5%AE%9A setting-cookie-expiration=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%BC%E3%81%AE%E6%9C%89%E5%8A%B9%E6%9C%9F%E9%99%90%E3%81%AE%E8%A8%AD%E5%AE%9A setting-cookie-subdomain=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%B5%E3%83%96%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AE%E8%A8%AD%E5%AE%9A" />
+<div data-zendesk-anchors="pba-compared-to-google-analytics=pba%E3%81%A8google-analytics%E3%81%AE%E6%AF%94%E8%BC%83 benefits-of-pba-over-google-analytics=google-analytics%E3%81%A8%E6%AF%94%E8%BC%83%E3%81%97%E3%81%9Fpba%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88 reasons-for-differences=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E5%B7%AE%E7%95%B0%E3%81%8C%E7%94%9F%E3%81%98%E3%82%8B%E5%8E%9F%E5%9B%A0 sdk-implementation=sdk%E3%81%AE%E5%AE%9F%E8%A3%85 cause=%E5%8E%9F%E5%9B%A0 solution=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95 cause::49d3e519=%E5%8E%9F%E5%9B%A0-1 solution::447e7ac9=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-1 dashboard-settings=%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AE%E8%A8%AD%E5%AE%9A cause::30244d2c=%E5%8E%9F%E5%9B%A0-2 solution::f1a0e066=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-2 data-filters-%C2%A0discrepancies-in-data=data-filters--discrepancies-in-data issue=%E5%95%8F%E9%A1%8C solution::df8f3921=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-3 conversions-and-events=%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88 cause::b346571c=%E5%8E%9F%E5%9B%A0-3 solution::4bb14ac9=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-4 attribution-model%C2%A0-discrepancies-in-conversion-measurement=attribution-model--discrepancies-in-conversion-measurement cause::2296f6c1=%E5%8E%9F%E5%9B%A0-4 solution::b2be4a33=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-5 issue::b412f5ba=%E5%95%8F%E9%A1%8C-1 solution::39b4d7d6=%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95-6 cookie-settings-in-google-analytics=google-analytics%E3%81%AEcookie%E8%A8%AD%E5%AE%9A setting-cookie-expiration=cookie%E3%81%AE%E6%9C%89%E5%8A%B9%E6%9C%9F%E9%99%90%E3%81%AE%E8%A8%AD%E5%AE%9A setting-cookie-subdomain=cookie%E3%81%AE%E3%82%B5%E3%83%96%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E8%A8%AD%E5%AE%9A" />

@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6550945728657-Data-Locker
 ---
-- [Data Locker — マーケティング担当者向け](/docs/data-locker-for-marketers)
-- [Data Lockerの広告主様向けレポート](/docs/data-locker-advertiser-reports)
-- [About Data Locker Advanced Reports](/docs/about-data-locker-advanced-reports)
-- [Recreating classic reports in advanced reports](/docs/recreating-classic-reports-in-advanced-reports)
-- [Data Locker｜クラウドサービスの設定](/docs/data-locker-cloud-service-setup)
-- [広告主向け：Single Source of Truth（SSOT）Data Lockerレポート](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers)
-- [Data Locker経由でCTV、PC、およびコンソールデータを取得](/docs/ctv-pc-and-console-data-via-data-locker)
+- [マーケター向けData Locker](/docs/data-locker-for-marketers)
+- [Data Lockerの広告主向けレポート](/docs/data-locker-advertiser-reports)
+- [Data Lockerのアドバンスレポートについて](/docs/about-data-locker-advanced-reports)
+- [アドバンスレポートでの従来のレポートの再現](/docs/recreating-classic-reports-in-advanced-reports)
+- [Data Locker ｜ クラウドサービスの設定](/docs/data-locker-cloud-service-setup)
+- [マーケター向けSSOT（Single Source of Truth）のData Lockerレポート](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers)
+- [Data LockerでのCTV・PC・コンソールのデータ取得](/docs/ctv-pc-and-console-data-via-data-locker)

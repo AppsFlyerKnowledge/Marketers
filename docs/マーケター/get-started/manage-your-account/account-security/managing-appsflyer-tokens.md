@@ -158,7 +158,7 @@ x-zendesk:
 | --- |
 | <Anchor target="_blank" href="/partners/ja/docs/app-list-api-for-ad-networks">アドネットワーク向けアプリ一覧</Anchor> |
 | <Anchor target="_blank" href="/partners/ja/docs/access-to-aggregated-analytics-tools-for-api-partners">キャンペーン管理プラットフォームとの連携</Anchor> |
-| <Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#protect360のアドネットワーク向けレポートapi">連携済みパートナー向けProtect360レポート</Anchor> |
+| <Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#アドネットワーク向けprotect360レポートapi">連携済みパートナー向けProtect360レポート</Anchor> |
 | <Anchor target="_blank" href="/partners/ja/docs/incost-api-for-ad-networks">InCost</Anchor> |
 
 <div id="applications-of-the-s2s-token" />

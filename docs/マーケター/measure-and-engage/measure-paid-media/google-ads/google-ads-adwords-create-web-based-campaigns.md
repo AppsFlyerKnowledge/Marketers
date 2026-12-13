@@ -138,7 +138,7 @@ Advanced Matching Data Sharingをオンにするには、次の手順を実行�
 現在、OCI APIを通じてGoogle Ads Webにデフォルトのポストバックが自動送信されるイベントは、インストールのみです。その他のイベントは、AppsFlyerイベントをGoogle AdsのコンバージョンアクションIDにマッピングして、カスタムポストバックを作成できます。「コンバージョンアクション」は、Google Adsで成果計測の対象となるイベントを指す用語です。 AppsFlyerイベントにマッピングするGoogle Ads Webのイベントは、Google Adsの管理画面で確認してください。
 
 1. ［**アプリ内イベントポストバック**］をオンにします。
-2. 必要に応じて、アプリ内イベントのポストバック期間を設定します（設定の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">こちらの記事</Anchor>を参照してください）。
+2. 必要に応じて、アプリ内イベントのポストバック期間を設定します（設定の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">こちらの記事</Anchor>を参照してください）。
 3. ［**イベントを追加**］をクリックして、SDKイベントまたはサーバー間イベントをリストに追加します。
 4. ［**AppsFlyerイベント**］列で、ドロップダウンからイベント名を選択します。 AppsFlyerは、アプリに実装したSDKまたはサーバー間イベントからイベント名を受信します。
 5. ［**パートナー側のイベント名**］列で、AppsFlyerイベントを、対応するGoogleのコンバージョンアクションIDにマッピングします。事前にGoogle Adsで必要なコンバージョンアクションを作成しておく必要があります。 Google Adsでの設定方法は、[カスタムコンバージョンアクションの作成](#h_01J1MPPMW4KMSXAR903P534X65)を参照してください。
@@ -439,7 +439,7 @@ GoogleのWebキャンペーン向けにSmart Scriptを設定するには、以�
 
 GoogleのWebキャンペーン向けにSmart Scriptを設定するには、以下の手順を実行します。
 
-1. OneLinkテンプレートでクロスプラットフォームの計測を有効にします。<Anchor target="_blank" href="/marketers/ja/docs/set-up-cross-platform-links-for-multi-device-campaigns#クロスプラットフォーム計測用のonelinkテンプレートの作成">クロスプラットフォーム計測用のOneLinkテンプレートの作成・編集</Anchor>を参照してください。
+1. OneLinkテンプレートでクロスプラットフォームの計測を有効にします。<Anchor target="_blank" href="/marketers/ja/docs/set-up-cross-platform-links-for-multi-device-campaigns#クロスプラットフォームアトリビューション用のonelinkテンプレートの作成">クロスプラットフォーム計測用のOneLinkテンプレートの作成・編集</Anchor>を参照してください。
 2. 関連するURLパラメータがすべてランディングページのURL（受信URL）に追加されていることを確認してください。受信URLに追加されるパラメータを確認するには、Google Adsで、最終ページURLまたはトラッキングテンプレートURLの作成時に設定したURLパラメータを確認します。[キャンペーンURLの設定](#h_01J1MPPMW44NGXN55SFD16Z4HE)を参照してください。
 3. 受信パラメータごとに、マッピング先の送信パラメータを決めます。たとえば、受信URL内の`af_site_id`は送信URL内でも`af_site_id`にマッピングしてください。
 4. 空欄にできない必須の送信パラメータについて、デフォルト値を決めます。

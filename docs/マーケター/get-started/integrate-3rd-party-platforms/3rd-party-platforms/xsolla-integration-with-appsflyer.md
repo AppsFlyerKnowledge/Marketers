@@ -38,7 +38,7 @@ Xsollaとの連携には、次の2つの方式があります。
 
 **前提条件：**
 
-* 連携の設定を始める前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに問い合わせて</Anchor>アカウントを作成してください。
+* 連携の設定を始める前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに問い合わせて</Anchor>アカウントを作成してください。
 * 連携を正しく動作させるには、カスタマーユーザーID（CUID）をAppsFlyerに共有し、Xsollaに共有するユーザーIDと一致させてください。 IDを一致させることで、ユーザーがXsolla Web Shopにログインでき、ユーザーデータがAppsFlyerに正確に送信されます。
 
 <div id="setting-up-the-tech-partner-integration" />
@@ -84,6 +84,14 @@ AppsFlyerは、ユーザーのインストール後にXsollaへデフォルト�
 * **オーガニックを含むすべてのメディアソース：** すべてのパートナーの成果として計測されたイベントと、オーガニックのイベントのインストールポストバックを送信します。
 
 <Image align="center" alt="default_postbacks.png" src="https://files.readme.io/d78c2e8335e80c3a1b18b57ba3b2974ffd5622a3728c85b6ecd89569b48e905b-14963640623505.png" />
+
+<div id="migrating-an-existing-pba-integration" />
+
+<div id="setting-up-the-web-sdk-integration" />
+
+<div id="important-1" />
+
+<div id="setting-up-the-web-integration" />
 
 <div id="in-app-event-postbacks" />
 
@@ -140,8 +148,6 @@ Xsollaでは、権限の設定は利用できません。
 
 </Accordion>
 
-<div id="setting-up-the-pba-web-sdk-integration" />
-
 ## PBA Web SDK連携の設定
 
 この連携により、PBAダッシュボードにLTV（顧客生涯価値）のデータと分析結果を表示し、アプリの成果を分析できます。
@@ -163,8 +169,6 @@ Xsollaでは、権限の設定は利用できません。
    5. **AppsFlyer Dev Key**フィールドに、AppsFlyerのWeb用Devキーを入力します。 [AppsFlyerでこのキーを確認する方法](/docs/xsolla-integration-with-appsflyer#appsflyerでのweb用devキーの確認)は、以下を参照してください。
    6. **Connect**をクリックします。
 
-<div id="finding-the-web-dev-key-in-appsflyer" />
-
 #### AppsFlyerでのWeb用Devキーの確認
 
 1. <strong>［マイアプリ］</strong>ページで、<strong>［ブランドバンドルを表示］</strong>をクリックします。
@@ -176,6 +180,8 @@ Xsollaでは、権限の設定は利用できません。
 
 ## AppsFlyerでのXsollaイベントの識別
 
+<div id="web-performance-measurement-integration" />
+
 <div id="tech-partner-s2s-integration" />
 
 ### テクノロジーパートナー（S2S）連携：
@@ -186,8 +192,6 @@ Xsollaは、次の2つのアプリ内イベントをAppsFlyerに送信します�
 * **xsolla-billing-refund**：商品購入の返金
 
 どちらもモバイルアプリのアプリ内イベントとして扱われます。
-
-<div id="web-sdk-integration" />
 
 ### Web SDK連携：
 

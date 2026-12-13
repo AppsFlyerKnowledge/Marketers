@@ -247,7 +247,7 @@ console.log(appsflyer_id);
 
 AppsFlyer ID、SDKのdev key、アプリIDの3つのパラメータが揃うと、アプリ内イベントを送信できます。 Webベースの画面でイベントが発生するたびに、Webサーバーにリクエストを送信してイベントを処理します。 Webサーバーは、イベントに関連するデータを取得してイベントデータを構成し、AppsFlyerに送信します。
 
-サーバー間通信によるアプリ内イベントの送信例は、<Anchor target="_blank" href="/marketers/ja/docs/server-to-server-events-api-for-mobile-s2s-mobile#サーバー間イベントapi-for-モバイル">こちら</Anchor>を参照してください。
+サーバー間通信によるアプリ内イベントの送信例は、<Anchor target="_blank" href="/marketers/ja/docs/server-to-server-events-api-for-mobile-s2s-mobile#モバイル向けサーバー間イベントapi">こちら</Anchor>を参照してください。
 
 </Accordion>
 

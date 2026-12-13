@@ -12,12 +12,12 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551214397585
 ---
-- [Redirect users to custom app store product pages](/docs/redirect-users-to-custom-app-store-product-pages)
-- [ユーザー招待の計測](/docs/user-invite-attribution)
-- [QRコードを使用してアプリインストールを促す](/docs/qr-to-app-conversion)
-- [デスクトップユーザーにモバイルアプリへのリンクをテキストで送信](/docs/texting-desktop-users-a-link-to-your-mobile-app)
-- [アプリユーザーをWeb URLにリダイレクト](/docs/redirect-app-users-to-a-website)
-- [iOS Safari App Bannersのアトリビューション](/docs/attributing-ios-safari-app-banners)
-- [プッシュ通知の測定によるリエンゲージメントキャンペーンの測定](/docs/measuring-push-notification-re-engagement-campaigns)
-- [マーケター向けクロスプロモーションの計測](/docs/cross-promotion-attribution-for-marketers)
-- [ディベロッパー向けクロスプロモーション計測](/docs/cross-promotion-attribution-for-developers)
+- [ストアのカスタムページへのユーザー誘導](/docs/redirect-users-to-custom-app-store-product-pages)
+- [ユーザー招待のアトリビューション](/docs/user-invite-attribution)
+- [QRコード経由のアプリへの誘導](/docs/qr-to-app-conversion)
+- [PCユーザーへのアプリリンクのSMS送信](/docs/texting-desktop-users-a-link-to-your-mobile-app)
+- [アプリユーザーのWebサイトへの誘導](/docs/redirect-app-users-to-a-website)
+- [iOS版Safariのアプリバナーの計測](/docs/attributing-ios-safari-app-banners)
+- [プッシュ通知によるリエンゲージメントキャンペーンの計測](/docs/measuring-push-notification-re-engagement-campaigns)
+- [クロスプロモーションのアトリビューション｜マーケター向け](/docs/cross-promotion-attribution-for-marketers)
+- [開発者向けクロスプロモーション計測](/docs/cross-promotion-attribution-for-developers)

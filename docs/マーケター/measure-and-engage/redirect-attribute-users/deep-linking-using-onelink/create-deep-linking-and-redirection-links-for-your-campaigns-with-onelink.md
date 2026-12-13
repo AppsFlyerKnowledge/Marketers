@@ -56,7 +56,7 @@ x-zendesk:
 >
 > **AIツールからのOneLinkリンクの作成**
 >
-> <Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp">AppsFlyer MCP</Anchor>に接続したAIツールに、作成したいリンクを普段の言葉で説明して、OneLinkリンクを作成することもできます<Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp">。</Anchor>例えば、「ブラックフライデーのメールマガジン用に、アプリ内のセールページを開くリンクを作成して」と依頼できます。 AIが依頼内容を適切なパラメータに変換してリンクの詳細を表示し、承認を得てからリンクを作成します。リンクは既存のOneLinkテンプレートの配下に作成されます。<Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp#onelink-management">詳細はこちら</Anchor>
+> <Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp">AppsFlyer MCP</Anchor>に接続したAIツールに、作成したいリンクを普段の言葉で説明して、OneLinkリンクを作成することもできます<Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp">。</Anchor>例えば、「ブラックフライデーのメールマガジン用に、アプリ内のセールページを開くリンクを作成して」と依頼できます。 AIが依頼内容を適切なパラメータに変換してリンクの詳細を表示し、承認を得てからリンクを作成します。リンクは既存のOneLinkテンプレートの配下に作成されます。<Anchor target="_blank" href="/marketers/ja/docs/beta-appsflyer-mcp#h_01JY3VJEQMRDFAFTKZMPZ90RHP">詳細はこちら</Anchor>
 
 **特定のユーザー体験を提供するOneLinkリンクを作成するには：**
 
@@ -70,7 +70,7 @@ x-zendesk:
 
    > 📘 **注意**
    >
-   > AppsFlyerは、メールやSMSなどのオウンドメディアで、予約済みの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srn媒体">SRN</Anchor>名をPID値に使用したアトリビューションリンクをブロックします。この制限は、アドバンスSRNには適用されません。
+   > AppsFlyerは、メールやSMSなどのオウンドメディアで、予約済みの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#appsflyerと連携しているsrn">SRN</Anchor>名をPID値に使用したアトリビューションリンクをブロックします。この制限は、アドバンスSRNには適用されません。
 
 6. ［**次へ**］をクリックします。
 7. ［[一般設定](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings)］を完了します。
@@ -145,7 +145,7 @@ x-zendesk:
 
 #### アプリのリターゲティングの有効化
 
-アプリでリターゲティングを一度も有効にしたことがない場合は、一度設定する必要があります。 <Anchor target="_blank" href="/marketers/ja/docs/app-settings#アトリビューション設定">詳細はこちら</Anchor>
+アプリでリターゲティングを一度も有効にしたことがない場合は、一度設定する必要があります。 <Anchor target="_blank" href="/marketers/ja/docs/app-settings#attribution-settings">詳細はこちら</Anchor>
 
 **アプリ単位でリターゲティングを設定するには：**
 

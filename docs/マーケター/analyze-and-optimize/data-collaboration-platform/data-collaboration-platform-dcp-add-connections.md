@@ -1,5 +1,5 @@
 ---
-title: Data Collaboration Platform（DCP）｜接続の追加
+title: Data Collaboration Platform（DCP） ｜ 接続の追加
 metadata:
   keywords:
     - Marketers
@@ -12,94 +12,95 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-04-28T13:26:59Z'
-  edited_at: '2026-10-19T18:49:18Z'
+  edited_at: '2026-11-18T15:03:08Z'
   id: 24603890457617
   locale: ja
   section: Data Collaboration Platform
   section_id: 26230608274065
   url: https://support.appsflyer.com/hc/ja/articles/24603890457617
 ---
-> **概要：** DCPの接続を設定してデータソースを接続し、データをエンリッチしたり、オーディエンスをクラウドストレージやメディアパートナーへエクスポートしたりできます。
+> **概要：** DCPの接続を設定し、データソースの接続やデータの拡充、クラウドストレージやメディアパートナーへのオーディエンス出力を行います。
 
 <div id="about-dcp-connections" />
 
 ## DCPの接続について
 
-接続では、DCPがどのようにデータを取り込み、オーディエンスをエクスポートするかを定義します。<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">クラウドサービスの設定</Anchor>が完了したら、**接続を管理**モーダルからDCPへ接続します。利用できる接続タイプは以下のとおりです。
+接続では、DCPへのデータの取り込み方法と、オーディエンスの出力方法を定めます。<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">クラウドサービスの設定</Anchor>後、「**接続を管理**」画面でDCPに接続します。以下の接続タイプを利用できます。
 
-* [**ソース接続**](#create-source-connections)：クラウドストレージまたはデータウェアハウスからファーストパーティデータをDCPへ取り込むための接続。
-* [**クラウドストレージ接続**](#create-cloud-storage-connections)：オーディエンスをAmazon S3またはGoogle Cloud Storage（GCS）のバケットへエクスポートするための接続。
-* [**メディアパートナー接続**](#create-media-partner-connections)：アクティベーションのためにオーディエンスを広告プラットフォームへ送信する接続。
-* [**Data & Identity接続**](#create-data-identity-connections)：分散したユーザーデータを統合し、マッチ率を高め、パートナー側のオーディエンスを拡大するための接続。
+* [**ソース接続**](#create-source-connections)：クラウドストレージやデータウェアハウスから、ファーストパーティデータをDCPに取り込むための接続です。
+* [**クラウドストレージ接続**](#create-cloud-storage-connections)：Amazon S3やGoogle Cloud Storage（GCS）のバケットに、オーディエンスを出力するための接続です。
+* [**メディアパートナー接続**](#create-media-partner-connections)：広告プラットフォームにオーディエンスを送信し、広告配信に活用するための接続です。
+* [**Data & Identity接続**](#create-data-identity-connections)：分散したユーザーデータを統合し、マッチ率を高めてパートナー側のオーディエンスを拡大するための接続です。
 
-DCPで利用できるクラウドサービスは、接続の方向によって異なります。各接続タイプで利用できるサービスは、以下の表で確認できます。
+DCPで対応するクラウドサービスは、接続の方向によって異なります。接続タイプごとに利用できるサービスは、以下の表で確認できます。
 
-| クラウドサービス | ソース（受信） | クラウドストレージへのエクスポート（送信） |
+| クラウドサービス | ソース（受信） | クラウドストレージへの出力（送信） |
 | --- | --- | --- |
 | Amazon S3 | ✓ | ✓ |
-| Google Cloud Storage（GCS） | ✓ | ✓ |
+| Google Cloud Storage (GCS) | ✓ | ✓ |
 | BigQuery | ✓ | - |
 | Snowflake | ✓ | - |
-| Salesforce Cloud／CRM | ✓ | - |
+| Salesforce Cloud/CRM | ✓ | - |
 
-Amazon S3とGoogle Cloud Storageでは、1つの接続をソース（受信）とクラウドストレージのエクスポート先（送信）の両方として使用します。 S3またはGCSへのソース接続を作成すると、対応するクラウドストレージ（エクスポート）接続も自動的に作成されます。その逆も同様です。
+Amazon S3とGoogle Cloud Storageでは、1つの接続がソース（受信）とクラウドストレージへの出力先（送信）の両方の役割を担います。 S3またはGCSへのソース接続を作成すると、対応するクラウドストレージ（出力）接続も自動作成されます。逆の場合も同様です。
 
 <div id="create-source-connections" />
 
 <Accordion title="ソース接続の作成">
 
-ファーストパーティデータをDCPへ取り込むためのソース接続を作成します。
+ファーストパーティデータをDCPに取り込むためのソース接続を作成します。
 
 **ソース接続を作成するには：**
 
-1. AppsFlyerで、**Collaborate** > **Data Clean Room**の順に進みます。
-2. 右上の**接続を管理**をクリックします。
-3. **ソース**タブを開き、**＋新しい接続**をクリックします。
-4. 以下の[ソースデータ向けクラウドサービス接続の手順](#ソースデータ向けクラウドサービス接続)に進みます。
+1. AppsFlyerで、**コラボレーション** > 「**Data Clean Room**」を開きます。
+2. 右上の「**接続を管理**」をクリックします。
+3. 「**ソース**」タブを開き、「**+ 新規接続**」をクリックします。  
+   <Image align="center" alt="2026-07-27_13-30-46.png" src="https://files.readme.io/dec879432c0b9d6ba4eeec2c175dfce145c99652ccabb02d37f3434627f9310f-49189748198289.png" width="529px" />
+4. 続いて、以下の[ソースデータ用のクラウドサービス接続の手順](#ソースデータ用のクラウドサービス接続)に進みます。
 
-ソースの設定時に、ソース接続を直接作成することもできます。手順については、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">ソースの作成と管理</Anchor>を参照してください。
+ソースの設定時に、ソース接続を直接作成することもできます。手順は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources">ソースの作成と管理</Anchor>をご覧ください。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> Amazon S3またはGCSへの受信ソース接続を作成すると、対応する送信クラウドストレージ接続も自動的に作成されます（その逆も同様です）。 Amazon S3またはGCSの接続を削除すると、対応するもう一方の接続も自動的に削除されます。実際には同じ1つの接続を共有しているため、どちらかのタブから削除すると、その接続を使用しているすべての箇所から削除されます。
+> Amazon S3またはGCSへの受信用のソース接続を作成すると、対応する送信用のクラウドストレージ接続も自動作成されます。逆の場合も同様です。 Amazon S3またはGCSの接続を削除すると、もう一方の接続も自動的に削除されます。実際には1つの接続を共有しているため、どちらかのタブで削除すると、その接続を使用しているすべての場所から削除されます。
 
 <div id="cloud-service-connections-for-source-data" />
 
-#### ソースデータ向けクラウドサービス接続
+#### ソースデータ用のクラウドサービス接続
 
-ソース接続は、データソースをDCPへ安全に接続するために使用します。**新しい接続**ダイアログでクラウドサービスを選択し、利用するプロバイダーに応じて必要な情報を入力します。
+ソース接続は、データソースをDCPに安全に接続するために使用します。「**新規接続**」ダイアログでクラウドサービスを選択し、プロバイダーに応じて以下の情報を入力します。
 
-**BigQuery：新しい接続**ダイアログで、ソースデータを含むプロジェクトのBigQuery **project ID**を入力します。このIDは、Google Cloud ConsoleのBigQueryページで確認できます。
+**BigQuery：** 「**新規接続**」ダイアログに、ソースデータが含まれるBigQueryプロジェクトの「**プロジェクトID**」を入力します。プロジェクトIDは、Google CloudコンソールのBigQueryページで確認できます。
 
-**Snowflake：新しい接続**ダイアログで、ソースデータを含むアカウントの**Snowflake account ID**と**region**を入力します。確認するには、Snowflakeコンソール左下のアカウント名をクリックします。
+**Snowflake：** 「**新規接続**」ダイアログに、ソースデータが含まれるアカウントの**SnowflakeアカウントID**と「**リージョン**」を入力します。これらの情報は、Snowflakeコンソールの左下にあるアカウント名をクリックして確認します。
 
-**ACCOUNTADMIN** > **Account** > 対象アカウントにカーソルを合わせる > **Copy account identifier**の順に進みます。詳細は<Anchor target="_blank" href="https://docs.snowflake.com/en/user-guide/admin-account-identifier#finding-the-organization-and-account-name-for-an-account">Snowflakeのドキュメント</Anchor>を参照してください。
+**ACCOUNTADMIN** > **Account** > 対象アカウントにカーソルを合わせる > **Copy account identifier**の順に操作します。詳細は、<Anchor target="_blank" href="https://docs.snowflake.com/en/user-guide/admin-account-identifier#finding-the-organization-and-account-name-for-an-account">Snowflakeのドキュメント</Anchor>をご覧ください。
 
 <div id="important" />
 
-> 🚧 **重要**
+> 🚧 **重要！**
 >
-> **Locator**と表示されているIDを確認してください。これは、Snowflakeの送信接続を作成する際に使用するIDとは**異なります**。
+> **Locator**と表示されているIDを確認してください。これは、Snowflakeの送信用接続を作成する際に使用するIDとは**異なります**。
 
-**Amazon S3およびGCS：新しい接続**ダイアログに、AppsFlyer Data Clean Room（DCR）専用として<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-set-up-your-cloud-services#cloud-storage-buckets-inbound">作成したバケット</Anchor>の名前を入力します。
+**Amazon S3とGCS：** 「**新規接続**」ダイアログに、AppsFlyerのData Clean Room（DCR）専用として<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-set-up-your-cloud-services#cloud-storage-buckets-inbound">作成したバケット</Anchor>の名前を入力します。
 
-**Salesforce Cloud／CRM：** <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-integration-with-salesforce-data-cloud">Salesforce接続の設定方法</Anchor>を参照してください。
+**Salesforce Cloud/CRM：** <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-integration-with-salesforce-data-cloud">Salesforce接続の設定方法</Anchor>をご覧ください。
 
 <div id="local-file-connection" />
 
 #### ローカルファイル接続
 
-ローカルファイルシステム接続を使用すると、PCからDCPへデータファイルを直接アップロードできます。通常はテスト用途で使用する方法であり、継続的なデータ取り込みや大規模なデータ取り込みには推奨されません。
+ローカルファイルシステム接続では、コンピューターからDCPにデータファイルを直接アップロードできます。通常はテスト専用の選択肢であり、継続的なデータ取り込みや大規模なデータ取り込みには推奨されません。
 
 <div id="set-up-a-local-file-connection" />
 
 <Accordion title="ローカルファイル接続の設定">
 
-ローカルファイル接続は、サンプルファイルを使ってプラットフォームをテストするために使用します。実際にデータ共有を開始する前に、DCPの機能や操作に慣れることができます。データ共有用途には推奨されないこと、データ保持期間は14日間に制限されること、自動化プロセスには対応していないことに注意してください。
+ローカルファイル接続は、サンプルファイルを使ってプラットフォームをテストするために使用します。データの共有を開始する前に、DCPの機能を試して操作に慣れることができます。データの共有には推奨されず、データ保持期間は14日間に制限され、自動化処理には対応していない点に留意してください。
 
-ローカルファイル接続は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルをソースとして使用する">ソースの作成時に設定</Anchor>できます。
+ローカルファイル接続は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-create-and-manage-sources#ローカルファイルを使用するソースの保存場所">ソースの作成時に設定</Anchor>できます。
 
 </Accordion>
 
@@ -109,34 +110,35 @@ Amazon S3とGoogle Cloud Storageでは、1つの接続をソース（受信）�
 
 <Accordion title="クラウドストレージ接続の作成">
 
-クラウドストレージ接続を使用すると、オーディエンスが更新されるたびに、DCPのオーディエンスをAmazon S3またはGoogle Cloud Storage（GCS）のバケットへ自動的にエクスポートできます。
+クラウドストレージ接続では、DCPのオーディエンスが更新されるたびに、Amazon S3またはGoogle Cloud Storage（GCS）のバケットへ自動出力できます。
 
 **クラウドストレージ接続を作成するには：**
 
-1. AppsFlyerで、**Collaborate** > **Data Clean Room**の順に進みます。
-2. 右上の**接続を管理**をクリックします。
-3. **クラウドストレージ**タブを開き、**＋新しい接続**をクリックします。
-4. **新しいクラウドストレージ接続**モーダルが開きます。
-5. **新しいクラウドストレージ接続**モーダルで、クラウドプロバイダーとして**Google Cloud Storage**または**Amazon Simple Storage**を選択します。
+1. AppsFlyerで、**コラボレーション** > 「**Data Clean Room**」を開きます。
+2. 右上の「**接続を管理**」をクリックします。
+3. 「**クラウドストレージ**」タブを開き、「**+ 新規接続**」をクリックします。  
+   <Image align="center" alt="2026-07-27_13-30-34.png" src="https://files.readme.io/1da10127617317d0ff466433c89712d78c104b6a943b4b669e1d7180d22df958-49189843742609.png" width="533px" />
+4. 「**新しいクラウドストレージ接続**」画面が開きます。
+5. 「**新しいクラウドストレージ接続**」画面で、クラウドプロバイダーとして**Google Cloud Storage**または「**Amazon Simple Storage**」を選択します。
 6. バケット名を入力します。
-   * **GCS：** GCSバケット名を`gs://my-bucket`の形式で入力します。
+   * **GCS：**`gs://my-bucket`の形式でGCSバケット名を入力します。
    * **S3：** S3バケット名を入力します。
-7. **接続をテスト**をクリックし、DCPからバケットへ接続できることを確認します。
-8. **保存**をクリックします。新しい接続が、**クラウドストレージ**タブの**クラウドストレージ接続**に表示されます。
+7. 「**接続をテスト**」をクリックし、DCPからバケットに接続できることを確認します。
+8. 「**保存**」をクリックします。新しい接続が、「**クラウドストレージ**」タブの「**自分のクラウドストレージ接続**」に表示されます。
 
-オーディエンスビルダーからクラウドストレージ接続を直接作成することもできます。手順については、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンスの作成とアクティベーション</Anchor>を参照してください。
+オーディエンスビルダーから、クラウドストレージ接続を直接作成することもできます。手順は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンスの作成と広告配信への活用</Anchor>をご覧ください。
 
 <div id="understand-export-path" />
 
-<Accordion title="エクスポート先パスの構成">
+<Accordion title="出力先パスについて">
 
-オーディエンスをエクスポートするたびに、DCPは以下の固定された予測可能なパス構造でバケットへ書き込みます。
+オーディエンスを出力するたびに、DCPは以下の固定形式のパスを使用してバケットに書き込みます。
 
 ```
 <bucket>/dcp-output/audiences/<collaboration-id>/t=<audience_name>_<id>/dt=<YYYY-MM-DD>/v=<version>/<file>.csv
 ```
 
-**1回の配信で作成されるフォルダ内容の例：**
+**1回の配信で作成されるフォルダの内容例：**
 
 ```
 s3://af-dcr-example-bucket/dcp-output/audiences/8f3a1c02-44b1-4e9a-9c7d-2b6e1a0f5d3e/t=example_audience_6148a3/dt=2026-07-18/v=1/
@@ -145,28 +147,28 @@ s3://af-dcr-example-bucket/dcp-output/audiences/8f3a1c02-44b1-4e9a-9c7d-2b6e1a0f
   └── _SUCCESS
 ```
 
-| パス要素 | 意味 |
+| パスの要素 | 意味 |
 | --- | --- |
 |  | 接続済みのS3またはGCSバケット。 |
-| dcp-output/audiences/ | すべてのオーディエンスエクスポート用としてDCPが自動作成する固定フォルダ。 |
-|  | このオーディエンスが属するコラボレーションの一意のID。 DCPのコラボレーションURLで確認できます。 |
-| t=\_ | オーディエンス名（スペースや特殊文字はアンダースコアに置換）と一意のID。これにより、同じ名前のオーディエンスを削除後に再作成しても、以前のファイルを上書きしたり、競合したりすることはありません。 |
+| dcp-output/audiences/ | すべてのオーディエンス出力用に、DCPが自動作成する固定のフォルダ。 |
+|  | オーディエンスが属するコラボレーションの一意のID。 DCP内のコラボレーションのURLで確認できます。 |
+| t=\_ | オーディエンス名（スペースと特殊文字はアンダースコアに置換）に、一意のIDを付けたもの。これにより、同じ名前のオーディエンスを削除して再作成しても、過去のファイルを上書きしたり、ファイルが競合したりすることはありません。 |
 | dt= | 配信日。 |
-| v= | このオーディエンスのエクスポートに付与されるバージョン番号。新しい配信が行われるたびに増加します。 |
-| part-NNNNN--c000.csv | この配信で出力されるファイルの1つ。詳細は以下の「ファイル形式と分割」を参照してください。 |
-| \_SUCCESS | すべてのpartファイルの書き込みが完了すると作成される、空のマーカーファイル。 |
+| v= | このオーディエンスの出力のバージョン番号。新たに配信されるたびに増加します。 |
+| part-NNNNN--c000.csv | 今回の配信に含まれる出力ファイルの1つ。以下の「ファイル形式と分割」を参照してください。 |
+| \_SUCCESS | すべての分割ファイルの書き込みが完了した時点で作成される、空のマーカーファイル。 |
 
 <div id="note-1" />
 
 > 📘 **注意**
 >
-> このフォルダ構造は自動的に作成・管理されます。手動で名前変更や構成変更を行わないでください。これらのファイルを読み取る自動処理は、このパスパターンに従うよう実装し、途中までしか配信されていないファイルを読み込まないよう、partファイルを処理する前に\_SUCCESSが作成されるのを待つ必要があります。
+> このフォルダ構造は自動的に作成・管理されます。手動で名前や構造を変更しないでください。これらのファイルを読み込む自動処理は、このパスの形式に沿って構築してください。また、不完全な配信データを読み込まないよう、\_SUCCESSが作成されてから分割ファイルを処理してください。
 
 **ファイル形式と分割**
 
-* オーディエンスは常に、非圧縮のCSVファイルとしてエクスポートされます。列は、`value`（識別子）と`taxonomy`（識別子の種類）の2つです。
-* オーディエンスの規模が大きい場合は、1つのファイルではなく、`part-00000`、`part-00001`のように番号が付いた複数ファイルに分割して配信されることがあります。デフォルトでは、各ファイルに最大約500,000行が含まれます。
-* 1つのファイル内で、行ごとに異なる種類の識別子が混在する場合があります。必要な識別子は`taxonomy`列を使用して絞り込んでください。一般的なtaxonomy値には、`customer_id`、`mobile_ad_id`、`hashed_email`、`hashed_phone_number_without_plus_sha256`などがあります。
+* オーディエンスは常に非圧縮のCSVファイルとして出力されます。列は、`value`（識別子）と`taxonomy`（識別子タイプ）の2つです。
+* 規模の大きいオーディエンスは、1つのファイルではなく、`part-00000`、`part-00001`などの連番を付けた複数ファイルで配信される場合があります。デフォルトでは、1ファイルに含まれる行数は最大約500,000行です。
+* 1つのファイル内の同じ行に複数タイプの識別子が混在することがあります。必要な識別子は、`taxonomy`列で絞り込んでください。主なtaxonomyの値には、`customer_id`、`mobile_ad_id`、`hashed_email`、`hashed_phone_number_without_plus_sha256`があります。
 
 **例：**
 
@@ -186,20 +188,20 @@ c1d3e5f7a9b1c3d5e7f9a1b3c5d7e9f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d3,hashed_phone_nu
 
 <Accordion title="メディアパートナー接続の作成">
 
-送信メディアパートナー接続を使用すると、DCPのオーディエンスを対応するメディアパートナーへ安全に接続し、そのプラットフォーム上で目的に合わせたキャンペーンをアクティベーションできます。メディアパートナーは、オーディエンスをアクティベーションする際の主な送信先です。メディアパートナーごとの接続方法については、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-media-partner-connections">メディアパートナー接続の設定</Anchor>を参照してください。
+送信用のメディアパートナー接続では、DCPのオーディエンスを対応するメディアパートナーに安全に接続し、各プラットフォームで対象に合わせたキャンペーンを実施できます。メディアパートナーは、オーディエンスの主な配信活用先です。<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-media-partner-connections">各メディアパートナーへの接続の設定方法</Anchor>をご確認ください。
 
 **メディアパートナー接続を作成するには：**
 
-1. AppsFlyerで、**Collaborate** > **Data Clean Room**の順に進みます。
-2. 右上の**接続を管理**をクリックします。
-3. **メディアパートナー**タブを開き、**＋新しい接続**をクリックします。既存の接続がある場合は、**メディアパートナー**に一覧表示されます。
-4. **新しいメディアパートナー接続**ダイアログで、対象のメディアパートナーを選択します。
+1. AppsFlyerで、**コラボレーション** > 「**Data Clean Room**」を開きます。
+2. 右上の「**接続を管理**」をクリックします。
+3. 「**メディアパートナー**」タブを開き、「**+ 新規接続**」をクリックします。既存の接続がある場合は、「**メディアパートナー**」に一覧表示されます。
+4. 「**新しいメディアパートナー接続**」ダイアログで、対象のメディアパートナーを選択します。
 5. 接続名を入力します。
-6. 認証情報を使用してメディアパートナーのアカウントにログインし、パートナー側の手順に従ってAppsFlyerからのアクセスを許可します。
-7. **アカウントIDを選択**をクリックし、この接続で使用するアカウントを選択します。
-8. **保存**をクリックします。新しい接続がパートナー一覧に追加されます。
+6. 認証情報を使用してメディアパートナーのアカウントにログインし、パートナー側の手順に従ってAppsFlyerのアクセスを許可します。
+7. 「**アカウントIDを選択**」をクリックし、この接続で使用するアカウントを選択します。
+8. 「**保存**」をクリックします。新しい接続がパートナーの一覧に追加されます。
 
-オーディエンスビルダーからメディアパートナー接続を直接作成することもできます。手順については、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンスの作成とアクティベーション</Anchor>を参照してください。
+オーディエンスビルダーから、メディアパートナー接続を直接作成することもできます。手順は、<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">オーディエンスの作成と広告配信への活用</Anchor>をご覧ください。
 
 </Accordion>
 
@@ -207,22 +209,22 @@ c1d3e5f7a9b1c3d5e7f9a1b3c5d7e9f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d3,hashed_phone_nu
 
 <Accordion title="Data & Identity接続の作成">
 
-Data & Identity接続では、分散したユーザーデータを統合し、アクティベーションパートナーとのマッチ率を高めます。これにより、パートナー側のオーディエンスを拡大し、キャンペーンの効果を高めることができます。
+Data & Identity接続は、分散したユーザーデータを統合し、配信先パートナーとのマッチ率を高めます。これにより、パートナー側のオーディエンス規模を拡大し、キャンペーンの効果を高められます。
 
 #### ID5
 
-ファーストパーティデータを<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-enrich-sources-with-id5">ID5識別子でエンリッチ</Anchor>することで、分散したユーザーデータを統合し、アクティベーションパートナーとのマッチ率を高め、パートナー側のオーディエンス規模を拡大できます。
+<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-enrich-sources-with-id5">ファーストパーティデータにID5識別子を付加</Anchor>することで、分散したユーザーデータを統合し、配信先パートナーとのマッチ率を高め、パートナー側のオーディエンスを拡大できます。
 
 <div id="see-also" />
 
 > 📄 **関連情報**
 >
-> * DCP - クラウドサービスの設定
-> * DCP - オーディエンスの作成とアクティベーション
-> * DCP - メディアパートナー接続
-> * DCP - ID5によるソースのエンリッチ
-> * Data Collaboration Platform（DCP）ガイド
+> * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">DCP ｜ クラウドサービスの設定</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-build-and-activate-audiences">DCP ｜ オーディエンスの作成と広告配信への活用</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-media-partner-connections">DCP ｜ メディアパートナー接続</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-enrich-sources-with-id5">DCP ｜ ID5によるソースへの識別子の付加</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-guide">Data Collaboration Platform（DCP）ガイド</Anchor>
 
 </Accordion>
 
-<div data-zendesk-anchors="about-dcp-connections=dcp%E3%81%AE%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KXX80P91T92MH8KEGHVG3QP1=dcp%E3%81%AE%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KXX80P913HRREW60M6S316PP=create-source-connections h_01KY4HCGBBCD5FZD9RYNNVDYRC=%E6%B3%A8%E6%84%8F source-cloud-service-connections=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E5%90%91%E3%81%91%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8E%A5%E7%B6%9A cloud-service-connections-for-source-data=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E5%90%91%E3%81%91%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8E%A5%E7%B6%9A h_01KXX80P914VFMH1T6FQF9KC31=%E9%87%8D%E8%A6%81 local-file-connection=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%8E%A5%E7%B6%9A h_01KXX80P91EFCGH3MYV729TGTH=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%8E%A5%E7%B6%9A h_01KXX80P91HG17YTWE15ZWTBZ8=set-up-a-local-file-connection h_01KXX80P91F8TG9FR1XQ7QVNCY=create-cloud-storage-connections h_01KYEP2MX3KQ3BAP7VRSGYTFBB=understand-export-path h_01KYEP2MX3SHFCECTSTHV9RMS4=%E6%B3%A8%E6%84%8F-1 h_01KXX80P91BMB45ETZQSKWJWZB=create-media-partner-connections h_01KXX80P91PS35EG5P5YJB9EHC=create-data-identity-connections h_01KXX80P92BXD3B7ZVT1FC5HCF=id5 h_01KXX80P92WMPPRGD7321TBS7Y=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />
+<div data-zendesk-anchors="about-dcp-connections=dcp%E3%81%AE%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KXX80P91T92MH8KEGHVG3QP1=dcp%E3%81%AE%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KXX80P913HRREW60M6S316PP=create-source-connections h_01KY4HCGBBCD5FZD9RYNNVDYRC=%E6%B3%A8%E6%84%8F source-cloud-service-connections=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E7%94%A8%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8E%A5%E7%B6%9A cloud-service-connections-for-source-data=%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E7%94%A8%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8E%A5%E7%B6%9A h_01KXX80P914VFMH1T6FQF9KC31=%E9%87%8D%E8%A6%81 local-file-connection=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%8E%A5%E7%B6%9A h_01KXX80P91EFCGH3MYV729TGTH=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%8E%A5%E7%B6%9A h_01KXX80P91HG17YTWE15ZWTBZ8=set-up-a-local-file-connection h_01KXX80P91F8TG9FR1XQ7QVNCY=create-cloud-storage-connections h_01KYEP2MX3KQ3BAP7VRSGYTFBB=understand-export-path h_01KYEP2MX3SHFCECTSTHV9RMS4=%E6%B3%A8%E6%84%8F-1 h_01KXX80P91BMB45ETZQSKWJWZB=create-media-partner-connections h_01KXX80P91PS35EG5P5YJB9EHC=create-data-identity-connections h_01KXX80P92BXD3B7ZVT1FC5HCF=id5 h_01KXX80P92WMPPRGD7321TBS7Y=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-03-09T19:49:54Z'
-  edited_at: '2026-10-28T09:11:29Z'
+  edited_at: '2026-11-05T12:08:50Z'
   id: 115001224823
   locale: ja
   section: iOS platform
@@ -49,6 +49,8 @@ AppsFlyerでは、サポートの範囲とデータ計測への影響を明確�
 
 | バージョン | リリース日 | 変更内容 |
 | --- | --- | --- |
+| 7.0.4 | 2026-10-27 | <ul><li>`setUserEmail` APIにおけるGmailのメールアドレスの処理を改善しました。</li></ul> |
+| 7.0.3 | 2026-10-12 | <ul><li>広告収益のメディエーションパートナーとしてgoogleAdManagerとcloudXをサポートしました。</li><li>アプリ内イベントに付加できる純収益の項目を追加し、より正確な収益レポートを作成できるようになりました。</li><li>SDKのメモリ使用量を削減しました。</li></ul> |
 | 7.0.1 | 2026-07-22 | <ul><li>アプリからSDKに、ハッシュ化したユーザーのメールアドレス、電話番号、氏名、FacebookログインIDを渡し、アドネットワークのパートナーと共有できるようになりました。 SDK自体がこれらの情報を取得することはありません。情報はアプリから渡され、ハッシュ化した値のみが送信されます。元の文字列がそのまま送信されることはありません。</li><li>`setUserEmails`と`setPhoneNumber`メソッドを削除しました。これらのメソッドを使用している開発者は、`setUserEmail`と`setUserPhone`に切り替える必要があります。</li></ul> |
 | 6.18.1 | 2026-05-25 | <ul><li>ネットワークエラーで失敗したPurchase Connectorの購入検証リクエストが、アプリの再起動後に完全に失われる問題を修正しました。</li></ul> |
 | 6.18.0 | 2026-04-21 | <ul><li>AppTransactionの取得に対応しました。AppTransactionは、アプリストアによって暗号学的に署名された、アプリのダウンロード情報です。</li><li>不具合の修正と改善</li></ul> |
@@ -69,16 +71,16 @@ AppsFlyerでは、サポートの範囲とデータ計測への影響を明確�
 | 6.15.2 | 2024-08-28 | <ul><li>Purchase Connectorのイベント送信に関する問題を修正しました。この修正は、Purchase Connectorのいずれの本番環境向けバージョンにも影響しません。バージョン6.15.xへの更新に関連するものです。</li></ul> |
 | 6.15.1 | 2024-08-19 | <ul><li>同じ開発元のアプリがデバイスに2つ以上インストールされている場合に、再インストール検知で発生する問題を修正しました。</li></ul> |
 | 6.15.0 | 2024-08-06 | <ul><li>AppsFlyerに広告収益データを送信するための`logAdRevenue` APIを追加しました。 **注意：** このバージョン以降はAdRevenue Connectorを使用せず、`logAdRevenue`メソッドに置き換える必要があります。詳しくは、[こちら](https://dev.appsflyer.com/hc/docs/ad-revenue-2)を参照してください。</li><li>Purchase Connectorに関連する内部処理を更新しました。 Purchase Connectorを使用しているアプリで、このSDKバージョンに更新する場合は、Purchase Connectorもv6.15.0に更新する必要があります。</li></ul> |
-| 6.14.6 | 2024-07-24 | <ul><li>新しいセッションの開始時に、SDKが`getConversionData` API（GCD）を余分に呼び出す問題を修正しました。計測への影響はありません。</li></ul> |
-| 6.14.5 | 2024-07-03 | <ul><li>手動で同意データを送信するコードを削除しても、アプリで設定した同意データがSDKから送信される問題を修正しました。</li></ul> |
-| 6.14.4 | 2024-06-10 | <ul><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">厳格モードのSDK</Anchor>のプライバシーマニフェストを更新しました。</li></ul> |
-| 6.14.3 | 2024-04-26 | <ul><li>CocoaPodsを使用するアプリで、プライバシーマニフェストの自動統合に関する問題を修正しました。</li></ul> |
-| 6.14.2 | 2024-04-19 | SDKの保守対応 |
-| 6.14.1 | 2024-04-18 | <ul><li>更新された購入検証の流れに対応しました。この機能は、現在クローズドベータ版です。詳しくはこちら。</li></ul> |
-| 6.14.0 | 2024-04-07 | <ul><li>プライバシーマニフェストに対応しました。 <Anchor target="_blank" href="/marketers/ja/docs/implement-privacy-manifest-in-your-app">AppsFlyerのプライバシーマニフェストについて詳しくはこちら</Anchor>。</li><li>SDKにXCFrameworkの署名を追加しました。Xcode 15を使用する開発者は、SDKの配布元と正当性を検証できます。</li></ul> |
-| 6.13.2 | 2024-03-26 | <ul><li>Xcode 15.3でSPMを使用するアプリをリリースできない問題を修正しました。詳しくは、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes#version-6132">開発者向けのリリースノート</Anchor>を参照してください。</li></ul> |
-| 6.13.1 | 2024-03-05 | <ul><li>CMPを使った同意取得の流れ（DMA）で、GDPRの対象外のユーザーの同意データを送信する際に発生する問題を修正しました。</li></ul> |
-| 6.13.0   <br />非推奨 | 2024-02-08 | <ul><li>Googleの新しいEUユーザー同意ポリシーに対応しました。</li></ul> |
+| 6.14.6  <br />サポート終了：  <br />2027-03-08 | 2024-07-24 | <ul><li>新しいセッションの開始時に、SDKが`getConversionData` API（GCD）を余分に呼び出す問題を修正しました。計測への影響はありません。</li></ul> |
+| 6.14.5  <br />サポート終了：  <br />2027-03-08 | 2024-07-03 | <ul><li>手動で同意データを送信するコードを削除しても、アプリで設定した同意データがSDKから送信される問題を修正しました。</li></ul> |
+| 6.14.4  <br />サポート終了：  <br />2027-03-08 | 2024-06-10 | <ul><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">厳格モードのSDK</Anchor>のプライバシーマニフェストを更新しました。</li></ul> |
+| 6.14.3  <br />サポート終了：  <br />2027-03-08 | 2024-04-26 | <ul><li>CocoaPodsを使用するアプリで、プライバシーマニフェストの自動統合に関する問題を修正しました。</li></ul> |
+| 6.14.2  <br />サポート終了：  <br />2027-03-08 | 2024-04-19 | SDKの保守対応 |
+| 6.14.1  <br />サポート終了：  <br />2027-03-08 | 2024-04-18 | <ul><li>更新された購入検証の流れに対応しました。この機能は、現在クローズドベータ版です。詳しくはこちら。</li></ul> |
+| 6.14.0  <br />サポート終了：  <br />2027-03-08 | 2024-04-07 | <ul><li>プライバシーマニフェストに対応しました。 <Anchor target="_blank" href="/marketers/ja/docs/implement-privacy-manifest-in-your-app">AppsFlyerのプライバシーマニフェストについて詳しくはこちら</Anchor>。</li><li>SDKにXCFrameworkの署名を追加しました。Xcode 15を使用する開発者は、SDKの配布元と正当性を検証できます。</li></ul> |
+| 6.13.2  <br />サポート終了：  <br />2027-03-08 | 2024-03-26 | <ul><li>Xcode 15.3でSPMを使用するアプリをリリースできない問題を修正しました。詳しくは、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes#version-6132">開発者向けのリリースノート</Anchor>を参照してください。</li></ul> |
+| 6.13.1  <br />サポート終了：  <br />2027-03-08 | 2024-03-05 | <ul><li>CMPを使った同意取得の流れ（DMA）で、GDPRの対象外のユーザーの同意データを送信する際に発生する問題を修正しました。</li></ul> |
+| 6.13.0  <br />サポート終了：  <br />2027-03-08 | 2024-02-08 | <ul><li>Googleの新しいEUユーザー同意ポリシーに対応しました。</li></ul> |
 
 <div id="unsupported-sdk-versions" />
 

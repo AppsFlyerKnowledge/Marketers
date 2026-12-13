@@ -1,5 +1,5 @@
 ---
-title: おすすめのスポーツベッティングイベント
+title: スポーツベッティングの推奨イベント
 metadata:
   keywords:
     - Developers
@@ -13,285 +13,287 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-11T13:24:45Z'
-  edited_at: '2026-10-14T09:31:39Z'
+  edited_at: '2026-11-10T19:08:04Z'
   id: 4410672219025
   locale: ja
   section: In-app events
   section_id: 6551285343761
   url: https://support.appsflyer.com/hc/ja/articles/4410672219025
 ---
-> **概要：** 概要：スポーツベット（賭け事）アプリで推奨されるアプリ内イベントを記録して、ユーザージャーニー全体を通したユーザーの質を計測しましょう。
+> **概要：** スポーツベッティングアプリで推奨アプリ内イベントを記録し、ユーザーの一連の行動に基づいてユーザーの質を評価します。
 
-## <Image alt="soccer_ball.png" src="https://files.readme.io/2c5150b2c50ec166878cd976154dc81c0dc8a1e710fa8869aa582b535313b464-4413968925585.png" width="71px" /> Sports betting
+<div id="-sports-betting" />
 
-スポーツベットアプリを使用すると、参加者はさまざまなスポーツ市場に賭けを実行することができます。記録することを推奨している典型的なイベントは、入金、賭け、引き出しなどです。
+## <Image alt="soccer_ball.png" src="https://files.readme.io/2c5150b2c50ec166878cd976154dc81c0dc8a1e710fa8869aa582b535313b464-4413968925585.png" width="71px" /> スポーツベッティング
 
-これらのイベントを計測することで、次のような判断に役立ちます。
+スポーツベッティングアプリでは、さまざまなスポーツの試合や結果などを対象に、ベット（賭け）を行えます。記録をおすすめする代表的なイベントは、入金、ベット、出金です。
+
+イベントを記録すると、次のことを把握できます。
 
 * アプリユーザーの質
-* ユーザーはどれだけエンゲージしているか
-* 賭け事によって生成された収益
-* どのタイプの賭けが最低または最高の収益を生み出しているか
+* ユーザーのエンゲージメントの度合い
+* ベットによる収益
+* 収益が最も低い、または最も高いベットの種類
 
 <div id="important" />
 
-> 🚧 **重要！**
+> 🚧 **重要**
 >
-> * アプリ内イベントの実装に関するマーケティング担当者向けの <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor> を必ずお読みください。
-> * （近日公開）実装プロセスを合理化するには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming">アプリ内イベントジェネレーター</Anchor>を使用してください。このツールには、この記事で説明している典型的なアプリ内イベントが全て含まれており、これらをビジネスニーズに応じて変更することができます。完了後、ファイルを開発担当者と共有してください。
-> * この記事に含まれる推奨イベントごとに、iOS、Android、および Unity 開発者向けの <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming&view=code">コードサンプル</Anchor> があります。
-> * 開発担当者向けの詳細な手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerディベロッパーハブ</Anchor>** を参照してください。
+> * アプリ内イベントの実装に関するマーケター向けの<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">手順</Anchor>を必ずお読みください。
+> * （近日提供予定）実装を効率よく進めるには、<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming">アプリ内イベント生成ツール</Anchor>を利用してください。このツールには、本記事で紹介する代表的なアプリ内イベントがすべて含まれており、ビジネス上の要件に合わせて変更できます。イベントの設定が完了したら、生成したファイルを開発者に共有してください。
+> * 本記事の各推奨イベントには、iOS、Android、Unityの開発者向けの<Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming&view=code">コードサンプル</Anchor>があります。
+> * 開発者向けの詳しい手順は、**<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyerの開発者向けドキュメント</Anchor>で確認できます**。
 >
-> アプリ内イベント計測の詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">リッチアプリ内イベントガイド</Anchor>を参照してください。
+> アプリ内イベントの記録については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview">アプリ内イベントガイド</Anchor>を参照してください。
 
 <Image align="center" alt="In_appEvents_UserJourneys_-_Sports_betting__5_.png" src="https://files.readme.io/7a47ba917ebc5a6e661efb23b078675c16ce43c59c41f9c6fd6fd89d37c242bf-4424606611473.png" />
 
 <div id="recommended-structures-for-predefined-events" />
 
-## 規定イベントで推奨される構造
+## 定義済みイベントの推奨構成
 
-次のセクションでは、スポーツベットアプリで一般的なイベント構造のリストを示しています。各構造には、既定のイベント名と推奨されるイベントパラメーターが含まれています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、スポーツベッティング業界で一般的に使用されるイベント構成を示します。各構成には、定義済みのイベント名と、使用を推奨するイベントパラメータが含まれています。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="login-af_login" />
 
-<Accordion title="ログイン (af_login)">
+<Accordion title="ログイン（af_login）">
 
 **目的**
 
-登録ユーザーのリテンションを理解しましょう
+登録済みユーザーの継続利用状況の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが正常にログインするたびに記録
+ユーザーがログインに成功するたび
 
-**イベントパラメーター**
+**イベントパラメータ**
 
-パラメーターなしで送信できます
+追加のパラメータなしで送信できます。
 
 </Accordion>
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="登録を完了する (af_complete_registration)">
+<Accordion title="登録完了（af_complete_registration）">
 
 **目的**
 
-アプリをインストールし、サインアップを完了したユーザーがどれだけいるか、またユーザーが好むサインアップ方法を確認しましょう
+アプリをインストールして登録を完了したユーザー数や、ユーザーに好まれる登録方法を把握します。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがサインアッププロセスを完了し、登録がアプリによって (エラーなしで) 確認されたとき
+ユーザーが登録を完了し、アプリでエラーなく登録が確認されたとき。
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_登録方法 | サインアップ方法の種類 | Email、Facebook |
+| af\_registration\_method | 登録方法の種類 | email, Facebook |
 
 </Accordion>
 
 <div id="recommended-structures-for-custom-events" />
 
-## カスタムイベントで推奨される構造
+## カスタムイベントの推奨構成
 
-次のセクションでは、カスタムイべント名と推奨されるイベントパラメーターのイベント構造リストを示しています。アプリ内イベントには、ビジネスニーズを満たす任意のイベントパラメーターを含めることができます。
+以下に、カスタムイベント名と使用を推奨するイベントパラメータを含むイベント構成を示します。アプリ内イベントには、ビジネス上の要件に合う任意のイベントパラメータを含められます。
 
 <div id="first-time-deposit-first_time_deposit" />
 
-<Accordion title="初回デポジット (first_time_deposit)">
+<Accordion title="初回入金（first_time_deposit）">
 
 **目的**
 
-このイベントを記録すると、次のことを判断できます。
+このイベントを記録すると、次のことを把握できます。
 
 * ユーザーが初回入金を行うタイミング
-* 初回入金によって生成された収益
+* 初回入金による収益
 
-さらに、アドネットワークパートナーは、初回入金を行ったユーザーをターゲットにすることで、広告キャンペーンを最適化することができます。
+さらに、アドネットワークのパートナーは、初回入金を行ったユーザーをターゲティングして広告キャンペーンを最適化できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが初めてベッティングアカウントに入金したとき
+ユーザーがベッティングアカウントに初めて入金したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 入金された金額 | 200 |
-| af\_currency | 入金された通貨 | AUD |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 入金額 | 200 |
+| af\_currency | 入金時の通貨 | AUD |
 
 </Accordion>
 
 <div id="deposit-deposit" />
 
-<Accordion title="デポジット (deposit)">
+<Accordion title="入金（deposit）">
 
 **目的**
 
-ユーザーが行う入金額を判断できます
+ユーザーの入金額を把握します。
 
-**トリガー**
+**送信タイミング**
 
-最初のデポジット後にユーザーが後続的な入金を行ったとき
+ユーザーが初回入金後に追加入金したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_収益</Anchor> | 入金された金額 | 200 |
-| af\_currency | 入金された通貨 | AUD |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 入金額 | 200 |
+| af\_currency | 入金時の通貨 | AUD |
 
 </Accordion>
 
 <div id="placed-bet-placed_bet" />
 
-<Accordion title="賭けを実行 (placed_bet)">
+<Accordion title="ベットの成立（placed_bet）">
 
 **目的**
 
-最少または最多の収益をもたらすイベントを把握します
+どの試合・競技イベントが最も少ない収益を生み、どれが最も多くの収益を生むかを把握します。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが賭けを実行したとき
+ベットが正常に成立したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | 実行した賭けの金額 | 100 |
-| af\_currency | 実行した賭けの通貨 | AUD |
-| event\_number | 実行した賭けのイベントに対する一意の識別子 | 123789 |
-| event\_date | 賭けのイベントが実行された日付 | 13122021 |
-| event\_time | 賭けのイベントが実行された時間 | 17:30 |
-| トランザクションID | 実行された賭けのID | 221 |
+| af\_price | 成立したベットの金額 | 100 |
+| af\_currency | ベット時の通貨 | AUD |
+| event\_number | ベット対象の試合・競技イベントを識別する一意のID | 123789 |
+| event\_date | ベット対象の試合・競技イベントの開催日 | 13122021 |
+| event\_time | ベット対象の試合・競技イベントの開催時刻 | 17:30 |
+| transaction\_id | 成立したベットのID | 221 |
 
 </Accordion>
 
 <div id="withdrawal-withdrawal" />
 
-<Accordion title="引き出し／出金 (withdrawal)">
+<Accordion title="出金（withdrawal）">
 
 **目的**
 
-ユーザーが以前にベッティングアカウントに入金したお金をいつ引き出すかを把握できます
+ユーザーが以前ベッティングアカウントに入金した資金を、いつ引き出すかを把握します。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーがベッティングアカウントからお金を引き出したとき
+ユーザーがベッティングアカウントから出金したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_収益</Anchor> | 出金の金額。マイナスの収益額として記録されます | -100 |
-| af\_currency | 引き出された通貨 | AUD |
+| <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | 出金額。マイナスの収益値として記録します。 | -100 |
+| af\_currency | 出金時の通貨 | AUD |
 
 </Accordion>
 
 <div id="bonus-bet-bonus_bet" />
 
-<Accordion title="ボーナスベット (bonus_bet)">
+<Accordion title="ボーナスベット（bonus_bet）">
 
 **目的**
 
-ボーナスベットは、アプリ所有者がサインアップまたはデポジットに対するインセンティブとして、または特定のベットタイプを促すためのプロモーションとしてユーザーに付与するために使用できる任意のイベントです。
+ボーナスベットは、アプリ提供者が任意でユーザーに付与できるベット用の特典で、登録や入金の促進、特定の種類のベットの促進に利用できます。
 
-このイベントを記録することで、ユーザーに付与されたボーナス額の合計と、ボーナスベットを実行したユーザー数を把握できます。
+このイベントを記録すると、ユーザーに付与したボーナスベットの総額と、それを利用したユーザー数を把握できます。
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが賭けを実行したとき
+ベットが正常に成立したとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | 実行した賭けの金額 | 100 |
-| af\_currency | 実行した賭けの通貨 | AUD |
-| event\_number | 実行した賭けのイベントに対する一意の識別子 | 123789 |
-| event\_date | 賭けのイベントが実行された日付 | 13122021 |
-| event\_time | 賭けのイベントが実行された時間 | 17:30 |
+| af\_price | 成立したベットの金額 | 100 |
+| af\_currency | ベット時の通貨 | AUD |
+| event\_number | ベット対象の試合・競技イベントを識別する一意のID | 123789 |
+| event\_date | ベット対象の試合・競技イベントの開催日 | 13122021 |
+| event\_time | ベット対象の試合・競技イベントの開催時刻 | 17:30 |
 | bonus\_id | ボーナスベットのID | 221 |
 
 </Accordion>
 
 <div id="cancels-bet-canceled_bet" />
 
-<Accordion title="賭けのキャンセル (canceled_bet)">
+<Accordion title="ベットのキャンセル（canceled_bet）">
 
 **目的**
 
-このイベントを計測すると、次のことに役立ちます。
+このイベントを使用すると、次のことができます。
 
-* キャンセルを頻繁に行うユーザーを記録
-* キャンセルされた賭けの数を把握
-* キャンセルの理由を把握
+* ベットのキャンセルを繰り返すユーザーの記録
+* キャンセルされたベット数の把握
+* ベットがキャンセルされる理由の把握
 
-**トリガー**
+**送信タイミング**
 
-ユーザーが賭けをキャンセルしたとき
+ユーザーがベットをキャンセルしたとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | 実行した賭けの金額 | 100 |
-| af\_currency | 実行した賭けの通貨 | AUD |
-| event\_number | 実行した賭けのイベントに対する一意の識別子 | 123789 |
-| event\_date | 賭けのイベントが実行された日付 | 13122021 |
-| event\_time | 賭けのイベントが実行された時間 | 17:30 |
+| af\_price | 成立したベットの金額 | 100 |
+| af\_currency | ベット時の通貨 | AUD |
+| event\_number | ベット対象の試合・競技イベントを識別する一意のID | 123789 |
+| event\_date | ベット対象の試合・競技イベントの開催日 | 13122021 |
+| event\_time | ベット対象の試合・競技イベントの開催時刻 | 17:30 |
 
 </Accordion>
 
 <div id="account-deducted-account_deducted" />
 
-<Accordion title="引き落とされたアカウント (account_deducted)">
+<Accordion title="アカウント残高からの差し引き（account_deducted）">
 
 **目的**
 
-ユーザーアカウントから金額が引き落とされたとき
+ユーザーのアカウント残高から差し引かれた金額の記録
 
-**トリガー**
+**送信タイミング**
 
-賭けに負けたとき
+ベットに負けたとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | 実行した賭けの金額 | 100 |
-| af\_currency | 実行した賭けの通貨 | AUD |
+| af\_price | 成立したベットの金額 | 100 |
+| af\_currency | ベット時の通貨 | AUD |
 | account\_number | ユーザーアカウントの一意の識別子 | 15780 |
-| event\_number | 実行した賭けのイベントに対する一意の識別子 | 123789 |
-| event\_date | 賭けのイベントが実行された日付 | 13122021 |
-| event\_time | 賭けのイベントが実行された時間 | 17:30 |
+| event\_number | ベット対象の試合・競技イベントを識別する一意のID | 123789 |
+| event\_date | ベット対象の試合・競技イベントの開催日 | 13122021 |
+| event\_time | ベット対象の試合・競技イベントの開催時刻 | 17:30 |
 
 </Accordion>
 
 <div id="account-credited-account_credited" />
 
-<Accordion title="入金されたアカウント (account_credited)">
+<Accordion title="アカウント残高への加算（account_credited）">
 
 **目的**
 
-ユーザーアカウントに金額が入金されたことを記録します
+ユーザーのアカウント残高に加算された金額の記録
 
-**トリガー**
+**送信タイミング**
 
-賭けに勝ったとき
+ベットに勝ったとき
 
-**イベントパラメーター**
+**イベントパラメータ**
 
 | 名前 | 説明 | 値の例 |
 | --- | --- | --- |
-| af\_price | 実行した賭けの金額 | 100 |
-| af\_currency | 実行した賭けの通貨 | AUD |
+| af\_price | 成立したベットの金額 | 100 |
+| af\_currency | ベット時の通貨 | AUD |
 | account\_number | ユーザーアカウントの一意の識別子 | 15780 |
-| event\_number | 実行した賭けのイベントに対する一意の識別子 | 123789 |
-| event\_date | 賭けのイベントが実行された日付 | 13122021 |
-| event\_time | 賭けのイベントが実行された時間 | 17:30 |
+| event\_number | ベット対象の試合・競技イベントを識別する一意のID | 123789 |
+| event\_date | ベット対象の試合・競技イベントの開催日 | 13122021 |
+| event\_time | ベット対象の試合・競技イベントの開催時刻 | 17:30 |
 
 </Accordion>
 
-<div data-zendesk-anchors="sports-betting=-sports-betting h_01HGTAE0AT9KD9RKX7XPR7A4AT=-sports-betting h_01HGTAE0ATTMEART2R1BD1ZDSB=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAE0ATYW0RDDZZD5EAR7BZ=%E8%A6%8F%E5%AE%9A%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAE0ATMBJVKS14SGWGK0DG=login-af_login h_01HGTAE0ATHZWSM0R9A6R9BV96=complete-registration-af_complete_registration recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAE0ATJQDWWBB8D836QRJ5=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%82%8B%E6%A7%8B%E9%80%A0 h_01HGTAE0AT3ZBH5G16QJW4MGQ1=first-time-deposit-first_time_deposit h_01HGTAE0ATTRCNX1Y4AFJ8VGWC=deposit-deposit h_01HGTAE0ATNW97Y8WJWWXTXX7V=placed-bet-placed_bet h_01HGTAE0ATPB6KHMHHBW7T9B0Q=withdrawal-withdrawal h_01HGTAE0ATGS9VS7QY1974XAPY=bonus-bet-bonus_bet h_01HGTAE0AVKKGGJCB9WWXMWT0D=cancels-bet-canceled_bet h_01HGTAE0AVMB59TDT6AM65DE94=account-deducted-account_deducted h_01HGTAE0AVXMY0J983V9NTYQ2J=account-credited-account_credited" />
+<div data-zendesk-anchors="sports-betting=-%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%99%E3%83%83%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0 h_01HGTAE0AT9KD9RKX7XPR7A4AT=-%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%99%E3%83%83%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0 h_01HGTAE0ATTMEART2R1BD1ZDSB=%E9%87%8D%E8%A6%81 recommended-structures-for-predefined-events=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAE0ATYW0RDDZZD5EAR7BZ=%E5%AE%9A%E7%BE%A9%E6%B8%88%E3%81%BF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAE0ATMBJVKS14SGWGK0DG=login-af_login h_01HGTAE0ATHZWSM0R9A6R9BV96=complete-registration-af_complete_registration recommended-structures-for-custom-events=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAE0ATJQDWWBB8D836QRJ5=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E6%8E%A8%E5%A5%A8%E6%A7%8B%E6%88%90 h_01HGTAE0AT3ZBH5G16QJW4MGQ1=first-time-deposit-first_time_deposit h_01HGTAE0ATTRCNX1Y4AFJ8VGWC=deposit-deposit h_01HGTAE0ATNW97Y8WJWWXTXX7V=placed-bet-placed_bet h_01HGTAE0ATPB6KHMHHBW7T9B0Q=withdrawal-withdrawal h_01HGTAE0ATGS9VS7QY1974XAPY=bonus-bet-bonus_bet h_01HGTAE0AVKKGGJCB9WWXMWT0D=cancels-bet-canceled_bet h_01HGTAE0AVMB59TDT6AM65DE94=account-deducted-account_deducted h_01HGTAE0AVXMY0J983V9NTYQ2J=account-credited-account_credited" />

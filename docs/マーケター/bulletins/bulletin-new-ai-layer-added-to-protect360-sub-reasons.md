@@ -1,5 +1,5 @@
 ---
-title: お知らせ：Protect360のサブ理由に新しく「AIレイヤー」が追加されました
+title: お知らせ ｜ Protect360の不正の詳細理由にAIによる検出を追加
 metadata:
   keywords:
     - Protect360
@@ -13,15 +13,15 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-08-04T08:57:34Z'
-  edited_at: '2026-10-14T09:30:43Z'
+  edited_at: '2026-11-18T14:57:59Z'
   id: 27250541538705
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/27250541538705
 ---
-| **新着情報** | データを保護し、セキュリティを確保し、広告不正を減らすために、不正デバイスやインストールアクティビティを特定するための検出能力を強化するAIモデルを追加しました。 |
+| **変更内容** | データを安全に保護し、不正を減らすため、不正なデバイスやインストール行動の検出能力を高めるAIモデルを追加しました。 |
 | --- | --- |
-| **発効日** | 2024年8月5日 |
-| **知っておくべきこと** | <ul><li>新しいAI検出レイヤーは、新しいロジックではなく、新しい種類のアプローチです。</li><li>レポートおよびダッシュボードに新しい「不正のサブ理由」として反映されます。</li></ul> |
-| **影響** | AIレイヤーは新しく重要な保護機能をもたらします。大量のデータポイントを常に分析することで、検出の精度を確保します。ダッシュボードまたはレポートの<Anchor target="_blank" href="/marketers/ja/docs/protect360-raw-data-reports#install-level-blocked-reasons">block sub reasons</Anchor>の傘下に加わります。 |
+| **適用日** | 2024年8月5日 |
+| **留意事項** | <ul><li>新しいAI検出レイヤーは、単に新たなロジックを追加するものではなく、異なる手法による検出を行います。</li><li>レポートとダッシュボードでは、新しい不正の詳細理由として表示されます。</li></ul> |
+| **影響** | AIレイヤーによって、新たな重要な保護機能が加わります。大量のデータポイントを継続的に分析することで、検出精度を維持します。ダッシュボードまたはレポートの<Anchor target="_blank" href="/marketers/ja/docs/protect360-raw-data-reports#install-level-blocked-reasons">ブロックの詳細理由</Anchor>で確認できます。 |

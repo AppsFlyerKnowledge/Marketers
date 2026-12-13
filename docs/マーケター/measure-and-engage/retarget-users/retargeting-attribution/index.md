@@ -13,5 +13,5 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ja/sections/6551326229265
 ---
 - [リターゲティング計測ガイド <span class="af-star">★</span>](/docs/retargeting-attribution-guide)
-- [リターゲティングの二重計測](/docs/resolve-retargeting-double-attribution)
-- [リターゲティング向けの休眠期間](/docs/set-retargeting-inactivity-window)
+- [リターゲティングの二重計測の仕組み](/docs/resolve-retargeting-double-attribution)
+- [リターゲティング向けの休眠期間の設定](/docs/set-retargeting-inactivity-window)

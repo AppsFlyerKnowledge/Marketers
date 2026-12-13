@@ -1,5 +1,5 @@
 ---
-title: Native PC integration with AppsFlyer
+title: Native PCとAppsFlyerの連携
 metadata:
   keywords:
     - Marketers
@@ -12,62 +12,74 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-06-20T05:52:13Z'
-  edited_at: '2026-10-13T01:00:37Z'
+  edited_at: '2026-11-18T18:25:03Z'
   id: 16308237781649
   locale: ja
   section: Promoting Desktop apps
   section_id: 15329004312593
   url: https://support.appsflyer.com/hc/ja/articles/16308237781649
 ---
-> **At a glance:** Integrate your PC game or app with AppsFlyer to receive attribution and event data for your PC campaigns. The Native PC integration supports attribution and in-app event recording for PC apps (in other words, attribution and recording on a user's PC).
+> **概要：** PCのゲームまたはアプリをAppsFlyerと連携し、PC向けキャンペーンのアトリビューションデータとイベントデータを取得します。 Native PC連携は、PCアプリのアトリビューションとアプリ内イベントの記録に対応しています。ユーザーのPC上でアトリビューションと記録を行います。
 
-## About Native PC attribution
+<div id="about-native-pc-attribution" />
 
-Native PC runs across Windows devices, through the installation of an .EXE or .MSI file extension.
+## Native PCのアトリビューションについて
 
-This is different than the <Anchor target="_blank" href="/marketers/ja/docs/windows-sdk-integration-for-developers">AppsFlyer Windows SDK 2.4.1</Anchor> which works with installs from the Microsoft App Store, Windows phones, and UWP.
+Native PCアプリは、拡張子が.EXEまたは.MSIのファイルをインストールすることで、Windowsデバイス上で動作します。
 
-Apps running on PC can integrate with AppsFlyer via S2S API or SDK to receive attribution data and performance measurements about which sources and campaigns drive app open and in-app events. Marketers rely on these insights to measure and optimize marketing activities.
+Microsoft App Storeからのインストール、Windows Phone、UWPを対象とする<Anchor target="_blank" href="/marketers/ja/docs/windows-sdk-integration-for-developers">AppsFlyer Windows SDK 2.4.1</Anchor>とは異なります。
 
-### Example attribution flow
+PCで動作するアプリは、S2S APIまたはSDKを使用してAppsFlyerと連携できます。これにより、アプリの起動やアプリ内イベントにつながった流入元とキャンペーンについて、アトリビューションデータとパフォーマンスの計測結果を取得できます。マーケターはこれらのデータを活用して、マーケティング施策の効果を計測・最適化します。
 
-The following is an example flow that highlights the most important steps in a user journey from ad engagement to attribution. It includes the AppsFlyer-recommended cross-platform landing page. **Note**: While we recommend using the cross-platform landing page, you can also use direct attribution links
+<div id="example-attribution-flow" />
+
+### アトリビューションの流れの例
+
+広告へのエンゲージメントからアトリビューションまでのユーザージャーニーについて、主要なステップを次の例で示します。この例には、AppsFlyerが推奨するクロスプラットフォーム向けランディングページが含まれています。 **注意**：クロスプラットフォーム向けランディングページの使用を推奨しますが、ダイレクトアトリビューションリンクも使用できます。
 
 <Image align="center" alt="User_windows.jpg" src="https://files.readme.io/33c9138ef2064832a0bd5d08d52c84bea3e70efb674af362a8ef0d3e5d505db1-small-16332549715217.jpg" />
 
-1. <span id="marketing-touchpoint"></span>Marketing touchpoint: Customers interact with your brand through online or offline marketing touchpoints. These can include, email and newsletters, social media, mobile web, and more.
-2. Game landing page: A game landing page directs customers to your download app page. This step is important for collecting UTM and other URL parameters to attribute customers from the click/install to the original media sources or to your owned media sources.  
-   The landing page is also useful because it provides links to the various platforms your game supports. For example, you can also have links to your Xbox, Microsoft store, and Steam page on your landing page.
-3. App page: This is the URL to your Native PC app page that hosts your app for customers to download.
-4. Game install: The user installs the game, triggering attribution and the recording of in-app events and sessions.
+1. <span id="marketing-touchpoint"></span>マーケティングのタッチポイント：ユーザーは、オンラインまたはオフラインのマーケティング接点を通じてブランドと接触します。メールやニュースレター、ソーシャルメディア、モバイルWebなどが該当します。
+2. ゲームのランディングページ：ゲームのランディングページから、アプリをダウンロードできるページにユーザーを誘導します。このステップでは、UTMなどのURLパラメータを取得します。ユーザーのクリックやインストールを、元のメディアソースやオウンドメディアの成果として計測するために重要なステップです。  
+   ランディングページには、ゲームに対応する各プラットフォームへのリンクをまとめて表示できるという利点もあります。たとえば、Xbox、Microsoft Store、Steamのページへのリンクも設置できます。
+3. アプリページ：ユーザーがNative PCアプリをダウンロードできるアプリページのURLです。
+4. ゲームのインストール：ユーザーがゲームをインストールすると、アトリビューションが行われ、アプリ内イベントとセッションの記録が開始されます。
 
-## Integration procedures
+<div id="integration-procedures" />
 
-The following table lists the tasks required to integrate your PC app with AppsFlyer.
+## 連携手順
 
-**Note:** Adding team members and setting up reports in Data Locker are not mandatory.
+PCアプリをAppsFlyerと連携するために必要な作業を、次の表に示します。
 
-| Task | Actions | Who's involved |
+**注意：** チームメンバーの追加とData Lockerでのレポート設定は、必須ではありません。
+
+| 作業 | 対応内容 | 担当者 |
 | --- | --- | --- |
-| App setup | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Create an AppsFlyer account</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/user-management">Add account users with appropriate permissions</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">Add your PC app in AppsFlyer</Anchor></li></ul> | Marketer |
-| SDK integration with your app (via S2S or SDK) | There are two methods of integration you can use: S2S and SDK.<br /><br />For the S2S method, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">integrate the AppsFlyer API</Anchor> into your app with commands to report the following events to AppsFlyer.<ul><li>First opens</li><li>In-app events</li><li>Sessions</li></ul>**Note**:<ul><li>First app opens must be reported before in-app events and sessions.</li><li>For the `device_ids` parameter, select the type `custom`.<ul><li>The `custom` generated ID for <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">first opens</Anchor> should match your <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">in-app events</Anchor>, and <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">sessions</Anchor> ID.</li></ul></li><li>Send events using the API. Tell your developer which events to send. Verify that when you set up the API, you set up and map the events to send to AppsFlyer.</li><li>To report owned media engagements, integrate the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">impression engagement API.</Anchor></li></ul>For the SDK method, there are three versions: native <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/nativepc-vanilla">C++</Anchor>, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unreal-nativepc">Unreal</Anchor>, and <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unity-nativepc">Unity</Anchor>.<br /><br />**Note**:<br /><br />If you have an existing user base and therefore want the first session to be considered a session and not an install, the developer can use the method `skipFirst=true`. | App developer |
-| Cross-platform landing page setup | **Recommended**: A cross-platform landing page running the AppsFlyer Smart Script lets you perform web-to-app attribution. It's most recommended when your campaign promotes an app that's also available on other platforms, like Epic and Steam.<br /><br /><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Learn about cross-platform landing pages</Anchor><br /><br /><Anchor target="_blank" href="/marketers/ja/docs/cross-platform-landing-pages-with-smart-script">Learn how to set up a cross-platform landing page</Anchor><br /><br />For Native PC, the following parameters are required:<ul><li>**App name**</li><li>**app\_id**<br />An app ID is needed for AppsFlyer to use. Native PC apps don't have specific app ID rules, so your developer can choose and create any app ID they want for your app. **Recommended**: Choose an ID meaningful to you, but that is unlikely to be used by apps. For example, `app-name-is-the-best`.</li><li>**af\_media\_source**</li><li>**af\_campaign\_id**</li><li>**platform**<br />Example: steam</li></ul>The following parameters are not required but recommended:<ul><li>**campaign**</li><li>**ad**</li><li>**ad\_set**</li></ul> | Marketer (may require developer assistance) |
-| Direct attribution link setup | <ul><li>If you don’t use a cross-platform landing page, you can create direct attribution links to place behind ads.</li><li>If you do use a cross-platform landing page, we recommend also using direct attribution links and placing them behind the dedicated platform buttons on the landing page.</li><li><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">Learn how to create direct attribution links</Anchor></li></ul> | Marketer |
-| Report setup/view data | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの可用性">Learn about data availability in dashboards and reports</Anchor> | Marketer/Data engineer |
+| アプリの設定 | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">AppsFlyerアカウントの作成</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/user-management">適切な権限を付与したアカウントユーザーの追加</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">AppsFlyerへのPCアプリの追加</Anchor></li></ul> | マーケター |
+| アプリへのSDK実装（S2SまたはSDK） | 連携方法には、S2SとSDKの2種類があります。<br /><br />S2S方式では、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">AppsFlyer APIをアプリに実装</Anchor>し、次のイベントをAppsFlyerに送信する処理を組み込みます。<ul><li>初回起動</li><li>アプリ内イベント</li><li>セッション</li></ul>**注意**：<ul><li>アプリ内イベントやセッションより先に、アプリの初回起動を送信する必要があります。</li><li>`device_ids`パラメータの種類には、`custom`を選択してください。<ul><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">初回起動</Anchor>用に生成した`custom`のIDは、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">アプリ内イベント</Anchor>と<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">セッション</Anchor>で使用するIDと一致させてください。</li></ul></li><li>APIを使用してイベントを送信します。送信するイベントを開発者に伝えてください。 APIの設定時に、AppsFlyerに送信するイベントの設定とマッピングが完了していることを確認してください。</li><li>オウンドメディアのエンゲージメントを送信するには、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">インプレッションエンゲージメントAPIを実装</Anchor>してください。</li></ul>SDK方式には、ネイティブ<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/nativepc-vanilla">C++</Anchor>版、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unreal-nativepc">Unreal</Anchor>版、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unity-nativepc">Unity</Anchor>版の3種類があります。<br /><br />**注意**：<br /><br />既存ユーザーがいるため、初回セッションをインストールではなくセッションとして扱いたい場合は、開発者が`skipFirst=true`メソッドを使用できます。 | アプリ開発者 |
+| クロスプラットフォーム向けランディングページの設定 | **推奨**：AppsFlyer Smart Scriptを実装したクロスプラットフォーム向けランディングページを使用すると、Webからアプリへのアトリビューションを行えます。 EpicやSteamなど、ほかのプラットフォームでも提供しているアプリを宣伝するキャンペーンでは、特にこの方法を推奨します。<br /><br /><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">クロスプラットフォーム向けランディングページについて詳しく見る</Anchor><br /><br /><Anchor target="_blank" href="/marketers/ja/docs/cross-platform-landing-pages-with-smart-script">クロスプラットフォーム向けランディングページの設定方法</Anchor><br /><br />Native PCでは、次のパラメータが必須です。<ul><li>**アプリ名**</li><li>**app\_id**<br />AppsFlyerで使用するアプリIDが必要です。 Native PCアプリのアプリIDには特定の規則がないため、開発者が任意のアプリIDを作成して使用できます。**推奨**：ご自身が識別しやすく、ほかのアプリでは使われていないと思われるIDを選んでください。例：`app-name-is-the-best`。</li><li>**af\_media\_source**</li><li>**af\_campaign\_id**</li><li>**platform**<br />例：steam</li></ul>次のパラメータは必須ではありませんが、指定することを推奨します。<ul><li>**campaign**</li><li>**ad**</li><li>**ad\_set**</li></ul> | マーケター（開発者のサポートが必要な場合があります） |
+| ダイレクトアトリビューションリンクの設定 | <ul><li>クロスプラットフォーム向けランディングページを使用しない場合は、ダイレクトアトリビューションリンクを作成して広告に設定できます。</li><li>クロスプラットフォーム向けランディングページを使用する場合も、各プラットフォームの専用ボタンにダイレクトアトリビューションリンクを設定することを推奨します。</li><li><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">ダイレクトアトリビューションリンクの作成方法</Anchor></li></ul> | マーケター |
+| レポートの設定・データの確認 | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの取得方法">ダッシュボードとレポートで取得できるデータについて詳しく見る</Anchor> | マーケター / データエンジニア |
 
-### Removing AppsFlyer data when uninstalling the app
+<div id="removing-appsflyer-data-when-uninstalling-the-app" />
 
-To remove all AppsFlyer SDK data when uninstalling the app, please ask your developer to perform the steps specified [here](https://dev.appsflyer.com/hc/docs/nativepc-vanilla#deleting-appsflyer-data-on-uninstall).
+### アプリのアンインストール時のAppsFlyerデータの削除
 
-## Traits and limitations
+アプリのアンインストール時にAppsFlyer SDKのデータをすべて削除するには、[こちら](https://dev.appsflyer.com/hc/docs/nativepc-vanilla#deleting-appsflyer-data-on-uninstall)の手順に従うよう開発者に依頼してください。
 
-| Trait | Remarks |
+<div id="traits-and-limitations" />
+
+## 仕様と制限事項
+
+| 項目 | 説明 |
 | --- | --- |
-| Retargeting | Not currently supported |
-| Cost data | Import cost data via <Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">Cost Import</Anchor> using the upload file **by email** method. You can also pull data **via API** for Google, Meta, or TikTok. |
+| リターゲティング | 現在、対応していません。 |
+| コストデータ | <Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">コストインポート</Anchor>の**メール**アップロード方式で、コストデータをインポートします。 Google、Meta、TikTokのデータは、**API経由**で取得することも可能です。 |
 
-> 📄 **See also**
+<div id="see-also" />
+
+> 📄 **関連情報**
 >
-> * <span id="overview"></span><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV, PC, and console platform overview</Anchor>
+> * <span id="overview"></span><Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV・PC・コンソールの概要</Anchor>
 
-<div data-zendesk-anchors="about-steam-attribution=about-native-pc-attribution 01H7Z19FJ5J1CB4ESE55Z32C1C=about-native-pc-attribution flow=example-attribution-flow 01H7Z19FJ5R869054GDRKHTBJ8=example-attribution-flow 01H7Z19FJ54WZ7XV91Y36EKYQ6=marketing-touchpoint 01H7Z19FJ5KKPJ88KAQM49FNVA=integration-procedures h_01J3349MAA4J231B6FJ74V3PTB=removing-appsflyer-data-when-uninstalling-the-app h_01HF9W8YG149TMQE1F57BG0ZS7=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=see-also" />
+<div data-zendesk-anchors="about-steam-attribution=native-pc%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 01H7Z19FJ5J1CB4ESE55Z32C1C=native-pc%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 flow=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%AE%E4%BE%8B 01H7Z19FJ5R869054GDRKHTBJ8=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%AE%E4%BE%8B 01H7Z19FJ54WZ7XV91Y36EKYQ6=marketing-touchpoint integration-procedures=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 01H7Z19FJ5KKPJ88KAQM49FNVA=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 removing-appsflyer-data-when-uninstalling-the-app=%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%99%82%E3%81%AEappsflyer%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4 h_01J3349MAA4J231B6FJ74V3PTB=%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%99%82%E3%81%AEappsflyer%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%89%8A%E9%99%A4 traits-and-limitations=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01HF9W8YG149TMQE1F57BG0ZS7=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01HE0T79YSNWGB3W4S7WEBW1B5=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

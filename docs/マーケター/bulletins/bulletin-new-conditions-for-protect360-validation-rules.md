@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: New conditions for Protect360 validation rules'
+title: お知らせ ｜ Protect360の検証ルールに新しい条件を追加
 metadata:
   keywords:
     - Marketers
@@ -13,16 +13,15 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-08-06T12:43:52Z'
-  edited_at: '2026-05-25T07:55:25Z'
+  edited_at: '2026-11-18T14:58:03Z'
   id: 27310438572177
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/27310438572177-Bulletin-New-conditions-for-Protect360-validation-rules
+  url: https://support.appsflyer.com/hc/ja/articles/27310438572177
 ---
-| **What's new** | Two new conditions - **currency** and **revenue** have been added to the Protect360 validation rules. |
+| **変更内容** | Protect360の検証ルールに、**通貨**と**収益**の2つの新しい条件が追加されました。 |
 | --- | --- |
-| **Effective date** | August, 2024 |
-| **What you need to know** | <ul><li>As part of enhancing the power of validation rules, both **currency** and **revenue** conditions have been added.</li><li>When selecting **revenue**, you must also select **currency** in the same rule.</li><li>These conditions can be found <Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud#install-conditions">under the in-app events</Anchor>.</li><li>These condition are available for Protect360 premium users only.</li></ul> |
-| **Example use case** | <ul><li>Some apps may have a minimum purchase amount, and users shouldn't be able to place orders below this specified amount. When such orders occur, these can be flagged as fraudulent.</li></ul> |
+| **適用日** | 2024年8月 |
+| **留意事項** | <ul><li>検証ルールの機能強化の一環として、**通貨**と**収益**の両方の条件を追加しました。</li><li>**収益**を選択する場合は、同じルールで**通貨**も選択する必要があります。</li><li>これらの条件は、<Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud#install-conditions">アプリ内イベントの条件</Anchor>にあります。</li><li>Protect360のプレミアムプランをご利用のお客様のみ使用できます。</li></ul> |
+| **活用例** | <ul><li>アプリによっては、最低購入金額を設け、その金額を下回る注文を受け付けない場合があります。このような注文が発生した場合、不正として判定できます。</li></ul> |

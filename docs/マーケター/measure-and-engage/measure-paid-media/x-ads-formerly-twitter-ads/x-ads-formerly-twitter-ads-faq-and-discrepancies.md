@@ -1,5 +1,5 @@
 ---
-title: X Ads (formerly Twitter Ads) FAQ and discrepancies
+title: X Ads（旧Twitter Ads） ｜ よくある質問とデータの差異
 metadata:
   keywords:
     - Advertisers
@@ -13,237 +13,233 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:34:59Z'
-  edited_at: '2026-10-13T01:30:31Z'
+  edited_at: '2026-11-18T18:29:32Z'
   id: 4410464352017
   locale: ja
   section: X Ads (formerly Twitter Ads)
   section_id: 6551370375569
   url: https://support.appsflyer.com/hc/ja/articles/4410464352017
 ---
-> **At a glance:** Resolve X Ads FAQs and understand discrepancies.
+> **概要：** X Adsのよくある質問と、データに差異が生じる原因を説明します。
 
-## X Ads FAQ and discrepancies
+<div id="x-ads-faq-and-discrepancies" />
+
+## X Adsのよくある質問とデータの差異
 
 <div id="who-can-perform-the-twitter-setup-on-appsflyer" />
 
-<Accordion title="Who can perform the setup on AppsFlyer?">
+<Accordion title="AppsFlyerで設定できるのは誰ですか？">
 
-The user who is authorizing the integration between AppsFlyer and X Ads must have X Ads Account Administrator access.
+AppsFlyerとX Adsの連携を承認するユーザーには、X Adsアカウントの管理者権限が必要です。
 
 </Accordion>
 
 <div id="what-happens-if-no-twitter-accounts-are-selected-for-attributing-on-appsflyer" />
 
-<Accordion title="What happens if no X Ads account is selected for attributing on AppsFlyer?">
+<Accordion title="AppsFlyerでアトリビューション対象のX Adsアカウントを選択しないと、どうなりますか？">
 
-All attributions are for campaigns on the selected account. If no account is selected, no in-app events or attributions are sent to X Ads, even if the in-app event mapping is still visible on the X Ads configuration window.
+アトリビューションの対象は、選択したアカウントのキャンペーンです。アカウントを選択していない場合、X Adsの設定画面にアプリ内イベントのマッピングが表示されていても、アプリ内イベントもアトリビューション情報もX Adsに送信されません。
 
 </Accordion>
 
 <div id="do-the-account-owner-and-the-team-members-see-the-same-twitter-data" />
 
-<Accordion title="Do both the account owner and team members see the same X Ads data?">
+<Accordion title="アカウント所有者とチームメンバーには、同じX Adsデータが表示されますか？">
 
-No. The account owner sees all of the connected X Ads accounts. Team members only see their connected X Ads accounts.
+いいえ。アカウント所有者には、接続済みのすべてのX Adsアカウントが表示されます。チームメンバーには、自分が接続したX Adsアカウントのみが表示されます。
 
 </Accordion>
 
 <div id="how-do-i-disconnect-twitter-from-appsflyer" />
 
-<Accordion title="How do I disconnect AppsFlyer from X Ads?">
+<Accordion title="AppsFlyerとX Adsの接続を解除するには、どうすればよいですか？">
 
-You can disconnect AppsFlyer from your X Ads account. The following instructions assume that you are logged into your X Ads account using a desktop or laptop browser:
+X AdsアカウントからAppsFlyerとの接続を解除できます。以下の手順は、デスクトップまたはノートPCのブラウザーでX Adsアカウントにログインしていることを前提としています。
 
-1. Sign in to X Ads.
-2. On the left menu, click **More** > **Settings and Privacy**.
-3. Go to **Security and account access** > **Apps and sessions** > **Connected apps**.
-4. Click AppsFlyer.
-5. Click **Revoke Access**.
+1. X Adsにログインします。
+2. 左側のメニューで、**もっと見る** > **設定とプライバシー**をクリックします。
+3. **セキュリティとアカウントアクセス** > **アプリとセッション** > **連携しているアプリ**に移動します。
+4. AppsFlyerをクリックします。
+5. <strong>「アクセス権を取り消す」</strong>をクリックします。
 
-You can now go back to your AppsFlyer account and <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-integration-setup">connect a different X Ads account</Anchor> if you want.
+必要に応じて、AppsFlyerアカウントに戻り、<Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-integration-setup">別のX Adsアカウントを接続</Anchor>できます。
 
 </Accordion>
 
 <div id="is-it-possible-to-attribute-installs-to-multiple-twitter-accounts" />
 
-<Accordion title="Is it possible to attribute installs to multiple X Ads accounts?">
+<Accordion title="複数のX Adsアカウントにインストールをアトリビューションできますか？">
 
-Yes, but it requires some actions on X Ads. But first, some background is required:
+はい。ただし、X Ads側での操作が必要です。まず、接続の仕組みを説明します。
 
-You can connect **only one handle** (also known as an X user) to your AppsFlyer account. When you connect this handle, your X Ads Account appears in the X Ads configuration in AppsFlyer dashboard.
+AppsFlyerアカウントに接続できるXのユーザー名（ハンドル）は、**1つのみ**です。ユーザー名を接続すると、そのX Adsアカウントが、AppsFlyer管理画面のX Ads設定に表示されます。
 
-If one of your team members also has an X Ads Account, this means they have a different handle than yours and cannot connect their handle to AppsFlyer. This is because **your handle is the one that is already connected with the AppsFlyer account**. In order for their X Ads Account to also appear in AppsFlyer, they need to **give your handle access as account administrator to their X Ads Account**.
+チームメンバーもX Adsアカウントを持っている場合、そのメンバーのユーザー名は自分のユーザー名とは異なるため、メンバーのユーザー名をAppsFlyerに接続することはできません。 **AppsFlyerアカウントには、既に自分のユーザー名が接続されている**ためです。メンバーのX AdsアカウントもAppsFlyerに表示するには、メンバーから、**自分のユーザー名に、そのX Adsアカウントの管理者権限を付与してもらう**必要があります。
 
-Say your team member is Jenny and her handle is @jenny. Your handle is @nivi and is the handle that is connected to AppsFlyer. In order for her X Ads Account to appear in the AppsFlyer account, **she needs to give your handle access as account administrator to her X Ads Account**. Jenny needs to give access to Nivi to her X Ads Account and not that other way around. When she does so, AppsFlyer looks at Nivi's handle, and sees all the ad accounts that it is associated with, Jenny's included.
+例として、チームメンバーをJenny、ユーザー名を@jennyとします。自分のユーザー名は@niviで、AppsFlyerに接続しているのもこのユーザー名とします。 JennyのX AdsアカウントをAppsFlyerアカウントに表示するには、**Jennyから、自分のユーザー名にJennyのX Adsアカウントの管理者権限を付与してもらう**必要があります。 Jennyが自分のX Adsアカウントへのアクセス権をNiviに付与します。逆ではありません。これにより、AppsFlyerはNiviのユーザー名を参照し、Jennyのアカウントを含め、そのユーザー名に関連付けられたすべての広告アカウントを確認できるようになります。
 
-1. Jenny signs into <Anchor target="_blank" href="http://ads.twitter.com/">ads.twitter.com</Anchor>
-2. She clicks on **Account** and then chooses **Edit access to account**
+**JennyのX AdsアカウントをAppsFlyerに接続するには、次の手順に従ってください。**
 
-   <Image align="center" alt="twitter_assign_account2.PNG" src="https://files.readme.io/cd2aa0b7a700fd0eee8754ac850adb99cc22b1c42d0d94f18d31ca71901ff31f-50903273809937.png" />
-3. Jenny then gives @nivi access to her X Ads Account as or Account administrator  
-
-   <Image align="center" alt="twitter_edit_access_to_account.png" src="https://files.readme.io/e918cd0a0ad3875c2e34d7cce9d3953b39dc3891c30fe4af98a3b7e25a74783a-51444645965329.png" />
-4. Jenny logs into the AppsFlyer account and goes to Active Integrations >> X Ads option
-5. At this stage, she can see her X Ads Account also listed.
-6. She can now see her X Ads account and configure the integration. The account admin can see all connected X Ads accounts.
-
-   Jenny's view:
-
-   <Image align="center" alt="jennys_ads_account.png" src="https://files.readme.io/73e3ca9be6090bfd47acb675e4faa634721d9aa75f5ebb8cf736fd56dd9e336b-50903273813137.png" />
-
-   Account admin view:
-
-   <Image align="center" alt="jennys_ads_account__1_.png" src="https://files.readme.io/d744c0e2de60011a0395a407607ec90f4fac04f76787b430cf1a74eda2342e66-50903273813649.png" />
+1. Jennyが、@jennyのユーザー名で<Anchor target="_blank" href="https://ads.x.com/">X Ads</Anchor>にログインします。
+2. Jennyが、自分のX Adsアカウントのアクセス設定を開き、@niviに**アカウント管理者**の権限を付与します。 Xヘルプセンターの<Anchor target="_blank" href="https://help.x.com/en/business-and-advertising/multi-user-login-faq">マルチユーザーログインに関するよくある質問</Anchor>を参照してください。
+3. JennyがAppsFlyerにログインし、**連携** > **パートナー連携** > **有効な連携**に移動します。**X Ads**を検索して選択します。
+4. 連携設定にJennyのX Adsアカウントが表示され、連携を設定できるようになります。 Jennyには、自分のX Adsアカウントのみが表示されます。アカウント管理者には、Jennyのアカウントを含め、接続済みのすべてのX Adsアカウントが表示されます。
 
 </Accordion>
 
 <div id="any-special-instructions-for-agencies" />
 
-<Accordion title="Any special instructions for agencies?">
+<Accordion title="代理店向けの特別な設定はありますか？">
 
-Yes.  
-When an agency creates a new X Ads campaign, the campaign name must start with the agency name and an underscore (Example: "AgencyName\_Campaign1").
+はい。  
+代理店が新しいX Adsキャンペーンを作成する際は、キャンペーン名の先頭に代理店名とアンダースコアを付ける必要があります（例：「AgencyName\_Campaign1」）。
 
-> 📘 **Note**
+<div id="note" />
+
+> 📘 **注意**
 >
-> To establish the connection between AppsFlyer and X Ads, the advertiser MUST configure X Ads permissions allowing agencies to run X Ads traffic.
+> AppsFlyerとX Adsを接続するには、広告主がX Adsの権限を設定し、代理店によるX Adsの広告運用を許可する必要があります。
 
-For more details go <Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srn-構成">here</Anchor>.
+詳しくは、<Anchor target="_blank" href="/partners/ja/docs/about-agency-accounts#srnの設定">こちら</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="do-you-make-twitters-raw-data-available-to-agencies" />
 
-<Accordion title="Is the X Ads raw data available to agencies?">
+<Accordion title="代理店はX Adsのローデータを取得できますか？">
 
-We don't provide X Ads raw data to agencies because X Ads' terms of service regard agencies as third parties.
+X Adsの利用規約では代理店はサードパーティとみなされるため、AppsFlyerは代理店にX Adsのローデータを提供していません。
 
 </Accordion>
 
 <div id="im-clicking-save-close-but-twitters-configuration-is-not-saved-help" />
 
-<Accordion title="I'm clicking save & close but the X Ads configuration is not saved! help!">
+<Accordion title="「保存して閉じる」をクリックしても、X Adsの設定が保存されません。どうすればよいですか？">
 
-If your app was subscribed to another attribution provider in the past, which was used to attribute X Ads installs, the following errors below when configuring X Ads on AppsFlyer's dashboard:
+過去に別のアトリビューションプロバイダーでX Adsのインストールを計測していた場合、AppsFlyerの管理画面でX Adsを設定すると、以下のエラーが表示される場合があります。
 
-**Error: The app is associated with a different attribution provider. Please associate it with AppsFlyer.**
+**エラー：このアプリは、別のアトリビューションプロバイダーに関連付けられています。 AppsFlyerに関連付けてください。**
 
-Alternatively, the following error may also appear:  
+また、次のエラーが表示される場合もあります。  
 
 <Image align="center" alt="" src="https://files.readme.io/e7fb5a1a1ea41316b17ac59360090ea8bd6bc5eb9af7c032b1ab105d1264939d-51444645966097.png" />
 
-**Error: Error has occurred while saving X Ads configuration. Some accounts failed to update: XX Multiple provider ids to same (appid, conversionType) for event appid2872.**
+**エラー：X Adsの設定を保存する際にエラーが発生しました。一部のアカウントを更新できませんでした：XX。同じ（appid, conversionType）に複数のプロバイダーIDがあります。対象イベント：appid2872。**
 
-If the account selection does not save, this may be because the X Ads account in question was previously associated with a different provider at X Ads. To resolve this:
+アカウントの選択を保存できない場合、そのX Adsアカウントが、以前X Ads側で別のプロバイダーに関連付けられていた可能性があります。次の手順で解決します。
 
-* Contact X Ads to remove the other provider from your end
-* Select the Active Account name
-* Click **Save and Close**.
-* If this still doesn't solve the problem you will have to contact your previous measurement provider and ask to remove the past X Ads tags associated with your account.
+* X Adsに連絡し、他のプロバイダーとの関連付けを解除するよう依頼します。
+* 有効なアカウント名を選択します。
+* <strong>「保存して閉じる」</strong>をクリックします。
+* 解決しない場合は、以前の計測プロバイダーに連絡し、アカウントに関連付けられた過去のX Adsタグを削除するよう依頼してください。
 
 </Accordion>
 
 <div id="how-can-i-set-up-retargeting-campaigns-with-twitter" />
 
-<Accordion title="How can I set up retargeting campaigns with X Ads?">
+<Accordion title="X Adsのリターゲティングキャンペーンは、どのように設定しますか？">
 
-For details on how to configure an X Ads Retargeting Campaign, click here.
+X Adsのリターゲティングキャンペーンの詳しい設定方法は、こちらを参照してください。
 
 </Accordion>
 
 <div id="does-retargeting-affect-inapp-events-sending-to-twitter" />
 
-<Accordion title="Does retargeting affect in-app events sent to X Ads?">
+<Accordion title="リターゲティングは、X Adsに送信するアプリ内イベントに影響しますか？">
 
-Yes. If retargeting is turned on, AppsFlyer doesn't send the af\_app\_opened event postbacks to X Ads, as per X Ads' request.  
-Note that even if the X Ads setup window allows this selection, the af\_app\_opened postbacks are not sent with retargeting.
+はい。リターゲティングが有効な場合、X Adsの要請に従い、AppsFlyerはaf\_app\_openedイベントのポストバックをX Adsに送信しません。  
+X Adsの設定画面で選択できる場合でも、リターゲティングではaf\_app\_openedのポストバックは送信されません。
 
 </Accordion>
 
 <div id="how-can-i-stop-measuring-twitter-attributions" />
 
-<Accordion title="How can I stop measuring X Ads attributions?">
+<Accordion title="X Adsのアトリビューション計測を停止するには、どうすればよいですか？">
 
-To deactivate the integration with X Ads, uncheck all accounts and click **Save & Close**.
+X Adsとの連携を無効にするには、すべてのアカウントの選択を解除し、<strong>「保存して閉じる」</strong>をクリックします。
 
 </Accordion>
 
 <div id="can-an-agency-measure-twitter-attributions-for-advertisers" />
 
-<Accordion title="Can an agency measure X Ads attributions for advertisers?">
+<Accordion title="代理店は、広告主のX Adsアトリビューションを計測できますか？">
 
-Yes!  
-To establish the connection between AppsFlyer and X Ads, the advertiser MUST select an active account in the X Ads partner page on AppsFlyer's dashboard, so at least one X Ads account is checked.  
-Afterwards, the agency needs to connect its X Ads account directly from its own agency dashboard.
+はい。  
+AppsFlyerとX Adsを接続するには、広告主がAppsFlyer管理画面のX Adsパートナーページで、有効なアカウントを少なくとも1つ選択する必要があります。  
+その後、代理店が自社の代理店ダッシュボードからX Adsアカウントを直接接続します。
 
 </Accordion>
 
 <div id="can-an-agency-configure-inapp-events-for-twitter" />
 
-<Accordion title="Can an agency configure in-app events for X Ads?">
+<Accordion title="代理店はX Adsのアプリ内イベントを設定できますか？">
 
-Agencies cannot configure in-app events for X Ads. Similar to Meta ads, these must be configured by the Advertiser.
+代理店は、X Adsのアプリ内イベントを設定できません。 Meta Adsと同様に、広告主が設定する必要があります。
 
 </Accordion>
 
 <div id="for-how-long-do-you-keep-twitter-s-userlevel-data" />
 
-<Accordion title="For how long do you keep X Ads user-level data?">
+<Accordion title="X Adsのユーザーレベルデータは、どのくらいの期間保持されますか？">
 
-X Ads requires attribution providers to delete their user-level data 3 months after the install. This means that the events performed by these users 3 months after they install the app are counted as organic.
+X Adsは、インストールから3か月後に、アトリビューションプロバイダーがユーザーレベルデータを削除することを求めています。そのため、アプリのインストールから3か月が経過した後にユーザーが実行したイベントは、オーガニックとしてカウントされます。
 
-Past aggregate data remains the same.
+過去の集計データは変わりません。
 
 </Accordion>
 
 <div id="why-do-i-see-duplicated-cost-data" />
 
-<Accordion title="Why do I see duplicated cost data?">
+<Accordion title="コストデータが重複して表示されるのはなぜですか？">
 
-When you set up a campaign in X Ads, you can add multiple apps to the campaign. When X Ads reports the cost, the total campaign cost data displays under each app in AppsFlyer, and is not divided per app.
+X Adsでは、キャンペーンの設定時に、1つのキャンペーンに複数のアプリを追加できます。 X Adsがコストを報告すると、AppsFlyerでは、キャンペーンの総コストがアプリごとに分割されず、各アプリに表示されます。
 
-For example, if you run one campaign that costs $1,000 for both an Android and iOS app, then a cost of $1,000 displays in the AppsFlyer dashboard under both the Android and iOS apps. The cost is not split, for example, to $500 each.
+たとえば、AndroidアプリとiOSアプリで、コスト$1,000のキャンペーンを1つ運用した場合、AppsFlyer管理画面では、AndroidとiOSの両方のアプリに$1,000と表示されます。それぞれ$500のように、コストが分割されることはありません。
 
-To avoid cost duplication, it is recommended that you define only one app per line item/campaign.
+コストの重複を防ぐため、ラインアイテム / キャンペーンごとに、アプリを1つのみ設定することをお勧めします。
 
 </Accordion>
 
 <div id="im-trying-to-link-my-twitter-account-with-appsflyer-but-i-get-an-error-message" />
 
-<Accordion title="I'm trying to link my X Ads account with AppsFlyer, but I get an error message">
+<Accordion title="X AdsアカウントをAppsFlyerに接続しようとすると、エラーメッセージが表示されます。">
 
-Your X Ads account needs to be an active Ad Account to receive attribution data from AppsFlyer.
+AppsFlyerからアトリビューションデータを受信するには、X Adsアカウントが有効な広告アカウントである必要があります。
 
-**To solve this issue:**
+**次の手順で解決します。**
 
-1. Log out of X Ads.
-2. In AppsFlyer, from the side menu, select **Collaborate > Partner Integrations >** **Active Integrations.**
-3. Search for X Ads and select it. The partner setup window opens.
-4. In the **Integration** tab, click on **Activate partner**.
-5. Click on **Login with X Ads**,  
-   a X Ads login window opens.
-6. Sign in with your X Ads Account.
+1. X Adsからログアウトします。
+2. AppsFlyerのサイドメニューで、**連携 > パートナー連携 >** **有効な連携**を選択します。
+3. X Adsを検索して選択します。パートナーの設定画面が開きます。
+4. **連携**タブで、<strong>「パートナーを有効化」</strong>をクリックします。
+5. <strong>「X Adsでログイン」</strong>をクリックします。  
+   X Adsのログイン画面が開きます。
+6. X Adsアカウントでログインします。
 
 </Accordion>
 
-## Discrepancies between X Ads and AppsFlyer
+<div id="discrepancies-between-x-ads-and-appsflyer" />
 
-Although we work closely with X Ads, discrepancies might appear between the X Ads dashboard and the AppsFlyer dashboard/reports.
+## X AdsとAppsFlyerのデータの差異
 
-These are the common reasons for such discrepancies that advertisers should be aware of:
+AppsFlyerはX Adsと緊密に連携していますが、X Adsのダッシュボードと、AppsFlyerのダッシュボード・レポートとの間に差異が生じる場合があります。
 
-| Cause | X Ads | AppsFlyer |
+広告主の皆様にご理解いただきたい、主な原因は以下のとおりです。
+
+| 原因 | X Ads | AppsFlyer |
 | --- | --- | --- |
-| **Attribution window** | X Ads allows its users to configure the attribution window and supports both click-through and view-through attributions. By default - 14 days click-through and 1 day view-through. | If you have not configured the AppsFlyer attribution lookback window for X Ads with the same values as in X Ads, discrepancies may occur. |
-| **Multi-channel source attribution** | X Ads attribution works as specified above regardless of other sources. | AppsFlyer uses last click attribution (more information about AppsFlyer attribution available <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">here</Anchor>). |
-| **Timezone differences** | X Ads timezone is defined by the advertiser's app configured timezone. | AppsFlyer's default timezone is UTC±00:00, but can be set to any timezone by the advertiser. |
-| **Install time differences** | X Ads shows installs based on the click time (referred to as "engagement time"). | AppsFlyer displays the time of the first app open. |
-| **Attribution touch type** | X Ads attribution is based on their own clicks and impressions. | AppsFlyer gives priority to click-through attribution over view-through attribution. If X Ads counts an impression and AppsFlyer is aware of an additional click within the click-through attribution window, the click from another source is attributed on AppsFlyer's dashboard. On X Ads, the impression is attributed and is presented on their dashboard. |
-| **X Ads data sharing settings** | X Ads allows its users to NOT <Anchor target="_blank" href="https://twitter.com/settings/account/personalization">share their personal data with third parties</Anchor>. This data includes ads they interact with.<br /><br />The stats on X Ads dashboard reflect all engagements, including the users who have opted out from sharing the data. | AppsFlyer shows the aggregate data of these X Ads users, but does not report their user-level raw data (more <Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-setup-guide-overview#x広告のエンドユーザープライバシー">details</Anchor>). |
-| **X Ads re-engagement logic** | X Ads counts unique users. If a user re-engages more than once as a result of the same campaign, X Ads shows these engagements as one conversion. | AppsFlyer counts each re-engagement instance, and therefore, in a similar case, shows these engagements as multiple conversions. |
+| **アトリビューション期間** | X Adsではアトリビューション期間を設定でき、クリックスルーとビュースルーの両方に対応しています。デフォルトは、クリックスルーが14日、ビュースルーが1日です。 | AppsFlyerでX Adsのアトリビューションルックバック期間を、X Adsと同じ値に設定していない場合、差異が生じる可能性があります。 |
+| **複数チャネル間のアトリビューション** | X Adsは、他のメディアソースにかかわらず、上記の方法でアトリビューションを行います。 | AppsFlyerは、ラストクリックアトリビューションを使用します（詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">こちら</Anchor>を参照してください）。 |
+| **タイムゾーンの違い** | X Adsのタイムゾーンは、広告主がアプリに設定したタイムゾーンに基づきます。 | AppsFlyerのデフォルトタイムゾーンはUTC±00:00ですが、広告主が任意のタイムゾーンに変更できます。 |
+| **インストール時刻の違い** | X Adsは、クリック時刻（「エンゲージメント時刻」）を基準にインストールを表示します。 | AppsFlyerは、アプリの初回起動時刻を表示します。 |
+| **アトリビューションの接触タイプ** | X Adsは、自社のクリックとインプレッションに基づいてアトリビューションを行います。 | AppsFlyerは、ビュースルーよりもクリックスルーのアトリビューションを優先します。 X Adsがインプレッションをカウントしていても、クリックスルーアトリビューション期間内に他のメディアソースのクリックをAppsFlyerが検出した場合、AppsFlyerの管理画面では、そのクリックにアトリビューションします。 X Adsは、自社のインプレッションにアトリビューションし、そのダッシュボードに表示します。 |
+| **X Adsのデータ共有設定** | X Adsでは、ユーザーが<Anchor target="_blank" href="https://twitter.com/settings/account/personalization">サードパーティとの個人データの共有</Anchor>を拒否できます。これには、ユーザーがエンゲージした広告の情報も含まれます。<br /><br />X Adsのダッシュボードの統計には、データ共有を拒否したユーザーも含め、すべてのエンゲージメントが反映されます。 | AppsFlyerは、これらのX Adsユーザーの集計データを表示しますが、ユーザーレベルのローデータは報告しません（<Anchor target="_blank" href="/marketers/ja/docs/x-ads-formerly-twitter-ads-setup-guide-overview#x-adsのユーザープライバシー">詳細</Anchor>）。 |
+| **X Adsのリエンゲージメントの集計方法** | X Adsは、ユニークユーザー数をカウントします。同じキャンペーンによってユーザーが複数回リエンゲージメントした場合、X Adsは1件のコンバージョンとして表示します。 | AppsFlyerは、リエンゲージメントの発生ごとにカウントするため、同じケースでも複数のコンバージョンとして表示します。 |
 
-> 📘 **Note**
+<div id="note-1" />
+
+> 📘 **注意**
 >
-> As a result of <Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud">AppsFlyer's Validation Rules</Anchor>, results may differ in the dashboards as some installs are shown in X Ads and are not shown in the AppsFlyer dashboard.
+> <Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud">AppsFlyerの検証ルール</Anchor>によって、X Adsには表示されるインストールの一部がAppsFlyerのダッシュボードには表示されず、結果に差異が生じる場合があります。
 
-<div data-zendesk-anchors="twitter-ads-faq-and-discrepancies=x-ads-faq-and-discrepancies h_01HE7S15F9YR28FBA1TYCE3N0X=x-ads-faq-and-discrepancies h_01HE7S15F9NSQJSP268B0WF0JP=who-can-perform-the-twitter-setup-on-appsflyer h_01HE7S15F9PFZ8CATJC5YWC6QP=what-happens-if-no-twitter-accounts-are-selected-for-attributing-on-appsflyer h_01HE7S15F989Y94YFJ7TGK7QN5=do-the-account-owner-and-the-team-members-see-the-same-twitter-data h_01HE7S15F9GNWTK2N50GAHN52Q=how-do-i-disconnect-twitter-from-appsflyer h_01HE7S15F9CE4F29R97EVCG791=is-it-possible-to-attribute-installs-to-multiple-twitter-accounts h_01HE7S15F9G4M44CB2Q1KQMJPJ=any-special-instructions-for-agencies h_01HE7S15F9VG8XMJE7YSNN245P=note h_01HE7S15F9A7BBAW8BNN6H4AKQ=do-you-make-twitters-raw-data-available-to-agencies h_01HE7S15F9MM26SGKMAPGDH9F8=im-clicking-save-close-but-twitters-configuration-is-not-saved-help h_01HE7S15F923NKTTCS3Z1C40B5=how-can-i-set-up-retargeting-campaigns-with-twitter h_01HE7S15F931EWS48QVCQYPBCH=does-retargeting-affect-inapp-events-sending-to-twitter h_01HE7S15F98VN1TS99751S34C5=how-can-i-stop-measuring-twitter-attributions h_01HE7S15F9MEKBKAQ3NA76TFKY=can-an-agency-measure-twitter-attributions-for-advertisers h_01HE7S15F921V3T885F39VSPCQ=can-an-agency-configure-inapp-events-for-twitter for-how-long-do-you-keep-twitter%E2%80%99s-userlevel-data=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F90RXSWJ7HV3GSJB65=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F9B39KV628NSD29P6P=why-do-i-see-duplicated-cost-data h_01HE7S15F9N3CCJEMAD2QB38F9=im-trying-to-link-my-twitter-account-with-appsflyer-but-i-get-an-error-message discrepancies-between-twitter-and-appsflyer=discrepancies-between-x-ads-and-appsflyer h_01HE7S15F9YWCY883DP9TEGQXK=discrepancies-between-x-ads-and-appsflyer h_01HE7S15FAPS2696J3KQG3P3ME=note-1" />
+<div data-zendesk-anchors="twitter-ads-faq-and-discrepancies=x-ads%E3%81%AE%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%81%A8%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%B7%AE%E7%95%B0 h_01HE7S15F9YR28FBA1TYCE3N0X=x-ads%E3%81%AE%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%81%A8%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%B7%AE%E7%95%B0 h_01HE7S15F9NSQJSP268B0WF0JP=who-can-perform-the-twitter-setup-on-appsflyer h_01HE7S15F9PFZ8CATJC5YWC6QP=what-happens-if-no-twitter-accounts-are-selected-for-attributing-on-appsflyer h_01HE7S15F989Y94YFJ7TGK7QN5=do-the-account-owner-and-the-team-members-see-the-same-twitter-data h_01HE7S15F9GNWTK2N50GAHN52Q=how-do-i-disconnect-twitter-from-appsflyer h_01HE7S15F9CE4F29R97EVCG791=is-it-possible-to-attribute-installs-to-multiple-twitter-accounts h_01HE7S15F9G4M44CB2Q1KQMJPJ=any-special-instructions-for-agencies h_01HE7S15F9VG8XMJE7YSNN245P=%E6%B3%A8%E6%84%8F h_01HE7S15F9A7BBAW8BNN6H4AKQ=do-you-make-twitters-raw-data-available-to-agencies h_01HE7S15F9MM26SGKMAPGDH9F8=im-clicking-save-close-but-twitters-configuration-is-not-saved-help h_01HE7S15F923NKTTCS3Z1C40B5=how-can-i-set-up-retargeting-campaigns-with-twitter h_01HE7S15F931EWS48QVCQYPBCH=does-retargeting-affect-inapp-events-sending-to-twitter h_01HE7S15F98VN1TS99751S34C5=how-can-i-stop-measuring-twitter-attributions h_01HE7S15F9MEKBKAQ3NA76TFKY=can-an-agency-measure-twitter-attributions-for-advertisers h_01HE7S15F921V3T885F39VSPCQ=can-an-agency-configure-inapp-events-for-twitter for-how-long-do-you-keep-twitter%E2%80%99s-userlevel-data=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F90RXSWJ7HV3GSJB65=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F9B39KV628NSD29P6P=why-do-i-see-duplicated-cost-data h_01HE7S15F9N3CCJEMAD2QB38F9=im-trying-to-link-my-twitter-account-with-appsflyer-but-i-get-an-error-message discrepancies-between-twitter-and-appsflyer=x-ads%E3%81%A8appsflyer%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%B7%AE%E7%95%B0 h_01HE7S15F9YWCY883DP9TEGQXK=x-ads%E3%81%A8appsflyer%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%B7%AE%E7%95%B0 h_01HE7S15FAPS2696J3KQG3P3ME=%E6%B3%A8%E6%84%8F-1" />

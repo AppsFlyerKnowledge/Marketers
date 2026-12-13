@@ -1,5 +1,5 @@
 ---
-title: SDKのプライバシー保護メソッド
+title: ユーザーのプライバシーを保護するSDKメソッドの活用
 metadata:
   keywords:
     - Advertisers
@@ -18,110 +18,110 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-20T11:14:36Z'
-  edited_at: '2026-10-14T09:30:37Z'
+  edited_at: '2026-11-26T15:05:27Z'
   id: 360001422989
   locale: ja
   section: Preserve user privacy
   section_id: 6551440878097
   url: https://support.appsflyer.com/hc/ja/articles/360001422989
 ---
-> **概要：** AppsFlyer SDKで利用できるユーザーのプライバシー保護が可能な複数のメソッドに関して説明します。
+> **At a glance:** AppsFlyer SDKが提供するメソッドを1つ、または複数組み合わせて、ユーザーのプライバシーを保護できます。
 
-<div id="note" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> 本記事で紹介する情報は、アプリ開発者が、アプリ所有者、アドネットワーク、ソーシャルネットワークとのユーザー関連データの共有を制御するために利用可能な方法についての知見を提供することのみを目的としています。**記事には、COPPAやGDPRなどのプライバシー規制や、特定のプライバシー保護規制の遵守に関するガイダンスは含まれていません。**
+> **注意**
+>
+> この記事では、アプリ開発者が、アプリ所有者、アドネットワーク、ソーシャルネットワークへのユーザー関連データの共有を管理するために利用できるメソッドについてのみ説明します。**この記事は、COPPAやGDPRなどのプライバシー関連法令、または特定のプライバシー保護規制への準拠方法を案内するものではありません。**
 
-AppsFlyer SDKは、ユーザーのプライバシーを保護し、データを管理するためのいくつかの方法をアプリ所有者に提供します。この記事では、これらの方法を探り、ユーザーデータにどのような影響を与えるか、また、アトリビューションを許可しながらユーザーのプライバシーを保護するために使用する方法を検証します。
+AppsFlyer SDKには、アプリ所有者がユーザーのプライバシーを保護し、データを管理するためのメソッドが複数用意されています。この記事では、各メソッドがユーザーデータに与える影響と、アトリビューションを可能にしながらユーザーのプライバシーを保護するための使い方を説明します。
 
-使用したいオプションを検討し、Dev Hubの実装情報を開発者と共有してください。
+使用する方法を検討したうえで、Dev Hubの実装情報を開発担当者に共有してください。
 
-それではここからそれぞれの方法について説明します。
+以下で、それぞれのメソッドを説明します。
 
 <div id="use-start-and-stop-methods" />
 
-## 初期化と停止メソッドの仕様
+## startメソッドとstopメソッドの使用
 
-SDKは、初期化（`start`）メソッドが呼び出された後にのみ、インストールとアプリ内イベントをAppsFlyerに送信します。`start` の呼び出しに先行するイベントは、SDKによってレポートされません。同様に、`start` の呼び出しが、`stop` メソッドの呼び出しによって取り消された場合、それ以降イベントは送信されません。
+SDKは、`start`メソッドが呼び出された後にのみ、インストールとアプリ内イベントをAppsFlyerに送信します。 `start`を呼び出す前に発生したイベントは、SDKから送信されません。また、`start`の呼び出し後に`stop`メソッドでSDKの動作を停止すると、それ以降のイベントは送信されません。
 
 <div id="impact-on-attribution" />
 
 ### アトリビューションへの影響
 
-アトリビューションは、次の場合には発生**しません**：
+以下の場合、アトリビューションは**行われません**。
 
-* `start` メソッドがコールされていない場合
-* `stop` メソッドが、前の [start] を元に戻すために呼び出される場合
+* `start`メソッドが呼び出されていない場合。
+* 開始済みのSDKを停止するために、`stop`メソッドが呼び出された場合。
 
 <div id="common-use-cases" />
 
-### 一般的な使用例
+### 主な使用例
 
 | 使用例 | 説明 |
 | --- | --- |
-| 起動時のオプトインまたはオプトアウト | 初回起動時にユーザーがデータ共有に同意した後、`start` をコールします。  <br />ユーザーがデータ共有に同意しない場合は、  <br />`start` をコールしません。 |
-| セッションのオプトアウト | すべてのアプリセッションで同意を求め、それに応じて `start` を呼び出すか、呼び出さないかを選びます。 |
-| ワンタイムオプトアウト（ユーザーがオプトインした後、オプトアウトすることを決定した場合） | `stop` を呼び出して、SDKが今後のイベントを送信するのを停止します。 |
+| 起動時にデータ共有への同意を確認する場合 | 初回起動時にユーザーがデータ共有に同意した後で、`start`を呼び出します。  <br />ユーザーがデータ共有に同意しない場合は、  <br />`start`を呼び出しません。 |
+| セッションごとにデータ共有への同意を確認する場合 | アプリのセッションごとに同意を確認し、その結果に応じて`start`を呼び出すかどうかを決めます。 |
+| 同意済みのユーザーが、その後データ共有への同意を撤回した場合 | `stop`を呼び出し、それ以降のSDKからのイベント送信を停止します。 |
 
 <div id="developer-reference" />
 
 ### 開発者向けリファレンス
 
-開始 / 停止メソッドの使用方法に関する開発者リファレンスとドキュメントは、以下を参照してください：
+startメソッドとstopメソッドの使い方は、以下の開発者向けリファレンスとドキュメントをご覧ください。
 
 <Tabs>
 <Tab title="Android">
 
-[開始を使用して、インストールイベントのみを共有する](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#use-start-to-share-only-the-install-event)
+[startを使用してインストールイベントのみを共有する方法](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#use-start-to-share-only-the-install-event)
 
 </Tab>
 
 <Tab title="iOS">
 
-[開始を使用して、インストールイベントのみを共有する](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#use-start-to-share-only-the-install-event)
+[startを使用してインストールイベントのみを共有する方法](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#use-start-to-share-only-the-install-event)
 
 </Tab>
 </Tabs>
 
 <div id="prevent-sharing-data-with-networks" />
 
-## ネットワークとのデータ共有を防ぐ
+## アドネットワークへのデータ共有の停止
 
-アドネットワークまたはセルフレポーティングネットワーク（SRN媒体）との連携時に、そのパートナーとユーザーレベルの情報を共有するかどうかを選択できます。SDKでは、この `setSharingFilterForPartners` メソッドを使用して、**エンドユーザーの好みに応じて**、すべてまたは一部のパートナーとのデータ共有をさらにフィルター処理できます。
+アドネットワークやSelf-Reporting Network（SRN）との連携時に、そのパートナーとユーザーレベルの情報を共有するかどうかを選択できます。 SDKでは、`setSharingFilterForPartners`メソッドを使い、**エンドユーザーの意向に応じて**、すべてのパートナー、または一部のパートナーへのデータ共有をさらに制限できます。
 
-この方法を使用すると、AppsFlyerは、ポストバック、API、ローデータレポートなど、いかなる手段によっても、除外されたパートナーとのユーザーデータの共有を無効にします。
+このメソッドを使用すると、AppsFlyerは、除外したパートナーへのユーザーデータの共有を、ポストバック、API、ローデータレポートなど、すべての手段で停止します。
 
 <div id="impact-on-attribution-1" />
 
 ### アトリビューションへの影響
 
-* **除外されたアドネットワーク** <strong>（SRN以外）</strong>からのインストールはAppsFlyerにアトリビューションされますが、アドネットワークにはいかなる形式や方法でも通知されません。
-* **除外されたSRN**からのインストールはアトリビューションされず、そのデータは連携済みパートナーと共有されません。
+* <strong>除外したアドネットワーク（SRN以外）</strong>からのインストールはAppsFlyerでアトリビューションされますが、そのアドネットワークには、いかなる方法でも通知されません。
+* **除外したSRN**からのインストールはアトリビューションされず、そのデータは連携済みパートナーに共有されません。この制限は**アドバンスSRN**には適用されず、アトリビューションは引き続き可能です。ただし、共有フィルターにより、インストール、リエンゲージメント、アプリ内イベントはそのSRNに送信されません。
 
-  <div id="note-1" />
-
-  > 📘 **注意**
+  > 📘 **Note**
   >
-  > AppsFlyerは、お客様のデータ取得から除外されたSRNのエンゲージメントデータをアトリビューションすることはできません。
+  > **注意**
+  >
+  > AppsFlyerは、データの共有先から除外されたSRNのエンゲージメントデータをアトリビューションに使用できません。
 
 
 <div id="developer-reference-1" />
 
 ### 開発者向けリファレンス
 
-サードパーティとのデータ共有を防ぐ方法に関する開発者向けリファレンスとドキュメントは、以下を参照してください：
+サードパーティへのデータ共有を停止する方法は、以下の開発者向けリファレンスとドキュメントをご覧ください。
 
 <Tabs>
 <Tab title="Android">
 
-[第三者とのデータ共有の防止](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#prevent-sharing-data-with-third-parties)
+[サードパーティへのデータ共有の停止](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#prevent-sharing-data-with-third-parties)
 
 </Tab>
 
 <Tab title="iOS">
 
-[第三者とのデータ共有の防止](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#prevent-sharing-data-with-third-parties)
+[サードパーティへのデータ共有の停止](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#prevent-sharing-data-with-third-parties)
 
 </Tab>
 </Tabs>
@@ -130,32 +130,47 @@ SDKは、初期化（`start`）メソッドが呼び出された後にのみ、�
 
 ## ユーザー情報の匿名化
 
-`anonymizeUser` メソッドを使用して、すべてのユーザー識別情報の削除をAppsFlyerに指示するようにSDKを設定できます。この場合、SDKはインストールイベントとアプリ内イベントをAppsFlyerに送信し、そこですべての識別情報が削除またはハッシュ化されます。
+SDKの`anonymizeUser`メソッドを使うと、ユーザーを識別できるすべての情報を除去するようAppsFlyerに指示できます。この場合、SDKはインストールとアプリ内イベントをAppsFlyerに送信し、AppsFlyer側で識別情報を以下のように削除またはハッシュ化します。
 
-* **削除：** 個人識別子 (GAID、IDFA、IDFV、CUID)
-* **暗号化：** AppsFlyer IDおよびIPアドレス
+* **削除：** 個人識別子（GAID、IDFA、IDFV、CUID）
+* **ハッシュ化：** AppsFlyer ID、IPアドレス
 
-次の図は、匿名化（削除とハッシュ）後のローデータの行の例を示しています。
+以下の画像は、匿名化（削除およびハッシュ化）後のローデータの1行を示した例です。
 
-<Image align="center" alt="" src="https://files.readme.io/5cae15ee0e38c84b2f9876d0dca2145543e83e624933ca138017da5206e7a834-35847868223633.png" />
+<Image align="center" alt="匿名化後に削除・ハッシュ化されたフィールドを示すローデータの行の例" src="https://files.readme.io/5cae15ee0e38c84b2f9876d0dca2145543e83e624933ca138017da5206e7a834-35847868223633.png" />
 
 <div id="impact-on-attribution-2" />
 
 ### アトリビューションへの影響
 
-`start` を呼び出す前に `anonymizeUser` を呼び出すと、アトリビューション計測はされません。すべてのアプリ内イベントは、ダッシュボードに応じてオーガニックとしてカウントされるか、完全に無視され表示されません。
+`start`を呼び出す前に`anonymizeUser`を呼び出すと、アトリビューションにデバイス識別子やデバイスのIPアドレスを使用できなくなります。そのため、これらの識別子に基づく通常のアトリビューションは行われません。
 
-<div id="note-2" />
+ただし、デバイス識別子に依存しない以下の方法では、引き続きアトリビューションが可能です。
 
-> 👍 **ヒント**
+* <Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アトリビューション">Self-Reporting Network（SRN）によるアトリビューション</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">確率論的モデリング（PMOD）</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#install-referrer-android-only">リファラに基づくアトリビューション</Anchor>
+
+通常の識別子を使ってインストールイベントをアトリビューションするには、**SDKがインストールイベントをAppsFlyerに送信できたことを確認してから**、`anonymizeUser`を呼び出してください。
+
+この順序で処理すると、以下のようになります。
+
+* インストールイベントは通常どおりアトリビューションできます。
+* `anonymizeUser`の呼び出し後に発生したアプリ内イベントは、**識別子を含めずに**送信されます。
+
+その結果、これらのアプリ内イベントは、レポートの取得方法に応じて**オーガニック**として集計されるか、**集計対象外**になります。
+
+> 📘 **Note**
 >
-> インストールイベントをアトリビューションするには、SDKがインストールイベントをAppsFlyerに送信したことを確認してから、`anonymizeUser` ファンクションをコールします。このフローにより、インストール後に発生したアプリ内イベントは識別子なしで送信され、その結果、アトリビューションされません。
+> **注意**
+>
+> 匿名化モードでは、<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アトリビューション">SRN</Anchor>、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#probabilistic-modeling">確率論的モデリング（PMOD）</Anchor>、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model#install-referrer-android-only">リファラに基づくアトリビューション</Anchor>がサポートされています。対象には、<Anchor target="_blank" href="/marketers/ja/docs/basic-sdk-integration-guide#google-play-install-referrer">Google Play Install Referrer</Anchor>、その他のストアのリファラ（<Anchor target="_blank" href="/marketers/ja/docs/set-up-multi-store-android-attribution#referrer-implementation-thirdparty-android-app-stores">Xiaomi、Huawei、</Anchor><Anchor target="_blank" href="/marketers/ja/docs/set-up-appsflyer-preload-referrer-attribution#samsungのプリロードリファラ">Samsung</Anchor>など）、<Anchor target="_blank" href="/marketers/ja/docs/set-up-appsflyer-preload-referrer-attribution?utm_source=chatgpt.com">AppsFlyerのプリロードリファラ</Anchor>が含まれます。
 
 <div id="developer-reference-2" />
 
 ### 開発者向けリファレンス
 
-ユーザー情報を匿名化する方法については、開発者向けリファレンスとドキュメントを参照してください：
+ユーザー情報を匿名化する方法は、以下の開発者向けリファレンスとドキュメントをご覧ください。
 
 <Tabs>
 <Tab title="Android">
@@ -173,35 +188,35 @@ SDKは、初期化（`start`）メソッドが呼び出された後にのみ、�
 
 <div id="remove-specific-device-identifiers" />
 
-## 特定のデバイス識別子を削除
+## 特定のデバイス識別子の収集・送信の停止
 
-SDKが特定のデバイス識別子を収集してAppsFlyerに送信するのを防ぐことができます。この `anonymizeUser` メソッドの使用とは対照的に、特定の識別子を無効にすると、保持したい識別子を決定できます。
+特定のデバイス識別子をSDKが収集してAppsFlyerに送信しないように設定できます。 `anonymizeUser`メソッドとは異なり、個別の識別子を無効にする方法では、どの識別子を保持するかを選べます。
 
-SDK APIには、識別子を無効にする次のメソッドが含まれています。
+SDK APIには、識別子を無効にするための以下のメソッドがあります。
 
 <div id="android-identifiers" />
 
-### Android識別子
+### Androidの識別子
 
 | メソッド | 無効になる識別子 |
 | --- | --- |
-| `setdisableadvertisingIdentifiers` | <ul><li>Google Advertising ID (GAID)</li><li>Open Anonymous Device Identifier (OAID)</li><li>Amazon Advertising ID (AAID)</li></ul> |
+| [`setdisableadvertisingIdentifiers`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setdisableadvertisingidentifiers) | <ul><li>Google広告ID（GAID）</li><li>Open Anonymous Device Identifier（OAID）</li><li>Amazon広告ID（AAID）</li></ul> |
 | [`setcollectoaid`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectoaid) | Open Anonymous Device Identifier (OAID) |
 
 <div id="ios-identifiers" />
 
-### iOS識別子
+### iOSの識別子
 
 | メソッド | 無効になる識別子 |
 | --- | --- |
-| `disableAdvertisingIdentifier` | IDFA (iOS 13 以下) |
-| `disableIDFVCollection` | IDFV |
+| [`disableAdvertisingIdentifier`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableadvertisingidentifier) | IDFA（iOS 13以前） |
+| [`disableIDFVCollection`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableidfvcollection) | IDFV |
 
 <div id="developer-reference-3" />
 
 ### 開発者向けリファレンス
 
-特定のデバイス識別子を削除する方法に関して、開発者向けリファレンスとドキュメントについては、以下をご参照ください：
+特定のデバイス識別子の収集・送信を停止する方法は、以下の開発者向けリファレンスとドキュメントをご覧ください。
 
 <Tabs>
 <Tab title="Android">
@@ -217,10 +232,10 @@ SDK APIには、識別子を無効にする次のメソッドが含まれてい�
 </Tab>
 </Tabs>
 
-<div id="note-3" />
-
-> 📘 **AppsFlyerのプライバシーについて質問がありますか?**
+> 📘 **Note**
 >
-> お客様とAppsFlyerの間のプライバシー関係は、 [データ処理に関するAppsFlyer Statement](https://www.appsflyer.com/legal/processing-customer-data/)に準拠します。本声明に関するご質問、または当社のデータ保護責任者へのお問い合わせは、 [dpo@appsflyer.com](mailto:dpo@appsflyer.com) までEメールでお問い合わせください。
+> **AppsFlyerのプライバシーに関するお問い合わせ**
+>
+> お客様とAppsFlyerの間のプライバシーに関する取り決めは、[AppsFlyerのデータ処理に関する声明](https://www.appsflyer.com/legal/processing-customer-data/)に基づきます。この声明に関するご質問やデータ保護責任者へのご連絡は、[dpo@appsflyer.com](mailto:dpo@appsflyer.com)までメールでお問い合わせください。
 
-<div data-zendesk-anchors="h_01HKD1N2C8G348DPPG41HMC15J=%E6%B3%A8%E6%84%8F use-start-and-stop-methods=%E5%88%9D%E6%9C%9F%E5%8C%96%E3%81%A8%E5%81%9C%E6%AD%A2%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%AE%E4%BB%95%E6%A7%98 h_01HKD1N2C8V0SP1NG8W2EJPRQZ=%E5%88%9D%E6%9C%9F%E5%8C%96%E3%81%A8%E5%81%9C%E6%AD%A2%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%AE%E4%BB%95%E6%A7%98 impact-on-attribution=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF h_01HKD1N2C80QAJSNE83SD45DJA=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF common-use-cases=%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E7%94%A8%E4%BE%8B h_01HKD1N2C8YHWYARRAGX1TD6DM=%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E7%94%A8%E4%BE%8B developer-reference=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 h_01HKM6VNJFCW77F2268XXDF65Q=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 prevent-sharing-data-with-networks=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%A8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89%E3%82%92%E9%98%B2%E3%81%90 h_01HKD1N2C8ASV10XWY33R972MC=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%A8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89%E3%82%92%E9%98%B2%E3%81%90 impact-on-attribution::aa0a9f9e=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-1 h_01HKD1N2C8RA34M4TSWYCW3A9F=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-1 h_01HKD1N2C809Y9HE99WGXZYE39=%E6%B3%A8%E6%84%8F-1 developer-reference::f2007ab7=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-1 h_01HKM6VNJFP8C7KCFSV1046H0B=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-1 anonymize-user-information=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%83%85%E5%A0%B1%E3%81%AE%E5%8C%BF%E5%90%8D%E5%8C%96 h_01HKD1N2C8CWSWK0VSXZ39MQ3D=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%83%85%E5%A0%B1%E3%81%AE%E5%8C%BF%E5%90%8D%E5%8C%96 impact-on-attribution::601baa93=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-2 h_01HKD1N2C8BFVCKD3BQS4HE75P=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-2 h_01HKD1N2C80WW9JVBBFS5QDY7T=%E3%83%92%E3%83%B3%E3%83%88 developer-reference::e4cacf1f=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-2 h_01HKM6VNJF7XPZ9ME61JG4KM9Z=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-2 remove-specific-device-identifiers=%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%AD%98%E5%88%A5%E5%AD%90%E3%82%92%E5%89%8A%E9%99%A4 h_01HKD1N2C8S3Y73AZ9J7JFDKQE=%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%AD%98%E5%88%A5%E5%AD%90%E3%82%92%E5%89%8A%E9%99%A4 android-identifiers=android%E8%AD%98%E5%88%A5%E5%AD%90 h_01HKD1N2C8HZ61XHMBC0JNTK7S=android%E8%AD%98%E5%88%A5%E5%AD%90 ios-identifiers=ios%E8%AD%98%E5%88%A5%E5%AD%90 h_01HKD1N2C8AHK4EYANG6N6ST06=ios%E8%AD%98%E5%88%A5%E5%AD%90 developer-reference::4e0971d1=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-3 h_01HKM6VNJFV0YJWV8KT23VTKKH=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-3 h_01HKD1N2C8ZZX549W0KP3V16YQ=appsflyer%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%B3%AA%E5%95%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B" />
+<div data-zendesk-anchors="use-start-and-stop-methods=start%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%A8stop%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%AE%E4%BD%BF%E7%94%A8 h_01HKD1N2C8V0SP1NG8W2EJPRQZ=start%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%A8stop%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%AE%E4%BD%BF%E7%94%A8 impact-on-attribution=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF h_01HKD1N2C80QAJSNE83SD45DJA=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF common-use-cases=%E4%B8%BB%E3%81%AA%E4%BD%BF%E7%94%A8%E4%BE%8B h_01HKD1N2C8YHWYARRAGX1TD6DM=%E4%B8%BB%E3%81%AA%E4%BD%BF%E7%94%A8%E4%BE%8B developer-reference=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 h_01HKM6VNJFCW77F2268XXDF65Q=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9 prevent-sharing-data-with-networks=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89%E3%81%AE%E5%81%9C%E6%AD%A2 h_01HKD1N2C8ASV10XWY33R972MC=%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89%E3%81%AE%E5%81%9C%E6%AD%A2 impact-on-attribution::aa0a9f9e=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-1 h_01HKD1N2C8RA34M4TSWYCW3A9F=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-1 developer-reference::f2007ab7=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-1 h_01HKM6VNJFP8C7KCFSV1046H0B=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-1 anonymize-user-information=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%83%85%E5%A0%B1%E3%81%AE%E5%8C%BF%E5%90%8D%E5%8C%96 h_01HKD1N2C8CWSWK0VSXZ39MQ3D=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%83%85%E5%A0%B1%E3%81%AE%E5%8C%BF%E5%90%8D%E5%8C%96 anonymize-impact=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-2 h_01KK93D18X4QYG87CFMZWNHSBA=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF-2 developer-reference::e4cacf1f=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-2 h_01HKM6VNJF7XPZ9ME61JG4KM9Z=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-2 remove-specific-device-identifiers=%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%AD%98%E5%88%A5%E5%AD%90%E3%81%AE%E5%8F%8E%E9%9B%86%E9%80%81%E4%BF%A1%E3%81%AE%E5%81%9C%E6%AD%A2 h_01HKD1N2C8S3Y73AZ9J7JFDKQE=%E7%89%B9%E5%AE%9A%E3%81%AE%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%AD%98%E5%88%A5%E5%AD%90%E3%81%AE%E5%8F%8E%E9%9B%86%E9%80%81%E4%BF%A1%E3%81%AE%E5%81%9C%E6%AD%A2 android-identifiers=android%E3%81%AE%E8%AD%98%E5%88%A5%E5%AD%90 h_01HKD1N2C8HZ61XHMBC0JNTK7S=android%E3%81%AE%E8%AD%98%E5%88%A5%E5%AD%90 ios-identifiers=ios%E3%81%AE%E8%AD%98%E5%88%A5%E5%AD%90 h_01HKD1N2C8AHK4EYANG6N6ST06=ios%E3%81%AE%E8%AD%98%E5%88%A5%E5%AD%90 developer-reference::4e0971d1=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-3 h_01HKM6VNJFV0YJWV8KT23VTKKH=%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-3" />

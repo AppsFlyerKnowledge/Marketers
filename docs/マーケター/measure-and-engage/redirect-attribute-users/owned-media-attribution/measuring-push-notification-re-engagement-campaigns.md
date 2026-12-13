@@ -1,5 +1,5 @@
 ---
-title: プッシュ通知の測定によるリエンゲージメントキャンペーンの測定
+title: プッシュ通知によるリエンゲージメントキャンペーンの計測
 metadata:
   keywords:
     - Re-Engagement
@@ -17,160 +17,154 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2016-01-18T10:03:11Z'
-  edited_at: '2026-10-14T09:36:08Z'
+  edited_at: '2026-11-26T15:00:35Z'
   id: 207364076
   locale: ja
   section: Owned media attribution
   section_id: 6551214397585
   url: https://support.appsflyer.com/hc/ja/articles/207364076
 ---
-> **概要：** 概要： iOSとAndroidの両方でプッシュ通知キャンペーンを計測します。
+> **At a glance:** iOSとAndroidの両方で、プッシュ通知キャンペーンを計測できます。
 
 <div id="overview" />
 
 ## 概要
 
-AppsFlyerは、すべてのプッシュ通知プロバイダーからのプッシュ通知キャンペーンの計測と、Firebase Cloud Messaging または Apple Push Notification Services (APNS) の上に直接実装されたキャンペーンの計測をサポートしています。
+AppsFlyerでは、プッシュ通知配信サービスを問わず、プッシュ通知キャンペーンを計測できます。Firebase Cloud MessagingまたはApple Push Notification Services（APNS）を直接利用して実装したキャンペーンも計測できます。
 
-連携を実装するには、次の2つの方法があります：
+連携の実装方法は2つあります。
 
-* プッシュ通知のペイロードにキーを持つ `af`afaf JSONオブジェクトを送信する（旧来の方法）
+* OneLinkリンクを使用する方法（推奨）
+* プッシュ通知のペイロードに、`af`キーを持つJSONオブジェクトを含めて送信する方法
 
-コンバージョンは、オーバービューダッシュボードのリターゲティング、または統合ビューで表示されます。
+コンバージョンは、オーバービューダッシュボードの［リターゲティング］ビューまたは［統合］ビューで確認できます。
 
 <div id="how-does-it-work" />
 
-## 仕組み
+## 計測の仕組み
 
-この記事の手順を完了すると、アプリは次のように動作します：
+この記事の手順を完了すると、アプリは以下の流れで動作します。
 
-2. アプリユーザーはプッシュ通知を受信し、それをクリックします。
-3. アプリが読み込まれ、AppsFlyer SDK が起動します。
-4. SDKが、アプリを開いたプッシュ通知のペイロードを処理します。
-5. SDKが、アトリビューションデータを抽出し、AppsFlyerに送信します。
+1. ペイロードにOneLinkリンク**または**`af`キーを含むプッシュ通知を送信します。
+2. ユーザーがプッシュ通知を受け取り、タップします。
+3. アプリが起動し、AppsFlyer SDKが動作を開始します。
+4. SDKが、アプリの起動元となったプッシュ通知のペイロードを処理します。
+5. SDKがアトリビューションデータを抽出し、AppsFlyerに送信します。
 
-OneLinkに、アプリ内の特定の画面にユーザーをルーティングするように設定されている場合、ディープリンクフローがトリガーされます。
+OneLinkを使用する場合、ユーザーをアプリ内の特定の画面に誘導するように設定していると、ディープリンクの処理が開始されます。
 
 <div id="prerequisites" />
 
 ## 前提条件
 
-続行する前に、アプリに <Anchor target="_blank" href="/marketers/ja/docs/basic-sdk-integration-guide">AppsFlyer SDKが実装</Anchor>されており、<strong>かつ、</strong>プッシュ通知を受信できることを確認してください。
+作業を始める前に、アプリに<Anchor target="_blank" href="/marketers/ja/docs/basic-sdk-integration-guide">AppsFlyer SDKが実装されており</Anchor>、**かつ**プッシュ通知を受信できることを確認してください。
 
 <div id="steps" />
 
-## ステップ
+## 設定手順
 
-プッシュ通知の計測を設定するには、次の手順を完了する必要があります：
+プッシュ通知の計測を設定するには、以下の手順を実施します。
 
-1. OneLinkテンプレートを含むカスタムデータキー、[または、](/docs/measuring-push-notification-re-engagement-campaigns#1-creating-the-push-notification)**af**値として JSON オブジェクトを含むキーを含む`af`プッシュ通知を作成afします。
-2. [カスタムキーを解決するようにSDKを構成](/docs/measuring-push-notification-re-engagement-campaigns#2-configuring-the-sdk)します（アプリ開発者が実行）。
-3. プッシュ通知をトリガーして[実装テスト](/docs/measuring-push-notification-re-engagement-campaigns#3-testing-the-integration)します。
-4. ダッシュボードで[プッシュ通知キャンペーンのパフォーマンスを表示](/docs/measuring-push-notification-re-engagement-campaigns#4-viewing-push-notification-campaigns-in-the-dashboard)します。
+1. [プッシュ通知を作成します](/docs/measuring-push-notification-re-engagement-campaigns#1-creating-the-push-notification)。OneLinkリンクを値とするカスタムデータキー**または**JSONオブジェクトを値とする`af`キーを通知に含めます。
+2. [カスタムキーを読み取るようにSDKを設定します](/docs/measuring-push-notification-re-engagement-campaigns#2-configuring-the-sdk)（アプリ開発者が担当します）。
+3. プッシュ通知を送信して、[連携をテストします](/docs/measuring-push-notification-re-engagement-campaigns#3-testing-the-integration)。
+4. ダッシュボードで[プッシュ通知キャンペーンの成果を確認します](/docs/measuring-push-notification-re-engagement-campaigns#4-viewing-push-notification-campaigns-in-the-dashboard)。
 
-<div id="1-creating-the-push-notification" />
+<Accordion title="1. プッシュ通知の作成">
 
-<Accordion title="1.1. プッシュ通知の作成">
+まず、以下のいずれかの方法で、アトリビューションデータを含むプッシュ通知を作成します。
 
-まず、次のいずれかの方法を使用して、アトリビューションデータを含むプッシュ通知を作成します。
-
-<div id="note" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> 次のデモでは、Firebase をプッシュ通知プロバイダーとして使用しています。この手順は、すべてのプッシュ通知プロバイダーに適用でき、わずかな違い（存在する場合）がある必要があります。以下に記述されているそれぞれのプッシュ通知プロバイダーのドキュメントを参照してください。
+> **注意**
+>
+> 以下の例では、プッシュ通知配信サービスとしてFirebaseを使用します。サービスによって多少の違いがある場合もありますが、基本的に同じ手順で設定できます。詳しくは、お使いの配信サービスのドキュメントを参照してください。
 
 <Tabs>
-<Tab title="OneLinkの使用（推奨）">
-
-<div id="using-onelink-recommended" />
-
-#### **OneLinkの使用（推奨）**
-
-AppsFlyerをプッシュ通知と連携するために推奨される方法です。
-
-1. <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">OneLinkカスタムリンクを作成し、リターゲティング計測用に設定</Anchor>します。  
-   　**注：** 注： OneLinkショートURLとロングURLの両方がサポートされています。
-2. プッシュ通知のカスタムデータに、AppsFlyerに送信するアトリビューションデータを含む OneLinkを追加します。
-
-<div id="note-1" />
-
-> 📄 **Firebaseの例**
->
-> Firebase管理画面：
->
-> <Image align="center" alt="appsflyer-push-custom-data-firebase.png" src="https://files.readme.io/b2a753e8ec88ef0d0e0a71fe222a8ecc4f03786297696d150f185720b8f4e248-49839256715025.png" />
-
-</Tab>
-
-<Tab title="JSONの使用（旧来の方法）">
+<Tab title="OneLinkを使用する方法（推奨）">
 
 <div id="using-json-legacy" />
 
+<div id="using-onelink-recommended" />
+
+#### **OneLinkを使用する方法（推奨）**
+
+AppsFlyerとプッシュ通知を連携する際は、この方法をおすすめします。
+
+1. <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">OneLinkリンクを作成し、リターゲティング計測用に設定します</Anchor>。  
+   **注意**　OneLinkの短縮URLと長いURLのどちらにも対応しています。
+2. AppsFlyerに送信するアトリビューションデータを含むOneLinkを、プッシュ通知のカスタムデータに追加します。
+
+> 📘 **Note**
+>
+> **Firebaseでの設定例**
+>
+> Firebaseでの設定は以下のとおりです。
+>
+>  ![appsflyer-push-custom-data-firebase.png](https://files.readme.io/b2a753e8ec88ef0d0e0a71fe222a8ecc4f03786297696d150f185720b8f4e248-49839256715025.png)
+
+</Tab>
+
+<Tab title="JSONを使用する方法">
+
 <div id="using-json" />
 
-#### **JSONの使用（旧来の方法）**
+#### **JSONを使用する方法**
 
-<div id="note-2" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> 以下は、AppsFlyer をプッシュ通知と連携する従来の方法を文書化したもので、下位互換性の目的で利用できます。[新しいアプリをセットアップする場合は、推奨されるOneLinkベースのソリューションを使用してください。](/docs/measuring-push-notification-re-engagement-campaigns#onelinkの使用推奨)
+> **注意**
+>
+> JSONを使ったAppsFlyerとプッシュ通知の連携は、後方互換性のために利用できます。設定方法は以下のとおりです。新規アプリを設定する場合は、[OneLinkを使った推奨の連携方法](/docs/measuring-push-notification-re-engagement-campaigns#onelinkを使用する方法推奨)で設定してください。
 
-プッシュ通知のカスタムデータに、JSON形式で AppsFlyerに送信するアトリビューションデータを含むカスタム `af`afaf キーを追加します。次のアトリビューションパラメータは必須です：
+プッシュ通知のカスタムデータに、`af`という名前のカスタムキーを追加します。その値に、AppsFlyerに送信するアトリビューションデータをJSON形式で指定します。以下のアトリビューションパラメータは必須です。
 
 * `pid`
 * `is_retargeting`
 * `c`
 
-<div id="note-3" />
-
-> 📄 **Firebaseの例**
+> 📘 **Note**
 >
-> Firebase管理画面：
+> **Firebaseでの設定例**
 >
-> <Image align="center" alt="appsflyer-push-custom-data-firebase-json.png" src="https://files.readme.io/138aa2abb70cdb0b8a2c1a4b4ce0a8b83b2faae58e29f3223d5653a4d575012b-49839256716049.png" />
+> Firebaseでの設定は以下のとおりです。
+>
+>  ![appsflyer-push-custom-data-firebase-json.png](https://files.readme.io/138aa2abb70cdb0b8a2c1a4b4ce0a8b83b2faae58e29f3223d5653a4d575012b-49839256716049.png)
 
 </Tab>
 </Tabs>
 
 </Accordion>
 
-<div id="2-configuring-the-sdk" />
+<Accordion title="2. SDKの設定">
 
-<Accordion title="2.2. SDK の設定">
+SDKを設定するには、アプリのコードを変更する必要があります。以下の手順に沿って設定してください。
 
-このタスクでは、アプリコードを変更する必要があります。SDKの設定方法に関する指示に従ってください：
-
-* [推奨] OneLinkベースのソリューションを実装する場合：
-  1. プッシュ通知に追加したカスタムキーの名前をアプリ開発者に知らせます。
-  2. 開発担当者にこちらの手順を渡し、開発依頼してください。
-* 従来の JSONベースのソリューションを実装する場合は、開発担当者に これらの手順を渡してください。
+* 推奨のOneLinkを使って実装する場合
+  1. プッシュ通知に追加したカスタムキーの名前をアプリ開発者に伝えます。この例では、`af_push_link`です。
+  2. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/push-notifications#integrating-appsflyer-with-push-notifications-using-onelink-recommended">SDKの設定手順</Anchor>をアプリ開発者に共有します。
+* 従来のJSONを使って実装する場合は、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/push-notifications#integrating-appsflyer-with-push-notifications-legacy">こちらのSDK設定手順</Anchor>をアプリ開発者に共有します。
 
 </Accordion>
 
-<div id="3-testing-the-integration" />
+<Accordion title="3. 連携のテスト">
 
-<Accordion title="3.連携のテスト">
+プッシュ通知の計測が正しく実装されているかを確認するには、手順1で設定したキャンペーンでプッシュ通知を送信します。
 
-プッシュ通知の計測が正しく連携されていることをテストするには、手順 1 で設定したキャンペーンでプッシュ通知をトリガーするだけです。
+設定が正しければ、SDKは以下の処理を行います。
 
-すべてが正しく構成されている場合、SDKは次のことを行います：
-
-1. プッシュ通知を聞きにいきます。
+1. プッシュ通知を待ち受けます。
 2. プッシュ通知に埋め込まれたアトリビューションデータを処理し、AppsFlyerに送信します。
-3. OneLinkを使用してプッシュ通知の計測が実装されている場合は、通常のディープリンクフローに進みます。
+3. OneLinkを使ってプッシュ通知の計測を実装している場合は、通常のディープリンク処理に進みます。
 
 </Accordion>
 
-<div id="4-viewing-push-notification-campaigns-in-the-dashboard" />
+<Accordion title="4. ダッシュボードでのプッシュ通知キャンペーンの確認">
 
-<Accordion title="4. 4. ダッシュボードでのプッシュ通知キャンペーンの表示">
+プッシュ通知経由のデータは、<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#retargeting-dashboard">リターゲティングダッシュボード</Anchor>で確認できます。
 
-プッシュ通知から発信されたデータは、 <Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#retargeting-dashboard">リターゲティングダッシュボード</Anchor>で確認できます。
-
-**注：** 注：AppsFlyer はプッシュ通知データの重複を排除します。つまり、同一のペイロードが複数回受信された場合、カウントされるのは 1つだけです。
+**注意**　AppsFlyerは、重複したプッシュ通知データを除外します。同じペイロードを複数回受信した場合も、カウントされるのは1回だけです。
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 h_01J5XFSEG9DR31DP73KTAGQPFW=%E6%A6%82%E8%A6%81 how-does-it-work=%E4%BB%95%E7%B5%84%E3%81%BF h_01J5XFSEG967HXNT3GFSC2AQYE=%E4%BB%95%E7%B5%84%E3%81%BF prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01J5XFSEG91SER3JKB3RKK6B6G=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 steps=%E3%82%B9%E3%83%86%E3%83%83%E3%83%97 h_01J5XFSEG9W3RTP62NW7SV4D0F=%E3%82%B9%E3%83%86%E3%83%83%E3%83%97 h_01J5XFSEG9PXHTD4C9XCDC01DH=1-creating-the-push-notification h_01J5XFSEG9C2C1Z8HK4R1V03H1=%E6%B3%A8%E6%84%8F using-onelink-recommended=onelink%E3%81%AE%E4%BD%BF%E7%94%A8%E6%8E%A8%E5%A5%A8 h_01J5XFSEG9W73JYPHH9VRZSTZ8=onelink%E3%81%AE%E4%BD%BF%E7%94%A8%E6%8E%A8%E5%A5%A8 h_01J5XFSEG97PMRHV20V1VG0SP4=firebase%E3%81%AE%E4%BE%8B h_01J5XFSEG9V46T6XSG31J4AVET=using-json-legacy h_01J5XFSEG9G7QV4N4JATS8W3MX=%E6%B3%A8%E6%84%8F h_01J5XFSEG9XAQ1KMB088GFK4YS=firebase%E3%81%AE%E4%BE%8B h_01J5XFSEG9GYMKAT27AWTN1WZZ=2-configuring-the-sdk h_01J5XFSEG91NH41QMV9K3S4F18=3-testing-the-integration h_01J5XFSEG904NC72K8MWX9YM06=4-viewing-push-notification-campaigns-in-the-dashboard" />
+<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 h_01J5XFSEG9DR31DP73KTAGQPFW=%E6%A6%82%E8%A6%81 how-does-it-work=%E8%A8%88%E6%B8%AC%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF h_01J5XFSEG967HXNT3GFSC2AQYE=%E8%A8%88%E6%B8%AC%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01J5XFSEG91SER3JKB3RKK6B6G=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 steps=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 h_01J5XFSEG9W3RTP62NW7SV4D0F=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 using-onelink-recommended=onelink%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E6%8E%A8%E5%A5%A8 h_01J5XFSEG9W73JYPHH9VRZSTZ8=onelink%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E6%8E%A8%E5%A5%A8 using-json-legacy=onelink%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E6%8E%A8%E5%A5%A8 h_01J5XFSEG9V46T6XSG31J4AVET=onelink%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E6%8E%A8%E5%A5%A8" />

@@ -37,7 +37,7 @@ x-zendesk:
 
 ## Liftoffの連携設定
 
-**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -59,7 +59,7 @@ x-zendesk:
 
 ### パートナーの有効化
 
-連携設定を有効にするには、最初の訪問時に [<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">**パートナーを有効にする**</Anchor> ]のトグルをオンにして、パートナーをアクティブ化する必要があります。
+連携設定を有効にするには、最初の訪問時に [<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">**パートナーを有効にする**</Anchor> ]のトグルをオンにして、パートナーをアクティブ化する必要があります。
 
 <div id="general-settings" />
 

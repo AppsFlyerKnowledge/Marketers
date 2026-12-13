@@ -59,6 +59,8 @@ AppsFlyerはSnapchat Web Adsとの連携をサポートしています(`snapweb_
 * 第1部：AppsFlyerでSnapchat Web Adsの連携を設定する(必須)
 * 第1部：Snapchat Web AdsでAppsFlyer連携を設定する(必須)
 
+<div id="note" />
+
 <div id="part-1-set-up-snapchat-ads-integration-in-appsflyer" />
 
 ## 第1部：AppsFlyerでSnapchat Web Adsの連携を設定する
@@ -89,7 +91,7 @@ AppsFlyerのイベントをSnapchat Web広告のイベントにマッピング�
 アプリ内イベントのポストバック設定
 
 1. **アプリ内イベントポストバック**を有効にします。
-2. 必要に応じて、アプリ内のイベントのポストバックウィンドウを設定してください。詳細：<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントのポストバック設定</Anchor>
+2. 必要に応じて、アプリ内のイベントのポストバックウィンドウを設定してください。詳細：<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントのポストバック設定</Anchor>
 3. **イベントを追加**をクリックして、SDKイベントをリストに追加してください。
 4. **AppsFlyer側のSDKイベント名**の列で、ドロップダウンのリストからイベント名を選択してください。AppsFlyerは、ウェブサイトに統合されたWeb SDKまたはAppsFlyerに送信したサーバー間(S2S)イベントからイベント名を受け取ります。
 5. では **パートナーイベントにマッピング** 列から、リストから最も適した事前定義されたパートナーイベントを選択します。
@@ -100,11 +102,11 @@ AppsFlyerのイベントをSnapchat Web広告のイベントにマッピング�
 8. ［任意］**条件を追加**アイコンをクリックして、ポストバックする<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">イベントの条件を設定可能です。</Anchor>
 9. **連携を保存**をクリックします。
 
+<div id="note-3" />
+
 <div id="note-2" />
 
 <div id="note-1" />
-
-<div id="note" />
 
 > 📘 **注意**
 >
@@ -158,7 +160,7 @@ AppsFlyerから送信される任意の事前定義されたアプリ内イベ�
    https://www.example.com?pid=snapweb_int&c={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adSet.name}}&af_adset_id={{adSet.id}}&af_ad={{creative.name}}&af_ad_id={{ad.id}}&af_channel={{site_source_name}}
    ```
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **注意**
 >

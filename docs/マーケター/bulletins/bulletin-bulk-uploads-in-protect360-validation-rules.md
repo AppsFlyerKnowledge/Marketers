@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Bulk uploads in Protect360 validation rules'
+title: お知らせ ｜ Protect360の検証ルールで一括アップロードに対応
 metadata:
   keywords:
     - Protect360
@@ -13,16 +13,15 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-08-05T17:37:32Z'
-  edited_at: '2024-09-22T08:15:00Z'
+  edited_at: '2026-11-18T14:56:49Z'
   id: 27288400396049
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/27288400396049-Bulletin-Bulk-uploads-in-Protect360-validation-rules
+  url: https://support.appsflyer.com/hc/ja/articles/27288400396049
 ---
-| **What's new** | You can now bulk upload CSV files to select Protect360 validation rule conditions. |
+| **変更内容** | Protect360の一部の検証ルールの条件に、CSVファイルを一括アップロードできるようになりました。 |
 | --- | --- |
-| **Effective date** | August, 2024 |
-| **What you need to know** | <ul><li>When selecting the operators **In list** or **not in list** inside of conditions that support it, you have the option to bulk upload a CSV file.</li><li>The CSV file can contain up to 17K values.</li></ul> |
-| **Implications** | Bulk upload is now available to select validation rules. Allowing you to upload a CSV file containing a long list of values for the rule to work according to your business needs. More information, including how to set it up, can be found <Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud#bulk-upload">here</Anchor>. |
+| **適用日** | 2024年8月 |
+| **留意事項** | <ul><li>対応する条件で演算子に<strong>「リストに含まれる」</strong>または<strong>「リストに含まれない」</strong>を選択すると、CSVファイルを一括アップロードできます。</li><li>CSVファイルには、最大17,000個の値を含められます。</li></ul> |
+| **影響** | 一部の検証ルールで、一括アップロードが利用できるようになりました。多数の値を含むCSVファイルをアップロードし、ビジネスの要件に応じたルールを設定できます。設定方法を含む詳細は、<Anchor target="_blank" href="/marketers/ja/docs/implement-validation-rules-to-prevent-fraud#一括アップロード">こちら</Anchor>を参照してください。 |

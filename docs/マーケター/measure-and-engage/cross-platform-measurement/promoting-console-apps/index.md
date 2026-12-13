@@ -12,7 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/15329052471057
 ---
-- [AppsFlyerでのPlayStation連携・計測ガイド](/docs/playstation-integration-with-appsflyer)
 - [Nintendo SwitchとAppsFlyerの連携](/docs/nintendo-switch-integration-with-appsflyer)
-- [Meta Quest (Oculus) integration with AppsFlyer](/docs/meta-quest-oculus-integration-with-appsflyer)
-- [Xbox連携設定](/docs/xbox-integration-with-appsflyer)
+- [Meta Quest（Oculus）とAppsFlyerの連携](/docs/meta-quest-oculus-integration-with-appsflyer)
+- [XboxとAppsFlyerの連携](/docs/xbox-integration-with-appsflyer)

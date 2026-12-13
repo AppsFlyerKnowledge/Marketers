@@ -141,7 +141,7 @@ Use these toggles to give the agency permissions to handle its own configuration
 * **Allow access to aggregate organic data**
 * **Allow to configure in-app event postbacks** - permit the agency to setup in-app event postbacks mapping to itself on the integration tab
 
-Learn more about granting <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">agency permissions</Anchor>.
+Learn more about granting <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">agency permissions</Anchor>.
 
 </Accordion>
 

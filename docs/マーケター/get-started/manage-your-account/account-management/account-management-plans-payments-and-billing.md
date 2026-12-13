@@ -259,7 +259,7 @@ Adaptive Pricingをご利用の場合、拡張プラットフォームでのア�
 > 📘 **注意**
 >
 > * 利用状況レポートと請求書は、UTC+0を基準に集計されます。そのため、利用状況レポートと、ダッシュボード、Cohortレポート、その他の集計レポートのデータには、わずかな差異が生じる場合があります。
-> * 利用状況レポートは、<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#運用媒体の開示">**［トランスペアレンシーを許可］**</Anchor>のオン／オフにかかわらず、**メディアソースの情報を開示せず**、計測元のメディアソースではなく代理店名を表示します。
+> * 利用状況レポートは、<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#transparency">**［トランスペアレンシーを許可］**</Anchor>のオン／オフにかかわらず、**メディアソースの情報を開示せず**、計測元のメディアソースではなく代理店名を表示します。
 
 <div id="usage-report-fields" />
 
@@ -512,7 +512,7 @@ AppsFlyerのポータル内で、安全な自動手順に従って設定しま�
 
 <Accordion title="請求先情報">
 
-このタブでは、会社の請求先情報と、請求に関する連絡先を確認・更新できます。[![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+このタブでは、会社の請求先情報と、請求に関する連絡先を確認・更新できます。![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 

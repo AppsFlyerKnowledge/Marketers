@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/15329004312593
 ---
-- [PC版Google PlayゲームとAppsFlyerとの連携](/docs/google-play-games-on-pc-integration-with-appsflyer)
-- [Native PC integration with AppsFlyer](/docs/native-pc-integration-with-appsflyer)
+- [PC版Google Play GamesとAppsFlyerの連携](/docs/google-play-games-on-pc-integration-with-appsflyer)
+- [Native PCとAppsFlyerの連携](/docs/native-pc-integration-with-appsflyer)
 - [ChatGPTプラグインのアトリビューション](/docs/chatgpt-plugin-attribution)
-- [AppsFlyerでのSteam連携・計測](/docs/steam-integration-with-appsflyer)
-- [Epic連携ガイド](/docs/epic-integration-with-appsflyer)
+- [SteamとAppsFlyerの連携](/docs/steam-integration-with-appsflyer)
+- [EpicとAppsFlyerの連携](/docs/epic-integration-with-appsflyer)

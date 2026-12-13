@@ -100,7 +100,7 @@ UAシグナルを受信できるアドネットワークとの連携をご検討
 
 **広告収益イベントのポストバックを設定するには**：
 
-1. <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#既存の連携管理">マーケットプレイス</Anchor>、または<strong>［コラボレーション］</strong>＞**［パートナー連携］**＞<strong>［有効な連携］</strong>ページで、パートナーを検索・選択します。
+1. <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#manage-existing-integrations">マーケットプレイス</Anchor>、または<strong>［コラボレーション］</strong>＞**［パートナー連携］**＞<strong>［有効な連携］</strong>ページで、パートナーを検索・選択します。
 2. <strong>［連携］</strong>タブを下にスクロールし、<strong>［アプリ内イベントのポストバック］</strong>をオンにします。
 3. AppsFlyerのイベントaf\_ad\_revenueを選択します。**注意**：一部のアドネットワークの連携には、<strong>［すべてのイベントを選択］</strong>という選択肢があります。この選択肢にはaf\_ad\_revenueイベントが含まれないため、使用しないでください。
 4. 次のように、パートナー側のイベント名／IDに対応づけます。
@@ -108,18 +108,18 @@ UAシグナルを受信できるアドネットワークとの連携をご検討
 | アドネットワーク | af\_ad\_revenueに対応づけるパートナー側のイベント名／ID | スクリーンショット |
 | --- | --- | --- |
 | Google広告 | ad\_impression | <Image alt="Google広告のad_impressionイベントへの対応づけ" src="https://files.readme.io/883dd04563027d722e7e8e76a50f813c8a955db827cbb92e94cdc650ab7b234d-50421403523601.png" width="238px" /> |
-| Unity Ads | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Unity Ads | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
 | Moloco | 対応づけは不要 |  |
 | Mintegral | 対応づけは不要 |  |
 | Smadex | 対応づけは不要 |  |
 | Mistplay | 対応づけは不要 |  |
-| Meta広告 | iOSアプリではfb\_mobile\_purchase  <br />または  <br />AndroidアプリではAdimpression  <br /><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#キャンペーン最適化のための広告収益データのマッピング">Meta広告のアプリ内イベントの対応づけガイド</Anchor>。 | [<Image alt="revenue-mapping-meta2.jpg" src="https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg" width="230px" />](https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg) |
-| TikTok For Business｜アドバンスSRN | ImpressionLevelAdRevenue | [![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png)](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
-| Aura from Unity | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| Digital Turbine | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| SingleTap by Digital Turbine | ad\_revenue | [![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png)](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
-| Persona.ly RTB | ad-revenue | [![](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png)](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png) |
-| Bigo | ad\_watch | [![](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png)](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png) |
+| Meta広告 | iOSアプリではfb\_mobile\_purchase  <br />または  <br />AndroidアプリではAdimpression  <br /><Anchor target="_blank" href="/marketers/ja/docs/meta-ads-in-app-event-mapping#キャンペーン最適化のための広告収益データのマッピング">Meta広告のアプリ内イベントの対応づけガイド</Anchor>。 | <Image alt="revenue-mapping-meta2.jpg" src="https://files.readme.io/9ec143cbcb622dec2aa0081812e41c0c7586b3583f4da7e57d71dffcb2d68a79-29375912802193.jpg" width="230px" /> |
+| TikTok For Business｜アドバンスSRN | ImpressionLevelAdRevenue | ![](https://files.readme.io/8beed93895ac3e9d52049bea06b89388e8f32ca12d404c3461a3dcc493aed26f-24100803659665.png) |
+| Aura from Unity | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Digital Turbine | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| SingleTap by Digital Turbine | ad\_revenue | ![](https://files.readme.io/17edda24e3de024b1aaf10c1ca4c83da48b024f60aeeeaf9421502e88feb9a80-24100803652369.png) |
+| Persona.ly RTB | ad-revenue | ![](https://files.readme.io/bc924575f7cc5f4c7fafe3683ae51dcbf3240b9bc4cf22f9d6916cef7a9877f9-24658308681873.png) |
+| Bigo | ad\_watch | ![](https://files.readme.io/cd3015a60f623ac1d7c563c2b541dfe487006b7babf9b51050f209b70c4a41a4-24658241206929.png) |
 | Appier | 対応づけは不要 |  |
 | Bidease | 対応づけは不要 |  |
 | MAF | 対応づけは不要 |  |

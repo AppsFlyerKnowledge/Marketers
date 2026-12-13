@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Digital Turbine migration to unified AppsFlyer integration'
+title: お知らせ ｜ Digital Turbineの統合AppsFlyer連携への移行
 deprecated: false
 hidden: false
 metadata:
@@ -10,17 +10,16 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T10:27:56Z'
-  edited_at: '2026-09-30T09:03:00Z'
+  edited_at: '2026-11-18T14:59:20Z'
   id: 50419778565521
-  locale: en-us
+  locale: ja
   section: Bulletins
   section_id: 6551161473041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/50419778565521-Bulletin-Digital-Turbine-migration-to-unified-AppsFlyer-integration
+  url: https://support.appsflyer.com/hc/ja/articles/50419778565521
 ---
-| **Section** | **Details** |
+| **項目** | **詳細** |
 | --- | --- |
-| **What's New** | Digital Turbine (DT) is migrating advertisers from the legacy PID `digitalturbine_int` to the new unified PID `onedigitalturbine_int`, as part of DT's move to its Ads platform migration.<br /><br />The unified integration gives you access to DT's machine learning capabilities and first-party device signals. |
-| **Effective Date** | October 1, 2026 |
-| **What you need to know** | **New media source**<ul><li>The new media source is `onedigitalturbine_int`.</li></ul>**Campaign reporting dimensions**<ul><li>Reporting shifts from Campaign/Campaign ID to Adset/Adset ID.</li><li>This affects cohort and LTV reporting.</li></ul>**Reporting during the transition**<ul><li>Select both media sources (`digitalturbine_int` and `onedigitalturbine_int`) when reviewing reports during the transition period.</li><li>Review any custom dashboards, BI integrations, or saved reports that reference the legacy PID, since they won't automatically pick up the new PID.</li></ul> |
-| **What you need to do** | <ol><li>Generate new attribution links using the <Anchor target="_blank" href="https://docs.digitalturbine.com/measurement/mmp-guides/appsflyer">DT&lt;>AppsFlyer Integration Guide</Anchor>, and send them to your DT Account Manager.</li><li>DT will migrate your campaigns to the new links. You don't need to recreate them manually.</li><li>Keep your legacy integration active until your lookback window expires, so in-flight conversions still attribute correctly. On the day you transition, switch cost reporting to DT's Unified Reporting API only. Do this as soon as `onedigitalturbine_int`  is live, and avoid running both at once to prevent double-counting spend.</li></ol>**Reporting API and cost data**<ul><li>Transition from the legacy Reporting API to DT's Unified Reporting API to avoid duplicate data.</li><li>InCost is configured at the account level.</li><li>The app-level Cost tab is being phased out for migrated networks.</li><li>Account-level API authentication is required under the `onedigitalturbine_int` partner setup.</li><li>No Client ID or Secret is needed for cost data. AppsFlyer receives it directly from DT. What's changed is the setup flow: Cost integration used to be enabled per app, and now it's configured once at the account level for multiple apps.</li></ul>**Migration deadline**<ul><li>The **deadline is October 1, 2026**. Generate your new links as soon as possible.</li><li>DT will monitor delivery and cost data after the migration.</li><li>If you run into issues, contact AppsFlyer Support or your CSM, or reach out to your DT account manager.</li></ul> |
+| **変更内容** | Digital Turbine（DT）は、広告プラットフォームの移行に伴い、広告主を従来のPID `digitalturbine_int`から、新しい統合PID `onedigitalturbine_int`へ移行しています。<br /><br />統合連携では、DTの機械学習機能と、ファーストパーティのデバイスシグナルを利用できます。 |
+| **適用日** | 2026年10月1日 |
+| **留意事項** | **新しいメディアソース**<ul><li>新しいメディアソースは`onedigitalturbine_int`です。</li></ul>**キャンペーンレポートのディメンション**<ul><li>レポートのディメンションが、キャンペーン / キャンペーンIDから、広告セット / 広告セットIDに変わります。</li><li>コホートとLTVのレポートが影響を受けます。</li></ul>**移行期間中のレポート**<ul><li>移行期間中にレポートを確認する際は、両方のメディアソース（`digitalturbine_int`と`onedigitalturbine_int`）を選択してください。</li><li>従来のPIDを参照するカスタムダッシュボード、BI連携、保存済みレポートを見直してください。新しいPIDは、自動では反映されません。</li></ul> |
+| **必要な対応** | <ol><li><Anchor target="_blank" href="https://docs.digitalturbine.com/measurement/mmp-guides/appsflyer">DTとAppsFlyerの連携ガイド</Anchor>に従って新しいアトリビューションリンクを生成し、DTのアカウントマネージャーに送信してください。</li><li>DTが、キャンペーンを新しいリンクに移行します。手動で再作成する必要はありません。</li><li>処理中のコンバージョンも正しくアトリビューションされるよう、ルックバック期間が終了するまで、従来の連携を有効にしておいてください。移行当日に、コストレポートをDTのUnified Reporting APIのみに切り替えてください。 `onedigitalturbine_int`の稼働開始後すぐに切り替え、広告費の二重計上を防ぐため、両方を同時に使用しないでください。</li></ol>**Reporting APIとコストデータ**<ul><li>データの重複を防ぐため、従来のReporting APIからDTのUnified Reporting APIへ移行してください。</li><li>InCostは、アカウントレベルで設定します。</li><li>移行済みのアドネットワークでは、アプリレベルのコストタブが段階的に廃止されます。</li><li>`onedigitalturbine_int`のパートナー設定で、アカウントレベルのAPI認証が必要です。</li><li>コストデータの取得にClient IDやSecretは不要です。 AppsFlyerがDTから直接受信します。変更されるのは設定手順です。これまではアプリごとにコスト連携を有効にしていましたが、今後は複数のアプリに対して、アカウントレベルで1回設定します。</li></ul>**移行期限**<ul><li>**期限は2026年10月1日**です。できるだけ早く、新しいリンクを生成してください。</li><li>移行後、DTが配信状況とコストデータを監視します。</li><li>問題が生じた場合は、AppsFlyerサポート、CSM、またはDTのアカウントマネージャーにお問い合わせください。</li></ul> |

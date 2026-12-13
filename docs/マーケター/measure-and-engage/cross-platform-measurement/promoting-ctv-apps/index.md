@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/15328952633489
 ---
-- [Amazon Vega OS integration with AppsFlyer](/docs/amazon-vega-os-integration-with-appsflyer)
-- [Rokuとの連携設定](/docs/roku-integration-with-appsflyer)
-- [Amazon Fire TV広告のアトリビューション計測](/docs/setting-up-amazon-fire-tv-ad-attribution)
+- [Amazon Vega OSとAppsFlyerの連携](/docs/amazon-vega-os-integration-with-appsflyer)
+- [RokuとAppsFlyerの連携](/docs/roku-integration-with-appsflyer)
+- [Amazon Fire TV広告のアトリビューションの設定](/docs/setting-up-amazon-fire-tv-ad-attribution)
 - [VizioとAppsFlyerの連携](/docs/vizio-integration-with-appsflyer)
-- [Samsung連携ガイド](/docs/samsung-integration-with-appsflyer)
+- [SamsungとAppsFlyerの連携](/docs/samsung-integration-with-appsflyer)
 - [LGとAppsFlyerの連携](/docs/lg-integration-with-appsflyer)
 - [VidaaとAppsFlyerの連携](/docs/vidaa-integration-with-appsflyer)

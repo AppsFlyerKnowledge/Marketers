@@ -13,7 +13,7 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ja/sections/6551188365457
 ---
 - [Metaキャンペーン管理パートナーの設定](/docs/configuring-meta-campaign-management-partners)
-- [Bidalgo (Meta campaign management partner) configuration](/docs/bidalgo-meta-campaign-management-partner-configuration)
-- [Kenshoo (Meta campaign management partner) configuration](/docs/kenshoo-meta-campaign-management-partner-configuration)
-- [Adquant (Meta campaign management partner) configuration](/docs/adquant-meta-campaign-management-partner-configuration)
-- [Webpals mobile (Meta campaign management partner) configuration](/docs/webpals-mobile-meta-campaign-management-partner-configuration)
+- [Bidalgo（Metaキャンペーン管理パートナー）の設定](/docs/bidalgo-meta-campaign-management-partner-configuration)
+- [Kenshoo（Metaキャンペーン管理パートナー）の設定](/docs/kenshoo-meta-campaign-management-partner-configuration)
+- [Adquant（Metaキャンペーン管理パートナー）の設定](/docs/adquant-meta-campaign-management-partner-configuration)
+- [Webpals mobile（Metaキャンペーン管理パートナー）の設定](/docs/webpals-mobile-meta-campaign-management-partner-configuration)

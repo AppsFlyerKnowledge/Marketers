@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: Push API Update: Changes to “Message Fields” Selection Behavior'
+title: お知らせ ｜ Push APIの「メッセージフィールド」の選択動作の変更
 metadata:
   keywords:
     - Marketers
@@ -13,16 +13,16 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2025-12-10T11:38:33Z'
-  edited_at: '2026-10-01T00:20:54Z'
+  edited_at: '2026-11-18T14:58:28Z'
   id: 41785747996689
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/41785747996689
 ---
-| Section | Details |
+| 項目 | 詳細 |
 | --- | --- |
-| **What's new** | The behavior of the Push API configuration setting `selected_fields = "ALL FIELDS"`   changes. This setting will no longer act as a future-proof selector. It will only apply to the message fields that exist at the moment the configuration is saved. Any new fields added later will not be included automatically.<br /><br />This change increases schema transparency, gives customers better control of their data pipelines, and prevents unplanned field expansion. |
-| **Effective date** | December 30, 2025 |
-| **What you need to know** | <ul><li>The Push API setting can be applied in the following ways:<ul><li>[Update push API configuration REST API](https://dev.appsflyer.com/hc/reference/put_app-app-id):<ul><li>Set the `select_fields` property to ALL Fields</li></ul></li><li><Anchor target="_blank" href="/marketers/ja/docs/push-api-streaming-raw-data#set-up-appsflyer-attribution-endpoint">In AppsFlyer, under Export-> API Access -> Push API or Push API (SKAN)</Anchor>:<ul><li>Select the **Select All** field.</li></ul></li></ul></li><li>When calling the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_app-app-id">Get Push API configuration REST API</Anchor> when `selected_fields = "ALL FIELDS"` is set, the call will return the explicit list of selected fields instead of the generic “all”.</li></ul> |
-| **What you need to do** | <ul><li>Most customers do not need to take action.</li><li>No changes to field names or semantics.</li><li>Customers  must manually update their selection in AppsFlyer or via the REST API to receive newly added fields.</li><li>Customers using “ALL FIELDS” should periodically review their configuration to ensure new fields are included as needed.</li></ul> |
+| **変更内容** | Push APIの設定項目`selected_fields = "ALL FIELDS"`の動作が変わります。今後追加されるフィールドまで、自動的に選択する設定ではなくなります。設定を保存した時点で存在するメッセージフィールドにのみ適用されます。その後追加される新しいフィールドは、自動では含まれません。<br /><br />この変更により、スキーマの構成が明確になり、データパイプラインを管理しやすくなります。想定外のフィールド追加も防げます。 |
+| **適用日** | 2025年12月30日 |
+| **留意事項** | <ul><li>このPush APIの設定は、以下の方法で指定できます。<ul><li>[Push API設定を更新するREST API](https://dev.appsflyer.com/hc/reference/put_app-app-id)：<ul><li>`select_fields`プロパティをALL Fieldsに設定します。</li></ul></li><li><Anchor target="_blank" href="/marketers/ja/docs/push-api-streaming-raw-data#set-up-appsflyer-attribution-endpoint">AppsFlyerの「出力」->「APIアクセス」->「Push API」または「Push API（SKAN）」</Anchor>：<ul><li><strong>「すべて選択」</strong>を選択します。</li></ul></li></ul></li><li>`selected_fields = "ALL FIELDS"`が設定されている状態で<Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_app-app-id">Push API設定を取得するREST API</Anchor>を呼び出すと、汎用的な「all」ではなく、選択したフィールドの明示的な一覧が返されます。</li></ul> |
+| **必要な対応** | <ul><li>大半のお客様は対応不要です。</li><li>フィールド名と意味は変わりません。</li><li>新しく追加されたフィールドを受信するには、AppsFlyerの管理画面またはREST APIで、選択内容を手動で更新する必要があります。</li><li>「ALL FIELDS」を使用している場合は、定期的に設定を見直し、必要な新しいフィールドが含まれていることを確認してください。</li></ul> |

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-10-14T08:03:47Z'
-  edited_at: '2026-10-21T18:43:30Z'
+  edited_at: '2026-11-18T16:44:51Z'
   id: 4408933557137
   locale: ja
   section: Attribution scenarios
@@ -66,7 +66,7 @@ x-zendesk:
 >
 > 一方、メディアソースBはインストール数が5,949件で、アンインストール率は最も低い12%でした。
 >
->
+>  ![Uninstall rates.png](https://files.readme.io/36fb732bfe3a63729b1aa0913f2fe3f24df6a7c86adde9f5c2b95424d840dec4-33839423253137.png)
 >
 > この結果を踏まえ、メディアソースBにより多くの予算を配分することで、アプリを積極的に利用するユーザーの獲得を目指せます。
 
@@ -95,7 +95,7 @@ x-zendesk:
 
 <div id="exclude-uninstalls-from-retargeting-campaigns" />
 
-<Accordion title="アンインストールしたユーザーをリターゲティングキャンペーンから除外">
+<Accordion title="アンインストールしたユーザーのリターゲティングキャンペーンからの除外">
 
 GDPRやCCPAなどの規制に対応するため、アプリをアンインストールしたユーザーをリターゲティングキャンペーンから除外する必要がある場合があります。アンインストール情報を利用すると、除外リストを作成し、ユーザーのプライバシーとデータを保護するための対策を講じられます。
 
@@ -130,10 +130,10 @@ GDPRやCCPAなどの規制に対応するため、アプリをアンインスト
 
 | 作業 | 担当者 |
 | --- | --- |
-| Firebase Cloud Messaging（FCM）とAppsFlyerの連携 | マーケティング担当者 |
-| AppsFlyerでのアンインストール計測の設定 | マーケティング担当者 |
-| SDKの実装 | Android開発者 |
-| アンインストール計測のテスト | マーケティング担当者 |
+| [Firebase Cloud Messaging（FCM）とAppsFlyerの連携](/docs/measure-uninstalls#firebase-cloud-messagingとappsflyerの連携android) | マーケティング担当者 |
+| [AppsFlyerでのアンインストール計測の設定](/docs/measure-uninstalls#appsflyerでのアンインストール計測の設定) | マーケティング担当者 |
+| <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">SDKの実装</Anchor> | Android開発者 |
+| [アンインストール計測のテスト](/docs/measure-uninstalls#アンインストール計測のテスト) | マーケティング担当者 |
 | ［任意］管理画面で、対象パートナーへの[アンインストールイベントの紐づけ](/docs/measure-uninstalls#アンインストールイベントの紐づけ)を設定 | マーケティング担当者 |
 
 </Tab>
@@ -142,10 +142,10 @@ GDPRやCCPAなどの規制に対応するため、アプリをアンインスト
 
 | 作業 | 担当者 |
 | --- | --- |
-| P12証明書の生成 | iOS開発者 |
-| AppsFlyerでのアンインストール計測の設定 | マーケティング担当者 |
-| SDKの実装 | iOS開発者 |
-| アンインストール計測のテスト | マーケティング担当者 |
+| <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement-ios#creating-a-p12-certificate">P12証明書の生成</Anchor> | iOS開発者 |
+| [AppsFlyerでのアンインストール計測の設定](/docs/measure-uninstalls#appsflyerでのアンインストール計測の設定) | マーケティング担当者 |
+| <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">SDKの実装</Anchor> | iOS開発者 |
+| [アンインストール計測のテスト](/docs/measure-uninstalls#アンインストール計測のテスト) | マーケティング担当者 |
 | ［任意］管理画面で、対象パートナーへの[アンインストールイベントの紐づけ](/docs/measure-uninstalls#アンインストールイベントの紐づけ)を設定 | マーケティング担当者 |
 
 </Tab>
@@ -173,6 +173,8 @@ Androidのアンインストール計測を利用するには、AppsFlyerでア�
    1. <Anchor target="_blank" href="https://console.firebase.google.com/">FCMコンソール</Anchor>にアクセスします。
    2. プロジェクトを選択します。
    3. ［**プロジェクトの概要（Project Overview）**］>［**プロジェクトの設定（Project settings）**］に移動します。
+
+       <Image align="center" alt="UninstallFirebase.png" src="https://files.readme.io/15e74e10daa2f1f1d872f0c8fea274c9819c52c4655baa903728257dd6337e80-33839423254289.png" />
    4. プロジェクトIDをコピーします。このIDは、後の手順で使用します。
 2. FCM APIの有効化：
    1. ［**Cloud Messaging**］タブに移動します。
@@ -189,6 +191,8 @@ Androidのアンインストール計測を利用するには、AppsFlyerでア�
       * ロールのリリースステージ（Role launch stage）：［**一般提供（General availability）**］を選択します。
    6. ［**権限を追加（Add permissions）**］をクリックします。
    7. <Image alt="adjusted.png" src="https://files.readme.io/c9fc0c6358ff89e1004ac1ab348a4b286d58c8a5cbe024aeb5c637136f3a67ac-33839382508049.png" width="20px" />［**フィルタ（Filter）**］で、**cloudmessaging.messages.create** 権限を選択します。
+
+       <Image align="center" alt="Cloud Messagingの権限フィルタ" src="https://files.readme.io/255f5cf42ba1b07cae905ec0acbe6459303c3bd5b03f2d36e1ac3f9606fbb229-33839382512145.png" />
    8. ［**追加（Add）**］をクリックし、続いて［**作成（Create）**］をクリックします。
 4. **AppsFlyerへのFCMアンインストール計測用ロールの付与：**
    1. サイドメニューで［**IAM**］を選択します。
@@ -225,6 +229,8 @@ Firebase Messagingを使用したアンインストール計測は、Android SDK
 1. FirebaseでAndroidアプリのプロジェクトを作成します（未作成の場合）。または、**Google Developer Console**からプロジェクトを移行します（同コンソールの手順に従ってください）。詳しくは、<Anchor target="_blank" href="https://firebase.google.com/docs/cloud-messaging/android/client">Firebase</Anchor>のドキュメントを参照してください。
 2. Firebaseの<Anchor target="_blank" href="https://console.firebase.google.com">コンソール</Anchor>を開きます。
 3. Firebaseコンソールで［プロジェクトの設定（Project Settings）］に移動します。画面左側の［プロジェクトの概要（Project Overview）］の横にある歯車アイコンをクリックしてください。
+
+    <Image align="center" alt="firebase_cloud_messaging_server_key.png" src="https://files.readme.io/4e31c02a1bea013c823b0148ba1704d4492f66d04e23f0e13e00a9c0c22d286c-33839382513041.png" />
 4. ［Cloud Messaging］タブに、2つのサーバーキーが表示されます。
 5. ［**サーバーキー（Server Key）**］をコピーします。
 
@@ -244,6 +250,8 @@ Firebase Messagingを使用したアンインストール計測は、Android SDK
 1. AppsFlyerのサイドメニューで、［**設定**］>［**アプリ設定**］を選択します。
 2. 必要に応じて、［**アンインストール計測**］をオンにします。
 3. **［HTTP V1］を選択し、先ほど取得したプロジェクトIDを入力します。**
+
+    <Image align="center" alt="UninstallHTTPV1.png" src="https://files.readme.io/80d13e47ea7ae1585d2ecc0e2f7210572e47dba936557c8e96314e49b0d738d8-33839423258641.png" />
 4. ［**接続をテスト**］をクリックします。  
    接続成功のメッセージが表示されます。
 
@@ -268,6 +276,8 @@ Firebase Messagingを使用したアンインストール計測は、Android SDK
 2. AppsFlyerのサイドメニューで、［**設定**］>［**アプリ設定**］を選択します。
 3. ［アンインストール］セクションまでスクロールします。
 4. ［**アンインストール計測**］をオンにします。
+
+    <Image align="center" alt="Uninstall_iOS_p2.png" src="https://files.readme.io/3f9de3ebe6099886fa9bc210bd6e491ba91e8ff2c890c980f66c4d48398a597c-33839423260561.png" />
 5. アップロードアイコンをクリックし、P12ファイルを選択します。
 6. ［任意］P12証明書がパスワードで保護されている場合は、パスワードを入力します。
 7. ［**検証**］をクリックすると、検証のために証明書がAppsFlyerに送信されます。
@@ -323,7 +333,7 @@ iOSアプリをテストする際は、次の点に注意してください。
 
 ## アンインストールイベントの紐づけ
 
- 
+ <Image align="center" alt="Uninstall_event_postback.png" src="https://files.readme.io/9c3c7f3fd330720d4f6f41fdf509c5af00d042291c1350ab83a1951464ac8e8f-33839423261713.png" />
 
 アドネットワークにアンインストールデータを共有するには、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">af\_uninstallイベント</Anchor>をパートナーのイベントに紐づける必要があります。通常のアプリ内イベントのポストバックとは異なり、アンインストールイベントはリアルタイムでは送信されません。報告されるイベント時刻は、実際にアンインストールされた時刻ではなく、AppsFlyerがアンインストールを検出した時刻です。
 

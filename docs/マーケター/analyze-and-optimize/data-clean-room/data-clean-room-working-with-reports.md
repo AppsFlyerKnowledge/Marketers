@@ -1,5 +1,5 @@
 ---
-title: Data Clean Room—レポートの管理
+title: Data Clean Room ｜ レポートの管理
 metadata:
   keywords:
     - Premium
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-04-12T12:49:39Z'
-  edited_at: '2026-10-14T09:32:50Z'
+  edited_at: '2026-11-10T18:59:21Z'
   id: 5415945483921
   locale: ja
   section: Data Clean Room
@@ -22,39 +22,42 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **概要：** 概要： Data Clean Room (DCR) で設定したレポートを操作・管理する手順を説明します。
+> **概要：** Data Clean Room（DCR）で設定済みのレポートを管理します。
 
 <div id="introduction" />
 
 ## はじめに
 
-この記事では、作成済みのレポートの使用について説明します。これらのレポートとそのステータスの完全なリストは、DCR の**レポート**タブで確認できます。  
+この記事では、作成済みのレポートの操作方法を説明します。 DCRの<strong>［レポート］</strong>タブで、レポートの一覧とステータスを確認できます。  
   
-新しいDCRレポートの作成手順については、次の記事を参照してください：
+新しいDCRレポートの作成方法は、以下の記事をご覧ください。
 
 * <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-creating-attribution-data-reports">アトリビューションデータレポートの作成</Anchor>
 * <Anchor target="_blank" href="/marketers/ja/docs/data-clean-room-creating-in-app-event-reports">アプリ内イベントレポートの作成</Anchor>
 
 <div id="editing-or-deleting-a-report" />
 
-## レポートの編集または削除
+## レポートの編集と削除
 
-**レポートの編集：**
+**レポートを編集する手順：**
 
-1. AppsFlyer管理画面 > **Data Clean Room** > **レポート**タブに移動します。
-2. レポートのリストで、編集するレポートの行にカーソルを合わせます。
-4. **レポートの編集**ページで、必要に応じてレポート設定を変更します。
-   * 現在、レポート名は編集できません。
-5. レポートの接続先を編集するには：
-   1. **レポートの接続先**セクションまで下にスクロールします。
-   3. **レポートの接続先**ダイアログで必要な変更を行います。
-   4. [**適用**] をクリックして、変更を適用します。
-6. **更新**ボタンをクリックして新しい設定でレポートを保存するか、**変更を破棄**をクリックして変更を元に戻します。
+1. **Data Clean Room**の<strong>［レポート］</strong>タブに移動します。
+2. レポート一覧で、編集するレポートの行にカーソルを合わせます。
+3. 行の右側に表示される編集ボタン![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png)をクリックします。
+4. <strong>［レポートを編集］</strong>ページで、必要に応じて設定を変更します。
+   * 現在、レポート名は変更できません。
+5. レポートの出力先を編集する手順：
+   1. <strong>［レポートの出力先］</strong>セクションまでスクロールします。
+   2. 現在の出力先の横にある編集ボタン![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png)をクリックします。
+   3. <strong>［レポートの出力先］</strong>ダイアログで、必要な変更を行います。
+   4. <strong>［適用］</strong>をクリックして変更を適用します。
+6. <strong>［更新］</strong>ボタンで新しい設定を保存するか、<strong>［変更を破棄］</strong>で変更を取り消します。
 
-**レポートの削除：**
+**レポートを削除する手順：**
 
-1. AppsFlyer管理画面 > **Data Clean Room** > **レポート**タブに移動します。
-2. レポートのリストで、削除するレポートの行にカーソルを合わせます。
-4. ダイアログで、レポートを削除することを確認します。
+1. **Data Clean Room**の<strong>［レポート］</strong>タブに移動します。
+2. レポート一覧で、削除するレポートの行にカーソルを合わせます。
+3. 行の右側に表示される削除ボタン![delete_button.png](https://files.readme.io/10fbd4d4f09ddb56823a2824629f8bb9362b34c95038b3d9e747ffcde7b30381-24740010666129.png)をクリックします。
+4. ダイアログで、レポートの削除を確定します。
 
-<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HR9CBMVQQ45W1GXPGW9EQ41D=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB editing-or-deleting-a-report=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%B7%A8%E9%9B%86%E3%81%BE%E3%81%9F%E3%81%AF%E5%89%8A%E9%99%A4 h_01HR9CBMVQHSYQ4C8HA6NA3NHX=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%B7%A8%E9%9B%86%E3%81%BE%E3%81%9F%E3%81%AF%E5%89%8A%E9%99%A4" />
+<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HR9CBMVQQ45W1GXPGW9EQ41D=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB editing-or-deleting-a-report=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%B7%A8%E9%9B%86%E3%81%A8%E5%89%8A%E9%99%A4 h_01HR9CBMVQHSYQ4C8HA6NA3NHX=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%B7%A8%E9%9B%86%E3%81%A8%E5%89%8A%E9%99%A4" />

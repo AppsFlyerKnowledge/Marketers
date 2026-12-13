@@ -12,14 +12,15 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551015977105
 ---
-- [Apply settings to multiple apps at once](/docs/apply-settings-to-multiple-apps-at-once)
-- [Changing app currency settings](/docs/changing-app-currency-settings)
-- [Product Line: Group apps for cross-platform attribution](/docs/product-line-group-apps-for-cross-platform-attribution)
+- [Data storage residency: choose where your app’s data is stored](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
+- [複数のアプリへの設定の一括適用](/docs/apply-settings-to-multiple-apps-at-once)
+- [アプリの通貨設定の変更](/docs/changing-app-currency-settings)
+- [プロダクトライン｜クロスプラットフォームアトリビューション用のアプリのグループ化](/docs/product-line-group-apps-for-cross-platform-attribution)
 - [マイアプリ](/docs/my-apps)
-- [AppsFlyerにアプリを追加する](/docs/adding-an-app-to-appsflyer)
+- [AppsFlyerへのアプリの追加](/docs/adding-an-app-to-appsflyer)
 - [アプリ設定](/docs/app-settings)
 - [アプリのタイムゾーン設定の変更](/docs/changing-app-time-zone-settings)
 - [アカウント間でのアプリの移管](/docs/transferring-apps-between-accounts)
-- [アプリ所有者向けアプリリスト API](/docs/app-list-api-for-app-owners)
-- [子ども向けアプリ - FAQ](/docs/child-directed-apps-faq)
-- [アプリリリース後の必須作業について(アプリが未リリースのままの理由)](/docs/why-is-my-app-still-pending)
+- [アプリ所有者向けアプリ一覧API](/docs/app-list-api-for-app-owners)
+- [子ども向けアプリ｜よくある質問](/docs/child-directed-apps-faq)
+- [アプリが保留中のままになっている理由](/docs/why-is-my-app-still-pending)

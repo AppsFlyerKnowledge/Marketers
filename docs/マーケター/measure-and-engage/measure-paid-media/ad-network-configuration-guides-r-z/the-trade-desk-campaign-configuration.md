@@ -110,7 +110,7 @@ AppsFlyerがコンバージョンイベントを定義しイベントポスト�
 
 ## TTDとAppsFlyerの連携
 
-**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -186,7 +186,7 @@ The Trade Deskからのビュースルーインストールを計測するには
 
 1. advertiserid と **Tracker\_ID**を入力してください。
 2. **アプリ内イベントポストバックを有効にします。**
-3. 必要に応じて**アプリ内イベントポストバック期間**を設定してください（詳細は<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照）。
+3. 必要に応じて**アプリ内イベントポストバック期間**を設定してください（詳細は<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照）。
 4. 利用可能な場合は、イベントを自動的に送信するか、手動で送信するかを選択します。すべてのイベントをそのまま送信する方法についてはこちらをご参照ください。
 5. **イベントを追加をクリックし、SDKまたはS2Sイベントをリストに追加してください。**
 6. 必要なパラメーターを完了してください。

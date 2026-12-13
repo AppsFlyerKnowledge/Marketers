@@ -49,7 +49,7 @@ The ***Integration Tab*** is divided into different sections as described below.
 
 ### Activate partners
 
-The <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">partner must be activated</Anchor> by switching on the ***Activate partner*** toggle on the first visit, to enable its setup.
+The <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">partner must be activated</Anchor> by switching on the ***Activate partner*** toggle on the first visit, to enable its setup.
 
 ### General settings
 

@@ -29,7 +29,7 @@ x-zendesk:
 <Image align="center" alt="inmobi_icon.png" src="https://files.readme.io/cbe0e88492041fc8e1781b397b67a3c8c3a09591974f2cf4fa145a18ca9e6a8d-10602685724817.png" width="128px" />
 
 
-**<span id="setting-up-inmobi"></span><span id="setting-up-glispa"></span>前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**<span id="setting-up-inmobi"></span><span id="setting-up-glispa"></span>前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>し、アカウントを開設してください。
 
 **連携を有効化または編集する：**
 

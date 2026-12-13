@@ -1,5 +1,5 @@
 ---
-title: Set up the Media partners task
+title: 「メディアパートナー」タスクの設定
 metadata:
   keywords:
     - Marketers
@@ -12,113 +12,125 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2025-08-18T11:36:01Z'
-  edited_at: '2026-10-01T00:07:04Z'
+  edited_at: '2026-11-18T15:00:32Z'
   id: 38191067035153
   locale: ja
   section: Set up the measurement data tasks
   section_id: 38035061674769
   url: https://support.appsflyer.com/hc/ja/articles/38191067035153
 ---
-> **At a glance:** Learn how to configure media partners for off-site campaigns.
+> **概要：** オフサイトキャンペーンのメディアパートナーを設定する方法を説明します。
 
-Before you can share eligible conversions with your <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-vs-off-site-campaigns">off-site campaign</Anchor> media partners and receive aggregated performance data in response, you must first connect DCP to the media account that activates the campaign. This connection tells AppsFlyer how to send the conversion data to the media partner.
+<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#off-site-campaigns">オフサイトキャンペーン</Anchor>のメディアパートナーと対象のコンバージョンを共有し、その集計パフォーマンスデータを受信するには、まずキャンペーンを配信する媒体アカウントとDCPを接続する必要があります。この接続により、AppsFlyerがメディアパートナーへのコンバージョンデータの送信方法を識別します。
 
-## Prerequisites
+<div id="prerequisites" />
 
-Before the Media partners task can be set up, the collaboration owner needs to assign it to the collaborator who owns the third-party account (e.g, Facebook or Google). For more information, see Assign configuration tasks
+## 前提条件
+
+「メディアパートナー」タスクを設定する前に、コラボレーションのオーナーが、FacebookやGoogleなどの外部アカウントを所有するコラボレーターにタスクを割り当てる必要があります。詳しくは、設定タスクの割り当てを参照してください。
 
 <div id="create-a-media-partner-connection" />
 
-<Accordion title="Create a media partner connection">
+<Accordion title="メディアパートナー接続の作成">
 
-> 📘 **Note**
+<div id="note" />
+
+> 📘 **注意**
 >
-> The **Media Partners** task appears on the **Measurement settings** page only when you set up an <Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#on-site-vs-off-site-campaigns">off-site campaign</Anchor> that uses a custom source as the provisioning method. For more information, see: <Anchor target="_blank" href="/marketers/ja/docs/set-up-the-conversions-task#set-conversion-data-provision-method">Set conversion data provision method</Anchor>
+> タスクが<strong>「計測設定」</strong>ページに表示されるのは、データの提供方法にカスタムソースを使用する<Anchor target="_blank" href="/marketers/ja/docs/data-collaboration-platform-dcp-collaboration-measurement-overview#off-site-campaigns">オフサイトキャンペーン</Anchor>を設定した場合のみです。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-the-conversions-task#set-conversion-data-provision-method">コンバージョンデータの提供方法の設定</Anchor>を参照してください。
 
-To select or create a media partner connection, follow these steps:
+メディアパートナー接続を選択または作成するには、次の手順に従います。
 
-1. On the **Measurement settings** page, click the **Media partners** task.
+1. <strong>「計測設定」</strong>ページで、<strong>「メディアパートナー」</strong>タスクをクリックします。
 
-   > 📘 **Note**
+   <div id="note-1" />
+
+   > 📘 **注意**
    >
-   > * If the **Media partners** dialog is locked, it means that the **Media partners** task has been assigned to your collaborator and that you cannot view its content. If you are the collaboration owner, you can unlock it and reassign the task to yourself. However, any previous settings will be deleted, and the task will be reset.
-   > * If the **Media partners** pane is grayed out, ask the collaboration owner to assign you the Conversion task.
+   > * <strong>「メディアパートナー」</strong>ダイアログがロックされている場合、<strong>「メディアパートナー」</strong>タスクは連携相手に割り当てられており、内容を表示できません。コラボレーションのオーナーであれば、ロックを解除してタスクを自分に割り当て直すことができます。ただし、それまでの設定は削除され、タスクはリセットされます。
+   > * <strong>「メディアパートナー」</strong>パネルがグレー表示されている場合は、コラボレーションのオーナーに「メディアパートナー」タスクの割り当てを依頼してください。
 
-2. In the Media partners dialog, click **+ Connect media partner**.
-3. In the **Connect media partner** dialog, create or select a media partner connection to the media account that activates the campaign:
-   * **If an existing connection is available, select it:**
-     * In the **Select connection** dropdown, choose an existing connection.
-   * **If no connections exist, create one:**
-     1. Click **+ New connection**.
-     2. In the **New media partner connection** window, select a media partner such as **Meta Ads** or **Google Ads**.
-     3. In the **Connection name** field, enter a name for the new connection.
-     4. Click **Login to [Media Partner]** and complete the authentication in the media partner login window.
-     5. Click **Save** after the authentication is completed. After it is saved, the new connection is auto-selected in the **Select connection** dropdown of the **Connect media partner** dialog.
+2. メディアパートナーダイアログで、<strong>「+ メディアパートナーを接続」</strong>をクリックします。
+3. <strong>「メディアパートナーを接続」</strong>ダイアログで、キャンペーンを配信する媒体アカウントへのメディアパートナー接続を作成または選択します。
+   * **既存の接続がある場合は、次の手順で選択します。**
+     * <strong>「接続の選択」</strong>ドロップダウンで、既存の接続を選択します。
+   * **接続がない場合は、次の手順で作成します。**
+     1. <strong>「+ 新しい接続」</strong>をクリックします。
+     2. **新しいメディアパートナー接続**ウィンドウで、**Meta Ads**や**Google Ads**などのメディアパートナーを選択します。
+     3. <strong>「接続名」</strong>フィールドに、新しい接続の名前を入力します。
+     4. <strong>「[Media Partner]にログイン」</strong>をクリックし、メディアパートナーのログインウィンドウで認証を完了します。
+     5. 認証が完了したら、<strong>「保存」</strong>をクリックします。保存すると、<strong>「メディアパートナーを接続」</strong>ダイアログの<strong>「接続の選択」</strong>ドロップダウンで、新しい接続が自動的に選択されます。
 
 </Accordion>
 
 <div id="set-the-google-ads-conversion-action-id-parameter" />
 
-<Accordion title="Set the Google Ads Conversion action ID parameter">
+<Accordion title="Google AdsのコンバージョンアクションIDパラメータの設定">
 
-If your media partner is Google Ads, provide DCP with the Conversion action ID parameter. The Conversion action ID is obtained from your Google Ads account and included in the conversion data sent to Google Ads. The Conversion Actio**n** must be of type `UPLOAD_CLICKS`.
+メディアパートナーがGoogle Adsの場合は、コンバージョンアクションIDパラメータをDCPに提供します。コンバージョンアクションIDはGoogle Adsアカウントから取得し、Google Adsに送信するコンバージョンデータに含めます。 コンバージョンアクショ**ン**のタイプは`UPLOAD_CLICKS`である必要があります。
 
-To learn more about Google Ads’ Conversion action, see the <Anchor target="_blank" href="https://support.google.com/google-ads/answer/12216226?hl=en">Google Ads documentation</Anchor>.
+Google Adsのコンバージョンアクションについては、<Anchor target="_blank" href="https://support.google.com/google-ads/answer/12216226?hl=en">Google Adsのドキュメント</Anchor>を参照してください。
 
-To set the Google Ads Conversion Action ID, follow these steps:
+Google AdsのコンバージョンアクションIDを設定するには、次の手順に従います。
 
-1. From the **Select connection** drop-down box, select a Google Ads connection.
-2. In the **Connect media partner** dialog, populate **at least one** of the following fields with the Google Ads conversion action ID. **Note:** You can use the same ID across multiple web or mobile assets, and you may leave some assets unassigned. However, assets without a Conversion Action ID will not be attributed.
+1. <strong>「接続の選択」</strong>ドロップダウンで、Google Adsの接続を選択します。
+2. <strong>「メディアパートナーを接続」</strong>ダイアログで、次のフィールドの**少なくとも1つ**にGoogle AdsのコンバージョンアクションIDを入力します。**注意：** 複数のWebまたはモバイルのアセットに同じIDを使用できます。IDを割り当てないアセットがあっても構いません。ただし、コンバージョンアクションIDがないアセットはアトリビューションの対象外です。
 
-   * **Web conversion action:** The conversion action ID used for conversion events created on the collaborator website. This must be a **Conversion Action** of type `UPLOAD_CLICKS`.
-   * **App conversion action (per app):** The conversion action ID used for conversion events created on the collaborator app. Enter the corresponding Conversion Action ID, also of type `UPLOAD_CLICKS`.
+   * **Webコンバージョンアクション：** 連携相手のWebサイトで発生したコンバージョンイベントに使用するコンバージョンアクションIDです。**コンバージョンアクション**のタイプは`UPLOAD_CLICKS`である必要があります。
+   * **アプリのコンバージョンアクション（アプリごと）：** 連携相手のアプリで発生したコンバージョンイベントに使用するコンバージョンアクションIDです。対応するコンバージョンアクションIDを入力します。こちらもタイプは`UPLOAD_CLICKS`である必要があります。
 
-   > 📘 **Note**
+   <div id="note-2" />
+
+   > 📘 **注意**
    >
-   > These Conversion Actions should be kept **exclusive to DCP measurement** and should not be used for other traffic.
+   > これらのコンバージョンアクションは**DCP計測専用**とし、他のトラフィックには使用しないでください。
 
-3. Click **Done** to return to the main dialog.
-4. Confirm the connection is listed, then click **Save**.
-5. On the **Measurement settings** page, verify the media partner shows a green check mark and status as **Connected**.
+3. <strong>「完了」</strong>をクリックし、メインダイアログに戻ります。
+4. 接続が一覧に表示されていることを確認し、<strong>「保存」</strong>をクリックします。
+5. <strong>「計測設定」</strong>ページで、メディアパートナーに緑色のチェックマークが付き、ステータスが**接続済み**になっていることを確認します。
 
 </Accordion>
 
 <div id="set-the-meta-ads-meta-pixel-and-dataset-id-parameters" />
 
-<Accordion title="Set the Meta Ads Meta Pixel and Dataset ID parameters">
+<Accordion title="Meta AdsのMetaピクセルとデータセットIDパラメータの設定">
 
-If your media partner is Meta Ads, provide DCP with the Meta Pixel and Dataset ID parameters. The Meta Pixel and Dataset ID are obtained from your Meta Ads account and included in the conversion data sent to Meta Ads.
+メディアパートナーがMeta Adsの場合は、MetaピクセルとデータセットIDパラメータをDCPに提供します。 MetaピクセルとデータセットIDはMeta Adsアカウントから取得し、Meta Adsに送信するコンバージョンデータに含めます。
 
-See the Meta Ads documentation about <Anchor target="_blank" href="https://www.facebook.com/business/help/952192354843755?id=1205376682832142">Meta Pixel</Anchor> and <Anchor target="_blank" href="https://www.facebook.com/business/help/5818684664831465?id=490360542427371">Dataset ID</Anchor>.
+<Anchor target="_blank" href="https://www.facebook.com/business/help/952192354843755?id=1205376682832142">Metaピクセル</Anchor>と<Anchor target="_blank" href="https://www.facebook.com/business/help/5818684664831465?id=490360542427371">データセットID</Anchor>については、Meta Adsのドキュメントを参照してください。
 
-To set the Google Ads Conversion Action ID, follow these steps:
+Meta AdsのMetaピクセルとデータセットIDを設定するには、次の手順に従います。
 
-1. From the **Select connection** drop-down box, select a Meta Ads connection.
-2. In the **Connect media partner** dialog, populate **at least one** of the following fields with the Meta or Pixel IDs. **Note:** You may leave some assets unassigned. However, assets without a Conversion Action ID will not be attributed.
+1. <strong>「接続の選択」</strong>ドロップダウンで、Meta Adsの接続を選択します。
+2. <strong>「メディアパートナーを接続」</strong>ダイアログで、次のフィールドの**少なくとも1つ**にMetaまたはピクセルのIDを入力します。**注意：** IDを割り当てないアセットがあっても構いません。ただし、対応するIDがないアセットはアトリビューションの対象外です。
 
-   * **Meta Pixel:** The ID used for conversion events created on the collaborator website.
-   * **Dataset ID (per app):** The ID used for conversion events created on the collaborator app.
+   * **Metaピクセル：** 連携相手のWebサイトで発生したコンバージョンイベントに使用するIDです。
+   * **データセットID（アプリごと）：** 連携相手のアプリで発生したコンバージョンイベントに使用するIDです。
 
-   > ❗️ **Warning**
+   <div id="warning" />
+
+   > ❗️ **警告**
    >
-   > The Dataset and Meta Pixel must meet the following conditions:
+   > データセットとMetaピクセルは、次の条件を満たす必要があります。
    >
-   > * Created specifically for DCP.
-   > * Must **not receive any conversions directly** from the client.
-   > * Meta Pixel and Dataset ID are interchangeable.
+   > * DCP専用に作成されていること。
+   > * クライアントから**コンバージョンを直接受信しない**こと。
+   > * MetaピクセルとデータセットIDは相互に置き換え可能です。
 
 
-   > 📘 **Note**
-   >
-   > The **system user** whose credentials are shared with DCP must:
-   >
-   > * Have **access** to the Dataset.
-   > * Be granted **ads\_read** permission.
+   <div id="note-3" />
 
-3. Click **Done** to return to the main dialog.
-4. Confirm the connection is listed, then click **Save**.
-5. On the **Measurement settings** page, verify the media partner shows a green check mark and status as **Connected**.
+   > 📘 **注意**
+   >
+   > DCPと認証情報を共有する**システムユーザー**は、次の条件を満たす必要があります。
+   >
+   > * データセットへの**アクセス権**があること。
+   > * **ads\_read**権限が付与されていること。
+
+3. <strong>「完了」</strong>をクリックし、メインダイアログに戻ります。
+4. 接続が一覧に表示されていることを確認し、<strong>「保存」</strong>をクリックします。
+5. <strong>「計測設定」</strong>ページで、メディアパートナーに緑色のチェックマークが付き、ステータスが**接続済み**になっていることを確認します。
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K3G4VZX9X67EG0AA7GASSR51=prerequisites h_01K3G4VZX9QBCX8NGQJ6GV02CS=create-a-media-partner-connection h_01K3G4VZX90X7GFX0S274EP5Y4=note h_01K3G4VZX9GX7JRZ7ZJPSG50VS=note-1 h_01K3G4VZX9S8V2DVCNGNBHEFAD=set-the-google-ads-conversion-action-id-parameter h_01K3G4VZX93P0K0B0R4DR1JMB3=note-2 h_01K3G4VZX9WC21793Q33431PCB=set-the-meta-ads-meta-pixel-and-dataset-id-parameters h_01K3G4VZX9KADAF2XXFEWVXG81=warning h_01K3G4VZXAQBHPPE91WM7R2REH=note-3" />
+<div data-zendesk-anchors="prerequisites=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K3G4VZX9X67EG0AA7GASSR51=%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6 h_01K3G4VZX9QBCX8NGQJ6GV02CS=create-a-media-partner-connection h_01K3G4VZX90X7GFX0S274EP5Y4=%E6%B3%A8%E6%84%8F h_01K3G4VZX9GX7JRZ7ZJPSG50VS=%E6%B3%A8%E6%84%8F-1 h_01K3G4VZX9S8V2DVCNGNBHEFAD=set-the-google-ads-conversion-action-id-parameter h_01K3G4VZX93P0K0B0R4DR1JMB3=%E6%B3%A8%E6%84%8F-2 h_01K3G4VZX9WC21793Q33431PCB=set-the-meta-ads-meta-pixel-and-dataset-id-parameters h_01K3G4VZX9KADAF2XXFEWVXG81=%E8%AD%A6%E5%91%8A h_01K3G4VZXAQBHPPE91WM7R2REH=%E6%B3%A8%E6%84%8F-3" />

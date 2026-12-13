@@ -1,5 +1,5 @@
 ---
-title: Apple Ads（検索広告）統合設定
+title: Apple Ads ｜ 連携設定
 metadata:
   keywords:
     - cost
@@ -21,255 +21,219 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-31T09:04:38Z'
-  edited_at: '2026-10-14T09:38:50Z'
+  edited_at: '2026-11-10T19:12:42Z'
   id: 213747963
   locale: ja
   section: Apple Ads
   section_id: 6551310453393
   url: https://support.appsflyer.com/hc/ja/articles/213747963
 ---
-> **概要：** AppsFlyerのSRN媒体であるApple Search Ads（ASA）は、ユーザーがキーワードを使用してApp Storeでアプリを見つけるのに役立ちます。
+> **At a glance:** Apple Adsは、AppsFlyerのセルフレポーティングネットワーク（SRN）パートナーです。キーワードを通じて、ユーザーがApp Storeでアプリを見つけられるようにします。
 
-<Image align="center" alt="apple_search_ads.png" src="https://files.readme.io/5f884c88c860c7fa0c987c1a9108c2c54aff319bd143d37516ff3556940bcd81-51910174096657.png" width="217px" />
+<Image align="center" alt="medium_originaljpeg_apple_ads_logo_blk_highres_720 (1) (1).jpg" src="https://files.readme.io/f89d1a5ec1a1de2ec2dfdec7465465fc2be73e0cf41ddd6be8b2e3f62de3c9e8-47598828154001.jpg" width="719px" />
 
-アプリとの関連性は、App Store上での検索クエリに応じて表示される広告があなたの広告であるかどうかを判断します。アプリ広告に対するユーザーの反応が、広告の関連性を判定する要素になります。ASAは、ユーザーの反応をシグナルとしてどの広告を最も多く表示するかを決定します。
-
-> 📘 **注**
->
-> * AppsFlyerは、Apple Search Adsのクリックベースのモバイルアトリビューション、ユーザー<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">リターゲティング</Anchor>、および<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview">コスト</Anchor>データをAPI経由でサポートしています（ROI360のご契約が必要）。
-> * 2025年3月27日以降、AppsFlyerはApple Search Adsのインプレッションベースのモバイルアトリビューションも対応しています。
+App Storeの検索語句に対して広告が表示されるかどうかは、アプリの関連性によって決まります。広告に対するユーザーの反応は、その関連性を示すシグナルになります。 Apple Adsは、この反応を基に、表示頻度を高める広告を判断します。
 
 <div id="set-up-apple-ads-integration" />
 
-## ASA連携の設定
+> 📘 **Note**
+>
+> * AppsFlyerは、Apple Adsのクリックに基づくモバイルアトリビューション、ユーザーのリターゲティング、およびAPI経由のコストデータ取得（ROI360の契約が必要）に対応しています。
+> * 2025年3月27日からは、Apple Adsのインプレッションに基づくモバイルアトリビューションにも対応しています。
+> * 2026年9月1日以降、Apple Adsは、iOSのすべてのアトリビューション申告情報に正確なタイムスタンプを追加します。
 
-<div id="get-started" />
+## Apple Ads連携の設定
 
-<Accordion title="まずはじめに">
+<Accordion title="はじめに">
 
 **前提条件**
 
 * 最新バージョンのAppsFlyer iOS SDKが実装されていること
 
-**AppsFlyerでのApple Search Ads連携の設定方法：**
+**AppsFlyerでApple Adsを設定する手順：**
 
-設定は **連携済みパートナー**画面から行いますが、新しく連携する場合には、まず <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations">パートナーマーケットプレイス</Anchor>にアクセスする必要があります。以下の手順に従い、各タブの設定を完了してください。
+設定は<strong>［有効な連携］</strong>ページで行います。新しいパートナーを探す場合は、先に<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations">Partner Marketplace</Anchor>に移動してください。以下の説明に従って、該当する各タブで設定を完了します。
 
-<div id="note-2" />
-
-<div id="note-1" />
-
-> 📘 **注**
+> 📘 **Note**
 >
-> 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>して広告運用のためのアカウントを開設してください。
+> 連携を設定する前に、パートナーに連絡してアカウントを開設してください。
 
 </Accordion>
 
-<div id="integration" />
+<Accordion title="［連携］タブ">
 
-<Accordion title="連携タブ">
+SRNであるApple Adsは、APIを介してAppsFlyerと連携します。そのため、ポストバックの設定項目はありません。アトリビューションの目的に応じて、以下の各セクションを設定します。
 
-SRN媒体であるApple Search Adsは、API経由でAppsFlyerと連携しています。そのため、ポストバック設定はありません。計測ゴールに応じて、次のセクションを完了してください。
-
-<table><thead><tr><th>セクション </th><th>詳細</th></tr></thead><tbody><tr><td>連携の有効化</td><td><p><strong>連携を有効化または編集するには：</strong></p><ol><li> <strong>有効化するには：</strong> AppsFlyer管理画面 左メニュー <strong>連携</strong> &gt; <strong>パートナーマーケットプレイス</strong>へ移動します。<br/><strong>連携を変更するには：</strong>AppsFlyer管理画面 左メニュー <strong>連携</strong> &gt; <strong>連携済みパートナー</strong>へ移動します。</li><li>パートナーを検索し選択してください。</li><li> <strong>連携設定</strong>をクリックします。連携の設定画面に移動します。</li><li> <strong>連携</strong>タブにて連携したいアプリを選択し、 <strong>パートナーを有効にする</strong>をオンにしてください。<br/><strong>注：</strong> パートナーと作業している間、トグルはオン<a href="./partner-activation-deactivation" target="_blank">（有効）</a>のままにしておく必要があります。</li><li>以下の手順に従い、各タブの設定を完了してください。</li></ol></td></tr><tr><td>インストール：クリックスルーアトリビューション</td><td><p>クリックからインストールまでの最大時間を設定してください。これにより、AppsFlyerはASAのルックバック期間内に発生したインストール（初回起動）を計測できるようになります。</p><p>範囲：1-30日<br/><br/>ルックバック期間に関する詳細：<a href="./set-up-lookback-windows" target="_blank">ルックバック期間の説明</a></p></td></tr><tr><td>インストール：ビュースルーアトリビューション</td><td><p>ビュー（インプレッション）からインストールまでの最大時間を設定します。インプレッション経由のインストールのルックバック期間スライダーは、時間単位のみです（最大：24時間 / デフォルト：24時間）。24時間、デフォルト：24時間</p><p>範囲：1-24時間</p><p>ルックバック期間に関する詳細：<a href="./set-up-lookback-windows" target="_blank">ルックバック期間の説明</a></p></td></tr><tr><td rowspan="2">再インストール </td><td><p><strong>再インストール計測</strong></p><p><strong>再インストール</strong>計測が有効になっている場合、AppsFlyer は再インストールの成果をASAに紐づけることができます。</p><p>再インストール計測のルックバック期間の設定は、インストール計測の設定に従って設定されます。</p><p>ユーザーのインストールが <a href="./set-up-re-attribution-window" target="_blank">リアトリビューション期間</a>（初回インストール時に設定）内の場合、そのインストールは再インストールとしてASAに紐付けられます。</p><p>この再インストールのデータは、オーバービューの管理画面のリターゲティングビューで見ることができます。</p><p>また、ローデータ上では <strong>Store reinstall</strong> の項目が true で入力されます。 </p><p>注意：現在、ASAのリターゲティング計測は、「リエンゲージメントCV」の計測はサポートされていません。</p></td></tr><tr><td><p><strong>休眠期間</strong></p><p>ユーザーの<a href="./set-retargeting-inactivity-window" target="_blank">休眠期間</a>（日数）を設定して、リターゲティングキャンペーンの影響を範囲を設定してください。 </p></td></tr><tr><td>Postbacks</td><td>現在、Apple Ads統合はポストバックをサポートしていません。 </td></tr></tbody></table>
+<table><thead><tr><th>セクション </th><th>詳細</th></tr></thead><tbody><tr><td>連携の有効化</td><td><p><strong>新しい連携を設定する手順：</strong></p><ol><li>AppsFlyerで、<strong>［連携］ &gt; ［パートナー連携］ &gt; ［Marketplace］</strong>タブに移動します。</li><li>対象のアプリを選択します。 </li><li>パートナーを検索し、<strong>［連携する］</strong>を選択します。</li><li> <strong>［連携］</strong>タブで、<strong>［パートナーを有効化］</strong>トグルをオンにします。パートナーを利用している間は、オンのままにしてください。</li><li>以下の説明に従って、該当する各タブで設定を完了します。</li></ol><p><strong>既存の連携を編集する手順：</strong></p><p>AppsFlyerで、<strong>［連携］ &gt; ［パートナー連携］ &gt; ［有効な連携］</strong>タブに移動し、パートナーを検索して設定を変更します。</p></td></tr><tr><td>インストールのクリックスルーアトリビューション</td><td><ol><li><p><strong>インストールのクリックスルールックバック期間を設定</strong><br/>広告のクリックからインストールまでに許容される最長期間を設定します。これにより、ルックバック期間内のインストール（初回起動）をApple Adsにアトリビューションできます。</p><ul><li> <strong>設定範囲：</strong>1～30日</li><li> <strong>デフォルト：</strong>30日</li></ul><p>詳しくは、<a href="./set-up-lookback-windows" target="_blank">「ルックバック期間について」</a>をご覧ください。</p></li></ol><ol><li> <strong>事前登録（予約注文）キャンペーンの計測</strong><br/>iOSアプリの事前登録キャンペーンを実施する場合は、そのキャンペーンのルックバック期間を設定します。 <br/>このスライダーで、インストールを事前登録キャンペーンにアトリビューションするためのルックバック期間を指定します。<br/>事前登録のルックバック期間を設定すると、事前登録（予約注文）されたアプリのリリース時に発生するインストールを、元の広告接触にアトリビューションできます。 <ul><li> <strong>設定範囲：</strong>1～90日</li><li> <strong>デフォルト：</strong>90日</li></ul></li></ol></td></tr><tr><td>インストールのビュースルーアトリビューション</td><td><ol><li><p><span><strong>インストールのビュースルールックバック期間を設定</strong></span><br/>広告の閲覧からインストールまでに許容される最長期間を設定します。 AppsFlyerは、この期間内のインストール（初回起動）をApple Adsにアトリビューションします。<strong>注意：</strong>インストールのビュースルールックバック期間のスライダーは、時間単位でのみ設定できます（上限・デフォルトともに24時間）。 </p><ul><li> <strong>設定範囲：</strong>1～24時間</li><li> <strong>デフォルト：</strong>24時間</li></ul><p>詳しくは、<a href="./set-up-lookback-windows" target="_blank">「ルックバック期間について」</a>をご覧ください。</p></li><li> <strong>事前登録（予約注文）キャンペーンの計測</strong><br/>iOSアプリの事前登録キャンペーンを実施する場合は、そのキャンペーンのルックバック期間を設定します。<br/>このスライダーで、インストールを事前登録キャンペーンにアトリビューションするためのルックバック期間を指定します。<br/>事前登録のルックバック期間を設定すると、事前登録（予約注文）されたアプリのリリース時に発生するインストールを、元の広告接触にアトリビューションできます。<ul><li> <strong>設定範囲：</strong>1～61日</li><li> <strong>デフォルト：</strong>61日</li></ul></li></ol></td></tr><tr><td rowspan="2">再インストール </td><td><p><strong>再インストール計測</strong></p><p><strong>［再インストール計測］</strong>がオンの場合、AppsFlyerは再インストールをApple Adsにアトリビューションできます。</p><p>再インストールのルックバック期間には、インストールのアトリビューション設定が適用されます。</p><p>初回インストール時に設定された<a href="./set-up-re-attribution-window" target="_blank">リアトリビューション期間</a>内であれば、そのインストールは再インストールとしてApple Adsにアトリビューションされます。</p><p>この再インストールは、オーバービューダッシュボードのリターゲティング表示で確認できます。</p><p>ローデータの<strong>Store reinstall</strong>フィールドにはtrueが設定されます。 </p><p>現在、Apple Adsのリターゲティングはリエンゲージメントに対応していません。</p></td></tr><tr><td><p><strong>休眠期間</strong></p><p>リターゲティングキャンペーンの効果を調整するため、ユーザーの<a href="./set-retargeting-inactivity-window" target="_blank">最短休眠期間</a>を日数で設定します。 </p></td></tr><tr><td>ポストバック</td><td>現在、Apple Ads連携はポストバックに対応していません。  </td></tr></tbody></table>
 
 </Accordion>
 
-<div id="cost-tab" />
+<Accordion title="［コスト］タブ">
 
-<Accordion title="コストタブ">
+コスト連携では、以下の集計データを取得できます。
 
-コスト連携では、以下の集計データを提供します：
-
-* キャンペーン、広告セット、地域／国、キーワードに関するコストデータ。サポートされているディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークコスト連携に関する表</Anchor>を参照してください。  
-  **注記：** コストデータの連携にはROI360機能のご契約が必要です。
-* クリック、インプレッションに関するデータ、及びキーワードやキャンペーン名、広告セットなどの補足データ。
-
-> 📘 **注意**
->
-> * 複数のASAアカウントの使用もサポートしています。つまり、異なるApple Search Adsのアカウントを使って同じアプリの複数キャンペーンを実行している場合でも、全てのアカウントからデータを取得できます。
-> * 「キャンペーングループ」のコストデータはASAレポートAPIではサポートされていないため、「キャンペーングループ」データはAppsFlyerでは利用できません。
-> * Appleでサインインするには、ASAのアドミンレベルの権限（「アカウントの読み出しのみ」または「アカウントの読み書き」）が必要です。
-> * Appledでサインインすると、以前に提供されたAPI証明書はデータの取得を停止します。
-> * Appleでサインインすると、ASAキャンペーングループの認証は累積されません。新しいアプリを連携すると、以前のアプリで選択したキャンペーングループの権限は、再度選択しない限り取り消されます。
-> * Appleでサインインする場合、<Anchor target="_blank" href="https://support.apple.com/en-il/guide/apple-business-manager/axmb19317543/web">連携ログイン</Anchor>は使用できません。
-
-**コスト、クリック数、インプレッション数、より豊富なデータを有効にする方法：**
-
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">こちらの連携手順</Anchor>に従ってください。
-
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータスを表示</Anchor>と一致するコストデータを引き出すことができた最後の時刻を、AppsFlyerがコスト（および広告収益）連携ステータス管理画面、または個別のアドネットワーク管理画面のいずれかで確認してください。
-
-</Accordion>
-
-<div id="permissions-tab" />
-
-<Accordion title="権限タブ">
-
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークと代理店の権限設定</Anchor>
-
-</Accordion>
-
-<div id="set-up-agencies-and-apple-ads-marketing-partners" />
-
-## 代理店とASAマーケティングパートナーの設定
-
-<div id="principles" />
-
-<Accordion title="原則">
-
-**Apple Search Ads：マーケティングパートナー vs.代理店：**
-
-広告主と代理店はASAマーケティングパートナーと連携することができます ASAでキャンペーンを報告および最適化するために。
-
-代理店とマーケティングパートナーの違いは 次の表に列挙されています。
-
-<div id="agency-vs-marketing-partner" />
-
-#### 代理店とマーケティングパートナー
-
-|  | 代理店 | マーケティングパートナー |
-| --- | --- | --- |
-| AppsFlyerがポストバックを送信するか | いいえ | はい |
-| 機能と役割 | キャンペーンを実施します。 | キャンペーンを最適化するための付加価値テクノロジーソリューションを所有 |
-
-<div id="configuring-agencies-and-marketing-partners" />
-
-#### 代理店とマーケティングパートナーの設定
-
-次のチェックリストを使用して、すべてのステップを完了してください 設定プロセスで。詳細な指示は 次のセクションのパートナータイプごとに含まれています。
-
-<div id="configuration-steps-checklist" />
-
-#### 設定ステップのチェックリスト
-
-| 設定担当 | 代理店との連携 | マーケティングパートナーとの連携 |
-| --- | --- | --- |
-| 広告主 | <ol><li>AppsFlyerのASA統合タブで、 **パートナーを有効にする** をオンにしてください。</li><li>代理店を選択し、代理店の権限で **代理店の権限**をオンにする。</li></ol> | <ol><li>ASA統合タブで、オンにします。 パートナーの有効化</li><li>ASAダッシュボードでマーケティングパートナーの キャンペーングループID</li><li>連携済みパートナー内のマーケティングパートナーの連携画面に入り、連携タブにて：<ol><li>**パートナーを有効にする** をオンにしてください。</li><li>キャンペーングループを設定してください。</li><li>アプリ内イベントポストバックを設定してください。</li></ol></li></ol> |
-| 代理店 | ASA統合タブで、設定します。 **Apple Search Adsキャンペーングループ** | <ol><li>ASA統合タブで、オンにします。 パートナーの有効化</li><li>ASAダッシュボードでマーケティングパートナーの キャンペーングループID</li><li>連携済みパートナー内のマーケティングパートナーの連携画面に入り、連携タブにて：<ol><li>**パートナーを有効にする** をオンにしてください。</li><li>キャンペーングループを設定してください。</li><li>アプリ内イベントポストバックを設定してください。</li></ol></li></ol> |
-
-</Accordion>
-
-<div id="marketing-partner-setup" />
-
-<Accordion title="マーケティングパートナーの設定">
-
-**マーケティングパートナーの設定方法：**
-
-1. （必要に応じて）**Apple Search Ads連携**を有効に設定します。
-   1. AppsFlyerで、**設定**>に移動します。 **アクティブな統合パートナー** > • Apple Ads
-   2. **パートナーを有効にする** をオンにしてください。
-   3. **保存**をクリックしてください。
-2. **Apple Search Adsのダッシュボード**： GET Apple Search AdsキャンペーングループIDパラメータに関連する マーケティングパートナー次のスクリーンショットをガイドとして使用してください。 IDを特定するために。  ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
-3. **AppsFlyerでASAマーケティングパートナーを設定：**
-   1. AppsFlyerのサイドメニューから、選択します。 コラボレーション 連携済みパートナー
-   2. **Apple Search Ads** ***マーケティングパートナー***を検索してください。  
-       マーケティングパートナーの一覧が表示されます。
-   3. マーケティングパートナーを選択します。
-   4. **パートナーを有効にする** をオンにしてください。
-   5. パートナー名を入力 apple-search-ads-campaign-group-id.png 前のステップで取得したもの。数値（数字）のみを入力してください。 only
-   6. **保存**をクリックしてください。
-4. [任意] アプリ内イベントポストバックの設定：
-   1. **アプリ内イベントポストバック**をオンにしてください。
-   2. **イベントを追加するにはクリックします** リストに。
-   3. 次のパラメーターを入力してください：
-      1. **SDKイベント名：** の名前。 AppsFlyerが受け取ったイベント、アプリ内の SDK、またはサーバーから サーバーイベントに。　 / **ヒント：** もしあなたが アプリ内イベント名がリストに表示されない場合は、 デバイスでイベントを有効にすることを確認してください。 非オーガニックインストールを再確認します。
-      2. **収益を送信：** のいずれかを選択します。 次の手順を実行します：値なし、収益なし、値 と収益なし、または値と収益。
-5. **連携を保存**をクリックします。
-
-</Accordion>
-
-<div id="agency-setup" />
-
-<Accordion title="代理店の設定">
-
-広告主は代理店に代わってキャンペーンを実行することを許可します。 Apple Search Ads。広告主と代理店の両方が、 このセクションで説明されているようにAppsFlyerで設定アクションを実行します。
-
-**前提条件**
-
-AppsFlyerで代理店を設定する前に、代理店と 広告主はASAプラットフォームで次のステップを実行する必要があります。
-
-* **代理店：**
-  1. 代理店アカウント内に別々のキャンペーングループを作成します。
-  2. 広告主をキャンペーングループマネージャーとして招待するか、 リンクアカウントの役割を通じてアプリストアを接続します。 アカウント接続
-* **広告主：** 招待を受け取った後、 広告主はキャンペーングループをリンクする必要があります。 そのアプリストアコネクトアカウントに。
-
-ASAのドキュメントを参照してください。 <Anchor target="_blank" href="https://searchads.apple.com/help/get-started/0012-link-app-store-connect-accounts">クライアントのアプリストアコネクトアカウントを代理店アカウントにリンクする方法</Anchor>
-
-**Apple Search Adsキャンペーングループ**
-
-* 代理店キャンペーンと広告主キャンペーンは、別々のApple Search Ads IDキャンペーングループである必要があります。
-* グループ名には、特殊文字とスペース（空白）は使用しないでください。
-* Appleでサインインすると、ASAキャンペーングループの承認は 累積されません。これは、新しいアプリを統合すると、 前のアプリのために選択されたキャンペーングループの承認が取り消されることを意味します。 再度選択しない限り。選択する必要があります。 **制限付きアクセス**と関連する各キャンペーン グループ（広告主のために接続したいアプリに関連する）。
-
-<div id="advertiser-actions" />
-
-#### **広告主側のアクション**
-
-**前提条件：**
-
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">代理店に権限を付与</Anchor>します。
-
-**Apple Search Adsの計測を有効にするには、以下を実施する必要があります：**
-
-1. AppsFlyerのサイドメニューから、選択します。 コラボレーション 連携済みパートナー
-2. **Apple Search Ads**を選択します。
-3. **統合**タブに移動し、切り替えます。 パートナーの有効化
-4. [オプション] アプリを再インストールしたユーザーを帰属させたい場合、 再帰属ウィンドウ中に切り替えます。 **再インストール計測**
-5. **保存**をクリックしてください。
-
-<div id="note-3" />
+* キャンペーン、広告セット、地域・国、キーワード別のコストデータ。対応するディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークのコスト連携一覧</Anchor>をご覧ください。  
+  **注意：** コストデータの取得にはROI360の契約が必要です。
+* クリック数、インプレッション数、および付加情報（キーワード、キャンペーン名、広告セット）のデータ。
 
 <div id="agency-actions" />
 
-#### **代理店が行う設定**
+<div id="advertiser-actions" />
 
-1. **Apple Search Adsのダッシュボード**：今すぐ キャンペーングループID次のスクリーンショットをガイドとして使用してください。 IDを特定するために。数字のみを取得してください。 ![ASACGroupID.png](https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png)
-2. AppsFlyerにてアプリを選択します。
-3. サイドメニューから **コラボレーション** > を選択します。 連携済みパートナー
-4. **Apple Search Ads**を選択します。
-5. **Apple Search AdsキャンペーンID**パラメーターを入力します。 注意！数値のみを入力してください。
-6. **保存**をクリックしてください。
+<div id="configuration-steps-checklist" />
 
-> 📘 **注意**
+<div id="configuring-agencies-and-marketing-partners" />
+
+<div id="agency-vs-marketing-partner" />
+
+<div id="set-up-agencies-and-apple-ads-marketing-partners" />
+
+> 📘 **Note**
 >
-> エージェンシーが Apple Search Ads マーケティングパートナーと連携する場合、 エージェンシーは両方の Apple Search Ads 設定ページとマーケティングパートナー 設定ページで同じキャンペーングループ ID を設定する必要があります。
+> * 複数のApple Adsアカウントを利用できます。同じアプリのキャンペーンを異なるApple Adsアカウントで実施している場合も、すべてのアカウントからデータを取得できます。
+> * 同じApple Adsアカウントの複数のユーザーが、それぞれ自分のApple Adsコスト連携を接続できます。 AppsFlyerは、各コスト連携を個別に管理します。同じAppleアカウントの別のユーザーが新しいコスト連携を作成しても、お客様の既存の接続は上書きされず、そのまま維持されます。各コスト連携は、ログインしたユーザーのApple Ads権限に基づいてコストデータを取得します。
+> * Apple AdsのレポートAPIはキャンペーングループ単位のコストデータに対応していないため、AppsFlyerでもキャンペーングループのデータは確認できません。
+> * Appleでサインインするには、Apple Adsの<strong>Campaign Group Manage（キャンペーングループ管理）</strong>権限が必要です。Account Read Only（アカウントの読み取り専用）またはAccount Read and Write（アカウントの読み取りと書き込み）のいずれかを付与してください。
+> * Appleでサインインする際、Apple Adsのキャンペーングループの承認は累積されません。新しいアプリを連携すると、以前のアプリで選択したキャンペーングループの承認は、再度選択しない限り取り消されます。
+> * Appleでサインインする際は、フェデレーションログインは利用できません。
 
-<div id="note-4" />
+**コスト、クリック数、インプレッション数、付加情報のデータ取得を有効にする手順：**
+
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">こちらの連携手順</Anchor>に従って設定します。
+
+コスト（および広告収益）の連携ステータスダッシュボード、または各アドネットワークのダッシュボードで、<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータス</Anchor>と、対応するコストデータをAppsFlyerが最後に取得できた日時を確認します。
+
+</Accordion>
+
+<Accordion title="［権限］タブ">
+
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークと代理店の権限を設定します。</Anchor>
+
+</Accordion>
+
+## 代理店およびApple Adsマーケティングパートナーの設定
+
+<Accordion title="基本方針">
+
+**Apple Adsのマーケティングパートナーと代理店の違い**
+
+広告主と代理店は、Apple Adsマーケティングパートナーを利用して、Apple Adsのキャンペーンをレポートし、最適化できます。
+
+代理店とマーケティングパートナーの違いを、以下の表に示します。
+
+#### 代理店とマーケティングパートナーの比較
+
+|  | 代理店 | マーケティングパートナー |
+| --- | --- | --- |
+| AppsFlyerからのポストバック送信 | いいえ | はい |
+| 技術面の役割 | 広告主に代わってキャンペーンを運用 | キャンペーンの最適化に役立つ付加価値のある技術ソリューションを提供 |
+
+#### 代理店とマーケティングパートナーの設定
+
+以下のチェックリストで、設定に必要なすべての手順を完了しているか確認してください。詳しい手順は、その後の各パートナー種別のセクションで説明します。
+
+#### 設定手順のチェックリスト
+
+| 設定者 | 代理店との連携 | マーケティングパートナーとの連携 |
+| --- | --- | --- |
+| 広告主 | <ol><li>AppsFlyerのApple Ads連携タブで、<strong>［パートナーを有効化］</strong>をオンにします。</li><li>代理店を選択し、［代理店権限］タブで<strong>［代理店の権限］</strong>をオンにします。</li></ol> | <ol><li>Apple Ads連携タブで、<strong>［パートナーを有効化］</strong>をオンにします。</li><li>Apple Adsの管理画面で、マーケティングパートナーの**キャンペーングループID**を取得します。</li><li>マーケティングパートナーの連携タブで、次を設定します。<ol><li><strong>［パートナーを有効化］</strong>をオンにします。</li><li>キャンペーングループを設定します。</li><li>アプリ内イベントのポストバックを設定します。</li></ol></li></ol> |
+| 代理店 | Apple Ads連携タブで、**Apple Adsのキャンペーングループ**を設定します。 | <ol><li>Apple Ads連携タブで、<strong>［パートナーを有効化］</strong>をオンにします。</li><li>Apple Adsの管理画面で、マーケティングパートナーの**キャンペーングループID**を取得します。</li><li>マーケティングパートナーの連携タブで、次を設定します。<ol><li><strong>［パートナーを有効化］</strong>をオンにします。</li><li>キャンペーングループを設定します。</li><li>アプリ内イベントのポストバックを設定します。</li></ol></li></ol> |
+
+</Accordion>
+
+<Accordion title="マーケティングパートナーの設定">
+
+**マーケティングパートナーを設定する手順：**
+
+1. 必要に応じて、**Apple Adsとの連携を有効にします。**
+   1. AppsFlyerで、**［設定］** > **［有効な連携済みパートナー］** > <strong>［Apple Ads］</strong>に移動します。
+   2. <strong>［パートナーを有効化］</strong>をオンにします。
+   3. <strong>［保存］</strong>をクリックします。
+2. **Apple Adsの管理画面**で、マーケティングパートナーに対応するApple AdsのキャンペーングループIDを取得します。 IDの確認場所は、以下のスクリーンショットを参考にしてください。
+
+   <Image align="center" alt="ASACGroupID.png" src="https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png" />
+3. **AppsFlyerでApple Adsマーケティングパートナーを設定します。**
+   1. AppsFlyerのサイドメニューから、**［連携］** > <strong>［有効な連携］</strong>を選択します。
+   2. **Apple Ads***マーケティングパートナーを検索します。*  
+      マーケティングパートナーの一覧が表示されます。
+   3. マーケティングパートナーを選択します。
+   4. <strong>［パートナーを有効化］</strong>をオンにします。
+   5. パートナーの<strong>［Apple Ads Campaign Group ID］</strong>欄に、先ほど取得したキャンペーングループIDを入力します。数字のみを入力してください。
+   6. <strong>［保存］</strong>をクリックします。
+4. ［任意］アプリ内イベントのポストバックを設定します。
+   1. <strong>［アプリ内イベントのポストバック］</strong>をオンにします。
+   2. <strong>［イベントを追加］</strong>をクリックし、SDKイベントを一覧に追加します。
+   3. 以下の項目を設定します。
+      1. **SDKイベント名**：アプリに実装されたSDKまたはサーバー間（S2S）イベントから、AppsFlyerが受信したイベント名です。**ヒント：** 目的のイベントが一覧に表示されない場合は、非オーガニックインストールのデバイスでそのイベントを発生させ、再度確認してください。
+      2. **収益の送信：** 「イベント値・収益なし」「イベント値のみ（収益なし）」「イベント値と収益」のいずれかを選択します。
+5. **［連携を保存］をクリック**します。
+
+</Accordion>
+
+<Accordion title="代理店の設定">
+
+広告主は、代理店にApple Adsのキャンペーン運用を委任できます。このセクションの説明に従って、広告主と代理店の両方がAppsFlyerで設定を行います。
+
+**前提条件**
+
+AppsFlyerで代理店を設定する前に、代理店と広告主の双方がApple Adsで以下を実施する必要があります。
+
+* **代理店：**
+  1. 代理店アカウント内に、個別のキャンペーングループを作成します。
+  2. 広告主をCampaign Group Manager（キャンペーングループ管理者）として、またはLink Accounts（アカウントのリンク）のロールで招待し、App Store Connectアカウントを接続します。
+* **広告主：** アカウント連携の招待を受け取ったら、キャンペーングループを自社のApp Store Connectアカウントにリンクします。
+
+詳しくは、Apple Adsの<Anchor target="_blank" href="https://searchads.apple.com/help/get-started/0012-link-app-store-connect-accounts">クライアントのApp Store Connectアカウントを代理店アカウントにリンクする方法</Anchor>をご覧ください。
+
+**Apple Adsのキャンペーングループ**
+
+* 代理店のキャンペーンと広告主のキャンペーンは、Apple Adsで別々のIDを持つキャンペーングループに分ける必要があります。
+* グループ名に特殊文字やスペースを使用しないでください。
+* Appleでサインインする際、Apple Adsのキャンペーングループの承認は累積されません。新しいアプリを連携すると、以前のアプリで選択したキャンペーングループの承認は、再度選択しない限り取り消されます。 <strong>Limited Access（アクセス制限）</strong>と、該当する各キャンペーングループ（広告主のために接続するアプリに関連するグループ）を選択する必要があります。
+
+#### **広告主の操作**
+
+**前提条件**：
+
+<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">代理店に権限を付与</Anchor>してください。
+
+**Apple Adsのアトリビューションを有効にするため、広告主は次の操作を行います。**
+
+1. AppsFlyerのサイドメニューから、**［連携］** > <strong>［有効な連携］</strong>を選択します。
+2. <strong>［Apple Ads］</strong>を選択します。
+3. <strong>［連携］</strong>タブに移動し、<strong>［パートナーを有効化］</strong>をオンにします。
+4. ［任意］リアトリビューション期間内にアプリを再インストールしたユーザーを計測する場合は、<strong>［再インストール計測］</strong>をオンにします。
+5. <strong>［保存］</strong>をクリックします。
+
+#### **代理店の操作**
+
+1. **Apple Adsの管理画面**で、自社のキャンペーングループIDを取得します。 IDの確認場所は、以下のスクリーンショットを参考にしてください。数字の部分のみを取得します。
+
+   <Image align="center" alt="ASACGroupID.png" src="https://files.readme.io/722ab215c9a096628b42caefc6838dfe790d726524839c588d9e01c061620711-21589950935057.png" />
+2. AppsFlyerでアプリを選択します。
+3. サイドメニューから、**［連携］** > <strong>［有効な連携］</strong>を選択します。
+4. <strong>［Apple Ads］</strong>を選択します。
+5. <strong>［Apple Ads Campaign ID］</strong>に、先ほど取得したキャンペーングループIDを入力します。注意：数字のみを入力してください。
+6. <strong>［保存］</strong>をクリックします。
+
+> 📘 **Note**
+>
+> 代理店がApple Adsマーケティングパートナーを利用する場合は、Apple Adsとマーケティングパートナーの両方の設定ページに、同じキャンペーングループIDを設定する必要があります。
 
 <div id="cost-clicks-and-impressions-data" />
 
-### コスト、クリック、インプレションのデータ
+### コスト、クリック数、インプレッション数のデータ
 
-コスト API を有効にすると、AppsFlyer はコスト, クリック、 および API 経由で ASA からのインプレッションデータを受信します。 詳細：アドネットワークのコスト連携表 サポートされている次元、メトリック、および機能の詳細。 　**注：** コストデータの取得にはROI360のご契約が必要です。 ROI360 がない場合、受信するのは クリックとインプレッションデータのみです。
+コストAPIを有効にすると、AppsFlyerはApple AdsからAPI経由でコスト、クリック数、インプレッション数のデータを取得します。 対応するディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークのコスト連携一覧</Anchor>をご覧ください。 **注意**：コストデータの取得にはROI360の契約が必要です。 ROI360を契約していない場合は、クリック数とインプレッション数のみ取得できます。
 
-**コストAPIを有効にするには：**
+**コストAPIを有効にする手順**：
 
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">これらの連携手順</Anchor>に従ってください。 Apple Search Ads にログインするように求められたときは、 **権限を選択** で、いずれかを選択してください。 次の手順を実行します：
-  * **アカウントの読み取りと書き込み**
-  * **アカウント読み取り専用**  
-     **注：** 制限付きアクセスを選択し、 特定のキャンペーングループを選択すると、データエラーが発生する可能性があります。
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">こちらの連携手順</Anchor>に従って設定します。 Apple Adsへのログインを求められたら、<strong>Select permissions（権限の選択）</strong>で、必ず次のいずれかを選択してください。
+  * **Account Read and Write（アカウントの読み取りと書き込み）**
+  * **Account Read Only（アカウントの読み取り専用）**  
+    **注意**：Limited Access（アクセス制限）と特定のキャンペーングループを選択すると、データエラーが発生する場合があります。
 
-<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIステータスの表示</Anchor> AppsFlyer がいずれかの コスト（および広告収益）統合ステータスダッシュボード、または 個別の広告ネットワークダッシュボードで一致するコストデータを取得できた最後の時点。
-
-> 📘 **注意**
->
-> Apple Search Ads のコストデータは、SKAN ダッシュボードや SKAN Pull API では利用できません。SKAN ポストバックにはキャンペーンレベルのデータが含まれていないためです。 ただし、コストデータは SSOT レポートで利用可能で、これは SKAN インストールデータと、従来の Apple Search Ads 統合を介して取得したコスト情報を組み合わせたものです。
-
-</Accordion>
-
-<div id="disable-agencies-and-marketing-partners" />
-
-<Accordion title="代理店とマーケティングパートナーを無効にする">
-
-**代理店またはマーケティングパートナーによってもたらされたApple Search Adsインストールの計測を停止する方法：**
-
-1. AppsFlyerのサイドメニューから、選択します。 コラボレーション 連携済みパートナー
-2. 代理店またはマーケティングパートナーを選択します。
-3. コンテンツを削除します。 apple-search-ads-campaign-group-id.png
-4. 画面右下の**連携を保存**をクリックします。
-
-</Accordion>
+コスト（および広告収益）の連携ステータスダッシュボード、または各アドネットワークのダッシュボードで、<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータス</Anchor>と、対応するコストデータをAppsFlyerが最後に取得できた日時を確認します。
 
 <div id="before-september-1-2026" />
 
@@ -277,60 +241,131 @@ ASAのドキュメントを参照してください。 <Anchor target="_blank" h
 
 <div id="additional-information" />
 
-## 追加情報
+<div id="skan-and-aak-interoperability" />
 
-<div id="asa-attribution" />
+<div id="skadnetwork-and-adattributionkit-integration" />
 
-<Accordion title="ASA計測手法">
-
-Apple Search Adsは、SKAdNetworkとは独立して別で機能しており、ATTの同意に関係なく決定的モデルで全ユーザーのインストール計測が可能です。つまり、ASAに紐づくユーザーは、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">LTV計測モデル</Anchor>によって提供されるあらゆる機能および計測値を利用できます。
-
-ASA アトリビューションは、IDFAに依存せず —アトリビューションはデバイスからのトークンを使用して行われ（決定的モデル）—ATTの同意状況によって異なります。
-
-| **ATT同意** | **クリック/インプレッション時間の利用可能** | **クリック/インプレッションのルックバック期間** | **備考** |
-| --- | --- | --- | --- |
-| はい | はい | 広告主が設定 | AppsFlyerのラストクリック計測ルールが適用されます |
-| いいえ | いいえ | クリック：30日間  <br />（ASAによって設定）  <br /> / インプレッション：24時間 | クリックまたはインプレッション時間は提供されていません。決定的な計測手法の計測が優先されます。 |
+> 📘 **Note**
+>
+> SKANポストバックにはキャンペーン単位のデータが含まれないため、SKAdNetwork（SKAN）ダッシュボードおよびSKAN Pull APIでは、Apple Adsのコストデータを確認できません。ただし、SKANインストールデータと、従来のApple Ads連携で取得したコスト情報を組み合わせたSSOTレポートでは確認できます。
 
 </Accordion>
 
-<div id="discrepancies" />
+<Accordion title="代理店とマーケティングパートナーの無効化">
 
-<Accordion title="数値の乖離">
+**代理店またはマーケティングパートナー経由のApple Adsインストールについて、アトリビューションの記録を停止する手順：**
 
-AppsFlyerとApple Search Adsは異なる計測ロジックを使用しているため、プラットフォーム間で不一致が生じます。SRNである<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アトリビューション">Apple Search Ads</Anchor>は、API経由で新規インストールをレポートします。
+1. AppsFlyerのサイドメニューから、**［連携］** > <strong>［有効な連携］</strong>を選択します。
+2. 対象の代理店またはマーケティングパートナーを選択します。
+3. **［Apple Ads Campaign Group ID］欄**の内容を削除します。
+4. **［連携を保存］をクリックします。**
 
-**API経由でのApple Search AdsのAppsFlyerへのレポーティング**
+</Accordion>
 
-* 各キャンペーンは地域別に集計されます。
-* 以下はレポートされません：特定のキャンペーンのインプレッション数が 100 回未満の Geoのインプレッション、タップ、またはコスト。
-* AppsFlyerで地域別にグループ化する場合、データが返されない地域は正しい値が表示されず、N/Aとしてひとまとめに表示されます。
+## 追加情報
+
+<Accordion title="Apple Adsのアトリビューション">
+
+Apple AdsはSKAdNetworkとは独立して動作し、ATT（App Tracking Transparency）への同意の有無にかかわらず、ユーザーを確定的にアトリビューションします。このため、Apple Adsにアトリビューションされたユーザーには、AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">LTVアトリビューションモデル</Anchor>が提供するすべての機能と計測を利用できます。
+
+Apple AdsのアトリビューションはIDFAに依存せず、デバイスから取得したトークンを使用します（確定的なアトリビューション）。
+
+#### 2026年9月1日以降
+
+ATTの状態にかかわらず、クリック日時とインプレッション日時を取得できます。ルックバック期間は広告主が設定し、AppsFlyerはその広告接触にラストタッチのアトリビューションルールを適用します。
+
+#### 2026年9月1日より前
+
+クリック・インプレッション日時の取得可否とルックバック期間は、ATTへの同意の有無によって異なります。
+
+| **ATTへの同意** | **クリック・インプレッション日時の取得** | **クリック・インプレッションのルックバック期間** | **補足** |
+| --- | --- | --- | --- |
+| はい | はい | 広告主が設定 | AppsFlyerのラストタッチアトリビューションルールを適用 |
+| いいえ | いいえ | クリック：30日（Apple Adsが設定）、インプレッション：24時間 | クリック日時もインプレッション日時も提供されません。確定的に識別されたアトリビューション候補を優先 |
+
+</Accordion>
+
+<Accordion title="データの差異">
+
+AppsFlyerとApple Adsではアトリビューションのロジックが異なるため、両プラットフォームの数値に差異が生じます。 SRNである<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#アトリビューション">Apple Ads</Anchor>は、API経由で新規インストールをレポートします。
+
+**Apple AdsからAppsFlyerへのAPI経由のレポート**
+
+* キャンペーンは地域別に集計されます。
+* あるキャンペーンのインプレッション数が100件未満の地域については、インプレッション数、タップ数、コストがレポートされません。
+* AppsFlyerで地域別にグループ化すると、データを取得できない地域は表示されず、その合計が「N/A」に表示されます。
 
 <div id="retargeting-related-discrepancies" />
 
-### リターゲティング関連の乖離
+### リターゲティングに関する差異
 
-AppsFlyerリターゲティング計測メカニズムにより、広告主はユーザー獲得キャンペーンに加えて、リターゲティングキャンペーンを測定および分析できます。
+AppsFlyerのリターゲティングアトリビューションにより、広告主はユーザー獲得キャンペーンに加え、リターゲティングキャンペーンも計測・分析できます。
 
-以下の図は、Apple Search Adsで実行されているリターゲティングキャンペーン（リターゲティングコントロールの設定に関係なく）に関して、発生しうる乖離を示しています。
+以下の図は、Apple Adsのリターゲティングキャンペーンで差異が生じる仕組みを示しています。リターゲティングの制御設定にかかわらず、差異が生じることがあります。
 
-**リターゲティングがオン**
+**リターゲティングがオンの場合**
 
-<Image align="center" alt="ASA R Enabled2.jpg" src="https://files.readme.io/0d26cc4844aa97adb793a266cb2a51961a1345e71a24eec305fcc16539d86027-31197524086801.jpg" />
+ <Image align="center" alt="ASA R Enabled2.jpg" src="https://files.readme.io/0d26cc4844aa97adb793a266cb2a51961a1345e71a24eec305fcc16539d86027-31197524086801.jpg" />
 
-**リターゲティングがオフ**
+**リターゲティングがオフの場合**
 
-<Image align="center" alt="ASA_R_Disabled.png" src="https://files.readme.io/425a0e1e802482a00230d7ceaebdcaa7f74523fb6feb75d60168f94b56886201-31197514618001.png" />
+ <Image align="center" alt="ASA_R_Disabled.png" src="https://files.readme.io/425a0e1e802482a00230d7ceaebdcaa7f74523fb6feb75d60168f94b56886201-31197514618001.png" />
+
+<div id="20210215" />
+
+<div id="20210307" />
+
+<div id="20210407" />
+
+<div id="20220216" />
+
+<div id="20230207" />
 
 <div id="20260901" />
 
+<div id="target-redownloaders" />
+
+<div id="find-the-best-performing-creative-set" />
+
+<div id="pivot-example" />
+
+<div id="cohort-example" />
+
 <div id="h_01M0YZYCC5S0E3HA296KAA0SDZ" />
+
+<div id="analyze-keyword-cost" />
+
+<div id="compare-the-quality-of-users-based-on-keyword-data" />
+
+<div id="get-keyword-data" />
 
 <div id="missing-conversion-payload-for-gender-and-age-targeted-users" />
 
+<div id="geo-locations" />
+
+<div id="cost-data" />
+
+<div id="conversion-data" />
+
+<div id="time-zone" />
+
+<div id="install-time" />
+
+<div id="winning-click" />
+
 <div id="preregistration-click-and-impression-lookback-window-discrepancy" />
 
-<div id="see-also" />
+<div id="impression-lookback-window" />
+
+<div id="click-lookback-window" />
+
+<div id="reinstall-a-user-after-installing-the-app-deletes-it-clicks-on-a-search-ad-then-installs-the-app-again" />
+
+<div id="counting-users" />
+
+<div id="limit-ad-tracking-lat-and-att" />
+
+<div id="differences-related-to-appsflyer-sdk-versions" />
 
 <div id="before-september-1-2026-1" />
 
@@ -338,97 +373,102 @@ AppsFlyerリターゲティング計測メカニズムにより、広告主は�
 
 <div id="additional-reasons-for-discrepancies" />
 
-### その他の乖離の原因
+### その他の差異の原因
 
-次の表には、乖離の主な理由を示しています。
+以下の表に、差異が生じる主な原因を示します。
 
-| 相違点 | Apple Search Ads | AppsFlyer |
+| 差異 | Apple Ads | AppsFlyer |
 | --- | --- | --- |
-| <span id="differences-related-to-appsflyer-sdk-versions"></span>AppsFlyer SDKバージョンに関する違い | AppsFlyer SDKのバージョンに関係なくコンバージョンをカウントします。 | AdsServicesの場合、正しく計測するためには、SDK V6.1.3以上を実装する必要があります。 |
-| <span id="limit-ad-tracking-lat-and-att"></span>広告トラッキング制限（LAT）とATT | 常にコンバージョンを計測します。<br /><br />キャンペーンが年齢や性別によって制限されている場合、LAT ユーザーはキャンペーンから除外されます。<br /><br />18歳以下のAppleユーザーは常にLATです。 | LATコンバージョンはオーガニックに紐づきます。<br /><br />AdServicesが実装され、iOS14.3以上がインストールされている場合、同意していないユーザーも正しく計測されます。 |
-| <span id="counting-users"></span>ユーザー数のカウント | ダウンロードに基づいてユーザーを計測します | 初回アプリ起動に基づいてユーザーを計測します |
-| <span id="reinstall-a-user-after-installing-the-app-deletes-it-clicks-on-a-search-ad-then-installs-the-app-again"></span>再インストール：アプリをインストールしたあと、削除し、サーチ広告をクリックしてアプリを再インストールしたユーザー | コンバージョン（インストール）として計測します | <ul><li>IDFA取得できた場合：AppsFlyerは再インストールを識別し、ユーザー獲得の目的にはカウントしません。ヒントリターゲティングを有効にすると、リターゲティングインストール（別名：リアトリビューション）として再インストールが記録されます。</li><li>IDFA取得できなかった場合：AppsFlyerはIDFVを使用して、これが再インストールか新規インストールかを判断できます。<ol><li>端末にベンダーの他のアプリが1つ以上インストールされている場合、AppsFlyerはASAをリアトリビューションします。</li><li>それ以外の場合（他のアプリが存在しない場合）は、AppsFlyerはASAを新規インストールとして計測します。</li></ol></li></ul> |
-| <span id="click-lookback-window"></span>クリックルックバック期間 | 30日間に固定 | クリックタイムがないAdServicesからのレスポンスについては、クリックルックバック期間が30日に固定されています。 |
-| <span id="impression-lookback-window"></span>インプレッションのルックバック期間 | 固定の24時間ウィンドウ | インプレッション時間がないAdServicesからの応答については、インプレッションのルックバック期間は固定の24時間ウィンドウに設定されています。 |
-| <span id="winning-click"></span>成果が紐づくクリック | ユーザーが広告に触れダウンロードした場合は、常に自社の成果とします。 | 複数のネットワークにわたる可視性を持ち、ラストクリックに基づいて成果を測定します。 |
-| <span id="install-time"></span>インストール時間 | アプリダウンロード時刻 | アプリ初回起動 |
-| <span id="time-zone"></span>タイムゾーン | アプリストアのローカルタイムゾーン | UTCタイムゾーンまたはAppsFlyerで設定されているタイムゾーン |
-| <span id="conversion-data"></span>コンバージョンデータ | Search Ads経由でのインストールがAppsFlyerにレポートされるまで5秒以上かかります。 | 5秒以内に計測され、同時にコンバージョンデータAPIが応答します。データが受信されていない場合は、オーガニックと計測されます。 |
-| <span id="cost-data"></span>コストデータ | 全てのキーワードに対するコストレポート | コホート管理画面とコホートAPIでは、大文字を含むキーワードに対しては、コストデータをレポートしません。 |
-| <span id="geo-locations"></span>地理的ロケーション | Apple Search Adsを使用すると、広告主は 国や地域に応じてユーザーをターゲティングできます。Apple Search Adsは、限られた数の[**国**](https://searchads.Apple.com/storefronts/)をサポートしています。 | AppsFlyerではIPアドレスに基づいてユーザーの地理的位置情報を正確に認識しますが、Apple Search Adsでは地域に関するレポートは利用できません。<br /><br />ヒントアプリストアの国と同じ国内でユーザーがアプリをインストールした場合、AppsFlyerとApple Search Adsの地域データは一致します。 |
+| AppsFlyer SDKのバージョンによる違い | AppsFlyer SDKのバージョンにかかわらず、コンバージョンをカウントします。 | AdsServicesで正しくアトリビューションするには、SDK V6.1.3以降が必要です。 |
+| 追跡型広告の制限（LAT）とATT | 常にコンバージョンをカウントします。<br /><br />キャンペーンに年齢・性別の制限がある場合は、LATユーザーが除外されます。<br /><br />18歳未満のAppleユーザーには、常にLATが適用されます。 | LATのコンバージョンはオーガニックにアトリビューションされます。<br /><br />AdServicesが実装され、iOS 14.3以降を使用している場合は、同意していないユーザーも正しくアトリビューションされます。 |
+| ユーザーのカウント方法 | ダウンロードに基づいてユーザーをカウント | アプリの初回起動に基づいてユーザーをカウント |
+| 再インストール：ユーザーがアプリをインストールした後に削除し、Apple Adsの広告をクリックして、再度インストールした場合 | コンバージョン（インストール）としてカウント | <ul><li>IDFAがある場合：AppsFlyerは再インストールと識別し、UAとしてはカウントしません。ヒント：リターゲティングを有効にすると、再インストールはリターゲティングインストール（リアトリビューション）として記録されます。</li><li>IDFAがない場合：AppsFlyerはIDFVを利用して、再インストールか新規インストールかを判断できます。<ol><li>同じベンダーの別のアプリがデバイスに1つ以上インストールされている場合は、Apple Adsにリアトリビューションされます。</li><li>それ以外の場合（同じベンダーの別のアプリがない場合）は、Apple Adsにインストールがアトリビューションされます。</li></ol></li></ul> |
+| クリックルックバック期間 | 30日固定 | クリック日時を含まないAdServicesのレスポンスでは、クリックルックバック期間は30日固定です。 |
+| インプレッションのルックバック期間 | 24時間固定 | インプレッション日時を含まないAdServicesのレスポンスでは、インプレッションのルックバック期間は24時間固定です。 |
+| 事前登録のクリック・インプレッションのルックバック期間の違い |  | クリック日時またはインプレッション日時を含まないAdServicesのレスポンスでは、それぞれのルックバック期間は固定です。<ul><li>**クリック**：90日</li><li>**インプレッション**：61日</li></ul> |
+| アトリビューション先となるクリック | ユーザーが広告に接触してアプリをダウンロードした場合は、常に自社にアトリビューションします。 | 複数のネットワークへの接触を把握し、ラストクリック方式でアトリビューションします。 |
+| インストール日時 | アプリのダウンロード日時 | アプリの初回起動日時 |
+| タイムゾーン | App Storeの現地タイムゾーン | UTC、またはAppsFlyerで設定したタイムゾーン |
+| コンバージョンデータ | Apple Ads経由のインストールであることがAppsFlyerに反映されるまで、5秒以上かかる場合があります。 | 5秒以内にアトリビューションを行い、その時点でConversion data APIがレスポンスを返します。まだデータを受信していない場合は、オーガニックとしてレスポンスを返します。 |
+| コストデータ | すべてのキーワードのコストをレポート | コホートダッシュボードおよびコホートAPIでは、大文字を含むキーワードのコストデータはレポートされません。 |
+| 地域情報 | Apple Adsでは、国や地域に基づいてユーザーをターゲティングできます。 Apple Adsが対応している[**国**](https://searchads.apple.com/storefronts/)は限られています。 | AppsFlyerはIPアドレスに基づいてユーザーの正確な地域を特定するため、Apple Adsでは利用できない地域もレポートします。<br /><br />ヒント：ユーザーがApp Storeの対象国に実際に滞在してインストールした場合は、AppsFlyerとApple Adsの地域データは一致します。 |
+| 年齢・性別でターゲティングされたユーザーのコンバージョン情報の欠落（2026年9月1日以降） | Appleがこのユーザー群のアトリビューション申告情報を提供していなくても、Apple Adsのレポートではコンバージョンがカウントされる場合があります。 | 年齢・性別でターゲティングした広告グループでは、アトリビューションのレスポンスがfalseになるため、AppsFlyerではこれらのユーザーはApple Adsにアトリビューションされません。このため、対象の広告グループでは、Apple Adsのコンバージョン数がAppsFlyerより多くなる場合があります。 |
 
 </Accordion>
 
-<div id="tips" />
+<Accordion title="活用のヒント">
 
-<Accordion title="ヒント">
+Apple Adsを利用すると、iOSアプリのあらゆる媒体でのユーザー獲得施策に役立つ、貴重なマーケティングデータを収集できます。
 
-Apple Search Adsを使用すると、貴重なマーケティングデータを収集できます。これは、iOSアプリの全てのメディアソースでのユーザー獲得の取り組みに効果を与える可能性があります。
-
-Apple Search Adsの利点を最大化するのに役立つヒントを参照ください：
+Apple Adsを最大限に活用するためのヒントを紹介します。
 
 | ヒント | 詳細 |
 | --- | --- |
-| <span id="get-keyword-data"></span>キーワードデータを取得する | Apple Search Adsは、AppsFlyerとキーワードデータを共有します。キーワードデータは、ローデータやピボット、リテンション、コホートなどの分析ツールで確認できます。<br /><br />**注記：**<ul><li>キーワードデータの取得は8&#126;12時間遅れることがあり、場合によっては、キーワード用語なしでキーワードIDのみが含まれることがあります。</li><li>キーワードデータを取得するには、[コスト] トグルをオンにする必要があります。キーワードデータは、ROI360の契約を必要とせずに [コスト連携](/docs/apple-ads-integration-setup#cost-tab)設定することで取得できます。</li></ul>AppsFlyerでキーワードデータが見つからない場合は、次の原因が考えられます：<ul><li>**パッケージタイプ：** Apple Search Adsによって、キーワードデータはApple Search Adsの[Advanced](https://searchads.Apple.com/advanced/)パッケージを持つ広告主に共有されます。</li><li>**キャンペーンタイプ：** Apple Search Adsでは、さまざまなキャンペーンキーワードのマッチングタイプを設定できます。マッチタイプに基づいて、Apple Search Adsはキーワードを次のように共有します：<ul><li>完全一致：**ユーザーが検索した正確なキーワード**</li><li>**部分一致：** Appleが検索に使用したキーワード。ユーザーの検索ワードに類似しているキーワードです。</li><li>**検索マッチ：** Appleはこれらのキーワードを広告主と**共有しません**。</li></ul></li></ul>完全なキーワード データを受け取りたい場合は、**完全一致、または部分一致のみを使用**して下さい。 |
-| <span id="compare-the-quality-of-users-based-on-keyword-data"></span>キーワードデータに基づいてユーザーの質を比較する | 全てのキーワードが同じであるとは限りません。たとえコストが同等の異なるキーワードでも、惹きつけられるユーザーの質は異なる可能性があります。リテンションや<Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボット</Anchor>レポートを使って、ROIを最大化するキーワードを特定しましょう。 |
-| <span id="analyze-keyword-cost"></span>キーワードのコストを分析する | ASAキーワード広告が[完全一致または部分一致](/docs/apple-ads-integration-setup#get-keyword-data)として設定されている場合、キーワードのコストデータが集計値で確認できます。キーワードのコストデータは以下の特徴があります：<ul><li>過去のデータは2019年10月13日以降で利用可能です。</li><li>ディメンション：<ul><li>日付</li><li>キャンペーン</li><li>広告セット</li></ul></li><li>分析ツール：<ul><li><Anchor target="_blank" href="/marketers/ja/docs/cohort-and-retention-dashboard">コホート</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボット</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/master-api-user-acquisition-metrics-via-api">Master API</Anchor></li></ul></li></ul>**制限事項**<ul><li>コストデータクエリの絞り込みやグループ化には、上記のディメンションのみを使用してください。例えば、Geo（国）別に絞り込みやグループ化はしないでください。</li></ul>**<span id="cohort-example"></span>コホートの例**<br />次の例は、コストとROI情報を表示するためのコホートの設定方法を示しています。<br /><br />**コホートの設定**<br /><br />[<Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" />](https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png)<br /><br />**結果として表示されるコホート表**<br /><br />次の表に、総コストとコホートROIが表示されます。<br /><br />[<Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" />](https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png)<br /><br />**<span id="pivot-example"></span>ピボットの例**<br /><br />**ピボットの設定**<br /><br />[<Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" />](https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png)<br /><br />**結果として表示されるピボット表**<br /><br />[<Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" />](https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png) |
-| <span id="find-the-best-performing-creative-set"></span>パフォーマンスが高いクリエイティブを見つける | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png)<br /><br />使用しているさまざまな広告クリエイティブに対してユーザーがどのように反応するかテストをしましょう。パフォーマンスが最も高いクリエイティブは、コンバージョン率が最も高くなります。さらに、最高のクリエイティブは、より高いエンゲージメントを持つユーザーを獲得します。<br /><br />これは、最終的に全てのユーザーがアプリストアに到着するため、ASA上のユーザーだけでなく、全てのiOS広告ユーザーにも影響を与えます。ただし、ASA経由のインストールについては、AppsFlyerは<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">ローデータ</Anchor>の **Ad ID**パラメータでクリエイティブセットIDを表示するため、様々なクリエイティブセットのパフォーマンスを比較できます。 |
-| <span id="target-redownloaders"></span>再ダウンロードのターゲティング | 過去にインストールしたことのあるユーザーは、Apple Search Adsのターゲットとして最適なオーディエンスである可能性があります。<br /><br />アプリをアンインストールしたユーザーが、ASAリターゲティングキャンペーンの結果、再度インストールしたユーザーは、ASAではRe-Downloaderと呼ばれます。<Anchor target="_blank" href="/marketers/ja/docs/set-up-re-attribution-window">リアトリビューション期間</Anchor>内に再インストールが発生した場合、AppsFlyerはこれをリアトリビューションと呼びます。それ以外の場合は全て、新規インストールとして扱われます。<br /><br />![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
+| キーワードデータの取得 | Apple AdsはキーワードデータをAppsFlyerに共有します。キーワードデータは、ローデータのほか、ピボット、リテンション、コホートなどの分析ツールでも確認できます。<br /><br />**注意：**<ul><li>キーワードデータの取得に8～12時間の遅延が生じたり、キーワードの語句がなくIDのみ提供されたりする場合があります。</li><li>キーワードデータを取得するには、［コスト］トグルをオンにする必要があります。キーワードデータは[コスト連携](/docs/apple-ads-integration-setup#cost-tab)の一部として提供され、ROI360の契約は不要です。</li></ul>AppsFlyerにキーワードデータが表示されない場合は、以下の原因が考えられます。<ul><li>**プランの種類：** Apple Adsは、Apple Adsの[Advanced](https://searchads.apple.com/advanced/)プランを利用する広告主にキーワードデータを共有します。</li><li>**キャンペーンの種類：** Apple Adsでは、キャンペーンのキーワードのマッチタイプを設定できます。マッチタイプごとに、次のキーワードが共有されます。<ul><li>**完全一致**：ユーザーが実際に検索したキーワード。</li><li>**部分一致**：Appleが検索とのマッチングに使用したキーワード。ユーザーが実際に検索した語句に類似するキーワードです。</li><li>**検索マッチ**：Appleはこれらのキーワードを広告主に共有**しません**。</li></ul></li></ul>キーワードデータを漏れなく取得するには、検索キャンペーンで**完全一致または部分一致のみを使用**してください。 |
+| キーワードデータに基づくユーザーの質の比較 | 同じコストのキーワードでも、獲得できるユーザーの質は異なる場合があります。リテンションまたは<Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボット</Anchor>レポートで、ROIを最大化できるキーワードを特定してください。 |
+| キーワードのコスト分析 | Apple Adsのキーワードキャンペーンが[完全一致または部分一致](/docs/apple-ads-integration-setup#get-keyword-data)に設定されている場合、AppsFlyerでキーワードの集計コストデータを確認できます。キーワードのコストデータには、以下の特徴があります。<ul><li>2019年10月13日以降の過去データを利用できます。</li><li>ディメンション：<ul><li>日付</li><li>キャンペーン</li><li>広告セット</li></ul></li><li>分析ツール：<ul><li><Anchor target="_blank" href="/marketers/ja/docs/cohort-and-retention-dashboard">コホート</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/pivot-table-user-metrics">ピボット</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/master-api-user-acquisition-metrics-via-api">Master API</Anchor></li></ul></li></ul>**制限事項**<ul><li>コストデータのクエリを絞り込んだりグループ化したりする際は、上記のディメンションのみを使用してください。たとえば、地域での絞り込みやグループ化は行わないでください。</li></ul>**例**<br /><br />**コホートの例**<br /><br />コストとROIを確認するためのコホートの設定例を、以下に示します。<br /><br />**コホートの設定**<br /><br /><Image alt="CohortRequest.png" src="https://files.readme.io/73004ab25cfff029786ec4601e22a0ac4b02a146141787b51bda1a02d5412330-31197524095377.png" width="327px" /><br /><br />**コホートの結果テーブル**<br /><br />以下の表には、総コストとコホートROIが表示されています。<br /><br /><Image alt="CohortTable.png" src="https://files.readme.io/ebceedb82207bdbc7f58daafc0557630ac35a73a11b14d207a7283b93294073d-31197514633233.png" width="429px" /><br /><br />**ピボットの例**<br /><br />**ピボットの設定**<br /><br /><Image alt="Pivot_define.png" src="https://files.readme.io/29ad177a5ef681f8358968092005d8ba871f3dd06661a8dea6d186318c08a476-31197524107153.png" width="413px" /><br /><br />**ピボットの結果テーブル**<br /><br /><Image alt="Pivot.png" src="https://files.readme.io/ef9766de2059d0608e8ae6dc063053f2926ffa296e7eca2e13a1bc4171921d2c-31197524111505.png" width="439px" /> |
+| 最も成果の高いクリエイティブセットの特定 | ![creative_sets.png](https://files.readme.io/ef8e38d67121283742dcbd1faef11d94a8ea1c612dc258611e72cbf826d7ef8f-31197524112785.png)<br /><br />複数のクリエイティブセットに対する見込みユーザーの反応をテストすることをおすすめします。成果の高いクリエイティブセットは、コンバージョン率も高くなります。また、エンゲージメントの高いユーザーのコンバージョンにつながります。<br /><br />見込みユーザーはすべてApp Storeのアプリページにアクセスするため、この効果はApple Ads経由だけでなく、すべてのiOSの見込みユーザーに及びます。 Apple Ads経由のインストールでは、AppsFlyerは<Anchor target="_blank" href="/marketers/ja/docs/raw-data-field-dictionary">ローデータ</Anchor>の**Ad ID**パラメータにクリエイティブセットIDを表示するため、セットごとのパフォーマンスを比較できます。 |
+| 再ダウンロードユーザーのターゲティング | 過去にアプリを利用していたユーザーは、Apple Adsでターゲティングする有望なオーディエンスです。<br /><br />アプリをアンインストールした後、Apple Adsのリターゲティングキャンペーンによって再度インストールしたユーザーを、Apple Adsでは再ダウンロードユーザーと呼びます。この再インストールが<Anchor target="_blank" href="/marketers/ja/docs/set-up-re-attribution-window">リアトリビューション期間</Anchor>内に行われる場合、AppsFlyerではリアトリビューションと呼びます。それ以外の場合は、すべて新規インストールとして扱われます。<br /><br />![ASACGroupID.png](https://files.readme.io/ebdc380f2abc3e9a3b134cd258d90ae32f75b3ee4d9eadde39adbc728daae523-31197514645265.png) |
 
 </Accordion>
 
-<div id="asa-change-log" />
+<Accordion title="Apple Adsの変更履歴">
 
-<Accordion title="過去の連携仕様アップデート">
-
-| 発効日 | 更新／変更 |
+| 適用日 | 更新・変更内容 |
 | --- | --- |
-| <span id="20230207"></span>2023-02-07 | 拡張データ（パラメーター）である `Campaign name`, `Adset name`, および `Keywords` は、ご契約プランに関係なく、「コスト」タブが有効になっている場合にのみ使用できます。  <br />**つまり、ダッシュボードやローデータレポートにキャンペーン名、広告セット名、キーワードを表示するには、コストタブを有効にする必要があります。** |
-| <span id="20220216"></span>2022-02-16 | コストAPIでキーワードが利用できるようになりました。Apple Search Adsの連携ページでAPIを有効にする必要があります。注意！このAPIは、ご契約プランに関わらず、全ての広告主が利用できます。 |
-| <span id="20210407"></span>2021-04-07 | <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">Apple Search Adsの連携</Anchor>：ASAはSKAdNetworkとは独立して機能し、全ユーザーに対して独自の決定論的モデルを使用してアトリビューション計測を可能にしています。つまり、ASAに紐づくユーザーは、<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">LTV計測モデル</Anchor>によって提供されるあらゆる機能および計測値を利用できます。 |
-| <span id="20210307"></span>2021-03-07 | Apple Search Adsは、キャンペーン管理API V4.0の展開を開始しました。このAPIはコストとその他のキャンペーンデータに関連するもので、アトリビューションには影響しません。現在、更新されたAPIの導入を進めています。お客様側の作業はありません。 |
-| <span id="20210215"></span>2021-02-15 | 発効日以降、ASAの[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にしている場合、キャンペーン名と広告セット名の項目が入力されます。このAPIは、ご契約プランに関わらず、全ての広告主様が利用できます。 |
+| 2026-09-01 | 2026年9月1日以降：<ul><li>AppleのAdServices APIは、ATTの状態にかかわらず、iOSのすべてのアトリビューション申告情報に広告接触のタイムスタンプを追加します。 AppsFlyerは、このタイムスタンプを使って、広告主が設定したルックバック期間とラストタッチのアトリビューションルールを適用します。</li><li>年齢・性別でターゲティングする広告グループでは、Appleはアトリビューションのレスポンスとしてfalseを返します。このため、対象のユーザー群にはSRN計測を適用できません。</li></ul>詳細は、AppleのAdServices開発者ドキュメントをご覧ください。 |
+| 2023-02-07 | 付加情報として取得するアトリビューションパラメータ`Campaign name`、`Adset name`、`Keywords`は、契約プランにかかわらず、［コスト］タブを有効にした場合にのみ利用できます。  <br />**ダッシュボードやローデータレポートにキャンペーン名、広告セット名、キーワードを表示するには、［コスト］タブを有効にする必要があります。** |
+| 2022-02-16 | コストAPI経由でキーワードを取得できます。 Apple Adsの連携ページでAPIを有効にする必要があります。注意：このAPIは、契約プランにかかわらずすべての広告主が利用できます。 |
+| 2021-04-07 | Apple Ads連携：Apple AdsはSKAdNetworkとは独立して動作し、ユーザーを確定的にアトリビューションします。このため、Apple Adsにアトリビューションされたユーザーには、AppsFlyerの<Anchor target="_blank" href="/marketers/ja/docs/appsflyer-attribution-model">LTVアトリビューションモデル</Anchor>が提供するすべての機能と計測を利用できます。 |
+| 2021-03-07 | Apple AdsはCampaign Management API V4.0を順次導入しています。このAPIは、コストやその他のキャンペーン関連データを扱います。アトリビューションへの影響はありません。 AppsFlyerでは、この更新版APIへの対応を進めています。お客様側での対応は不要です。 |
+| 2021-02-15 | この日以降、Apple Adsの[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にすると、キャンペーン名と広告セット名のフィールドに値を取得できます。このAPIは、契約プランにかかわらずすべての広告主が利用できます。 |
 
-ASAの更新と変更
+Apple Adsの更新・変更
 
 </Accordion>
 
-<div id="availability-of-apple-search-ads-campaign-parameters" />
+<Accordion title="Apple Adsのキャンペーンパラメータの取得可否">
 
-<Accordion title="利用可能なApple Search Adsキャンペーンパラメーター">
+以下の表に、ローデータレポートやダッシュボードで取得できるアトリビューションパラメータを示します。
 
-以下の表では、ローデータレポートまたは管理画面上でご利用いただける計測パラメーターを示しています。
-
-| ローデータレポートのパラメーター | 可用性 |
+| ローデータレポートのパラメータ | 取得可否 |
 | --- | --- |
-| Campaign name | このパラメーターを利用するには、Apple Search Adsの連携ページにて[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、ご契約プランに関わらず全ての広告主様において利用可能です。 |
-| Campaign ID | 常に利用可能です。 |
-| Adset name | このパラメーターを利用するには、Apple Search Adsの連携ページにて[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、ご契約プランに関わらず全ての広告主様において利用可能です。 |
-| Adset ID | 常に利用可能です。 |
-| Ad | 現在ご利用いただけません。 |
-| Ad ID | このパラメーターは、次の両方の条件が満たされている場合にのみご利用いただけます。<ul><li>iOS 15.2以降を使用しているユーザー</li><li>以下の広告配置のいずれかに関連するキャンペーンで、広告が <Anchor target="_blank" href="https://developer.apple.com/app-store/product-page/">カスタムプロダクトページ</Anchor> を使用している場合：<ul><li>`Today tab`</li><li>`Search results`</li></ul></li></ul> |
-| Keywords | このパラメーターを利用するには、Apple Search Adsの連携ページにて[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、ご契約プランに関わらず全ての広告主様において利用可能です。 |
-| Keyword ID | このパラメーターはローデータレポート経由でご利用いただけます。ただし、Data Locker、Push API、データエクスポートで明示的に選択する必要があります。Pull APIの場合は、`Pull APIコール`の `&additional_fields` パラメーターに <Anchor target="_blank" href="/marketers/ja/docs/pull-api-raw-data#additional-fields">keyword\_id</Anchor> を追加してください。 |
-| Keywords Match Type | 現在ご利用いただけません。 |
+| キャンペーン名 | このパラメータを取得するには、Apple Ads連携ページで[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、契約プランにかかわらずすべての広告主が利用できます。 |
+| キャンペーンID | 常に取得可能 |
+| 広告セット名 | このパラメータを取得するには、Apple Ads連携ページで[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、契約プランにかかわらずすべての広告主が利用できます。 |
+| 広告セットID | 常に取得可能 |
+| 広告 | 現在は取得不可 |
+| 広告ID | このパラメータは、次の両方の条件を満たす場合にのみ取得できます。<ul><li>ユーザーがiOS 15.2以降を使用していること</li><li>広告で以下を使用していること：</li></ul>次のいずれかの広告枠に紐づくキャンペーンの<Anchor target="_blank" href="https://developer.apple.com/app-store/product-page/">カスタムプロダクトページ</Anchor>：<ul><li>`Todayタブ`</li><li>`検索結果`</li></ul> |
+| キーワード | このパラメータを取得するには、Apple Ads連携ページで[コストAPI](/docs/apple-ads-integration-setup#cost-tab)を有効にする必要があります。このAPIは、契約プランにかかわらずすべての広告主が利用できます。 |
+| キーワードID | このパラメータはローデータレポートで取得できます。ただし、Data Locker、Push API、データエクスポートでは、明示的に選択する必要があります。 Pull APIの場合は、`keyword_id`を<Anchor target="_blank" href="/marketers/ja/docs/pull-api-raw-data#additional-fields">Pull API呼び出し</Anchor>の`&additional_fields`パラメータに追加します。 |
+| キーワードのマッチタイプ | 現在は取得不可 |
 
 </Accordion>
 
-<div id="impact-of-aggregated-advanced-privacy" />
+<Accordion title="高プライバシー一括設定（AAP）の影響">
 
-<Accordion title="高プライバシー一括設定の影響">
+iOS 14以降では、[ATTrackingManager](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus/)（ATT）がIDFAの取得可否を制御し、Apple AdsがApple Ads経由のインストールのユーザーレベルのアトリビューションデータを制御します。このため、Apple Ads経由のインストールのユーザーレベルデータの取得可否は、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定（AAP）</Anchor>の影響を受けません。
 
-iOS14以降、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">ATTrackingManager</Anchor>（ATT）がIDFAを取得できるかどうかを制御し、ユーザーレベルでのASA経由のインストールの計測データについてはASAによって制御されます。そのため、ASA経由インストールのユーザーレベルのデータは、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定</Anchor>の影響は受けません。
+#### 2026年9月1日以降
 
-| **ATTの同意** | **クリック/インプレッション時間の利用可能** | **クリック/インプレッションのルックバック期間** | **備考** | **データの可用性** | **IDFAが利用可能** |
+| **ATTへの同意** | **クリック・インプレッション日時の取得** | **クリック・インプレッションのルックバック期間** | **補足** | **データの取得可否** | **IDFAの取得** |
 | --- | --- | --- | --- | --- | --- |
-| 同意 | はい | 広告主が設定 | AppsFlyerのラストクリック計測ルールが適用されます。 | ユーザーレベルアトリビューションデータ | はい |
-| 同意しない | いいえ | クリック：30日間  <br />（ASAによって設定）<br /><br />/ インプレッション：24時間 | 決定論的計測手法の計測が優先されます。 | クリック/インプレッション時間なしのユーザーレベルのアトリビューションデータ | いいえ |
+| 同意したユーザーと同意していないユーザー | はい | 広告主が設定 | AppsFlyerのラストタッチアトリビューションルールを適用 | ユーザーレベルのアトリビューションデータ | 同意したユーザーは取得可能、同意していないユーザーは取得不可 |
+
+#### 2026年9月1日より前
+
+クリック・インプレッション日時、ルックバック期間、データの取得可否は、ATTへの同意の有無によって異なっていました。
+
+| **ATTへの同意** | **クリック・インプレッション日時の取得** | **クリック・インプレッションのルックバック期間** | **補足** | **データの取得可否** | **IDFAの取得** |
+| --- | --- | --- | --- | --- | --- |
+| 同意したユーザー | はい | 広告主が設定 | AppsFlyerのラストタッチアトリビューションルールを適用 | ユーザーレベルのアトリビューションデータ | はい |
+| 同意していないユーザー | いいえ | クリック：30日（Apple Adsが設定）、インプレッション：24時間 | 確定的に識別されたアトリビューション候補を優先。 | クリック・インプレッション日時を含まない、ユーザーレベルのアトリビューションデータ。 | いいえ |
 
 </Accordion>
 
-> 📄 **参照：**
->
-> * <Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定のフレームワーク</Anchor>
-> * <Anchor target="_blank" href="/marketers/ja/docs/set-up-lookback-windows">ルックバック期間について</Anchor>
+<div id="see-also" />
 
-<div data-zendesk-anchors="h_01J3WQNHJZSW1MX8SWXTNX8JKD=%E6%B3%A8 set-up-asa-integration=asa%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDPCGMP2CY4B37VM3AT2P114=asa%E9%80%A3%E6%90%BA%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDPCGMP35S325269JETX1EJW=get-started h_01HDPCGMP383Y223E1YXF60C8S=%E6%B3%A8-1 h_01HDPCGMP3JC93JWHM2SM8EVZA=integration h_01JP51C2KK0B7PQAT6NB8ANK3B=cost-tab h_01HDPCGMP3XGYXVZZJ8SGDK3G2=%E6%B3%A8%E6%84%8F h_01HDPCGMP3KXMKSHN0GFD6MAFG=permissions-tab set-up-agencies-and-asa-marketing-partners=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8asa%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDPCGMP3D96BG496G7H97YWP=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8asa%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDPCGMP3EBHM0CQXKP05SG9F=principles agency-vs-marketing-partner=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC h_01HDPCGMP3YGJEA942DF2YC9P1=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC configuring-agencies-and-marketing-partners=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HDPCGMP3NQQ76SC32SEC8TS4=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A configuration-steps-checklist=%E8%A8%AD%E5%AE%9A%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88 h_01HDPCGMP39HE117X4MP25M77W=%E8%A8%AD%E5%AE%9A%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88 h_01HDPCGMP3BT4YJWJ2G8X76NSE=marketing-partner-setup h_01HDPCGMP3X6B4RYF289WY49P7=agency-setup advertiser-actions=%E5%BA%83%E5%91%8A%E4%B8%BB%E5%81%B4%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3 h_01HDPCGMP3S3PHHH3F6KZE3SEV=%E5%BA%83%E5%91%8A%E4%B8%BB%E5%81%B4%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3 agency-actions=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%8C%E8%A1%8C%E3%81%86%E8%A8%AD%E5%AE%9A h_01HDPCGMP3MK61YRMCQA2KA5X2=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%8C%E8%A1%8C%E3%81%86%E8%A8%AD%E5%AE%9A h_01HDPCGMP3E7PZB8FDG4XN79JA=%E6%B3%A8%E6%84%8F-1 cost-clicks-and-impressions-data=%E3%82%B3%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF h_01HDPCGMP3AVYYK2X03RF057FN=%E3%82%B3%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF h_01JYM0FHV098KXW5RAWW3N916W=%E6%B3%A8%E6%84%8F-2 h_01HDPCGMP3113BYD1GPJM7XBQH=disable-agencies-and-marketing-partners additional-information=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01HDPCGMP3BXVASH2YJ9G8AS2C=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01HDPCGMP31QFVN1SWBCABJ65K=asa-attribution h_01HDPCGMP4DCKH898AEWAY6N01=discrepancies retargeting-related-discrepancies=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%96%A2%E9%80%A3%E3%81%AE%E4%B9%96%E9%9B%A2 h_01HDPCGMP4Z9M3QR6QGRR7A8BM=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%96%A2%E9%80%A3%E3%81%AE%E4%B9%96%E9%9B%A2 additional-reasons-for-discrepancies=%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E4%B9%96%E9%9B%A2%E3%81%AE%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4QJ3HYEP7EAYMHRQQ=%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E4%B9%96%E9%9B%A2%E3%81%AE%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4A8NAD8SYD191YJYR=tips h_01HDPCGMP4HNS84AVWH7J8H7YA=%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E4%B9%96%E9%9B%A2%E3%81%AE%E5%8E%9F%E5%9B%A0 h_01HDPCGMP4MF9FBP4WDRHVZ4BR=cohort-example h_01HDPCGMP4EFMZ4FHZ8WBWW9R2=pivot-example h_01HDPCGMP4XKB75F6R7DDWDHPB=asa-change-log h_01HDPCGMP40MW37BFT8A096PNG=availability-of-apple-search-ads-campaign-parameters h_01HDPCGMP48M04SDA4FGYW6XNQ=impact-of-aggregated-advanced-privacy h_01HDPD3C1T4ZXXZ2RE0GSXPZP3=%E5%8F%82%E7%85%A7" />
+#### 関連情報
+
+* <Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">高プライバシー一括設定（AAP）の仕組み</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/set-up-lookback-windows">ルックバック期間について</Anchor>

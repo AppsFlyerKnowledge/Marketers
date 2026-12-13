@@ -26,7 +26,7 @@ x-zendesk:
 <Image align="center" alt="Aarki-logo.png" src="https://files.readme.io/f3c0366b10049471106e18218c4ee668d656970768f7fba642e125a3c17ffda0-27311413456657.png" width="207px" />
 
 
-**<span id="setting-up-rzr"></span><span id="setting-up-aarki"></span>前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡し</Anchor>、アカウントを開設してください。
+**<span id="setting-up-rzr"></span><span id="setting-up-aarki"></span>前提条件：** 連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡し</Anchor>、アカウントを開設してください。
 
 **統合をアクティブ化または編集するには：**
 
@@ -263,7 +263,7 @@ AppsFlyerはコストの詳細をAPIで取得します。サポートされて�
 * <span id="01ECJ9TJKRF7NMH6E1NDZ57S0E"></span>オーガニック集計データへのアクセスを許可します。
 * <span id="01ECJ9TJKRKVWZG0WYVK1533A9"></span>***リテンションレポートへのアクセスを許可*** - リテンションデータへのアクセスを許可します（代理店のデータのみ）。
 
-<span id="01ECJ9TJKRMD549KXA59E682CH"></span><Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可"><span id="01ECJ9TJKRS878CPXQYSBAJCA1"></span>代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
+<span id="01ECJ9TJKRMD549KXA59E682CH"></span><Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限"><span id="01ECJ9TJKRS878CPXQYSBAJCA1"></span>代理店への権限</Anchor>付与についての詳細は、こちらをご確認ください。
 
 </Accordion>
 

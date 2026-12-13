@@ -1,5 +1,5 @@
 ---
-title: About Data Locker Advanced Reports
+title: Data Lockerのアドバンスレポートについて
 metadata:
   keywords:
     - Marketers
@@ -12,133 +12,149 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2026-04-04T10:49:27Z'
-  edited_at: '2026-10-01T00:05:23Z'
+  edited_at: '2026-11-10T19:04:53Z'
   id: 45424430660497
   locale: ja
   section: Data Locker
   section_id: 6550945728657
   url: https://support.appsflyer.com/hc/ja/articles/45424430660497
 ---
-> **At a glance:** Advanced Reports deliver consolidated, typed, and consistently named event-level data across mobile, web, and connected TV (CTV) platforms in a single report, so you can spend less time preparing data and more time using it.
+> **At a glance:** アドバンスレポートは、モバイル、Web、コネクテッドTV（CTV）のイベント単位のデータを1つのレポートに統合します。各フィールドにはデータ型が設定され、名称も統一されているため、データの準備にかかる時間を減らし、活用により多くの時間を充てられます。
 
-<Embed title="About Data Locker Advanced Reports" typeOfEmbed="youtube" url="https://www.youtube.com/embed/0Myz1hxZJH0" providerUrl="https://www.youtube.com" />
+<Embed title="Data Lockerのアドバンスレポートについて" typeOfEmbed="youtube" url="https://www.youtube.com/embed/0Myz1hxZJH0" providerUrl="https://www.youtube.com" />
 
-## About Advanced Reports
+<div id="about-advanced-reports" />
 
-The sections below cover how Advanced Reports consolidate data by product, arrive ready to use with no extra preparation, and let you control exactly what each report returns.
+## アドバンスレポートについて
 
-### Consolidated data by data product
+以下では、アドバンスレポートがデータプロダクトごとにデータを統合する仕組み、追加の準備なしですぐに使える理由、各レポートの出力内容を細かく設定する方法について説明します。
 
-Advanced Reports organize event-level raw data around data products.
+<div id="consolidated-data-by-data-product" />
 
-* Each report covers one full data product, so there are no fragmented files to stitch together.
-* Data from mobile, web, and CTV lives in a single file with a shared schema.
+### データプロダクトごとのデータ統合
 
-### Data that is ready to use
+アドバンスレポートは、イベント単位のローデータをデータプロダクトごとに整理します。
 
-Legacy reports returned all fields as plain strings with inconsistent naming, requiring teams to cast types, rename fields, and reconcile schemas before analysis could proceed. Advanced Reports ship with the foundational preparation already done:
+* 各レポートが1つのデータプロダクト全体をカバーするため、分かれたファイルをつなぎ合わせる必要がありません。
+* モバイル、Web、CTVのデータが、共通のスキーマを持つ1つのファイルに格納されます。
 
-* **Typed fields:** integers, booleans, timestamps, and enums, instead of plain strings.
-* **Unified schema:** consistent, validated structure across all data products.
-* **Self-explanatory field names:** consistently named and self-explanatory across all reports, making data easier to work with directly in BI (business intelligence) tools, analyst workflows, and AI-powered applications.
+<div id="data-that-is-ready-to-use" />
 
-### Precise control over what you receive
+### すぐに活用できるデータ
 
-Advanced Reports let you tailor each report to your exact needs without any post-processing:
+従来のレポートでは、すべてのフィールドが文字列で返され、名称も統一されていなかったため、分析前に型変換やフィールド名の変更、スキーマの調整が必要でした。アドバンスレポートでは、こうした基本的な準備が済んだ状態でデータが提供されます。
 
-* **Schema customization:** add or remove fields to match your downstream requirements.
-* **Report-level filters:** scope data to a specific platform, conversion type, country, or event.
-* **Pre-built templates:** start instantly with field and filter configurations designed for common use cases.
+* **データ型の設定：** 単なる文字列ではなく、整数、真偽値、タイムスタンプ、列挙型としてフィールドを提供します。
+* **スキーマの統一：** すべてのデータプロダクトで、一貫した検証済みの構造を使用します。
+* **分かりやすいフィールド名：** すべてのレポートで名称が統一され、内容も分かりやすいため、BI（ビジネスインテリジェンス）ツール、アナリストの業務、AIを活用したアプリケーションで、そのまま扱いやすくなっています。
 
-## Advanced Reports vs. legacy reports
+<div id="precise-control-over-what-you-receive" />
 
-The table below highlights the key differences between Advanced Reports and legacy reports.
+### 取得するデータの細かな設定
 
-|  | Legacy reports | Advanced Reports |
+アドバンスレポートでは、取得後に加工することなく、各レポートを用途に合わせて設定できます。
+
+* **スキーマのカスタマイズ：** 後続処理の要件に合わせて、フィールドを追加・削除できます。
+* **レポート単位のフィルター：** 特定のプラットフォーム、コンバージョンの種類、国、イベントにデータを絞り込めます。
+* **用意されたテンプレート：** 一般的な用途に適したフィールドとフィルターの設定から、すぐに利用を開始できます。
+
+<div id="advanced-reports-vs-legacy-reports" />
+
+## アドバンスレポートと従来のレポートの比較
+
+以下の表に、アドバンスレポートと従来のレポートの主な違いを示します。
+
+|  | 従来のレポート | アドバンスレポート |
 | --- | --- | --- |
-| **Data structure** | Fragmented across multiple reports | Consolidated, one report covers the full data product |
-| **Field types** | All fields delivered as plain strings | Typed fields: integers, booleans, timestamps, enums |
-| **Field names** | Inconsistent naming across reports; not optimized for readability | **Self-explanatory**, consistent names across all reports |
-| **Schema** | Inconsistent; varied structure across reports | Unified, validated schema across all data products |
-| **Platform coverage** | Separate reports per platform with different schemas | Mobile, web, and CTV consolidated in a single report with a shared schema |
-| **Filters** | Basic filter selection | Report-level multi-select filters per several dimensions, plus pre-built templates for common use cases |
-| **AI and BI readiness** | Required type casting, schema alignment, field normalization, field renaming | Typed, validated, and consistently named, with **Self-explanatory** field names that are easy to interpret by both humans and AI-powered applications |
+| **データ構造** | 複数のレポートに分散 | 統合され、1つのレポートでデータプロダクト全体をカバー |
+| **フィールドの型** | すべてのフィールドを文字列で提供 | 整数、真偽値、タイムスタンプ、列挙型を設定 |
+| **フィールド名** | レポート間で名称が不統一で、分かりやすさにも課題がある | すべてのレポートで名称が統一され、**内容が分かりやすい** |
+| **スキーマ** | レポートによって構造が異なり、不統一 | すべてのデータプロダクトで統一された検証済みのスキーマ |
+| **対応プラットフォーム** | プラットフォームごとにレポートが分かれ、スキーマも異なる | モバイル、Web、CTVを共通のスキーマで1つのレポートに統合 |
+| **フィルター** | 基本的なフィルター選択 | 複数の項目で複数選択ができるレポート単位のフィルターと、一般的な用途向けのテンプレート |
+| **AI・BIでの利用** | 型変換、スキーマの調整、フィールドの正規化・名称変更が必要 | 型が設定・検証され、名称も統一されている。**分かりやすい**フィールド名により、人にもAIアプリケーションにも解釈しやすい |
 
-## Available reports
+<div id="available-reports" />
 
-Each report corresponds to a data product, a curated, structured dataset representing a specific domain of your marketing data, such as conversions, engagements, or user events. The following reports are available today.
+## 利用可能なレポート
 
-<Accordion title="Engagements">
+各レポートは、コンバージョン、エンゲージメント、ユーザーイベントなど、マーケティングデータの特定領域を整理・構造化したデータセットである「データプロダクト」に対応します。現在、以下のレポートを利用できます。
 
-The Engagements report consolidates mobile click and impression data across user acquisition and retargeting activities. It gives you a unified view of user interactions with your ads, supporting in-depth analysis of top-of-funnel performance, creative and channel evaluation, and cost and reach optimization at the engagement level.
+<Accordion title="エンゲージメント">
 
-* **Platforms:** Mobile
-* **Data freshness:** 1–3 hours
-* **Report Fields:** [Download the report sample](https://docs.google.com/spreadsheets/d/e/2PACX-1vQcBDMTizVe22HrquKhPhPyprLa8k9_GptkfMNOl7-ai2dtiBp_D8gXTcgdUHlZpndAZjUqEzY-eqeR/pub?output=csv)
+エンゲージメントレポートは、モバイルのユーザー獲得とリターゲティングにおけるクリックとインプレッションのデータを統合します。ユーザーの広告への反応をまとめて確認でき、ファネル上部のパフォーマンスの詳細分析、クリエイティブやチャネルの評価、エンゲージメント単位でのコストやリーチの最適化に活用できます。
 
-</Accordion>
-
-<Accordion title="Conversions">
-
-The Conversions report provides a complete view of all app installations, including organic and non-organic sources across mobile, web, and CTV. By centralizing conversion data, you can perform comprehensive growth analysis using a single, streamlined dataset and precisely measure and optimize marketing performance.
-
-* **Platforms:** Mobile, Web, CTV
-* **Data freshness:** 1–3 hours
-* **Report Fields:** [Download the report sample](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmF8gMIBuWzS3aw7M8TSzuxS3MYNC0m1RZzPAND-1jP3MjDcRUZmvggoaZRDAKb5uI1R77sufCLQeU/pub?output=csv)
+* **プラットフォーム：** モバイル
+* **データの反映時間：** 1～3時間
+* **レポートのフィールド：** [レポートのサンプルをダウンロード](https://docs.google.com/spreadsheets/d/e/2PACX-1vQcBDMTizVe22HrquKhPhPyprLa8k9_GptkfMNOl7-ai2dtiBp_D8gXTcgdUHlZpndAZjUqEzY-eqeR/pub?output=csv)
 
 </Accordion>
 
-<Accordion title="End-user events">
+<Accordion title="コンバージョン">
 
-The End-user events report captures detailed in-app event data, including sessions, purchases, registrations, and level completions, across mobile, web, and CTV platforms. Each event is enriched with full attribution context, enabling you to analyze user behavior, retention, and lifetime value with complete attribution traceability.
+コンバージョンレポートでは、モバイル、Web、CTVのオーガニックと非オーガニックを含む、すべてのアプリインストールを包括的に確認できます。コンバージョンデータを集約することで、整理された1つのデータセットで成長状況を包括的に分析し、マーケティングのパフォーマンスを正確に計測・最適化できます。
 
-* **Platforms:** Mobile, Web, CTV
-* **Data freshness:** 1–3 hours
-* **Report Fields:** [Download the report sample](https://docs.google.com/spreadsheets/d/e/2PACX-1vRm4xYgov7i-xClroQR0eS5vtQvtOavmo-V9zWiGmZMOIyBmIl0swmfj34tYgVinIC7uZp0dyPXD8wI/pub?output=csv)
-
-</Accordion>
-
-<Accordion title="End user events cross-platform">
-
-The End user events cross-platform report extends the end-user events report to support cross-platform use cases. See the <Anchor target="_blank" href="/marketers/ja/docs/end-user-events-cross-platform-report-in-data-locker">End-user events cross-platform report</Anchor> for more information.
-
-* **Platforms:** Mobile, Web, CTV
+* **プラットフォーム：** モバイル、Web、CTV
+* **データの反映時間：** 1～3時間
+* **レポートのフィールド：** [レポートのサンプルをダウンロード](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmF8gMIBuWzS3aw7M8TSzuxS3MYNC0m1RZzPAND-1jP3MjDcRUZmvggoaZRDAKb5uI1R77sufCLQeU/pub?output=csv)
 
 </Accordion>
 
-<Accordion title="Conversions cross-platform">
+<Accordion title="エンドユーザーイベント">
 
-The cross-platform conversions-with-assists report shows the complete user journey behind each cross-platform conversion, including the full assisting engagement chain, not just the last touchpoint. See the <Anchor target="_blank" href="/marketers/ja/docs/conversions-cross-paltform-report">Conversions cross-platform report</Anchor> for more information.
+エンドユーザーイベントレポートには、モバイル、Web、CTVのセッション、購入、登録、レベル達成など、詳細なアプリ内イベントデータが記録されます。各イベントにアトリビューションの詳細情報が付加されるため、アトリビューションを追跡しながら、ユーザーの行動、リテンション、LTVを分析できます。
 
-* **Data freshness:** 4 hours
-* **Report Fields:** [Download the report sample](https://docs.google.com/spreadsheets/d/e/2PACX-1vRTFg6HXtHNYwegAjMysjybPbRk4IO8uflwvbGvR_xb11BcCrCWQ7i3xZD_Y2iiYSsx_MjTPN0E_Bmk/pub?gid=670907846&single=true&output=csv)
+* **プラットフォーム：** モバイル、Web、CTV
+* **データの反映時間：** 1～3時間
+* **レポートのフィールド：** [レポートのサンプルをダウンロード](https://docs.google.com/spreadsheets/d/e/2PACX-1vRm4xYgov7i-xClroQR0eS5vtQvtOavmo-V9zWiGmZMOIyBmIl0swmfj34tYgVinIC7uZp0dyPXD8wI/pub?output=csv)
 
 </Accordion>
 
-## Report templates
+<Accordion title="クロスプラットフォーム・エンドユーザーイベント">
 
-Templates are pre-configured report presets designed for common use cases. Each template is associated with a specific data product and comes pre-loaded with the fields and filters most relevant to that report's common use cases. Selecting a template automatically loads the correct fields and filters. You can edit the pre-filled report name before saving.
+クロスプラットフォーム・エンドユーザーイベントレポートは、エンドユーザーイベントレポートを拡張し、プラットフォームをまたぐ用途に対応したものです。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/end-user-events-cross-platform-report-in-data-locker">クロスプラットフォーム・エンドユーザーイベントレポート</Anchor>を参照してください。
 
-Once saved, a template-based report is fully independent. Changes to the template do not affect reports that have already been saved from it.
+* **プラットフォーム：** モバイル、Web、CTV
 
-The following pre-defined templates are available:
+</Accordion>
 
-| Template name | Report | Description |
+<Accordion title="クロスプラットフォーム・コンバージョン">
+
+アシストを含むクロスプラットフォーム・コンバージョンレポートでは、各クロスプラットフォームコンバージョンに至るユーザージャーニー全体を確認できます。最後のタッチポイントに加え、貢献した一連のエンゲージメントが含まれます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/conversions-cross-paltform-report">クロスプラットフォーム・コンバージョンレポート</Anchor>を参照してください。
+
+* **データの反映時間：** 4時間
+* **レポートのフィールド：** [レポートのサンプルをダウンロード](https://docs.google.com/spreadsheets/d/e/2PACX-1vRTFg6HXtHNYwegAjMysjybPbRk4IO8uflwvbGvR_xb11BcCrCWQ7i3xZD_Y2iiYSsx_MjTPN0E_Bmk/pub?gid=670907846&single=true&output=csv)
+
+</Accordion>
+
+<div id="report-templates" />
+
+## レポートのテンプレート
+
+テンプレートは、一般的な用途向けに設定が用意されたレポートのプリセットです。各テンプレートは特定のデータプロダクトに対応し、一般的な用途に最も関連するフィールドとフィルターがあらかじめ設定されています。テンプレートを選択すると、適切なフィールドとフィルターが自動で読み込まれます。保存前に、入力済みのレポート名を変更できます。
+
+保存したテンプレートベースのレポートは、元のテンプレートから完全に独立します。テンプレートが変更されても、そこから作成・保存済みのレポートには影響しません。
+
+以下のテンプレートが用意されています。
+
+| テンプレート名 | レポート | 説明 |
 | --- | --- | --- |
-| **Web Conversions** | Conversions | Attribution anchors for web, including first visits, revisits, and user-acquisition events. All downstream user events inherit campaign details from these conversions. |
-| **Web Events** | End-user events | All web events and sessions. Use this as your primary report for visit-level and event-level analysis. |
+| **Web Conversions** | コンバージョン | 初回訪問、再訪問、ユーザー獲得イベントなど、Webのアトリビューションの基点となるデータ。その後のすべてのユーザーイベントは、これらのコンバージョンのキャンペーン情報を引き継ぎます。 |
+| **Web Events** | エンドユーザーイベント | Web上のすべてのイベントとセッション。訪問単位・イベント単位の分析に使用する主なレポートです。 |
 
-## Report-level filters
+<div id="report-level-filters" />
 
-Report-level filters let you scope a report to a specific subset of data, for example, a particular platform, conversion type, or country.
+## レポート単位のフィルター
 
-The set of available filters depends on the data product. The table below shows which filters are supported for each report. Additional filters will follow over time.
+レポート単位のフィルターで、特定のプラットフォーム、コンバージョンの種類、国などにデータを絞り込めます。
 
-| Report | Available filters |
+利用できるフィルターは、データプロダクトによって異なります。以下の表に、各レポートで対応しているフィルターを示します。今後、フィルターは順次追加される予定です。
+
+| レポート | 利用可能なフィルター |
 | --- | --- |
-| **Conversions** | Conversion type, Country, Platform group, Platform, Media source, and App |
-| **Engagements** | Campaign type, Engagement type, Country, Media source, and App |
-| **End-user events** | Event name, Platform group, Conversion type, Country, Is primary attribution, Media source, and App |
-| **Cross-platform end-user events** | Event name, Platform group, Conversion type, Country, Is primary attribution, Media source, and App |
+| **コンバージョン** | Conversion type、Country、Platform group、Platform、Media source、App |
+| **エンゲージメント** | Campaign type、Engagement type、Country、Media source、App |
+| **エンドユーザーイベント** | Event name、Platform group、Conversion type、Country、Is primary attribution、Media source、App |
+| **クロスプラットフォーム・エンドユーザーイベント** | Event name、Platform group、Conversion type、Country、Is primary attribution、Media source、App |
 
-<div data-zendesk-anchors="h_01KNC1RP0RM102X8A8XQK7GKAZ=about-advanced-reports h_01KNC1RP0RK5CGNQ9ZT7PB3EA5=consolidated-data-by-data-product data-thats-ready-to-use=data-that-is-ready-to-use h_01KNC1RP0RZC1Z2EAZGW701789=data-that-is-ready-to-use h_01KNC1RP0RQYQJXYQTQ2GBR26F=precise-control-over-what-you-receive h_01KNC1RP0RNJV2FY8EH6T609FP=advanced-reports-vs-legacy-reports report-types=available-reports h_01KNC1RP0RVMSSTVM8ZADT72RB=available-reports h_01KNC1RP0R4Y6YFCNWGWZK4ETF=report-templates h_01KNC1RP0RRC4498475BQXWT03=report-level-filters" />
+<div data-zendesk-anchors="about-advanced-reports=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KNC1RP0RM102X8A8XQK7GKAZ=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 consolidated-data-by-data-product=%E3%83%87%E3%83%BC%E3%82%BF%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%81%94%E3%81%A8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%B5%B1%E5%90%88 h_01KNC1RP0RK5CGNQ9ZT7PB3EA5=%E3%83%87%E3%83%BC%E3%82%BF%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88%E3%81%94%E3%81%A8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E7%B5%B1%E5%90%88 data-thats-ready-to-use=%E3%81%99%E3%81%90%E3%81%AB%E6%B4%BB%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF h_01KNC1RP0RZC1Z2EAZGW701789=%E3%81%99%E3%81%90%E3%81%AB%E6%B4%BB%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF precise-control-over-what-you-receive=%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%B4%B0%E3%81%8B%E3%81%AA%E8%A8%AD%E5%AE%9A h_01KNC1RP0RQYQJXYQTQ2GBR26F=%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%B4%B0%E3%81%8B%E3%81%AA%E8%A8%AD%E5%AE%9A advanced-reports-vs-legacy-reports=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A8%E5%BE%93%E6%9D%A5%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E6%AF%94%E8%BC%83 h_01KNC1RP0RNJV2FY8EH6T609FP=%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A8%E5%BE%93%E6%9D%A5%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E6%AF%94%E8%BC%83 report-types=%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01KNC1RP0RVMSSTVM8ZADT72RB=%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 report-templates=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88 h_01KNC1RP0R4Y6YFCNWGWZK4ETF=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88 report-level-filters=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%8D%98%E4%BD%8D%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC h_01KNC1RP0RRC4498475BQXWT03=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%8D%98%E4%BD%8D%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC" />

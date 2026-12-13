@@ -68,7 +68,7 @@ CUIDを使うことで、プラットフォームが変わっても同じユー�
 * **CUIDが含まれていること：** イベントに、有効な<Anchor target="_blank" href="/marketers/ja/docs/customer-user-id-field-cuid">顧客ユーザーID（CUID）</Anchor>が含まれている必要があります。CUIDは、デバイスやプラットフォームをまたいでユーザーを一意に識別する、広告主が提供する永続的な識別子です（ログインID、ハッシュ化されたメールアドレスなど）。
   * イベントにCUIDがなくても、同じ`appsflyer_id`を持つ場合は、CUIDを含む最初のイベントが到着する最大4時間前までの短い処理期間内で、AppsFlyerがCUIDを補完できます。詳しくは、後述の[CUIDの補完処理期間](#cuidの補完処理期間)を参照してください。
   * CUIDを含まず、補完処理でもCUIDを補えないイベントも、クロスプラットフォームアトリビューションの結果に含まれます。この場合は、デバイス単位の従来の計測方法でアトリビューションが判定されます。
-* **プロダクトラインに含まれていること：** イベントを生成するアプリが、**プロダクトライン**に含まれている必要があります。プロダクトラインとは、同一ブランドの関連アプリ（iOS、Android、CTVなど）をまとめ、アトリビューションの対象範囲と設定を一括で管理する単位です。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#about-product-line">クロスプラットフォームアトリビューションのためのアプリのグループ化</Anchor>を参照してください。
+* **プロダクトラインに含まれていること：** イベントを生成するアプリが、**プロダクトライン**に含まれている必要があります。プロダクトラインとは、同一ブランドの関連アプリ（iOS、Android、CTVなど）をまとめ、アトリビューションの対象範囲と設定を一括で管理する単位です。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#プロダクトラインについて">クロスプラットフォームアトリビューションのためのアプリのグループ化</Anchor>を参照してください。
 * **休眠ユーザーのアトリビューション情報の保持期間内であること：** イベントが、設定された**休眠期間**内に発生している必要があります。この期間（例：7～390日）は、特定のプロダクトラインでCUIDを引き続きアクティブとみなし、アトリビューションの対象とする期間です。この期間内にCUIDが確認されなかった場合、それまでのアトリビューションの紐付けは破棄されます。
 * **デバイス単位のアトリビューションフィールドが含まれていること：** イベントに、AppsFlyerの従来のデバイス単位のアトリビューションモデルで判定された、有効な**デバイス単位のアトリビューションパラメータ**（メディアソース、キャンペーンIDなど）が含まれている必要があります。
 
@@ -125,7 +125,7 @@ CUIDの補完処理期間とは、AppsFlyerが新たに受信したアプリ内�
 
 クロスプラットフォームアトリビューションを設定するには、AppsFlyer側でいくつかの設定を行い、アプリのコードに所定のSDK機能を実装する必要があります。
 
-* **AppsFlyer側では**、アプリをプロダクトラインに追加し、クロスプラットフォームアトリビューションを有効にして、休眠ユーザーのアトリビューション情報の保持期間を指定します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#how-to-set-up-a-product-line">プロダクトラインの設定</Anchor>を参照してください。
+* **AppsFlyer側では**、アプリをプロダクトラインに追加し、クロスプラットフォームアトリビューションを有効にして、休眠ユーザーのアトリビューション情報の保持期間を指定します。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#プロダクトラインの設定方法">プロダクトラインの設定</Anchor>を参照してください。
 * **アプリ側では**、CUIDを含むイベントを送信するようにAppsFlyer SDKを設定します。開発者向けの手順は、[顧客ユーザーIDの設定](https://dev.appsflyer.com/hc/docs/set-customer-user-id)を参照してください。
 
 <div id="view-cross-platform-attribution-results" />

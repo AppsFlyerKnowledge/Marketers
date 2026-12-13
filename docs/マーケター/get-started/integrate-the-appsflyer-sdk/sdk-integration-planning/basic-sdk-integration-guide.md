@@ -210,7 +210,7 @@ AppsFlyerでは、Amazon、Opera、GetJar、Baidu、Huaweiなど、<Anchor targe
 
 AppsFlyerは、サードパーティのアプリストアにおけるアトリビューションを、以下の方法でサポートしています。
 
-* **IMEIまたはAndroid ID：** SDKは、IMEIやAndroid IDを自動的には収集しません。ただし、これらの識別子を収集する必要がある場合（<Anchor target="_blank" href="/marketers/ja/docs/measure-attribution-in-the-chinese-domestic-market#attribution-android-apps-in-the-chinese-domestic-market">中国国内市場向けのアプリ</Anchor>など）は、開発者が以下のいずれかの収集方法を実装できます。
+* **IMEIまたはAndroid ID：** SDKは、IMEIやAndroid IDを自動的には収集しません。ただし、これらの識別子を収集する必要がある場合（<Anchor target="_blank" href="/marketers/ja/docs/measure-attribution-in-the-chinese-domestic-market#中国国内市場におけるandroidアプリのアトリビューション">中国国内市場向けのアプリ</Anchor>など）は、開発者が以下のいずれかの収集方法を実装できます。
   * 手動収集：アプリが`setImeiData`または`setAndroidIdData` APIを使用して、IMEIまたはAndroid IDをSDKに渡します（以下のタブにある関数リファレンスを参照）。 SDKは、このデータをAppsFlyerサーバーに送信します。
 
     <Tabs>

@@ -1,5 +1,5 @@
 ---
-title: アプリリリース後の必須作業について(アプリが未リリースのままの理由)
+title: アプリが保留中のままになっている理由
 metadata:
   keywords:
     - Google Play
@@ -15,72 +15,73 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2018-10-14T07:22:04Z'
-  edited_at: '2026-10-14T09:32:46Z'
+  edited_at: '2026-11-26T18:59:19Z'
   id: 360001533885
   locale: ja
   section: Manage your apps
   section_id: 6551015977105
   url: https://support.appsflyer.com/hc/ja/articles/360001533885
 ---
-> **概要：** 概要：AppsFlyerの管理画面上で、各アプリが既にアプリストアに公開済みなのか、未リリースの状態なのか、ステータスを確認可能です。リリースのタイミングで重要な設定になるので注意してください。
+> **概要：** アプリストアでの公開待ちのアプリのステータスを、AppsFlyer管理画面で確認する方法を説明します。
 
-AppsFlyerの管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">新しいアプリを追加する</Anchor>際には、まず最初にアプリが未リリースなのか、既にストアにリリースされているのかを選択します。
+AppsFlyer管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">新しいアプリを追加</Anchor>する際は、まず、そのアプリが保留中か公開済みかを選択します。
 
-未リリースアプリは、AppsFlyerの管理画面上ではリリース済みのアプリと同じように見えます。つまり、アクセス可能な管理画面があり、すべての計測機能が機能する状態です。ただし唯一の違いはアプリのロゴ画像で、未リリースアプリの場合実際のロゴではなくAppsFlyerのロゴが表示されます。
+AppsFlyerでは、保留中のアプリも公開済みのアプリと同じように表示されます。ダッシュボードにアクセスでき、すべてのアトリビューション計測が機能します。異なるのはアプリのロゴだけで、実際のアプリのロゴの代わりにAppsFlyerのロゴが表示されます。
 
 <Image align="center" alt="Pending_App.png" src="https://files.readme.io/fd280ea8dbcd280aae0a1328d1523f52c51d2f30dc163e7a62deb424ae5bc8ed-360001789338.png" />
 
 <div id="whats-happening" />
 
-## この設定の仕組み
+## 保留中と表示される仕組み
 
-AppsFlyerでは、1日に数回、アプリのリリース状況を自動でチェックしています。
+AppsFlyerは、アプリのステータスを1日に数回、自動的に確認します。
 
-AppsFlyerがアプリのステータスを確認した時点でまだストアにアプリが存在していなかった場合、そのアプリは管理画面上では未リリースアプリとして表示されます。アプリが最終的にiTunesやGooglePlayに申請され公開されると、ステータスが自動的にアップデートされ、アプリのロゴ画像はそのアプリのオリジナルのロゴ画像に変更されます。
+AppsFlyerがステータスを確認した時点で、アプリがまだストアで公開されていない場合、管理画面には保留中と表示されます。アプリがiTunesまたはGoogleに申請されると、ステータスは有効に更新され、ロゴも本来のアプリのロゴに変わります。
 
-管理画面上でのアプリのステータスは、データ収集と計測には影響しません。アプリがGooglePlay、もしくはAppStoreに公開されユーザーがアプリをインストールして使用すると、インストールとアプリ内イベントのデータが管理画面上に同じように表示されます。
+管理画面上のアプリのステータスは、データの収集と計測に影響しません。アプリがGoogle PlayまたはApp Storeで公開されており、ユーザーがインストールして利用した場合は、インストールとアプリ内イベントのデータが通常どおり管理画面に表示されます。
 
 <div id="refreshing-the-app-status" />
 
-## アプリステータスの更新
+## アプリのステータス更新
 
-アプリのステータスをアクティブに変更するために、AppsFlyerはアプリストア上でのステータスを確認しています。もしも、アプリがGooglePlayやiTunesで公開されているにも関わらず、管理画面上ではまだ未リリースの状態で表示されていた場合には、アドミン権限であれば手動でステータスを確認、更新することが可能です。
+AppsFlyerは、アプリのステータスを有効に変更するために、ストアでの公開状況を確認します。 Google PlayやiTunesで公開済みであることが確かなのに、管理画面では保留中と表示されている場合は、管理者が手動でステータスを確認できます。
 
-**前提条件：**
+**前提条件**：アカウント管理者が利用できます。
 
 **アプリのステータスを手動で更新するには：**
 
-2. 未リリースのアプリの横にある、 **ステータスを更新**をクリックしてください。  
-     
+1. 上部メニューバーの<strong>［マイアプリ］</strong>をクリックします。
+2. 保留中のアプリの横にある<strong>［ステータスを更新］をクリックします。</strong>  
+   アプリのステータスに変化がなければ、引き続き保留中と表示されます。ステータスが更新されると公開済みと表示され、ロゴも更新されます。  
 
    <Image align="center" alt="app-refersh-status.png" src="https://files.readme.io/d995ea3ee3523a8f0d4854f9ec116efc33c892694d56334c483b7d9fa6da8d64-360001704577.png" />
 
 <div id="store-country" />
 
-## ストアの国設定
+## ストアの国
 
-アプリによっては、一部の国のみに限定してGooglePlayやiTunesにアプリを公開している場合があります。AppsFlyerがアプリのステータスを正しく確認、更新するためには、**正しいストアの国設定がそのアプリに対して行われていることが重要**です。
+アプリによっては、特定の国のGoogle PlayやiTunesでのみ提供されている場合があります。 AppsFlyerがステータスを確認・更新できるよう、**アプリの国を正しく設定することが重要です**。
 
 ### iOS
 
-管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">iOSアプリを追加</Anchor>する際には、アプリが公開される(予定)のアプリストアの国を選択してください。間違った国を選択してしまった場合、AppsFlyerはアプリが公開されていてもステータスを更新することができなくなってしまいます。
+AppsFlyer管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">iOSアプリを追加</Anchor>する際に、そのアプリが公開されているApple Storeの国を選択します。国の選択が誤っていると、アプリが公開済みでもAppsFlyerはステータスを更新できません。
 
-Appleのアプリストアの国設定を変更するには：
+Apple Storeの国を変更するには：
 
-1. AppsFlyer管理画面左メニュー **設定** > アプリ設定**へ移動します。**
-2. **アプリストアの国設定**のセクションで、正しい国を選択してください。
-3. スクロールダウンして、**設定を保存**をクリックしてください。
-4. アプリがまだ未リリースと表示されている場合には、[もう一度**ステータスを更新**のボタンをクリックしてください。](/docs/why-is-my-app-still-pending#アプリステータスの更新)
+1. AppsFlyerのサイドメニューから、**［設定］**＞**［アプリ設定］を選択します。**
+2. <strong>［アプリストアの国］</strong>で、正しい国を選択します。
+3. 下にスクロールして<strong>［設定を保存］</strong>をクリックします。
+4. 引き続き保留中と表示される場合は、[<strong>［ステータスを更新］</strong>をクリック](/docs/why-is-my-app-still-pending#アプリのステータス更新)します。
 
 ### Android
 
-管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">Androidアプリを追加</Anchor>する際には、GooglePlayの国を選択するオプションはなく、デフォルトでUSに設定されます。もしもUSのGooglePlayストアにアプリを公開しない場合には、AppsFlyerがアプリのステータスを正しく確認、更新するために、正しいストアの国設定をそのアプリに対して行う必要があります。
+AppsFlyer管理画面に<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">Androidアプリを追加</Anchor>する際は、Google Playの国を選択するオプションがなく、デフォルトで米国に設定されます。米国のGoogle Playストアでアプリを公開していない場合は、AppsFlyerがステータスを確認・更新できるよう、アプリのストアを正しく設定することが重要です。
 
-GooglePlayの国設定を変更するには：
+Google Playの国を変更するには：
 
-1. AppsFlyer管理画面左メニュー **設定** > アプリ設定**へ移動します。**
-2. **アプリストアの国設定**のセクションで、正しい国を選択してください。
-3. スクロールダウンして、**設定を保存**をクリックしてください。
-4. アプリがまだ未リリースと表示されている場合には、[もう一度**ステータスを更新**のボタンをクリックしてください。](/docs/why-is-my-app-still-pending#アプリステータスの更新)
+1. AppsFlyerのサイドメニューから、**［設定］**＞**［アプリ設定］を選択します。**
+2. <strong>［アプリストアの国］</strong>で、正しい国を選択します。
+3. 下にスクロールして<strong>［設定を保存］</strong>をクリックします。
+4. 引き続き保留中と表示される場合は、[<strong>［ステータスを更新］</strong>をクリック](/docs/why-is-my-app-still-pending#アプリのステータス更新)します。
 
-<div data-zendesk-anchors="whats-happening=%E3%81%93%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF h_01HKW8NT3DWZMYVDYR13BDZDCT=%E3%81%93%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF refreshing-the-app-status=%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%AE%E6%9B%B4%E6%96%B0 h_01HKW8NT3DY227ASKYX1RC3V5T=%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%AE%E6%9B%B4%E6%96%B0 store-country=%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E5%9B%BD%E8%A8%AD%E5%AE%9A h_01HKW8NT3DHSDAG9C9225TDNRE=%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E5%9B%BD%E8%A8%AD%E5%AE%9A h_01HKW8NT3DMWVGRB0RE3H3BQ36=ios h_01HKW8NT3D2V81Z1ZBVQKTYX8T=android" />
+<div data-zendesk-anchors="whats-happening=%E4%BF%9D%E7%95%99%E4%B8%AD%E3%81%A8%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF h_01HKW8NT3DWZMYVDYR13BDZDCT=%E4%BF%9D%E7%95%99%E4%B8%AD%E3%81%A8%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B%E4%BB%95%E7%B5%84%E3%81%BF refreshing-the-app-status=%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E6%9B%B4%E6%96%B0 h_01HKW8NT3DY227ASKYX1RC3V5T=%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E6%9B%B4%E6%96%B0 store-country=%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E5%9B%BD h_01HKW8NT3DHSDAG9C9225TDNRE=%E3%82%B9%E3%83%88%E3%82%A2%E3%81%AE%E5%9B%BD h_01HKW8NT3DMWVGRB0RE3H3BQ36=ios h_01HKW8NT3D2V81Z1ZBVQKTYX8T=android" />

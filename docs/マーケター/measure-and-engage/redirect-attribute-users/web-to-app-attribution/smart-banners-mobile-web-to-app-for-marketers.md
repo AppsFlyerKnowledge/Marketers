@@ -103,8 +103,6 @@ Smart Bannersでは、次のことができます。
 >
 > AppsFlyerは、**クリックやインストールを、マークが指定したメディアソースとキャンペーンに紐づけます**。
 
-<div id="important" />
-
 > 🚧 **重要**
 >
 > AppsFlyerのSmart Bannersと、iOSのSafariのスマートアプリバナーは、どちらか一方だけを使用してください。併用すると、モバイルWebサイトでの表示の問題や、アトリビューションの不一致が発生する可能性があります。
@@ -199,7 +197,7 @@ Smart Bannersでは、次のことができます。
 9. ［推奨］Smart Banner経由のすべてのインストールを特定のチャネルに紐づけるには、デフォルトのアトリビューションパラメータで<strong>［チャネル名］</strong>を設定します。これにより、**コホートレポート**、**Overview dashboard**、**リテンションレポート**などで、複数のメディアソースの情報を同じチャネルとして集計できます。
 10. <span id="2-banner-group-setup-step10"></span>［任意］バナーをクリックしたユーザーのリエンゲージメントをバナーグループで記録する場合は、<strong>［リターゲティング］</strong>を有効にします。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">リターゲティングアトリビューションガイド</Anchor>を参照してください。
 
-    <div id="important-1" />
+    <div id="important" />
 
     > 🚧 **重要**
     >

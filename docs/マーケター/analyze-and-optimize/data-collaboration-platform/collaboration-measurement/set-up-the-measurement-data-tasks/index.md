@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/38035061674769
 ---
-- [Set up the Campaigns task](/docs/set-up-the-campaigns-task)
-- [Set up the Conversions task](/docs/set-up-the-conversions-task)
-- [Set up the Engagements task](/docs/set-up-the-engagements-task)
-- [Set up the Media partners task](/docs/set-up-the-media-partners-task)
-- [Set up the Lookback windows task](/docs/set-up-the-lookback-windows-task)
+- [「キャンペーン」タスクの設定](/docs/set-up-the-campaigns-task)
+- [「コンバージョン」タスクの設定](/docs/set-up-the-conversions-task)
+- [「エンゲージメント」タスクの設定](/docs/set-up-the-engagements-task)
+- [「メディアパートナー」タスクの設定](/docs/set-up-the-media-partners-task)
+- [「ルックバック期間」タスクの設定](/docs/set-up-the-lookback-windows-task)

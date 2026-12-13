@@ -1,5 +1,5 @@
 ---
-title: AppsFlyer SDKのリリースノートへのリンク
+title: AppsFlyer SDKリリースノートへのリンク
 metadata:
   keywords:
     - SDK
@@ -15,14 +15,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-10-28T10:09:34Z'
-  edited_at: '2026-10-14T09:28:46Z'
+  edited_at: '2026-11-18T14:59:15Z'
   id: 360003090618
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/360003090618
 ---
-> **概要：** iOS SDK と Android SDKのリリースノート
+> **概要：** iOSとAndroidのSDKリリースノート。
 
 * <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-ios-sdk-release-notes">iOS</Anchor>
 * <Anchor target="_blank" href="/marketers/ja/docs/appsflyer-android-sdk-release-notes">Android</Anchor>

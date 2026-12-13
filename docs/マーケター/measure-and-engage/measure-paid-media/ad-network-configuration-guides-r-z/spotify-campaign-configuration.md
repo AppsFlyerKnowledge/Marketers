@@ -40,7 +40,7 @@ x-zendesk:
 
 Learn more about the <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">partner configuration window header</Anchor>.
 
-Learn more about <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">partner activation rules</Anchor>.
+Learn more about <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">partner activation rules</Anchor>.
 
 > 🚧 **Important**
 >

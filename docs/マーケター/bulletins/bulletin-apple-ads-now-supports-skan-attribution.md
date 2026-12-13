@@ -1,5 +1,5 @@
 ---
-title: お知らせ：Apple AdsがSKANアトリビューションに対応
+title: お知らせ ｜ Apple AdsがSKANアトリビューションに対応
 metadata:
   keywords:
     - Advertisers
@@ -14,15 +14,15 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2025-04-15T08:21:59Z'
-  edited_at: '2026-10-14T09:21:54Z'
+  edited_at: '2026-11-18T14:56:39Z'
   id: 34395758837137
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/34395758837137
 ---
-| **更新情報** | 以前はApple Search Adsと呼ばれていたApple Ads（AA）が、**SKANポストバックコピー**を介してSKANアトリビューションに含めることができるようになりました。アプリは、AppleからAppsFlyerにApple Adsのポストバックを直接転送されるように実装することで、Apple AdsをSKANレポートとアトリビューションロジックに含めることができます。 |
+| **変更内容** | AppsFlyerでApple Ads（AA）のSKANポストバックをすべて取り込み、処理・レポートできるようになりました。他のアドネットワークと同様に、プライバシーを保護しながら計測できます。 |
 | --- | --- |
-| **更新日** | 2025年4月10日 |
-| **更新内容** | **Apple Ads SKANデータの入手先**<br /><br />Apple AdsのSKANデータは、<Anchor target="_blank" href="/marketers/ja/docs/skan-raw-data-reports#postback::315d5a62">SKANポストバックコピーのレポート</Anchor>で確認でき、Data Locker、API、管理画面でフルサポートされる予定です。<br /><br />**アトリビューションの変更**：Apple Adsは、以前にSKANで他のネットワークに紐づくインストールのクレジットを受け取ることができます。<br /><br />**データの粒度：** SKANポストバックには、キャンペーンレベルのデータは含まれません。Apple Adsは、キャンペーンIDの項目を使用して、4つのプレースメントのいずれかを反映します：<ul><li>検索結果</li><li>検索タブ</li><li>Todayタブ</li><li>プロダクトページ</li></ul>**対応SKANバージョン：** Apple Adsは **SKAN V1-3**、および**クリックスルー計測**のみに対応しています。SKAN 4は現在対応されていません。<br /><br />**SSOTデータへの影響：** 重複排除ロジックに変更はありません。AppsFlyerの従来の方法で計測されていないApple Adsポストバックが含まれ、残りはSSOTで重複排除されます。 |
-| **必要な対応** | AppsFlyerでApple Ads SKANデータを有効にするには、Appleから<Anchor target="_blank" href="/marketers/ja/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">AppsFlyerにSKANポストバック</Anchor>を直接転送するようにアプリ側の実装がされていることを確認してください。<ul><li>すでにアプリで実装されている場合、これ以上の作業は必要ありません。</li></ul>注記：これが機能するには、アプリがiOS 15以降を実行している必要があります。Appleによると、95%以上のユーザーがこの要件を満たしています。 |
+| **更新日** | 10/04/2025 |
+| **留意事項** | **iOS 26.2**以降、Apple Adsのポストバックは、<strong>SKAdNetwork（SKAN）</strong>に代わり<strong>AdAttributionKit（AAK）</strong>を使用して署名・送信されます。<br /><br />**iOS 26.1以前**では、Apple Adsのポストバックは引き続きSKAdNetworkを使用します。<br /><br />AppsFlyerがApple Adsのすべてのポストバックを受信できるよう、Appleの開発者向けドキュメントに従い、**SKAdNetworkとAdAttributionKitの両方のポストバックコピー**をAppsFlyerに送信するようアプリを設定してください。<br /><br />**AAのSKANデータの確認先**<ul><li>**2025年4月10日〜5月26日：** Data Lockerの<Anchor target="_blank" href="/marketers/ja/docs/skan-raw-data-reports#postback::315d5a62">SKANローポストバックコピーレポート</Anchor>で確認できます。</li><li>**2025年5月27日以降：** すべてのSKANダッシュボード、API、Data Locker出力、SSOTで確認できます。</li></ul>**アトリビューションの変更**：SKANでこれまで他のアドネットワークにアトリビューションされていたインストールが、AAにアトリビューションされる場合があります。<br /><br />**データの粒度：**<ul><li>SKANポストバックには、標準のSKANフィールドのみが含まれます。キャンペーン、広告セット、広告、地域、クリエイティブに関する補完フィールドは**NULL**になります。</li><li>**広告掲載位置のマッピング（skad\_campaign\_idを使用）：**</li><li>10 -> 検索結果</li><li>20 -> 検索タブ</li><li>30 -> Todayタブ</li><li>40 -> プロダクトページ</li></ul>**注意**<br />Appleが共有するのは、広告の掲載位置に関する情報のみです。 SKANポストバックのCampaign IDフィールドを使用し、4種類の掲載位置（検索結果、検索タブ、Todayタブ、プロダクトページ）を示します。実際のキャンペーンIDや、キャンペーン単位のレポートは取得できません。<ul><li>media\_sourceは**Apple Search Ads**、skad\_ad\_network\_idは**com.apple.ads**です。</li></ul>**対応するSKANバージョン：**<ul><li>AAは**SKAN 1.0〜3.0**に対応し、**クリックスルーアトリビューション**のみをサポートします。</li><li>iOS 26.2以降は、AdAttributionKit（AAK）が使用されます。</li><li>現時点では、ビュースルーには対応していません。</li></ul>**SSOTへの影響**：重複排除のロジックは変わりません。 AppsFlyerの従来の方式でまだアトリビューションされていないAAのポストバックはSSOTに含まれ、それ以外はSSOTで重複排除されます。 |
+| **必要な対応** | AppsFlyerでAAのSKANデータを有効にするには、<Anchor target="_blank" href="/marketers/ja/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">SKANとAdAttributionKitのポストバックをAppleからAppsFlyerへ直接転送</Anchor>するよう、アプリを設定してください。<ul><li>既に設定済みの場合、追加の対応は不要です。</li></ul>注意：この機能を利用するには、アプリをiOS 15以降で実行する必要があります。 Appleによると、95%を超えるユーザーがこの要件を満たしています。 |

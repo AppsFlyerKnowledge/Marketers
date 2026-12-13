@@ -12,13 +12,13 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551067072785
 ---
-- [連携パートナーを設定する <span class="af-star">★</span>](/docs/set-up-an-integrated-partner)
-- [広告主向け：ポストバックに関するトラブルシューティング](/docs/postback-troubleshooting-for-advertisers)
-- [パートナーの有効化／無効化](/docs/partner-activation-deactivation)
-- [アプリ内イベントポストバック設定](/docs/in-app-event-postback-configuration)
-- [Item-level order data for ad networks (af\_order\_info)](/docs/item-level-order-data-for-ad-networks-af-order-info)
-- [パートナーマーケットプレイス](/docs/partner-integrations)
-- [パートナーマーケットプレース　— よくある質問](/docs/partner-integrations-faq)
+- [連携済みパートナーの設定 <span class="af-star">★</span>](/docs/set-up-an-integrated-partner)
+- [広告主向けポストバックのトラブルシューティング](/docs/postback-troubleshooting-for-advertisers)
+- [パートナー連携の有効化 / 無効化](/docs/partner-activation-deactivation)
+- [アプリ内イベントのポストバック設定](/docs/in-app-event-postback-configuration)
+- [アドネットワーク向けの商品単位の注文データ（af\_order\_info）](/docs/item-level-order-data-for-ad-networks-af-order-info)
+- [パートナー連携](/docs/partner-integrations)
+- [パートナー連携 ｜ よくある質問](/docs/partner-integrations-faq)
 - [セルフレポーティングネットワーク（SRN）](/docs/self-reporting-networks-srns)
-- [ユーザーレベルデータの保持](/docs/user-level-data-retention)
-- [ユーザー獲得キャンペーンからユーザーを除外する](/docs/excluding-users-from-ua-campaigns)
+- [ユーザーレベルのデータ保持](/docs/user-level-data-retention)
+- [ユーザー獲得キャンペーンからの既存ユーザーの除外](/docs/excluding-users-from-ua-campaigns)

@@ -57,7 +57,7 @@ x-zendesk:
 ### パートナーを有効化
 
 パートナーとの連携を利用している間は、このトグルを有効にしておく必要があります。  
-詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">パートナーの有効化</Anchor>を参照してください。
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">パートナーの有効化</Anchor>を参照してください。
 
 <div id="general-settings" />
 

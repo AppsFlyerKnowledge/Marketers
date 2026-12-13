@@ -1,5 +1,5 @@
 ---
-title: Amazon Vega OS integration with AppsFlyer
+title: Amazon Vega OSとAppsFlyerの連携
 metadata:
   keywords:
     - Marketers
@@ -12,47 +12,55 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2026-01-19T07:36:38Z'
-  edited_at: '2026-10-01T00:22:49Z'
+  edited_at: '2026-11-18T18:24:38Z'
   id: 42971481283601
   locale: ja
   section: Promoting CTV apps
   section_id: 15328952633489
   url: https://support.appsflyer.com/hc/ja/articles/42971481283601
 ---
-> **At a glance:** Integrate your Amazon Vega OS Connected TV (CTV) app with AppsFlyer to receive attribution and event data for your campaigns on Amazon Vega OS.
+> **概要：** Amazon Vega OSのコネクテッドTV（CTV）アプリをAppsFlyerと連携し、Amazon Vega OSのキャンペーンのアトリビューションデータとイベントデータを取得します。
 
-## **About Amazon Vega OS CTV attribution**
+<div id="about-amazon-vega-os-ctv-attribution" />
 
-The Amazon Vega OS for streaming runs across all Amazon Vega OS devices.
+## **Amazon Vega OSのCTVアトリビューションについて**
 
-CTV apps streaming on Amazon Vega OS can integrate with AppsFlyer via API to receive attribution data and performance measurements about which sources (organic) and campaigns drive app open and in-app events. Marketers rely on these insights to measure and optimize marketing activities.
+ストリーミング向けのAmazon Vega OSは、すべてのAmazon Vega OSデバイスで動作します。
 
-The Amazon Vega OS API integration supports:
+Amazon Vega OSでストリーミングを行うCTVアプリは、APIを使用してAppsFlyerと連携できます。これにより、アプリの起動やアプリ内イベントにつながった流入元（オーガニック）とキャンペーンについて、アトリビューションデータとパフォーマンスの計測結果を取得できます。マーケターはこれらのデータを活用して、マーケティング施策の効果を計測・最適化します。
 
-* Amazon Vega OS Smart TVs.
-* CTV-to-CTV attribution and event recording. Meaning, attribution and recording on a user's Amazon Vega OS device.
+Amazon Vega OS APIによる連携は、次に対応しています。
 
-## **Integration procedures**
+* Amazon Vega OS搭載のスマートTV。
+* CTVからCTVへのアトリビューションとイベントの記録。ユーザーのAmazon Vega OSデバイス上でアトリビューションと記録を行います。
 
-The following table lists the tasks required to integrate your Amazon Vega OS CTV app with AppsFlyer. To record your progress, download this [spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFsuk9liZ_z34w3kHMyOFzASh5PBDtdn_HxgMqxAYY0wEt5RxCdrXeyLvteC5Cp-x-6ESwO5YbJ0n-/pub?output=xlsx).
+<div id="integration-procedures" />
 
-| **Task** | **Actions** | **Who's involved** |
+## **連携手順**
+
+Amazon Vega OSのCTVアプリをAppsFlyerと連携するために必要な作業を、次の表に示します。進捗の記録には、こちらの[スプレッドシート](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFsuk9liZ_z34w3kHMyOFzASh5PBDtdn_HxgMqxAYY0wEt5RxCdrXeyLvteC5Cp-x-6ESwO5YbJ0n-/pub?output=xlsx)をダウンロードしてご利用ください。
+
+| **作業** | **対応内容** | **担当者** |
 | --- | --- | --- |
-| App setup | <ul><li>[Create an AppsFlyer account](https://www.appsflyer.com/get-started/)</li><li><Anchor target="_blank" href="/marketers/ja/docs/user-management">Add account users with appropriate permissions</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">Add your Amazon Vega OS CTV app in AppsFlyer</Anchor> using the <Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#amazon-vega-os">Amazon Vega app ID structure</Anchor>.</li></ul> | Marketer |
-| API integration with your app (via S2S) | [Integrate the AppsFlyer CTV API](https://dev.appsflyer.com/hc/reference/overview-4) into your CTV app with commands to report the following events to AppsFlyer.<ul><li>First opens</li><li>In-app events</li><li>Sessions</li></ul>**Note**:ƒ<ul><li>Installs must be reported before in-app events and sessions.</li><li>Send events using the API. Tell your developer which events to send. Verify that when you set up the API, you set up and map the events to send to AppsFlyer.</li><li>For the `device_ids` parameter, select the type `vegaid`.</li><li>To report owned media engagements, integrate the [impression engagement API.](https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id)</li></ul> | App developer |
-| Link setup | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">Learn how to create direct attribution links</Anchor> | Marketer |
-| Report setup/view data | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの可用性">Learn about data availability in dashboards and reports</Anchor> | Marketer/Data engineer |
+| アプリの設定 | <ul><li>[AppsFlyerアカウントの作成](https://www.appsflyer.com/get-started/)</li><li><Anchor target="_blank" href="/marketers/ja/docs/user-management">適切な権限を付与したアカウントユーザーの追加</Anchor></li><li><Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer#amazon-vega-os">Amazon VegaのアプリIDの形式</Anchor>に従って、<Anchor target="_blank" href="/marketers/ja/docs/adding-an-app-to-appsflyer">AppsFlyerにAmazon Vega OSのCTVアプリを追加</Anchor>します。</li></ul> | マーケター |
+| アプリへのAPI実装（S2S） | [AppsFlyer CTV APIをCTVアプリに実装](https://dev.appsflyer.com/hc/reference/overview-4)し、次のイベントをAppsFlyerに送信する処理を組み込みます。<ul><li>初回起動</li><li>アプリ内イベント</li><li>セッション</li></ul>**注意**：<ul><li>アプリ内イベントやセッションより先に、インストールを送信する必要があります。</li><li>APIを使用してイベントを送信します。送信するイベントを開発者に伝えてください。 APIの設定時に、AppsFlyerに送信するイベントの設定とマッピングが完了していることを確認してください。</li><li>`device_ids`パラメータの種類には、`vegaid`を選択してください。</li><li>オウンドメディアのエンゲージメントを送信するには、[インプレッションエンゲージメントAPIを実装](https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id)してください。</li></ul> | アプリ開発者 |
+| リンクの設定 | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links">ダイレクトアトリビューションリンクの作成方法</Anchor> | マーケター |
+| レポートの設定・データの確認 | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#データの取得方法">ダッシュボードとレポートで取得できるデータについて詳しく見る</Anchor> | マーケター / データエンジニア |
 
-## Traits and limitations
+<div id="traits-and-limitations" />
 
-| Trait | Remarks |
+## 仕様と制限事項
+
+| 項目 | 説明 |
 | --- | --- |
-| Non-organic sources | Coming soon |
-| Retargeting | Not currently supported |
-| Cost data | Cost data must be sent via <Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">Cost Import</Anchor> using the upload file by email method. |
+| 非オーガニックの流入元 | 近日対応予定 |
+| リターゲティング | 現在、対応していません。 |
+| コストデータ | コストデータは、<Anchor target="_blank" href="/marketers/ja/docs/import-cost-data">コストインポート</Anchor>のメールアップロード方式で送信する必要があります。 |
 
-### **See also**
+<div id="see-also" />
 
-* <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV, PC, and console platform overview</Anchor>
+### **関連情報**
 
-<div data-zendesk-anchors="h_01KFAJYYX01B4E6CDMCH6REGY9=about-amazon-vega-os-ctv-attribution h_01KFAJYYX0WZY682B0SSWJM40V=integration-procedures h_01KFAJYYX0E95XEYQCQPCTN700=traits-and-limitations h_01KFAJYYX00K3RKMYB9QX6KXKN=see-also" />
+* <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts">CTV・PC・コンソールの概要</Anchor>
+
+<div data-zendesk-anchors="about-amazon-vega-os-ctv-attribution=amazon-vega-os%E3%81%AEctv%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01KFAJYYX01B4E6CDMCH6REGY9=amazon-vega-os%E3%81%AEctv%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 integration-procedures=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 h_01KFAJYYX0WZY682B0SSWJM40V=%E9%80%A3%E6%90%BA%E6%89%8B%E9%A0%86 traits-and-limitations=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01KFAJYYX0E95XEYQCQPCTN700=%E4%BB%95%E6%A7%98%E3%81%A8%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 see-also=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1 h_01KFAJYYX00K3RKMYB9QX6KXKN=%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1" />

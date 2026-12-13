@@ -42,7 +42,7 @@ x-zendesk:
 
 <Accordion title="1. パートナーマーケットプレイスでGoogle Analytics（GA4）を選択する">
 
-**前提条件：** 連携の設定を始める前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに問い合わせて</Anchor>アカウントを作成してください。
+**前提条件：** 連携の設定を始める前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに問い合わせて</Anchor>アカウントを作成してください。
 
 **新しく連携を設定するには、以下の手順を実施します。**
 

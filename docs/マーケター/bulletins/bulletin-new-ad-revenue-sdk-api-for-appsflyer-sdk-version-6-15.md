@@ -1,5 +1,5 @@
 ---
-title: お知らせ：AppsFlyer SDK バージョン 6.15以降の新しい広告収益SDK API
+title: お知らせ ｜ AppsFlyer SDK 6.15以降向けの新しい広告収益SDK API
 metadata:
   keywords:
     - Premium Feature
@@ -14,15 +14,15 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-07-24T08:59:01Z'
-  edited_at: '2026-10-14T09:34:19Z'
+  edited_at: '2026-11-18T14:57:56Z'
   id: 26956998859153
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/26956998859153
 ---
-| **新着情報** | インプレッションレベルの広告収益は、広告収益 SDK コネクタ経由ではなく、AdRevenue SDK API を使用することで利用できるようになりました。 |
+| **変更内容** | 広告収益SDKコネクターに代わり、AdRevenue SDK APIでインプレッションレベルの広告収益を取得できるようになりました。 |
 | --- | --- |
-| **開始** | AppsFlyer SDK バージョン 6.15 |
-| **知っておくべきこと** | <ul><li>これまで、インプレッションレベルの広告収益は、AppsFlyer広告収益SDKの**コネクタ**を介して利用可能でした。上記のSDKバージョン以降は、広告収益SDK APIを使用して、AppsFlyer **SDK**自体（コネクタではありません）で実装する必要があります。</li><li>広告収益SDKコネクタは引き続き以下のバージョンで動作します：<ul><li>AppsFlyer Android SDK バージョン 6.14.2以前</li><li>AppsFlyer iOS SDK バージョン 6.14.6以前</li></ul></li></ul> |
-| **必要な対応** | <ul><li>現在、広告収益SDKコネクタを使用していて AppsFlyer SDK バージョン 6.15以降にバージョンアップデートする場合、広告収益SDKコネクタを削除して、広告収益SDK APIを実装する必要があります。</li><li>要開発：開発者向けの実装手順は<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue">広告収益SDK APIの説明</Anchor>をご覧ください。</li><li><Anchor target="_blank" href="/marketers/ja/docs/integrate-the-roi360-ad-revenue-sdk-api">インプレッションレベルの広告収益SDK API連携</Anchor>について詳しくは、こちらをご覧ください。</li></ul> |
+| **対応開始バージョン** | AppsFlyer SDKバージョン6.15 |
+| **留意事項** | <ul><li>これまでは、AppsFlyerの広告収益SDK**コネクター**でインプレッションレベルの広告収益を取得していました。適用日以降は、コネクターではなくAppsFlyer **SDK**自体の広告収益SDK APIを使用して連携します。</li><li>広告収益SDKコネクターは、以下のバージョンで引き続き動作します。<ul><li>AppsFlyer Android SDKバージョン6.14.2以前。</li><li>AppsFlyer iOS SDKバージョン6.14.6以前。</li></ul></li></ul> |
+| **必要な対応** | <ul><li>現在、広告収益SDKコネクターを実装しており、AppsFlyer SDK 6.15以降にアップグレードする場合は、コネクターを削除し、広告収益SDK APIを実装する必要があります。</li><li>開発者による対応が必要です。開発者向けの<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue">広告収益SDK APIの手順</Anchor>を参照してください。</li><li><Anchor target="_blank" href="/marketers/ja/docs/integrate-the-roi360-ad-revenue-sdk-api">インプレッションレベル広告収益SDK APIの実装</Anchor>についてもご確認ください。</li></ul> |

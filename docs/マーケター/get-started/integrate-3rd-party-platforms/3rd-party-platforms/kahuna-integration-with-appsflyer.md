@@ -105,7 +105,7 @@ Kahunaの設定で使用するのは、<strong><em>［連携］</em></strong>タ
 
 **Kahunaのシークレットキー、ステージング環境、本番環境**
 
-KahunaとAppsFlyerの接続には、固有のシークレットキーを使用します。まだ取得していない場合は、連携の設定を進める前にKahunaから取得するか、以下の手順で取得してください。 [![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
+KahunaとAppsFlyerの接続には、固有のシークレットキーを使用します。まだ取得していない場合は、連携の設定を進める前にKahunaから取得するか、以下の手順で取得してください。 ![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
 
 <div id="obtaining-the-kahuna-secret-key" />
 

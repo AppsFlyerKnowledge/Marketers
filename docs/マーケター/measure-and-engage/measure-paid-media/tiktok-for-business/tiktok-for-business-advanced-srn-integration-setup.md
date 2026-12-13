@@ -1,5 +1,5 @@
 ---
-title: TikTok For Business — アドバンスSRNの連携設定
+title: TikTok for Business ｜ アドバンスSRN連携設定
 metadata:
   keywords:
     - Marketers
@@ -12,21 +12,20 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-06-09T16:49:57Z'
-  edited_at: '2026-10-14T09:38:06Z'
+  edited_at: '2026-11-12T12:00:08Z'
   id: 6722785184913
   locale: ja
   section: TikTok for Business
   section_id: 12192554266385
   url: https://support.appsflyer.com/hc/ja/articles/6722785184913
 ---
-> **概要：** TikTok for Business（tiktokglobal\_int）は、AppsFlyerを通じてクリックとビューに基づいたモバイルアトリビューションを計測できる、アドバンスセルフレポーティングネットワーク（<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">SRN</Anchor>）です。アプリおよび非モバイルのTikTokキャンペーンからのアプリインストールの計測もサポートしています。
+> **At a glance:** TikTok for Business（tiktokglobal\_int）はアドバンスSRNで、アプリ所有者はAppsFlyerを使ってクリックと広告閲覧に基づくモバイルアトリビューションを計測できます。アプリ向けキャンペーンと非モバイルのTikTokキャンペーンによるアプリインストールが対象です。
 
-<div id="note" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> * 2023年1月30日に、新しい**TikTok for Business — アドバンスSRN**連携（`tiktokglobal_int`）が追加されました。**[レガシー] TikTok for Business**連携 `bytedanceglobal_int`は段階的に廃止され、2024年3月20日に公式に廃止されました。移行はTikTokによって管理され、旧連携を削除できるようになった際に通知されます。**データの損失を防ぐために、移行期間中は両方の連携を有効に保ってください**。詳細は<Anchor target="_blank" href="/marketers/ja/docs/bulletin-tiktok-for-business-advanced-srn">お知らせ</Anchor>をご覧ください。
-> * AppsFlyerは、[アプリ外のキャンペーン](#web-to-app非アプリキャンペーンの計測)のアプリアクティビティの計測をサポートしています。
+> 2023年1月30日に、新しいTikTok for Business（アドバンスSRN）連携`tiktokglobal_int`が追加されました。［旧連携］TikTok for Businessの`bytedanceglobal_int`は段階的に終了し、2024年3月20日に正式に廃止されました。移行はTikTokが管理し、旧連携を削除できる時期をお知らせします。データの欠損を防ぐため、移行期間中は必ず両方の連携を有効にしておいてください。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/bulletin-tiktok-for-business-advanced-srn">お知らせ</Anchor>をご覧ください。
+>
+> AppsFlyerは、[アプリ向け以外のキャンペーン](#web-to-app--アプリ向け以外のキャンペーンによるアプリ内アクティビティの計測)によるアプリ内アクティビティの計測にも対応しています。
 
 <Image align="center" alt="TTFB_logo__4C_stacked_black_1.png" src="https://files.readme.io/f876dca1810a33266ad93de7822354d3a9aeb41a1e064a1f85f7120f713e699d-23689976309905.png" width="218px" />
 
@@ -34,418 +33,386 @@ x-zendesk:
 
 ## 概要
 
-Advanced SRN連携では、広告IDを含むすべてのトラフィックが通常のSRNトラフィックとしてアトリビューション・レポートされます。広告IDを利用できない場合は、AppsFlyerがプライバシー制限に準拠した形で、TikTokから提供されるクリックおよびインプレッションデータを基にアトリビューションを計測します。
+アドバンスSRN連携では、広告IDを含むすべてのトラフィックが、通常のSRNトラフィックとしてアトリビューションされ、レポートされます。広告IDを取得できない場合は、プライバシー上の制限に従い、TikTokのクリックとインプレッションに基づいてアトリビューションを計測します。
 
 <div id="set-up-tiktok-for-business" />
 
-## TikTok For Businessの連携設定
+## TikTok for Businessの設定
 
-**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡</Anchor>してアカウントを開設してください。
 
-**連携を有効化または編集する：**
+**連携を有効化または編集する手順：**
 
-1. **有効化：** AppsFlyer管理画面 左メニュー **連携** > **パートナーマーケットプレイス**へ移動します。  
-   **編集**：AppsFlyer管理画面 左メニュー **連携** > **連携済みパートナー**へ移動します。
+1. **有効化する場合：** AppsFlyerのサイドメニューから、**［連携］** > <strong>［Partner Marketplace］</strong>を選択します。  
+   **編集する場合：** AppsFlyerのサイドメニューから、**［連携］** > <strong>［有効な連携］</strong>を選択します。
 2. **TikTok for Business**を検索して選択します。
-3. **連携の設定**をクリックします。連携の設定ページに移動します。
-4. **連携**タブにて連携したいアプリを選択し、 **パートナーを有効にする**をオンにしてください。  
-   **注：** >トグルは、パートナーと作業している間、オン（<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">アクティブ</Anchor>）のままにしておく必要があります。
-5. 以下の手順に従い、各タブの設定を完了してください。
+3. <strong>［連携を設定］</strong>をクリックします。連携設定ページに移動します。
+4. <strong>［連携］</strong>タブで対象のアプリを選択し、<strong>［パートナーを有効化］</strong>をオンにします。  
+   **注意：** パートナーを利用している間は、トグルをオン（<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">有効</Anchor>）にしておく必要があります。
+5. 以下の説明に従って、該当する各タブで設定を完了します。
 
-設定ウィンドウには次のタブが含まれます：連携、計測リンク、コスト、広告収益、権限。**計測リンク**タブはTikTok For Businessでは使用しません。また、その他のタブは任意です。
+設定画面には、［連携］［計測リンク］［コスト］［広告収益］［権限］の各タブがあります。 TikTok for Businessでは<strong>［計測リンク］</strong>タブは利用できません。その他のタブは任意で設定します。
 
-<div id="note-1" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> * 一部の設定項目は、iOSとAndroidで異なります。
-> * キャンペーンを設定する際、キャンペーン名を空白で開始したり、空白で終わらせたりすると、ダッシュボードとレポートに不一致が生じる可能性があるため、空白にしないでください。TikTokでキャンペーンを設定する方法について詳しくは<Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=9535">こちらのページ</Anchor>をご覧ください。
-> * <Anchor target="_blank" href="https://www.tiktok.com/business/en/blog/introducing-tiktok-search-ads-toggle">TikTok検索広告トグル</Anchor>からの広告は、すべてのTikTokアトリビューションに含まれます。 AppsFlyerは特定の検索用語やキーワードに関するデータを受け取りません。
+> 一部の設定は、iOSとAndroidで異なります。
+>
+> キャンペーン名の先頭や末尾にスペースを入れると、ダッシュボードやレポートの差異につながる場合があるため、使用しないでください。詳しくは、<Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=9535">TikTokでのキャンペーン設定方法</Anchor>をご覧ください。
+>
+> <Anchor target="_blank" href="https://www.tiktok.com/business/en/blog/introducing-tiktok-search-ads-toggle">TikTok Search Ads Toggle</Anchor>による広告も、TikTok全体のアトリビューションに含まれます。 AppsFlyerは、具体的な検索語句やキーワードのデータを受信しません。
 
-<div id="integration-tab" />
+<Accordion title="［連携］タブ">
 
-<Accordion title="連携タブ">
-
-**連携**タブには、以下の設定項目があります。
+<strong>［連携］</strong>タブには、以下のセクションがあります。
 
 <div id="activate-partner" />
 
-#### パートナーの有効化
+#### パートナーを有効化
 
-連携を有効にするには、最初に必ず**パートナーを有効にする**のトグルをONにしてください。<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">パートナーの有効化と無効化</Anchor>に関する詳細情報は、連携タブを参照してください。
-
-<div id="advanced-matching-data-sharing" />
-
-<div id="note-2" />
+連携を設定するには、最初に<strong>［パートナーを有効化］</strong>トグルをオンにする必要があります。<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">パートナーの有効化と無効化</Anchor>の詳細は、連携に関する記事をご覧ください。
 
 <div id="advanced-data-sharing" />
 
-#### 高プライバシーポストバック
+#### 拡張データ共有
 
-iOSアプリのみ：ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータのコントロールは、 <Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">**高プライバシーポストバック**</Anchor><strong>（iOS 14.5以降）</strong>のトグル状態によって決まります。
+iOSアプリのみ：**拡張データ共有**（ADS）を使って、AppsFlyerからTikTokに共有するインストール、再インストール、ポストバックのデータを制御します。ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータの制御範囲は、拡張データ共有（iOS 14.5以降）トグルの状態によって異なります。
 
-| 高プライバシー設定：オン | 高プライバシー設定：オフ |
+| 拡張データ共有：オン | 拡張データ共有：オフ |
 | --- | --- |
-| そのパートナーに紐付いているイベントのみのポストバックが送付されます。 | ご自身で設定された以下の内容に沿った形でポストバックが送付されます：<ul><li>**オーガニックを含む全メディアソース**</li><li>**このパートナーのみ**</li></ul> |
-| ポストバックは、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーポストバック向けに設定されたテンプレート</Anchor>を使って送信されます。 |  |
-| 顧客によって、<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework">集計・匿名化されたデータ</Anchor>がパートナーへ共有されます。つまり、ユーザーレベルデータ（デバイスIDなど）は含まれません。 |  |
+| AppsFlyerは、すべてのインストールと再インストールをTikTokに共有します。 | AppsFlyerは、同意したユーザーのインストールと再インストールのみを共有します。 |
+| ポストバックは、次の設定に従って送信されます。<ul><li>**オーガニックを含むすべての媒体**</li><li>**このパートナーのみ**</li></ul> | ポストバックは、次のテンプレートで送信されます。<ul><li>**同意したユーザー：** 通常のテンプレートを使用します。</li><li>**同意していないユーザー：** <Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーモードのテンプレート</Anchor>を使用します。</li></ul> |
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> * 連携（`tiktokglobal_int`）を有効にすると、**高プライバシーポストバック**トグルがデフォルトでオンになります。
-> * レガシー連携（`bytedanceglobal_int`）から移行し、新しい連携（`tiktokglobal_int`）をアクティブ化すると、移行前の状態に関係なく、**高プライバシーポストバック**トグルがデフォルトでオンになります。
+> 連携（`tiktokglobal_int`）を有効にすると、<strong>［拡張データ共有］</strong>トグルはデフォルトでオフになります。
 
-<div id="note-3" />
+<div id="advanced-matching-data-sharing" />
+
+#### 詳細マッチングデータの共有
+
+<strong>［詳細マッチングデータの共有］</strong>をオンにすると、AppsFlyerに送信するイベント情報に含まれる詳細マッチングの項目（ハッシュ化したメールアドレス、電話番号、名、姓など）が、TikTokに共有されます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/advanced-matching-data-sharing">詳細マッチングデータの共有</Anchor>をご覧ください。
 
 <div id="general-settings" />
 
-#### 一般的な設定
+#### 一般設定
 
 **TikTok App ID**
 
-このIDはTikTok Ads Manager上で生成されるユニークIDで、TikTokが広告主のアプリの所有権を確認するために使用されるものです。必須ではありませんが、アプリごとに正しくTikTok App IDを入力することを推奨しています。TikTok For Businessのデータをより効率的に管理でき、追加製品の利用も可能になります。
+TikTok Ads Managerで生成される一意のコードで、TikTokがアプリの所有者である広告主を確認するために使用します。必須ではありませんが、アプリごとにApp IDを入力することをおすすめします。これにより、TikTok for Businessのデータをより適切に管理し、追加のプロダクトを利用できるようになります。
 
-**アプリIDの設定：**
+**App IDを追加する手順：**
 
-1. TikTok Adsの管理画面上で取得した<Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001060">TikTok App ID</Anchor>を入力してください。
-2. さらにApp IDを追加したい場合：
-   1. 最初のIDを入力したら、Enterキーを押してください。
-   2. 次のTikTok App IDを入力してください。
+1. ［任意］TikTok Adsの管理画面で確認できる<Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001060">TikTok App ID</Anchor>を入力します。
+2. ［任意］App IDを追加する場合：
+   1. 最初のApp IDを入力した後、Enterキーを押します。
+   2. 次のTikTok App IDを入力します。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> * TikTok App IDを設定しても、AppsFlyer上での計測データには何も影響しません。
-> * 新しい連携（`tiktokglobal_int`）に移行すると、レガシー連携（`bytedanceglobal_int`）の値がすべてこのフィールドに自動的に入力されます。
-> * <Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">iOS14におけるTikTok App IDの要件について</Anchor>も参照してください。
-
-<div id="note-4" />
+> TikTok App IDを設定しても、AppsFlyerのデータには影響しません。
+>
+> 新しい連携（`tiktokglobal_int`）に移行すると、旧連携（`bytedanceglobal_int`）の値がこのフィールドに自動入力されます。
+>
+> 詳しくは、<Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">iOS 14向けTikTok App IDの要件</Anchor>をご覧ください。
 
 <div id="default-postbacks" />
 
 #### デフォルトのポストバック
 
-アプリの**インストール**に関するポストバックの送信方法を設定します。**拒否されたインストール**と**リエンゲージメント**の場合、ポストバックはTikTok for Businessのみに送信されます。
+アプリの**インストール**について、ポストバックの送信方法を設定します。**ブロックされたインストール**と**リエンゲージメント**のポストバックは、TikTok for Businessにのみ送信されます。
 
-* **このパートナーのみ [デフォルト]：** イベントがこのパートナーに起因する場合、つまり、イベントを実行したユーザーがこのパートナーから来た場合にのみ、ポストバックを送信します。
-* **オーガニックを含む全メディアソース：** あらゆるパートナーに起因するイベントや、オーガニックなイベント、つまり実行したユーザーがあらゆるメディアソースから来た場合にポストバックを送信します。TikTok for Businessでは、最適化のために選択を**オーガニックを含むすべてのメディアソース**に変更することを推奨しています。
+* **このパートナーのみ**［デフォルト］：このパートナーにアトリビューションされたイベント、つまり、このパートナー経由で流入したユーザーのイベントのみポストバックを送信します。
+* **オーガニックを含むすべての媒体**：すべてのパートナーにアトリビューションされたイベントとオーガニックイベント、つまり、流入元にかかわらずすべてのユーザーのイベントについてポストバックを送信します。 TikTok for Businessは、最適化の精度を高めるため、<strong>［オーガニックを含むすべての媒体］</strong>への変更を推奨しています。
 
-> 📘 **注意**
+<div id="share-organicnon-organic-indication" />
+
+> 📘 **Note**
 >
-> * iOSアプリのみ：ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータのコントロールは、 **[高プライバシー](#高プライバシーポストバック)** （iOS 14.5以降）のトグル状態によって決まります。
-> * レガシー連携（`bytedanceglobal_int`）から移行し、新しい連携（`tiktokglobal_int`）をアクティブにすると、移行前の状態に関係なく、ポストバックインストールのデフォルトの選択状態は**このパートナーのみ**になります。
-
-<div id="note-6" />
-
-<div id="note-5" />
+> iOSアプリのみ：ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータの制御範囲は、<strong>［拡張データ共有］トグル（iOS 14.5以降）</strong>によって異なります。
+>
+> 旧連携（`bytedanceglobal_int`）から移行して新しい連携（`tiktokglobal_int`）を有効にすると、移行前の状態にかかわらず、インストールポストバックのデフォルト設定は<strong>［このパートナーのみ］</strong>になります。
 
 <div id="install-attribution" />
 
 #### インストール計測
 
-広告を表示した、クリックした、または携わっているユーザーの新規インストール（初回起動）をアトリビューションするために、さまざまなアトリビューション期間を設定します。ルックバック期間内のインストールのみがTikTok for Businessにアトリビューションされることに注意してください。
+広告を閲覧・クリックするなど、広告に接触したユーザーの新規インストール（初回起動）をアトリビューションするため、各種期間を設定します。 TikTok for Businessにアトリビューションされるのは、ルックバック期間内のインストールのみです。
 
-1. **インストール：クリックスルールックバック期間**を 1～23 時間または 1～30 日に設定します。**注記：** TikTok for Business では、インストールのクリックスルー ルックバック期間を7 日間に設定して、これらの要件に合わせることを推奨しています。
+1. <strong>［インストールのクリックスルールックバック期間］</strong>を、1～23時間または1～30日に設定します。**注意：** TikTok for Businessは、自社の設定と揃えるため、インストールのクリックスルールックバック期間を7日に設定することを推奨しています。
 
-   > 📘 **注意**
-   >
-   > クリックスルーのルックバック期間を設定すると、エンゲージビューとエンゲージクリックのルックバック期間も決定されます。
-
-2. [オプション] **インストール：ビュースルー計測**をオンにして、ルックバック期間を設定します。
-   * **インストールビュースルールックバック期間**は1～24時間の範囲です。**注：** TikTok for Business では、インストールビュースルールックバック期間を1日に設定し、推奨される基準に合わせることをお勧めします。
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> * TikTok For Businessでは、サービスを利用するユーザーを保護するためにデータプライバシー対策を強化しています。2021年10月23日より、TikTok For Businessではビュースルーの端末レベルの計測データ（ローデータ）を、一部制限をかけた状態で広告主へ提供しています。ローデータレポート、Push API、Pull APIレポート、Data Lockerを介して提供されるユーザーレベルのローデータの場合、以下の項目のみが提供されます：
-> * * メディアソース（bytedanceglobal\_int）
->   * チャネル
->   * Attributed touch type (impression)
->   * 起因するタッチ時間 (日付のみ "dd/mm/yyyy" 記録されます)
->   * キャンペーンは "restricted" と記録されます
->     このデータはGCDでは利用できません。集計データレポートでは引き続きビュースルーコンバージョンを利用できます。
-> * レガシー連携 (`bytedanceglobal_int`) から移行し、新規連携 (`tiktokglobal_int`) をアクティブ化すると、移行前の状態に関係なく、ルックバック期間の設定 (クリックスルーおよびビュースルー) は**デフォルト値**になっています。これらの設定は更新できます。
+> クリックスルールックバック期間を設定すると、エンゲージビューとエンゲージクリックのルックバック期間も決まります。
 
-<div id="note-7" />
+1. ［任意］<strong>［インストールのビュースルーアトリビューション］</strong>をオンにし、次のルックバック期間を設定します。
+   * **［インストールのビュースルールックバック期間］**：1～24時間。**注意：** TikTok for Businessは、自社の設定と揃えるため、インストールのビュースルールックバック期間を1日に設定することを推奨しています。
+
+> 📘 **Note**
+>
+> TikTok for Businessは、サービス利用者を保護するため、データプライバシー対策を強化しています。 2021年10月23日以降、広告主に提供されるデバイスレベルのビュースルーアトリビューションデータは制限されています。ローデータレポート、Push APIメッセージ、Pull APIレポート、データエクスポートページ、Data Lockerなど、ユーザーレベルのデータソースでは、以下のフィールドにのみ値が入ります。
+>
+> * 媒体（bytedanceglobal\_int）
+> * チャネル
+> * Attributed touch type（impression）
+> * Attributed touch time（日付のみ、"dd/mm/yyyy"形式でレポート）
+> * キャンペーンは"restricted"としてレポートされます。このデータはGCDでは取得できません。集計データのレポートでは、引き続きビュースルーコンバージョンが表示されます。
+>
+> 旧連携（`bytedanceglobal_int`）から移行して新しい連携（`tiktokglobal_int`）を有効にすると、移行前の状態にかかわらず、クリック・ビュースルーのルックバック期間は**デフォルト値**になります。これらの設定は変更できます。
 
 <div id="reinstall-attribution" />
 
-#### リインストール計測
+#### 再インストール計測
 
-リインストール計測を使用すると、リアトリビューション期間中にアプリを再インストールしたユーザーを計測し、対象となるTikTokのクリックやインプレッションへ成果を紐付けられます。
+再インストール計測では、リアトリビューション期間内にアプリを再インストールしたユーザーを計測し、条件を満たすTikTokのクリックやインプレッションにアトリビューションできます。
 
-設定をオンにすると、リインストールはTikTokキャンペーンで新しいコンバージョンとしてカウントされ、既存のインストール計測の設定を用いてレポートされます。リインストールに関する詳細は、<Anchor target="_blank" href="/marketers/ja/docs/measure-reinstalls">リインストールの計測</Anchor>を参照してください。
+オンにすると、再インストールがTikTokキャンペーンの新しいコンバージョンとしてカウントされ、既存のインストールのアトリビューション設定と同じ条件でレポートされます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/measure-reinstalls">再インストールの計測</Anchor>をご覧ください。
 
-* リインストールのアトリビューションを有効にするには、**連携**タブで**リインストールのアトリビューション**をオンにします。
+* 新しい連携では、<strong>［再インストール計測］</strong>トグルはデフォルトでオンです。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> * リインストール専用のルックバック期間の設定は不要です。リインストール計測では、インストールのアトリビューション設定と同じクリックスルーおよびビュースルーのステータスとルックバック期間を使用します。
-> * 有効化すると、対象となるリインストールのポストバックがTikTokへ送信されます。
-
-<div id="warning" />
-
-<div id="note-8" />
+> 再インストール専用のルックバック期間を設定する必要はありません。再インストール計測では、インストール計測と同じクリックスルー・ビュースルーの有効／無効設定およびルックバック期間が使用されます。
+>
+> 有効にすると、対象となる再インストールのポストバックがTikTokに送信されます。
 
 <div id="re-engagement-attribution" />
 
-#### リエンゲージメントCVの計測
+#### リエンゲージメント計測
 
-さまざまなアトリビューション期間を設定して、広告を表示した、クリックした、または携わっている既存のユーザーのリエンゲージメントをアトリビューションします。ルックバック期間内のリエンゲージメントのみが TikTok for Businessに起因すると見なされることに注意してください。
+広告を閲覧・クリックするなど、広告に接触した既存ユーザーのリエンゲージメントをアトリビューションするため、各種期間を設定します。 TikTok for Businessにアトリビューションされるのは、ルックバック期間内のリエンゲージメントのみです。
 
-1. **リエンゲージメントCV：クリックスルールックバック期間**を1～23時間または1～30日に設定します。**注記：** TikTok for Business では、リエンゲージメントのクリックスルールックバック期間を7日に設定し、推奨される基準に合わせることをお勧めします。
+1. <strong>［リエンゲージメントのクリックスルールックバック期間］</strong>を、1～23時間または1～30日に設定します。**注意：** TikTok for Businessは、自社の設定と揃えるため、リエンゲージメントのクリックスルールックバック期間を7日に設定することを推奨しています。
 
-   > 📘 **注意**
-   >
-   > リエンゲージメントクリックスルーのルックバック期間を設定すると、エンゲージビューとエンゲージクリックのリエンゲージメントCVのルックバック期間も適用されます。
-
-2. [オプション] **リエンゲージメントビュースルーアトリビューション**を有効にし、ルックバック期間を設定します：
-   * **リエンゲージメントCV：ビュースルールックバック期間** - 1～24時間の間。**注：** TikTok for Businessは、リエンゲージメントCVのビュースルールックバック期間を1日に設定することを推奨しています。
-3. **リエンゲージメント期間**を1～23時間、1～90日間、または**全期間**に設定します。
-
-> 🚧 **重要**
+> 📘 **Note**
 >
-> レガシー連携（`bytedanceglobal_int`）から移行し、新しい連携（`tiktokglobal_int`）をアクティブ化すると、移行前の状態に関係なく、**高プライバシーポストバック**トグルがデフォルトでオンになります。レガシー連携で<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">リターゲティングキャンペーン</Anchor>を使用している場合は、**新しい連携でオン**にすることを確認してください。
+> リエンゲージメントのクリックスルールックバック期間を設定すると、エンゲージビューとエンゲージクリックのリエンゲージメントのルックバック期間も決まります。
 
-参考：<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#reengagement-rules-and-windows">リエンゲージメント計測の仕様と期間設定について</Anchor>
+1. ［任意］<strong>［リエンゲージメントのビュースルーアトリビューション］</strong>をオンにし、次のルックバック期間を設定します。
+   * **［リエンゲージメントのビュースルールックバック期間］**：1～24時間。**注意：** TikTok for Businessは、自社の設定と揃えるため、リエンゲージメントのビュースルールックバック期間を1日に設定することを推奨しています。
+2. <strong>［リエンゲージメント期間］</strong>を、1～23時間、1～90日、または<strong>［ライフタイム］</strong>に設定します。
 
-<div id="note-9" />
+> ❗️ **Warning**
+>
+> 旧連携（`bytedanceglobal_int`）から移行して新しい連携（`tiktokglobal_int`）を有効にすると、移行前の状態にかかわらず、<strong>［リエンゲージメント］</strong>トグルはデフォルトでオフになります。旧連携で<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">リターゲティングキャンペーン</Anchor>を実施していた場合は、継続して計測できるよう、新しい連携でも必ず有効にしてください。
+
+詳しくは、リエンゲージメントの<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide#reengagement-rules-and-windows">ルールと各種期間</Anchor>をご覧ください。
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### アクティブユーザーをリターゲティング計測から除外する
+#### リターゲティング計測に適用する休眠期間の設定
 
-直近アプリを起動したユーザーの、<Anchor target="_blank" href="/marketers/ja/docs/set-retargeting-inactivity-window#休眠期間">リエンゲージメントCVとリアトリビューションCVを計測しない</Anchor>期間を設定します。つまり、この期間のアクティビティはAppsFlyerに記録されません。
+設定した期間内にアプリを起動したユーザーの<Anchor target="_blank" href="/marketers/ja/docs/set-retargeting-inactivity-window#休眠期間">リエンゲージメントとリアトリビューションを計測対象から除外</Anchor>するため、期間を指定します。この期間の対象ユーザーによるこれらのアクティビティは、AppsFlyerに記録されません。
 
-> 📘 **注意**
+> 📘 **Note**
 >
-> 設定された期間中に**休眠状態**だったユーザーのリエンゲージメントとリアトリビューションのコンバージョンのみが**記録されます**。
+> 設定した期間中に**休眠していた**ユーザーのリエンゲージメントとリアトリビューションのコンバージョンは、**記録されます**。
 
-1. **リターゲティングでアクティブユーザーを無視する**をオンにします。
-2. 休眠期間を設定します。
+1. 休眠期間に基づいて計測対象を絞り込むには、<strong>［リターゲティングCVの計測対象からアクティブユーザーを除外］</strong>をオンにします。
+2. ［休眠期間］を設定します。
 
 <div id="in-app-event-postbacks" />
 
 #### アプリ内イベントのポストバック
 
-ポストバック経由で送信されるTikTok for Businessイベントとアプリ内イベントのマッピングを設定します：
+ポストバックで送信するアプリ内イベントを、TikTok for Businessのイベントにマッピングします。
 
-1. **アプリ内イベントポストバック**を有効にします。
-2. **イベントを追加**をクリックして、SDKまたは サーバー間イベントをリストに追加してください。各項目の説明は以下を参照してください：
+1. <strong>［アプリ内イベントのポストバック］</strong>をオンにします。
+2. <strong>［イベントを追加］</strong>をクリックし、SDKまたはサーバー間（S2S）のイベントを一覧に追加します。以下の表に、設定する項目を示します。
 
-| パラメーター名 | 説明 |
+| パラメータ名 | 説明 |
 | --- | --- |
-| **AppsFlyerイベント** | これは、アプリに連携されたSDKまたはサーバー間イベントからAppsFlyerが受信したイベントの名前です。<br />**ヒント：** お探しのイベントが見つかりませんか？<ul><li>非オーガニックインストールとして計測された端末上で、そのアプリ内イベントが発生しているかを確認し、再度チェックしてください。</li><li>**AppsFlyerイベント**にイベントを入力し、**カスタムイベントを作成**をクリックしてください。<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#カスタムイベント">カスタムイベントマッピングの詳細をお読みください。</Anchor></li></ul> |
-| **パートナー側のイベント名** | パートナー側で定義されている各イベントの固有の名前またはID。オプションは以下の通りです：<ul><li>**ドロップダウンボックス：** 最も適切な事前定義されたパートナーイベントを選択します。</li><li>**そのまま**：ドロップダウンから**カスタム**を選択すると、AppsFlyerはTikTokの規定イベントにマッピングすることなく、イベントをそのまま送信します。TikTokは最適化のためにカスタムイベントを使用しませんが、レポートのみを目的としており、最適化には使用しません。そのため、この設定はTikTokでは推奨されません。TikTokの標準イベントとカスタムイベントの詳細については、<Anchor target="_blank" href="https://ads.tiktok.com/help/article/standard-events-parameters">TikTokドキュメント</Anchor>を参照してください。</li></ul> |
-| **送信オプション** | 最適なイベントの送信オプションを選択します。<ul><li>**このパートナーのみ**（デフォルト）：このイベントがこのパートナーに紐づいた場合にのみポストバックを送信します。</li><li>**オーガニックを含む全メディアソース：** オーガニックを含む全てパートナーに紐づくイベントに対してポストバックを送信します。 TikTok for Business では、最適化を強化するために**オーガニックを含むすべてのメディアソース**を選択することをお勧めします。</li></ul> |
-| **送信データ** | <ul><li>**付随データなし**（デフォルト）：イベント値なしでイベント自体のみを送信します。</li><li>**イベント値のみ：** 収益値**以外**のすべてのパラメーターを送信します。</li><li>**イベント値と収益**：収益値を**含む**全てのイベントパラメーターを送信します（イベント内にある場合）。TikTok for Business では、最適化を強化するために**価値あり、収益あり**を選択することをお勧めします。</li></ul> |
+| **AppsFlyerイベント** | AppsFlyerが受信したイベント名です。アプリに実装されたSDKまたはサーバー間（S2S）イベントから送信されます。<br />**ヒント**：目的のイベントが表示されない場合は、以下を確認してください。<ul><li>非オーガニックインストールのデバイスでそのイベントを発生させ、再度確認してください。</li><li><strong>［AppsFlyerイベント］</strong>にイベント名を入力し、<strong>［カスタムイベントを作成］</strong>をクリックします。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#カスタムイベント">カスタムイベントのマッピング</Anchor>をご覧ください。</li></ul> |
+| **パートナー側のイベント名／ID** | パートナー側で定義されている、各イベント固有の名前またはIDです。マッピング方法は次のとおりです。<ul><li>**ドロップダウン：** あらかじめ定義されたTikTokイベントから、最も適切なものを選択します。</li><li>**イベント名をそのまま送信**：ドロップダウンで<strong>［カスタム］</strong>を選択すると、TikTokの定義済みイベントにマッピングせず、そのままイベントを送信します。ただし、TikTokはカスタムイベントを最適化には使用せず、レポートのみに使用するため、この設定を推奨していません。 TikTokの標準イベントとカスタムイベントについては、<Anchor target="_blank" href="https://ads.tiktok.com/help/article/standard-events-parameters">TikTokのドキュメント</Anchor>をご覧ください。</li></ul> |
+| **対象ユーザーの流入元** | イベントの送信対象を選択します。<ul><li>**このパートナーのみ**（デフォルト）：このパートナーにアトリビューションされたイベントのみポストバックを送信します。</li><li>**オーガニックを含むすべての媒体**：すべてのパートナーにアトリビューションされたイベントとオーガニックイベントのポストバックを送信します。 TikTok for Businessは、最適化の精度を高めるため、<strong>［オーガニックを含むすべての媒体］</strong>を推奨しています。</li></ul> |
+| **送信するデータ** | <ul><li>**イベント値・収益なし**（デフォルト）：イベント値を含めず、イベント自体のみを送信します。</li><li>**イベント値のみ（収益なし）**：収益値を除くすべてのパラメータを送信します。</li><li>**イベント値と収益**：収益値がイベントに含まれている場合は、それを含めたすべてのイベントパラメータを送信します。 TikTok for Businessは、最適化の精度を高めるため、<strong>［イベント値と収益］</strong>を推奨しています。</li></ul> |
 
-3. [オプション] イベントの<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件を設定</Anchor>するには、**条件を追加**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />をクリックします。
-4. **連携を保存**をクリックします。
-5. ［任意］連携設定を保存したあとに、他のご自身のアプリのこのパートナーとの連携設定を編集することも可能です：
-   1. 左上のパートナー名の下にある、アプリ名をクリックしてアプリ一覧を開いてください。
-   2. ドロップダウンリストから別のアプリを選択してください。
-   3. 選択したアプリで、連携ステップを再度実施してください。
+3. ［任意］<strong>［条件を追加］</strong>アイコン<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />をクリックし、イベントの<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">送信条件を設定</Anchor>します。
+4. <strong>［連携を保存］</strong>をクリックします。
+5. ［任意］連携を保存した後、その設定ページで他のアプリも同じパートナーと連携できます。
+   1. 左上のパートナー名の下にあるアプリ名をクリックし、アプリ一覧を開きます。
+   2. ドロップダウンから別のアプリを選択します。
+   3. 選択したアプリについて、連携手順を繰り返します。
 
-<div id="note-11" />
-
-<div id="note-10" />
-
-> 📘 **注意**
+> 📘 **Note**
 >
-> * iOSアプリのみ：ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータのコントロールは、 **[高プライバシー](#高プライバシーポストバック)** （iOS 14.5以降）のトグル状態によって決まります。
-> * 新しい連携（`tiktokglobal_int`）に移行すると、レガシー連携（`bytedanceglobal_int`）の値がすべてこのフィールドに自動的に入力されます。
->   * イベントがレガシー連携のTikTok for Business **Pay**イベントにマッピングされている場合、新しい連携に移行すると、このイベント名は自動的に**購入**に変更されます。
+> iOSアプリのみ：ポストバックや<Anchor target="_blank" href="/marketers/ja/docs/about-raw-data-identifier-restrictions">レポート</Anchor>を通じてパートナーと共有するデータの制御範囲は、**拡張データ共有（iOS 14.5以降）**[トグル](#拡張データ共有)によって異なります。
+>
+> 新しい連携（`tiktokglobal_int`）に移行すると、旧連携（`bytedanceglobal_int`）で設定したすべてのポストバックイベントが、同じ設定で自動入力されます。
+>
+> * ［旧連携］TikTok for Businessの**Pay**イベントにマッピングされたイベントは、新しい連携への移行時にPurchaseへ自動的に変更されます。
 
 </Accordion>
 
-<div id="attribution-link-tab" />
+<Accordion title="［計測リンク］タブ">
 
-<Accordion title="計測リンクタブ">
+<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">SRN</Anchor>およびアドバンスSRNでは、計測リンクは使用しません。
 
-<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns">SRN</Anchor>やアドバンスSRNの場合、計測リンクは使用しません。
-
-SRNは、自身のプラットフォーム上でアトリビューションを行います。アドバンスSRNの計測は、[連携タブ](#integration-tab)で設定したアトリビューション設定した内容を元にしたAppsFlyer側のデータと媒体側の広告接触データを組み合わせることで行われます。
+SRNは自社のプラットフォームでアトリビューションを行います。アドバンスSRNでは、[［連携］タブ](#integration-tab)で設定したアトリビューション条件を使い、SRNの広告接触データとAppsFlyerのデータを組み合わせてアトリビューションを行います。
 
 </Accordion>
 
-<div id="cost-tab-for-cost-clicks-and-impressions" />
+<Accordion title="［コスト］タブ（コスト、クリック数、インプレッション数）">
 
-<Accordion title="コストタブ（コスト、クリック数、インプレッション数の取得）">
+この連携では、キャンペーン、広告セット、広告、地域・国別のコスト、クリック数、インプレッション数の集計データを取得できます。対応するディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークのコスト連携一覧</Anchor>をご覧ください。
 
-この連携により、キャンペーン、広告セット、地域／国のコスト、クリック、インプレッションに関する集計データが提供されます。サポートされているディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークコスト連携に関する表</Anchor>を参照してください。
+**注意：** この連携には、クリック数とインプレッション数のデータが含まれます。ただし、**コストデータの取得には**<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor>**の契約が必要です**。
 
-**注意：** クリックとインプレッションに関するデータは、この連携に含まれます。**コストデータの連携**には、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor>の**ご契約**が必要です。
+**TikTok for Businessのコスト、クリック数、インプレッション数のAPI接続を有効にする手順：**
 
-**TikTok For Businessとのコスト、クリック数、インプレッション数のAPI接続を有効にするには**：
+1. <strong>［コスト］</strong>タブに移動し、<strong>［コストデータを取得］</strong>をオンにします。
+2. <strong>［TikTok Adsにログイン］</strong>をクリックします。
+3. 表示されたTikTokのウィンドウで、TikTokアカウントにログインし、必要な権限を確認します。
+4. TikTokのウィンドウに成功メッセージが表示されたら、閉じます。<strong>［接続済みアカウント］</strong>に、TikTokアカウントの詳細が表示されます。
+5. **［広告主アカウントID］** > <strong>［広告主ID］</strong>で、TikTokの広告主アカウントIDを入力し、<strong>［追加］</strong>をクリックします。
 
-1. **コスト**タブに移動し、**コストデータの取得**をオンにします。
-2. **TikTok広告にログイン**をクリックします。
-3. 開いたTikTokの画面からTikTokアカウントにログインして、必要な権限を確認してください。
-4. TikTokのウィンドウで成功メッセージが表示されたら、画面を閉じます。TikTokアカウントの詳細が**接続済みアカウント**の下に表示されます。
-5. **広告主アカウントID** > **広告主ID**：TikTok広告主アカウントIDを入力し、**追加**をクリックします。
+> 📘 **Note**
+>
+> TikTokのビジネスアカウントで<strong>Advertiser ID（広告主ID）</strong>を確認するには、**Users（ユーザー）** > <strong>Members（メンバー）</strong>に移動します。広告主アカウントの下にIDが表示されます。
+>
+> データは手順2で接続したアカウントから収集されるため、追加する**広告主ID**がその**TikTokアカウント**に紐づいていることを確認してください。
+>
+> 少なくとも1つの**広告主ID**を接続してください。最大30件追加できます。
 
-   > 📘 **注意**
-   >
-   > * TikTokビジネスアカウントから**広告主ID**を取得するには：TikTokビジネスアカウントで **ユーザー** > **メンバー**に移動し、広告主アカウントでIDを確認できます。
-   > * 追加する**広告主ID**が、手順2で接続した**TikTokアカウント**に紐付けられていることを確認してください。このアカウントからデータが収集されます。
-   > * 必ずつ以上の**広告主ID**を設定してください。最大30個まで広告主IDを追加できます。
-
-6. **コストを保存**をクリックします。
+1. <strong>［コスト設定を保存］</strong>をクリックします。
 
 <div id="for-roi360-subscribers" />
 
-#### ROI360をご契約のお客様向け
+#### ROI360をご契約のお客様
 
-* 従来の `bytedanceglobal_int` と新しい `tiktokglobal_int` の両方の連携においてコストAPIを広告主や代理店が有効にしている場合、重複したコストデータが表示される可能性があることにでご注意ください。これを回避するには、`bytedanceglobal_int`の連携設定画面において、**コスト**タブでコスト取得の連携をOFFにしてください。  
-  ただし、新しいコスト連携を有効にすると、移行日の5日前からコストデータが自動的に収集されます。つまり、新しい連携では、その5日間のコストデータが重複して表示されることになります。**例えば**、古いコスト連携が1月15日に無効化され、新しいコスト連携が同日に有効化された場合、新しいコスト連携は1月15日のみ有効だったにもかかわらず、1月10日から14日までの期間に重複したコストデータを表示します。
-* サポートされているディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークコスト連携に関する表</Anchor>を参照してください。
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータスを表示</Anchor>と一致するコストデータを引き出すことができた最後の時刻を、AppsFlyerがコスト（および広告収益）連携ステータス管理画面、または個別のアドネットワーク管理画面のいずれかで確認してください。
-* 詳細は<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">コストAPIの有効化</Anchor>を参照してください。
-
-</Accordion>
-
-<div id="ad-revenue-tab" />
-
-<Accordion title="広告収益タブ">
-
-広告収益データをUA最適化のためにTikTokに送信するには、<Anchor target="_blank" href="/marketers/ja/docs/share-ad-revenue-data-with-partners">広告収益ポストバックまたはUAシグナル</Anchor>を設定することができます。
-
-Pangleから広告収益データを取得する場合には、別途Pangle（広告収益）のパートナー連携を使用してください。
+* 旧連携`bytedanceglobal_int`と現在の連携`tiktokglobal_int`の両方でコストAPIを有効にしている広告主・代理店には、コストデータが重複して表示される場合があります。これを防ぐには、`bytedanceglobal_int`連携の<strong>［コスト］</strong>タブに移動し、トグルをオフにしてください。ただし、新しいコスト連携を有効にすると、移行日の前日から5日前までのコストデータが自動的に取得されます。このため、新しい連携では、その5日分のコストデータが重複することが想定されます。たとえば、1月15日に旧コスト連携を無効にし、同日に新しい連携を有効にすると、新しい連携を有効にしたのは1月15日でも、1月10～14日分のコストデータが重複して表示されます。
+* 対応するディメンション、指標、機能の詳細は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">アドネットワークのコスト連携一覧</Anchor>をご覧ください。
+* コスト（および広告収益）の連携ステータスダッシュボード、または各アドネットワークのダッシュボードで、<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#広告費apiのステータス">コストAPIのステータス</Anchor>と、対応するコストデータをAppsFlyerが最後に取得できた日時を確認します。
+* 詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">コストAPIの有効化</Anchor>をご覧ください。
 
 </Accordion>
 
-<div id="permissions-tab" />
+<Accordion title="［広告収益］タブ">
 
-<Accordion title="権限タブ">
+UA最適化のために広告収益データをTikTokに送信するには、<Anchor target="_blank" href="/marketers/ja/docs/share-ad-revenue-data-with-partners">広告収益ポストバックまたはUAシグナル</Anchor>を設定できます。
 
-このセクションでは、TikTok for Businessにデータへのアクセスを許可し、さまざまなアクションを実行するための権限を選択できます。
+Pangleから広告収益データを取得するには、Pangle（広告収益）のパートナー連携を使用してください。
 
-連携が<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">無効化</Anchor>された後でも、**TikTok for Businessの権限**トグルがオンになっていると、権限が付与され続けることに注意してください。
+</Accordion>
 
-詳細は<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">権限付与</Anchor>のページを参照してください。
+<Accordion title="［権限］タブ">
+
+このセクションでは、TikTok for Businessにデータへのアクセスや各種操作を許可する権限を選択できます。
+
+連携を<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">無効化</Anchor>した後も、<strong>［TikTok for Businessの権限］</strong>トグルによる権限付与は継続する点に注意してください。
+
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">権限の付与</Anchor>をご覧ください。
 
 </Accordion>
 
 <div id="deep-linking-with-tiktok-for-business" />
 
-## TikTok for Businessとのディープリンク
+## TikTok for Businessのディープリンク
 
-<Anchor target="_blank" href="https://ads.tiktok.com/help/article/understanding-deeplinks-and-deferred-deeplinks?lang=en">TikTokは、キャンペーン、広告グループ、広告を作成するときに、広告レベルで複数のキャンペーン目標に対してディープリンクとディファードディープリンクをサポートしています</Anchor>。ユーザーが特定のコンテンツに移動するためのディープリンクを作成することで、TikTok広告へのユーザーのエンゲージメントに基づいてカスタマイズされたコンテンツを提供することが可能になります。
+キャンペーン、広告グループ、広告を作成する際、TikTokでは複数のキャンペーン目的について、広告単位で<Anchor target="_blank" href="https://ads.tiktok.com/help/article/understanding-deeplinks-and-deferred-deeplinks?lang=en">ディープリンクと遅延ディープリンクを設定できます</Anchor>。特定のコンテンツに誘導するディープリンクを作成すると、TikTok広告へのユーザーの接触に応じたコンテンツを提供できます。
 
 <div id="access-tiktok-conversion-data-via-appsflyers-gcd-api-for-deep-linking" />
 
-### ディープリンク用AppsFlyerのGCD APIを使ってTikTokコンバージョンデータにアクセス
+### AppsFlyerのGCD APIによるTikTokコンバージョンデータの取得とディープリンクへの活用
 
-AppsFlyerは、ディファードディープリンクのためにさまざまなソリューションを提供しています。
+AppsFlyerは、遅延ディープリンク向けに以下のソリューションを提供しています。
 
-* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">**ユニファイドディープリンク(UDL)**</Anchor>：TikTokクリックには <Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#deep_link_value">deep\_link\_value</Anchor> フィールドが含まれます（広告側でディープリンクが設定されている場合）。この方式はUDLソリューションでサポートされています。
-* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#recommended-implement-extended-deferred-deep-linking">**GCD（コンバージョンデータ取得）API**</Anchor>：これは、SDKレベルで直接、TikTokユーザーのコンバージョンデータにリアルタイムでアクセスするための推奨オプションです。GCD APIから返却されるデータには <Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_dp">`af_dp`</Anchor> パラメータが含まれており、実際のディープリンク先（アプリ内遷移先）が格納されます。
-* **コンバージョンデータパラメーターの使用：** キャンペーン名、広告セット名、またはTikTokインストールのアトリビューションデータの一部として返されるその他のフィールドを使用して、ユーザーをコンテンツに誘導するカスタムロジックを作成できます。
+* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">**UDL（統合ディープリンク）**</Anchor>：広告にディープリンクが設定されている場合、TikTokのクリックには<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#deep_link_value">deep\_link\_value</Anchor>フィールドが含まれ、UDLで処理できます。
+* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#recommended-implement-extended-deferred-deep-linking">**GCD（Get Conversions Data）API**</Anchor>：SDKレベルで直接、TikTokユーザーのコンバージョンデータをリアルタイムに取得するための推奨方法です。 GCD APIの返すデータには、実際のディープリンク先（アプリ内の遷移先）を指定する<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_dp">`af_dp`</Anchor>パラメータが含まれます。
+* <strong>コンバージョンデータのパラメータを使うと、</strong>キャンペーン名、広告セット名など、TikTok経由のインストールのアトリビューションデータに含まれる各種フィールドに基づいて、ユーザーをコンテンツに誘導する独自のロジックを作成できます。
 
 <div id="web-to-app-measure-app-activity-for-non-app-campaigns" />
 
-## Web to app：非アプリキャンペーンの計測
+## Web-to-App ｜ アプリ向け以外のキャンペーンによるアプリ内アクティビティの計測
 
-AppsFlyerとTikTokの連携により、TikTok for Businessに紐づくアプリ以外のキャンペーンのインストール、リエンゲージメント、アプリ内イベントなどのアプリアクティビティを包括的に計測できます。
+AppsFlyerとTikTokの連携では、TikTok for Businessにアトリビューションされるアプリ向け以外のキャンペーンについても、インストール、リエンゲージメント、アプリ内イベントなどを包括的に計測できます。
 
-たとえば、広告の遷移先がWebランディングページであってもアプリのインストールを計測できるため、Web-to-App（W2A）のユーザージャーニーを計測できます。   
-  
-TikTok Ads Managerで次のステップに従うと、TikTok非アプリキャンペーンからのアプリアクティビティを効果的に計測し、ユーザー行動に関する貴重なインサイトを得ることができます。参照：<Anchor target="_blank" href="https://ads.tiktok.com/help/article/how-to-measure-app-activity-for-non-app-promotion-campaigns?lang=en">TikTokのドキュメント</Anchor>
+たとえば、広告の遷移先がWebランディングページでもアプリインストールを計測でき、Web-to-App（W2A）のユーザージャーニーを把握できます。
 
-1. TikTok広告キャンペーンページに移動し、**広告を編集**をクリックします。
-2. **トラッキング** > **アプリイベント**でアプリを選択します。
-3. **保存**をクリックしてください。
-4. これらの手順は、キャンペーンに関連するすべての広告に適用されます。
+TikTok Ads Managerで以下の手順を実施すると、アプリ向け以外のTikTokキャンペーンから発生したアプリ内アクティビティを計測し、ユーザーの行動を詳しく把握できます。 <Anchor target="_blank" href="https://ads.tiktok.com/help/article/how-to-measure-app-activity-for-non-app-promotion-campaigns?lang=en">TikTokのドキュメント</Anchor>もご覧ください。
+
+1. TikTokの広告キャンペーンページに移動し、<strong>Edit ad（広告を編集）</strong>を選択します。
+2. **Tracking（トラッキング）** > <strong>App events（アプリイベント）</strong>で、対象のアプリを選択します。
+3. <strong>［保存］</strong>をクリックします。
+4. キャンペーン内の該当するすべての広告で、この手順を繰り返します。
 
 <div id="set-up-tiktok-for-business-for-agencies" />
 
-## 代理店向け：Tiktok for Businessとの連携
+## 代理店向けTikTok for Businessの設定
 
-広告主の代理店は、TikTok for Businessの連携をオンにして、キャンペーンのアトリビューションの取得を開始できます。ただし、この連携には、代理店に関してはいくつかの制限があります。
-
-<div id="send-complex-in-app-events-to-tiktok" />
-
-<div id="important" />
+広告主に代わって運用する代理店は、TikTok for Business連携を有効にして、自社キャンペーンのアトリビューションを取得できます。ただし、代理店には一部の制限があります。
 
 <div id="agency-limitations" />
 
-### 代理店の制限
+### 代理店の制限事項
 
-* 代理店は、提携している広告主がTikTok for Businessをアクティベートした後にのみ、TikTok for Business連携にアクセスできます。
-* 2024年1月1日以降、代理店アカウントの連携画面に表示されるアトリビューションパラメータは、**表示専用**モードで広告主アカウント側の連携から継承されます。これは、代理店が広告主のアトリビューション期間の設定を見ることはできても、自身で設定することはできないことを意味します。
-* 代理店は、（許可があっても）高プライバシー設定をオンにすることはできません。これは広告主のみに限定されます。
-* <Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#configure-inapp-event-postbacks::8743ba60">広告主から許可</Anchor>が付与されると、代理店はアプリ内イベントのポストバックを設定できます。
-* アプリ内イベントのポストバックをマッピングする際には、代理店とマーケティング担当者の両方でマッピング設定が一致していることを確認することをお勧めします。
+この連携を利用する代理店には、以下の制限が適用されます。
 
-**代理店アカウントのTiktok for Businessの連携設定：**
+| 項目 | 説明 |
+| --- | --- |
+| アクセスには広告主側の有効化が必要 | 代理店がTikTok for Business連携にアクセスできるのは、取引先の広告主が自社側で連携を有効にした後のみです。 |
+| アトリビューションのパラメータは閲覧のみ | 2024年1月1日以降、代理店の連携ページに表示されるアトリビューションのパラメータは、広告主の連携設定を引き継ぎ、**閲覧専用**になります。代理店は、広告主が設定したアトリビューションのルックバック期間を確認できますが、独自に変更することはできません。 |
+| 拡張データ共有の操作は不可 | 代理店は、権限を付与されていても拡張データ共有をオンにできません。この設定を行えるのは広告主のみです。 |
+| アプリ内イベントのポストバック設定 | 広告主の<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#configure-inapp-event-postbacks::8743ba60">許可</Anchor>があれば、代理店はアプリ内イベントのポストバックを設定できます。 |
+| マッピング設定の統一を推奨 | アプリ内イベントのポストバックをマッピングする際は、代理店と広告主で同じ設定にすることをおすすめします。 |
 
-1. AppsFlyer管理画面左メニュー > **設定**から、**パートナーマーケットプレイス**へ移動します。
-2. **TikTok for Business**を見つけて選択します。
-3. **TikTokアプリID**を入力します。
-4. 代理店の**TikTokアカウントID**を入力します。これにより、代理店のトラフィックが識別され、広告主のトラフィックと区別されます。
-5. **連携を保存**をクリックします。
+**代理店向けにTikTok for Businessを設定する手順：**
 
-   <Image align="center" alt="tiktok.png" src="https://files.readme.io/b13ee9cd005b97c37019154a0caa10e03b846e7405777d9fc0e3db11bfb233b4-33379202036369.png" width="60.92%" />
+1. AppsFlyerで、<strong>［設定］</strong>から<strong>［Partner Marketplace］</strong>に移動します。
+2. **TikTok for Business**を検索して選択します。
+3. **TikTok App ID**を入力します。
+4. 代理店の**TikTok Account ID**を入力します。このIDで、代理店のトラフィックを広告主のトラフィックと区別します。
+5. <strong>［連携を保存］</strong>をクリックします。
 
-> ❗️ **要注意**
+   <Image align="center" alt="tiktok.png" src="https://files.readme.io/b13ee9cd005b97c37019154a0caa10e03b846e7405777d9fc0e3db11bfb233b4-33379202036369.png" width="664px" />
+
+> 🚧 **Important**
 >
-> TikTok for BusinessのアカウントIDは、広告主または代理店の間で共有してはなりません。共有されている場合、広告主のすべてのインストールは代理店のダッシュボードに自動的に紐付けられます。
+> TikTok for BusinessのアカウントIDを、広告主と代理店で共有しないでください。共有すると、広告主のすべてのインストールが、代理店のダッシュボードに自動的にアトリビューションされます。
+
+<div id="send-complex-in-app-events-to-tiktok" />
+
+## 複数の商品を含むアプリ内イベントのTikTokへの送信
+
+複数の商品を含む複合的なアプリ内イベントをTikTokに送信するには、新しい`af_order_info`イベントオブジェクトを使用することをおすすめします。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/item-level-order-data-for-ad-networks-af-order-info">アドネットワーク向けの商品単位の注文データ（af\_order\_info）</Anchor>をご覧ください。
+
+TikTokは、このオブジェクト内の最大7項目に対応しており、イベントに含まれる各商品の複数のデータを共有できます。
 
 <div id="smart-plus-campaigns-reporting" />
 
 ## Smart Plusキャンペーンのレポート
 
-Smart Plusは、複数のクリエイティブを同一広告ユニット内でテストできる新しいTikTokキャンペーンタイプです。自動クリエイティブテストを通じて、パフォーマンス最適化を支援します。
+Smart Plusは、同じ広告ユニット内で複数のクリエイティブを自動テストし、パフォーマンスの最適化を支援するTikTokの新しいキャンペーンタイプです。
 
-<Anchor target="_blank" href="https://ads.tiktok.com/help/article/about-smart-plus-campaign?lang=en">Smart Plusキャンペーンの詳細はこちら</Anchor>
+詳しくは、<Anchor target="_blank" href="https://ads.tiktok.com/help/article/about-smart-plus-campaign?lang=en">Smart Plusキャンペーン</Anchor>をご覧ください。
 
 <div id="how-smart-plus-campaigns-are-structured" />
 
 ### Smart Plusキャンペーンの構造
 
-通常のTikTokキャンペーンは、キャンペーン、アドグループ、アドの3階層構造ですが、Smart Plusキャンペーンではクリエイティブレイヤーが追加され、4階層構造になります。
+通常のTikTokキャンペーンはキャンペーン・広告グループ・広告の3階層ですが、Smart Plusには4つ目の階層としてクリエイティブが加わります。
 
 1. キャンペーン
-2. アドセット
-3. アド
+2. 広告セット
+3. 広告
 4. クリエイティブ
-
-<div id="note-12" />
 
 <div id="how-smart-plus-data-is-reported-in-appsflyer" />
 
-### AppsFlyerにおけるSmart Plusデータのレポート方法
+### AppsFlyerでのSmart Plusデータのレポート方法
 
-AppsFlyerでは、TikTok Smart Plusキャンペーンデータを以下のようにマッピングしています。
+AppsFlyerは、TikTok Smart Plusのキャンペーンデータを次のようにマッピングします。
 
-| TikTok側の階層 | AppsFlyer上の対応階層 | 備考 |
+| TikTokの階層 | 対応するAppsFlyerの階層 | 補足 |
 | --- | --- | --- |
 | キャンペーン | キャンペーン | そのままマッピング |
-| アドグループ | アドセット | そのままマッピング |
-| アド | — | AppsFlyerではマッピングされません |
-| クリエイティブ | アド | AppsFlyer上のアド階層としてマッピング |
+| 広告グループ | 広告セット | そのままマッピング |
+| 広告 | 該当なし | AppsFlyerではマッピングされません。 |
+| クリエイティブ | 広告 | AppsFlyerの広告階層にマッピング |
 
-> 📘 **注意**
+<div id="note-13" />
+
+> 📘 **Note**
 >
-> Smart PlusキャンペーンにおけるAppsFlyerのマッピング構造は、TikTok Ads Managerとは異なります。TikTok Ads Managerでは、レポートはアドレベルまでしか表示されず、クリエイティブ単位の専用ブレイクダウンは存在しません。一方、AppsFlyerではTikTokのクリエイティブデータを直接アド階層へマッピングします。そのため、AppsFlyerとTikTok間でパフォーマンスデータを比較した際に、差異が発生する場合があります。
+> AppsFlyerのSmart Plusのマッピング構造は、TikTok Ads Managerと異なります。 TikTok Ads Managerでは、広告階層までのレポートが表示され、クリエイティブ単位の内訳はありません。一方、AppsFlyerはTikTokのクリエイティブデータを広告階層に直接マッピングします。このため、AppsFlyerとTikTokでパフォーマンスデータを比較すると、差異が生じる場合があります。
 
-## トラブルシューティング
-
-### TikTokアプリのステータスが「Pending Verification（検証待ち）」と表示される
-
-AppsFlyerで、アプリレベルまたはTikTokパートナーレベルのいずれかで高プライバシー一括設定（AAP）が有効になっている場合、インストールおよびアプリ内イベントのポストバックは、広告ネットワークへアトリビューションされたインストールに対してのみ送信されます。その結果、TikTokはオーガニックソースから必要なポストバックを受け取れず、「保留中の確認」ステータスになる可能性があります。
-
-#### 推奨アクション
-
-1. 検証目的に限り、一時的にAppsFlyer側で高プライバシー設定を無効化し、TikTokがオーガニックポストバックを受信できるようにしてください。高プライバシー一括設定を無効にすると、ユーザーレベルのデータが広告主やパートナーに利用可能になる場合があります。詳細は「<Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework#高プライバシー一括設定aapが無効の場合">高プライバシー一括設定の無効化</Anchor>」を参照してください。
-   1. <span class="af-ol-a"></span><Anchor target="_blank" href="/marketers/ja/docs/apply-aggregated-advanced-privacy-framework#aap-central-switch">アプリ設定</Anchor>に移動して高プライバシー一括を無効にします。
-   2. [TikTokのパートナー連携設定](#高プライバシーポストバック)に移動し、高プライバシーポストバックを無効にします。
-2. [ポストバックセクション](#デフォルトのポストバック)で、ポストバック内容を設定します：[オーガニックを含むすべてのメディアソース：](#デフォルトのポストバック)
-3. TikTokが少なくとも1回のインストールまたはアプリ内イベントのポストバックを受信するのを待ってください。受信後、アプリは自動的にTikTokダッシュボードで「認証済み」に更新されるべきです。
-4. 確認後、プライバシー設定に基づいて、再度[高プライバシー一括設定を有効にする](#高プライバシーポストバック)ことができます。
-
-> 📄 **参照：**
->
-> * 中国トラフィックのための<Anchor target="_blank" href="/marketers/ja/docs/bytedance-ads-china-campaign-configuration">Bytedance Ads (Ocean Engine)</Anchor> (bytedance\_int)
-> * <Anchor target="_blank" href="/marketers/ja/docs/skan-interoperation-with-tiktok-for-business">TikTok for BusinessとSKANの相互運用</Anchor>
-
-<div data-zendesk-anchors="01H8VVCC8GW5AZ3M475XFZY9JW=%E6%B3%A8%E6%84%8F overview=%E6%A6%82%E8%A6%81 01H8VVCC8G3ZXZJMHSMJ67GMG4=%E6%A6%82%E8%A6%81 setting-up-tiktok-for-business%C2%A0integration=tiktok-for-business%E3%81%AE%E9%80%A3%E6%90%BA%E8%A8%AD%E5%AE%9A 01H8VVCC8GPY4SEFGK30Q1BJZ6=tiktok-for-business%E3%81%AE%E9%80%A3%E6%90%BA%E8%A8%AD%E5%AE%9A 01H8VVCC8G6P25R0N5A7S3NGY7=%E6%B3%A8%E6%84%8F-1 01H8VVCC8GY6WTH0404RH2AR9F=integration-tab activate-partner::e4f2f638=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 01H8VVCC8G0KR4AA2HD9S8QBKD=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96 advanced-privacy=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8G0Z6ZHC10KVY9CGGQ=%E9%AB%98%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8GC57YTDWA9EB2VP87=%E6%B3%A8%E6%84%8F-2 general-settings=%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E8%A8%AD%E5%AE%9A 01H8VVCC8GSDPSNN0AJPVZPR8P=%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E8%A8%AD%E5%AE%9A 01H8VVCC8G2JB115XW49HJQFHA=%E6%B3%A8%E6%84%8F-3 default-postbacks=%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8GW677RN6R6CV35KGG=%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8G6M8D3WQ2CM10ZNZX=%E6%B3%A8%E6%84%8F-10 install-attribution=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC 01H8VVCC8GK8VFPBEPAMVHCAWM=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC 01JE5ZMSXK5Q9KWKY8C6ZXEGD9=%E6%B3%A8%E6%84%8F-5 01H8VVCC8G3YFDZVV9X9709F9M=%E6%B3%A8%E6%84%8F-6 reinstall-attribution=%E3%83%AA%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC h_01K6D37PG96P2MG99BETK25GYA=%E3%83%AA%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC h_01K6D43X96RNY6H2RJEYW4KPCY=%E6%B3%A8%E6%84%8F-7 reengagement-attribution=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%81%AE%E8%A8%88%E6%B8%AC 01H8VVCC8HHG5290PYF0BT29QA=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88cv%E3%81%AE%E8%A8%88%E6%B8%AC h_01JJM8MPX2HMWBZSSAAC4YCZ3Q=%E6%B3%A8%E6%84%8F-8 01H8VVDWH85M34K7Z75BAT7BQW=%E9%87%8D%E8%A6%81 ignore-active-users-for-retargeting=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%8B%E3%82%89%E9%99%A4%E5%A4%96%E3%81%99%E3%82%8B h_01HNWSTJZPFQVQ5C8M0JA1J0T5=%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%92%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%8B%E3%82%89%E9%99%A4%E5%A4%96%E3%81%99%E3%82%8B h_01HMXNJVHK9C3FT8E04RE0TH99=%E6%B3%A8%E6%84%8F-9 inapp-event-postbacks=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8HHZRFQ2T1X478YZMP=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8HDMTY1P2SG31HD61K=%E6%B3%A8%E6%84%8F-10 01H8VVCC8H53ZRMDBNK1436NAX=attribution-link-tab 01H8VVCC8H74GDVCNAXT0741MG=cost-tab-for-cost-clicks-and-impressions 01H8VVCC8HFJF62TC7DNXRH22A=%E6%B3%A8%E6%84%8F-11 for-xpend-subscribers=roi360%E3%82%92%E3%81%94%E5%A5%91%E7%B4%84%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E5%90%91%E3%81%91 01H8VVCC8HWDC9A03FRY5BC87Y=roi360%E3%82%92%E3%81%94%E5%A5%91%E7%B4%84%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E5%90%91%E3%81%91 01H8VVCC8H90ANM70QAHKTQQ1S=ad-revenue-tab 01H8VVCC8HAG0XVWE2T9PRDHTK=permissions-tab deep-linking-with-tiktok-for-business=tiktok-for-business%E3%81%A8%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01JJM8MPX2X37WVR86S7786S06=tiktok-for-business%E3%81%A8%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF accessing-tiktok-conversion-data-via-appsflyers-gcd-api-for-deep-linking=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%A8appsflyer%E3%81%AEgcd-api%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6tiktok%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9 h_01HVQR1TC5WVRDS24R9ZKD2HW2=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E7%94%A8appsflyer%E3%81%AEgcd-api%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6tiktok%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9 measuring-app-activity-for-nonapp-campaigns=web-to-app%E9%9D%9E%E3%82%A2%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E8%A8%88%E6%B8%AC h_01J7MYAMBQ8M0JN005FSXQDZNS=web-to-app%E9%9D%9E%E3%82%A2%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E8%A8%88%E6%B8%AC setting-up-tiktok-for-business-for-agencies=%E4%BB%A3%E7%90%86%E5%BA%97%E5%90%91%E3%81%91tiktok-for-business%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA 01H8VVCC8HVNNQ9PJS4ZQCVDNS=%E4%BB%A3%E7%90%86%E5%BA%97%E5%90%91%E3%81%91tiktok-for-business%E3%81%A8%E3%81%AE%E9%80%A3%E6%90%BA agency-limitations=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E5%88%B6%E9%99%90 h_01HHVGS94CB9XC0T63VFDZ18JS=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E5%88%B6%E9%99%90 01H8VVCC8HWJ2WQ83E0CZMEHH1=%E8%A6%81%E6%B3%A8%E6%84%8F smart-campaigns=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 smart-plus-campaigns-reporting=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01K9AGYS6XCDS3193ZAK7Z208F=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 how-smart-plus-campaigns-are-structured=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E9%80%A0 h_01K9AGYS6XSXJ9DD6XYDHVYMYK=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E9%80%A0 how-smart-plus-data-is-reported-in-appsflyer=appsflyer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bsmart-plus%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%96%B9%E6%B3%95 h_01K9AGYS6XYT763ST1H1T4SXT8=appsflyer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bsmart-plus%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%96%B9%E6%B3%95 h_01K9AGYS6X12RC8245TY1RGVNX=%E6%B3%A8%E6%84%8F-12 troubleshooting=%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0 h_01JQBGSDV84TBJGXGBSFWN6C4D=%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0 my-app-status-on-tiktok-is-%E2%80%98pending-verification%E2%80%99=tiktok%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%8Cpending-verification%E6%A4%9C%E8%A8%BC%E5%BE%85%E3%81%A1%E3%81%A8%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B h_01JQBGSKBY6C3289G3NY3WN74K=tiktok%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%8Cpending-verification%E6%A4%9C%E8%A8%BC%E5%BE%85%E3%81%A1%E3%81%A8%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B recommended-resolution=%E6%8E%A8%E5%A5%A8%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3 h_01JQBGWA8ASV6MBA5FKGD56DKZ=%E6%8E%A8%E5%A5%A8%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3 h_01HE7RY8K7HV2CTZ2S537YRCNQ=%E5%8F%82%E7%85%A7" />
+<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 01H8VVCC8G3ZXZJMHSMJ67GMG4=%E6%A6%82%E8%A6%81 set-up-tiktok-for-business-integration=tiktok-for-business%E3%81%AE%E8%A8%AD%E5%AE%9A 01H8VVCC8GPY4SEFGK30Q1BJZ6=tiktok-for-business%E3%81%AE%E8%A8%AD%E5%AE%9A activate-partner=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%92%E6%9C%89%E5%8A%B9%E5%8C%96 01H8VVCC8G0KR4AA2HD9S8QBKD=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%92%E6%9C%89%E5%8A%B9%E5%8C%96 advanced-data-sharing=%E6%8B%A1%E5%BC%B5%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89 01H8VVCC8G0Z6ZHC10KVY9CGGQ=%E6%8B%A1%E5%BC%B5%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89 h_01_advanced-matching-data-sharing=%E8%A9%B3%E7%B4%B0%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%85%B1%E6%9C%89 advanced-matching-data-sharing=%E8%A9%B3%E7%B4%B0%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%85%B1%E6%9C%89 general-settings=%E4%B8%80%E8%88%AC%E8%A8%AD%E5%AE%9A 01H8VVCC8GSDPSNN0AJPVZPR8P=%E4%B8%80%E8%88%AC%E8%A8%AD%E5%AE%9A default-postbacks=%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8GW677RN6R6CV35KGG=%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF install-attribution=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC 01H8VVCC8GK8VFPBEPAMVHCAWM=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC reinstall-attribution=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC h_01K6D37PG96P2MG99BETK25GYA=%E5%86%8D%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E8%A8%88%E6%B8%AC reengagement-attribution=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%88%E6%B8%AC 01H8VVCC8HHG5290PYF0BT29QA=%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A8%88%E6%B8%AC ignore-active-users-for-retargeting=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E4%BC%91%E7%9C%A0%E6%9C%9F%E9%96%93%E3%81%AE%E8%A8%AD%E5%AE%9A h_01HNWSTJZPFQVQ5C8M0JA1J0T5=%E3%83%AA%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%88%E6%B8%AC%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E4%BC%91%E7%9C%A0%E6%9C%9F%E9%96%93%E3%81%AE%E8%A8%AD%E5%AE%9A inapp-event-postbacks=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF 01H8VVCC8HHZRFQ2T1X478YZMP=%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF for-roi360-subscribers=roi360%E3%82%92%E3%81%94%E5%A5%91%E7%B4%84%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98 01H8VVCC8HWDC9A03FRY5BC87Y=roi360%E3%82%92%E3%81%94%E5%A5%91%E7%B4%84%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98 deep-linking-with-tiktok-for-business=tiktok-for-business%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF h_01JJM8MPX2X37WVR86S7786S06=tiktok-for-business%E3%81%AE%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF access-tiktok-conversion-data-via-appsflyers-gcd-api-for-deep-linking=appsflyer%E3%81%AEgcd-api%E3%81%AB%E3%82%88%E3%82%8Btiktok%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%A8%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%B8%E3%81%AE%E6%B4%BB%E7%94%A8 h_01HVQR1TC5WVRDS24R9ZKD2HW2=appsflyer%E3%81%AEgcd-api%E3%81%AB%E3%82%88%E3%82%8Btiktok%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%A8%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%B8%E3%81%AE%E6%B4%BB%E7%94%A8 measure-app-activity-for-nonapp-campaigns=web-to-app--%E3%82%A2%E3%83%97%E3%83%AA%E5%90%91%E3%81%91%E4%BB%A5%E5%A4%96%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E8%A8%88%E6%B8%AC h_01J7MYAMBQ8M0JN005FSXQDZNS=web-to-app--%E3%82%A2%E3%83%97%E3%83%AA%E5%90%91%E3%81%91%E4%BB%A5%E5%A4%96%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E3%81%AE%E8%A8%88%E6%B8%AC set-up-tiktok-for-business-for-agencies=%E4%BB%A3%E7%90%86%E5%BA%97%E5%90%91%E3%81%91tiktok-for-business%E3%81%AE%E8%A8%AD%E5%AE%9A 01H8VVCC8HVNNQ9PJS4ZQCVDNS=%E4%BB%A3%E7%90%86%E5%BA%97%E5%90%91%E3%81%91tiktok-for-business%E3%81%AE%E8%A8%AD%E5%AE%9A agency-limitations=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 h_01HHVGS94CB9XC0T63VFDZ18JS=%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85 send-complex-in-app-events-to-tiktok=%E8%A4%87%E6%95%B0%E3%81%AE%E5%95%86%E5%93%81%E3%82%92%E5%90%AB%E3%82%80%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AEtiktok%E3%81%B8%E3%81%AE%E9%80%81%E4%BF%A1 h_01M22GT5M1VJ691TX74VN18SYX=%E8%A4%87%E6%95%B0%E3%81%AE%E5%95%86%E5%93%81%E3%82%92%E5%90%AB%E3%82%80%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AEtiktok%E3%81%B8%E3%81%AE%E9%80%81%E4%BF%A1 smart-plus-campaigns-reporting=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01K9AGYS6XCDS3193ZAK7Z208F=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 how-smart-plus-campaigns-are-structured=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E9%80%A0 h_01K9AGYS6XSXJ9DD6XYDHVYMYK=smart-plus%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E9%80%A0 how-smart-plus-data-is-reported-in-appsflyer=appsflyer%E3%81%A7%E3%81%AEsmart-plus%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%96%B9%E6%B3%95 h_01K9AGYS6XYT763ST1H1T4SXT8=appsflyer%E3%81%A7%E3%81%AEsmart-plus%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%96%B9%E6%B3%95" />

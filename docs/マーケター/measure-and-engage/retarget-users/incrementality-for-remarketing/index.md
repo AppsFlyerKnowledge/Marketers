@@ -13,6 +13,6 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/ja/sections/6551378485649-Incrementality-for-remarketing
 ---
-- [リターゲティング向けインクリメンタリティ（純増検証）概要](/docs/incrementality-for-remarketing-overview)
-- [Incrementality: 純増検証の実行](/docs/run-an-incrementality-for-remarketing-experiment)
-- [Incrementality：純増検証アラート](/docs/understand-incrementality-for-remarketing-experiment-alerts)
+- [リマーケティング向けIncrementalityの概要](/docs/incrementality-for-remarketing-overview)
+- [リマーケティング向けIncrementalityの検証手順](/docs/run-an-incrementality-for-remarketing-experiment)
+- [リマーケティング向けIncrementalityの検証アラート](/docs/understand-incrementality-for-remarketing-experiment-alerts)

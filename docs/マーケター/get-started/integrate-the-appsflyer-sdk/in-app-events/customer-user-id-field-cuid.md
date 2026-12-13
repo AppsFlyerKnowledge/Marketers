@@ -129,7 +129,7 @@ Dev HubのAPIリファレンスにある<Anchor target="_blank" href="https://de
 
 <Tab title="Web">
 
-実装手順の詳細は、「AppsFlyer Web SDKの実装」の<Anchor target="_blank" href="/marketers/ja/docs/integrate-appsflyer-web-sdk#4-カスタマーユーザーidの設定">カスタマーユーザーIDの設定</Anchor>を参照してください。
+実装手順の詳細は、「AppsFlyer Web SDKの実装」の<Anchor target="_blank" href="/marketers/ja/docs/integrate-appsflyer-web-sdk#6-カスタマーユーザーidの設定">カスタマーユーザーIDの設定</Anchor>を参照してください。
 
 </Tab>
 </Tabs>

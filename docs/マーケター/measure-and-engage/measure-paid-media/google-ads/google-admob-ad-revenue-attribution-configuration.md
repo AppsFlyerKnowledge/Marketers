@@ -29,6 +29,6 @@ x-zendesk:
 
 AdMobは、集計レベルとインプレッションレベルの<Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution">広告収益の計測</Anchor>に対応しています。関連記事：<Anchor target="_blank" href="/marketers/ja/docs/integrate-the-roi360-ad-revenue-sdk-api">汎用インプレッションレベル広告収益SDKコネクタの実装ガイド</Anchor>
 
-**前提条件：** 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡</Anchor>して、パートナー側でアカウントを開設してください。
+**前提条件：** 連携を設定する前に、<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡</Anchor>して、パートナー側でアカウントを開設してください。
 
 <strong>広告収益連携を有効にするには、</strong>以下の<Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">連携手順</Anchor>に従ってください。

@@ -27,7 +27,7 @@ x-zendesk:
 
 ## AppLovinの連携設定
 
-**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>し、アカウントを開設してください。
 
 **連携を有効化または編集する：**
 

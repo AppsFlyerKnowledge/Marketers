@@ -887,7 +887,7 @@ Web分析のモデルです。売上やコンバージョンを「最後のク�
 
 #### マクロ
 
-パートナーが計測リンクやポストバックで使用するパラメータです。ポストバックに設定したマクロは、ユーザーに関連するデータに自動で置き換えられます。<Anchor target="_blank" href="/partners/ja/docs/postback-macros-for-ad-networks#アプリ内イベント専用マクロ">［関連記事］</Anchor>
+パートナーが計測リンクやポストバックで使用するパラメータです。ポストバックに設定したマクロは、ユーザーに関連するデータに自動で置き換えられます。<Anchor target="_blank" href="/partners/ja/docs/postback-macros-for-ad-networks#アプリ内イベント専用のマクロ">［関連記事］</Anchor>
 
 <div id="marketer" />
 

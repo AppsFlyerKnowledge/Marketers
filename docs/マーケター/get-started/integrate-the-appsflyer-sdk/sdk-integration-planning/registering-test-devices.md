@@ -116,7 +116,7 @@ x-zendesk:
 
    </Accordion>
 
-2. iOS 14.5以降のデバイスでIDFAの取得を許可する場合は、ATTの確認画面で<strong>［許可］</strong>をタップします。 [<Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
+2. iOS 14.5以降のデバイスでIDFAの取得を許可する場合は、ATTの確認画面で<strong>［許可］</strong>をタップします。 <Image alt="" src="https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png" width="50%" />
 3. Android／iOS／Windowsの画面で<strong>［登録（Register）］</strong>をタップして、デバイスを登録します。
 
    <Accordion title="Details">

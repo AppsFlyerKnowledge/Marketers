@@ -205,7 +205,7 @@ Google Play Install Referrer APIに加えて、Metaインストールリファ�
 * 地域：国グループおよび国単位の指定に対応しています。 **注意：** 市区町村や郵便番号など、より細かい地域を配信対象に指定する場合は、指定条件を厳密な制限としない設定にする必要があります。
 * 詳細ターゲット設定：興味・関心、行動、詳細な利用者層について、指定条件を厳密な制限としない設定にします。
 * カスタムオーディエンス：指定条件を厳密な制限としない設定にします。
-* 指定条件を厳密な制限としない設定にするには、広告キャンペーンで［Advantage詳細ターゲット設定］のチェックボックスをオンにする必要があります。[![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
+* 指定条件を厳密な制限としない設定にするには、広告キャンペーンで［Advantage詳細ターゲット設定］のチェックボックスをオンにする必要があります。![](https://files.readme.io/58ad1f360c324a4e53290f2aa6bc18e30efea0a08f37012342f2811bbb022c6a-30354145604369.png)
 
 <div id="encrypted-data-from-google-play-referrer-api-or-meta-install-referrer" />
 
@@ -224,14 +224,14 @@ Google Play Referrer APIとMetaインストールリファラのデータは、�
 1. Metaの開発者ポータルにログインします。
 2. 右上の<strong>［マイアプリ］</strong>に移動します。
 3. 復号キーを取得するアプリを選択します。
-4. ページ左側の<strong>［設定］</strong>><strong>［ベーシック］</strong>に移動します。 [![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+4. ページ左側の<strong>［設定］</strong>><strong>［ベーシック］</strong>に移動します。 ![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
 5. Androidセクションまでスクロールすると、［パッケージ名］欄の下に［Install Referrer decryption key］というラベルで復号キーが表示されます。注意：パッケージ名とGoogle Playストアを設定したセクションと同じ場所です。
 
 **AppsFlyerで復号キーを設定するには、以下の手順に従ってください。**
 
 1. ［必須］アプリにAppsFlyer SDK V5.4以降が実装されていることを確認します。それ以前のバージョンは使用しないでください。
 2. AppsFlyerのサイドメニューから、**［連携］**><strong>［連携済みパートナー］</strong>を選択します。
-3. <strong>［Meta広告］</strong>を選択します。 [![](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
+3. <strong>［Meta広告］</strong>を選択します。 ![](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
 4. <strong>［連携］</strong>タブの<strong>［インストールリファラ復号キー］</strong>欄にキーを貼り付けます。この操作は、アプリごとに一度行うだけで構いません。
 5. <strong>［連携を保存］</strong>をクリックします。
 
@@ -328,7 +328,7 @@ AppsFlyerのMeta広告向けリターゲティングアトリビューション�
    ルックバック期間の単位（時間または日）を選択し、スライダーで値を設定します。  
    <Image align="center" alt="" src="https://files.readme.io/86e0bb7d4dfa8e55720ed67d1ff8ea34f0e71df9df12382996bb7ea8817da4ba-30354101904785.png" />
 4. <strong>［リエンゲージメントのビュースルーアトリビューション］</strong>を有効にします。
-5. **リエンゲージメントのビュースルールックバック期間**のスライダーを、希望する値に設定します（最大24時間）。これは、広告の表示から、リエンゲージメントとして記録するためのアプリ起動までに許容される期間です。[![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
+5. **リエンゲージメントのビュースルールックバック期間**のスライダーを、希望する値に設定します（最大24時間）。これは、広告の表示から、リエンゲージメントとして記録するためのアプリ起動までに許容される期間です。![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
 6. **リエンゲージメント期間**を設定します。  
    これは、ユーザーのアプリ内イベントが、リターゲティングのメディアソースをプライマリソースとしてアトリビューションされる期間です。  
    日単位（1～90日）、時間単位（最大23時間）、またはライフタイムに設定できます。デフォルトは30日間です。  
@@ -336,7 +336,7 @@ AppsFlyerのMeta広告向けリターゲティングアトリビューション�
 
 詳細は、<Anchor target="_blank" href="/marketers/ja/docs/retargeting-attribution-guide">AppsFlyerのリターゲティングアトリビューション</Anchor>を参照してください。
 
-<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srnとのディープリンク">Meta広告などのSRNからのディープリンク</Anchor>についても参照してください。
+<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srnでのディープリンク">Meta広告などのSRNからのディープリンク</Anchor>についても参照してください。
 
 <div id="whatsapp-retargeting-campaign-attribution" />
 
@@ -534,6 +534,8 @@ Meta広告のアプリインストールキャンペーンの設定では、ド�
 <Image align="center" alt="" src="https://files.readme.io/77d508b62d5445cac071262cb35e4a89a6dfa5be439325254c0b8f6c5f51606c-30354145644561.png" />
 
 </Accordion>
+
+<div id="note-4" />
 
 <div id="ios-14-updates-relating-to-meta-ads" />
 

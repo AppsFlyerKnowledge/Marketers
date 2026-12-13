@@ -1,5 +1,5 @@
 ---
-title: Redirect users to custom app store product pages
+title: ストアのカスタムページへのユーザー誘導
 metadata:
   keywords:
     - Advertisers
@@ -15,81 +15,89 @@ x-zendesk:
     - Agencies
     - OneLink
   created_at: '2021-08-26T07:25:53Z'
-  edited_at: '2026-10-13T01:38:08Z'
+  edited_at: '2026-11-26T15:00:43Z'
   id: 4406217556625
   locale: ja
   section: Owned media attribution
   section_id: 6551214397585
   url: https://support.appsflyer.com/hc/ja/articles/4406217556625
 ---
-> **At a glance:** Redirect users to your app's custom store listings in Google Play or custom product pages in the App Store. Use AppsFlyer data about the custom store pages to optimize your campaigns.
+> **概要：** ユーザーを、Google Playのストアのカスタム掲載情報や、App Storeのカスタムプロダクトページに誘導します。ストアのカスタムページに関するAppsFlyerのデータを活用して、キャンペーンを最適化します。
 
-## Overview
+<div id="overview" />
 
-Google Play custom store listings and Apple App Store custom product pages (referred to collectively in this article as custom store product pages), allow app owners to create additional versions of their Google Play and App Store pages that showcase different features or content within their app. Custom store product pages can have promotional text, screenshots, and previews that are different from those on the default store page.
+## 概要
 
-For Google Play, you can create up to 50 custom pages. For the App Store, you can create up to 35.
+Google Playの「ストアのカスタム掲載情報」とAppleのApp Storeの「カスタムプロダクトページ」（この記事では、両者を「ストアのカスタムページ」と総称します）を使用すると、アプリの所有者は、Google PlayやApp Storeの通常のページとは別に、アプリ内のさまざまな機能やコンテンツを紹介するページを作成できます。ストアのカスタムページには、通常のストアページとは異なるプロモーション用テキスト、スクリーンショット、プレビューを掲載できます。
 
-You can use AppsFlyer OneLink URLs or single-platform attribution links to redirect users to these custom store product pages and create distinct contextual journeys for different target audiences.
+Google Playでは、最大50個のカスタムページを作成できます。 App Storeでは、最大35個まで作成できます。
 
-Data regarding the custom store product pages is available in the AppsFlyer dashboard and raw data reports as described in the section that follows. You can use the data to A/B test and optimize your campaigns and product pages.
+AppsFlyerのOneLink URLや単一プラットフォーム用の計測リンクで、ユーザーをストアのカスタムページへ誘導できます。ターゲット層に応じて、ユーザーの関心や状況に合った体験を提供できます。
 
-## Data availability
+ストアのカスタムページに関するデータは、AppsFlyer管理画面とローデータレポートで確認できます。確認方法は、次のセクションで説明します。このデータを活用して、A/Bテストを実施し、キャンペーンやプロダクトページを最適化できます。
+
+<div id="data-availability" />
+
+## データの確認方法
 
 <div id="dashboard" />
 
-<Accordion title="Dashboard">
+<Accordion title="ダッシュボード">
 
-Aggregate data for App Store custom product pages is available in the Overview dashboard. For Google Play custom store listings, availability is coming soon.
+App Storeのカスタムプロダクトページの集計データは、Overview dashboardで確認できます。 Google Playのストアのカスタム掲載情報のデータにも、近日中に対応予定です。
 
-**To view the data**:
+**データの確認手順**：
 
-* In the Overview dashboard, add the **Store product page** grouping dimension.  
-  Custom store product page displays in the dashboard charts and tables.
+* Overview dashboardで、グループ化のディメンションに［**ストアプロダクトページ**］を追加します。  
+  ダッシュボードのグラフや表に、ストアのカスタムページ別のデータが表示されます。
 
 </Accordion>
 
 <div id="raw-data" />
 
-<Accordion title="Raw data">
+<Accordion title="ローデータ">
 
-Raw data is available via the <Anchor target="_blank" href="/marketers/ja/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">AppsFlyer reporting tools</Anchor>.
+ローデータは、<Anchor target="_blank" href="/marketers/ja/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">AppsFlyerのレポートツール</Anchor>から取得できます。
 
-In the reports, the `store_product_page` field indicates which custom page a given user was redirected to.
+レポートでは、`store_product_page`フィールドに、ユーザーが誘導されたカスタムページが表示されます。
 
 </Accordion>
 
-## Setup
+<div id="setup" />
+
+## 設定
 
 <div id="google-play" />
 
 <Accordion title="Google Play">
 
-To set up redirections to a custom store listing in Google Play, you can either:
+Google Playのストアのカスタム掲載情報へのリダイレクトは、次のいずれかの方法で設定できます。
 
-* Use the OneLink UI.
-* Add the parameter `af_android_store_csl` to your OneLink URLs or single-platform attribution links with the value being the custom store listing you chose in Google Console. For example: `af_android_store_csl=abc123`
+* OneLink管理画面を使用します。
+* OneLink URLまたは単一プラットフォーム用の計測リンクに`af_android_store_csl`パラメータを追加し、Google Consoleで選択したストアのカスタム掲載情報に対応する値を設定します。例：`af_android_store_csl=abc123`
 
-<span id="use-the-onelink-ui-google-play"></span>**Note:** Due to system changes in some browsers, including Google Chrome, using custom store listing redirection may lead to a web version of the Google Play store with the custom store listing view (instead of the app version).
+<span id="use-the-onelink-ui-google-play"></span>**注意：** Google Chromeなど一部のブラウザのシステム変更により、ストアのカスタム掲載情報へのリダイレクト時に、Google Playのアプリ版ではなくWeb版で、その掲載情報が表示される場合があります。
 
-#### Use the OneLink UI—Google Play
+<div id="use-the-onelink-uigoogle-play" />
 
-Prerequisites:
+#### OneLink管理画面での設定｜Google Play
 
-* Custom store listing created in Google Console.  
-  **Note**: In Google Console, the custom listing must be set to be via a unique URL param.
-* <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLink template</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLink custom link</Anchor>
+前提条件：
 
-**To add a redirection to a custom store listing to a OneLink custom link**:
+* Google Consoleでストアのカスタム掲載情報が作成済みであること。  
+  **注意**：Google Consoleでは、固有のURLパラメータを使用してアクセスするように、ストアのカスタム掲載情報を設定する必要があります。
+* <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLinkカスタムリンク</Anchor>
 
-1. In your OneLink custom link, go to the **Deep linking & redirections** section.
-2. Scroll down to the **When app isn’t installed** settings.  
+**OneLinkカスタムリンクに、ストアのカスタム掲載情報へのリダイレクトを追加する手順**：
+
+1. OneLinkカスタムリンクの［**ディープリンクとリダイレクト**］セクション**に移動します。**
+2. 下にスクロールし、［**アプリがインストールされていない場合**］の設定に移動します。  
    <Image align="center" alt="android_cpp.png" src="https://files.readme.io/d354feb4d47171b14f0612011b7a52b579bd9062a87544095df226ba58c57ec6-11591784334865.png" />
-3. For Android, make sure **Redirect to** is set to Google Play.
-4. In the **Custom store listing** textbox, enter the value you defined for the listing's unique URL parameter in Google Console. For example: abc123
-5. Click **Update link**.
-6. [Recommended] Test the link on different Android browsers to make sure it works as expected.
+3. Androidの［**リダイレクト先**］がGoogle Playに設定されていることを確認します。
+4. ［**ストアのカスタム掲載情報**］テキストボックスに、Google Consoleでその掲載情報用に定義した固有のURLパラメータの値を入力します。例：abc123
+5. ［**リンクを更新**］をクリックします。
+6. ［推奨］Androidの複数のブラウザでリンクをテストし、想定どおりに動作することを確認します。
 
 </Accordion>
 
@@ -97,39 +105,41 @@ Prerequisites:
 
 <Accordion title="App Store">
 
-To set up redirections to a custom product page in the App Store, you can either:
+App Storeのカスタムプロダクトページへのリダイレクトは、次のいずれかの方法で設定できます。
 
-* Use the OneLink UI.
-* Add the parameter `af_ios_store_cpp` to your OneLink URLs or single-platform attribution links with the value being the custom product page ID. For example: `af_ios_store_cpp=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
-  **Note:** In raw data and aggregated reporting, the `af_ios_store_cpp` value is recorded for clicks but not for impressions (display name: store\_product\_page).
+* OneLink管理画面を使用します。
+* OneLink URLまたは単一プラットフォーム用の計測リンクに`af_ios_store_cpp`パラメータを追加し、カスタムプロダクトページのIDを値として設定します。例：`af_ios_store_cpp=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`  
+  **注意：** ローデータレポートと集計レポートでは、`af_ios_store_cpp`の値はクリックについてのみ記録され、インプレッションについては記録されません（表示名：store\_product\_page）。
 
-#### Use the OneLink UI—App Store
+<div id="use-the-onelink-uiapp-store" />
 
-Prerequisites:
+#### OneLink管理画面での設定｜App Store
 
-* Custom product page created in App Store Connect
-* <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLink template</Anchor>
-* <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLink custom link</Anchor>
+前提条件：
 
-**To add a redirection to a custom product page to a OneLink custom link**:
+* App Store Connectでカスタムプロダクトページが作成済みであること
+* <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>
+* <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#onelinkリンクの作成">OneLinkカスタムリンク</Anchor>
 
-1. In your OneLink custom link, go to the **Deep linking & redirections** section.
-2. Scroll down to the **When app isn’t installed** settings.  
+**OneLinkカスタムリンクに、カスタムプロダクトページへのリダイレクトを追加する手順**：
+
+1. OneLinkカスタムリンクの［**ディープリンクとリダイレクト**］セクション**に移動します。**
+2. 下にスクロールし、［**アプリがインストールされていない場合**］の設定に移動します。  
    <Image align="center" alt="ios_cpp.png" src="https://files.readme.io/76f6b46644efc478dc27cb373b3de4a4a80600936db5d7e6725fdb4b9182f6bb-11591824202641.png" />
-3. For iOS, make sure **Redirect to** is set to App Store.
-4. In the **Custom product page** textbox, enter the ID of your custom product page (ppid), as defined in App Store Connect. For example: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-5. Click **Update link**.
+3. iOSの［**リダイレクト先**］がApp Storeに設定されていることを確認します。
+4. ［**カスタムプロダクトページ**］テキストボックスに、App Store Connectで設定したカスタムプロダクトページのID（ppid）を入力します。例：xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+5. ［**リンクを更新**］をクリックします。
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Traits and limitations">
+<Accordion title="特長と制限事項">
 
-| Trait | Remarks |
+| 項目 | 補足 |
 | --- | --- |
-| Browsers | <ul><li>Google Play custom store listings aren't supported by Naver Blog.</li></ul> |
+| ブラウザ | <ul><li>Naver Blogは、Google Playのストアのカスタム掲載情報に対応していません。</li></ul> |
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01J851YT6WHWEA6RTBFP1S9FT8=overview h_01J851YT6XG2A6VETQ3XSNZWVX=data-availability h_01J851YT6XXTZVMPQFK4YDMACC=dashboard h_01J851YT6XHR6Y3KB30AMMGZXS=raw-data h_01J851YT6XWVEMRG9R5DYKJ70N=setup h_01J851YT6X21X787WNDFGAW5EZ=google-play use-the-onelink-ui%E2%80%94google-play=use-the-onelink-ui-google-play h_01J851YT6XSVG70DX841NKVGDY=use-the-onelink-uigoogle-play h_01J851YT6XYQG2FGWBEPAJ686X=app-store use-the-onelink-ui%E2%80%94app-store=use-the-onelink-uiapp-store h_01J851YT6XJ9NBK5KKHV1Y07M4=use-the-onelink-uiapp-store h_01J851YT6XE6P2FDE9KEMH9SYN=traits-and-limitations" />
+<div data-zendesk-anchors="overview=%E6%A6%82%E8%A6%81 h_01J851YT6WHWEA6RTBFP1S9FT8=%E6%A6%82%E8%A6%81 data-availability=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95 h_01J851YT6XG2A6VETQ3XSNZWVX=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95 h_01J851YT6XXTZVMPQFK4YDMACC=dashboard h_01J851YT6XHR6Y3KB30AMMGZXS=raw-data setup=%E8%A8%AD%E5%AE%9A h_01J851YT6XWVEMRG9R5DYKJ70N=%E8%A8%AD%E5%AE%9A h_01J851YT6X21X787WNDFGAW5EZ=google-play use-the-onelink-ui%E2%80%94google-play=use-the-onelink-ui-google-play h_01J851YT6XSVG70DX841NKVGDY=onelink%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9Agoogle-play h_01J851YT6XYQG2FGWBEPAJ686X=app-store use-the-onelink-ui%E2%80%94app-store=onelink%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9Aapp-store h_01J851YT6XJ9NBK5KKHV1Y07M4=onelink%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9Aapp-store h_01J851YT6XE6P2FDE9KEMH9SYN=traits-and-limitations" />

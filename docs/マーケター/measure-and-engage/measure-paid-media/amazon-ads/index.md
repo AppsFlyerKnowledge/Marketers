@@ -12,5 +12,5 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/28703975923729-Amazon-Ads
 ---
-- [Amazon Adsキャンペーン連携設定](/docs/amazon-ads-campaign-configuration)
-- [Amazon 広告とAppsFlyerのアトリビューションの不一致](/docs/attribution-discrepancies-between-amazon-ads-and-appsflyer)
+- [Amazon Adsのキャンペーン設定](/docs/amazon-ads-campaign-configuration)
+- [Amazon AdsとAppsFlyerのアトリビューションの差異](/docs/attribution-discrepancies-between-amazon-ads-and-appsflyer)

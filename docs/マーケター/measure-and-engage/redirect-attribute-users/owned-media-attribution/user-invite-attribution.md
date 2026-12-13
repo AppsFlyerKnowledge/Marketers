@@ -1,5 +1,5 @@
 ---
-title: ユーザー招待の計測
+title: ユーザー招待のアトリビューション
 metadata:
   keywords:
     - OneLink
@@ -16,108 +16,108 @@ x-zendesk:
     - Marketers
     - Text-to-App
   created_at: '2017-08-30T12:13:45Z'
-  edited_at: '2026-10-14T09:35:55Z'
+  edited_at: '2026-11-26T15:00:49Z'
   id: 115004480866
   locale: ja
   section: Owned media attribution
   section_id: 6551214397585
   url: https://support.appsflyer.com/hc/ja/articles/115004480866
 ---
-> **概要：** 既存ユーザーが他のユーザーにアプリを紹介した際に、「ユーザー招待経由」として新規インストールを計測します。
+> **概要：** 既存ユーザーによる紹介で獲得したアプリの新規インストールを記録し、アトリビューションを行います。
 
 <Image align="center" alt="Invite_Attribution_new.png" src="https://files.readme.io/ee6793f57e16e7b051d1651108d7408482dff15501d9d786b5ca250e71d54ed4-360002880777.png" />
 
 <div id="about-user-invite-attribution" />
 
-## ユーザー招待の計測について
+## ユーザー招待のアトリビューションについて
 
-ユーザー招待とは、既存のアプリのユーザーがリンクを共有し、他のユーザー（例えば、その友人）にアプリをダウンロード / 開くように誘導することです。
+ユーザー招待とは、既存のアプリユーザーが友だちなどにリンクを共有し、アプリのダウンロードや起動へ誘導することです。
 
-ユーザー招待の計測とは、新しいアプリのインストールやエンゲージメントを、紹介を行ったユーザーに紐づけることを意味します。
+ユーザー招待のアトリビューションでは、新規インストールやエンゲージメントを、紹介したユーザーに紐づけます。
 
-ユーザー招待の計測でできること：
+ユーザー招待のアトリビューションでは、次のことができます。
 
-* ユーザー招待のコストとROIを分析します。ユーザー招待は、広告収益を生成するために使用できるアプリの広告スペースを利用できます。ユーザー招待が他の方法よりもROIが高いかどうかを確認できます。
-* 他のユーザーを最も多く紹介したユーザーの情報を記録します。アプリに他のユーザーを招待するユーザーは、価値が高く、エンゲージメントの高いユーザーであり、リターゲティングやインセンティブの提供を希望するかもしれません。
+* ユーザー招待にかかるコストとROIを分析する。ユーザー招待のためにアプリ内の広告枠を使用すると、その枠で広告収益を得る機会は失われます。ユーザー招待と他の活用方法で、どちらのROIが高いかを確認したい場合に役立ちます。
+* 紹介数が特に多いユーザーの情報を記録する。他のユーザーをアプリに招待するユーザーは、アプリへの関与が深く、価値の高いユーザーです。リターゲティングや特典付与の対象として検討できます。
 
-リンク先のデータを利用することもできます：
+リンクのデータを使用して、次のこともできます。
 
-* 招待経由でインストールした新しいユーザーのアプリ導線をカスタマイズ：例えば、アプリ起動時に特定のコンテンツ画面を表示したり、一般的なメッセージの代わりに、"XXさん、ようこそ！あなたの友人 マリアがゲームに挑戦したいと言っています。今すぐプレイしましょう！” のようなウェルカムメッセージをパーソナライズしたりします。
-* 紹介したユーザーにインセンティブを付与する：[詳細はこちら](/docs/user-invite-attribution#reward-referrers-for-user-invite-installs)
+* 新規ユーザーの体験をカスタマイズする。たとえば、アプリを開いたときに特定のコンテンツを表示したり、全員共通の歓迎メッセージをユーザーに合わせて変更したりできます。メッセージの例：「Johnさん、こんにちは！友だちのMariaさんが、あなたにゲームの対戦を申し込んでいます。今すぐプレイしましょう！」
+* 紹介者に特典を付与する。[詳細はこちら](/docs/user-invite-attribution#reward-referrers-for-user-invite-installs)
 
-ユーザーが他のユーザーに共有するユーザー招待リンクは、実際にはアプリに実装されたAppsFlyer SDKによって生成されたOneLinkのカスタムリンクです。OneLinkの設定により、招待を受けたユーザーが正しい場所にリダイレクトされるようにします。正しいアプリストアに、アプリに、またはアプリの特定の画面にディープリンク / ディファードリンクされるようにします。<Anchor target="_blank" href="/marketers/ja/docs/onelink-guide">[OneLinkの詳細はこちら]</Anchor>
+ユーザーが他の人に共有する招待リンクは、アプリに実装されたAppsFlyer SDKが生成するOneLinkカスタムリンク（短縮URL）です。 OneLinkの設定に応じて、招待を受けたユーザーを適切なアプリストアやアプリへ誘導できます。また、ディープリンクやディファードディープリンクで、アプリ内の特定のページに誘導することもできます。 <Anchor target="_blank" href="/marketers/ja/docs/onelink-guide">OneLinkの詳細はこちら</Anchor>
 
 <div id="flow" />
 
-### フロー
+### 処理の流れ
 
-フローは次のとおりです：
+処理は、次のように進みます。
 
-1. ユーザーAが、アプリ内から「友人招待」をタップして、アプリを友人に共有（ユーザーAはアプリを持っていて、ログインしています）
-2. タップすると、ユーザーAを識別するパラメータが付いたリンクが生成されます。
-3. ユーザーAはユーザーBにメールやWhatsApp、SMSなどでリンクを送信します。
-4. ユーザーBが -
-   * 既にアプリを所持している場合、アプリを直接起動します。（この時にアプリ内の特定の画面にディープリンクさせたり、インセンティブを受け取ることができます。）
-   * アプリをインストールしていない場合、正しいアプリストアに遷移させます。（ユーザーBのアプリ初回起動後に、アプリ内の特定の画面へディファードディープリンクさせることができ、また、ユーザーAは報酬を得ることができます。）
-   * アプリ内イベントを実施すると、ユーザーAは報酬を得ることができます。
+1. ユーザーAが、友だちにアプリを共有するため、アプリ内でタップ操作を行います。（ユーザーAは、アプリをインストールしてログインしている状態です。）
+2. タップすると、ユーザーAを識別するパラメータを含むリンクが生成されます。
+3. ユーザーAが、メール、WhatsApp、SMSなどでユーザーBにリンクを送信します。
+4. ユーザーBの状況や操作に応じて、次のように動作します。
+   * アプリがインストールされている場合は、アプリが開きます。ディープリンクでユーザーBをアプリ内の特定のページに誘導したり、ユーザーBに特典を付与したりできます。
+   * アプリがインストールされていない場合は、適切なアプリストアへ誘導されます。アプリの初回起動後、ディファードディープリンクでユーザーBを特定のページに誘導したり、ユーザーAに特典を付与したりできます。
+   * ユーザーBがアプリ内イベントを実行した場合は、ユーザーAに特典を付与できます。
 
 <div id="viewing-data" />
 
 ## データの確認
 
-ユーザー招待のデータは、AppsFlyerのダッシュボードやレポートから入手できます。AppsFlyerのダッシュボードでは、ユーザー招待のアトリビューションを以下の方法でフィルターすることができます。
+ユーザー招待のデータは、AppsFlyerのダッシュボードとレポートで確認できます。 AppsFlyerのダッシュボードでは、次の項目で絞り込むと、ユーザー招待のアトリビューションを確認できます。
 
-* **メディアソース：** App invite
-* **チャネル：** マーケターが決定した値（例：アプリ名など）
-* **キャンペーン：** マーケターが決定した値
+* **メディアソース**：App invites。
+* **チャネル**：マーケターが指定した値。
+* **キャンペーン**：マーケターが指定した値。
 
-レポートでは、メディアソース（ `pid` パラメーター）はSDKにより、デフォルト値の `af_app_invites` で送信されます。
+レポートに使用されるメディアソース（`pid`パラメータ）は、SDKからデフォルト値の`af_app_invites`で送信されます。
 
 <div id="procedures" />
 
-## 手順
+## 設定手順
 
-**ユーザー招待リンクの作成方法：**
+**ユーザー招待リンクの作成手順**：
 
 1. <Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレート</Anchor>を作成します。
-2. チャネルとキャンペーンのパラメータ値を決定します。詳細：[パラメータ](/docs/user-invite-attribution#parameters)
-3. リンクに必要なユースケースを決めます。一般的な使用例：
-   * 新規ユーザーをアプリ内の特定画面にディープリンクする
-   * どのユーザーが紹介したかを計測する（CUIDベース）
-   * 新規ユーザーへのインセンティブ付与
-4. AndroidとiOSの開発者と連携し、リンクに求めるユースケースをどのパラメータで担当するか計画します。参照：利用可能な[パラメータ](/docs/user-invite-attribution#parameters)
-5. 開発者に、コード内のパラメータの希望する動作を使用して、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/getting-started-1">ディープリンクを実装</Anchor>するよう依頼します。
-6. 次のプラットフォームでユーザー招待を実装するように開発者に指示します：
+2. チャネルとキャンペーンのパラメータの値を決めます。[パラメータ](/docs/user-invite-attribution#parameters)を参照してください。
+3. リンクをどのような用途に使用するかを決めます。代表的な用途は、次のとおりです。
+   * 新規ユーザーを、ディープリンクでアプリ内の特定のページへ誘導する。
+   * 紹介したユーザーを記録する。
+   * 新規ユーザーに特典を付与する。
+4. AndroidとiOSの開発者と相談し、リンクの用途に合わせて、各パラメータにどの役割を持たせるかを決めます。利用可能な[パラメータ](/docs/user-invite-attribution#parameters)を確認してください。
+5. 開発者に<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/getting-started-1">ディープリンクの実装</Anchor>を依頼します。各パラメータに応じて意図した動作になるよう、コードを実装してもらいます。
+6. 開発者に、以下のプラットフォームでユーザー招待を実装するよう依頼します。
 
    <Tabs>
    <Tab title="Android">
 
-   AppsFlyer公式デベロッパーハブの[Androidユーザー招待](https://dev.appsflyer.com/hc/docs/dl_android_user_invite)を参照してください。
+   Dev Hubの[Android向けユーザー招待の実装手順](https://dev.appsflyer.com/hc/docs/dl_android_user_invite)を参照してください。
 
    </Tab>
 
    <Tab title="iOS">
 
-   AppsFlyer公式デベロッパーハブの[iOSユーザー招待](https://dev.appsflyer.com/hc/docs/dl_ios_user_invite)を参照してください。
+   Dev Hubの[iOS向けユーザー招待の実装手順](https://dev.appsflyer.com/hc/docs/dl_ios_user_invite)を参照してください。
 
    </Tab>
 
    <Tab title="Unity">
 
-   AppsFlyer公式デベロッパーハブの[ユーザー招待](https://dev.appsflyer.com/hc/docs/userinvite)を参照してください。
+   Dev Hubの[ユーザー招待の実装手順](https://dev.appsflyer.com/hc/docs/userinvite)を参照してください。
 
    </Tab>
    </Tabs>
 
 <div id="parameters" />
 
-<Accordion title="パラメーター">
+<Accordion title="パラメータ">
 
 <div id="parametersvalues-provided-to-the-developer-to-implement-in-the-sdk" />
 
-#### SDKに実装するため開発者に提供されるパラメータ / 値
+#### SDKへの実装のために開発者へ伝えるパラメータと値
 
-<table><thead><tr><th>パラメータ / 値</th><th>備考</th><th>開発者が実装すべき値 / ユースケース</th></tr></thead><tbody><tr><td>OneLinkテンプレートID</td><td>すべてのユーザー招待リンクのベースとなる、基本設定と動作が構成されているOneLinkテンプレートのID例：H5hv</td><td> </td></tr><tr><td>チャネル</td><td>チャネル名AppsFlyer管理画面でチャネルごとに計測値をソート・フィルターして表示するのに役立ちます。</td><td> </td></tr><tr><td>キャンペーン</td><td>キャンペーン名AppsFlyer管理画面でキャンペーンごとに計測値をソート・フィルターして表示するのに役立ちます。</td><td> </td></tr><tr><td> <span>is_retargeting=true</span><br/> </td><td>既存ユーザーのCV計測を目的としたキャンペーンの場合に追加します。</td><td> </td></tr><tr><td>deep_link_value</td><td>紹介されたユーザーの端末で、特定の挙動を提供するために使用されるパラメータ。通常、これはユーザーがリダイレクトされる特定のページの名前付けに使用されます。たとえば、アプリがフルーツを販売している場合、ユーザーをリンゴページにディープリンクできます。</td><td> </td></tr><tr><td>deep_link_sub1</td><td rowspan="10">紹介されたユーザーの端末で、特定の挙動を提供するために使用されるパラメータ。deep_link_value は通常、ユーザーをアプリ内の特定の画面に誘導するために使用されるため、このパラメータは他の任意の機能に使用することができます。例：インセンティブやディスカウントを付与 / 紹介したユーザーを計測、など </td><td> </td></tr><tr><td>deep_link_sub2</td><td> </td></tr><tr><td>deep_link_sub3</td><td> </td></tr><tr><td>deep_link_sub4</td><td> </td></tr><tr><td>deep_link_sub5</td><td> </td></tr><tr><td>deep_link_sub6</td><td> </td></tr><tr><td>deep_link_sub7</td><td> </td></tr><tr><td>deep_link_sub8</td><td> </td></tr><tr><td>deep_link_sub9</td><td> </td></tr><tr><td>deep_link_sub10</td><td> </td></tr><tr><td>[オプション] pid</td><td><p>デフォルトでは、生成するリンクには、 値 <code>af_app_invites</code> を持つメディアソース（ <code>pid</code> パラメータ）が含まれます。 </p><p>値を変更するには、開発者は必要な値で呼び出される <code>pid</code> カスタムパラメーターを追加する必要があります。　<strong>注：</strong>Androidの場合、これはSDK V6.4.2以降でのみサポートされています。</p></td><td> </td></tr><tr><td>ブランド名</td><td>ブランドドメイン名。AppsFlyer UIでブランドドメインごとにアトリビューションを並べ替えたり、表示するのに役立ちます。</td><td> </td></tr></tbody></table>
+<table><thead><tr><th>パラメータ／値</th><th>補足</th><th>開発者が実装する値や用途を記入してください</th></tr></thead><tbody><tr><td>OneLinkテンプレートID</td><td>すべてのユーザー招待リンクで共通の基本設定を使用するための、OneLinkテンプレートのIDです。例：H5hv</td><td> </td></tr><tr><td>チャネル</td><td>チャネル名です。 AppsFlyer管理画面で、アトリビューションデータをチャネル別に並べ替えて確認できます。</td><td> </td></tr><tr><td>キャンペーン</td><td>キャンペーン名です。 AppsFlyer管理画面で、アトリビューションデータをキャンペーン別に並べ替えて確認できます。</td><td> </td></tr><tr><td> <span>is_retargeting=true</span><br/> </td><td>既存ユーザー向けのリターゲティングキャンペーンの場合に追加します。</td><td> </td></tr><tr><td>deep_link_value</td><td>招待を受けたユーザーのデバイスで、特定のユーザー体験を提供するために使用するパラメータです。通常は、ユーザーを誘導するページの名前を指定します。たとえば、果物を販売するアプリで、りんごのページへユーザーをディープリンクで誘導できます。</td><td> </td></tr><tr><td>deep_link_sub1</td><td rowspan="10">招待を受けたユーザーのデバイスで、特定のユーザー体験を提供するために使用するパラメータです。 deep_link_valueは通常、特定のページへの誘導に使用します。このパラメータは、それ以外の必要な機能に使用できます。たとえば、特典や割引を追加したり、紹介者を記録したりできます。 </td><td> </td></tr><tr><td>deep_link_sub2</td><td> </td></tr><tr><td>deep_link_sub3</td><td> </td></tr><tr><td>deep_link_sub4</td><td> </td></tr><tr><td>deep_link_sub5</td><td> </td></tr><tr><td>deep_link_sub6</td><td> </td></tr><tr><td>deep_link_sub7</td><td> </td></tr><tr><td>deep_link_sub8</td><td> </td></tr><tr><td>deep_link_sub9</td><td> </td></tr><tr><td>deep_link_sub10</td><td> </td></tr><tr><td>［任意］pid</td><td><p>生成したリンクには、デフォルトでメディアソース（<code>pid</code>パラメータ）が含まれ、その値は<code>af_app_invites</code>です。 </p><p>この値を変更するには、開発者が<code>pid</code>というカスタムパラメータを追加し、希望する値を設定する必要があります。<strong>注意</strong>：Androidでは、SDK V6.4.2以降でのみ利用できます。</p></td><td> </td></tr><tr><td>ブランドドメイン名</td><td>ブランドドメインの名前です。 AppsFlyer管理画面で、アトリビューションデータをブランドドメイン別に並べ替えて確認できます。</td><td> </td></tr></tbody></table>
 
 </Accordion>
 
@@ -125,94 +125,95 @@ x-zendesk:
 
 <Accordion title="例">
 
-マーケターのマークは、果物を販売するアプリを持っています。彼は、ユーザーを特定のフルーツのページにディープリンクさせ、特定の量のフルーツを購入できるようなリンクを作りたいと考えています。
+マーケターのMarkは、果物を販売するアプリを担当しています。特定の果物のページにユーザーをディープリンクで誘導し、購入数量も指定できるリンクを作成したいと考えています。
 
-このリンクをユーザー招待で送ることができ、その紹介が新しいアプリのインストールや果物の購入につながるたびに、紹介者に報酬が与えられるようにしたいとのことです。
+このリンクをユーザー招待で送信できるようにし、紹介によって新規インストールと果物の購入が発生するたびに、紹介者へ特典を付与したいと考えています。
 
-これを実現するために、Markは開発者に次のようなパラメータと値のリストを送り、ユーザー招待リンクの実装を依頼しました：
+これらを実現するため、Markはユーザー招待リンクの実装に使用するパラメータと値の一覧を、次のように開発者に伝えます。
 
-| パラメータ | 値 | 備考 |
+| パラメータ | 値 | 補足 |
 | --- | --- | --- |
-| deep\_link\_value | fruit\_name | AppsFlyerのUDL APIを使ったディープリンクに対応 |
-| deep\_link\_sub1 | promo\_code | AppsFlyerのUDL APIを使ったディープリンクに対応 |
-| deep\_link\_sub2 | referrer\_id | SDKでのリンク作成用 |
-| param\_1 | referrer\_id | 購入のたびに計測されるアプリ内イベント |
-| チャネル | mobile\_share | アトリビューション表示、およびAppsFlyerでデータを確認するため |
-| キャンペーン | summer\_sale | アトリビューション表示、およびAppsFlyerでデータを確認するため |
+| deep\_link\_value | fruit\_name | AppsFlyerのUDL方式によるディープリンクに使用します。 |
+| deep\_link\_sub1 | promo\_code | AppsFlyerのUDL方式によるディープリンクに使用します。 |
+| deep\_link\_sub2 | referrer\_id | SDKによるリンクの作成に使用します。 |
+| param\_1 | referrer\_id | 購入ごとに記録するアプリ内イベントに使用します。 |
+| チャネル | mobile\_share | アトリビューションと、AppsFlyerでのデータ確認に使用します。 |
+| キャンペーン | summer\_sale | アトリビューションと、AppsFlyerでのデータ確認に使用します。 |
 
 </Accordion>
 
 <div id="additional-information" />
 
-## 追加情報
+## 補足情報
 
 <div id="record-user-invites-as-inapp-events" />
 
-<Accordion title="ユーザー招待をアプリ内イベントとして計測">
+<Accordion title="ユーザー招待をアプリ内イベントとして記録する方法">
 
-ユーザーがユーザー招待を送信した際にアプリ内イベントを計測することで、他人を紹介したユーザーや、紹介者を獲得したメディアソースを特定することができます。
+ユーザーが招待を送信した後にアプリ内イベントを記録すると、紹介者となったユーザーと、その紹介者の獲得元となったメディアソースを把握できます。
 
-**ユーザー招待のアプリ内イベントを計測するには：**
+**ユーザー招待をアプリ内イベントとして記録する手順**：
 
-* <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-event-structure#invite-af_invite">af\_inviteイベント</Anchor>を送信します。開発者が、AppsFlyer公式デベロッパーハブの手順に従って実装する必要があります。
+* <Anchor target="_blank" href="/marketers/ja/docs/in-app-events-event-structure#invite-af_invite">af\_inviteイベント</Anchor>を送信します。開発者がDev Hubの手順に従って実装する必要があります。
 
-**注：** イベントに紐付けたいパラメータをさらに追加することができます。イベントに追加のコンテキストを提供し、データをより充実させるパラメーターを選びます。<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">詳細はこちら</Anchor>
+**注意**：イベントに紐づけたいパラメータを追加できます。イベントの背景や状況をより詳しく把握できるパラメータを選び、データを充実させてください。<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">詳細はこちら</Anchor>
 
 </Accordion>
 
 <div id="reward-referrers-for-user-invite-installs" />
 
-<Accordion title="ユーザー招待のインストールで紹介者にインセンティブを付与する">
+<Accordion title="招待によるインストールに応じた紹介者への特典付与">
 
-**インストールに至ったユーザー招待の紹介者に報酬を与えるには：**
+**ユーザー招待がインストールにつながった場合に、紹介者へ特典を付与する手順**：
 
-1. リファラーIDが [deep\_link\_sub1-10 パラメーター](/docs/user-invite-attribution#parameters)のいずれかに含まれていることを確認してください。
-2. 開発者に、コード内のパラメータの希望する動作を使用して、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/getting-started-1">ディープリンクを実装</Anchor>するよう依頼します。
-3. バックエンドの開発者に、アプリの開発者と協力して（AppsFlyerのレポートから）リファラーIDを取得し、リファラーに報酬を与えるよう伝えてください。
+1. [deep\_link\_sub1～10パラメータ](/docs/user-invite-attribution#parameters)のいずれかの値に、紹介者IDを設定します。
+2. アプリ開発者に<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/getting-started-1">ディープリンクの実装</Anchor>を依頼します。選択したパラメータに応じて意図した動作になるよう、コードを実装してもらいます。
+3. バックエンド開発者に、アプリ開発者と連携してAppsFlyerのレポートから紹介者IDを取得し、紹介者に特典を付与するよう依頼します。
 
 例：
 
-1. ユーザーAが、ユーザーBにあなたのアプリをインストールするように誘いました。
-2. ユーザーBがアプリを起動すると、アプリはユーザーAのリファラーIDを取得します。
-3. バックエンドは、AppsFlyerのレポートからリファラーIDを取得します。
-4. バックエンドで、報酬を受け取るユーザーのリストにユーザーAのリファラーIDを追加します。
-5. ユーザーAがアプリを起動した際に、リファラーIDが報酬対象ユーザーリストにあるかどうかを確認し、該当する場合に報酬を与えます。
+1. ユーザーAが、ユーザーBにアプリのインストールを勧めます。
+2. ユーザーBがアプリを起動すると、アプリがユーザーAの紹介者IDを取得します。
+3. バックエンドがAppsFlyerのレポートから紹介者IDを取得します。
+4. バックエンドで、特典付与の対象ユーザーのリストにユーザーAの紹介者IDを追加します。
+5. ユーザーAがアプリを起動したときに、その紹介者IDが特典付与の対象リストに含まれているかを確認し、含まれていれば特典を付与します。
 
 </Accordion>
 
 <div id="reward-referrers-for-referred-user-actions" />
 
-<Accordion title="紹介されたユーザーのアクションに対して紹介者にインセンティブを付与する">
+<Accordion title="招待されたユーザーの行動に応じた紹介者への特典付与">
 
-**特定のアプリ内イベントが発生したユーザー招待に対して、紹介者に報酬を与えるには：**
+**ユーザー招待が特定のアプリ内イベントにつながった場合に、紹介者へ特典を付与する手順**：
 
-1. 報酬を付与したい<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">アプリ内イベントを作成</Anchor>します。
-2. イベントにパラメータ (例えば param\_1) を追加し、その値をリファラーIDにするように開発者に指示します。　**注：** リファラーIDは、もともとアプリインストール時に、お客様が選択した パラメータ (deep\_link\_sub1-10) を使って記録されます。
-3. バックエンドの開発者に、アプリの開発者と協力して（AppsFlyerのレポートから）リファラーIDを取得し、リファラーに報酬を与えるよう伝えてください。
+1. 特典付与の対象にする<Anchor target="_blank" href="/marketers/ja/docs/in-app-events-overview#アプリ内イベントの設定">アプリ内イベントを作成します</Anchor>。
+2. 開発者に、イベントにパラメータ（param\_1など）を追加し、その値に紹介者IDを設定するよう依頼します。**注意**：紹介者IDは、選択した[パラメータ](/docs/user-invite-attribution#parameters)（deep\_link\_sub1～10）を使用して、アプリのインストール時に記録されています。
+3. バックエンド開発者に、アプリ開発者と連携してAppsFlyerのレポートから紹介者IDを取得し、紹介者に特典を付与するよう依頼します。
 
 例：
 
-1. ユーザーAは、ユーザーBにアプリ内のアクションを実行するように誘います。
-2. ユーザーBがアクションを実行すると、ユーザーAのリファラーIDを含むアプリ内イベントが計測されます。
-3. バックエンドは、AppsFlyerのレポートからリファラーIDを取得します。
-4. バックエンドで、報酬を受け取るユーザーのリストにユーザーAのリファラーIDを追加します。
-5. ユーザーAがアプリを起動した際に、リファラーIDが報酬対象ユーザーリストにあるかどうかを確認し、該当する場合に報酬を与えます。
+1. ユーザーAが、ユーザーBにアプリ内の操作を勧めます。
+2. ユーザーBがその操作を行うと、ユーザーAの紹介者IDを含むアプリ内イベントが記録されます。
+3. バックエンドがAppsFlyerのレポートから紹介者IDを取得します。
+4. バックエンドで、特典付与の対象ユーザーのリストにユーザーAの紹介者IDを追加します。
+5. ユーザーAがアプリを起動したときに、その紹介者IDが特典付与の対象リストに含まれているかを確認し、含まれていれば特典を付与します。
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="特性と制限">
+<Accordion title="特長と制限事項">
 
-| 特性 | 説明 |
+| 項目 | 説明 |
 | --- | --- |
-| SDKバージョン | AppsFlyer SDKのバージョン4.8.0以降、およびUnity SDKのバージョン4.17.0以降。 |
-| <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page">ソーシャルメディアアプリのランディングページ</Anchor> | ユーザー招待で生成されたリンクは、ソーシャルメディアアプリのランディングページには設定できません。 |
-| リンクの有効期限（TTL） | SDKユーザー招待によって作成されたOneLinkショートURLのデフォルトの有効期間（TTL）は 60日です。TTLは、リンクがクリックされるたびに60日間延長されます。 |
-| 料金 | すべてのアカウントプランで無料で利用できます。 |
-| iOS 14以降 | ユーザー招待の計測はIDFAを使用しないため、iOS 14の影響は一切ありません。 |
-| URL ID | URL ID（またはショートリンク ID）を編集して、キャンペーンのオファー内容を強調して表示できます。例：[https://myapp.onelink.me/abc123/apples](https://myapp.onelink.me/abc123/apples)　ー　URL IDは文字と数字の組み合わせで最大50文字まで設定できます。デフォルト：8文字のランダムな英数字<br /><br />**注：** URL IDを編集できるのは、現在のIDがまだ使用されていない場合のみです。 |
+| SDKバージョン | AppsFlyer SDKバージョン4.8.0以降、またはUnity SDKバージョン4.17.0以降が必要です。 |
+| <Anchor target="_blank" href="/marketers/ja/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page">ソーシャルメディアアプリ向けランディングページ</Anchor> | ユーザー招待で生成したリンクでは、ソーシャルメディアアプリ向けランディングページを利用できません。 |
+| 有効期間（TTL） | SDKのユーザー招待機能で作成したOneLink短縮URLのデフォルトの有効期間（TTL）は60日です。リンクがクリックされるたびに、60日間延長されます。 |
+| ペイロードの上限 | リンクのパラメータのペイロードは、3,000文字以内である必要があります。 |
+| 料金 | OneLink Standaloneおよびアトリビューションのサブスクリプションプランに含まれます。<br /><br />**注意：** 契約パッケージが終了または解約されると、ユーザー招待SDKで新しい招待リンクを生成できなくなり、関連する招待フローにも影響が生じます。既存の招待リンクは引き続き機能します。 |
+| iOS 14以降 | ユーザー招待のアトリビューションではIDFAを使用しないため、iOS 14による影響はありません。 |
+| URL ID | URL ID（短縮リンクID）は、キャンペーンの特典などをわかりやすく示す文字列に編集できます。例：[https://myapp.onelink.me/abc123/apples](https://myapp.onelink.me/abc123/apples)。URL IDは英数字を組み合わせて指定でき、50文字以内にする必要があります。デフォルトでは8文字です。<br /><br />**注意**：URL IDを編集できるのは、現在のIDがまだ使用されていない場合のみです。 |
 
 </Accordion>
 
-<div data-zendesk-anchors="about-user-invite-attribution=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%8B%9B%E5%BE%85%E3%81%AE%E8%A8%88%E6%B8%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01H98E1CZ2AG8AW2H77SPPHFGR=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%8B%9B%E5%BE%85%E3%81%AE%E8%A8%88%E6%B8%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 flow=%E3%83%95%E3%83%AD%E3%83%BC h_01H98E1CZ234MRBWDEYGZFCDRE=%E3%83%95%E3%83%AD%E3%83%BC viewing-data=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D h_01H98E1CZ23FEAS8JJC7FFTFXD=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D procedures=%E6%89%8B%E9%A0%86 h_01H98E1CZ2VBCG0RREERW8FNJE=%E6%89%8B%E9%A0%86 h_01H98E1CZ2WE6DJW717C6AJWXD=parameters parametersvalues-provided-to-the-developer-to-implement-in-the-sdk=sdk%E3%81%AB%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E9%96%8B%E7%99%BA%E8%80%85%E3%81%AB%E6%8F%90%E4%BE%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF--%E5%80%A4 h_01H98E1CZ2CANBK1T55DD103JB=sdk%E3%81%AB%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E9%96%8B%E7%99%BA%E8%80%85%E3%81%AB%E6%8F%90%E4%BE%9B%E3%81%95%E3%82%8C%E3%82%8B%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF--%E5%80%A4 h_01H98E1CZ2NXCCYEV12JC6EMFG=example additional-information=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01H98E1CZ28T2SJ3YNY8TNCAZY=%E8%BF%BD%E5%8A%A0%E6%83%85%E5%A0%B1 h_01H98E1CZ2172W6845K099F814=record-user-invites-as-inapp-events h_01H98E1CZ316WWYK55XTN4C8JE=reward-referrers-for-user-invite-installs h_01H98E1CZ330FXG06A4MVQ56PW=reward-referrers-for-referred-user-actions h_01H98E1CZ3SPASZDF5CCY3T3B3=traits-and-limitations" />
+<div data-zendesk-anchors="about-user-invite-attribution=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%8B%9B%E5%BE%85%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01H98E1CZ2AG8AW2H77SPPHFGR=%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E6%8B%9B%E5%BE%85%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 flow=%E5%87%A6%E7%90%86%E3%81%AE%E6%B5%81%E3%82%8C h_01H98E1CZ234MRBWDEYGZFCDRE=%E5%87%A6%E7%90%86%E3%81%AE%E6%B5%81%E3%82%8C viewing-data=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D h_01H98E1CZ23FEAS8JJC7FFTFXD=%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A2%BA%E8%AA%8D procedures=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 h_01H98E1CZ2VBCG0RREERW8FNJE=%E8%A8%AD%E5%AE%9A%E6%89%8B%E9%A0%86 h_01H98E1CZ2WE6DJW717C6AJWXD=parameters parametersvalues-provided-to-the-developer-to-implement-in-the-sdk=sdk%E3%81%B8%E3%81%AE%E5%AE%9F%E8%A3%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E9%96%8B%E7%99%BA%E8%80%85%E3%81%B8%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%A8%E5%80%A4 h_01H98E1CZ2CANBK1T55DD103JB=sdk%E3%81%B8%E3%81%AE%E5%AE%9F%E8%A3%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E9%96%8B%E7%99%BA%E8%80%85%E3%81%B8%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%A8%E5%80%A4 h_01H98E1CZ2NXCCYEV12JC6EMFG=example additional-information=%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1 h_01H98E1CZ28T2SJ3YNY8TNCAZY=%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1 h_01H98E1CZ2172W6845K099F814=record-user-invites-as-inapp-events h_01H98E1CZ316WWYK55XTN4C8JE=reward-referrers-for-user-invite-installs h_01H98E1CZ330FXG06A4MVQ56PW=reward-referrers-for-referred-user-actions h_01H98E1CZ3SPASZDF5CCY3T3B3=traits-and-limitations" />

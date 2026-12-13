@@ -1,5 +1,5 @@
 ---
-title: 'Bulletin: eCPI in the Overview dashboard includes organic data'
+title: お知らせ ｜ オーバービューダッシュボードのeCPIにオーガニックデータを追加
 metadata:
   keywords:
     - Marketers
@@ -13,15 +13,15 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2024-03-10T10:06:52Z'
-  edited_at: '2026-10-01T00:19:32Z'
+  edited_at: '2026-11-18T14:57:12Z'
   id: 23224342615825
   locale: ja
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ja/articles/23224342615825
 ---
-| **What's new** | eCPI in the Overview dashboard now includes organic data. |
+| **変更内容** | オーバービューダッシュボードのeCPIに、オーガニックデータが含まれるようになります。 |
 | --- | --- |
-| **Effective date** | March 20, 2024 |
-| **Where** | Overview dashboard |
-| **What you should know** | <ul><li>Until the effective date, organic data wasn't included in the eCPI metric; only non-organic data.</li><li>From the effective date, organic data is included in eCPI.</li><li>This may cause a drop in the eCPI reported in the Overview dashboard.</li></ul> |
+| **適用日** | 2024年3月20日 |
+| **対象** | オーバービューダッシュボード |
+| **留意事項** | <ul><li>適用日前のeCPI指標には、非オーガニックデータのみが含まれ、オーガニックデータは含まれていませんでした。</li><li>適用日以降は、オーガニックデータもeCPIに含まれます。</li><li>これにより、オーバービューダッシュボードに表示されるeCPIが低下する場合があります。</li></ul> |

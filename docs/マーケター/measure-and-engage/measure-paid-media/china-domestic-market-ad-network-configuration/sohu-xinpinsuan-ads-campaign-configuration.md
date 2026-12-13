@@ -42,7 +42,7 @@ Sohu XinPinSuan Ads configuration window includes 3 active tabs: Integration, A
 ### Activate Partner
 
 On the **first visit** here, you will need to toggle below. ON the ***Activate Partner*** button to enable setup of the integration tab's parameters. The toggle MUST be ON for as long as you work with the partner.  
-For more details about partner activation please click <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー統合を有効にする">here</Anchor>.
+For more details about partner activation please click <Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化">here</Anchor>.
 
 ### Default Postbacks
 

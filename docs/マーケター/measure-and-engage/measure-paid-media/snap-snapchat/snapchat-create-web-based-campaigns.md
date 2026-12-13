@@ -106,7 +106,7 @@ AppsFlyerは、Snapchatのウェブキャンペーンに対してビュースル
 アプリ内イベントのポストバックを設定するには、次の手順に従ってください：
 
 1. **アプリ内イベントポストバック**を有効にしてください。
-2. 必要に応じて、アプリ内イベントのポストバックウィンドウを設定します(アプリ内イベントのポストバックウィンドウの設定については詳しくはこちらをご覧ください<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック設定</Anchor>).
+2. 必要に応じて、アプリ内イベントのポストバックウィンドウを設定します(アプリ内イベントのポストバックウィンドウの設定については詳しくはこちらをご覧ください<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック設定</Anchor>).
 3. **イベントを追加**をクリックして、SDKイベントをリストに追加してください。
 4. **AppsFlyer側のSDKイベント名**の列で、ドロップダウンのリストからイベント名を選択してください。（アプリに実装されているSDKまたはS2Sイベントのうち、AppsFlyerが既に受信しているイベント名が表示されます。）
 5. では**パートナーイベントにマッピング**柱,リストから最も適したあらかじめ定義されたパートナーイベントを選択します。
@@ -195,7 +195,7 @@ Appsflyerから送信される任意のアプリ内イベントをキャンペ�
 | ベースURL | engagements.appsflyer.com/v1.0/c2s/click/app/ |
 | 必須のpathパラメータ | ▪ platform：(例) steam  <br />▪ app\_id：(例) 123456 |
 | 必須パラメータ | ▪ af\_media\_source  <br />▪ af\_campaign\_id  <br />▪ af\_r |
-| その他パラメータ | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links#パラメーター">すべてのパラメータ一覧</Anchor> |
+| その他パラメータ | <Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-direct-attribution-links#パラメータ">すべてのパラメータ一覧</Anchor> |
 | URL例： | `https://engagements.appsflyer.com/v1.0/c2s/click/app/{platform}/{app_id}?af_media_source={media_source}&af_campaign_id={campaign_id}&af_r={app_store_url}` |
 
   次のAppsFlyerパラメータをTikTokのパラメータにマッピングしてください：
@@ -301,7 +301,7 @@ Smart Scriptを使用してTikTok Adsのキャンペーンを設定するには�
 TikTok Adsのキャンペーン向けにSmart Scriptをクロスプラットフォームのランディングページに設定するには、次の手順に沿ってください：
 
 1. キャンペーンのOneLink計測リンク用に、OneLinkテンプレートを設定してください。詳細は<Anchor target="_blank" href="/marketers/ja/docs/create-a-onelink-template#onelinkテンプレートの作成">OneLinkテンプレートの作成方法</Anchor>をご覧ください。
-   * OneLinkテンプレートでクロスプラットフォーム計測を有効にしてください。（詳細）詳細は<Anchor target="_blank" href="/marketers/ja/docs/set-up-cross-platform-links-for-multi-device-campaigns#クロスプラットフォーム計測用のonelinkテンプレートの作成">クロスプラットフォームの帰属のためのOneLinkテンプレートを作成する</Anchor>.
+   * OneLinkテンプレートでクロスプラットフォーム計測を有効にしてください。（詳細）詳細は<Anchor target="_blank" href="/marketers/ja/docs/set-up-cross-platform-links-for-multi-device-campaigns#クロスプラットフォームアトリビューション用のonelinkテンプレートの作成">クロスプラットフォームの帰属のためのOneLinkテンプレートを作成する</Anchor>.
 2. 関連するURLパラメータがすべてランディングページ内のURL（受信URL）に追加されていることを確認してください。受信URLに追加されたパラメータを確認するには、TikTok Ads Managerを開き、遷移先URLの作成時に設定したURLパラメータを確認してください。詳細は、[遷移先URLの設定](#2-set-destination-url)をご覧ください。
 3. 各受信URLパラメータに対して、マッピングする送信URLパラメータを決定してください。たとえば、受信URLの`af_site_id`パラメータを、送信URLの`af_site_id`パラメータにマッピングするといった形です。
 4. 空の値を渡すことができない必須の［送信パラメータ］については、デフォルト値を決定してください。

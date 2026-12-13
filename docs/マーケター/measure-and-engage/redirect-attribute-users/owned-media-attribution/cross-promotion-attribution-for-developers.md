@@ -1,5 +1,5 @@
 ---
-title: ディベロッパー向けクロスプロモーション計測
+title: 開発者向けクロスプロモーション計測
 metadata:
   keywords:
     - tracking
@@ -16,47 +16,47 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2021-11-09T09:21:34Z'
-  edited_at: '2026-10-14T09:27:47Z'
+  edited_at: '2026-11-26T15:00:29Z'
   id: 4410480466065
   locale: ja
   section: Owned media attribution
   section_id: 6551214397585
   url: https://support.appsflyer.com/hc/ja/articles/4410480466065
 ---
-> **概要：** 概要：AppsFlyer SDKに追加コードを実装してクロスプロモーション計測を有効にしましょう。
+> **At a glance:** AppsFlyer SDKにコードを追加して、クロスプロモーションを計測できるようにします。
 
 <div id="implementing-cross-promotion-attribution-in-the-sdk" />
 
-## SDKにクロスプロモーション計測を実装
+## SDKでのクロスプロモーション計測の実装
 
-<div id="note" />
-
-> 📘 **注**
+> 📘 **Note**
 >
-> 通常のモバイル広告では、クリックされるとURLがアクティベートされます。クロスプロモーションのモバイル広告ではリンクが存在しませんが、代わりにAppsFlyer SDKの ***logAndOpenStore*** メソッドでアクティベートされます。
+> **注意**
+>
+> 通常のモバイル広告をクリックすると、リンク先のURLが開きます。クロスプロモーション用のモバイル広告にはリンクがなく、クリックするとAppsFlyer SDKの***logAndOpenStore***メソッドが呼び出されます。
 
-クロスプロモーションのクリックとインプレッションの計測は、次の2つの異なるAPIコールを使用して実行されます。各APIコールは、クロスプロモーションのユースケースに適用するどんなキーと値のMapに引き渡すことも可能です。
+クロスプロモーションのクリックとインプレッションは、以下で説明する別々のAPI呼び出しで計測します。どちらのAPI呼び出しにも、用途に応じた任意のキーと値の組み合わせをマップとして渡せます。
 
-例えば、パラメーターのマップを使用して、クリックルックバック期間や広告ID、広告セットなど、その他のパラメーターを設定できます。キャンペーンをインセンティブキャンペーンとしてマークすることもできます。詳細については、AppsFlyerの計測パラメーターを参照してください。
+例えば、このマップでクリックのルックバック期間のほか、広告IDや広告セットなどのパラメータを指定できます。インセンティブ付きキャンペーンとして指定することもできます。詳細は、AppsFlyerの計測リンクパラメータの説明を参照してください。
 
-APIメソッドに引き渡すことができる標準パラメーターの一覧については、 <Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">AppsFlyerの計測パラメーター</Anchor>を参照してください。
+APIメソッドに渡せる標準パラメータの一覧は、<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">AppsFlyerの計測リンクパラメータ</Anchor>を参照してください。
 
-広告対象のアプリが初回起動すると、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/conversion-data-android">Android</Anchor> または <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/conversion-data-ios">iOS</Anchor> のいずれも、SDKのコンバージョンデータAPIを介して全ての計測リンク上のパラメーターにアクセスできます。
+宣伝対象のアプリが初めて起動したときに、<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/conversion-data-android">Android</Anchor>版または<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/conversion-data-ios">iOS</Anchor>版SDKのコンバージョンデータAPIを使って、元のパラメータをすべて取得できます。
 
 <div id="attribute-cross-promotion-clicks" />
 
 ### クロスプロモーションのクリック計測
 
-次のコードを使用して、クリックとアプリのアプリストアページの起動を計測します。このコードは、計測リンクを作成し、デバイスの広告IDを追加します。
+次のコードを使うと、クリックを計測し、アプリストアで対象アプリのページを開けます。このコードは、計測リンクを生成し、そのリンクにデバイスの広告IDを追加します。
 
 <Tabs>
 <Tab title="Android">
 
 ```java
-String campaign = "Cross Promo Campaign"; 
-Map<String, String> parameters = new HashMap(); 
+String campaign = "Cross Promo Campaign";
+Map<String, String> parameters = new HashMap();
 parameters.put("af_sub1", "val");
-parameters.put("custom_param", "val2"); 
+parameters.put("custom_param", "val2");
 CrossPromotionHelper.logAndOpenStore(this, "com.mygosoftware.android.loginbox", campaign, parameters);
 ```
 
@@ -64,12 +64,12 @@ CrossPromotionHelper.logAndOpenStore(this, "com.mygosoftware.android.loginbox", 
 
 <Tab title="iOS">
 
-iOSでは、StoreKit コンポーネントを使用して、アプリのコンテキストを維持しながら、App Storeを開くことができます。次のコードスニペットは、StoreKitクラスを開き、正常に初期化されたことを確認する方法をしています。StoreKitのドキュメントについて詳細は、<Anchor target="_blank" href="https://developer.apple.com/reference/storekit/skstoreproductviewcontroller">こちら</Anchor>をご覧ください。
+iOSでは、StoreKitコンポーネントを使って、アプリ内でApp Storeを開けます。次のコード例では、StoreKitのクラスを使ってストアを開き、クラスが正しく初期化されたことを確認する方法を示します。詳しくは、<Anchor target="_blank" href="https://developer.apple.com/reference/storekit/skstoreproductviewcontroller">StoreKitのドキュメント</Anchor>を参照してください。
 
 ```objectivec
 static NSString *const kCrossPromotedAppId = @"123456789";
 static NSString *const kCrossPromotedCampaign = @"test campaign";
-- (void) crossPromotion {  
+- (void) crossPromotion {
   NSDictionary *parameters = @{@"af_sub1": @"val", @"custom_param": @"val2" };
   [AppsFlyerCrossPromotionHelper logAndOpenStore:kCrossPromotedAppId
                campaign:kCrossPromotedCampaign
@@ -88,14 +88,14 @@ static NSString *const kCrossPromotedCampaign = @"test campaign";
       else
       {
          if (NSClassFromString(@"SKStoreProductViewController") == nil) {
-           NSString *iTunesLink = [linkGenerator generateLink];                
+           NSString *iTunesLink = [linkGenerator generateLink];
              [[UIApplication sharedApplication] openURL:[NSURL URLWithString:iTunesLink] options:@{} completionHandler:^(BOOL success) {
                  NSLog(@"AppsFlyer openAppStoreForAppID completionHandler result %d",success);
                }];
              }
            }
          }];
-    [dataTask resume];    
+    [dataTask resume];
      if (NSClassFromString(@"SKStoreProductViewController") != nil) {
        [self openStoreKit:kCrossPromotedAppId viewController:self];
      }
@@ -105,7 +105,7 @@ static NSString *const kCrossPromotedCampaign = @"test campaign";
 - (void) openStoreKit:(NSString*) appID
    viewController: (UIViewController*) viewController
 {
-    SKStoreProductViewController *storeController = [[ SKStoreProductViewController alloc ] init ];  
+    SKStoreProductViewController *storeController = [[ SKStoreProductViewController alloc ] init ];
   NSDictionary *productParameters = @{ SKStoreProductParameterITunesItemIdentifier : appID };
   [ storeController loadProductWithParameters: productParameters completionBlock:^( BOOL result, NSError *error )
   {
@@ -128,7 +128,7 @@ parameters.Add("custom_param","val2");
 AppsFlyer.attributeAndOpenStore("com.mygosoftware.android.loginbox","test campaign",parameters);
 ```
 
-Androidでは、このメソッドの呼び出すことで、Play Storeを開き、該当するアプリにリダイレクトされます。
+Androidでは、このメソッドを呼び出すとGoogle Playストアが開き、該当するアプリのページに移動します。
 
 </Tab>
 
@@ -141,20 +141,22 @@ parameters.Add("custom_param","val2")
 AppsFlyer.attributeAndOpenStore("123456789","test campaign",parameters);
 ```
 
+iOSでは、計測リンクが生成され、`onOpenStoreLinkGenerated`メソッド（`IAppsFlyerUserInvite`インターフェース）に返されます。
+
 </Tab>
 </Tabs>
 
-<div id="note-1" />
-
-> 📘 **注**
+> 📘 **Note**
 >
-> <Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#計測リンクのパラメータ">生成されたリンクには、</Anchor>これらの計測リンクパラメーターのいずれも追加することができます。
+> **注意**
+>
+> 生成されたリンクには、<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#計測リンクのパラメータ">計測リンクパラメータ</Anchor>の一覧から任意のパラメータを追加できます。
 
 <div id="attribute-cross-promotion-impressions" />
 
 ### クロスプロモーションのインプレッション計測
 
-インプレッションを計測するには、次のAPIコールを使用します。AppsFlyerの管理画面上に表示されているAppIDを使用してください。
+インプレッションを計測するには、次のAPIを呼び出します。宣伝対象のアプリのIDは、AppsFlyer管理画面に表示されているとおりに指定してください。
 
 <Tabs>
 <Tab title="Java">
@@ -195,7 +197,7 @@ static NSString *const kCrossPromotedAppId = @"123456789";
 static NSString *const kCrossPromotedCampaign = @"test campaign";
 /*...*/
 - (void)viewDidLoad {
-  [super viewDidLoad];  
+  [super viewDidLoad];
     NSDictionary *kCrossPromotedParameters = @{@"af_sub1": @"val", @"custom_param": @"val2" };
     /* generate impression for cross-promotion */
      [AppsFlyerCrossPromotionHelper logCrossPromoteImpression:kCrossPromotedAppId
@@ -229,24 +231,24 @@ AppsFlyer.recordCrossPromoteImpression(string promotedAppID, string campaign);
 
 <div id="attribute-cross-promotion-with-non-native-platforms" />
 
-### ネイティブ以外のプラットフォームでクロスプロモーションを計測
+### 非ネイティブプラットフォームでのクロスプロモーション計測
 
-現在、クロスプロモーション計測 APIは、ネイティブのAndroid および iOS SDKと、Unityのみでご利用いただけます。ただし、**非ネイティブプラットフォームも、同様に効果的にクロスプロモーションを計測できます**。これらのプラットフォームには、Adobe air、Cordova、Xamarin、React native、Marmaladeなどが含まれます。
+現時点で、クロスプロモーション計測用のAPIは、AndroidおよびiOSのネイティブSDKとUnityでのみ利用できます。一方、<strong>非ネイティブプラットフォームでも、同様にクロスプロモーションを計測できます。</strong>対象には、Adobe AIR、Cordova、Xamarin、React Native、Marmaladeなどが含まれます。
 
-**そのためには、ユーザーがクロスプロモーション広告をクリックした際に呼び出される計測リンクを構築する必要があります**。このリンクには、メディアソース名である ***af\_cross\_promotion*** と、広告が掲載されるアプリのサイトIDを含める必要があります。
+**計測するには、ユーザーがクロスプロモーション広告をクリックしたときに呼び出される計測リンクを作成します**。リンクには、メディアソース名の***af\_cross\_promotion***と、広告掲載元アプリのサイトIDを必ず含めてください。
 
-クリック用のクロスプロモーションURL形式：
+クロスプロモーションのクリック計測用URLの形式
 
 ```http
-https://app.appsflyer.com/{PROMOTED APP ID}?pid=af_cross_promotion&
+https://{PREFIX}.app.appsflyersdk.com/{PROMOTED APP ID}?pid=af_cross_promotion&
 af_siteid={SOURCE APP NAME}
 ```
 
-インプレッション用のクロスプロモーションURL形式：
+クロスプロモーションのインプレッション計測用URLの形式
 
 ```http
 https://impression.appsflyer.com/{PROMOTED APP ID}?pid=af_cross_promotion&
 af_siteid={SOURCE APP NAME}
 ```
 
-<div data-zendesk-anchors="implementing-crosspromotion-attribution-in-the-sdk=sdk%E3%81%AB%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC%E3%82%92%E5%AE%9F%E8%A3%85 h_01HBDHCWSEPQFTYPXGZG2Y770S=sdk%E3%81%AB%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC%E3%82%92%E5%AE%9F%E8%A3%85 h_01HBDHCWSEFSZKDEJYVABG4SMC=%E6%B3%A8 attribute-crosspromotion-clicks=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E8%A8%88%E6%B8%AC h_01HBDHCWSEB2709HGSKDR78J36=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E8%A8%88%E6%B8%AC h_01HBDHCWSESWH645GDT4N9VCVP=%E6%B3%A8-1 attribute-crosspromotion-impressions=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC h_01HBDHCWSE5CVWP7AMJ533S7DG=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC attribute-crosspromotion-with-nonnative-platforms=%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E4%BB%A5%E5%A4%96%E3%81%AE%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A8%88%E6%B8%AC h_01HBDHCWSEKH16WSW0ANYFFH7A=%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E4%BB%A5%E5%A4%96%E3%81%AE%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A8%88%E6%B8%AC" />
+<div data-zendesk-anchors="implementing-crosspromotion-attribution-in-the-sdk=sdk%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC%E3%81%AE%E5%AE%9F%E8%A3%85 h_01HBDHCWSEPQFTYPXGZG2Y770S=sdk%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC%E3%81%AE%E5%AE%9F%E8%A3%85 attribute-crosspromotion-clicks=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E8%A8%88%E6%B8%AC h_01HBDHCWSEB2709HGSKDR78J36=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E8%A8%88%E6%B8%AC attribute-crosspromotion-impressions=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC h_01HBDHCWSE5CVWP7AMJ533S7DG=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC attribute-crosspromotion-with-nonnative-platforms=%E9%9D%9E%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC h_01HBDHCWSEKH16WSW0ANYFFH7A=%E9%9D%9E%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E6%B8%AC" />

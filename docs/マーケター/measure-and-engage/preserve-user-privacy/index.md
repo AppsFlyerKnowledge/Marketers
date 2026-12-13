@@ -12,12 +12,12 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551440878097
 ---
-- [新しいGoogle EU同意ポリシーのサポート](/docs/support-google-eu-consent-policy)
-- [プライバシーマニフェスト](/docs/implement-privacy-manifest-in-your-app)
-- [OpenDSR API](/docs/send-opendsr-api-requests)
-- [高プライバシー一括設定のフレームワークの適用](/docs/apply-aggregated-advanced-privacy-framework)
-- [SDKのプライバシー保護メソッド](/docs/apply-privacy-preserving-sdk-methods)
-- [Googleのデータセーフティセクションフォーム](/docs/fill-out-google-safety-section-form)
-- [App Storeの審査に向けた準備](/docs/preparing-for-the-app-store-review-nutrition-labels)
+- [GoogleのEUユーザーの同意ポリシーへの対応](/docs/support-google-eu-consent-policy)
+- [アプリへのプライバシーマニフェストの組み込み](/docs/implement-privacy-manifest-in-your-app)
+- [OpenDSR APIリクエストの送信](/docs/send-opendsr-api-requests)
+- [高プライバシー一括設定（AAP）の適用](/docs/apply-aggregated-advanced-privacy-framework)
+- [ユーザーのプライバシーを保護するSDKメソッドの活用](/docs/apply-privacy-preserving-sdk-methods)
+- [Google Playのデータセーフティフォームへの回答](/docs/fill-out-google-safety-section-form)
+- [App Store審査への準備｜プライバシーラベル](/docs/preparing-for-the-app-store-review-nutrition-labels)
 - [ローデータのコンテンツ制限—メディアソースまたはユーザー識別子](/docs/about-raw-data-identifier-restrictions)
-- [IPマスキング](/docs/apply-ip-masking-to-user-data)
+- [ユーザーデータへのIPマスキングの適用](/docs/apply-ip-masking-to-user-data)

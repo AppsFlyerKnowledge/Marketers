@@ -29,7 +29,7 @@ Unity Adsでキャンペーンを設定するには、以下の手順に従っ�
 
 ## Unity Ads 連携設定
 
-**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーへ連絡</Anchor>し、アカウントを開設してください。
+**前提条件：** 連携を設定する前に、 <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーへ連絡</Anchor>し、アカウントを開設してください。
 
 **連携を有効化または編集する：**
 
@@ -118,7 +118,7 @@ Unity Adsプラットフォームは、アカウントレベルごとに 1つの
 
 1. **game\_id**を入力してください。-game\_idが正しく、インストールアトリビューションに使用されているものと同じであることを確認してください。
 2. **アプリ内イベントポストバック**を有効にします。
-3. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
+3. 必要に応じて、**アプリ内イベントポストバック期間**を設定してください（詳細については、<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">アプリ内イベントポストバック期間の設定</Anchor>を参照してください）。
 4. **イベントを追加**をクリックし、SDKまたはS2Sイベントをリストに追加してください。
 5. 次のパラメーターを入力してください:
 

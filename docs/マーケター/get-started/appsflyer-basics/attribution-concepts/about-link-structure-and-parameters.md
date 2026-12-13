@@ -49,7 +49,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   content_tags:
-    - pm-moran-davida
+    - pm-alina-koifman
     - Marketers
     - Mobile Attribution
   created_at: '2015-12-24T11:50:00Z'
@@ -191,7 +191,7 @@ x-zendesk:
 | <span id="oaid"></span>oaid | OAID | Open Anonymous Device Identifier（匿名のデバイス識別子） | Android SDK V4.10.3以降で利用できます。 |
 | <span id="sha1_oaid"></span>sha1\_oaid | N/A | SHA1でハッシュ化したOpen Anonymous Device Identifier。アドネットワーク側の対応が必要です。 | Android SDK V4.10.3以降で利用できます。 |
 | <span id="md5_oaid"></span>md5\_oaid | N/A | MD5でハッシュ化したOpen Anonymous Device Identifier。アドネットワーク側の対応が必要です。 | Android SDK V4.10.3以降で利用できます。 |
-| <span id="af_android_url"></span>af\_android\_url | N/A | Androidユーザーを、Google Playのアプリページとは別のURLにリダイレクトします。<Anchor target="_blank" href="/marketers/ja/docs/set-up-multi-store-android-attribution#単一管理画面-vs-ストアごとの管理画面">サードパーティのアプリストア</Anchor>への誘導に使用します。<br /><br />**注意：** リダイレクトパラメータに関するその他の[仕様と制限事項](/docs/about-link-structure-and-parameters#special-characters)も参照してください。 |  |
+| <span id="af_android_url"></span>af\_android\_url | N/A | Androidユーザーを、Google Playのアプリページとは別のURLにリダイレクトします。<Anchor target="_blank" href="/marketers/ja/docs/set-up-multi-store-android-attribution#1つのダッシュボードとストアごとのダッシュボードの比較">サードパーティのアプリストア</Anchor>への誘導に使用します。<br /><br />**注意：** リダイレクトパラメータに関するその他の[仕様と制限事項](/docs/about-link-structure-and-parameters#special-characters)も参照してください。 |  |
 | <span id="sha1_el"></span>sha1\_el | N/A | PCからモバイルへのアトリビューションに使用する、SHA1でハッシュ化したメールアドレスです。アドネットワーク側の対応が必要です。 |  |
 | <span id="fire_advertising_id"></span>fire\_advertising\_id | N/A | Amazon Fire広告ID |  |
 | <span id="af_android_store_csl"></span>af\_android\_store\_csl | store\_product\_page | Google Consoleのカスタムストア掲載情報 | 文字列 |
@@ -254,7 +254,7 @@ https://app.appsflyer.com/com.greatapp?pid=networkx_int&c=winter&af_adset=coats&
 
 > 📘 **注意**
 >
-> メールやSMSなどのカスタムメディアソースで、予約済みの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#srn媒体">SRN</Anchor>名をPIDに使用した計測リンクは、AppsFlyerによってブロックされます。 この制限は、アドバンスSRNには適用**されません**。
+> メールやSMSなどのカスタムメディアソースで、予約済みの<Anchor target="_blank" href="/marketers/ja/docs/self-reporting-networks-srns#appsflyerと連携しているsrn">SRN</Anchor>名をPIDに使用した計測リンクは、AppsFlyerによってブロックされます。 この制限は、アドバンスSRNには適用**されません**。
 
 主な予約済みのパブリッシャーIDには、organic、googleadwords\_int（Google AdWords）、facebook\_int（Meta広告）、twitter\_int（X広告）などがあります。メール、SMS、伝書鳩などの未連携の流入元には、任意の名前を使用できます。
 

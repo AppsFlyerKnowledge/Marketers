@@ -31,7 +31,7 @@ x-zendesk:
 
 AppsFlyerとTUNEの連携でクリックアトリビューションに対応します。
 
-**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#パートナーに連絡する">パートナーに連絡して</Anchor>アカウントを開設してください。**
+**前提条件:** **連携を設定する前に、必ず<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">パートナーに連絡して</Anchor>アカウントを開設してください。**
 
 **連携を有効化または編集する方法：**
 
@@ -90,7 +90,7 @@ AppsFlyer SDKのバージョンを確認します。
 
 ### ステップ2:
 
-1. 計測リンクタブを開き、以下のように **計測リンク** をクリックし、リンクパラメータのみをコピーしてください。[![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
+1. 計測リンクタブを開き、以下のように **計測リンク** をクリックし、リンクパラメータのみをコピーしてください。![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
 2. コピーしたパラメータをブランドリンクに追加します。
 
    <div id="example" />

@@ -60,7 +60,7 @@ AppsFlyerで 代理店のGoogle Ads計測を開始するには、次のステ�
 
 **前提条件：**
 
-* AppsFlyerで、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の許可">こちら</Anchor>の手順に従って、代理店にアプリへのアクセス権を付与します。
+* AppsFlyerで、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#代理店の権限">こちら</Anchor>の手順に従って、代理店にアプリへのアクセス権を付与します。
 * AppsFlyerでGoogle Adsパートナーを<Anchor target="_blank" href="/marketers/ja/docs/google-ads-adwords-integration-setup-for-advertisers#step-2-set-up-google-ads-on-appsflyer-mandatory">有効化</Anchor>します。
 
 **広告主のリンクIDを共有するには、次の手順を実行します。**
