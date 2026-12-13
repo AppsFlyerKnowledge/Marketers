@@ -367,7 +367,7 @@ Terlepas dari metode pembayaran reguler Anda, Anda dapat membayar faktur yang ja
 
 <Accordion title="Rincian tagihan">
 
-Dari tab ini Anda dapat melihat dan memperbarui detail perusahaan dan narahubung yang dapat dihubungi untuk penagihan. [![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
+Dari tab ini Anda dapat melihat dan memperbarui detail perusahaan dan narahubung yang dapat dihubungi untuk penagihan. ![billing_details_tab2.png](https://files.readme.io/b1695dd5bdc0a593a2140aea99f727a6838aee7dfbe83504751b60addf7f62a8-36118432522129.png)
 
 <div id="company-billing-details" />
 

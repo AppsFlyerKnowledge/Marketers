@@ -100,7 +100,7 @@ x-zendesk:
         3. Pilih aplikasi yang ingin Anda akses kode dekripsinya.
         4. Arahkan ke **Settings**(Pengaturan) > **Basic**(Dasar) di sisi kiri halaman.
 
-           [![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
+           ![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
         5. Gulir ke bawah ke bagian **Android**dan Anda akan melihat kode dekripsi Anda berlabel **kode dekripsi Install Referrer** di bawah bidang **Package Names**(Nama Paket). Catatan: Ini adalah bagian yang sama di mana Anda mengonfigurasikan nama paket dan Google Play Store.
 
         **Untuk mengaktifkan mekanisme pengarah/referrer di AppsFlyer.**

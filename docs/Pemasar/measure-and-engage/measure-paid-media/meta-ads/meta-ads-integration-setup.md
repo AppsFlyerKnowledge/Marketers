@@ -233,7 +233,7 @@ Perhatikan bahwa jika kode tidak diberikan atau dihapus, ada beberapa kasus di m
 
 1. [Wajib] Verifikasi bahwa AppsFlyer SDK V5.4+ adalah diadopsi dalam aplikasi Anda. Jangan gunakan versi sebelumnya.
 2. Di AppsFlyer, dari menu samping, pilih **Kolaborasi** > **Integrasi Aktif**.
-3. Pilih **Meta ads.** [![meta_ads_general_settings2.png](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
+3. Pilih **Meta ads.** ![meta_ads_general_settings2.png](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
 4. Di tab **Integrasi**, tempelkan Tetapkan kunci dekripsi perujuk penginstalan Ini hanya perlu dilakukan sekali untuk setiap aplikasi.
 5. Klik **Simpan integrasi**.
 
@@ -502,6 +502,8 @@ Pengaturan salah - atribusi gagal.
 > Data lengkap untuk penginstalan dan *in-app event* yang diambil sebelum perubahan (29 Oktober 2021) tetap tersedia.
 > Perhatikan bahwa data tingkat pengguna bisa didapatkan melalui Google *Install Referrer*.
 > Lihat <Anchor target="_blank" href="/marketers/id/docs/bulletin-action-required-get-meta-ads-raw-data-using-google-install-referrer">buletin beritauntuk</Anchor> informasi selengkapnya.
+
+<div id="note-4" />
 
 <div id="ios-14-updates-relating-to-meta-ads" />
 

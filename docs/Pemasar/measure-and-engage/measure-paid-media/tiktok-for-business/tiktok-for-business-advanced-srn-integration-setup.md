@@ -120,6 +120,8 @@ Kode unik yang dihasilkan di Pengelola Iklan TikTok dan digunakan oleh TikTok un
 > * Saat bermigrasi ke integrasi baru (`tiktokglobal_int`), nilai apa pun dari integrasi lama (`bytedanceglobal_int`) diisi secara otomatis di kolom ini.
 > * <Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">Pelajari lebih banyak tentang persyaratan ID Aplikasi TikTok untuk iOS 14</Anchor>
 
+<div id="share-organicnon-organic-indication" />
+
 <div id="note-4" />
 
 <div id="default-postbacks" />
@@ -311,6 +313,8 @@ Pelajari lebih banyak tentang <Anchor target="_blank" href="/marketers/id/docs/s
 ## Mengatur TikTok untuk Bisnis untuk agensi
 
 Agensi yang bekerja atas nama pemasang iklan dapat mengaktifkan integrasi TikTok untuk Bisnis dan mulai mendapatkan atribusi untuk kampanye mereka. Namun, integrasi ini memiliki beberapa keterbatasan jika menyangkut agensi.
+
+<div id="note-13" />
 
 <div id="note-12" />
 

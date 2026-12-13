@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T13:46:22Z'
-  edited_at: '2026-10-15T07:23:49Z'
+  edited_at: '2026-11-29T11:00:20Z'
   id: 43518064765201
   locale: en-us
   section: AppsFlyer Web Attribution
@@ -46,7 +46,7 @@ The flow consists of the following steps:
 1. [Visit recording](#step-1-visit-recording): Captures the user’s arrival on the website and logs a visit event, even when the traffic source is not yet known. This makes sure that all eligible user entries are measured before the attribution logic is applied.
 2. [Media source resolution](#step-2-media-source-resolution): Analyzes URL parameters and referrer data to identify the platform or partner that drove the visit, or determines that the visit is organic.
 3. [Campaign resolution](#step-3-campaign-resolution): Resolves granular campaign details associated with the identified media source, enabling detailed performance analysis.
-4. [Channel classification](#step-4-channel-classification): Assigns each visit to a high-level traffic channel based on the resolved media source, providing a standardized view for reporting and analysis.
+4. [Channel classification](#step-4-channel-classification): Assigns each visit to a high-level traffic channel using the resolved media source and information from your campaign links and referring website, providing a standardized view for reporting and analysis.
 
 ## Step 1: Visit recording
 
@@ -188,20 +188,29 @@ If no query parameters (PID, UTMs, or Click IDs) are found in the URL, AppsFlyer
 
 #### **The parsing mechanism**
 
-To identify the source, AppsFlyer cleans the referrer string by:
+AppsFlyer first checks the specific referrer mappings below. If none applies, the media source is the referring domain, including its complete domain suffix.
 
-1. Stripping the URL down to the **host**
-2. Removing **domain suffixes** (top-level domains like `.com`, `.org`, or extensions like `.co.uk`)
-3. Removing **domain prefixes** (such as `www.`, `m.`, `l.`, or `lm.`)
+AppsFlyer removes subdomains and the URL’s scheme, port, path, query string, and fragment. The resulting domain is lowercase and has no trailing dot.
 
-*Example: A referrer of* `www.mywebsite.com?param=example` *resolves to a media source of* `mywebsite`.
+| Referrer | Resolved media source |
+| --- | --- |
+| `https://www.mywebsite.com?param=example` | mywebsite.com |
+| `https://m.facebook.com/` | facebook.com |
+| `https://www.youtube.com/watch?v=example` | youtube.com |
+| `https://shop.example.co.uk/products` | example.co.uk |
+| `https://www.example.com.br/` | example.com.br |
+| `https://facebook.example.com/` | example.com |
+| `https://example.com/facebook` | example.com |
+| `https://t.co/example` | t.co |
+| `https://x.com/example` | x.com |
+
+Sites on shared hosting resolve to the provider’s domain. For example, `alice.github.io` resolves to `github.io`, and `publisher-a.s3.amazonaws.com` resolves to `amazonaws.com`.
 
 #### **Referrer mapping rules**
 
 | If the domain host contains… | Resolved media source |
 | --- | --- |
 | `mail.` or `outlook.` | Email |
-| `t.co` | twitter |
 | `googleads.g.doubleclick.net` | googleadwords\_int |
 | `tpc.googlesyndication.com` | dv360\_int |
 
@@ -270,27 +279,38 @@ AppsFlyer pulls campaign information from the following URL parameters, in order
 
 ## Step 4: Channel classification
 
-In addition to identifying the media source, AppsFlyer classifies each visit into a channel. This classification provides a high-level view of traffic types in the raw data reports and on the dashboard.
+Channels group media sources into categories to simplify your reporting and help you compare performance. For example, you can view Facebook Ads and TikTok together as paid social traffic. Use AppsFlyer’s automatic categories or define your own to match your reporting needs.
 
 ### Overriding the channel with af\_channel
 
-To assign a custom channel value, add the `af_channel` parameter to the landing page URL. For example, `af_channel=ig` sets the channel to `ig`, letting you break down traffic at a level the standard categories don't capture, such as by ad placement.
+To use your own reporting categories, add `af_channel` to the landing page URL. For example, `af_channel=Social` sets the channel to `Social`.
 
-`af_channel` is resolved only when a media source is also identified for the visit. If the visit is organic (no media source identified), it always resolves to `Direct`, whether or not `af_channel` is present.
+AppsFlyer uses this value only when a media source is identified. If no media source is identified, the channel is `direct`, even if `af_channel` is present.
 
 ### Default channel classification
 
-If `af_channel` isn't present, or the visit doesn't meet the condition above, AppsFlyer falls back to automatic classification based on the identified media source:
+If you don’t set a custom channel, AppsFlyer assigns one using information from your campaign links and referring websites.
 
-* **Direct:** The user typed the URL directly or used a bookmark. No attribution source is identified.
-* **Social Media:** Traffic originating from the social platforms.
-* **Email:** Traffic from email campaigns or email service providers.
-* **Ad:** Traffic generated by paid advertising.
-* **Referral:** Traffic from other websites, identified via the referrer.
-* **Other:** Traffic that does not match any of the categories above.
-* **seo:** Unpaid traffic from search engines.
-* **aeo:** Traffic from AI answer engines.
+AppsFlyer assigns a paid channel when it recognizes a paid source or a supported `utm_medium`. For `messaging`, `organic_video`, and `organic_social`, AppsFlyer matches complete recognized source names or recognized domains and their subdomains. For example, `instagram`, `ig`, `instagram.com`, and `m.instagram.com` can match `organic_social`, while `Instagram Bio` does not. Paid-channel rules are evaluated before these categories.
 
-**Note:** Every visit is assigned a channel. The classification is automatic and deterministic, based on the identified media source and attribution method, unless overridden by `af_channel`.
+| Channel | Traffic included |
+| --- | --- |
+| `paid_ai` | Paid traffic from supported AI assistants, such as ChatGPT. |
+| `paid_social` | Paid social traffic, such as ads on Facebook, TikTok, or LinkedIn. |
+| `paid` | Paid advertising, such as search, display, shopping, and video ads. |
+| `email` | Traffic from email campaigns and email services. |
+| `messaging` | Traffic from messaging and communication services, such as WhatsApp, Telegram, Slack, or Microsoft Teams. |
+| `aeo` | Organic traffic from AI answers, such as links in ChatGPT or Perplexity responses. |
+| `seo` | Organic traffic from search engines, such as Google or Bing. |
+| `organic_video` | Organic traffic from video services, such as YouTube, Vimeo, or Twitch. |
+| `organic_social` | Organic traffic from social platforms, such as Facebook, Instagram, TikTok, or Reddit. |
+| `referral` | Visits referred by other websites that don’t fit the categories above. |
+| `direct` | Visits with no identified traffic source, such as when someone types your URL or uses a bookmark. |
+| `other` | Traffic from custom campaign sources that don’t fit any of the categories above. |
+
+**Notes:**
+
+* By default, Google Ads traffic is grouped under `paid`, which combines search, display, shopping, and video advertising.
+* For broader reporting groups, use <Anchor target="_blank" href="/marketers/id/docs/my-dashboards#add-custom-dimensions-to-your-dashboard">custom dimensions</Anchor> based on Channel. For example, combine `seo`, `aeo`, `organic_social`, and `organic_video` under Organic.
 
 <div data-zendesk-anchors="h_01KGMEER6DX8W3ECBEBYP4DQV1=what-is-traffic-source-resolution h_01KGMEER6DA4HMSZ3TVEAG84WZ=the-traffic-source-resolution-flow h_01KGMEER6DV02F44C5ZPSBEQEX=step-1-visit-recording h_01KSSEM5P8RX29CD6C6ZD2DVAT=stage-1-referrer-classification h_01KSSEM5P8KBYDBCB7PAPGPX5M=stage-2-session-evaluation-and-visit-recording h_01KGMEER6D082QTZGZYEXT6726=step-2-media-source-resolution h_01KGMF0E1XBSJCVDWGC4R8XMPX=how-utm-logic-works h_01KGMF0JSBZ3WYM65R55BCDAMN=utm-mapping-rules h_01KGMEZA9ETGK6Z89GM111E64Z=the-parsing-mechanism h_01KGMEZESC451HVJT139BSXEA5=referrer-mapping-rules h_01KGMEZKCTASMNXZG13VTVECVH=search-engine-mapping h_01M2G7SJBDHFPEZ0WREHHD2YQF=ai-answer-engine-referrer-mapping h_01KGMEZQYCDS23MVW3MQH9Q5JQ=android-app-referrers h_01KGMEER6ES1AYT24MC4HZCX9X=step-3-campaign-resolution h_01KGMEER6ETWGFFM3E17KHMDAF=step-4-channel-classification h_01_overriding-the-channel-with-af-channel=overriding-the-channel-with-af_channel h_01_default-channel-classification=default-channel-classification" />

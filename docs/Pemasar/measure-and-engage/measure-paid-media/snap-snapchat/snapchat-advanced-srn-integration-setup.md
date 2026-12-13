@@ -354,7 +354,7 @@ Untuk menyelesaikan pengaturan, dua langkah diperlukan:
 
 1. Pemasang iklan harus mengaktifkan **Activate Partner** untuk Snapchat untuk mengaktifkan pengaturan parameter tab integrasi.  
    Untuk detail lebih lanjut tentang aktivasi mitra, silakan klik <Anchor target="_blank" href="/marketers/id/docs/partner-activation-deactivation">di sini</Anchor>.
-2. Pada dashboard agensi, di halaman konfigurasi Snapchat, area teks ID akun Snapchat diaktifkan seperti yang dilihat di bawah ini. Agensi dapat memasukkan hingga 50 ID akun Snapchat yang berbeda di area teks. Semua data atribusi konsekuen datang dari akun yang hanya tampak di bawah dashboard agensi setelah itu.[![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
+2. Pada dashboard agensi, di halaman konfigurasi Snapchat, area teks ID akun Snapchat diaktifkan seperti yang dilihat di bawah ini. Agensi dapat memasukkan hingga 50 ID akun Snapchat yang berbeda di area teks. Semua data atribusi konsekuen datang dari akun yang hanya tampak di bawah dashboard agensi setelah itu.![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
 
 > ❗️
 >
@@ -372,6 +372,8 @@ Untuk menyelesaikan pengaturan, dua langkah diperlukan:
   * Jenis sentuhan yang diatribusikan (tayangan)
   * Waktu sentuh yang dikaitkan (dilaporkan sebagai tanggal saja - "hh/bb/tttt")
   * Kampanye dilaporkan sebagai "terbatas"
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

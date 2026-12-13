@@ -14,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/id/sections/6551285343761-In-App-Event
 ---
+- [In-app event generator <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Rich in-app event—Tinjauan](/docs/in-app-events-overview)
 - [Rich in-app event—Struktur event](/docs/in-app-events-event-structure)
-- [In-app event generator <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API event server-ke-server untuk aplikasi seluler (S2S-seluler)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Bidang ID pengguna pelanggan/customer user ID field (CUID)](/docs/customer-user-id-field-cuid)
 - [\[Legacy\] Receipt validation for in-app purchases](/docs/legacy-receipt-validation-for-in-app-purchases)

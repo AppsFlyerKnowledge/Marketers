@@ -21,7 +21,8 @@ x-zendesk:
   locale: en-us
   section: Incrementality for remarketing
   section_id: 6551378485649
-  url: https://support.appsflyer.com/hc/en-us/articles/360009360978-Incrementality-for-remarketing-overview
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360009360978-Incrementality-for-remarketing-overview
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -190,7 +191,7 @@ Use Incrementality raw data reports to analyze the interaction of users with rem
   * Via <Anchor target="_blank" href="/marketers/id/docs/data-locker-for-marketers">Data Locker</Anchor>
   * Data freshness: daily 19:00-23:00 UTC
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V/view?usp=drive_link">Download example Incrementality raw data files</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1JwSdVfGHvsGLknWBSbNyuhDVqo-kpZ0V">Download example Incrementality raw data files</Anchor>
 
 <div id="available-reports" />
 

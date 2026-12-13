@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-03-25T06:20:28Z'
-  edited_at: '2026-06-16T12:08:48Z'
+  edited_at: '2026-11-22T10:37:30Z'
   id: 23593013687185
   locale: en-us
   section: 3rd-party platforms
@@ -31,7 +31,7 @@ x-zendesk:
 There are two available integration methods with Xsolla:
 
 * [Tech partner integration](#setting-up-the-tech-partner-integration): This integration enables Xsolla to send Web Shop purchases and revenue as mobile in-app events, thereby enhancing the mobile app campaign ROAS and LTV beyond the standard App store purchases.
-* [PBA Web SDK integration](#setting-up-the-pba-web-sdk-integration): This integration enables Xsolla to send Web Shop purchases and revenue as web events, allowing AppsFlyer to measure the performance of web campaigns, sending game users directly to the Web Shop.
+* [Web integration](#setting-up-the-web-integration): This integration enables Xsolla to send Web Shop visits, purchases, and revenue to your AppsFlyer website app, so AppsFlyer can measure the performance of web campaigns that send game users directly to the Web Shop.
 
 **Prerequisites:**
 
@@ -129,33 +129,36 @@ Permissions aren't available for Xsolla.
 
 </Accordion>
 
-## Setting up the PBA Web SDK integration
+## Setting up the Web integration
 
-This integration enables present LTV (Lifetime Value) data and insights for analyzing app performance within the PBA dashboard.
+This integration measures Web Shop visits and purchases, attributes them to your web campaigns, and shows them in the Web Performance Measurement reports.
+
+> 🚧 **Important**
+>
+> People-Based Attribution (PBA) is being deprecated on November 30, 2026, and replaced by <Anchor target="_blank" href="/marketers/id/docs/web-performance-measurement-overview">Web Performance Measurement</Anchor>. If you already use the PBA Web SDK integration with Xsolla, follow [Migrating an existing PBA integration](#migrating-an-existing-pba-integration) below.
+
+### Setting up the Web SDK integration
 
 **To set up the integration:**
 
-1. **In AppsFlyer:** <Anchor target="_blank" href="/marketers/id/docs/adding-an-app-to-appsflyer?query=adding%20an%20app">Add the Xsolla app</Anchor>. Select <Anchor target="_blank" href="/marketers/id/docs/adding-an-app-to-appsflyer#web-pba">Web (PBA)</Anchor> as the platform, and enter the following details:
-   * Use your Web Shop domain as the web app URL. For example, if your Web Shop domain is [www.webshop.com,](http://www.webshop.com,) use this as your web app URL.
-   * Use any value as the app name.
-2. **In AppsFlyer:** <Anchor target="_blank" href="/marketers/id/docs/pba-brand-bundles-and-settings#add-brand-bundle">Add the Xsolla bundle</Anchor> with the following details:
-   1. Enter any bundle name as the bundle name.
-   2. Select the web app you created in the previous step as the web app of the bundle.
-3. **In Xsolla:** Connect AppsFlyer with your Xsolla Publisher Account:
+1. **In AppsFlyer:** <Anchor target="_blank" href="/marketers/id/docs/adding-an-app-to-appsflyer#web">Add a website app</Anchor>.
+   1. Use your Web Shop domain as the website URL. For example, if your Web Shop domain is www.webshop.com, use it as the website URL.
+   2. Follow the full <Anchor target="_blank" href="/marketers/id/docs/onboard-web-performance-measurement">onboarding steps</Anchor>.
+2. **In AppsFlyer:** Copy the <Anchor target="_blank" href="/marketers/id/docs/integrate-appsflyer-web-sdk#1-obtain-your-keys">**Web SDK ID**</Anchor> from the app settings page of the website app.
+3. **In Xsolla:** Connect AppsFlyer to your Xsolla Publisher Account:
    1. Open your project in your <Anchor target="_blank" href="https://publisher.xsolla.com/">Publisher Account</Anchor>.
    2. Select your site and click **Configure**.
    3. On the **Site settings** tab, go to the **Apps** section.
    4. In the **AppsFlyer** block, click **Connect**.  
       <Image align="center" alt="xsolla-connect.jpg" src="https://files.readme.io/e29b2444769092cc6ea8e6b0fe0cf7753b65c6d5eef5770b920d5604f922d6c0-28569784464913.jpg" />
-   5. In the **AppsFlyer Dev Key** field, enter the AppsFlyer Web developer key. See below how to [find this key in AppsFlyer](/docs/xsolla-integration-with-appsflyer#finding-the-web-dev-key-in-appsflyer).
+   5. In the **AppsFlyer Dev Key** field, paste the **Web SDK ID** you copied in step 2.
    6. Click **Connect**.
 
-#### Finding the Web dev key in AppsFlyer
+### Migrating an existing PBA integration
 
-1. From the **My apps** page, click **View brand bundles**.
-2. Click the Copy icon on the Xsolla bundle row.
+If Xsolla is already connected with your PBA web Dev Key, you keep the same Dev Key and don't need to change anything in Xsolla.
 
-<Image align="center" alt="xsolla-brand-bundle2.jpg" src="https://files.readme.io/9cb6a9e872e482f7e426aea7e615afb1f91017c569e7cd67286cdb946d9d2445-26923253273361.jpg" />
+**In AppsFlyer:** When you <Anchor target="_blank" href="/marketers/id/docs/adding-an-app-to-appsflyer#web">add a website app</Anchor>, in the **Web SDK ID** field, select your existing web Dev Key (the one entered in Xsolla).
 
 ## Identifying Xsolla's events in AppsFlyer
 
@@ -168,10 +171,11 @@ Xsolla sends AppsFlyer 2 in-app events:
 
 Both events are part of the mobile app in-app events.
 
-### Web SDK Integration:
+### Web Performance Measurement integration:
 
-Xsolla sends AppsFlyer multiple web events, customized to the specific advertiser activity. The most important one is named "PURCHASE" and contains revenue.  
-Xsolla's web events will appear in PBA's web attribution and raw "Web events" DataLocker reports.
+Xsolla sends AppsFlyer Web Shop visits and multiple web events, customized to the specific advertiser activity. The most important one is named "PURCHASE" and contains revenue.
+
+Xsolla's visits and events appear in the Web Performance Measurement dashboard of your website app, and in the <Anchor target="_blank" href="/marketers/id/docs/export-web-performance-measurement-report-data-from-data-locker">End User Events report in Data Locker</Anchor>.
 
 <div id="traits-and-limitations" />
 
@@ -185,4 +189,4 @@ PC / Console support - the AppsFlyer integration with Xsolla does not support PC
 >
 > * <Anchor target="_blank" href="https://developers.xsolla.com/solutions/web-shop/analytics/appsflyer/">Xsolla documentation</Anchor>
 
-<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=important h_01J3DB8MCNQKKKCV1M39KN7Q0H=integration-types setting-up-xsolla=setting-up-the-tech-partner-integration h_01HST42K52JKQ70F7Y5PHDZAZ5=setting-up-the-tech-partner-integration h_01HST42K52YZMTE3C2TBTK865M=integration-tab h_01HST42K52RCTSGRNRCJ1C70NP=activate-partner h_01HST42K52BBJ6JS5KM0WCN6CF=advanced-privacy h_01HST47F5BXWV5W8BNHS9M2MTN=default-postbacks inapp-event-postbacks=in-app-event-postbacks h_01H9FKEAV3GG6X17X3NCCSWJAS=in-app-event-postbacks h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab h_01J3DEZZHDPSRZRXDV6FD4HY6Q=setting-up-the-pba-web-sdk-integration h_01J3F247QEAFGRW7CEP941KZE9=finding-the-web-dev-key-in-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=identifying-xsollas-events-in-appsflyer h_01JMHXS5MZ7B781WNNVYMDGGFY=tech-partner-s2s-integration h_01JMHXX7VBPPS7GQ0VBGWRPT7X=web-sdk-integration h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=see-also" />
+<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=important h_01J3DB8MCNQKKKCV1M39KN7Q0H=integration-types setting-up-xsolla=setting-up-the-tech-partner-integration h_01HST42K52JKQ70F7Y5PHDZAZ5=setting-up-the-tech-partner-integration h_01HST42K52YZMTE3C2TBTK865M=integration-tab h_01HST42K52RCTSGRNRCJ1C70NP=activate-partner h_01HST42K52BBJ6JS5KM0WCN6CF=advanced-privacy h_01HST47F5BXWV5W8BNHS9M2MTN=default-postbacks inapp-event-postbacks=in-app-event-postbacks h_01H9FKEAV3GG6X17X3NCCSWJAS=in-app-event-postbacks h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab h_01M81DA102THXHZJ433JDP1WED=setting-up-the-web-integration h_01M81DA102CT8PD9SWWB3NXBGF=important-1 h_01M81DA1021HGD15W36C38G18R=setting-up-the-web-sdk-integration h_01M81DA102SKWV7NNDR3FH38VN=migrating-an-existing-pba-integration h_01JMHXRGB60RVZ399FNHS18ZHZ=identifying-xsollas-events-in-appsflyer h_01JMHXS5MZ7B781WNNVYMDGGFY=tech-partner-s2s-integration h_01M81DA102SJ4P6F9P3Q9HMGQA=web-performance-measurement-integration h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=see-also" />

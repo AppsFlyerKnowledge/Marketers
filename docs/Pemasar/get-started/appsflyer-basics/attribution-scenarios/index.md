@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/id/sections/6551328497041-Skenario-atribusi
 ---
-- [Panduan mulai cepat &amp; Pertanyaan Umum (FAQ) untuk iOS 14, ATT, dan SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
-- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
+- [Panduan mulai cepat & Pertanyaan Umum (FAQ) untuk iOS 14, ATT, dan SKAN <span class="af-star">★</span>](/docs/about-att-and-skan)
 - [Menyiapkan atribusi Android multi-toko  <span class="af-star">★</span>](/docs/set-up-multi-store-android-attribution)
+- [Privacy-preserving campaign measurement](/docs/privacy-preserving-campaign-measurement)
 - [Atribusi perujuk pramuat AppsFlyer](/docs/set-up-appsflyer-preload-referrer-attribution)
 - [Measure attribution in the Chinese domestic market](/docs/measure-attribution-in-the-chinese-domestic-market)
 - [Measure preload campaigns with Google Play Install](/docs/measure-preload-campaigns-with-google-play-install)

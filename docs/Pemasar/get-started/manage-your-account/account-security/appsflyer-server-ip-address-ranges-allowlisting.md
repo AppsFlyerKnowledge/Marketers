@@ -23,7 +23,8 @@ x-zendesk:
   locale: en-us
   section: Account security
   section_id: 6551173202065
-  url: https://support.appsflyer.com/hc/en-us/articles/207447093-AppsFlyer-server-IP-address-ranges-allowlisting
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/207447093-AppsFlyer-server-IP-address-ranges-allowlisting
 ---
 > **At a glance:** AppsFlyer IP addresses used for outgoing API requests.
 
@@ -47,7 +48,7 @@ Allowlisted addresses use the following CIDR blocks:
 
 ### Uploading Audiences
 
-If you use network perimeter devices such as firewalls and proxy servers, you must ask your security team to allowlist AppsFlyer IP addresses as listed in this [IP allowlist for Audiences](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk).
+If you use network perimeter devices such as firewalls and proxy servers, you must ask your security team to allowlist AppsFlyer IP addresses as listed in this [IP allowlist for Audiences](https://drive.google.com/uc?export=download&id=1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479).
 
 Learn more about <Anchor target="_blank" href="/marketers/id/docs/audiences-guide">Audiences</Anchor>.
 

@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/id/sections/6551026275217-Analisis-ROI
 ---
-- [Agregasi biaya](/docs/cost-aggregation)
 - [Ringkasan](/docs/overview-analyze-roi)
+- [Agregasi biaya](/docs/cost-aggregation)
 - [Analisis pendapatan](/docs/revenue-analysis)

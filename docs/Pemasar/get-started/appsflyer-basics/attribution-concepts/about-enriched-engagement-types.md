@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-21T13:45:23Z'
-  edited_at: '2026-07-09T14:27:40Z'
+  edited_at: '2026-11-25T13:36:25Z'
   id: 21837486015889
   locale: en-us
   section: Attribution concepts
@@ -64,12 +64,12 @@ The table below lists networks that are qualified by AppsFlyer to report `engage
 
 | **Ad Network** | **Engaged views** | **Engaged clicks** |
 | --- | --- | --- |
-| facebook\_int | Yes |  |
+| facebook\_int | Yes | Yes |
 | googleadwords\_int | Yes |  |
 | tiktokglobal\_int* | Yes | Yes |
 | twitter\_int | Yes | Yes |
+| amazondsp\_int | Yes |  |
 | snapchat\_int | Yes | Yes |
-| bytedanceglobal\_int | Yes | Yes |
 | aarki\_int | Yes | Yes |
 | adjoe\_int |  | Yes |
 | appier\_int | Yes | Yes |
