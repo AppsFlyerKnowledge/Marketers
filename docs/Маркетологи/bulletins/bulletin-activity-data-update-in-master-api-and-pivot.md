@@ -5,7 +5,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-08-17T07:26:26Z'
-  edited_at: '2026-10-19T14:37:42Z'
+  edited_at: '2026-12-03T14:15:26Z'
   id: 49896622875537
   locale: ru
   section: Bulletins

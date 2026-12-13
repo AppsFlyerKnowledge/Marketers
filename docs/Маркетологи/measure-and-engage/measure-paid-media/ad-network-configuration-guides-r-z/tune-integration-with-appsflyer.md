@@ -92,7 +92,7 @@ x-zendesk:
 
 ### Шаг 2. Настройте ссылку атрибуции
 
-1. Перейдите на вкладку Attribution link и скопируйте только параметры ссылки в разделе **Click attribution link** , как показано ниже.[![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
+1. Перейдите на вкладку Attribution link и скопируйте только параметры ссылки в разделе **Click attribution link** , как показано ниже.![](https://files.readme.io/51bb21c2fe4bd82965f30909fe5ed4ae6c5b906972789b143755982ea8b73f6e-4406164987537.png)
 2. Добавьте скопированные параметры в вашу брендированную ссылку.
 
    <div id="example" />

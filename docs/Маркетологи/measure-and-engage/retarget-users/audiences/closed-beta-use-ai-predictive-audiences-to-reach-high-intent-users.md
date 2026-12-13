@@ -41,7 +41,7 @@ x-zendesk:
 
 ## Создать прогнозируемую аудиторию
 
-<div id="prerequisites" />
+<div id="warning" />
 
 ### Требования
 

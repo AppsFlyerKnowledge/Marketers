@@ -99,16 +99,18 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 7. В столбце **включая** выберите, отправлять ли события с их значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">Данные для включения в постбэки</Anchor>.
 8. [Необязательно] Нажмите значок **Добавить условие**, чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
 
+   <div id="note-3" />
+
+   <div id="note-2" />
+
+   <div id="note-1" />
+
    > 📘 **Примечание**
    >
    > * Если вы настраиваете событие покупки, установите в столбце **включая** значение **Значения и выручка**. При выборе любого другого варианта отправка постбэка завершится с ошибкой.
    > * Сейчас включить доход можно только для события покупки.
 
 9. Нажмите **Сохранить интеграцию**.
-
-<div id="note-2" />
-
-<div id="note-1" />
 
 > 📘 **Note**
 >
@@ -170,7 +172,7 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
    https://www.example.com?pid=snapweb_int&c={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adSet.name}}&af_adset_id={{adSet.id}}&af_ad={{creative.name}}&af_ad_id={{ad.id}}&af_channel={{site_source_name}}
    ```
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **Примечание**
 >

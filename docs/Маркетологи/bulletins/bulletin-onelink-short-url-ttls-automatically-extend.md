@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Link Management
   created_at: '2022-03-10T11:17:11Z'
-  edited_at: '2026-10-19T14:40:14Z'
+  edited_at: '2026-12-03T14:17:51Z'
   id: 4667188714001
   locale: ru
   section: Bulletins

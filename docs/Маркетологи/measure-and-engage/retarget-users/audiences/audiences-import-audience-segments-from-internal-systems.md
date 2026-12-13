@@ -156,8 +156,8 @@ x-zendesk:
 
 **Примеры CSV файлов:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">новый-импорт-android-пример.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">новый-импорт-ios-пример.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ">новый-импорт-android-пример.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z">новый-импорт-ios-пример.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**Чтобы создать и импортировать новую аудиторию с помощью CSV файла:**
 

@@ -127,6 +127,8 @@ AppsFlyer MCP поддерживает два метода аутентифик�
 8. В разделе «Коннекторы» нажмите **Подключить** рядом с соединением AppsFlyer.
 9. Войдите в AppsFlyer, когда появится соответствующее сообщение.
 
+<div id="note-2" />
+
 <div id="test-the-claude-connection" />
 
 #### Протестируйте подключение к Claude
@@ -134,8 +136,6 @@ AppsFlyer MCP поддерживает два метода аутентифик�
 1. В любом окне чата кликните на кнопку настроек.   
    <Image align="center" alt="" src="https://files.readme.io/5f27783a0743f9005c5df4f580455777aa3ef612feb220d1058664ee63431cf3-46334217789073.png" width="25%" />
 2. Если AppsFlyer MCP был настроен правильно, инструменты AppsFlyer появятся в меню.
-
-<div id="note-2" />
 
 > 📘 **Примечание**
 >
@@ -500,9 +500,41 @@ AppsFlyer MCP предоставляет набор инструментов и 
 
 **Ожидаемый ответ ИИ:** ИИ выполняет сравнение показателей удержания D1 за неделю, сгруппированных по медиаисточникам.
 
+<div id="h_break-down-integrations-by-partner-type" />
+
+<div id="h_audit-forgotten-configurations" />
+
+<div id="h_verify-a-partner-before-launch" />
+
+<div id="h_watch-for-new-integrations" />
+
+<div id="h_check-configuration-consistency-across-apps" />
+
+<div id="h_check-portfolio-integration-hygiene" />
+
+<div id="h_automate-partner-integration-checks" />
+
 <div id="h_01M6DQ8W2JQ9ECH5VEZPRT7221" />
 
+<div id="h_protect360-detection-analytics" />
+
 <div id="h_analyze-creative-performance" />
+
+<div id="h_analyze-web-performance" />
+
+<div id="note-6" />
+
+<div id="attribution-spoofing" />
+
+<div id="tagged-detections" />
+
+<div id="validation-rules-outcomes" />
+
+<div id="biggest-movers" />
+
+<div id="concentration-by-source" />
+
+<div id="fraud-composition" />
 
 <div id="note-5" />
 
@@ -639,8 +671,6 @@ AppsFlyer MCP предоставляет набор инструментов и 
 <div id="audiences-management" />
 
 <Accordion title="Управление аудиториями">
-
-<div id="note-6" />
 
 ### Управление аудиториями
 

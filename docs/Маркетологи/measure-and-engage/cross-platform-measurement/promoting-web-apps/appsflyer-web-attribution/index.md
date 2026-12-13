@@ -11,6 +11,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/43560690387729
 ---
+- [Свяжите активность на сайте с пользователем мобильного приложения до входа в систему](/docs/connect-website-activity-to-a-mobile-app-user-before-sign-in)
+- [Веб-интеграции: постбэки и стоимость, измерение кликов и показов](/docs/web-integrations-postbacks-and-cost-clicks-and-impressions-measurement)
 - [Web Performance Measurement — обзор](/docs/web-performance-measurement-overview)
 - [Миграция с PBA на Web Performance Measurement](/docs/migrate-from-pba-to-web-performance-measurement)
 - [Начало работы с Web Performance Measurement](/docs/onboard-web-performance-measurement)

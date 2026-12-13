@@ -693,7 +693,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 
 1. В Cyberduck нажмите Action (Действие).
 2. Выберите **Новая закладка**. Откроется окно.
-3. В первом поле (отмеченном [1] на скриншоте ниже) выберите **Amazon S3.** [![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
+3. В первом поле (отмеченном [1] на скриншоте ниже) выберите **Amazon S3.** ![DataDuckSmall2.png](https://files.readme.io/a2aba523ca9489315260f34c6c42571f67d37f7985d0f18b1eb0ed2a95b4b4ad-32966274482705.png)
 4. Заполните поля следующим образом:
    * **Псевдоним:** Произвольный текст.
    * **Сервер:** s3.amazonaws.com
@@ -718,7 +718,7 @@ aws s3 cp s3://af-ext-reports/<home-folder>/data-locker-hourly/t=installs/dt=202
 **Чтобы настроить браузер Amazon S3**:
 
 1. В браузере S3 нажмите **Accounts (Аккаунты)** > **Add** **New Account (Добавить новый аккаунт)**.  
-   Открывается окно Добавить новый аккаунт. [![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
+   Открывается окно Добавить новый аккаунт. ![mceclip0.png](https://files.readme.io/f7ea8b02f27a5e7eaf89b578b177a9e1a9f34273eaa41d41652156a6dbb23d5c-32966274485009.png)
 2. Заполните поля следующим образом:
    * **Account Name (Имя учетной записи):** произвольный текст.
    * **Access Key ID (Ключ доступа):** скопируйте ключ доступа AWS, как он отображается на панели учетных данных в AppsFlyer.

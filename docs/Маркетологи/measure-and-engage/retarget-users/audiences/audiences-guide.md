@@ -254,7 +254,7 @@ x-zendesk:
 1. В левой панели AppsFlyer перейдите в раздел **Вовлечение** > **Аудитории**.
 2. На вкладке **Audiences** выберите аудиторию.
 3. Перейдите на вкладку **Подключить**.  
-   [![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png)](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) The current settings display:
+   ![audience_split_1200px.png](https://files.readme.io/1a9decaea5f77ec36c111a132c12733cfa44bb1e87c6515e71843e6c7fcabfee-46335667595281.png) The current settings display:
    * На панели справа вверху отображается приблизительная общая аудитория и размеры загрузки (для всех партнеров).
    * Внизу справа представлена визуализация:
      * Приблизительный размер загрузки для каждого партнера

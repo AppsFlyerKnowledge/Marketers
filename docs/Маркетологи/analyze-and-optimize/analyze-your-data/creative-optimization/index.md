@@ -15,10 +15,11 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/4419063475217
 ---
+- [\[Бета\] Оптимизация креативов с AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Оптимизация креативов. Руководство по онбордингу](/docs/creative-optimization-onboarding-guide)
 - [Руководство по оптимизации креативов](/docs/creative-optimization-guide)
 - [Оптимизация креативов – обзорный дэшборд](/docs/creative-optimization-overview-dashboard)
-- [Оптимизация креативов – ИИ-дэшборд Discovery](/docs/creative-optimization-discovery-ai-dashboard)
+- [ИИ-дэшборд оптимизации креативов Discovery](/docs/creative-optimization-discovery-ai-dashboard)
 - [Оптимизация креативов — партнерские интеграции](/docs/creative-optimization-partner-integrations)
 - [Управление креативами](/docs/creative-management)
-- [Оптимизация креативов — ETL-отчетность](/docs/creative-optimization-etl-reporting)
+- [Отчетность ETL по оптимизации креативов](/docs/creative-optimization-etl-reporting)

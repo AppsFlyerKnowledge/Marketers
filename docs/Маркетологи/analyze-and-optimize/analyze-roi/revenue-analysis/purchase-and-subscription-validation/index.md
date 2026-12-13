@@ -15,4 +15,4 @@ x-zendesk:
 - [О валидации чека](/docs/about-receipt-validation)
 - [Настройка валидации чека](/docs/set-up-receipt-validation)
 - [О выручке магазина ROI360](/docs/about-roi360-store-revenue)
-- [Доход магазина ROI360](/docs/set-up-roi360-store-revenue)
+- [Выручка магазина ROI360](/docs/set-up-roi360-store-revenue)

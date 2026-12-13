@@ -276,6 +276,8 @@ Amazon Ads обновляет свою политику согласия пол�
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/send-consent-for-dma-compliance">Отправьте согласие DMA через SDK AppsFlyer</Anchor>
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/s2s-events-api3-overview">Отправить согласие на DMA через AppsFlyer S2S</Anchor> (поиск по `consent_data`)
 
+<div id="note-6" />
+
 <div id="traits-and-limitations" />
 
 ## Характеристики и ограничения

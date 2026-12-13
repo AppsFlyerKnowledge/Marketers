@@ -14,5 +14,5 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551212604305
 ---
-- [Интеграция Google Платформы для маркетинга — Display &amp; Video 360 (DV360)](/docs/google-marketing-platform-display-video-360-dv360-integration)
+- [Интеграция Google Платформы для маркетинга — Display & Video 360 (DV360)](/docs/google-marketing-platform-display-video-360-dv360-integration)
 - [Пример использования  Google Платформы для маркетинга (GMP) для измерения трафика от третьих сторон в Менеджере кампаний 360 (CM360)](/docs/gmp-use-case-of-traffic-measurement-from-3rd-parties-in-cmp360)

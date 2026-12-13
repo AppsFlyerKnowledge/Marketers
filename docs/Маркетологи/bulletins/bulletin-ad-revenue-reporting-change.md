@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2020-05-05T15:30:21Z'
-  edited_at: '2026-10-19T14:40:46Z'
+  edited_at: '2026-12-03T14:18:23Z'
   id: 360007980057
   locale: ru
   section: Bulletins

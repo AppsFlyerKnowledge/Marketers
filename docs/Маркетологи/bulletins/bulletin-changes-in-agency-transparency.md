@@ -18,7 +18,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2023-06-11T12:30:46Z'
-  edited_at: '2026-10-19T14:39:43Z'
+  edited_at: '2026-12-03T14:17:22Z'
   id: 16065571938961
   locale: ru
   section: Bulletins

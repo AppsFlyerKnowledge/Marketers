@@ -19,7 +19,7 @@ x-zendesk:
 - [\[Бета-версия\] Атрибуция кроссплатформенного повторного вовлечения пользователей](/docs/beta-user-based-cross-platform-re-engagement-attribution)
 - [Обмен данными Advanced-Matching](/docs/advanced-matching-data-sharing)
 - [Уникальные пользователи](/docs/unique-users)
-- [\[WIP\] Об атрибуции органического поиска и органических ответов ИИ](/docs/about-organic-search-and-organic-ai-answers-attribution)
+- [Об атрибуции органического поиска и органических ответов ИИ](/docs/about-organic-search-and-organic-ai-answers-attribution)
 - [Настройка атрибуции повторного вовлечения для органического поиска (SEO) и органических ответов ИИ (AEO)](/docs/set-up-organic-search-seo-and-organic-ai-answers-aeo-re-engagement-attribution)
 - [Глоссарий базы знаний AppsFlyer](/docs/appsflyer-knowledge-base-glossary)
 - [Настройка окон атрибуции](/docs/set-up-lookback-windows)

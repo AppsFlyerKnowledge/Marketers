@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551015977105
 ---
+- [Резидентность хранения данных: выберите, где хранятся данные вашего приложения](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
 - [Применяйте настройки одновременно для нескольких приложений](/docs/apply-settings-to-multiple-apps-at-once)
 - [Изменение настроек валюты приложения](/docs/changing-app-currency-settings)
 - [Линейка продуктов: группировка приложений для кроссплатформенной атрибуции](/docs/product-line-group-apps-for-cross-platform-attribution)

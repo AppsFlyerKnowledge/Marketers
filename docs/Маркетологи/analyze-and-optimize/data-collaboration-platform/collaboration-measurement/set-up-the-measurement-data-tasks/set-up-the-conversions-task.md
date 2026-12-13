@@ -196,7 +196,7 @@ x-zendesk:
    >
    > Если кампания объединена с off-site-кампанией и вы сопоставляете поле (например, идентификатор события), которое уже сопоставлено в off-site-канале, появится запрос **Override field?** сообщение. Кликните **Yes, continue** , чтобы подтвердить и применить сопоставление ко всем каналам.
 
-4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created**.[<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />](https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png)
+4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created**.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.33%" />
 
 </Accordion>
 

@@ -86,6 +86,14 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
 
 <Image align="center" alt="default_postbacks.png" src="https://files.readme.io/d78c2e8335e80c3a1b18b57ba3b2974ffd5622a3728c85b6ecd89569b48e905b-14963640623505.png" />
 
+<div id="migrating-an-existing-pba-integration" />
+
+<div id="setting-up-the-web-sdk-integration" />
+
+<div id="important-1" />
+
+<div id="setting-up-the-web-integration" />
+
 <div id="in-app-event-postbacks" />
 
 #### Постбэки по внутренним событиям приложения
@@ -141,8 +149,6 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
 
 </Accordion>
 
-<div id="setting-up-the-pba-web-sdk-integration" />
-
 ## Настройка интеграции веб-SDK PBA
 
 Эта интеграция позволяет представлять текущие данные LTV (пожизненной ценности) и аналитические данные для анализа эффективности приложения на дэшборде PBA.
@@ -164,8 +170,6 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
    5. В поле **Ключ разработчика AppsFlyer** введите ключ веб-разработчика AppsFlyer. Смотрите ниже, как [найти этот ключ в AppsFlyer](/docs/xsolla-integration-with-appsflyer#как-найти-ключ-веб-разработчика-в-appsflyer).
    6. Нажмите **Подключить**.
 
-<div id="finding-the-web-dev-key-in-appsflyer" />
-
 #### Как найти ключ веб-разработчика в AppsFlyer
 
 1. На странице **Мои приложения** нажмите **Посмотреть пакеты бренда**.
@@ -177,6 +181,8 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
 
 ## Идентификация событий Xsolla в AppsFlyer
 
+<div id="web-performance-measurement-integration" />
+
 <div id="tech-partner-s2s-integration" />
 
 ### Интеграция с технологическими партнерами (S2S):
@@ -187,8 +193,6 @@ Xsolla отправляет AppsFlyer два внутренних события
 * **xsolla-billing-return** – возврат купленного товара
 
 Оба события относятся к внутренним событиям мобильного приложения.
-
-<div id="web-sdk-integration" />
 
 ### Интеграция веб-SDK:
 

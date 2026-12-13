@@ -105,7 +105,9 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
    * **Все медиаисточники, включая органические** — чтобы отправлять все события независимо от источника атрибуции.
 7. В столбце **включая** выберите, будут ли события отправляться со значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">Данные для включения в постбэки</Anchor>.
 
-   <div id="note-1" />
+   <div id="note-3" />
+
+   <div id="note-2" />
 
    > 📘 **Примечание**
    >
@@ -115,7 +117,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 8. [Необязательно] Нажмите значок **Добавить условие**, чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
 9. Нажмите **Сохранить интеграцию**.
 
-<div id="note-2" />
+<div id="note-1" />
 
 > 📘 **Note**
 >
@@ -168,7 +170,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 | `af_ad` | `__cid_name__` |
 | `af_ad_id` | `__cid__` |
 
-   <div id="note-3" />
+   <div id="note-4" />
 
    > 📘 **Примечание**
    >
@@ -183,7 +185,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
    https://www.example.com?pid=tiktokweb_int&c=__campaign_name__&af_c_id=__campaign_id__&af_adset=__aid_name__&af_adset_id=__aid__&af_ad=__cid_name__&af_ad_id=__cid__
    ```
 
-   <div id="note-4" />
+   <div id="note-5" />
 
    > 📘 **Примечание**
    >

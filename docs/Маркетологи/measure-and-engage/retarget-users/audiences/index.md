@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551336428945
 ---
-- [Руководство по ознакомлению с аудиториями](/docs/audiences-onboarding-guide)
 - [Руководство по аудиториям <span class="af-star">★</span>](/docs/audiences-guide)
+- [Руководство по ознакомлению с аудиториями](/docs/audiences-onboarding-guide)
 - [\[Закрытая бета-версия\] Используйте ИИ-предиктивные аудитории для привлечения пользователей с высоким намерением](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
 - [Политика идентификаторов пользователей в аудиториях](/docs/audiences-user-identifier-policy)
 - [Аудитории – подключение партнёров](/docs/audiences-partner-connections)

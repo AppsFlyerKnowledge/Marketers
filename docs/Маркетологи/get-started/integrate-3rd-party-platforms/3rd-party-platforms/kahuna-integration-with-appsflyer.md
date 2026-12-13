@@ -104,7 +104,7 @@ NSString *kahunaDeviceID = [Kahuna getKahunaDeviceId];
 
 **Секретный ключ Kahuna, Staging и Production**
 
-Kahuna подключается к AppsFlyer с помощью уникального секретного ключа. Если у вас его ещё нет, для продолжения интеграции необходимо получить его у Kahuna или выполнить следующие шаги. [![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
+Kahuna подключается к AppsFlyer с помощью уникального секретного ключа. Если у вас его ещё нет, для продолжения интеграции необходимо получить его у Kahuna или выполнить следующие шаги. ![](https://files.readme.io/941ce1b787ab4c34a502f254f7ec3ec8da356a05c99625f5e60e54b0da1f06b6-360002216249.png)
 
 <div id="obtaining-the-kahuna-secret-key" />
 

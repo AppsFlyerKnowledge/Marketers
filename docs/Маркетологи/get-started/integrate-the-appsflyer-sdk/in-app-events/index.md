@@ -14,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551285343761
 ---
+- [Генератор внутренних событий приложения <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Внутренние события приложения — Обзор](/docs/in-app-events-overview)
 - [События в приложении — Структура событий](/docs/in-app-events-event-structure)
-- [Генератор внутренних событий приложения <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API событий от сервера к серверу для мобильных приложений (S2S-mobile)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Поле идентификатора пользователя клиента (CUID)](/docs/customer-user-id-field-cuid)
 - [\[Устарело\] Валидация чека для покупок в приложениях](/docs/legacy-receipt-validation-for-in-app-purchases)

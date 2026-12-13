@@ -14,10 +14,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551947798801
 ---
+- [Обзор](/docs/overview)
+- [Кроссплатформенные отчёты](/docs/cross-platform-reports)
+- [Платформы](/docs/platforms)
 - [Продвижение приложений для CTV](/docs/promoting-ctv-apps)
 - [Продвижение приложений для консоли](/docs/promoting-console-apps)
 - [Продвижение приложений для ПК](/docs/promoting-desktop-apps)
 - [Продвижение веб-приложений](/docs/promoting-web-apps)
-- [Обзор](/docs/overview)
-- [Кроссплатформенные отчёты](/docs/cross-platform-reports)
-- [Платформы](/docs/platforms)

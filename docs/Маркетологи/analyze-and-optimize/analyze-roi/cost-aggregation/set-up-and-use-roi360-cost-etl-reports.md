@@ -239,7 +239,7 @@ Cost ETL является частью ROI360 AppsFlyer и предоставл�
   * Локальное хранилище данных <Anchor target="_blank" href="/marketers/ru/docs/data-locker-cloud-service-setup#snowflake">Snowflake</Anchor>
 * Права администратора аккаунта AppsFlyer и доступ к интерфейсу AppsFlyer для завершения настройки Cost ETL.
 
-[**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) **Чтобы настроить Cost ETL:**
+**![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)** **Чтобы настроить Cost ETL:**
 
 1. В AppsFlyer в боковом меню выберите **Экспорт** **Cost ETL**.
 2. Выберите или настройте **подключение к данным**:

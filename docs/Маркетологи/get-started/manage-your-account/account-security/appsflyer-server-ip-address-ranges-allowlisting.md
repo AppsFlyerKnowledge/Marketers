@@ -53,7 +53,7 @@ x-zendesk:
 
 ### Загрузка аудиторий
 
-Если вы используете устройства защиты периметра сети, такие как межсетевые экраны и прокси-серверы, попросите службу безопасности внести IP-адреса из этого файла в список [разрешенных адресов AppsFlyer для аудиторий](https://drive.google.com/file/d/1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479/view?usp=drivesdk).
+Если вы используете устройства защиты периметра сети, такие как межсетевые экраны и прокси-серверы, попросите службу безопасности внести IP-адреса из этого файла в список [разрешенных адресов AppsFlyer для аудиторий](https://drive.google.com/uc?export=download&id=1ZvKxNt66IZPNyz9mL4eas6XLSyfXr479).
 
 Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide">аудиториях</Anchor>.
 

@@ -98,7 +98,7 @@ x-zendesk:
         3. Выберите приложение, для которого требуется получить ключ расшифровки.
         4. Перейдите в **Settings** (Настройки) > **Basic** (Основные) в левой части страницы.
 
-           [![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
+           ![FBUIforKey.png](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
         5. Прокрутите страницу до раздела **Android**. В нем под полем **Package Names** (Имена пакетов) вы увидите **ключ расшифровки для Install Referrer**. **Примечание**. Это тот же раздел, в котором вы настраивали имена пакетов и Google Play.
 
         **Чтобы включить механизм реферера в AppsFlyer:**

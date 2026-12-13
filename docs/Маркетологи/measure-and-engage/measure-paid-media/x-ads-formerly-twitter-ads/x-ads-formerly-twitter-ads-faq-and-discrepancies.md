@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:34:59Z'
-  edited_at: '2026-09-17T00:30:27Z'
+  edited_at: '2026-11-24T02:04:04Z'
   id: 4410464352017
   locale: ru
   section: X Ads (formerly Twitter Ads)
@@ -84,7 +84,6 @@ x-zendesk:
    <Image align="center" alt="twitter_assign_account2.PNG" src="https://files.readme.io/cd2aa0b7a700fd0eee8754ac850adb99cc22b1c42d0d94f18d31ca71901ff31f-50903273809937.png" />
 3. Затем Женя предоставляет @nivi доступ к своему аккаунту X Ads на правах администратора (Account administrator).  
 
-   <Image align="center" alt="twitter_edit_access_to_account.png" src="https://files.readme.io/d1f650ed870e9749984cae9ff2500859479981ae4a7cbd58f42163536f99226f-49929519902993.png" />
 4. Дженни входит в аккаунт AppsFlyer и переходит в раздел Active Integrations >> X Ads
 5. На этом этапе она видит в списке и свой аккаунт X Ads.
 6. Теперь она видит свой аккаунт X Ads и может настроить интеграцию. Администратор аккаунта может видеть все подключенные аккаунты X Ads.
