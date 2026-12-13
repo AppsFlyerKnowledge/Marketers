@@ -84,7 +84,7 @@ To request the transfer of one or more apps to another AppsFlyer account, start 
 7. Read and sign the terms and conditions.
    * You and the receiver are notified (via email) that the request has been submitted successfully.
    * You are notified (by popup) if the request requires handling by AppsFlyer.
-   * Apps appear on your **My apps** page as pending transfer to `<receiver email>`. At this stage, it is still possible to delete the request.[![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
+   * Apps appear on your **My apps** page as pending transfer to `<receiver email>`. At this stage, it is still possible to delete the request.![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
 
 </Accordion>
 

@@ -19,7 +19,8 @@ x-zendesk:
   locale: en-us
   section: Audiences
   section_id: 6551336428945
-  url: https://support.appsflyer.com/hc/en-us/articles/360013291857-Audiences-Import-audience-segments-from-internal-systems
+  url: >-
+    https://support.appsflyer.com/hc/en-us/articles/360013291857-Audiences-Import-audience-segments-from-internal-systems
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -138,8 +139,8 @@ If the consent fields are not filled in with values, they will be sent to Google
 
 **Example CSV files:**
 
-<Anchor target="_blank" href="https://drive.google.com/file/d/15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ/view?usp=drive_link">new-import-android-example.csv</Anchor>  
-<Anchor target="_blank" href="https://drive.google.com/file/d/1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z/view?usp=drive_link">new-import-ios-example.csv</Anchor>
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=15VdUYhcXqBJfaf32TI8XH9xBwt32eaDZ">new-import-android-example.csv</Anchor>  
+<Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1PR9myc0ac2F8EXOugWLJoo6NkKxIS9_Z">new-import-ios-example.csv</Anchor>
 
 <span id="01ECF4ZD0RB90HZC6ZFNTKMDSG"></span>**To create and import a new audience using a CSV file:**
 

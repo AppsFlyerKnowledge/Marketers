@@ -14,7 +14,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2025-09-09T10:46:09Z'
-  edited_at: '2026-08-06T06:38:18Z'
+  edited_at: '2026-12-07T11:54:45Z'
   id: 38874924986001
   locale: en-us
   section: Dashboards
@@ -129,6 +129,7 @@ You can group and filter Activity metrics using:
   * Agency
   * Site ID
   * Platform
+  * Platform group
   * Sub param 1
   * Source
   * Engagement type
@@ -147,24 +148,19 @@ You can group and filter Activity metrics using:
 
 | **Spec** | **Remark** |
 | --- | --- |
-| Data freshness | Real-time is not supported for Web, CTV, or PC and console apps for Cohort and Activity metrics.<br /><br />**Note:** LTV metrics for CTV and PC and console apps are available in real-time — this limitation applies to Activity and Cohort data only. |
 | Time granularity | For Web, CTV, and PC and console apps, Cohort and Activity data is available at daily granularity only. Weekly and monthly breakdowns aren't supported for these platforms. |
 | Ad revenue | Real-time data is not supported. |
 | Net revenue metrics - periods | Supported for Activity and Cohort metrics. Not supported for LTV. |
-| Net revenue metrics - data freshness | Real-time is not supported. Data is available starting the next day. |
 | Net revenue metrics - ad revenue | Ad revenue events are not included in net revenue metrics.<br /><br />**Tip:** To see net revenue that includes ad revenue, create a custom metric that adds ad revenue to net revenue, for example: Net revenue + Revenue (event: af\_ad\_revenue). See <Anchor target="_blank" href="/marketers/vi/docs/beta-set-up-custom-metrics-in-my-dashboards">Set up custom metrics in My Dashboards</Anchor>. |
 | Net revenue metrics - attribution source | Not supported for SKAN and SSOT. |
 | Net revenue metrics - platforms | Android and iOS (mobile) only. |
 | Timezones | All metrics are supported in local timezones except these that are UTC only:<ul><li>Active users last 31 days</li><li>DAU/MAU</li><li>Active users with a monthly grouping (MAU)</li></ul> |
 | Charts | Currently supports **DAU** in line or column format |
 | Widgets | KPI and table widgets support all Activity metrics. |
-| Daily data range | Limited to 62 days per view |
+| Daily data range | Limited to 90 days per view |
 | Uninstall events | Not included in Activity data |
 | Historical data | Up to 3 years (daily) |
 | Geo grouping | Based on geo at install time; limited to top 62 geos |
-| Session metrics | <ul><li>Activity data is unified for UA and retargeting from February 1, 2025</li><li>You can see a Retargeting view by filtering **Attribution type** values by **Re-engagements** and **Re-attributions**.</li></ul> |
-| Unified view metrics | All metrics are supported only in Unified view |
 | Unique Users from in-app events and Active Users | **Unique Users from in-app events** and **Active Users** in My Dashboards are based on a statistical estimation algorithm that reduces duplicate counting and provides a consistent view of user Activity. |
-| Active Users and Unique Users Actual | If the selected date range includes today and previous days, and the widget isn’t grouped by date, today’s data doesn’t appear. |
 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=note h_01K4Q11V7F3KCHT69SC90J54Q6=about-activity-metrics h_01K4Q11V7MV95K09VC3D0190V3=dashboard-information h_01K4Q11V7QY8DB1FNRG3AJBDWR=available-activity-metrics available-inapp-metrics=available-in-app-metrics h_01K4Q11V7Z4Y4TWT5E2J0354JA=available-in-app-metrics h_01K4Q11V86S336QH6ZG5XS5AWG=supported-filter-and-group-by-dimensions h_01K4Q11V8DCBT4CY5MJZ44X7SX=specifications-and-limitations" />

@@ -14,9 +14,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/vi/sections/6551285343761
 ---
+- [Trình tạo sự kiện trong ứng dụng <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [Sự kiện phong phú trong ứng dụng—Tổng quan](/docs/in-app-events-overview)
 - [Sự kiện phong phú trong ứng dụng—Cấu trúc sự kiện](/docs/in-app-events-event-structure)
-- [Trình tạo sự kiện trong ứng dụng <span class="af-star">★</span>](/docs/in-app-event-generator)
 - [API sự kiện máy chủ đến máy chủ dành cho thiết bị di động (S2S trên thiết bị di động)](/docs/server-to-server-events-api-for-mobile-s2s-mobile)
 - [Trường Customer User ID (CUID)](/docs/customer-user-id-field-cuid)
 - [\[Legacy\] Receipt validation for in-app purchases](/docs/legacy-receipt-validation-for-in-app-purchases)

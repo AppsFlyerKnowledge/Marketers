@@ -164,7 +164,7 @@ Phần này thảo luận cách thiết lập ứng dụng của bạn để h�
 #### Liên kết các miền nhấp chuột trong Xcode
 
 1. Trong Xcode, hãy nhấp vào dự án của bạn.
-2. Nhấp vào ***Capabilities***.[![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
+2. Nhấp vào ***Capabilities***.![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
 3. Bật ***Associated Domain***.
 4. Nhấp vào dấu + và thêm miền nhấp chuột của bạn. Ví dụ: applinks:click.example.com.
 

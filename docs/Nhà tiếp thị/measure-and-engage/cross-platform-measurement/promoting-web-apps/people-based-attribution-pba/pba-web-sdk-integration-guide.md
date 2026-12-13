@@ -734,7 +734,7 @@ Mã được cung cấp chỉ dành cho mục đích minh họa. Không sử d�
 
     <Image align="center" alt="gtm-create-variable.png" src="https://files.readme.io/2f38308b4e4b9f279420f0219b220f2796d337a39a79241861c3d31bdb442b24-360002899569.png" />
 3. Tạo một biến mới, đặt tên có ý nghĩa và chọn loại **All Elements**(Tất cả các Phần tử)  
-   [![gtm-checkout-all-elements.png](https://files.readme.io/1c370646a4c21dc0fcb8351c756a9fdc81a1a8039d0557b716bc8a4ae51a3fad-360002899589.png)](https://files.readme.io/1c370646a4c21dc0fcb8351c756a9fdc81a1a8039d0557b716bc8a4ae51a3fad-360002899589.png).
+   ![gtm-checkout-all-elements.png](https://files.readme.io/1c370646a4c21dc0fcb8351c756a9fdc81a1a8039d0557b716bc8a4ae51a3fad-360002899589.png).
 4. Trong cấu hình trình kích hoạt, hãy chọn **Some Clicks** (Một số Lượt nhấp), **Click Element** (Phần tử Nhấp) **phù hợp với Bộ chọn CSS** của #checkout.  
 
     <Image align="center" alt="gtm-checkout-click-elememt.png" src="https://files.readme.io/a101d6c27438d3e05eed9db7ea58b57df8bba9a92d4f9e30caee005366dbcf8c-360002903565.png" />
@@ -924,8 +924,8 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    Gửi email đến máy chủ nhằm mục đích nhận một CUID duy nhất.  
    Máy chủ phản hồi bằng một CUID duy nhất được gửi bằng phương thức setCustomerUserId().  
    Tiếp tục quy trình này để tạo trình kích hoạt và tab.
-3. Thêm thẻ mới để phân bổ các lượt đặt mua dài hạn sau khi tải trang cảm ơn.[![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
-4. Đặt tên riêng cho thẻ và chọn tùy chọn loại thẻ “Custom HTML” (HTML Tùy chỉnh)[![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
+3. Thêm thẻ mới để phân bổ các lượt đặt mua dài hạn sau khi tải trang cảm ơn.![](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
+4. Đặt tên riêng cho thẻ và chọn tùy chọn loại thẻ “Custom HTML” (HTML Tùy chỉnh)![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
 
    ```html
    <script>

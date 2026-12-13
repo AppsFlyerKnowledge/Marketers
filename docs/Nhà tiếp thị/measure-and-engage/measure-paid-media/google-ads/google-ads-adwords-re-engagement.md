@@ -93,7 +93,7 @@ Không cần thêm bất kỳ tham số bổ sung nào vào liên kết sâu (is
 
 </Accordion>
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
 <div id="dynamic-remarketing-and-shopping-campaigns" />
 

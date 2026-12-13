@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-09-09T13:03:19Z'
+  edited_at: '2026-11-25T13:54:26Z'
   id: 11904659502737
   locale: vi
   section: Amazon Ads
@@ -188,6 +188,8 @@ Chọn các quyền cho phép Amazon DSP có thể truy cập dữ liệu của 
 > * Tìm hiểu thêm về <Anchor target="_blank" href="/marketers/vi/docs/set-up-an-integrated-partner#permissions-tab">cấp quyền</Anchor>.
 
 </Accordion>
+
+<div id="note-6" />
 
 <div id="traits-and-limitations" />
 

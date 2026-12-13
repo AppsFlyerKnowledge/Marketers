@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/en-us/sections/6551336428945-Audiences
 ---
-- [Audiences onboarding guide](/docs/audiences-onboarding-guide)
 - [Audiences guide <span class="af-star">★</span>](/docs/audiences-guide)
-- [\[Closed beta\] Use AI Predictive Audiences to reach high-intent users](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
+- [Audiences onboarding guide](/docs/audiences-onboarding-guide)
+- [Use Predictive Audiences to reach high-intent users](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
 - [Audiences user identifier policy](/docs/audiences-user-identifier-policy)
 - [Audiences partner connections](/docs/audiences-partner-connections)
 - [Audiences - Import audience segments from internal systems](/docs/audiences-import-audience-segments-from-internal-systems)

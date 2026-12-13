@@ -19,7 +19,7 @@ x-zendesk:
     - Agencies
     - pm-guy-riesenberg
   created_at: '2026-09-09T09:10:13Z'
-  edited_at: '2026-09-23T10:38:40Z'
+  edited_at: '2026-11-26T07:50:43Z'
   id: 50696362899089
   locale: en-us
   section: Manage your apps
@@ -81,9 +81,9 @@ To access App Settings, from the side menu, select **Settings** > **App Settings
 | Trait | Description |
 | --- | --- |
 | <span id="supported-settings-ships-first"></span>Supported settings (available now) | <ul><li>Aggregated Advanced Privacy (iOS only)</li><li>Re-engagement attribution (iOS, Android)</li><li>Minimum time between re-engagement conversions (iOS, Android)</li><li>SEO Attribution (iOS, Android for enabling; any platform for disabling)</li><li>Mask IP addresses (all platforms except Web)</li><li>Loyal User Event (iOS, Android)</li><li>Minimum time between sessions (iOS, Android)</li></ul> |
-| <span id="supported-settings-coming-soon"></span>Supported settings (Coming soon) | These settings aren't supported for bulk changes yet. Coming soon:<ul><li>Re-attribution window (mobile, in days; website, in seconds — not combined in one action)</li><li>Probabilistic modeling (all platforms; requires fingerprinting to already be enabled)</li><li>Timezone (all platforms)</li><li>Currency (all platforms)</li><li>Uninstall measurement (iOS requires a P12 certificate already uploaded; Android requires Firebase already configured)</li><li>Reinstall detection (iOS, Android)</li></ul> |
+| <span id="supported-settings-coming-soon"></span>Supported settings (Coming soon) | These settings aren't supported for bulk changes yet. Coming soon:<ul><li>Re-attribution window (mobile, in days; website, in seconds — not combined in one action)</li><li>Probabilistic modeling</li><li>Timezone (all platforms)</li><li>Currency (all platforms)</li><li>Uninstall measurement (iOS requires a P12 certificate already uploaded; Android requires Firebase already configured)</li><li>Reinstall detection (iOS, Android)</li></ul> |
 | <span id="not-supported"></span>Not supported | SDK authentication (Dev key), App store country, Change app name, iOS uninstall certificate upload, and Firebase Project ID, and agency and partner seat settings. |
-| <span id="why-an-app-might-be-grayed-out"></span>Why an app might appear grayed out | A grayed-out app isn't eligible for this change at this specific attempt. One of the following reasons will be shown:<ul><li>**Platform mismatch:** the setting doesn't exist on that app's platform.</li><li>**Already set:** the app already has the value you're applying.</li><li>**Missing prerequisite:** for example, probabilistic modeling requires fingerprinting to already be on.</li><li>**Cooldown:** Timezone can't be changed again within two days of a prior change. The tooltip shows the date it becomes available again.</li><li>**No permission:** you don't have Manage access to App Settings for that app.</li></ul> |
+| <span id="why-an-app-might-be-grayed-out"></span>Why an app might appear grayed out | A grayed-out app isn't eligible for this change at this specific attempt. One of the following reasons will be shown:<ul><li>**Platform mismatch:** the setting doesn't exist on that app's platform.</li><li>**Already set:** the app already has the value you're applying.</li><li>**Missing prerequisite.**</li><li>**Cooldown:** Timezone can't be changed again within two days of a prior change. The tooltip shows the date it becomes available again.</li><li>**No permission:** you don't have Manage access to App Settings for that app.</li></ul> |
 | <span id="limits"></span>Limits | There's no practical limit on the number of apps you can include in a bulk change. |
 
 > 📄 **See also**

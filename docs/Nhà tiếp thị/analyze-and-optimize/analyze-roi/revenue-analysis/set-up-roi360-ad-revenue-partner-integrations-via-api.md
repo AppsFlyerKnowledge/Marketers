@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-10-16T14:53:47Z'
-  edited_at: '2025-04-05T11:17:41Z'
+  edited_at: '2026-11-19T09:47:03Z'
   id: 9901416616465
   locale: en-us
   section: Revenue analysis
@@ -24,58 +24,66 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **At a glance:** Configure ad revenue partner integrations for your AppsFlyer account or individual apps via API.
+> **At a glance:** Create, update, get, and delete ad revenue partner integrations for many apps at once, using the Ad Revenue Integrations API.
 
-## Ad revenue partner integration API
+> 📘 **Note**
+>
+> Requires ROI360.
 
-The ad revenue partner integration API is used to:
+## About the API
 
-* Set app-level ad revenue partner configurations for your entire account.
-* Get a list of current ad revenue partner configurations for your entire account.
+Use the Ad Revenue Integrations API to manage ad revenue integrations in bulk instead of one by one in the platform. With one API call you can:
 
-<div id="set-api" />
+* Create or update integrations for one or more apps and partners
+* Get the integrations of specific apps, or of all apps in your account
+* Delete integrations of specific apps, for all partners or only some of them
 
-<Accordion title="Set API">
+For each app and partner, you can set one integration type:
 
-**To set (configure) ad revenue partner integrations via API**:
+| Integration type (as in the platform) | API value | Partner credentials | Source event |
+| --- | --- | --- | --- |
+| Aggregate level via S2S API | `aggregate_s2s` | Required | Required |
+| Device-level via S2S API | `device_s2s` | Required | - |
+| Impression-level via SDK | `impression_sdk` | - | - |
+| Impression-level (via SDK) with device-level (via S2S API) | `impression_sdk_and_device_s2s` | Required | - |
 
-1. <Anchor target="_blank" href="/marketers/vi/docs/managing-appsflyer-tokens">Get your API V2 token</Anchor> from the AppsFlyer dashboard. Required for API authorization. **Note**: This must be done by the account admin.
-2. Prepare the parameters to include in the API request, as described in the table that follows.
-3. Give the parameter values your developer and tell them to follow the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_integrations">Set integrations API instructions</Anchor> in the dev hub.  
-   Integration takes effect at 00:00 UTC the following day.
+To learn more about each integration type, see <Anchor target="_blank" href="/marketers/vi/docs/roi360-guide-ad-revenue-attribution">Integration types for ad revenue attribution</Anchor>.
 
-#### Request parameters
+## Before you begin
 
-| Parameter | Description |
+* Get the API V2 token. Only the account admin can retrieve it. <Anchor target="_blank" href="/marketers/vi/docs/managing-appsflyer-tokens">Learn more</Anchor>
+* For each app, decide which partners and integration types you need. Not all partners support all integration types. See <Anchor target="_blank" href="/marketers/vi/docs/roi360-guide-ad-revenue-attribution#af-accordion-13">List of ad revenue integrated partners</Anchor>.
+* Get the API credentials from each partner. You don't need credentials for Impression-level via SDK.
+* For Aggregate level via S2S API, choose the source event (for example, `af_app_opened`). Ad revenue is recorded as `<source_event>_monetized`.
+
+## Set up integrations via API
+
+1. Prepare the list of integrations: app ID, partner, integration type, credentials, and source event (where required).
+2. Give your developer the API V2 token and this list.
+3. Ask your developer to follow the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/adrevenue-integrations-v2-overview">Ad Revenue Integrations API</Anchor> instructions in the DevHub. The credentials each partner needs are listed in <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/adrevenue-integrations-v2-credentials">Partner credentials</Anchor>.
+4. Check the integrations in AppsFlyer: **Settings** > **Revenue Settings** > **Ad revenue**, or with the Get integrations API.
+
+The same rules apply as in the platform. For example, if you use a mediation platform, don't keep separate integrations for the networks it mediates, to avoid duplicate data.
+
+## When changes take effect
+
+| Action | Takes effect |
 | --- | --- |
-| integrations | <ul><li>Top-level object that must include app\_id, network, and products (listed below).</li><li>Other fields could include credentials, event\_name, and source\_event.</li></ul> |
-| app\_id | The app ID for the app you want to integrate. |
-| network | <ul><li>The partner you want to integrate.</li><li>For a list of supported networks, see the network column of the <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Ad revenue partner API parameter table</Anchor>.</li></ul> |
-| credentials | <ul><li>1 or more credentials required for the network integration.</li><li>For the list of credentials, see the cred columns of the <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Ad revenue partner API parameter table</Anchor>.</li></ul> |
-| event\_name | <ul><li>Default value: af\_ad\_revenue</li><li>Can also be a custom event name [beta]</li><li>event\_name isn't required if enabled is set to false.</li></ul> |
-| products | <ul><li>List of all enabled products under an integration, including the parameters name, enabled, and if relevant, source\_event (listed below).</li><li>For a list of supported products per network, see the bulk API products column of the <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Ad revenue partner API parameter table</Anchor>.</li></ul> |
-| name | <ul><li>The name of the integration type.</li><li>For a list of integration type names, see the bulk API products column of the <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Ad revenue partner API parameter table</Anchor>.</li></ul> |
-| enabled | <ul><li>Possible values:<ul><li>true</li><li>false</li></ul></li><li>For app-level integration types, a source-event is required.</li><li>If value is false, neither source\_event nor event\_name is required.</li></ul> |
-| source\_event | <ul><li>Relevant only for aggregate-level S2S API partner integrations.</li><li>For app-level integration types, if enabled is set to true, a source\_event is required.</li></ul> |
+| Create a new integration | Immediately |
+| Update an existing integration (including a change of integration type) | At 00:00 UTC the following day |
+| Delete an integration | Immediately |
 
-</Accordion>
+## Specs and limitations
 
-<div id="get-api" />
-
-<Accordion title="Get API">
-
-**To get a list of your ad revenue partner integrations via API**:
-
-1. <Anchor target="_blank" href="/marketers/vi/docs/managing-appsflyer-tokens">Get your API V2 token</Anchor> from the AppsFlyer dashboard. Required for API authorization.
-2. Tell your developer to follow the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_integrations">List integrations API instructions</Anchor> in the dev hub.
-
-</Accordion>
-
-### Specs and limitations
-
-| **Spec** | **Remarks** |
+| Spec | Remarks |
 | --- | --- |
-| Call limit | Up to 1,000 integrations within a single call. |
-| OAuth | Partners that are integrated via OAuth (like Google and Facebook) aren't supported. |
+| Call limit | Up to 1,000 integrations in one create or update call. |
+| All or nothing | If one integration in a call fails, none of the integrations in that call are applied. |
+| Update | An update fully replaces the existing integration of that app and partner (integration type, credentials, and source event). |
+| Enable / disable | Not supported. To stop an integration, delete it. |
+| Credentials | Not returned by the Get integrations API. |
+| Status and Test connection | Available only in the platform. |
+| OAuth partners | Aggregate level via S2S API integrations for Meta ads, Google AdMob, and Google Ad Manager use OAuth, so you can set them up only in the platform. Google AdMob Impression-level via SDK integrations can be set up via the API. |
+| API v1.0 | No longer available. If you used it, see <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/adrevenue-integrations-v2-overview#migrating-from-api-v10">Migrating from API v1.0</Anchor>. |
 
-<div data-zendesk-anchors="h_01HYD2M7E1PH0ARZRF0P17K80J=ad-revenue-partner-integration-api h_01HYD2M7E1DX9FAJ0MGN500NZV=set-api h_01HYD2M7E1FYY96HNM6DSHXPQ5=request-parameters h_01HYD2M7E19XCCFF1NT40VBWH7=get-api h_01HYD2M7E1X2PEQ616PWMTWCH7=specs-and-limitations" />
+<div data-zendesk-anchors="h_01M7Q5YRV84ZB53RN272R6DMXS=about-the-api h_01M7Q5YRV8RNTSCXFJN6CVYA1R=before-you-begin h_01M7Q5YRV8SDXX547RNRB3WAQD=set-up-integrations-via-api h_01M7Q5YRV8XETQHWV928BHM9D6=when-changes-take-effect h_01M7Q5YRV8TK6RHDSH5QSKJMTM=specs-and-limitations" />

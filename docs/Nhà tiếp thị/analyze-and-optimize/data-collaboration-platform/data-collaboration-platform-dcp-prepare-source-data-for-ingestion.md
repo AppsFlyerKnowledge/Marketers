@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2026-01-26T12:08:32Z'
-  edited_at: '2026-07-27T10:44:15Z'
+  edited_at: '2026-11-25T09:29:08Z'
   id: 43205325114897
   locale: en-us
   section: Data Collaboration Platform
@@ -24,7 +24,7 @@ x-zendesk:
 
 ## About data preparation
 
-The AppsFlyer <Anchor target="_blank" href="/marketers/vi/docs/data-collaboration-platform-dcp-guide">Data Collaboration Platform (DCP)</Anchor> is designed to ingest and process large-scale transactional data, user-level data, or a combination of both from multiple collaborators. Once ingested, the DCP can match users across datasets using shared identifiers (for example, hashed email or hashed phone) and enable collaboration workflows based on that data.
+The AppsFlyer <Anchor target="_blank" href="/marketers/vi/docs/data-collaboration-platform-dcp-guide">Data Collaboration Platform (DCP)</Anchor> is designed to ingest and process large-scale transactional data, user-level data, or a combination of both from multiple collaborators. Once ingested, the DCP can match users across datasets using shared identifiers (for example, hashed email or hashed phone) and enable collaboration workflows based on that data. **Matching across datasets happens only within a collaboration that the data owners set up, inside a clean room.**
 
 This article outlines:
 

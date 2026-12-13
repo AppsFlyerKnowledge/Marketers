@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-10-05T06:49:59Z'
-  edited_at: '2026-10-14T10:19:10Z'
+  edited_at: '2026-12-06T09:10:14Z'
   id: 360013960577
   locale: en-us
   section: Audiences
@@ -85,6 +85,7 @@ A partner connection enables you to easily and continuously send your audiences 
 | Cecom | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cecom.png?v=1" width="123px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Cherryonly | <Image alt="cherryonl4f (1).png" src="https://files.readme.io/ad4e693ada777a79cbcadc668a67c03272547e0641d3312349392a9ea34ffe64-35884799991185.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Chartboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/chartboost.png?v=1" width="123px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Cocomob | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cocomob.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Codomeads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/codomeadsfd.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Collectcent | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/collectcent.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | CRED | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/cred.png" width="62px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -145,6 +146,7 @@ A partner connection enables you to easily and continuously send your audiences 
 | Manage  <br />(acquired by Criteo) | <Image alt="manage_logo.png" src="https://files.readme.io/0855ecfbf1c026fdedddbedeff95c4b3cbf3663d7cf1e224b6c3e92d35bb1705-31237653520145.png" width="72px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Moiads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moiads.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | mDSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mdsp.png" width="135px" /> | Organization ID | <ul><li>IDFA</li><li>GAID</li></ul> |
+| MediaGo | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediago.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MediaSmart | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasmart.png" width="135px" /> | Organization ID | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Mediasurfer | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mediasurfer.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | MinoAds | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/minoads.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
@@ -200,6 +202,7 @@ A partner connection enables you to easily and continuously send your audiences 
 | StartApp | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/startapp.png" width="135px" /> | API token | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Superads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/superads.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Surgex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/surgex.png" width="114px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
+| Sync API | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/syncapiglbe.png" width="135px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Taboola | ![](https://cdn.appsflyer.com/marketplace/static/logo/taboola.png?v=1) | Log in to Taboola to authenticate | <ul><li>IDFA</li><li>GAID</li></ul> |
 | Tapjoy | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/tapjoy.png" width="135px" /> | Connection instructions for [Tapjoy](/docs/audiences-partner-connections#tapjoy) | <ul><li>IDFA</li><li>GAID</li></ul> |
 | TaurusX | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/taurus.png?v=1" width="85px" /> | API key | <ul><li>IDFA</li><li>GAID</li></ul> |

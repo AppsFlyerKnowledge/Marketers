@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - MCP
   created_at: '2025-06-19T07:19:33Z'
-  edited_at: '2026-11-02T09:07:21Z'
+  edited_at: '2026-11-25T08:46:59Z'
   id: 36349070304785
   locale: en-us
   section: AI
@@ -455,6 +455,26 @@ Explore aggregated marketing performance data in real time. You can identify top
 
 </Accordion>
 
+<div id="h_analyze-web-performance" />
+
+<Accordion title="Analyze web performance">
+
+Analyze website performance using the same aggregated web data that powers your AppsFlyer dashboards. Compare campaigns, investigate changes, and create custom dashboards in your connected AI tool. Explore first visits, revisits, acquisitions, cost, revenue, ROAS, and website event counts by media source, campaign, or country. This use case is available to customers who use AppsFlyer Web Performance Measurement and have access to AppsFlyer MCP.
+
+**Prompt:** "Build a web performance dashboard for `<your_website>`, showing key metrics and trends by media source and campaign."
+
+**Expected AI response:** The AI creates a dashboard with performance metrics, trends, and breakdowns by media source and campaign. Dashboard creation depends on your AI tool's capabilities.
+
+**Prompt:** "Which campaigns for `<your_website>` are worth scaling based on ROAS, spend, and acquisitions?"
+
+**Expected AI response:** The AI compares campaigns and highlights candidates for additional investment, with supporting metrics.
+
+**Prompt:** "How did acquisitions and revenue for `<your_website>` change this week compared with last week? Which media sources and campaigns contributed most?"
+
+**Expected AI response:** The AI summarizes the changes in acquisitions and revenue. It also identifies the media sources and campaigns that contributed most.
+
+</Accordion>
+
 <div id="h_analyze-creative-performance" />
 
 <Accordion title="Analyze creative performance">
@@ -538,6 +558,106 @@ Gain insights into iOS campaign performance using Apple's SKAdNetwork framework.
 **Prompt:** "Which networks have the highest null rates, and which campaigns under them show the highest null rates?"
 
 **Expected AI response:** The AI identifies networks with the highest null rates and outlines the campaigns contributing most to those rates.
+
+</Accordion>
+
+<div id="h_protect360-detection-analytics" />
+
+<Accordion title="Protect360 detection analytics">
+
+Monitor fraud detection data across your Protect360 account in real time. Surface fraud trends, identify which sources drive fraud volume or fraud rate, and investigate tagged detections without opening the dashboard.
+
+**Prompt:** "Did fraud go up or down this week?"
+
+**Expected AI response:** The AI returns total fraudulent attributions for the last seven days vs. the prior seven days, with the absolute and percentage change and a one-line summary of the direction.
+
+**Prompt:** "What's my fraud rate as a percentage of total attributions right now?"
+
+**Expected AI response:** The AI returns fraudulent attributions as a share of total attributions for the current period, split by real-time and post-attribution detection.
+
+**Prompt:** "How many fraudulent attributions did we catch this week, real-time vs. post-attribution?"
+
+**Expected AI response:** The AI returns the real-time blocked count and the post-attribution fraud count separately for the last seven full days.
+
+#### Fraud composition
+
+Understand which type of fraud is showing up and which detection reason is growing, before you drill into sources.
+
+**Prompt:** "What's the breakdown of fake vs. hijacked attributions this period?"
+
+**Expected AI response:** The AI returns fake and hijacked attribution counts and their share of total fraud, split by real-time and post-attribution detection.
+
+**Prompt:** "Which fraud reason is growing fastest: bots, behavioral anomalies, CTIT anomalies, install hijacking, site ID denylist, or click flooding?"
+
+**Expected AI response:** The AI ranks fraud reasons by week-over-week growth and returns the absolute and percentage change for each reason.
+
+#### Concentration by source
+
+Find where fraud is concentrated once you know it's moving.
+
+**Prompt:** "Which media source has the most fraud volume this week?"
+
+**Expected AI response:** The AI returns a ranked list of media sources by fraudulent attribution count. Direct and agency-mediated traffic appear as separate streams.
+
+**Prompt:** "Which media source has the highest fraud rate? Exclude sources with fewer than 500 attributions."
+
+**Expected AI response:** The AI returns a fraud rate ranking with the volume floor applied and states the floor it used. Direct and agency traffic appear separately.
+
+**Prompt:** "Break down fraud concentration by geo for the last 30 days."
+
+**Expected AI response:** The AI returns fraud volume and fraud rate by country for the selected period, ranked by volume.
+
+#### Biggest movers
+
+See what changed most since the last period, in either direction.
+
+**Prompt:** "What are my top 5 fraud increases vs. last period, by media source?"
+
+**Expected AI response:** The AI returns the five media sources with the largest absolute increase in fraudulent attributions vs. the prior period of equal length, with the change and percentage change.
+
+**Prompt:** "What are my top 5 fraud decreases vs. last period?"
+
+**Expected AI response:** The AI returns the five media sources with the largest absolute decrease, with the change and percentage change.
+
+#### Validation Rules outcomes
+
+See what your Validation Rules did, with the Blocked and Blocked attribution outcomes kept separate.
+
+**Prompt:** "How many attributions were Blocked vs. Blocked attribution by my Validation Rules this period?"
+
+**Expected AI response:** The AI returns the Blocked and Blocked attribution counts separately. **Blocked** means the install was fully removed and no attribution was granted to anyone. **Blocked attribution** means the install is valid, the fraudulent claim was rejected, and credit was corrected to a valid source or Organic.
+
+**Prompt:** "Which Validation Rule drove the most blocks this period?"
+
+**Expected AI response:** The AI returns a ranked list of Validation Rules by block volume for the selected period.
+
+#### Tagged detections
+
+Explore what's in tagged mode and assess whether any detection area is worth evaluating for switching to implementation.
+
+**Prompt:** "Where are my tagged detections concentrated?"
+
+**Expected AI response:** The AI returns tagged detection volume by detection type and media source. Direct and agency-mediated traffic appear separately.
+
+**Prompt:** "Is tagged volume growing or shrinking?"
+
+**Expected AI response:** The AI returns tagged attributions and tagged in-app events vs. the prior period, with the trend direction and percentage change.
+
+**Prompt:** "Which detection area looks strong enough to evaluate for conversion to implemented mode?"
+
+**Expected AI response:** The AI surfaces detection areas with high volume, consistent presence across the period, and concentration on a few sources. It presents signals for and against, and doesn't make an enforcement recommendation.
+
+#### Attribution spoofing
+
+Attribution spoofing is measured separately from the main fraud KPIs, and the AI reports it separately too.
+
+**Prompt:** "How much of my traffic is tagged, blocked, or untagged for spoofing?"
+
+**Expected AI response:** The AI returns the three spoofing counts (tagged, blocked, and untagged) as totals for the selected date range, exactly as the data is available. It doesn't add these figures to the main fraud KPIs.
+
+**Prompt:** "Which sources show the highest spoofing association?"
+
+**Expected AI response:** The AI returns the sources with the highest tagged spoofing association, using association language. It notes that high association doesn't mean the partner is the source of the attack. In some cases, partners are themselves targets.
 
 </Accordion>
 
@@ -647,6 +767,241 @@ Retrieve partner integration status and configuration for your apps, which partn
 
 **Expected AI response:** The AI returns the integration's full configuration, including attribution settings, data-sharing toggles, and in-app event mappings.
 
+<div id="h_automate-partner-integration-checks" />
+
+<Accordion title="Automate partner integration checks">
+
+Turn the prompts below into scheduled or trigger-based automations in your AI tool. Each prompt calls `attribution_get_app_partner_integrations`, `attribution_get_app_partner_integration_configuration`, or both, with the exact fields spelled out. This gives the AI precise query parameters instead of a vague request.
+
+**To use a prompt:** Copy it into your AI tool, replace each placeholder in angle brackets with your own values, and set it to run daily, weekly, monthly, or when a condition is met.
+
+**Download the skill:** <Anchor target="_blank" href="https://drive.google.com/uc?export=download&id=1G-iBI_Vj1nDuz8jZG4slI_BMowuUrDsD">Download all six checks as a skill</Anchor> to reuse them in your AI tool.
+
+Keep these constraints in mind when you design an automation:
+
+* `attribution_get_app_partner_integrations` requires `app_id`, the unified app ID that covers all of the app's platforms. The optional `partner_type` and `platform` parameters filter the results. To check several apps, the AI makes one call per app and compares the results itself.
+* `attribution_get_app_partner_integration_configuration` requires `app_id` and `partner_id`. It returns `platform` and `partner_type`, so you never supply them. An optional `include` parameter limits the response to one settings group, such as `conversions_settings`.
+* Agency-type integrations appear only in the `attribution_get_app_partner_integrations` list. Their configuration isn't available through `attribution_get_app_partner_integration_configuration`.
+* Neither tool tells you what changed or when an integration was added. The prompts for watching new integrations and auditing forgotten configurations work by having the AI save its own snapshot and compare against it on the next run.
+* An absent settings group in a configuration response means "not configured," not zero. The prompts tell the AI to report a gap, not an error.
+
+<div id="h_check-portfolio-integration-hygiene" />
+
+<Accordion title="Check portfolio integration hygiene">
+
+**What it does:** Scans every active partner integration across a set of apps and flags anything that looks incomplete or inconsistent, such as no in-app events enabled, no conversion postbacks configured, or unusually sparse settings.
+
+**Suggested cadence:** Weekly, or a few days before a quarterly business review (QBR).
+
+**Prompt:**
+
+```text
+I want a recurring job that reviews partner integration health across <app name(s)> and flags anything that looks incomplete or misconfigured.
+
+Here's the logic I want:
+1. For each app in <app name(s)>, call attribution_get_app_partner_integrations with that app's app_id to get every active integration.
+2. For each integration that isn't an agency, call attribution_get_app_partner_integration_configuration with that app_id and partner_id to pull its full configuration. Agency integrations can't be read by that tool, so list them by partner_id and say their configuration couldn't be checked.
+3. Flag any integration where inapp_events_settings is missing or enabled is false, where conversions_settings has no install_attribution group at all, or where conversions_postbacks or inapp_events_settings are absent entirely.
+4. Remember: an absent group means "not configured," not zero. Don't treat it as an error. Call it out as a gap worth checking.
+5. Group the findings by app, and separately by partner, so I can see whether a gap is app-specific or partner-wide.
+
+Format it as:
+Partner integration hygiene check — <date range>
+
+<App name>:
+- <partner_id>: <what's missing>
+- Not readable (agency): <partner_id>
+
+Set this up to run <every Monday at 8am> or <a few days before your QBR date>.
+```
+
+**Customize:** Which apps to include, what counts as "incomplete" (add or remove specific checks), and how findings are grouped.
+
+**Add for more detail:** "Also tell me the partner\_type for each flagged integration, so I can tell whether this is mostly an ad network or tech partner issue." Or: "Only flag it if the integration is currently active. Skip anything with is\_active: false."
+
+</Accordion>
+
+<div id="h_check-configuration-consistency-across-apps" />
+
+<Accordion title="Check configuration consistency across apps">
+
+**What it does:** Compares how the same partner is configured across multiple apps and flags any app that stands out. For example, one app has a 7-day attribution window while the rest use 30.
+
+**Suggested cadence:** Monthly, or whenever you onboard a new app.
+
+**Prompt:**
+
+```text
+I want a job that checks whether <partner_id, for example facebook_int> is configured consistently across all of my apps, and flags any app that stands out.
+
+Here's the logic:
+1. For each app in <app name(s), or "all apps I have access to">, call attribution_get_app_partner_integrations with that app's app_id to confirm the partner is active there.
+2. For every app where it is, call attribution_get_app_partner_integration_configuration with that app_id and partner_id=<partner_id>, include=conversions_settings.
+3. Compare the install_attribution, reengagement_attribution, reinstall_attribution, preload, retargeting_inactivity, cross_platform_attribution, and data_sharing groups across all the apps, specifically the id/value pairs within each.
+4. Flag any app whose value differs from what the majority of the other apps have configured for the same id. Note the specific field and both values side by side.
+5. If a group is present for some apps and absent for others, flag that too. It's a bigger inconsistency than a differing value within a present group.
+
+Format it as:
+Configuration consistency check — <partner_id> — <date>
+
+Consistent across: <list of apps>
+Deviates:
+- <app_id>: <field> is <value>, vs. <majority value> everywhere else.
+
+Run this <monthly> or <whenever a new app is added>.
+```
+
+**Customize:** Which partners to check, which settings groups matter most, and how "deviates" is defined (any difference or a meaningful threshold).
+
+**Add for more detail:** "Also check inapp\_events\_settings for the same partner across these apps." Or: "If the apps are split roughly evenly, tell me both groups and their values instead of assuming one side is the baseline."
+
+</Accordion>
+
+<div id="h_watch-for-new-integrations" />
+
+<Accordion title="Watch for new integrations">
+
+**What it does:** Catches when a new partner integration goes live on an app, before anyone notices by accident.
+
+**Suggested cadence:** Daily.
+
+**Prompt:**
+
+```text
+I want a job that tells me whenever a new partner integration goes live on <app name>, so I don't find out by accident.
+
+Here's the logic:
+1. Call attribution_get_app_partner_integrations with <app_id> every time this runs, and save the full list of partner_id and is_active values returned.
+2. Compare it against the list saved from the last run. There's no "date added" field on this tool. The only way to detect "new" is by diffing this run's list against the previous one, not by any filter the API provides.
+3. For every active partner_id that's in today's list but wasn't in the last one, and that isn't an agency, call attribution_get_app_partner_integration_configuration to get its starting configuration. Agency integrations can't be read by that tool, so list them by partner_id and say their configuration couldn't be checked.
+4. Tell me the partner name, partner_type, and a one-line summary of its initial configuration.
+
+Format it as:
+New partner integration — <date>
+- <partner_id> (<partner_type>): <one-line config summary>
+- Not readable (agency): <partner_id>
+
+If nothing new went live since the last run, just say so briefly. Don't send an empty digest.
+
+Run this <daily at 9am>.
+```
+
+**Customize:** Which apps to watch, and how much configuration detail to include per new partner.
+
+**Add for more detail:** "Also tell me if any partner that was active yesterday is missing from today's list. Treat that as a removal, not just silence."
+
+</Accordion>
+
+<div id="h_verify-a-partner-before-launch" />
+
+<Accordion title="Verify a partner before launch">
+
+**What it does:** Confirms a specific partner's attribution and event setup is correct before a campaign goes live, instead of assuming it's fine.
+
+**Suggested cadence:** Trigger-based, a day or two before a scheduled launch.
+
+**Prompt:**
+
+```text
+I want a pre-launch check for <partner_id> on <app name>, to confirm it's configured the way we expect before <launch date or event>.
+
+Here's the logic:
+1. Call attribution_get_app_partner_integration_configuration for <app_id> and <partner_id> with no include filter, so I get the full configuration.
+2. Confirm is_active is true. If it isn't, stop and flag this as the headline issue.
+3. Check that install_attribution includes the lookback window we expect (<for example, af_click_lookback = 7>), and tell me the actual value whether it matches or not.
+4. Check that inapp_events_settings is enabled, and check inapp_events_settings.events[] for <exact event name(s), for example af_purchase>. Tell me whether each one is mapped, to what partner event, and under what condition.
+5. Flag anything that looks off, missing, or different from what I specified above. Don't just confirm the happy path silently. Also flag groups that are missing entirely, such as no conversions_postbacks or no data_sharing.
+
+Format it as:
+Pre-launch check — <partner_id> on <app name> — <date>
+- Status: <active or inactive>
+- Attribution window: <value> (expected <expected value>)
+- Event mapping for <event name>: <mapped_to_partner_event>, condition: <condition>
+- Issues found: <list, or "none">
+
+Run this <once, on request> or <automatically two days before any scheduled launch>.
+```
+
+**Customize:** The partner, app, and event combination, and what counts as "expected" for each field.
+
+**Add for more detail:** "Also tell me when this was last updated (updated\_at), so I know if someone touched it recently."
+
+</Accordion>
+
+<div id="h_audit-forgotten-configurations" />
+
+<Accordion title="Audit forgotten configurations">
+
+**What it does:** Flags integrations that haven't been touched in a long time, so nobody's running on forgotten settings.
+
+**Suggested cadence:** Quarterly.
+
+**Prompt:**
+
+```text
+I want a check on <app name(s)> that flags partner integrations that look forgotten. There's no per-integration updated_at field, so use the app-level "Last Updated" date and the integration's configuration contents instead.
+
+Here's the logic:
+1. For each app, call get_app_settings and note its "Last Updated" date. Call attribution_get_app_partner_integrations (all partner types) and keep only integrations where is_active is true.
+2. For each active integration that isn't an agency, call attribution_get_app_partner_integration_configuration with no include filter. Agency integrations can't be read by that tool, so list them by partner_id and say their configuration couldn't be checked.
+3. Flag any app whose "Last Updated" date is older than <12 months> from today. Label it as the app's date, not the integration's.
+4. For each readable integration, flag any of these signals:
+   - inapp_events_settings.enabled is false while events are still mapped
+   - inapp_events_settings or conversions_postbacks is missing entirely
+   - Placeholder-looking values (for example, "aaa" or "test")
+   - Empty ID or link parameters
+   An absent group means "not configured," not zero. Call it a gap worth checking, not an error.
+5. Sort apps oldest-first by "Last Updated". Within each app, list the integrations with the most signals first.
+6. Never state how long an integration has been unchanged. Only report what you can see.
+
+Format it as:
+Forgotten configuration audit — <date>
+<app_id>: app settings last updated <date>, <X> months ago
+- <partner_id> (<partner_type>): <signal>; <signal>
+- Not readable (agency): <partner_id>
+
+Run this <quarterly>.
+```
+
+**Customize:** The age threshold, which apps to include, and which signals to check.
+
+**Add for more detail:** "After the run, save a snapshot of each configuration to memory. On the next run, compare against the last snapshot and list which integrations changed and which didn't." This is the only way to detect "untouched since last quarter," and it works only from the first snapshot onward.
+
+</Accordion>
+
+<div id="h_break-down-integrations-by-partner-type" />
+
+<Accordion title="Break down integrations by partner type">
+
+**What it does:** A reporting rollup of how many integrations fall into each partner category (agency permissions, ad network, tech partner) for a business review.
+
+**Suggested cadence:** Monthly, or a few days before a QBR.
+
+**Prompt:**
+
+```text
+I want a summary of how our partner integrations break down by category, across <app name(s), or "all active apps">. Say which apps were included and how many were left out (for example, Pending apps).
+
+Here's the logic:
+1. For each app, call attribution_get_app_partner_integrations once with no partner_type filter and with page_size 100. Every item has a partner_type, so one call is enough. If an app has more than 100 items, fetch the extra pages.
+2. Count only items where is_active is true. Report how many inactive items were excluded.
+3. Tally agency, ad_network, and tech_partner per app and per platform, then total them. Label the agency column "agencies with permission," since agencies are permissions on the app, not configured integrations.
+4. Flag any app with zero integrations while other apps on the same platform have them. Compare within a platform only, because integrations follow the platform and a portfolio-wide comparison flags normal differences. An absent integration means "not configured," so call it a gap worth checking, not an error.
+5. If a category is zero across the whole portfolio, say so plainly.
+
+Format it as a table by platform (platform, apps, ad network, agencies with permission, tech partner, apps with none), then one paragraph of takeaways. Put the per-app detail below it.
+
+Run this <on the 1st of the month> or <a few days before your QBR date>.
+```
+
+**Customize:** Which apps to include, raw counts versus percentages, and whether inactive integrations are counted.
+
+**Add for more detail:** "List the specific partner\_ids in each category." For a month-over-month comparison, add: "Save this month's counts to memory and compare them with last month's."
+
+</Accordion>
+
+</Accordion>
+
 </Accordion>
 
 <div id="audiences-management" />
@@ -709,19 +1064,53 @@ Submit feedback about your experience using AppsFlyer MCP directly through the a
 
 <Accordion title="Cost configuration integration">
 
-Gain visibility and control over your cost data with the Cost Configuration MCP. This integration helps you maximize cost coverage, detect integration gaps early, and keep cost data complete and accurate across ad networks.
+Gain visibility and control over your cost data with the Cost Configuration MCP. Check the status of your cost integrations, detect integration gaps early, add or remove apps on existing integrations, and keep cost data complete and accurate across ad networks.
 
 **Prompt:** "What active cost integrations do I have in my AppsFlyer account?"
 
-**Expected AI response:** The AI lists all enabled cost integrations in your AppsFlyer account, along with their linked app IDs and current status.
+**Expected AI response:** The AI lists all enabled cost integrations in your AppsFlyer account, along with their linked app IDs and current status.
 
-**Prompt:** "Show me the issues I have in my active cost integrations."
+**Prompt:** "Show me the issues I have in my active cost integrations."
 
-**Expected AI response:** The AI displays active cost integrations that had issues in the last 7 days, ordered by ad network and connected apps.
+**Expected AI response:** The AI displays active cost integrations that had issues in the last 7 days, ordered by ad network and connected apps.
 
-**Prompt:** "Which cost integrations should I connect based on my recent attribution data?"
+**Prompt:** "Which cost integrations should I connect based on my recent attribution data?"
 
-**Expected AI response:** The AI shows ad networks that support cost integration but aren't connected yet, ranked by recent traffic volume by app.
+**Expected AI response:** The AI shows ad networks that support cost integration but aren't connected yet, ranked by recent traffic volume by app.
+
+**Prompt:** "Add app com.example.myapp to my Meta cost integration."
+
+**Expected AI response:** The AI identifies the matching cost connection, summarizes the change (connection name, ad network, app to add), and asks for your confirmation. After you confirm, it adds the app to the existing connection and reports the result.
+
+**Prompt:** "Remove app id123456789 from my Google Ads cost integration."
+
+**Expected AI response:** The AI identifies the matching cost connection, summarizes the change, and asks for your confirmation. After you confirm, it removes the app from the connection and reports the result. Cost data for the removed app is no longer collected through this connection.
+
+**Prompt:** "Add these apps to my Liftoff cost integration: [com.example.app1](http://com.example.app/), [com.example.app2](http://com.example.app/)."
+
+**Expected AI response:** For ad networks that need extra app-level settings, the AI applies the configuration you provide, or asks for any missing value, before adding the apps. After you confirm, it adds the apps to the connection.
+
+**Note:** Extra configuration is needed only for these ad networks:
+
+* AppLovin and Aura: the Package Name (Android) or Bundle ID (iOS)
+* Chartboost: the Chartboost App ID
+* Liftoff: the Site ID mapping (`${APP_ID}`, `${APP_NAME}`, `${APP_ID}_${APP_NAME}` or `${APP_NAME}_${APP_ID}`)
+
+**Prompt:** "Add app com.example.newapp to my AppLovin cost integration and remove com.example.oldapp from it."
+
+**Expected AI response:** The AI handles both changes in a single update. It shows a summary of the apps to be added and removed, asks for your confirmation, and then applies the change.
+
+**Prompt:** "Which apps are connected to my [ad network] cost integration?"  
+
+**Expected AI response:** The AI lists the apps currently linked to each connection for that ad network, along with the connection status, so you can decide what to add or remove.
+
+**Prompt (text):** "Add or remove these app IDs to my ad network cost integration: `<app_id_1>`, `<app_id_2>`, `<app_id_3>`."  
+
+**Expected AI response:** The AI identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result. **Note**: Each request supports up to 100 app IDs.  
+
+**Prompt (file upload):** "Add or remove the app IDs in the attached file to my ad network cost integration."  
+
+**Expected AI response:** The AI reads the app IDs from your file, identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result. **Note**: Each request supports up to 100 app IDs.
 
 </Accordion>
 
@@ -813,7 +1202,7 @@ Each tool is mapped to a functional category, such as Analyze performance, apps 
 
 See the table below for the complete list of tools and their category mappings.
 
-<table><thead><tr><th>Category</th><th>Tool</th><th>Description</th></tr></thead><tbody><tr><td><a href="#analyze-performance">Analyze performance</a></td><td>fetch_aggregated_data</td><td>Retrieves aggregated dashboard data with custom date ranges, groupings, metrics, and filters.</td></tr><tr><td><a href="#h_analyze-creative-performance">Analyze creative performance</a></td><td>get_creative_performance</td><td>Retrieves aggregated creative-level performance data (spend, installs, CPI, ROAS, retention, and revenue cohorts) across networks, campaigns, and apps, broken down by creative name, type, size, duration, age, end card, in-app event name, and more. Includes asset links for creative previews.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analyze Incrementality for UA experiments</a></td><td>incrementality_list_experiments</td><td>Lists incrementality experiments, filtered by status, app, country, media source, and date range.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Gets results for a specific experiment, including lift, incremental conversions, incrementality factor, and cost per incremental conversion.</td></tr><tr><td rowspan="2"><a href="#apps-management">Apps management</a></td><td>get_apps</td><td>Lists all permitted apps organized by pinned and unpinned status with transfer requests.</td></tr><tr><td>get_app_settings</td><td>Gets app configuration settings including attribution windows, privacy controls, session management, and platform-specific configurations.</td></tr><tr><td><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Partner integrations management</a></td><td>get_app_partner_integration_configuration</td><td>Gets full configuration for a specific partner integration, including attribution settings, data sharing, and in-app event mappings.</td></tr><tr><td><a href="#cost-configuration-integration">Cost configuration integration</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Gets an overview of active cost integration status and missing cost integrations in your account.</td></tr><tr><td><a href="#ad-revenue-integrations">Ad revenue integrations</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Checks which integrations are enabled, monitors health, detects configuration gaps, and helps keep ad revenue data consistent.</td></tr><tr><td><a href="#analyze-skan-performance">SKAN performance</a></td><td>skan_get_app_data</td><td>Retrieves aggregated SKAN performance data grouped by network, campaign, or event across custom date ranges.</td></tr><tr><td rowspan="4"><a href="#onelink-management">OneLink management</a></td><td>get_onelink_templates</td><td>Lists all OneLink templates.</td></tr><tr><td>get_onelink_template_links</td><td>Gets all OneLink links created from a specific template.</td></tr><tr><td>get_onelink_details</td><td>Gets configuration details for a specific OneLink.</td></tr><tr><td>discover_onelink</td><td>Discovers a link's parameters, capabilities, and redirection behavior from a short or long URL.</td></tr><tr><td> </td><td>create_onelink_link</td><td>Creates a new short link under an existing OneLink template. Requires user confirmation before the link is created.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Lists Smart Banners for the account with metadata, filterable by active status and creation date.</p><p><strong>Note:</strong> list_smart_banners returns at most 30 banners per account, ordered by active banners first and then by last modified.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Gets Smart Banner performance for specific banner IDs, at total or daily granularity.</td></tr><tr><td rowspan="3"><a href="#audiences-management">Audiences management</a></td><td>list_active_audiences</td><td>Lists all active audiences that are calculated daily.</td></tr><tr><td>list_audiences_connections</td><td>Lists advertising partner integrations for audience data.</td></tr><tr><td>get_audience_connections</td><td>Gets partner connections for a specific audience.</td></tr><tr><td><a href="#knowledge-base-and-developer-support">Knowledge base and developer support</a></td><td>get_public_knowledge</td><td>Searches AppsFlyer Knowledge Base and DevHub documentation.</td></tr><tr><td><a href="#feedback-tool">Feedback tool</a></td><td>send_feedback</td><td>Submits feedback about the tools or system.</td></tr><tr><td><a href="#user-management-and-role-control">User management and role control</a></td><td>get_users</td><td>Lists users and roles from AppsFlyer.</td></tr></tbody></table>
+<table><thead><tr><th>Category</th><th>Tool</th><th>Description</th></tr></thead><tbody><tr><td><a href="#analyze-performance">Analyze performance</a></td><td>fetch_aggregated_data</td><td>Retrieves aggregated dashboard data for mobile apps and websites, with custom date ranges, groupings, metrics, and filters.</td></tr><tr><td><a href="#h_analyze-creative-performance">Analyze creative performance</a></td><td>get_creative_performance</td><td>Retrieves aggregated creative-level performance data (spend, installs, CPI, ROAS, retention, and revenue cohorts) across networks, campaigns, and apps, broken down by creative name, type, size, duration, age, end card, in-app event name, and more. Includes asset links for creative previews.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analyze Incrementality for UA experiments</a></td><td>incrementality_list_experiments</td><td>Lists incrementality experiments, filtered by status, app, country, media source, and date range.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Gets results for a specific experiment, including lift, incremental conversions, incrementality factor, and cost per incremental conversion.</td></tr><tr><td rowspan="2"><a href="#apps-management">Apps management</a></td><td>get_apps</td><td>Lists all permitted apps organized by pinned and unpinned status with transfer requests.</td></tr><tr><td>get_app_settings</td><td>Gets app configuration settings including attribution windows, privacy controls, session management, and platform-specific configurations.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Partner integrations management</a></td><td>attribution_get_app_partner_integrations</td><td>Lists active partner integrations for an app, including partner name, partner type, and platform.</td></tr><tr><td>attribution_get_app_partner_integration_configuration</td><td>Gets full configuration for a specific partner integration, including attribution settings, data sharing, and in-app event mappings.</td></tr><tr><td><a href="#cost-configuration-integration">Cost configuration integration</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Gets an overview of active cost integration status and missing cost integrations in your account.</td></tr><tr><td><a href="#ad-revenue-integrations">Ad revenue integrations</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Checks which integrations are enabled, monitors health, detects configuration gaps, and helps keep ad revenue data consistent.</td></tr><tr><td><a href="#analyze-skan-performance">SKAN performance</a></td><td>skan_get_app_data</td><td>Retrieves aggregated SKAN performance data grouped by network, campaign, or event across custom date ranges.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Protect360 detection analytics</a></td><td>get_p360_available_filters</td><td>Retrieves the account's valid date range, filter values, and grouping options for the Protect360 tools. The AI calls this tool first, before any other Protect360 tool, to get valid date bounds and the exact filter values to use in later calls.</td></tr><tr><td>get_p360_kpis</td><td>Retrieves the Protect360 headline KPIs for a selected period in a single aggregated read. These include total fraudulent attributions split by real-time and post-attribution detection, tagged attributions, tagged in-app events, attribution spoofing totals, blocked in-app events, and device integrity metrics.</td></tr><tr><td>get_p360_breakdown</td><td>Retrieves Protect360 fraud metrics as a table grouped by a dimension of your choice: media source, agency, campaign, geo, site ID, attribution type, fraud reason, or app. Use it to slice fraud volume and rate across your traffic hierarchy, or to see which fraud type or reason drives the most detections.</td></tr><tr><td>get_p360_over_time</td><td>Retrieves Protect360 fraud metrics as a daily time series, so you can see how fraud trends over a selected period. Each day shows blocked and detected installs, tagged attributions, attribution types, organic vs. non-organic installs, in-app event fraud, and attribution spoofing.</td></tr><tr><td>get_p360_top_fraud</td><td>Retrieves the top five fraud rankings: either the top media sources by install fraud rate or volume, or the top sources by in-app event fraud activity. Use it for a quick read on which sources drive the most fraud in a given period, without running a full breakdown.</td></tr><tr><td rowspan="4"><a href="#onelink-management">OneLink management</a></td><td>get_onelink_templates</td><td>Lists all OneLink templates.</td></tr><tr><td>get_onelink_template_links</td><td>Gets all OneLink links created from a specific template.</td></tr><tr><td>get_onelink_details</td><td>Gets configuration details for a specific OneLink.</td></tr><tr><td>discover_onelink</td><td>Discovers a link's parameters, capabilities, and redirection behavior from a short or long URL.</td></tr><tr><td> </td><td>create_onelink_link</td><td>Creates a new short link under an existing OneLink template. Requires user confirmation before the link is created.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Lists Smart Banners for the account with metadata, filterable by active status and creation date.</p><p><strong>Note:</strong> list_smart_banners returns at most 30 banners per account, ordered by active banners first and then by last modified.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Gets Smart Banner performance for specific banner IDs, at total or daily granularity.</td></tr><tr><td rowspan="3"><a href="#audiences-management">Audiences management</a></td><td>list_active_audiences</td><td>Lists all active audiences that are calculated daily.</td></tr><tr><td>list_audiences_connections</td><td>Lists advertising partner integrations for audience data.</td></tr><tr><td>get_audience_connections</td><td>Gets partner connections for a specific audience.</td></tr><tr><td><a href="#knowledge-base-and-developer-support">Knowledge base and developer support</a></td><td>get_public_knowledge</td><td>Searches AppsFlyer Knowledge Base and DevHub documentation.</td></tr><tr><td><a href="#feedback-tool">Feedback tool</a></td><td>send_feedback</td><td>Submits feedback about the tools or system.</td></tr><tr><td><a href="#user-management-and-role-control">User management and role control</a></td><td>get_users</td><td>Lists users and roles from AppsFlyer.</td></tr></tbody></table>
 
 </Accordion>
 
@@ -825,7 +1214,7 @@ See the table below for the complete list of tools and their category mappings.
 | --- | --- |
 | Multi-account use | AppsFlyer MCP uses data from the default account only. To switch accounts or connect several accounts at once, see [Use multiple accounts or agencies](#h_use-multiple-accounts-or-agencies). |
 | OneLink links | <ul><li>**OneLink link creation:**</li></ul><ul><li>Up to 10 links can be created per day, per account.</li><li>Links are created under an existing OneLink template.</li></ul><ul><li>The get\_onelink\_template\_links tool includes only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>Discover OneLink (discover\_onelink) has no such restriction. It supports all AppsFlyer link types, including single-platform (legacy) links, branded domains, and links created via the UI, API, SDK, or bulk creation.</li></ul> |
-| Partner integrations | <ul><li>Configuration details aren't available for agency-type partner integrations through this tool.</li><li>Agency-type and ad-networks-type partner integrations aren't supported.</li><li>Permissions configurations aren't available.</li></ul> |
+| Partner integrations | <ul><li>Configuration details aren't available for agency-type partner integrations through this tool.</li><li>Agency users and ad network users aren't supported.</li><li>Permissions configurations aren't available.</li></ul> |
 | Rate limits | <ul><li>Analytics: 20 requests per minute</li><li>Audiences: 350 requests per minute</li><li>SKAN: Up to 10,000 rows per query</li></ul> |
 | Row limit | Creative performance queries return a maximum of 300 rows per request. Pagination isn't currently supported. If a query matches more than 300 creatives or campaigns, narrow it by date range, media source, or another filter to stay under the limit. |
 | Date range | <ul><li>Analytics: 3 years</li><li>SKAN: Maximum 90 days per request</li></ul> |
@@ -935,4 +1324,4 @@ If the issue persists:
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K9CJ9WQ3JJSYWDMNJ5GP7N04=disclaimer h_01JY3G849QAT2GC714FR6CADH2=what-is-appsflyer-mcp h_set-up-appsflyer-mcp=set-up-appsflyer-mcp h_01KT8Y9JEJEZ26BRHK530JDB0D=note h_authentication-methods=authentication-methods h_browser-based-oauth-login=browser-based-oauth-login h_bearer-token-authentication=bearer-token-authentication h_set-up-by-client=set-up-by-client claude-ai-and-claude-desktop=h_claude-ai-and-claude-desktop h_01KT8Y9JEJQNXK3SZ7M0ETH5RN=note-1 h_set-up-claude-ai-and-desktop=set-up-claude-chat-and-cowork set-up-claude-ai-and-desktop=set-up-claude-chat-and-cowork h_test-claude-connection=test-the-claude-connection test-claude-connection=test-the-claude-connection h_01M09YV6XHR3DPYSHZA127XB50=note-5 claude-code=h_claude-code h_add-appsflyer-mcp-to-claude-code=add-appsflyer-mcp-to-claude-code cursor-ide=h_cursor-ide vs-code=h_vs-code chatgpt=h_chatgpt custom-gpt-available-for-all-packages-including-free-enterprise=add-the-appsflyer-custom-gpt mcp-in-chatgpt-supported-for-chatgpt-users-on-all-paid-plans=add-appsflyer-mcp-in-chatgpt h_01KT8Y9JEJ806MVHJACM0VNM0K=note-3 gemini-cli=h_gemini-cli h_add-appsflyer-mcp-to-gemini-cli=add-appsflyer-mcp-to-gemini-cli h_troubleshoot-gemini-cli-authentication=troubleshoot-gemini-cli-authentication copilot-cli=h_copilot-cli h_add-appsflyer-mcp-to-copilot-cli=add-appsflyer-mcp-to-copilot-cli third-party-and-self-hosted-platforms=h_third-party-and-self-hosted-platforms h_mcp-connection-details=mcp-connection-details h_01KT8Y9JEKZRB56RZJXMMN4WV0=note-4 h_example-use-cases=example-use-cases other-platforms=h_other-platforms use-multiple-accounts-or-agencies=h_use-multiple-accounts-or-agencies h_switch-between-accounts=switch-between-accounts-browser-based-oauth switch-between-accounts=switch-between-accounts-browser-based-oauth h_connect-multiple-accounts-simultaneously=connect-multiple-accounts-simultaneously-bearer-token connect-multiple-accounts-simultaneously=connect-multiple-accounts-simultaneously-bearer-token using-appsflyer-mcp=use-appsflyer-mcp h_01JY3G1ZEC5Q30KP49RAA7EHRS=use-appsflyer-mcp h_01JY3WMZ41HHQ4G13DGV8DPJMW=use-cases-and-prompts h_01JZHT6BA2NX8GXNV8675XNVWT=important h_01JY3WZE6G2WB6DCWV68G1T36D=analyze-performance h_01M09YV6XJ7AM6S502BT2A594T=note-5 analyze-creative-performance=h_analyze-creative-performance analyze-incrementality-experiments=h_analyze-incrementality-experiments h_01K7P0A6V86FZ3YQTQ4N5JZ4ZX=analyze-skan-performance h_01JY3VJEQMRDFAFTKZMPZ90RHP=onelink-management h_01JY3VJEQMXD32NSEE0E0FWG60=knowledge-base-and-developer-support h_01K01CE5NQ56HRT967F78ETKMS=apps-management h_01K01CE5NQBW6AADMHEPBQQN7S=audiences-management h_01JY3VJEQNYKZ3Z724XM9JRWZF=feedback-tool h_01K9SHEQBWKK6AC0GD0YQVVJJ9=cost-configuration-integration h_01KGM1A7V6NB16A1Q07V5FQG2M=ad-revenue-integrations h_01K338G5KA09TESMNC6Z88RJCP=user-management-and-role-control h_01JZHTJ1FQMXX9GSAN31E8HAYF=other-information privacy-and-security=h_privacy-and-security h_data-processing=data-processing h_credentials=credentials h_permissions=permissions h_read-only-access=read-and-write-access read-only-access=read-and-write-access h_ai-provider-data-usage=ai-provider-data-usage h_certifications=certifications h_01K044H4H18ED75GYQWMPDRA4R=tool-mapping h_01K01DT8656BQM1GW0HDHXGCY2=traits-and-limitations h_troubleshoot-connection-issues=troubleshoot-connection-issues troubleshoot-browser-based-oauth-login=h_troubleshoot-browser-based-oauth-login troubleshoot-bearer-token-authentication=h_troubleshoot-bearer-token-authentication access-and-permission-issues=h_access-and-permission-issues general-connection-checks=h_general-connection-checks" />
+<div data-zendesk-anchors="h_01K9CJ9WQ3JJSYWDMNJ5GP7N04=disclaimer h_01JY3G849QAT2GC714FR6CADH2=what-is-appsflyer-mcp h_set-up-appsflyer-mcp=set-up-appsflyer-mcp h_01KT8Y9JEJEZ26BRHK530JDB0D=note h_authentication-methods=authentication-methods h_browser-based-oauth-login=browser-based-oauth-login h_bearer-token-authentication=bearer-token-authentication h_set-up-by-client=set-up-by-client claude-ai-and-claude-desktop=h_claude-ai-and-claude-desktop h_01KT8Y9JEJQNXK3SZ7M0ETH5RN=note-1 h_set-up-claude-ai-and-desktop=set-up-claude-chat-and-cowork set-up-claude-ai-and-desktop=set-up-claude-chat-and-cowork h_test-claude-connection=test-the-claude-connection test-claude-connection=test-the-claude-connection h_01M09YV6XHR3DPYSHZA127XB50=note-5 claude-code=h_claude-code h_add-appsflyer-mcp-to-claude-code=add-appsflyer-mcp-to-claude-code cursor-ide=h_cursor-ide vs-code=h_vs-code chatgpt=h_chatgpt custom-gpt-available-for-all-packages-including-free-enterprise=add-the-appsflyer-custom-gpt mcp-in-chatgpt-supported-for-chatgpt-users-on-all-paid-plans=add-appsflyer-mcp-in-chatgpt h_01KT8Y9JEJ806MVHJACM0VNM0K=note-3 gemini-cli=h_gemini-cli h_add-appsflyer-mcp-to-gemini-cli=add-appsflyer-mcp-to-gemini-cli h_troubleshoot-gemini-cli-authentication=troubleshoot-gemini-cli-authentication copilot-cli=h_copilot-cli h_add-appsflyer-mcp-to-copilot-cli=add-appsflyer-mcp-to-copilot-cli third-party-and-self-hosted-platforms=h_third-party-and-self-hosted-platforms h_mcp-connection-details=mcp-connection-details h_01KT8Y9JEKZRB56RZJXMMN4WV0=note-4 h_example-use-cases=example-use-cases other-platforms=h_other-platforms use-multiple-accounts-or-agencies=h_use-multiple-accounts-or-agencies h_switch-between-accounts=switch-between-accounts-browser-based-oauth switch-between-accounts=switch-between-accounts-browser-based-oauth h_connect-multiple-accounts-simultaneously=connect-multiple-accounts-simultaneously-bearer-token connect-multiple-accounts-simultaneously=connect-multiple-accounts-simultaneously-bearer-token using-appsflyer-mcp=use-appsflyer-mcp h_01JY3G1ZEC5Q30KP49RAA7EHRS=use-appsflyer-mcp h_01JY3WMZ41HHQ4G13DGV8DPJMW=use-cases-and-prompts h_01JZHT6BA2NX8GXNV8675XNVWT=important h_01JY3WZE6G2WB6DCWV68G1T36D=analyze-performance h_01M09YV6XJ7AM6S502BT2A594T=note-5 analyze-web-performance=h_analyze-web-performance analyze-creative-performance=h_analyze-creative-performance analyze-incrementality-experiments=h_analyze-incrementality-experiments h_01K7P0A6V86FZ3YQTQ4N5JZ4ZX=analyze-skan-performance protect360-detection-analytics=h_protect360-detection-analytics h_protect360-fraud-composition=fraud-composition protect360-fraud-composition=fraud-composition h_protect360-concentration-by-source=concentration-by-source protect360-concentration-by-source=concentration-by-source h_protect360-biggest-movers=biggest-movers protect360-biggest-movers=biggest-movers h_protect360-validation-rules-outcomes=validation-rules-outcomes protect360-validation-rules-outcomes=validation-rules-outcomes h_protect360-tagged-detections=tagged-detections protect360-tagged-detections=tagged-detections h_protect360-attribution-spoofing=attribution-spoofing protect360-attribution-spoofing=attribution-spoofing h_01JY3VJEQMRDFAFTKZMPZ90RHP=onelink-management h_01JY3VJEQMXD32NSEE0E0FWG60=knowledge-base-and-developer-support h_01K01CE5NQ56HRT967F78ETKMS=apps-management automate-partner-integration-checks=h_automate-partner-integration-checks check-portfolio-integration-hygiene=h_check-portfolio-integration-hygiene check-configuration-consistency-across-apps=h_check-configuration-consistency-across-apps watch-for-new-integrations=h_watch-for-new-integrations verify-a-partner-before-launch=h_verify-a-partner-before-launch audit-forgotten-configurations=h_audit-forgotten-configurations break-down-integrations-by-partner-type=h_break-down-integrations-by-partner-type h_01K01CE5NQBW6AADMHEPBQQN7S=audiences-management h_01JY3VJEQNYKZ3Z724XM9JRWZF=feedback-tool h_01K9SHEQBWKK6AC0GD0YQVVJJ9=cost-configuration-integration h_01KGM1A7V6NB16A1Q07V5FQG2M=ad-revenue-integrations h_01K338G5KA09TESMNC6Z88RJCP=user-management-and-role-control h_01JZHTJ1FQMXX9GSAN31E8HAYF=other-information privacy-and-security=h_privacy-and-security h_data-processing=data-processing h_credentials=credentials h_permissions=permissions h_read-only-access=read-and-write-access read-only-access=read-and-write-access h_ai-provider-data-usage=ai-provider-data-usage h_certifications=certifications h_01K044H4H18ED75GYQWMPDRA4R=tool-mapping h_01K01DT8656BQM1GW0HDHXGCY2=traits-and-limitations h_troubleshoot-connection-issues=troubleshoot-connection-issues troubleshoot-browser-based-oauth-login=h_troubleshoot-browser-based-oauth-login troubleshoot-bearer-token-authentication=h_troubleshoot-bearer-token-authentication access-and-permission-issues=h_access-and-permission-issues general-connection-checks=h_general-connection-checks" />

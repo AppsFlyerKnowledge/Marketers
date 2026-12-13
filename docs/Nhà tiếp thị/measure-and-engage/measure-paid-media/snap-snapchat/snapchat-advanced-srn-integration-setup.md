@@ -354,7 +354,7 @@ Bạn cần thực hai bước để hoàn tất thiết lập:
 
 1. Nhà quảng cáo phải bật **Activate Partner** cho Snapchat để cho phép thiết lập các thông số của thẻ Integration.  
    Để biết thêm chi tiết về kích hoạt đối tác, vui lòng nhấp vào <Anchor target="_blank" href="/marketers/vi/docs/partner-activation-deactivation">đây</Anchor>.
-2. Trên bảng điều khiển của đại lý, trên trang cấu hình Snapchat, bật vùng văn bản ID tài khoản Snapchat như bên dưới. Các đại lý có thể nhập tối đa 50 ID tài khoản Snapchat khác nhau vào vùng văn bản. Tất cả dữ liệu phân bổ sau đó đến từ các tài khoản này chỉ hiển thị trong bảng điều khiển của đại lý.[![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
+2. Trên bảng điều khiển của đại lý, trên trang cấu hình Snapchat, bật vùng văn bản ID tài khoản Snapchat như bên dưới. Các đại lý có thể nhập tối đa 50 ID tài khoản Snapchat khác nhau vào vùng văn bản. Tất cả dữ liệu phân bổ sau đó đến từ các tài khoản này chỉ hiển thị trong bảng điều khiển của đại lý.![snapchat-agency-integration.png](https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png)
 
 > ❗️ **Cảnh báo**
 >
@@ -372,6 +372,8 @@ Bạn cần thực hai bước để hoàn tất thiết lập:
   * Loại tương tác được phân bổ (lượt hiển thị)
   * Thời gian tương tác được phân bổ (chỉ được báo cáo dưới dạng ngày - "dd/mm/yyyy")
   * Chiến dịch được báo cáo là "bị hạn chế"
+
+<div id="note-8" />
 
 <div id="snapchat-data-retention" />
 

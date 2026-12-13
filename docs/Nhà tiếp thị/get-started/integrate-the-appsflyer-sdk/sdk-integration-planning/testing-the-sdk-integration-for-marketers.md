@@ -316,7 +316,7 @@ Thử nghiệm lượt cài đặt cho phép bạn xác minh rằng SDK AppsFlye
      * **Đối với Android:** Từ tệp tin APK (hoặc Android Studio dành cho nhà phát triển)
      * **Đối với iOS:** Từ TestFlight (hoặc Xcode dành cho nhà phát triển)
 
-   Bạn sẽ thấy một lượt cài đặt được phân bổ cho chiến dịch thử nghiệm trong nguồn truyền thông được gọi là **Test** (Thử nghiệm). Chờ tối đa 30 phút để lượt cài đặt xuất hiện trong bảng điều khiển của ứng dụng. [![Test_Install_Attribution_Link](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)
+   Bạn sẽ thấy một lượt cài đặt được phân bổ cho chiến dịch thử nghiệm trong nguồn truyền thông được gọi là **Test** (Thử nghiệm). Chờ tối đa 30 phút để lượt cài đặt xuất hiện trong bảng điều khiển của ứng dụng. ![Test_Install_Attribution_Link](https://files.readme.io/1771da27f7b8c5334d68c3d7c8361e91e0e35a3a08abf60e3d711f83de9ad22d-31828925861265.png)
 
 > 👍 **Lời khuyên**
 >
