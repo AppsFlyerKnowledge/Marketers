@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/4419063475217
 ---
+- [\[Beta\] Creative Optimization with AppsFlyer MCP](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Creative Optimization—onboarding guide](/docs/creative-optimization-onboarding-guide)
 - [크리에이티브 최적화 가이드](/docs/creative-optimization-guide)
 - [크리에이티브 최적화 개요 대시보드](/docs/creative-optimization-overview-dashboard)

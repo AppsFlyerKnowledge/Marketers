@@ -12,7 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/15329052471057
 ---
-- [PlayStation integration with AppsFlyer](/docs/playstation-integration-with-appsflyer)
 - [Nintendo Switch integration with AppsFlyer](/docs/nintendo-switch-integration-with-appsflyer)
 - [메타 퀘스트 (Oculus)와 앱스플라이어의 통합](/docs/meta-quest-oculus-integration-with-appsflyer)
 - [Xbox와 앱스플라이어의 통합](/docs/xbox-integration-with-appsflyer)

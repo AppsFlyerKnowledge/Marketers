@@ -16,6 +16,6 @@ x-zendesk:
 - [데이터 락커 광고주 리포트](/docs/data-locker-advertiser-reports)
 - [About Data Locker Advanced Reports](/docs/about-data-locker-advanced-reports)
 - [Recreating classic reports in advanced reports](/docs/recreating-classic-reports-in-advanced-reports)
-- [Data Locker— 클라우드 서비스 설정](/docs/data-locker-cloud-service-setup)
+- [Data Locker—클라우드 서비스 설정](/docs/data-locker-cloud-service-setup)
 - [마케터에 대한 SSOT(Single Source of Truth) 데이터 락커 리포트](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers)
 - [CTV, PC, and console data via Data Locker](/docs/ctv-pc-and-console-data-via-data-locker)

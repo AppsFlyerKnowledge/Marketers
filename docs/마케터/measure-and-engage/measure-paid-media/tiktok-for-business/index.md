@@ -14,7 +14,7 @@ x-zendesk:
     https://support.appsflyer.com/hc/ko/sections/12192554266385-TikTok-for-Business
 ---
 - [TikTok for Business - Advanced SRN 연동 설정](/docs/tiktok-for-business-advanced-srn-integration-setup)
-- [TikTok 비즈니스용 - 웹사이트 앱용 웹 캠페인 생성](/docs/tiktok-for-business-create-web-campaigns-for-website-apps)
+- [TikTok for Business—웹사이트 앱용 웹 캠페인 생성하기](/docs/tiktok-for-business-create-web-campaigns-for-website-apps)
 - [TikTok for Business—Create web-based campaigns](/docs/tiktok-for-business-create-web-based-campaigns)
 - [TikTok for Business—Web integration setup for PC and console apps](/docs/tiktok-for-business-web-integration-setup-for-pc-and-console-apps)
 - [TikTok for Business와 앱스플라이어 간의 어트리뷰션 불일치](/docs/attribution-discrepancies-between-tiktok-for-business-and-appsflyer)

@@ -168,7 +168,7 @@ Meta Ads가 앱스플라이어와 SKAN 데이터를 공유하도록 허용합니
 
         1. 앱스플라이어에서 **설정** > **SKAN 컨버전 스튜디오**로 이동합니다.
         2. 옵션: 아이콘을 클릭한 후, **SKAN 측정이** 켜져 있는지 확인하세요.  
-           [![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
+           ![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
         3. 선호하는 측정 모드를 선택하세요.  
            <Anchor target="_blank" href="/marketers/ko/docs/skan-conversion-studio">SKAN 컨버전 스튜디오</Anchor>에 대해 더 보기.
         4. 정확한 이벤트 이름을 기록해 두세요. 다음 단계에서 필요합니다. **참고:** 이름은 대소문자를 구분합니다.
@@ -224,13 +224,13 @@ Meta Ads가 앱스플라이어와 SKAN 데이터를 공유하도록 허용합니
       <td>
         1. Meta Ads에서 이벤트 관리자 열고 **설정** 탭으로 이동합니다.
 
-           [<Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />](https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg)
+           <Image alt="FacebookSkadNetworkSetup.jpg" src="https://files.readme.io/8720d8f951915091df74bbe1b1154a1c5af80a547f81bb70bf66ac74f5ff6e54-40032652609297.jpg" width="503px" />
         2. 설정에서 **이벤트 구성**을 클릭합니다.
 
-           [<Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />](https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg)
+           <Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />
         3. 이벤트 관리자에서 **파트너 앱에서 가져오기를 선택합니다.**
 
-           [<Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />](https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png)
+           <Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />
         4. **MMP 연결 URL**을 붙여넣을 필드가 표시됩니다.   
            이 업데이트는 Meta를 CV 매핑과 함께 갱신하고, 귀사의 앱에 있는 페이스북 SDK에 CV 설정 중지를 지시합니다. 파트너 앱에서 가져오기가 비활성화된 경우—[문제 해결](/docs/skadnetwork-skan-interoperation-with-meta-ads#import-from-partner-app-is-disabled).
         5. Meta ads 사용자 인터페이스의 지침을 따르세요. 다음 중 하나가 발생합니다:
@@ -258,7 +258,7 @@ Meta Ads가 앱스플라이어와 SKAN 데이터를 공유하도록 허용합니
 
         이 설정은 **New 앱 인스톨 캠페인** 설정 페이지에서 찾을 수 있습니다.
 
-        [![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
+        ![FBiOS14.png](https://files.readme.io/3f45a8480affad430adaac46a603bf43b47e8254314226077e5d9f8255ca2e97-40032652616209.png)
       </td>
     </tr>
   </tbody>

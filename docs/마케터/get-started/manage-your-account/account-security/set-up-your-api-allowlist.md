@@ -95,7 +95,7 @@ You can add or delete IP addresses from the allowlist at any time (whether or no
 <Accordion title="Allowlist specifications">
 
 * To protect your account from unauthorized API calls, the allowlist must be set to **Active** and include at least one IP address or range.
-* The allowlist applies to all <Anchor target="_blank" href="/marketers/ko/docs/managing-appsflyer-tokens#api-v2-토큰의-응용-프로그램">AppsFlyer APIs that utilize the V2.0 token</Anchor>. Calls from APIs that use the V1.0 API token will be permitted from all API addresses.
+* The allowlist applies to all <Anchor target="_blank" href="/marketers/ko/docs/managing-appsflyer-tokens#api-v2-토큰-활용-사례">AppsFlyer APIs that utilize the V2.0 token</Anchor>. Calls from APIs that use the V1.0 API token will be permitted from all API addresses.
 * Up to 20 IP addresses or ranges can be added to the allowlist.
 
 </Accordion>

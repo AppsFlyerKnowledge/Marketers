@@ -39,6 +39,8 @@ Admins can use the Dev Key Management tab to:
 * Assign a Dev Key already in use by another app in the account.
 * Enable default generation of unique Dev keys for new apps.
 
+<div id="how-to-run-two-dev-keys-in-parallel" />
+
 ### Why you might need to change your Dev Key
 
 You may want to change your Dev Key for several reasons:
@@ -78,6 +80,10 @@ After you generate or assign a new Dev Key, it is important to:
       2. Your current Dev Key will remain active until activation
       3. **Activation is required** after the updated app version is live
 
+      <div id="legacy-pending-dev-keys-before-november-2-2026" />
+
+      <div id="auto-revocation-reverting-and-limits" />
+
       > 🚧 **Important!**
       >
       > Regardless of which option you choose, the Dev Key change only takes effect after you manually activate the Dev Key.
@@ -87,6 +93,8 @@ After you generate or assign a new Dev Key, it is important to:
 7. The Dev Key will go into a pending state.
 8. Click Activate Dev Key.
 9. The Dev Key goes from pending to active.
+
+<div id="revoking-a-dev-key" />
 
 > 📘 **Note**
 >

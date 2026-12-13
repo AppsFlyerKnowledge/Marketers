@@ -38,7 +38,7 @@ x-zendesk:
 
 1. <Anchor target="_blank" href="/marketers/ko/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">크로스 플랫폼 어트리뷰션을 위한</Anchor> 원링크 템플릿을 생성하거나 편집합니다.
 2. **크로스 플랫폼 귀속** 섹션에서 **편집 버튼 ->** **크로스 플랫폼 귀속 활성화**를 클릭합니다.
-3. 관련 플랫폼 드롭다운에서 관련 앱을 선택합니다. **참고**: 각 앱은 크로스 플랫폼 귀속이 활성화된 하나의 OneLink 템플릿에만 추가될 수 있습니다. [<Image alt="크로스 플랫폼 귀속.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />](https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png)
+3. 관련 플랫폼 드롭다운에서 관련 앱을 선택합니다. **참고**: 각 앱은 크로스 플랫폼 귀속이 활성화된 하나의 OneLink 템플릿에만 추가될 수 있습니다. <Image alt="크로스 플랫폼 귀속.png" src="https://files.readme.io/181eae8e98b26321c8aa46bab296f492ba543d645b4659af21e91fe976c08feb-24170762165521.png" width="476px" />
 
 ## 크로스 플랫폼 파트너 통합 설정
 
@@ -86,7 +86,7 @@ x-zendesk:
 1. 앱스플라이어의 사이드 메뉴에서 **콜라보레이트** > 활성 연동을 선택하고 연동 파트너를 선택합니다.
 2. <Anchor target="_blank" href="/marketers/ko/docs/set-up-an-integrated-partner#attribution-link-tab">어트리뷰션 링크</Anchor> 탭에서 OneLink 링크를 생성할 때 OneLink 사용을 선택합니다.
 3. 크로스 플랫폼 어트리뷰션을 위해 생성한 OneLink 템플릿을 선택하십시오.
-4. **뷰 스루 귀속**으로 스크롤합니다.[![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
+4. **뷰 스루 귀속**으로 스크롤합니다.![](https://files.readme.io/0db03066a7f7c14c68d36a019d9791dfea44e6df3e8f5bdb6f5e4b71d5e78a08-12602245845649.png)
 5. **크로스 플랫폼 어트리뷰션**을 설정합니다. 이것은 노출 귀속 링크에 `af_xplatform=true` 매개변수를 추가하고 링크에 크로스 플랫폼 귀속 기능을 부여합니다. 이 파라미터가 없으면 URL은 동일한 노출에 여러 인스톨을 표시할 수 없는 일반 노출 URL로 작동합니다.
 6. **크로스플랫폼 뷰쓰루 어트리뷰션 기여 기간을 설정합니다.** 이렇게 하면 `af_xplatform_vt_lookback`af\_xplatform=trueaf\_xplatform\_vt\_lookback 파라미터가 노출 어트리뷰션 링크에 추가되고 노출에 따른 시간(최대 24시간)이 노출에 어트리뷰트할 수 있는 노출 시간을 나타냅니다.
 7. 필요에 따라 추가 귀속 매개변수를 추가합니다. 크로스 플랫폼 앱 캠페인을 식별하는 명명 규칙을 사용합니다. 추가 데이터 및 메트릭에 추가할 수 있는 매개 변수에 대해 자세히 알아보세요.추가 데이터 및 메트릭에 추가할 수 있는 매개 변수에 대해 자세히 알아보세요.추가 데이터 및 메트릭에 추가할 수 있는 매개 변수에 대해 자세히 알아보세요. 샘플 링크:

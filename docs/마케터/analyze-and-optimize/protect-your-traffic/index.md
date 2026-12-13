@@ -12,12 +12,12 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551015912465
 ---
+- [Protect360 프로드 방지 가이드 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [\[Closed beta\] Validation Rules API](/docs/closed-beta-validation-rules-api)
 - [Closed Beta: Protect360 Explore insights with Val anti-fraud assistant](/docs/closed-beta-protect360-explore-insights-with-val-anti-fraud-assistant)
 - [Protect360 온보딩 가이드](/docs/protect360-onboarding-guide)
 - [\[Beta\] 프로드 방지 스튜디오](/docs/beta-fraud-protection-studio)
 - [\[Closed beta\] Implementing Series of Events Rule for advanced fraud prevention](/docs/closed-beta-implementing-series-of-events-rule-for-advanced-fraud-prevention)
-- [Protect360 프로드 방지 가이드 <span class="af-star">★</span>](/docs/protect360-anti-fraud-guide)
 - [Protect360 대시보드](/docs/protect360-dashboard)
 - [ProtectLITE 대시보드 및 리포트](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Protect360 로데이터 리포트](/docs/protect360-raw-data-reports)

@@ -42,7 +42,7 @@ x-zendesk:
 개발자가 SDK를 인스톨하고 연동하기 전에 개발 키를 검색해야 합니다.
 
 1. 앱스플라이어의 사이드 메뉴에서 **설정** > **앱 설정**을 선택합니다.
-2. Dev key를 복사하여 모바일 개발자에게 전달하세요.[![](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)
+2. Dev key를 복사하여 모바일 개발자에게 전달하세요.![](https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png)
 
 <div id="provide-the-dev-key-to-your-developer" />
 

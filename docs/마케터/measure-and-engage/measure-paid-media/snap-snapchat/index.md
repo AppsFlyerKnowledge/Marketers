@@ -17,4 +17,4 @@ x-zendesk:
 - [Snapchat용 웹 기반 캠페인 생성](/docs/snapchat-create-web-based-campaigns)
 - [Snapchat—Web integration setup for PC and console apps](/docs/snapchat-web-integration-setup-for-pc-and-console-apps)
 - [스냅챗 마케팅 파트너 설정](/docs/snapchat-marketing-partners-setup)
-- [스냅챗 연동 불일치](/docs/snapchat-integration-discrepancies)
+- [Snapchat integration discrepancies](/docs/snapchat-integration-discrepancies)

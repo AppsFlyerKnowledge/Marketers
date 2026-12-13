@@ -135,7 +135,7 @@ You can choose any pre-defined INAPP event sent from Appsflyer as your campaign 
 
 > ❗️ **Warning**
 >
-> If you want to ensure that your web-to-app-triggered conversion events are sent via the TikTok Events API, skip <Anchor target="_blank" href="/marketers/ko/docs/tiktok-for-business-advanced-srn-integration-setup#웹-투-앱-비앱-캠페인의-앱-액티비티-측정">these steps</Anchor> when creating the campaign; otherwise, TikTok will claim those conversions through the SRN API, which can cause reporting and optimization misalignments.
+> If you want to ensure that your web-to-app-triggered conversion events are sent via the TikTok Events API, skip <Anchor target="_blank" href="/marketers/ko/docs/tiktok-for-business-advanced-srn-integration-setup#measuring-app-activity-for-nonapp-campaigns">these steps</Anchor> when creating the campaign; otherwise, TikTok will claim those conversions through the SRN API, which can cause reporting and optimization misalignments.
 
 </Accordion>
 

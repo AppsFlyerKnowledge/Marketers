@@ -103,7 +103,7 @@ Google Ads에서 전환을 가져오는 방법을 알아보려면 <Anchor target
 * 쇼핑 캠페인에 대해 알아보려면 <Anchor target="_blank" href="https://support.google.com/google-ads/answer/2454022?hl=en">여기를</Anchor> 클릭하십시오.
 * Google Ads 인게이지먼트에 대해 더 자세히 알아보려면 <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9234180">여기를</Anchor> 클릭하십시오.
 
-<div id="support-for-non-app-campaigns-demand-gen-and-sem" />
+<div id="support-for-non-app-campaigns" />
 
 ### 앱 외 캠페인(Demand Gen 및 SEM)에 대한 지원
 

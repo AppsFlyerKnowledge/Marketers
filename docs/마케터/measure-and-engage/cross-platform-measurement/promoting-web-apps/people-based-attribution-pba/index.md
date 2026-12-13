@@ -23,4 +23,4 @@ x-zendesk:
 - [PBA website attribution URL best practices](/docs/pba-website-attribution-url-best-practices)
 - [로데이터 리포트에서 확인할 수 있습니다.](/docs/pba-raw-data-reports)
 - [Integrating Google Ads auto-tagging (gclid) campaign data into PBA](/docs/integrating-google-ads-auto-tagging-gclid-campaign-data-into-pba)
-- [유저 중심 어트리뷰션 구글 애널리틱스](/docs/people-based-attribution-vs-google-analytics)
+- [People-Based Attribution vs. Google Analytics](/docs/people-based-attribution-vs-google-analytics)

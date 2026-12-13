@@ -109,11 +109,11 @@ x-zendesk:
 
    <Accordion title="윈도우">
 
-   p [<Image alt="" src="https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png" width="233px" />](https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png)
+   p <Image alt="" src="https://files.readme.io/6e60bf0e69c0055c5946d111a0a5a2a04dddb268ba777b52097ab0650327d280-31773660950673.png" width="233px" />
 
    </Accordion>
 
-2. iOS 14.5 이상의 디바이스에서 IDFA 수집을 허용하려면 앱 추적 투명성(ATT) 프롬프트가 표시될 때 **허용**을 탭하세요.[![](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
+2. iOS 14.5 이상의 디바이스에서 IDFA 수집을 허용하려면 앱 추적 투명성(ATT) 프롬프트가 표시될 때 **허용**을 탭하세요.![](https://files.readme.io/3be1b8f24bf558d022c45913b393cf8c8011639354d8b11d9c591e58024f1c8d-31773660957329.png)
 3. 안드로이드/iOS/Windows 화면에서 **등록**을 탭하여 디바이스를 등록하세요.
 
    <div id="android::db8cc168" />

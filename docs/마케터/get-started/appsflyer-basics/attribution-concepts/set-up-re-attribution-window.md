@@ -82,7 +82,7 @@ The following happens:
 
 * The install is NOT attributed - it doesn't appear on the dashboard, nor on the data
 * NO install postback is sent to any media source
-* Depending on the <Anchor target="_blank" href="/marketers/ko/docs/measure-reinstalls#개요">**Post Reinstall Events Attribution**</Anchor> state, in-app events of these reinstalling users are either attributed to organic or to the original install.
+* Depending on the <Anchor target="_blank" href="/marketers/ko/docs/measure-reinstalls#overview">**Post Reinstall Events Attribution**</Anchor> state, in-app events of these reinstalling users are either attributed to organic or to the original install.
 
 </Accordion>
 

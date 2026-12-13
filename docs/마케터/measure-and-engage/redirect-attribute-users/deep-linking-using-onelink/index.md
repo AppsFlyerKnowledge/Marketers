@@ -22,6 +22,6 @@ x-zendesk:
 - [원링크 문제 해결 및 FAQ](/docs/onelink-troubleshooting-and-faq)
 - [OneLink API를 사용하여 대규모 캠페인에서 링크 생성](/docs/use-onelink-api-to-create-links-in-large-scale-campaigns)
 - [Perform OneLink bulk actions via CSV](/docs/perform-onelink-bulk-actions-via-csv)
-- [Discover your campaign link parameters and behavior](/docs/discover-your-campaign-link-parameters-and-behavior)
+- [캠페인 링크의 파라미터와 동작을 확인하세요](/docs/discover-your-campaign-link-parameters-and-behavior)
 - [자체 도메인으로 원링크 브랜딩하기](/docs/brand-onelink-with-your-domain)
 - [Understand OneLink short vs. long URLs](/docs/understand-onelink-short-vs-long-urls)

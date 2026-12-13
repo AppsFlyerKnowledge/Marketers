@@ -152,7 +152,7 @@ x-zendesk:
           * 클릭
         * 클릭-인스톨 전환율
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />](https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer3_us-en.png" src="https://files.readme.io/3e134f9411b356c8879dad8185b1762e6e039ed277da60fa9f67af351d8ab76d-360010368497.png" width="223px" />
       </td>
     </tr>
     <tr>
@@ -168,7 +168,7 @@ x-zendesk:
         광고 계층 요소별 지표 분류
       </td>
       <td>
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />](https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer5_us-en.png" src="https://files.readme.io/f201592b110b3137329f7ad3c48c53e20639fb664383d76ceba2a347e969f6e4-360010368657.png" width="198px" />
       </td>
     </tr>
     <tr>
@@ -178,7 +178,7 @@ x-zendesk:
       <td>
         상위 이벤트에는 오가닉 및 논오가닉 사용자가 포함됩니다. 페이지 맨 위에 있는 미디어소스 필터를 사용하여 오가닉 사용자와 논오가닉 사용자를 구분하거나 선택한 미디어소스별로 구분합니다.
 
-        [<Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />](https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png)
+        <Image alt="SKAdNetwork_Dashboard_AppsFlyer6_us-en.png" src="https://files.readme.io/1a569224cec155b54a96433d6b2e36918c9c6f7924629cb09dcfc859358199c3-360010454658.png" width="245px" />
       </td>
     </tr>
     <tr>
@@ -186,7 +186,7 @@ x-zendesk:
         상위 국가
       </td>
       <td>
-        [<Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />](https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png)
+        <Image alt="mceclip1.png" src="https://files.readme.io/aba8db1a2aa7a90d5fd5c07e184eebd6d09762c5564f87f87f584d91686a59c6-360011169298.png" width="181px" />
 
         참고: 일러두기: 이 차트는 광고주가 아닌 에이전시에서 사용할 수 있습니다/span>
       </td>
@@ -206,7 +206,7 @@ x-zendesk:
         * 대시보드의 다른 모든 지표는 광고 네트워크를 통해 앱스플라이어로 전달된 iOS 포스트백을 사용하거나 SRN에서 직접 제공한 데이터를 사용하여 계산됩니다. 포스트백 복사 지표와 다른 지표가 일치하지 않습니다.
         * 포스트백 복사 차트는 에이전시에 대해 사용할 수 없습니다.
 
-        [<Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />](https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png)
+        <Image alt="PostbackCopy.png" src="https://files.readme.io/0f2d290817650c87b3719ce2cdd107fdf66f62f575d3b4b75fcdd1f8330a04a9-4417816656657.png" width="207px" />
 
         | 디멘션 | 비고 |
         | --- | --- |

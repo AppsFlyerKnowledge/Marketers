@@ -15,7 +15,7 @@ x-zendesk:
 - [Convert your mobile web visitors to app users](/docs/convert-your-mobile-web-visitors-to-app-users)
 - [스마트 배너—모바일 웹-투-앱 (마케터 용)](/docs/smart-banners-mobile-web-to-app-for-marketers)
 - [마케터를 위한 스마트 배너 웹사이트 코드 구현](/docs/smart-banners-website-code-implementation-for-marketers)
-- [개발자를 위한 스마트 배너 웹사이트 코드 구현](/docs/smart-banners-website-code-implementation-for-developers)
+- [Smart Banners website code implementation for developers](/docs/smart-banners-website-code-implementation-for-developers)
 - [Smart Banners and Smart Script security and performance](/docs/smart-banners-and-smart-script-security-and-performance)
 - [원링크 스마트 스크립트 개요](/docs/onelink-smart-script-overview)
 - [웹 방문자를 앱 유저로 전환하기 위한 Smart Script 설정](/docs/set-up-smart-script-to-convert-web-visitors)

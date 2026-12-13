@@ -321,7 +321,7 @@ AAP는 Apple의 SKAdNetwork 개인정보 보호 수준을 개인정보 보호 �
 * 리어트리뷰션 윈도우가 만료된 후에 재설치가 발생하면, 새로운 인스톨로 기록됩니다.
 * 리어트리뷰션 윈도우 내에 재설치가 발생하면, 다음 중 하나가 적용됩니다.
   * 유저가 재설치 전에 리타겟팅 캠페인에 참여한 경우: <Anchor target="_blank" href="/marketers/ko/docs/retargeting-attribution-guide">리타겟팅 재설치</Anchor> (일명 리어트리뷰션)가 기록됩니다.
-  * 유저가 캠페인에 참여하지 않았거나, UA 캠페인에 참여한 경우: 인스톨이 기록되지 않습니다. <Anchor target="_blank" href="/marketers/ko/docs/measure-reinstalls#개요">**재설치 이후 인앱 이벤트 어트리뷰션**</Anchor> 상태에 따라, 이러한 재설치 유저의 인앱 이벤트는 오가닉 또는 원래 인스톨에 귀속됩니다.
+  * 유저가 캠페인에 참여하지 않았거나, UA 캠페인에 참여한 경우: 인스톨이 기록되지 않습니다. <Anchor target="_blank" href="/marketers/ko/docs/measure-reinstalls#overview">**재설치 이후 인앱 이벤트 어트리뷰션**</Anchor> 상태에 따라, 이러한 재설치 유저의 인앱 이벤트는 오가닉 또는 원래 인스톨에 귀속됩니다.
 
 디바이스 테스트 및 멀티 인스톨을 위해 앱스플라이어에 디바이스를 <Anchor target="_blank" href="/marketers/ko/docs/registering-test-devices">등록</Anchor>하세요. 디바이스를 등록하지 않으면, 첫 번째 인스톨만 기록됩니다.
 

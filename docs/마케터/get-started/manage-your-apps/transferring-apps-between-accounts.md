@@ -93,7 +93,7 @@ x-zendesk:
 7. 사용 약관을 읽어보고 서명합니다.
    * 사용자와 수신자는 요청이 성공적으로 제출되었다는 알림 메시지를 (이메일을 통해) 받게 됩니다.
    * 요청을 앱스플라이어에서 처리해야 하는 경우, 팝업으로 알림을 받게 됩니다.
-   * 앱은 **나의 앱** 페이지에 `<수신자 이메일>`에 대한 전송 보류 중으로 표시됩니다. 이 단계에서도 요청을 삭제할 수 있습니다.[![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
+   * 앱은 **나의 앱** 페이지에 `<수신자 이메일>`에 대한 전송 보류 중으로 표시됩니다. 이 단계에서도 요청을 삭제할 수 있습니다.![App_transfer_sender_side.JPG](https://files.readme.io/5e4762461afd7953657b91074054bd79a63ad5bf8a06d084ee4c655ac60088aa-360010128998.jpg)
 
 </Accordion>
 

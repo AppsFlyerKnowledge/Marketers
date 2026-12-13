@@ -100,6 +100,8 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
 6. **'액세스 토큰'** 필드를 입력하세요. 액세스 토큰을 검색하려면 다음 지침을 따르십시오.
 7. **Meta 광고의 사용자 개인 정보 사용 제한(CCPA)** 을 켜면 <Anchor target="_blank" href="/marketers/ko/docs/send-opendsr-api-requests">데이터 보호법</Anchor> 준수할 수 있습니다.
 
+   <div id="note-4" />
+
    <div id="note-3" />
 
    > 📘 **참고**
@@ -127,9 +129,9 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
    * **오가닉을 포함한 모든 미디어 소스** 파트너 매체와 오가닉 이벤트를 구분하지 않고, 성과가 발생한 모든 이벤트에 대해 포스트백 보내기.
 7. **포함** 열에서 이벤트가 수익 값과 함께 전송될지 여부를 선택합니다. <Anchor target="_blank" href="/marketers/ko/docs/in-app-event-postback-configuration#포스트백에-포함할-데이터">포스트백에 포함할 데이터</Anchor> 참조
 
-   <div id="note-5" />
+   <div id="note-6" />
 
-   <div id="note-4" />
+   <div id="note-5" />
 
    <div id="important" />
 
@@ -161,7 +163,7 @@ Meta Ads Manager에서 다음 단계를 완료하세요.
    1. Meta 광고에서 캠페인 목표로 설정하려는 맞춤 이벤트를 선택하고 Meta 광고에서 전환 행동으로 표시합니다.
    2. 앱스플라이어 **Meta 웹 연동** 페이지 **인앱 이벤트 포스트백**탭에서 앱스플라이어 이벤트를 사용자 지정 파트너 이벤트에 매핑하고(**파트너 이벤트에 매핑** 열), Meta 광고의 전환 액션과 동일한 이름으로 지정합니다.
 
-   <div id="note-6" />
+   <div id="note-7" />
 
    > 📘 **참고**
    >
@@ -209,7 +211,7 @@ Meta Ads Manager에서 다음 단계를 완료하세요.
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **참고**
 >
@@ -262,7 +264,7 @@ https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_sou
 
 대시보드 및 <Anchor target="_blank" href="/marketers/ko/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">Cost ETL 리포트</Anchor>에서 Meta Ads의 웹 어트리뷰션 데이터와 웹 비용 데이터에 대한 종합적인 성과 현황을 확인하려면, <Anchor target="_blank" href="/marketers/ko/docs/roi360-onboarding-guide#roi360-소개">ROI360 패키지가</Anchor> 설치되어 있는지 확인하고 다음 설정을 완료해야 합니다.
 
-1. `metaweb_int`**‘비용’** 탭이나 **‘비용 설정’** 페이지에서 (를 통해가 아닌`facebook_int`) 를 통해 비용을 웹사이트 앱에 연결하세요. 비용과 연동하는 방법에 대한 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#enabling-cost-api">‘비용 데이터 측정을 위한 ROI360 비용 API 설정’을</Anchor> 참조하십시오.
+1. `metaweb_int`**‘비용’** 탭이나 **‘비용 설정’** 페이지에서 (를 통해가 아닌`facebook_int`) 를 통해 비용을 웹사이트 앱에 연결하세요. 비용과 연동하는 방법에 대한 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-활성화">‘비용 데이터 측정을 위한 ROI360 비용 API 설정’을</Anchor> 참조하십시오.
 2. 랜딩 페이지 URL에 캠페인 ID (`af_c_id`)를 포함시키세요. 웹 어트리뷰션과 연계된 비용, 클릭 수, 임프레션 수를 가장 세밀한 수준에서 확인하려면 URL에 캠페인 계층 구조 전체가 포함되어 있는지 확인하십시오.
 
 <div id="traits-and-limitations" />

@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551947798801
 ---
+- [개요](/docs/overview)
+- [크로스 플랫폼 보고서](/docs/cross-platform-reports)
+- [플랫폼](/docs/platforms)
 - [CTV 앱 홍보](/docs/promoting-ctv-apps)
 - [콘솔 앱 홍보](/docs/promoting-console-apps)
 - [데스크톱 앱 홍보](/docs/promoting-desktop-apps)
 - [웹 앱 홍보](/docs/promoting-web-apps)
-- [개요](/docs/overview)
-- [크로스 플랫폼 보고서](/docs/cross-platform-reports)
-- [플랫폼](/docs/platforms)

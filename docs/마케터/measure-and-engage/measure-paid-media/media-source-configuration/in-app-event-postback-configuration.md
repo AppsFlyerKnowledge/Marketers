@@ -24,6 +24,8 @@ x-zendesk:
 ---
 > **한눈에 보기:** 인앱 이벤트 데이터를 활용하여 앱 인게이지먼트와 귀사의 유저의 가치를 측정하고 캠페인을 최적화합니다.
 
+<div id="note" />
+
 <div id="overview" />
 
 ## 개요
@@ -36,7 +38,7 @@ x-zendesk:
 
 마케터는 이 문서에 설명된 설정을 사용하여 광고 네트워크에 포스트백으로 발송할 인앱 이벤트를 선택할 수 있습니다.
 
-<div id="note" />
+<div id="note-1" />
 
 > 📘 **참고**
 >
@@ -64,7 +66,7 @@ x-zendesk:
 | 1월 15일 | 기간이 20일로 변경되었습니다. |
 | 1월 18일 | 사용자가 다시 구매를 진행합니다.<br /><br />이번에는 이벤트가 현재 기간(20일)에 포함되므로 포스트백이 발송됩니다. |
 
-<div id="note-1" />
+<div id="note-2" />
 
 > 📘 **참고**
 >
@@ -76,7 +78,7 @@ x-zendesk:
 
 인앱 이벤트 포스트백을 설정할 때 기본 기간은 자동으로 6개월로 설정됩니다.
 
-<div id="note-2" />
+<div id="note-3" />
 
 > 📘 **참고**
 >
@@ -101,7 +103,7 @@ x-zendesk:
 
 마케터의 이벤트가 파트너의 동일한 이벤트와 일치하도록 하려면 이벤트 이름을 매핑해야 합니다.
 
-<div id="note-3" />
+<div id="note-4" />
 
 > 📘 **참고**
 >
@@ -117,7 +119,7 @@ x-zendesk:
 * [목록에서 이벤트 ID 선택](/docs/in-app-event-postback-configuration#select-an-event-id-from-the-list)
 * [이벤트를 있는 그대로 발송(매핑 없음)](/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped)
 
-<div id="note-4" />
+<div id="note-5" />
 
 > 📘 **참고**
 >
@@ -131,7 +133,7 @@ x-zendesk:
 * **앱스플라이어 이벤트**: 귀사의 앱 이벤트 목록에서 이벤트 선택.
 * **파트너 이벤트**에 매핑됨: 텍스트 필드에 귀사의 앱 이벤트에 해당하는 파트너로부터 받은 이벤트 ID를 입력합니다.
 
-<div id="note-5" />
+<div id="note-6" />
 
 > 📘 **참고**
 >
@@ -164,7 +166,7 @@ x-zendesk:
 * **수동으로 추가:** 특정 이벤트를 선택하세요.
 * **모든 이벤트 발송 (앱 삭제 및 세션 제외)**: 모든 귀사의 이벤트를 발송하세요. 여기에는 앱 삭제, 세션(앱 실행), 그리고 `af_app_opened` 이벤트는 포함되지 않습니다.
 
-<div id="note-6" />
+<div id="note-7" />
 
 > 📘 **참고**
 >
@@ -214,7 +216,7 @@ x-zendesk:
 * **값 있음 & 수익 있음**: 수익 값(이벤트에 존재할 경우)을 포함한 모든 이벤트 파라미터를 전송합니다.
 * 가치, 수익 및 순이익 이벤트의 모든 매개변수를 전송하십시오. 수익 값과 순수익 값(존재하는 경우)을 포함하여.
 
-<div id="note-7" />
+<div id="note-8" />
 
 > 📘 **참고**
 >
@@ -238,7 +240,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&content
 https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-monetary=(net-monetary)&content_id=(af_content_id)
 ```
 
-<div id="note-8" />
+<div id="note-9" />
 
 > 📘 **참고**
 >
@@ -337,7 +339,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 </Accordion>
 
-<div id="note-9" />
+<div id="note-10" />
 
 > 📘 **참고**
 >
@@ -383,7 +385,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 4. 이벤트를 파트너 식별자에 매핑하세요.
 5. 매핑이 기록되었는지 확인하려면 **연동 저장**을 클릭하세요.
 
-<div id="note-10" />
+<div id="note-11" />
 
 > 📘 **참고**
 >
@@ -415,7 +417,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 마케터는 에이전트가 인앱이벤트 포스트백을 설정하도록 허용할 수 있습니다.
 
-<div id="note-11" />
+<div id="note-12" />
 
 > 📘 **참고**
 >

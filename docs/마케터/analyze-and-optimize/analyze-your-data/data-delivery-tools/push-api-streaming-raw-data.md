@@ -158,9 +158,9 @@ Push API를 설정하려면 다음 작업 목록을 완료하십시오.
 | --- | --- | --- | --- |
 | 1 | 방법 | POST 또는 GET |  |
 | 2 | 엔드포인트 URL | - |  |
-| 3 | 이벤트 메시지 유형 | <ul><li>적어도 하나의 이벤트 메시지 유형을 선택하십시오.</li><li>인앱 이벤트 메시지를 선택하려면, 인앱 이벤트를 기록해야 합니다. 그렇게 할 때까지는 인앱 이벤트 메시지를 선택할 수 없습니다.</li></ul>[![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png)](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
+| 3 | 이벤트 메시지 유형 | <ul><li>적어도 하나의 이벤트 메시지 유형을 선택하십시오.</li><li>인앱 이벤트 메시지를 선택하려면, 인앱 이벤트를 기록해야 합니다. 그렇게 할 때까지는 인앱 이벤트 메시지를 선택할 수 없습니다.</li></ul>![InappSelectionDisabled_us-en.png](https://files.readme.io/3fd283063aeaa9a6183a980689d7c77fc00b9d7023006a367b0d4f026928d128-360007246818.png) |  |
 | 4 | <ul><li>필드</li><li>필드 목록은 모든 메시지 유형에 공통입니다.</li></ul> | **<span id="01H8E8DET2PBGQAKHJY40R1P9Z"></span>경고**<br />모두 선택하더라도 미래에 추가되는 메시지 필드는 자동으로 포함되지 않습니다. 새 필드를 포함하려면 선택을 수동으로 업데이트해야 합니다.<br /><br /><br /><br />필요한 필드를 선택하십시오.<ul><li>가장 일반적인 필드는 기본적으로 미리 선택되어 있습니다.</li><li>비어 있는 필드/null 필드는 전송하지 않습니다</li></ul> |  |
-| 5 | 인앱 이벤트 유형 | 인앱 이벤트 기준으로 필터링하여 엔드포인트로 전송되는 트래픽을 줄입니다.<ul><li>하나 또는 여러개, 또는 모든 인앱 이벤트를 선택합니다. 참고! 만약 이벤트가 목록에 표시되지 않는다면, 검색하십시오.</li><li>인앱 이벤트는 한 번 이상 기록된 후에만 선택할 수 있습니다.  필요한 경우 <Anchor target="_blank" href="/marketers/ko/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor>를 사용하여 이벤트를 실행하십시오.</li><li>[![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
+| 5 | 인앱 이벤트 유형 | 인앱 이벤트 기준으로 필터링하여 엔드포인트로 전송되는 트래픽을 줄입니다.<ul><li>하나 또는 여러개, 또는 모든 인앱 이벤트를 선택합니다. 참고! 만약 이벤트가 목록에 표시되지 않는다면, 검색하십시오.</li><li>인앱 이벤트는 한 번 이상 기록된 후에만 선택할 수 있습니다.  필요한 경우 <Anchor target="_blank" href="/marketers/ko/docs/server-to-server-events-api-for-mobile-s2s-mobile">S2S</Anchor>를 사용하여 이벤트를 실행하십시오.</li><li>![mceclip1.png](https://files.readme.io/b945d7bf1b8cebb3a4b925fb240e3e1976aee934f1179cca68680ae21d565bf3-360007337257.png)</li></ul> |  |
 
 </Accordion>
 
@@ -181,7 +181,7 @@ API에 접근할 수 있는 권한이 있는 모든 팀원은 Push API 설정을
 5. 하나 이상의 이벤트 유형을 선택합니다. **참고**: 일러두기: 인앱 이벤트 메시지가 비활성화 상태라면 지금까지 인앱 이벤트가 기록되지 않았다는 것입니다.
 6. 푸시 API 메시지에 포함될 필드를 선택합니다. 참고:
    * 항상 전송되는 필수 입력 필드: 앱 ID, 이벤트 이름, 이벤트 시간, IDFA (iOS) 또는 광고 ID (안드로이드)
-   * 다음 그림에 표시된 컨트롤을 사용하여 선택적 필드를 선택하십시오. [![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
+   * 다음 그림에 표시된 컨트롤을 사용하여 선택적 필드를 선택하십시오. ![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
      * 가장 일반적인 필드는 기본적으로 미리 선택되어 있습니다. 선택은 취소할 수 있습니다.
      * 필요에 따라 옵션 필드를 선택하십시오.
      * 모든 옵션 필드를 삭제하려면 **모두 지우기**를 클릭하십시오.

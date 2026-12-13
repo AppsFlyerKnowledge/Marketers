@@ -84,7 +84,9 @@ Advanced Security Module을 설정하여 인앱 트래픽이 서명된 앱 빌�
 
 참고: 앱을 서명하는 데 사용되는 모든 [인증서 해시](https://dev.appsflyer.com/hc/docs/android-security-plugin#generating-a-sha256-fingerprint)를 개발자에게 물어보세요. Security Module은 이러한 인증서를 사용해 트래픽이 사용자의 앱에서 발생하는지 검증하므로, 관련된 모든 해시를 포함해야 합니다.
 
-<div id="step-3-excluded-app-versions-from-detection" />
+<div id="note" />
+
+<div id="step-3-keep-your-excluded-app-versions-up-to-date" />
 
 #### **3단계: 탐지에서 제외된 앱 버전**
 
@@ -100,7 +102,11 @@ Advanced Security Module을 설정하여 인앱 트래픽이 서명된 앱 빌�
 2. 빌드가 완료될 때까지 빌드 상태가 **진행 중**으로 표시됩니다. 10-15분 정도 걸릴 수 있습니다.
 3. 완료되면 빌드에서 **코드 복사** 버튼을 클릭하여 코드를 복사한 후, 앱 SDK에 연동할 수 있도록 개발자에게 전달하세요.
 
-<div id="note" />
+<div id="what-to-expect-in-implemented-mode" />
+
+<div id="move-from-tagged-to-implemented-mode" />
+
+<div id="note-1" />
 
 > 📘 **참고**
 >

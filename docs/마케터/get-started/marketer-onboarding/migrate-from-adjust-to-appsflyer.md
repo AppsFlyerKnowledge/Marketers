@@ -39,7 +39,7 @@ Adjust에서 앱스플라이어로의 마이그레이션은 어트리뷰션 및 
 
 ## 작업
 
-[![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)다음 표는 마이그레이션에 필요한 주요 단계를 설명합니다. 일반적인 작업들의 상세 내역을 확인하고 진행 상황을 기록하려면 <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">이 스프레드시트</Anchor>를 다운로드하세요.
+![](https://files.readme.io/7deffffc032dce24c30b5b73ae09c083a227ac6f4ec13be224bb7f7fb5b7042f-30642410251793.png)다음 표는 마이그레이션에 필요한 주요 단계를 설명합니다. 일반적인 작업들의 상세 내역을 확인하고 진행 상황을 기록하려면 <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQqbJIkE7kD87uSm7MH7zfkPN1VLuBaeotTEHAID2pYFVWM_LuQIA2AE2-8fVnXH-DrbXUQCs2iaiDe/pub?output=xlsx">이 스프레드시트</Anchor>를 다운로드하세요.
 
 이 작업들은 동시에 진행할 수 있으며, 이는 마케터, 개발자, 데이터 엔지니어가 대부분의 경우 각자에게 할당된 타스크를 병렬로 수행할 수 있음을 의미합니다. 다음 사항을 권장합니다:
 
@@ -286,8 +286,8 @@ SKAdNetwork(SKAN) 어트리뷰션의 경우, 변환 값은 SDK 하나만 업데�
 
 | 옵션 | 열 | 사용할 때 | 예시 |
 | --- | --- | --- | --- |
-| 1 | App ID + IDFA/GAID/IDFV | <ul><li>모든 안드로이드 사용자가 GAID 식별자를 가진 경우.</li><li>iOS 사용자만 있는 경우.</li></ul> | [![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png)](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | 앱 ID + 디바이스 ID + 디바이스 ID 유형 | <ul><li>일부 Android 사용자에게 GAID는 없고 IMEI 또는 Android ID만 있는 경우(제3자 앱스토어 마켓, 4.4.2 미만의 Android 버전).</li><li>Android ID는 16진법 형식입니다.</li></ul>**참고**:<ul><li>**ID 유형** 열에는 advertiserId(amazon\_aid도 지원됨), idfa, idfv, android\_id, imei와 같은 정확한 문자열을 사용하세요.</li><li>android\_id 또는 imei를 사용하는 상태에서, 향후 앱스플라이어가 더 적합한 식별자를 수신하게 되면 새로운 어트리뷰션이 기록될 수 있습니다.</li></ul> | [![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png)](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 1 | App ID + IDFA/GAID/IDFV | <ul><li>모든 안드로이드 사용자가 GAID 식별자를 가진 경우.</li><li>iOS 사용자만 있는 경우.</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
+| 2 | 앱 ID + 디바이스 ID + 디바이스 ID 유형 | <ul><li>일부 Android 사용자에게 GAID는 없고 IMEI 또는 Android ID만 있는 경우(제3자 앱스토어 마켓, 4.4.2 미만의 Android 버전).</li><li>Android ID는 16진법 형식입니다.</li></ul>**참고**:<ul><li>**ID 유형** 열에는 advertiserId(amazon\_aid도 지원됨), idfa, idfv, android\_id, imei와 같은 정확한 문자열을 사용하세요.</li><li>android\_id 또는 imei를 사용하는 상태에서, 향후 앱스플라이어가 더 적합한 식별자를 수신하게 되면 새로운 어트리뷰션이 기록될 수 있습니다.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **CSV 파일 규칙:**
 

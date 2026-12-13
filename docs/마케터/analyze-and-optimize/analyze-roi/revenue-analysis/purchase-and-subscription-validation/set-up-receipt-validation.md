@@ -88,7 +88,7 @@ iOS 자격 증명을 설정하려면 다음 단계를 따르십시오.
 <Accordion title="1.2 App Store Connect 키 설정">
 
 1. Receipt validation를 활성화합니다. #enable-receipt-validation
-2. **App Store Connect keys** 단계에서 **App In-App Purchase 키** 필드에서 [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **Upload**을 클릭하여 p8 파일을 업로드합니다.
+2. **App Store Connect keys** 단계에서 **App In-App Purchase 키** 필드에서 <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.45%" /> **Upload**을 클릭하여 p8 파일을 업로드합니다.
 3. **App Store Connect 키**라는 섹션에서 App Store Connect에서 복사한 값을 붙여넣습니다.
 
    * **키 ID**
@@ -135,9 +135,9 @@ iOS 자격 증명을 설정하려면 다음 단계를 따르십시오.
 
 1. **서비스 계정**을 만들거나 찾으십시오.
 
-   1. <span class="af-ol-a"></span>Google Cloud 플랫폼의 **서비스 계정** 섹션으로 이동하고 **서비스 계정 만들기**를 클릭합니다.[![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
-   2. 서비스 계정 세부 정보를 작성합니다.[![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
-   3. 이메일 주소를 복사합니다.[![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
+   1. <span class="af-ol-a"></span>Google Cloud 플랫폼의 **서비스 계정** 섹션으로 이동하고 **서비스 계정 만들기**를 클릭합니다.![](https://files.readme.io/044db0b4d6fb556ab70d1f5a31b2e63ef45443e21d5f22c026460adbdfc8b238-42144939169937.png)
+   2. 서비스 계정 세부 정보를 작성합니다.![](https://files.readme.io/a78faa6f79b79a3a8238963ce2139fd262bc4467730fbb4fa6188f9356eac13c-42144934512785.png)
+   3. 이메일 주소를 복사합니다.![](https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png)
    4. **만들기 및 계속**을 클릭합니다.
    5. **이 서비스 계정에 프로젝트에 대한 액세스 권한 부여** 단계에서  **Pub/Sub 구독자** 역할을 선택합니다.
    6. **계속하기** > **완료**를 클릭합니다.
@@ -146,11 +146,11 @@ iOS 자격 증명을 설정하려면 다음 단계를 따르십시오.
 2. 서비스 계정 개인 키 다운로드:
 
    1. <span class="af-ol-a"></span>Google 클라우드 플랫폼에서 **서비스 계정** 섹션으로 이동하여 원하는 계정(지금 만든 계정)을 목록에서 찾고 **다른 작업** 아이콘을 클릭합니다.
-   2. **키 관리**를 클릭합니다.[![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
+   2. **키 관리**를 클릭합니다.![](https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png)
    3. **키 추가** > **새 키 만들기**를 클릭합니다.
 
       <Image align="center" alt="" src="https://files.readme.io/01b244c8fb818b9b479e154876de2a3a5ff258b2d7e83a91a2ea804791cd3e26-42144939182097.png" />
-   4. **Create private key** 팝업에서 **Key type** 아래에서 **JSON**을 선택하고 **Create를** 클릭합니다.[![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
+   4. **Create private key** 팝업에서 **Key type** 아래에서 **JSON**을 선택하고 **Create를** 클릭합니다.![](https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png)
    5. **생성**을 클릭합니다. 개인 키 JSON 파일이 다운로드됩니다.
 
       <Image align="center" alt="" src="https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png" />
@@ -201,7 +201,7 @@ iOS 자격 증명을 설정하려면 다음 단계를 따르십시오.
 **서비스 계정의 개인 키를 AppsFlyer에 업로드하려면 다음 단계를 수행하십시오.**:
 
 1. <Anchor target="_blank" href="/marketers/ko/docs/about-receipt-validation#영수증-검증-활성화">수신 확인을 활성화</Anchor>합니다<Anchor target="_blank" href="/marketers/ko/docs/about-receipt-validation#영수증-검증-활성화">.</Anchor>
-2. **서비스 계정 키 및 권한** 단계에서 **Google JSON 키 업로드** 필드에서 [<Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" />](https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png) **Upload** 를 클릭합니다.
+2. **서비스 계정 키 및 권한** 단계에서 **Google JSON 키 업로드** 필드에서 <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.23%" /> **Upload** 를 클릭합니다.
 3. [단계 1.2](#12-configure-your-service-account-in-the-google-cloud-platform)에서 다운로드 한 JSON 파일을 업로드하십시오.
 4. **유효성 검증 키를 클릭하세요**. **참고:**
 
