@@ -3,7 +3,7 @@ title: >-
   Residência de armazenamento de dados: escolha onde os dados do seu aplicativo
   são armazenados
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   keywords:
     - Marketers
