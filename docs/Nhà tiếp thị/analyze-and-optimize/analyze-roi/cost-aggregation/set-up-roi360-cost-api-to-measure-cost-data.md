@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2020-05-19T12:50:13Z'
-  edited_at: '2026-10-22T11:50:52Z'
+  edited_at: '2026-12-09T12:19:52Z'
   id: 360008850257
   locale: en-us
   section: Cost aggregation
@@ -47,7 +47,7 @@ Cost integrations can also be created and edited from the **Cost** tab in Partne
 
 ## Create a new API cost integration
 
-Every cost integration follows the same two steps: authenticate with the media source, then name the integration and select the apps it covers. Some media sources require one additional step so AppsFlyer can match your apps to the identifiers used in their system.
+Every cost integration follows the same steps: authenticate with the media source, select the ad accounts to pull cost from (Google Ads, Meta, and TikTok only), then name the integration and select the apps it covers. Some media sources require one additional step so AppsFlyer can match your apps to the identifiers used in their system.
 
 After initial configuration, cost data appears in the dashboard with the next data pull, scheduled every four hours, six times a day.
 
@@ -109,11 +109,19 @@ To override the default for a specific app, select a different parameter from th
 >
 > Site ID mapping makes sure the AppsFlyer attribution link site ID macros match the value the media source expects. If your attribution link uses macros that differ from the mapping you select, site ID data won't populate correctly.
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+### Select ad accounts for Google, Meta and TikTok - beta phase
 
-#### Select which ad account to pull cost from
+For Google Ads, Meta, and TikTok, every cost integration has access to several ad accounts based on the connected login user. After you log in to the media source, select the ad accounts AppsFlyer will pulls cost from for this integration. AppsFlyer collects and reports cost only for the selected ad accounts. This cost counts toward your ROI360 package consumption.
 
-For some media sources, like TikTok, one login can have access to several ad accounts. After you log in to the media source, you need to select the specific ad account yourself.
+1. In the ad accounts list step, select the ad accounts to include in the cost reporting.
+2. The list includes all the ad accounts connected to the ad network logged-in user By default all the ad accounts are selected.
+3. The list shows the first 100 ad accounts sorted from A-Z (by ad account names). In case you can’t find ad account in the first 100 ad accounts that display, use the search.
+4. To exclude specific accounts, choose **Select all**, then clear the selection only for them. To include all accounts, choose **Select all**.
+5. Click **Apply**, then **Next**.
+
+> 📘 **Note**
+>
+> You must select at least one ad account to save the cost integration. If the network returns 0 accounts, the cost integration cannot be saved.
 
 </Accordion>
 
@@ -133,6 +141,28 @@ This works the same way for every integration, regardless of which entry point, 
 4. On the **Apps** tab, click **Edit** to add or remove apps, then save your changes.
 
 Apps added to an integration that uses an additional step must be mapped before you can save the changes. The **Integration details** tab shows the connection settings.
+
+#### Edit ad accounts list (relevant only for Google Ads, Meta, and TikTok):
+
+To update the ad accounts list, open the integration, and on the Ad accounts step click **Edit**. The ad account list that is shown is the ad accounts list that are currently connected to the login user in the ad network with the last ad accounts selection. To update this list, select or clear ad accounts, click **Apply**, then save the integration in the integration page.
+
+#### Ad account with removed status:
+
+There are cases when the ad account and the Meta login user connection is removed in the ad networks side. In this case the ad account that was removed (and was selected) will be shown in the list as disable with removed title. Once this happened the cost from this ad account will no longer pull. In the next apply and save, this ad account will be removed automatically from the ad account list as well.
+
+> 📘 **Notes**
+>
+> * AppsFlyer collects cost for the updated ad accounts selection from the next scheduled pull and backfills historical data, so reported cost for past dates also reflects the current selection.
+> * On the media source page, the **Ad accounts** column shows the saved selection: **All** when Select all is on, or **Unavailable** when the integration status is Invalid credentials.
+> * In case you can’t find ad account in your list but it shown in the ad network, use the refresh button to sync the list in the cost integration with the list of ad accounts that is returned from the ad network.
+
+> 📘 **Note**
+>
+> If you reconnect an integration, the ad accounts list refreshes from the new login review your selection before you save.
+
+> 📘 **Note**
+>
+> Existing Google and Meta cost Integrations, created before the additional ad accounts step was added, are configured by default with all the ad account list selected as it is returned from the ad network. For Tiktok existing cost integrations by default the advertiser IDs that were already configured (before the ad accounts step was introduces) is selected. To review or change the selection, see Edit a cost integration.
 
 </Accordion>
 
@@ -237,6 +267,7 @@ If an advertiser stops working with an agency, cost data is still pulled if the 
 | Future apps automatically inherit the cost settings feature in account-level Cost settings | Currently not supported. |
 | Cost data behavior when the advertiser and agency connect to the same ad network | If both an advertiser and an agency connect to cost integration for the same ad network account (for example, Google Ads), cost data is pulled from the account that receives attribution. Example: the advertiser connects using advertiser credentials, the agency connects using agency credentials, and attribution is assigned to the agency account. Result: ROI360 pulls cost data from the agency connection, and the advertiser connection shows as No data. |
 | Google cost integration automatic disconnection | Cost integrations that show a No data or Invalid credentials status for more than 365 consecutive days are automatically disconnected. This currently applies only to Google cost integrations. |
-| TikTok advertiser ID list configuration | Configure the advertiser ID list at the account level using only advertiser IDs connected to the TikTok user in the ad network. Advertiser IDs added to the list that aren't aligned with the user in the ad network don't return cost data. |
+| Ad account selection (Google Ads, Meta, and TikTok) | Cost is pulled only for the ad accounts selected in each integration. Ad accounts that are no longer available in the media source don't return cost. New ad accounts created in the media source after setup aren't added automatically. |
+| The ad account list order | The ad accounts list shows the first 100 ad accounts, grouped as last selected, new from the ad network, and removed. Each group is sorted by ad account name, A to Z. |
 
-<div data-zendesk-anchors="h_01K9S0A1PRMX3VBGHTNQ8C5FJW=overview h_01M43Y9WQ83AK0KTKB9XM8FGM6=note h_01K9S0A1PTQW9YJM3C4LKZRHFB=create-a-new-api-cost-integration h_01K9S0A1PVCXZ3NQ7MWFKTJRH8=additional-steps-specific-media-sources-only h_01M43Y9WQ8HNRN4ZKWRBT9QY9G=map-apps-to-package-names-or-bundle-ids site-id-mapping=map-apps-to-site-ids h_01K3DGA6SKDTTPY8Q1JBTCTY7H=map-apps-to-site-ids h_01M43Y9WQ8V94HB74M6CAKC9PB=note-1 h_01M43Y9WQ8P3XATJS0TBB27ZPQ=select-which-ad-account-to-pull-cost-from deleting-cost-integrations=edit-and-delete-an-integration h_01K3DGA6SKF8ZA5M9AW6DA0V3J=edit-and-delete-an-integration h_01K9S0A1PWRNK08ZQXCF5V3YTM=view-cost-api-status h_01K9S0A1PXJQF2NVC9ZRMLK6HT=view-status-in-cost-settings h_01K9S0A1PYMBX4RQJZC8TNVK3F=view-status-in-cost-tab h_01K9S0A1PZQXN4RTC7VWBLKM9H=cost-integration-and-agencies specification-and-limitation=traits-and-limitations h_01K3DGA6SKVZ347ZDY599S0Y7Y=traits-and-limitations" />
+<div data-zendesk-anchors="h_01K9S0A1PRMX3VBGHTNQ8C5FJW=overview h_01M43Y9WQ83AK0KTKB9XM8FGM6=note h_01K9S0A1PTQW9YJM3C4LKZRHFB=create-a-new-api-cost-integration h_01K9S0A1PVCXZ3NQ7MWFKTJRH8=additional-steps-specific-media-sources-only h_01M43Y9WQ8HNRN4ZKWRBT9QY9G=map-apps-to-package-names-or-bundle-ids site-id-mapping=map-apps-to-site-ids h_01K3DGA6SKDTTPY8Q1JBTCTY7H=map-apps-to-site-ids h_01M43Y9WQ8V94HB74M6CAKC9PB=note-1 h_01M43Y9WQ8P3XATJS0TBB27ZPQ=select-ad-accounts-for-google-meta-and-tiktok---beta-phase h_01M9AN11EPFC8SJ2A6Z2VHPZ96=note-2 deleting-cost-integrations=edit-and-delete-an-integration h_01K3DGA6SKF8ZA5M9AW6DA0V3J=edit-and-delete-an-integration h_01M9AMKWX05AZNY8866B6DQ472=edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok h_01M9AMNC0B67BXN9CEJNZE59Q8=ad-account-with-removed-status h_01M9DBXA7QY1KCDWGZ2M5MWDEE=notes h_01M9ARV64HRVV7TSBDW5H3Q9FA=note-3 h_01M9ARV64J1F0ADMQTAR6CY6WM=note-4 h_01K9S0A1PWRNK08ZQXCF5V3YTM=view-cost-api-status h_01K9S0A1PXJQF2NVC9ZRMLK6HT=view-status-in-cost-settings h_01K9S0A1PYMBX4RQJZC8TNVK3F=view-status-in-cost-tab h_01K9S0A1PZQXN4RTC7VWBLKM9H=cost-integration-and-agencies specification-and-limitation=traits-and-limitations h_01K3DGA6SKVZ347ZDY599S0Y7Y=traits-and-limitations" />
