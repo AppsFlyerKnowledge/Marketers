@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T10:09:16Z'
-  edited_at: '2026-08-19T00:13:17Z'
+  edited_at: '2026-12-10T14:05:37Z'
   id: 4410481112081
   locale: ru
   section: In-app events
@@ -50,12 +50,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_achievement\_unlocked |
+| AppsFlyer | af\_achievement\_unlocked |
 | --- | --- |
 | Meta Ads | fb\_mobile\_achievement\_unlocked |
-| Google реклама | unlock\_achievement |
+| Google Ads | unlock\_achievement |
 | TikTok | UnlockAchievement |
-| Snap | ACHIEVEMENT\_UNLOCKED |
+| Привязка | ACHIEVEMENT\_UNLOCKED |
 | Twitter | ACHIEVEMENT\_UNLOCKED |
 | Реклама Amazon | - |
 | Criteo | достижение |
@@ -77,12 +77,12 @@ x-zendesk:
 
 **Картирование событий**:
 
-| AppsFlyer: | af\_ad\_click |
+| AppsFlyer | af\_ad\_click |
 | --- | --- |
 | Meta Ads | Нажатие на рекламное объявление |
-| Google реклама | - |
+| Google Ads | - |
 | TikTok | InAppADClick |
-| Snap | AD\_CLICK |
+| Привязка | AD\_CLICK |
 | Twitter | - |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -104,12 +104,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_ad\_view |
+| AppsFlyer | af\_ad\_view |
 | --- | --- |
 | Meta Ads | AdImpression |
-| Google реклама | - |
+| Google Ads | - |
 | TikTok | InAppADImpr |
-| Snap | AD\_VIEW |
+| Привязка | AD\_VIEW |
 | Twitter | - |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -125,20 +125,20 @@ x-zendesk:
 
 <div id="add-payment-info-af_add_payment_info" />
 
-<Accordion title="Добавление платёжной информации (af_add_payment_info)">
+<Accordion title="Добавление платежной информации (af_add_payment_info)">
 
 **Описание**: Используется для записи статуса настройки платёжной информации.
 
-Появляется в следующих вертикалях: <Anchor target="_blank" href="/marketers/ru/docs/recommended-ride-hailing-app-events#add-payment-info-af_add_payment_info">Заказ такси</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-flight-booking-app-events#add-payment-info-af_add_payment_info">Бронирование авиабилетов</Anchor>
+**Появляется в следующих вертикалях:** <Anchor target="_blank" href="/marketers/ru/docs/recommended-ride-hailing-app-events#add-payment-info-af_add_payment_info">Заказ такси</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-flight-booking-app-events#add-payment-info-af_add_payment_info">Бронирование авиабилетов</Anchor>
 
 **Картирование событий**:
 
-| AppsFlyer: | af\_add\_payment\_info |
+| AppsFlyer | af\_add\_payment\_info |
 | --- | --- |
 | Meta Ads | fb\_mobile\_add\_payment\_info |
-| Google реклама | добавить\_платежную\_информацию |
+| Google Ads | добавить\_платежную\_информацию |
 | TikTok | ДобавитьИнформациюОплате |
-| Snap | ADD\_BILLING |
+| Привязка | ADD\_BILLING |
 | Twitter | ДОБАВЛЕННАЯ\_ИНФОРМАЦИЯ\_О\_ПЛАТЕЖЕ |
 | Реклама Amazon | - |
 | Criteo | ADD\_BILLING |
@@ -162,12 +162,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_add\_to\_cart |
+| AppsFlyer | af\_add\_to\_cart |
 | --- | --- |
 | Meta Ads | fb\_mobile\_add\_to\_cart |
-| Google реклама | добавить в корзину |
+| Google Ads | добавить в корзину |
 | TikTok | Добавить\_в\_корзину |
-| Snap | ДОБАВИТЬ\_КОРЗИНУ |
+| Привязка | ДОБАВИТЬ\_КОРЗИНУ |
 | Twitter | ДОБАВИТЬ\_В\_КОРЗИНУ |
 | Реклама Amazon | ADD\_TO\_SHOPPING\_CART |
 | Criteo | видКорзина |
@@ -196,12 +196,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_add\_to\_wishlist |
+| AppsFlyer | af\_add\_to\_wishlist |
 | --- | --- |
 | Meta Ads | fb\_mobile\_add\_to\_wishlist |
-| Google реклама | добавить\_в\_список\_желаний |
+| Google Ads | добавить\_в\_список\_желаний |
 | TikTok | Добавить\_в\_список\_желаний |
-| Snap | ADD\_TO\_WISHLIST |
+| Привязка | ADD\_TO\_WISHLIST |
 | Twitter | ADD\_TO\_WISHLIST |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -226,7 +226,7 @@ x-zendesk:
 
 Сопоставление событий Roku Ads:
 
-| AppsFlyer: | af\_app\_opened |
+| AppsFlyer | af\_app\_opened |
 | --- | --- |
 | Roku Ads | SESSION\_START |
 
@@ -234,7 +234,7 @@ x-zendesk:
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="Завершить регистрацию (af_complete_registration)">
+<Accordion title="Завершение регистрации (af_complete_registration)">
 
 **Описание**: Используется для записи способов регистрации пользователей.
 
@@ -242,12 +242,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_complete\_registration |
+| AppsFlyer | af\_complete\_registration |
 | --- | --- |
 | Meta Ads | fb\_mobile\_complete\_registration |
-| Google реклама | sign\_up |
+| Google Ads | sign\_up |
 | TikTok | регистрация |
-| Snap | ЗАРЕГИСТРИРОВАТЬСЯ |
+| Привязка | ЗАРЕГИСТРИРОВАТЬСЯ |
 | Twitter | ЗАРЕГИСТРИРОВАТЬСЯ |
 | Реклама Amazon | ЗАРЕГИСТРИРОВАТЬСЯ |
 | Criteo | - |
@@ -263,7 +263,7 @@ x-zendesk:
 
 <div id="content-view-af_content_view" />
 
-<Accordion title="Просмотр содержимого (af_content_view)">
+<Accordion title="Просмотр контента (af_content_view)">
 
 **Описание**: Используется для записи событий просмотра контента. Чтобы добавить событие с несколькими элементами в отчет, кликните <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">здесь</Anchor>.
 
@@ -271,12 +271,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_content\_view |
+| AppsFlyer | af\_content\_view |
 | --- | --- |
 | Meta Ads | fb\_mobile\_content\_view |
-| Google реклама | view\_item |
+| Google Ads | view\_item |
 | TikTok | ПросмотрКонтента |
-| Snap | VIEW\_CONTENT |
+| Привязка | VIEW\_CONTENT |
 | Twitter | CONTENT\_VIEW |
 | Реклама Amazon | PAGE\_VIEW |
 | Criteo | viewProduct |
@@ -332,12 +332,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_initiated\_checkout |
+| AppsFlyer | af\_initiated\_checkout |
 | --- | --- |
 | Meta Ads | fb\_mobile\_initiated\_checkout |
-| Google реклама | begin\_checkout |
+| Google Ads | begin\_checkout |
 | TikTok | Checkout |
-| Snap | START\_CHECKOUT |
+| Привязка | START\_CHECKOUT |
 | Twitter | ОФОРМЛЕНИЕ\_ЗАКАЗА\_НАЧАЛО |
 | Реклама Amazon | ЗАРЕГИСТРИРОВАТЬСЯ |
 | Criteo | видКорзина |
@@ -396,12 +396,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_invite |
+| AppsFlyer | af\_invite |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | пригласить |
+| Google Ads | пригласить |
 | TikTok | - |
-| Snap | ПРИГЛАСИТЬ |
+| Привязка | ПРИГЛАСИТЬ |
 | Twitter | ПРИГЛАСИТЬ |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -420,7 +420,7 @@ x-zendesk:
 
 Сопоставление событий Roku Ads:
 
-| AppsFlyer: | lead |
+| AppsFlyer | lead |
 | --- | --- |
 | Roku Ads | LEAD |
 
@@ -432,16 +432,16 @@ x-zendesk:
 
 **Описание**: Используется для записи событий уровня гейминга.
 
-Появляется в следующих вертикалях: <Anchor target="_blank" href="/marketers/ru/docs/recommended-gaming-app-events#level-achieved-af_level_achieved">Гейминг</Anchor>
+**Появляется в следующих вертикалях:** <Anchor target="_blank" href="/marketers/ru/docs/recommended-gaming-app-events#level-achieved-af_level_achieved">гейминг</Anchor>
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_достигнутый\_уровень |
+| AppsFlyer | af\_достигнутый\_уровень |
 | --- | --- |
 | Meta Ads | fb\_mobile\_level\_achieved |
-| Google реклама | повышение\_уровня |
+| Google Ads | повышение\_уровня |
 | TikTok | ДостичьУровня |
-| Snap | LEVEL\_COMPLETE |
+| Привязка | LEVEL\_COMPLETE |
 | Twitter | УРОВЕНЬ\_ДОСТИГНУТ |
 | Реклама Amazon | - |
 | Criteo | пользователь\_Уровень |
@@ -466,12 +466,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_list\_view |
+| AppsFlyer | af\_list\_view |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | view\_item\_list |
+| Google Ads | view\_item\_list |
 | TikTok | - |
-| Snap | LIST\_VIEW |
+| Привязка | LIST\_VIEW |
 | Twitter | - |
 | Реклама Amazon | - |
 | Criteo | просмотрСписка |
@@ -487,7 +487,7 @@ x-zendesk:
 
 <div id="login-af_login" />
 
-<Accordion title="Вход в систему (af_login)">
+<Accordion title="Авторизация (af_login)">
 
 **Описание**: Используется для записи событий входа в систему пользователей.
 
@@ -495,12 +495,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_login |
+| AppsFlyer | af\_login |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | Войти |
+| Google Ads | Войти |
 | TikTok | вход в систему; |
-| Snap | Войти |
+| Привязка | Войти |
 | Twitter | Войти |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -515,12 +515,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_opened\_from\_push\_notification |
+| AppsFlyer | af\_opened\_from\_push\_notification |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | notification\_open |
+| Google Ads | notification\_open |
 | TikTok | - |
-| Snap | - |
+| Привязка | - |
 | Twitter | - |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -537,16 +537,16 @@ x-zendesk:
 * Чтобы добавить событие с несколькими элементами в отчет, кликните <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">здесь</Anchor>.
 * Чтобы зафиксировать и подтвердить это событие, см. <Anchor target="_blank" href="/marketers/ru/docs/purchase-and-subscription-validation-overview">Валидация покупки и подписки</Anchor>.
 
-Появляется в вертикалях: <Anchor target="_blank" href="/marketers/ru/docs/recommended-gaming-app-events#purchase-af_purchase">Гейминг</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-ecommerce-app-events#purchase-af_purchase">электронная коммерция</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-online-education-app-events#purchase-af_purchase">Онлайн-образование</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-healthcare-app-events#purchase-af_purchase">Здравоохранение</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-telecommunication-app-events#purchase-af_purchase">Телекоммуникации</Anchor>
+**Появляется в вертикалях:** <Anchor target="_blank" href="/marketers/ru/docs/recommended-gaming-app-events#purchase-af_purchase">гейминг</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-ecommerce-app-events#purchase-af_purchase">eCommerce</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-online-education-app-events#purchase-af_purchase">Онлайн-образование</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-healthcare-app-events#purchase-af_purchase">Здравоохранение</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/recommended-telecommunication-app-events#purchase-af_purchase">Телекоммуникации</Anchor>
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_purchase |
+| AppsFlyer | af\_purchase |
 | --- | --- |
 | Meta Ads | fb\_mobile\_purchase |
-| Google реклама | in\_app\_purchase |
+| Google Ads | in\_app\_purchase |
 | TikTok | покупка; |
-| Snap | ПОКУПКА |
+| Привязка | ПОКУПКА |
 | Twitter | ПОКУПКА |
 | Реклама Amazon | OFF\_AMAZON\_PURCHASES |
 | Criteo | transactionConfirmation |
@@ -556,7 +556,7 @@ x-zendesk:
 
 Кликните параметры, которые соответствуют потребностям вашего бизнеса, чтобы просмотреть сопоставление с SRN.
 
-* [af\_выручка](/docs/in-app-events-event-structure#af_revenue)
+* [af\_revenue](/docs/in-app-events-event-structure#af_revenue)
 * [af\_content\_type](/docs/in-app-events-event-structure#af_content_type)
 * [af\_content\_id](/docs/in-app-events-event-structure#af_content_id)
 * [af\_content](/docs/in-app-events-event-structure#af_content)
@@ -604,12 +604,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_rate |
+| AppsFlyer | af\_rate |
 | --- | --- |
 | Meta Ads | fb\_mobile\_rate |
-| Google реклама | отправить\_рейтинг |
-| TikTok | Оценка |
-| Snap | ОЦЕНКА |
+| Google Ads | отправить\_рейтинг |
+| TikTok | Коэффициент |
+| Привязка | ОЦЕНКА |
 | Twitter | ОЦЕНЕН |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -634,11 +634,11 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_re\_engage |
+| AppsFlyer | af\_re\_engage |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | кастомное\_событие |
-| Snap | - |
+| Google Ads | кастомное\_событие |
+| Привязка | - |
 | Twitter | RE\_ENGAGE |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -661,12 +661,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_search |
+| AppsFlyer | af\_search |
 | --- | --- |
 | Meta Ads | fb\_mobile\_search |
-| Google реклама | просмотр\_результатов\_поиска |
-| TikTok | Поиск |
-| Snap | ПОИСК |
+| Google Ads | просмотр\_результатов\_поиска |
+| TikTok | поиск; |
+| Привязка | ПОИСК |
 | Twitter | ПОИСК |
 | Реклама Amazon | ПОИСК |
 | Criteo | просмотрПоиска |
@@ -720,12 +720,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_share |
+| AppsFlyer | af\_share |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | доля |
+| Google Ads | доля |
 | TikTok | - |
-| Snap | Репост |
+| Привязка | Репост |
 | Twitter | Репост |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -748,12 +748,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_spent\_credits |
+| AppsFlyer | af\_spent\_credits |
 | --- | --- |
 | Meta Ads | fb\_mobile\_spent\_credits |
-| Google реклама | расходование\_виртуальной\_валюты |
+| Google Ads | расходование\_виртуальной\_валюты |
 | TikTok | РасходованиеКредитов |
-| Snap | РАСХОДОВАНЫЕ\_КРЕДИТЫ |
+| Привязка | РАСХОДОВАНЫЕ\_КРЕДИТЫ |
 | Twitter | РАСХОДОВАНЫЕ\_КРЕДИТЫ |
 | Реклама Amazon | - |
 | Criteo | transactionConfirmation |
@@ -779,12 +779,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_start\_trial |
+| AppsFlyer | af\_start\_trial |
 | --- | --- |
 | Meta Ads | StartTrial |
-| Google реклама | - |
+| Google Ads | - |
 | TikTok | StartTrial |
-| Snap | START\_TRIAL |
+| Привязка | START\_TRIAL |
 | Twitter | - |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -800,7 +800,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Если вы сопоставляете это событие с событием Meta рекламы StartTrial и хотите связать его с выручкой, используйте параметр af\_price вместо af\_revenue.
 
@@ -816,12 +816,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_subscribe |
+| AppsFlyer | af\_subscribe |
 | --- | --- |
 | Meta Ads | Подписаться |
-| Google реклама | - |
+| Google Ads | - |
 | TikTok | Подписаться |
-| Snap | SUBSCRIBE |
+| Привязка | SUBSCRIBE |
 | Twitter | - |
 | Реклама Amazon | SUBSCRIBE |
 | Criteo | SUBSCRIBE |
@@ -831,7 +831,7 @@ x-zendesk:
 
 Кликните на ссылки, чтобы просмотреть сопоставление с SRN.
 
-* [af\_выручка](/docs/in-app-events-event-structure#af_revenue)
+* [af\_revenue](/docs/in-app-events-event-structure#af_revenue)
 * [af\_currency](/docs/in-app-events-event-structure#af_currency)
 * [af\_subscription\_id](/docs/in-app-events-event-structure#af_subscription_id)
 
@@ -839,7 +839,7 @@ x-zendesk:
 
 <div id="travel-booking-af_travel_booking" />
 
-<Accordion title="Бронирование путешествия (af_travel_booking)">
+<Accordion title="Бронирование поездки (travel_booking)">
 
 **Описание**: Используется для записи событий бронирования путешествий (и привязки к ним выручки). Чтобы добавить событие с несколькими элементами в отчет, кликните <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">здесь</Anchor>.
 
@@ -847,12 +847,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_travel\_booking |
+| AppsFlyer | af\_travel\_booking |
 | --- | --- |
 | Meta Ads | fb\_mobile\_purchase |
-| Google реклама | ecommerce\_purchase |
+| Google Ads | ecommerce\_purchase |
 | TikTok | покупка; |
-| Snap | ЗАБРОНИРОВАТЬ |
+| Привязка | ЗАБРОНИРОВАТЬ |
 | Twitter | ПОКУПКА |
 | Реклама Amazon | - |
 | Criteo | transactionConfirmation |
@@ -861,7 +861,7 @@ x-zendesk:
 
 Кликните параметры, которые соответствуют потребностям вашего бизнеса, чтобы просмотреть сопоставление с SRN.
 
-* [af\_выручка](/docs/in-app-events-event-structure#af_revenue)
+* [af\_revenue](/docs/in-app-events-event-structure#af_revenue)
 * [af\_customer\_user\_id](/docs/in-app-events-event-structure#af_customer_user_id)
 * [af\_content\_type](/docs/in-app-events-event-structure#af_content_type)
 * [af\_content\_id](/docs/in-app-events-event-structure#af_content_id)
@@ -909,12 +909,12 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | завершение\_учебника |
+| AppsFlyer | завершение\_учебника |
 | --- | --- |
 | Meta Ads | fb\_mobile\_tutorial\_completion |
-| Google реклама | tutorial\_complete |
+| Google Ads | tutorial\_complete |
 | TikTok | Полное руководство |
-| Snap | ПОЛНЫЙ\_УЧЕБНИК |
+| Привязка | ПОЛНЫЙ\_УЧЕБНИК |
 | Twitter | TUTORIAL\_COMPLETE |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -937,11 +937,11 @@ x-zendesk:
 
 **Сопоставление событий:**
 
-| AppsFlyer: | af\_update |
+| AppsFlyer | af\_update |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | обновление\_приложения |
-| Snap | - |
+| Google Ads | обновление\_приложения |
+| Привязка | - |
 | Twitter | UPDATE |
 | Реклама Amazon | - |
 | Criteo | - |
@@ -956,7 +956,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Помимо предопределенных названий событий, описанных в этом разделе, <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-in-app-event-mapping#сопоставление-предопределенных-событий">реклама предлагает дополнительные события</Anchor>, которые отправляются без атрибутов.
 
@@ -968,7 +968,7 @@ x-zendesk:
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Параметры событий можно увидеть в столбце «Ценность события» в <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">Отчетах о необработанных данных</Anchor> (категория "Премиум" функция).
 
@@ -980,11 +980,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_adrev\_ad\_type |
+| AppsFlyer | af\_adrev\_ad\_type |
 | --- | --- |
-| Meta Ads | тип\_рекламы |
-| Google реклама | - |
-| Snap | - |
+| Meta Ads | Дата окончания текущего расчетного периода подписки. |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -999,11 +999,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_city |
+| AppsFlyer | af\_city |
 | --- | --- |
 | Meta Ads | fb\_city |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | город\_полета |
 | Criteo | - |
@@ -1018,11 +1018,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_класс |
+| AppsFlyer | af\_класс |
 | --- | --- |
 | Meta Ads | fb\_travel\_class |
-| Google реклама | класс\_путешествия |
-| Snap | - |
+| Google Ads | класс\_путешествия |
+| Привязка | - |
 | Twitter | - |
 | TikTok | flight\_class |
 | Criteo | - |
@@ -1037,11 +1037,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_content |
+| AppsFlyer | af\_content |
 | --- | --- |
 | Meta Ads | fb\_content |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1058,11 +1058,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_content\_id |
+| AppsFlyer | af\_content\_id |
 | --- | --- |
 | Meta Ads | fb\_content\_id |
-| Google реклама | item\_id |
-| Snap | item\_ids |
+| Google Ads | item\_id |
+| Привязка | item\_ids |
 | Twitter | content\_id |
 | TikTok | content\_id |
 | Criteo | id |
@@ -1079,11 +1079,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_content\_list |
+| AppsFlyer | af\_content\_list |
 | --- | --- |
 | Meta Ads | fb\_content\_id |
-| Google реклама | item\_id |
-| Snap | item\_ids |
+| Google Ads | item\_id |
+| Привязка | item\_ids |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1098,11 +1098,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_content\_type |
+| AppsFlyer | af\_content\_type |
 | --- | --- |
 | Meta Ads | fb\_content\_type |
-| Google реклама | категория\_товара |
-| Snap | категория\_товара |
+| Google Ads | категория\_товара |
+| Привязка | категория\_товара |
 | Twitter | content\_type |
 | TikTok | content\_type |
 | Criteo | - |
@@ -1117,11 +1117,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_country |
+| AppsFlyer | af\_country |
 | --- | --- |
 | Meta Ads | fb\_country |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | страна\_рейса |
 | Criteo | - |
@@ -1136,15 +1136,15 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_currency |
+| AppsFlyer | af\_currency |
 | --- | --- |
 | Meta Ads | fb\_currency |
-| Google реклама | код\_валюты |
-| Snap | currency (валюта) |
+| Google Ads | код\_валюты |
+| Привязка | currency |
 | Twitter | валюта\_цены |
-| TikTok | currency (валюта) |
-| Реклама Amazon | currency (валюта) |
-| Criteo | currency (валюта) |
+| TikTok | currency |
+| Реклама Amazon | currency |
+| Criteo | currency |
 
 </Accordion>
 
@@ -1156,11 +1156,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_customer\_user\_id |
+| AppsFlyer | af\_customer\_user\_id |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | идентификатор\_пользователя\_клиента |
-| Snap | - |
+| Google Ads | customer\_user\_id |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | идентификатор |
@@ -1175,11 +1175,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_date\_a |
+| AppsFlyer | af\_date\_a |
 | --- | --- |
 | Meta Ads | fb\_checkin\_date |
-| Google реклама | дата\_начала |
-| Snap | - |
+| Google Ads | дата\_начала |
+| Привязка | - |
 | Twitter | - |
 | TikTok | дата\_заезда |
 | Criteo | ин |
@@ -1194,11 +1194,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_date\_b |
+| AppsFlyer | af\_date\_b |
 | --- | --- |
 | Meta Ads | fb\_checkout\_date |
-| Google реклама | дата\_выезда |
-| Snap | - |
+| Google Ads | дата\_выезда |
+| Привязка | - |
 | Twitter | - |
 | TikTok | checkout\_date |
 | Criteo | dout |
@@ -1213,11 +1213,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_departing\_arrival\_date |
+| AppsFlyer | af\_departing\_arrival\_date |
 | --- | --- |
 | Meta Ads | fb\_departing\_arrival\_date |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1232,11 +1232,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_departing\_ дата\_отправления |
+| AppsFlyer | af\_departing\_ дата\_отправления |
 | --- | --- |
 | Meta Ads | fb\_departing\_ дата\_отправления |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | дата\_отправления |
 | Criteo | - |
@@ -1251,11 +1251,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_description |
+| AppsFlyer | af\_description |
 | --- | --- |
 | Meta Ads | fb\_description |
-| Google реклама | description |
-| Snap | description |
+| Google Ads | description |
+| Привязка | description |
 | Twitter | description |
 | TikTok | description |
 | Criteo | ui\_достижение |
@@ -1270,11 +1270,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_destination\_a |
+| AppsFlyer | af\_destination\_a |
 | --- | --- |
 | Meta Ads | fb\_origin\_airport |
-| Google реклама | место отправления |
-| Snap | - |
+| Google Ads | место отправления |
+| Привязка | - |
 | Twitter | - |
 | TikTok | departing\_airport |
 | Criteo | - |
@@ -1289,11 +1289,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_destination\_b |
+| AppsFlyer | af\_destination\_b |
 | --- | --- |
 | Meta Ads | fb\_destination\_airport |
-| Google реклама | destination |
-| Snap | - |
+| Google Ads | destination |
+| Привязка | - |
 | Twitter | - |
 | TikTok | destination\_airport |
 | Criteo | - |
@@ -1308,11 +1308,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_destination\_list |
+| AppsFlyer | af\_destination\_list |
 | --- | --- |
 | Meta Ads | fb\_destination\_ids |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1327,11 +1327,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_hotel\_score |
+| AppsFlyer | af\_hotel\_score |
 | --- | --- |
 | Meta Ads | fb\_hotel\_score |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1346,11 +1346,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_уровень |
+| AppsFlyer | af\_уровень |
 | --- | --- |
 | Meta Ads | fb\_level |
-| Google реклама | повышение\_уровня |
-| Snap | level |
+| Google Ads | повышение\_уровня |
+| Привязка | level |
 | Twitter | level |
 | TikTok | - |
 | Criteo | ui\_level |
@@ -1365,11 +1365,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_max\_rating\_value |
+| AppsFlyer | af\_max\_rating\_value |
 | --- | --- |
 | Meta Ads | fb\_max\_rating\_value |
-| Google реклама | max\_rating |
-| Snap | - |
+| Google Ads | max\_rating |
+| Привязка | - |
 | Twitter | макс\_оцененное\_значение |
 | TikTok | - |
 | Criteo | - |
@@ -1378,11 +1378,11 @@ x-zendesk:
 
 <div id="h_01NEWAFNETREVENUE0001" />
 
-<Accordion title="af_дата_отправления_обратного">
+<Accordion title="af_net_revenue">
 
 **Описание**: Чистый доход, указанный для этого события. Значение представляет чистый доход в соответствии с вашей собственной бизнес-логикой; AppsFlyer не определяет, как именно он рассчитывается, и агрегирует переданное вами значение. Типичные примеры: доход после вычета комиссий магазина приложений и/или налогов, валовая маржа или доход после вычета банковских комиссий или платы за сервис (электронная коммерция, финансы и т. д.). Используется для метрик чистого дохода (чистый доход, чистый ROI, чистый ROAS, чистый ARPU, чистая прибыль) в <Anchor target="_blank" href="/marketers/ru/docs/my-dashboards">«Моих дэшбордах»</Anchor>.
 
-Значение указывается в валюте транзакции, заданной в af\_currency (по умолчанию USD). Те же правила форматирования, что и для af\_revenue: без разделителей разрядов, символов валют, специальных символов или текста (например, 1234.56), до пяти знаков после запятой.
+Значение указывается в валюте транзакции, заданной параметром af\_currency (по умолчанию – USD). Те же правила форматирования, что и для af\_revenue: без разделителей разрядов, символов валют, специальных символов или текста (например, 1234.56), до пяти знаков после запятой.
 
 **Примечание:** Для этого параметра нет предопределенной константы SDK, поэтому передавайте его как пользовательский параметр с ключом af\_net\_revenue.
 
@@ -1402,11 +1402,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_num\_adults |
+| AppsFlyer | af\_num\_adults |
 | --- | --- |
 | Meta Ads | fb\_num\_adults |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | num\_people |
 | Criteo | - |
@@ -1421,11 +1421,11 @@ x-zendesk:
 
 Сопоставление параметров:
 
-| AppsFlyer: | af\_num\_children |
+| AppsFlyer | af\_num\_children |
 | --- | --- |
 | Meta Ads | fb\_num\_children |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | кол-во\_детей |
 | Criteo | - |
@@ -1440,11 +1440,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_num\_infants |
+| AppsFlyer | af\_num\_infants |
 | --- | --- |
 | Meta Ads | fb\_num\_infants |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1459,11 +1459,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_order\_id |
+| AppsFlyer | af\_order\_id |
 | --- | --- |
 | Meta Ads | fb\_order\_id |
-| Google реклама | идентификатор\_транзакции |
-| Snap | идентификатор\_транзакции |
+| Google Ads | идентификатор\_транзакции |
+| Привязка | идентификатор\_транзакции |
 | Twitter | - |
 | TikTok | идентификатор\_транзакции |
 | Criteo | идентификатор\_транзакции |
@@ -1478,11 +1478,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_платежная\_информация\_доступна |
+| AppsFlyer | af\_платежная\_информация\_доступна |
 | --- | --- |
 | Meta Ads | fb\_payment\_info\_ available |
-| Google реклама | доступность информации о платеже |
-| Snap | доступность информации о платеже |
+| Google Ads | доступность информации о платеже |
+| Привязка | доступность информации о платеже |
 | Twitter | user\_payment\_info |
 | TikTok | - |
 | Criteo | - |
@@ -1497,11 +1497,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_preferred\_neighborhoods |
+| AppsFlyer | af\_preferred\_neighborhoods |
 | --- | --- |
 | Meta Ads | fb\_preferred\_neighborhoods |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1516,11 +1516,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_preferred\_num\_stops |
+| AppsFlyer | af\_preferred\_num\_stops |
 | --- | --- |
 | Meta Ads | fb\_preferred\_num\_stops |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1535,11 +1535,11 @@ x-zendesk:
 
 Сопоставление параметров:
 
-| AppsFlyer: | af\_preferred\_price\_range |
+| AppsFlyer | af\_preferred\_price\_range |
 | --- | --- |
 | Meta Ads | fb\_preferred\_price\_range |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1554,11 +1554,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_preferred\_star\_ratings |
+| AppsFlyer | af\_preferred\_star\_ratings |
 | --- | --- |
 | Meta Ads | fb\_preferred\_star\_ratings |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1573,11 +1573,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_price |
+| AppsFlyer | af\_price |
 | --- | --- |
 | Meta Ads | fb\_price |
-| Google реклама | price |
-| Snap | price |
+| Google Ads | price |
+| Привязка | price |
 | Twitter | price\_micro |
 | TikTok | price |
 | Criteo | price |
@@ -1600,11 +1600,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_quantity |
+| AppsFlyer | af\_quantity |
 | --- | --- |
 | Meta Ads | fb\_num\_items |
-| Google реклама | quantity |
-| Snap | число элементов |
+| Google Ads | quantity |
+| Привязка | число элементов |
 | Twitter | число элементов |
 | TikTok | quantity |
 | Criteo | quantity |
@@ -1619,11 +1619,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_rating\_value |
+| AppsFlyer | af\_rating\_value |
 | --- | --- |
 | Meta Ads | \_valueToSum |
-| Google реклама | Репост |
-| Snap | - |
+| Google Ads | Репост |
+| Привязка | - |
 | Twitter | price\_micro |
 | TikTok | - |
 | Criteo | - |
@@ -1638,11 +1638,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_receipt\_id |
+| AppsFlyer | af\_receipt\_id |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | идентификатор\_транзакции |
-| Snap | - |
+| Google Ads | идентификатор\_транзакции |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | идентификатор\_транзакции |
@@ -1657,11 +1657,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_region |
+| AppsFlyer | af\_region |
 | --- | --- |
 | Meta Ads | fb\_region |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | регион полета |
 | Criteo | - |
@@ -1676,11 +1676,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_метод\_регистрации |
+| AppsFlyer | af\_метод\_регистрации |
 | --- | --- |
 | Meta Ads | fb\_метод\_регистрации |
-| Google реклама | registration\_method |
-| Snap | метод\_регистрации\_подписки |
+| Google Ads | registration\_method |
+| Привязка | метод\_регистрации\_подписки |
 | Twitter | registration\_method |
 | TikTok | - |
 | Criteo | - |
@@ -1695,11 +1695,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_returning\_arrival\_ date |
+| AppsFlyer | af\_returning\_arrival\_ date |
 | --- | --- |
 | Meta Ads | fb\_returning\_arrival\_ date |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1714,11 +1714,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_дата\_отправления\_обратного |
+| AppsFlyer | af\_дата\_отправления\_обратного |
 | --- | --- |
 | Meta Ads | fb\_returning\_departure\_date |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | returning\_date |
 | Criteo | - |
@@ -1727,7 +1727,7 @@ x-zendesk:
 
 <div id="af_revenue" />
 
-<Accordion title="af_выручка">
+<Accordion title="af_revenue">
 
 **Описание**: Общая сумма покупок. af\_выручка учитывается как выручка на платформе AppsFlyer. Также учитывается <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">отрицательная выручка</Anchor>, из-за отмен или возвратов.
 
@@ -1743,13 +1743,13 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_выручка |
+| AppsFlyer | af\_revenue |
 | --- | --- |
 | Meta Ads | \_valueToSum |
-| Google реклама | доля |
-| Snap | price |
+| Google Ads | Репост |
+| Привязка | price |
 | Twitter | price\_micro |
-| TikTok | VALIDATED |
+| TikTok | Репост |
 | Реклама Amazon | Значение события |
 | Criteo | ui\_выручка |
 
@@ -1763,11 +1763,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_score |
+| AppsFlyer | af\_score |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | оценка |
 | TikTok | - |
 | Criteo | - |
@@ -1782,11 +1782,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | строка\_поиска\_af |
+| AppsFlyer | строка\_поиска\_af |
 | --- | --- |
 | Meta Ads | fb\_search\_string |
-| Google реклама | строка\_поиска |
-| Snap | строка\_поиска |
+| Google Ads | строка\_поиска |
+| Привязка | строка\_поиска |
 | Twitter | строка\_поиска |
 | TikTok | - |
 | Criteo | - |
@@ -1801,11 +1801,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_subscription\_id |
+| AppsFlyer | af\_subscription\_id |
 | --- | --- |
 | Meta Ads | подписка\_идентификатор |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1820,11 +1820,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_success |
+| AppsFlyer | af\_success |
 | --- | --- |
 | Meta Ads | fb\_success |
-| Google реклама | успех |
-| Snap | успех |
+| Google Ads | успех |
+| Привязка | успех |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1839,11 +1839,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_suggested\_ destinations |
+| AppsFlyer | af\_suggested\_ destinations |
 | --- | --- |
 | Meta Ads | fb\_suggested\_destinations |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1858,11 +1858,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_suggested\_ hotels |
+| AppsFlyer | af\_suggested\_ hotels |
 | --- | --- |
 | Meta Ads | fb\_предлагаемые\_отели |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1877,11 +1877,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_travel\_end |
+| AppsFlyer | af\_travel\_end |
 | --- | --- |
 | Meta Ads | fb\_travel\_end |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1896,11 +1896,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_travel\_start |
+| AppsFlyer | af\_travel\_start |
 | --- | --- |
 | Meta Ads | fb\_travel\_start |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1915,11 +1915,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_user\_score |
+| AppsFlyer | af\_user\_score |
 | --- | --- |
 | Meta Ads | fb\_user\_score |
-| Google реклама | - |
-| Snap | - |
+| Google Ads | - |
+| Привязка | - |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |
@@ -1934,11 +1934,11 @@ x-zendesk:
 
 **Сопоставление параметров:**
 
-| AppsFlyer: | af\_validated |
+| AppsFlyer | af\_validated |
 | --- | --- |
 | Meta Ads | - |
-| Google реклама | VALIDATED |
-| Snap | успех |
+| Google Ads | VALIDATED |
+| Привязка | успех |
 | Twitter | - |
 | TikTok | - |
 | Criteo | - |

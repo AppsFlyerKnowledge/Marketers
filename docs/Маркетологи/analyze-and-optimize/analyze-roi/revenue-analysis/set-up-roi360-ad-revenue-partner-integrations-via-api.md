@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-10-16T14:53:47Z'
-  edited_at: '2026-11-17T13:34:02Z'
+  edited_at: '2026-12-10T13:54:43Z'
   id: 9901416616465
   locale: ru
   section: Revenue analysis
@@ -54,8 +54,8 @@ API интеграции с партнерами по выручке от рек
 | network | <ul><li>Партнер, которого вы хотите интегрировать.</li><li>Список поддерживаемых сетей см. в столбце «Сеть» таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.</li></ul> |
 | credentials | <ul><li>Для интеграции с сетью требуются 1 или несколько учетных данных.</li><li>Список учетных данных см. в столбцах cred таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.</li></ul> |
 | event\_name | <ul><li>Значение по умолчанию: af\_ad\_revenue</li><li>Также может быть пользовательским названием события [бета]</li><li>event\_name не требуется, если enabled имеет значение false.</li></ul> |
-| product | <ul><li>Список всех включенных продуктов в рамках интеграции, включая параметры name, enabled и, если применимо, source\_event (перечислены ниже).</li><li>Список поддерживаемых продуктов для каждой сети см. в столбце «Продукты Bulk API» таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.1></li></ul> |
-| name | <ul><li>Название типа интеграции.</li><li>Список названий типов интеграции см. в столбце «Продукты Bulk API» таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.1></li></ul> |
+| product | <ul><li>Список всех включенных продуктов в рамках интеграции, включая параметры name, enabled и, если применимо, source\_event (перечислены ниже).</li><li>Список поддерживаемых продуктов для каждой сети см. в столбце «Продукты Bulk API» таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.1>.</li></ul> |
+| name | <ul><li>Название типа интеграции.</li><li>Список названий типов интеграции см. в столбце «Продукты Bulk API» таблицы <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR5BawKBlNhQRmZZ5tvh__HZEvwKOycv2lASR9-_RNpmIRvTr8LCqmHMDUssbpZAfUFJtw2nZYByNpR/pub?output=xlsx">Параметры API партнеров по отслеживанию выручки от рекламы</Anchor>.1>.</li></ul> |
 | enabled | <ul><li>Возможные значения:<ul><li>true</li><li>false\`</li></ul></li><li>Для типов интеграции на уровне приложения требуется source-event.</li><li>Если значение равно false, ни source\_event, ни event\_name не требуются.</li></ul> |
 | source\_event | <ul><li>Применимо только к партнерским интеграциям S2S API на агрегированном уровне.</li><li>Для типов интеграции на уровне приложения, если enabled имеет значение true, требуется source\_event.</li></ul> |
 

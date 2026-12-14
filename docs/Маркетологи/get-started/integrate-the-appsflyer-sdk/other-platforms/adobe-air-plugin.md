@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-12-09T11:32:45Z'
-  edited_at: '2026-08-28T00:13:56Z'
+  edited_at: '2026-12-10T14:06:38Z'
   id: 207032226
   locale: ru
   section: Other platforms
@@ -32,7 +32,7 @@ x-zendesk:
 
 Поддерживаемые платформы:
 
-* Android;
+* Android
 * iOS 6+
 
 На основе:
@@ -259,10 +259,10 @@ appsFlyer.setAndroidIdData("AndroidIDString");
   <thead>
     <tr>
       <th>
-        YouTube video player
+        Название
       </th>
       <th>
-        Description(Описание)
+        Описание
       </th>
       <th>
         Подпись/пример

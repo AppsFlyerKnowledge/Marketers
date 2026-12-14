@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T10:06:52Z'
-  edited_at: '2026-08-18T00:13:51Z'
+  edited_at: '2026-12-10T14:05:16Z'
   id: 4410481069969
   locale: ru
   section: Conversion data
@@ -29,7 +29,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > **Ограничения данных конверсии SDK**
 >
@@ -51,4 +51,4 @@ SDK AppsFlyer возвращает данные о конверсиях, исп�
     * Unity: loadConversionData
   * `onAppOpenAttribution`: Для конверсий при повторном вовлечении
 
-<div data-zendesk-anchors="h_01K9KSQQDVDEACFRXS0M4JNW9M=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- get-conversion-data=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85 h_01HTZ6M409RPZAQM66R0H5HA16=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85" />
+<div data-zendesk-anchors="h_01K9KSQQDVDEACFRXS0M4JNW9M=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE get-conversion-data=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85 h_01HTZ6M409RPZAQM66R0H5HA16=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-05-07T13:34:36Z'
-  edited_at: '2026-09-16T00:09:25Z'
+  edited_at: '2026-12-10T14:02:07Z'
   id: 15123194526353
   locale: ru
   section: Attribution concepts
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Описание
+## Обзор
 
 Атрибуция повторного вовлечения для органического поиска (SEO) и органических ответов ИИ (AEO) — это решение для атрибуции, которое позволяет клиентам AppsFlyer атрибутировать повторные вовлечения (то есть открытия мобильного приложения пользователями, у которых уже установлено ваше приложение) различным органическим поисковым системам и системам ответов ИИ.
 
@@ -64,7 +64,7 @@ x-zendesk:
 >
 > **Примечание для разработчика**
 >
-> performOnDeepLinking принудительно импортирует и разрешает URL диплинка при вызове. Это помешает корректной работе функции атрибуции SEO, и в результате атрибуция не будет передаваться в правильный медиаисточник SEO.
+> performOnDeepLinking принудительно обрабатывает и разрешает URL-адрес диплинкинга при вызове. Это помешает корректной работе функции атрибуции SEO, и в результате атрибуция не будет передаваться в правильный медиаисточник SEO.
 
 <div id="data-availability" />
 
@@ -91,7 +91,7 @@ x-zendesk:
 * Yahoo
 * Ask
 * DuckDuckGo
-* Яндекс
+* Yandex
 * Naver
 * Daum
 * Baidu
@@ -143,13 +143,13 @@ x-zendesk:
 
 <Accordion title="Можно ли настроить имя медиа-источника SEO?">
 
-№ AppsFlyer определяет имя медиаисточника для organic SEO, и на данный момент его нельзя настроить.
+Нет. AppsFlyer определяет имя медиаисточника для organic SEO, и на данный момент его нельзя настроить.
 
 </Accordion>
 
 <Accordion title="Если поисковая система отображает кнопку установки рядом с результатами органического поиска, а пользователь нажимает ее и переходит в магазин приложений, атрибутирует ли AppsFlyer установку к поисковой системе?">
 
-№ В этом случае AppsFlyer не может собрать необходимую информацию для атрибуции. Для атрибуции органического поиска требуется, чтобы приложение уже было установлено.
+Нет. В этом случае AppsFlyer не может собрать необходимую информацию для атрибуции. Для атрибуции органического поиска требуется, чтобы приложение уже было установлено.
 
 </Accordion>
 
@@ -175,9 +175,9 @@ Smart Script делает это следующим образом:
 
 </Accordion>
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Описание |
+| Характеристика | Описание |
 | --- | --- |
 | Браузеры | Атрибуция органического поиска не поддерживается:<ul><li>Firefox на Android</li><li>Любой браузер, кроме Safari, на iOS.</li></ul> |
 | Приложения SwiftUI (iOS) | Атрибуция органического поиска не поддерживается для приложений iOS, созданных с помощью SwiftUI. |
@@ -185,4 +185,4 @@ Smart Script делает это следующим образом:
 
 </Accordion>
 
-<div data-zendesk-anchors="organic-search-attribution=%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5 h_01H9G0W21SRDC6ZSR1E8AQFZFC=%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5 flow=%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9 h_01H9G0W21S4RB56PNV9DAYZPB2=%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9 setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01H9G0W21S6Z0A5QXC52KSYVQS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 data-availability=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01H9G0W21S7KVJ2Z5DRPCHZF4Z=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01H9G0W21SERW2HC44KD77FNCG=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="organic-search-attribution=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01H9G0W21SRDC6ZSR1E8AQFZFC=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 flow=%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9 h_01H9G0W21S4RB56PNV9DAYZPB2=%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B9 setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01H9G0W21S6Z0A5QXC52KSYVQS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 data-availability=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01H9G0W21S7KVJ2Z5DRPCHZF4Z=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01H9G0W21SERW2HC44KD77FNCG=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F" />

@@ -12,7 +12,7 @@ x-zendesk:
   locale: ru
   parent_section_id: 6550990672401
   type: section
-  url: https://support.appsflyer.com/hc/ru/sections/6551205645457
+  url: https://support.appsflyer.com/hc/ru/sections/6551205645457-Google-Ads
 ---
 - [Google Ads (AdWords) — настройка интеграции для рекламодателей](/docs/google-ads-adwords-integration-setup-for-advertisers)
 - [Google Ads (Adwords) — Создание веб-кампаний для приложений веб-сайтов](/docs/google-ads-adwords-create-web-campaigns-for-website-apps)

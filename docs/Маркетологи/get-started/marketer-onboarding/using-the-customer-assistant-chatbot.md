@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-03-24T14:36:24Z'
-  edited_at: '2026-09-02T00:16:48Z'
+  edited_at: '2026-12-10T14:09:45Z'
   id: 23583984402193
   locale: ru
   section: Marketer onboarding
@@ -32,7 +32,7 @@ x-zendesk:
 1. В верхней строке меню выберите **Помощь** > **Связаться с нашей командой**. Откроется чатбот – ассистент по работе с клиентами.
 
    <Image align="center" alt="contact-your-team2.jpg" src="https://files.readme.io/3efd3a509befa24c89182f382187025693b02cdd81709e112bc6cd296f90e0dc-26191280580625.jpg" width="257px" />
-2. Выберите **тип обращения** из списка и заполните всю информацию.
+2. Выберите **тип тикета** из списка и заполните всю информацию.
 
    <Image align="center" alt="Снимок экрана 2026-08-26 в 12.17.34.png" src="https://files.readme.io/a80a1a1e74d8acf01d32a931581925cf0b787a17782791e58e5634779ed7207e-50372534624529.png" width="75%" />
 

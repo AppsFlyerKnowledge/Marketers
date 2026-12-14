@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T07:09:07Z'
-  edited_at: '2026-09-01T00:32:51Z'
+  edited_at: '2026-12-10T14:24:11Z'
   id: 46191822292113
   locale: ru
   section: TikTok for Business
@@ -35,9 +35,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
 > 📄 **См. также**
 >
-> * <Anchor target="_blank" href="/marketers/ru/docs/web-performance-measurement-overview">Измерение эффективности веб-сайта — обзор</Anchor>
-
-<div id="important" />
+> * <Anchor target="_blank" href="/marketers/ru/docs/web-performance-measurement-overview">Web Performance Measurement — обзор</Anchor>
 
 > 🚧 **Важно!**
 >
@@ -77,8 +75,8 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 2. Найдите **«TikTok For Business — Advanced SRN**» (или `tiktokweb_int`) и выберите его.
 3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настроек **Активные интеграции**.
 4. На вкладке **Интеграция** включите переключатель **Активировать партнера**. Этот переключатель должен быть активирован все время, пока вы работаете с этим партнером.
-5. **Идентификатор пикселя:** Введите идентификатор пикселя. Вы можете сгенерировать его или получить в TikTok Ads Manager, следуя инструкциям, приведенным в <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">документации</Anchor> <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">руководстве TikTok</Anchor>.
-6. Токен доступа: Введите токен доступа. Чтобы создать или получить его, следуйте инструкциям, приведенным в <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">руководстве TikTok</Anchor>.
+5. **Идентификатор пикселя:** Введите идентификатор пикселя. Вы можете сгенерировать его или получить в TikTok Ads Manager, следуя инструкциям в <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">документации TikTok</Anchor>.
+6. **Токен доступа:** Введите токен доступа. Чтобы создать или получить его, следуйте инструкциям, приведенным в <Anchor target="_blank" href="https://business-api.tiktok.com/portal/docs?id=1771100865818625">руководстве TikTok</Anchor>.
 7. **Ограничить использование персональных данных пользователей в TikTok Web Ads' :** Включите этот переключатель, чтобы обеспечить соблюдение <Anchor target="_blank" href="/marketers/ru/docs/send-opendsr-api-requests">законов о защите данных</Anchor>.
 
 > 📘 **Примечание**
@@ -95,15 +93,15 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
 Настройка постбэков по внутренним событиям приложений
 
-1. Активируйте **Постбэки событий внутри приложения**.
-2. При необходимости настройте окно отправки постбэка для событий в приложении. Подробнее\n о настройке окна постбэка событий в приложении см. в разделе\n <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">In-app event postback configuration</Anchor>.
+1. Включите **постбэки событий в приложении**.
+2. При необходимости настройте окно постбэка событий в приложении. Подробнее\n о настройке окна постбэка событий в приложении см. в разделе\n <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">In-app event postback configuration</Anchor>.
 3. Нажмите**Добавить событие**, чтобы добавить событие в список.
 4. В столбце **Событие AppsFlyer** выберите название события из выпадающего списка. AppsFlyer получает имя события либо из Web SDK, интегрированного на вашем сайте, либо из событий server-to-server (S2S), которые вы отправляете в AppsFlyer.
 5. В столбце **«Сопоставлено с событием партнера»** выберите наиболее подходящее предопределенное событие партнера.
 6. В столбце **«Для пользователей из»** выберите подходящий вариант:
    * **Только для этого партнера** — чтобы отправлять только события, атрибутированные TikTok Web Ads.
    * **Все медиаисточники, включая органические** — чтобы отправлять все события независимо от источника атрибуции.
-7. В столбце **включая** выберите, будут ли события отправляться со значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">Данные для включения в постбэки</Anchor>.
+7. В столбце **включая** выберите, будут ли события отправляться со значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">«Данные для включения в постбэки»</Anchor>.
 
    <div id="note-3" />
 
@@ -111,7 +109,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
    > 📘 **Примечание**
    >
-   > * Если вы настраиваете событие покупки, установите в столбце **включая** значение **Значения и доход**. Выбор любого другого варианта приведет к сбою в отправке постбэка.
+   > * Если вы настраиваете событие покупки, установите в столбце **включая** значение **Значения и выручка**. Выбор любого другого варианта приведет к сбою в отправке постбэка.
    > * В настоящее время для включения дохода можно настроить только событие покупки.
 
 8. [Необязательно] Нажмите значок **Добавить условие**, чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
@@ -124,7 +122,7 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 > Если на вашем сайте также используется TikTok Pixel, отправляйте один и тот же идентификатор события и в AppsFlyer, и в TikTok, чтобы AppsFlyer мог дедуплицировать события:
 >
 > * Включите `af_customer_event_id` в полезную нагрузку события, которое вы отправляете в AppsFlyer, внутри `eventValue` для Web SDK или `event_value` для API S2S (server-to-server).
-> * Передайте то же значение в соответствующем событии Pixel.
+> * Передавайте то же значение в соответствующем событии Pixel.
 >
 > AppsFlyer передает это значение в TikTok как идентификатор события. Затем TikTok использует его, чтобы дедуплицировать серверное событие, полученное от AppsFlyer, с событием Pixel, и AppsFlyer учитывает конверсию только один раз.
 >
@@ -144,19 +142,19 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
 <Accordion title="1. Установите тип, цель и задачи кампании">
 
-В качестве цели кампании вы можете выбрать любое предустановленное внутреннее событие приложения, отправляемое AppsFlyer. Выберите цель кампании, соответствующую целям конверсии вашего сайта, например, стимулирование трафика на сайт или оптимизация конверсий на сайте.
+В качестве цели кампании вы можете выбрать любое предустановленное внутреннее событие приложения, отправляемое AppsFlyer. Выберите цель кампании, которая соответствует целям конверсии вашего сайта, например, привлечь трафик на сайт или оптимизировать конверсии на сайте.
 
 </Accordion>
 
 <div id="2-set-destination-url" />
 
-<Accordion title="2. Укажите целевой URL">
+<Accordion title="2. Настройка целевого URL-адреса">
 
 1. В разделе **«Место назначения»** в поле **«URL сайта**» введите URL-адрес вашего веб-сайта — страницы, на которую попадают пользователи после перехода по вашей рекламе.
 
-   **URL сайта** является основным вариантом назначения. Пользователи нажимают на рекламу и попадают прямо на ваш сайт, где совершают события конверсии.
-2. **[Альтернативная] Атрибуционная ссылка AF (OneLink):** Если вы хотите перенаправить пользователей в мобильное приложение с резервным вариантом перехода на веб-сайт, вместо этого в качестве URL-адреса назначения можно использовать атрибуционную ссылку AF (OneLink).
-3. Кликните **«Создать параметр URL»,** чтобы добавить параметры URL в URL назначения.
+   **URL сайта** является основным вариантом назначения. Пользователи кликают по объявлению и попадают прямо на ваш сайт, чтобы завершить события конверсии.
+2. **[Альтернативная] атрибуционная ссылка AF (OneLink):** Если вы хотите перенаправить пользователей на мобильное приложение с резервным вариантом на сайт, можно использовать ссылку на атрибуцию AF (OneLink) в качестве целевого URL.
+3. Нажмите **Создать параметр URL** чтобы добавить параметры URL к целевому URL.
 4. В разделе **Настраиваемые параметры** нажмите **Добавить параметр**.
 5. Сопоставьте параметры AppsFlyer с соответствующими значениями в TikTok:
 
@@ -174,12 +172,12 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
    > 📘 **Примечание**
    >
-   > Чтобы упростить анализ кампании, указывайте в префиксе или суффиксе тип кампании – веб или мобайл (например, `campaign-name_web`).
+   > Для упрощения анализа кампании, указывайте в префиксе или суффиксе тип кампании – веб или мобайл (например, `campaign-name_web`).
 
 
-   Практические рекомендации по настройке параметров URL и определению источников трафика см. в разделе <Anchor target="_blank" href="/marketers/ru/docs/about-traffic-source-resolution">«Об определении источников трафика</Anchor>».
+   Лучший опыт по конфигурации параметров URL и разрешению источников трафика см. <Anchor target="_blank" href="/marketers/ru/docs/about-traffic-source-resolution">О разрешении источника трафика</Anchor>.
 
-   Пример итогового URL:
+   Пример полученного URL:
 
    ```http
    https://www.example.com?pid=tiktokweb_int&c=__campaign_name__&af_c_id=__campaign_id__&af_adset=__aid_name__&af_adset_id=__aid__&af_ad=__cid_name__&af_ad_id=__cid__
@@ -196,11 +194,11 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
 <div id="view-web-attribution-data" />
 
-## Просмотреть данные атрибуции веб-сайтов
+## Просмотреть данные веб-атрибуции
 
 События веб-конверсии регистрируются под `tiktokweb_int`PID в поле`media_source`. Чтобы просмотреть данные атрибуции, используйте отчеты о сырых данных и примените фильтр,`media_source = tiktokweb_int`чтобы выделить конверсии из веб-приложения TikTok.
 
-Отчетность в дэшборде для рекламных кампаний по веб-приложениям пока недоступна. В одном из будущих релизов планируется внедрить единый интерфейс отчетности, который позволит анализировать эффективность веб-кампаний наряду с другими каналами.
+Отчетность в дэшборде для рекламных кампаний по веб-приложениям пока недоступна. Объединённый отчёт, позволяющий анализировать эффективность веб-кампаний наряду с другими каналами, запланирован к выпуску в одном из будущих релизов.
 
 <div id="measure-cost-clicks-and-impressions" />
 
@@ -208,15 +206,15 @@ AppsFlyer поддерживает интеграцию с TikTok Web Ads (`tikt
 
 Измеряйте стоимость TikTok, клики и показы вместе с данными веб-атрибуции в дэшборде и в отчетах Cost ETL (только для клиентов ROI360).
 
-1. Чтобы получить данные о расходах в TikTok для кампаний в веб-приложении в отчете **«Все затраты**», подключите свою рекламную учетную запись TikTok к сервису интеграции данных о затратах TikTok (`tiktokglobal_int`) через страницу **«Настройки затрат»** или вкладку **«Затраты**». Пошаговые инструкции см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data">Set up ROI360 cost API to measure cost data</Anchor>.
+1. **Подключите TikTok как интеграцию по расходам для веб-приложения:** Перейдите на вкладку **Стоимость** или страницу **Настройки расходов** и подключитесь через `tiktokglobal_int`. Пошаговые инструкции см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data">Set up ROI360 cost API to measure cost data</Anchor>.
 2. **Добавьте идентификатор кампании в URL лендинга:** добавьте `af_c_id` вместе с полной иерархией кампании в URL лендинга. Это гарантирует, что стоимость, клики и показы будут сопоставлены с данными веб-атрибуции на самом гранулярном уровне.
 
 <div id="traits-and-limitations" />
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Повторное вовлечение | В настоящее время отправка данных о повторном вовлечении через Events API не поддерживается. |
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC152Q49R7P96BPMMZGVZWS=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC25PY3PPRTQBJ7K8NV3JWQ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01KQC152Q42VT7XKTGCEJV7V7S=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KQC152Q4A31VJ1JTXWJG6CN0=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-set-up-tiktok-ads-for-your-website-app=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-tiktok-web-ads-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC152Q4S1VTK7BGWPHHD27W=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-tiktok-web-ads-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F part-1-set-up-tiktok-ads-integration-in-appsflyer=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4561EWHVKB7A1AWDX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 part-2-set-up-appsflyer-integration-in-tiktok-ads=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KQC152Q4BYHRW52BYBJHBGJ4=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 view-web-attribution-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2 h_01KQC152Q45QE5M5BGD4RJNFR9=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2 h_01KQD9Z1XY7AB3CDE4FGHTKLM=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 measure-cost-clicks-and-impressions=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC152Q45WC7HNZ64T98JJ6Y=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC152Q49R7P96BPMMZGVZWS=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC25PY3PPRTQBJ7K8NV3JWQ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01KQC152Q42VT7XKTGCEJV7V7S=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KQC152Q4A31VJ1JTXWJG6CN0=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-set-up-tiktok-ads-for-your-website-app=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-tiktok-web-ads-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC152Q4S1VTK7BGWPHHD27W=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-tiktok-web-ads-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F part-1-set-up-tiktok-ads-integration-in-appsflyer=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01KQC152Q4J5ZCSFVM8EZ8ZBTZ=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01KQC152Q4WDH8W6AVV679JPGS=1-activate-the-tiktok-ads-integration h_01KQC152Q492SBJMJ3J10B1R84=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KQC152Q4QWF2996MBS0BYCK7=2-set-inapp-event-postbacks h_01KQC152Q4561EWHVKB7A1AWDX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 part-2-set-up-appsflyer-integration-in-tiktok-ads=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-web-ads h_01KQC152Q4NKQHF75Y14XCCFNH=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-web-ads h_01KQC152Q4TMJ0F09Q1PZYV71A=1-set-the-campaign-type-objective-and-goals h_01KQC152Q414XNHHR0Q2B8ZCST=2-set-destination-url h_01KQC152Q4F3WQKETR34WRHACT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KQC152Q4BYHRW52BYBJHBGJ4=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 view-web-attribution-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQC152Q45QE5M5BGD4RJNFR9=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQD9Z1XY7AB3CDE4FGHTKLM=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 measure-cost-clicks-and-impressions=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC152Q45WC7HNZ64T98JJ6Y=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

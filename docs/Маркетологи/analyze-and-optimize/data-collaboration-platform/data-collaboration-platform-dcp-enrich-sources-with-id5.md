@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-01-08T07:53:48Z'
-  edited_at: '2026-08-27T00:06:25Z'
+  edited_at: '2026-12-10T13:59:26Z'
   id: 42626850533137
   locale: ru
   section: Data Collaboration Platform
@@ -50,7 +50,7 @@ DCP использует возвращенные идентификаторы I
 
 **Два поддерживаемых потока обогащения:**
 
-| Сценарий | Description(Описание) | Когда использовать |
+| Сценарий | Описание | Когда использовать |
 | --- | --- | --- |
 | Поток с тегами | Владелец данных уже применяет теги сайта ID5 на своем домене, поэтому загруженные им данные уже содержат столбец с идентификатором ID5. | Если вы управляете тегированием ID5 непосредственно на своем сайте и хотите использовать DCP без дополнительного обогащения. |
 | Поток обогащения «сервер-сервер» (S2S) | AppsFlyer отправляет выбранный вами источник данных в ID5, ID5 обогащает его идентификаторами ID5 и возвращает в DCP как обогащенный источник. | Если ваш источник не включает столбец ID5 или если вы хотите, чтобы AppsFlyer автоматически выполнял обогащение. |
@@ -75,7 +75,7 @@ DCP использует возвращенные идентификаторы I
 
 1. Откройте Data Collaboration Platform, выбрав **Collaborate** > **Data Clean Room** в боковом меню AppsFlyer.
 
-   <Image align="center" alt="Щелкните Data Clean Room.png" src="https://files.readme.io/2dc54e035b17aafa17b7eb4c526643284aa7979919f8caa0add13b7e6ae19e0c-41945704690065.png" width="33.49%" />
+   <Image align="center" alt="Click Data Clean Room.png" src="https://files.readme.io/2dc54e035b17aafa17b7eb4c526643284aa7979919f8caa0add13b7e6ae19e0c-41945704690065.png" width="33.49%" />
 2. Перейдите в раздел **Управление подключениями** (в правом верхнем углу).
 3. На вкладке **Data & Identity** выберите **+ Новое подключение**.
 
@@ -84,7 +84,7 @@ DCP использует возвращенные идентификаторы I
 
    **<Image alt="Выберите ID5.png" src="https://files.readme.io/a0c53243318fa7eed48ac5886ff5f3272bec0e6fd83a41117d53473757ab16d7-42729260095633.png" width="66.76%" />**
 5. Введите свой токен ID5 (если применимо).
-6. Нажмите **Save** (Сохранить).
+6. Нажмите **Сохранить**.
 
 После сохранения подключение станет доступно для ваших источников и совместных проектов (при наличии соответствующих разрешений).
 
@@ -131,7 +131,7 @@ DCP использует возвращенные идентификаторы I
 6. Включите **ID5 connection**.
 
    <Image align="center" alt="ID5 permissions.png" src="https://files.readme.io/f2831ec4f775b51ef419da33444198de6aabfde3b27d83cc9af623eaed4a865c-42789059643793.png" width="79.6%" />
-7. Нажмите **Save** (Сохранить).
+7. Нажмите **Сохранить**.
 
 После этого участники смогут связать свои собственные источники с коллаборацией и обогащать их, используя подключение ID5 партнёра.
 
@@ -139,11 +139,11 @@ DCP использует возвращенные идентификаторы I
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
 В этом разделе описаны некоторые ключевые характеристики и ограничения.
 
-| Характеристика/ограничение | Description(Описание) |
+| Характеристика/ограничение | Описание |
 | --- | --- |
 | Первое обогащение и ежедневные обновления | Первый запуск обогащения начинается сразу и обычно завершается в течение нескольких часов.<br /><br />После первоначального запуска обогащение выполняется ежедневно в фиксированное время обработки, что обеспечивает актуальные сопоставления идентификаторов.<br /><br />Вы можете в любой момент приостановить обогащение, чтобы остановить ежедневные обновления. |
 | Зависимость от источника | Если исходный источник удален, обогащенный источник удаляется автоматически. |
@@ -154,4 +154,4 @@ DCP использует возвращенные идентификаторы I
 | Требование к идентификатору | Если в источнике нет HEM, MAID или IP + отметки времени, обогащение отключено. |
 | Конфликты подключений | Совместная работа может включать только одно подключение ID5. Если у обеих сторон есть собственные подключения ID5, ни одно из них нельзя использовать в рамках совместной работы. В этом случае каждая сторона должна отдельно обогащать свои данные в собственной среде, а затем в совместной работе можно использовать только полученные в результате источники с обогащенными данными. |
 
-<div data-zendesk-anchors="about-id5-enrichment=%D0%BE%D0%B1-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-id5 h_01KD7VPW5NX5QHVPJWX5YCGXAH=%D0%BE%D0%B1-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-id5 how-id5-works=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-id5 h_01KD7VPW5NW24X53QQE2ZVDA2N=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-id5 get-started-with-id5-enrichment=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83-%D1%81-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-id5 h_01KD7VPW5P0FEEAET9RXVPSECY=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83-%D1%81-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-id5 h_01KD80FBKDHB6HKTTMXFDPGH5E=create-an-id5-connection h_01KD80FBKE4Q8TMNW7WFCN4QGC=enrich-a-source-with-id5 h_01KD80FBKE6TB00E8PZCFWST6M=grant-id5-permissions-in-a-collaboration traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7VPW5P5XV61Z3X2CWZ7GV9=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="about-id5-enrichment=%D0%BE%D0%B1-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-id5 h_01KD7VPW5NX5QHVPJWX5YCGXAH=%D0%BE%D0%B1-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B8-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-id5 how-id5-works=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-id5 h_01KD7VPW5NW24X53QQE2ZVDA2N=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-id5 get-started-with-id5-enrichment=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83-%D1%81-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-id5 h_01KD7VPW5P0FEEAET9RXVPSECY=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83-%D1%81-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-id5 h_01KD80FBKDHB6HKTTMXFDPGH5E=create-an-id5-connection h_01KD80FBKE4Q8TMNW7WFCN4QGC=enrich-a-source-with-id5 h_01KD80FBKE6TB00E8PZCFWST6M=grant-id5-permissions-in-a-collaboration traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7VPW5P5XV61Z3X2CWZ7GV9=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

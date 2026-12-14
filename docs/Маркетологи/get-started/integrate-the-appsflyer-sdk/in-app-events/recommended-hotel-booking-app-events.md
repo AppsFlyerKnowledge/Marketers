@@ -1,5 +1,5 @@
 ---
-title: Рекомендуемые события в приложениях для бронирования отелей
+title: Рекомендуемые события для приложений бронирования отелей
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T14:49:54Z'
-  edited_at: '2026-08-28T00:13:20Z'
+  edited_at: '2026-12-10T14:06:00Z'
   id: 360019843558
   locale: ru
   section: In-app events
@@ -69,7 +69,7 @@ x-zendesk:
 
 Параметры события
 
-| Имя поля | Описание | Пример значения |
+| Название поля | Описание | Пример значения |
 | --- | --- | --- |
 | af\_метод\_регистрации | Тип способа регистрации | email, Facebook |
 
@@ -107,7 +107,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_date\_a | Дата приезда | 2018.07.26 |
 | af\_date\_b | Дата отъезда | 01.08.2018 |
@@ -138,7 +138,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_price | Цена номера в отеле | 674 |
 | af\_content\_id | Идентификатор отеля | ODIRNH |
@@ -157,7 +157,7 @@ x-zendesk:
 
 <div id="add-to-wishlist-af_add_to_wishlist" />
 
-<Accordion title="Добавление в список желаний (af_add_to_wishlist)">
+<Accordion title="Добавить в список желаний (af_add_to_wishlist)">
 
 **Цель**
 
@@ -169,7 +169,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_price | Цена номера в отеле | 674 |
 | af\_content\_id | Идентификатор отеля | ODIRNH |
@@ -191,11 +191,11 @@ x-zendesk:
 
 <div id="initiated-checkout-af_initiated_checkout" />
 
-<Accordion title="Начало оформления заказа (af_initiated_checkout)">
+<Accordion title="Инициированный оформление заказа (af_initiated_checkout)">
 
 **Цель**
 
-Понять, как ведут себя покупатели, когда переходят к оформлению заказа. Это событие поможет вам определить:
+Понять, как ведут себя покупатели, когда переходят к оформлению заказа. Это событие поможет вам:
 
 * Способ оплаты (например, банковская карта или электронный кошелек).
 * Завершил ли пользователь процесс оформления заказа.
@@ -206,7 +206,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_price | Цена номера в отеле | 674 |
 | af\_content\_id | Идентификатор отеля | ODIRNH |
@@ -244,9 +244,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Ожидаемый доход от покупки | 1205.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ожидаемый доход от покупки | 1205.99 |
 | af\_price | Общая сумма покупки | 4000 |
 | af\_content\_id | Идентификатор товара | 121 |
 | af\_content\_type | Категория товара | отель |
@@ -276,9 +276,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Доход от бронирования | 647.95 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Доход от бронирования | 647.95 |
 | af\_currency | Код валюты | GBP |
 | af\_price | Цена номера в отеле | 674 |
 | af\_content\_id | Идентификатор отеля | ODIRNH |
@@ -323,9 +323,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Доход от покупки | 1205.95 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Доход от покупки | 1205.95 |
 | af\_price | Общая сумма покупки | 4000 |
 | af\_content\_id | Идентификатор товара | 121, 262 |
 | af\_content\_type | Категория товара | отель |

@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2013-12-09T11:17:12Z'
-  edited_at: '2026-08-28T00:14:14Z'
+  edited_at: '2026-12-10T14:06:46Z'
   id: 207032196
   locale: ru
   section: Other platforms

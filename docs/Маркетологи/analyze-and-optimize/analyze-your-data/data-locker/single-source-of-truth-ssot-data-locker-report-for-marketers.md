@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2024-07-08T14:14:21Z'
-  edited_at: '2026-08-27T00:04:28Z'
+  edited_at: '2026-12-10T13:57:23Z'
   id: 26542697382417
   locale: ru
   section: Data Locker
@@ -53,8 +53,8 @@ Data Locker — это безопасное решение, которое пе�
 
 | Получаете ли вы в настоящее время данные через Data Locker? | Процедура |
 | --- | --- |
-| Да | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Для добавления отчетов в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**.<br />Отчеты будут доступны на следующий день.</li></ol> |
-| Нет | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Чтобы настроить Data Locker**:<ol><li>Выполните первоначальную настройку Data Locker (<Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">рекламодатель</Anchor> \| <Anchor target="_blank" href="/partners/ru/docs/data-locker-for-partners">партнер</Anchor>).</li><li>Добавьте отчеты в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**.<br />Отчеты будут доступны на следующий день.</li></ol></li></ol> |
+| Да | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Для добавления отчетов в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**. Отчеты будут доступны на следующий день. .</li></ol> |
+| Нет | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Чтобы настроить Data Locker**:<ol><li>Выполните первоначальную настройку Data Locker (<Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">advertiser</Anchor> \| <Anchor target="_blank" href="/partners/ru/docs/data-locker-for-partners">partner</Anchor>).</li><li>Добавьте отчеты в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**.<br />Отчеты будут доступны на следующий день.0></li></ol></li></ol> |
 
 </Accordion>
 
@@ -64,8 +64,8 @@ Data Locker — это безопасное решение, которое пе�
 
 | Название | Описание |
 | --- | --- |
-| Доступные отчеты | Доступны следующие отчеты:<ul><li>Привлечение пользователей: атрибутирует конверсии каналам привлечения пользователей. Сюда входят действия после установки, происходящие в рамках окон повторного вовлечения.</li><li>Ретаргетинг: атрибутирует конверсии каналам ретаргетинга для событий, происходящих:<ul><li>в результате реатрибуции,</li><li>во время окна повторного вовлечения.</li></ul></li><li>Объединенный: атрибутирует конверсии каналу последнего контакта согласно правилам <Anchor target="_blank" href="/marketers/ru/docs/resolve-retargeting-double-attribution">двойной атрибуции</Anchor> AppsFlyer. Это означает, что действия после установки, происходящие при повторном вовлечении, отображаются в медиа-источнике ретаргетинга, а не в медиа-источнике UA.</li></ul> |
-| Отчётный период | Отчет содержит когортные показатели дохода за период до 30 дней после установки (7-й, 14-й, 21-й, 30-й дни). Примечание: После 7-го дня (D7) поддерживаются только показатели дохода. |
+| Доступные отчеты | Доступны следующие отчеты:<ul><li>Привлечение пользователей: атрибутирует конверсии каналам привлечения пользователей. Сюда входят действия после установки, происходящие в рамках окон повторного вовлечения.</li><li>Ретаргетинг: атрибутирует конверсии каналам ретаргетинга для событий, происходящих:<ul><li>в результате реатрибуции</li><li>во время окна повторного вовлечения</li></ul></li><li>Объединенный: атрибутирует конверсии каналу последнего контакта согласно правилам <Anchor target="_blank" href="/marketers/ru/docs/resolve-retargeting-double-attribution">двойной атрибуции</Anchor> AppsFlyer. Это означает, что действия после установки, происходящие при повторном вовлечении, отображаются в медиа-источнике ретаргетинга, а не в медиа-источнике UA.</li></ul> |
+| Отчетный период | Отчет содержит когортные показатели дохода за период до 30 дней после установки (7-й, 14-й, 21-й, 30-й дни). Примечание: После 7-го дня (D7) поддерживаются только показатели дохода. |
 | Структура каталогов | Структура каталогов организована по дате установки. Каждая папка с датой установки содержит несколько версий, создаваемых ежедневно. Каждая версия отражает обновленные совокупные данные на эту дату установки. Это означает, что вы должны обрабатывать только последнюю доступную версию отчета. [Узнать больше](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#структура-каталогов) |
 | Структура отчета | Схема отчета (включенные в него показатели и метрики) фиксирована и не подлежит редактированию. |
 | Часовой пояс | UTC |
@@ -100,7 +100,7 @@ Data Locker — это безопасное решение, которое пе�
 
 <div id="directory-and-filename-structure" />
 
-<Accordion title="Структура каталога и имен файлов">
+<Accordion title="Структура каталога и названий файлов">
 
 Путь к отчету состоит имеет следующий формат:
 
@@ -223,7 +223,7 @@ bucket
         Логическое значение
       </td>
       <td>
-        Значение поля может быть либо TRUE*, либо *FALSE**
+        Значение поля может быть *TRUE* или *FALSE*
       </td>
     </tr>
     <tr>
@@ -249,13 +249,13 @@ bucket
 
 <div id="dimensions" />
 
-<Accordion title="Аспекты">
+<Accordion title="Параметры">
 
 <Table>
   <thead>
     <tr>
       <th>
-        Имя поля
+        Название поля
       </th>
       <th>
         Описание
@@ -313,7 +313,7 @@ bucket
     </tr>
     <tr>
       <td>
-        app\_id (идентификатор приложения)
+        app\_id
       </td>
       <td>
         Идентификатор приложения (приложение рекламодателя) с префиксом ID.
@@ -335,7 +335,7 @@ bucket
     </tr>
     <tr>
       <td>
-        attributed\_touch\_type (атрибутированный тип взаимодействия)
+        attributed\_touch\_type
       </td>
       <td>
         Возможные значения: click (клик), impression (показ), null (нуль).
@@ -346,7 +346,7 @@ bucket
     </tr>
     <tr>
       <td>
-        campaign (кампания)
+        campaign
       </td>
       <td>
         Название кампании, сообщенное рекламной сетью в AppsFlyer.
@@ -368,7 +368,7 @@ bucket
     </tr>
     <tr>
       <td>
-        days\_post\_attribution (дни после атрибуции)
+        days\_post\_attribution
       </td>
       <td>
         Количество дней, прошедших с даты конверсии (не конкретная временная метка конверсии).  
@@ -380,15 +380,15 @@ bucket
     </tr>
     <tr>
       <td>
-        имя\_события
+        event\_name
       </td>
       <td>
-        Обозначает событие. Некоторые имена событий имеют определенное значение, другие относятся к внутренним событиям, заданным рекламодателем в приложении.
+        Определяет событие. Некоторые названия событий имеют определенное значение, другие относятся к внутренним событиям, заданным рекламодателем в приложении.
 
-        | имя\_события | Что сделал пользователь |
+        | event\_name | Что сделал пользователь |
         | --- | --- |
         | af\_conversion | Пользователь совершил конверсию. Используйте тип конверсии conversion\_type, чтобы указать ее тип: install (установка), re-download (повторная загрузка), re-attribution (реатрибуция) или re-engagement (повторное вовлечение). или повторное вовлечение. |
-        | Рекламодатель определил внутреннее событие приложения | Реализовал внутреннее событие в приложении |
+        | Рекламодатель определил внутреннее событие приложения | Выполнил внутреннее событие в приложении |
         | af\_ssot\_organic | Используется для агрегирования органического дохода от всех событий.  <br />  <br />Примечание: af\_ssot\_organic – это системное событие, которое агрегирует все органические данные о доходах приложений с использованием схемы измерения общего дохода в SKAN. Это событие появляется, когда детализированный доход по конкретным внутренним событиям приложения недоступен из-за ограничений SKAN. Это гарантирует, что общий органический доход по-прежнему виден, даже если атрибутированные события не могут быть отражены в отчёте по отдельности. |
       </td>
       <td>
@@ -411,7 +411,9 @@ bucket
         дата\_установки
       </td>
       <td>
-        Дата установки приложения. SKAN: Оценивается AppsFlyer на основе времени прибытия постбэка.   
+        Дата установки приложения.   
+
+        SKAN: оценивается AppsFlyer на основе времени поступления постбэка.   
 
         Методы атрибуции AppsFlyer:   
         • Привлечение пользователей: первый запуск после установки   
@@ -438,7 +440,7 @@ bucket
     </tr>
     <tr>
       <td>
-        медиа-источник
+        media\_source
       </td>
       <td>
         Рекламная сеть, атрибутированная событию.
@@ -460,7 +462,7 @@ bucket
     </tr>
     <tr>
       <td>
-        conversion\_type (тип конверсии)
+        conversion\_type
       </td>
       <td>
         Возможные значения:  
@@ -542,7 +544,7 @@ AppsFlyer моделирует данные, которые не могут пр
 
 <div id="bi-developer-considerations" />
 
-## Информация для разработчиков систем бизнес-аналитики
+## Информация для разработчика бизнес-аналитики
 
 **Объем данных в отчете:**
 
@@ -594,16 +596,16 @@ AppsFlyer моделирует данные, которые не могут пр
 * Анализ внутренних событий приложения: Записи, в которых event\_name не равно «af\_conversion», отражают внутренние события приложения. Количество уникальных пользователей, выполнивших событие, отображается в метрике уникальных пользователей, а доход, полученный от этих событий, — в метрике дохода.
 * Тип конверсии: Дифференцируйте конверсии при привлечении пользователей и ретаргетинге с помощью этого параметра. Обратите внимание, что доступна дополнительная разбивка для данных SKAN (установки или повторные загрузки). При сравнении данных с дэшбордом SSOT оба типа считаются установками.
 * События дохода от рекламы: Они включены там, где это возможно.
-* Разделение данных: Все данные приложения предоставляются в одном файле. Используйте поле «Идентификатор приложения» для разделения данных по приложениям или настройте разделение по приложениям в Data Locker.
+* Разделение данных: Все данные приложения предоставляются в одном файле. Используйте поле «Идентификатор приложения», чтобы разделить данные по приложениям, или настройте Data Locker на разделение по каждому приложению.
 * Данные до атрибуции, такие как затраты, клики и показы, следует использовать из отчёта Cost ETL.
 
 </Accordion>
 
 <div id="example-use-cases" />
 
-<Accordion title="Конкретные кейсы">
+<Accordion title="Примеры кейсов использования">
 
-Ниже приведены примеры некоторых популярных практических применений данных, которые разработчики BI могут извлекать с помощью Data Locker. Каждый пример иллюстрируется оператором SQL и примером визуального представления в Excel.
+Ниже приведены примеры некоторых популярных примеров использования данных, которые разработчики BI могут извлекать с помощью Data Locker. Каждый пример иллюстрируется оператором SQL и примером визуального представления в Excel.
 
 <div id="calculating-total-attributions-per-campaign" />
 
@@ -888,9 +890,9 @@ GROUP BY install_date;
 | Органические данные | <ul><li>Метрики доступны в течение 30 дней (дни 7–30) после установки.</li></ul> |
 | Данные за дни после конверсии (установка, реатрибуция, повторное вовлечение) | Показатели выручки доступны для следующих дней: 7-й, 14-й, 21-й, 30-й. Дни 14–30 – только через отчет Data Locker SSOT. |
 | Прозрачность агентства | Поддерживается. Данные X Ads и Meta ads всегда прозрачны. |
-| Изменения названия кампании | Не поддерживается. Используйте ID кампании для группировки и фильтрации, если названия кампаний были изменены. |
+| Изменения в названиях кампаний | Не поддерживается. Используйте ID кампании для группировки и фильтрации, если названия кампаний были изменены. |
 | Рекламные сети | <ul><li>Возможен доступ к отчетам SSOT DataLocker для просмотра данных, атрибутированных их медиа-источнику, если:<ul><li>Рекламодатель включил SSOT в Conversion Studio.</li><li>В рекламной сети запущены кампании SKAN.</li><li>В рекламной сети есть необходимые <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">разрешения</Anchor> рекламодателя для доступа к агрегированным данным.</li></ul></li></ul> |
-| Доступ агентства | Недоступно. Пользователи агентства могут просматривать данные SSOT на дэшборде SSOT. |
+| Доступ агентств | Не доступно. Пользователи агентства могут просматривать данные SSOT на дэшборде SSOT. |
 | Метрики D7 | <ul><li>Метрики 7-го дня для органического трафика доступны с 16 февраля 2025 года.</li><li>Могут отсутствовать или быть меньше метрик за день 2, если:<ul><li>Диапазон дат содержит даты, для которых не прошло 8 дней.</li><li>Смоделированные данные недоступны (например, данные о доходах менее чем за 14 дней). <Anchor target="_blank" href="/marketers/ru/docs/skan-modeled-data#revenue-ltv">Подробнее</Anchor>.</li><li>Конфигурация SKAN Conversion Studio изменилась за последние 14 дней.</li><li>На заданную дату приходится менее 10 установок.</li></ul></li></ul> |
 | Предварительно заданные имена событий | Поскольку имя события «af\_conversion» используется для обозначения различных типов конверсий, в приложениях, в которых событие называется «af\_conversion», оригинальные события будут переименованы в «af\_conversion\_event». |
 | Разница в местной валюте | Поскольку дэшборд SSOT и отчет SSOT DataLocker не рассчитываются одновременно, при сравнении дохода в местной валюте на дэшборде с выбранной валютой в отчете могут возникнуть незначительные расхождения. Это связано с тем, что курсы валют немного отличались во время расчета данных. |
@@ -902,4 +904,4 @@ GROUP BY install_date;
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01J454K90GWKME8F4JCDQKM3CK=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-data-locker what-is-single-source-of-truth-ssot=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D1%8B-ssot h_01J454K90GRCFR3PSAQRTX98B4=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D1%8B-ssot benefits-of-ssot-reports-in-data-locker=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-ssot-%D0%B2-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-ssot-%D0%B2-data-locker h_01J46BV63AM52S5NFRJQ0CTG4M=setting-up-data-locker h_01J29BTC9CESJF592P616WMK46=ssot-report-facts directory-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2 h_01J29MB7B7Q3PJ9YWFQESWN0KD=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2 h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure report-structure::673746b9=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01J29CQ5K4JBEP4X8YQ0V32WYR=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data bi-developer-considerations=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01J29MS6XV7XYTA9Q81454WEQN=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01JR7TG1QB16TAKGE22HB4XAF8=nonorganic-d7-revenue h_01JR7TG1QCEDHS9NCRJCSJWSB2=organic-d7-revenue h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />
+<div data-zendesk-anchors="h_01J454K90GWKME8F4JCDQKM3CK=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-data-locker what-is-single-source-of-truth-ssot=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D1%8B-ssot h_01J454K90GRCFR3PSAQRTX98B4=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D1%8B-ssot benefits-of-ssot-reports-in-data-locker=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-ssot-%D0%B2-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-ssot-%D0%B2-data-locker h_01J46BV63AM52S5NFRJQ0CTG4M=setting-up-data-locker h_01J29BTC9CESJF592P616WMK46=ssot-report-facts directory-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2 h_01J29MB7B7Q3PJ9YWFQESWN0KD=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2 h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure report-structure::673746b9=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01J29CQ5K4JBEP4X8YQ0V32WYR=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data bi-developer-considerations=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01J29MS6XV7XYTA9Q81454WEQN=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01JR7TG1QB16TAKGE22HB4XAF8=nonorganic-d7-revenue h_01JR7TG1QCEDHS9NCRJCSJWSB2=organic-d7-revenue h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />

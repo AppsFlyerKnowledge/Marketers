@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-09-04T06:41:51Z'
-  edited_at: '2026-09-12T00:10:36Z'
+  edited_at: '2026-12-10T14:03:31Z'
   id: 212247706
   locale: ru
   section: 3rd-party platforms
@@ -27,9 +27,9 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
-> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнёру, независимо от настроек отправки постбэков.
 
 <div id="integrating-with-deltadna" />
 
@@ -37,7 +37,7 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Идентификатор userID в deltaDNA SDK, созданный автоматически или переданный игрой, должен быть задан в AppsFlyer SDK как идентификатор пользователя клиента, чтобы данные атрибуции, полученные от AppsFlyer, применялись к нужному пользователю. Это необходимо делать только в сборках игры, интегрированных со средой LIVE на стороне deltaDNA.
 
@@ -45,7 +45,7 @@ x-zendesk:
 2. Если вы не используете собственный идентификатор пользователя, необходимо взять свойство userID из deltaDNA и использовать его в SDK AppsFlyer в параметре **customer\_user\_id**. Следующий код следует реализовать после инициализации обоих SDK.
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```java
 AppsflyerLib.getInstance().setCustomerUserId(DDNA.instance().getUserId())
@@ -53,7 +53,7 @@ AppsflyerLib.getInstance().setCustomerUserId(DDNA.instance().getUserId())
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```objectivec
 [AppsFlyerTracker sharedTracker].customerUserID = [DDNASDK sharedInstance].userID;
@@ -92,19 +92,19 @@ AppsFlyer.setCustomerUserID (DDNA.Instance.UserID)
    **Примечание:** Переключатель должен быть включен <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активирован)</Anchor> в течение всего времени работы с партнером.
 5. Введите Environment\_key, полученный в консоли deltaDNA (см. раздел 2).
 6. Установите для параметра **Sending option** значение **All media sources, including organic**.
-7. Нажмите кнопку **Save Integration** (Сохранить интеграцию).
+7. Нажмите **Сохранить интеграцию**.
 
 После сохранения конфигурации AppsFlyer отправляет в deltaDNA следующие данные для каждой органической и неорганической установки:
 
 * Ключ среды
 * Идентификатор пользователя
 * Время установки
-* Источник медиа
-* Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>.
+* Медиаисточник
+* Название кампании
 
 > 📘 **Note**
 >
-> **Примечание:**
+> **Примечание**
 >
 > deltaDNA отклоняет постбэки об установках из AppsFlyer, если не задан Customer User ID или UserID.
 

@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-11-28T07:10:15Z'
-  edited_at: '2026-10-19T14:07:14Z'
+  edited_at: '2026-12-10T14:02:31Z'
   id: 20489739742609
   locale: ru
   section: Attribution scenarios
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 В современных условиях повышенного внимания к конфиденциальности платформы и технологии все чаще ограничивают использование идентификаторов рекламодателя, что подталкивает индустрию к методам измерения, соответствующим требованиям конфиденциальности и при этом позволяющим эффективно измерять кампании. Для таких случаев AppsFlyer поддерживает несколько методов измерения кампаний с соблюдением конфиденциальности как для SRN, так и для не-SRN рекламных сетей, как описано ниже.
 
@@ -51,13 +51,13 @@ AppsFlyer предоставляет следующие методы измер�
 
 **Большинству** <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns">**SRN**</Anchor> для измерения требуется рекламный идентификатор; однако некоторые из них, указанные ниже, поддерживают другие методы с соблюдением конфиденциальности.
 
-| СРН | Аудитории |
+| Валидация покупки AppsFlyer | Метод |
 | --- | --- |
 | Расширенные SRN (например, TikTok и Snapchat) | На основе кликов и показов в расширенных SRN |
-| Meta реклама | <ul><li><Anchor target="_blank" href="/marketers/ru/docs/meta-ads-integration-setup#агрегированное-измерение-событий-aem-для-ios">Использование AEM для устройств iOS</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Использование следующих параметров для устройств Android:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
-| Google реклама | Использование параметра `gbraid` для устройств iOS |
+| Meta Ads | <ul><li><Anchor target="_blank" href="/marketers/ru/docs/meta-ads-integration-setup#агрегированное-измерение-событий-aem-для-ios">Использование AEM для устройств iOS</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Использование следующих параметров для устройств Android:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
+| Google Ads | Использование параметра `gbraid` для устройств iOS |
 | Apple Search Ads (ASA) | Использование <Anchor target="_blank" href="/marketers/ru/docs/apple-ads-integration-setup#asa-attribution">атрибуции ASA</Anchor> |
-| <ul><li>Google реклама</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok</li><li>Реклама в X</li><li>Yahoo! Япония</li></ul> | <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide">SKAN</Anchor> |
+| <ul><li>Google Ads</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok</li><li>Реклама в X</li><li>Yahoo! Япония</li></ul> | <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide">SKAN</Anchor> |
 
 </Accordion>
 
@@ -107,9 +107,9 @@ AppsFlyer предоставляет следующие методы измер�
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/preserve-user-privacy">Сохранение конфиденциальности пользователей</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#конфиденциальность-данных-пользователей">Конфиденциальность пользователей на уровне SDK</Anchor>
 
-<div data-zendesk-anchors="eeee=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HMBEZD0P31S8N9ZERB17ZHPT=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="eeee=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HMBEZD0P31S8N9ZERB17ZHPT=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

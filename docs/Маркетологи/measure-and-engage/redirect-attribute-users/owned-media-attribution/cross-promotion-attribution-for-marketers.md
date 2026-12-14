@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2017-08-30T13:26:03Z'
-  edited_at: '2026-09-02T00:33:34Z'
+  edited_at: '2026-12-10T14:26:46Z'
   id: 115004481946
   locale: ru
   section: Owned media attribution
@@ -66,7 +66,7 @@ AppsFlyer позволяет использовать сопоставление
 | --- | --- | --- | --- |
 | IDFA | iOS 9 – 14.4 | V5.0.0+ |  |
 | IDFV | iOS 14.5+ | V6.0.2+ | Идентификаторы IDFV собираются автоматически, от разработчика не требуется дополнительных действий. |
-| ГАИД | Устройства Android с сервисами Google Play |  |  |
+| GAID | Устройства Android с сервисами Google Play |  |  |
 | OAID, Android ID, IMEI, Fire ID | Устройства Android без сервисов Google Play |  |  |
 
 <div id="setting-up-cross-promotion" />
@@ -77,13 +77,13 @@ AppsFlyer позволяет использовать сопоставление
 
 Последовательность действий маркетолога и разработчика выглядит следующим образом:
 
-| Шаг | Роль | Выручка | Подробности |
+| Шаг | Роль | Задача | Подробности |
 | --- | --- | --- | --- |
 | 1 | Маркетолог | Определитесь с существующими приложениями, в которых будет проводиться кампания перекрестной рекламы. | Приложение-источник, атрибутированное к установке, будет отображаться в качестве **идентификатора сайта** на дэшборде продвигаемого приложения. |
 | 2 | Маркетолог | Определите, хотите ли вы добавить <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters">дополнительные параметры</Anchor>, такие как окно атрибуции, имя рекламного блока и параметры подписчика. Отправьте разработчику имена и значения этих дополнительных параметров. |  |
 | 3 | Разработчик | Внедрите код в SDK. | <Anchor target="_blank" href="/marketers/ru/docs/cross-promotion-attribution-for-developers">Документация для разработчиков</Anchor>. |
 | 4 | Маркетолог | На [дэшборде продвигаемого приложения](/docs/cross-promotion-attribution-for-marketers#дэшборд-продвигаемого-приложения) можно просмотреть трафик, полученный в результате кампании перекрестной рекламы, и соответствующим образом оптимизировать свои кампании. |  |
-| 5 [Необязательно] | Маркетолог | Создайте [пользовательский дэшборд](/docs/cross-promotion-attribution-for-marketers#кастомизируемые-панели-управления) для сравнения трафика от кампании перекрестной рекламы и передачи данных пользователям аккаунта. |  |
+| 5 [Необязательно] | Маркетолог | Создайте [пользовательский дэшборд](/docs/cross-promotion-attribution-for-marketers#пользовательский-дэшборд) для сравнения трафика от кампании перекрестной рекламы и передачи данных пользователям аккаунта. |  |
 
 <div id="viewing-cross-promotion-data" />
 
@@ -111,7 +111,7 @@ AppsFlyer позволяет использовать сопоставление
 
 > 📄 **Пример**
 >
-> Вы маркетолог игровых приложений в компании PlayIt Gaming International. У вас есть несколько успешных приложений, в том числе «Боулинг» (com.playit.bowling) и «Гольф» (com.playit.golfing). Вы только что запустили новое приложение под названием «Бильярд». Вы решили провести тесты перекрестной рекламы, чтобы узнать, сколько пользователей на самом деле нажимают на рекламу приложения «Бильярд» в одном из существующих приложений. Кампания хорошо работает в приложении «Боулинг», коэффициент конверсии составляет 7,92 %, поэтому вы решаете разместить рекламу и в приложении «Гольф».
+> Вы — маркетолог игровых приложений в компании PlayIt Gaming International. У вас есть несколько успешных приложений, в том числе «Боулинг» (com.playit.bowling) и «Гольф» (com.playit.golfing). Вы только что запустили новое приложение под названием «Бильярд». Вы решили провести тесты перекрестной рекламы, чтобы узнать, сколько пользователей на самом деле нажимают на рекламу приложения «Бильярд» в одном из существующих приложений. Кампания хорошо работает в приложении «Боулинг», коэффициент конверсии составляет 7,92 %, поэтому вы решаете разместить рекламу и в приложении «Гольф».
 >
 > Если посмотреть на дэшборд, то можно увидеть, что коэффициент конверсии для приложения «Гольф» в 18,22 % намного выше, чем для приложения «Боулинг», что позволяет определить, что между приложением «Гольф» и продвигаемым приложением «Бильярд» существует большая смежность.
 >
@@ -124,7 +124,7 @@ AppsFlyer позволяет использовать сопоставление
 
 <div id="custom-dashboard" />
 
-### Кастомизируемые панели управления
+### Пользовательский дэшборд
 
 Дэшборд продвигаемого приложения позволяет получить представление о том, какие приложения-источники обеспечивают наибольший трафик. Но как быть, если вы хотите оценить эффективность одного существующего приложения, которое используется для продвижения нескольких приложений? Именно здесь вам может помочь пользовательский дэшборд.
 
@@ -142,4 +142,4 @@ AppsFlyer позволяет использовать сопоставление
 >
 > <Image align="center" alt="CrossPromo_customWidget" src="https://files.readme.io/9363a68994956bc19115f6f9babb9acb0c7d4fe75478683b2a45720987486956-4404613319953.png" />
 
-<div data-zendesk-anchors="about-crosspromotion=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01HE7RXZ2CZCYENE4K40W5YSHF=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 how-does-crosspromotion-work=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01HE7RXZ2CE5EQV42Y4B9SK4FN=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 attributing-crosspromotion=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2CWB2GZ8HV6447RVV1=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B setting-up-crosspromotion=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2C9JGFYV8K8FECFFJN=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B viewing-crosspromotion-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2CE9NWMQ1PT3G98QVN=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B promoted-app-dashboard=%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7RXZ2CQG9M35Y2FJNPZWDA=%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F analysis=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7 h_01HE7RXZ2CVQD8H0J6EVRJM5T7=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7 h_01HE7RXZ2CW1P0QNA8FFXP5KBS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 custom-dashboard=%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%B7%D0%B8%D1%80%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7RXZ2C7N3DKNPF898WM4AD=%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B8%D0%B7%D0%B8%D1%80%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7RXZ2C51KJMP795QYS26YK=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1" />
+<div data-zendesk-anchors="about-crosspromotion=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01HE7RXZ2CZCYENE4K40W5YSHF=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 how-does-crosspromotion-work=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01HE7RXZ2CE5EQV42Y4B9SK4FN=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 attributing-crosspromotion=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2CWB2GZ8HV6447RVV1=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B setting-up-crosspromotion=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2C9JGFYV8K8FECFFJN=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B viewing-crosspromotion-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B h_01HE7RXZ2CE9NWMQ1PT3G98QVN=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B promoted-app-dashboard=%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7RXZ2CQG9M35Y2FJNPZWDA=%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F analysis=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7 h_01HE7RXZ2CVQD8H0J6EVRJM5T7=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7 h_01HE7RXZ2CW1P0QNA8FFXP5KBS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 custom-dashboard=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HE7RXZ2C7N3DKNPF898WM4AD=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HE7RXZ2C51KJMP795QYS26YK=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1" />

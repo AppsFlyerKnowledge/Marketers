@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2023-10-10T14:33:17Z'
-  edited_at: '2026-11-26T13:36:10Z'
+  edited_at: '2026-12-10T13:55:37Z'
   id: 19253873174801
   locale: ru
   section: Creative Optimization
@@ -94,65 +94,65 @@ ETL оптимизации креативов предоставляет ваш�
 
 | Поле | Тип |
 | --- | --- |
-| дата | Строка |
-| asset\_link | Строка |
-| креатив | Строка |
-| media\_source | Строка |
-| campaign | Строка |
-| campaign\_id | Строка |
-| ad | Строка |
-| ad\_id | Строка |
-| adset | Строка |
-| adset\_id | Строка |
-| app\_name | Строка |
-| app\_id | Строка |
-| creative\_first\_seen | Строка |
-| creative\_age | Строка |
-| creative\_type | Строка |
-| длительность | Строка |
-| end\_card\_type | Строка |
-| geo | Строка |
-| платформа | Строка |
-| ориентация | Строка |
-| resolution | Строка |
-| показы | Строка |
-| clicks | Строка |
-| installs | Строка |
-| ctr | Строка |
-| cvr | Строка |
-| ipm | Строка |
-| cost | Строка |
-| ecpi | Строка |
-| reattributions | Строка |
-| reengagements | Строка |
-| cpm | Строка |
-| roas\_d1 | Строка |
-| roas\_d7 | Строка |
-| roas\_d14 | Строка |
-| roas\_d30 | Строка |
-| roas\_d60 | Строка |
-| roas\_d90 | Строка |
-| retention\_d1 | Строка |
-| retention\_d7 | Строка |
-| retention\_d14 | Строка |
-| retention\_d30 | Строка |
-| retention\_d60 | Строка |
-| retention\_d90 | Строка |
-| revenue\_d1 | Строка |
-| revenue\_d7 | Строка |
-| revenue\_d14 | Строка |
-| revenue\_d30 | Строка |
-| revenue\_d60 | Строка |
-| revenue\_d90 | Строка |
-| partner\_cpm | Строка |
-| partner\_ctr | Строка |
-| partner\_cvr | Строка |
-| partner\_clicks | Строка |
-| partner\_cost | Строка |
-| partner\_ipm | Строка |
-| partner\_impressions | Строка |
-| partner\_installs | Строка |
-| partner\_ecpi | Строка |
+| дата | Cтрока |
+| asset\_link | Cтрока |
+| креатив | Cтрока |
+| media\_source | Cтрока |
+| campaign | Cтрока |
+| campaign\_id | Cтрока |
+| ad | Cтрока |
+| ad\_id | Cтрока |
+| adset | Cтрока |
+| adset\_id | Cтрока |
+| app\_name | Cтрока |
+| app\_id | Cтрока |
+| creative\_first\_seen | Cтрока |
+| creative\_age | Cтрока |
+| creative\_type | Cтрока |
+| длительность | Cтрока |
+| end\_card\_type | Cтрока |
+| геолокация | Cтрока |
+| platform | Cтрока |
+| ориентация | Cтрока |
+| resolution | Cтрока |
+| impressions | Cтрока |
+| clicks | Cтрока |
+| installs | Cтрока |
+| ctr | Cтрока |
+| cvr | Cтрока |
+| ipm | Cтрока |
+| cost | Cтрока |
+| ecpi | Cтрока |
+| reattributions | Cтрока |
+| reengagements | Cтрока |
+| cpm | Cтрока |
+| roas\_d1 | Cтрока |
+| roas\_d7 | Cтрока |
+| roas\_d14 | Cтрока |
+| roas\_d30 | Cтрока |
+| roas\_d60 | Cтрока |
+| roas\_d90 | Cтрока |
+| retention\_d1 | Cтрока |
+| retention\_d7 | Cтрока |
+| retention\_d14 | Cтрока |
+| retention\_d30 | Cтрока |
+| retention\_d60 | Cтрока |
+| retention\_d90 | Cтрока |
+| revenue\_d1 | Cтрока |
+| revenue\_d7 | Cтрока |
+| revenue\_d14 | Cтрока |
+| revenue\_d30 | Cтрока |
+| revenue\_d60 | Cтрока |
+| revenue\_d90 | Cтрока |
+| partner\_cpm | Cтрока |
+| partner\_ctr | Cтрока |
+| partner\_cvr | Cтрока |
+| partner\_clicks | Cтрока |
+| partner\_cost | Cтрока |
+| partner\_ipm | Cтрока |
+| partner\_impressions | Cтрока |
+| partner\_installs | Cтрока |
+| partner\_ecpi | Cтрока |
 
 См. <Anchor target="_blank" href="/marketers/ru/docs/creative-optimization-guide#standard-metrics-and-dimensions">определения стандартных показателей и показателей, характерных для оптимизации креативов</Anchor>.
 
@@ -166,7 +166,7 @@ ETL оптимизации креативов предоставляет ваш�
 
 * Настраиваемые параметры
 * Пользовательские метрики
-* In-app events
+* События в приложении
 * Данные ИИ (элементы и сцены)
 * Данные ретаргетинга
 
@@ -290,10 +290,10 @@ ETL оптимизации креативов предоставляет ваш�
 
 **Чтобы изменить отчет:**
 
-1. В AppsFlyer перейдите в **Экспорт** > **Creative ETL**.
+1. В AppsFlyer перейдите в раздел **Экспорт** > **ETL для креативов**.
 2. В списке отчетов нажмите на значок **Редактировать** (карандаш) в отчете, который хотите изменить.
 3. Внесите изменения на всех трех этапах настройки.
-4. Выберите **Сохранить изменения**.
+4. Нажмите **Сохранить изменения**.
 
 <div id="note-5" />
 
@@ -365,12 +365,12 @@ ETL оптимизации креативов предоставляет ваш�
 
 | Поле | Тип | Описание |
 | --- | --- | --- |
-| `event_date` | Строка | Дата, к которой атрибутируется событие или установка. |
-| `app_id` | Строка | Идентификаторы приложений AppsFlyer |
-| `creative` | Строка | Название креатива |
-| `asset_link` | Строка | URL-адрес для предварительного просмотра креатива. Не заполняется, если предварительный просмотр недоступен |
+| `event_date` | Cтрока | Дата, к которой атрибутируется событие или установка. |
+| `app_id` | Cтрока | Идентификаторы приложений AppsFlyer |
+| `креатив` | Cтрока | Название креатива |
+| `asset_link` | Cтрока | URL-адрес для предварительного просмотра креатива. Не заполняется, если предварительный просмотр недоступен |
 | `dt` | Строка (YYYY-MM-DD) | Дата раздела данных — дата записи данных отчета в хранилище. |
-| `version` | Строка | Идентификатор версии запуска, который увеличивается при повторной загрузке исторических данных для одной и той же даты `dt`. |
+| `version` | Cтрока | Идентификатор версии запуска, который увеличивается при повторной загрузке исторических данных для одной и той же даты `dt`. |
 
 <div id="dimensions" />
 
@@ -380,31 +380,31 @@ ETL оптимизации креативов предоставляет ваш�
 
 | Поле | Тип | Описание |
 | --- | --- | --- |
-| `app_name` | Строка | Название приложения |
-| `ad` | Строка | Название рекламного объявления |
-| `ad_id` | Строка | Идентификатор объявления |
-| `набор объявлений` | Строка | Название группы объявлений |
-| `adset_id` | Строка | ID блока рекламы |
-| `agency` | Строка | Агентство, ответственное за размещение рекламы |
-| `campaign` | Строка | Название кампании |
-| `campaign_id` | Строка | ID кампании |
-| `channel` | Строка | Канал в иерархии медиаисточника |
-| `creative_age` | Строка | Количество дней, в течение которых креатив был запущен, рассчитанное с момента первого показа, клика или установки, полученных в AppsFlyer |
-| `creative_similarity` | Строка | Группирует графические и видеокреативы с одинаковой визуальной темой или концепцией |
-| `creative_type` | Строка | Тип файла креатива (например, изображение, видео или интерактивный креатив). |
-| `duration` | Строка | Длительность видео в секундах (для видеокреативов) |
-| `end_card` | Строка | Название конечной заставки |
-| `end_card_duration` | Строка | Длительность показа конечной заставки в секундах |
-| `end_card_orientation` | Строка | Ориентация конечной заставки (портретная или альбомная) |
-| `end_card_resolution` | Строка | Разрешение конечной заставки |
-| `end_card_type` | Строка | Тип конечной заставки |
-| `first_seen` | Строка | Дата первого получения данных об эффективности креатива |
-| `geo` | Строка (ISO 3166-1 alpha-2) | Код страны |
-| `media_source` | Строка | Медиаисточник (рекламная сеть) |
-| `Ориентация` | Строка | Ориентация креатива (портретная или альбомная) |
-| `platform` | Строка | Платформа устройства (iOS или Android) |
-| `resolution` | Строка | Разрешение креатива |
-| `text_type` | Строка | Классификация типа текста для креатива |
+| `app_name` | Cтрока | Название приложения |
+| `ad` | Cтрока | Название рекламного объявления |
+| `ad_id` | Cтрока | идентификатор рекламы |
+| `adset` | Cтрока | Название группы объявлений |
+| `adset_id` | Cтрока | ID блока рекламы |
+| `agency` | Cтрока | Агентство, ответственное за размещение рекламы |
+| `campaign` | Cтрока | Название кампании |
+| `campaign_id` | Cтрока | Идентификатор кампании |
+| `channel` | Cтрока | Канал в иерархии медиаисточника |
+| `creative_age` | Cтрока | Количество дней, в течение которых креатив был запущен, рассчитанное с момента первого показа, клика или установки, полученных в AppsFlyer |
+| `creative_similarity` | Cтрока | Группирует графические и видеокреативы с одинаковой визуальной темой или концепцией |
+| `creative_type` | Cтрока | Тип файла креатива (например, изображение, видео или интерактивный креатив). |
+| `длительность` | Cтрока | Длительность видео в секундах (для видеокреативов) |
+| `end_card` | Cтрока | Название конечной заставки |
+| `end_card_duration` | Cтрока | Длительность показа конечной заставки в секундах |
+| `end_card_orientation` | Cтрока | Ориентация конечной заставки (портретная или альбомная) |
+| `end_card_resolution` | Cтрока | Разрешение конечной заставки |
+| `end_card_type` | Cтрока | Тип конечной заставки |
+| `first_seen` | Cтрока | Дата первого получения данных об эффективности креатива |
+| `геолокация` | Строка (ISO 3166-1 alpha-2) | Код страны |
+| `media_source` | Cтрока | Медиаисточник (рекламная сеть) |
+| `ориентация` | Cтрока | Ориентация креатива (портретная или альбомная) |
+| `platform` | Cтрока | Платформа устройства (iOS или Android) |
+| `resolution` | Cтрока | Разрешение креатива |
+| `text_type` | Cтрока | Классификация типа текста для креатива |
 
 <div id="ai-dimensions" />
 
@@ -416,7 +416,7 @@ ETL оптимизации креативов предоставляет ваш�
 | --- | --- | --- |
 | Автотеги | `at_` | Теги, созданные ИИ, для элементов креатива, сцен, эмоций и характеристик повествования. Доступные теги зависят от конкретного аккаунта |
 | Смарт-теги | `cd_ai_label` | Смарт-теги, сгенерированные ИИ |
-| Пользовательские измерения | `cd_` | Пользовательские атрибуты креативов, настроенные для вашего аккаунта |
+| Настраиваемые параметры | `cd_` | Пользовательские атрибуты креативов, настроенные для вашего аккаунта |
 
 <div id="note-7" />
 
@@ -431,11 +431,11 @@ ETL оптимизации креативов предоставляет ваш�
 | Поле | Тип | Описание |
 | --- | --- | --- |
 | `impressions` | Целое число | Количество показов рекламы |
-| `клики` | Целое число | Количество кликов по рекламе |
-| `установки` | Целое число | Количество установок, атрибутированных этому креативу |
+| `clicks` | Целое число | Количество кликов по рекламе |
+| `installs` | Целое число | Количество установок, атрибутированных этому креативу |
 | `reattributions` | Целое число | Количество реатрибуций (ретаргетинг) |
-| `повторные вовлечения` | Целое число | Количество повторных вовлечений (ретаргетинг) |
-| `затраты` | Десятичное число | Общие расходы на рекламу |
+| `reengagements` | Целое число | Количество повторных вовлечений (ретаргетинг) |
+| `cost` | Десятичное число | Общие расходы на рекламу |
 | `ctr` | Десятичное число | Показатель кликабельности (клики / показы) |
 | `cvr` | Десятичное число | Коэффициент конверсии (установки / клики) |
 | `ipm` | Десятичное число | Установок на тысячу (установок на 1 000 показов) |
@@ -444,7 +444,7 @@ ETL оптимизации креативов предоставляет ваш�
 | `roas_d0` | Десятичное число | Рентабельность расходов на рекламу на нулевой день |
 | `roas_d1` | Десятичное число | Рентабельность расходов на рекламу на первый день |
 | `roas_d3` | Десятичное число | Окупаемость инвестиций в рекламу на 3-й день |
-| `roas_d7` | Десятичное | Рентабельность расходов на рекламу на седьмой день |
+| `roas_d7` | Десятичное число | Рентабельность расходов на рекламу на седьмой день |
 | `roas_d14` | Десятичное число | Рентабельность расходов на рекламу на день 14 |
 | `roas_d30` | Десятичное число | Рентабельность расходов на рекламу на день 30 |
 | `roas_d60` | Десятичное число | Рентабельность расходов на рекламу на день 60 |
@@ -503,7 +503,7 @@ ETL оптимизации креативов предоставляет ваш�
 
 <div id="in-app-events" />
 
-##### События внутри приложения
+##### События в приложении
 
 События в приложении отображаются в отчете как столбцы метрик в формате `{event_name}.{sub_metric}`. Когда вы выбираете событие, все четыре субметрики добавляются автоматически. Например, при выборе `af_purchase` создаются следующие столбцы: `af_purchase.event_count`, `af_purchase.unique_users`, `af_purchase.revenue` и `af_purchase.cpa`.
 
@@ -523,7 +523,7 @@ ETL оптимизации креативов предоставляет ваш�
 
 #### Ограничения
 
-| Ограничение | Детали |
+| Ограничение | Подробности |
 | --- | --- |
 | Отчеты на аккаунт | Максимум 5 активных отчетов на аккаунт |
 | События в приложении на отчет | Максимум 30 событий на отчет |
@@ -592,6 +592,6 @@ ETL оптимизации креативов предоставляет ваш�
 > * <Anchor target="_blank" href="/marketers/ru/docs/creative-optimization-guide">Руководство по оптимизации креативов</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/data-locker-advertiser-reports">Отчеты Data Locker для рекламодателя</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/data-locker-cloud-service-setup">Настройте Data Locker</Anchor>
-> * <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">Настройка и использование ETL-отчетов о затратах ROI360</Anchor>
+> * <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">Настройка и использование отчетов ROI360 Cost ETL</Anchor>
 
-<div data-zendesk-anchors="about-creative-optimization-etl-reporting=%D0%BE%D0%B1-etl-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWMCFQA7K6YE909BVW4=%D0%BE%D0%B1-etl-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWMH2SCPQ917TKASCC7=standard-creative-etl h_01KW7A0CWMJDR014M6JSA2HBHY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B h_01KW7A0CWM2SPE4RYFJKZBDKJG=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B edit-data-locker-configuration=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8-data-locker h_01KW7A0CWMAR0E52M7T6PXMCKT=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8-data-locker data-freshness=%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWM9K9J7X64S14TX2AE=%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 available-data=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KW7A0CWM1JYVQXKBDH06X1BA=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KW7A0CWMT7Q8BFTB8WAT7M0W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01KW7A0CWNZMPD7RSX41VNGSCF=custom-creative-etl before-you-begin=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C h_01KW7A0CWNK0R6XAB37E5ZP7KG=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C set-up-custom-creative-etl=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-etl-%D0%B4%D0%BB%D1%8F-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWN2DZFZP3YK23ZW9EH=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-etl-%D0%B4%D0%BB%D1%8F-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWNQJT83A9KAE8E7XHD=%D1%88%D0%B0%D0%B3-1--%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5 h_01KW7A0CWNH69H47EF7FAV1FRF=%D1%88%D0%B0%D0%B3-2--%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 h_01KW7A0CWN0M4ZFRPQ7BN9TRTC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KW7A0CWNG5PVQNC8ED1RXV28=%D1%88%D0%B0%D0%B3-3---%D1%81%D1%85%D0%B5%D0%BC%D0%B0 h_01KW7A0CWNER5KD46VJHE1X0VH=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D1%81%D1%85%D0%B5%D0%BC%D0%B0 h_01KW7A0CWNJYPD5TXZ301PMF7S=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KW7A0CWN4NWNP10TAYD26GCQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KW7A0CWNFWY5BYGVPPXTYQ1X=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE edit-an-existing-report=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01KW7A0CWNVJJTVW1MP0V25ZC5=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01KW7A0CWNFZCW1NNBY2H0BSDS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01KW7A0CWNY50EV4EDS3BWGP6S=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 report-management=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01KW7A0CWNRKGS9TJ4Y2H7JD5S=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01KW7A0CWNN3MN0S8Z563BYQ97=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 data-delivery=%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNS62EYWZ8V41E7RRY=%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 schema-reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%81%D1%85%D0%B5%D0%BC%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNWM3JTMEFF8B3SPXG=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%81%D1%85%D0%B5%D0%BC%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNP32RKD6YW1GNPNEE=%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F h_01KW7A0CWNJRT87NYJQ19YHSSG=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B h_01KW7A0CWNTSGC4BPEBME4WWNC=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D0%B8 h_01KW7A0CWNNA03BG2BAQ4MGGMX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 h_01KW7A0CWN6H39Q9D7SX2TFXAF=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 h_01KW7A0CWP4JQSDP8E2BQESE2A=%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F limitations=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KW7A0CWPJ8W3ZE2JZ9YTZFQF=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01KW9K4YXMJ14TX6FMGYY4811K=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01KW9K4YXM8E6ZF226DTTVZHK8=whats-the-difference-between-standard-creative-etl-and-custom-creative-etl h_01KW9K4YXMNDT73BPAV1CC5JZ5=can-i-run-both-standard-creative-etl-and-custom-creative-etl-at-the-same-time h_01KW9K4YXM3F3W45MTNDHS9DM9=can-i-have-multiple-custom-creative-etl-reports-with-different-report-types h_01KW9K4YXMVH2NSM46S63EVX01=how-do-i-add-new-inapp-events-to-an-existing-custom-creative-etl-report h_01KW9K4YXMDQZHF5TZGQE1NR0P=what-happens-if-a-report-runs-more-than-once-on-the-same-day h_01KW7A0CWP90HES8D1S2A1PF6X=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-creative-optimization-etl-reporting=%D0%BE%D0%B1-etl-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWMCFQA7K6YE909BVW4=%D0%BE%D0%B1-etl-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWMH2SCPQ917TKASCC7=standard-creative-etl h_01KW7A0CWMJDR014M6JSA2HBHY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B h_01KW7A0CWM2SPE4RYFJKZBDKJG=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B edit-data-locker-configuration=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8-data-locker h_01KW7A0CWMAR0E52M7T6PXMCKT=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8-data-locker data-freshness=%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWM9K9J7X64S14TX2AE=%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 available-data=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KW7A0CWM1JYVQXKBDH06X1BA=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KW7A0CWMT7Q8BFTB8WAT7M0W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01KW7A0CWNZMPD7RSX41VNGSCF=custom-creative-etl before-you-begin=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C h_01KW7A0CWNK0R6XAB37E5ZP7KG=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C set-up-custom-creative-etl=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-etl-%D0%B4%D0%BB%D1%8F-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWN2DZFZP3YK23ZW9EH=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-etl-%D0%B4%D0%BB%D1%8F-%D0%BA%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BE%D0%B2 h_01KW7A0CWNQJT83A9KAE8E7XHD=%D1%88%D0%B0%D0%B3-1--%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5 h_01KW7A0CWNH69H47EF7FAV1FRF=%D1%88%D0%B0%D0%B3-2--%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 h_01KW7A0CWN0M4ZFRPQ7BN9TRTC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KW7A0CWNG5PVQNC8ED1RXV28=%D1%88%D0%B0%D0%B3-3---%D1%81%D1%85%D0%B5%D0%BC%D0%B0 h_01KW7A0CWNER5KD46VJHE1X0VH=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D1%81%D1%85%D0%B5%D0%BC%D0%B0 h_01KW7A0CWNJYPD5TXZ301PMF7S=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KW7A0CWN4NWNP10TAYD26GCQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KW7A0CWNFWY5BYGVPPXTYQ1X=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE edit-an-existing-report=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01KW7A0CWNVJJTVW1MP0V25ZC5=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01KW7A0CWNFZCW1NNBY2H0BSDS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01KW7A0CWNY50EV4EDS3BWGP6S=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 report-management=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01KW7A0CWNRKGS9TJ4Y2H7JD5S=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01KW7A0CWNN3MN0S8Z563BYQ97=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 data-delivery=%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNS62EYWZ8V41E7RRY=%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 schema-reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%81%D1%85%D0%B5%D0%BC%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNWM3JTMEFF8B3SPXG=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%81%D1%85%D0%B5%D0%BC%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KW7A0CWNP32RKD6YW1GNPNEE=%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F h_01KW7A0CWNJRT87NYJQ19YHSSG=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B h_01KW7A0CWNTSGC4BPEBME4WWNC=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D0%B8 h_01KW7A0CWNNA03BG2BAQ4MGGMX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 h_01KW7A0CWN6H39Q9D7SX2TFXAF=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 h_01KW7A0CWP4JQSDP8E2BQESE2A=%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 limitations=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KW7A0CWPJ8W3ZE2JZ9YTZFQF=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01KW9K4YXMJ14TX6FMGYY4811K=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01KW9K4YXM8E6ZF226DTTVZHK8=whats-the-difference-between-standard-creative-etl-and-custom-creative-etl h_01KW9K4YXMNDT73BPAV1CC5JZ5=can-i-run-both-standard-creative-etl-and-custom-creative-etl-at-the-same-time h_01KW9K4YXM3F3W45MTNDHS9DM9=can-i-have-multiple-custom-creative-etl-reports-with-different-report-types h_01KW9K4YXMVH2NSM46S63EVX01=how-do-i-add-new-inapp-events-to-an-existing-custom-creative-etl-report h_01KW9K4YXMDQZHF5TZGQE1NR0P=what-happens-if-a-report-runs-more-than-once-on-the-same-day h_01KW7A0CWP90HES8D1S2A1PF6X=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

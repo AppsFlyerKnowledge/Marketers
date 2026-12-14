@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-07-12T09:49:14Z'
-  edited_at: '2026-10-19T14:11:10Z'
+  edited_at: '2026-12-10T14:06:28Z'
   id: 211758923
   locale: ru
   section: iOS platform
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 В AppleTV нет браузера. Поэтому вы не можете выполнить тест кликов или установок на устройстве для **неопубликованного** приложения. (Для **опубликованных** приложений вы можете <Anchor target="_blank" href="/marketers/ru/docs/testing-the-sdk-integration-for-marketers#тестирование-с-помощью-ссылок-атрибуции">выполнить тест с использованием ссылок атрибуции</Anchor>).
 
@@ -62,4 +62,4 @@ x-zendesk:
 
    <Image align="center" alt="" src="https://files.readme.io/4c6ab66ebd13556bd764d4e93adbb639be208b8955dd1fe1d3dd60ecd5c01a3b-205275823.png" />
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 how-does-the-tvos-test-app-work=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-tvos" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 how-does-the-tvos-test-app-work=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-tvos" />

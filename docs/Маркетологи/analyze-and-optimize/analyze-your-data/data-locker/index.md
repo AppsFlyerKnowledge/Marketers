@@ -10,7 +10,7 @@ x-zendesk:
   locale: ru
   parent_section_id: 6550901627921
   type: section
-  url: https://support.appsflyer.com/hc/ru/sections/6550945728657
+  url: https://support.appsflyer.com/hc/ru/sections/6550945728657-Data-Locker
 ---
 - [Data Locker для маркетологов](/docs/data-locker-for-marketers)
 - [Отчеты Data Locker для рекламодателя](/docs/data-locker-advertiser-reports)

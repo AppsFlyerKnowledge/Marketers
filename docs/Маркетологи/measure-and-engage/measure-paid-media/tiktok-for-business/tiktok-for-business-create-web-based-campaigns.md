@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-10-31T12:09:51Z'
-  edited_at: '2026-09-17T00:30:20Z'
+  edited_at: '2026-12-10T14:24:14Z'
   id: 40496161157521
   locale: ru
   section: TikTok for Business
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 AppsFlyer поддерживает интеграцию с TikTok Ads (`tiktokweb_int`) для веб-кампаний по привлечению пользователей, позволяя передавать данные атрибуции и конверсий напрямую через Events API TikTok. Затем TikTok сможет использовать эти данные для оптимизации таргетинга рекламы, измерения эффективности и создания кастомных аудиторий.
 
@@ -35,7 +35,7 @@ AppsFlyer поддерживает интеграцию с TikTok Ads (`tiktokwe
 
 <div id="prerequisites" />
 
-### Требования
+### Необходимые условия
 
 Прежде чем активировать интеграцию TikTok Web, убедитесь, что у вас есть бизнес-аккаунт в [TikTok Ads Manager](https://getstarted.tiktok.com/grow-your-business-gb?lang=en&attr_source=google&attr_source=google&attr_medium=search-br-ad&attr_medium=search-br-ad&attr_adgroup_id=155057567247&attr_adgroup_id=155057567247&attr_term=tiktok%20ads%20manager&attr_term=tiktok%20ads%20manager&no_parent_redirect=1&no_parent_redirect=1&creative=%7BGenZCopy%7D&matchtype=e&gad_source=1&gad_campaignid=20368896948&gbraid=0AAAAACeGRgRdqveOjiUJwxN0-j9g7VjPg&gclid=Cj0KCQjwmYzIBhC6ARIsAHA3IkTKsL0d1xAZLIO_9GIkDDIJR-jZs9jDGVa1hTDbsLzcxZl2j6p7ITcaAhf1EALw_wcB).
 
@@ -45,7 +45,7 @@ AppsFlyer поддерживает интеграцию с TikTok Ads (`tiktokwe
 
 Эта статья содержит информацию и пошаговые инструкции по настройке веб-кампании в TikTok Ads для мобильных приложений с помощью AppsFlyer. Настройка включает в себя определение интеграции между TikTok Ads и AppsFlyer, настройку конфигурации кампании на обеих платформах и создание посадочных страниц с помощью OneLink Smart Script или OneLink Smart Banners.
 
-Процесс настройки включает следующие обязательные этапы:
+Процесс настройки включает в себя следующие обязательные этапы:
 
 * [Настройте интеграцию TikTok Web Ads в AppsFlyer](#настройте-интеграцию-с-tiktok-web-ads-в-appsflyer) (обязательно)
 * [Настройте интеграцию AppsFlyer в TikTok Ads](#настройте-интеграцию-с-appsflyer-в-tiktok-ads) (обязательно)
@@ -78,7 +78,7 @@ AppsFlyer поддерживает интеграцию с TikTok Ads (`tiktokwe
 
    <div id="note" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
    > Соблюдение требований CCPA ограничивает объем данных, поступающих от пользователей рекламы TikTok, проживающих в Калифорнии или других чувствительных штатах США.
 
@@ -107,7 +107,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="3-set-inapp-event-postbacks" />
 
-<Accordion title="3. Постбэки по внутренним событиям приложений.">
+<Accordion title="3. Настройка постбэков по внутренним событиям приложений">
 
 В настоящее время установки являются единственными событиями, которые запускают автоматические постбэки в TikTok Ads по умолчанию. Для других типов событий вы можете создавать пользовательские постбэки, сопоставляя события AppsFlyer с событиями TikTok Ads, которые можно просмотреть в TikTok Ads Manager.
 
@@ -116,14 +116,14 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 1. Активируйте **Постбэки по внутренним событиям приложения**.
 2. При необходимости задайте окно постбэков по событиям в приложении (подробнее о настройке окна постбэков по событиям в приложении в целом читайте в <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">этой статье</Anchor>).
 3. Нажмите**Добавить событие**, чтобы добавить событие в список.
-4. При необходимости задайте **Iокно постбэка события в приложении.** AppsFlyer получает название события либо из SDK, интегрированного в ваше приложение, либо из межсерверных событий.
+4. При необходимости задайте **Iокно постбэка события в приложении.** AppsFlyer получает имя события либо из SDK, интегрированного в ваше приложение, либо из межсерверных событий.
 5. В столбце **mapped to partner event** column, выберите в раскрывающемся списке наиболее подходящее предопределенное партнерское событие.
 6. В столбце **For Users From** выберите **This Partner Only** , чтобы постбэки событий в приложении отправлялись исключительно по событиям, выполненным пользователями, пришедшими от этого партнера.
 7. В столбце **including** выберите, будут ли события отправляться со значениями дохода. См.  <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">Данные для включения в постбэки</Anchor>.
 
    <div id="note-1" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
    > * Если вы настраиваете событие покупки, в столбце **«Включая»** установите значение **«Значения и выручка».** Выбор любого другого варианта приведет к сбою в отправке постбэка.
    > * В настоящее время для включения дохода может быть настроено только событие покупки.
@@ -132,7 +132,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 9. Нажмите **Сохранить интеграцию**.
 10. [Необязательно] После сохранения интеграции, оставаясь на странице конфигурации, вы можете интегрировать с этим партнером другие свои приложения:
     1. <span class="af-ol-a"></span>В верхнем левом углу нажмите на название приложения под названием партнера, чтобы открыть список приложений.
-    2. Выберите другое приложение из раскрывающегося списка.
+    2. Выберите другое приложение из выпадающего списка.
     3. Повторите шаги по интеграции для выбранного приложения.
 
 </Accordion>
@@ -159,7 +159,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="2-set-destination-url" />
 
-<Accordion title="2. Укажите целевой URL">
+<Accordion title="2. Настройка целевого URL-адреса">
 
 1. В разделе  **«Назначение»** в поле <strong>«URL-адрес веб-сайта»</strong>введите URL, который будет целевым адресом вашего объявления. URL-адрес должен соответствовать одному из следующих значений:
    * **Целевая веб-страница:** Использование целевой страницы рекомендуется в следующих случаях:
@@ -235,7 +235,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
    <div id="note-2" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
    > TikTok автоматически добавляет `ttclid={{ttclid}}` к целевому URL-адресу, когда пользователь кликает по рекламе
 
@@ -258,10 +258,10 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 1. URL-адрес рекламы TikTok включает  `pid=tiktokweb_int` параметр. Когда пользователь нажимает на рекламу, к URL-адресу автоматически добавляется `ttclid` параметр.
 2. Пользователь перенаправляется на целевой URL-адрес — целевую страницу, содержащую Smart Script.
-3. Когда целевая страница загружается, Smart Script отправляет в AppsFlyer показ с входящими параметрами URL. Показ позволит выполнить атрибуцию просмотров с целевой веб-страницы. Подробнее об атрибуции по показам и просмотрам читайте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">здесь</Anchor>.
-4. Smart Script генерирует исходящие URL-адреса для кнопок CTA на странице на основе параметров входящего URL-адреса, включая параметр `ttclid` параметр. Кнопки могут вести к:
+3. Когда целевая страница загружается, Smart Script отправляет в AppsFlyer показ с входящими параметрами URL. Показ позволит выполнить атрибуцию просмотров с целевой страницы веб-сайта. Подробнее об атрибуции по показам и просмотрам читайте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">здесь</Anchor>.
+4. Smart Script генерирует исходящие URL-адреса для кнопок CTA на странице на основе параметров входящего URL-адреса, включая параметр `ttclid` параметр. Кнопки могут вести к следующему:
    * Google Play и App Store через ссылку атрибуции OneLink.
-   * Магазины на нескольких платформах (например, CTV, Epic и Steam). В этом сценарии Smart Script создаёт отдельную атрибуционную ссылку для каждой платформы, ведущую в магазин соответствующей платформы.
+   * Магазины на нескольких платформах (например, CTV, Epic и Steam). В этом случае Smart Script генерирует для каждой платформы одноплатформенную ссылку атрибуции, ведущую в магазин указанной платформы.
    * Загрузка файла APK на устройство пользователя.
 5. Когда пользователь нажимает кнопку CTA, клик срабатывает и регистрируется в AppsFlyer.
 6. Пользователь перенаправляется в магазин и скачивает приложение.
@@ -277,14 +277,14 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 Чтобы настроить кампании TikTok Ads при помощи Smart Script, выполните следующие действия:
 
-1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">Как создавать шаблоны OneLink</Anchor>.
+1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">Как создавать шаблоны OneLink</Anchor>.
 2. Создайте Smart Script. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">Как создать OneLink Smart Script</Anchor>.
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
    > Приведенные ниже инструкции посвящены конкретным шагам, которые необходимы для настройки кампании TikTok Ads с помощью Smart Script. Подробное руководство по настройке кампаний Smart Script см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">Как создать OneLink Smart Script</Anchor> раздел <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">Настройка OneLink Smart Script V2</Anchor> .
 
-3. Убедитесь, что все необходимые параметры URL добавлены к входящему URL-адресу. Чтобы просмотреть параметры, добавленные к входящему URL-адресу, откройте TikTok Ads Manager и проверьте параметры URL-адреса, заданные при создании целевого URL-адреса. Для получения дополнительной информации см.  [Set destination UR](#2-set-destination-url)[L](#set-destination-url).
+3. Убедитесь, что к входящему URL-адресу добавлены все соответствующие параметры URL. Чтобы просмотреть параметры, добавленные к входящему URL-адресу, откройте TikTok Ads Manager и проверьте параметры URL-адреса, заданные при создании целевого URL-адреса. Для получения дополнительной информации см.  [Set destination UR](#2-set-destination-url)[L](#set-destination-url).
 4. Сопоставьте параметры входящего URL-адреса, необходимые для кампании TikTok Ads, с параметрами исходящего URL-адреса, которые будут отправлены в AppsFlyer, когда пользователь нажмет кнопку CTA:
    * **PID**: Убедитесь, что Smart Script принимает значение параметра `pid=tiktokweb_int` из входящего URL-адреса и сопоставляет его с соответствующими параметрами в исходящем URL-адресе.
    * **TTCLID**: Параметр `ttclid` крайне важен для успешной отправки постбэков событий в приложении в TikTok. Параметр `ttclid` необходимо сопоставить вручную в разделе **URL parameter mapping** на странице **Smart Script** :
@@ -294,7 +294,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
      <div id="note-4" />
 
-     > 📘 **Примечание:**
+     > 📘 **Примечание.**
      >
      > Для отображения в отчетах о сырых данных AppsFlyer входящий параметр `ttclid` также должен быть сопоставлен (в дополнение к исходящему параметру `ttclid` ) с одним из исходящих параметров `af_sub[1-5]` .
 
@@ -307,16 +307,16 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 Чтобы настроить кампании TikTok Ads при помощи Smart Script для кроссплатформенных целевых страниц, выполните следующие действия:
 
-1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">Как создавать шаблоны OneLink</Anchor>.
+1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">Как создавать шаблоны OneLink</Anchor>.
    * Активируйте шаблон OneLink для кроссплатформенной атрибуции, см. <Anchor target="_blank" href="/marketers/ru/docs/set-up-cross-platform-links-for-multi-device-campaigns#создание-шаблона-onelink-для-кроссплатформенной-атрибуции">здесь</Anchor>.
-2. Убедитесь, что все необходимые параметры URL добавлены к входящему URL-адресу. Чтобы просмотреть параметры, добавленные к входящему URL-адресу, откройте TikTok Ads Manager и проверьте параметры URL-адреса, заданные при создании целевого URL-адреса. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-create-web-based-campaigns#b-set-destination-url">Настройка целевого URL-адреса</Anchor>.
-3. Определите для каждого входящего параметра исходящий параметр, которому он будет сопоставлен. Например, входящий параметр `af_site_id` во входящем URL будет сопоставлен параметр  `af_site_id` в исходящем URL.
+2. Убедитесь, что к входящему URL-адресу добавлены все соответствующие параметры URL. Чтобы просмотреть параметры, добавленные к входящему URL-адресу, откройте TikTok Ads Manager и проверьте параметры URL-адреса, заданные при создании целевого URL-адреса. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-create-web-based-campaigns#b-set-destination-url">Настройка целевого URL-адреса</Anchor>.
+3. Определите для каждого входящего параметра исходящий параметр, с которым он будет сопоставлен. Например, входящий параметр `af_site_id` во входящем URL будет сопоставлен параметр  `af_site_id` в исходящем URL.
 4. Определите значение по умолчанию для обязательных исходящих параметров, которые не могут быть пустыми.
 5. Отправьте своему разработчику следующую информацию:
    * Сопоставление входящих и исходящих параметров. Разработчик создаст скрипт, который сгенерирует исходящий прямой URL-адрес на основе сопоставления входящих и исходящих параметров.
    * Значения параметров по умолчанию. Скрипт заполнит параметры исходящего URL-адреса значениями по умолчанию, если отсутствуют соответствующие значения параметров входящего URL-адреса.
    * Если вы используете ссылку атрибуции OneLink, отправьте домен и идентификатор шаблона своему разработчику. Разработчик использует их для создания исходящего URL-адреса OneLink. Например: `yourbrand.onelink.me/A1b2` или пример брендированного домена: `click.yourbrand.com/A1b2`
-   * Отправьте вашему разработчику следующие ссылки Dev Hub:
+   * Отправьте своему разработчику следующие ссылки из хаба разработчиков:
      * [Инструкции и примеры кода](https://dev.appsflyer.com/hc/docs/create-direct-click-url) для создания исходящих прямых URL-адресов для немобильных платформ.
      * [Демо и инструкция](https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/) по созданию кроссплатформенной целевой страницы.
 
@@ -324,7 +324,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
   <div id="note-5" />
 
-  > 📘 **Примечание:**
+  > 📘 **Примечание.**
   >
   > Для отображения в отчетах о сырых данных AppsFlyer входящий параметр `ttclid` также должен быть сопоставлен (в дополнение к исходящему параметру `ttclid` ) с одним из исходящих параметров `af_sub[1-5]` .
 
@@ -341,32 +341,32 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <Accordion title="Сквозной поток данных">
 
-1. URL-адрес рекламы TikTok включает  `pid=tiktokweb_int` параметр. Когда пользователь нажимает на рекламу, an `ttclid` параметр автоматически добавляется к URL-адресу, по которому выполнен переход.
-2. Пользователь перенаправляется на целевой URL-адрес — целевую страницу, содержащую Smart Banner.
-3. При загрузке целевой страницы Smart Banner отправляет в AppsFlyer событие <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">показа</Anchor>, которое включает параметры входящего URL-адреса. Этот показ позволяет выполнить атрибуцию по просмотрам для целевой страницы. Подробнее об атрибуции по показам и просмотрам читайте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">здесь</Anchor>.
-4. Smart Banner генерирует исходящий URL-адрес для кнопки CTA на баннере. Исходящий URL-адрес основан на параметрах входящего URL-адреса, включая `ttclid` параметр. Smart Banner может генерировать только ссылки на основе OneLink.
+1. URL-адрес рекламы TikTok включает  `pid=tiktokweb_int` параметр. Когда пользователь нажимает на рекламу, к URL-адресу автоматически добавляется `ttclid` параметр.
+2. Пользователь перенаправляется на целевой URL-адрес — целевую страницу, содержащую смарт-баннер.
+3. При загрузке целевой страницы Smart Banner отправляет в AppsFlyer событие <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">показа</Anchor> , которое включает параметры входящего URL-адреса. Этот показ позволяет выполнить атрибуцию по просмотрам для целевой страницы. Подробнее об атрибуции по показам и просмотрам читайте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">здесь</Anchor>.
+4. Смарт-баннер генерирует исходящий URL-адрес для кнопки CTA на баннере. Исходящий URL-адрес основан на параметрах входящего URL-адреса, включая `ttclid` параметр. Смарт-баннер может генерировать только ссылки на основе OneLink.
 5. Когда пользователь нажимает кнопку CTA на смарт-баннере, в AppsFlyer регистрируется клик.
 6. Пользователь перенаправляется в магазин и скачивает приложение.
 7. Когда пользователь открывает приложение, в AppsFlyer регистрируется событие установки.
 8. AppsFlyer атрибутирует установку на основе вероятностного моделирования или детерминированно, если доступна реферальная ссылка.
-9. Генерируется и отправляется в TikTok через Events API постбэк, содержащий `ttclid` параметры и другие параметры события. TikTok использует `ttclid` параметр для идентификации конкретного клика, а другие параметры помогают оптимизировать кампанию.
+9. Генерируется и отправляется в TikTok через Events API постбэк, содержащий `ttclid` параметры и другие параметры события. TikTok использует параметр `ttclid` для идентификации конкретного клика, а другие параметры помогают оптимизировать кампанию.
 
 </Accordion>
 
 <div id="set-up-a-smart-banners-landing-page" />
 
-<Accordion title="Настройте целевую страницу с умным баннером Smart Banners.">
+<Accordion title="Настройка целевой страницы смарт-баннеров">
 
 Чтобы настроить кампании TikTok Ads при помощи смарт-баннеров, выполните следующие действия:
 
-1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">Как создавать шаблоны OneLink</Anchor>.
-2. Создайте Smart Banner
+1. Настройте шаблон атрибуционных ссылок OneLink для кампании. Для получения дополнительной информации см. раздел <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">Как создавать шаблоны OneLink</Anchor>.
+2. Создайте смарт-баннер.
 
    <div id="note-6" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
-   > Приведенные ниже инструкции посвящены конкретным шагам, которые необходимы для настройки кампании TikTok Ads с помощью смарт-баннеров. Подробное руководство по настройке кампаний при помощи смарт-баннеров приведено в <Anchor target="_blank" href="/marketers/ru/docs/smart-banners-mobile-web-to-app-for-marketers#настройки">разделе «Настройка»</Anchor> статьи <Anchor target="_blank" href="/marketers/ru/docs/smart-banners-mobile-web-to-app-for-marketers">Смарт-баннеры: mobile web-to-app (для маркетологов)</Anchor>.
+   > Приведенные ниже инструкции посвящены конкретным шагам, которые необходимы для настройки кампании TikTok Ads с помощью смарт-баннеров. Подробное руководство по настройке кампаний при помощи смарт-баннеров приведено в <Anchor target="_blank" href="/marketers/ru/docs/smart-banners-mobile-web-to-app-for-marketers#настройка">разделе «Настройка»</Anchor> статьи <Anchor target="_blank" href="/marketers/ru/docs/smart-banners-mobile-web-to-app-for-marketers">Смарт-баннеры: mobile web-to-app (для маркетологов)</Anchor>.
 
 3. Настройте параметры смарт-баннера для кампаний TikTok Ads:
    * Убедитесь, что к входящему URL-адресу добавлены все соответствующие параметры URL. Самое важное: `pid=tiktokweb_int` и `ttclid` должны быть доступны во входящем URL-адресе, чтобы Smart Banner мог их собрать. Эти два параметра необходимы для атрибуции и отправки постбэков в TikTok Ads. Чтобы проверить параметры, добавленные к входящему URL-адресу, откройте TikTok Ads Manager и проверьте параметры URL, заданные при создании целевого URL. См. <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-create-web-based-campaigns#b-set-destination-url">Настройка целевого URL</Anchor>.
@@ -375,7 +375,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="view-web-to-app-attribution-data" />
 
-## Просмотреть данные атрибуции web-to-app
+## Просмотр данных веб-атрибуции
 
 Хотя события конверсии в вебе отправляются в TikTok с исходным PID `tiktokweb_int`, в дэшборде AppsFlyer и отчетах о сырых данных они отображаются под PID `tiktokglobal_int`. Это относится как к основным событиям конверсии, так и к событиям-ассистам конверсии.
 
@@ -389,20 +389,20 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="view-in-raw-data-and-api-reports" />
 
-### Просмотр в отчётах о сырых данных и через API
+### Просмотр в отчётах о сырых данных и отчетах API
 
 Экспорты сырых данных и ответы API включают PID `tiktokglobal_int` в поле `media_source` для веб-активности TikTok. Чтобы проверить детали настройки веб-кампании, обратитесь к полю `original_url`, в котором указан PID `tiktokweb_int`, использованный при создании веб-кампании.
 
 <div id="measure-cost-clicks-and-impressions" />
 
-## Измеряйте затраты, клики и показы
+## Измерение стоимости, кликов и показов
 
 Вы можете измерять стоимость, клики и показы TikTok вместе с данными атрибуции web-to-app в дэшборде и в отчетах Cost ETL (ROI360 customers only):
 
 1. Подключите TikTok как интеграцию данных о стоимости в мобильном приложении:  
    Перейдите на вкладку **Расходы** или страницу **Настройки расходов** и подключите через `tiktokglobal_int`. Пошаговые инструкции см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data">Настройка ROI360 Cost API для измерения данных о затратах</Anchor>.
 2. Добавьте идентификатор кампании в URL-адрес целевой страницы:  
-   Включите `af_c_id` вместе с полной иерархией кампании в URL-адрес целевой страницы. Это гарантирует, что стоимость, клики и показы сопоставляются с вашими данными веб-атрибуции на максимально гранулярном уровне.
+   Включите `af_c_id` вместе с полной иерархией кампании в URL-адрес целевой страницы. Это гарантирует, что стоимость, клики и показы будут сопоставлены с данными веб-атрибуции на самом гранулярном уровне.
 
 <div id="note-7" />
 
@@ -410,4 +410,4 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 >
 > Данные о затратах доступны только для клиентов ROI360. Клики и показы доступны всем клиентам, завершившим эту настройку.
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01K8X2TS8CYRY1XVQNEABWHVF4=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01K8X2TS8C356J1VSAG70EB8HF=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01K8X2TS8CEFSS92A9MRE7MQD1=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F how-to-create-a-tiktok-web-ads-campaign=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-tiktok-web-ads h_01K8X2TS8CXP0R5WQN14W8S8G3=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-tiktok-web-ads set-up-tiktok-web-ads-integration-in-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01K8X2TS8CQDNNX59WDW38V24X=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01K8X2TS8CYNWESDXCCFCE4TTA=1-activate-the-tiktok-web-ads-integration h_01K8X2TS8C4HNWR2Z3MTMKQ92Q=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K8X2TS8C3RDCEX0R8HJGCARH=2-enable-viewthrough-attribution h_01K8X2TS8CP915Y7C5WSEYAJQV=3-set-inapp-event-postbacks h_01K8X2TS8CYD41E31EJ0ES76HP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 set-up-appsflyer-integration-in-tiktok-ads=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-ads h_01K8X2TS8CNQEQCB9SBVESBJ9H=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-ads h_01K8X2TS8CZCGK55A71SVDRFXJ=1-set-the-campaign-type-objective-and-goals h_01K8X2TS8C8AFR6M3ME0SPP4QN=%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01K8X2TS8CC4ZTST3Y5Q2RRVTC=2-set-destination-url landing-page-or-attribution-link=%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0 h_01K8X5E9VSFTD53NCA03KYT80P=%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0 pc-or-console-store=%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8 h_01K8X5XC69TDW2DNFWFYRN9TMF=%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8 h_01K8X2TS8DQ70RSFHBGM7ZHRYE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 create-a-landing-page-with-onelink-smart-script=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-script h_01K8X2TS8DZ62VHY2W7SCBSWEN=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-script h_01K8X2TS8D7X7YT9FBDPZPVAH3=endtoend-data-flow h_01K8X2TS8DJ54M3H11PTXVE2JF=set-up-a-smart-script-landing-page h_01K8X2TS8DFS70S7YNA89R6N95=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 h_01K8X2TS8DZT5GG7BW41A3FA4B=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01K8X2TS8DMTGJNQX3B3VXAM0W=set-up-a-smart-script-crossplatform-landing-page h_01K8X2TS8DZEY18AMT5J14VW42=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 create-a-landing-page-with-onelink-smart-banners=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-banners h_01K8X2TS8DAAN8JGJNJGJKD6PP=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-banners h_01K8X2TS8DC94419514NK8Y98S=endtoend-data-flow::e62b5c1b h_01K8X2TS8E5EHDFX6RW34TQN4A=set-up-a-smart-banners-landing-page h_01K8X2TS8EC16VZXC9JZJ9Y3VG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 TikTok-view=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app view-webtoapp-attribution-data-from-november-2-2025=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app view-in-the-dashboard=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01K88J8JFNMHCVZ0C34E3D7AST=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 view-in-raw-data-and-api-reports=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01K88J8JFN8W2572N92466YFZQ=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01_measure-cost-clicks-impressions-tiktok-w2a=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B measure-cost-clicks-impressions-tiktok-w2a=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B h_01_tiktok_w2a_cost_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01K8X2TS8CYRY1XVQNEABWHVF4=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01K8X2TS8C356J1VSAG70EB8HF=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01K8X2TS8CEFSS92A9MRE7MQD1=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-create-a-tiktok-web-ads-campaign=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-tiktok-web-ads h_01K8X2TS8CXP0R5WQN14W8S8G3=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-tiktok-web-ads set-up-tiktok-web-ads-integration-in-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01K8X2TS8CQDNNX59WDW38V24X=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-tiktok-web-ads-%D0%B2-appsflyer h_01K8X2TS8CYNWESDXCCFCE4TTA=1-activate-the-tiktok-web-ads-integration h_01K8X2TS8C4HNWR2Z3MTMKQ92Q=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K8X2TS8C3RDCEX0R8HJGCARH=2-enable-viewthrough-attribution h_01K8X2TS8CP915Y7C5WSEYAJQV=3-set-inapp-event-postbacks h_01K8X2TS8CYD41E31EJ0ES76HP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 set-up-appsflyer-integration-in-tiktok-ads=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-ads h_01K8X2TS8CNQEQCB9SBVESBJ9H=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-%D1%81-appsflyer-%D0%B2-tiktok-ads h_01K8X2TS8CZCGK55A71SVDRFXJ=1-set-the-campaign-type-objective-and-goals h_01K8X2TS8C8AFR6M3ME0SPP4QN=%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01K8X2TS8CC4ZTST3Y5Q2RRVTC=2-set-destination-url landing-page-or-attribution-link=%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0 h_01K8X5E9VSFTD53NCA03KYT80P=%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0 pc-or-console-store=%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8 h_01K8X5XC69TDW2DNFWFYRN9TMF=%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8 h_01K8X2TS8DQ70RSFHBGM7ZHRYE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 create-a-landing-page-with-onelink-smart-script=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-script h_01K8X2TS8DZ62VHY2W7SCBSWEN=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-script h_01K8X2TS8D7X7YT9FBDPZPVAH3=endtoend-data-flow h_01K8X2TS8DJ54M3H11PTXVE2JF=set-up-a-smart-script-landing-page h_01K8X2TS8DFS70S7YNA89R6N95=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 h_01K8X2TS8DZT5GG7BW41A3FA4B=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01K8X2TS8DMTGJNQX3B3VXAM0W=set-up-a-smart-script-crossplatform-landing-page h_01K8X2TS8DZEY18AMT5J14VW42=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 create-a-landing-page-with-onelink-smart-banners=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-banners h_01K8X2TS8DAAN8JGJNJGJKD6PP=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink-smart-banners h_01K8X2TS8DC94419514NK8Y98S=endtoend-data-flow::e62b5c1b h_01K8X2TS8E5EHDFX6RW34TQN4A=set-up-a-smart-banners-landing-page h_01K8X2TS8EC16VZXC9JZJ9Y3VG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 TikTok-view=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 view-webtoapp-attribution-data-from-november-2-2025=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01K88J8JFNEYBZNR18133NMRP9=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 view-in-the-dashboard=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01K88J8JFNMHCVZ0C34E3D7AST=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 view-in-raw-data-and-api-reports=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-api h_01K88J8JFN8W2572N92466YFZQ=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-api h_01_measure-cost-clicks-impressions-tiktok-w2a=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 measure-cost-clicks-impressions-tiktok-w2a=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2 h_01_tiktok_w2a_cost_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7" />

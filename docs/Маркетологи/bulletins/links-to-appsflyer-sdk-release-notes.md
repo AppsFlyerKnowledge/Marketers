@@ -15,14 +15,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-10-28T10:09:34Z'
-  edited_at: '2026-12-03T14:18:40Z'
+  edited_at: '2026-12-10T14:13:00Z'
   id: 360003090618
   locale: ru
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/ru/articles/360003090618
 ---
-> **Краткий обзор:** примечания к релизу SDK для iOS и Android.
+> **Краткий обзор:** Примечания к выпуску SDK для iOS и Android.
 
-* <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-ios-sdk-release-notes">https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</Anchor>
-* <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-android-sdk-release-notes">Android;</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-ios-sdk-release-notes">iOS</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-android-sdk-release-notes">Android</Anchor>

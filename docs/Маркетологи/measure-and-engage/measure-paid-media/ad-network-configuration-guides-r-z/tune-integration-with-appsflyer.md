@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-08-25T08:58:17Z'
-  edited_at: '2026-08-31T00:26:34Z'
+  edited_at: '2026-12-10T14:18:42Z'
   id: 4406153487505
   locale: ru
   section: Ad network configuration guides (R-Z)
@@ -33,26 +33,25 @@ x-zendesk:
 
 **Необходимые условия:** Перед настройкой интеграции обязательно свяжитесь с партнёром и откройте у него аккаунт.
 
-**См. инструкции по настройке интеграции:**
+**Для настройки интеграции:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество**> **Маркетплейс партнеров**.
+1. В AppsFlyer перейдите на вкладку **Совместная работа > Интеграции с партнерами > Маркетплейс**.
 2. Выберите соответствующее приложение.
 3. Найдите Tune и выберите **Integrate**.
-4. На вкладке **Интеграция** выберите приложение для интеграции и нажмите **Активировать партнера**.  
-    Держите его включенным, пока работаете с Tune.
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции. Держите его включенным, пока работаете с Tune.
 5. При необходимости настройте остальные вкладки, описанные ниже.
 
-| Настройка | Замечания |
+| Настройка | Примечания |
 | --- | --- |
 | **Интеграция** | При необходимости настройте дополнительные параметры <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">интеграции</Anchor>.<br /><br />Поле Custom\_TUNE\_tracking\_domain используется для формирования вашего уникального URL-адреса конечной точки. Например, если вы введете "**greatapp**", URL-адрес конечной точки будет таким:  <br />https://greatapp.go2cloud.org/aff_Isr?<br /><br />Используйте одно и то же имя для пользовательского домена отслеживания событий в приложении. |
-| **Ссылка атрибуции** | Создавайте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#attribution-link-tab">ссылки атрибуции.</Anchor> |
-| **затраты;** | Получайте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#cost-tab">данные о расходах</Anchor>. |
-| **Дата и время** | Недоступно для этого партнера |
-| **Разрешения** | При необходимости задайте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">разрешения</Anchor> для рекламной сети. |
+| **Ссылка атрибуции** | Создайте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#attribution-link-tab">ссылки атрибуции</Anchor> |
+| **Затраты** | Получайте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#cost-tab">данные о расходах</Anchor>. |
+| **Доход от рекламы** | Недоступно для этого партнера |
+| **Разрешения** | При необходимости настройте <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">разрешения</Anchor> рекламной сети. |
 
 **Для активации или изменения интеграции:**
 
-В AppsFlyer перейдите на вкладку **Сотрудничество> Интеграции партнеров > Активировать интеграции**, найдите партнера и внесите изменения.
+В AppsFlyer перейдите на вкладку **Collaborate > Partner Integrations > Active integrations**, найдите партнера и внесите изменения.
 
 <div id="enabling-deep-linking-into-your-app" />
 
@@ -62,7 +61,7 @@ x-zendesk:
 
 <div id="prerequisite" />
 
-### Необходимое условие
+### Предварительные условия
 
 Проверьте версии мобильного SDK AppsFlyer:
 
@@ -73,7 +72,7 @@ x-zendesk:
 
 ### Шаг 1. Настройка ссылок для ваших кампаний
 
-* Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблон OneLink</Anchor> для ваших email-кампаний.
+* Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблон OneLink</Anchor> для ваших email-кампаний.
 * <Anchor target="_blank" href="/marketers/ru/docs/brand-onelink-with-your-domain">Создайте брендированную ссылку.</Anchor>  
   Если будет предложено добавить CNAME в ваш домен, используйте `yourdomain.esplinks.appsflyer.com` вместо URL-адреса, предложенного на странице создания брендированной ссылки.  
   **Пример:**
@@ -103,4 +102,4 @@ x-zendesk:
 
 3. Чтобы завершить настройку, перейдите к <Anchor target="_blank" href="https://support.tune.com/hc/en-us/articles/1500008336641-Managing-Mobile-Offers-with-Appsflyer">руководству Managing Mobile Offers with AppsFlyer</Anchor> в центре помощи TUNE, прокрутите страницу вниз до раздела Universal Links via OneLink и следуйте инструкциям.
 
-<div data-zendesk-anchors="setting-up-tune-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-tune h_01HJZRGVZ1VQF4N93THDRT5YCJ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-tune enabling-deep-linking-into-your-app=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HJZRGVZ1KJ80ZA1THKFZ535P=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 prerequisite=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5 h_01HJZRGVZ1ZC9G7M72V2HW4XDS=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5 step-1-configure-links-for-your-campaigns=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B8%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01HJZRGVZ1GPR3NQQAXRBXV09Z=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B8%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 step-2-set-up-the-attribution-link=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01HJZRGVZ2F83PHABEWJXMMJ22=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01HJZRGVZ2435CGWY4FZ5FKKHV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80" />
+<div data-zendesk-anchors="setting-up-tune-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-tune h_01HJZRGVZ1VQF4N93THDRT5YCJ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-tune enabling-deep-linking-into-your-app=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HJZRGVZ1KJ80ZA1THKFZ535P=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 prerequisite=%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01HJZRGVZ1ZC9G7M72V2HW4XDS=%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F step-1-configure-links-for-your-campaigns=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B8%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01HJZRGVZ1GPR3NQQAXRBXV09Z=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B0%D1%88%D0%B8%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 step-2-set-up-the-attribution-link=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01HJZRGVZ2F83PHABEWJXMMJ22=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01HJZRGVZ2435CGWY4FZ5FKKHV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80" />

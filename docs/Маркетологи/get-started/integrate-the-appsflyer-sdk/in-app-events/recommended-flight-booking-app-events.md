@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T13:07:29Z'
-  edited_at: '2026-08-28T00:12:33Z'
+  edited_at: '2026-12-10T14:05:22Z'
   id: 360019670857
   locale: ru
   section: In-app events
@@ -68,7 +68,7 @@ x-zendesk:
 
 Параметры события
 
-| Имя поля | Описание | Пример значения |
+| Название поля | Описание | Пример значения |
 | --- | --- | --- |
 | af\_метод\_регистрации | Тип способа регистрации | email, Facebook |
 
@@ -110,9 +110,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Доход, связанный с бронированием | 647.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Доход, связанный с бронированием | 647.99 |
 | af\_currency | Код валюты | SGD |
 | af\_price | Цена | 674 |
 | af\_content\_id | ID предложения авиабилетов | ODIRNH |
@@ -143,7 +143,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_departing\_departure\_date | Дата отправления | 06.2018.21 |
 | af\_дата\_отправления\_обратного | Дата возвращения | 06.2018.26 |
@@ -171,7 +171,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_num\_children | Количество пассажиров-детей | 0 |
 | af\_destination\_a | Первый пункт назначения | BKK |
@@ -197,7 +197,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_success | Добавлен ли способ оплаты | true |
 
@@ -221,9 +221,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Ожидаемый доход от покупки | 1205.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ожидаемый доход от покупки | 1205.99 |
 | af\_price | Общая сумма покупки | 4000 |
 | af\_content\_id | Идентификатор товара | 121 |
 | af\_content\_type | Категория товара | рейс |
@@ -258,9 +258,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Доход от покупки | 1205.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Доход от покупки | 1205.99 |
 | af\_price | Общая сумма покупки | 4000 |
 | af\_content\_id | Идентификатор товара | 121, 262 |
 | af\_content\_type | Категория товара | рейс |

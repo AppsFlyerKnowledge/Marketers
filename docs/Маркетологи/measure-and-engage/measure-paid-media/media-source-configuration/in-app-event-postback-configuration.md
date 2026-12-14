@@ -1,5 +1,5 @@
 ---
-title: Настройка постбэков по внутренним событиям приложения
+title: Настройка постбэков для событий в приложении
 metadata:
   keywords:
     - In-App Events
@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-11T08:47:14Z'
-  edited_at: '2026-09-29T00:13:48Z'
+  edited_at: '2026-12-10T14:21:40Z'
   id: 208439256
   locale: ru
   section: Media source configuration
@@ -135,7 +135,7 @@ x-zendesk:
 
 <div id="note-6" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Названия событий чувствительны к регистру. Чтобы избежать расхождений, убедитесь, что вы используете корректное название события для всех медиа-источников и версий приложения.
 > * При вводе названия события вы можете использовать подчеркнутые пробелы (нижние тире) до или после названия события. Убедитесь, что вы используете подчеркнутые пробелы только в случае, если имя события, отправляемое из AppsFlyer, имеет такие же подчеркнутые пробелы.
@@ -153,7 +153,7 @@ x-zendesk:
 
 </Accordion>
 
-<Accordion title="Отправляйте события как есть (неотображенные)">
+<Accordion title="Отправлять события в исходном виде (необработанные)">
 
 Некоторые партнеры предпочитают получать несопоставленные постбэки по событиям в приложении, то есть названия событий отправляются в том виде, в котором они указаны в вашем приложении. Неважно, называется ли событие `покупкой`, `привлечением` или `событием5`.
 
@@ -164,7 +164,7 @@ x-zendesk:
 
 <div id="note-7" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Чтобы предотвратить непреднамеренную передачу рекламодателями слишком большого объема информации сторонним аналитическим платформам, с марта 2019 года мы удалили для этих платформ опцию **Отправлять все события (исключая удаления и сессии)**. Аналитические платформы, настроенные до этой даты, по-прежнему сохраняют эту возможность настройки.
 
@@ -207,14 +207,14 @@ x-zendesk:
 
 Вы можете выбрать, какими данными о событиях делиться с партнером в постбэке. Выберите один из следующих вариантов:
 
-* **Без значений и выручки**: отправляется само событие без каких-либо параметров (значений или доходов).
-* **Значение без дохода**: отправляются все параметры, **кроме** значения дохода.
+* **Нет значений и нет дохода**: отправляет само событие без каких-либо параметров (значений или доходов).
+* **Значения, нет дохода:** отправляет все параметры, **кроме** значения дохода.
 * **Значение и доход**: Отправляйте все параметры события, **включая** значение дохода (если оно есть в событии).
 * **Значения, доход & чистый доход**: отправляйте все параметры события, включая значения дохода и чистого дохода (если они есть в событии).
 
 <div id="note-8" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Опция **Показатели, валовая и чистая выручка** доступна только при подписке **ROI360 Advanced** и применяется только для `af_purchase*` и `af_ars_*` событий.
 
@@ -238,7 +238,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 <div id="note-9" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > При выборе опций **«Без показателей и без выручки»** или **«Показатели без выручки»** соответствующие параметры маскируются значением N/A
 
@@ -246,9 +246,9 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 > 👍 **Совет**
 >
-> Вы также можете настроить постбэки событий в приложении так, чтобы в стандартном параметре выручки (monetary) отправлялась чистая выручка вместо валовой.. Чтобы получить доступ к этой настройке, свяжитесь с вашим менеджером по работе с клиентами (CSM).
+> Вы также можете настроить постбэки событий в приложении так, чтобы в стандартном параметре выручки (monetary) отправлялась чистая выручка вместо валовой.. Чтобы получить доступ к этой настройке, обратитесь к вашему менеджеру по работе с клиентами (CSM).
 
-<span id="h_01HBZCRNKGBEDSBZEY87KYQ60G"></span>**Например**
+<span id="h_01HBZCRNKGBEDSBZEY87KYQ60G"></span>**Пример**
 
 Маркетолог отправляет событие покупки со следующим `event_value`:
 
@@ -258,11 +258,11 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 В таблице ниже показано, как передаются параметры:
 
-| Имя поля | event\_value (значение события) | денежные события | валюта | net-monetary |
+| Название поля | event\_value | денежные события | currency | net-monetary |
 | --- | --- | --- | --- | --- |
-| **Без значения и дохода** | Н/Д | Булево перечисление | Булево перечисление | Булево перечисление |
-| **Значение без дохода** | `{"af_currency":"N/A","af_content_id":"1234567","af_revenue":"N/A","af_content_type":"category_a"}&monetary=N/A&content_id=1234567` | Н/Д | Не применимо | Булево перечисление |
-| **Значение и доход** | `{"af_currency":"USD","af_content_id":"1234567","af_revenue":50.87,"af_content_type":"category_a"}&monetary=50.87&content_id=1234567` | 50.87 | USD (доллар США) | Н/Д |
+| **Без значения и дохода** | Не применимо | Не применимо | Не применимо | Не применимо |
+| **Значение без дохода** | `{"af_currency":"N/A","af_content_id":"1234567","af_revenue":"N/A","af_content_type":"category_a"}&monetary=N/A&content_id=1234567` | Не применимо | Не применимо | Не применимо |
+| **Значение и доход** | `{"af_currency":"USD","af_content_id":"1234567","af_revenue":50.87,"af_content_type":"category_a"}&monetary=50.87&content_id=1234567` | 50.87 | USD (доллар США) | Не применимо |
 | **Стоимость, выручка и чистая выручка** | `{"af_currency":"USD","af_content_id":"1234567","af_revenue":50.87,"af_net_revenue":35.61,"af_content_type":"category_a"}&monetary=50.87&net-monetary=35.61&content_id=1234567` | 50.87 | USD (доллар США) | 35.61 |
 
 <div id="conditional-in-app-event-postbacks" />
@@ -275,7 +275,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 * Минимизации данных
 * Защиты конфиденциальности пользователей
 
-<span id="h_01HBZCRNKHRTMHP3JPFVCS8D6N"></span>**Например**
+<span id="h_01HBZCRNKHRTMHP3JPFVCS8D6N"></span>**Пример**
 
 Маркетолог геймингового приложения хочет оптимизировать кампании, запущенные через рекламную сеть, но только для пользователей, которые прошли 10-й или 50-й уровень, либо для пользователей, которые потратили 3 доллара на покупки в приложении.
 
@@ -302,7 +302,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 <div id="considerations" />
 
-#### Соображения
+#### Учитывайте следующее
 
 При настройке условий убедитесь, что соблюдены следующие факторы, чтобы событие было отправлено партнёру:
 
@@ -327,7 +327,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 <div id="note-10" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Рекомендуется протестировать эту функцию с помощью тестового приложения или на незначительных событиях, чтобы понять её воздействие на оптимизацию кампании.
 > * Чтобы увидеть <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">содержимое постбэка</Anchor>, вы можете загрузить отчёт о постбэке в виде необработанных данных.
@@ -344,8 +344,8 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 2. Нажмите **Массовые действия.**
 3. Выберите новую настройку, которая будет применена ко всем выбранным событиям:
    * **для пользователей из** (выберите только один вариант)
-     * Только этот партнёр
-     * Все медиа-источники, включая органический
+     * Только данный партнер
+     * Все медиа-источники и органический трафик
    * **включая** (выберите только один вариант)
      * Нет данных (по умолчанию)
      * Ценности, значения без выручки
@@ -373,9 +373,9 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 <div id="note-11" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
-> * Добавление пользовательских событий на странице постбэка не вытягивает их автоматически из вашего приложения. Для корректной работы события должны быть настроены в SDK (пакет средств разработки ПО) или S2S. Посмотрите, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#отправка-событий">как отправлять события в AppsFlyer</Anchor>.
+> * Добавление пользовательских событий на странице постбэка не загружает их автоматически из вашего приложения. Для корректной работы события должны быть настроены в SDK (пакет средств разработки ПО) или S2S. Подробнее: <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#отправка-событий">как отправлять события в AppsFlyer</Anchor>.
 > * Когда пользовательское событие добавляется для определенного партнера, оно также добавляется в список событий для всех партнеров, поэтому вы можете видеть его в выпадающем списке событий любого партнера.
 > * См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#tips">советы</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#limitations">ограничения</Anchor> по определению имен событий и параметров.
 
@@ -405,7 +405,7 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 
 <div id="note-12" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Если и рекламодатель, и агентство включают один и тот же постбэк внутреннего события приложения для одной и той же рекламной сети, AppsFlyer отправляет постбэк только один раз. Это предотвращает дублирование отчётности об этом событии.
 
@@ -423,4 +423,4 @@ https://appsflyer.com/push?event_value=(event-value)&monetary=(monetary)&net-mon
 * <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview">Насыщенные события в приложении — обзор</Anchor>
 * <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure">Насыщенные события в приложении — структура события</Anchor>
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HE0FQ1AB6NQCTKFTDW22SRYC=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 postback-inapp-event-selection=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGH1PAK8RC846PPRTS=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGQTJ4VJ00TVTS14N2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 inapp-event-postback-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGS71QGK5506N07K84=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01K9MBNYC6PPHXSZ3KNVNSDASJ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 default-postback-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HBZCRNKGV5CREN5K0RBDMBH6=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HBZCRNKGVXN233AFFHG42NW9=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 who-can-configure-postback-windows=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 h_01HBZCRNKG7AECFSBXV2WDD9AR=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 event-mapping=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKG7SZ4T41BY60BAJZN=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKGT64TE2XYK9VS4ATD=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 mapping-methods=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCRNKG4EF9MSY696SD5VQ9=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCVAGPSNDJMWRWENEP45N7=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01HBZCRNKG1E63DZRSDWTB8CJN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01HBZCRNKGXJ683VHFTE277ER9=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 options-for-sending-postbacks=%D0%BE%D0%BF%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 h_01HBZCRNKG1VN7E6TVCPDW7M73=%D0%BE%D0%BF%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 data-to-include-in-the-postbacks=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8 h_01HBZCRNKGESY50NSZGTVPT25M=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8 h_01KRKDVVV246YZYGM5G2ZJR63W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 sharing-revenue=%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%BE%D0%B9 01J9Y0T400M5Z62Q9CKF8M75WR=%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%BE%D0%B9 h_01KRKDVVV2YF4XMKNCVEG1FFSG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-8 h_01KRKDVVV242YPHP2W8EWTBSMD=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 conditional-inapp-event-postbacks=%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HBZCRNKG5X3B2NJZZP6ER2CX=%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 considerations=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCRNKHBR57YVHZQP7NJBAP=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCRNKHF6TFP0N302D7DCMD=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 editing-multiple-events=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKHHD3WC4GTJT9NSJ4C=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 custom-events=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HBZCRNKH754PANWSZ4FMXJVQ=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HBZCRNKH4PVR3FEMTMERW3M1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-10 event-mapping-by-ad-networks=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%BC%D0%B8-%D1%81%D0%B5%D1%82%D1%8F%D0%BC%D0%B8 h_01HBZCRNKH1GCZY17R04WTZ0MQ=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%BC%D0%B8-%D1%81%D0%B5%D1%82%D1%8F%D0%BC%D0%B8 event-mapping-by-agencies=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8 h_01HBZCRNKHHF3E6CZNQQG0Q4VS=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8 h_01K5B6QS6YXKMJSEWE2WFT5AQC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-11" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HE0FQ1AB6NQCTKFTDW22SRYC=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 postback-inapp-event-selection=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGH1PAK8RC846PPRTS=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGQTJ4VJ00TVTS14N2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 inapp-event-postback-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01HBZCRNKGS71QGK5506N07K84=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC h_01K9MBNYC6PPHXSZ3KNVNSDASJ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 default-postback-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HBZCRNKGV5CREN5K0RBDMBH6=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HBZCRNKGVXN233AFFHG42NW9=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 who-can-configure-postback-windows=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 h_01HBZCRNKG7AECFSBXV2WDD9AR=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 event-mapping=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKG7SZ4T41BY60BAJZN=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKGT64TE2XYK9VS4ATD=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 mapping-methods=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCRNKG4EF9MSY696SD5VQ9=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01HBZCVAGPSNDJMWRWENEP45N7=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01HBZCRNKG1E63DZRSDWTB8CJN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01HBZCRNKGXJ683VHFTE277ER9=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 options-for-sending-postbacks=%D0%BE%D0%BF%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 h_01HBZCRNKG1VN7E6TVCPDW7M73=%D0%BE%D0%BF%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2 data-to-include-in-the-postbacks=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8 h_01HBZCRNKGESY50NSZGTVPT25M=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8 h_01KRKDVVV246YZYGM5G2ZJR63W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 sharing-revenue=%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%BE%D0%B9 01J9Y0T400M5Z62Q9CKF8M75WR=%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%BE%D0%B9 h_01KRKDVVV2YF4XMKNCVEG1FFSG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-8 h_01KRKDVVV242YPHP2W8EWTBSMD=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 conditional-inapp-event-postbacks=%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HBZCRNKG5X3B2NJZZP6ER2CX=%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 considerations=%D1%83%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B5 h_01HBZCRNKHBR57YVHZQP7NJBAP=%D1%83%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B5 h_01HBZCRNKHF6TFP0N302D7DCMD=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 editing-multiple-events=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HBZCRNKHHD3WC4GTJT9NSJ4C=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 custom-events=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HBZCRNKH754PANWSZ4FMXJVQ=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HBZCRNKH4PVR3FEMTMERW3M1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-10 event-mapping-by-ad-networks=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%BC%D0%B8-%D1%81%D0%B5%D1%82%D1%8F%D0%BC%D0%B8 h_01HBZCRNKH1GCZY17R04WTZ0MQ=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%BC%D0%B8-%D1%81%D0%B5%D1%82%D1%8F%D0%BC%D0%B8 event-mapping-by-agencies=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8 h_01HBZCRNKHHF3E6CZNQQG0Q4VS=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8 h_01K5B6QS6YXKMJSEWE2WFT5AQC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-11" />

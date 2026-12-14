@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-01-28T14:17:59Z'
-  edited_at: '2026-08-27T00:06:16Z'
+  edited_at: '2026-12-10T13:59:16Z'
   id: 32192739295377
   locale: ru
   section: Data Collaboration Platform
@@ -37,13 +37,13 @@ x-zendesk:
 
 <div id="step-1-access-collaborations" />
 
-<Accordion title="1. Доступ к совместным работам">
+<Accordion title="Шаг 1. Доступ к совместным работам">
 
 **Чтобы получить доступ к совместным работам DCP:**
 
 1. Чтобы получить доступ к Data Collaboration Platform, в боковом меню AppsFlyer кликните **Collaborate** > **Data Clean Room**. 
 
-   <Image align="center" alt="Кликните Data Clean Room.png" src="https://files.readme.io/2dc54e035b17aafa17b7eb4c526643284aa7979919f8caa0add13b7e6ae19e0c-41945704690065.png" width="33.49%" />
+   <Image align="center" alt="Click Data Clean Room.png" src="https://files.readme.io/2dc54e035b17aafa17b7eb4c526643284aa7979919f8caa0add13b7e6ae19e0c-41945704690065.png" width="33.49%" />
 2. (Необязательно) Добавьте [Условия и положения](#terms-and-conditions) совместной работы. Это также можно сделать позже.
 3. Перейдите на вкладку **Collaborations** > **+ New collaboration**.
 
@@ -57,7 +57,7 @@ x-zendesk:
 
 <div id="step-2-set-collaboration-details" />
 
-<Accordion title="2. Задать сведения о совместной работе">
+<Accordion title="Шаг 2. Задать сведения о совместной работе">
 
 **Чтобы задать сведения о совместной работе:**
 
@@ -72,7 +72,7 @@ x-zendesk:
 
 <div id="step-3-add-a-collaborator-optional" />
 
-<Accordion title="3. Добавить соавтора (необязательно)">
+<Accordion title="Шаг 3. Добавить соавтора (необязательно)">
 
 Соавтор — это партнёр бренда, которого вы приглашаете к сотрудничеству. После того как соавтор примет ваше приглашение, он сможет просматривать и использовать источники, которые вы связали с сотрудничеством, в соответствии с вашей политикой разрешений на доступ к данным. **Этот шаг необязателен и может быть выполнен в любое время** (во время или после создания сотрудничества).
 
@@ -92,7 +92,7 @@ x-zendesk:
 
 <div id="step-4-associate-sources-optional" />
 
-<Accordion title="Шаг 6. Связать источники (необязательно)">
+<Accordion title="Шаг 4. Связать источники (необязательно)">
 
 Связывание источников означает предоставление доступа к вашим данным (включая <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources">источники</Anchor> и/или <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-customized-data-views">представления данных</Anchor>) в рамках сотрудничества. Это предоставит соавтору доступ для просмотра и использования ваших источников в соответствии с заданной вами политикой разрешений на доступ к данным или с пользовательскими разрешениями, определенными для каждого источника. **Этот шаг необязателен и может быть выполнен в любое время** (во время или после создания сотрудничества).
 
@@ -114,7 +114,7 @@ x-zendesk:
 
    <Image align="center" alt="Редактировать разрешения new.png" src="https://files.readme.io/94395905bcd18545dfdaedb3829eafa37e047776ba6ba6d5daf0a2a00ca5afaa-43776633793553.png" width="1330px" />
 
-   Выберите соответствующие <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#разрешения-на-доступ">разрешения на совместное использование</Anchor>.  
+   Настройте разрешения в соответствии со своими предпочтениями (<Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">подробнее о разрешениях</Anchor>), затем нажмите **Сохранить**.  
 
    <Image align="center" alt="Разрешения для источника1.png" src="https://files.readme.io/e4b025bf9cd944024e578ac4bcfd60c46d847b3e403b1da737e3451eb708e5a9-34019077412369.png" width="90.08%" />
 
@@ -175,10 +175,10 @@ x-zendesk:
 
 1. На платформе Data Collaboration Platform (Data Clean Room) перейдите на вкладку **Collaborations** > выберите нужную совместную работу.  
 
-   <Image align="center" alt="From collaborations go to specific collaboration New.png" src="https://files.readme.io/b9c153e3e314f7788e942a49e465c9b10725066f50715a6eb0447f6796269328-43777319665169.png" width="876px" />
+   <Image align="center" alt="В разделе совместных работ перейдите к нужной совместной работе New.png" src="https://files.readme.io/b9c153e3e314f7788e942a49e465c9b10725066f50715a6eb0447f6796269328-43777319665169.png" width="876px" />
 2. На дэшборде Collaboration нажмите меню действий (3 точки) в правом верхнем углу и выберите нужное действие.   
 
-   <Image align="center" alt="actions menu open.png" src="https://files.readme.io/6f77b81a05cdb6ac3f3084d0521ba084b8dae57f9ae7b8cdc823ef1cfa138636-34019992385553.png" width="1377px" />
+   <Image align="center" alt="меню действий открыто.png" src="https://files.readme.io/6f77b81a05cdb6ac3f3084d0521ba084b8dae57f9ae7b8cdc823ef1cfa138636-34019992385553.png" width="1377px" />
 
 <div id="notes-on-suspended-collaborations" />
 
@@ -198,9 +198,9 @@ x-zendesk:
 
 **Чтобы пригласить членов команды:**
 
-1. В Data Collaboration Platform (Data Clean Room) перейдите на вкладку **Collaborations** > выберите нужную совместную работу.  
+1. На платформе Data Collaboration Platform (Data Clean Room) перейдите на вкладку **Collaborations** > выберите нужную совместную работу.  
 
-   <Image align="center" alt="From collaborations go to specific collaboration New.png" src="https://files.readme.io/b9c153e3e314f7788e942a49e465c9b10725066f50715a6eb0447f6796269328-43777319665169.png" width="876px" />
+   <Image align="center" alt="В разделе совместных работ перейдите к нужной совместной работе New.png" src="https://files.readme.io/b9c153e3e314f7788e942a49e465c9b10725066f50715a6eb0447f6796269328-43777319665169.png" width="876px" />
 2. Нажмите **Управление доступом** (в правом верхнем углу).   
 
    <Image align="center" alt="Manage access.png" src="https://files.readme.io/e9cfaf5da2b147f68255d6d442078a3770db4c9873109d1188b9a2b5c0f4e65f-36132545995281.png" width="475px" />

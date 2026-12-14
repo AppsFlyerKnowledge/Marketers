@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Link Management
   created_at: '2022-01-09T11:58:46Z'
-  edited_at: '2026-10-03T00:17:02Z'
+  edited_at: '2026-12-10T14:25:58Z'
   id: 4416027813905
   locale: ru
   section: Deep linking using OneLink
@@ -32,7 +32,7 @@ x-zendesk:
 CSV-файл содержит следующую информацию о каждой ссылке:
 
 * Имя ссылки
-* Медиа-источник
+* Медиаисточник
 * Название кампании
 * Короткий URL-адрес
 * Длинный URL-адрес
@@ -52,11 +52,11 @@ CSV-файл содержит следующую информацию о каж�
 
 <div id="traits-and-limitations" />
 
-### Спецификации и ограничения
+### Характеристики и ограничения
 
-| **Специфика** | **Специфика** |
+| **Характеристика** | **Примечания** |
 | --- | --- |
 | Агентства | Могут получить только те ссылки, которые они создали на основе шаблона OneLink. |
 | Рекламодатели | Могут получить только те ссылки, которые они создали на основе шаблона OneLink. |
 
-<div data-zendesk-anchors="export-onelink-urls=%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-onelink h_01HKA1YMN4J2HAXWWF00252XC3=%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-onelink traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKA1YMN4P9AR949BFCSG93VY=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="export-onelink-urls=%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-onelink h_01HKA1YMN4J2HAXWWF00252XC3=%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-onelink traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKA1YMN4P9AR949BFCSG93VY=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

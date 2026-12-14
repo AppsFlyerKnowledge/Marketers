@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-03-27T10:56:41Z'
-  edited_at: '2026-08-28T00:10:16Z'
+  edited_at: '2026-12-10T14:03:18Z'
   id: 23661808773649
   locale: ru
   section: 3rd-party platforms
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Эта интеграция позволяет предоставить AppTweak разрешение на доступ к вашим агрегированным аналитическим отчетам и отчетам SKAN (для приложений iOS) с использованием их API-токена. См. <Anchor target="_blank" href="/partners/ru/docs/access-to-aggregated-analytics-tools-for-api-partners">подробную информацию об этих разрешениях и их ограничениях</Anchor>.
 
@@ -49,8 +49,8 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > AppsFlyer предоставляет агрегированную отчетность через <Anchor target="_blank" href="/partners/ru/docs/data-locker-reports-for-api-partners">решение Data Locker для партнеров</Anchor>.
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HSZP6Z6Y2Y89SNPDRHNTSRG9=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 setting-up-AppTweak=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-apptweak h_01HST42K52JKQ70F7Y5PHDZAZ5=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-apptweak h_01HWQ2MYJWAGCNS00TCBFBVWHA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HSZP6Z6Y2Y89SNPDRHNTSRG9=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 setting-up-AppTweak=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-apptweak h_01HST42K52JKQ70F7Y5PHDZAZ5=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-apptweak h_01HWQ2MYJWAGCNS00TCBFBVWHA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5" />

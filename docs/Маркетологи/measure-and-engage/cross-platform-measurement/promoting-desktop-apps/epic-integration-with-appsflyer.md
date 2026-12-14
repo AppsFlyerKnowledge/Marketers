@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-04-03T07:18:07Z'
-  edited_at: '2026-08-19T00:22:21Z'
+  edited_at: '2026-12-10T14:14:29Z'
   id: 14241298075921
   locale: ru
   section: Promoting Desktop apps
@@ -25,7 +25,7 @@ x-zendesk:
 
 ## Об атрибуции игр Epic
 
-Игры на платформе Epic могут интегрироваться с AppsFlyer через API (как S2S, так и client-side), чтобы получать данные атрибуции и измерения эффективности о том, какие источники и кампании обеспечивают открытие приложения и события в приложении. Маркетологи полагаются на эту информацию для измерения и оптимизации маркетинговой деятельности.
+Игры на платформе Epic могут интегрироваться с AppsFlyer через API (как S2S, так и client-side), чтобы получать данные атрибуции и измерения эффективности о том, какие источники и кампании обеспечивают открытие приложения и события в приложении. Маркетологи полагаются на эти данные для измерения и оптимизации маркетинговой деятельности.
 
 <div id="example-attribution-flow" />
 
@@ -51,13 +51,13 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        Выручка
+        Задача
       </th>
       <th>
         Действия
       </th>
       <th>
-        Кто участвует
+        Кто задействован
       </th>
     </tr>
   </thead>
@@ -68,7 +68,7 @@ x-zendesk:
         Настройка приложения
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свою игру Epic в AppsFlyer</Anchor>
       </td>
@@ -89,9 +89,9 @@ x-zendesk:
 
         * Первое открытие
         * События в приложении
-        * Sessions (Сеансы)
+        * Сеансы
 
-        **Внимание**:
+        **Примечание**:
 
         * О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.
         * Для параметра `device_ids` выберите тип `custom` или `epicid`.
@@ -101,12 +101,12 @@ x-zendesk:
 
         Для метода client-side существует три версии: нативный <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-epic-sample">C++</Anchor>, <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-unreal-epic-sample-app">Unreal</Anchor> и <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-unity-epic-sample-app">Unity</Anchor>.
 
-        **Внимание**:
+        **Примечание**:
 
         Если у вас есть уже созданная база пользователей и поэтому вы хотите, чтобы первая сессия считалась сессией, а не установкой, разработчик может использовать метод `skipFirst=true`.
       </td>
       <td>
-        Разработчик приложения
+        Разработчик приложений
       </td>
     </tr>
     <tr>
@@ -120,7 +120,7 @@ x-zendesk:
 
         <Anchor target="_blank" href="/marketers/ru/docs/cross-platform-landing-pages-with-smart-script">Узнайте, как создать кросс-платформенную целевую страницу</Anchor>
 
-        **Внимание**:
+        **Примечание**:
 
         Для Epic необходимы следующие параметры:
 
@@ -134,12 +134,12 @@ x-zendesk:
           ```http
           https://store.epicgames.com/en-us/p/YOUR-GAME-ID
           ```
-        * **медиа-источник**
+        * **media\_source**
 
         Следующие параметры не являются обязательными, но рекомендуются:
 
-        * **campaign (кампания)**
-        * **ad (объявление)**
+        * **campaign**
+        * **ad**
         * **ad\_set (группа объявлений)**
         * **storefront\_redirect\_url**  
           Полный URL-адрес вашей витрины Epic для вашего приложения, включая **app\_id**.  
@@ -184,17 +184,17 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Примечание |
+| Характеристика | Примечания |
 | --- | --- |
-| Обязательный | В настоящее время не поддерживается |
+| Ретаргетинг | В настоящее время не поддерживается |
 | Данные о затратах | Данные о расходах необходимо отправлять через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Ad Spend Ingestion</Anchor> методом загрузки файла по электронной почте. |
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts">Обзор платформ CTV, ПК и консолей</Anchor>
 
-<div data-zendesk-anchors="about-steam-attribution=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8%D0%B3%D1%80-epic 01H7Z1F3SE03BXJD0WAJV8RE7Q=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8%D0%B3%D1%80-epic flow=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H7Z1F3SETVXQKRQ71YAJACY3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 integration-procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01H7Z1F3SF4J2WJ2Y6QG3VGGVK=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 removing-appsflyer-data-when-uninstalling-the-app=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3349MAA4J231B6FJ74V3PTB=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HF9WA5FJ6P4C357ZE231GMR0=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7T4JX3RX3SZW2VPW5ZZY7E=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-steam-attribution=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8%D0%B3%D1%80-epic 01H7Z1F3SE03BXJD0WAJV8RE7Q=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8%D0%B3%D1%80-epic flow=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H7Z1F3SETVXQKRQ71YAJACY3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 integration-procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01H7Z1F3SF4J2WJ2Y6QG3VGGVK=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 removing-appsflyer-data-when-uninstalling-the-app=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3349MAA4J231B6FJ74V3PTB=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HF9WA5FJ6P4C357ZE231GMR0=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HE7T4JX3RX3SZW2VPW5ZZY7E=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

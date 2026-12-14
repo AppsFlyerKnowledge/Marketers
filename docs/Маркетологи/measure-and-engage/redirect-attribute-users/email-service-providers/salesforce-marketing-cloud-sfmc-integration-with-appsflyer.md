@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T14:53:41Z'
-  edited_at: '2026-09-23T00:21:46Z'
+  edited_at: '2026-12-10T14:36:23Z'
   id: 50431751712529
   locale: ru
   section: Email service providers
@@ -37,21 +37,21 @@ SFMC позволяет повторно вовлекать существующ
 | Прямые диплинки | Да | Да |
 | Измерение диплинков | Да | Да |
 | Создание ссылок | В AppsFlyer | В специальном приложении Salesforce |
-| Постбэки SFMC (синхронизация событий в приложении) | Ни один | Да |
+| Постбэки SFMC (синхронизация событий в приложении) | Нет | Да |
 
 <div id="prerequisites" />
 
-## Предварительные требования
+## Необходимые условия
 
 <Tabs>
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 * SDK AppsFlyer для iOS версии 4.9.0+
 * Для универсальных ссылок iOS в вашей среде SFMC выполните следующие действия: приобретите и внедрите <Anchor target="_blank" href="https://help.salesforce.com/articleView?id=mc_es_sender_authentication_package.htm&type=5">Sender Authentication Package</Anchor> (SAP), а также приобретите сертификат SSL (конфигурация SSL) и отправьте форму запроса SSL. Чтобы получить оба варианта, обратитесь к представителю Salesforce по вашему аккаунту или отправьте кейс в поддержку по доставляемости через Salesforce Help.
 
 </Tab>
 
-<Tab title="Android;">
+<Tab title="Android">
 
 * SDK AppsFlyer для Android версии 4.9.0+
 * SFMC не поддерживает Android App Links, поэтому вместо них используется диплинкинг по <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">схеме URI</Anchor>. Никаких специальных действий для поддержки диплинкинга в приложениях Android из SFMC не требуется.
@@ -63,7 +63,7 @@ SFMC позволяет повторно вовлекать существующ
 
 ## Настройка стандартных диплинков для электронных писем SFMC
 
-**См. инструкции по настройке интеграции:**
+**Для настройки интеграции:**
 
 <Accordion title="Шаг 1: Настройте свой домен для записи кликов в SFMC">
 
@@ -145,8 +145,8 @@ SFMC позволяет повторно вовлекать существующ
 
 | Параметр | Описание | Примечания |
 | --- | --- | --- |
-| pid | Подписка IAP | Репрезентативный медиа-источник |
-| c | Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. | Кампания, которой будет присвоена атрибуция |
+| pid | Медиаисточник | Репрезентативный медиа-источник |
+| c | Название кампании | Кампания, которой будет присвоена атрибуция |
 | af\_dp | URL-адрес диплинка | Адрес перенаправления пользователей по диплинку |
 | af\_web\_dp. | Перенаправление на настольную версию | Перенаправление для пользователей настольных компьютеров |
 | af\_ios\_url; |  | Перенаправление для пользователей iOS, у которых не установлено приложение |
@@ -193,15 +193,15 @@ https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&af_dp=testapp://pa
 1. В **Salesforce** откройте приложение **AppsFlyer** OneLink.
 2. Нажмите **Add OneLink**.
 3. Введите имя в поле **Link name**. Учтите:
-   * Выберите понятное и легко узнаваемое имя.
-   * Имя ссылки будет использоваться при применении OneLink к email-кампаниям.
+   * Выберите легко узнаваемое имя.
+   * Имя ссылки будет использоваться при применении OneLink к кампаниям электронной почты.
 4. В поле **Base URL** введите URL-адрес OneLink в длинном формате, скопированный со страницы **AppsFlyer OneLink custom links**.
-   * Используйте URL-адрес в длинном формате, чтобы приложение проанализировало и установило параметры ссылки.
+   * Используйте URL-адрес в длинном формате, чтобы приложение проанализировало ссылку и задало параметры.
    * Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#testing">скопировать URL-адрес существующей ссылки</Anchor> или <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">создать новую ссылку OneLink</Anchor>.
 5. [Необязательно] Чтобы добавить дополнительные параметры, нажмите **Добавить параметр**. См. <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#параметры-ссылки-атрибуции">список рекомендуемых параметров</Anchor>.
 6. [Необязательно] Чтобы задать внутренний макрос Salesforce Marketing Cloud, нажмите значок справа от параметра.
-   * Для каждого параметра **OneLink** рекомендуется задать **Subscriber key**.
-   * Это позволит связать атрибутированные конверсии из email с вашими данными Salesforce.
+   * Рекомендуется задать **Subscriber key** для каждого параметра **OneLink**.
+   * Это позволяет связать конверсии из электронных писем, атрибутированные в AppsFlyer, с вашими данными Salesforce.
 7. Нажмите **Создать ссылку**.
 
 </Accordion>
@@ -269,7 +269,7 @@ https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&af_dp=testapp://pa
 
 <div id="how-it-works" />
 
-### Принцип действия
+### Как это работает
 
 Когда пользователь выполняет событие в приложении (например, завершает покупку), AppsFlyer отправляет постбэк в коннектор SFMC. Коннектор записывает данные о событии в Data Extension в вашей учетной записи SFMC, где каждая строка представляет одно событие для одного контакта. После этого используйте Journey Builder или Automation Studio в SFMC, чтобы запускать последующие коммуникации на основе этого события.
 
@@ -332,49 +332,49 @@ https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&af_dp=testapp://pa
 | Время касания | Да |  |
 | Название события | Да |  |
 | Источник события | Да |  |
-| Источник медиа | Да |  |
-| Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. | Да |  |
-| Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. | Да |  |
-| строка | Да |  |
+| Медиаисточник | Да |  |
+| Канал | Да |  |
+| Кампания | Да |  |
+| Идентификатор кампании | Да |  |
 | Sub Param 1–5 | Да | Сопоставьте с ссылками af\_sub1–af\_sub5 в OneLink |
-| Подписка IAP | Да |  |
+| Регион | Да |  |
 | Код страны | Да |  |
-| Ссылка | Да |  |
-| Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. | Да |  |
+| Штат | Да |  |
+| city | Да |  |
 | Почтовый индекс | Да |  |
-| Подтвержден ли чек | Да |  |
+| ДМА | Да |  |
 | IP | Да |  |
 | AF ID | Да | Уникальный идентификатор устройства AppsFlyer |
 | IDFV | Да |  |
-| Логическое значение | Да |  |
+| Тип устройства | Да |  |
 | Категория устройства | Да |  |
-| Это ретаргетинг | Да |  |
+| Платформа | Да |  |
 | Версия ОС | Да |  |
 | Версия приложения | Да |  |
 | Версия SDK | Да |  |
-| Строка | Да |  |
+| Идентификатор приложения | Да |  |
 | Имя приложения | Да |  |
 | Is Retargeting (Ретаргетинг) | Да |  |
 | Тип сопоставления | Да |  |
-| User Agent. | Да |  |
+| user agent | Да |  |
 | Время установки | Да |  |
 | Время события | Да |  |
 | Значение диплинк-ссылки | Да |  |
-| deep\_link\_sub1—deep\_link\_sub10 | Ни один | Есть в схеме, не записывается |
-| IDFA | Ни один | Есть в схеме, не записывается (идентификатор устройства iOS) |
-| ID рекламодателя | Ни один | Есть в схеме, не записывается (GAID Android) |
+| deep\_link\_sub1—deep\_link\_sub10 | Нет | Есть в схеме, не записывается |
+| IDFA | Нет | Есть в схеме, не записывается (идентификатор устройства iOS) |
+| ID рекламодателя | Нет | Есть в схеме, не записывается (GAID Android) |
 
 **Поля расширения данных in-app событий**
 
 Все поля установок выше, а также:
 
-| Поле | Записывается | Примечания |
+| Поле | Записано | Примечания |
 | --- | --- | --- |
-| Is Primary Attribution (Основная атрибуция) | Ни один | Есть в схеме, не записывается |
-| Окно повторного вовлечения | Ни один | Есть в схеме, не записывается |
-| Значение события | Ни один | Есть в схеме, не записывается |
-| Валюта выручки от события | Ни один | Есть в схеме, не записывается |
-| Выручка от события в USD | Ни один | Есть в схеме, не записывается |
+| Is Primary Attribution (Основная атрибуция) | Нет | Есть в схеме, не записывается |
+| Окно повторного вовлечения | Нет | Есть в схеме, не записывается |
+| Значение события | Нет | Есть в схеме, не записывается |
+| Валюта выручки от события | Нет | Есть в схеме, не записывается |
+| Выручка от события в USD | Нет | Есть в схеме, не записывается |
 
 </Accordion>
 
@@ -386,4 +386,4 @@ https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&af_dp=testapp://pa
 * **События отображаются, но соответствующие контакты не найдены**: убедитесь, что вы передаете af\_sub1=%%subscriberkey%% в OneLink, чтобы постбэки могли сопоставляться с контактами SFMC.
 * **Data Extension не создано**: обратитесь к своему CSM или в службу поддержки AppsFlyer, чтобы убедиться, что коннектор правильно настроен для вашего аккаунта.
 
-<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01M1EKQ4FWVTQ3R02AE6QREKKK=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01M1EKQ4FW115929RS4BR442QF=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HE7RCE5N1WQA3XEN9W1QY29K=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01M1EKQ4FW5Q23VEPA4YJK9MQF=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC-%D1%81%D0%BE-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%BC-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%BE%D0%BC-email-%D0%B2-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sfmc-appexchange h_01HA51F56HX6VQDYNAQAADKBHJ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1 h_01M1EKQ4FW48QWSZ9W5J80AZVZ=%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0 h_01M1EKQ4FW366GDCCXJS7TDEQS=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA" />
+<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01M1EKQ4FWVTQ3R02AE6QREKKK=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01M1EKQ4FW115929RS4BR442QF=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HE7RCE5N1WQA3XEN9W1QY29K=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01M1EKQ4FW5Q23VEPA4YJK9MQF=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC-%D1%81%D0%BE-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%BC-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%BE%D0%BC-email-%D0%B2-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sfmc-appexchange h_01HA51F56HX6VQDYNAQAADKBHJ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1 h_01M1EKQ4FW48QWSZ9W5J80AZVZ=%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82 h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B0 h_01M1EKQ4FW366GDCCXJS7TDEQS=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA" />

@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-12-31T10:43:24Z'
-  edited_at: '2026-09-28T00:16:09Z'
+  edited_at: '2026-12-10T14:26:22Z'
   id: 360004556077
   locale: ru
   section: Email service providers
@@ -88,10 +88,10 @@ x-zendesk:
 
 | 53798 KB ORACLE (1).png | Использует метод интеграции AppsFlyer |
 | --- | --- |
-| Bloomreach | № Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/bloomreach-integration-with-appsflyer">настроить интеграцию с Bloomreach.</Anchor> |
+| Bloomreach | Нет. Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/bloomreach-integration-with-appsflyer">настроить интеграцию с Bloomreach.</Anchor> |
 | 53798 KB EmailLabs (1).png | Нет. Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/emaillabs-integration-with-appsflyer">настроить интеграцию с EmailLabs</Anchor>. |
 | Iterable | Нет. Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/iterable-integration-with-appsflyer">настроить интеграцию с Iterable.</Anchor> |
-| Oracle | № Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/oracle-responsys-integration-with-appsflyer">настроить интеграцию с Oracle.0></Anchor> |
+| Oracle | Нет. Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/oracle-responsys-integration-with-appsflyer">настроить интеграцию с Oracle.0></Anchor> |
 | salesforce.png | Нет. Использует собственный метод перенаправления Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/salesforce-marketing-cloud-sfmc-integration-with-appsflyer">настроить интеграцию с Salesforce</Anchor>. |
 
 <div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-esp h_01J3JHJCCASM6E5QYJB5VHQ8HK=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-esp supported-email-service-providers=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-esp h_01H92VH355BQ13SP72VNJEKW1E=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-esp h_01K06J2Z9QRW4VPVBP6QT81W8Y=%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5-esp" />

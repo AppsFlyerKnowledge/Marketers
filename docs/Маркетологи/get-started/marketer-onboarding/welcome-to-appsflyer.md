@@ -17,7 +17,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2016-08-23T11:55:41Z'
-  edited_at: '2026-09-23T00:08:17Z'
+  edited_at: '2026-12-10T14:09:48Z'
   id: 212017846
   locale: ru
   section: Marketer onboarding
@@ -56,7 +56,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Если администратор настроил для вашего аккаунта двухфакторную аутентификацию<Anchor target="_blank" href="/marketers/ru/docs/implementing-and-using-2fa-login">(2FA</Anchor>), вам будет предложено подтвердить вход в систему с помощью другого метода аутентификации.
 
@@ -68,7 +68,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Переключение между аккаунтами и смена основного аккаунта поддерживаются для всех способов входа в систему: по имени пользователя и паролю, с 2FA и через единый вход (SSO). Для переключения также требуется 6-значный код подтверждения, отправленный на электронную почту пользователя, независимо от используемого способа входа в систему.
 > * На этом этапе переключение между аккаунтами доступно только для аккаунтов рекламодателей.
@@ -91,7 +91,7 @@ x-zendesk:
 
 ### Переключение между аккаунтами
 
-1. Выйдите из текущего аккаунта: в строке меню нажмите на **выпадающий список под адресом эл. почты** > **Выйти из аккаунта**.  
+1. В строке меню выберите **раскрывающийся список под адресом электронной почты** > **Сменить аккаунт**.  
    <Image align="center" alt="image (73).png" src="https://files.readme.io/b9aaf81a586da0240bb3813a0ad416ac1cf5badc0f976ddc0156e1bd798036df-51074002494481.png" width="313px" />
 2. Войдите в систему и выберите другой аккаунт из списка связанных аккаунтов.  
    <Image align="center" alt="image (74).png" src="https://files.readme.io/7ff19bd9db1b1f72e06b594ce536200cd6139a1882e56e72877200542944d6f8-51074002495505.png" width="75%" />
@@ -102,13 +102,13 @@ x-zendesk:
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Код подтверждения действителен в течение 15 минут и может быть использован только один раз.
 
 <div id="get-started" />
 
-## Начало
+## Начало работы
 
 Для начала работы с AppsFlyer перейдите к <Anchor target="_blank" href="/marketers/ru/docs/getting-started-onboarding-for-marketers">пошаговому руководству</Anchor>.
 
@@ -125,8 +125,8 @@ x-zendesk:
 > 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model">Модель атрибуции AppsFlyer</Anchor>
-> * <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">Обзор интеграции SDK</Anchor>
+> * <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">Обзор интеграции SDK (пакет средств разработки ПО)</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts">Атрибуция CTV, ПК и консолей</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/convert-your-mobile-web-visitors-to-app-users">Атрибуция из мобильного веба в приложение</Anchor>
 
-<div data-zendesk-anchors="what-is-app-attribution=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 h_01HE7TBV2N5YT6N7QGAPFVJZ47=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 what-can-you-do-with-appsflyer=%D1%87%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-appsflyer h_01HE7TBV2N3WK44CMMD7NEMG6C=%D1%87%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-appsflyer first-login=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83 h_01HBX4Q7CZQWJ89Q94DVC9BWKQ=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83 h_01HC7PNKHT08BPQ2Z4T5CSSF9R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 using-multiple-accounts=multiple-accountspng h_01HSBF86NAKJR2EHHJKK87EXD5=multiple-accountspng h_01M2ZBFZ1Y1NXQDNG66Y5T24AE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 primary-account=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82 h_01HSBH0KSV5ASCP17H0BWK5NNT=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82 switching-between-your-accounts=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0%D0%BC%D0%B8 h_01H9G1MP3ZYYQCCE6J8Q8GCAWG=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0%D0%BC%D0%B8 h_01M2YVVWHB1TVPWHFSGDA8K3RR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE h_01HE7TBV2N3AG1EPTYX0HSTH1T=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE h_01HE7TBV2NAXNHJ6461BNCN78A=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01HE7TQV7VDSEX3E7RTKAHBMNN=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="what-is-app-attribution=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 h_01HE7TBV2N5YT6N7QGAPFVJZ47=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 what-can-you-do-with-appsflyer=%D1%87%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-appsflyer h_01HE7TBV2N3WK44CMMD7NEMG6C=%D1%87%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-appsflyer first-login=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83 h_01HBX4Q7CZQWJ89Q94DVC9BWKQ=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83 h_01HC7PNKHT08BPQ2Z4T5CSSF9R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 using-multiple-accounts=multiple-accountspng h_01HSBF86NAKJR2EHHJKK87EXD5=multiple-accountspng h_01M2ZBFZ1Y1NXQDNG66Y5T24AE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 primary-account=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82 h_01HSBH0KSV5ASCP17H0BWK5NNT=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82 switching-between-your-accounts=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0%D0%BC%D0%B8 h_01H9G1MP3ZYYQCCE6J8Q8GCAWG=%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0%D0%BC%D0%B8 h_01M2YVVWHB1TVPWHFSGDA8K3RR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B h_01HE7TBV2N3AG1EPTYX0HSTH1T=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B h_01HE7TBV2NAXNHJ6461BNCN78A=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01HE7TQV7VDSEX3E7RTKAHBMNN=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-03-27T10:58:23Z'
-  edited_at: '2026-08-18T00:06:24Z'
+  edited_at: '2026-12-10T13:58:29Z'
   id: 5041487011601
   locale: ru
   section: Data Clean Room
@@ -33,7 +33,7 @@ x-zendesk:
 
 * [Формат данных источника](/docs/data-clean-room-working-with-sources#требования-к-данным-источника)
 * [Создание источника](/docs/data-clean-room-working-with-sources#создание-источника) в DCR
-  * [Прежде чем начать](/docs/data-clean-room-working-with-sources#1-name-the-source)
+  * [Назовите источник](/docs/data-clean-room-working-with-sources#1-name-the-source)
   * [Укажите местоположение](/docs/data-clean-room-working-with-sources#2-specify-the-source-location), из которого DCR будет извлекать исходные данные.
   * [Определение структуры](/docs/data-clean-room-working-with-sources#3-define-the-source-structure) источника (маркировка полей как метрик, параметров и идентификаторов)
   * [Сохранение источника](/docs/data-clean-room-working-with-sources#4-save-the-source)
@@ -70,7 +70,7 @@ x-zendesk:
 * **Числа:** до 2 символов после десятичного разделителя
 * **Длина строки:** до 256 символов
 * **Ограничение по количеству символов:**
-  * **Для имен полей (заголовки столбцов):** без пробелов или специальных символов
+  * **Для имен полей (заголовков столбцов):** без пробелов и специальных символов
   * **Все прочие данные:** без ограничений (все символы действительны)
 
 </Accordion>
@@ -128,7 +128,7 @@ x-zendesk:
    * Им может быть любое уникальное имя, которое позволит вам идентифицировать этот источник на платформе DCR. Оно не обязательно должно совпадать с именем файла.
    * **Важно!** Убедитесь, что имя этого источника отличается от имен других источников в вашем аккаунте, иначе вы не сможете [сохранить источник](/docs/data-clean-room-working-with-sources#4-save-the-source).
    * Требования к названию источника:
-     * Длина: от 2 до 80 символов
+     * Длина: 2-80 символов.
      * Допустимые символы:
        * буквы `(A–Z, a–z)`
        * цифры `(0-9)`, *не могут быть первым символом имени;*
@@ -146,7 +146,7 @@ x-zendesk:
 
 1. Выберите <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-setting-up-cloud-services#обзор">подключение</Anchor>, в котором будет создан (или уже создан) источник.
    * Если подключения в аккаунте не определены, откроется диалоговое окно **Новое подключение** с предложением создать подключение. Для его создания следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершение-настройки-подключения">этим инструкциям</Anchor>.
-   * Если у вас уже есть подключения, но вы хотите использовать новое, нажмите кнопку ![dcr_new_connection_button.png](https://files.readme.io/ea74c7dd6653a544216addddc5fda2a15126a6a26ba2e3ea0a954c58f4fe479e-13916096900753.png), чтобы открыть диалог **Новое подключение**. Для его создания следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершение-настройки-подключения">этим инструкциям.</Anchor>
+   * Если у вас уже есть подключения, но вы хотите использовать новое, нажмите кнопку ![dcr_new_connection_button.png](https://files.readme.io/ea74c7dd6653a544216addddc5fda2a15126a6a26ba2e3ea0a954c58f4fe479e-13916096900753.png), чтобы открыть диалоговое окно **Новое подключение**. Для его создания следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершение-настройки-подключения">этим инструкциям</Anchor>.
 2. Продолжайте выполнять соответствующие инструкции ниже в зависимости от того, где находятся данные для вашего источника.
 
 <div id="source-locations-in-bigquery" />
@@ -185,11 +185,11 @@ x-zendesk:
 - или -
 
 * Можно загрузить версию-прототип источника прямо из его подключения.
-  * Важно!
-    * Важно!
+  * Если вы выберете этот вариант, потребуется сделать еще один выбор:
+    * Позволить AppsFlyer автоматически создать структуру папки источника; или
     * Создать структуру папки источника вручную
 
-Если AppsFlyer генерирует папки, единственная необходимая дополнительная информация — это имя, которое вы хотите дать **папке источника.** (Это папка верхнего уровня, в которой вы обновляете источник каждый раз, когда хотите использовать его для запуска новой версии отчета). Вы также можете указать, хотите ли вы, чтобы папка источника была создана под родительской папкой, часто называемой **input.**
+Если папки создает AppsFlyer, вам потребуется указать только имя для **папки источника.** (Это папка верхнего уровня, в которой вы обновляете источник каждый раз, когда хотите использовать его для запуска новой версии отчета). Вы также можете указать, хотите ли вы, чтобы папка источника была создана под родительской папкой – часто называемой **input.**
 
 **Чтобы завершить указание расположения источника в облачной корзине, введите имя папки источника.**
 
@@ -215,9 +215,9 @@ x-zendesk:
 
 * [Загрузка исходных полей](/docs/data-clean-room-working-with-sources#загрузка-исходных-полей)
 * [Отнесение каждого поля](/docs/data-clean-room-working-with-sources#определение-категории-полей) (колонки) к одному из следующих типов:
-  * **Identifier (Идентификатор).** Поле, идентифицирующее уникального пользователя приложения (например, CUID, AppsFlyer ID и др.)
+  * **Идентификатор:** Поле, идентифицирующее уникального пользователя приложения (например, CUID, AppsFlyer ID и др.)
     * Основное назначение идентификаторов в контексте DCR — объединение источников данных для сопоставления соответствующих данных уровня пользователя.
-  * **Dimension (Параметр).** Атрибут, по которому вы классифицируете пользователей приложения (например, гео, дата установки, кампания и др.)
+  * **Параметр:** Атрибут, по которому вы классифицируете пользователей приложения (например, гео, дата установки, кампания и др.)
   * **Metric (Метрика).** Числовые данные, собранные по пользователю приложения (например, доход, количество открытий приложения, LTV и др.)
     * Поле данных, отнесенное к категории метрик, может содержать **только числовые значения**.
 
@@ -233,7 +233,7 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Если в выбранной исходной таблице отсутствуют необходимые столбцы [дата и версия](/docs/data-clean-room-working-with-sources#table-columns), вы получите ошибку.
 
@@ -246,12 +246,12 @@ x-zendesk:
 * Можно загрузить макетную версию источника из локального файла.
   * Если вы выбираете эту опцию, AppsFlyer всегда автоматически использует путь папки источника.
 
-ВСЕ ЗАГЛАВНЫЕ
+- или -
 
-* Локальный файл Подключение (автоматическое) Подключение (вручную)
-  * Если вы выбираете эту опцию, есть дополнительный вариант:
+* Можно загрузить версию-прототип источника прямо из его подключения.
+  * Если вы выберете этот вариант, потребуется сделать еще один выбор:
     * Позволить AppsFlyer автоматически создать структуру папки источника; или
-    * Примечание
+    * Создать структуру папки источника вручную
 
 **Чтобы загрузить макетный файл источника, следуйте инструкциям в соответствующей вкладке ниже:**
 
@@ -300,11 +300,11 @@ x-zendesk:
 1. Выберите одно или несколько полей в левой части списка **Доступные поля** и с помощью кнопок в центре экрана распределите их по категориям: [идентификаторы, параметры или метрики](/docs/data-clean-room-working-with-sources#3-define-the-source-structure).
    * Когда категория поля определена, оно отображается в списке соответствующей категории в правой части экрана.
    * Чтобы находить нужные поля в списках, можно использовать строку поиска.
-   * Важно!
+   * Чтобы удалить поле из назначенной ему категории, выберите его в списке этой категории и нажмите **Удалить**. Поле вернется в список **Доступные поля**.
 2. Повторяйте этот процесс, пока не присвоите категории всем полям, которые требуется включить в отчеты DCR.
    * Классифицировать все поля в списке **доступных полей** не требуется. Если же поле будет использоваться в отчете, определять его категорию обязательно.
 3. Если вы редактируете источник до [сохранения источника](/docs/data-clean-room-working-with-sources#4-save-the-source) и хотите использовать поля из отредактированных данных источника, перейдите по ссылке **Перезагрузить поля** в нижней части списка **Доступные поля**.
-   * Обратите внимание, что при перезагрузке источника происходит перезапись имен полей в списке Доступные поля. Все поля, для которых вы ранее определили категории, останутся в списках **Идентификаторы,** **Параметры** или **Метрики**.
+   * Обратите внимание, что при перезагрузке источника происходит перезапись имен полей в списке Доступные поля. Поля, которым вы ранее назначили категории, останутся в списках **Идентификаторы, Параметры** или **Метрики**.
    * Если ранее классифицированного поля нет в повторно загруженных данных источника, оно будет отображаться в списке соответствующей категории со значком ошибки.
 
 > 📘 **Note**
@@ -365,7 +365,7 @@ AppsFlyer постоянно сканирует новые версии файл
 
 <Accordion title="Файлы _SUCCESS">
 
-После загрузки файла источника в папку данных, в папку **версии** должен быть загружен пустой файл с именем `_SUCCESS`. Это сигнализирует AppsFlyer о том, что новый файл доступен для обработки. В большинстве случаев для автоматического генерирования этого файла используется скрипт API.
+После загрузки файла источника в папку данных в папку **version** должен быть загружен пустой файл с именем `_SUCCESS`. Это сигнализирует AppsFlyer о том, что новый файл доступен для обработки. В большинстве случаев для автоматического генерирования этого файла используется скрипт API.
 
 **Важно!** Файл `_SUCCESS` необходимо загрузить в папку **версии** вне папки данных.
 
@@ -438,7 +438,7 @@ AppsFlyer постоянно сканирует новые версии файл
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Не забудьте внести изменения, отражающие новую структуру источника, во все отчеты, в которых он используется:
 >
@@ -461,7 +461,9 @@ AppsFlyer постоянно сканирует новые версии файл
 
 </Accordion>
 
-## Reference(?)
+<div id="reference" />
+
+## Справочная информация
 
 <div id="manually-creating-a-folder-structure" />
 
@@ -518,4 +520,4 @@ AppsFlyer постоянно сканирует новые версии файл
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HPKB2ERNRQG73AFA0X7XEDEF=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 source-format=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPANE0CAXFP9RG5YEH=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPQ787V0PAABP7Q2YY=data-format h_01HPKB2ERPJ5PVQ2QM5XCYZE0D=table-columns h_01HPKB2ERPWZFZN2DSCHWNXKXX=file-format creating-a-source=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPX2T413N3T93YBBZB=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPQMT0NKTE5NN40KG4=1-name-the-source h_01HPKB2ERQWDMYBEPDZY17T9PG=2-specify-the-source-location source-locations-in-bigquery=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery h_01HPKB2ERQ28JQ2CK16RYZ38G6=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery source-locations-in-snowflake=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake h_01HPKB2ERQWFGF8MN8ZYAXWC87=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake source-locations-in-cloud-storage-buckets=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 h_01HPKB2ERQZT3Y6GNZ2WWWM0M7=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 h_01HPKB2ERQ40VTVZA5DGNR907G=3-define-the-source-structure loading-source-fields=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERQTJPGG68FSEBHVVJA=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 categorize-fields=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERSYCFE1EYTCK550VTK=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERS55YGWY3RMRPR02Y4=4-save-the-source uploading-source-files-to-trigger-report-processing=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HPKB2ERSCPAPB6WE3354ECW9=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HPKB2ERSEVBTS3DR2TB6Y1AQ=nested-subfolders-for-each-date-and-version h_01HPKB2ERSJ9KNDK6CEBRQB65C=_success-files h_01HPKB2ERSJKGVE61T6J9HXTCK=example-after-uploading-files working-with-existing-sources=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D0%BC%D0%B5%D1%8E%D1%89%D0%B8%D0%BC%D1%81%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D0%BC%D0%B5%D1%8E%D1%89%D0%B8%D0%BC%D1%81%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERTC48MGS0BM5SDR6XV=editing-the-source-name h_01HPKB2ERTS6DEQX0KP0EQTGSP=editing-the-source-structure h_01HPKB2ERVGJYJ9KW1RGX24CGV=deleting-a-source h_01HPKB2ERV1KK3J8YX918GCF3M=reference h_01HPKB2ERVZ88MJ35JC66YDPAB=manually-creating-a-folder-structure creating-a-dcr-key-folder=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr toplevel-input-folder=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 secondlevel-folder-for-each-data-source=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85" />
+<div data-zendesk-anchors="introduction=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HPKB2ERNRQG73AFA0X7XEDEF=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 source-format=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPANE0CAXFP9RG5YEH=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPQ787V0PAABP7Q2YY=data-format h_01HPKB2ERPJ5PVQ2QM5XCYZE0D=table-columns h_01HPKB2ERPWZFZN2DSCHWNXKXX=file-format creating-a-source=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPX2T413N3T93YBBZB=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPQMT0NKTE5NN40KG4=1-name-the-source h_01HPKB2ERQWDMYBEPDZY17T9PG=2-specify-the-source-location source-locations-in-bigquery=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery h_01HPKB2ERQ28JQ2CK16RYZ38G6=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery source-locations-in-snowflake=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake h_01HPKB2ERQWFGF8MN8ZYAXWC87=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake source-locations-in-cloud-storage-buckets=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 h_01HPKB2ERQZT3Y6GNZ2WWWM0M7=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 h_01HPKB2ERQ40VTVZA5DGNR907G=3-define-the-source-structure loading-source-fields=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERQTJPGG68FSEBHVVJA=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 categorize-fields=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERSYCFE1EYTCK550VTK=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERS55YGWY3RMRPR02Y4=4-save-the-source uploading-source-files-to-trigger-report-processing=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HPKB2ERSCPAPB6WE3354ECW9=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HPKB2ERSEVBTS3DR2TB6Y1AQ=nested-subfolders-for-each-date-and-version h_01HPKB2ERSJ9KNDK6CEBRQB65C=_success-files h_01HPKB2ERSJKGVE61T6J9HXTCK=example-after-uploading-files working-with-existing-sources=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D0%BC%D0%B5%D1%8E%D1%89%D0%B8%D0%BC%D1%81%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D0%BC%D0%B5%D1%8E%D1%89%D0%B8%D0%BC%D1%81%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERTC48MGS0BM5SDR6XV=editing-the-source-name h_01HPKB2ERTS6DEQX0KP0EQTGSP=editing-the-source-structure h_01HPKB2ERVGJYJ9KW1RGX24CGV=deleting-a-source reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HPKB2ERV1KK3J8YX918GCF3M=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HPKB2ERVZ88MJ35JC66YDPAB=manually-creating-a-folder-structure creating-a-dcr-key-folder=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr toplevel-input-folder=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 secondlevel-folder-for-each-data-source=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85" />

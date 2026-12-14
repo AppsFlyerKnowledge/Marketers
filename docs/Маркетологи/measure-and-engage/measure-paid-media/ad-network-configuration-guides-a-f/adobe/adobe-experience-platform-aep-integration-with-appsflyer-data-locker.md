@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2023-03-19T06:54:23Z'
-  edited_at: '2026-10-19T14:20:37Z'
+  edited_at: '2026-12-10T14:16:05Z'
   id: 13856826626321
   locale: ru
   section: Adobe
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Интеграция Data Locker—AEP позволяет использовать данные AppsFlyer в Adobe Experience Platform. В интеграции используется готовый компонент (OOTB) на базе платформы данных о клиентах в реальном времени (RTCDP). Чтобы загрузить данные AppsFlyer в Adobe Experience Platform (AEP), клиенты должны сначала настроить подключение бакета Data Locker (GCS и AWS), а затем настроить AEP для загрузки данных из бакета в существующий или новый набор данных.
 
@@ -58,17 +58,17 @@ x-zendesk:
       * Формат данных — Delimited.
       * Разделитель — ",".
       * Тип сжатия — Gzip.
-   3. Создайте информативное название для эксперимента, затем нажмите **Далее**.
+   3. Нажмите **Далее**.
    4. В разделе **Dataflow details** укажите сведения о наборе данных и потоке данных.
-   5. Создайте информативное название для эксперимента, затем нажмите **Далее**.
+   5. Нажмите **Далее**.
    6. В разделе **Scheduling** установите частоту 60 минут.
    7. Повторите эти действия для каждого нужного отчета Data Locker.
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/adobe-launch-sdk-extension?query=adobe">Расширение для SDK Adobe Launch</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/adobe-air-plugin?query=adobe">Плагин Adobe Air</Anchor>
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HDNYXDFCQQBNBB6ZQQTJS189=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 setting-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01HDNYXDFCEVVDS5RANQMP6K3G=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01HDNZ1AS5YTK6N26PD7S7C0XF=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HDNYXDFCQQBNBB6ZQQTJS189=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 setting-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01HDNYXDFCEVVDS5RANQMP6K3G=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01HDNZ1AS5YTK6N26PD7S7C0XF=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

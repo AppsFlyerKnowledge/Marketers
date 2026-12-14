@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-28T12:35:57Z'
-  edited_at: '2026-08-28T00:13:23Z'
+  edited_at: '2026-12-10T14:06:02Z'
   id: 360019794378
   locale: ru
   section: In-app events
@@ -44,7 +44,7 @@ x-zendesk:
 > * По каждому рекомендуемому в этой статье событию доступны <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=online_education&view=code">примеры кода</Anchor> для разработчиков iOS, Android и Unity.
 > * Подробные инструкции для разработчиков доступны в <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**хабе AppsFlyer для разработчиков**</Anchor>.
 >
-> Дополнительные сведения о регистрации внутренних событий см. в <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview">Руководстве по внутренним событиям приложения</Anchor>.
+> Дополнительные сведения о регистрации внутренних событий см. в <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview">Руководстве по насыщенным внутренним событиям</Anchor>.
 
 <Image align="center" alt="Flowchart_for_recommended_events_online_education_app_user_journey" src="https://files.readme.io/a913f14a20a52d7d70a96be7601fd264650f790337ceb83b9c53fd0006afc8e1-360020170478.png" />
 
@@ -56,7 +56,7 @@ x-zendesk:
 
 <div id="login-af_login" />
 
-<Accordion title="Вход в систему (af_login)">
+<Accordion title="Авторизация (af_login)">
 
 **Цель**
 
@@ -74,7 +74,7 @@ x-zendesk:
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="Завершить регистрацию (af_complete_registration)">
+<Accordion title="Завершение регистрации (af_complete_registration)">
 
 **Цель**
 
@@ -86,9 +86,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| af\_метод\_регистрации | Тип метода регистрации | email, facebook |
+| af\_метод\_регистрации | Тип способа регистрации | email, facebook |
 
 </Accordion>
 
@@ -111,7 +111,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_success | Прошел ли пользователь туториал | Да |
 | af\_tutorial\_id | Идентификатор задания | 3 |
@@ -131,7 +131,7 @@ x-zendesk:
 * Определить, какие предложения наиболее популярны среди пользователей
 * Настроить перекрестные ссылки между кампаниями и приобретенными товарами, чтобы оптимизировать таргетинг
 
-Чтобы зарегистрировать и валидировать это событие, см. в разделе <Anchor target="_blank" href="/marketers/ru/docs/purchase-and-subscription-validation-overview">Валидация покупки и подписки</Anchor>.
+Чтобы зафиксировать и подтвердить это событие, см. <Anchor target="_blank" href="/marketers/ru/docs/purchase-and-subscription-validation-overview">Валидация покупки и подписки</Anchor>.
 
 **Триггер**
 
@@ -139,12 +139,12 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Ожидаемый доход от покупки | 250.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ожидаемый доход от покупки | 250.99 |
 | af\_currency | Код валюты | USD (доллар США) |
 | af\_content\_id | идентификатор товара | 001, 092 |
-| идентификатор\_заказа | Идентификатор заказа | 9277 |
+| идентификатор\_транзакции | Идентификатор заказа | 9277 |
 | af\_receipt\_id | Идентификатор чека | 9277 |
 
 </Accordion>
@@ -169,7 +169,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | course\_name | Название курса | алгебра |
 | exercise\_name | Название упражнения | 2 |
@@ -190,7 +190,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | course\_name | Название курса | алгебра |
 | course\_completed | Пройден ли курс | Да |
@@ -211,7 +211,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | course\_name | Название курса | алгебра |
 | certificate\_received | Был ли выдан сертификат | Да |

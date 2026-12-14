@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-05-02T10:50:43Z'
-  edited_at: '2026-10-19T14:18:32Z'
+  edited_at: '2026-12-10T14:14:00Z'
   id: 14988397864593
   locale: ru
   section: Promoting Console apps
@@ -25,7 +25,7 @@ x-zendesk:
 
 ## Об атрибуции для Nintendo Switch
 
-Приложения, работающие на Nintendo Switch, могут интегрироваться с AppsFlyer через S2S API, чтобы получать данные атрибуции и измерения эффективности о том, какие источники и кампании приводят к открытию приложения и событиям в приложении. Маркетологи полагаются на эти данные для измерения и оптимизации маркетинговой деятельности.
+Приложения, работающие на Nintendo Switch, могут интегрироваться с AppsFlyer через S2S API, чтобы получать данные атрибуции и измерения эффективности, показывающие, какие источники и кампании приводят к открытию приложения и событиям в приложении. Маркетологи полагаются на эти данные для измерения и оптимизации маркетинговой деятельности.
 
 <div id="example-attribution-flow" />
 
@@ -51,13 +51,13 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        Выручка
+        Задача
       </th>
       <th>
         Действия
       </th>
       <th>
-        Кто участвует
+        Кто задействован
       </th>
     </tr>
   </thead>
@@ -68,7 +68,7 @@ x-zendesk:
         Настройка приложения
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте приложение Nintendo Switch в AppsFlyer</Anchor>
       </td>
@@ -85,19 +85,19 @@ x-zendesk:
 
         * Первое открытие
         * События в приложении
-        * Sessions (Сеансы)
+        * Сеансы
 
-        **Внимание**:
+        **Примечание**:
 
         * О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.
         * Для параметра `device_ids` выберите тип `custom`.
           * Сгенерированный идентификатор `custom` для <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">первых открытий</Anchor> должен совпадать с идентификатором <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">событий в приложении</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">сеансов</Anchor>.
-          * Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer.
+          * Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer. .
 
         Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor>
       </td>
       <td>
-        Разработчик приложения
+        Разработчик приложений
       </td>
     </tr>
     <tr>
@@ -111,7 +111,7 @@ x-zendesk:
 
         <Anchor target="_blank" href="/marketers/ru/docs/cross-platform-landing-pages-with-smart-script">Узнайте, как создать кросс-платформенную целевую страницу</Anchor>
 
-        **Внимание**:
+        **Примечание**:
 
         Для Nintendo Switch необходимы следующие параметры:
 
@@ -127,12 +127,12 @@ x-zendesk:
           ```
 
           где **app-id** — ваш уникальный идентификатор приложения.
-        * **медиа-источник**
+        * **media\_source**
 
         Следующие параметры не являются обязательными, но рекомендуются:
 
-        * **campaign (кампания)**
-        * **ad (объявление)**
+        * **campaign**
+        * **ad**
         * **ad\_set (группа объявлений)**
         * **storefront\_redirect\_url**  
           Полный URL-адрес витрины Nintendo Switch для вашего приложения, включая ваш **nintendo\_app\_id**.  
@@ -175,11 +175,11 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Специфика |
+| Характеристика | Примечания |
 | --- | --- |
-| Обязательный | В настоящее время не поддерживается |
+| Ретаргетинг | В настоящее время не поддерживается |
 | Данные о затратах | Данные о расходах должны быть отправлены через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Ad Spend Ingestion</Anchor> с использованием метода отправки файла для загрузки по электронной почте. |
 
 </Accordion>

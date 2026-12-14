@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-01-28T10:06:24Z'
-  edited_at: '2026-10-19T14:08:03Z'
+  edited_at: '2026-12-10T14:03:21Z'
   id: 360000833437
   locale: ru
   section: 3rd-party platforms
@@ -30,7 +30,7 @@ Batch помогает рекламодателям максимально по�
 >
 > **Важно!**
 >
-> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнёру, независимо от настроек отправки постбэков.
 
 <div id="integrating-batch-and-appsflyer" />
 
@@ -45,11 +45,11 @@ Batch помогает рекламодателям максимально по�
 Важно, чтобы вы указали реальный идентификатор пользователя клиента, а не значение-заполнитель. Реальный Customer User ID — это идентификатор пользователя, который вы используете для идентификации своих клиентов в собственных системах.
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 #### Batch
 
-Задайте Customer User ID в Batch SDK.
+Задайте идентификатор Customer User ID в SDK Batch.
 
 ```java
 Batch.User.editor()
@@ -57,9 +57,9 @@ Batch.User.editor()
     .save();
 ```
 
-#### AppsFlyer:
+#### AppsFlyer
 
-Задайте Customer User ID в AppsFlyer SDK.
+Задайте Customer User ID в SDK AppsFlyer.
 
 ```java
 AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
@@ -67,7 +67,7 @@ AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 <Tabs>
 <Tab title="Objective C">
@@ -82,7 +82,7 @@ BatchUserDataEditor *editor = [BatchUser editor];
 [editor save];
 ```
 
-#### AppsFlyer:
+#### AppsFlyer
 
 Задайте Customer User ID в SDK AppsFlyer.
 
@@ -96,7 +96,7 @@ BatchUserDataEditor *editor = [BatchUser editor];
 
 #### Batch
 
-Задайте Customer User ID в SDK Batch.
+Задайте идентификатор Customer User ID в SDK Batch.
 
 ```swift
 let editor = BatchUser.editor()
@@ -104,7 +104,7 @@ editor.setIdentifier("user@example.com")
 editor.save()
 ```
 
-#### AppsFlyer:
+#### AppsFlyer
 
 Задайте Customer User ID в SDK AppsFlyer.
 
@@ -122,15 +122,16 @@ AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
 
 ### Настройка Batch
 
-**Необходимые условия.** Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт.
+**Необходимые условия.** Если у вас нет аккаунта, перед настройкой интеграции обратитесь к партнеру и откройте у него аккаунт.
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите**Сотрудничество** > **Маркетплейс партнеров**.  
-   **Чтобы изменить**: В боковом меню AppsFlyer выберите **Сотрудничество** > **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс партнёров** .  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции** .)
 2. Выберите соответствующее приложение.
 3. Нажмите **Настроить интеграцию**.
-4. При **первом заходе** сюда включите **Активацию партнера**, чтобы настройка параметров на вкладке интеграции стала возможной. Переключатель должен оставаться во включенном положении все время, которое вы работаете с Medialyzer. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции.   
+   Примечание: переключатель **должен оставаться включённым (активным), пока вы работаете с этим партнером**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
 5. Завершите настройку, используя соответствующие вкладки, как описано ниже.
 
 Для конфигурации Batch требуется только вкладка **Интеграция**. Остальные четыре вкладки неактивны, так как они не требуются для этой интеграции.
@@ -180,7 +181,7 @@ AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
 
 <Accordion title="Вкладка «Стоимость»">
 
-Данные о расходах не поддерживаются при интеграции с этим партнёром.
+Данные о расходах не поддерживаются при интеграции с этим партнером.
 
 </Accordion>
 
@@ -188,7 +189,7 @@ AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
 
 <Accordion title="Вкладка «Доходы от рекламы»">
 
-Доход от рекламы не поддерживается при интеграции с этим партнёром.
+Доход от рекламы не поддерживается при интеграции с этим партнером.
 
 </Accordion>
 

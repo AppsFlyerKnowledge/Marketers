@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-07-05T07:20:10Z'
-  edited_at: '2026-09-24T00:11:10Z'
+  edited_at: '2026-12-10T14:16:03Z'
   id: 115003326706
   locale: ru
   section: Adobe
@@ -42,7 +42,7 @@ x-zendesk:
 ### Необходимые условия:
 
 * Настройка <Anchor target="_blank" href="https://developer.adobe.com/client-sdks/documentation/">документации мобильного SDK для Adobe Experience Platform</Anchor>
-* Сервис <Anchor target="_blank" href="https://experienceleague.adobe.com/en/docs/id-service/using/home">Marketing Cloud Visitor ID</Anchor> или Experience cloud ID
+* <Anchor target="_blank" href="https://experienceleague.adobe.com/en/docs/id-service/using/home">Marketing Cloud Visitor ID</Anchor> или служба ID Experience Cloud
 * Три eVar в каждом пакете отчетов, которые можно использовать только для этой интеграции
 
 <div id="step-1-share-adobe-experience-cloud-id-ecid-marketing-cloud-id-or-visitor-id-with-appsflyer" />
@@ -52,7 +52,7 @@ x-zendesk:
 Чтобы извлечь идентификатор Adobe Experience Cloud и передать его:
 
 1. <Anchor target="_blank" href="https://experienceleague.adobe.com/en/docs/id-service/using/id-service-api/methods/getmcvid">Обновите приложение и извлеките идентификатор посетителя Marketing Cloud</Anchor> с помощью метода SDK Adobe сразу после инициализации SDK Adobe.
-2. Используйте один из следующих методов SDK AppsFlyer для настройки идентификатора посетителя Adobe Marketing Cloud:
+2. Используйте один из следующих методов SDK AppsFlyer, чтобы задать идентификатор посетителя Adobe Marketing Cloud:
 
 <div id="setadditionaldata" />
 
@@ -151,14 +151,14 @@ let customerUserID = AppsFlyerLib.shared().customerUserID
 
 **Предварительные условия:** Перед настройкой интеграции не забудьте [передать идентификатор посетителя Adobe Marketing Cloud в SDK AppsFlyer](/docs/adobe-analytics-integration-with-appsflyer#шаг-1-передайте-идентификатор-adobe-experience-cloud-ecid-идентификатор-marketing-cloud-или-идентификатор-посетителя-в-appsflyer).
 
-**Для активации или изменения интеграции:**
+**Для активации или редактирования интеграции:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите**Сотрудничество** >**Маркетплейс партнеров**.  
-   **Чтобы изменить:** В AppsFlyer в боковом меню выберите **Сотрудничество** > **Активные интеграции**.
+1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество** > **Интеграции партнеров > вкладка Marketplace**.  
+   **Чтобы изменить**: В AppsFlyer в боковом меню выберите **Сотрудничество** > **Интеграции партнеров > вкладка активных интеграций**.
 2. Найдите и выберите **Adobe Analytics**.
-3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настройки интеграции.
-4. На вкладке **Интеграция** выберите приложение для интеграции и включите **Активировать партнера** .  
-   **Примечание: Переключатель должен быть включен <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активирован)</Anchor> на всё время работы с партнером.**
+3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настройки интеграции.
+4. На вкладке **Интеграция** выберите приложение для интеграции и включите переключатель **Активировать партнера** .  
+   **Примечание:** Переключатель должен оставаться включенным <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активированным)</Anchor> на протяжении всего времени работы с партнером.
 5. Настройте постбэки по умолчанию, отправляемые в Adobe Analytics. AppsFlyer может отправлять автоматические постбэки как для установок, так и для повторных вовлечений (включая повторные атрибуции). Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#default-postbacks">постбэках по умолчанию</Anchor>.
 6. Из **SDK Adobe Analytics** как часть файла **ADBMobileConfig.XML** скопируйте **Report\_Suite\_ID** (выделено синим цветом) и **Adobe\_Analytic\_server\_URL** (выделено зеленым цветом) и вставьте их в соответствующие поля на странице интеграции Adobe Analytics в AppsFlyer.
 
@@ -170,12 +170,12 @@ let customerUserID = AppsFlyerLib.shared().customerUserID
 * Идентификатор Adobe ID (MCVID)
 * Идентификатор пакета отчетов и URL-адрес сервера
 * Идентификатор устройства клиента
-* Источник медиа
+* Медиаисточник
 * Название кампании
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > В соответствии с условиями предоставления услуг как Meta Ads, так и X Ads AppsFlyer запрещено передавать третьим лицам данные на уровне пользователя. Это означает, что установки Meta Ads и X Ads отправляются как органические.
 

@@ -9,7 +9,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-23T06:43:55Z'
-  edited_at: '2026-10-19T14:41:31Z'
+  edited_at: '2026-12-10T14:36:36Z'
   id: 51170889016977
   locale: ru
   section: Email service providers
@@ -30,7 +30,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 Настройте интеграцию Adobe ESP с AppsFlyer, чтобы обеспечить бесшовный и безопасный диплинкинг в ваших кампаниях в электронной почте для оптимальной вовлеченности мобильных пользователей и оптимального коэффициента конверсии.
 
-Решение для интеграции AppsFlyer с ESP — это премиум-функция. Если вы хотите узнать больше или начать работу, свяжитесь с нами по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
+Решение для интеграции ESP в AppsFlyer — это премиум-функция. Если вы хотите узнать больше или начать работу, свяжитесь с нами по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
 
 <div id="set-up-the-integration" />
 
@@ -49,31 +49,31 @@ AppsFlyer решает эту проблему с помощью решения 
 
 **Чтобы настроить интеграцию, выполните следующие действия:**
 
-<Accordion title="1. Создайте домен отслеживания кликов на своей платформе ESP (задача для IT/системного администратора)">
+<Accordion title="Шаг 1. Создайте домен отслеживания кликов на своей платформе ESP (задача для IT/системного администратора)">
 
 Домен отслеживания кликов (CTD) – это доменная часть URL, которая появляется в электронных сообщениях.   
-Он состоит из субдомена и вашего основного домена, например mail.yourbrand.com. Разные ESP могут называть это брендингом ссылок, доменом отслеживания, доменом кликов, перезаписью ссылок, отслеживанием кликов, или «white label».
+Он состоит из субдомена и вашего основного домена, например mail.yourbrand.com. Разные ESP могут называть это брендингом ссылок, доменом отслеживания, доменом кликов, перезаписью ссылок, отслеживанием кликов или «white label».
 
 **Создание нового CTD обязательно**, даже если вы уже используете существующий. Это гарантирует отсутствие влияния на трафик текущих активных email-кампаний.
 
 <div id="notes" />
 
-> 📘 **Внимание**
+> 📘 **Примечания**
 >
 > * SSL-сертификат будет обработан AppsFlyer (на Шаге 3).
 > * На этом этапе ссылки в электронных письмах, вероятно, не будут защищены, что означает, что префиксом URL будет HTTP, а не HTTPS. Это будет решено на [шаге 5.](#h_01JMYDQGPF3B9GNH0RY27JW3E4)).
 
 </Accordion>
 
-<Accordion title="2. Используйте шаблон OneLink для вашей email-кампании">
+<Accordion title="Шаг 2. Используйте шаблон OneLink для вашей email-кампании">
 
-Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблон OneLink</Anchor> и настройте ссылки Universal Links/App Links в разделе «**Когда приложение установлено**». Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
+Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблон OneLink</Anchor> и настройте Universal Links/App Links в разделе «Когда приложение установлено». Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
 
 *Если у вас уже есть существующий настроенный шаблон OneLink, который активирует ссылки Universal Links/App Links, вы можете использовать его.
 
 </Accordion>
 
-<Accordion title="3. Настройте интеграцию вашего ESP в AppsFlyer">
+<Accordion title="Шаг 3. Настройте интеграцию вашего ESP в AppsFlyer">
 
 Теперь пришло время настроить интеграцию вашего ESP в AppsFlyer. Обратите внимание, что этот и следующий шаги («[шаг 4. Настройте приложение](#h_01J3W0Z1613XPYM75GH65R793W)») могут выполняться одновременно.
 
@@ -98,7 +98,7 @@ AppsFlyer решает эту проблему с помощью решения 
 * Домен отслеживания кликов, который вы создали на Шаге 1.
 * Конечная точка ESP.
 
-Создайте информативное название для эксперимента, затем нажмите **Далее**.
+Нажмите **Далее**.
 
 5. Введите свой домен отслеживания кликов и конечную точку ESP, затем нажмите **Проверить соединение**. Это нужно для проверки того, что домен отслеживания кликов указывает на введённую вами конечную точку.
 
@@ -125,7 +125,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 </Accordion>
 
-<Accordion title="Шаг 6. Настройте ссылку для отказа от подписки">
+<Accordion title="Шаг 4. Настройте ссылку для отказа от подписки">
 
 **При использовании ссылки Adobe для отказа от подписки выполните следующие действия:**
 
@@ -140,7 +140,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 </Accordion>
 
-<Accordion title="5. Настройте ссылку OneLink для своей email-кампании в AppsFlyer">
+<Accordion title="Шаг 5. Настройте ссылку OneLink для своей email-кампании в AppsFlyer">
 
 Попросите своего разработчика реализовать следующие настройки в вашем приложении:
 
@@ -150,7 +150,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 <div id="configure-your-app-to-support-associated-domains" />
 
-#### **[Настройка приложения для поддержки связанных доменов](#настройка-приложения-для-поддержки-связанных-доменов).**
+#### **Настройка приложения для поддержки связанных доменов**
 
 AppsFlyer размещает файлы ассоциации приложения, чтобы активировать <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#universal-links-универсальные-ссылки">Universal Links (iOS)</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#android-app-link">App Links (Android)</Anchor>.
 
@@ -163,8 +163,8 @@ AppsFlyer размещает файлы ассоциации приложени�
 **Примечание^** Домен отслеживания кликов должен быть добавлен к текущим доменам, уже определённым в связанных доменах.
 
 **Для Android**  
-**Необходимое условие:** Версия SDK от **v6.12.5**  
-Настройте ваше приложение для активации перенаправления по ссылкам App Link для Android из сообщения электронной почты в своё приложение. Подробнее о настройке <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#android-app-link">App links</Anchor> для Android.  
+**Необходимое условие:** SDK версии <Anchor target="_blank" href="https://mvnrepository.com/artifact/com.appsflyer/af-android-sdk">v6.12.5</Anchor>  
+Настройте приложение, чтобы включить Android App Linking из сообщения электронной почты в приложение. Подробнее о настройке <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#android-app-link">App links</Anchor> для Android.  
 **Примечание^** Домен отслеживания кликов должен быть добавлен к текущим доменам, уже определённым в файле манифеста приложения (AndroidManifest.xml).
 
 <div id="h_01J3WS4QWMRT8KSW6J3QHXM9TQ" />
@@ -247,20 +247,20 @@ AppsFlyer размещает файлы ассоциации приложени�
 
 ## Часто задаваемые вопросы
 
-<Accordion title="Нужно ли на каком-либо этапе создавать SSL-сертификат?">
+<Accordion title="Нужно ли мне в какой-либо момент создавать SSL-сертификат?">
 
 Нет, AppsFlyer создает SSL-сертификат для вас.
 
 </Accordion>
 
-<Accordion title="Если у меня настроены интеграция ESP в AppsFlyer и SDK для базового диплинкинга OneLink, нужно ли добавлять и домен OneLink, и домен отслеживания кликов ESP в Associated Domains iOS?">
+<Accordion title="Если у меня настроены интеграция ESP AppsFlyer и SDK для базового диплинкинга OneLink, нужно ли добавлять и домен OneLink, и домен отслеживания кликов ESP в iOS Associated Domains?">
 
-* Да При настройке универсальных ссылок/App Links ESP и OneLink для диплинкинга необходимо зарегистрировать оба домена в entitlement Associated Domains вашего приложения:
-  * **Домен OneLink** — обязателен для стандартного диплинкинга с AppsFlyer.
-  * **Домен отслеживания кликов ESP** — обязателен, чтобы ссылки из электронной почты, работающие через ваш ESP (например, Braze, Emarsys), распознавались и корректно обрабатывались для диплинкинга.
+* Да. При настройке универсальных ссылок/App Links ESP и OneLink для диплинкинга необходимо зарегистрировать оба домена в entitlement Associated Domains вашего приложения:
+  * **Домен OneLink** — требуется для стандартного диплинкинга с AppsFlyer.
+  * **Домен отслеживания кликов ESP** — требуется, чтобы ссылки в электронных письмах, отправленных вашим ESP (например, Braze, Emarsys), распознавались и корректно обрабатывались диплинкингом.
 * **Кто размещает файл AASA для домена отслеживания кликов?**  
-  В этой конфигурации AppsFlyer размещает файл AASA для домена отслеживания кликов, используемого в ссылках из электронной почты ESP. Вам нужно только добавить этот домен в связанные домены вашего приложения, и вам не придется самостоятельно управлять размещением AASA.
+  В этой конфигурации AppsFlyer размещает файл AASA для домена отслеживания кликов, используемого в ссылках в электронных письмах ESP. Вам нужно только добавить этот домен в связанные домены вашего приложения, и вам не придется самостоятельно управлять размещением AASA.
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-adobe-esp-%D1%81-appsflyer h_01J3JHJCCASM6E5QYJB5VHQ8HK=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-adobe-esp-%D1%81-appsflyer set-up-your-esp-integration-with-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J3JHFRGA6BTMWSK7EEEVGS6T=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01J3JJ74GYF5AJT9R2P2CXDXE1=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01JMYJG3CTGE9Y3SBFAECV326G=%D0%B2%D0%BD%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D0%B5 configure-your-app-to-support-associated-domains=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01J3W8XR5QS227XNCD453RWYZ9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 configure-your-app-to-support-deep-linking=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 h_01J3W8Y7FMSWPG7MFF6FMSXFM3=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 configure-your-app-to-handle-weblinks-and-application-links=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B8-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3W8ZMHSXQGJPQEVR62Q28X9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B8-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01K3R6V0K31816PVY95X5WZC4C=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-adobe-esp-%D1%81-appsflyer h_01J3JHJCCASM6E5QYJB5VHQ8HK=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-adobe-esp-%D1%81-appsflyer set-up-your-esp-integration-with-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J3JHFRGA6BTMWSK7EEEVGS6T=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01J3JJ74GYF5AJT9R2P2CXDXE1=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01JMYJG3CTGE9Y3SBFAECV326G=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F configure-your-app-to-support-associated-domains=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01J3W8XR5QS227XNCD453RWYZ9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 configure-your-app-to-support-deep-linking=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 h_01J3W8Y7FMSWPG7MFF6FMSXFM3=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 configure-your-app-to-handle-weblinks-and-application-links=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B8-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3W8ZMHSXQGJPQEVR62Q28X9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%B2%D0%B5%D0%B1-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B8-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01K3R6V0K31816PVY95X5WZC4C=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B" />

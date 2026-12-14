@@ -12,18 +12,18 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-06T15:26:00Z'
-  edited_at: '2026-09-29T00:05:51Z'
+  edited_at: '2026-12-10T14:04:45Z'
   id: 25707682812561
   locale: ru
   section: Google Analytics
   section_id: 6551226043793
   url: https://support.appsflyer.com/hc/ru/articles/25707682812561
 ---
-> **At a glance:** **Краткий обзор:** Интеграция AppsFlyer с Google Аналитикой (GA4) позволяет рекламодателям отправлять данные атрибуции и выбранные события в приложении из AppsFlyer в GA4. Эта интеграция работает с приложениями на iOS и Android, в которых уже реализован [SDK Google Аналитика для Firebase](https://firebase.google.com/docs/analytics).
+> **At a glance:** Интеграция AppsFlyer с Google Аналитикой (GA4) позволяет рекламодателям отправлять данные атрибуции и выбранные события в приложении из AppsFlyer в GA4. Эта интеграция работает с приложениями на iOS и Android, в которых уже реализован [SDK Google Аналитика для Firebase](https://firebase.google.com/docs/analytics).
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Эта интеграция работает с приложениями iOS и Android, в которых уже [реализован SDK Google Analytics для Firebase](https://firebase.google.com/docs/analytics). Для успешной интеграции SDK AppsFlyer должен собирать значение `app_instance_id` из SDK Firebase. См. инструкцию о том, [как извлечь идентификатор экземпляра приложения из SDK Firebase](#5-retrieve-app-instance-id-in-appsflyer-sdk).
 
@@ -31,8 +31,8 @@ x-zendesk:
 
 ## Как это работает?
 
-* **Когда** **происходит** **новая установка**, AppsFlyer отправляет в GA4 детали точки касания – медиаисточник, название кампании и идентификатор кампании. Также отправляется `app_instance_id` от SDK Firebase, чтобы обеспечить запись точки касания в GA4 для этого пользователя.
-* **Когда** **происходит внутреннее событие приложения**, GA4 будет атрибутировать событие к последней точке касания.
+* При новой установке AppsFlyer отправляет в GA4 сведения о точке касания — медиаисточник, название и идентификатор кампании. Также отправляется `app_instance_id` от SDK Firebase, чтобы обеспечить запись точки касания в GA4 для этого пользователя.
+* Когда происходит событие в приложении, GA4 атрибутирует событие последней точке касания.
 
 <div id="set-up-google-analytics-ga4-integration" />
 
@@ -46,12 +46,13 @@ x-zendesk:
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество**> **Маркетплейс партнёров.Чтобы изменить**: В AppsFlyer в боковом меню выберите **Сотрудничество**> **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс партнёров** .  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции** .)
 2. Выберите соответствующее приложение.
 3. Найдите **Google Аналитику (GA4)** и выберите её.
-4. При **первом посещении** здесь нужно включить переключатель ***Активировать партнера***, чтобы настроить параметры интеграции.   
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции.   
    Примечание: переключатель **должен оставаться включенным (активным), пока вы работаете с Google Analytics (GA4)**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
-5. Завершите настройку, используя соответствующие вкладки, как описано в следующем разделе.
+5. Завершите настройку, используя соответствующие вкладки, как описано ниже.
 
 Конфигурация Google Аналитики включает в себя только вкладку **Интеграция**.
 
@@ -67,7 +68,7 @@ x-zendesk:
 
    **Примечание:** статус этого переключателя должен быть <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(activated)/(включён)</Anchor> всё время, пока вы работаете с этим партнёром.
 
-   Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активации/деактивации партнеров</Anchor>.
+   Дополнительная информация по активации партнеров доступна <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">здесь</Anchor>.
 2. В **идентификаторе приложения Firebase** введите идентификатор приложения Firebase. Чтобы узнать, как найти идентификатор приложения Firebase, см. <Anchor target="_blank" href="https://firebase.google.com/support/faq#find-app-id">документацию Firebase</Anchor>.
 3. В строке **API Secret** введите API Secret (API секрет) для аутентификации постбэков в Google Аналитике. API Secret генерируется через пользовательский интерфейс Google Аналитики. Чтобы просмотреть, отредактировать или создать API секрет, следуйте инструкциям в <Anchor target="_blank" href="https://support.google.com/analytics/answer/9814495?sjid=5179426966283787649-EU">документации Google</Anchor>. **Когда вас попросят выбрать поток веб-данных, выберите поток данных для Android или iOS.**
 4. Включите **Идентификатор пользователя клиента**, чтобы отправлять идентификатор пользователя клиента (CUID) вместо рекламного идентификатора (IDFA).
@@ -75,7 +76,7 @@ x-zendesk:
 
 > 📘 **Note**
 >
-> **Примечание:**
+> **Примечание**
 >
 > Постбэк установки включает только детали точки касания (медиаисточник, название кампании и идентификатор кампании).
 
@@ -87,13 +88,13 @@ AppsFlyer может отправлять автоматические пост�
 
 </Accordion>
 
-<Accordion title="4. Постбэки по внутренним событиям приложений.">
+<Accordion title="4. Настройка постбэков по внутренним событиям приложений">
 
 На вкладке **Интеграция** сопоставьте события в приложении AppsFlyer с событиями Google Аналитики (GA4), отправляемыми через постбэки.
 
 > 📘 **Note**
 >
-> **Примечание:**
+> **Примечание**
 >
 > * Постбэки для мобильных событий в приложении, отправленные через S2S, не поддерживаются.
 > * GA4 не удаляет дубликаты событий, отправленных из SDK Firebase и AppsFlyer. Поэтому мы рекомендуем настраивать постбэки внутренних событий приложений только для событий, которые уже не отправляются в GA4 через SDK Firebase.
@@ -104,11 +105,11 @@ AppsFlyer может отправлять автоматические пост�
 | Название параметра | Описание |
 | --- | --- |
 | **AppsFlyer event (Событие AppsFlyer)** | Название события, полученное от SDK AppsFlyer, интегрированного в ваше приложение.<br /><br />**Совет**: Не нашли здесь нужное событие?<ul><li>Убедитесь, что событие активировано на устройстве с неорганической установкой, и повторите поиск.</li><li>Введите его в поле **Событие AppsFlyer** и нажмите **Добавить другое**.</li></ul>Подробнее о сопоставлении пользовательских событий читайте <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#пользовательские-события">здесь</Anchor>. |
-| **сопоставлено с партнерским событием** | Уникальное имя или идентификатор каждого события, определённого на стороне партнёра. Возможны следующие настройки сопоставления:<ul><li>**Текстовое поле:** Получите соответствующий идентификатор события от партнера.</li><li>**Раскрывающийся список:** Выберите наиболее подходящее предопределённое событие AppsFlyer.</li><li>**Как есть**: События отправляются в исходном виде, без сопоставления названий.</li></ul> |
-| **для пользователей от** | Выберите вариант отправки для события:<ul><li>**Все медиа-источники и органический трафик**: постбэки отправляются по событиям, атрибутированным любому партнеру, а также по органическим событиям.</li></ul> |
-| **Включая** | <ul><li>**Нет данных (по умолчанию)**: отправляет только само событие без значения.</li><li>**Ценности и выручка**: Отправьте все параметры события, **включая** ценность, значение выручки (если оно присутствует в событии).</li><li>**Ценности, значения без выручки**: Отправляются все параметры, **за исключением** значения выручки.</li></ul> |
+| **mapped to partner event (сопоставлено с событием партнера)** | Уникальное имя или идентификатор каждого события, определенные партнером. Возможны следующие настройки сопоставления:<ul><li>**Текстовое поле**. Введите в него соответствующий идентификатор события, полученный от партнера.</li><li>**Раскрывающийся список**. Выберите наиболее подходящее предопределенное событие AppsFlyer.</li><li>**Как есть**. События отправляются в исходном виде, без сопоставления названий.</li></ul> |
+| **for users from (для пользователей от)** | Выберите вариант отправки для события:<ul><li>**Все медиаисточники, включая органический трафик**: отправляйте постбэки по событиям, атрибутированным любому партнеру, а также по органическим событиям.</li></ul> |
+| **Включая** | <ul><li>**Нет данных (по умолчанию)**: отправляется только само событие без каких-либо значений.</li><li>**Значения и выручка**: отправляются все параметры события, **включая** значение выручки (если оно есть в событии).</li><li>**Значения без выручки**: отправляются все параметры, **кроме** значения выручки.</li></ul> |
 
-3. [Необязательно] Нажмите на значок (<Image alt="condition-2.png" src="https://files.readme.io/959329be2b1286507b5c87b033785e91ab135592ae37cf3200539400832490c0-25709762755857.png" width="19px" />) **Добавить условие**, чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
+3. [Необязательно] Нажмите значок **Добавить условие** (<Image alt="condition-2.png" src="https://files.readme.io/959329be2b1286507b5c87b033785e91ab135592ae37cf3200539400832490c0-25709762755857.png" width="19px" />), чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
 4. Нажмите **Сохранить интеграцию**.
 5. Отправьте сопоставление постбэка события.
 
@@ -123,7 +124,7 @@ AppsFlyer может отправлять автоматические пост�
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Не используйте [зарезервированные события Google](#зарезервированные-названия-событий-google) в качестве названий для пользовательских событий Google Аналитики.
 
@@ -131,9 +132,9 @@ AppsFlyer может отправлять автоматические пост�
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
-> Нативный Android Нативный iOS Unity Нативный React
+> Обязательно включайте все предопределённые параметры событий AF в определение события в таком же виде, как они указаны в таблице. Несоблюдение этого требования приведёт к отклонению постбэка Google Analytics.
 
 <div id="the-event-mapping-table" />
 
@@ -149,7 +150,7 @@ AppsFlyer может отправлять автоматические пост�
 | af\_add\_to\_wishlist | [добавить\_в\_список\_желаний](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#add_to_wishlist) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content">af\_content</Anchor> |
 | af\_initiated\_checkout | [begin\_checkout](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#begin_checkout) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content">af\_content</Anchor> |
 |  | [campaign\_details](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#campaign_details) | campaign\_id, campaign\_name |
-| af\_spent\_credits | [earn\_virtual\_currency](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#earn_virtual_currency) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_выручка</Anchor> |
+| af\_spent\_credits | [earn\_virtual\_currency](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#earn_virtual_currency) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor> |
 |  | [generate\_lead](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#generate_lead) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>,<Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor> |
 |  | [join\_group](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#join_group) |  |
 | af\_достигнутый\_уровень | [повышение\_уровня](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#level_up) |  |
@@ -165,7 +166,7 @@ AppsFlyer может отправлять автоматические пост�
 |  | [select\_promotion](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#select_promotion) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_content">af\_content</Anchor> |
 |  | [доля](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#share) |  |
 |  | [sign\_up](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#sign_up) |  |
-|  | [расходование\_виртуальной\_валюты](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#spend_virtual_currency) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_выручка</Anchor> |
+|  | [расходование\_виртуальной\_валюты](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#spend_virtual_currency) | <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor> |
 |  | [tutorial\_begin](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#tutorial_begin) |  |
 | завершение\_учебника | [tutorial\_complete](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#tutorial_complete) |  |
 | af\_achievement\_unlocked | [Unlock\_achievement](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#unlock_achievement) | af\_achievement\_id |
@@ -219,21 +220,21 @@ AppsFlyer может отправлять автоматические пост�
 
 <Accordion title="6. Получите идентификатор экземпляра приложения в SDK AppsFlyer">
 
-Идентификатор экземпляра приложения уникально идентифицирует конкретную установку приложения Firebase. SDK получает это значение из SDK Firebase.
+Поле `app_instance_id` однозначно идентифицирует установку приложения Firebase, а поле `ga_session_id` — сессию приложения Firebase. Получите эти значения из SDK Firebase, затем отправьте их в GA4 с помощью API `setAdditionalData`.
 
 Ваш разработчик реализует код для:
 
-1. сбора данных поля `app_instance_id` из Firebase.
+1. Получите из Firebase значения полей `app_instance_id` и `ga_session_id`.
 2. вызова `setAdditionalData` перед первым запуском, для включения идентификатора приложения и `ga_session_id` (если используется) в установки, сессии и внутренние события приложения.
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > `setAdditionalData` (Android / Unity / React Native) и `customData` (iOS) принимают **отображение пар ключ-значение**. Отправляет `app_instance_id` и `ga_session_id` **вместе в одном сопоставлении,** чтобы были включены оба значения. Если вы отправите их в **отдельных** `setAdditionalData` вызовах, более поздний вызов перезапишет более ранний.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 **Kotlin**
 
@@ -259,9 +260,9 @@ FirebaseAnalytics.getInstance(this).getAppInstanceId().addOnCompleteListener(tas
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
-**Android native iOS native UnityReact Native**
+**iOS native**
 
 ```swift
 let appInstanceId = Analytics.appInstanceID()
@@ -324,12 +325,12 @@ using Firebase.Analytics;
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > `setAdditionalData` (Android / Unity / React Native) и `customData` (iOS) принимают **отображение пар ключ-значение**. Если ваше приложение отправляет как `app_instance_id`, так и `ga_session_id` (см. [шаг 5](#5-retrieve-app-instance-id-in-appsflyer-sdk)), **отправьте их вместе в одном отображении**, чтобы оба значения были включены. Если вы отправите их в **отдельных** `setAdditionalData` вызовах, более поздний вызов перезапишет более ранний.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 **Kotlin**
 
@@ -355,7 +356,7 @@ FirebaseAnalytics.getInstance(this).getSessionId().addOnCompleteListener(task ->
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 **Swift**
 

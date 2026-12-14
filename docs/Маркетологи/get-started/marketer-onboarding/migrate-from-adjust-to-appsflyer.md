@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-12-02T10:01:48Z'
-  edited_at: '2026-08-28T00:17:05Z'
+  edited_at: '2026-12-10T14:09:37Z'
   id: 30563700129297
   locale: ru
   section: Marketer onboarding
@@ -33,7 +33,7 @@ x-zendesk:
 
 #### Сравните измерения между AppsFlyer и Adjust
 
-При рассмотрении вопроса о миграции вам, возможно, захочется сравнить показатели атрибуции AppsFlyer и Adjust по одним и тем же медиа-источникам и кампаниям. Однако не все медиа-источники поддерживают измерение с помощью более, чем одного MMP. Те, которые это делают, могут иметь определенные ограничения и трудности в предотвращении расхождений в атрибуции. См. подробнее: <Anchor target="_blank" href="/marketers/ru/docs/measuring-attribution-with-multiple-mmps">Измерение атрибуции с помощью нескольких MMP</Anchor>.
+При рассмотрении вопроса о миграции вам, возможно, захочется сравнить показатели атрибуции AppsFlyer и Adjust по одним и тем же медиа-источникам и кампаниям. Однако не все медиа-источники поддерживают измерение с помощью более чем одного MMP. Те, которые это делают, могут иметь определенные ограничения и трудности в предотвращении расхождений в атрибуции. См. подробнее: <Anchor target="_blank" href="/marketers/ru/docs/measuring-attribution-with-multiple-mmps">Измерение атрибуции с помощью нескольких MMP</Anchor>.
 
 <div id="tasks" />
 
@@ -46,34 +46,34 @@ x-zendesk:
 * Выполнить все задачи до релиза обновленного приложения с SDK AppsFlyer.
 * Приостановить текущие маркетинговые кампании, прежде чем выполнять миграцию идентификаторов устройств.
 
-<table><thead><tr><th>Шаг</th><th>Кто участвует</th><th>Ожидаемое время выполнения</th><th>Специфика</th></tr></thead><tbody><tr><td>1. Создание аккаунта</td><td>Маркетолог / пользователь дэшборда AppsFlyer</td><td>2 часа</td><td> </td></tr><tr><td>2. Добавьте приложение в AppsFlyer.</td><td>Маркетолог / пользователь дэшборда AppsFlyer</td><td>2 часа</td><td> </td></tr><tr><td>3. Интегрировать SDK (пакет средств разработки ПО)</td><td>Разработчики приложений</td><td>1 день + 1 неделя тестирования и итерации</td><td><ul><li> <strong>Рекомендация:</strong> Интегрируйте SDK AppsFlyer в версию приложения для тестирования.</li><li>Готовое приложение должно быть обновлено в магазинах приложений после выполнения всех остальных задач.</li></ul></td></tr><tr><td>4. Произведите перенос устройств (необязательно)</td><td>Инженер данных</td><td>1–2 недели</td><td rowspan="2"><ul><li>Перед миграцией рекомендуем приостановить текущие кампании и возобновить их после обновления версии приложения.    </li><li>Чтобы обеспечить полный охват, повторите перенос устройств в последний день миграции.  </li></ul></td></tr><tr><td>5. Миграция рекламных кампаний</td><td>Маркетолог / UA менеджер</td><td>1-3 дня для каждого медиа-источника </td></tr><tr><td>6. Настройте отчетность</td><td>Инженер данных</td><td>3–6 недель</td><td> </td></tr></tbody></table>
+<table><thead><tr><th>Шаг</th><th>Кто задействован</th><th>Ожидаемое время выполнения</th><th>Примечания</th></tr></thead><tbody><tr><td>1. Создайте аккаунт AppsFlyer</td><td>Маркетолог / пользователь дэшборда AppsFlyer</td><td>2 часа</td><td> </td></tr><tr><td>2. Добавьте приложение в AppsFlyer.</td><td>Маркетолог / пользователь дэшборда AppsFlyer</td><td>2 часа</td><td> </td></tr><tr><td>3. Интегрировать SDK (пакет средств разработки ПО)</td><td>Разработчики приложений</td><td>1 день + 1 неделя тестирования и итерации</td><td><ul><li> <strong>Рекомендация:</strong> Интегрируйте SDK AppsFlyer в версию приложения для тестирования.</li><li>Готовое приложение должно быть обновлено в магазинах приложений после выполнения всех остальных задач.</li></ul></td></tr><tr><td>4. Произведите перенос устройств (необязательно)</td><td>Инженер данных</td><td>1–2 недели</td><td rowspan="2"><ul><li>Перед миграцией рекомендуем приостановить текущие кампании и возобновить их после обновления версии приложения.    </li><li>Чтобы обеспечить полный охват, повторите перенос устройств в последний день миграции.  </li></ul></td></tr><tr><td>5. Миграция рекламных кампаний</td><td>Маркетолог / UA менеджер</td><td>1-3 дня для каждого медиа-источника </td></tr><tr><td>6. Настройте отчетность</td><td>Инженер данных</td><td>3–6 недель</td><td> </td></tr></tbody></table>
 
 <div id="step-1-create-an-appsflyer-account" />
 
-<Accordion title="1. Создание аккаунта">
+<Accordion title="Шаг 1. Создайте аккаунт AppsFlyer">
 
 **Создание аккаунта AppsFlyer**:
 
-1. Создайте аккаунт AppsFlyer
+1. <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor>.
 2. <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими правами</Anchor>.
 
 </Accordion>
 
 <div id="step-2-add-your-app" />
 
-<Accordion title="2. Добавление приложения">
+<Accordion title="Шаг 2. Добавление приложения">
 
 **Чтобы добавить ваше приложение в AppsFlyer**:
 
-1. <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте приложение</Anchor> в AppsFlyer.
-2. [Необязательно] Измените заданное по умолчанию <Anchor target="_blank" href="/marketers/ru/docs/set-up-re-attribution-window">окно реатрибуции</Anchor> в 90 дней, чтобы оно соответствовало вашему определению активных пользователей.
+1. <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте приложение</Anchor> в AppsFlyer.
+2. [Необязательно] Измените заданное по умолчанию 90-дневное <Anchor target="_blank" href="/marketers/ru/docs/set-up-re-attribution-window">окно реатрибуции</Anchor> так, чтобы оно соответствовало вашему определению активных пользователей.
 3. При работе с мастером онбординга приложения в AppsFlyer подготовьте и отправьте электронное письмо разработчику с инструкциями и задачами по интеграции SDK и сопоставлению событий внутри приложения.
 
 </Accordion>
 
 <div id="step-3-integrate-the-sdk" />
 
-<Accordion title="3. Интегрировать SDK (пакет средств разработки ПО)">
+<Accordion title="Шаг 3. Интегрировать SDK (пакет средств разработки ПО)">
 
 SDK AppsFlyer, интегрированный в приложение, является связующим звеном между приложением и платформой AppsFlyer. Он сообщает об установках, открытиях и внутренних событиях приложения и т. д.
 
@@ -103,7 +103,7 @@ SDK AppsFlyer, интегрированный в приложение, явля�
 
 <div id="step-4-migrate-devices-optional" />
 
-<Accordion title="Шаг 6. Осуществите миграцию устройств — необязательно">
+<Accordion title="Шаг 4. Осуществите миграцию устройств — необязательно">
 
 Миграция устройств — это процесс загрузки в AppsFlyer списка идентификаторов устройств ваших имеющихся пользователей (IDFA, IDFV, GAID). (Если у вас нет всех необходимых идентификаторов устройств, вы можете обратиться к своему CSM, который поможет вам пройти процесс миграции с использованием CUID.) Этот процесс нужно выполнить до выпуска новой версии приложения, в которой есть SDK AppsFlyer. Есть два варианта миграции устройств — [с атрибуцией](/docs/migrate-from-adjust-to-appsflyer#attributed-migration) и [без атрибуции](/docs/migrate-from-adjust-to-appsflyer#nonattributed-migration).
 
@@ -172,7 +172,7 @@ SRN отвечают партнерам по измерению эффектив
 
 <div id="non-srn-ad-networks" />
 
-#### Рекламные сети без собственной атрибуции (не относящиеся к SRN)
+#### Рекламные сети без собственной атрибуции (не SRN)
 
 Ссылки атрибуции рекламной сети регистрируют интеракции пользователей и впоследствии используются для атрибуции интеракций, которые становятся фактическими установками.
 
@@ -184,12 +184,12 @@ SRN отвечают партнерам по измерению эффектив
 
 <div id="owned-media" />
 
-#### Метрики заголовка
+#### Собственные медиа
 
 К собственным медиа относятся ссылки атрибуции, используемые в следующих каналах:
 
 * Использование функции "поделиться контентом"
-* Вовлечение по всем платформам
+* Web-to-app
 * Электронная почта
 * СМС
 * Посты в социальных сетях
@@ -221,9 +221,9 @@ SRN отвечают партнерам по измерению эффектив
 
 * Панели управления
 * Экспорт отчетов
-* push
+* Push API
 * Pull API
-* Отчет Data Locker
+* Data Locker
 
 До миграции ваши системы сохраняют данные атрибуции, предоставляемые Adjust в соответствии с настроенными для него структурами, полями и параметрами отчетов. Чтобы данные правильно отображались в AppsFlyer, необходимо адаптировать и сопоставить имеющиеся структуры отчетов со структурой, полями и параметрами отчета AppsFlyer.
 
@@ -235,7 +235,7 @@ SRN отвечают партнерам по измерению эффектив
 
 <div id="additional-information" />
 
-## Информация
+## Дополнительные сведения
 
 <div id="attributed-migration" />
 
@@ -247,17 +247,17 @@ SRN отвечают партнерам по измерению эффектив
 
 #### Структура CSV-файла для миграции устройств с атрибуцией
 
-| Название  <br />столбца | Description(Описание) | Обязательно | Примеры |
+| Название  <br />столбца | Описание | Обязательно | Примеры |
 | --- | --- | --- | --- |
 | app\_id | Идентификатор приложения (App ID) в том виде, в каком он отображается на дэшборде AppsFlyer | Да | <ul><li>Android: com.great.app1</li><li>iOS: id123456789</li></ul> |
-| platform | Платформа устройства: ios или android | Да | <ul><li>ios</li><li>Android</li></ul> |
+| platform | Платформа устройства: ios или android | Да | <ul><li>ios</li><li>android</li></ul> |
 | device\_id | <ul><li>Android: gaid или android\_id</li><li>iOS: IDFV (рекомендуется, если доступен) или IDFA</li><li>Не используйте одну и ту же комбинацию идентификатора устройства и идентификатора приложения в нескольких строках. Если происходит дублирование, используется последнее вхождение в файле.</li></ul> | Да | <ul><li>**gaid** (в нижнем регистре): 9c9a82fb-d5de-4cd1-90c3-527441c11828</li><li>**android\_id** (строчными буквами): f35aea8908254891</li><li>**IDFV** (в верхнем регистре): A7328D98-A973-402A-8B87-D22A8611F2AF</li><li>**IDFA** (в верхнем регистре): 9876F1SS-2983-3855-27RR-2R626772VFNB</li></ul> |
-| id\_type | <ul><li>Android: advertiserId (также поддерживается amazon\_aid), android\_id</li><li>iOS:idfa или idfv</li><li>В настоящее время другие идентификаторы (OAID, IMEI) не поддерживаются.<br />Используйте миграцию без атрибуции для пользователей Android, которые установили приложение не из Google Play.</li></ul> | Да | <ul><li>advertiserId</li><li>android\_id</li><li>IDFA</li><li>IDFV</li></ul> |
-| install\_time | Время первоначальной установки приложения в формате <Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor> UTC:  <br />**yyyy-mm-ddTHH:MM:SS.SSS** | Ни один | 2018-01-22T08:45:33.412 |
-| media\_source | <ul><li>Выберите один из вариантов ниже:<ul><li>Идентификатор партнера AppsFlyer</li><li>Настраиваемый медиа-источник (не может быть идентификатором партнера).</li></ul></li><li>Чтобы получить список идентификаторов партнеров в соответствии с требованиями AppsFlyer:<ul><li><Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">Включите всех соответствующих интегрированных партнеров.</Anchor></li><li>Запустите <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">API получения списка активных интеграций</Anchor>, чтобы получить список всех активных интеграций.</li><li>Используйте **media\_source\_name** из API в качестве значения **media\_source** в CSV.</li><li>Исключения:<ul><li>Для Apple Search Ads используйте **Apple Search Ads**.</li><li>Для Twitter используйте **twitter**.</li></ul></li></ul></li><li>Формат: значения чувствительны к регистру</li></ul> | Да | Неорганические: facebook\_int, googleadwords\_int<br /><br />Органические: organic |
+| id\_type | <ul><li>Android: advertiserId (также поддерживается amazon\_aid), android\_id</li><li>iOS:idfa или idfv</li><li>В настоящее время другие идентификаторы (OAID, IMEI) не поддерживаются.<br />Используйте миграцию без атрибуции для пользователей Android, которые установили приложение не из Google Play.</li></ul> | Да | <ul><li>advertiserId</li><li>android\_id</li><li>IDFA</li><li>SDK (пакет средств разработки ПО)</li></ul> |
+| install\_time | Время первоначальной установки приложения в формате <Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor> UTC:  <br />**yyyy-mm-ddTHH:MM:SS.SSS** | Нет | 2018-01-22T08:45:33.412 |
+| media\_source | <ul><li>Либо:<ul><li>Идентификатор партнера AppsFlyer</li><li>Настраиваемый медиа-источник (не может быть идентификатором партнера).</li></ul></li><li>Чтобы получить список идентификаторов партнеров в соответствии с требованиями AppsFlyer:<ul><li><Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">Включите всех соответствующих интегрированных партнеров.</Anchor></li><li>Запустите <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">API получения списка активных интеграций</Anchor>, чтобы получить список всех активных интеграций.</li><li>Используйте **media\_source\_name** из API в качестве значения **media\_source** в CSV.</li><li>Исключения:<ul><li>Для Apple Search Ads используйте **Apple Search Ads**.</li><li>Для Twitter используйте **twitter**.</li></ul></li></ul></li><li>Формат: значения чувствительны к регистру</li></ul> | Да | Неорганические: facebook\_int, googleadwords\_int<br /><br />Органические: organic |
 | integrated\_partner | <ul><li>Указывает, является ли медиаисточник интегрированным партнером или нет. То есть органический или пользовательский медиаисточник.</li><li>Формат: значения чувствительны к регистру</li></ul> | Да | <ul><li>Да</li><li>Нет (если media\_source имеет значение custom)</li></ul> |
-| campaign | Для более детальной атрибуции укажите исходное название кампании.<br /><br />форматирования ячеек с затратами; | Ни один |  |
-| campaign\_id | Для более детальной атрибуции укажите исходный идентификатор кампании.<br /><br />Формат: строка без пробелов | Ни один |  |
+| campaign | Для более детальной атрибуции укажите исходное название кампании.<br /><br />Формат: Строка | Нет |  |
+| campaign\_id | Для более детальной атрибуции укажите исходный идентификатор кампании.<br /><br />Формат: строка без пробелов | Нет |  |
 
 **Правила для CSV-файла:**
 
@@ -286,10 +286,10 @@ SRN отвечают партнерам по измерению эффектив
 
 #### Структура CSV-файла для миграции устройств без атрибуции
 
-| Вариант | Столбцы | Когда использовать | Например |
+| Вариант | Столбцы | Когда использовать | Пример |
 | --- | --- | --- | --- |
 | 1 | App ID + IDFA/GAID/IDFV | <ul><li>Если у всех ваших пользователей Android есть идентификаторы GAID.</li><li>Только пользователи iOS</li></ul> | ![device_migration_file_option_1.png](https://files.readme.io/278f509a6078439feaddee429ebdd59b6098fa9a7ca1803da0f1520019cd1006-30563700100497.png) |
-| 2 | App ID + Device ID + Device ID type | <ul><li>Если у некоторых из ваших пользователей Android есть только IMEI или Android ID, но нет GAID (независимые площадки, версии Android ниже 4.4.2).</li><li>Android ID должен иметь шестнадцатеричный формат.</li></ul>**Внимание**:<ul><li>Используйте точно эти строки для столбца **ID type**: advertiserId (также поддерживается amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Если вы используете android\_id или imei, и позднее AppsFlyer получит лучший идентификатор, может быть зарегистрирована новая атрибуция.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
+| 2 | App ID + Device ID + Device ID type | <ul><li>Если у некоторых из ваших пользователей Android есть только IMEI или Android ID, но нет GAID (независимые площадки, версии Android ниже 4.4.2).</li><li>Android ID должен иметь шестнадцатеричный формат.</li></ul>**Примечание**:<ul><li>Используйте точно эти строки для столбца **ID type**: advertiserId (также поддерживается amazon\_aid), idfa, idfv, android\_id, imei.</li><li>Если вы используете android\_id или imei, и позднее AppsFlyer получит лучший идентификатор, может быть зарегистрирована новая атрибуция.</li></ul> | ![device_migration_file_option_2.png](https://files.readme.io/40459c68eecf4e402178c2a5b93fe94d8ae2f2dd9ccebc376387a60734612fa3-30563700109969.png) |
 
 **Правила для CSV-файла:**
 
@@ -307,4 +307,4 @@ SRN отвечают партнерам по измерению эффектив
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B5-%D0%BD%D0%B0-appsflyer 01H8EDSTP8N4GZJQ5J609C3DHM=%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B5-%D0%BD%D0%B0-appsflyer compare-measurement-between-appsflyer-and-adjust=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-appsflyer-%D0%B8-adjust h_01HQJ10ZFJR43KBYMD9A07CJ99=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-appsflyer-%D0%B8-adjust tasks=%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F 01H8EDSTP8YGDZBPEY1976JP8C=%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F 01JE3EC4C847ZEK769Y9G237KG=step-1-create-an-appsflyer-account 01JE3EC4C9V83D0V46EJK49JZ2=step-2-add-your-app 01JE3EC4CAKY4FQBPPZSJFP5V5=step-3-integrate-the-sdk step-4-migrate-devices%E2%80%94optional=step-4-migrate-devices-optional 01JE3EC4CPT4KAER27C8C0DHH7=step-4-migrate-devices-optional 01H8EDSTP93QJA4XZB6TDWWH1V=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 01JA2CAMW3HCHC4B9FX7517FJ6=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01JE3EJ5DVXF1VT28ZCGR7SMF3=step-5-migrate-campaigns srns=srn 01JE3EXVNRMA2MFVPSJZ2RMR09=srn 01H8EDSTP9ZGMHSM44BWGF1FJN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 nonsrn-ad-networks=%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%8F%D1%89%D0%B8%D0%B5%D1%81%D1%8F-%D0%BA-srn 01JE3EXVNTWK4ZJS55WXHFKSMX=%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%8F%D1%89%D0%B8%D0%B5%D1%81%D1%8F-%D0%BA-srn owned-media=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8-%D0%B7%D0%B0%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0 01JE3EXVNTS4FVXN370G1CR8Z9=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8-%D0%B7%D0%B0%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0 01JE3EXVP4TSMGSZD4B460RSQA=skan 01JE3F6VXDG9MDCVWN81RSHXVG=step-6-set-up-data-reporting additional-information=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F 01JE3E5VHV2WCFWABC9FYQW3VG=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F 01JE3FG6K95QT60C36R88WGDG4=attributed-migration attributed-device-migration-csv-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B5%D0%B9 01H8EDSTP9HABKEZJXMB84CDDE=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B5%D0%B9 01JE3FG6MKNJMTHSR5B2ZMQP1K=nonattributed-migration nonattributed-device-migration-csv-file-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H8EDSTP9AFDMQS6BPQJY19ZH=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8" />
+<div data-zendesk-anchors="overview=%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B5-%D0%BD%D0%B0-appsflyer 01H8EDSTP8N4GZJQ5J609C3DHM=%D0%BE-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B5-%D0%BD%D0%B0-appsflyer compare-measurement-between-appsflyer-and-adjust=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-appsflyer-%D0%B8-adjust h_01HQJ10ZFJR43KBYMD9A07CJ99=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83-appsflyer-%D0%B8-adjust tasks=%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F 01H8EDSTP8YGDZBPEY1976JP8C=%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F 01JE3EC4C847ZEK769Y9G237KG=step-1-create-an-appsflyer-account 01JE3EC4C9V83D0V46EJK49JZ2=step-2-add-your-app 01JE3EC4CAKY4FQBPPZSJFP5V5=step-3-integrate-the-sdk step-4-migrate-devices%E2%80%94optional=step-4-migrate-devices-optional 01JE3EC4CPT4KAER27C8C0DHH7=step-4-migrate-devices-optional 01H8EDSTP93QJA4XZB6TDWWH1V=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 01JA2CAMW3HCHC4B9FX7517FJ6=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01JE3EJ5DVXF1VT28ZCGR7SMF3=step-5-migrate-campaigns srns=srn 01JE3EXVNRMA2MFVPSJZ2RMR09=srn 01H8EDSTP9ZGMHSM44BWGF1FJN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 nonsrn-ad-networks=%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B5-srn 01JE3EXVNTWK4ZJS55WXHFKSMX=%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B5-srn owned-media=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 01JE3EXVNTS4FVXN370G1CR8Z9=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 01JE3EXVP4TSMGSZD4B460RSQA=skan 01JE3F6VXDG9MDCVWN81RSHXVG=step-6-set-up-data-reporting additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F 01JE3E5VHV2WCFWABC9FYQW3VG=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F 01JE3FG6K95QT60C36R88WGDG4=attributed-migration attributed-device-migration-csv-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B5%D0%B9 01H8EDSTP9HABKEZJXMB84CDDE=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B5%D0%B9 01JE3FG6MKNJMTHSR5B2ZMQP1K=nonattributed-migration nonattributed-device-migration-csv-file-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H8EDSTP9AFDMQS6BPQJY19ZH=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2025-10-31T13:58:16Z'
-  edited_at: '2026-09-17T00:30:22Z'
+  edited_at: '2026-12-10T14:24:17Z'
   id: 40500157955601
   locale: ru
   section: TikTok for Business
@@ -29,13 +29,13 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Эта статья содержит информацию и шаги по настройке и использованию TikTok Web для приложений для ПК и консолей с AppsFlyer.
 
 <div id="prerequisite" />
 
-### Необходимое условие
+### Предварительные условия
 
 Прежде чем активировать интеграцию TikTok Web, убедитесь, что у вас есть бизнес-аккаунт в TikTok Ads Manager.
 
@@ -47,9 +47,9 @@ x-zendesk:
 
 1. В AppsFlyer в боковом меню откройте **Collaborate** > **Partner Integrations > Marketplace** вкладку.
 2. Найдите **TikTok Web** (`tiktokweb_int`).
-3. Нажмите **Integrate**. Вы будете перенаправлены на страницу настройки.
+3. Нажмите **Integrate**. Вы будете перенаправлены на страницу настройки.
 4. На вкладке **Интеграция** включите **Активировать партнера**. Переключатель должен оставаться в положении <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активирован</Anchor> всё время, пока вы работаете с партнером.
-5. Завершите настройку, используя соответствующие вкладки, как описано в следующем разделе.
+5. Завершите настройку с использованием соответствующих вкладок, как описано в следующем разделе.
 
 <div id="setting-up-tiktok-web-in-appsflyer" />
 
@@ -63,13 +63,13 @@ x-zendesk:
 
 <Accordion title="Вкладка «Интеграция»">
 
-На вкладке **Интеграция** есть несколько разделов, описанных ниже.
+Вкладка **Интеграция** содержит несколько разделов, описанных ниже.
 
 <div id="activate-partner" />
 
 #### Активация партнера
 
-Чтобы настроить интеграцию, необходимо сначала включить переключатель **Активировать партнёра** .
+Чтобы настроить интеграцию, необходимо сначала включить переключатель **Активировать партнера** .
 
 <div id="general-settings" />
 
@@ -81,7 +81,7 @@ x-zendesk:
 
   <div id="note" />
 
-  > 📘 **Примечание:**
+  > 📘 **Примечание.**
   >
   > Соблюдение требований CCPA ограничивает объем данных, поступающих от пользователей TikTok Ads, проживающих в Калифорнии или других чувствительных штатах США.
 
@@ -112,26 +112,26 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="in-app-event-postbacks" />
 
-#### https://files.readme.io/8d5c3b6d1dd7542860d58b2cff8581a8eb72880764b730a4c87b8161eb04edab-360001712765.png
+#### Постбэки по внутренним событиям приложения
 
 Настройте сопоставление постбэков по событиям в приложении, отправляемых в TikTok Web. Эти события можно просмотреть в TikTok Ads Manager
 
 1. Активируйте **Постбэки по внутренним событиям приложения**.
 2. Нажмите **Добавить событие**. В таблице ниже описаны поля, которые необходимо заполнить:
 
-| **Название параметра** | **Description(Описание)** |
+| **Название параметра** | **Описание** |
 | --- | --- |
-| AppsFlyer event (Событие AppsFlyer) | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<ul><li>Нажмите Add item (Добавить событие), введите имя события и нажмите.</li></ul> |
-| сопоставлено с партнерским событием | Уникальное имя или идентификатор каждого события, определённого на стороне партнёра.<ul><li>Выберите в раскрывающемся списке наиболее подходящее предопределенное событие партнера</li></ul> |
-| для пользователей от | Только этот партнер: постбэки по внутренним событиям приложения отправляются только в том случае, когда событие атрибутируется этому партнеру, то есть когда пользователь, выполнивший событие, пришел от этого партнера. |
+| AppsFlyer event (Событие AppsFlyer) | Название события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<ul><li>Нажмите Add item (Добавить событие), введите имя события и нажмите.</li></ul> |
+| mapped to partner event (сопоставлено с событием партнера) | Уникальное имя или идентификатор каждого события, определенные партнером.<ul><li>Выберите в раскрывающемся списке наиболее подходящее предопределенное событие партнера</li></ul> |
+| for users from (для пользователей от) | Только этот партнер: постбэки по внутренним событиям приложения отправляются только в том случае, когда событие атрибутируется этому партнеру, то есть когда пользователь, выполнивший событие, пришел от этого партнера. |
 | Включая | Значения и доход: в постбэке отправляются все параметры события, включая значение дохода (если оно есть в событии). |
 
-3. [Необязательно] Нажмите значок **Добавить условие** , чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
+3. [Необязательно] Нажмите значок **Add condition** icon to <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">задать условия</Anchor> для события.
 4. Если требуется, установите **окно постбэков по внутренним событиям** (подробнее о<Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">настройке окна постбэков по внутренним событиям</Anchor>).
 5. Нажмите **Сохранить интеграцию**.
 6. [Необязательно] После сохранения интеграции, оставаясь на странице конфигурации, вы можете интегрировать с этим партнером другие свои приложения:
    1. <span class="af-ol-a"></span>В левом верхнем углу под именем партнера нажмите на название приложения, чтобы открыть список приложений.
-   2. Выберите другое приложение из раскрывающегося списка.
+   2. Выберите другое приложение из выпадающего списка.
    3. Повторите шаги по интеграции для выбранного приложения.
 
 </Accordion>
@@ -152,7 +152,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
         Действия
       </th>
       <th>
-        Кто участвует
+        Кто задействован
       </th>
     </tr>
   </thead>
@@ -181,7 +181,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
       </td>
       <td>
         Если вы не используете кроссплатформенную целевую страницу, потому что у вас есть только одно приложение на одной платформе, вы можете создать прямые ссылки атрибуции для размещения в объявлениях.   
-        <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-direct-attribution-links">Узнайте, как создать прямые ссылки атрибуции</Anchor>
+        <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-direct-attribution-links">Узнайте, как создавать прямые ссылки атрибуции</Anchor>
 
         * Убедитесь, что в ссылке указаны обязательные параметры:
           * `media_source (медиа-источник)`
@@ -214,7 +214,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="tip" />
 
-> 👍 **Совет.**
+> 👍 **Совет**
 >
 > Чтобы упростить анализ кампании, указывайте тип кампании -- веб или мобайл -- в префиксе или суффиксе названия кампании (например, название-кампании\_web).
 
@@ -250,7 +250,7 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 Когда вы создаете новую кампанию:
 
-* Выберите **Website** в качестве места конверсии.
+* Выберите **Веб-сайт** в качестве места конверсии.
 * Когда вы будете называть свой пиксель конверсии TikTok, введите тот же идентификатор ID пикселя, который вы ввели для `tiktokweb_int` в *AppsFlyer Partner Marketplace*.
 * Когда вы вводите URL-адрес сайта в качестве пункта назначения объявления, он должен быть одним из следующих:
   * Целевая страница на сайте (рекомендуется, если приложение работает на нескольких платформах)
@@ -258,30 +258,30 @@ AppsFlyer поддерживает атрибуцию по просмотрам 
 
 <div id="view-web-to-app-attribution-data" />
 
-## Посмотреть данные атрибуции web-to-app
+## Просмотр данных веб-атрибуции
 
-Хотя события конверсии, происходящие в вебе, отправляются в TikTok с исходным PID `tiktokweb_int`, на дэшборде AppsFlyer и в отчетах о сырых данных они отображаются под PID `tiktokglobal_int`. Это относится как к основным событиям конверсии, так и к событиям-ассистам конверсии.
+Хотя события конверсии в вебе отправляются в TikTok с исходным PID `tiktokweb_int`, в дэшборде AppsFlyer и отчетах о сырых данных они отображаются под PID `tiktokglobal_int`. Это относится как к основным событиям конверсии, так и к событиям-ассистам конверсии.
 
-Этот унифицированный вид отчетов позволяет анализировать эффективность кампаний для веба и приложений в одном месте, включая подробную отчетность о затратах для веба и мобильных устройств.
+Этот унифицированный вид отчетов позволяет анализировать эффективность веб-кампаний и кампаний для приложения в одном месте, включая подробную отчетность по стоимости для веба и мобильных устройств.
 
 <div id="view-in-the-dashboard" />
 
 ### Посмотреть на дэшборде
 
-Вся атрибуция TikTok Web-to-app отображается как `tiktokglobal_int` в дэшбордах «Обзор» и «Активность». Это обеспечивает единое, консолидированное представление результатов кампаний на разных платформах. Используйте стандартные фильтры и разбивки, чтобы сравнить трафик в приложении и на вебе в данных TikTok Ads.
+Вся атрибуция TikTok web-to-app отображается под `tiktokglobal_int` в дэшбордах Overview и Activity. Это обеспечивает единое, консолидированное представление результатов кампаний на разных платформах. Используйте стандартные фильтры и разбивки, чтобы сравнивать трафик в приложении и веб-трафик в ваших данных TikTok Ads.
 
 <div id="view-in-raw-data-and-api-reports" />
 
-### Просмотр в отчётах о сырых данных и через API
+### Просмотр в отчётах о сырых данных и отчетах API
 
-Экспорты сырых данных и ответы API включают PID `tiktokglobal_int` в поле `media_source` для веб-активности TikTok. Чтобы проверить детали настройки веб-кампании, обратитесь к полю `original_url`, в котором показан PID `tiktokweb_int`, использованный при создании веб-кампании.
+Экспорты сырых данных и ответы API включают PID `tiktokglobal_int` в поле `media_source` для веб-активности TikTok. Чтобы проверить детали настройки веб-кампании, обратитесь к полю `original_url`, в котором указан PID `tiktokweb_int`, использованный при создании веб-кампании.
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Description(Описание) |
+| Характеристика | Описание |
 | --- | --- |
 | Клики и показы (Временное ограничение) | Данные о кликах и показах для кампаний, нацеленных на приложения для ПК & консолей, временно недоступны в TikTok SRN. |
 
-<div data-zendesk-anchors="h_01K8X90869H29Q9N873FAT8BM4=%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01K8X90869QTX2RG0KHHM8EHAT=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 prerequisite=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5 h_01K8X9086AJ6B9BKNF0EZQASCJ=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5 activating-partner-in-appsflyer=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-%D0%B2-appsflyer h_01K8X9086ADTE56DR3MK8MXAFR=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-%D0%B2-appsflyer setting-up-tiktok-web-in-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-tiktok-web-%D0%B2-appsflyer h_01K8X9086AMHZR7GADTH8N07DZ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-tiktok-web-%D0%B2-appsflyer h_01K8X9086AHN8761VPM4QA7E6S=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01K8XAAM5SH1XXNX0DNGGS5NHT=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01K8XAATC3M5NW722QD93DRN94=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01K8X9086A2FFDCRE2JHXQHGET=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 enable-viewthrough-attribution=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D0%BC h_01K8XAB2SK68WTGYZY7EGHR4SZ=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D0%BC default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01K8XABK08NCFQSRN41ASKQ7SY=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E inapp-event-postbacks=httpssupportappsflyercomhcarticle_attachments360001712765 h_01K8XAC3NAYY8S012K2W60TKBJ=httpssupportappsflyercomhcarticle_attachments360001712765 h_01K8X9086A001XKD94G50XY708=attribution-link-tab h_01K88N0TDSFDX5J22YWZPF2J1N=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01K8X9086AFH7J75J9K1QRV1DR=cost-tab h_01K8X9086ACM5WBH6GW243A0PZ=ad-revenue-tab h_01K8X9086AEHV42XZZKA0ATBH2=permissions-tab setting-up-campaigns-in-tiktok-web-for-pc-and-console-apps=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%B2-tiktok-web-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B5%D0%B9 h_01K8X9086AARVTEDRMQW32BABF=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%B2-tiktok-web-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B5%D0%B9 TikTok-view=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app view-webtoapp-attribution-data-from-november-2-2025=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-web-to-app view-in-the-dashboard=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01K88J8JFNMHCVZ0C34E3D7AST=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 view-in-raw-data-and-api-reports=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01K88J8JFN8W2572N92466YFZQ=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KB58BEK7MDZGT7G7RQ9VK9MZ=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="h_01K8X90869H29Q9N873FAT8BM4=%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01K8X90869QTX2RG0KHHM8EHAT=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 prerequisite=%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01K8X9086AJ6B9BKNF0EZQASCJ=%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F activating-partner-in-appsflyer=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-%D0%B2-appsflyer h_01K8X9086ADTE56DR3MK8MXAFR=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-%D0%B2-appsflyer setting-up-tiktok-web-in-appsflyer=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-tiktok-web-%D0%B2-appsflyer h_01K8X9086AMHZR7GADTH8N07DZ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-tiktok-web-%D0%B2-appsflyer h_01K8X9086AHN8761VPM4QA7E6S=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01K8XAAM5SH1XXNX0DNGGS5NHT=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01K8XAATC3M5NW722QD93DRN94=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01K8X9086A2FFDCRE2JHXQHGET=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 enable-viewthrough-attribution=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D0%BC h_01K8XAB2SK68WTGYZY7EGHR4SZ=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D0%BC default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01K8XABK08NCFQSRN41ASKQ7SY=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01K8XAC3NAYY8S012K2W60TKBJ=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01K8X9086A001XKD94G50XY708=attribution-link-tab h_01K88N0TDSFDX5J22YWZPF2J1N=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01K8X9086AFH7J75J9K1QRV1DR=cost-tab h_01K8X9086ACM5WBH6GW243A0PZ=ad-revenue-tab h_01K8X9086AEHV42XZZKA0ATBH2=permissions-tab setting-up-campaigns-in-tiktok-web-for-pc-and-console-apps=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%B2-tiktok-web-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B5%D0%B9 h_01K8X9086AARVTEDRMQW32BABF=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%B2-tiktok-web-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BA-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B5%D0%B9 TikTok-view=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 view-webtoapp-attribution-data-from-november-2-2025=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01K88J8JFNEYBZNR18133NMRP9=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 view-in-the-dashboard=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01K88J8JFNMHCVZ0C34E3D7AST=%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 view-in-raw-data-and-api-reports=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-api h_01K88J8JFN8W2572N92466YFZQ=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-api traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KB58BEK7MDZGT7G7RQ9VK9MZ=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

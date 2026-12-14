@@ -21,7 +21,7 @@ x-zendesk:
 - [Дэшборд Protect360](/docs/protect360-dashboard)
 - [Базовое выявление фрода и инсайты с дэшбордом ProtectLITE и отчетностью](/docs/basic-fraud-detection-and-insights-with-protectlite-dashboard-and-reporting)
 - [Отчеты Protect360 по необработанным данным](/docs/protect360-raw-data-reports)
-- [Правила валидации для предотвращения мошенничества](/docs/implement-validation-rules-to-prevent-fraud)
+- [Внедрите правила валидации для предотвращения мошенничества](/docs/implement-validation-rules-to-prevent-fraud)
 - [Настройка библиотеки проверки лицензий Google (LVL)](/docs/implement-google-license-verification-library-lvl)
 - [Реализуйте валидацию установки через Apple App Store (iTunes)](/docs/implement-apple-app-store-itunes-install-validation)
 - [\[Бета\] Модуль расширенной безопаности Protect360](/docs/beta-advanced-security-protect360-module)

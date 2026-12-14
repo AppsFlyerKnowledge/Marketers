@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-03-25T06:20:28Z'
-  edited_at: '2026-08-19T00:12:08Z'
+  edited_at: '2026-12-10T14:04:34Z'
   id: 23593013687185
   locale: ru
   section: 3rd-party platforms
@@ -45,16 +45,17 @@ x-zendesk:
 
 ## Настройка интеграции с технологическим партнёром
 
-**Необходимые условия:** Перед настройкой интеграции обязательно [свяжитесь с партнёром](#) и откройте у него аккаунт. Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт.
+**Необходимые условия.** Если у вас нет аккаунта, перед настройкой интеграции обратитесь к партнеру и откройте у него аккаунт.
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество**> **Маркетплейс партнеров**.  
-   **Чтобы изменить**: В AppsFlyer в боковом меню выберите **Сотрудничество**> **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс партнёров** .  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции** .)
 2. Выберите соответствующее приложение.
-3. На вкладке **Интеграция** выберите приложение для интеграции и нажмите **Активировать партнера**.
-4. При первом входе вам нужно включить переключатель **Активация партнёра**, чтобы настроить интеграцию. Переключатель должен оставаться во включенном положении всё время, пока вы сотрудничаете с Xsolla. Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активации партнёров</Anchor>.
-5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Подробное описание заголовка окна настройки параметров партнера см. <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">здесь</Anchor>.
+3. Нажмите **Настроить интеграцию**.
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции.   
+   **Примечание:** Переключатель **должен оставаться включенным (активным), пока вы работаете с партнером**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
+5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">партнерских интеграциях.</Anchor>
 
 Окно настройки использует только вкладку **Интеграция**.
 
@@ -64,21 +65,21 @@ x-zendesk:
 
 <div id="activate-partner" />
 
-#### Активация партнёра
+#### Активация партнера
 
-Настройка выполняется со страницы **Активные интеграции**, но чтобы найти партнера, необходимо сначала перейти на <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations">маркетплейс</Anchor>. Переключатель должен оставаться во включенном положении всё время, пока вы сотрудничаете с Xsolla. Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активации партнёров</Anchor>.
+При первом посещении включите переключатель **Активировать партнера**, чтобы настроить интеграцию. Переключатель должен оставаться во включенном положении всё время, пока вы сотрудничаете с Xsolla. Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активации партнёров</Anchor>.
 
 <div id="advanced-privacy" />
 
 #### Расширенные настройки конфиденциальности
 
-Для приложений iOS появляется переключатель <Anchor target="_blank" href="/marketers/ru/docs/apply-aggregated-advanced-privacy-framework">Режим расширенной конфиденциальности</Anchor>. Когда он включен, он ограничивает предоставление партнёру идентификаторов пользователей. Обратите внимание, что когда в настройках приложения включен переключатель <Anchor target="_blank" href="/marketers/ru/docs/apply-aggregated-advanced-privacy-framework">Агрегированная расширенная конфиденциальность</Anchor>, то переключатель **Расширенная конфиденциальность (для iOS 14.5+ и выше)** включен по умолчанию и заблокирован.
+Для приложений iOS появляется переключатель <Anchor target="_blank" href="/marketers/ru/docs/apply-aggregated-advanced-privacy-framework">Режим расширенной конфиденциальности</Anchor>. Когда он включен, он ограничивает предоставление партнеру идентификаторов пользователей. Обратите внимание: если в настройках приложения включен переключатель <Anchor target="_blank" href="/marketers/ru/docs/apply-aggregated-advanced-privacy-framework">Aggregated Advanced Privacy</Anchor> , переключатель **Advanced Privacy (для iOS 14.5+ и новее)** по умолчанию включен и заблокирован.
 
 <div id="default-postbacks" />
 
 #### Постбэки по умолчанию
 
-AppsFlyer отправляет постбэки в Xsolla после установки приложения пользователями. В этом разделе можно <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#default-postbacks">определить эти постбэки</Anchor>.
+AppsFlyer отправляет постбэки в Xsolla после установки приложения пользователями. В этом разделе можно <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#f">определить эти постбэки</Anchor>.
 
 * **Off**(Выкл.): постбэки об установках не отправляются в Xsolla.  
   **Примечание:** Интеграция Xsolla с AppsFlyer не требует отправки постбэков об установке. Поэтому рекомендуется установить значение Off (Выкл.).
@@ -98,20 +99,20 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
 
 #### Постбэки по внутренним событиям приложения
 
-В этом разделе можно настроить отправку партнёру постбэков о своих событиях в AppsFlyer.
+В этом разделе можно настроить отправку партнеру постбэков о своих событиях в AppsFlyer.
 
 <Image align="center" alt="xsolla-af-login-3.jpg" src="https://files.readme.io/6b694389980e67023a506e0fc8c302f0512d12681e44d3d3a414c511d6dd83e4-26908967996177.jpg" />
 
-1. Активируйте **Постбэки по внутренним событиям приложения**.
-2. Нажмите **Добавить событие**, чтобы добавить событие SDK или между серверами в список.
-3. Заполните следующие параметры:
+1. Включите **постбэки событий в приложении**.
+2. Чтобы добавить в список событие, определенное в SDK, **или межсерверное событие**, нажмите Add Event (Добавить событие).
+3. Введите следующие параметры:
 
-| Название параметра | Описание |
+| Имя параметра | Описание |
 | --- | --- |
-| **Событие AppsFlyer** | Название события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br /><br />**Примечание:**<ul><li>Для Xsolla обязательно добавьте событие `af_login` или любое другое событие, которое представляет собой вход пользователя в мобильное приложение, как показано на скриншоте выше.</li></ul> |
-| **сопоставлено с событием партнёра** | Введите соответствующее название события, которое нужно отправить в Xsolla. В Xsolla гибкие правила наименования, поэтому в этом поле можно использовать любое название. |
-| **для пользователей из** | Выберите **Все медиа-источники, включая органические**, чтобы отправлять постбэки для событий, атрибутированных любому партнёру, а также для органических событий. |
-| **включая** | <ul><li>**Нет значений и дохода** Отправьте только само событие без каких-либо параметров (ценностей, значений или выручки).</li><li>**Ценности, значения и отсутствие выручки**: отправляются все параметры, **кроме** значения дохода.</li><li>**Значение и доход**: отправляются все параметры события, **включая** значение дохода (если оно есть в событии).</li></ul>Примечание: Интеграция Xsolla с AppsFlyer не требует отправки значений или дохода. Поэтому применим любой выбранный вариант. |
+| **AppsFlyer event (Событие AppsFlyer)** | Название события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br /><br />**Примечание:**<ul><li>Для Xsolla обязательно добавьте событие `af_login` или любое другое событие, которое представляет собой вход пользователя в мобильное приложение, как показано на скриншоте выше.</li></ul> |
+| **mapped to partner event (сопоставлено с событием партнера)** | Введите соответствующее название события, которое нужно отправить в Xsolla. В Xsolla гибкие правила наименования, поэтому в этом поле можно использовать любое название. |
+| **for users from (для пользователей от)** | Выберите **Все медиаисточники, включая органические** , чтобы отправлять постбэки для событий, атрибутированных любому партнеру, а также для органических событий. |
+| **Включая** | <ul><li>**Нет значений и нет дохода**: отправляет само событие без каких-либо параметров (значений или доходов).</li><li>**Значения, нет дохода:** отправляет все параметры, **кроме** значения дохода.</li><li>**Значения и доход**: отправляет все параметры события, **включая** значение дохода (если оно есть в событии).</li></ul>Примечание: Интеграция Xsolla с AppsFlyer не требует отправки значений или дохода. Поэтому применим любой выбранный вариант. |
 
 4. Нажмите **Сохранить интеграцию**.
 
@@ -153,7 +154,7 @@ AppsFlyer отправляет постбэки в Xsolla после устан�
 
 Эта интеграция позволяет представлять текущие данные LTV (пожизненной ценности) и аналитические данные для анализа эффективности приложения на дэшборде PBA.
 
-**См. инструкции по настройке интеграции:**
+**Для настройки интеграции:**
 
 1. **В AppsFlyer:** <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer?query=adding%20an%20app">Добавьте приложение Xsolla</Anchor>. Выберите в качестве платформы <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#web-pba">Веб (PBA)</Anchor> и введите следующие данные:
    * Используйте домен вашего Веб-магазина в качестве URL-адреса веб-приложения. Например, если ваш домен в веб-магазине — [www.webshop.com,](http://www.webshop.com,) используйте его в качестве URL-адреса вашего веб-приложения.
@@ -213,4 +214,4 @@ Xsolla отправляет AppsFlyer множество веб-событий, 
 >
 > * <Anchor target="_blank" href="https://developers.xsolla.com/solutions/web-shop/analytics/appsflyer/">Документация Xsolla</Anchor>
 
-<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE integration-types=%D1%82%D0%B8%D0%BF%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J3DB8MCNQKKKCV1M39KN7Q0H=%D1%82%D0%B8%D0%BF%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 setting-up-xsolla=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%BC h_01HST42K52JKQ70F7Y5PHDZAZ5=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%BC h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%B0 h_01HST42K52RCTSGRNRCJ1C70NP=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%B0 advanced-privacy=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HST42K52BBJ6JS5KM0WCN6CF=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HST47F5BXWV5W8BNHS9M2MTN=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01H9FKEAV3GG6X17X3NCCSWJAS=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab setting-up-the-pba-web-sdk-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk-pba h_01J3DEZZHDPSRZRXDV6FD4HY6Q=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk-pba finding-the-web-dev-key-in-appsflyer=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%BB%D1%8E%D1%87-%D0%B2%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-appsflyer h_01J3F247QEAFGRW7CEP941KZE9=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%BB%D1%8E%D1%87-%D0%B2%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-appsflyer identifying-xsollas-events-in-appsflyer=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-xsolla-%D0%B2-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-xsolla-%D0%B2-appsflyer tech-partner-s2s-integration=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8-s2s h_01JMHXS5MZ7B781WNNVYMDGGFY=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8-s2s web-sdk-integration=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk h_01JMHXX7VBPPS7GQ0VBGWRPT7X=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE integration-types=%D1%82%D0%B8%D0%BF%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J3DB8MCNQKKKCV1M39KN7Q0H=%D1%82%D0%B8%D0%BF%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 setting-up-xsolla=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%BC h_01HST42K52JKQ70F7Y5PHDZAZ5=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%BC h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01HST42K52RCTSGRNRCJ1C70NP=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 advanced-privacy=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HST42K52BBJ6JS5KM0WCN6CF=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01HST47F5BXWV5W8BNHS9M2MTN=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01H9FKEAV3GG6X17X3NCCSWJAS=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab setting-up-the-pba-web-sdk-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk-pba h_01J3DEZZHDPSRZRXDV6FD4HY6Q=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk-pba finding-the-web-dev-key-in-appsflyer=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%BB%D1%8E%D1%87-%D0%B2%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-appsflyer h_01J3F247QEAFGRW7CEP941KZE9=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%BB%D1%8E%D1%87-%D0%B2%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-appsflyer identifying-xsollas-events-in-appsflyer=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-xsolla-%D0%B2-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-xsolla-%D0%B2-appsflyer tech-partner-s2s-integration=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8-s2s h_01JMHXS5MZ7B781WNNVYMDGGFY=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8-s2s web-sdk-integration=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk h_01JMHXX7VBPPS7GQ0VBGWRPT7X=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

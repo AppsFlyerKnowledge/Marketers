@@ -18,14 +18,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-02-13T08:03:45Z'
-  edited_at: '2026-08-18T00:15:26Z'
+  edited_at: '2026-12-10T14:06:41Z'
   id: 360000939097
   locale: ru
   section: Other platforms
   section_id: 6551244207121
   url: https://support.appsflyer.com/hc/ru/articles/360000939097
 ---
-> **At a glance:** Выберите или введите сопоставленные данные о конверсиях AppsFlyer и выберите предпочтительный вариант ***Persistence*** (Хранение данных).
+> **At a glance:** Отправляйте данные в SDK Adobe Launch и SDK AppsFlyer с помощью единого расширения AppsFlyer Adobe Launch SDK Extension.
 
 <div id="overview" />
 
@@ -51,7 +51,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 
 <Image align="center" alt="dev_key.png" src="https://files.readme.io/bf25b5d583f3eaab57c230b68764f08c49806a50401955a511993d8a847e7d42-360006050318.png" />
 
-1. На дэшборде вашего приложения нажмите ***Настройки приложения*** в разделе ***Конфигурация*** в левом меню.
+1. На дэшборде приложения в меню слева нажмите ***Настройки приложения*** в разделе ***Конфигурация***.
 2. В разделе ***Установка SDK***скопируйте ***Ключ разработчика***.
 
 </Accordion>
@@ -67,7 +67,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 
 <div id="step-1-configuring-adobe-launch" />
 
-## Примечание
+## Шаг 1: Настройка Adobe Launch
 
 Для настройки Adobe Launch следуйте приведенным здесь инструкциям.
 
@@ -120,7 +120,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 2. Найдите и установите ***AppsFlyer SDK Extension***.
 3. В разделе ***AppsFlyer iOS App ID*** укажите идентификатор приложения для iOS, который вы получили на этапе предварительных условий.
 4. В разделе ***AppsFlyer Dev Key*** укажите ключ разработчика, полученный на этапе предварительных условий.
-5. Включите ***Отправка данных об атрибуции в Adobe Analytics***. Обратите внимание, что существуют некоторые <Anchor target="_blank" href="/marketers/ru/docs/user-level-data-retention">ограничения на передачу данных на уровне пользователя сторонним аналитическим платформам</Anchor>.
+5. Включите параметр ***Отправлять данные атрибуции в Adobe Analytics***. Обратите внимание, что существуют некоторые <Anchor target="_blank" href="/marketers/ru/docs/user-level-data-retention">ограничения на передачу данных на уровне пользователя сторонним аналитическим платформам</Anchor>.
 6. Нажмите кнопку ***Save*** (Сохранить)
 
 <div id="install-profile-and-mobile-core-extension" />
@@ -130,13 +130,13 @@ Adobe Launch SDK является неотъемлемой частью плат
 1. Выберите ***Расширения*** снова.
 2. Найдите и установите ***Профиль***.
 3. Найдите и установите ***Mobile Core***.
-   * При установке Mobile Core просто сохраните расширение как есть. Нет необходимости указывать ***Experience Cloud Server*** (Сервер Experience Cloud).
+   * При установке Mobile Core просто сохраните расширение как есть. Указывать ***сервер Experience Cloud*** не требуется.
 
 </Accordion>
 
 <div id="step-2-implementing-appsflyer-adobe-sdk-extension" />
 
-## Выберите вкладку ***Custom Variables*** (Пользовательские переменные) и настройте переменные для сопоставления данных AppsFlyer SDK с данными системы Adobe.
+## Шаг 2: Внедрение расширения AppsFlyer Adobe SDK Extension
 
 Следуйте инструкциям в этом разделе, чтобы внедрить расширение Adobe SDK в свое приложение.
 
@@ -146,7 +146,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 
 <Image align="center" alt="adobe_sdk.png" src="https://files.readme.io/076e6cc5911a0a515e5510a8da233bcefcb4144c92cf49190416b593fcdecc8f-small-360006050518.png" />
 
-1. Внутри свойств Adobe выберите ***Environments*** (Среды).
+1. В свойствах Adobe выберите ***Environments***.
 2. Выберите среду, для которой вы хотите развернуть SDK.
 3. С правой стороны нажмите на значок коробки.
 4. Скопируйте фрагменты кода из открывшегося окна и следуйте инструкциям. Если вы маркетолог, настраивающий Adobe, отправьте эти фрагменты кода своему разработчику приложений.
@@ -161,10 +161,10 @@ Adobe Launch SDK является неотъемлемой частью плат
 
 <Image align="center" alt="adobe_publishing.png" src="https://files.readme.io/4e9ad08fce291ef59e7a3567726c678754ae3a3c96de75f4ae27cd80a84945d1-small-360006050558.png" />
 
-1. Внутри свойств Adobe выберите ***Publishing*** (Публикация).
+1. В свойствах Adobe выберите ***Publishing***.
 2. Нажмите ***Add New Library*** (Добавить новую библиотеку).
-3. Дайте ей имя и в разделе "Environment" выберите ***Development*** (Разработка).
-4. Нажмите ***Save & Build for Development*** (Сохранить и собрать для разработки).
+3. Задайте имя и в разделе Environment выберите ***Development***.
+4. Нажмите ***Save & Build for Development***.
 5. После завершения сборки в разделе ***Development***нажмите на три точки рядом с библиотекой и выберите ***Submit for Approval*** (Отправить на утверждение).
 6. В разделе ***Submitted*** (Отправленные) нажмите на три точки рядом с библиотекой и выберите ***Build for Staging*** (Собрать для стейджинга).
 7. Когда сборка завершится, нажмите на три точки рядом с библиотекой и выберите ***Approve for Publishing*** (Утвердить для публикации).
@@ -182,7 +182,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 >
 > **Примечание**
 >
-> Google прекратил поддержку [BroadcastReceiver](https://android-developers.googleblog.com/2019/11/still-using-installbroadcast-switch-to.html)в марте 2020 г.
+> Google объявила [BroadcastReceiver](https://android-developers.googleblog.com/2019/11/still-using-installbroadcast-switch-to.html) устаревшим в марте 2020 года. .
 >
 > * Это изменение не влияет на приложение.
 > * Возможно, вам по-прежнему понадобится BroadcastReceiver для атрибуции приложений, установленных не из магазина. Проверьте это в магазине, в котором зарегистрировано приложение.
@@ -212,7 +212,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 
 </Tab>
 
-<Tab title="Добавление инициатора установки с помощью Gradle Добавление инициатора установки вручную">
+<Tab title="Добавление инициатора установки вручную">
 
 1. <Anchor target="_blank" href="https://mvnrepository.com/artifact/com.android.installreferrer/installreferrer/1.0">Загрузите файл реферера установки в формате aar.</Anchor>
 2. <Anchor target="_blank" href="https://stackoverflow.com/questions/16682847/how-to-manually-include-external-aar-package-using-new-gradle-android-build-syst">Добавьте его в проект.</Anchor>
@@ -266,7 +266,7 @@ Adobe Launch SDK является неотъемлемой частью плат
 Расширение Adobe Launch SDK позволяет отправлять данные о событиях в приложении как в Adobe, так и в AppsFlyer. Затем вы можете использовать Adobe Analytics для анализа поведения пользователей и AppsFlyer для анализа ROI и LTV.
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```java
 final Map<String,String> eventMap = new HashMap<>();  
@@ -279,7 +279,7 @@ MobileCore.trackAction("af_purchase", eventMap);
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```java
 [ACPCore trackAction:@"af_purchase" data:@{@"revenue":@"200",@"currency":@"USD"}];
@@ -316,7 +316,7 @@ MobileCore.trackAction("af_purchase", eventMap);
 Чтобы получить данные из диплинка, реализуйте обратные вызовы расширения.
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 В глобальном классе application выполните следующий код:
 
@@ -347,7 +347,7 @@ AppsFlyerAdobeExtension.registerAppsFlyerExtensionCallbacks(new AppsFlyerExtensi
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 В файле AppDelegate.m выполните следующий код:
 
@@ -381,12 +381,12 @@ AppsFlyerAdobeExtension.registerAppsFlyerExtensionCallbacks(new AppsFlyerExtensi
 
 Данные о конверсии отправляются вместе с событиями на платформу Adobe. Эти переменные позволяют применять логику и правила к измерениям, метрикам или фильтрам отчетности.
 
-1. Войдите в систему <Anchor target="_blank" href="https://mobilemarketing.adobe.com">Adobe Mobile Services</Anchor>.
+1. Войдите в свою учетную запись Adobe Analytics.
 
    <Image align="center" alt="adobe_analytics.png" src="https://files.readme.io/d56f170695893dbbde00c50c838ce8a5c2cfe418a17692f372e208d458ed2d6c-31205379096465.png" />
 2. Перейдите в **Admin** > **Report Suites**
 3. Выберите набор отчетов, настроенный во время внедрения Adobe Analytics.
-4. Выберите соответствующее приложение и войдите на страницу ***Manage Variables & Metrics*** (Управление переменными и метриками).
+4. Выберите **Общие** > **Правила обработки**.
 5. Создайте правила обработки, чтобы сопоставить переменные AppsFlyer Context Data с eVars.
 
 См. следующую таблицу для сопоставления переменных контекста AppsFlyer:
@@ -409,3 +409,5 @@ AppsFlyerAdobeExtension.registerAppsFlyerExtensionCallbacks(new AppsFlyerExtensi
 Все данные, поступающие из SDK, доступны в пакете отчетов Adobe Analytics, который подключен к приложению.
 
 Вы можете использовать данные и связанные с ними показатели и метрики в созданных отчетах и панелях Adobe Analytics. Эти данные также доступны на дэшборде AppsFlyer для атрибуции и анализа событий в приложении.
+
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HQQN1Y7MP7B0GXJFP5330G80=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01HQQN1JWAQZZ9S3YV7VXTMRWM=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01HQQN1JWA4JYET26CB11JGY46=get-your-appsflyer-dev-key h_01HQQN1JWAHYQBRY43EWANQ57Z=get-your-app-id step-1-configuring-adobe-launch=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-adobe-launch h_01HQQN1JWAAR873B679QGA9NSX=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-adobe-launch h_01HQQN1JWAE1T7SP3DHTFB55TK=11-creating-a-new-property-in-adobe-launch h_01HQQN1JWA8FDWMNZ4Y17AWYKW=12-installing-required-adobe-launch-extensions installing-adobe-analytics-extension=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-adobe-analytics h_01HQQN1JWAMB8607K8V2F3YKHE=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-adobe-analytics installing-appsflyer-sdk-extension=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-appsflyer-sdk h_01HQQN1JWAYHP9243MTFZ4B2EF=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-appsflyer-sdk install-profile-and-mobile-core-extension=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-profile-%D0%B8-mobile-core h_01HQQN1JWA1TEBQY1NH3YP2HQB=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-profile-%D0%B8-mobile-core step-2-implementing-appsflyer-adobe-sdk-extension=%D1%88%D0%B0%D0%B3-2-%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-appsflyer-adobe-sdk-extension h_01HQQN1JWB3B24RHP9QMNPJK8J=%D1%88%D0%B0%D0%B3-2-%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-appsflyer-adobe-sdk-extension h_01HQQN1JWBMP4ARMH2VPX35TGH=21-adding-the-sdk-to-the-app h_01HQQN1JWBV3144WY92PAX6PW2=22-publishing-the-environment h_01HQQN1JWBRRCTGA6Q9RDC41KN=23-adding-android-install-referrer-to-your-app h_01HQQN1JWB19NTCNTWX9QRP8AC=24-setting-required-permissions add-required-permissions=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D1%85-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B9 h_01HQQN1JWBVVVGRRXGX9ZJTBT8=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D1%85-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B9 using-the-adobe-sdk-extension=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-adobe-sdk h_01HQQN1JWBFD2CZ4PMCBRM3JN8=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-adobe-sdk h_01HQQN1JWBVZDAVAZD4NXMBG4S=sending-events h_01HQQN1JWBXG0JCE9RKA659H6V=getting-data-for-deep-linking-and-deferred-deep-linking connecting-appsflyer-conversion-data=%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85-appsflyer h_01HQQN1JWBMBXGQFKGWHE058VT=%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85-appsflyer using-appsflyer-mapped-conversion-data-for-analytics-and-analysis=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81-appsflyer-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0 h_01HQQN1JWB0WBD6HZXQN6STJY9=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81-appsflyer-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0" />

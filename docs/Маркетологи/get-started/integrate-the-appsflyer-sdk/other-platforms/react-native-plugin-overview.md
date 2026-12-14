@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-11-22T06:25:19Z'
-  edited_at: '2026-08-28T00:14:21Z'
+  edited_at: '2026-12-10T14:06:53Z'
   id: 217108646
   locale: ru
   section: Other platforms

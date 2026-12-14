@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2018-12-12T16:32:47Z'
-  edited_at: '2026-08-18T00:36:29Z'
+  edited_at: '2026-12-10T14:27:11Z'
   id: 360000677217
   locale: ru
   section: Web-to-app attribution
@@ -59,11 +59,11 @@ OneLink Smart Script решает эти проблемы следующим о�
 
 <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors">**OneLink Smart Script V2 (рекомендуется)**</Anchor>:  Если вы впервые настраиваете OneLink Smart Script, лучше всего использовать эту версию. Ее можно настроить в пользовательском интерфейсе AppsFlyer, она упростит работу разработчикам, а также настроить ее можно с помощью Google Менеджера тегов.
 
-<Anchor target="_blank" href="/marketers/ru/docs/legacy-onelink-smart-script-v1-setup">**OneLink Smart Script V1 (устарело)**</Anchor>: Если у вас уже настроен Onelink Smart Script, используйте документацию к этой версии, чтобы поддерживать и редактировать этот скрипт. **Примечание**: Хотя это и не обязательно, рассмотрите возможность перехода на версию V2. 
+<Anchor target="_blank" href="/marketers/ru/docs/legacy-onelink-smart-script-v1-setup">**OneLink Smart Script V1 (устарело)**</Anchor>: Если у вас уже настроен Onelink Smart Script, используйте документацию к этой версии, чтобы поддерживать и редактировать этот скрипт. **Примечание**: Хотя это и не обязательно, рассмотрите возможность перехода на версию V2. .
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Еще не определились, подходит ли вам OneLink Smart Script как решение? <Anchor target="_blank" href="/marketers/ru/docs/convert-your-mobile-web-visitors-to-app-users">Сравните</Anchor> OneLink Smart Script с другими Web-to-App решениями AppsFlyer.
 
@@ -99,7 +99,7 @@ OneLink Smart Script решает эти проблемы следующим о�
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Диплинкинг выполняется в соответствии с настройками приложения, заданными разработчиком приложения. <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#создание-ссылки-onelink">Подробнее</Anchor>.
 

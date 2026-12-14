@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-04-10T12:17:00Z'
-  edited_at: '2026-08-28T00:14:39Z'
+  edited_at: '2026-12-10T14:07:12Z'
   id: 24073235369617
   locale: ru
   section: SDK integration planning
@@ -40,7 +40,7 @@ x-zendesk:
 
 В таблице ниже перечислены вопросы, на которые разработчики должны ответить при настройке мастера. Используйте указанные в таблице инструкции, чтобы собрать необходимую информацию и передать ее разработчикам.
 
-| Остались вопросы | Читать полностью |
+| Остались вопросы | Подробнее |
 | --- | --- |
 | Какой у вас идентификатор ID приложения? (Необязательно) | <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#ввод-данных-приложение">Узнайте, как получить идентификатор ID приложения в каждом магазине.</Anchor> |
 | Какой у вас Dev Key AppsFlyer (обязательно) | <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#получение-ключа-разработчика">Узнайте, как получить Dev Key.</Anchor> |
@@ -56,20 +56,20 @@ x-zendesk:
 
 После того как разработчик приложений завершит работу мастера установки и интеграции, SDK AppsFlyer будет успешно интегрирован в ваше приложение. Этот процесс включает тест события в приложении, который подтверждает, что AppsFlyer получает событие при установке вашего приложения.
 
-В таблице ниже перечислены вопросы, на которые разработчики должны ответить при настройке мастера. Используйте указания в таблице, чтобы собрать необходимую информацию и передать ее разработчикам.
+В таблице ниже перечислены вопросы, на которые разработчики должны ответить при настройке мастера. Используйте указанные в таблице инструкции, чтобы собрать необходимую информацию и передать ее разработчикам.
 
-| Остались вопросы | Читать полностью |
+| Остались вопросы | Подробнее |
 | --- | --- |
 | Выберите имя события и его параметры | <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#ввод-данных-приложение">Узнайте, какие предустановленные события вам доступны.</Anchor> Описание каждого события включает его типичные параметры события.  <br />Кроме того, вы можете использовать наш   <br />[генератор событий в приложении](https://evgen.appsflyer.com/). |
 | Должен ли SDK получать подтверждение того, что AppsFlyer получил событие в приложении? | Узнайте о коде, который проверяет, что события были успешно получены в AppsFlyer (<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-android#handling-event-submission-success-and-failure">Android</Anchor>, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-ios#handling-event-submission-success-and-failure">iOS</Anchor>). |
-| Какой у вас токен аутентификации AppsFlyer v2? (Требуется только при использовании сценария автоматического тестирования.) | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#открытие-страницы-токены">Узнайте, как получить токен v2</Anchor>. |
+| Какой у вас токен аутентификации AppsFlyer v2? (Требуется, только если вы следуете автоматическому тестовому потоку.) | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#открытие-страницы-токены">Узнайте, как получить токен v2</Anchor>. |
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Специфика |
+| Характеристика | Примечания |
 | --- | --- |
 | План Zero | Мастер интеграции SDK не входит в <Anchor target="_blank" href="/marketers/ru/docs/account-management-plans-payments-and-billing#appsflyer-plans">план Zero</Anchor>. |
 
-<div data-zendesk-anchors="about-the-sdk-integration-wizard=%D0%BE-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk h_01J6730Y7WE1AJXNXFZ0QX23T8=%D0%BE-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk the-installation-and-integration-flow=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J5K2A8BZS9CTZA45FB5VX8C0=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 the-add-in-app-event-flow=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01J5K2CG0H1G0BCSWHBJ8DPQWA=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J6S6HS0H0M6GQ81WGZ3XT0P9=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="about-the-sdk-integration-wizard=%D0%BE-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk h_01J6730Y7WE1AJXNXFZ0QX23T8=%D0%BE-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk the-installation-and-integration-flow=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J5K2A8BZS9CTZA45FB5VX8C0=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 the-add-in-app-event-flow=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01J5K2CG0H1G0BCSWHBJ8DPQWA=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J6S6HS0H0M6GQ81WGZ3XT0P9=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

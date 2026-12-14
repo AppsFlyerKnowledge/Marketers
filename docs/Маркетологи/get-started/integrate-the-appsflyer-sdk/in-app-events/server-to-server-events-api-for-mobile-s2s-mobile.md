@@ -20,14 +20,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2014-05-21T17:47:21Z'
-  edited_at: '2026-08-18T00:15:00Z'
+  edited_at: '2026-12-10T14:06:17Z'
   id: 207034486
   locale: ru
   section: In-app events
   section_id: 6551285343761
   url: https://support.appsflyer.com/hc/ru/articles/207034486
 ---
-> **At a glance:** **Краткий обзор:** Отправляйте события с ваших серверов в AppsFlyer для измерения мобильных событий, происходящих за пределами приложения.
+> **At a glance:** Отправляйте события с ваших серверов в AppsFlyer для измерения мобильных событий, происходящих за пределами приложения.
 
 <Image align="center" alt="S2S_us-en.png" src="https://files.readme.io/2f228a03ca00df529e42bd033825a0dca595e99a537cadcfd5419754a29b5490-35863179575441.png" />
 
@@ -101,13 +101,13 @@ AppsFlyer заполняет S2S события следующими данны�
 * С мобильного устройства путем вызова API AppsFlyer SDK:
 
   <Tabs>
-  <Tab title="Android iOS">
+  <Tab title="Нативный Android">
 
   <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#getappsflyeruid">getAppsFlyerUID</Anchor>
 
   </Tab>
 
-  <Tab title="Android native iOS native Unity React Native">
+  <Tab title="iOS native">
 
   <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#getappsflyeruid">getAppsFlyerUID</Anchor>
 
@@ -119,7 +119,7 @@ AppsFlyer заполняет S2S события следующими данны�
 
   </Tab>
 
-  <Tab title="iOS native UnityReact Native">
+  <Tab title="React Native">
 
   <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/rn_api#getappsflyeruid">getAppsFlyerUID</Anchor>
 
@@ -232,7 +232,7 @@ AppsFlyer автоматически включает `ua` и `ip` для соб
 
 Если событие не преобразовано в строку, то его значение обрабатывается неправильно и выручка не регистрируется.
 
-Значения выручки не должны ни в коем случае форматироваться. Они могут содержать десятичную точку. Не включайте знаки валют или коды, а также разделители `,`. Выручка может иметь префикс `-`. `-`
+Значения выручки не должны ни в коем случае форматироваться. Они могут содержать десятичную точку. Не включайте знаки валют или коды, а также разделители `,`. Выручка может иметь префикс `-`
 
 * Примеры допустимых значений: `123`, `-123.45`, `123.456`.
 * Примеры недопустимых значений: `1,234.56`, `1,234`.
@@ -245,7 +245,7 @@ AppsFlyer автоматически включает `ua` и `ip` для соб
 
 Поля сырых данных S2S-событий заполняются исключительно значениями, отправленными через вызов S2S. Следующие поля не могут быть переданы через S2S API и, следовательно, не заполняются для событий S2S в отчетах о необработанных данных:
 
-* WI-FI
+* Wi-Fi
 * Оператор
 * Язык
 * Модель устройства

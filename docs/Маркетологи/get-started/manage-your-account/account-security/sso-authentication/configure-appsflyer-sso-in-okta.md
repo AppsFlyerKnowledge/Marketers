@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-02-12T13:10:51Z'
-  edited_at: '2026-08-28T00:15:44Z'
+  edited_at: '2026-12-10T14:08:10Z'
   id: 12934808889745
   locale: ru
   section: SSO authentication
@@ -41,7 +41,7 @@ x-zendesk:
 4. В разделе **(1) General Settings** в поле **App name** введите имя, которое должно отображаться в списке приложений плагина Okta.  
    <Image align="center" alt="Okta_app_name_and_icon__1_.png" src="https://files.readme.io/6998e7737b0aa5c4d70ad97ab41e17e471ddaf060e78c44fa2de41be1df17574-13572380565521.png" width="639px" />
 5. [Необязательно] **App logo**: добавьте логотип, который будет отображаться рядом с названием приложения.
-6. Создайте информативное название для эксперимента, затем нажмите **Далее**.
+6. Нажмите **Далее**.
 7. В разделе **(2) Configure SAML Integration** настройте интеграцию в соответствии со следующими полями: ![okta-create-saml-integration.png](https://files.readme.io/6c276dd54afd30e828b989fc6796de5eca46282ade015e7a34e0bd1cc95d7fb8-16870970396177.png)
    * **Single sign-on URL:** введите конечную точку, на которую Okta отправляет данные для проверки пользователя. Используйте ссылку согласно <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#single-signon-url-configuration">описанной здесь конфигурации callback URL-адреса</Anchor>
    * **Audience URI (SP Entity ID):** введите эту ссылку: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com</Anchor>
@@ -80,7 +80,7 @@ x-zendesk:
    * В поле **User type** выберите **User**.
    * Заполните все обязательные поля: **First name**, **Last name**, **Username** (должен быть адресом электронной почты) и **Primary email**.
    * Для **Password** можно выбрать, кто будет его задавать: пользователь или администратор.
-4. Чтобы продолжить добавлять пользователей, кликните **Сохранить и добавить еще**, затем повторите шаги 1–4. Когда добавите всех пользователей, нажмите **Save**.
+4. Чтобы продолжить добавлять пользователей, кликните **Сохранить и добавить еще**, затем повторите шаги 1–4. Закончив добавлять всех пользователей, кликните **Save**.
 
 </Accordion>
 
@@ -101,9 +101,9 @@ x-zendesk:
 
 <div id="get-idp-sso-metadata" />
 
-<Accordion title="Получить метаданные SSO IdP">
+<Accordion title="Получите метаданные IdP SSO">
 
-1. В консоли администратора вернитесь в раздел **Applications** > **Applications**.
+1. В консоли администратора вернитесь в **Applications** > **Applications**.
 2. В разделе **Browse App Catalog** выберите свое приложение.
 3. Кликните вкладку **Sign On**.
 4. В разделе **SAML Signing Certificates** кликните **Actions** > **View IdP metadata** для активного сертификата. <Image alt="okta_sso_view_idp_metadata.png" src="https://files.readme.io/a6d9f6753ead962713851bcc367abba6fad226d6e0a5f908055e44b1d3e1b2be-14942369009809.png" width="601px" />
@@ -121,8 +121,8 @@ x-zendesk:
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="https://developer.okta.com/docs/guides/build-sso-integration/openidconnect/main/">Документация по SSO Okta</Anchor>
 
-<div data-zendesk-anchors="h_01HDNZYDQGGBMB9MJ97RF4BADM=create-the-appsflyer-app-in-okta h_01HDNZYDQGGFCA2KB9PDQY1ZTG=create-okta-users h_01HDNZYDQGC9MRQH92MM8W4FVE=assign-users-to-your-app h_01HDNZYDQGWRE9K6XG5EPYTYYX=get-idp-sso-metadata h_01HDNZYDQG6GNEP3TQMXVT5FTG=complete-the-process-in-appsflyer h_01HDP00WTAVP0X8FT51JC1JKKC=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="h_01HDNZYDQGGBMB9MJ97RF4BADM=create-the-appsflyer-app-in-okta h_01HDNZYDQGGFCA2KB9PDQY1ZTG=create-okta-users h_01HDNZYDQGC9MRQH92MM8W4FVE=assign-users-to-your-app h_01HDNZYDQGWRE9K6XG5EPYTYYX=get-idp-sso-metadata h_01HDNZYDQG6GNEP3TQMXVT5FTG=complete-the-process-in-appsflyer h_01HDP00WTAVP0X8FT51JC1JKKC=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

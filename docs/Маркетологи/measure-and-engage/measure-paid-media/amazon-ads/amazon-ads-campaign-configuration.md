@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-09-11T00:25:52Z'
+  edited_at: '2026-12-10T14:19:20Z'
   id: 11904659502737
   locale: ru
   section: Amazon Ads
@@ -25,19 +25,19 @@ x-zendesk:
 
 <div id="activate-partner" />
 
-## Активировать партнера
+## Активация партнера
 
-**Необходимые условия.** Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт.
+**Необходимые условия.** Если у вас нет аккаунта, перед настройкой интеграции обратитесь к партнеру и откройте у него аккаунт.
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество**> **Маркетплейс партнеров**.  
-   Чтобы отредактировать: Выберите **Совместная работа** > **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс партнёров** .  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции** .)
 2. Выберите соответствующее приложение.
-3. На вкладке **Интеграция** выберите приложение для интеграции и нажмите **Активировать партнера**.
-4. На вкладке **Интеграция** выберите приложение для интеграции и нажмите **Активировать партнера**.  
-    **Обратите внимание:** Переключатель должен оставаться включённым (активированным) всё время, пока вы работаете с партнёром. Этот переключатель должен быть <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">включен</Anchor> все время, пока вы работаете с этим партнером.
-5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Для подробного описания заголовка окна для конфигурации партнера, нажмите <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">здесь</Anchor>.
+3. Нажмите **Настроить интеграцию**.
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции.   
+   **Примечание:** Переключатель **должен оставаться включенным (активным), пока вы работаете с партнером**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
+5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">партнерских интеграциях.</Anchor>
 
 <div id="complete-the-setup-in-amazon-ads" />
 
@@ -56,7 +56,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Эта интеграция поддерживает приложения для Android, iOS и Fire. iOS также поддерживается через SKAN.
 
@@ -68,9 +68,9 @@ x-zendesk:
 
 <div id="activate-partner-1" />
 
-#### Активировать партнера
+#### Активация партнера
 
-Чтобы настроить интеграцию, необходимо сначала [включить](/docs/amazon-ads-campaign-configuration#активировать-партнера) переключатель **Активировать партнёра**. Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation#активировать-интеграцию-партнера">активации и деактивации партнерских интеграций</Anchor>.
+Чтобы настроить интеграцию, необходимо сначала [включить](/docs/amazon-ads-campaign-configuration#активация-партнера) переключатель **Активировать партнера**. Узнайте больше об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation#активировать-интеграцию-партнера">активации и деактивации партнерских интеграций</Anchor>.
 
 <div id="general-settings" />
 
@@ -93,15 +93,15 @@ x-zendesk:
 * **Для приложений Fire ТВ или Fire tablet:** ASIN продукта (стандартный номер товара Amazon).
 * **Для приложений iOS:** Идентификатор приложения в магазине приложений без части «`id`» (например, `12345678`).
 * **Для** <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution#единый-дэшборд-vs-отдельный-дэшборд-на-магазин">**приложений с единым дэшбордом**</Anchor> (дэшборды, объединяющие данные Google Play и магазина Amazon для одного и того же приложения AppsFlyer): Введите имя пакета Android в качестве идентификатора приложения.  
-  **Примечание: <Anchor target="_blank" href="https://advertising.amazon.com/help/GF97FJUFXBDM32P4">Убедитесь, что приложение</Anchor> <Anchor target="_blank" href="https://advertising.amazon.com/help/GF97FJUFXBDM32P4">зарегистрировано</Anchor> как приложение Android в аккаунте Amazon Ads.**
+  **Примечание:** Убедитесь, что приложение <Anchor target="_blank" href="https://advertising.amazon.com/help/GF97FJUFXBDM32P4">зарегистрировано</Anchor> как приложение Android в аккаунте Amazon Ads.
 
 <div id="install-attribution" />
 
-#### Атрибуция установок
+#### Атрибуция установки
 
 Установите окна атрибуции для кликов и просмотров установок (первые запуски). Обратите внимание, что только установки, выполненные в течение окна лукбэк, приписываются Amazon Ads.
 
-**Примечание:** Атрибуция для повторных установок (любая установка, не являющаяся первоначальной настройкой на устройстве) не поддерживается.
+**Обратите внимание:** Атрибуция для повторных установок (любая установка, не являющаяся первоначальной настройкой на устройстве) не поддерживается.
 
 1. Установите для параметра **окно лукбэк по кликам для установок** значение от 1 до 24 часов или от 1 до 14 дней.  
    **Примечание:** Amazon Ads рекомендует установить окно лукбэк по кликам на 14 дней, чтобы оно соответствовало их окну атрибуции и не допускало расхождений.
@@ -128,7 +128,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Конверсии повторного вовлечения и реатрибуции пользователей, которые в заданный период времени были **неактивны**, **регистрируются**.
 
@@ -138,40 +138,40 @@ x-zendesk:
 
 <div id="in-app-event-postbacks" />
 
-#### Постбэки по внутренним событиям приложений
+#### Постбэки по внутренним событиям приложения
 
 Настройте сопоставление событий приложения с событиями Amazon Ads, отправляемых через постбэки.
 
-**Чтобы настроить постбэки по внутренним событиям приложения:**
+**Чтобы настроить постбэки для внутренних событий приложения:**
 
-1. Активируйте **постбэки по внутренним событиям приложения**.
-2. Чтобы добавить в список событие, определенное в SDK, или межсерверное событие, нажмите **Добавить событие**. В таблице ниже описаны поля, которые необходимо заполнить:
+1. Включите **постбэки событий в приложении**.
+2. Чтобы добавить в список событие, определённое в SDK, или межсерверное событие, нажмите **Добавить событие**. В таблице ниже описаны поля, которые необходимо заполнить:
 
-| Имя параметра | Описание |
+| Название параметра | Описание |
 | --- | --- |
-| **Событие AppsFlyer** | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br />**Совет**: Не нашли здесь нужное событие?<ul><li>Убедитесь, что событие активировано на устройстве с неорганической установкой, и повторите поиск.</li><li>Введите его в поле **Событие AppsFlyer** и нажмите **Добавить другое**. Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#пользовательские-события">сопоставлении пользовательских событий</Anchor>.</li></ul> |
-| **сопоставлено с событием партнёра** | Уникальное имя или идентификатор каждого события, определенное на стороне партнера. Выберите из списка предопределенных партнерских событий то, которое соответствует событию вашего приложения (событие AppsFlyer).<br /><br />**Примечания:**<ul><li>Вы можете выбрать ДРУГОЕ для событий, которые не соответствуют вашему событию приложения.</li><li>Если включено измерение повторного вовлечения, мы рекомендуем не сопоставлять событие `af_app_opened` вообще или сопоставлять его только с `OTHER`. Это предотвратит потенциальные дубликаты при отправке этого события.</li></ul> |
-| **для пользователей от** | Выберите вариант отправки для события:<ul><li>**Только для этого партнера**: Отправляйте постбэки только если это событие связано с этим партнером.</li><li>**Все медиа-источники и органический трафик**: Отправляйте постбэки для событий, связанных с любым партнером, а также для органических событий.</li></ul> |
-| **включая** | <ul><li>**Без данных (по умолчанию)**: Отправлять только само событие без каких-либо значений.</li><li>**Ценности, значения и выручка**: Отправьте все параметры события, **включая** ценность, значение выручки (если оно присутствует в событии).</li><li>**Ценности, значения без выручки**: отправляются все параметры, **кроме** значения дохода.</li></ul> |
+| **AppsFlyer event (Событие AppsFlyer)** | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br />**Совет**: Не нашли здесь нужное событие?<ul><li>Убедитесь, что событие активировано на устройстве с неорганической установкой, и повторите поиск.</li><li>Введите его в поле **Событие AppsFlyer** и нажмите **Добавить другое**. Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#пользовательские-события">сопоставлении пользовательских событий</Anchor>.</li></ul> |
+| **mapped to partner event (сопоставлено с событием партнера)** | Уникальное имя или идентификатор каждого события, определенные партнером. Выберите из списка предопределенных партнерских событий то, которое соответствует событию вашего приложения (событие AppsFlyer).<br /><br />**Примечания:**<ul><li>Вы можете выбрать ДРУГОЕ для событий, которые не соответствуют вашему событию приложения.</li><li>Если включено измерение повторного вовлечения, мы рекомендуем не сопоставлять событие `af_app_opened` вообще или сопоставлять его только с `OTHER`. Это предотвратит потенциальные дубликаты при отправке этого события.</li></ul> |
+| **for users from (для пользователей от)** | Выберите вариант отправки для события:<ul><li>**Только для этого партнера**: отправляйте постбэки, только если это событие атрибутировано этому партнеру.</li><li>**Все медиаисточники, включая органический трафик**: отправляйте постбэки по событиям, атрибутированным любому партнеру, а также по органическим событиям.</li></ul> |
+| **Включая** | <ul><li>**Нет данных (по умолчанию)**: отправляется только само событие без каких-либо значений.</li><li>**Значения и выручка**: отправляются все параметры события, **включая** значение выручки (если оно есть в событии).</li><li>**Значения без выручки**: отправляются все параметры, **кроме** значения выручки.</li></ul> |
 
    <div id="note-2" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
    > Если вы отправляете ваше внутреннее событие приложения в AppsFlyer через S2S, Amazon рекомендует включать IP-адрес. Это позволяет AppsFlyer отправлять код страны геолокации события в Amazon, что помогает с классификацией применения DMA. Это, в свою очередь, обеспечивает максимальную оптимизацию ваших внутренних событий приложения.
 
 3. [Необязательно] Нажмите значок **Добавить условие**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />, чтобы <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#условные-постбэки-по-событиям-в-приложении">установить условия</Anchor> для события.
 4. Нажмите **Сохранить интеграцию**.
-5. [Необязательно] После сохранения интеграции, оставаясь на странице конфигурации, вы можете интегрировать больше своих приложений с партнёром:
-   1. В верхнем левом углу под именем партнёра нажмите на имя приложения, чтобы открыть список приложений.
-   2. Выберите другое приложение из раскрывающегося списка.
+5. [Необязательно] После сохранения интеграции, оставаясь на странице конфигурации, вы можете интегрировать с этим партнером другие свои приложения:
+   1. В левом верхнем углу под именем партнера нажмите на название приложения, чтобы открыть список приложений.
+   2. Выберите другое приложение из выпадающего списка.
    3. Повторите [шаги интеграции](#integration-tab) для выбранного приложения.
 
 </Accordion>
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Вкладка «Ссылка атрибуции»">
+<Accordion title="Вкладка «Ссылки атрибуции»">
 
 Ссылки атрибуции не актуальны для Amazon Ads. Атрибуция выполняется путём объединения данных о вовлечении из Amazon Ads с данными из AppsFlyer, используя окна лукбэк по кликам и просмотрам на [вкладке «Интеграция»](#integration-tab).
 
@@ -201,10 +201,10 @@ x-zendesk:
 
 <div id="note-3" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
-> * Если интеграция <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">деактивирована</Anchor>, а переключатель «Разрешения» всё ещё включён, разрешения остаются в силе.
-> * Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">предоставлении разрешений</Anchor>.
+> * Когда интеграция <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">деактивирована</Anchor>, а переключатель Разрешения все еще включен, разрешения действуют.
+> * См. дополнительные сведения о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">предоставлении разрешений</Anchor>.
 
 </Accordion>
 
@@ -282,7 +282,7 @@ Amazon Ads обновляет свою политику согласия пол�
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Агентства | Интеграция Amazon Ads в настоящее время не поддерживается для агентств, поэтому может управляться только из аккаунта рекламодателя. |
 | Показы, клики и затраты | Данные о показах, кликах и затратах пока недоступны для этой интеграции. |
@@ -291,4 +291,4 @@ Amazon Ads обновляет свою политику согласия пол�
 | Атрибуция предварительной загрузки | Измерение предварительной загрузки не поддерживается в рамках этой интеграции, но может быть реализовано через устаревшую интеграцию amazon\_int. |
 | Ограничение постбэков | На Android, когда в поле `advertiserIdEnabled` задано значение "false", установка или повторное вовлечение не будут отправлены в Amazon, даже если доступен идентификатор рекламодателя. |
 
-<div data-zendesk-anchors="activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 01H88VAJH3B5ESK12D3ATMMVZ8=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 complete-the-setup-in-amazon-ads=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83-%D0%B2-amazon-ads h_01KMG57HR62CC9TX495SG3WSRD=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83-%D0%B2-amazon-ads setting-up-amazon-dsp-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-1 01H88VAJH34GP7FK1KTJGRDPM7=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-1 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 01H88VAJH3F2FJK5YP3M2V7RWD=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 install-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA 01H88VAJH3SSG6ZNV7XQ46W5CX=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA reengagement-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J4RC3GR8B04RNFSD61QK45C0=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F ignore-active-users-for-retargeting=%D0%B8%D0%B3%D0%BD%D0%BE%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0 h_01HNWSTJZPFQVQ5C8M0JA1J0T5=%D0%B8%D0%B3%D0%BD%D0%BE%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0 h_01HMXNJVHK9C3FT8E04RE0TH99=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 01H88VAJH3AS37MVF75GANWX4B=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 01JEXXHXMEC5M7N1BDSGS3ZZ51=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01HDNZ59NQEDFC3D8JYGENR1NR=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 deferred-deep-linking=%D0%BE%D1%82%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3 01J9G5FQGB0219RGWVW06BQPG7=%D0%BE%D1%82%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3 raw-data-restrictions=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JBY7HD39BA9ZNR2N2TYYPBW3=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 ctvtomobile-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-ctv-to-mobile-%D0%B8%D0%B7-ctv-%D0%BD%D0%B0-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0 h_01JZG6S5TB1888XG9560MKEBF3=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-ctv-to-mobile-%D0%B8%D0%B7-ctv-%D0%BD%D0%B0-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0 support-amazon-eu-consent-policy=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-amazon-%D0%B2-%D0%B5%D1%81 h_01KP0DJ73P9FRX51SR3RS4YWVP=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-amazon-%D0%B2-%D0%B5%D1%81 h_01KP0DJ73PDB7FM1RG0VV99707=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 dma-consent-methods=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-dma h_01KP0DJ73PNPYT0TRWF089VE9R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01KP0DJ73PC4ABGRPRDAR7BW5B=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5-1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J6S6HS0H0M6GQ81WGZ3XT0P9=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 01H88VAJH3B5ESK12D3ATMMVZ8=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 complete-the-setup-in-amazon-ads=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83-%D0%B2-amazon-ads h_01KMG57HR62CC9TX495SG3WSRD=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83-%D0%B2-amazon-ads setting-up-amazon-dsp-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-1 01H88VAJH34GP7FK1KTJGRDPM7=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0-1 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 01H88VAJH3F2FJK5YP3M2V7RWD=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 install-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 01H88VAJH3SSG6ZNV7XQ46W5CX=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 reengagement-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J4RC3GR8B04RNFSD61QK45C0=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F ignore-active-users-for-retargeting=%D0%B8%D0%B3%D0%BD%D0%BE%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0 h_01HNWSTJZPFQVQ5C8M0JA1J0T5=%D0%B8%D0%B3%D0%BD%D0%BE%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0 h_01HMXNJVHK9C3FT8E04RE0TH99=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H88VAJH3AS37MVF75GANWX4B=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01JEXXHXMEC5M7N1BDSGS3ZZ51=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01HDNZ59NQEDFC3D8JYGENR1NR=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 deferred-deep-linking=%D0%BE%D1%82%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3 01J9G5FQGB0219RGWVW06BQPG7=%D0%BE%D1%82%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3 raw-data-restrictions=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JBY7HD39BA9ZNR2N2TYYPBW3=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 ctvtomobile-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-ctv-to-mobile-%D0%B8%D0%B7-ctv-%D0%BD%D0%B0-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0 h_01JZG6S5TB1888XG9560MKEBF3=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-ctv-to-mobile-%D0%B8%D0%B7-ctv-%D0%BD%D0%B0-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0 support-amazon-eu-consent-policy=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-amazon-%D0%B2-%D0%B5%D1%81 h_01KP0DJ73P9FRX51SR3RS4YWVP=%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-amazon-%D0%B2-%D0%B5%D1%81 h_01KP0DJ73PDB7FM1RG0VV99707=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 dma-consent-methods=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F-dma h_01KP0DJ73PNPYT0TRWF089VE9R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01KP0DJ73PC4ABGRPRDAR7BW5B=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5-1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J6S6HS0H0M6GQ81WGZ3XT0P9=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

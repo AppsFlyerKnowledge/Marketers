@@ -16,20 +16,20 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-12-23T15:39:55Z'
-  edited_at: '2026-08-19T00:35:43Z'
+  edited_at: '2026-12-10T14:28:04Z'
   id: 360016791118
   locale: ru
   section: Audiences
   section_id: 6551336428945
   url: https://support.appsflyer.com/hc/ru/articles/360016791118
 ---
-> **Краткий обзор:** Настройте политику идентификаторов пользователей, чтобы иметь контроль на **уровне аккаунта** над данными, которыми аудитории делится с партнерами.
+> **Краткий обзор:** Настройте политику идентификаторов пользователей, чтобы на уровне аккаунта контролировать, какие идентификаторы вы отправляете рекламным партнерам через Аудитории.
 
 <div id="about" />
 
 ## О проекте
 
-После того как вы определили аудиторию, AppsFlyer аудитории отправляет идентификаторы членов этой аудитории выбранным вами <Anchor target="_blank" href="/marketers/ru/docs/audiences-partner-connections">рекламным партнерам</Anchor>. Это позволяет им показывать вашу рекламу только этим пользователям.
+После того как вы определили аудиторию, Audiences позволяет отправлять идентификаторы ее участников выбранным <Anchor target="_blank" href="/marketers/ru/docs/audiences-partner-connections">рекламным партнерам</Anchor>. Это позволяет им показывать вашу рекламу только этим пользователям.
 
 Для обеспечения соблюдения требований конфиденциальности iOS 14.5 и других аспектов конфиденциальности пользователей, аудитории предоставляют вам полный контроль над определением того, какие идентификаторы будут предоставлены партнерам:
 
@@ -51,13 +51,13 @@ x-zendesk:
 По умолчанию аудитории предоставляют партнерам следующие идентификаторы:
 
 * **iOS:** IDFA (на iOS 14.5 и выше, доступно только если пользователь разрешает использование этого идентификатора)
-* Android: GAID
+* **Android:** GAID
 
 Вы также можете настроить аудитории так, чтобы отправлять следующие идентификаторы партнерам, которые их поддерживают:
 
 * Электронная почта, электронное сообщение (хэшированная)
 * Номер телефона (хешированный)
-* OAID и IMEI (оба актуальны только для магазинов Android, отличных от Google Play)
+* OAID и IMEI (оба актуальны только для магазинов приложений Android, отличных от Google Play)
 
 Некоторые другие дополнительные идентификаторы могут быть полезны для ваших внутренних процессов (например, CRM или аналитика):
 
@@ -72,7 +72,7 @@ x-zendesk:
 
 <Accordion title="Таблица идентификаторов">
 
-<table><thead><tr><th>Идентификатор</th><th>ОС</th><th>Делиться по умолчанию?</th><th>Требования к использованию\/<br/>Примечания<br/><br/> </th></tr></thead><tbody><tr><td>IDFA</td><td>https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</td><td>См. примечание<br/>(справа)</td><td>По умолчанию делится только для пользователей со <a href="./audiences-user-identifier-policy#правила-конфиденциальности">статусом ATT: авторизован или не определен</a> </td></tr><tr><td>ГАИД</td><td>Android;</td><td>Д</td><td>Ничего</td></tr><tr><td>OAID</td><td>Android<br/>(не Google Play)</td><td>Н</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Необходимо настроить</a> в SDK (пакет средств разработки ПО) AppsFlyer</td></tr><tr><td>imei</td><td>Android<br/>(не Google Play)</td><td>Н</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Необходимо настроить</a> в SDK (пакет средств разработки ПО) AppsFlyer</td></tr><tr><td>CUID</td><td>iOS<br/>Android</td><td>Н</td><td><ul><li>Генерируется рекламодателем и  <a href="./customer-user-id-field-cuid" target="_blank">передается в AppsFlyer</a>  с помощью API или SDK AppsFlyer.</li><li>Не передается рекламным партнерам, но может быть полезен для ваших внутренних нужд.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>IDFV</td><td>https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</td><td>Н</td><td><ul><li>Не передается рекламным партнерам, но может быть полезен для ваших внутренних нужд.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>Электронная почта (хешированная)</td><td>iOS<br/>Android</td><td>Н</td><td rowspan="2"><ul><li> <a href="./audiences-configure-additional-identifiers-for-partner-audience-creation" target="_blank">Должна быть настроена</a> через <span> AppsFlyer SDK или S2S-mobile API</span>.</li><li>Должна быть зашифрована с использованием хеширования SHA256.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>Номер телефона (хэшированный)</td><td>iOS<br/>Android</td><td>Н</td></tr></tbody></table>
+<table><thead><tr><th>Авторизовано</th><th>ОС</th><th>Делиться по умолчанию?</th><th>Требования к использованию\/<br/>Примечания<br/><br/> </th></tr></thead><tbody><tr><td>IDFA</td><td>iOS</td><td>См. примечание<br/>(справа)</td><td>По умолчанию делится только для пользователей со <a href="./audiences-user-identifier-policy#ios">статусом ATT: авторизован или не определен</a> </td></tr><tr><td>GAID</td><td>Android</td><td>Д</td><td>Ничего</td></tr><tr><td>OAID</td><td>Android<br/>(не Google Play)</td><td>N</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Необходимо настроить</a> в SDK (пакет средств разработки ПО) AppsFlyer</td></tr><tr><td>IMEI</td><td>Android<br/>(не Google Play)</td><td>N</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Необходимо настроить</a> в SDK (пакет средств разработки ПО) AppsFlyer</td></tr><tr><td>CUID</td><td>iOS<br/>Android</td><td>N</td><td><ul><li>Генерируется рекламодателем и  <a href="./customer-user-id-field-cuid" target="_blank">передается в AppsFlyer</a>  с помощью API или SDK AppsFlyer.</li><li>Не передается рекламным партнерам, но может быть полезен для ваших внутренних нужд.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>IDFV</td><td>iOS</td><td>N</td><td><ul><li>Не передается рекламным партнерам, но может быть полезен для ваших внутренних нужд.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>Электронная почта, электронное сообщение (хэшированная)</td><td>iOS<br/>Android</td><td>N</td><td rowspan="2"><ul><li> <a href="./audiences-configure-additional-identifiers-for-partner-audience-creation" target="_blank">Необходимо настроить</a> через AppsFlyer SDK или S2S-mobile API</li><li>Должна быть зашифрована с использованием хеширования SHA256.</li><li>Регулируется  <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Условиями использования дополнительных идентификаторов</a> . </li></ul></td></tr><tr><td>Номер телефона (хешированный)</td><td>iOS<br/>Android</td><td>N</td></tr></tbody></table>
 
 </Accordion>
 
@@ -87,11 +87,9 @@ x-zendesk:
 1. В AppsFlyer в боковом меню выберите **Вовлеченность** > **Аудитории**.
 2. Нажмите на значок настроек (шестерёнка) в верхнем правом углу.
 3. В окне **Политика идентификаторов пользователей** выберите настройки, соответствующие политике конфиденциальности вашей организации.
-   * Некоторые рекламные партнёры также поддерживают следующие идентификаторы:
+   * Если вы хотите разрешить отправку партнерам идентификаторов, отличных от IDFA, GAID и OAID, сначала ознакомьтесь с [Условиями использования дополнительных идентификаторов](https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm) и примите их.
    * Если вы решите запретить передачу идентификаторов, загруженных существующими партнёрскими соединениями, вам будет предложено подтвердить ваше желание прекратить их загрузку.
 4. Нажмите **Сохранить.**
-
-<div id="ios" />
 
 <div id="privacy-regulations" />
 
@@ -99,7 +97,9 @@ x-zendesk:
 
 Этот раздел описывает правила конфиденциальности, влияющие на то, как могут быть переданы идентификаторы пользователей.
 
-<Accordion title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<div id="ios" />
+
+<Accordion title="iOS">
 
 Начиная с версии 14.5, iOS требует, чтобы каждое приложение предлагало пользователю возможность разрешить или запретить передачу идентификатора устройства IDFA в рекламных целях (прозрачность отслеживания приложения). То, увидел ли пользователь это предложение (диалог согласия ATT) и ответил на него, определяет его <Anchor target="_blank" href="/marketers/ru/docs/att-implications-ios-14-and-deprecation-of-lat">статус ATT</Anchor>.
 
@@ -109,7 +109,7 @@ x-zendesk:
 | --- | --- |
 | Никогда не загружать | Этот идентификатор не загружается партнерам |
 | Статус ATT: только авторизовано | Идентификатор загружается, если последний статус ATT — **authorized** или **af\_authorized** |
-| Статус ATT: авторизовано или не определено | Идентификатор загружается, если последний статус ATT — **authorized**, **af\_authorized**, **not\_determined** или **af\_unavailable**  <br />  <br />*Опция по умолчанию для IDFA, начиная с релиза iOS 14.5 от Apple* |
+| Статус ATT: авторизовано или не определено | Идентификатор загружается, если последний статус ATT — **authorized**, **af\_authorized**, **not\_determined** или **af\_unavailable**  <br />  <br />*Вариант по умолчанию для IDFA начиная с релиза iOS 14.5 от Apple* |
 | Всегда загружать | Идентификатор загружается независимо от статуса ATT. Обеспечьте соблюдение правовых норм условий использования вашего приложения.  <br />  <br />*Опция недоступна для IDFA* |
 
 **Примечание:** аудитории рассматривает статус ATT нового пользователя как **не определено**, пока они не увидят и не ответят на диалоговое окно согласия ATT.
@@ -125,7 +125,7 @@ x-zendesk:
 
 <div id="android" />
 
-<Accordion title="Android;">
+<Accordion title="Android">
 
 Пользователи Android из Европейской экономической зоны (ЕЭЗ) подпадают под действие положений [Закона о цифровых рынках (DMA)](/docs/audiences-user-identifier-policy#eu-digital-markets-act) принимаемых компанией Google.
 
@@ -156,10 +156,10 @@ x-zendesk:
   * **Импорт стандартной аудитории** — AppsFlyer добавит данные о согласии, собранные из SDK AppsFlyer, и удалит несогласованные или неуказанные устройства из аудитории перед отправкой её в Google.
   * **Импорт аудитории «как есть»** — При импорте аудитории «как есть» через <Anchor target="_blank" href="/marketers/ru/docs/audiences-import-audience-segments-from-internal-systems#import-a-csv-file">CSV</Anchor> или <Anchor target="_blank" href="/marketers/ru/docs/audiences-import-audience-segments-from-internal-systems#use-the-import-audience-api">API</Anchor> потребуется добавить два дополнительных поля согласия. Эти поля:
 
-| Поле AppsFlyer (1) | Поле Google (2) | ценности, значения | Объяснение поля |
+| Поле AppsFlyer (1) | Поле Google (2) | Значения | Объяснение поля |
 | --- | --- | --- | --- |
 | <span id="ad_personalization"></span>ad\_personalization\_enabled | ad\_personalization | true\/false | Пользователь дал согласие Google на использование своих данных для персонализированной рекламы? |
-| <span id="ad_user_data"></span>ad\_user\_data\_enabled | ad\_user\_data | true\/false | Пользователь дал согласие на отправку своих данных в Google? |
+| <span id="ad_user_data"></span>ad\_user\_data\_enabled | ad\_user\_data | true\/false | Дал ли пользователь согласие на отправку своих данных в Google? |
 
 Если поля согласия не заполнены значениями, они будут отправлены в Google как «Не указано».
 
@@ -171,4 +171,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="background=%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5 h_01HKA2FS9VBCSV8FP8FH79H4R0=%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5 user-identifiers=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01HKA2FS9VSVJD54R14GC7G0P4=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01HNZH99Z8NA9607VHSYH5XVW0=shared-identifiers h_01HKA2FS9V1KBK9BJAJ63FP6CV=identifiers-table setting-accountlevel-user-identifier-policy=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BD%D0%B0-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5-%D1%83%D1%87%D1%91%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8 h_01HKA2FS9WNGGRP3NX5NKV15SK=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BD%D0%B0-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5-%D1%83%D1%87%D1%91%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8 user-identifier-policy-options=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HKA2FS9W5NSKKRK2VCZARG15=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 ios=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HNZJ1ET6F87AHHVQK17QHZDD=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HNZJ1ET67JQQCPYSM3H6Y9VW=android h_01HNZN8MWETDCMGWKJ0MMM8JK4=eu-digital-markets-act importing-audiences=%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HPGV1GYT8DW0GYWTC031TNVH=%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HNZEAJT00KKEBDPR7FD0TJNR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5" />
+<div data-zendesk-anchors="background=%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5 h_01HKA2FS9VBCSV8FP8FH79H4R0=%D0%BE-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5 user-identifiers=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01HKA2FS9VSVJD54R14GC7G0P4=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01HNZH99Z8NA9607VHSYH5XVW0=shared-identifiers h_01HKA2FS9V1KBK9BJAJ63FP6CV=identifiers-table setting-accountlevel-user-identifier-policy=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BD%D0%B0-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5-%D1%83%D1%87%D1%91%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8 h_01HKA2FS9WNGGRP3NX5NKV15SK=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BD%D0%B0-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5-%D1%83%D1%87%D1%91%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8 user-identifier-policy-options=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HKA2FS9W5NSKKRK2VCZARG15=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HNZJ1ET6F87AHHVQK17QHZDD=ios h_01HNZJ1ET67JQQCPYSM3H6Y9VW=android h_01HNZN8MWETDCMGWKJ0MMM8JK4=eu-digital-markets-act importing-audiences=%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HPGV1GYT8DW0GYWTC031TNVH=%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HNZEAJT00KKEBDPR7FD0TJNR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5" />

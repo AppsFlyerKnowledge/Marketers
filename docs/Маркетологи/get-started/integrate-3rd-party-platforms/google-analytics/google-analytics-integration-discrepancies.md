@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-07T13:38:17Z'
-  edited_at: '2026-08-28T00:12:01Z'
+  edited_at: '2026-12-10T14:04:50Z'
   id: 4413026674833
   locale: ru
   section: Google Analytics
@@ -39,7 +39,7 @@ x-zendesk:
 
 <div id="customer-user-id" />
 
-<Accordion title="Идентификатор клиента">
+<Accordion title="Тип события">
 
 Google Analytics связывает события по идентификатору Customer User ID. По умолчанию AppsFlyer передает в качестве Customer User ID значения GAID или IDFA.
 

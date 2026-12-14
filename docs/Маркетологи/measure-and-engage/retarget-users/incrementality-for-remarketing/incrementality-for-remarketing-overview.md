@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2020-05-29T19:29:03Z'
-  edited_at: '2026-08-18T00:37:28Z'
+  edited_at: '2026-12-10T14:28:10Z'
   id: 360009360978
   locale: ru
   section: Incrementality for remarketing
@@ -227,7 +227,7 @@ x-zendesk:
 
         **Медиа-источник:** Отфильтруйте отображение дэшборда по одному или нескольким медиа-источникам, проверенным в ходе эксперимента.
 
-        **Диапазон дат:** **Фильтруйте инкрементальный анализ аудитории в соответствии с выбранным диапазоном дат.**
+        **Диапазон дат:** Фильтруйте инкрементальный анализ аудитории по выбранному диапазону дат.
       </td>
     </tr>
     <tr>
@@ -267,7 +267,7 @@ x-zendesk:
         | <span id="conversionsevents"></span>Конверсии/события | Стоимость инкрементального действия (CPiA)<br /><br />* Средняя стоимость каждого дополнительного события, основанная на стоимости кампании |
         | <span id="revenue"></span>Доход | Инкрементная рентабельность рекламных расходов (iROAS)<br /><br />* Соотношение дополнительного дохода, полученного на каждый доллар, потраченный на кампанию |
 
-        **Примечание:** Для расчета показателей, отображаемых на карточке заголовков, требуются данные о затратах. Поэтому эти показатели доступны только подписчикам <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview">ROI360</Anchor>. Если требуемые данные о расходах и/или доходах недоступны по этой или любой другой причине, соответствующая метрика будет отображаться как **<Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview">N/A.</Anchor>**
+        **Примечание:** Для расчета показателей, отображаемых на карточке заголовков, требуются данные о затратах. Поэтому эти показатели доступны только подписчикам <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview">ROI360</Anchor>. Если необходимые данные о стоимости и/или выручке недоступны по этой или любой другой причине, соответствующая метрика будет отображаться как **N/A.**.
       </td>
     </tr>
     <tr>
@@ -397,7 +397,7 @@ x-zendesk:
 
 <Accordion title="Доступные отчеты">
 
-<table><thead><tr><th>Категория</th><th>Название отчета </th><th>Папка Data Locker</th></tr></thead><tbody><tr><td>Новые пользователи</td><td>Пользователи, впервые зашедшие в приложение</td><td>incrementality_first_seen_users</td></tr><tr><td rowspan="3">Внутренние события приложения</td><td>Органические события в приложении</td><td>incrementality_organic_inapps</td></tr><tr><td>Неорганические события в приложении</td><td>incrementality_inapps</td></tr><tr><td>Реатрибуция внутренних событий</td><td>incrementality_inapps_reattr</td></tr><tr><td rowspan="3"><p>Сессии</p></td><td>Органические сессии</td><td>incrementality_organic_sessions</td></tr><tr><td>Неорганические сессии</td><td>incrementality_sessions</td></tr><tr><td>Реатрибуция сессий</td><td>incrementality_sessions_reattr</td></tr><tr><td>Удаления</td><td>Удаления<br/>(в настоящее время не заполнено) </td><td>incrementality_uninstalls</td></tr></tbody></table>
+<table><thead><tr><th>Категория</th><th>Название отчета </th><th>Папка Data Locker</th></tr></thead><tbody><tr><td>Новые пользователи</td><td>Пользователи, впервые зашедшие в приложение</td><td>incrementality_first_seen_users</td></tr><tr><td rowspan="3">События в приложении</td><td>Органические события в приложении</td><td>incrementality_organic_inapps</td></tr><tr><td>Неорганические события в приложении</td><td>incrementality_inapps</td></tr><tr><td>Реатрибуция внутренних событий</td><td>incrementality_inapps_reattr</td></tr><tr><td rowspan="3"><p>Сеансы</p></td><td>Органические сессии</td><td>incrementality_organic_sessions</td></tr><tr><td>Неорганические сессии</td><td>incrementality_sessions</td></tr><tr><td>Реатрибуция сессий</td><td>incrementality_sessions_reattr</td></tr><tr><td>Удаления</td><td>Удаления<br/>(в настоящее время не заполнено) </td><td>incrementality_uninstalls</td></tr></tbody></table>
 
 </Accordion>
 
@@ -429,7 +429,7 @@ x-zendesk:
 
 #### Поля, уникальные для инкрементальности (по типам отчета)
 
-| Поле | Описание | Дата первого показа | Внутренние события приложения | Сессии | Удаления |
+| Поле | Описание | Дата первого показа | События в приложении | Сеансы | Удаления |
 | --- | --- | --- | --- | --- | --- |
 | <span id="is_control_group"></span>is\_control\_group | Если true, то пользователь входит в контрольную группу | Д | Д | Д | Д |
 | <span id="pid_destination"></span>pid\_destination | Медиа-источник, к которому направляется пользователь | Д | Д | Д | Д |
@@ -437,14 +437,14 @@ x-zendesk:
 | <span id="joined_audience_date"></span>joined\_audience\_date | Дата, когда пользователь впервые присоединился к аудитории | Д | Д | Д | Д |
 | <span id="audience_name"></span>audience\_name | Название аудитории (не уникальное) | Д | Д | Д | Д |
 | <span id="tm"></span>tm | Час дня |  | Д | Д | Д |
-| <span id="timestamp"></span>временная метка | Временная метка события ГГГГ-ММ-ДД ЧЧ:ММ |  | Д | Д |  |
+| <span id="timestamp"></span>Атрибуция | Временная метка события ГГГГ-ММ-ДД ЧЧ:ММ |  | Д | Д |  |
 | <span id="app_ids"></span>app\_ids | Идентификаторы приложений, связанные с правилами аудитории | Д |  |  |  |
 
 <div id="other-incrementality-report-fields-per-report-type" />
 
 #### Другие поля отчета инкрементальности (по типам отчета)
 
-<table><thead><tr><th>Поле</th><th>Отображаемое название\*</th><th>Дата первого показа</th><th>Внутренние события приложения</th><th>Сессии</th><th>Удаления</th></tr></thead><tbody><tr><td><span id="advertising_id"></span>рекламный_идентификатор</td><td>Рекламный идентификатор (GAID)</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="android_id"></span>android_id</td><td>Идентификатор Android</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="app_id"></span>app_id (идентификатор приложения)</td><td>Идентификатор приложения</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="app_name"></span>имя_приложения</td><td>Название приложения</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="app_version"></span>версия_приложения</td><td>Версия приложения</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="appsflyer_id"></span>appsflyer_id</td><td>Идентификатор AppsFlyer</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="revenue_alt"></span>revenue_alt</td><td>Валюта приложения</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="bundle_id"></span>Авторизовано</td><td>Идентификатор пакета</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="country"></span>Страна</td><td>Код страны</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="currency"></span>currency (валюта)</td><td>Код валюты</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="customer_user_id"></span>идентификатор_пользователя_клиента</td><td>Идентификатор пользователя клиента</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="brand"></span>brand</td><td>Бренд устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_category"></span>категория_устройства</td><td>Категория устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="model"></span>model</td><td>Модель устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_model"></span>device_model</td><td>Модель устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_type"></span>тип_устройства</td><td>Тип устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="event_name"></span>имя_события</td><td>Название события</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="event_revenue"></span>event_revenue</td><td>Доход от события</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_revenue_currency"></span>event_currency</td><td>Валюта выручки от события</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_revenue_u_s_d"></span>event_revenue_u_s_d</td><td>Выручка от события в долларах США</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_time"></span>время_события</td><td>Время события</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="event_value"></span>event_value</td><td>Значение события</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="idfa"></span>IDFA</td><td>IDFA</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="idfv"></span>IDFV</td><td>IDFV</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="imei"></span>imei</td><td>imei</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="is_purchase_validated"></span>is_purchase_validated</td><td>Подтвержден ли чек</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="os_version"></span>os_version</td><td>Версия ОС</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="platform"></span>platform</td><td>Платформа</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="sdk_version"></span>версия_sdk</td><td>Версия SDK</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td colspan="6"><span id="-according-to-raw-data-specification"></span>\* <a href="./raw-data-field-dictionary#data-fields-dictionary" target="_blank">В соответствии со спецификацией сырых данных</a> </td></tr></tbody></table>
+<table><thead><tr><th>Поле</th><th>Отображаемое название\*</th><th>Дата первого показа</th><th>События в приложении</th><th>Сеансы</th><th>Удаления</th></tr></thead><tbody><tr><td><span id="advertising_id"></span>UA: Возможные ценности, значения: клик, загрузка, показ, предварительная установка</td><td>Рекламный идентификатор (GAID)</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="android_id"></span>android_id</td><td>Идентификатор Android</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="app_id"></span>app_id </td><td>Идентификатор приложения</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="app_name"></span>app_name</td><td>Название приложения</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="app_version"></span>Двухбуквенное сокращение названия континента</td><td>Версия приложения</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="appsflyer_id"></span>appsflyer_id</td><td>Идентификатор AppsFlyer</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="revenue_alt"></span>revenue_alt</td><td>Валюта приложения</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="bundle_id"></span>Тип отображаемой рекламы</td><td>Идентификатор пакета</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="country"></span>country</td><td>Код страны</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="currency"></span>currency </td><td>Код валюты</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="customer_user_id"></span>customer_user_id</td><td>Тип события</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="brand"></span>brand</td><td>Бренд устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_category"></span>Исходное время события</td><td>Возможные значения:</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="model"></span>model</td><td>Логическое значение</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_model"></span>device_model</td><td>Логическое значение</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="device_type"></span>Доход от события</td><td>Тип устройства</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="event_name"></span>event_name</td><td>Название события</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="event_revenue"></span>event_revenue</td><td>Выручка события</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_revenue_currency"></span>event_currency</td><td>Валюта выручки от события</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_revenue_u_s_d"></span>event_revenue_u_s_d</td><td>тип_устройства</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="event_time"></span>event_time</td><td>Время события</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="event_value"></span>event_value</td><td>SDK (пакет средств разработки ПО)</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="idfa"></span>IDFA</td><td>IDFA</td><td>Д</td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="idfv"></span>SDK (пакет средств разработки ПО)</td><td>IDFV</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="imei"></span>imei</td><td>IMEI</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="is_purchase_validated"></span>is_purchase_validated</td><td>Время</td><td> </td><td>Д</td><td> </td><td> </td></tr><tr><td><span id="os_version"></span>os_version</td><td>Версия ОС</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td><span id="platform"></span>platform</td><td>Платформа</td><td> </td><td>Д</td><td>Д</td><td>Д</td></tr><tr><td><span id="sdk_version"></span>Атрибуция</td><td>Версия SDK</td><td> </td><td>Д</td><td>Д</td><td> </td></tr><tr><td colspan="6"><span id="-according-to-raw-data-specification"></span>\* <a href="./raw-data-field-dictionary#data-fields-dictionary" target="_blank">В соответствии со спецификацией сырых данных</a> </td></tr></tbody></table>
 
 </Accordion>
 
@@ -452,14 +452,14 @@ x-zendesk:
 
 ## Спецификации и ограничения инкрементальности
 
-| Специфика | Примечание |
+| Характеристика | Примечания |
 | --- | --- |
-| Доступ пользователей аккаунта | Да (в соответствии с разрешениями аккаунта) |
+| Доступ пользователя аккаунта | Да (в соответствии с разрешениями аккаунта) |
 | Доступ к рекламной сети | Недоступно |
-| Доступ агентств | Недоступно. Инкрементальность доступна только для аккаунтов рекламодателей. |
+| Доступ агентств | Не доступно. Инкрементальность доступна только для аккаунтов рекламодателей. |
 | Прозрачность агентства | Вы можете измерять кампании, проводимые агентствами, у которых включена прозрачность агентства. |
 | Валюта | USD (доллар США) |
-| Обновление данных | Дэшборд: ежедневно в 18:00 UTC за предыдущий день<br /><br />Отчеты по сырым данным в Data Locker: ежедневно в 19:00-23:00 за предыдущий день |
+| Актуальность данных | Дэшборд: ежедневно в 18:00 UTC за предыдущий день<br /><br />Отчеты по сырым данным в Data Locker: ежедневно в 19:00-23:00 за предыдущий день |
 | Исторические данные | Не применимо |
 | Неорганические данные | Да |
 | Органические данные | Да |

@@ -21,14 +21,14 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2021-10-10T11:54:14Z'
-  edited_at: '2026-08-19T00:15:04Z'
+  edited_at: '2026-12-10T14:07:07Z'
   id: 4408735106193
   locale: ru
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/ru/articles/4408735106193
 ---
-> **At a glance:** **Краткий обзор:** Рассмотрите дополнительные возможности SDK и совместно с разработчиком реализуйте API, например, для измерения удалений, атрибуции приглашений пользователей, push-уведомлений и настройки конфиденциальности.
+> **At a glance:** Рассмотрите дополнительные возможности SDK и совместно с разработчиком реализуйте API, например, для измерения удалений, атрибуции приглашений пользователей, push-уведомлений и настройки конфиденциальности.
 
 <div id="additional-attribution-methods" />
 
@@ -64,7 +64,7 @@ AppsFlyer позволяет легко атрибутировать устан�
 
 <div id="sessions" />
 
-## Сессии
+## Сеансы
 
 Измеряйте взаимодействие пользователей с приложением, подсчитывая количество пользовательских сессий за определенный период.
 
@@ -74,7 +74,7 @@ AppsFlyer позволяет легко атрибутировать устан�
 
 По умолчанию две сессии учитываются как отдельные, если между запусками приложения прошло не менее 5 секунд. Подробнее о <Anchor target="_blank" href="/marketers/ru/docs/measure-sessions#session-reporting-by-the-app-sdk">подсчете сессий</Anchor>.
 
-Установка **большого интервала между запусками может отрицательно сказаться на работе API**, использующих данные сессий, например, для диплинкинга.
+Установка **большого значения пользовательского интервала между запусками может отрицательно сказаться на работе API**, использующих данные сессий, например для диплинкинга.
 
 </Accordion>
 
@@ -101,7 +101,7 @@ AppsFlyer позволяет легко атрибутировать устан�
 Чтобы решить эту проблему, разработчику нужно настроить приложение, используя следующие API:
 
 <Tabs>
-<Tab title="Нативный Android Нативный iOS Unity">
+<Tab title="Нативный Android">
 
 См. [`setResolveDeepLinkURLs`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setresolvedeeplinkurls) в справочнике по Android SDK
 
@@ -161,7 +161,7 @@ AppsFlyer поддерживает измерение кампаний с push-�
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#appendparameterstodeeplinkingurl">Справочник по Android SDK</Anchor>
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#appendparameterstodeeplinkingurl">Справочник по SDK для iOS</Anchor>
 
-**Совет!** <Anchor target="_blank" href="/marketers/ru/docs/convert-your-mobile-web-visitors-to-app-users#решения-для-атрибуции">OneLink Smart Script</Anchor> помогает конвертировать посетителей сайта в пользователей мобильного приложения.
+**Совет.** <Anchor target="_blank" href="/marketers/ru/docs/convert-your-mobile-web-visitors-to-app-users#решения-для-атрибуции">OneLink Smart Script</Anchor> помогает конвертировать посетителей сайта в пользователей мобильного приложения.
 
 </Accordion>
 
@@ -175,7 +175,7 @@ AppsFlyer поддерживает измерение кампаний с push-�
 
 <Accordion title="Политика отказа от сбора данных">
 
-В некоторых случаях потребуется попросить разработчика настроить в SDK AppsFlyer прекращение или ограничение сбора данных (например, в соответствии с требованиями GDPR и CCPA). Существуют различные методы для сохранения конфиденциальности пользователей в SDK. Для получения дополнительной информации о различных методах см. статью <Anchor target="_blank" href="/marketers/ru/docs/apply-privacy-preserving-sdk-methods">Методы сохранения конфиденциальности в SDK</Anchor>.
+В некоторых случаях потребуется попросить разработчика настроить в SDK AppsFlyer прекращение или ограничение сбора данных (например, в соответствии с требованиями GDPR и CCPA). Существуют различные методы сохранения конфиденциальности пользователей в SDK. Подробнее об этих методах см. в статье <Anchor target="_blank" href="/marketers/ru/docs/apply-privacy-preserving-sdk-methods">Методы сохранения конфиденциальности в SDK</Anchor>.
 
 </Accordion>
 
@@ -190,13 +190,13 @@ AppsFlyer поддерживает измерение кампаний с push-�
 Обмен данными с партнерами контролируется с помощью метода `setSharingFilterForPartners`:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 См. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setsharingfilterforpartners">`setSharingFilterForPartners`</Anchor> в справочнике по Android SDK.
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 См. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#setsharingfilterforpartners">`resolveDeepLinkURLs`</Anchor> в справочнике по SDK для iOS.
 
@@ -229,7 +229,7 @@ AppsFlyer поддерживает измерение кампаний с push-�
 Чтобы реализовать сбор данных согласия пользователей для соблюдения DMA, смотрите наши руководства в разделе для разработчиков:
 
 <Tabs>
-<Tab title="Нативный Android Нативный iOS">
+<Tab title="Нативный Android">
 
 <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-send-consent-for-dma-compliance">Отправление согласия для соблюдения DMA</Anchor>
 
@@ -259,7 +259,7 @@ AppsFlyer поддерживает измерение кампаний с push-�
 Для отключения фреймворков AdSupport и iAd в SDK предусмотрены следующие схемы настройки:
 
 <Tabs>
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 * [`disableCollectASA`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disablecollectasa) для отказа от атрибуции Apple Search Ads.
 * [`disableAdvertisingIdentifier`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableadvertisingidentifier) для того, чтобы не собирать в Apple `advertisingIdentifier` (рекламный идентификатор).
@@ -276,4 +276,4 @@ AppsFlyer поддерживает измерение кампаний с push-�
 
 </Accordion>
 
-<div data-zendesk-anchors="additional-attribution-methods=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H8W01DRHQHJKNMJA24PR5S2T=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 sessions=%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8 01H8W01DRHD3EZBQT0ZKDMM1QB=%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8 owned-media=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 01H8W01DRHV8H3QFJX5QKABK5E=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 user-privacy=%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 01H8W01DRHJFB71DVJ64QWJME4=%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9" />
+<div data-zendesk-anchors="additional-attribution-methods=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H8W01DRHQHJKNMJA24PR5S2T=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 sessions=%D1%81%D0%B5%D0%B0%D0%BD%D1%81%D1%8B 01H8W01DRHD3EZBQT0ZKDMM1QB=%D1%81%D0%B5%D0%B0%D0%BD%D1%81%D1%8B owned-media=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 01H8W01DRHV8H3QFJX5QKABK5E=%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0 user-privacy=%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 01H8W01DRHJFB71DVJ64QWJME4=%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9" />

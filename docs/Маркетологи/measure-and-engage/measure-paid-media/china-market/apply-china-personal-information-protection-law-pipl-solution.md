@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-05-10T08:59:00Z'
-  edited_at: '2026-10-19T14:25:24Z'
+  edited_at: '2026-12-10T14:20:45Z'
   id: 6031419375377
   locale: ru
   section: China market
@@ -62,10 +62,10 @@ x-zendesk:
    * Если вы используете смарт-баннеры:
      * <Anchor target="_blank" href="/marketers/ru/docs/smart-banners-mobile-web-to-app-for-marketers#1-website-workplace-setup">Отправьте AppsFlyer ключ сайта.</Anchor>
      * Используйте только `{subdomain}`.onelnk.com.
-     * Внимание! Поскольку PIPL требует маскирования и хеширования IP-адресов, смарт-баннеры на основе правил геолокации не будут работать должным образом.
+     * Примечание! Поскольку PIPL требует маскирования и хеширования IP-адресов, смарт-баннеры на основе правил геолокации не будут работать должным образом.
 3. Маскируйте и хешируйте события SDK и S2S и передавайте их через релейный сервер в Китае
    * **События SDK:**  
-     Укажите для событий SDK домен **hevents.appsflyer-cn.com**. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#sethost">Инструкции для Android</Anchor>. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#sethost">iOS instructions</Anchor>.  
+     Укажите для событий SDK домен **hevents.appsflyer-cn.com**. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#sethost">Инструкции для Android</Anchor>. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#sethost">iOS Инструкции</Anchor>.  
      Использование этого домена гарантирует, что IP-адреса всех событий SDK будут маскироваться и хешироваться.
    * **События S2S:**  
      Для событий S2S используйте домен `api2.hevents.appsflyer-cn.com`, чтобы маскировать и хешировать IP-адреса, как указано ниже:

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-05-23T05:29:27Z'
-  edited_at: '2026-10-19T14:19:55Z'
+  edited_at: '2026-12-10T14:15:25Z'
   id: 6313062676497
   locale: ru
   section: People Based Attribution (PBA)
@@ -43,18 +43,18 @@ x-zendesk:
 
 #### Поддерживаемые параметры
 
-| # | Параметр | Используется для | Класс параметра | Доступно на дэшборде | Поле сырых данных PBA |
+| № | Параметр | Используется для | Класс параметров | Доступно на дэшборде | Поле сырых данных PBA |
 | --- | --- | --- | --- | --- | --- |
-| 1 | pid | Медиаисточник | pid | Д | медиа-источник |
-| 2 | c | Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. | pid | Д | campaign (кампания) |
-| 3 | af\_c\_id | Строка | pid | Д | campaign\_id (идентификатор кампании) |
-| 4 | af\_adset | название группы объявлений; | pid | Д | Извлечено из query\_params |
-| 5 | af\_adset\_id | идентификатор группы объявлений (adset); | pid | Д | Извлечено из query\_params |
+| 1 | pid | Медиаисточник | pid | Д | media\_source |
+| 2 | c | Название кампании | pid | Д | campaign |
+| 3 | af\_c\_id | Идентификатор кампании | pid | Д | campaign\_id |
+| 4 | af\_adset | Название набора объявлений | pid | Д | Извлечено из query\_params |
+| 5 | af\_adset\_id | ID группы объявлений | pid | Д | Извлечено из query\_params |
 | 6 | af\_ad | Название рекламного объявления | pid | Д | Извлечено из query\_params |
-| 7 | af\_ad\_id | Идентификатор | pid | Д | Извлечено из query\_params |
-| 8 | utm\_source | Медиаисточник | UTM | Д | медиа-источник |
-| 9 | utm\_medium | ID аккаунта сети | UTM | Д | media\_type |
-| 10 | utm\_campaign | кампания; | UTM | Д | campaign (кампания) |
+| 7 | af\_ad\_id | идентификатор рекламы | pid | Д | Извлечено из query\_params |
+| 8 | utm\_source | Медиаисточник | UTM | Д | media\_source |
+| 9 | utm\_medium | Тип медиа | UTM | Д | media\_type |
+| 10 | utm\_campaign | Кампания | UTM | Д | campaign |
 
 <div id="url-parameter-best-practices" />
 
@@ -99,7 +99,7 @@ x-zendesk:
 
 ### Используйте интеграцию Google Ads для автоматизации детализации
 
-Для кампаний Google Ads вы можете получить детализацию кампании, интегрировав PBA со своим <Anchor target="_blank" href="/marketers/ru/docs/integrating-google-ads-auto-tagging-gclid-campaign-data-into-pba">аккаунтом Google Ads</Anchor>. Это гарантирует, что ваши данные будут заполнены всеми данными иерархии кампании без необходимости использовать PID или UTM-параметры в URL-адресе.
+Для кампаний Google Ads детализацию на уровне кампании можно получить, интегрировав PBA с вашим аккаунтом <Anchor target="_blank" href="/marketers/ru/docs/integrating-google-ads-auto-tagging-gclid-campaign-data-into-pba">Google Ads</Anchor>. Это гарантирует, что ваши данные будут заполнены всеми данными иерархии кампании без необходимости использовать PID или UTM-параметры в URL-адресе.
 
 <div id="common-url-parameter-mistakes-to-avoid" />
 

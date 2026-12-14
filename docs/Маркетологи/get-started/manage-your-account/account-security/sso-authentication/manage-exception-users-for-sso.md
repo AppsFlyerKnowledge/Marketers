@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2026-05-27T08:43:46Z'
-  edited_at: '2026-08-28T00:15:51Z'
+  edited_at: '2026-12-10T14:08:17Z'
   id: 47096696016529
   locale: ru
   section: SSO authentication
@@ -33,7 +33,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## **Требования**
+## **Необходимые условия**
 
 * Для учетной записи должен быть настроен SSO.
 * Чтобы управлять SSO и пользователями-исключениями, у вас должно быть разрешение **Безопасность входа** со значением **Управление**.
@@ -53,7 +53,7 @@ x-zendesk:
    * **Имя пользователя & пароль**
    * **Приложение-аутентификатор**
 5. Повторите шаги 2–4 для каждого пользователя, которого хотите добавить.
-6. Наличие этого символа приведёт к сбою входа в систему.
+6. Нажмите **Добавить пользователей в исключения**.
 7. **Вход только с SSO (Force SSO)** [Рекомендуется]: этот метод обеспечивает более безопасный вход в систему.
 
 Если вы не добавите исключенных пользователей, после активации все пользователи учетной записи должны будут входить в систему через SSO.
@@ -83,12 +83,12 @@ x-zendesk:
 Чтобы редактировать пользователей-исключений:
 
 1. Перейдите в раздел **Центр безопасности** > **Безопасность входа в систему**.
-2. Нажмите на иконку **Редактировать** <Image alt="edit-icon.jpg" src="https://files.readme.io/d32f150cb5d0271c5504fb3c107e23f73e59c9a3be1630769ad309edf4e79ea0-31780971794321.jpg" width="24px" /> справа в разделе **Единый вход SAML (SSO)**.
+2. В разделе **Единый вход SAML (SSO)** нажмите значок **Редактировать**.
 3. Откройте раздел **Пользователи-исключения**.
-4. метаданные поставщика услуг (метаданные AppsFlyer) – детали могут быть получены;
+4. Нажмите **Изменить список пользователей в исключениях**.
 5. Добавляйте пользователей, удаляйте их или обновляйте альтернативные способы входа в систему.
-6. Нажмите **Save** (Сохранить).
-7. Выберите **Сохранить изменения**. Будет показано сообщение, подтверждающее статус изменений.
+6. Нажмите **Сохранить**.
+7. Выберите **Сохранить изменения**. dialog, нажмите **Сохранить изменения**.
 
 Ранее добавленные исключенные пользователи отображаются с их текущим альтернативным способом входа в систему.
 
@@ -112,7 +112,7 @@ x-zendesk:
 
 <Accordion title="Установите метод входа в систему">
 
-| **метод входа в систему;** | **Description(Описание)** |
+| **метод входа в систему;** | **Описание** |
 | --- | --- |
 | Имя пользователя & пароль | Позволяет исключенному пользователю входить с именем пользователя и паролем AppsFlyer. |
 | Приложение-аутентификатор | Позволяет исключенному пользователю входить с помощью приложения-аутентификатора. СМС не поддерживаются. |
@@ -155,9 +155,9 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| **Специфика** | **Description(Описание)** |
+| **Характеристика** | **Описание** |
 | --- | --- |
 | Принудительное применение SSO | Для учётной записи по-прежнему принудительно применяется SSO. Пользователи-исключения – это управляемые исключения, задаваемые на уровне отдельных пользователей. |
 | Поддерживаемые альтернативные методы входа | Пользователи из списка исключений могут использовать **Username & password** или **Authenticator app**. |
@@ -168,4 +168,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="about-exception-users=%D0%BE%D0%B1-%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%D1%85 h_01KSM9MR6FEJH62VN5BPG7C8C8=%D0%BE%D0%B1-%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%D1%85 prerequisites=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01KSM9MR6GG6K3JVYEDKKSARH5=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01KSM9RZPTBKSBH788FNP1PMDH=add-exception-users-during-sso-setup h_01KSM9RZPT9WGSMX5K10BA9WSY=add-login-methods-for-multiple-users h_01KSM9RZPTXDTM7Y0RV2PVRAX7=edit-exception-users-after-sso-activation h_01KSM9RZPT1G9MJ4BQYTSKPZ0F=delete-exception-users h_01KSM9RZPT3CZR4QGMWAH534H5=alternative-login-methods h_01KSM9RZPTJ988PFQA68DVE73G=handle-partial-activation-failures h_01KSM9RZPVS8AVWAD7EPGCG6F9=reset-passwords-for-sso-accounts h_01KSM9RZPV36BQWH360QSP98SY=migrate-from-legacy-unforce-sso h_01KSMA3KYT6F2FSB2QGDPV4CAM=traits-and-limitations" />
+<div data-zendesk-anchors="about-exception-users=%D0%BE%D0%B1-%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%D1%85 h_01KSM9MR6FEJH62VN5BPG7C8C8=%D0%BE%D0%B1-%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%D1%85 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KSM9MR6GG6K3JVYEDKKSARH5=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KSM9RZPTBKSBH788FNP1PMDH=add-exception-users-during-sso-setup h_01KSM9RZPT9WGSMX5K10BA9WSY=add-login-methods-for-multiple-users h_01KSM9RZPTXDTM7Y0RV2PVRAX7=edit-exception-users-after-sso-activation h_01KSM9RZPT1G9MJ4BQYTSKPZ0F=delete-exception-users h_01KSM9RZPT3CZR4QGMWAH534H5=alternative-login-methods h_01KSM9RZPTJ988PFQA68DVE73G=handle-partial-activation-failures h_01KSM9RZPVS8AVWAD7EPGCG6F9=reset-passwords-for-sso-accounts h_01KSM9RZPV36BQWH360QSP98SY=migrate-from-legacy-unforce-sso h_01KSMA3KYT6F2FSB2QGDPV4CAM=traits-and-limitations" />

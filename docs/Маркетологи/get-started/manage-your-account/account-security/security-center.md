@@ -15,7 +15,7 @@ x-zendesk:
     - Platform essentials
     - Ad Networks
   created_at: '2021-12-26T12:49:02Z'
-  edited_at: '2026-10-02T00:08:59Z'
+  edited_at: '2026-12-10T14:08:47Z'
   id: 4414816418065
   locale: ru
   section: Account security
@@ -44,6 +44,6 @@ x-zendesk:
 
 **Доступ к Центру безопасности:**
 
-* На верхней панели откройте меню аккаунта (выпадающий список под адресом электронной почты) > **Центр безопасности.**
+* На верхней панели откройте меню аккаунта (выпадающий адрес электронной почты) > **Центр безопасности**.
 
 <div data-zendesk-anchors="what-can-i-do-from-the-security-center=%D1%87%D1%82%D0%BE-%D1%8F-%D0%BC%D0%BE%D0%B3%D1%83-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D0%B2-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B5-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HHVZ557KE2BC3RGKST2WP68Q=%D1%87%D1%82%D0%BE-%D1%8F-%D0%BC%D0%BE%D0%B3%D1%83-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D0%B2-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B5-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8" />

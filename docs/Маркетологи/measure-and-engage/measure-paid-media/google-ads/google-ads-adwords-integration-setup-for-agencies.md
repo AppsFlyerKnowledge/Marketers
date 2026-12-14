@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2017-07-23T11:26:20Z'
-  edited_at: '2026-09-17T00:27:27Z'
+  edited_at: '2026-12-10T14:21:14Z'
   id: 115003669983
   locale: ru
   section: Google Ads
@@ -159,7 +159,7 @@ AppsFlyer поддерживает настройку агентств для р
 
 <Image align="center" alt="" src="https://files.readme.io/036b4f1cef8fa9b537b3aeaaab3f4072a099f94b3a8bbc539838d7898185a1ad-50897694610065.png" />
 
-4. Нажмите кнопку ***Сохранить***.
+4. Нажмите кнопку ***Save*** (Сохранить)
 
 <div id="important" />
 
@@ -171,7 +171,7 @@ AppsFlyer поддерживает настройку агентств для р
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Может пройти до 6 часов, прежде чем статус новых конверсий изменится с «Нет недавних конверсий» на «Запись конверсий».
 > * Если агентство работает с аккаунтом MCC и приложение продвигается через несколько субаккаунтов MCC, все субаккаунты должны быть настроены в поле **Google Ads Customer ID** field (как показано на снимке экрана выше).
@@ -187,7 +187,7 @@ AppsFlyer поддерживает настройку агентств для р
 
 <div id="important-1" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Для регистрации новых конверсий в Google Ads вам необходимо **запустить свое приложение и выполнить сопоставленные внутренние события** хотя бы один раз. Для тестирования приложений iOS необходимо собрать IDFA, чтобы увидеть событие. Добавление конверсий события в очередь может занять до 6 часов. После добавления вы сможете их импортировать, и новый статус конверсий изменится с «Нет недавних конверсий» на «Запись конверсий».
 
@@ -199,13 +199,11 @@ AppsFlyer поддерживает настройку агентств для р
    <Image align="center" alt="select_app_en-us__3_.png" src="https://files.readme.io/60d68af7588d5840bd478f2d6c7513f3a93fd2c409f780e13049cc5e639f2e98-50897658853137.png" />
 4. Установите флажок рядом с событием **first\_open** для всех своих приложений, а также для каждого события, которое нужно импортировать.
 
-   **Примечание:**
-
    <div id="note-1" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
-   > Необходимо заново импортировать событие, если изменился **идентификатор события партнера** в Google Ads или если это пользовательский и соответствующее название события изменилось в AppsFlyer.
+   > Необходимо заново импортировать событие, если в Google Ads изменился **идентификатор события партнера** или если он имеет значение CUSTOM и в AppsFlyer изменилось название соответствующего события.
 
 
    Нажмите **Import and Continue**, затем нажмите **Done**.   
@@ -221,8 +219,6 @@ AppsFlyer поддерживает настройку агентств для р
 > 📘 **Примечание**
 >
 > Убедитесь, что настройки параметра "include in conversions" (Включить в столбец "Конверсии") соответствуют целям вашей кампании в Google Ads. За дополнительной информацией обратитесь к представителю Google или ознакомьтесь с документацией Google <Anchor target="_blank" href="https://support.google.com/google-ads/answer/4677036?hl=en&co=ADWORDS.IsAWNCustomer=false">здесь</Anchor>.
-
-
 
 </Accordion>
 
@@ -242,4 +238,4 @@ AppsFlyer поддерживает настройку агентств для р
 
 Если агентство является прозрачным, то в дэшборде рекламодателя данные о расходах отображаются в кампаниях Google Рекламы. В противном случае данные отображаются в кампаниях агентства.
 
-<div data-zendesk-anchors="enabling-agency-attribution-of-google-ads=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0 h_01HKA1J5ES5T65NT5QMY5ZGXP6=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0 setting-up-google-ads-attribution-for-agencies=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2 h_01HKA1J5ESJYS902S9Z3YY5FV9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2 h_01HKA1J5ESF3ZK9E9PKM9AN8C8=advertiser-prestep-enabling-the-agency-access-to-google-ads h_01HKA1J5ETKV3H3KYBEYQZMSXA=agency-step-1-accepting-the-link-id h_01HKA1J5ET2BV8GHXZS5T8KCGZ=agency-step-2-setting-up-google-ads-on-appsflyer h_01HKA1J5ETH4TTVDSP0HNK6F0Q=agency-step-3-mapping-your-inapp-events h_01HKA1J5ETK5PXYFPXPBVH0HJQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01HKA1J5ETNQ1FCBMVTQED74HG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HKA1J5ETKH9GKAX3HZMA7W57=step-4-measure-your-app-conversions-mandatory h_01HKA1J5ET210B40MPFQ79PPSN=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- h_01HKA1J5ETNTFKKDF6NC635H3W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01HKA1J5ETEWJN8MH9NPWTWX0F=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 agencies-collecting-cost-clicks-and-impression-data=%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0-%D1%81%D0%B1%D0%BE%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%85 h_01HKA1J5ETPYE7B2NFPFHA05YT=%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0-%D1%81%D0%B1%D0%BE%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%85" />
+<div data-zendesk-anchors="enabling-agency-attribution-of-google-ads=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0 h_01HKA1J5ES5T65NT5QMY5ZGXP6=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0 setting-up-google-ads-attribution-for-agencies=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2 h_01HKA1J5ESJYS902S9Z3YY5FV9=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-google-ads-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2 h_01HKA1J5ESF3ZK9E9PKM9AN8C8=advertiser-prestep-enabling-the-agency-access-to-google-ads h_01HKA1J5ETKV3H3KYBEYQZMSXA=agency-step-1-accepting-the-link-id h_01HKA1J5ET2BV8GHXZS5T8KCGZ=agency-step-2-setting-up-google-ads-on-appsflyer h_01HKA1J5ETH4TTVDSP0HNK6F0Q=agency-step-3-mapping-your-inapp-events h_01HKA1J5ETK5PXYFPXPBVH0HJQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01HKA1J5ETNQ1FCBMVTQED74HG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HKA1J5ETKH9GKAX3HZMA7W57=step-4-measure-your-app-conversions-mandatory h_01HKA1J5ET210B40MPFQ79PPSN=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01HKA1J5ETNTFKKDF6NC635H3W=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01HKA1J5ETEWJN8MH9NPWTWX0F=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 agencies-collecting-cost-clicks-and-impression-data=%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0-%D1%81%D0%B1%D0%BE%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%85 h_01HKA1J5ETPYE7B2NFPFHA05YT=%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0-%D1%81%D0%B1%D0%BE%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%85" />

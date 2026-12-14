@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-11-02T08:12:51Z'
-  edited_at: '2026-10-09T00:06:22Z'
+  edited_at: '2026-12-10T14:05:40Z'
   id: 115005544169
   locale: ru
   section: In-app events
@@ -57,7 +57,7 @@ x-zendesk:
 
 ### Стандартные и настраиваемые события
 
-Внутренние события, которые вы хотите отправлять, требуют внедрения кода вашим разработчиком, где это применимо, в вашем приложении. Названия событий и параметры событий классифицируются следующим образом:
+Чтобы передать события в приложении, требуется реализация кода разработчиком в вашем приложении, где это применимо. Названия событий и параметры событий классифицируются следующим образом:
 
 * **Предопределенные**: Это названия событий и параметры событий, которые обычно используются в различных приложениях. Мы настоятельно рекомендуем использовать <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#предопределённые-названия-событий">предопределенные имена событий</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#предопределенные-параметры-событий">параметры событий</Anchor> как можно чаще по следующим причинам:
   * Предзаданные имена обеспечивают беспрепятственное сопоставление событий с партнёрами.
@@ -70,7 +70,7 @@ x-zendesk:
 
 В разделах ниже описывается, как отправлять события доходов в AppsFlyer и сопоставлять параметры, которые эти события содержат. Тем не менее, важно отметить, что подписка ROI360 позволяет получать самые точные и актуальные данные о затратах и доходах (включая данные о доходах от покупок в приложении, подписок и рекламы). <Anchor target="_blank" href="/marketers/ru/docs/roi360-guide-cost-and-revenue-data">Подробнее о ROI360</Anchor>
 
-<Accordion title="Событий в приложении">
+<Accordion title="Выручка события">
 
 `af_revenue` - параметр по умолчанию для отчетности о доходах. Передаваемая выручка в `af_revenue`пополняет все метрики выручки во всех продуктах AppsFlyer (дэшборды, LTV, когорты, ROAS, ROI) и включается в постбэки партнеров. Всегда используйте его с событиями в приложении, которые представляют фактическое получение выручки в вашей бизнес-логике.
 
@@ -91,13 +91,13 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
-> AppsFlyer отображает точную выручку, отправленную из SDK в`af_revenue` Эти данные не включают никаких расчетов НДС, комиссий магазина приложений и т. п., кроме случаев, когда это предусмотрено разработчиком на стороне SDK перед отправкой в AppsFlyer. Если вы хотите отправить отчет о доходах после таких вычетов, отправьте их дополнительно.`af_net_revenue` (см. [Чистая выручка](#net-revenue)).
+> AppsFlyer отображает точную выручку, отправленную из SDK в`af_revenue` Эти данные не включают никаких расчетов НДС, комиссий магазина приложений и т. п., кроме случаев, когда это предусмотрено разработчиком на стороне SDK перед отправкой в AppsFlyer. Эти данные не включают расчеты НДС, комиссий магазинов приложений и т. п., кроме случаев, когда разработчик включил их на стороне SDK перед отправкой в AppsFlyer. Если вы хотите отражать в отчетах выручку после таких вычетов, дополнительно передавайте ее в параметре `af_net_revenue` (см. [Чистая выручка](#net-revenue)).
 
 `af_currency` обозначает валюту, указанную в `af_revenue` (или `af_price`). Если из параметров события отсутствует `af_currency`, AppsFlyer отправляет его со значением по умолчанию «USD».
 
-Можно использовать `af_price` как денежный параметр, который не считается доходом (например, в событии «Добавить в корзину»). Этот параметр относится к цене отдельного элемента. Общая сумма всех покупок отображается в параметре `af_revenue`.
+Можно использовать `af_price` как денежный параметр, который не считается доходом (например, в событии «Добавить в корзину»). Этот параметр относится к цене отдельного Продукта. Общая сумма всех покупок отображается в параметре `af_revenue`.
 
 </Accordion>
 
@@ -180,7 +180,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 Если в событии не указана валюта, **AppsFlyer по умолчанию использует USD**. На дэшборде отображается событие и доход следующим образом:
 
-| Внутренние события | Уникальные пользователи | Количество действий | Вовлечение |
+| Внутренние события | Уникальные пользователи | Количество действий | Доход |
 | --- | --- | --- | --- |
 | А | 1 | 1 | £234 |
 | Б | 1 | 1 | £149.4 — конвертировано из EUR в USD, а затем в GBP. |
@@ -196,7 +196,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 Отчет по сырым данным о внутренних событиях отображает событие и доход следующим образом:
 
-| Событие | Выручка от события | Валюта выручки от события | Выручка от события в фунтах стерлингов |
+| Тип IP-адреса | Выручка от события | Валюта выручки от события | Выручка от события в фунтах стерлингов |
 | --- | --- | --- | --- |
 | А | 234 | GBP | 234 |
 | Б | 171 | евро. | 149.4 — конвертировано из евро в доллары США, а затем в фунты стерлингов. |
@@ -221,7 +221,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 Процесс настройки событий в приложении требует совместной работы маркетолога и разработчика следующим образом:
 
-| Шаг | Роль | Выручка | Подробности |
+| Шаг | Роль | Задача | Подробности |
 | --- | --- | --- | --- |
 | 1 | Маркетолог | Определите, какие события в приложении вы хотите измерять. [Определите](/docs/in-app-events-overview#defining-an-inapp-event) и сообщите <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#предопределённые-названия-событий">имена событий</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-event-structure#предопределенные-параметры-событий">параметры событий</Anchor> своему разработчику. | Рекомендуется начать с 3-5 событий для использования в качестве KPI для измерения качества ваших пользователей (например, покупки, регистрации и публикации). Параметры события являются необязательными, и они могут использоваться с любым названием события.<br /><br />См. [Рекомендуемые события по отраслевым вертикалям](/docs/in-app-events-overview#recommended-events-by-business-vertical) для типичных событий в приложении. |
 | 2 | Разработчик | Внедрите код в приложение, где это необходимо. | Документация для разработчиков находится <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk">здесь</Anchor>. |
@@ -242,7 +242,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 Следующая таблица демонстрирует пример структуры события, которую маркетолог передает разработчику:
 
-<table><thead><tr><th>Имя события</th><th>Параметры события</th><th>Ценности, значения параметров</th><th>Когда запускается событие?</th></tr></thead><tbody><tr><td rowspan="3">af_content_view</td><td>af_price</td><td>Цена Продукта</td><td rowspan="3"><span>Когда пользователь просматривает страницу с деталями определенного Продукта</span></td></tr><tr><td><span>af_content_type</span></td><td><span>Название категории Продукта, например, обувь</span></td></tr><tr><td><span>af_content_id</span></td><td><span>Идентификатор Продукта, например, SKU</span></td></tr></tbody></table>
+<table><thead><tr><th>Название события</th><th>Параметры события</th><th>Ценности, значения параметров</th><th>Когда запускается событие?</th></tr></thead><tbody><tr><td rowspan="3">af_content_view</td><td>af_price</td><td>Цена Продукта</td><td rowspan="3"><span>Когда пользователь просматривает страницу с деталями определенного Продукта</span></td></tr><tr><td><span>af_content_type</span></td><td><span>Название категории Продукта, например, обувь</span></td></tr><tr><td><span>af_content_id</span></td><td><span>Идентификатор Продукта, например, SKU</span></td></tr></tbody></table>
 
 </Accordion>
 
@@ -259,7 +259,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 | <Image alt="InApp_Events_lending.png" src="https://files.readme.io/e3465ee913a65a215f1c224db20d4f1fd61fd0bf488b798073c94b4e8387d252-20659507679889.png" width="36px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-p2p-lending-app-events">Рекомендуемые события для приложений P2P-кредитования</Anchor> |
 | <Image alt="education.png" src="https://files.readme.io/fb036c8f3b0cb4cc06a5284c26089bbb361273ab628bc5b740692bc49e7a2c40-20659493109393.png" width="37px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-online-education-app-events">Рекомендуемые события для приложений онлайн-образования</Anchor> |
 | <Image alt="InApp_Events_ride.png" src="https://files.readme.io/3901cfcc0cc821cc9c93edbe806bc2d570698be366b76b3710cb60e9aa190d91-20659532208401.png" width="37px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-ride-hailing-app-events">Рекомендуемые события для приложений заказа поездок</Anchor> |
-| <Image alt="InApp_Events_flight.png" src="https://files.readme.io/7a09c4a641dd5e797bffc41a6e66b20efe5660721f37abac3dd12ac83688b37b-20659533911697.png" width="38px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-flight-booking-app-events">Рекомендуемые события для приложений бронирования авиабилетов</Anchor> |
+| <Image alt="InApp_Events_flight.png" src="https://files.readme.io/7a09c4a641dd5e797bffc41a6e66b20efe5660721f37abac3dd12ac83688b37b-20659533911697.png" width="38px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-flight-booking-app-events">Рекомендуемые события в приложениях для бронирования авиабилетов</Anchor> |
 | <Image alt="InApp_Events_hotel.png" src="https://files.readme.io/ffc23cc65b6b6cfe99c12e988cca3df6667058b7e3a672db3639472a17602546-20659548553745.png" width="37px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-hotel-booking-app-events">Рекомендуемые события для приложений бронирования отелей</Anchor> |
 | <Image alt="5669_Healthcare_icon_3.png" src="https://files.readme.io/bb4bb46d842d1f2d08da548724e7d69910b0a050302fcdbd1500a8ebef325516-20659200427281.png" width="37px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-healthcare-app-events">Рекомендуемые события для приложений здравоохранения</Anchor> |
 | <Image alt="telecommunications_icon.png" src="https://files.readme.io/42f1aac3b825957d9d0584d83480c441b9d53665cc6cf1a6b8cd1803bb9b6121-20659194885393.png" width="39px" /> | <Anchor target="_blank" href="/marketers/ru/docs/recommended-telecommunication-app-events">Рекомендуемые события для телекоммуникационных приложений</Anchor> |
@@ -292,9 +292,9 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
-> Значения параметров внутренних событий приложения доступны исключительно в отчетах по сырым данным о внутренних событиях приложения. Они не отображаются на обзорном дэшборде, дэшбордах событий и активности, а также в отчетах по агрегированным данным.
+> Значения параметров событий в приложении доступны только в <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview#события-в-приложении">отчетах raw-data о событиях в приложении</Anchor>. Они не отображаются на обзорном дэшборде, дэшбордах событий и активности, а также в отчетах по агрегированным данным.
 
 </Accordion>
 
@@ -338,7 +338,7 @@ AppsFlyerLib.getInstance().trackEvent(getApplicationContext() , AFInAppEventType
 
 `af_currency` обозначает валюту, указанную в `af_revenue` (или `af_price`). Если из параметров события отсутствует `af_currency`, AppsFlyer отправляет его со значением по умолчанию «USD». Дополнительную информацию о параметре `af_revenue` см. в [руководстве по атрибуции дохода](/docs/in-app-events-overview#revenue-events).
 
-Если вы также хотите отправлять отчет по доходу с применением собственной логики, например, после вычета комиссий и налогов, отправьте `af_net_revenue`поскольку пользовательский параметр наряду с`af_revenue` .`af_net_revenue` не заменяет`af_revenue` . Для получения более подробной информации см. [раздел «Чистая выручка»](#net-revenue) .
+Если вы также хотите отражать в отчетах выручку, рассчитанную по собственным правилам, например за вычетом комиссий и налогов, передавайте `af_net_revenue` как пользовательский параметр вместе с `af_revenue`. `af_net_revenue` не заменяет `af_revenue`. Для получения более подробной информации см. [раздел «Чистая выручка»](#net-revenue) .
 
 </Accordion>
 
@@ -370,7 +370,7 @@ AppsFlyer атрибутирует события установок как **о
 
 <div id="note-3" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Кэш SDK может хранить до 40 событий, что означает, что сохраняются только первые 40 событий, произошедших в офлайн-режиме. Всё, что происходит после, до следующего успешного ответа, удаляется.
 >
@@ -400,7 +400,7 @@ AppsFlyer атрибутирует события установок как **о
 
 В качестве альтернативы вы по-прежнему можете структурировать событие с помощью `af_content` как JSON-массив. Каждый объект в массиве должен включать `id` и `quantity`. `af_content_list` является необязательным и может быть опущен.
 
-<span id="h_01KSMX2ECGTDXQP3G9PZW1PFQD"></span>**Например**
+<span id="h_01KSMX2ECGTDXQP3G9PZW1PFQD"></span>**Пример**
 
 ```json
 {
@@ -427,7 +427,7 @@ AppsFlyer атрибутирует события установок как **о
 
 Вы можете добавить несколько товаров в одну транзакцию. Вместо отдельных значений для параметра события можно использовать массив элементов, описывающих транзакцию, разделённых запятыми. Формат должен быть строкой JSON.
 
-<span id="h_01HDBZW9XFB9TAT8W4CGNP1892"></span>**Например**
+<span id="h_01HDBZW9XFB9TAT8W4CGNP1892"></span>**Пример**
 
 В одной сделке г-н Смит покупает две одинаковые рубашки, одну пару обуви и шляпу в интернет-магазине, расположенном в США. Последовательность, в которой приводятся товары, должна быть одинаковой для каждого параметра.
 
@@ -453,14 +453,14 @@ AppsFlyer атрибутирует события установок как **о
 
 Два события считаются идентичными, если в обоих совпадают следующие поля:
 
-* Имя события
-* Значение события
+* Название события
+* SDK (пакет средств разработки ПО)
 * Идентификатор приложения
 * Идентификатор AppsFlyer
 
 <div id="note-4" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Дедупликация применяется в отношении только тех внутренних событий приложения, которые отправлены из SDK.
 >
@@ -495,8 +495,8 @@ AppsFlyer атрибутирует события установок как **о
 
 <div id="see-also" />
 
-## Смотрите также
+## См. также
 
 * <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration">Настройка постбэков для событий в приложении</Anchor>
 
-<div data-zendesk-anchors="why-record-inapp-events=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%82%D1%8C-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HDBZW9XEBTY13MG4AN93RNCD=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%82%D1%8C-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F about-inapp-events=%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85 h_01HDBZW9XEBDSDA9T5X5B6KGTG=%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85 h_01HDBZW9XE3Z40JE9576C4XSF4=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 predefind-and-custom-events=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F 01J9XGXGC7R9B19MMX4CQV7DAY=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F revenue-in-inapp-events=%D0%B4%D0%BE%D1%85%D0%BE%D0%B4-%D0%BE%D1%82-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01J9XGXGC990R3AG0R0XT9E5Y7=%D0%B4%D0%BE%D1%85%D0%BE%D0%B4-%D0%BE%D1%82-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01M43GXKW5NCRE5MJG45EG9AYX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_NETREVENUE0002=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 currency-conversion=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B h_01HDBZW9XEMGA5RAW0DBBPV3FQ=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B currency-display=%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B h_01HDBZW9XE85YC3JHG58YYAB8F=%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B revenue-data-in-the-dashboard=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B5-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01HDBZW9XEVWB9045N0YEVWE6Z=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B5-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 revenue-data-in-raw-data-reports=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01HDBZW9XEGYFD3W9FT1N3ZGQW=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC sending-events=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HDBZW9XFESG6MP9QF1XCJKE6=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 setting-up-inapp-events=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HDBZW9XF13AGRCN2HJ18RHS2=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 01JEWW8YB6A91VT8Z4PM9NCV00=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HDBZW9XF5H24H2HCJKKHCRTE=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HDBZW9XFCDMKNWJ75AWHC2Y0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KSMX2ECGNMX39RD2F6ZHQEK4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01HDBZW9XFJ68WSM3066NVRATS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F h_01HDBZW9XFWKN7W90PSVMX73FS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01HDNZ708FN0N286R5HDQGMNGZ=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="why-record-inapp-events=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%82%D1%8C-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HDBZW9XEBTY13MG4AN93RNCD=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%82%D1%8C-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F about-inapp-events=%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85 h_01HDBZW9XEBDSDA9T5X5B6KGTG=%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85 h_01HDBZW9XE3Z40JE9576C4XSF4=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 predefind-and-custom-events=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F 01J9XGXGC7R9B19MMX4CQV7DAY=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F revenue-in-inapp-events=%D0%B4%D0%BE%D1%85%D0%BE%D0%B4-%D0%BE%D1%82-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01J9XGXGC990R3AG0R0XT9E5Y7=%D0%B4%D0%BE%D1%85%D0%BE%D0%B4-%D0%BE%D1%82-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01M43GXKW5NCRE5MJG45EG9AYX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_NETREVENUE0002=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 currency-conversion=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B h_01HDBZW9XEMGA5RAW0DBBPV3FQ=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B currency-display=%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B h_01HDBZW9XE85YC3JHG58YYAB8F=%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B revenue-data-in-the-dashboard=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B5-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 h_01HDBZW9XEVWB9045N0YEVWE6Z=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B5-%D0%BD%D0%B0-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5 revenue-data-in-raw-data-reports=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01HDBZW9XEGYFD3W9FT1N3ZGQW=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D0%B2-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%B0%D1%85-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC sending-events=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HDBZW9XFESG6MP9QF1XCJKE6=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 setting-up-inapp-events=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HDBZW9XF13AGRCN2HJ18RHS2=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 01JEWW8YB6A91VT8Z4PM9NCV00=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HDBZW9XF5H24H2HCJKKHCRTE=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HDBZW9XFCDMKNWJ75AWHC2Y0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KSMX2ECGNMX39RD2F6ZHQEK4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01HDBZW9XFJ68WSM3066NVRATS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F h_01HDBZW9XFWKN7W90PSVMX73FS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01HDNZ708FN0N286R5HDQGMNGZ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

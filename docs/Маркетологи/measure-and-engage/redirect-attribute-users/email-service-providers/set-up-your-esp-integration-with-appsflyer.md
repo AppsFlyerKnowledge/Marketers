@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2024-07-24T14:10:54Z'
-  edited_at: '2026-09-02T00:33:27Z'
+  edited_at: '2026-12-10T14:26:38Z'
   id: 26967438815377
   locale: ru
   section: Email service providers
@@ -38,7 +38,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 Настройте интеграцию ESP с AppsFlyer, чтобы обеспечить бесшовный и безопасный диплинкинг в ваших email-кампаниях для достижения оптимальной вовлечённости мобильных пользователей и увеличения коэффициента конверсии.
 
-Решение AppsFlyer для интеграции ESP — это премиум-функция. Если вы хотите узнать больше или начать работу, свяжитесь с нами по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
+Решение для интеграции ESP в AppsFlyer — это премиум-функция. Если вы хотите узнать больше или начать работу, свяжитесь с нами по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
 
 <div id="set-up-the-integration" />
 
@@ -56,7 +56,8 @@ AppsFlyer решает эту проблему с помощью решения 
 * **Конечная точка ESP**: конечную точку предоставляет вам ESP, чтобы вы могли перенаправлять свои клики на его серверы. Пример структуры конечной точки ESP: esp.endpoint.com.
 * **Специфические требования к интеграции ESP:**
   * **Emarsys** – попросите своего менеджера в Emarsys активировать HTTP-редирект.
-  * **Blueshift** – попросите своего менеджера в Blueshift, изменить код состояния HTTP для кликов на 302 (по умолчанию: 307).
+  * **Blueshift** — попросите менеджера по работе с клиентами Blueshift  
+    изменить код HTTP-ответа для кликов с 307 (значение по умолчанию) на 302.
 
 **Чтобы настроить интеграцию, выполните следующие действия:**
 
@@ -65,7 +66,7 @@ AppsFlyer решает эту проблему с помощью решения 
 <Accordion title="Шаг 1. Создайте домен отслеживания кликов на своей платформе ESP (задача для IT/системного администратора)">
 
 Домен отслеживания кликов (CTD) – это доменная часть URL, которая появляется в электронных сообщениях.   
-Он состоит из субдомена и вашего основного домена, например mail.yourbrand.com. Разные ESP могут называть это брендингом ссылок, доменом отслеживания, доменом кликов, перезаписью ссылок, отслеживанием кликов, или «white label».
+Он состоит из субдомена и вашего основного домена, например mail.yourbrand.com. Разные ESP могут называть это брендингом ссылок, доменом отслеживания, доменом кликов, перезаписью ссылок, отслеживанием кликов или «white label».
 
 **Создание нового CTD обязательно**, даже если вы уже используете существующий. Это гарантирует отсутствие влияния на трафик текущих активных email-кампаний.
 
@@ -82,7 +83,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 <Accordion title="Шаг 2. Используйте шаблон OneLink для вашей email-кампании">
 
-Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблон OneLink</Anchor> и настройте ссылки Universal Links/App Links в разделе «**Когда приложение установлено**». Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
+Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблон OneLink</Anchor> и настройте Universal Links/App Links в разделе «Когда приложение установлено». Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
 
 *Если у вас уже есть существующий настроенный шаблон OneLink, который активирует ссылки Universal Links/App Links, вы можете использовать его.
 
@@ -144,7 +145,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 <div id="step-2-configure-your-app-developer-task" />
 
-<Accordion title="Шаг 6. Настройте ссылку OneLink для своей email-кампании в AppsFlyer">
+<Accordion title="Шаг 4. Настройте ссылку OneLink для своей email-кампании в AppsFlyer">
 
 Попросите своего разработчика реализовать следующие настройки в вашем приложении:
 
@@ -154,7 +155,7 @@ AppsFlyer решает эту проблему с помощью решения 
 
 <div id="configure-your-app-to-support-associated-domains" />
 
-#### **[Настройка приложения для поддержки связанных доменов](#настройка-приложения-для-поддержки-связанных-доменов).**
+#### **Настройка приложения для поддержки связанных доменов**
 
 AppsFlyer размещает файлы ассоциации приложения, чтобы активировать <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#universal-links-универсальные-ссылки">Universal Links (iOS)</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#android-app-link">App Links (Android)</Anchor>.
 
@@ -167,8 +168,8 @@ AppsFlyer размещает файлы ассоциации приложени�
 **Примечание^** Домен отслеживания кликов должен быть добавлен к текущим доменам, уже определённым в связанных доменах.
 
 **Для Android**  
-**Необходимое условие:** Версия SDK от **v6.12.5**  
-Настройте ваше приложение для активации перенаправления по ссылкам App Link для Android из сообщения электронной почты в своё приложение. Подробнее о настройке <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#universal-links-универсальные-ссылки">App links</Anchor> для Android.  
+**Необходимое условие:** SDK версии <Anchor target="_blank" href="https://mvnrepository.com/artifact/com.appsflyer/af-android-sdk">v6.12.5</Anchor>  
+Настройте приложение, чтобы включить Android App Linking из сообщения электронной почты в приложение. Подробнее о настройке <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-knowledge-base-glossary#universal-links-универсальные-ссылки">App links</Anchor> для Android.  
 **Примечание^** Домен отслеживания кликов должен быть добавлен к текущим доменам, уже определённым в файле манифеста приложения (AndroidManifest.xml).
 
 
@@ -253,7 +254,7 @@ AppsFlyer размещает файлы ассоциации приложени�
 
 </Accordion>
 
-*Эта интеграция поддерживает следующие ESP: Blueshift, Braze, CleverTap, Customer.io, Emarsys, Expert Sender, Klaviyo, MailExpress, MailGun, Moengage, RDStation, Reteno, Sailthru, Sendgrid, Sparkpost и т. д. См. полный список <Anchor target="_blank" href="/marketers/ru/docs/email-service-provider-esp-integration-guide">здесь</Anchor>. См. полный <Anchor target="_blank" href="/marketers/ru/docs/email-service-provider-esp-integration-guide">список</Anchor>.
+*Эта интеграция поддерживает следующие ESP: Blueshift, Braze, CleverTap, Customer.io, Emarsys, Expert Sender, Klaviyo, MailExpress, MailGun, Moengage, RDStation, Reteno, Sailthru, Sendgrid, Sparkpost и другие. См. полный <Anchor target="_blank" href="/marketers/ru/docs/email-service-provider-esp-integration-guide">список</Anchor>.
 
 <div id="faq" />
 
@@ -271,7 +272,7 @@ AppsFlyer размещает файлы ассоциации приложени�
 
 <Accordion title="Если у меня настроены интеграция ESP AppsFlyer и SDK для базового диплинкинга OneLink, нужно ли добавлять и домен OneLink, и домен отслеживания кликов ESP в iOS Associated Domains?">
 
-* Да Да При настройке универсальных ссылок/App Links ESP и OneLink для диплинкинга необходимо зарегистрировать оба домена в entitlement Associated Domains вашего приложения:
+* Да. Да При настройке универсальных ссылок/App Links ESP и OneLink для диплинкинга необходимо зарегистрировать оба домена в entitlement Associated Domains вашего приложения:
   * **Домен OneLink** — требуется для стандартного диплинкинга с AppsFlyer.
   * **Домен отслеживания кликов ESP** — требуется, чтобы ссылки в электронных письмах, отправленных вашим ESP (например, Braze, Emarsys), распознавались и корректно обрабатывались диплинкингом.
 * **Кто размещает файл AASA для домена отслеживания кликов?**  

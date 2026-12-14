@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-07-30T14:07:32Z'
-  edited_at: '2026-08-19T00:14:20Z'
+  edited_at: '2026-12-10T14:06:31Z'
   id: 360011571778
   locale: ru
   section: iOS platform
@@ -37,7 +37,7 @@ SDK AppsFlyer для iOS V6:
 * Позволяет владельцам и разработчикам приложений подготовиться к выходу iOS 14.
 * Дает возможность запрашивать у пользователей разрешение на сбор IDFA.
 * Предоставляет функции для атрибуции приложений и отчетности о событиях для мобильных приложений iOS.
-* Удалите предыдущий плагин и замените его, следуя инструкциям в нашем <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin/tree/dev/sdk-v6-beta">руководство на GitHub</Anchor>.
+* Включает существенные изменения методов API по сравнению с предыдущими версиями. .
 
 Для получения полной информации о SDK V6 и о том, как интегрировать его в новое приложение, не имеющее более ранней версии AppsFlyer SDK, читайте наше <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">руководство по интеграции iOS SDK для маркетологов</Anchor>.
 
@@ -322,7 +322,7 @@ extension AppDelegate: AppsFlyerLibDelegate {
 
 <Accordion title="3. Поддержка атрибуции в SKAdNetwork">
 
-<Anchor target="_blank" href="https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps">SKAdNetwork</Anchor> — это класс, используемый в iOS для проверки установки приложений в результате просмотра рекламы. Для проверки установки нужны приложение-источник и рекламируемое приложения.
+<Anchor target="_blank" href="https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps">SKAdNetwork</Anchor> — это класс, используемый в iOS для проверки установки приложений в результате просмотра рекламы. В процессе валидации установки приложения участвуют приложение-источник и продвигаемое приложение. .
 
 Приложение-источник — это приложение, которое участвует в рекламной кампании и показывает объявления, подписанные рекламной сетью. Настройка вашего приложения для показа рекламы не входит в задачи SDK AppsFlyer. Для настройки необходимо следовать <Anchor target="_blank" href="https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps">инструкциям iOS</Anchor>.
 
@@ -331,9 +331,9 @@ extension AppDelegate: AppsFlyerLibDelegate {
 Чтобы использовать решение <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide">SKAdNetwork</Anchor>:
 
 * Разработчику не нужно что-либо делать.
-* SDK AppsFlyer автоматически  вызывает необходимые API SKAdNetwork, то есть `registerAppForAdNetworkAttribution()` и `updateConversionValue()`. Разработчик не должен их вызывать.
+* SDK AppsFlyer автоматически  вызывает необходимые API SKAdNetwork, то есть `registerAppForAdNetworkAttribution()` и `updateConversionValue()`. Разработчик не должен их вызывать. .
 * Не позволяйте другим SDK вызывать API SKAdNet. Это может привести к задержке отправки постбэков с iOS в AppsFlyer и изменению значения конверсии, которое мы используем для заполнения дэшборда SKAdNetwork данными измерения качества пользователей, настроенными маркетологом на дэшборде.
-* Маркетолог должен настроить измерение SKAdNetwork <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide">в AppsFlyer</Anchor>.
+* Маркетолог должен настроить измерение SKAdNetwork <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide">в AppsFlyer</Anchor>. .
 
 В магазине приложений не требуется каких-либо действий или регистраций со стороны разработчика или маркетолога.
 
@@ -392,20 +392,20 @@ extension AppDelegate: AppsFlyerLibDelegate {
 
 <div id="react-native" />
 
-<Accordion title="iOS native UnityReact Native">
+<Accordion title="React Native">
 
 Плагин React Native от AppsFlyer помогает владельцам и разработчикам приложений подготовиться к выходу iOS 14, предоставляя функции атрибуции приложений и отчетности о событиях в мобильных приложениях для Android и iOS. По функциональности этот плагин эквивалентен SDK AppsFlyer для iOS и Android.
 
 Чтобы обновить плагин с более ранней версии:
 
-1. Удалите предыдущий плагин и замените его, следуя инструкциям в нашем <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin/tree/dev/sdk-v6-beta">руководство на GitHub</Anchor>.
+1. Удалите предыдущий плагин и замените его, следуя инструкциям в нашем <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin/tree/dev/sdk-v6-beta">руководство на GitHub</Anchor>. .
 2. Измените код интеграции, <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin/tree/dev/sdk-v6-beta#--v6-breaking-changes">переименовав и удалив</Anchor> необходимые API.
 
 </Accordion>
 
 <div id="segment" />
 
-<Accordion title="Подписка IAP">
+<Accordion title="Сегмент">
 
 Плагин Segment от AppsFlyer помогает владельцам и разработчикам приложений подготовиться к выходу iOS 14, предоставляя функции атрибуции приложений и отчетности о событиях для мобильных приложений на Android и iOS. По функциональности этот плагин эквивалентен SDK AppsFlyer для iOS и Android.
 

@@ -14,20 +14,20 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-11-17T09:55:26Z'
-  edited_at: '2026-10-06T00:17:56Z'
+  edited_at: '2026-12-10T14:27:48Z'
   id: 4411130243217
   locale: ru
   section: Audiences
   section_id: 6551336428945
   url: https://support.appsflyer.com/hc/ru/articles/4411130243217
 ---
-> **At a glance:** **Краткий обзор:** Отправляйте события вовлечения с сообщениями Braze в AppsFlyer аудитории и используйте их для повышения точности ваших определений аудиторий.
+> **At a glance:** Отправляйте события вовлеченности в сообщения Braze в AppsFlyer Audiences и используйте их, чтобы точнее определять аудитории.
 
 Настраивая входящее подключение между вашей учетной записью Braze и AppsFlyer аудитории, вы интегрируете данные о событиях вовлечения с сообщениями Braze в аудитории. Затем вы можете использовать эти данные в <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide#все-о-наборах-правил">наборах правил</Anchor> при определении аудиторий.
 
 > 🚧 **Important**
 >
-> **Предварительные требования**
+> **Необходимые условия**
 >
 > * В приложение должны быть интегрированы SDK (пакет средств разработки ПО) Braze и AppsFlyer.
 > * Вам необходимо подписаться на функцию **Currents** в Braze.
@@ -56,7 +56,7 @@ x-zendesk:
 Вы можете настроить специальный параметр для передачи внешнего идентификатора Braze в AppsFlyer с помощью функции `setPartnerData` AppsFlyer SDK. Примеры использования приведены ниже:
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```java
 Map<String, Object> brazeData = new HashMap<>();
@@ -66,7 +66,7 @@ AppsFlyerLib.getInstance().setPartnerData("braze_int", brazeData);
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```objectivec
 NSDictionary *brazeInfo = @{
@@ -96,7 +96,7 @@ partnerInfo:brazeInfo];
 
 **Следуйте этим шагам, чтобы создать входящее подключение в AppsFlyer:**
 
-1. В AppsFlyer в боковом меню выберите **Вовлечение** > **Аудитории**.
+1. В AppsFlyer в боковом меню выберите пункт **Вовлечение** > **Аудитории**
 2. На странице аудиторий перейдите на вкладку **Подключения > Входящие** .
 3. Нажмите кнопку **Новое входящее подключение**.
 4. Выберите Braze из списка доступных партнеров.

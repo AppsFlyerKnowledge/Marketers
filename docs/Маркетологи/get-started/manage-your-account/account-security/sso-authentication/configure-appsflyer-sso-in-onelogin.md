@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-05-04T07:41:06Z'
-  edited_at: '2026-10-19T14:12:52Z'
+  edited_at: '2026-12-10T14:08:12Z'
   id: 15044997313041
   locale: ru
   section: SSO authentication
@@ -42,7 +42,7 @@ x-zendesk:
 4. В поле **Display Name** введите имя, которое будет отображаться в списке приложений плагина OneLogin.
 5. [Необязательно] **App logo**: добавьте логотип, который будет отображаться рядом с названием приложения.
 6. [Необязательно] Добавьте описание.
-7. Нажмите **Save** (Сохранить). Вверху появится сообщение об успешном выполнении.
+7. Нажмите **Сохранить**. Вверху появится сообщение об успешном выполнении.
 8. Перейдите на вкладку **Configuration** в боковом меню.
 9. Настройте интеграцию в соответствии со следующими полями:
    * **Audience (EntityID):** Введите эту ссылку: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com</Anchor>
@@ -58,17 +58,17 @@ x-zendesk:
    * **Элемент подписи SAML:** Выберите **Both**.
    * **Шифровать утверждение**: установите этот флажок.
    * **Метод шифрования SAML:** Выберите **AES-256-CBC**.
-10. Нажмите **Save** (Сохранить).
+10. Нажмите **Сохранить**.
 11. **Шифрование утверждения:** 
     1. Откройте <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/sso-metadata">URL-адрес метаданных SSO</Anchor> и скопируйте значение сертификата шифрования.
     2. Вернитесь на вкладку **Configuration** и вставьте его в текстовое поле **SAML encryption**.
-    3. Нажмите **Save** (Сохранить).
+    3. Нажмите **Сохранить**.
 
 </Accordion>
 
 <div id="get-idp-sso-metadata" />
 
-<Accordion title="Получение метаданных SSO IdP">
+<Accordion title="Получите метаданные IdP SSO">
 
 1. В выбранном приложении (**Applications** > **<Anchor target="_blank" href="https://appsflyer-dev.onelogin.com/admin2/apps">Applications</Anchor>**), выберите **SSO** в боковом меню.
 2. Скопируйте **URL-адрес Issuer** и вставьте его в новую вкладку, чтобы загрузить метаданные SSO.
@@ -98,7 +98,7 @@ x-zendesk:
    <Image align="center" alt="onelogin_assign_app.png" src="https://files.readme.io/a1769673f3f167f728a00fb1cccb951bd246798fd7327c51b021f73987bc8fb2-15552909316241.png" width="326px" />
 4. В верхнем меню перейдите в **Applications** > **<Anchor target="_blank" href="https://appsflyer-dev.onelogin.com/admin2/apps">Applications</Anchor>**.
 5. Выберите приложение, которое вы только что создали.
-6. Нажмите **Save** (Сохранить).
+6. Нажмите **Сохранить**.
 
 </Accordion>
 

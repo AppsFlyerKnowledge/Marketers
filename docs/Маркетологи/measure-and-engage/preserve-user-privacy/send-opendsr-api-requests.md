@@ -15,16 +15,16 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2022-12-12T09:14:00Z'
-  edited_at: '2026-10-03T00:16:53Z'
+  edited_at: '2026-12-10T14:25:41Z'
   id: 11332840660625
   locale: ru
   section: Preserve user privacy
   section_id: 6551440878097
   url: https://support.appsflyer.com/hc/ru/articles/11332840660625
 ---
-> **At a glance:** **Краткий обзор:** Эта статья предназначена для клиентов AppsFlyer (рекламодателей или владельцев приложений), которые используют платформу AppsFlyer для регистрации данных об использовании приложения и атрибуции. Владельцы приложений реализуют API OpenDSR (Запрос субъектов данных), чтобы соответствовать соответствующим правовым нормам о защите данных, таким как GDPR (Европа), CCPA (Калифорния), LGPD (Бразилия), PDPA (Таиланд) и PIPA (Корея).
+> **At a glance:** Эта статья предназначена для клиентов AppsFlyer, часто называемых рекламодателями или владельцами приложений, которые используют платформу для регистрации использования приложения и атрибуции. Владельцы приложений реализуют API OpenDSR (Запрос субъектов данных), чтобы соответствовать соответствующим правовым нормам о защите данных, таким как GDPR (Европа), CCPA (Калифорния), LGPD (Бразилия), PDPA (Таиланд) и PIPA (Корея).
 
-**Важное юридическое примечание:** *информация в данной статье не может считаться рекомендациями юриста. Информация предоставляется только для ознакомления. Чтобы точно определить, необходимо ли вам соблюдать требования GDPR, CCPA или иных правовых норм, вам необходимо проконсультироваться с юристом или иным специалистом. Уровень конфиденциальности ваших данных в AppsFlyer определяется <Anchor target="_blank" href="https://www.appsflyer.com/ru/services-privacy-policy">Политикой конфиденциальности AppsFlyer</Anchor>. По любым вопросам, касающимся данной Политики конфиденциальности, или для связи с нашим специалистом по защите данных отправьте нам письмо по адресу [privacy@appsflyer.com](mailto:privacy@appsflyer.com). Представителем AppsFlyer в ЕС по вопросам соблюдения статьи 27 Общего регламента по защите данных является AppsFlyer Germany GmbH, Schönhauser Allee 180, 10119 Berlin, Germany (контактные данные [privacy@appsflyer.com](mailto:privacy@appsflyer.com); +49-30-166373500).*
+**Важное юридическое примечание:** *информация в данной статье не может считаться рекомендациями юриста. Информация предоставляется только для ознакомления. Чтобы точно определить, необходимо ли вам соблюдать требования GDPR, CCPA или иных правовых норм, вам необходимо проконсультироваться с юристом или иным специалистом.* Уровень конфиденциальности ваших данных в AppsFlyer определяется <Anchor target="_blank" href="https://www.appsflyer.com/ru/services-privacy-policy">Политикой конфиденциальности AppsFlyer</Anchor>. По любым вопросам, касающимся данной Политики конфиденциальности, или для связи с нашим специалистом по защите данных отправьте нам письмо по адресу [privacy@appsflyer.com](mailto:privacy@appsflyer.com). Представителем AppsFlyer в ЕС по вопросам соблюдения статьи 27 Общего регламента по защите данных является AppsFlyer Germany GmbH, Schönhauser Allee 180, 10119 Berlin, Germany (контактные данные [privacy@appsflyer.com](mailto:privacy@appsflyer.com); +49-30-166373500).
 
 <div id="privacy-regulations" />
 
@@ -47,7 +47,7 @@ x-zendesk:
 
 Для рассмотрения и обработки запросов субъектов персональных данных, поданных в соответствии с правилами конфиденциальности, компания AppsFlyer, совместно с mParticle, Amplitude и Braze, инициировала протокол OpenDSR (ранее известный как OpenGDPR).
 
-OpenDSR – это платформа с открытым исходным кодом, обеспечивающая сотрудничество между компаниями-разработчиками для обеспечения справедливого и прозрачного использования данных клиентов. Эта инициатива позволяет разработчикам без труда реализовывать меры по защите данных клиентов в разных системах при их обработке и хранении.
+OpenDSR — платформа с открытым исходным кодом, которая помогает технологическим компаниям сотрудничать для справедливого и прозрачного использования данных потребителей. Эта инициатива позволяет разработчикам без труда реализовывать меры по защите данных клиентов в разных системах при их обработке и хранении.
 
 <Anchor target="_blank" href="https://www.appsflyer.com/ru/company/newsroom/pr/opengdpr-initiative/">Подробнее об инициативе OpenDSR</Anchor>.
 
@@ -120,13 +120,13 @@ OpenDSR – это платформа с открытым исходным ко�
 https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests
 ```
 
-Для авторизации API используйте тот же токен API V2, что и для Pull API. Пользователь-администратор может <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#получение-токенов">получить токен</Anchor> со страницы токена API на дэшборде Добавьте токен в заголовок запроса следующим образом: `'Authorization': 'Bearer %AuthTokenV2%'` Добавьте токен в заголовок запроса следующим образом: `'Authorization': 'Bearer %AuthTokenV2%'` Добавьте токен в заголовок запроса следующим образом: `'Authorization': 'Bearer %AuthTokenV2%'`
+Для авторизации API используйте тот же токен API V2, что и для Pull API. Пользователь-администратор может <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#получение-токенов">получить токен</Anchor> со страницы токена API в дэшборде. Добавьте токен в заголовок запроса следующим образом: `'Authorization': 'Bearer %AuthTokenV2%'`
 
 <div id="parameters" />
 
 #### Параметры
 
-<table><thead><tr><th><strong>Свойство</strong></th><th><strong>Обязательно</strong></th><th><strong>Описание</strong></th></tr></thead><tbody><tr><td><strong>subject_request_id</strong></td><td>Да</td><td>Строка UUID v4. Создаётся контролёром при отправке запроса обработчику. Затем её можно использовать для проверки состояния, обновления или отмены запроса.</td></tr><tr><td><strong>subject_request_type</strong></td><td>Да</td><td><p>Строковое значение, определяющее тип запроса GDPR. Допустимые значения:</p><ul><li>удаление данных;</li><li>Переносимость данных</li><li>доступ к данным;</li><li>Исправление данных</li></ul></td></tr><tr><td><strong>subject_identities</strong></td><td>Да</td><td><ul><li>Массив объектов-идентификаторов, определяющих идентификатор инициатора запроса (см. ниже).</li><li>Каждый запрос может содержать только один идентификатор инициатора запроса.</li></ul></td></tr><tr><td><strong>submitted_time</strong></td><td>Да</td><td><ul><li>Строка даты в формате RFC 3339, определяющая время создания исходного запроса субъектом данных</li><li>Метки времени по UTC</li></ul></td></tr><tr><td><strong>property_id</strong></td><td>Да</td><td><p>Строка, определяющая мобильное приложение, к которому относится этот запрос</p><p><strong>Примеры</strong>:</p><ul><li> <strong>iOS</strong>: id123456789</li><li> <strong>Android</strong>: com.пример, com.название.издателя</li><li> <strong>Внемагазинные приложения на Android</strong>: com.название.издателя-канал<br/><strong>Примечание</strong> В некоторых случаях владельцы приложений регистрируют атрибуцию внемагазинных приложений, используя название Google Play для Android. В таких случаях используйте обычное название приложения, как оно указано на дэшборде.</li></ul></td></tr><tr><td><strong>api_version</strong></td><td>Ни один</td><td>Строка версии, определяющая нужную версию API запросов GDPR</td></tr><tr><td><strong>status_callback_urls</strong></td><td>Нет, но рекомендуется</td><td><ul><li>Массив конечных точек до 3 шт. для обратных вызовов со статусами, которые передаются для изменения статуса запроса.</li><li>Поддерживаются только конечные точки HTTPS.</li><li>Недействительные URL-адреса отклоняются.</li></ul></td></tr><tr><td rowspan="2"> <strong>платформа</strong><br/><br/> </td><td>Ни один</td><td>Значение является одной из поддерживаемых платформ DSR:<br/><code>android</code>, <code>ios</code>, <code>web</code>, <code>windowsphone</code> </td></tr><tr><td>Да</td><td><p>Для запроса платформы CTV, ПК или консоли включите любую из приведённых ниже платформ:</p><p><code>nativepc</code>, <code>playstation</code>, <code>roku</code>, <code>steam</code>, <code>webos</code>, <br/><code>vidaa</code>,<code>tizen</code>, <code>smartcast</code>, <code>chatgpt</code>, <code>battlenet</code>, <br/><code>quest</code>, <code>switch</code>, <code>xbox</code>, <code>epic</code></p></td></tr></tbody></table>
+<table><thead><tr><th><strong>Свойство</strong></th><th><strong>Обязательно</strong></th><th><strong>Описание</strong></th></tr></thead><tbody><tr><td><strong>subject_request_id</strong></td><td>Да</td><td>Строка UUID v4. Создаётся контролёром при отправке запроса обработчику. Затем её можно использовать для проверки состояния, обновления или отмены запроса.</td></tr><tr><td><strong>subject_request_type</strong></td><td>Да</td><td><p>Строковое значение, определяющее тип запроса GDPR. Допустимые значения:</p><ul><li>удаление данных;</li><li>Переносимость данных</li><li>доступ к данным;</li><li>Исправление данных</li></ul></td></tr><tr><td><strong>subject_identities</strong></td><td>Да</td><td><ul><li>Массив объектов-идентификаторов, определяющих идентификатор инициатора запроса (см. ниже).</li><li>Каждый запрос может содержать только один идентификатор инициатора запроса.</li></ul></td></tr><tr><td><strong>submitted_time</strong></td><td>Да</td><td><ul><li>Строка даты в формате RFC 3339, определяющая время создания исходного запроса субъектом данных</li><li>Метки времени по UTC</li></ul></td></tr><tr><td><strong>property_id</strong></td><td>Да</td><td><p>Строка, определяющая мобильное приложение, к которому относится этот запрос</p><p><strong>Пример</strong>:</p><ul><li> <strong>iOS</strong>: id123456789</li><li> <strong>Android</strong>: com.пример, com.название.издателя</li><li> <strong>Внемагазинные приложения на Android</strong>: com.название.издателя-канал<br/><strong>Примечание</strong> В некоторых случаях владельцы приложений регистрируют атрибуцию внемагазинных приложений, используя название Google Play для Android. В таких случаях используйте обычное название приложения, как оно указано на дэшборде.</li></ul></td></tr><tr><td><strong>api_version</strong></td><td>Нет</td><td>Строка версии, определяющая нужную версию API запросов GDPR</td></tr><tr><td><strong>status_callback_urls</strong></td><td>Нет, но рекомендуется</td><td><ul><li>Массив конечных точек до 3 шт. для обратных вызовов со статусами, которые передаются для изменения статуса запроса.</li><li>Поддерживаются только конечные точки HTTPS.</li><li>Недействительные URL-адреса отклоняются.</li></ul></td></tr><tr><td rowspan="2"> <strong>платформа</strong><br/><br/> </td><td>Нет</td><td>Значение является одной из поддерживаемых платформ DSR:<br/><code>android</code>, <code>ios</code>, <code>web</code>, <code>windowsphone</code> </td></tr><tr><td>Да</td><td><p>Для запроса платформы CTV, ПК или консоли включите любую из приведённых ниже платформ:</p><p><code>nativepc</code>, <code>playstation</code>, <code>roku</code>, <code>steam</code>, <code>webos</code>, <br/><code>vidaa</code>,<code>tizen</code>, <code>smartcast</code>, <code>chatgpt</code>, <code>battlenet</code>, <br/><code>quest</code>, <code>switch</code>, <code>xbox</code>, <code>epic</code></p></td></tr></tbody></table>
 
 <div id="subject_identities-objects" />
 
@@ -134,15 +134,15 @@ https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests
 
 | Тип объекта | **Обязательно** | **Описание** |
 | --- | --- | --- |
-| identity\_type | Да | <ul><li>Тип идентификатора в строковом формате для платформ `android`, `ios`, `web`, `windowsphone`: любой из приведённых ниже.<ul><li>ios\_advertising\_id</li><li>android\_advertising\_id</li><li>fire\_advertising\_id</li><li>microsoft\_advertising\_id</li><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>Для платформ `CTV`, `PC`, и `Console` только следующее:<ul><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>Пример: `android_advertising_id`</li></ul>**Important**<br />**Двоеточие (:)**<br /><br />Чтобы использовать CUID через OpenDSR API, вы должны отправить CUID с `idfa` / `appsflyer_id` внутри событий приложения, используя `event_name`: `Login - Complete` или `Registration - Account created` |
-| identity\_value | Да | <ul><li>форматирования ячеек с затратами;</li><li>Пример: «a7551968-d5d6-44b2-9831-815ac9017798»</li></ul> |
+| identity\_type | Да | <ul><li>Тип идентификатора в строковом формате для платформ `android`, `ios`, `web`, `windowsphone`: любой из приведённых ниже.<ul><li>ios\_advertising\_id</li><li>android\_advertising\_id</li><li>fire\_advertising\_id</li><li>microsoft\_advertising\_id</li><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>Для платформ `CTV`, `PC`, и `Console` только следующее:<ul><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>Пример: `android_advertising_id`</li></ul>**Important**<br />**Важно!**<br /><br />Чтобы использовать CUID через OpenDSR API, вы должны отправить CUID с `idfa` / `appsflyer_id` внутри событий приложения, используя `event_name`: `Login - Complete` или `Registration - Account created` |
+| identity\_value | Да | <ul><li>Формат: Строка</li><li>Пример: «a7551968-d5d6-44b2-9831-815ac9017798»</li></ul> |
 | identity\_format | Да | <ul><li>Метод кодирования identity\_value: допустим только `raw`:</li><li>Пример: «raw»</li></ul> |
 
 <div id="example-gdpr-erasure-request" />
 
 #### Пример: запрос GDPR типа «удаление»
 
-**Пример запроса на удаление для платформ:** `android`, `ios`, `web`, `windowsphone`
+**Пример запроса на удаление для платформ:** `android`, `ios`, `web`, `windowsphone`:
 
 ```bash
 curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
@@ -169,7 +169,7 @@ curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_re
 }'
 ```
 
-**Пример запроса на удаление для платформ:** `CTV`, `PC`**, и** `Console`
+**Пример запроса на удаление для платформ:** `CTV`, `PC` **и** `Console`:
 
 ```bash
 curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
@@ -554,7 +554,7 @@ https://hq1.appsflyer.com/api/gdpr/v1/stub/download/:requestId
 
 > 📘 **Note**
 >
-> **Примечание**
+> **Примечания**
 >
 > * Действительный токен API V2 необходимо вставить в заголовок запроса следующим образом: `'Authorization': 'Bearer %AuthTokenV2%'`
 > * Идентификатор приложения, указанный в свойстве «property\_id», должен принадлежать владельцу аккаунта (в соответствии с токеном API).
@@ -584,7 +584,7 @@ https://hq1.appsflyer.com/api/gdpr/v1/stub/download/:requestId
 
 #### Коды возврата для API GDPR
 
-| Код возврата | Обзор |
+| Код возврата | Описание |
 | --- | --- |
 | 201 | Создано |
 | 202 | Получен запрос на отмену |
@@ -627,7 +627,7 @@ https://hq1.appsflyer.com/api/gdpr/v1/stub/download/:requestId
 | e411 | AppID is incorrect or does not belong to your account (AppID неверен или не принадлежит вашему аккаунту) |
 | e412 | No permissions to cancel erasure request (Нет прав для отмены запроса на удаление данных) |
 | e413 | No permissions to view request (Нет прав для просмотра запроса) |
-| e511 | Internal problem, wait 60 minutes and try again. (Внутренняя проблема, подождите 60 минут и повторите попытку.) (Внутренняя проблема, подождите 60 минут и повторите попытку.) (Внутренняя проблема, подождите 60 минут и повторите попытку.) If the problem persists contact AppsFlyer support. support@AppsFlyer.com |
+| e511 | Internal problem, wait 60 minutes and try again. (Внутренняя проблема, подождите 60 минут и повторите попытку.) (Внутренняя проблема, подождите 60 минут и повторите попытку.) If the problem persists contact AppsFlyer support. support@AppsFlyer.com |
 
 </Accordion>
 

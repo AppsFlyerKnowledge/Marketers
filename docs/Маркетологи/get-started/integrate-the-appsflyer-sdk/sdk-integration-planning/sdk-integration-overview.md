@@ -23,14 +23,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2012-12-26T14:34:58Z'
-  edited_at: '2026-08-19T00:15:17Z'
+  edited_at: '2026-12-10T14:07:21Z'
   id: 207032126
   locale: ru
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/ru/articles/207032126
 ---
-> **At a glance:** **Краткий обзор:** Изучите функции SDK (пакет средств разработки ПО) AppsFlyer и определите, какие API вы хотите использовать в вашем Приложении для Android или iOS.
+> **At a glance:** Изучите доступные функции SDK AppsFlyer и определите, какие API вы хотите использовать в своем приложении для Android или iOS.
 
 <div id="about-the-sdk" />
 
@@ -47,7 +47,7 @@ SDK обеспечивает функциональность установки
 Дополнительная документация включает в себя следующее:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk">Документация по установке SDK для разработчиков</Anchor>
 * <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-android-sdk-release-notes">Примечания к релизу</Anchor>
@@ -56,7 +56,7 @@ SDK обеспечивает функциональность установки
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 * <Anchor target="_blank" href="/marketers/ru/docs/updating-to-ios-sdk-v6-and-plugins">Обновление до iOS SDK V6</Anchor>. Обратите внимание, что iOS SDK V5.4.4 полностью совместим с iOS 14. Однако мы рекомендуем использовать SDK V6.X для обеспечения совместимости с будущими версиями iOS.
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk">Документация по установке SDK для разработчиков</Anchor>
@@ -73,7 +73,7 @@ SDK обеспечивает функциональность установки
 
 </Tab>
 
-<Tab title="iOS native UnityReact Native">
+<Tab title="React Native">
 
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/installation">Документация по установке SDK для разработчиков</Anchor>
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/rn_api">Справочная документация SDK для разработчиков</Anchor>
@@ -88,15 +88,15 @@ SDK обеспечивает функциональность установки
 AppsFlyer SDK совместим со следующими платформами:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Android">
 
 * Начиная с Android V4.0
 * Немобильные платформы на базе Android, такие как Smart TV (включая Amazon Fire TV). <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts">См. обзор CTV</Anchor>
-* Маркетплейсы вне магазина для Android приложений, такие как Amazon и Baidu
+* <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">Внемагазинные рынки</Anchor> для приложений Android, например Amazon и Baidu
 
 </Tab>
 
-<Tab title="/docs/set-up-multi-store-android-attribution">
+<Tab title="iOS">
 
 * iOS 9+ (iPhone, iPod, iPad)
 * tvOS 9+ (Apple TV)
@@ -107,7 +107,7 @@ SDK поддерживает <Anchor target="_blank" href="/marketers/ru/docs/ap
 * Версия iOS, установленная на устройстве пользователя
 * Версия iOS SDK, установленная в приложении
 
-<table><thead><tr><th>Поддерживаемые методы Атрибуции</th><th>Версия iOS</th><th>Поддержка iOS SDK (пакет средств разработки ПО)</th><th>Примечания</th></tr></thead><tbody><tr><td rowspan="2">Вероятностное моделирование</td><td>8–14.4</td><td>5.0.0+</td><td> </td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Вероятностное моделирование ограничено контекстом собственных медиа, меж-продвижения и согласованных потоков из веб-приложений в приложения.</td></tr><tr><td rowspan="2">Сопоставление идентификаторов<br/><br/> </td><td>8–13</td><td>5.0.0+</td><td>Пользователи могут отказаться от функции ограниченное отслеживание рекламы (Limit Ad Tracking, LAT).</td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Требуется App Tracking Transparency (ATT) и согласие пользователя. Для получения дополнительной информации см. <a href="./basic-sdk-integration-guide#configure-app-tracking-transparency-att-support" target="_blank">настройте iOS SDK (пакет средств разработки ПО) для поддержки ATT</a>.</td></tr><tr><td rowspan="2"><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a></td><td>11.3 - 13</td><td rowspan="2">6.2.3<br/><br/> </td><td>Решение SKAdNetwork (SKAN) <span>ограничено атрибуцией установки в соответствии со спецификацией </span><a href="https://developer.apple.com/documentation/storekit/skadnetwork" target="_blank">SKAN</a> <span>, что означает отсутствие ценности, значения конверсии.</span> </td></tr><tr><td>14+</td><td><ul><li>SKAN всегда доступен на уровнях iOS и SDK, независимо от настроек ATT.</li><li>Маркетолог активирует SKAN в дэшборде AppsFlyer.</li></ul></td></tr></tbody></table>
+<table><thead><tr><th>Поддерживаемые методы Атрибуции</th><th>Версия iOS</th><th>Поддержка iOS SDK (пакет средств разработки ПО)</th><th>Примечания</th></tr></thead><tbody><tr><td rowspan="2">Вероятностное моделирование</td><td>8–14.4</td><td>5.0.0+</td><td> </td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Вероятностное моделирование ограничено контекстом собственных медиа, меж-продвижения и согласованных потоков из веб-приложений в приложения.</td></tr><tr><td rowspan="2">Сопоставление идентификатора<br/><br/> </td><td>8–13</td><td>5.0.0+</td><td>Пользователи могут отказаться от функции ограниченное отслеживание рекламы (Limit Ad Tracking, LAT).</td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Требуется App Tracking Transparency (ATT) и согласие пользователя. Для получения дополнительной информации см. <a href="./basic-sdk-integration-guide#configure-app-tracking-transparency-att-support" target="_blank">настройте iOS SDK (пакет средств разработки ПО) для поддержки ATT</a>.</td></tr><tr><td rowspan="2"><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a></td><td>11.3 - 13</td><td rowspan="2">6.2.3<br/><br/> </td><td>Решение SKAdNetwork (SKAN) ограничено атрибуцией установок в соответствии со спецификацией <a href="https://developer.apple.com/documentation/storekit/skadnetwork" target="_blank">SKAN</a>, то есть значение конверсии отсутствует.</td></tr><tr><td>14+</td><td><ul><li>SKAN всегда доступен на уровнях iOS и SDK, независимо от настроек ATT.</li><li>Маркетолог активирует SKAN в дэшборде AppsFlyer.</li></ul></td></tr></tbody></table>
 
 Начиная с SDK версии 6.0.8 доступна <Anchor target="_blank" href="/marketers/ru/docs/apple-app-clips-integration-guide">атрибуция Apple App Clips</Anchor>. Вы также можете прочитать нашу <Anchor target="_blank" href="https://www.appsflyer.com/resources/others/apple-app-clips">статью в блоге</Anchor> об Apple App Clips.
 
@@ -136,17 +136,17 @@ SDK поддерживает <Anchor target="_blank" href="/marketers/ru/docs/ap
 | --- | --- |
 | Получите <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#внедрение-ключа-разработчика-в-ваше-приложение">ключ разработчика AppsFlyer</Anchor> и отправьте ссылку вместе с инструкциями по установке и интеграции вашему разработчику. | 15 мин. |
 | Ознакомьтесь с <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#атрибуция">вопросами атрибуции</Anchor> и определите, какие идентификаторы устройств следует собирать. | 30 мин. |
-| Определите <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#регистрация-внутренних-событий-приложения">события в приложении</Anchor>, которые вы хотите измерить, и отправьте названия событий и параметры разработчику. | 1 час |
-| Определите методы <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#диплинкинг-с-помощью-onelink">диплинкинга</Anchor> , которые следует использовать. | 30 мин. |
+| Определите <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#регистрация-внутренних-событий-приложения">события в приложении</Anchor>, которые хотите измерять, и передайте разработчику названия и параметры этих событий. | 1 час |
+| Определите <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#диплинкинг-с-помощью-onelink">методы диплинкинга</Anchor>, которые будете использовать. | 30 мин. |
 | Определите методы <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#доступ-к-данным-атрибуции-и-диплинкинга">доступа к данным атрибуции</Anchor>. | 30 мин. |
-| После завершения базовой интеграции любой пользователь учетной записи, имеющий доступ к дэшборду AppsFlyer, может выполнить <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#тестирование-интеграции-sdk">базовое тестирование</Anchor>.<br /><br />Разработчики могут использовать журналы отладки в <Anchor target="_blank" href="/marketers/ru/docs/testing-the-sdk-integration-for-marketers#testing-in-the-development-environment">среде разработки</Anchor>. | 1 час |
+| После завершения базовой интеграции любой пользователь учетной записи с доступом к дэшборду AppsFlyer может провести <Anchor target="_blank" href="/marketers/ru/docs/basic-sdk-integration-guide#тестирование-интеграции-sdk">базовое тестирование</Anchor>.<br /><br />Разработчики могут использовать журналы отладки в <Anchor target="_blank" href="/marketers/ru/docs/testing-the-sdk-integration-for-marketers#testing-in-the-development-environment">среде разработки</Anchor>. | 1 час |
 
 Вы можете работать с разработчиками мобильных приложений, чтобы внедрить эти дополнительные API в SDK (пакет средств разработки ПО).
 
 | Дополнительные задачи интеграции SDK (пакет средств разработки ПО) | Время на планирование |
 | --- | --- |
-| Определите, нужна ли вашему приложению <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#дополнительные-методы-атрибуции">дополнительная настройка атрибуции</Anchor> (например, измерение удаления или атрибуция установок для сторонних магазинов приложений). | 30 минут |
-| Определите <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#сессии">отчетность по сессиям пользователей</Anchor>. | 30 мин. |
+| Определите, нужна ли вашему приложению <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#дополнительные-методы-атрибуции">дополнительная настройка атрибуции</Anchor> (например, измерение удаления или атрибуция установок для сторонних магазинов приложений). | 30 мин. |
+| Определите <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#сеансы">отчетность по сессиям пользователей</Anchor>. | 30 мин. |
 | Определите методы атрибуции для использования с <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#собственные-медиа">собственными медиа-источниками</Anchor>. | 1 час |
 | Управляйте политиками <Anchor target="_blank" href="/marketers/ru/docs/additional-sdk-integration-guide#конфиденциальность-данных-пользователей">конфиденциальности пользователей</Anchor>, чтобы ваше приложение соответствовало правилам конфиденциальности (GDPR, CCPA). | 1 час |
 

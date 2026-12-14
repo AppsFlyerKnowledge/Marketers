@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2021-06-02T17:21:22Z'
-  edited_at: '2026-10-21T13:57:34Z'
+  edited_at: '2026-12-10T13:53:26Z'
   id: 360020994977
   locale: ru
   section: Cost aggregation
@@ -102,7 +102,7 @@ x-zendesk:
         Стратегия назначения ставок, стандартизированная AppsFlyer
       </td>
       <td>
-        | Стратегия назначения ставки | Нормализованная стратегия назначения ставок |
+        | Стратегия определения ставки | Нормализованная стратегия назначения ставок |
         | --- | --- |
         | * {"LOWEST_COST_"} {"WITHOUT_CAP"}<br />* {"COST_CAP"}<br />* {"LOWEST_COST_"} {"WITH_MIN_ROAS"} | Автоматическая ставка |
         | TARGET\_COST | Целевая ставка |
@@ -190,10 +190,10 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        Нормализованная стратегия определения ставок AppsFlyer
+        Стратегия назначения ставок, стандартизированная AppsFlyer
       </td>
       <td>
-        <table><thead><tr><th colspan="2"><font> <span>Стратегия определения ставки</span> </font></th><th><font> <span>Нормализованная стратегия определения ставок</span> </font></th></tr></thead><tbody><tr><td rowspan="3"><font> <span>Рекламная кампания</span> </font></td><td><ul><li><font> <span>OPTIMIZE_INSTALLS_TARGET_INSTALL_COST</span> </font></li><li><font> <span>OPTIMIZE_IN_APP_CONVERSIONS_TARGET_CONVERSION_COST</span> </font></li></ul></td><td><font> <span>Максимальная ставка</span> </font></td></tr><tr><td><ul><li><font> <span>OPTIMIZE_IN_APP_CONVERSIONS_TARGET_INSTALL_COST</span> </font></li><li><font> <span>OPTIMIZE_RETURN_ON_ADVERTISING_SPEND</span> </font></li></ul></td><td><font> <span>Целевая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>UNKNOWN</span> </font></li><li><font> <span>UNSPECIFIED</span> </font></li></ul></td><td><font> <span>Другое</span> </font></td></tr><tr><td rowspan="5"><font> <span>Не рекламная кампания</span> </font></td><td><ul><li><font> <span>ENHANCED_CPC</span> </font></li><li><font> <span>MANUAL_CPC</span> </font></li><li><font> <span>MANUAL_CPM</span> </font></li><li><font> <span>MANUAL_CPV</span> </font></li></ul></td><td><font> <span>Ручная ставка</span> </font></td></tr><tr><td><ul><li><font> <span>MAXIMIZE_CONVERSIONS</span> </font></li><li><font> <span>MAXIMIZE_CONVERSION_VALUE</span> </font></li><li><font> <span>PAGE_ONE_PROMOTED</span> </font></li><li><font> <span>TARGET_IMPRESSION_SHARE</span> </font></li><li><font> <span>TARGET_OUTRANK_SHARE</span> </font></li><li><font> <span>TARGET_SPEND</span> </font></li></ul></td><td><font> <span>Автоматическая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>PERCENT_CPC</span> </font></li><li><font> <span>TARGET_CPA</span> </font></li><li><font> <span>TARGET_CPM</span> </font></li><li><font> <span>TARGET_ROAS</span> </font></li></ul></td><td><font> <span>Целевая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>COMMISSION</span> </font></li><li><font> <span>UNKNOWN</span> </font></li><li><font> <span>UNSPECIFIED</span> </font></li></ul></td><td><font> <span>Другое</span> </font></td></tr><tr><td><font> <span>Все остальное</span> </font></td><td><font> <span>Неизвестно</span> </font></td></tr></tbody></table>
+        <table><thead><tr><th colspan="2"><font> <span>Стратегия определения ставки</span> </font></th><th><font> <span>Нормализованная стратегия назначения ставок</span> </font></th></tr></thead><tbody><tr><td rowspan="3"><font> <span>Рекламная кампания</span> </font></td><td><ul><li><font> <span>OPTIMIZE_INSTALLS_TARGET_INSTALL_COST</span> </font></li><li><font> <span>OPTIMIZE_IN_APP_CONVERSIONS_TARGET_CONVERSION_COST</span> </font></li></ul></td><td><font> <span>Максимальная ставка</span> </font></td></tr><tr><td><ul><li><font> <span>OPTIMIZE_IN_APP_CONVERSIONS_TARGET_INSTALL_COST</span> </font></li><li><font> <span>OPTIMIZE_RETURN_ON_ADVERTISING_SPEND</span> </font></li></ul></td><td><font> <span>Целевая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>UNKNOWN</span> </font></li><li><font> <span>UNSPECIFIED</span> </font></li></ul></td><td><font> <span>Другое</span> </font></td></tr><tr><td rowspan="5"><font> <span>Не рекламная кампания</span> </font></td><td><ul><li><font> <span>ENHANCED_CPC</span> </font></li><li><font> <span>MANUAL_CPC</span> </font></li><li><font> <span>MANUAL_CPM</span> </font></li><li><font> <span>MANUAL_CPV</span> </font></li></ul></td><td><font> <span>Ручная ставка</span> </font></td></tr><tr><td><ul><li><font> <span>MAXIMIZE_CONVERSIONS</span> </font></li><li><font> <span>MAXIMIZE_CONVERSION_VALUE</span> </font></li><li><font> <span>PAGE_ONE_PROMOTED</span> </font></li><li><font> <span>TARGET_IMPRESSION_SHARE</span> </font></li><li><font> <span>TARGET_OUTRANK_SHARE</span> </font></li><li><font> <span>TARGET_SPEND</span> </font></li></ul></td><td><font> <span>Автоматическая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>PERCENT_CPC</span> </font></li><li><font> <span>TARGET_CPA</span> </font></li><li><font> <span>TARGET_CPM</span> </font></li><li><font> <span>TARGET_ROAS</span> </font></li></ul></td><td><font> <span>Целевая ставка</span> </font></td></tr><tr><td><ul><li><font> <span>COMMISSION</span> </font></li><li><font> <span>UNKNOWN</span> </font></li><li><font> <span>UNSPECIFIED</span> </font></li></ul></td><td><font> <span>Другое</span> </font></td></tr><tr><td><font> <span>Другое</span> </font></td><td><font> <span>Неизвестно</span> </font></td></tr></tbody></table>
       </td>
     </tr>
     <tr>
@@ -274,10 +274,10 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        Нормализованная стратегия определения ставок AppsFlyer
+        Стратегия назначения ставок, стандартизированная AppsFlyer
       </td>
       <td>
-        | Стратегия определения ставки | Нормализованная стратегия определения ставок |
+        | Стратегия определения ставки | Нормализованная стратегия назначения ставок |
         | --- | --- |
         | * MIN\_ROAS<br />* AUTO\_BID | Автоматическая ставка |
         | LOWEST\_COST\_WITH\_MAX\_BID | Максимальная ставка |

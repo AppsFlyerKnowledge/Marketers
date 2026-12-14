@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Signal Hub
   created_at: '2025-09-16T10:56:07Z'
-  edited_at: '2026-08-22T00:08:08Z'
+  edited_at: '2026-12-10T14:00:32Z'
   id: 39096485642001
   locale: ru
   section: Signal Hub
@@ -107,7 +107,7 @@ Signal Hub от AppsFlyer — это продвинутое, безопасно�
 
 <div id="additional-information" />
 
-## Дополнительная информация
+## Дополнительные сведения
 
 Ознакомьтесь с дополнительной информацией, чтобы лучше понять и эффективно использовать Signal Hub.
 
@@ -156,4 +156,4 @@ Signal Hub функционирует как главная платформа �
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%D0%BE-signal-hub h_01J174QBCMPNBXTVVPZ9WD1C1R=%D0%BE-signal-hub get-started-using-dcp=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-signal-hub h_01JF5ECVHPW0FS8E4KVK4WDDNE=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-signal-hub use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01K59AKK88MNMA1CBJKEQ9WJ0T=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01K59BYQ59VDW3W13G50W401E1=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F" />
+<div data-zendesk-anchors="introduction=%D0%BE-signal-hub h_01J174QBCMPNBXTVVPZ9WD1C1R=%D0%BE-signal-hub get-started-using-dcp=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-signal-hub h_01JF5ECVHPW0FS8E4KVK4WDDNE=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-signal-hub use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01K59AKK88MNMA1CBJKEQ9WJ0T=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01K59BYQ59VDW3W13G50W401E1=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F" />

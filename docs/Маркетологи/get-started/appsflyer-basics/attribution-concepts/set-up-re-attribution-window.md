@@ -20,18 +20,18 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-05-23T08:55:35Z'
-  edited_at: '2026-08-18T00:10:11Z'
+  edited_at: '2026-12-10T14:02:10Z'
   id: 115002587066
   locale: ru
   section: Attribution concepts
   section_id: 6551394235409
   url: https://support.appsflyer.com/hc/ru/articles/115002587066
 ---
-> **Краткий обзор:** **Краткий обзор**. Узнайте об окнe реатрибуции, в течение которого повторные установки не считаются новыми установками.
+> **Краткий обзор:** Узнайте об окне реатрибуции, в течение которого повторные установки не считаются новыми установками.
 
 <div id="re-attribution-window" />
 
-## Окно re-attribution
+## Окно реатрибуции
 
 Окно реатрибуции — это временное окно, которое начинается, когда пользователь впервые устанавливает приложение, и продолжается в течение периода времени, установленного рекламодателем (по умолчанию 90 дней). Во время окна реатрибуции повторные установки приложения не регистрируются как новые установки и не генерируют новый постбэк об установке, если только они не происходят из кампании **ретаргетинга**.
 
@@ -130,4 +130,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="reattribution-window=%D0%BE%D0%BA%D0%BD%D0%BE-re-attribution h_01H95B0F8XEX9RFXW8W6QBQJBY=%D0%BE%D0%BA%D0%BD%D0%BE-re-attribution setting-the-reattribution-window=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8X2YQWBB9H0WFXPK8C=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 reattribution-window-use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8Y4T13VYEN2D7T5GHR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8Y58QFRSJ9TV3J34EX=first-install h_01H95B0F8YBY482KHT09CZNT9E=reinstall h_01H95B0F8YCQV3H6ZSZE0DF5VV=reattribution h_01H95B0F8Y046Q80V0S8YZ1DWG=new-install h_01H95B0F8Y6M7W02ZSNYCN66PD=ios-app-restored-from-icloud-backup" />
+<div data-zendesk-anchors="reattribution-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8XEX9RFXW8W6QBQJBY=%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 setting-the-reattribution-window=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8X2YQWBB9H0WFXPK8C=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 reattribution-window-use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8Y4T13VYEN2D7T5GHR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01H95B0F8Y58QFRSJ9TV3J34EX=first-install h_01H95B0F8YBY482KHT09CZNT9E=reinstall h_01H95B0F8YCQV3H6ZSZE0DF5VV=reattribution h_01H95B0F8Y046Q80V0S8YZ1DWG=new-install h_01H95B0F8Y6M7W02ZSNYCN66PD=ios-app-restored-from-icloud-backup" />

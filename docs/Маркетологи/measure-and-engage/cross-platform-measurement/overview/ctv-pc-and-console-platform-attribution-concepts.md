@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2021-07-15T11:30:45Z'
-  edited_at: '2026-10-14T03:06:21Z'
+  edited_at: '2026-12-10T14:13:50Z'
   id: 4404083608849
   locale: ru
   section: Overview
@@ -43,7 +43,7 @@ AppsFlyer предлагает комплексное кроссплатформ
 
 ### Поддерживаемые платформы
 
-<table><thead><tr><th rowspan="2">Это ретаргетинг</th><th colspan="2">Метод интеграции AppsFlyer</th></tr><tr><th>S2S</th><th>строка</th></tr></thead><tbody><tr><td>Android TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>tvOS (Apple TV)</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>MacOS</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Amazon Fire ТВ</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Chromecast</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Roku</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Vizio</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Samsung</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>LGUDID</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PlayStation</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>RIDA</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Steam</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Нативный ПК</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Meta Quest (Oculus)</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Эпические игры</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Nintendo Switch</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Xbox</td><td><span>✓</span></td><td><span>-</span></td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Платформа</th><th colspan="2">Метод интеграции AppsFlyer</th></tr><tr><th>S2S</th><th>SDK</th></tr></thead><tbody><tr><td>Android TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>tvOS (Apple TV)</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>MacOS</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Amazon Fire ТВ</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Chromecast</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Roku</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Vizio</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Samsung</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>LGUDID</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PlayStation</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>RIDA</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Steam</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Нативный ПК</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Meta Quest (Oculus)</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Эпические игры</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Nintendo Switch</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Xbox</td><td><span>✓</span></td><td><span>-</span></td></tr></tbody></table>
 
 <div id="integrate-with-ad-networks-that-support-specified-ctv-pc-and-console-platforms" />
 
@@ -87,7 +87,7 @@ AppsFlyer предлагает комплексное кроссплатформ
 
 Кроссплатформенные ссылки OneLink поддерживают перенаправление и атрибуцию, когда рекламные и целевые платформы различаются. Пользователь видит рекламу мобильного приложения на одной платформе, а затем продолжает путь на другой.
 
-Пример:
+Примеры:
 
 * CTV-to-mobile. Пользователь видит рекламу мобильного приложения на устройстве Roku. Затем пользователь устанавливает или открывает приложение Android или iOS.
 * С десктопного веба на консоль. Пользователь видит рекламу игры в десктопном вебе. Затем пользователь продолжает путь на ПК или консольной платформе, например PlayStation, Xbox или Steam.
@@ -127,7 +127,7 @@ https://impressions.onelink.me/ch/AG7A?pid=game_media_source&c=game_landing_page
 Smart Script на кроссплатформенной целевой странице использует входящую ссылку (ссылку в веб-рекламе) для двух действий, гарантирующих, что исходный медиа-источник и веб-реклама будут атрибутированы для установки:
 
 * Создайте кроссплатформенную ссылка OneLink, которая отправит показ в AppsFlyer. Это позволяет AppsFlyer регистрировать показ, который впоследствии можно использовать для атрибуции установок пользователей. Показы отправляются при открытии целевой страницы. Даже если пользователи покидают целевую страницу, не нажимая никаких кнопок, а затем скачивают и устанавливают приложение самостоятельно, показ все равно атрибутируется.
-* Создать прямые ссылки атрибуции для каждого приложения/платформы. Когда пользователи нажимают на эти ссылки, они перенаправляются на нужную платформу/магазин приложений. А когда они впоследствии загружают и устанавливают приложение, установка атрибутируется клику.
+* Создайте прямые ссылки атрибуция для каждого Приложение\/платформа. Когда пользователи нажимают на эти ссылки, они перенаправляются на нужную платформу/магазин приложений. А когда они впоследствии загружают и устанавливают приложение, установка атрибутируется клику.
 
 Целевая страница поддерживает оба метода атрибуции: как вероятностное моделирование, так и детерминированное сопоставление (если в ссылке указан идентификатор). При вероятностном моделировании возможно, что несколько установок несколькими пользователями могут быть атрибутированы одному показу. Поток атрибуции показан на следующей диаграмме.
 
@@ -163,24 +163,24 @@ Smart Script на кроссплатформенной целевой стран
 
 * Агрегированные данные на обзорном дэшборде.
 * Сырые данные через:
-  * <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-data-via-data-locker">Отчет Data Locker</Anchor>
+  * <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-data-via-data-locker">Data Locker</Anchor>
   * <Anchor target="_blank" href="/marketers/ru/docs/raw-data-export-page">Экспорт</Anchor>
   * <Anchor target="_blank" href="/marketers/ru/docs/pull-api-raw-data">Pull API</Anchor>
 * **Показы из кроссплатформенных кампаний** (например, CTV-to-mobile) не отображаются в дэшбордах уровня приложения. Один показ CTV может приводить к нескольким мобильным конверсиям, из-за чего невозможно точно распределить показы между приложениями. Чтобы получить общее количество показов, используйте <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-data-via-data-locker">Отчет о кросс-платформенных взаимодействиях на разных платформах через Data Locker.</Anchor>.
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Для платформ с операционными системами Android и iOS доступность <Anchor target="_blank" href="/marketers/ru/docs/aggregated-and-analytics-reporting-overview">агрегированных</Anchor> отчетов и отчетов по <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">сырым данным</Anchor> такая же, как и для мобильных приложений.
 
-<Accordion title="Особенности и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Окно повторной атрибуции | Для платформ CTV, ПК и консолей окно повторной атрибуции основано на заданном периоде неактивности (по умолчанию 90 дней). |
+| Окно реатрибуции | Для платформ CTV, ПК и консолей окно повторной атрибуции основано на заданном периоде неактивности (по умолчанию 90 дней). |
 | События после переустановки | Атрибутируются к первой установке <Anchor target="_blank" href="/marketers/ru/docs/measure-reinstalls#attributed-to-the-first-install">Узнать больше</Anchor> |
-| Обязательный | <ul><li>Реатрибуция: поддерживается для всех платформ.</li><li>Повторное вовлечение: поддерживается на любой платформе, кроме Android, iOS, Windows Phone и веб-сайтов. На практике это означает приложения для CTV, ПК и консолей.</li></ul> |
+| Ретаргетинг | <ul><li>Реатрибуция: поддерживается для всех платформ.</li><li>Повторное вовлечение: поддерживается на любой платформе, кроме Android, iOS, Windows Phone и веб-сайтов. На практике это означает приложения для CTV, ПК и консолей.</li></ul> |
 | Метод атрибуции | <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model#методы-атрибуции">См. методы атрибуции для платформ CTV, ПК и консолей</Anchor> |
 | Валюта | Доллар США (USD) или как установлено в настройках приложения в AppsFlyer |
 | Часовой пояс | UTC |

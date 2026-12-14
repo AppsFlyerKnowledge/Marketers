@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Social-to-App
   created_at: '2022-02-22T11:45:43Z'
-  edited_at: '2026-10-19T14:31:29Z'
+  edited_at: '2026-12-10T14:26:53Z'
   id: 4460838224273
   locale: ru
   section: Owned media attribution
@@ -32,7 +32,7 @@ x-zendesk:
 
 **Чтобы настроить перенаправление из приложения в интернет**:
 
-1. Настройте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблон OneLink</Anchor>.
+1. Настройте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблон OneLink</Anchor>.
    * В разделе **When app is installed** убедитесь, что вы не настроили способ открытия приложения (Universal Links, App Links или схема URI).
 2. Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#создание-ссылки-onelink">пользовательскую ссылку OneLink</Anchor>.
    * В разделе **When app isn’t installed** убедитесь, что настройки перенаправления указывают на нужный веб-URL-адрес.
@@ -40,7 +40,7 @@ x-zendesk:
 3. Убедитесь, что домен, на который вы перенаправляете пользователей, добавлен в ваш <Anchor target="_blank" href="/marketers/ru/docs/set-up-your-domain-redirect-allowlist">redirect allowlist</Anchor>.   
    **Примечание:** Чтобы пользователи перенаправлялись только на проверенные и надежные домены, необходимо настроить redirect allowlist.
 
-Чтобы протестировать вашу ссылку:
+**Чтобы протестировать ссылку**:
 
 **Необходимые условия**: мобильное устройство с установленным приложением.
 

@@ -14,14 +14,14 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-09-03T07:30:08Z'
-  edited_at: '2026-08-31T00:23:03Z'
+  edited_at: '2026-12-10T14:15:16Z'
   id: 360002386997
   locale: ru
   section: People Based Attribution (PBA)
   section_id: 43560588808721
   url: https://support.appsflyer.com/hc/ru/articles/360002386997
 ---
-> **Краткий обзор**. Измеряйте результаты маркетинговых активностей и привлекайте на сайт эффективный трафик. Какие медиа-источники, типы и каналы трафика приносят посещения сайта и события конверсии. Доступны метрики на уровне рекламного объявления.
+> **Кратко:** Оценивайте эффективность маркетинговых усилий по привлечению качественного трафика на веб-сайт. Какие медиа-источники, типы и каналы трафика приносят посещения сайта и события конверсии. Доступны метрики на уровне рекламного объявления.
 
 <Image align="center" alt="Touchpoints_us-en.png" src="https://files.readme.io/45c45c9a1b108ea31e450df4c2aaab20482c9829726d9860e55e2c9ca32c401a-360008629017.png" />
 
@@ -51,14 +51,14 @@ x-zendesk:
 
 Для удобства понимания в следующей таблице приведены примеры определенных медиаисточников с указанием их типа и канала.
 
-| Медиаисточник | ID аккаунта сети | Дополнительная причина блокировки |
+| Медиаисточник | Тип медиа | Медиаканал |
 | --- | --- | --- |
 | Прямые заходы | Отток | Прямые заходы |
 | <ul><li>Социальный: Facebook</li><li>Социальный X (ранее Twitter)</li></ul> | Собственные | Социальные сети |
-| <ul><li>Meta реклама</li><li>Twitter</li></ul> | Платный | Социальные сети |
+| <ul><li>Meta Ads</li><li>Twitter</li></ul> | Платный | Социальные сети |
 | Поиск Google | Отток | Органический поиск |
 | Электронная почта | Собственные | Электронная почта |
-| googleadwords\_int | Платный | Рекламное объявление |
+| googleadwords\_int | Платный | Реклама |
 | usatoday.com | Отток | Реферал |
 
 <div id="determining-the-media-source" />
@@ -113,8 +113,8 @@ PBA определяет медиаисточник, тип медиа и мед
       <td>
         Крупные рекламные сети, такие как Google, используют идентификаторы кликов для автоматической маркировки кампаний. Идентификаторы кликов преобразуются следующим образом:
 
-        * **gclid:** <Anchor target="_blank" href="https://support.google.com/searchads/answer/7342044?hl=en">идентификатор клика Google</Anchor> преобразуется в *googleadwords\_int*. Примечание! *Решение GCLID официально не поддерживается Google и в будущем может быть выведено из эксплуатации.*
-        * **dclid**: идентификатор клика DoubleClick преобразуется в *doubleclick\_int.*
+        * **gclid:** <Anchor target="_blank" href="https://support.google.com/searchads/answer/7342044?hl=en">идентификатор клика Google</Anchor> преобразуется в *googleadwords\_int*. Примечание! *Решение GCLID официально не поддерживается Google и в будущем может быть выведено из эксплуатации.*.
+        * **dclid**: идентификатор клика DoubleClick преобразуется в *doubleclick\_int.*.
         * **msclkid:** <Anchor target="_blank" href="http://help.ads.microsoft.com/apex/index/3/en/60000">Идентификатор клика Bing</Anchor> преобразуется в *bingsearch\_int*.
       </td>
     </tr>
@@ -127,14 +127,14 @@ PBA определяет медиаисточник, тип медиа и мед
 
         | utm\_source | utm\_medium | Медиаисточник |
         | --- | --- | --- |
-        | * | * email, mail, e-mail<br />* Внимание! Если utm\_medium содержит одно из этих значений, utm\_source игнорируется. | Электронная почта |
+        | * | * email, mail, e-mail<br />* Примечание! Если utm\_medium содержит одно из этих значений, utm\_source игнорируется. | Электронная почта |
         | google | cpc/ppc/paidsearch/search | googleadwords\_int |
         | google | cpm/display/banner/video/listing | doubleclick\_int |
-        | dfa / dbm | CPM | doubleclick\_int |
-        | facebook | cpc/ppc/cpm/cpa/paidsocial/paid-social | Реклама в Facebook |
+        | dfa / dbm | cpm | doubleclick\_int |
+        | facebook | cpc/ppc/cpm/cpa/paidsocial/paid-social | Facebook Ads |
         | bing | cpc | bingsearch\_int |
         | yahoo / gemini | cpc/display/listing | yahoogemini\_int |
-        | Twitter | cpc | Twitter |
+        | twitter | cpc | Twitter |
         | snapchat | swipe | snapchat\_int |
         | pinterest | cpc | pinterest\_int |
 
@@ -168,7 +168,7 @@ PBA определяет медиаисточник, тип медиа и мед
 
 Тип медиа определяется на основе применяемого правила для медиаисточника в сочетании с параметрами медиаисточника/другими параметрами.
 
-<table><thead><tr><th>Применимое правило медиаисточника</th><th>Медиаисточник</th><th>ID аккаунта сети</th></tr></thead><tbody><tr><td colspan="1" rowspan="2"><div>pid</div></td><td><p>Правило pid определяет, каким является медиаисточник: </p><ul><li>Социальный: Facebook</li><li>Социальный: X (ранее Twitter)</li><li>СМС</li><li>блог</li><li>Электронная почта</li></ul></td><td>Собственные</td></tr><tr><td>Любой другой медиаисточник</td><td>Платный</td></tr><tr><td>Идентификатор ID клика</td><td><p><span>Определяется с помощью идентификатора ID клика:</span></p><ul><li>gclid</li><li>dclid</li><li>msclkid</li></ul></td><td>Платный</td></tr><tr><td colspan="1" rowspan="2"><div>UTM</div></td><td>Пользовательские правила UTM определяют медиаисточник</td><td>Платный</td></tr><tr><td>Любой другой медиаисточник</td><td>Собственные</td></tr><tr><td rowspan="2">Реферер</td><td><p><span>Значение домена реферера — одно из следующих:</span></p><ul><li>googleads.g.doubleclick.net </li><li>tpc.googlesyndication.com</li></ul></td><td><p>Платный</p></td></tr><tr><td><span>Любой другой медиаисточник </span></td><td><p>Отток</p></td></tr></tbody></table>
+<table><thead><tr><th>Применимое правило медиаисточника</th><th>Медиаисточник</th><th>Тип медиа</th></tr></thead><tbody><tr><td colspan="1" rowspan="2"><div>pid</div></td><td><p>Правило pid определяет, каким является медиаисточник: </p><ul><li>Социальный: Facebook</li><li>Социальный: X (ранее Twitter)</li><li>СМС</li><li>блог</li><li>Электронная почта</li></ul></td><td>Собственные</td></tr><tr><td>Любой другой медиаисточник</td><td>Платный</td></tr><tr><td>Идентификатор клика</td><td><p><span>Определяется с помощью идентификатора ID клика:</span></p><ul><li>gclid</li><li>dclid</li><li>msclkid</li></ul></td><td>Платный</td></tr><tr><td colspan="1" rowspan="2"><div>UTM</div></td><td>Пользовательские правила UTM определяют медиаисточник</td><td>Платный</td></tr><tr><td>Любой другой медиаисточник</td><td>Собственные</td></tr><tr><td rowspan="2">Реферер</td><td><p><span>Значение домена реферера — одно из следующих:</span></p><ul><li>googleads.g.doubleclick.net </li><li>tpc.googlesyndication.com</li></ul></td><td><p>Платный</p></td></tr><tr><td><span>Любой другой медиаисточник </span></td><td><p>Отток</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -178,7 +178,7 @@ PBA определяет медиаисточник, тип медиа и мед
 
 Медиа-канал определяется по правилам, перечисленным здесь.
 
-<table><thead><tr><th>Приоритет</th><th>Правило медиа-канала</th><th>ценности, значения</th><th>Дополнительная причина блокировки</th></tr></thead><tbody><tr><td rowspan="4">Самый высокий приоритет</td><td rowspan="4">Медиаисточник соответствует одному из указанных значений</td><td>Прямые заходы</td><td>Прямые заходы</td></tr><tr><td><ul><li>Поиск Google</li><li>Поиск Yahoo</li><li>Поиск Bing</li></ul></td><td>Органический поиск</td></tr><tr><td><ul><li>facebook</li><li>Twitter</li><li>snapchat</li><li>pinterest</li><li>LinkedIn</li><li>whatsapp</li></ul></td><td>Социальные сети</td></tr><tr><td>Электронная почта</td><td>Электронная почта</td></tr><tr><td> </td><td>Тип медиа — платный</td><td> </td><td><div>Рекламное объявление</div></td></tr><tr><td> </td><td>Медиаисточник определяется по рефереру</td><td> </td><td>Реферал</td></tr><tr><td>Самый низкий приоритет</td><td>Ни одно из предыдущих условий не выполнено</td><td> </td><td>Рассчитанный процент комиссии, который магазин получает от купленного продукта.</td></tr></tbody></table>
+<table><thead><tr><th>Приоритет</th><th>Правило медиа-канала</th><th>Значения</th><th>Медиаканал</th></tr></thead><tbody><tr><td rowspan="4">Самый высокий приоритет</td><td rowspan="4">Медиаисточник соответствует одному из указанных значений</td><td>Прямые заходы</td><td>Прямые заходы</td></tr><tr><td><ul><li>Поиск Google</li><li>Поиск Yahoo</li><li>Поиск Bing</li></ul></td><td>Органический поиск</td></tr><tr><td><ul><li>facebook</li><li>twitter</li><li>snapchat</li><li>pinterest</li><li>LinkedIn</li><li>whatsapp</li></ul></td><td>Социальные сети</td></tr><tr><td>Электронная почта</td><td>Электронная почта</td></tr><tr><td> </td><td>Тип медиа — платный</td><td> </td><td><div>Реклама</div></td></tr><tr><td> </td><td>Медиаисточник определяется по рефереру</td><td> </td><td>Реферал</td></tr><tr><td>Самый низкий приоритет</td><td>Ни одно из предыдущих условий не выполнено</td><td> </td><td>Другое</td></tr></tbody></table>
 
 </Accordion>
 
@@ -225,8 +225,8 @@ PBA определяет медиаисточник, тип медиа и мед
 <Accordion title="Финализация данных">
 
 * Финализация данных:
-  * Для Web-Assisted Installs и Website Attribution PBA определяет дополнительные связанные события в течение первых 7 дней после конверсии. Это может изменить медиаисточник, определенный как тот, который в конечном итоге привел к конверсии.
-  * В связанных отчетах по сырым данным поле *final\_data* имеет значение false в течение начального 7-дневного периода.
+  * Для Web-Assisted Installs и Website Attribution PBA определяет дополнительные связанные события в течение первых 7 дней после конверсии. Это может изменить медиаисточник, который в итоге будет определен как ответственный за конверсию.
+  * В связанных отчетах по необработанным данным поле *final\_data* имеет значение false в течение начального 7-дневного периода.
 
 </Accordion>
 

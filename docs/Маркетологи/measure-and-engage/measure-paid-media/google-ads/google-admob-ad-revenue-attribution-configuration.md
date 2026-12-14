@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2020-03-23T16:51:19Z'
-  edited_at: '2026-09-01T00:29:27Z'
+  edited_at: '2026-12-10T14:20:56Z'
   id: 360006951817
   locale: ru
   section: Google Ads
@@ -31,4 +31,4 @@ AdMob обеспечивает <Anchor target="_blank" href="/marketers/ru/docs/
 
 **Необходимые условия:** Перед настройкой интеграции обязательно <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">свяжитесь с партнером</Anchor> и откройте у него учетную запись.
 
-**Чтобы включить интеграцию дохода от рекламы,** следуйте<Anchor target="_blank" href="/marketers/ru/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">этим инструкциям по интеграции</Anchor>.
+**Чтобы включить интеграцию дохода от рекламы,** следуйте<Anchor target="_blank" href="/marketers/ru/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">этим инструкциям по интеграции</Anchor>. .

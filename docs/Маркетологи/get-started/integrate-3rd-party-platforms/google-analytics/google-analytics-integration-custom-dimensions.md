@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-07T13:34:54Z'
-  edited_at: '2026-08-28T00:11:58Z'
+  edited_at: '2026-12-10T14:04:47Z'
   id: 4413033740817
   locale: ru
   section: Google Analytics
@@ -85,7 +85,7 @@ x-zendesk:
 Затем вы можете задать медиаисточник как пользовательский параметр с помощью Google Analytics SDK. См. следующие примеры кода, чтобы узнать, как это сделать:
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```objectivec
 private static Tracker sTracker;
@@ -108,7 +108,7 @@ public void onConversionDataSuccess(Map<String, String> conversionData)
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```objectivec
 -(void)onConversionDataSuccess:(NSDictionary*) installData {

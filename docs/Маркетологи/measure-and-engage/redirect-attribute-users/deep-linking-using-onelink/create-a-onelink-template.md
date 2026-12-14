@@ -1,5 +1,5 @@
 ---
-title: Создание шаблона OneLink
+title: Создайте шаблон OneLink
 metadata:
   keywords:
     - template
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Link Management
   created_at: '2014-11-03T12:35:49Z'
-  edited_at: '2026-09-02T00:32:36Z'
+  edited_at: '2026-12-10T14:25:50Z'
   id: 207032246
   locale: ru
   section: Deep linking using OneLink
@@ -26,7 +26,7 @@ x-zendesk:
 
 ## Шаблоны OneLink
 
-<Embed title="Создание шаблона OneLink" typeOfEmbed="youtube" url="https://www.youtube.com/embed/d4AtCJ9122Q" providerUrl="https://www.youtube.com" />
+<Embed title="Создайте шаблон OneLink" typeOfEmbed="youtube" url="https://www.youtube.com/embed/d4AtCJ9122Q" providerUrl="https://www.youtube.com" />
 
 Шаблон OneLink:
 
@@ -39,11 +39,11 @@ x-zendesk:
 
 <div id="create-a-onelink-template" />
 
-## Создание шаблонов OneLink
+## Создайте шаблон OneLink
 
 | Кто задействован | Необходимые условия | Необходимое время | Десктоп |
 | --- | --- | --- | --- |
-| <ul><li>Маркетолог сам настраивает логику перенаправления новых пользователей, у которых не установлено ваше приложение (например, в нужный магазин приложений или на веб-страницу).</li><li>Чтобы добавить логику перенаправления для имеющихся пользователей, у которых уже установлено ваше приложение (например, чтобы открыть приложение), требуются как маркетолог, так и разработчики Android/iOS.</li></ul> | <ul><li>Аккаунт AppsFlyer с хотя бы одним приложением.</li><li>Маркетолог должен быть пользователем AppsFlyer с правами администратора или иметь <Anchor target="_blank" href="/marketers/ru/docs/user-management">разрешение на добавление/редактирование шаблонов OneLink</Anchor>.</li></ul> | Примерно 1,5 часа, совместная работа с вашими разработчиками Android/iOS. | Шаблон, на основе которого можно создавать ссылки, отправляющие пользователей в нужный магазин приложений, на веб-страницу или в приложение в зависимости от их устройства. |
+| <ul><li>Маркетолог сам настраивает логику перенаправления новых пользователей, у которых не установлено ваше приложение (например, в нужный магазин приложений или на веб-страницу).</li><li>Чтобы добавить логику перенаправления для имеющихся пользователей, у которых уже установлено ваше приложение (например, чтобы открыть приложение), требуются как маркетолог, так и разработчики Android/iOS.</li></ul> | <ul><li>Аккаунт AppsFlyer с хотя бы одним приложением.</li><li>Маркетолог должен быть пользователем AppsFlyer с правами администратора или иметь разрешение на добавление и редактирование шаблонов OneLink.</li></ul> | Примерно 1,5 часа, совместная работа с вашими разработчиками Android/iOS. | Шаблон, на основе которого можно создавать ссылки, отправляющие пользователей в нужный магазин приложений, на веб-страницу или в приложение в зависимости от их устройства. |
 
 <div id="create-a-onelink-template-with-redirection-logic-for-new-app-users" />
 
@@ -82,12 +82,12 @@ x-zendesk:
 
    **Пример:**
 
-| Атрибуция | Результат |
+| Тип объявления определяет тип объявления, которое привело к вовлеченности | Результат |
 | --- | --- |
 | `[subdomain].onelink.me/[template_id]/[shortlink_id]` | Атрибуция выполняется как обычно. |
 | `[subdomain].onelink.me/[template_id]/[shortlink_id]?param=value` | Был добавлен параметр, поэтому клик не атрибутируется. |
 
-   **ПРИМЕЧАНИЯ**
+   **Примечания:**
 
    * Этот параметр применяется на уровне шаблона. Его нельзя включить или выключить для отдельных ссылок.
    * Для шаблонов, созданных до выхода этой функции, параметр отключен. Включите, если вам это необходимо. Для шаблонов, созданных после релиза, по умолчанию включено; отключите, если вам это не нужно.
@@ -99,18 +99,17 @@ x-zendesk:
    * [Необязательно] **Измените URL-адрес на другой**: В некоторых случаях вы можете предпочесть перенаправлять новых пользователей в мобильный веб-интерфейс, а не непосредственно в магазин приложений (или ваше приложение может отсутствовать в магазине). Для реализации введите этот URL-адрес в поле URL. **Внимание**: Если вы настроили и стороннюю переадресацию, и другой URL-адрес, по умолчанию будет перенаправление в сторонний магазин приложений.
    * [Необязательно] Включите опцию **Показывать блиц-приложение пользователям, использующим Частный узел** (доступно на iOS 14+). <Anchor target="_blank" href="/marketers/ru/docs/apple-app-clips-integration-guide">Подробнее о блиц-приложениях</Anchor>.
 8. Пропустите раздел **Когда приложение установлено**. Об этом пойдет речь в [следующей процедуре](/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users).
-9. [Необязательно] Изменить пункт назначения для **When link is clicked on desktop.**
-
-* * В некоторых случаях пользователи могут перейти по вашей ссылке на настольном компьютере, особенно если она отправлена по электронной почте или в социальных сетях. Если вы ожидаете большой трафик с ПК по вашей ссылке, вы можете отправить этих пользователей не в магазин приложений, а на лэндинг, домашнюю страницу веб-сайта или на страницу, где они могут запросить ссылку на телефон по SMS.
-* По умолчанию пользователи настольных компьютеров перенаправляются на веб- версию App Store или магазина Google Play – в зависимости от приложений, заданных в шаблоне.
-  * * Чтобы изменить опцию магазина по умолчанию, выберите «Веб-URL для настольного ПК» и добавьте соответствующий URL-адрес веб-магазина. Добавьте домен магазина в список разрешенных для перенаправления.
-
+9. [Необязательно] Измените пункт назначения для **Когда ссылка открывается на компьютере.**.  
+   * В некоторых случаях вашу ссылку могут открыть на настольном компьютере, особенно если она отправлена по электронной почте или в социальных сетях. Если вы ожидаете большой трафик по вашей ссылке с настольных компьютеров, вы можете направлять этих пользователей не в соответствующий магазин приложений, а на целевую страницу, главную страницу сайта или на страницу, где они могут запросить SMS-ссылку на свой телефон.
+   * По умолчанию пользователи настольных компьютеров перенаправляются на веб- версию App Store или магазина Google Play – в зависимости от приложений, заданных в шаблоне.
+     * Чтобы изменить опцию магазина по умолчанию, выберите «Desktop web URL» и добавьте соответствующий URL-адрес веб-магазина. Обязательно добавьте домен магазина в список разрешенных для перенаправления.
 10. [Необязательно] **Выберите приложения с других платформ**  
     Если у вас есть специальная версия приложения для следующего:
     * **Windows Phone**: активируйте переключатель и выберите приложение или выберите **Изменить URL-адрес на другой**.
     * **iPad**: включите переключатель и выберите приложение для iPad
     * **Amazon Kindle Fire**: активируйте переключатель и добавьте Amazon Store ASIN или URL-адрес страницы приложения.
-11. Есть вопрос о шаблонах OneLink? Ознакомьтесь с разделом <Anchor target="_blank" href="/marketers/ru/docs/onelink-troubleshooting-and-faq#популярные-вопросы-о-шаблонах-onelink">Вопросы и ответы</Anchor>!
+11. Нажмите **Сохранить шаблон OneLink** (для отредактированных шаблонов — Обновить шаблон OneLink).   
+    Шаблон OneLink создан, и теперь его можно использовать для создания множества разных кликабельных ссылок (см. <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Ссылки OneLink и сценарии использования</Anchor>).
 
 </Accordion>
 
@@ -143,7 +142,7 @@ x-zendesk:
    <Tabs>
    <Tab title="Универсальные ссылки iOS">
 
-   Универсальные ссылки имеют формат обычных веб-ссылок (например, https://yourbrand.onelink.me или https://www.yourbrand.com) и, таким образом, требуют настройки поддомена (это описано в [предыдущем руководстве](/docs/create-a-onelink-template#создание-шаблонов-onelink)). OneLink также поддерживает полностью <Anchor target="_blank" href="/marketers/ru/docs/brand-onelink-with-your-domain">брендированные домены</Anchor>, но для выполнения этого руководства это не обязательно.
+   Универсальные ссылки имеют формат обычных веб-ссылок (например, https://yourbrand.onelink.me или https://www.yourbrand.com) и, таким образом, требуют настройки поддомена (это описано в [предыдущем руководстве](/docs/create-a-onelink-template#создайте-шаблон-onelink)). OneLink также поддерживает полностью <Anchor target="_blank" href="/marketers/ru/docs/brand-onelink-with-your-domain">брендированные домены</Anchor>, но для выполнения этого руководства это не обязательно.
 
    **Чтобы запустить приложение с помощью универсальных ссылок iOS**:
 
@@ -157,13 +156,13 @@ x-zendesk:
    3. В новом окне выберите **Launch the app using Universal Links** (Запуск приложения с помощью универсальных ссылок).
    4. В поле **Team ID** введите идентификатор команды, предоставленный разработчиком.
    5. Если приложение не опубликовано, введите также **идентификатор пакета**.
-   6. Выберите **Сохранить изменения**.
+   6. Нажмите **Сохранить изменения**.
 
    </Tab>
 
    <Tab title="Android App Links">
 
-   App Links имеют формат обычных веб-ссылок (например, https://yourbrand.onelink.me или https://www.yourbrand.com) и поэтому требуют настройки поддомена (это описано в [предыдущем руководстве](/docs/create-a-onelink-template#создание-шаблонов-onelink)). OneLink также поддерживает полностью <Anchor target="_blank" href="/marketers/ru/docs/brand-onelink-with-your-domain">брендированные домены</Anchor>, но для выполнения этого руководства это не обязательно.
+   App Links имеют формат обычных веб-ссылок (например, https://yourbrand.onelink.me или https://www.yourbrand.com) и поэтому требуют настройки поддомена (это описано в [предыдущем руководстве](/docs/create-a-onelink-template#создайте-шаблон-onelink)). OneLink также поддерживает полностью <Anchor target="_blank" href="/marketers/ru/docs/brand-onelink-with-your-domain">брендированные домены</Anchor>, но для выполнения этого руководства это не обязательно.
 
    **Прежде чем начать**:
 
@@ -173,9 +172,7 @@ x-zendesk:
 
    1. Обратитесь к разработчику Android:   
       Попросите его сгенерировать отпечаток SHA256, следуя <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_android_init_setup#generating-a-sha256-fingerprint">этим инструкциям</Anchor>.  
-      Обратитесь к разработчику Android:   
-      пусть он сгенерирует отпечаток SHA256 согласно <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_android_init_setup#generating-a-sha256-fingerprint">этим инструкциям</Anchor>.  
-       Например: `DC:65:43:67:F3:BD:02:52:AC:B4:50:F1:74:54: 23:49:4D:49:6C:E6:DF:56:BD:CB:53:06:11:5B:C9:4E:5D:0C`
+      Разработчик предоставит вам отпечаток SHA256. Например: `DC:65:43:67:F3:BD:02:52:AC:B4:50:F1:74:54: 23:49:4D:49:6C:E6:DF:56:BD:CB:53:06:11:5B:C9:4E:5D:0C`
    2. На странице шаблона OneLink нажмите **Change to launch the app using App Links** (Изменить на запуск приложения с помощью App Links).
    3. В новом окне выберите **Launch the app using App Links** (Запуск приложения с помощью App Links).
    4. В поле **отпечатка SHA256** введите отпечаток SHA256 от вашего разработчика.  
@@ -211,7 +208,7 @@ x-zendesk:
    4. На странице шаблона OneLink нажмите **Добавить схему URI для запуска приложения**.
    5. Выберите **Запуск приложения с помощью схемы URI**.
    6. Введите значение схемы URI.
-   7. Выберите **Сохранить изменения**.
+   7. Нажмите **Сохранить изменения**.
    8. Протестируйте схему URI (это можете сделать вы или ваш разработчик):
       1. Перейдите в <Anchor target="_blank" href="https://halgatewood.com/deeplink/">этот бесплатный общедоступный инструмент для тестирования</Anchor> на устройствах iOS и Android, на которых установлено ваше приложение.
       2. Нажмите на ссылку, сгенерированную в инструменте.  
@@ -291,13 +288,13 @@ Favicon — это небольшой значок, который отобра�
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
 <div id="key-traits-and-limitations" />
 
 <Accordion title="Характеристики и ограничения">
 
-| Специфика | Специфика |
+| Характеристика | Примечания |
 | --- | --- |
 | Агентства | Агентства не могут создавать шаблоны и ссылки OneLink. |
 | Добавление и редактирование шаблонов OneLink | У пользователей аккаунта должно быть <Anchor target="_blank" href="/marketers/ru/docs/user-management">разрешение</Anchor> на добавление и редактирование шаблонов OneLink. |
@@ -309,8 +306,7 @@ Favicon — это небольшой значок, который отобра�
 
 </Accordion>
 
-Есть вопрос о шаблонах OneLink? Нажмите **Сохранить шаблон OneLink**. Обновите шаблон, если он отредактирован.   
-Ваш шаблон OneLink создан, теперь его можно использовать для создания множества различных интерактивных ссылок (см. <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Ссылки OneLink и клиентский опыт</Anchor>).
+Есть вопрос о шаблонах OneLink? Ознакомьтесь с разделом <Anchor target="_blank" href="/marketers/ru/docs/onelink-troubleshooting-and-faq#популярные-вопросы-о-шаблонах-onelink">Часто задаваемые вопросы</Anchor>!
 
 <div id="next-step" />
 
@@ -318,4 +314,4 @@ Favicon — это небольшой значок, который отобра�
 
 Следуйте инструкциям, чтобы <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">создать ссылки OneLink</Anchor> на основе вашего шаблона.
 
-<div data-zendesk-anchors="onelink-templates=%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-onelink h_01H9Q4E7VQ0GKZ9HFF88190TYN=%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-onelink procedures=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2-onelink h_01H9Q4E7VQYGZ1MH5SS3ZYZF1K=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2-onelink h_01H9Q4E7VQ648CQ1VJTB1TC571=create-a-onelink-template-with-redirection-logic-for-new-app-users h_01H9Q4E7VQ15AAR1VXNKWR1XGT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01H9Q4E7VQ4NEWYAD6AMR9YKGY=add-redirection-logic-for-existing-app-users h_01H9Q4E7VR8164HR6MD0EAV2SN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01H9Q4E7VR0F4B7CTF08YTG715=customize-qr-codes set-a-favicon-for-link-previews=h_favicon h_01KT6GG94CRBYFDWZ28BA8HEYY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KZX85DYWA1TJ0AS3QV27VPA4=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01H9Q4E7VR2B50EQE31DDG8GNZ=key-traits-and-limitations next-step=%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D1%88%D0%B0%D0%B3 h_01H9Q4E7VRJK31P9CSGJFCKQQF=%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D1%88%D0%B0%D0%B3" />
+<div data-zendesk-anchors="onelink-templates=%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-onelink h_01H9Q4E7VQ0GKZ9HFF88190TYN=%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-onelink procedures=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-onelink h_01H9Q4E7VQYGZ1MH5SS3ZYZF1K=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-onelink h_01H9Q4E7VQ648CQ1VJTB1TC571=create-a-onelink-template-with-redirection-logic-for-new-app-users h_01H9Q4E7VQ15AAR1VXNKWR1XGT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01H9Q4E7VQ4NEWYAD6AMR9YKGY=add-redirection-logic-for-existing-app-users h_01H9Q4E7VR8164HR6MD0EAV2SN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01H9Q4E7VR0F4B7CTF08YTG715=customize-qr-codes set-a-favicon-for-link-previews=h_favicon h_01KT6GG94CRBYFDWZ28BA8HEYY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KZX85DYWA1TJ0AS3QV27VPA4=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01H9Q4E7VR2B50EQE31DDG8GNZ=key-traits-and-limitations next-step=%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D1%88%D0%B0%D0%B3 h_01H9Q4E7VRJK31P9CSGJFCKQQF=%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D1%88%D0%B0%D0%B3" />

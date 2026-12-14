@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-05-02T13:56:27Z'
-  edited_at: '2026-09-28T00:03:23Z'
+  edited_at: '2026-12-10T13:59:20Z'
   id: 24740010687249
   locale: ru
   section: Data Collaboration Platform
@@ -50,7 +50,7 @@ x-zendesk:
 * **Числа:** до 2 символов после десятичного разделителя
 * **Длина строки:** до 256 символов
 * **Ограничение по количеству символов:**
-  * **Для имен полей (заголовки столбцов):** без пробелов или специальных символов
+  * **Для имен полей (заголовков столбцов):** без пробелов и специальных символов
   * **Все прочие данные:** без ограничений (все символы действительны)
 
 </Accordion>
@@ -116,7 +116,7 @@ x-zendesk:
 * Убедитесь, что **название источника** уникально среди всех остальных источников в вашем аккаунте. В противном случае вы не сможете сохранить источник.
 * Оно не обязательно должно совпадать с именем файла.
 * Требования к названию источника:
-  * Длина: 2–80 символов.
+  * Длина: 2-80 символов.
   * Допустимые символы:
     * буквы `(A–Z, a–z)`
     * цифры `(0-9)`, *не могут быть первым символом имени;*
@@ -171,7 +171,7 @@ x-zendesk:
 
 * Позволив AppsFlyer генерировать папки, можно упростить процесс. Однако вместо этого вы можете создать их вручную, следуя инструкциям, <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">подробно описанным здесь</Anchor>.
 
-Если AppsFlyer генерирует папки, единственная необходимая дополнительная информация — это имя, которое вы хотите дать **папке источника.** (Это папка верхнего уровня, в которой вы обновляете источник каждый раз, когда хотите использовать его для запуска новой версии отчета). Вы также можете указать, хотите ли вы, чтобы папка источника была создана под родительской папкой, часто называемой **input.**
+Если папки создает AppsFlyer, вам потребуется указать только имя для **папки источника.** (Это папка верхнего уровня, в которой вы обновляете источник каждый раз, когда хотите использовать его для запуска новой версии отчета). Вы также можете указать, хотите ли вы, чтобы папка источника была создана под родительской папкой – часто называемой **input.**
 
 **Чтобы завершить указание расположения источника в облачной корзине, введите имя папки источника.**
 
@@ -183,7 +183,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Если вы создали путь к папке вручную, убедитесь, что подключение и путь, которые вы вводите в разделе **Расположение источника**, соответствуют созданному вручную пути.
 
@@ -202,7 +202,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Поддерживаемые типы файлов: файлы .CSV и .GZ (максимальный размер — 5 GB).
 > * Данные, загруженные из локального файла, будут храниться 180 дней.
@@ -210,7 +210,7 @@ x-zendesk:
 
 </Accordion>
 
-<Accordion title="Шаг 6. Настройте способ обновления источника">
+<Accordion title="Шаг 4. Настройте способ обновления источника">
 
 При настройке источника в Data Collaboration Platform (DCP) необходимо выбрать, как будут обрабатываться обновления этого источника. DCP поддерживает два метода синхронизации: **Snapshot** и **Append**. Каждый метод подходит для разных сценариев использования и потоков данных:
 
@@ -221,7 +221,7 @@ x-zendesk:
 
 <div id="important-1" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Прежде чем выбирать, определите, какой метод подходит лучше всего. После выбора варианта и нажатия **Generate folders** в выбранном облачном сервисе создается путь к файлу вместе с инструкциями по обработке загрузок данных. Чтобы избежать дублирования папок и ошибок, **изменить метод синхронизации можно только один раз** после первоначального выбора.
 
@@ -257,7 +257,7 @@ x-zendesk:
 
 <div id="important-2" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Файл полного снимка (BI-data.csv на снимке экрана ниже) должен быть размещен в следующей папке:
 >
@@ -277,7 +277,7 @@ x-zendesk:
 s3://af-dcr-xyz/abcd9876/input/source_name1/dt=2025-mm-dd/v=1/data/\n└ бакет ┘ └ tenant ┘ └ ingestion ┘ └ источник ┘└ дата снимка ┘└ ver ┘└ files ┘
 ```
 
-| Ссылка | Описание | Цель |
+| Сегмент | Описание | Цель |
 | --- | --- | --- |
 | `af-dcr-xyz` | Бакет S3 / GCS | Контейнер верхнего уровня для всех данных DCP |
 | `abcd9876/` | ID тенанта / рабочего пространства | Изолирует данные каждого клиента |
@@ -327,15 +327,15 @@ source_name1/
 
 <span id="h_01K2A7MAWT8E6AX95VG86APXBB"></span>1. **Настройка папки источника**
 
-| Step | Описание |
+| Шаг | Описание |
 | --- | --- |
 | **Создать / назначить бакет** | Используйте существующий бакет S3 / GCS или позвольте AppsFlyer подготовить его для вас |
 | **Указать корневой путь** | Путь в области тенанта (например, `s3://af‑dcr‑xyz/abcd1234/`) настраивается как входной каталог |
-| **безопасность** | Предоставьте сервисному пользователю разрешение на запись только для этого пути |
+| **Безопасность** | Предоставьте сервисному пользователю разрешение на запись только для этого пути |
 
 <span id="h_01K2A7MAWT86J2S65D99BC66PQ"></span>2. **Загрузка файлов добавления (дельта-файлов)**
 
-| Рекомендация | Почему это важно | Как соблюдать требования |
+| Рекомендация | Почему это важно | Как соблюдать |
 | --- | --- | --- |
 | **Частота загрузки** | Сохраняет низкими стоимость передачи & операционные расходы | Загружайте файлы ежедневно или объединяйте папки за 7 дней и загружайте их еженедельно |
 | **Одна папка в день** | Позволяет фильтровать по дате & избегать сканирования больших пакетов | Помещайте дельту за каждый день в `dt=YYYY‑MM‑DD/` |
@@ -348,7 +348,7 @@ source_name1/
 s3://af-dcr-xyz/abcd1234/input/source_name/dt=2025-08-10/\n└ бакет ┘ └ тенант ┘ └ входные данные ┘ └ источник ┘ └ дневной раздел ┘
 ```
 
-| Ссылка | Цель |
+| Сегмент | Цель |
 | --- | --- |
 | `af-dcr-xyz` | S3/GCS бакет клиента |
 | `abcd1234/` | Тенант или идентификатор рабочего пространства |
@@ -364,7 +364,7 @@ source_name/\n  dt=2025-08-04/\n  dt=2025-08-05/\n  dt=2025-08-06/\n  dt=2025-08
 
 <span id="h_01K2A7MAWT5NDJQAYD16NRZSAQ"></span>**Краткая памятка:**
 
-| Требования | Почему | Например |
+| Требования | Почему | Пример |
 | --- | --- | --- |
 | **Еженедельный пакет (необязательно)** | Меньше push-отправок — та же детализация | Загрузите один пакет с семью соседними папками `dt=` |
 | **Ежедневные разделы** | Ускоряет запросы & UI-фильтры | `s3://your‑bucket/source/ dt=2025‑08‑04/ ... dt=2025‑08‑10/` |
@@ -380,7 +380,7 @@ source_name/\n  dt=2025-08-04/\n  dt=2025-08-05/\n  dt=2025-08-06/\n  dt=2025-08
 1. [Загрузите поля источника](#1-загрузите-поляисточника)
 2. [Настройте поля источника](#2-настройте-поля-источника)
 3. [Проверьте включение пользователей из ЕС](#3-проверьте-включение-пользователей-из-ес)
-4. [Протестируйте данные источника](#4-тестирование-данных-источника)
+4. [Тестирование данных источника](#4-тестирование-данных-источника)
 5. [Сохранение источника](#5-сохранение-источника)
 
 <div id="1-load-your-source-fields" />
@@ -395,7 +395,7 @@ source_name/\n  dt=2025-08-04/\n  dt=2025-08-05/\n  dt=2025-08-06/\n  dt=2025-08
 
 <div id="important-3" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Если в выбранной исходной таблице отсутствуют необходимые [столбцы даты и версии](#h_01HPKB2ERPJ5PVQ2QM5XCYZE0D), вы получите ошибку.
 
@@ -408,10 +408,10 @@ source_name/\n  dt=2025-08-04/\n  dt=2025-08-05/\n  dt=2025-08-06/\n  dt=2025-08
 * Можно загрузить макетную версию источника из локального файла.
   * Если вы выбираете эту опцию, AppsFlyer всегда автоматически использует путь папки источника.
 
-                                                                ВСЕ ЗАГЛАВНЫЕ
+                                                                - или -
 
 * Вы можете загрузить прототипную версию файла источника напрямую из подключенного облачного бакета.
-  * Важно!
+  * Если вы выберете этот вариант, потребуется сделать еще один выбор:
     * Разрешите AppsFlyer автоматически создать облачную папку для файла источника или
     * [Создайте облачную папку для файла источника вручную](#h_01HPKB2ERVZ88MJ35JC66YDPAB)
 
@@ -459,7 +459,7 @@ source_name/\n  dt=2025-08-04/\n  dt=2025-08-05/\n  dt=2025-08-06/\n  dt=2025-08
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Когда обе стороны предоставляют свои данные источника, **как минимум одно поле должно быть задано как идентификатор**, чтобы можно было сопоставлять данные на уровне пользователя между соответствующими источниками. Идентификатор — это поле, которое однозначно идентифицирует пользователя приложения (например, CUID, идентификатор AppsFlyer или хешированный email).
 > * Хотя настраивать каждое из загруженных полей источника (столбцов) необязательно, это важно для категоризации, эффективной интерпретации данных, помощи в создании аудиторий, формирования инсайтов и эффективного выполнения валидации.
@@ -483,16 +483,16 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 <div id="limitations" />
 
-#### Характеристики и ограничения
+#### Ограничения
 
 * **Лимит столбцов:** обнаружение AI поддерживается для не более чем 100 столбцов на источник. Для источников с большим числом столбцов отображается сообщение «лимит превышен».
 * **Длина имени поля:** для обнаружения AI не поддерживаются имена столбцов длиной более 100 символов.
 
 <div id="important-4" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
-> Как и для полей, добавленных вручную, если сопоставление, предложенное AI, использует [тип List of...](#двоеточие--5), исходный файл нужно загрузить или подключить в формате Parquet. Файлы CSV и GZIP не поддерживают столбцы типа массива.
+> Как и для полей, добавленных вручную, если сопоставление, предложенное AI, использует [тип List of...](#важно-5), исходный файл нужно загрузить или подключить в формате Parquet. Файлы CSV и GZIP не поддерживают столбцы типа массива.
 
 **Как удалить поле:**
 
@@ -510,7 +510,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 **Типы полей включают:**
 
 * [**Авторизовано**](#идентификатор-vs-список-идентификаторов)
-  * Время совершения события, полученное из первой вспомогательной атрибуции.
+  * Идентификатор Android
   * Идентификатор AppsFlyer
   * CUID
   * Электронная почта
@@ -546,18 +546,18 @@ DCP может с помощью ИИ предложить поле DCP для �
 * Булево значение
 * Дата и время:
   * Дата и время
-  * дата;
+  * Дата
 * ДМА
-  * Персонализация рекламы активирована
-  * Данные пользователя, взаимодействующего с рекламой, активированы
+  * Большинство отчетов AppsFlyer построены по одной и той же схеме и содержат одни и те же поля.
+  * Логическое значение | Строка
   * Применяется ЕС DMA
 * Число
   * Двойной
   * Список номеров
-  * Необработанные данные о согласии
+  * Название рекламного объявления
   * Число
-* текст.
-  * текст.
+* Текст
+  * Текст
   * ID приложения
   * Список текстовых значений
 
@@ -569,7 +569,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 <div id="important-5" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Если источник включает любое поле, сопоставленное с **List of...** , тип (список идентификаторов, список чисел или список текста), файл источника необходимо загрузить или подключить в формате Parquet. Форматы CSV и GZ не поддерживают столбцы с типом массива, поэтому поля списка могут некорректно загружаться из этих форматов.
 
@@ -581,7 +581,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Перезагрузка источника сбрасывает названия столбцов в источнике, чтобы они соответствовали обновлённым именам файлов. При этом будут перезаписаны все имена полей в списке и их тип.
 
@@ -617,7 +617,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 <div id="note-3" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Если вы загрузили источник из локального файла, сохранение источника запускает автоматическое создание структуры папки, а выведенное на экран сообщение с подтверждением содержит ссылку на папку источника.
 
@@ -634,7 +634,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 1. Перейдите на вкладку **Sources** в **Data Clean Room**.
 2. В списке источников наведите указатель на источник, который нужно отредактировать, и нажмите значок редактирования ![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png) в конце строки.
 3. На странице **редактирования источника** измените соответствующие поля, как описано ниже.
-4. Нажмите кнопку **Сохранить.**
+4. Нажмите **Сохранить.**
 
 <div id="edit-the-source-name" />
 
@@ -649,18 +649,18 @@ DCP может с помощью ИИ предложить поле DCP для �
 1. На странице **редактирования источника** > **Расположение источника** выберите другое подключение к данным.
 2. Выберите соответствующие сведения о расположении.
 3. [Необязательно] [Проверить источник](#4-тестирование-данных-источника).
-4. Нажмите кнопку **Сохранить.**
+4. Нажмите **Сохранить.**
 
 <div id="edit-the-field-mapping" />
 
 #### Изменение сопоставления полей
 
 1. Перейдите к сопоставлению полей и внесите необходимые изменения: измените поле или обновите сопоставленное с ним поле DCP.
-2. Нажмите **Save** (Сохранить).
+2. Нажмите **Сохранить**.
 
 <div id="important-6" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Не забудьте внести изменения, отражающие новую структуру источника, во все отчеты, в которых он используется:
 >
@@ -684,11 +684,11 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 ## Разрешения на доступ
 
-Разрешения для ваших соавторов на просмотр и использование данных вашего источника предоставляются при <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-a-collaboration">создании совместных проектов</Anchor>. См. дополнительные сведения о <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-sharing-permissions">разрешениях на доступ</Anchor>.
+Разрешения для ваших соавторов на просмотр и использование данных вашего источника предоставляются при <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-a-collaboration">создании совместных проектов</Anchor>. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-sharing-permissions">разрешениях на общий доступ</Anchor>.
 
 <div id="additional-information" />
 
-## Информация
+## Дополнительные сведения
 
 В этом разделе приведены дополнительные ссылки и полезная информация.
 
@@ -759,7 +759,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 <div id="note-4" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > * Исполнение Google Закона о цифровых рынках (DMA) распространяется на все платформы.
 > * Читать дальше:
@@ -774,7 +774,7 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 **Дополнительные поля согласия и значения ответов:**
 
-<table><thead><tr><th>Имя поля</th><th>Значение ответа</th><th>Объяснение поля</th></tr></thead><tbody><tr><td><span id="eea"></span><code>eea</code></td><td>true\/false</td><td>Находится ли пользователь в ЕЭЗ (Европейской экономической зоне), на которую распространяется DMA?</td></tr><tr><td><span id="ad_personalization"></span><code>ad_personalization</code></td><td>\*true/false</td><td>Пользователь дал согласие Google на использование своих данных для персонализированной рекламы?</td></tr><tr><td><span id="ad_user_data"></span><code>ad_user_data</code></td><td>\*true/false</td><td>Дал ли пользователь согласие на отправку своих данных в Google? </td></tr><tr><td colspan="3"><span id="when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them"></span>\* Если значение “<strong>true</strong>”, AppsFlyer включает отправленные вами идентификаторы пользователей, которые дали согласие.<br/>   Если значение “<strong>false</strong>”: AppsFlyer не включает их, так как они не были отправлены в AppsFlyer.</td></tr></tbody></table>
+<table><thead><tr><th>Название поля</th><th>Значение ответа</th><th>Объяснение поля</th></tr></thead><tbody><tr><td><span id="eea"></span><code>eea</code></td><td>true\/false</td><td>Находится ли пользователь в ЕЭЗ (Европейской экономической зоне), на которую распространяется DMA?</td></tr><tr><td><span id="ad_personalization"></span><code>ad_personalization</code></td><td>\*true/false</td><td>Пользователь дал согласие Google на использование своих данных для персонализированной рекламы?</td></tr><tr><td><span id="ad_user_data"></span><code>ad_user_data</code></td><td>\*true/false</td><td>Дал ли пользователь согласие на отправку своих данных в Google? </td></tr><tr><td colspan="3"><span id="when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them"></span>\* Если значение “<strong>true</strong>”, AppsFlyer включает отправленные вами идентификаторы пользователей, которые дали согласие.<br/>   Если значение “<strong>false</strong>”: AppsFlyer не включает их, так как они не были отправлены в AppsFlyer.</td></tr></tbody></table>
 
 <div id="potential-impact-on-the-audience-size" />
 
@@ -784,4 +784,4 @@ DCP может с помощью ИИ предложить поле DCP для �
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%D0%BE%D0%B1-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D1%85-dcp h_01HPKB2ERNRQG73AFA0X7XEDEF=%D0%BE%D0%B1-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D1%85-dcp source-format=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPANE0CAXFP9RG5YEH=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 creating-a-source=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01HPKB2ERPX2T413N3T93YBBZB=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA requirements-and-guidelines=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8 h_01K1ZHNZEQ3NSN3V7NQ34G8VC8=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8 source-locations-in-bigquery=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery 01HX49VY7D8KG5DCB82BP69BXV=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery source-locations-in-snowflake=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake 01HX49VY7DXH5YN8FF0NFAJBC2=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake source-locations-in-cloud-storage-buckets=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 01HX49VY7D3CSF4SQ79Q7CZKWX=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 01HX49VY7D307DT5VTMGHPF3WA=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- local-file-system=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01HX4SKEGE9NVCA6VYSR77S2DK=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01K1FW3AW2AW4TPDS0ZGPQCMX3=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01HX4T0H6SFQJEWFETKFD1CY6S=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K29ETW94GQM9YYF5A4Y6DKB6=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--1 overwrite-method-specifications=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 snapshot-upload-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K1G33RX95KP9TJ4002DDJBCE=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K2A7MAWS5KR16QV0Y8AE39GW=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K2CC62XGAVTD5JH5DYXP0947=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--2 data-title=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append append-delta-upload-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append h_01K2A7MAWT7CRHY1TV5J41MM0D=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append h_01K2C6QNJSAH9D3M48T02JHQ3R=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append load-the-source-fields=1-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERQTJPGG68FSEBHVVJA=1-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERRZNPYVVD8GHD7PBPE=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--3 configure-the-source-fields=2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX64YHGHMK352E3RXHBFV0B5=2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 01HX6HVZ6DK2WH71JVB0J9WPBF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01K5AI0D3TFIELDTYPEDETECT=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%B0-%D0%BF%D0%BE%D0%BB%D1%8F-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B8%D0%B8 ai-assisted-field-type-detection=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%B0-%D0%BF%D0%BE%D0%BB%D1%8F-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B8%D0%B8 h_01K5AI0D3TLIMITATIONS=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01K5AI0D3TIMPORTANT=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--4 identifier-vs-list-of-identifiers=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-vs-%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2 h_01KYSMJKRA2E13PH2QS671BSKG=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-vs-%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2 h_01KYSJNEWS5QY5Q13Z11TNJHX1=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--5 reload-source-fields=%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6TDNEMJFQM5FA95Y3C1QHD=%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6WF7YC014Z7ZX359RB5ZRZ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 verify-eu-user-inclusion=3-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B8%D0%B7-%D0%B5%D1%81 01HZKZ2T33TYCQ8J59YGDYN7DK=3-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B8%D0%B7-%D0%B5%D1%81 test-the-source-data=4-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6WGD421PCWEWTN5YJ7V42H=4-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 save-the-source=5-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HYX92EXSJNM5B2PDXEAEBNFS=5-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HYXC06K3ZWQE867NKBT95RFH=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 working-with-existing-sources=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 edit-the-source-name=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 01J1SMACQHFEVAR8ZC6W8T0BAV=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 edit-the-source-location=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01J1SM789AFJBSD0NG826P98Q4=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 edit-the-source-structure=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01J1SNB66WQMBV1GQE4PDQ0NW4=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERTYP6BFAESN3MHZSQG=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--6 permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF h_01HZHBDPZ8FFQCB9DZ2Q8XSC2R=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF reference=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HPKB2ERV1KK3J8YX918GCF3M=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F creating-a-dcr-key-folder=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr toplevel-input-folder=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 secondlevel-folder-for-each-data-source=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 privacy-regulations-eu-digital-markets-act=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HZHBF0NZDTXAA3MY1A0BPE5E=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HZM4EFRJD483NARKDPPPPXCY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 adding-consent-fields=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F h_01HZHBF0NZSDGDYG2ZWNW4KQYD=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F -when-%E2%80%9Ctrue%E2%80%9D-appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google%C2%A0-when-%E2%80%9Cfalse%E2%80%9D-appsflyer-abstains-from-sending-them=when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them potential-impact-on-the-audience-size=%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B2%D0%BE%D0%B7%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HZHBF0NZJBSXNBDFZH4YKNSH=%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B2%D0%BE%D0%B7%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8" />
+<div data-zendesk-anchors="introduction=%D0%BE%D0%B1-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D1%85-dcp h_01HPKB2ERNRQG73AFA0X7XEDEF=%D0%BE%D0%B1-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D1%85-dcp source-format=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERPANE0CAXFP9RG5YEH=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 creating-a-source=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01HPKB2ERPX2T413N3T93YBBZB=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA requirements-and-guidelines=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8 h_01K1ZHNZEQ3NSN3V7NQ34G8VC8=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8 source-locations-in-bigquery=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery 01HX49VY7D8KG5DCB82BP69BXV=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-bigquery source-locations-in-snowflake=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake 01HX49VY7DXH5YN8FF0NFAJBC2=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-snowflake source-locations-in-cloud-storage-buckets=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 01HX49VY7D3CSF4SQ79Q7CZKWX=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B0%D1%85 01HX49VY7D307DT5VTMGHPF3WA=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE local-file-system=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01HX4SKEGE9NVCA6VYSR77S2DK=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01K1FW3AW2AW4TPDS0ZGPQCMX3=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B h_01HX4T0H6SFQJEWFETKFD1CY6S=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K29ETW94GQM9YYF5A4Y6DKB6=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 overwrite-method-specifications=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 snapshot-upload-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K1G33RX95KP9TJ4002DDJBCE=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K2A7MAWS5KR16QV0Y8AE39GW=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%BE%D0%B2 h_01K2CC62XGAVTD5JH5DYXP0947=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-2 data-title=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append append-delta-upload-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append h_01K2A7MAWT7CRHY1TV5J41MM0D=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append h_01K2C6QNJSAH9D3M48T02JHQ3R=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC-append load-the-source-fields=1-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERQTJPGG68FSEBHVVJA=1-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HPKB2ERRZNPYVVD8GHD7PBPE=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-3 configure-the-source-fields=2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX64YHGHMK352E3RXHBFV0B5=2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 01HX6HVZ6DK2WH71JVB0J9WPBF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01K5AI0D3TFIELDTYPEDETECT=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%B0-%D0%BF%D0%BE%D0%BB%D1%8F-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B8%D0%B8 ai-assisted-field-type-detection=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%B0-%D0%BF%D0%BE%D0%BB%D1%8F-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B8%D0%B8 h_01K5AI0D3TLIMITATIONS=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F limitations=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01K5AI0D3TIMPORTANT=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-4 identifier-vs-list-of-identifiers=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-vs-%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2 h_01KYSMJKRA2E13PH2QS671BSKG=%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-vs-%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2 h_01KYSJNEWS5QY5Q13Z11TNJHX1=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-5 reload-source-fields=%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6TDNEMJFQM5FA95Y3C1QHD=%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6WF7YC014Z7ZX359RB5ZRZ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 verify-eu-user-inclusion=3-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B8%D0%B7-%D0%B5%D1%81 01HZKZ2T33TYCQ8J59YGDYN7DK=3-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B8%D0%B7-%D0%B5%D1%81 test-the-source-data=4-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HX6WGD421PCWEWTN5YJ7V42H=4-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 save-the-source=5-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HYX92EXSJNM5B2PDXEAEBNFS=5-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01HYXC06K3ZWQE867NKBT95RFH=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 working-with-existing-sources=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 h_01HPKB2ERS5PK2P2XTC4ZMPCMC=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8 edit-the-source-name=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 01J1SMACQHFEVAR8ZC6W8T0BAV=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 edit-the-source-location=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 h_01J1SM789AFJBSD0NG826P98Q4=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0 edit-the-source-structure=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01J1SNB66WQMBV1GQE4PDQ0NW4=%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9 h_01HPKB2ERTYP6BFAESN3MHZSQG=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-6 permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF h_01HZHBDPZ8FFQCB9DZ2Q8XSC2R=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF reference=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HPKB2ERV1KK3J8YX918GCF3M=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F creating-a-dcr-key-folder=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-dcr toplevel-input-folder=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 secondlevel-folder-for-each-data-source=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HPKB2ERVVFMP81RE8ATZ6SZ8=%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%BC%D1%83-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D1%83-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 privacy-regulations-eu-digital-markets-act=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HZHBF0NZDTXAA3MY1A0BPE5E=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HZM4EFRJD483NARKDPPPPXCY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 adding-consent-fields=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F h_01HZHBF0NZSDGDYG2ZWNW4KQYD=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F -when-%E2%80%9Ctrue%E2%80%9D-appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google%C2%A0-when-%E2%80%9Cfalse%E2%80%9D-appsflyer-abstains-from-sending-them=when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them potential-impact-on-the-audience-size=%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B2%D0%BE%D0%B7%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HZHBF0NZJBSXNBDFZH4YKNSH=%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B2%D0%BE%D0%B7%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8" />

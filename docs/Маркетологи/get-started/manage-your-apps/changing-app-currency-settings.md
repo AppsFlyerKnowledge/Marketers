@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-12-24T08:22:42Z'
-  edited_at: '2026-10-19T14:13:46Z'
+  edited_at: '2026-12-10T14:09:09Z'
   id: 42223406543249
   locale: ru
   section: Manage your apps
@@ -76,7 +76,7 @@ x-zendesk:
 
 <div id="example" />
 
-### **Например**
+### **Пример**
 
 <div id="reporting-impacts" />
 
@@ -84,20 +84,20 @@ x-zendesk:
 
 Если вы измените валюту приложения **1 октября**, вот как это повлияет на методы отчетности о доходах:
 
-| **Способ получения отчета** | **До 1 окт** | **Охватывает 1 окт** | **После 1 окт** |
+| **Метод отчетности** | **До 1 окт** | **Охватывает 1 окт** | **После 1 окт** |
 | --- | --- | --- | --- |
 | **LTV & когорта (D0–180)** | Смешанные валюты (неточно) | Смешанные валюты (неточно) | Точность |
-| **Активные** | Показывается предыдущая валюта | Смешанные валюты (неточно) | Точность |
+| **Активность** | Показывается предыдущая валюта | Смешанные валюты (неточно) | Точность |
 | **SSOT** | Точно вплоть до 7 дней до изменения | Смешанные валюты (неточно) | Точность |
 
 </Accordion>
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > * Изменения валюты **необратимы**.
 > * Исторические данные **нельзя конвертировать или восстановить**.
 > * Прежде чем вносить изменения, уточните все последствия у вашего аккаунт-менеджера AppsFlyer.
 
-<div data-zendesk-anchors="about-changing-app-currency-settings=%D0%BE%D0%B1-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7Q6FR8VKG3HGXDJC6YB5J3=%D0%BE%D0%B1-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F who-can-change-the-app-currency=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7Q6FR96NRV4SBRQ8YEW12X=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F how-currency-changes-impact-your-data=%D0%BA%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%B2%D0%BB%D0%B8%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KD7Q6FRB9TCV2N0KT2N4599A=%D0%BA%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%B2%D0%BB%D0%B8%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KD7QJQ4FF197R69RAD5Q6KKT=future-data h_01KD7QM57R8TJY5T10R36EB1P9=historical-data-accuracy example=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KD7QW856FFEQ779153KNCYW6=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KD7QG6CB2KFGXE6D4M46B65H=reporting-impacts h_01KD7QS7EYS21KX0Q9WB7ETV99=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5-" />
+<div data-zendesk-anchors="about-changing-app-currency-settings=%D0%BE%D0%B1-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7Q6FR8VKG3HGXDJC6YB5J3=%D0%BE%D0%B1-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F who-can-change-the-app-currency=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KD7Q6FR96NRV4SBRQ8YEW12X=%D0%BA%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F how-currency-changes-impact-your-data=%D0%BA%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%B2%D0%BB%D0%B8%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KD7Q6FRB9TCV2N0KT2N4599A=%D0%BA%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-%D0%B2%D0%BB%D0%B8%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01KD7QJQ4FF197R69RAD5Q6KKT=future-data h_01KD7QM57R8TJY5T10R36EB1P9=historical-data-accuracy example=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KD7QW856FFEQ779153KNCYW6=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KD7QG6CB2KFGXE6D4M46B65H=reporting-impacts h_01KD7QS7EYS21KX0Q9WB7ETV99=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE" />

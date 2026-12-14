@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T16:46:08Z'
-  edited_at: '2026-08-19T00:22:33Z'
+  edited_at: '2026-12-10T14:14:43Z'
   id: 43525434385809
   locale: ru
   section: AppsFlyer Web Attribution
@@ -47,14 +47,14 @@ Web Performance Measurement поддерживает следующие пара
 
 | № | Параметр | Используется для | Класс параметров | Доступно на дэшборде | Поле сырых данных |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `pid` | Медиаисточник | pid | Да | `медиа-источник` |
+| 1 | `pid` | Медиаисточник | pid | Да | `media_source` |
 | 2 | `c` | Название кампании | pid | Да | `campaign_name` |
-| 3 | `af_c_id` | ID кампании | pid | Да | `campaign_id (идентификатор кампании)` |
-| 4 | `af_adset` | Название блока рекламы | pid | Да | `adset_name` |
-| 5 | `af_adset_id` | ID блока рекламы | pid | Да | `adset_id (идентификатор группы объявлений)` |
+| 3 | `af_c_id` | Идентификатор кампании | pid | Да | `campaign_id` |
+| 4 | `af_adset` | Название группы объявлений | pid | Да | `adset_name` |
+| 5 | `af_adset_id` | ID блока рекламы | pid | Да | `adset_id` |
 | 6 | `af_ad` | Название рекламного объявления | pid | Да | `ad_name` |
-| 7 | `af_ad_id` | ID рекламного объявления | pid | Да | `ad_id (идентификатор объявления)` |
-| 8 | `utm_source` | Медиаисточник | UTM | Да | `медиа-источник` |
+| 7 | `af_ad_id` | идентификатор рекламы | pid | Да | `ad_id` |
+| 8 | `utm_source` | Медиаисточник | UTM | Да | `media_source` |
 | 9 | `utm_medium` | Тип медиа | UTM | Нет | `media_type` |
 | 10 | `utm_campaign` | Название кампании | UTM | Да | `campaign_name` |
 
@@ -118,8 +118,8 @@ AppsFlyer обрабатывает поля атрибуции, такие ка�
 www.website.com?pid=facebook_ads&c=summer_sale&utm_source=facebook&utm_campaign=seasonal_promo
 ```
 
-* **Медиаисточник:** AppsFlyer обнаруживает`utm_source` . Поскольку нет эквивалентного класса PID (`pid` ), он записывает`facebook` из класса UTM.
-* **Кампания:** AppsFlyer обнаруживает`c` . Поскольку нет эквивалента класса UTM (`utm_campaign` ), он записывает`summer_sale` из класса PID.
+* **Медиаисточник:** AppsFlyer обнаруживает оба параметра: `pid` и `utm_source`. Следуя каскаду приоритетов для этого поля, AppsFlyer записывает `facebook_ads`.
+* **Кампания:** AppsFlyer обнаруживает оба параметра: `c` и `utm_campaign`. Следуя каскаду приоритетов для этого поля, AppsFlyer записывает `summer_sale`.
 * **Результат:** AppsFlyer использует значения из класса PID с более высоким приоритетом, при этом внешние инструменты по-прежнему могут считывать значения UTM.
 
 <div id="example-2-mixed-parameter-classes" />

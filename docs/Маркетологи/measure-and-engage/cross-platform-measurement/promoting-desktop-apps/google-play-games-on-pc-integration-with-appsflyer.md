@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-09-05T13:06:17Z'
-  edited_at: '2026-10-19T14:19:03Z'
+  edited_at: '2026-12-10T14:14:32Z'
   id: 18315431772817
   locale: ru
   section: Promoting Desktop apps
@@ -38,10 +38,10 @@ AppsFlyer использует для приложений, работающих
 
 В следующей таблице перечислены задачи, необходимые для интеграции вашего приложения Google Play Games с AppsFlyer.
 
-| Выручка | Действия | Кто участвует |
+| Задача | Действия | Кто задействован |
 | --- | --- | --- |
-| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свое приложение Android в AppsFlyer</Anchor></li></ul> | Маркетолог |
-| Интеграция SDK с вашим приложением | Интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk">AppsFlyer Android SDK</Anchor>. | Разработчик приложения |
+| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свое приложение Android в AppsFlyer</Anchor></li></ul> | Маркетолог |
+| Интеграция SDK с вашим приложением | Интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk">AppsFlyer Android SDK</Anchor>. | Разработчик приложений |
 | Настройка кросс-платформенной целевой страницы | **Рекомендуется:** Кроссплатформенная целевая страница, на которой запущен смарт-скрипт AppsFlyer, позволяет проводить атрибуцию из веба в приложение. Рекомендуется для случаев, когда ваша кампания продвигает приложение, которое также доступно на нескольких платформах, например Epic и Steam.<br /><br /><Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Узнайте о кросс-платформенных целевых страницах</Anchor><br /><br /><Anchor target="_blank" href="/marketers/ru/docs/cross-platform-landing-pages-with-smart-script">Узнайте, как создать кросс-платформенную целевую страницу</Anchor> | Маркетолог (может потребоваться помощь разработчика) |
 | Настройка ссылки | Если вы не используете кроссплатформенную целевую страницу, вы можете создать прямые ссылки атрибуции для размещения за рекламой. Для маркетинговых кампаний приложений Google Play Games используются ссылки, аналогичные ссылкам атрибуции, создаваемым в AppsFlyer для мобильных приложений.<br /><br /><Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters">Узнайте, как создавать ссылки</Anchor> | Маркетолог |
 | Настройка отчета / просмотр данных | Дэшборды и отчеты AppsFlyer для приложений Google Play Games аналогичны тем, что доступны для мобильных приложений.<br /><br /><Anchor target="_blank" href="/marketers/ru/docs/analyze-your-data">Узнайте больше о дэшбордах и отчетах AppsFlyer</Anchor> | Маркетолог/инженер по обработке и анализу данных |

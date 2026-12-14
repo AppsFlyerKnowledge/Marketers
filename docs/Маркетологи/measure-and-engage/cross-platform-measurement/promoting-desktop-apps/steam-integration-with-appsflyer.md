@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2022-12-08T10:02:09Z'
-  edited_at: '2026-10-07T00:11:45Z'
+  edited_at: '2026-12-10T14:14:37Z'
   id: 11241130508433
   locale: ru
   section: Promoting Desktop apps
@@ -55,13 +55,13 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
   <thead>
     <tr>
       <th>
-        Выручка
+        Задача
       </th>
       <th>
         Действия
       </th>
       <th>
-        Кто участвует
+        Кто задействован
       </th>
     </tr>
   </thead>
@@ -72,8 +72,8 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
         Настройка приложения
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor>
-        * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими правами</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor>
+        * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свое приложение Steam в AppsFlyer</Anchor>
       </td>
       <td>
@@ -91,20 +91,20 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
 
         * Первое открытие
         * События в приложении
-        * Sessions (Сеансы)
+        * Сеансы
 
-        **Внимание**:
+        **Примечание**:
 
         * О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.
         * В качестве параметра `platform` выберите `steam`.
-        * В качестве параметра `device_ids` выберите `custom`.
-          * Сгенерированный идентификатор `custom` для <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">первого открытия</Anchor> должен совпадать с идентификатором <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">событий в приложении</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">сеансов</Anchor>.
+        * Для параметра `device_ids` выберите тип `custom` или `steamid`.
+          * Идентификатор `custom` или `steamid` для <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">первого открытия</Anchor> должен совпадать с идентификатором <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">события в приложении</Anchor> и идентификатором <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">сессии</Anchor> .
         * Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer.
         * Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor>
 
         Для метода SDK существует три версии: нативный <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/steam-vanilla">C++</Anchor>, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unreal-steam">Unreal</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unity-steam">Unity</Anchor>.
 
-        **Внимание**:
+        **Примечание**:
 
         Если у вас есть уже созданная база пользователей и поэтому вы хотите, чтобы первая сессия считалась сессией, а не установкой, разработчик может использовать метод `skipFirst=true`.
       </td>
@@ -123,26 +123,26 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
 
         <Anchor target="_blank" href="/marketers/ru/docs/cross-platform-landing-pages-with-smart-script">Узнайте, как создать кросс-платформенную целевую страницу</Anchor>
 
-        **Примечание**.
+        **Примечание**:
 
         Для Steam необходимы следующие параметры:
 
         * **платформа**: steam
         * **steam\_app\_id**: идентификатор страницы приложения.
 
-          Вы можете найти свой уникальный идентификатор приложения, скопировав его из строки URL-адреса или перейдя по адресу <Anchor target="_blank" href="https://steamdb.info/">https://steamdb.info/</Anchor> и выполнив поиск своей игры. Например,
+          Вы можете найти свой уникальный идентификатор приложения, скопировав его из строки URL-адреса или перейдя по адресу <Anchor target="_blank" href="https://steamdb.info/">https://steamdb.info/</Anchor> и выполнив поиск своей игры. Например:
 
           ```http
           https://store.steampowered.com/app/12345678/
           ```
 
           где **12345678** — ваш уникальный идентификатор приложения.
-        * **Подписка IAP**
+        * **media\_source**
 
         Следующие параметры не являются обязательными, но рекомендуются:
 
-        * **Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>.**
-        * **ad (объявление)**
+        * **campaign**
+        * **ad**
         * **ad\_set (группа объявлений)**
         * **storefront\_redirect\_url**: полный URL-адрес витрины вашего приложения в Steam, включая ваш **steam\_app\_id**. Например: `https://store.steampowered.com/app/12345678/`
       </td>
@@ -185,12 +185,12 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
 
 <div id="traits-and-limitations" />
 
-## Ограничения и особенности
+## Характеристики и ограничения
 
-| Специфика | Примечание |
+| Характеристика | Примечания |
 | --- | --- |
-| Тип периода подписки | В настоящее время не поддерживается |
-| Данные о затратах | Импортируйте данные о расходах через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Cost Import</Anchor>, используя метод загрузки файла **по электронной почте**. Вы также можете получать данные **через API** для Google, Meta или TikTok. |
+| Ретаргетинг | В настоящее время не поддерживается |
+| Данные о затратах | Импортируйте данные о расходах через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Cost Import</Anchor>, используя метод загрузки файла **по электронной почте**. Вы также можете получать данные **через API** для Google, Meta и TikTok. |
 
 <div id="see-also" />
 
@@ -198,4 +198,4 @@ Steam работает на устройствах Windows и Mac, Steam Deck и
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts">Атрибуция платформ CTV, ПК и консолей</Anchor>
 
-<div data-zendesk-anchors="about-steam-attribution=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-steam 01H7Z1DJRW1KPJQ4CZ6T85ASRK=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-steam flow=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H7Z1DJRWHB8TQC15WW4FVSHG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 integration-procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01H7Z1DJRWX54DN2SNS21GPGXB=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 removing-appsflyer-data-when-uninstalling-the-app=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3349MAA4J231B6FJ74V3PTB=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HDEHMH0HF201TH4XDW691STH=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HDP1K6FDDEED5P2WNESST7GE=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-steam-attribution=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-steam 01H7Z1DJRW1KPJQ4CZ6T85ASRK=%D0%BE%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-steam flow=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01H7Z1DJRWHB8TQC15WW4FVSHG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 integration-procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01H7Z1DJRWX54DN2SNS21GPGXB=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 removing-appsflyer-data-when-uninstalling-the-app=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01J3349MAA4J231B6FJ74V3PTB=%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-appsflyer-%D0%BF%D1%80%D0%B8-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HDEHMH0HF201TH4XDW691STH=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HDP1K6FDDEED5P2WNESST7GE=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

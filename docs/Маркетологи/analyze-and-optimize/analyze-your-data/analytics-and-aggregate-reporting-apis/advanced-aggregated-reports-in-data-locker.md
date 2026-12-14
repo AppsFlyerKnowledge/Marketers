@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2024-03-06T10:46:12Z'
-  edited_at: '2026-11-17T13:34:18Z'
+  edited_at: '2026-12-10T13:55:00Z'
   id: 23127074968721
   locale: ru
   section: Analytics and aggregate reporting/APIs
@@ -45,7 +45,7 @@ x-zendesk:
 | Получаете ли вы в настоящее время данные через Data Locker? | Процедура |
 | --- | --- |
 | Да | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Для добавления отчетов в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**. Отчеты будут доступны на следующий день. .</li></ol> |
-| Нет | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Чтобы настроить Data Locker**:<ol><li>Выполните первоначальную настройку Data Locker (<Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">advertiser</Anchor> \| <Anchor target="_blank" href="/partners/ru/docs/data-locker-for-partners">partner</Anchor>).</li><li>Добавьте отчеты в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите **Сохранить конфигурацию**.<br />Отчеты будут доступны на следующий день.0></li></ol></li></ol> |
+| Нет | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Чтобы настроить Data Locker**:<ol><li>Выполните первоначальную настройку Data Locker (<Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">advertiser</Anchor> \| <Anchor target="_blank" href="/partners/ru/docs/data-locker-for-partners">partner</Anchor>).</li><li>Добавьте отчеты в Data Locker:<ol><li>В AppsFlyer в боковом меню выберите **Экспорт > Data Locker**.</li><li>Выберите все отчеты, которые вы хотите получить.</li><li>Нажмите кнопку **Сохранить конфигурацию**.<br />Отчеты будут доступны на следующий день.0></li></ol></li></ol> |
 
 <div id="reports-available" />
 
@@ -66,7 +66,7 @@ x-zendesk:
 | Структура отчета | Схема отчета (включенные в него измерения и метрики) фиксирована и не подлежит редактированию. |
 | Актуальность данных | <ul><li>В течение дня. Отчеты отправляются каждые несколько часов.</li><li>Отчеты содержат данные за этот день. То есть 18 апреля каждая версия отчета содержит все актуальные данные на 18 апреля. [Подробнее](/docs/advanced-aggregated-reports-in-data-locker#версии-отчетов-и-актуальность-данных)</li></ul> |
 | Часовой пояс | UTC |
-| Структура каталогов и названий файлов | [Подробнее](/docs/advanced-aggregated-reports-in-data-locker#структура-отчета) |
+| Структура каталога и названий файлов | [Подробнее](/docs/advanced-aggregated-reports-in-data-locker#структура-отчета) |
 | Влияние политики хранения данных партнеров | Учтите, что некоторые партнеры внедряют политику хранения данных. В этом случае события, произошедшие после окончания периода удержания, считаются органическими в когортных отчетах.<br /><br />Пример: SRN «A» придерживается политики хранения данных в течение 180 дней. События пользователей до 180 дня атрибутируются сети SRN «A». События, происходящие после 180 дней, считаются органическими. |
 
 <div id="report-structure" />
@@ -79,11 +79,11 @@ x-zendesk:
 
 * **Измерения**: Строка. Максимальная длина строки является динамической и в большинстве случаев зависит от того, как вы заполняете элементы рекламной иерархии.
 * **Показатели**: Число. **Примечание:** Формат поля selected\_currency — это строка.  
-  Доступны такие метрики, как доход, уникальные пользователи, совершившие событие, и частота события. Для расчета метрик, связанных с затратами, таких как ROI и ROAS, вам нужны метрики дохода и затрат. Метрики дохода находятся в когорте, а метрики затрат предоставляются через <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">ROI360 Cost ETL</Anchor>.
+  Доступны такие метрики, как доход, уникальные пользователи, совершившие событие, и частота события. Для расчета метрик, связанных с затратами, таких как ROI и ROAS, вам нужны метрики дохода и затрат. Метрики дохода находятся в когорте, а метрики затрат предоставляются через <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">ROI360 Cost ETL</Anchor>..
 
 <div id="dimensions" />
 
-#### Измерения
+#### Параметры
 
 <Table>
   <thead>
@@ -227,7 +227,7 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        канал
+        channel
       </td>
       <td>
         Иерархия кампаний.
@@ -253,7 +253,7 @@ x-zendesk:
     </tr>
     <tr>
       <td>
-        geo
+        геолокация
       </td>
       <td>
         Код страны по ISO, полученный из IP-адреса пользователя.
@@ -304,7 +304,7 @@ x-zendesk:
 | unique\_users | Количество уникальных пользователей, выполнивших событие | Число |
 | revenue\_usd | <ul><li>Сумма выручки в долларах США. Например, 100,56 долл. США отражается как 100.56.</li><li>Максимум 2 знака после запятой.</li></ul> | Число |
 | event\_count | Сколько раз произошло событие. | Число |
-| selected\_currency | 3-буквенный код валюты (USD, EUR), установленный вами в настройках приложения. Формат <Anchor target="_blank" href="http://www.xe.com/symbols.php#section1">ISO-4217</Anchor>. Это та же валюта, которая используется для отображения выручки в разделе "Когорта" в пользовательском интерфейсе. | Строка |
+| selected\_currency | 3-буквенный код валюты (USD, EUR), установленный вами в настройках приложения. Формат <Anchor target="_blank" href="http://www.xe.com/symbols.php#section1">ISO-4217</Anchor>. Это та же валюта, которая используется для отображения выручки в разделе "Когорта" в пользовательском интерфейсе. | Cтрока |
 | revenue\_selected\_currency | <ul><li>Сумма дохода в выбранной валюте. Например, если выбранная валюта — EUR, то 1234,56 евро отражается как 1234.56</li><li>Максимум 2 знака после запятой</li></ul> | Число |
 | first\_inapp | <ul><li>Количество пользователей, впервые реализовавших событие после конверсии.</li><li>Суммируя метрики first\_inapp, вы получаете общее количество уникальных пользователей для данного события.</li></ul> | Число |
 
@@ -389,13 +389,13 @@ bucket
 
 | Обзор | Когортный отчет по часовым поясам содержит все ваши агрегированные данные, объединенные в когорты, со всей детализацией показателей кампании, в соответствии с локализованными часовыми поясами. Отчет обновляется каждые несколько часов, чтобы обеспечить максимальную актуальность и точность данных.<br /><br /><Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQk1cZkeJhlx3trW13SjGbD4aWX3LmXZJRDJRApuAJkjB7XAg4nSFUyN0_YoirX-QMHkhFeMHwEmiVj/pub?output=xlsx">Скачать образец отчета</Anchor> |
 | --- | --- |
-| Доступные отчеты | Для загрузки доступны следующие отчеты. Типы отчетов подробнее описаны в <Anchor target="_blank" href="/marketers/ru/docs/cohort-and-retention-dashboard#cohort-principles">дэшборде когорты.</Anchor><ul><li>**Привлечение пользователей:** атрибуция медиаисточнику, включая LTV в период повторного вовлечения.</li><li>**Ретаргетинг:** приписывается медиаисточнику ретаргетинга для событий, происходящих:<ul><li>во время окна повторного вовлечения.</li><li>в результате реатрибуции,</li></ul></li><li>**Унифицированный режим:** данные отображаются для медиаисточника последнего касания, привлекшего пользователя, в соответствии с правилами <Anchor target="_blank" href="/marketers/ru/docs/resolve-retargeting-double-attribution">двойной атрибуции</Anchor> AppsFlyer. Это значит, что суммарная прибыль, полученная от пользователей в рамках повторных вовлечений, отображается под медиаисточником ретаргетинга, а не под медиаисточником привлечения пользователей (UA).</li></ul> |
+| Доступные отчеты | Для загрузки доступны следующие отчеты. Типы отчетов подробнее описаны в <Anchor target="_blank" href="/marketers/ru/docs/cohort-and-retention-dashboard#cohort-principles">дэшборде когорты.</Anchor><ul><li>**Привлечение пользователей:** атрибутируется медиаисточнику привлечения пользователя, включая LTV в течение действия окон повторного вовлечения.</li><li>**Ретаргетинг:** приписывается медиаисточнику ретаргетинга для событий, происходящих:<ul><li>во время окна повторного вовлечения</li><li>в результате реатрибуции</li></ul></li><li>**Унифицировано:** отображает данные медиаисточника последнего взаимодействия, приводящего пользователя, согласно правилам <Anchor target="_blank" href="/marketers/ru/docs/resolve-retargeting-double-attribution">двойной атрибуции</Anchor> AppsFlyer. Это означает, что LTV, формируемая в результате повторного взаимодействия с пользователем, отображается для медиаисточника ретаргетинга, а не для медиаисточника первоначального привлечения пользователя.</li></ul> |
 | Отчетный период | Пользователи, совершившие конверсию в течение предыдущих 1095 дней. Другими словами, каждый день в отчеты попадают события пользователей, которые совершили конверсию в течение предыдущих 1095 дней.<br /><br />**Примечание**: Если день еще не начался в вашем местном часовом поясе, отчеты с учетом часового пояса будут приходить без данных. |
 | Структура отчета | Схема отчета (включенные в него измерения и метрики) фиксирована и не подлежит редактированию. |
 | Актуальность данных | <ul><li>В течение дня. Отчеты отправляются каждые несколько часов.</li><li>Отчеты содержат данные за этот день. То есть 18 апреля каждая версия отчета содержит все актуальные данные на 18 апреля. [Узнать больше](/docs/advanced-aggregated-reports-in-data-locker#версии-отчетов-и-актуальность-данных-1)</li></ul> |
 | Часовой пояс | Любой часовой пояс, кроме UTC. Это означает, что в отчетах отсутствуют данные по всем приложениям с настройками часового пояса UTC в AppsFlyer. |
 | Структура каталога и названий файлов | [Подробнее](/docs/advanced-aggregated-reports-in-data-locker#структура-отчета-1) |
-| Влияние политики партнеров по хранению данных | Учтите, что некоторые партнеры проводят политику хранения данных. В этом случае события, произошедшие после окончания периода хранения, не учитываются в отчетах когорты.<br /><br />Пример: SRN «A» придерживается политики хранения данных в течение 180 дней. События пользователей до 180 дня атрибутируются сети SRN «A». События, происходящие после 180 дней, не учитываются.<br /><br />**Примечание**: События отображаются на обзорном дэшборде как органические. |
+| Влияние политики хранения данных партнеров | Учтите, что некоторые партнеры внедряют политику хранения данных. В этом случае события, произошедшие после окончания периода хранения, не учитываются в отчетах когорты.<br /><br />Пример: SRN «A» придерживается политики хранения данных в течение 180 дней. События пользователей до 180 дня атрибутируются сети SRN «A». События, происходящие после 180 дней, не учитываются.<br /><br />**Примечание**: События отображаются на обзорном дэшборде как органические. |
 
 <div id="report-structure-1" />
 
@@ -407,11 +407,11 @@ bucket
 
 * **Измерения**: Строка. Максимальная длина строки является динамической и в большинстве случаев зависит от того, как вы заполняете элементы рекламной иерархии.
 * **Показатели**: Число. **Примечание:** Формат поля selected\_currency — это строка.  
-  Доступны такие метрики, как доход, уникальные пользователи, совершившие событие, и частота события. Для расчета метрик, связанных с затратами, таких как ROI и ROAS, вам нужны метрики дохода и затрат. Метрики дохода находятся в когорте, а метрики затрат предоставляются через <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">ROI360 Cost ETL</Anchor>.
+  Доступны такие метрики, как доход, уникальные пользователи, совершившие событие, и частота события. Для расчета метрик, связанных с затратами, таких как ROI и ROAS, вам нужны метрики дохода и затрат. Метрики дохода находятся в когорте, а метрики затрат предоставляются через <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">ROI360 Cost ETL</Anchor>..
 
 <div id="dimensions-1" />
 
-#### Измерения
+#### Параметры
 
 <Table>
   <thead>
@@ -447,7 +447,7 @@ bucket
         conversion\_type
       </td>
       <td>
-        Возможные значения: install, install\_unified (отображают установки в объединенном отчете), re-engagement, re-attribution.
+        Возможные значения: install, install\_unified (представляют установки в объединенном отчете), re-engagement, re-attribution.
       </td>
     </tr>
     <tr>
@@ -493,14 +493,14 @@ bucket
         event\_name
       </td>
       <td>
-        Обозначает событие. Некоторые названия событий имеют определенное значение, другие относятся к внутренним событиям, заданным рекламодателем в приложении. 
+        Определяет событие. Некоторые названия событий имеют определенное значение, другие относятся к внутренним событиям, заданным рекламодателем в приложении. 
 
         | event\_name | Что сделал пользователь |
         | --- | --- |
-        | af\_conversion | Пользователь совершил конверсию. Используйте conversion\_type, чтобы указать тип: install, re-engagement или re-attribution. |
+        | af\_conversion | Пользователь совершил конверсию. Используйте conversion\_type, чтобы указать это install, re-engagement или re-attribution. |
         | af\_session | Открыл приложение |
         | cohort\_uninstalls | Удалили приложение |
-        | Рекламодатель определил внутреннее событие приложения | Реализовал внутреннее событие в приложении |
+        | Рекламодатель определил внутреннее событие приложения | Выполнил внутреннее событие в приложении |
       </td>
     </tr>
     <tr>
@@ -522,7 +522,7 @@ bucket
       <td>
         Иерархия кампаний
 
-        Примите к сведению: Изменение названия кампании не поддерживается. Следовательно, с одним идентификатором кампании может быть связано несколько названий.
+        Обратите внимание: изменение названий кампаний не поддерживается. Следовательно, с одним идентификатором кампании может быть связано несколько названий.
       </td>
     </tr>
     <tr>
@@ -588,12 +588,12 @@ bucket
         is\_primary\_attribution
       </td>
       <td>
-        Используется для обозначения и удаления дубликатов данных ретаргетинга
+        Используйте для идентификации и дедупликации данных ретаргетинга.
       </td>
     </tr>
     <tr>
       <td>
-        geo
+        геолокация
       </td>
       <td>
         Код страны по ISO, полученный из IP-адреса пользователя.
@@ -613,7 +613,7 @@ bucket
         install\_app\_store
       </td>
       <td>
-        Только приложения для Android: Магазин Android, из которого было загружено приложение. Заполняется рекламодателями, внедряющими <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">атрибуцию Android для нескольких магазинов</Anchor>. Если пусто, это означает Google Play Store.
+        Только приложения для Android: Магазин Android, из которого было загружено приложение. Заполняется рекламодателями, внедряющими <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">атрибуцию Android для нескольких магазинов</Anchor>. Если пусто, значит Google Play Store.
       </td>
     </tr>
     <tr>
@@ -639,18 +639,18 @@ bucket
 
 #### Метрики
 
-| Имя поля | Описание | Формат |
+| Название поля | Описание | Формат |
 | --- | --- | --- |
 | unique\_users | Количество уникальных пользователей, выполнивших событие | Число |
-| revenue\_usd | <ul><li>Сумма дохода в выбранной валюте. Например, если выбранная валюта — EUR, то 1234,56 евро отражается как 1234.56</li><li>Максимум 2 знака после запятой.</li></ul> | Число |
+| revenue\_usd | <ul><li>Сумма выручки в долларах США. Например, 100,56 долл. США отражается как 100.56.</li><li>Максимум 2 знака после запятой.</li></ul> | Число |
 | event\_count | Сколько раз произошло событие. | Число |
-| selected\_currency | 3-буквенный код валюты (USD, EUR), установленный вами в настройках приложения. Формат <Anchor target="_blank" href="http://www.xe.com/symbols.php#section1">ISO-4217</Anchor>. Это та же валюта, которая используется для отображения выручки в "Когортах" в пользовательском интерфейсе. | Строка |
-| revenue\_selected\_currency | <ul><li>Сумма выручки в долларах США. Например, если выбранная валюта — EUR, то 1234,56 евро отражается как 1234.56</li><li>Максимум 2 знака после запятой</li></ul> | Число |
+| selected\_currency | 3-буквенный код валюты (USD, EUR), установленный вами в настройках приложения. Формат <Anchor target="_blank" href="http://www.xe.com/symbols.php#section1">ISO-4217</Anchor>. Это та же валюта, которая используется для отображения выручки в разделе "Когорта" в пользовательском интерфейсе. | Cтрока |
+| revenue\_selected\_currency | <ul><li>Сумма дохода в выбранной валюте. Например, если выбранная валюта — EUR, то 1234,56 евро отражается как 1234.56</li><li>Максимум 2 знака после запятой</li></ul> | Число |
 | first\_inapp | <ul><li>Количество пользователей, впервые реализовавших событие после конверсии.</li><li>Суммируя метрики first\_inapp, вы получаете общее количество уникальных пользователей для данного события.</li></ul> | Число |
 
 <div id="directory-and-filename-structure-1" />
 
-#### Структура каталога и имен файлов
+#### Структура каталога и названий файлов
 
 Путь к отчету состоит из следующей иерархии папок:
 
@@ -741,7 +741,7 @@ bucket
 
 Варианты использования отчетов могут отличаться в зависимости от географии и часового пояса. Используйте следующую таблицу, чтобы понять, какие регионы соответствуют тем или иным часовым поясам.
 
-| Регион | Часовой пояс |
+| Гео/страна | Часовой пояс |
 | --- | --- |
 | Восточный | UTC+12 - UTC+3 |
 | Центральный | UTC+2,5 - UTC-3 |
@@ -881,7 +881,7 @@ group by 1,2,3,4,5
 
 **Пример в Excel**
 
-| Дата конверсии | Гео | Идентификатор кампании | Идентификатор рекламы | Идентификатор сайта | День 0 af\_complete\_tutorial |
+| Дата конверсии | Гео/страна | Идентификатор кампании | идентификатор рекламы | Идентификатор сайта | День 0 af\_complete\_tutorial |
 | --- | --- | --- | --- | --- | --- |
 | 2022-11-07 | США | 12345678 | 123456 | site\_123 | 45% |
 | 2022-11-05 | Великобритания | 98765432 | Null | site\_654 | 70% |
@@ -919,7 +919,7 @@ group by 1,2,3,4,5
 
 **Пример в Excel**
 
-| Идентификатор приложения | Дата конверсии | Медиаисточник | Имя события | Всего |
+| Идентификатор приложения | Дата конверсии | Медиаисточник | Название события | Всего |
 | --- | --- | --- | --- | --- |
 | id123456789 | 2022-11-07 | adnet1\_int | af\_conversion | 105 |
 | id123456789 | 2022-11-05 | adnet2\_int | af\_conversion | 216 |
@@ -1031,7 +1031,7 @@ limit 20
 
 **Пример в Excel**
 
-| Гео | Всего конверсий | ARPU: День 7 для 11.07.2023 | ARPU: День 7 для 12.07.2023 | ARPU: День 7 для 13.07.2023 | ARPU: День 7 для 14.07.2023 | ARPU: День 7 для 15.07.2023 | ARPU: День 7 для 16.07.2023 |
+| Гео/страна | Всего конверсий | ARPU: День 7 для 11.07.2023 | ARPU: День 7 для 12.07.2023 | ARPU: День 7 для 13.07.2023 | ARPU: День 7 для 14.07.2023 | ARPU: День 7 для 15.07.2023 | ARPU: День 7 для 16.07.2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Южная Корея | 120,660 | 7798,89$ | 6997,37$ | 8258,95$ | 9050,21$ | 10018,04$ | 13765,73$ |
 | Канада | 35099 | 64867,84$ | 7050,19$ | 5656,33$ | 9553,75$ | 8632,41$ | 11308,06$ |
@@ -1048,7 +1048,7 @@ limit 20
 * Отфильтруем данные таким образом, чтобы `conversion_type='install'`.
 * Сгруппируем данные по приложениям, дате конверсии,медиаисточникам, кампаниям и рекламным сетям.
 
-**Оператор SQL**
+**SQL-запрос**
 
 ```sql
 select
@@ -1075,7 +1075,7 @@ where
 
 **Пример в Excel**
 
-| Идентификатор приложения | Дата конверсии | Медиаисточник | Кампания | Группа объявлений | Унифицированные конверсии | Д7 af\_purchase кумулятивно | Д7 af\_purchase коэффициент конверсий |
+| Идентификатор приложения | Дата конверсии | Медиаисточник | Кампания | Набор объявлений | Унифицированные конверсии | Д7 af\_purchase кумулятивно | Д7 af\_purchase коэффициент конверсий |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | id123456789 | 05.03.2024 | adnet1\_int | campaign\_1 | adset\_1 | 100 | 20 | 20% |
 | id123456789 | 07.03.2024 | adnet2\_int | campaign\_2 | adset\_2 | 200 | 10 | 5% |
@@ -1125,7 +1125,7 @@ group by 1,2,3
 
 <Accordion title="Характеристики и ограничения">
 
-| Специфика |  |
+| Характеристика |  |
 | --- | --- |
 | Данные о затратах | <ul><li>Не доступно. <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">Используйте Cost ETL</Anchor>.</li><li>См. также <Anchor target="_blank" href="/marketers/ru/docs/combine-cost-etl-and-cohort-reports-via-data-locker">объединение Cost ETL с когортными отчетами</Anchor>.</li></ul> |
 | Изменения в названиях кампаний | Не поддерживается. Используйте ID кампании для группировки и фильтрации, если названия кампаний были изменены. |
@@ -1150,4 +1150,4 @@ group by 1,2,3
 > * <Anchor target="_blank" href="/marketers/ru/docs/combine-cost-etl-and-cohort-reports-via-data-locker">Объединение данных Cost ETL и расширенного агрегированного отчета по когортам</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/cohort-and-retention-dashboard">Дэшборд когорт</Anchor>
 
-<div data-zendesk-anchors="advanced-aggregated-reports-in-data-locker=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%B2-data-locker h_01HWWH83KNSF4BRGTDJ0JD271G=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%B2-data-locker setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01HWWH83KN9CM7ZY43W01AV6TA=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 reports-available=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HWWNY76W6RFKX33MXHE4GSBD=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HWWNR256DRMBNFX3NV8ATNAY=cohort-versioned-report report-facts=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 h_01HVRBVXS47K91A6KVV33S1BY6=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 report-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HWWH83KNE46SPK1MS99XX64D=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 dimensions=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F 01H7WG3CA14PQ2PJ58FX8TE6ZH=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F metrics=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 01H7WG3CA24VQKFVP99S82GCXZ=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 directory-and-filename-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2 h_01HVRDKKQA17SMJFFAEDG7A2X2=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2 the-report-folder-hierarchy-in-aws=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVA750VTE1ABSM2M47=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 report-versions-and-data-freshness=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWWH83KN51RR2VJ2F5N8YQ3J=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWWNVFCWJ7DZCKKKSBMH9NM5=cohort-timezone-versioned-report report-facts::15e071f=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-1 h_01HWWH83KNPZETHR2TQS2E4QNT=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-1 report-structure::43ffff28=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 h_01HWWH83KNG0V2ZMZZ7CTV2GE7=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 01HWSX3FA0K39D9M5RQ7J36Q23=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-1 01HWSX3FA035Z8W6EPV4Q6E3JP=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8-1 01HWSX3FA189EMBJZ1P21YHC45=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%B8%D0%BC%D0%B5%D0%BD-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2 01HX97NC4F2WCJABSM2NBSBEDN=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-1 report-versions-and-data-freshness::e0755e26=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HWWH83KPS2ANCQKS2B3V529Z=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HWWH83KPK8535X9EBZVJ9SQK=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HWWN6GAAD75HPC5GTE40QA37=timezone-geos 01H7WG3CA2C3HV8YT5ZMP9E0QY=bi-developer-considerations 01H7WG3CA2YF03SC6RBMCJYYVX=use-cases 1-Calculate-retention=1-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F h_01HMTZ0DZWN54HBQ0ZTY0VFNFM=1-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F 2-Calculate-arpu-of-multiple-inapp-events=2-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HMTZ0DZWHZ77RYWYAQEJV7X5=2-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 3-Calculate-inapp-event-conversion-rate-for-a-specific-cohort-day=3-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BD%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01HMTZ0DZW7VA6T6MQY7BY1JZT=3-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BD%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B 4-Calculate-daily-installs=4-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA h_01HMTZ0DZWARZFAQ9R4VF56YN3=4-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA 5-Calculate-revenue-from-facebook-ads=5-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-facebook h_01HMTZ0DZW74HWW6Z3VDWDMGRF=5-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-facebook 6-Calculate-arpu-per-asa-keyword-id-for-up-to-365-cohort-days=6-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-asa-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%B4%D0%BE-365 h_01HMTZ0DZWSN83V0TEHVM2H5XS=6-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-asa-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%B4%D0%BE-365 Calculate-arpu-days-0-7-by-attribution-time-per-geo=7-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B7%D0%B0-7-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%B3%D0%BE-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0 01H8XYTJVQ1YFBHPWVPP9D7MJ8=7-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B7%D0%B0-7-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%B3%D0%BE-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0 8-calculate-purchases-day-7-after-conversion=8-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BE%D0%BA-%D0%BD%D0%B0-7-%D0%B4%D0%B5%D0%BD%D1%8C-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 h_01J7N4VB83T4KZ6G0Q634ASMHV=8-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BE%D0%BA-%D0%BD%D0%B0-7-%D0%B4%D0%B5%D0%BD%D1%8C-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 9-calculate-dau=9-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-dau h_01J55D2FFW0XSH3G6AXRS06RPV=9-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-dau 01H7WG3CA2Y59D2EVMN3YFFY1W=traits-and-limitations h_01HDNZ8A0QH74CGSEG6TKKARJP=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="advanced-aggregated-reports-in-data-locker=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%B2-data-locker h_01HWWH83KNSF4BRGTDJ0JD271G=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%B2-data-locker setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01HWWH83KN9CM7ZY43W01AV6TA=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 reports-available=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HWWNY76W6RFKX33MXHE4GSBD=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HWWNR256DRMBNFX3NV8ATNAY=cohort-versioned-report report-facts=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 h_01HVRBVXS47K91A6KVV33S1BY6=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 report-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HWWH83KNE46SPK1MS99XX64D=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 dimensions=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B 01H7WG3CA14PQ2PJ58FX8TE6ZH=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B metrics=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 01H7WG3CA24VQKFVP99S82GCXZ=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8 directory-and-filename-structure=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2 h_01HVRDKKQA17SMJFFAEDG7A2X2=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2 the-report-folder-hierarchy-in-aws=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVA750VTE1ABSM2M47=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 report-versions-and-data-freshness=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWWH83KN51RR2VJ2F5N8YQ3J=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWWNVFCWJ7DZCKKKSBMH9NM5=cohort-timezone-versioned-report report-facts::15e071f=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-1 h_01HWWH83KNPZETHR2TQS2E4QNT=%D1%84%D0%B0%D0%BA%D1%82%D1%8B-%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-1 report-structure::43ffff28=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 h_01HWWH83KNG0V2ZMZZ7CTV2GE7=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 01HWSX3FA0K39D9M5RQ7J36Q23=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-1 01HWSX3FA035Z8W6EPV4Q6E3JP=%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8-1 01HWSX3FA189EMBJZ1P21YHC45=%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-1 01HX97NC4F2WCJABSM2NBSBEDN=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-1 report-versions-and-data-freshness::e0755e26=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HWWH83KPS2ANCQKS2B3V529Z=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HWWH83KPK8535X9EBZVJ9SQK=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HWWN6GAAD75HPC5GTE40QA37=timezone-geos 01H7WG3CA2C3HV8YT5ZMP9E0QY=bi-developer-considerations 01H7WG3CA2YF03SC6RBMCJYYVX=use-cases 1-Calculate-retention=1-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F h_01HMTZ0DZWN54HBQ0ZTY0VFNFM=1-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F 2-Calculate-arpu-of-multiple-inapp-events=2-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 h_01HMTZ0DZWHZ77RYWYAQEJV7X5=2-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 3-Calculate-inapp-event-conversion-rate-for-a-specific-cohort-day=3-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BD%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01HMTZ0DZW7VA6T6MQY7BY1JZT=3-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BD%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B 4-Calculate-daily-installs=4-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA h_01HMTZ0DZWARZFAQ9R4VF56YN3=4-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA 5-Calculate-revenue-from-facebook-ads=5-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-facebook h_01HMTZ0DZW74HWW6Z3VDWDMGRF=5-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-facebook 6-Calculate-arpu-per-asa-keyword-id-for-up-to-365-cohort-days=6-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-asa-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%B4%D0%BE-365 h_01HMTZ0DZWSN83V0TEHVM2H5XS=6-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%B0-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-asa-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D1%85-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%B4%D0%BE-365 Calculate-arpu-days-0-7-by-attribution-time-per-geo=7-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B7%D0%B0-7-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%B3%D0%BE-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0 01H8XYTJVQ1YFBHPWVPP9D7MJ8=7-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-arpu-%D0%B7%D0%B0-7-%D0%B4%D0%BD%D0%B5%D0%B9-%D0%BF%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%B3%D0%BE-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0 8-calculate-purchases-day-7-after-conversion=8-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BE%D0%BA-%D0%BD%D0%B0-7-%D0%B4%D0%B5%D0%BD%D1%8C-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 h_01J7N4VB83T4KZ6G0Q634ASMHV=8-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BE%D0%BA-%D0%BD%D0%B0-7-%D0%B4%D0%B5%D0%BD%D1%8C-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 9-calculate-dau=9-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-dau h_01J55D2FFW0XSH3G6AXRS06RPV=9-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-dau 01H7WG3CA2Y59D2EVMN3YFFY1W=traits-and-limitations h_01HDNZ8A0QH74CGSEG6TKKARJP=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

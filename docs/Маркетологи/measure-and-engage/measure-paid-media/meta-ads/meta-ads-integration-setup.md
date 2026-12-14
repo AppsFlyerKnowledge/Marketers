@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-01-24T20:13:58Z'
-  edited_at: '2026-09-11T00:28:52Z'
+  edited_at: '2026-12-10T14:22:26Z'
   id: 207033826
   locale: ru
   section: Meta ads
@@ -49,13 +49,13 @@ x-zendesk:
 
 Чтобы интегрировать Meta реклама с AppsFlyer, сначала создайте <Anchor target="_blank" href="https://developers.facebook.com/docs/apps/register">идентификатор Приложение Facebook</Anchor>, а затем получите его.
 
-Чтобы создать идентификатор Приложение Facebook:
+**Чтобы создать идентификатор приложения Facebook**:
 
 1. В **Meta реклама** перейдите на <Anchor target="_blank" href="https://developers.facebook.com/apps">дэшборд приложения</Anchor>.
 2. В разделе **Приложения** выберите **Создать новое приложение.**
 3. Заполните название приложения и введите уникальное пространство имен. Обязательно добавьте правильную платформу для вашего приложения, иначе установки могут быть атрибутированы неверно.
 
-Чтобы получить идентификатор Приложение Facebook:
+**Чтобы получить идентификатор приложения Facebook**:
 
 1. В **Meta реклама** перейдите на <Anchor target="_blank" href="https://developers.facebook.com/apps">дэшборд приложения.</Anchor>
 2. Нажмите на нужное приложение.
@@ -99,11 +99,11 @@ AppsFlyer атрибутирует данные на основе App ID. Тот
 
 <Accordion title="Настройка активной интеграции Meta Ads">
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество**> **Маркетплейс партнеров**.
+1. В AppsFlyer перейдите на вкладку **Совместная работа > Интеграции с партнерами > Маркетплейс**.
 2. Найдите рекламу Meta, затем выберите её.
 3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настройки интеграции.
 4. На вкладке **Интеграция** включите переключатель **Активировать партнера**.  
-   **Примечание: <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Переключатель должен оставаться включённым (</Anchor><Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активированным</Anchor>) всё время, пока вы работаете с партнёром.**
+   **Примечание:** Переключатель должен оставаться включенным (<Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активированным</Anchor>), пока вы работаете с партнером.
 5. В разделе **Общие настройки**:
 
    <Image align="center" alt="" src="https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png" />
@@ -125,7 +125,7 @@ AppsFlyer атрибутирует данные на основе App ID. Тот
 * Чтобы соответствовать окну атрибуции по кликам в Meta Ads, установите его на 7 дней.  
   (Обратите внимание, что есть [некоторые конкретные случаи, когда значение по умолчанию отличается](https://www.facebook.com/business/help/395050428485124?id=428636648170202)).
 * Установите окно атрибуции по просмотрам в 1 день, как у Meta.
-* Чтобы включить атрибуцию повторных установок, активируйте функцию **атрибуции повторной установки**. Атрибуция повторных установок позволяет измерять пользователей, которые повторно устанавливают ваше приложение в течение окна реатрибуции. Вам необязательно включать атрибуцию по просмотрам или настраивать окна атрибуции для атрибуции повторных установок, так как эти значения подставляются из настроек атрибуции установок. Для получения дополнительной информации см. <Anchor target="_blank" href="/marketers/ru/docs/measure-reinstalls">Измерение повторных установок</Anchor>.
+* Переключатель **атрибуции повторной установки** по умолчанию включен для новых интеграций. Атрибуция повторных установок позволяет измерять пользователей, которые повторно устанавливают ваше приложение в течение окна реатрибуции. Нет необходимости настраивать окна ретроспективного анализа для атрибуции повторной установки, так как значения берутся из настроек атрибуции установок. Для получения более подробной информации см. <Anchor target="_blank" href="/marketers/ru/docs/measure-reinstalls">раздел «Измерение повторных установок»</Anchor>.
 
 </Accordion>
 
@@ -151,7 +151,7 @@ Meta Ads делится метаданными кампаний с реклам�
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Реферер установки в Meta позволяет AppsFlyer получать метаданные рекламной кампании из локального хранилища устройства. Подробнее о том, как дать SDK доступ к рефереру установки Meta, [читайте здесь](https://dev.appsflyer.com/hc/docs/install-android-sdk#meta-install-referrer).
 
@@ -166,18 +166,18 @@ Meta Ads делится метаданными кампаний с реклам�
 
 #### **Поля атрибуции по кампании, доступные через реферер:**
 
-* идентификатор рекламы;
-* название рекламы;
-* идентификатор группы объявлений (adset);
-* название группы объявлений;
-* идентификатор кампании;
-* название кампании;
-* идентификатор аккаунта;
-* канал.
+* идентификатор рекламы
+* Название рекламного объявления
+* ID группы объявлений
+* Название набора объявлений
+* Идентификатор кампании
+* Название кампании
+* ID аккаунта
+* Канал
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * **Для API реферера установки в Google Play:**
 >   * Для корректной передачи данных реферера необходимо использовать SDK AppsFlyer версии **5.4.0 и выше**. Данные реферера не скрыты и имеют приоритет над данным, предоставленными через API. Это решение применимо к атрибуции по кликам и не применимо к атрибуции по просмотрам.
@@ -225,13 +225,13 @@ Meta Ads делится метаданными кампаний с реклам�
 
 1. Войдите в свой аккаунт на портале Meta для разработчиков.
 2. Перейдите в **My Apps** (Мои приложения) в правом верхнем углу.
-3. Выберите приложение, для которого требуется получить ключ дешифрования.
+3. Выберите приложение, для которого требуется получить ключ расшифровки.
 4. Перейдите в раздел **Настройки** > **Основные** в левой части страницы. ![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
 5. Прокрутите страницу до раздела Android. В нем под полем Package Names (Имена пакетов) вы увидите ключ расшифровки для Install Referrer. Примечание. Это тот же раздел, в котором вы настраивали названия пакетов и Google Play.
 
 **Чтобы задать ключ дешифрования в AppsFlyer:**
 
-1. [Обязательно] убедитесь, что в приложении установлен SDK AppsFlyer версии 5.4+. Не используйте более ранние версии.
+1. [обязательно] Убедитесь, что в приложении установлен SDK AppsFlyer версии 5.4+. Не используйте более ранние версии.
 2. В AppsFlyer в боковом меню выберите **Сотрудничество** > **Активные интеграции**.
 3. Выберите **Meta ads**. ![](https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png)
 4. На вкладке **Интеграция** вставьте ключ в поле **Ключ дешифрования для реферера установки**. Это нужно сделать один раз по каждому приложению.
@@ -249,10 +249,10 @@ Meta Ads делится метаданными кампаний с реклам�
 
 **Примечание.** Данные о кликах и показах включены в интеграцию. Однако **для получения данных о затратах требуется подписка** <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor>.
 
-**Чтобы активировать API стоимости**:
+**Чтобы активировать API данных о расходах**:
 
 1. Выполните вход в аккаунт Meta Ads и убедитесь, что в нем активирована возможность проводить рекламные кампании в Meta Ads. При регистрации пользователь должен получить разрешения на проведение всех кампаний на платформе Meta Business Manager.
-2. Перейдите на вкладку **Затраты**.
+2. Перейдите на вкладку **Стоимость**.
 3. Включите **Получение данных о стоимости, кликах и показах**.
 4. Нажмите кнопку **вход в систему**. Вы можете войти с помощью бизнес-аккаунта или аккаунта администратора Meta Ads.
 5. При появлении запроса разрешите AppsFlyer доступ к данным вашей кампании в Meta Ads.  
@@ -271,9 +271,9 @@ Meta Ads делится метаданными кампаний с реклам�
 
 #### Статус синхронизации данных о затратах
 
-<Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#статус-api-затрат">Просмотрите статус вашего API данных о затратах</Anchor> и время, когда AppsFlyer получил соответствующие данные о затратах в последний раз, либо на дэшборде статуса интеграции затрат (и доходов от рекламы), либо на дэшборде отдельной рекламной сети. 
+<Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#статус-api-затрат">Просмотрите статус вашего API данных о затратах</Anchor> и время, когда AppsFlyer получил соответствующие данные о затратах в последний раз, либо на дэшборде статуса интеграции затрат (и доходов от рекламы), либо на дэшборде отдельной рекламной сети. .
 
-Вы можете синхронизировать несколько аккаунтов для извлечения данных о расходах. Для каждого синхронизированного аккаунта AppsFlyer показывает состояние интеграции данных о затратах и время последнего извлечения соответствующих данных о затратах.
+Вы можете синхронизировать несколько аккаунтов для извлечения данных о расходах. Для каждой синхронизированной учетной записи AppsFlyer показывает состояние интеграции данных о расходах и время последнего извлечения соответствующих данных о расходах.
 
 Узнайте больше об <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-faq#вопросы-и-ответы-по-затратам-в-meta-ads">обогащении данных данными о затратах, кликах и показах</Anchor>.
 
@@ -281,29 +281,29 @@ Meta Ads делится метаданными кампаний с реклам�
 
 <div id="inapp-event-mapping" />
 
-<Accordion title="Сопоставление внутренних событий приложения">
+<Accordion title="Сопоставление событий в приложении">
 
 <Image align="center" alt="meta_iae_postbacks.png" src="https://files.readme.io/8f2fd671a067684738964d245a9e80873bbb28f33a55c61ee0cb00a32ac9815e-30354145614865.png" />
 
 **Для сопоставления внутренних событий приложения:**
 
-1. Активируйте **Постбэки по внутренним событиям приложения**.  
-   Когда сопоставление внутренних событий приложения с событиями Meta Ads выполняется **в первый раз**, событие **af\_app\_open** автоматически сопоставляется с **fb\_mobile\_activate\_app**.
+1. Включите **постбэки событий в приложении.**  
+   При **первом включении** сопоставления событий в приложении с событиями Meta Ads для приложения событие **af\_app\_open** автоматически сопоставляется с **fb\_mobile\_activate\_app**.
 2. Введите следующие параметры:
 
 | Имя параметра | Описание |
 | --- | --- |
-| **Событие AppsFlyer** | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br />**Совет**: Не нашли здесь нужное событие?<ul><li>Убедитесь, что событие активировано на устройстве с неорганической установкой, и повторите поиск.</li><li>Введите его в поле **Событие AppsFlyer** и нажмите **Добавить другое**. Узнайте больше о <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#пользовательские-события">сопоставлении пользовательских событий</Anchor>.</li></ul> |
-| **сопоставлено с событием партнера** | Уникальное имя или идентификатор каждого события, определенные Meta Ads. Возможны следующие настройки сопоставления:<ul><li>**Текстовое поле:** Введите в него соответствующий идентификатор события, полученный от Meta Ads.</li><li>**Раскрывающийся список:** Выберите наиболее подходящее предопределённое событие AppsFlyer.</li><li>**Как есть**: События отправляются в исходном виде, без сопоставления названий.</li></ul> |
-| **для пользователей от** | Выберите вариант отправки для события:<ul><li>**Только этот партнер**: отправляйте постбэки только если это событие атрибутировано Meta Ads.</li><li>**Все медиа-источники, включая органические**: отправляйте постбэки для событий, атрибутированных любому партнеру, включая органические.</li></ul> |
-| **включая** | <ul><li>**Нет данных (по умолчанию)**: отправляет только само событие без значения.</li><li>**Значения и доход**: отправляет все параметры события, **включая** значение дохода (если оно есть в событии).</li><li>**Значения без дохода**: отправляет все параметры, **кроме** значения дохода.</li></ul> |
+| **AppsFlyer event (Событие AppsFlyer)** | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверного события.<br />**Совет**: Не нашли здесь нужное событие?<ul><li>Убедитесь, что событие активировано на устройстве с неорганической установкой, и повторите поиск.</li><li>Введите его в поле **AppsFlyer event** (Событие AppsFlyer) и нажмите **Create custom** (Добавить другое). Подробнее о сопоставлении пользовательских событий <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#пользовательские-события">читайте здесь</Anchor>.</li></ul> |
+| **mapped to partner event (сопоставлено с событием партнера)** | Уникальное имя или идентификатор каждого события, определенные Meta Ads. Возможны следующие настройки сопоставления:<ul><li>**Текстовое поле:** Введите в него соответствующий идентификатор события, полученный от Meta Ads.</li><li>**Раскрывающийся список**. Выберите наиболее подходящее предопределенное событие AppsFlyer.</li><li>**Как есть**. События отправляются в исходном виде, без сопоставления названий.</li></ul> |
+| **for users from (для пользователей от)** | Выберите вариант отправки для события:<ul><li>**Только этот партнер**: отправляйте постбэки только если это событие атрибутировано Meta Ads.</li><li>**Все медиа-источники, включая органические**: отправляйте постбэки для событий, атрибутированных любому партнеру, включая органические.</li></ul> |
+| **Включая** | <ul><li>**Нет данных (по умолчанию)**: отправляет только само событие без значения.</li><li>**Значения и доход**: отправляет все параметры события, **включая** значение дохода (если оно есть в событии).</li><li>**Значения без дохода**: отправляет все параметры, **кроме** значения дохода.</li></ul> |
 
 3. Чтобы добавить в список событие SDK или межсерверное событие, нажмите **Добавить событие**.
 
 **Ограничения в названиях событий:**
 
 * Ограничения длины названий событий: 2-40 символов
-* Следующие символы не допускаются:
+* Недопустимые символы:
   * Двоеточие (:)
   * Точка (.)
   * Нелатинские (не английские) наборы символов: По состоянию на 12 января 2020 года Meta ads отклоняет китайские иероглифы. AppsFlyer не проверял другие алфавиты, поэтому их стоит использовать только после верификации на предмет поддержки Meta Ads этих символов в постбэках.
@@ -311,7 +311,7 @@ Meta Ads делится метаданными кампаний с реклам�
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Meta Ads может оптимизировать ваши кампании на основе данных о доходах от рекламы, <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-in-app-event-mapping#сопоставление-данных-о-доходах-от-рекламы-для-оптимизации-кампании">сопоставляя событие af\_ad\_revenue с правильным событием Meta Ads</Anchor>.
 
@@ -330,10 +330,10 @@ Meta Ads делится метаданными кампаний с реклам�
    Выберите единицы измерения окна атрибуции (часы или дни) и установите бегунок на нужное значение.  
    <Image align="center" alt="" src="https://files.readme.io/86e0bb7d4dfa8e55720ed67d1ff8ea34f0e71df9df12382996bb7ea8817da4ba-30354101904785.png" />
 4. Включите **атрибуцию повторного вовлечения по просмотрам**.
-5. Установите ползунок окна атрибуции по просмотрам для повторного вовлечения **на нужное значение (до 24 часов). Это временной интервал, который начинается с показа рекламы, в течение которого должно быть запущено приложение, чтобы показ был записан как повторное вовлечение.**![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
+5. Установите ползунок **Окно атрибуции по просмотрам для повторного вовлечения** на нужное значение (до 24 часов). Этот период начинается с показа рекламного объявления. Чтобы показ был зарегистрирован как повторное вовлечение, в течение этого периода необходимо запустить приложение.![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
 6. Установите **окно повторного вовлечения**.  
    Это временной интервал, в течение которого внутренние события приложения данного пользователя будут атрибутироваться медиа-источнику ретаргетинга как основному источнику.  
-   Это значение можно задавать в днях (от 1 до 90), часах (до 23) или даже на весь период использования приложения. Значение по умолчанию 30 дней.  
+   Вы можете задать ценность, значение в днях (1-90), часах (до 23) или даже на весь период. Значение по умолчанию — 30 дней.  
    <Image align="center" alt="" src="https://files.readme.io/6f589562cd6248697ffa8d5ebb4a72e2fdad118df6abf517e43b4fa23c3332ec-30354101914385.png" />
 
 Узнайте больше об <Anchor target="_blank" href="/marketers/ru/docs/retargeting-attribution-guide">атрибуции ретаргетинга в AppsFlyer</Anchor>.
@@ -354,7 +354,7 @@ AppsFlyer поддерживает измерение кампаний марк�
 
 <div id="advanced_data_sharing" />
 
-<Accordion title="Обмен расширенными данными">
+<Accordion title="Расширенный обмен данными">
 
 Когда включен **обмен расширенными данными**, Meta получает постбэки и события с идентификаторами на уровне устройства для всех устройств, включая устройства, которые не сделали свой рекламный идентификатор (IDFA) доступным.
 
@@ -364,15 +364,15 @@ AppsFlyer поддерживает измерение кампаний марк�
 
 <div id="note-3" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
-> Если переключатель **Обмен расширенными данными** включен и вы не получаете атрибуцию от Meta, проверьте, соответствуют ли общие события критериям приемлемости Meta. См. <Anchor target="_blank" href="https://www.facebook.com/business/help/716239976391518?id=1877298665783613">документацию от Meta</Anchor>.
+> Если переключатель **Расширенный обмен данными** включен и вы не получаете атрибуцию от Meta, проверьте, соответствуют ли общие события критериям приемлемости Meta. См. <Anchor target="_blank" href="https://www.facebook.com/business/help/716239976391518?id=1877298665783613">документацию от Meta</Anchor>.
 
 </Accordion>
 
 <div id="advanced_matching_data_sharing" />
 
-<Accordion title="Обмен данными Advanced Matching">
+<Accordion title="Обмен данными расширенного сопоставления">
 
 Когда **обмен данными Advanced Matching** включен, поля Advanced Matching, такие как хешированный адрес электронной почты, хешированный номер телефона, хешированное имя, хешированная фамилия и ID для входа в Facebook, передаются в Meta, если эти поля включены в информацию о событии, отправляемую в AppsFlyer. Более подробную информацию см. здесь: <Anchor target="_blank" href="/marketers/ru/docs/advanced-matching-data-sharing">Обмен данными с расширенным сопоставлением</Anchor>.
 
@@ -388,23 +388,23 @@ AppsFlyer поддерживает измерение кампаний марк�
 
 * AppsFlyer OneLink, если в приложении интегрированы Universal Links или Android App Links
 * Универсальные ссылки Apple
-* Универсальные ссылки iOS Android App Links Схема URI
+* Ссылки приложений Android
 * Настраиваемые URI-схемы
 * Facebook App Link
 
 В таблице ниже указано, какие цели кампаний Meta Ads поддерживают прямые диплинки и отложенные диплинки (DDL), а также приведены инструкции по настройке и ограничения для каждой из них.
 
-| Рекламная кампания | Прямые диплинки | Отложенный диплинк (DDL) | Настройка | Ограничения и предварительные условия |
+| Цель кампании | Прямые диплинки | Отложенный диплинк (DDL) | Настройка | Ограничения и предварительные условия |
 | --- | --- | --- | --- | --- |
 | Продвижение приложения AEM (установки) | Поддерживается | Поддерживается | Введите URL-адрес DDL в поле **Deferred Deep Link** на уровне рекламного объявления в разделе **Destination**. | <ul><li>В iOS DDL поддерживается только в <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-aggregate-event-measurement-aem-for-ios">приложениях с включенным AEM</Anchor> или в приложениях с двойным согласием (Meta + App)</li><li>Для DDL требуется Facebook SDK для iOS и Android.</li></ul> |
 | Продажи | Поддерживается | Не поддерживается | Настройте на уровне группы объявлений в разделе **Conversion** или используйте настройки каталога. При необходимости можно заменить диплинки каталога URL-адресом веб-сайта. | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активен.</li><li>Назначение должно быть мобильным приложением.</li></ul> |
 | трафик | Поддерживается | Не поддерживается | Настройте на уровне группы объявлений в разделе **Conversion**. Поддерживаются переходы в магазин приложений или на веб-сайт. | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активен.</li></ul> |
-| Осведомленность | Поддерживается | Не поддерживается | Точка (.) | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активен.</li></ul> |
-| Лиды | Поддерживается | Не поддерживается | Настройте на уровне группы объявлений в разделе **Конверсия**. | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активным.</li></ul> |
+| Осведомленность | Поддерживается | Не поддерживается | Настройте на уровне рекламного объявления в разделе **Место назначения**. | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активен.</li></ul> |
+| Лиды | Поддерживается | Не поддерживается | Настройте на уровне группы объявлений в разделе **Conversion**. | <ul><li>Требуется, чтобы параметр **Enable Install Tracking** был активен.</li></ul> |
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/onelink-guide">Руководство по OneLink</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Ссылки OneLink для ваших кампаний</Anchor>
@@ -547,9 +547,9 @@ AppsFlyer подтверждает, что наша интеграция MMP с 
 
 <div id="see-also-1" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * Для информации, связанной с iOS 14, см. раздел <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-interoperation-with-meta-ads">Взаимодействие рекламы Meta и SKAN</Anchor>.
 > * <Anchor target="_blank" href="/marketers/ru/docs/configuring-meta-campaign-management-partners">Конфигурация партнеров по управлению кампанией Meta</Anchor> (<Anchor target="_blank" href="/marketers/ru/docs/bidalgo-meta-campaign-management-partner-configuration">Bidalgo</Anchor> \/ <Anchor target="_blank" href="/marketers/ru/docs/kenshoo-meta-campaign-management-partner-configuration">Kenshoo</Anchor> \/ <Anchor target="_blank" href="/marketers/ru/docs/adquant-meta-campaign-management-partner-configuration">Adquant</Anchor> \/ <Anchor target="_blank" href="/marketers/ru/docs/webpals-mobile-meta-campaign-management-partner-configuration">Webpals</Anchor>)
 
-<div data-zendesk-anchors="facebook-ads-setup-guide=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01H7YJVNMSZ4WG4HWBZF648HZN=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 basic-facebook-attribution-setup=%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01H7YJVNMTFW076FAJZGJWT4R9=%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01JXYJW7AFB53PY7WHGM05HDMH=create-and-retreive-facebook-app-id h_01JKX03GC8ZSMGCSX84381QW0A=enable-meta-ads-device-level-data h_01JYPKG2RH3R08604V7B3NC5WQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01JXYHEFW19DJXXXRNN186E07B=set-the-meta-ads-active-integration %5Boptional%5D-configure-recommended-settings=optional--configure-recommended-settings h_01JXYHEFW15E6K39JY2VBCN79E=optional--configure-recommended-settings advanced-facebook-attribution-setup=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2-metaads 01H7YJVNMTHF800PD5CEWPFS49=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2-metaads h_01JKX03GC8B4VKC6KJT4CZ9VT8=getting-userlevel-data-for-android-installs google-play-install-referrer-api=api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80%D0%B0-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-google-play h_01JKX2BE00WYHMJ3RX1FK8DQV5=api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80%D0%B0-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-google-play meta-install-referrer=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX2BNRDHHNJCN257H3QBZ65=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX03GC8JRZSD13TVDDM1MWE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 campaign-attribution-fields-available-via-the-referrer=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80 h_01JKX2CF8RE4T5R3V83FS1PBQR=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80 h_01JKX03GC9BG4GFDKR7JHG31BQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 meta-install-referrer%E2%80%94faq=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX2DSY85X6570AHYKHM34KS=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta encrypted-data-from-google-play-referrer-api-or-meta-install-referrer=%D0%B7%D0%B0%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8%D0%B7-api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-google-play-%D0%B8%D0%BB%D0%B8-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-meta h_01JKX2E4A44QHKADG4S8ZM9KC5=%D0%B7%D0%B0%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8%D0%B7-api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-google-play-%D0%B8%D0%BB%D0%B8-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-meta 01H7YJVNMTBN9RJ6Q7TJ1AJ0XX=cost-clicks-and-impressions 01H7YJVNMTGRBQG54DVMJDHDKS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F cost-data-sync-status=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 01H7YJVNMTRQAYG7TY29AX4MZS=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 01H7YJVNMTNRREKWY96CK9JJKV=inapp-event-mapping 01H7YJVNMT2DRVR26F8CDDTWHP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H7YJVNMV5AZ9G2KCKEFF1CSV=retargeting-attribution whatsapp-retargeting-campaign-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-whatsapp h_01KBZ2CAGX18ZZPXQGMPTEPSCP=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-whatsapp 01H7YJVNMVSA4Y33MW6Q8Y777Y=advanced_data_sharing 01JDH9Y65409Y5E162NWJA25E3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KPK96J1G0BY3PPEBN9RB005V=use-deep-links-in-meta-ads-campaigns h_01KPK96J1GZE9ZHQB5NHFCVAG6=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01JKTYRMD70ZGN31FSQ7BXF1HB=comply-with-california-consumer-privacy-act-ccpa 01H7YJVNMVWRG10SZY1B33H5EA=ad-revenue-recording record-meta-audience-network-ad-revenue=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-meta 01H7YJVNMV1TTHKMMX4TFB2BF3=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-meta 01H7YJVNMVMW5BXWEP8BPX4D7E=permissions aggregate-event-measurement-aem-for-ios=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-aem-%D0%B4%D0%BB%D1%8F-ios 01H7YJVNMVGFYMHE5FACTD9NS0=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-aem-%D0%B4%D0%BB%D1%8F-ios meta-ads-integration-troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-meta 01H7YJVNMVCAQ6ETKBGCAM31B9=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-meta 01H7YJVNMV3YRF59RX87TJCT8D=no-idfa-collection 01H7YJVNMVHCYVWKDW5WWPX1A5=wrong-facebook-app-id 01H7YJVNMVE9QJAXQBD4P14C88=app-status-on-meta-ads 01H7YJVNMVBRVTT9HH7KM8P33B=wrong-type-of-meta-ads-campaign h_01JKTYRMD7YPGJRZXR4Y66BAHG=aem-attribution-is-not-working 01H7YJVNMV4G3VP40E6VFD7SJD=meta-ads-app-install ios-14-updates-relating-to-facebook=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-ios-14-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81-metaads 01H7YJVNMVQP5PR6XDHTCPXVDC=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-ios-14-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81-metaads h_01HDP0Y4CZBZEK5VZ6FG3T31JB=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5-1" />
+<div data-zendesk-anchors="facebook-ads-setup-guide=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01H7YJVNMSZ4WG4HWBZF648HZN=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 basic-facebook-attribution-setup=%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01H7YJVNMTFW076FAJZGJWT4R9=%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-meta-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01JXYJW7AFB53PY7WHGM05HDMH=create-and-retreive-facebook-app-id h_01JKX03GC8ZSMGCSX84381QW0A=enable-meta-ads-device-level-data h_01JYPKG2RH3R08604V7B3NC5WQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01JXYHEFW19DJXXXRNN186E07B=set-the-meta-ads-active-integration %5Boptional%5D-configure-recommended-settings=optional--configure-recommended-settings h_01JXYHEFW15E6K39JY2VBCN79E=optional--configure-recommended-settings advanced-facebook-attribution-setup=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2-metaads 01H7YJVNMTHF800PD5CEWPFS49=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2-metaads h_01JKX03GC8B4VKC6KJT4CZ9VT8=getting-userlevel-data-for-android-installs google-play-install-referrer-api=api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80%D0%B0-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-google-play h_01JKX2BE00WYHMJ3RX1FK8DQV5=api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80%D0%B0-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-google-play meta-install-referrer=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX2BNRDHHNJCN257H3QBZ65=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX03GC8JRZSD13TVDDM1MWE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 campaign-attribution-fields-available-via-the-referrer=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80 h_01JKX2CF8RE4T5R3V83FS1PBQR=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80 h_01JKX03GC9BG4GFDKR7JHG31BQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 meta-install-referrer%E2%80%94faq=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta h_01JKX2DSY85X6570AHYKHM34KS=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B5%D1%80-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-meta encrypted-data-from-google-play-referrer-api-or-meta-install-referrer=%D0%B7%D0%B0%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8%D0%B7-api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-google-play-%D0%B8%D0%BB%D0%B8-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-meta h_01JKX2E4A44QHKADG4S8ZM9KC5=%D0%B7%D0%B0%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8%D0%B7-api-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-google-play-%D0%B8%D0%BB%D0%B8-%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-meta 01H7YJVNMTBN9RJ6Q7TJ1AJ0XX=cost-clicks-and-impressions 01H7YJVNMTGRBQG54DVMJDHDKS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F cost-data-sync-status=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 01H7YJVNMTRQAYG7TY29AX4MZS=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 01H7YJVNMTNRREKWY96CK9JJKV=inapp-event-mapping 01H7YJVNMT2DRVR26F8CDDTWHP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H7YJVNMV5AZ9G2KCKEFF1CSV=retargeting-attribution whatsapp-retargeting-campaign-attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-whatsapp h_01KBZ2CAGX18ZZPXQGMPTEPSCP=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%80%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B2-whatsapp 01H7YJVNMVSA4Y33MW6Q8Y777Y=advanced_data_sharing 01JDH9Y65409Y5E162NWJA25E3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KPK96J1G0BY3PPEBN9RB005V=use-deep-links-in-meta-ads-campaigns h_01KPK96J1GZE9ZHQB5NHFCVAG6=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01JKTYRMD70ZGN31FSQ7BXF1HB=comply-with-california-consumer-privacy-act-ccpa 01H7YJVNMVWRG10SZY1B33H5EA=ad-revenue-recording record-meta-audience-network-ad-revenue=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-meta 01H7YJVNMV1TTHKMMX4TFB2BF3=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-meta 01H7YJVNMVMW5BXWEP8BPX4D7E=permissions aggregate-event-measurement-aem-for-ios=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-aem-%D0%B4%D0%BB%D1%8F-ios 01H7YJVNMVGFYMHE5FACTD9NS0=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-aem-%D0%B4%D0%BB%D1%8F-ios meta-ads-integration-troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-meta 01H7YJVNMVCAQ6ETKBGCAM31B9=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-meta 01H7YJVNMV3YRF59RX87TJCT8D=no-idfa-collection 01H7YJVNMVHCYVWKDW5WWPX1A5=wrong-facebook-app-id 01H7YJVNMVE9QJAXQBD4P14C88=app-status-on-meta-ads 01H7YJVNMVBRVTT9HH7KM8P33B=wrong-type-of-meta-ads-campaign h_01JKTYRMD7YPGJRZXR4Y66BAHG=aem-attribution-is-not-working 01H7YJVNMV4G3VP40E6VFD7SJD=meta-ads-app-install ios-14-updates-relating-to-facebook=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-ios-14-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81-metaads 01H7YJVNMVQP5PR6XDHTCPXVDC=%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-ios-14-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81-metaads h_01HDP0Y4CZBZEK5VZ6FG3T31JB=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5-1" />

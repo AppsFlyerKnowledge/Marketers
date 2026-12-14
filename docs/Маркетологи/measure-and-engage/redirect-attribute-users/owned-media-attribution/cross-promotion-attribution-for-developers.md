@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2021-11-09T09:21:34Z'
-  edited_at: '2026-09-02T00:33:32Z'
+  edited_at: '2026-12-10T14:26:43Z'
   id: 4410480466065
   locale: ru
   section: Owned media attribution
@@ -50,7 +50,7 @@ x-zendesk:
 Используйте следующий код, чтобы атрибутировать клик и открыть страницу приложения в магазине приложений. Код создает ссылку атрибуции и добавляет в нее рекламный идентификатор устройства.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Android">
 
 ```java
 String campaign = "Cross Promo Campaign";
@@ -62,7 +62,7 @@ CrossPromotionHelper.logAndOpenStore(this, "com.mygosoftware.android.loginbox", 
 
 </Tab>
 
-<Tab title="adjusted.png">
+<Tab title="iOS">
 
 iOS позволяет использовать компонент StoreKit для открытия App Store, оставаясь в контексте вашего приложения. Следующий фрагмент кода показывает, как открыть класс StoreKit и проверить, что он инициализирован правильно. Подробнее о документации StoreKit можно прочитать <Anchor target="_blank" href="https://developer.apple.com/reference/storekit/skstoreproductviewcontroller">здесь</Anchor>.
 
@@ -148,7 +148,7 @@ AppsFlyer.attributeAndOpenStore("123456789","test campaign",parameters);
 
 > 📘 **Note**
 >
-> **Вкладка «Разрешения»**
+> **Примечание**
 >
 > К сгенерированной ссылке можно добавить любой из этих <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#параметры-ссылки-атрибуции">параметров ссылки атрибуции</Anchor>.
 

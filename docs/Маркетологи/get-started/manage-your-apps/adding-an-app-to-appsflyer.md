@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-01-20T08:57:00Z'
-  edited_at: '2026-08-28T00:16:31Z'
+  edited_at: '2026-12-10T14:09:01Z'
   id: 207377436
   locale: ru
   section: Manage your apps
@@ -44,7 +44,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Если страница ознакомления ещё не открыта, в верхней панели выберите из раскрывающегося списка адресов электронная почта, электронное сообщение пункт **Ознакомление с приложением**.
 
@@ -181,7 +181,7 @@ x-zendesk:
 
         <div id="note-2" />
 
-        > 📘 **Примечание:**
+        > 📘 **Примечание.**
         >
         > Не рекомендуется использовать параметр канала для атрибуции в нескольких магазинах. Для более простой и стандартизированной реализации используйте вместо этого параметр af\_store.
 
@@ -203,13 +203,13 @@ x-zendesk:
 
 Использовать эту опцию для следующих платформ:
 
-* https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png
+* iOS
 * tvOS
 * MacOS
 
 | Статус в магазине приложений | Когда использовать | Необходимые данные |
 | --- | --- | --- |
-| <span id="in-store::f93cfa22"></span>В магазине | Ваше приложение в настоящее время доступно в магазине приложений | Ваше приложение в настоящее время доступно в магазине приложений **URL-адрес магазина приложений** (скопированный из<ul><li>**Пример:** https://apps.apple.com/us/app/partner-integrations/id1543229303</li><li>**Примечание**<ul><li>Убедитесь, что URL-адрес включает двухбуквенный код страны магазина (например, **us** в URL-адресе выше)</li><li>Приложение, добавленное в магазин приложений до 14 июня 2019 г., может содержать itunes.apple.com в своем URL-адресе (вместо apps.apple.com).</li></ul></li></ul> |
+| <span id="in-store::f93cfa22"></span>В магазине | Ваше приложение в настоящее время доступно в магазине приложений | Ваше приложение в настоящее время доступно в магазине приложений **URL-адрес магазина приложений** (скопированный из<ul><li>**Пример:** https://apps.apple.com/us/app/partner-integrations/id1543229303</li><li>**Примечания:**<ul><li>Убедитесь, что URL-адрес включает двухбуквенный код страны магазина (например, **us** в URL-адресе выше)</li><li>Приложение, добавленное в магазин приложений до 14 июня 2019 г., может содержать itunes.apple.com в своем URL-адресе (вместо apps.apple.com).</li></ul></li></ul> |
 | <span id="pending-approvalnot-published"></span>Ожидает одобрения/не опубликовано | Ваше приложение еще не опубликовано или ожидает одобрения из магазина приложений | **Страна** магазина приложений, в котором было размещено приложение<br /><br />**Идентификатор приложения**, назначенный магазином приложений, без префикса id<ul><li>**Пример:** 1543229303</li><li>**Формат:** 9 или 10 числовых символов, от 0 до 9</li></ul> |
 
 </Accordion>
@@ -264,7 +264,7 @@ x-zendesk:
 
 > 🚧 **Важно!**
 >
-> После создания веб-приложения его свойства не могут быть отредактированы (URL-адрес и название приложения) без его удаления и повторного создания, **что означает, что вам также следует <Anchor target="_blank" href="/marketers/ru/docs/pba-brand-bundles-and-settings#what-happens-if-i-delete-a-bundle">удалить бренд-пакет</Anchor>, частью которого оно является.**
+> После создания веб-приложения изменить его свойства (URL-адрес и название приложения) можно только удалив и создав его заново, **поэтому также необходимо** <Anchor target="_blank" href="/marketers/ru/docs/pba-brand-bundles-and-settings#what-happens-if-i-delete-a-bundle">**удалить бренд-пакет**</Anchor>**, в который оно входит.**
 
 **Следующие шаги:**
 
@@ -297,7 +297,7 @@ x-zendesk:
 
 **Название приложения**: Название, которое вы выбрали для своего веб-приложения.
 
-* Примечания:
+* **Длина:** 1–100 символов
 * **Допустимые символы:** Буквы (любого языка), цифры, пробелы (не в начале и не в конце) и специальные символы: . - \_ :
 * **Недопустимые символы:** ; \`{ }\` $ &lt; > \` \
 
@@ -306,7 +306,7 @@ x-zendesk:
 **Основной домен (полный URL-адрес)**: Основной домен вашего сайта. Он задается при создании веб-приложения и не может быть изменен позже.
 
 * **Формат:** Только допустимое доменное имя (без протокола, пути или порта)
-* Подробные требования см. в предыдущей строке Ожидает подтверждения / не опубликовано
+* **Длина:** не более 500 символов
 * **Обработка:** AppsFlyer автоматически
   * Удаляет http:// или https://
   * Удаляет завершающие косые черты
@@ -315,7 +315,7 @@ x-zendesk:
 
 **Важно:** Чтобы изменить основной домен, необходимо удалить и заново создать веб-приложение, что приведет к потере непрерывности исторических данных.
 
-**Пример:**
+**Примеры:**
 
 * https://shop.example.com/checkout → Сохраняется как shop.example.com → ID приложения: website-shop.example.com
 * example.com/ → Сохраняется как example.com → ID приложения: [website-example.com](http://website-example.com)
@@ -342,7 +342,7 @@ x-zendesk:
 * Обеспечивает бесшовную миграцию без изменения кода сайта
 * **Сценарий использования:** Миграция с устаревшего PBA на новое решение для веб-атрибуции
 
-**Примечание:** Повторное использование ключа разработки PBA позволяет выполнить миграцию с PBA на новое веб-приложение **без внесения каких-либо изменений в реализацию вашего сайта**.
+**Примечание:** Повторное использование ключа разработчика PBA позволяет перейти с PBA на новое веб-приложение **без внесения изменений в реализацию вашего сайта.**
 
 Каждый ключ разработки PBA можно назначить только **ОДНОМУ** веб-приложению. После использования ключа разработки PBA для веб-приложения он больше недоступен для других веб-приложений.
 
@@ -359,12 +359,12 @@ x-zendesk:
 **Часовой пояс**: часовой пояс, используемый для отчетности приложения.
 
 * Формат часового пояса IANA (например, America/New\_York, Europe/London, Asia/Tokyo)
-* Выбирается из раскрывающегося списка
+* Выбирается из выпадающего списка
 * Обязательное поле
 
 4. Нажмите **Создать приложение**.
 
-**Характеристики и ограничения**
+**Ограничения**
 
 * После создания приложения **основной домен нельзя изменить**.
 * Основной домен автоматически добавляется в **Excluded Domains** с типом **PRIMARY**.
@@ -410,7 +410,9 @@ x-zendesk:
 **Название приложения:** Имя, которое вы выбрали для вашего приложения.
 
 **Идентификатор приложения:** Идентификатор приложения. Определяется с использованием обратной DNS-нотации:  `<tld>`.`<company_name>`.`<app_name>`  
-Должен содержать не менее 2 сегментов. Каждый сегмент должен начинаться с буквы, за которой следуют символы из набора: `A-Z` `a-z` `0-9.` `_` `-`.
+Должен содержать не менее 2 сегментов. Каждый сегмент должен начинаться с буквы, за которой следуют символы из набора: `A-Z` `a-z` `0-9.` `-`  
+
+Пример: com.company.my\_app
 
 Для получения более подробной информации см. поле “id” в <Anchor target="_blank" href="https://developer.amazon.com/docs/vega/0.21/manifest-package.html#fields">документации Amazon Vega OS</Anchor>.
 
@@ -422,7 +424,7 @@ x-zendesk:
 
 **Название приложения:** Имя, которое вы выбрали для вашего приложения.
 
-**Идентификатор приложения:** Идентификатор приложения, распознаваемый компанией Vizio. Начинается с букв `vz`, за которыми следуют 2-10 символов из: `.` `-` `0-9.` `-`. Если вам необходимо подтвердить идентификатор приложения, уточните у представителя Vizio.
+**Идентификатор приложения:** Идентификатор приложения, распознаваемый компанией Vizio. Начинается с `vizio.` `-` `0-9.` `-`. Если вам необходимо подтвердить идентификатор приложения, уточните у представителя Vizio.
 
 </Accordion>
 
@@ -458,7 +460,7 @@ x-zendesk:
 
 * **Формат:**
   * Максимальная длина — 50 символов.
-  * Символы `A-Z` `a-z` `.` `_` в формате, схожем с пакетом ( формат. Должно начинаться с букв.
+  * Символы `A-Z` `a-z._` в формате, похожем на идентификатор пакета. Должно начинаться с букв.
 * **Пример:** com.my-company.app
 
 Если вам необходимо подтвердить идентификатор приложения, обратитесь к представителю LG WebOS.
@@ -505,7 +507,7 @@ x-zendesk:
 
 **Название приложения:** Название, которое вы выбрали для своего приложения.
 
-**Идентификатор приложения:** Идентификатор приложения Epic Games, как он отображается в магазине, из которого загружено приложение. Содержит от 3 до 50 следующих символов: `A-Z` `a-z` `0-9` `.`
+**Идентификатор приложения:** Идентификатор приложения Epic Games, как он отображается в магазине, из которого загружено приложение. Содержит от 3 до 50 символов из диапазонов и набора: `A-Z` `a-z0-9._-`.
 
 <Image align="center" alt="" src="https://files.readme.io/1938b3f89b866ebdd3452367d7410c423ce57372544a801ca3d1b409f3bff541-33198323442449.png" width="397px" />
 
@@ -529,7 +531,7 @@ x-zendesk:
 
 **Название приложения:** Название, которое вы выбрали для своего приложения.
 
-**Идентификатор приложения:** Идентификатор приложения Xbox, как он отображается в конце URL-адреса магазина Xbox, из которого загружается приложение. Содержит только 12 букв и цифр (`0-9` `0-9` `0-9`).
+**Идентификатор приложения:** Идентификатор приложения Xbox, как он отображается в конце URL-адреса магазина Xbox, из которого загружается приложение. Содержит ровно 12 символов — только буквы и цифры (`A-Z` `a-z0-9`).
 
 <Image align="center" alt="" src="https://files.readme.io/c33ffcb35d4488b9340cfa8b475097eab7b79bfeaf94e8cf8ce6478dda07d341-33198275505041.png" />
 
@@ -543,7 +545,7 @@ x-zendesk:
 
 **Название приложения:** Название, которое вы выбрали для своего приложения.
 
-**Идентификатор приложения:** Идентификатор приложения для нативного ПК. Содержит от 3 до 50 следующих символов: `A-Z` `a-z` `0-9` `.`
+**Идентификатор приложения:** Идентификатор приложения для нативного ПК. Содержит от 3 до 50 символов из диапазонов и набора: `A-Z` `a-z0-9._-`.
 
 <Image align="center" alt="" src="https://files.readme.io/81d1f043c8a7ef5e367a62d564f8c6241c6057445363b21286e3f72ad4210cf6-33198275508497.png" />
 
@@ -555,7 +557,7 @@ x-zendesk:
 
 **Название приложения:** Название, которое вы выбрали для своего приложения.
 
-**Идентификатор приложения:** Идентификатор приложения Meta Quest, как он отображается в конце URL-адреса магазина приложений, из которого загружается приложение. Содержит только 12 букв и цифр (`A-Z` `a-z0-9`).
+**Идентификатор приложения:** Идентификатор приложения Meta Quest, как он отображается в конце URL-адреса магазина приложений, из которого загружается приложение. Содержит от 3 до 50 символов из диапазонов и набора: `A-Z` `a-z0-9._-`.
 
 </Accordion>
 
@@ -579,13 +581,13 @@ x-zendesk:
 
 <div id="select-timezone" />
 
-#### **Выберите часовой пояс**
+#### **Выбор часового пояса**
 
 Синхронизируйте выбранный здесь часовой пояс с часовым поясом, который вы установили у других партнеров по атрибуции (таких как реклама Meta и Google Ads). Это обеспечивает максимальное сходство данных, представленных на дэшборде AppsFlyer, с данными, которые вы получаете от этих партнеров.
 
 <div id="note-5" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * После установки часового пояса, он остается фиксированным и не может быть изменен до следующего дня.
 > * <Anchor target="_blank" href="/marketers/ru/docs/changing-app-time-zone-settings">Узнать больше</Anchor> о настройке часового пояса приложения и её воздействии.
@@ -602,7 +604,7 @@ x-zendesk:
 
 <div id="note-6" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Две недели спустя после добавления приложения вы получите уведомление с просьбой подтвердить, что реализовали элементы управления конфиденциальностью для приложений, ориентированных на детей. После подтверждения вы получите сообщение о подтверждении. Вы всегда можете получить доступ к сообщению о подтверждении из Центра уведомлений или просмотреть детали подтверждения в <Anchor target="_blank" href="/marketers/ru/docs/audit-log">журнале аудита</Anchor>.
 > * Смотрите <Anchor target="_blank" href="/marketers/ru/docs/child-directed-apps-faq">часто задаваемые вопросы о приложениях, ориентированных на детей</Anchor>.
@@ -615,7 +617,7 @@ x-zendesk:
 
 <div id="note-7" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > На данном этапе добавление приложений и обновление настроек через API возможно только для мобильных приложений. Удаление приложений возможно для всех платформ.
 
@@ -708,4 +710,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 01H8Y09SSKZS2RHM35JT16ESKM=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 entering-the-wizard-for-adding-an-app=%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8Y0K9EHWH05DB5K02ASJG11=%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8F2TENNWXADKVZFHY9SE8JC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 adding-an-app=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8ECFB7V0DCNE0ZKPZ2GCVMP=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H81661SR41SQFZZ0AW6K2EDM=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 enter-app-details=%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 01H815FE64VZZS9WGJSC8VY74D=%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 01H815FE64CXEHWTV40NVYQHGJ=android-androidtv-fire h_01KRB930DZ2NRYBZSERSG7WB3A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H815FE641Q6N5JY5846QE59Y=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE 01H815FE64X0SPA71TBQ9T4ZVB=ios-tvos-macos 01H815FE64ZZA2N1XQFBRXVF41=windows-xbox 01H815FE64XZKDJW1CX5R1JE1T=web-pba 01H815FE646GWA7KJ83KTGHH05=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 01H815FE65R1Z06TJR0DNC8PFY=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01KGEPG8V7ZZ6V2EYYPES0QM77=web before-you-begin=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C h_01KGPM33BA6AJSX32CTN808AXM=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C to-add-a-web-app=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KGPM3GTYJJ0ARD3R1XHVAQ8F=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KGPM5TTNSECSWEAQY5VH7DTY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 01H815FE65X37H40AN99EZJ940=roku h_01KDJP1G4QZHAKH13M5D3CD793=amazon-vega-os 01H815FE654W6D4FCANR1DET8A=vizio-smartcast 01H815FE65J6T610QQXWJS0CJS=samsung-tizen 01H815FE65CRW81AD1006KHGV4=lg-webos 01H815FE65ESQZ56C8B4HG9P8M=playstation 01H815FE65483DV8MD4STH3QTR=vidaa 01H815FE655PZS1H9YW95X1R53=steam 01H815FE655XP075WYRVVFKD4F=meta-quest 01H815FE65XJEVHNT45SHGWJS4=nintendo-switch 01H815FE6598PD87PNBE7MFEQ8=xbox 01H815FE658WJCB1ZCPGAD4GGS=epic-games 01H815FE652P3HCWY2PEDJJARM=native-pc enter-additional-information-not-applicable-to-web-apps=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%BA-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC 01H815FE65AWE8VKV9FYJ7N8MV=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%BA-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC select-currency=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83 h_01HHCFD94K6PGQRED6Z6KXKRQF=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83 01H815FE65X7BCFKH1EEFA91GQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-2 select-timezone=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%BE%D1%8F%D1%81 h_01HHCFDE25S92GZ9TPGQW4PXHV=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%BE%D1%8F%D1%81 h_01HMNSSBP2EFXCVW290MKW1EFV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 define-app-audience=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HHCFDRNFDERZZV3TT8BVXMB4=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01H9MYF17VNBETQ0HS745EJ85H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 manage-your-apps-in-bulk-via-api=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01HR3Z81NXCAZKK26HWCN5VD9D=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01HR3ZJW7YD4B8WV0NW9MX6EVP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-8 add-debug-or-testing-app=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B8%D0%BB%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01K2F8JX66F614HF8D5MWQ26P7=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B8%D0%BB%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 ios-dummy-app-id-note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 h_01K2F8JX662XEY0A47DZG6DHWQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 about-pending-apps=%D0%BE%D0%B1-%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%8E%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85 01H815FE65MYPABC3DTVEMA8E9=%D0%BE%D0%B1-%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%8E%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85 troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA 01H815FE655HS8EA4R00D0VCYD=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA 01H815FE65V2GYP0Q612512DE0=app-wasnt-added 01H815FE65A0HPTVVCT42QQA6M=app-not-in-the-store 01H815FE65EN3PBSH5BKRGNNXD=cant-access-marketplace 01H815FE65FR4ATDA4CVX2FW9N=something-went-wrong h_01JNK9HB2ZWQ78XK9B33QWHV49=my-ios-app other-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01K7KSRWCB1Y89T21JFJR42VAJ=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01K7KSPDSSG8CRCQB5V545Y12Z=product-line" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 01H8Y09SSKZS2RHM35JT16ESKM=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 entering-the-wizard-for-adding-an-app=%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8Y0K9EHWH05DB5K02ASJG11=%D0%B2%D1%85%D0%BE%D0%B4-%D0%B2-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8F2TENNWXADKVZFHY9SE8JC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 adding-an-app=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H8ECFB7V0DCNE0ZKPZ2GCVMP=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F 01H81661SR41SQFZZ0AW6K2EDM=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 enter-app-details=%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 01H815FE64VZZS9WGJSC8VY74D=%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 01H815FE64CXEHWTV40NVYQHGJ=android-androidtv-fire h_01KRB930DZ2NRYBZSERSG7WB3A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 01H815FE641Q6N5JY5846QE59Y=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE 01H815FE64X0SPA71TBQ9T4ZVB=ios-tvos-macos 01H815FE64ZZA2N1XQFBRXVF41=windows-xbox 01H815FE64XZKDJW1CX5R1JE1T=web-pba 01H815FE646GWA7KJ83KTGHH05=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 01H815FE65R1Z06TJR0DNC8PFY=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01KGEPG8V7ZZ6V2EYYPES0QM77=web before-you-begin=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C h_01KGPM33BA6AJSX32CTN808AXM=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C to-add-a-web-app=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KGPM3GTYJJ0ARD3R1XHVAQ8F=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KGPM5TTNSECSWEAQY5VH7DTY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 01H815FE65X37H40AN99EZJ940=roku h_01KDJP1G4QZHAKH13M5D3CD793=amazon-vega-os 01H815FE654W6D4FCANR1DET8A=vizio-smartcast 01H815FE65J6T610QQXWJS0CJS=samsung-tizen 01H815FE65CRW81AD1006KHGV4=lg-webos 01H815FE65ESQZ56C8B4HG9P8M=playstation 01H815FE65483DV8MD4STH3QTR=vidaa 01H815FE655PZS1H9YW95X1R53=steam 01H815FE655XP075WYRVVFKD4F=meta-quest 01H815FE65XJEVHNT45SHGWJS4=nintendo-switch 01H815FE6598PD87PNBE7MFEQ8=xbox 01H815FE658WJCB1ZCPGAD4GGS=epic-games 01H815FE652P3HCWY2PEDJJARM=native-pc enter-additional-information-not-applicable-to-web-apps=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%BA-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC 01H815FE65AWE8VKV9FYJ7N8MV=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%BA-%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC select-currency=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83 h_01HHCFD94K6PGQRED6Z6KXKRQF=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D1%83 01H815FE65X7BCFKH1EEFA91GQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-2 select-timezone=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%BE%D1%8F%D1%81%D0%B0 h_01HHCFDE25S92GZ9TPGQW4PXHV=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%BE%D1%8F%D1%81%D0%B0 h_01HMNSSBP2EFXCVW290MKW1EFV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 define-app-audience=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HHCFDRNFDERZZV3TT8BVXMB4=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01H9MYF17VNBETQ0HS745EJ85H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 manage-your-apps-in-bulk-via-api=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01HR3Z81NXCAZKK26HWCN5VD9D=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-api h_01HR3ZJW7YD4B8WV0NW9MX6EVP=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-8 add-debug-or-testing-app=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B8%D0%BB%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01K2F8JX66F614HF8D5MWQ26P7=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B8%D0%BB%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 ios-dummy-app-id-note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 h_01K2F8JX662XEY0A47DZG6DHWQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-9 about-pending-apps=%D0%BE%D0%B1-%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%8E%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85 01H815FE65MYPABC3DTVEMA8E9=%D0%BE%D0%B1-%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%8E%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85 troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA 01H815FE655HS8EA4R00D0VCYD=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA 01H815FE65V2GYP0Q612512DE0=app-wasnt-added 01H815FE65A0HPTVVCT42QQA6M=app-not-in-the-store 01H815FE65EN3PBSH5BKRGNNXD=cant-access-marketplace 01H815FE65FR4ATDA4CVX2FW9N=something-went-wrong h_01JNK9HB2ZWQ78XK9B33QWHV49=my-ios-app other-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01K7KSRWCB1Y89T21JFJR42VAJ=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01K7KSPDSSG8CRCQB5V545Y12Z=product-line" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-02T10:07:00Z'
-  edited_at: '2026-09-17T00:25:24Z'
+  edited_at: '2026-12-10T14:19:07Z'
   id: 4412602890641
   locale: ru
   section: Ad network configuration guides (R-Z)
@@ -30,7 +30,7 @@ x-zendesk:
 
 ## Принципы интеграции Yahoo Japan Search Ads
 
-Интеграция AppsFlyer с Yahoo Japan Search Ads актуальна только для Android-приложений. 
+Интеграция AppsFlyer с Yahoo Japan Search Ads актуальна только для Android-приложений. .
 
 Интеграция использует идентификатор ссылки для измерения конверсий и основана на предварительно заданных событиях конверсии в Yahoo Japan Search Ads. Вы можете сопоставить события в приложении, такие как подписки и покупки, с этими событиями. Это позволяет измерять конверсии и обеспечивать отчетность между AppsFlyer и Yahoo Japan Search Ads.
 
@@ -40,10 +40,10 @@ x-zendesk:
 
 Поддержка функций API Yahoo Japan Search Ads:
 
-| Особенность | Прежняя (yahoojapansearch\_int) | Новый<br /><br />(yjsearch\_int) |
+| Функция | Прежняя (yahoojapansearch\_int) | Новый<br /><br />(yjsearch\_int) |
 | --- | --- | --- |
 | Конверсия установки (только после клика) | Да | Да |
-| Конверсия в приложении | Ни один | Да |
+| Конверсия в приложении | Нет | Да |
 
 </Accordion>
 
@@ -86,14 +86,14 @@ x-zendesk:
 
 #### Сопоставление медиаисточников Yahoo Japan Search Ads и AppsFlyer
 
-| Поисковая реклама Yahoo! Япония | AppsFlyer: |
+| Поисковая реклама Yahoo! Япония | AppsFlyer |
 | --- | --- |
-| временная метка | attributed\_touch\_time |
-| campaign\_tracking\_id | campaign\_id (идентификатор кампании) |
-| ad\_group\_tracking\_id | adset\_id (идентификатор группы объявлений) |
-| ad\_tracking\_id | ad\_id (идентификатор объявления) |
-| keyword | keywords (ключевые слова) |
-| Местоположение устройства | keyword\_match\_type |
+| Атрибуция | attributed\_touch\_time |
+| campaign\_tracking\_id | campaign\_id |
+| ad\_group\_tracking\_id | adset\_id |
+| ad\_tracking\_id | ad\_id |
+| keyword | keywords |
+| Валидация покупки AppsFlyer | keyword\_match\_type |
 | account\_id | network\_account\_id |
 
 </Accordion>
@@ -116,13 +116,13 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        Step
+        Шаг
       </th>
       <th>
         Раздел
       </th>
       <th>
-        Description(Описание)
+        Описание
       </th>
     </tr>
   </thead>
@@ -146,7 +146,7 @@ x-zendesk:
         2. Найдите **Yahoo! Search Ads (Yahoo! JAPAN Sponsored Search) - Новый API**, и выберите его.
         3. Убедитесь, что в URL-адресе отображается **yjsearch\_int** . Если это не так, вы выбрали неправильного интегрированного партнера.
         4. На вкладке **Интеграция** включите **Активировать партнёра**.  
-           **Примечание:** Переключатель должен быть включен <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активирован)</Anchor> на протяжении всего времени, пока вы работаете с партнером.
+           **Примечание:** Переключатель должен быть включен <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активирован)</Anchor> на протяжении всего времени, пока вы работаете с партнером..
         5. В поле Link ID вставьте идентификатор ID ссылки, указанный в предварительных требованиях.
         6. [Необязательно] Изменения настроек по умолчанию для окна ретроспективы по клику для установки <Anchor target="_blank" href="/marketers/ru/docs/set-up-lookback-windows">click-through lookback</Anchor> window. По умолчанию в Yahoo Japan Search Ads установлено 7 дней. Чтобы свести к минимуму расхождения [практические рекомендации], ориентируйтесь на значение по умолчанию в Yahoo Japan Search Ads.
         7. Нажмите **Сохранить интеграцию**.
@@ -164,14 +164,14 @@ x-zendesk:
         **Чтобы сопоставить предопределенные события Yahoo Japan Search Ads с событиями в приложении AppsFlyer:**
 
         1. В AppsFlyer в боковом меню выберите **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции**.
-        2. Выберите **Yahoo! Найдите Ads (Yahoo! JAPAN Sponsored Search) - Новый API**.
+        2. Выберите **Yahoo! Search Ads (Yahoo! JAPAN Sponsored Search) - Новый API**.
         3. Активируйте **постбэки внутренних событий приложений**.
         4. Чтобы добавить в список событие приложения, нажмите **Add event**.
         5. Заполните необходимые параметры.
         6. Нажмите **Сохранить интеграцию**.
         7. В **Yahoo Japan Search Ads** задайте новые настройки конверсии в соответствии с настроенными событиями в приложении. Узнать больше о настройке в Yahoo Japan Search Ads.
 
-        | Название параметра | Description(Описание) |
+        | Название параметра | Описание |
         | --- | --- |
         | <span id="sdk-event-name"></span>Имя события в SDK | Имя события, полученное AppsFlyer из SDK, интегрированного в приложение, или из межсерверных событий. |
         | <span id="partner-event-identifier"></span>Идентификатор события партнера | Предопределенные события Yahoo Japan Search Ads. Рекомендуемые стандартные конфигурации сопоставления перечислены в таблице в предыдущем разделе. |
@@ -200,8 +200,8 @@ x-zendesk:
 
 | Процедура для выполнения | Процедура |
 | --- | --- |
-| Рекламодатели | <ol><li>Убедитесь, что вы завершили [интеграцию рекламодателя Yahoo Japan Search Ads](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>В AppsFlyer в боковом меню выберите **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции**.</li><li>Выберите агентство.</li><li>Перейдите на вкладку **Разрешения** и включите **разрешения агентства**.</li></ol> |
-| Доступно с Android SDK версии 4.8.5 | <ol><li>В AppsFlyer перейдите в **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции**.</li><li>Выберите **Yahoo! Найдите Ads (Yahoo! JAPAN Sponsored Search) - Новый API**.</li><li>Перейдите на вкладку **Интеграция**.</li><li>Убедитесь, что переключатель **Активировать партнера** **включен.** Если это не так, рекламодатель должен выполнить [интеграцию Yahoo Japan Search Ads для рекламодателей](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>Проверьте правильность остальных настроек, таких как окна атрибуции и сопоставление событий в приложении. При необходимости попросите рекламодателя внести изменения.</li><li>Введите **идентификатор клиента Yahoo Japan Search Ads**. Идентификатор доступен в <Anchor target="_blank" href="https://ads-help.yahoo.co.jp/yahooads/search/articledetail?lan=en&aid=36745&o=default#:~:text=How%20to%20check%20Account%20ID">инструменте управления кампаниями</Anchor>. Обратите внимание: можно подключить только один идентификатор клиента.</li><li>Нажмите **Save** (Сохранить).</li></ol> |
+| Рекламодатель | <ol><li>Убедитесь, что вы завершили [интеграцию рекламодателя Yahoo Japan Search Ads](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>В AppsFlyer в боковом меню выберите **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции**.</li><li>Выберите агентство.</li><li>Перейдите на вкладку **Разрешения** и включите **разрешения агентства**.</li></ol> |
+| Агентство | <ol><li>В AppsFlyer перейдите в **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции**.</li><li>Выберите **Yahoo! Search Ads (Yahoo! JAPAN Sponsored Search) - Новый API**.</li><li>Перейдите на вкладку **Интеграция**.</li><li>Убедитесь, что переключатель **Активировать партнера** **включен.** Если это не так, рекламодатель должен выполнить [интеграцию Yahoo Japan Search Ads для рекламодателей](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>Проверьте правильность остальных настроек, таких как окна атрибуции и сопоставление событий в приложении. При необходимости попросите рекламодателя внести изменения.</li><li>Введите **идентификатор клиента Yahoo Japan Search Ads**. Идентификатор доступен в <Anchor target="_blank" href="https://ads-help.yahoo.co.jp/yahooads/search/articledetail?lan=en&aid=36745&o=default#:~:text=How%20to%20check%20Account%20ID">инструменте управления кампаниями</Anchor>. Обратите внимание: можно подключить только один идентификатор клиента.</li><li>Нажмите **Сохранить**.</li></ol> |
 
 </Accordion>
 
@@ -233,7 +233,7 @@ x-zendesk:
 
 **Различия в моделях атрибуции**
 
-| Причина | Description(Описание) | Совет AppsFlyer |
+| Причина | Описание | Совет AppsFlyer |
 | --- | --- | --- |
 | Неправильное сопоставление событий в приложении | Сопоставление между AppsFlyer и Yahoo Japan Search Ads выполнено неправильно. | <ul><li>Проверьте идентификатор ссылки,</li><li>Убедитесь, что события в приложении AppsFlyer правильно сопоставлены с событиями Yahoo Japan Search Ads.</li></ul> |
 

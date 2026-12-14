@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2025-09-15T15:49:21Z'
-  edited_at: '2026-11-19T01:15:37Z'
+  edited_at: '2026-12-10T13:55:06Z'
   id: 39071744864657
   locale: ru
   section: Analytics and aggregate reporting/APIs
@@ -192,7 +192,7 @@ FROM sessions_cleaned;
 
 Выберите активных пользователей UA и ретаргетинга за указанный месяц.
 
-Чтобы получить полный охват активных пользователей, необходимо **объединить** `sessions` и таблицы `sessions_retargeting` . Убедитесь, что поля согласованы — обычно по `app_id`, `event_time`, `advertising_id` и `appsflyer_id`. При необходимости нормализуйте схему, чтобы названия столбцов в обеих таблицах были согласованы.
+Чтобы получить полный охват активных пользователей, необходимо **объединить** `sessions` и таблицы `sessions_retargeting` . Убедитесь, что поля согласованы — обычно по `app_id`, `event_time`, `advertising_id` и `appsflyer_id`. При необходимости нормализуйте схему, чтобы в обеих таблицах были одинаковые названия столбцов.
 
 ```sql
 WITH ua_sessions AS (

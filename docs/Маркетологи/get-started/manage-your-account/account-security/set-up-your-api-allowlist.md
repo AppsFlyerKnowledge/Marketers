@@ -20,7 +20,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2021-08-22T13:50:14Z'
-  edited_at: '2026-08-18T00:17:46Z'
+  edited_at: '2026-12-10T14:08:49Z'
   id: 4406016140817
   locale: ru
   section: Account security
@@ -39,7 +39,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > * Только администраторы могут получить доступ к списку разрешенных и управлять им.
 > * Использование списка разрешений необязательно и по умолчанию неактивно.
@@ -101,7 +101,7 @@ x-zendesk:
 <Accordion title="Характеристики разрешенного списка">
 
 * Для защиты вашего аккаунта от несанкционированных вызовов API, разрешенный список должен быть **Активирован** и содержать хотя бы один IP-адрес или диапазон.
-* Разрешенный список применяется ко всем <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#применение-токена-api-v2">API AppsFlyer, использующим токен V2.0</Anchor><Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#применение-токена-api-v2">. Вызовы из API с токеном V1.0 разрешены с любых API-адресов.</Anchor>
+* Разрешенный список применяется ко всем <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens#применение-токена-api-v2">API AppsFlyer, использующим токен V2.0</Anchor>. Вызовы из API, использующих токен API V1.0, разрешены с любых API-адресов.
 * Можно добавить до 20 IP-адресов или диапазонов в разрешенный список.
 
 </Accordion>

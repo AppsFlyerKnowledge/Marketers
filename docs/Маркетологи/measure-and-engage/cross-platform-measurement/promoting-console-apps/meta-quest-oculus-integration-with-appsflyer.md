@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2022-12-08T10:10:00Z'
-  edited_at: '2026-10-07T00:11:22Z'
+  edited_at: '2026-12-10T14:13:58Z'
   id: 11241398279569
   locale: ru
   section: Promoting Console apps
@@ -40,7 +40,7 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        Выручка
+        Задача
       </th>
       <th>
         Действия
@@ -57,8 +57,8 @@ x-zendesk:
         Настройка приложения
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor>
-        * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими правами</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor>
+        * <Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor>
         * <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте ваше приложение для Meta Quest (Oculus) в AppsFlyer</Anchor>
       </td>
       <td>
@@ -76,9 +76,9 @@ x-zendesk:
 
         * Первое открытие
         * События в приложении
-        * Sessions (Сеансы)
+        * Сеансы
 
-        **Внимание**:
+        **Примечание**:
 
         * О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.
         * Для параметра `device_ids` выберите тип `custom`.
@@ -88,12 +88,12 @@ x-zendesk:
 
         Для метода SDK существует две версии: <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unity">Unity</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/meta-quest2-unreal">Unreal</Anchor>.
 
-        **Внимание**:
+        **Примечание**:
 
         Если у вас есть уже созданная база пользователей и поэтому вы хотите, чтобы первая сессия считалась сессией, а не установкой, разработчик может использовать метод `skipFirst=true`.
       </td>
       <td>
-        Разработчик приложения
+        Разработчик приложений
       </td>
     </tr>
     <tr>
@@ -107,7 +107,7 @@ x-zendesk:
 
         <Anchor target="_blank" href="/marketers/ru/docs/cross-platform-landing-pages-with-smart-script">Узнайте, как создать кросс-платформенную целевую страницу</Anchor>
 
-        **Внимание**:
+        **Примечание**:
 
         Для Meta Quest необходимы следующие параметры:
 
@@ -120,12 +120,12 @@ x-zendesk:
           ```
 
           где **XXXXXXXXXXXXXXXX** — уникальный идентификатор приложения.
-        * **Подписка IAP**
+        * **media\_source**
 
         Следующие параметры не являются обязательными, но рекомендуются:
 
-        * **Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>.**
-        * **ad (объявление)**
+        * **campaign**
+        * **ad**
         * **ad\_set (группа объявлений)**
         * **storefront\_redirect\_url**: полный URL-адрес витрины Oculus для вашего приложения, включая ваш **QUEST\_APP\_ID**. Например: `https://www.oculus.com/experiences/quest/XXXXXXXXXXXXXXXX/`
       </td>
@@ -160,11 +160,11 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Тип периода подписки | В настоящее время не поддерживается |
+| Ретаргетинг | В настоящее время не поддерживается |
 | Данные о затратах | Импортируйте данные о расходах через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Cost Import</Anchor>, используя метод загрузки файла **по электронной почте**. Вы также можете получать данные **через API** для Google, Meta и TikTok. |
 
 </Accordion>

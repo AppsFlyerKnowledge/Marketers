@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-08-11T07:54:46Z'
-  edited_at: '2026-08-19T00:16:28Z'
+  edited_at: '2026-12-10T14:08:23Z'
   id: 27434547337617
   locale: ru
   section: SSO authentication
@@ -129,7 +129,7 @@ AppsFlyer через платформу предупредит вас о том,
 
 <Accordion title="Можно ли использовать отрицательные серийные номера в сертификате?">
 
-№ № AppsFlyer не поддерживает отрицательные серийные номера сертификата.
+Нет. AppsFlyer не поддерживает отрицательные серийные номера сертификата.
 
 </Accordion>
 

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T09:02:24Z'
-  edited_at: '2026-09-01T00:32:37Z'
+  edited_at: '2026-12-10T14:23:57Z'
   id: 46196482479249
   locale: ru
   section: Snap (Snapchat)
@@ -35,8 +35,6 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/web-performance-measurement-overview">Web Performance Measurement — обзор</Anchor>
 
-<div id="important" />
-
 > 🚧 **Важно!**
 >
 > В настоящее время интеграция не поддерживает отправку постбэков о повторном взаимодействии через API конверсий.
@@ -47,7 +45,7 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 
 Перед активацией интеграции Snapchat Web Ads для приложения вашего сайта убедитесь, что у вас есть:
 
-* Веб-приложение, созданное в AppsFlyer
+* Веб-приложение, настроенное в AppsFlyer
 * Бизнес-аккаунт в <Anchor target="_blank" href="https://ads.snapchat.com/">Snapchat Ads Manager</Anchor>
 
 <div id="how-to-set-up-snapchat-ads-for-your-website-app" />
@@ -86,10 +84,10 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 
 Вы можете определить, какие события веб-конверсии AppsFlyer отправляет в Snapchat Ads, сопоставив события AppsFlyer с событиями Snapchat Web Ads. Эти постбэки можно посмотреть в менеджере Snapchat Ads. Snapchat использует отображаемые события для оптимизации кампании и отчетности.
 
-Настройка постбэков по внутренним событиям приложений:
+Настройка постбэков по внутренним событиям приложений
 
-1. Активируйте **Постбэки событий внутри приложения**.
-2. Если нужно, настройте окно для событий в приложении. Читать дальше в <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">Конфигурация постбэков событий в приложении</Anchor>.
+1. Включите **постбэки событий в приложении**.
+2. При необходимости настройте окно постбэка событий в приложении. Читать дальше в <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">Конфигурация постбэков событий в приложении</Anchor>.
 3. Нажмите**Добавить событие**, чтобы добавить событие в список.
 4. В столбце **Событие AppsFlyer** выберите название события из списка. AppsFlyer получает имя события либо из Web SDK, интегрированного на вашем сайте, либо из событий server-to-server (S2S), которые вы отправляете в AppsFlyer.
 5. В столбце **Сопоставлено с событием партнера** выберите наиболее подходящее предопределенное событие партнера из списка.
@@ -116,14 +114,14 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 >
 > Если на вашем сайте также установлен Snap Pixel, отправляйте один и тот же идентификатор события и в AppsFlyer, и в Snapchat, чтобы AppsFlyer мог дедуплицировать события:
 >
-> * Включите `af_customer_event_id` в полезную нагрузку события, которую вы отправляете в AppsFlyer, — в `eventValue` для Web SDK или в `event_value` для API S2S (server-to-server).
-> * Передайте то же значение в соответствующем событии Pixel.
+> * Включите `af_customer_event_id` в полезную нагрузку события, которую вы отправляете в AppsFlyer, — в `eventValue` для Web SDK или `event_value` для S2S (server-to-server) API.
+> * Передавайте то же значение в соответствующем событии Pixel.
 >
 > AppsFlyer передает это значение в Snapchat как идентификатор события. Затем Snapchat использует его, чтобы дедуплицировать серверное событие, полученное от AppsFlyer, с событием Pixel, поэтому AppsFlyer засчитывает конверсию только один раз.
 >
-> Если вы не отправляете `af_customer_event_id`, AppsFlyer автоматически генерирует идентификатор события. Этот идентификатор не будет совпадать с событиями Pixel.
+> Если вы не отправляете `af_customer_event_id`, AppsFlyer автоматически генерирует идентификатор события. Этот идентификатор не будет совпадать с вашими событиями Pixel.
 >
-> Дополнительную информацию см. в статье <Anchor target="_blank" href="/marketers/ru/docs/integrate-appsflyer-web-sdk">[Бета] Интеграция Web SDK AppsFlyer</Anchor>.
+> Дополнительные сведения см. в статье <Anchor target="_blank" href="/marketers/ru/docs/integrate-appsflyer-web-sdk">[Бета] Интеграция Web SDK AppsFlyer</Anchor>.
 
 </Accordion>
 
@@ -182,7 +180,7 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 
 <div id="view-web-attribution-data" />
 
-## Просмотр данных по атрибуции веба
+## Просмотреть данные веб-атрибуции
 
 Вот чего ожидать при просмотре данных атрибуции после настройки:
 
@@ -191,7 +189,7 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 
 > 📘 **Примечание**
 >
-> Отчетность дэшборда для кампаний веб-приложений пока недоступна. Объединённый отчёт, позволяющий анализировать эффективность веб-кампаний наряду с другими каналами, запланирован к выпуску в одном из будущих релизов.
+> Отчетность в дэшборде для рекламных кампаний по веб-приложениям пока недоступна. Объединённый отчёт, позволяющий анализировать эффективность веб-кампаний наряду с другими каналами, запланирован к выпуску в одном из будущих релизов.
 
 <div id="measure-web-attribution-data-with-web-cost" />
 
@@ -200,15 +198,15 @@ AppsFlyer поддерживает интеграцию с Snapchat Web Ads (`sn
 Чтобы получить полный обзор эффективности данных о веб-атрибуции и данных о стоимости веба из Snapchat Ads, в панели управления и в <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">Отчеты по стоимости ETL</Anchor>, убедитесь, что у вас есть <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide#о-roi360">Пакет ROI360</Anchor>, и вы завершаете следующую настройку:
 
 1. Подключите стоимость к вашему веб-приложению через`snapchat_int` (не через `snapweb_int`) из вкладки**Стоимость** или со страницы**Параметры стоимости** . Дополнительные сведения о подключении к данным о стоимости см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#включение-api-затрат">«Настройка API ROI360 для измерения данных о стоимости</Anchor>».
-2. Укажите ID кампании (`af_c_id`) в URL целевой страницы. Убедитесь, что URL содержит полную иерархию кампании, чтобы максимально детализировать стоимость, клики и показы, сопоставленные с веб-атрибуцией.
+2. Включите идентификатор кампании (`af_c_id`) в URL-адрес целевой страницы. Убедитесь, что URL-адрес содержит полную иерархию кампании, чтобы просматривать данные о стоимости, кликах и показах, соотнесённые с веб-атрибуцией на самом гранулярном уровне.
 
 <div id="traits-and-limitations" />
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Клики и показы | Клики и показы для веб-кампаний требуют <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide">Подписки на ROI360</Anchor>. |
+| Клики и показы | Для просмотра данных о кликах и показах в рамках веб-кампаний требуется <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide">подписка ROI360</Anchor>/ |
 | Повторное вовлечение | Постбэки повторного взаимодействия через API конверсий в настоящее время не поддерживаются. |
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC7RA5R1PS69N3015WY4QRY=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC80MBB1KCVVNDSFSJHG5ZT=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01KQC7RA5RAY6R70GNHCYWAMRC=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KQC7RA5R02QV60T81NX055DM=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-set-up-snapchat-ads-for-your-website-app=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-snapchat-web-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0 h_01KQC7RA5RPWP0X927ENN6KJ9V=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-snapchat-web-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0 part-1-set-up-snapchat-ads-integration-in-appsflyer=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-snapchat-web-ads-%D0%B2-appsflyer h_01KQC7RA5RY1HF9VHC332FVBFR=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-snapchat-web-ads-%D0%B2-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RZVTM2X3N6WXRTAT8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 part-2-set-up-appsflyer-integration-in-snapchat-ads=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-appsflyer-%D0%B2-snapchat-web-ads h_01KQC7RA5REPX0WDDHT7YWDHMC=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-appsflyer-%D0%B2-snapchat-web-ads h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 view-web-attribution-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1%D0%B0 h_01KQC7RA5SKRWGGCKV71MV8J56=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1%D0%B0 h_01KQC7RA5S5VWHT4DW2MPSMNY0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 measure-web-attribution-data-with-web-cost=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 h_01KQC7XYSWPTHVDY5R3EG8H4K2=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC7RA5SSZB8M8G00NTXG71K=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC7RA5R1PS69N3015WY4QRY=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC80MBB1KCVVNDSFSJHG5ZT=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01KQC7RA5RAY6R70GNHCYWAMRC=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KQC7RA5R02QV60T81NX055DM=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-set-up-snapchat-ads-for-your-website-app=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-snapchat-web-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0 h_01KQC7RA5RPWP0X927ENN6KJ9V=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-snapchat-web-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0 part-1-set-up-snapchat-ads-integration-in-appsflyer=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-snapchat-web-ads-%D0%B2-appsflyer h_01KQC7RA5RY1HF9VHC332FVBFR=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-snapchat-web-ads-%D0%B2-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RZVTM2X3N6WXRTAT8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 part-2-set-up-appsflyer-integration-in-snapchat-ads=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-appsflyer-%D0%B2-snapchat-web-ads h_01KQC7RA5REPX0WDDHT7YWDHMC=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E-appsflyer-%D0%B2-snapchat-web-ads h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 view-web-attribution-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQC7RA5SKRWGGCKV71MV8J56=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQC7RA5S5VWHT4DW2MPSMNY0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 measure-web-attribution-data-with-web-cost=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 h_01KQC7XYSWPTHVDY5R3EG8H4K2=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KQC7RA5SSZB8M8G00NTXG71K=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

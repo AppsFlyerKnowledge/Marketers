@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551316540945-Snap-Snapchat
 ---
-- [Настройка интеграции со Snapchat — расширенной SRN](/docs/snapchat-advanced-srn-integration-setup)
+- [Snapchat — Настройка интеграции расширенной SRN](/docs/snapchat-advanced-srn-integration-setup)
 - [Snapchat — создание веб-кампаний для веб-приложений](/docs/snapchat-create-web-campaigns-for-website-apps)
 - [Snapchat — запускайте веб-кампании](/docs/snapchat-create-web-based-campaigns)
 - [Настройка интеграции Snapchat—Web для приложений для ПК и консолей](/docs/snapchat-web-integration-setup-for-pc-and-console-apps)

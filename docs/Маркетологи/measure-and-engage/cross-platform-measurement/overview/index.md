@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/15323084579345
 ---
+- [Кроссплатформенный дэшборд в разделе «Мои дэшборды»](/docs/cross-platform-in-my-dashboards)
 - [Концепции атрибуции платформ CTV, ПК и консолей](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [Настройка кроссплатформенных ссылок для мультидевайсных кампаний](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [Прямые ссылки атрибуции для платформ CTV, ПК и консолей](/docs/ctv-pc-and-console-platform-direct-attribution-links)

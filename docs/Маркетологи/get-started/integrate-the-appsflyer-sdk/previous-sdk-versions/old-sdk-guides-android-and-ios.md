@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-12-16T11:22:29Z'
-  edited_at: '2026-10-19T14:11:46Z'
+  edited_at: '2026-12-10T14:07:04Z'
   id: 360000699617
   locale: ru
   section: Previous SDK versions
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Со временем наши руководства по интеграции SDK тоже обновляются. Их заменяют более новые, более быстрые, гибкие и технологически продвинутые SDK.
 
@@ -41,7 +41,7 @@ x-zendesk:
 >
 > Мы рекомендуем обновлять версию SDK не реже одного раза в 6 месяцев.
 >
-> ## Android;
+> ## Android
 
 <Image align="center" alt="android_logo.png" src="https://files.readme.io/ccac58a8cad4bb58890de7781c54ae9ad17184b9f121467a258978a2112aff7d-360001394358.png" />
 
@@ -60,9 +60,7 @@ x-zendesk:
 * [Руководство по интеграции AppsFlyer SDK для Android V.4.5.1](https://drive.google.com/uc?export=download&id=1FPDWB9fPEl8-r3rxqnKWPwLPRhk0KyQR)
 * [Руководство по интеграции AppsFlyer SDK для Android V.4.6.0](https://drive.google.com/uc?export=download&id=1rZPguWsNQtJCajHdX3aBw0v0KV4pC4sD)
 
-<div id="ios" />
-
-## https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png
+## iOS
 
 <Image align="center" alt="ios_logo.png" src="https://files.readme.io/72c2f017636f5ed5b14aa63a83b03062dcd919baffdb2f786423bed1291b93af-360001319257.png" />
 
@@ -85,4 +83,4 @@ x-zendesk:
 
 * [Руководство по интеграции AppsFlyer SDK для Windows Phone V.2.0](https://drive.google.com/uc?export=download&id=1ST8iwzefem4_Zr3otqfnD_MM3x1jHQtX)
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HHVZD51JXAER240EV5XNFV0R=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HHVZC42ETEG1RRSXMFBVV4T0=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01HHVZF1STRF4399VNMHWA1T6M=android ios=httpssupportappsflyercomhcarticle_attachments360016192917 h_01HHVZFV4NJBFQ0N77PP76EWWP=httpssupportappsflyercomhcarticle_attachments360016192917 h_01HHVZG8SX1GVBG1JH0VQTYYSX=windows-phone" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HHVZD51JXAER240EV5XNFV0R=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HHVZC42ETEG1RRSXMFBVV4T0=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01HHVZF1STRF4399VNMHWA1T6M=android h_01HHVZFV4NJBFQ0N77PP76EWWP=ios h_01HHVZG8SX1GVBG1JH0VQTYYSX=windows-phone" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-04-28T14:01:34Z'
-  edited_at: '2026-10-19T14:04:19Z'
+  edited_at: '2026-12-10T13:59:34Z'
   id: 24604528827921
   locale: ru
   section: Data Collaboration Platform
@@ -79,7 +79,7 @@ DCP использует два типа подключений для пере�
 **Чтобы предоставить AppsFlyer права доступа к корзине:**
 
 1. Выберите созданную вами корзину.
-2. Перейдите на вкладку **Permissions** (Разрешения).
+2. Перейдите на вкладку **Разрешения**.
 3. В разделе **Bucket policy** нажмите **Edit**. Откроется окно **Edit bucket policy**.
 4. Вставьте в это окно следующий фрагмент кода:
 
@@ -111,11 +111,11 @@ DCP использует два типа подключений для пере�
    }
    ```
 5. Во фрагменте кода замените `af-dcr-mybucket` (в двух строках, где оно встречается) именем созданного вами бакета.
-6. Примечание
+6. Нажмите **Сохранить изменения**.
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > При замене имени бакета во фрагменте кода не удаляйте `/*` во второй строке, где встречается имя бакета.
 
@@ -131,7 +131,7 @@ DCP использует два типа подключений для пере�
 
 <div id="note-1" />
 
-> 📘 **Вкладка «Разрешения»**
+> 📘 **Примечание**
 >
 > Описанная ниже процедура должна быть выполнена вашим администратором Google Cloud.
 
@@ -150,13 +150,13 @@ DCP использует два типа подключений для пере�
 **Чтобы предоставить AppsFlyer права доступа к корзине:**
 
 1. Выберите созданную вами корзину.
-2. Перейдите на вкладку **Permissions** (Разрешения).
+2. Перейдите на вкладку **Разрешения**.
 3. В разделе **Permissions** нажмите **+ Add**. Откроется окно **Add members**.
 4. В поле **New members** введите следующие учетные записи:
    * `appsflyer-dcr@dcr-report.iam.gserviceaccount.com`
    * `af-data-delivery@af-raw-data.iam.gserviceaccount.com`
 5. В списке **Role** выберите **Cloud storage** > **Storage Admin**.
-6. Нажмите **Save** (Сохранить).
+6. Нажмите **Сохранить**.
 
 </Accordion>
 
@@ -166,7 +166,7 @@ DCP использует два типа подключений для пере�
 
 BigQuery поддерживает только подключения к источникам данных. Используйте следующие инструкции, чтобы создать набор данных и предоставить AppsFlyer разрешения.
 
-> 📘 **Вкладка «Разрешения»**
+> 📘 **Примечание**
 >
 > Описанная ниже процедура должна быть выполнена вашим администратором Google Cloud.
 
@@ -191,7 +191,7 @@ BigQuery поддерживает только подключения к ист�
 4. В разделе **Add principals** введите следующий аккаунт в поле **New principals**:
    * `appsflyer-dcr@dcr-report.iam.gserviceaccount.com`
 5. В разделе **Assign roles** выберите **BigQuery** > **BigQuery Data Viewer**.
-6. Нажмите **Save** (Сохранить).
+6. Нажмите **Сохранить**.
 7. Нажмите **Close**, чтобы закрыть правую боковую панель.
 
 </Accordion>
@@ -204,7 +204,7 @@ Snowflake поддерживает только подключения к ист
 
 <div id="note-3" />
 
-> 📘 **Вкладка «Разрешения»**
+> 📘 **Примечание**
 >
 > Следующая процедура должна выполняться администратором аккаунта Snowflake **Accountadmin**.
 
@@ -219,7 +219,7 @@ Snowflake поддерживает только подключения к ист
 7. Измените **Secure Share Identifier** и при необходимости добавьте дополнительное описание.
 8. В поле **Add accounts in your region by name** введите аккаунт AppsFlyer Snowflake для вашего региона:
 
-| Доход от рекламы | Аккаунт AppsFlyer |
+| Регион | Аккаунт AppsFlyer |
 | --- | --- |
 | ЕС Запад (eu-west-1) | QL63117 |
 | США Восток – Сев. Вирджиния (us-east-1) | MWB70410 |
@@ -239,9 +239,9 @@ Salesforce Cloud/CRM поддерживает только подключени�
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Описание |
+| Характеристика | Описание |
 | --- | --- |
 | Поддерживаемые облачные сервисы | Amazon S3 и GCS поддерживают подключения как к источникам, так и к облачным хранилищам. BigQuery, Snowflake и Salesforce Cloud/CRM поддерживают только подключения к источникам. |
 | Использование бакета | Бакеты S3 и GCS должны использоваться исключительно для DCP. Никакой другой сервис не может записывать данные в бакет. |
@@ -257,4 +257,4 @@ Salesforce Cloud/CRM поддерживает только подключени�
 > * <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources">DCP - Создание источников и управление ими</Anchor>
 > * <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-guide">Руководство по Data Collaboration Platform (DCP)</Anchor>
 
-<div data-zendesk-anchors="about-cloud-service-setup=%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2 h_01KY1VRHDTX2W1YC4QX1N093GF=%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2 set-up-your-cloud-services=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B h_01KY1VRHDT63WWBPNNN3QC9N49=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B h_01KY1VRHDT2GRP2MMYTKFNRN3P=amazon-s3 h_01KY1VRHDTYMG39CRENZC971RS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KY1VRHDVV1ZHTVV5SXGXRZ59=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- h_01KY1VRHDVS3S0F22T0EQ5MCKY=google-cloud-storage-gcs h_01KY1VRHDVX4KYCT627NN92TCT=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F h_01KY1VRHDVR3CZAZK0PGXDBWRC=bigquery h_01KY1VRHDV8Q3TRG7TBM5TRDYM=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-1 h_01KY1VRHDVSE9WJSDFXYV7W2R3=snowflake h_01KY1VRHDVDDK9B8Y7DKA5GA75=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-2 h_01KY1VRHDV9PJQMAGBY52G9RS8=salesforce-cloudcrm traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KY1VRHDVT3PYP5QVKNKQ803G=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KY1VRHDVEWNCDKZYCGWD1SRM=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-cloud-service-setup=%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2 h_01KY1VRHDTX2W1YC4QX1N093GF=%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2 set-up-your-cloud-services=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B h_01KY1VRHDT63WWBPNNN3QC9N49=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D0%B8-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B h_01KY1VRHDT2GRP2MMYTKFNRN3P=amazon-s3 h_01KY1VRHDTYMG39CRENZC971RS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KY1VRHDVV1ZHTVV5SXGXRZ59=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01KY1VRHDVS3S0F22T0EQ5MCKY=google-cloud-storage-gcs h_01KY1VRHDVX4KYCT627NN92TCT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01KY1VRHDVR3CZAZK0PGXDBWRC=bigquery h_01KY1VRHDV8Q3TRG7TBM5TRDYM=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KY1VRHDVSE9WJSDFXYV7W2R3=snowflake h_01KY1VRHDVDDK9B8Y7DKA5GA75=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KY1VRHDV9PJQMAGBY52G9RS8=salesforce-cloudcrm traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KY1VRHDVT3PYP5QVKNKQ803G=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KY1VRHDVEWNCDKZYCGWD1SRM=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
