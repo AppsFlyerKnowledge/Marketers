@@ -6,7 +6,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-15T09:07:44Z'
-  edited_at: '2026-11-25T09:35:09Z'
+  edited_at: '2026-12-13T08:29:47Z'
   id: 50896216552337
   locale: en-us
   section: Web platform
@@ -136,7 +136,7 @@ Add this snippet near the top of the <head> on every page, with my Web SDK ID:
 
 t.AF.id=t.AF.id||i,t.AF.plugins={},o=e.createElement(n),p=e.getElementsByTagName(n)[0],o.async=1,
 
-o.src="https://websdk.appsflyer.com?"+(c.length>0?"st="+c.split(",").sort().join(",")+"&":"")+(i.length>0?"af_id="+i:""),
+o.src="https://websdk.appsflyersdk.com?"+(c.length>0?"st="+c.split(",").sort().join(",")+"&":"")+(i.length>0?"af_id="+i:""),
 
 p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {webAppId: "<WEB_SDK_ID>"}})
 

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2016-03-10T14:37:44Z'
-  edited_at: '2026-12-07T12:15:51Z'
+  edited_at: '2026-12-08T09:59:26Z'
   id: 208387843
   locale: en-us
   section: Raw data reporting/APIs
@@ -144,6 +144,7 @@ The following table lists every available raw data field, including its field gr
 | <span id="iapsubscription::ddec7a40"></span>IAP Subscription | af\_offer\_id | Offer ID | AppsFlyer purchase validation | The offer ID applied to the transaction, when relevant, for example discounted or promotional offers. | String |
 | <span id="iapsubscription::6a1d1d2a"></span>IAP Subscription | af\_original\_transaction\_id | Original transaction ID | AppsFlyer purchase validation | <ul><li>The original transaction ID</li><li>iOS only</li></ul> |  |
 | <span id="subscription::b4ee3dae"></span>Subscription | af\_period\_type | Subscription period type | AppsFlyer purchase validation | <ul><li>Subscription or trial period type.</li></ul>Possible values:<ul><li>trial, intro, normal</li></ul> |  |
+| Is Customer User Id Valid | is\_customer\_user\_id\_valid |  | App | Indicates whether the customer user ID (CUID) is valid. A CUID is valid when it is present and is not a placeholder. AppsFlyer treats a CUID as a placeholder (such as "0" or "unknown") when it appears in more than 100,000 events in a single processing batch. | Boolean |
 | <span id="iapsubscription::bb6f0cb2"></span>IAP Subscription | af\_product\_id | Product ID | AppsFlyer purchase validation | The subscription product ID |  |
 | <span id="attribution::9067a60e"></span>Attribution | af\_prt | Partner | Link | Agency identifier. For SKAN, may not be populated | String |
 | <span id="iapsubscription::a48bb9e9"></span>IAP Subscription | af\_purchase\_date\_ms | Purchase date | AppsFlyer purchase validation | The purchase date for the reported product ID in-app event |  |
