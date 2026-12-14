@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-04-03T11:42:43Z'
-  edited_at: '2026-10-20T03:41:52Z'
+  edited_at: '2026-12-10T14:08:36Z'
   id: 34053592094737
   locale: es
   section: Account security
@@ -88,7 +88,7 @@ Crea y gestiona hasta **30 tokens** por tipo (API, S2S, OneLink) con **restricci
 
 1. Desde la barra superior, abre el menú de la cuenta (desplegable de la dirección de correo electrónico) -> **Centro de seguridad.**
 2. Ve a la página de **Administración de tokens**.
-3. Haz clic en **Crear token**.
+3. Haz clic en **Create Token**.
 4. Selecciona el tipo de token:
    * API
    * S2S
@@ -148,7 +148,7 @@ Para usar la API de Audit log:
 
 1. Desde la barra superior, abre el menú de la cuenta (desplegable de la dirección de correo electrónico): **Centro de seguridad.**
 2. En la **Audit log** sección, haz clic **Ver audit log.**
-3. Ve a la página **Token Management**.
+3. Ve a la página de **Administración de tokens**.
 4. Usa uno existente o crea un **token de API** nuevo.
 5. En **Access restriction**, selecciona el servicio **Audit log**.
 6. Usa el token para autenticar solicitudes en el endpoint de la API de Audit log.
@@ -238,11 +238,11 @@ En las conexiones SCIM, debes completar los siguientes campos:
 
 #### Atributos SCIM
 
-| **Attribute** | **Tipo** | **Requerido** | **Nombre de campo** | **Espacio de nombres externo** | **Description** |
+| **Attribute** | **Cadena** | **Obligatorio** | **Nombre de campo** | **Espacio de nombres externo** | **Descripción** |
 | --- | --- | --- | --- | --- | --- |
-| Rol | cadena | ✅ | rol | urn:ietf:params:scim:schemas:extension:AppsFlyer:2.0:User | <ul><li>Asigna al usuario un rol predefinido o personalizado.</li><li>Consulta a continuación la lista de roles de AppsFlyer que debes introducir</li></ul> |
+| Rol | Cadena | ✅ | rol | urn:ietf:params:scim:schemas:extension:AppsFlyer:2.0:User | <ul><li>Asigna al usuario un rol predefinido o personalizado.</li><li>Consulta a continuación la lista de roles de AppsFlyer que debes introducir</li></ul> |
 | Permitir el acceso a todas las aplicaciones futuras | Booleano | ❌ | allowAccessToAllFutureApps | urn:ietf:params:scim:schemas:extension:AppsFlyer:2.0:User | Si se habilita, al usuario se le concederá acceso automáticamente a las nuevas apps. |
-| App ID permitidos | cadena | ❌ | appIDs | urn:ietf:params:scim:schemas:extension:AppsFlyer:2.0:User | Lista de App ID separados por comas. Déjalo vacío para todas las apps o establécelo en "None" para no permitir ninguna app. |
+| App ID permitidos | Cadena | ❌ | appIDs | urn:ietf:params:scim:schemas:extension:AppsFlyer:2.0:User | Lista de App ID separados por comas. Déjalo vacío para todas las apps o establécelo en "None" para no permitir ninguna app. |
 
 #### Roles
 
@@ -257,7 +257,7 @@ Los roles deben coincidir con los <Anchor target="_blank" href="/marketers/es/do
 | Marketing limitado | marketing\_limited |
 | Contribuyente | desarrollador |
 | Contabilidad | contabilidad |
-| de la nube | seguridad |
+| Seguridad | seguridad |
 | Garantía de calidad | quality\_assurance |
 | Rol personalizado | [introduce el valor del rol personalizado] |
 
@@ -265,7 +265,7 @@ Los roles deben coincidir con los <Anchor target="_blank" href="/marketers/es/do
 
 #### Limitaciones
 
-| **Limitación** | **Description** |
+| **Limitación** | **Descripción** |
 | --- | --- |
 | **JumpCloud - atributos personalizados** | <Anchor target="_blank" href="https://jumpcloud.com/support/provision-and-manage-users-and-groups-in-apps-using-custom-scim-identity-management-integration#attribute-considerations">Los atributos personalizados no son compatibles</Anchor>. Como alternativa, asigna el campo Rol al campo compatible Dirección laboral. Consulta <Anchor target="_blank" href="https://jumpcloud.com/support/provision-and-manage-users-and-groups-in-apps-using-custom-scim-identity-management-integration#custom-scim-user-attributes">el soporte de SCIM de JumpCloud</Anchor>. |
 
@@ -312,8 +312,8 @@ La lista ampliada de IP permitidas mejora la seguridad al evitar accesos no auto
 #### Eliminar IP de la lista
 
 1. Desde la barra superior, abre el menú de la cuenta (desplegable de dirección de correo electrónico) > **Centro de seguridad**.
-2. En la sección **Lista de IP permitidas para el login**, haz clic **Gestionar la lista de IP permitidas**.
-3. Las IP añadidas se mostrarán a la derecha, en **Ver tus IP en la lista de IP permitidas**.
+2. En la sección **Lista de IP permitidas para el login**, haz clic **Administrar la lista de IP permitidas**.
+3. Las IP añadidas se mostrarán en el lado derecho, en **Ver tus IP en la lista de IP permitidas**.
 4. Haz clic en el icono de la papelera junto a la dirección IP que deseas eliminar.
 5. Asegúrate de guardar tus cambios haciendo clic en el **Guardar lista** botón.
 

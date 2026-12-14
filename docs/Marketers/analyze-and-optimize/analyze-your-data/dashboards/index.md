@@ -22,7 +22,7 @@ x-zendesk:
 - [Panel de control de cohorte y retención](/docs/cohort-and-retention-dashboard)
 - [Métricas de iOS en el panel de control de resumen general (métricas de SKAN y AppsFlyer una al lado de la otra)](/docs/ios-metrics-in-the-overview-dashboard-skan-and-appsflyer-metrics-side-by-side)
 - [Panel de control general de SKAdNetwork (SKAN) de AppsFlyer](/docs/skadnetwork-skan-overview-dashboard-by-appsflyer)
-- [Dimensiones personalizadas](/docs/custom-dimensions)
+- [Dimensión personalizada](/docs/custom-dimensions)
 - [Dashboard de actividad](/docs/activity-dashboard)
 - [Resolución de discrepancias en los dashboards y reportes de AppsFlyer](/docs/troubleshooting-discrepancies-in-appsflyer-dashboards-and-reports)
 - [Filtro avanzado y opciones de agrupación en los paneles de control de eventos y actividades](/docs/advanced-filter-and-group-by-options-in-events-and-activity-dashboards)

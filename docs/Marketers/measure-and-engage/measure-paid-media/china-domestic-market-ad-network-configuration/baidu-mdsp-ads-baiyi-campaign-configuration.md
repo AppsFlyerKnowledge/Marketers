@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-08-24T07:22:04Z'
-  edited_at: '2026-09-17T00:25:59Z'
+  edited_at: '2026-12-10T14:19:51Z'
   id: 115004330446
   locale: es
   section: China domestic market ad network configuration
@@ -62,7 +62,7 @@ En esta sección, puedes mapear tus eventos de AppsFlyer con Baidu mDSP Ads (Bai
 2. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 3. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre único o el ID de cada evento, tal como se define del lado de Baidu mDSP Ads (Baiyi).  <br />Obtén el ID de evento correspondiente de Baidu mDSP Ads (Baiyi) e introdúcelo en el campo de texto. |
@@ -80,7 +80,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -92,22 +92,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio**: define nombres de anuncios para comparar diferentes creativos dentro de conjuntos de anuncios específicos de campañas específicas de Baidu mDSP Ads (Baiyi).  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio**: configura el parámetro ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar la cantidad de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, recomendamos limitar la cantidad de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
-Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura de enlaces de atribución de AppsFlyer y sus parámetros**</Anchor>.
+Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo del clic a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Baidu mDSP Ads (Baiyi).
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Baidu mDSP Ads (Baiyi).
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <Image align="center" alt="baidu-mdsp-click-through.png" src="https://files.readme.io/19f6616cc1e62ec8888a72625ce936acdb6e8e63e4a4cd4273cdc99fd2297a93-360002075089.png" />
 
@@ -167,7 +167,7 @@ Añade el enlace de atribución de AppsFlyer **en el cuadro de Feedback URL**:
 
 Después, haz clic en el botón de envío al final de la página.
 
-2. Crea anuncios de promoción de apps en Baidu mDSP Ads.
+**2. Crea anuncios de promoción de apps en Baidu mDSP Ads**.
 
 Haz clic en **Campaign Management** >> **Create New Campaign**:
 
@@ -177,4 +177,4 @@ En la sección **2. Configura la unidad de anuncio** >> Ve a **Objetivos**, elig
 
 <Image align="center" alt="mDSP_8.png" src="https://files.readme.io/da064e6811b4c749a20757d711186dc705070629887cdf2e7b514cc17274af75-115014006946.png" />
 
-<div data-zendesk-anchors="setting-up-baidu-mdso-ads-baiyi=configurar-baidu-mdsp-ads-baiyi h_01HKW6TN4YBTMR1ZDH77D7SK7N=configurar-baidu-mdsp-ads-baiyi h_01HKW6TN4YM927W1VAKNWFQ0SJ=integration-tab activate-partner=activar-socio h_01HKW6TN4Y4EXABZTJ2VE4QRTK=activar-socio inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6TN4YYDKNGCSJB4MARK52=configuraci%C3%B3n-de-eventos-in-app h_01HKW6TN4Y2D2K419172AZJXR6=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKW6TN4YQTMGSMPGR01FR658=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKW6TN4Y9ZP7SXMTD0XGNPGV=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6TN4Y5A1PT6RCVCFYRG9Q=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6TN4Z02V726B7379TMBC0=cost-tab h_01HKW6TN4Z01YZWHMGF5N1KC50=ad-revenue-tab h_01HKW6TN4Z3KCEFDW9YA2A2BZV=permissions-tab create-conversion-rule-at-baidu-mdsp-ads=crea-una-regla-de-conversi%C3%B3n-en-baidu-mdsp-ads h_01HKW6TN4ZWEA7683C8MFAT4AY=crea-una-regla-de-conversi%C3%B3n-en-baidu-mdsp-ads" />
+<div data-zendesk-anchors="setting-up-baidu-mdso-ads-baiyi=configurar-baidu-mdsp-ads-baiyi h_01HKW6TN4YBTMR1ZDH77D7SK7N=configurar-baidu-mdsp-ads-baiyi h_01HKW6TN4YM927W1VAKNWFQ0SJ=integration-tab activate-partner=activar-socio h_01HKW6TN4Y4EXABZTJ2VE4QRTK=activar-socio inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6TN4YYDKNGCSJB4MARK52=configuraci%C3%B3n-de-eventos-in-app h_01HKW6TN4Y2D2K419172AZJXR6=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKW6TN4YQTMGSMPGR01FR658=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKW6TN4Y9ZP7SXMTD0XGNPGV=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6TN4Y5A1PT6RCVCFYRG9Q=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6TN4Z02V726B7379TMBC0=cost-tab h_01HKW6TN4Z01YZWHMGF5N1KC50=ad-revenue-tab h_01HKW6TN4Z3KCEFDW9YA2A2BZV=permissions-tab create-conversion-rule-at-baidu-mdsp-ads=crea-una-regla-de-conversi%C3%B3n-en-baidu-mdsp-ads h_01HKW6TN4ZWEA7683C8MFAT4AY=crea-una-regla-de-conversi%C3%B3n-en-baidu-mdsp-ads" />

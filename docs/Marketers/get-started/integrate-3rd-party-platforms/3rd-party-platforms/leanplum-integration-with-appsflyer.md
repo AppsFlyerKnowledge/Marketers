@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-08-08T13:41:18Z'
-  edited_at: '2026-08-12T11:59:04Z'
+  edited_at: '2026-12-10T14:03:45Z'
   id: 211487846
   locale: es
   section: 3rd-party platforms
@@ -43,7 +43,7 @@ De forma predeterminada, Leanplum recopila el IDFV para iOS y el hash MD5 de la 
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
 1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
@@ -66,7 +66,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, tendrás que activar el botón ***Activate Partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, tendrás que activar el botón ***Activate Partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -111,7 +111,7 @@ AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de
 
 Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks a Leanplum para cualquier usuario que descargue la aplicación.
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 </Accordion>
 

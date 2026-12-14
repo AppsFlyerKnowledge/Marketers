@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Text-to-App
   created_at: '2017-08-30T12:13:45Z'
-  edited_at: '2026-08-12T12:25:12Z'
+  edited_at: '2026-12-10T14:26:59Z'
   id: 115004480866
   locale: es
   section: Owned media attribution
@@ -79,7 +79,7 @@ En los reportes, la fuente de medios (parámetro `pid`) es enviada por el SDK co
 
 **Para crear enlaces de invitación de usuario**:
 
-1. Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
+1. Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
 2. Decide los valores de los parámetros de canal y campaña. Ver [parámetros](/docs/user-invite-attribution#parameters).
 3. Decide qué casos de uso deseas para los enlaces. Los casos de uso comunes incluyen:
    * Deep links de nuevos usuarios a una página específica en la aplicación.
@@ -117,7 +117,7 @@ En los reportes, la fuente de medios (parámetro `pid`) es enviada por el SDK co
 
 #### Parámetros/valores proporcionados al desarrollador para implementar en el SDK
 
-<table><thead><tr><th>Parámetro/valor</th><th>Observaciones</th><th>Registra el valor/caso de uso que el desarrollador debe implementar</th></tr></thead><tbody><tr><td>ID de plantilla de OneLink</td><td>El ID de la plantilla de OneLink con la configuración básica en la que se basarán todos los enlaces de invitación de usuario. Por ejemplo: H5hv</td><td> </td></tr><tr><td>Canal</td><td>El nombre del canal. Esto te ayuda a ordenar y ver las atribuciones por canal en la interfaz de usuario de AppsFlyer.</td><td> </td></tr><tr><td>Campaña</td><td>El nombre de la campaña. Esto te ayuda a ordenar y ver las atribuciones por campaña en la interfaz de usuario de AppsFlyer.</td><td> </td></tr><tr><td> <span>is_retargeting=true</span><br/> </td><td>Se agrega si tu campaña es para reorientar a los usuarios existentes.</td><td> </td></tr><tr><td>deep_link_value</td><td>Un parámetro que se usará en el dispositivo del usuario referido para brindarle una experiencia específica. Por lo general, se utiliza para nombrar la página específica a la que se dirigirá a los usuarios. Por ejemplo, si tu aplicación vende frutas, puedes establecer deep links entre los usuarios y la página de manzanas.</td><td> </td></tr><tr><td>deep_link_sub1</td><td rowspan="10">Un parámetro que se usará en el dispositivo del usuario referido para brindarle una experiencia específica. Como el deep_link_value se utiliza normalmente para enviar usuarios a una página específica, este parámetro se puede usar para cualquier otra funcionalidad deseada. Por ejemplo, para agregar una recompensa o un descuento, o para registrar al usuario que hizo la recomendación. </td><td> </td></tr><tr><td>deep_link_sub2</td><td> </td></tr><tr><td>deep_link_sub3</td><td> </td></tr><tr><td>deep_link_sub4</td><td> </td></tr><tr><td>deep_link_sub5</td><td> </td></tr><tr><td>deep_link_sub6</td><td> </td></tr><tr><td>deep_link_sub7</td><td> </td></tr><tr><td>deep_link_sub8</td><td> </td></tr><tr><td>deep_link_sub9</td><td> </td></tr><tr><td>deep_link_sub10</td><td> </td></tr><tr><td>[Opcional] pid</td><td><p>De forma predeterminada, los enlaces que generes incluyen la fuente de medios (parámetro <code>pid</code>) con el valor <code>af_app_invites</code>. </p><p>Para cambiar el valor, tu desarrollador debe agregar un parámetro personalizado llamado <code>pid</code> con el valor que deseas. <strong>Nota</strong>: Para Android, esto solo funciona para el SDK V6.4.2+.</p></td><td> </td></tr><tr><td>Nombre de marca</td><td>El nombre de dominio de marca. Esto te ayuda a ordenar y ver las atribuciones por dominio de marca en la interfaz de usuario de AppsFlyer.</td><td> </td></tr></tbody></table>
+<table><thead><tr><th>Parámetro/valor</th><th>Observaciones</th><th>Registra el valor/caso de uso que el desarrollador debe implementar</th></tr></thead><tbody><tr><td>ID de plantilla de OneLink</td><td>El ID de la plantilla de OneLink con la configuración básica en la que se basarán todos los enlaces de invitación de usuario. Por ejemplo: H5hv</td><td> </td></tr><tr><td>Ejemplo</td><td>El nombre del canal. Esto te ayuda a ordenar y ver las atribuciones por canal en la interfaz de usuario de AppsFlyer.</td><td> </td></tr><tr><td>Campaña</td><td>El nombre de la campaña. Esto te ayuda a ordenar y ver las atribuciones por campaña en la interfaz de usuario de AppsFlyer.</td><td> </td></tr><tr><td> <span>is_retargeting=true</span><br/> </td><td>Se agrega si tu campaña es para reorientar a los usuarios existentes.</td><td> </td></tr><tr><td>deep_link_value</td><td>Un parámetro que se usará en el dispositivo del usuario referido para brindarle una experiencia específica. Por lo general, se utiliza para nombrar la página específica a la que se dirigirá a los usuarios. Por ejemplo, si tu aplicación vende frutas, puedes establecer deep links entre los usuarios y la página de manzanas.</td><td> </td></tr><tr><td>deep_link_sub1</td><td rowspan="10">Un parámetro que se usará en el dispositivo del usuario referido para brindarle una experiencia específica. Como el deep_link_value se utiliza normalmente para enviar usuarios a una página específica, este parámetro se puede usar para cualquier otra funcionalidad deseada. Por ejemplo, para agregar una recompensa o un descuento, o para registrar al usuario que hizo la recomendación. </td><td> </td></tr><tr><td>deep_link_sub2</td><td> </td></tr><tr><td>deep_link_sub3</td><td> </td></tr><tr><td>deep_link_sub4</td><td> </td></tr><tr><td>deep_link_sub5</td><td> </td></tr><tr><td>deep_link_sub6</td><td> </td></tr><tr><td>deep_link_sub7</td><td> </td></tr><tr><td>deep_link_sub8</td><td> </td></tr><tr><td>deep_link_sub9</td><td> </td></tr><tr><td>deep_link_sub10</td><td> </td></tr><tr><td>[Opcional] pid</td><td><p>De forma predeterminada, los enlaces que generes incluyen la fuente de medios (parámetro <code>pid</code>) con el valor <code>af_app_invites</code>. </p><p>Para cambiar el valor, tu desarrollador debe agregar un parámetro personalizado llamado <code>pid</code> con el valor que deseas. <strong>Nota</strong>: Para Android, esto solo funciona para el SDK V6.4.2+.</p></td><td> </td></tr><tr><td>Nombre de marca</td><td>El nombre de dominio de marca. Esto te ayuda a ordenar y ver las atribuciones por dominio de marca en la interfaz de usuario de AppsFlyer.</td><td> </td></tr></tbody></table>
 
 </Accordion>
 
@@ -137,7 +137,7 @@ Para que todo esto funcione, Mark envía a su desarrollador la siguiente lista d
 | deep\_link\_sub1 | promo\_code | Para deep linking utilizando el método UDL de AppsFlyer. |
 | deep\_link\_sub2 | referrer\_id | Para la creación de enlaces a través del SDK. |
 | param\_1 | referrer\_id | Para el evento in-app que registra cada compra. |
-| Canal | mobile\_share | Para la atribución y para ver datos en AppsFlyer. |
+| Ejemplo | mobile\_share | Para la atribución y para ver datos en AppsFlyer. |
 | Campaña | summer\_sale | Para la atribución y para ver datos en AppsFlyer. |
 
 </Accordion>

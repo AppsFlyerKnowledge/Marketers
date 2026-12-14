@@ -15,14 +15,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-10-28T10:09:34Z'
-  edited_at: '2026-10-20T03:57:25Z'
+  edited_at: '2026-12-10T14:12:59Z'
   id: 360003090618
   locale: es
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/es/articles/360003090618
 ---
-> **Resumen:** Notas de la versión de los SDK de iOS y Android.
+> **De un vistazo:** Notas de la versión de los SDK para iOS y Android.
 
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-ios-sdk-release-notes">apps de iOS,</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-android-sdk-release-notes">Android</Anchor>

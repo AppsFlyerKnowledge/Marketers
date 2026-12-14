@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-05-23T05:29:27Z'
-  edited_at: '2026-08-12T12:11:39Z'
+  edited_at: '2026-12-10T14:15:24Z'
   id: 6313062676497
   locale: es
   section: People Based Attribution (PBA)
@@ -45,16 +45,16 @@ Las <Anchor target="_blank" href="/marketers/es/docs/pba-media-source-attributio
 
 | # | Parámetro | Usado para | Clase de parámetros | Disponible en el panel de control | Campo de raw data de PBA |
 | --- | --- | --- | --- | --- | --- |
-| 1 | PID | Fuente de medios | PID no integrados. | Sí | fuente\_de\_medios |
-| 2 | C | Nombre de la campaña | PID no integrados. | Sí | campaña única |
-| 3 | af\_c\_id | ID de campaña | PID no integrados. | Sí | id\_campaña |
-| 4 | af\_conjunto de anuncios | Nombre del conjunto de anuncios | PID no integrados. | Sí | Extraer de query\_params |
-| 5 | af\_adset\_id | ID de conjunto de anuncios | PID no integrados. | Sí | Extraer de query\_params |
-| 6 | af\_anuncio | Nombre de anuncio | PID no integrados. | Sí | Extraer de query\_params |
-| 7 | id\_del\_anuncio\_af | ID de anuncio | PID no integrados. | Sí | Extraer de query\_params |
-| 8 | utm\_source | Fuente de medios | UTM | Sí | fuente\_de\_medios |
-| 9 | utm\_medium | Media Type | UTM | Sí | media\_type |
-| 10 | utm\_campagin | Campaña | UTM | Sí | campaña única |
+| 1 | PID | Fuente de medios | PID no integrados. | SÍ | fuente\_de\_medios |
+| 2 | C | Nombre de la campaña | PID no integrados. | SÍ | campaña única |
+| 3 | af\_c\_id | ID de campaña | PID no integrados. | SÍ | id\_campaña |
+| 4 | af\_conjunto de anuncios | web: El enlace está disponible dentro de un sitio web móvil. | PID no integrados. | SÍ | Extraer de query\_params |
+| 5 | af\_adset\_id | ID de conjunto de anuncios | PID no integrados. | SÍ | Extraer de query\_params |
+| 6 | af\_anuncio | Nota | PID no integrados. | SÍ | Extraer de query\_params |
+| 7 | id\_del\_anuncio\_af | ID de anuncio | PID no integrados. | SÍ | Extraer de query\_params |
+| 8 | utm\_source | Fuente de medios | UTM | SÍ | fuente\_de\_medios |
+| 9 | utm\_medium | Media Type | UTM | SÍ | media\_type |
+| 10 | utm\_campagin | Campaña | UTM | SÍ | campaña única |
 
 <div id="url-parameter-best-practices" />
 
@@ -112,7 +112,7 @@ En el caso de las campañas de Google Ads, puedes obtener la granularidad de la 
 * Utiliza solo un signo de interrogación entre la página de destino de la URL y los parámetros
 * No debe haber otros signos de interrogación en la URL
 
-Por ejemplo, `www.website.com?parameters`
+Por ejemplo, `www.website.com?parámetros`
 
 Ejemplo de usos **incorrectos**: 
 

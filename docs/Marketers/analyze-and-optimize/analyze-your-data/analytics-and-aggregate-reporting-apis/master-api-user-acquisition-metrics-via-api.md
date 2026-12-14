@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2016-09-27T15:10:38Z'
-  edited_at: '2026-08-12T11:49:48Z'
+  edited_at: '2026-12-10T13:55:19Z'
   id: 213223166
   locale: es
   section: Analytics and aggregate reporting/APIs
@@ -43,9 +43,9 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
 **Para usar la API maestra**:
 
-1. ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Obtén el <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">token de API</Anchor>. Un administrador deberá recuperar el token.
-2. Dale a tu desarrollador el token de API que se utilizará en el encabezado de autenticación.
-3. Proporciona a tus desarrolladores los parámetros que deben introducir cuando realicen la llamada a la API, como se describe en las secciones que siguen. Los parámetros determinan en qué se enfoca el reporte, cómo se organiza, y proporcionan un marco de tiempo para la presentación de reportes.
+1. ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Consigue el <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">token API</Anchor>. Un administrador debe recuperar el token.
+2. Proporciona a tu desarrollador el token API que se usará en el encabezado de autenticación.
+3. Proporciona a tus desarrolladores los parámetros que deben introducir cuando realicen la llamada a la API, como se describe en las secciones que siguen. Los parámetros determinan en qué se centra el reporte, cómo se organiza y proporcionan un marco temporal para el reporte.
 4. Dile a tu desarrollador que siga las <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-9">instrucciones de la API maestra</Anchor> en el centro de desarrolladores.
 5.
    <div id="api-parameters" />
@@ -55,8 +55,8 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
    | Parámetro | Valor | Obligatorio |
    | --- | --- | --- |
    | id\_aplicación | * Identificador de la aplicación como se encuentra en AppsFlyer.<br />* Inserta el ID de aplicación tal como se encuentra en AppsFlyer.<br />* Agrega el prefijo **ID** a las aplicaciones iOS.<br />* Usa **todos los ID de aplicaciones** para consultar todas tus aplicaciones. | Sí |
-   | desde | Límite inferior del rango de fechas de atribución de LTV.<br /><br />* Formato: cadena aaaa-mm-dd<br />* Ejemplo: `from: 2020-01-02` | Sí |
-   | a | Límite superior del rango de fechas de atribución de LTV.<br /><br />* Número de días en el rango: 1 a 31 días<br />* Para un solo día: los valores `from` y `to` son idénticos.<br />* Formato: aaaa-mm-dd<br />* Ejemplo: `from: 2021-01-01, to: 2021-01-31` es 31 días. | Sí |
+   | desde | Límite inferior del rango de fechas de atribución de LTV.<br /><br />* Formato: Cadena aaaa-mm-dd<br />* Ejemplo: `from: 2020-01-02` | Sí |
+   | a | Límite superior del rango de fechas de atribución de LTV.<br /><br />* Número de días en el rango: 1-31 días<br />* Para un solo día: los valores `from` y `to` son idénticos.<br />* Formato: aaaa-mm-dd<br />* Ejemplo: `from: 2021-01-01, to: 2021-01-31` es 31 días. | Sí |
    | [Agrupaciones](/docs/master-api-user-acquisition-metrics-via-api#groupings) | Agrupar por parámetros, separados por una coma. Consulta la tabla Agrupaciones para ver la lista disponible. <br /><br />Ejemplo: `groupings=pid,geo` | Sí |
    | [KPIs](/docs/master-api-user-acquisition-metrics-via-api#kpis) | Lista de KPIs a incluir, cada uno separado por una coma. Consulta la tabla de KPIs a seguir para obtener una lista de KPIs.<br /><br />Ejemplo: `kpis=installs,clicks, impressions,sessions,retention_day_7` | Sí |
    | [Filtros](/docs/master-api-user-acquisition-metrics-via-api#filters-optional) | Los datos se pueden filtrar usando una o más opciones de filtro. | No |
@@ -72,7 +72,7 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
    Estas dimensiones se utilizan para recopilar los datos en grupos para permitir un análisis más fácil y preciso de la información. Puedes encontrar descripciones de estos campos <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary">aquí</Anchor>.
 
-   <table><thead><tr><th>Agrupar por<br/>nombre de API</th><th>Agrupar por nombre visible</th><th>KPIs de LTV</th><th>KPIs de retención</th><th>KPIs de actividad</th><th>Las alertas de Protect360 se actualizan a la hora UTC diaria.</th><th>cohort_<span>[x]</span>_days_total_sessions_per_user</th></tr></thead><tbody><tr><td>id_aplicación</td><td>ID de aplicación</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>PID</td><td>Fuente de medios</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_prt</td><td>Agencia</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>C</td><td>Campaña</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_conjunto de anuncios</td><td>Conjunto de anuncios</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>af_anuncio</td><td>Anuncio</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>af_canal</td><td>Canal</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_siteid</td><td>ID de anunciante</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_palabras_clave</td><td>Palabras clave</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>es_primario</td><td>Atribución primaria</td><td>Sí</td><td>No</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_c_id</td><td>ID de campaña</td><td>Sí</td><td>No</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_adset_id</td><td>ID de adset</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>id_del_anuncio_af</td><td>ID de anuncio</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>hora_de_instalación</td><td>Hora de la Instalación</td><td>Sí</td><td>Sí</td><td>Sí\*</td><td>Sí</td><td>Sí</td></tr><tr><td>tipo_táctil_atribuido</td><td>Tipo de Toque</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>geolocalización</td><td>Geolocalización</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td colspan="7">\* En el contexto de los KPI de actividad, considera el tiempo de instalación como tiempo de evento. </td></tr></tbody></table>
+   <table><thead><tr><th>Agrupar por<br/>nombre de API</th><th>Agrupar por nombre visible</th><th>KPIs de LTV</th><th>KPIs de retención</th><th>KPIs de actividad</th><th>Las alertas de Protect360 se actualizan a la hora UTC diaria.</th><th>Reporte Cohorte</th></tr></thead><tbody><tr><td>id_aplicación</td><td>Entero</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>PID</td><td>Fuente de medios</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_prt</td><td>Agencia</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>C</td><td>Campaña</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_conjunto de anuncios</td><td>Conjunto de anuncios</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>af_anuncio</td><td>Versión</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>af_canal</td><td>Ejemplo</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_siteid</td><td>ID del publisher</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td>af_palabras_clave</td><td>Palabras clave</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>es_primario</td><td>Atribución primaria</td><td>Sí</td><td>No</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_c_id</td><td>ID de campaña</td><td>Sí</td><td>No</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>af_adset_id</td><td>ID de conjunto de anuncios</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>id_del_anuncio_af</td><td>ID de anuncio</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td>hora_de_instalación</td><td>Hora de la Instalación</td><td>Sí</td><td>Sí</td><td>Sí\*</td><td>Sí</td><td>Sí</td></tr><tr><td>tipo_táctil_atribuido</td><td>Tipo de Toque</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td>geolocalización</td><td>Geografía</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td colspan="7">\* En el contexto de los KPI de actividad, considera el tiempo de instalación como tiempo de evento. </td></tr></tbody></table>
 
    </Accordion>
 
@@ -80,7 +80,7 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
    <Accordion title="KPIs">
 
-   Los KPI son las métricas utilizadas para obtener insights sobre el comportamiento de tu aplicación. Los KPI se agrupan por tipo en las pestañas que siguen.
+   Los KPIs son las métricas utilizadas para obtener insights sobre el comportamiento de tu aplicación. Los KPI se agrupan por tipo en las pestañas que siguen.
 
    <div id="ltv" />
 
@@ -90,14 +90,14 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
    | KPI del nombre de la API | Descripción |
    | --- | --- |
-   | Impresiones | Número de impresiones en el periodo de tiempo seleccionado |
-   | clics | Número de clics en el periodo de tiempo seleccionado |
-   | instalaciones | Número de instalaciones en el periodo de tiempo seleccionado |
-   | cr | Tasa de Conversión |
+   | Validación de compra de AppsFlyer | Número de impresiones en el periodo de tiempo seleccionado |
+   | Cadena | Número de clics en el periodo de tiempo seleccionado |
+   | Cadena | Número de instalaciones en el periodo de tiempo seleccionado |
+   | cr | tasa de conversión |
    | sesiones | Número de sesiones creadas por los usuarios que instalaron la app en el periodo seleccionado |
    | loyal\_users | Número de usuarios leales que instalaron la app en el periodo seleccionado |
    | loyal\_users\_rate | Usuarios leales / Instalaciones |
-   | costo | Costo total en el período seleccionado. [Ver limitaciones](/docs/master-api-user-acquisition-metrics-via-api#limitations). |
+   | Cadena | Costo total en el período seleccionado. [Ver limitaciones](/docs/master-api-user-acquisition-metrics-via-api#limitations). |
    | ingresos | Ingresos de por vida generados por los usuarios que instalaron la app en el periodo seleccionado |
    | roi | Retorno de la inversión en un tiempo determinado |
    | arpu\_ltv | Ingresos medios por usuario, para los usuarios que instalaron la app en el periodo seleccionado |
@@ -150,11 +150,11 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
    <div id="cohort" />
 
-   <Accordion title="Cohorte">
+   <Accordion title="Reporte Cohorte">
 
    Las cohortes de AppsFlyer brindan a los anunciantes la capacidad de ver y comparar diferentes métricas para múltiples cohortes en diferentes períodos.
 
-   **Nota:**
+   **Note:**
 
    * **Errores de redondeo:** los KPI de cohorte por usuario se calculan utilizando cuatro decimales. Esto significa que si el valor calculado por usuario es &lt; 0,0001, entonces esto se muestra como 0. Por ejemplo, el número de usuarios es de 100 000, y los ingresos totales son de 9 USD. Los ingresos por usuario serán de 9/100 000=0,00009. Como 0,00009 &lt; 0,0001, el valor mostrado será 0.
    * **Días de cohorte**: el número máximo de días de cohorte es de 90 días post-instalación, donde el día 0 es el día de la instalación. El valor del día de cohorte [x] debe estar en el rango de 1-90.  **Nota**: cohort\_day\_0 no es compatible con la API maestra, aunque se admite en el panel de control de cohorte.
@@ -320,8 +320,8 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
    | Parámetro | Descripción | Ejemplo | Obligatorio? |
    | --- | --- | --- | --- |
-   | divisa | Los valores monetarios están en la divisa específica de la app | divisa=preferida | No |
-   | huso horario | La zona horaria utilizada coincide con la zona horaria específica de la aplicación. | huso horario=preferido | No |
+   | moneda | Los valores monetarios están en la divisa específica de la app | divisa=preferida | No |
+   | Zona horaria | La zona horaria utilizada coincide con la zona horaria específica de la aplicación. | huso horario=preferido | No |
 
    </Accordion>
 
@@ -331,7 +331,7 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 
 <div id="limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
@@ -343,9 +343,9 @@ Para usar la API maestra, define los datos que deseas ver (similar a la implemen
 | Tiempo de procesamiento | Seleccionar más de una aplicación aumenta el tiempo de procesamiento y la respuesta puede tardar más tiempo. |
 | Rango de fechas | La granularidad del período es diaria. |
 | Agencias | API maestra no disponible |
-| Redes de publicidad | API maestra no disponible |
-| Historial de datos | <ul><li>Datos de LTV: 5 años</li><li>Datos de cohortes (cohorte diaria): 2 años</li><li>Datos de actividad: 3 años</li></ul> |
-| Reorientación | <ul><li>No está soportado.</li><li>Excepción: Los KPI de actividad para el tráfico posterior al 1 de febrero de 2025 incluyen datos unificados (UA y retargeting juntos).</li></ul> |
+| Redes publicitarias | API maestra no disponible |
+| Datos históricos | <ul><li>Datos de LTV: 5 años</li><li>Datos de cohortes (cohorte diaria): 2 años</li><li>Datos de actividad: 3 años</li></ul> |
+| Reorientación | <ul><li>No es compatible.</li><li>Excepción: Los KPI de actividad para el tráfico posterior al 1 de febrero de 2025 incluyen datos unificados (UA y retargeting juntos).</li></ul> |
 
 </Accordion>
 

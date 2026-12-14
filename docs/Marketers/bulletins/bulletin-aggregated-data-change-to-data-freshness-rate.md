@@ -1,5 +1,5 @@
 ---
-title: 'Boletín: cambio en la tasa de actualización de los Datos agregados'
+title: 'Boletín: cambio en la tasa de actualización de los datos agregados'
 metadata:
   keywords:
     - Advertisers
@@ -16,7 +16,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2021-07-20T11:47:58Z'
-  edited_at: '2026-10-20T03:56:49Z'
+  edited_at: '2026-12-10T14:10:12Z'
   id: 4404329828497
   locale: es
   section: Bulletins
@@ -31,7 +31,7 @@ x-zendesk:
         Título
       </td>
       <td>
-        Tasa de actualización de los datos de instalaciones y eventos in-app en reportes de analítica y dashboards
+        Tasa de actualización de los datos de instalaciones y eventos in-app en reportes de Analytics y dashboards
       </td>
     </tr>
     <tr>
@@ -47,16 +47,16 @@ x-zendesk:
         Qué ha cambiado
       </td>
       <td>
-        La tasa de actualización de los datos de instalaciones y de eventos in-app está cambiando. La tabla detalla la tasa de actualización de los datos antes y después del cambio.
+        La tasa de actualización de los datos de instalaciones y de eventos in-app está cambiando. La tabla detalla la tasa de actualización antes y después del cambio.
 
         <div id="data-freshness-rate-per-event-type" />
 
         #### Tasa de actualización de los datos por tipo de evento
 
-        | Tipo de evento | Antes del cambio (minutos) | Después del cambio<br /><br />(minutos) |
+        | Valores: app\_clip, full\_app | Antes del cambio (minutos) | Después del cambio<br /><br />(minutos) |
         | --- | --- | --- |
         | Instalación, reatribución, re-engagement | 3-5 | 15-30 |
-        | Evento en la aplicación | 90 | 30-60 |
+        | Evento in-app | 90 | 30-60 |
       </td>
     </tr>
     <tr>
@@ -64,22 +64,22 @@ x-zendesk:
         ¿Dónde está cambiando?
       </td>
       <td>
-        El cambio en la tasa de actualización de los datos afecta a los dashboards y a las herramientas de reportes indicados. El cambio se implementa por fases, de la siguiente manera:
+        El cambio en la tasa de actualización de los datos afecta a los dashboards y a las herramientas de reporte indicadas. El cambio se implementa por fases, de la siguiente manera:
 
-        **Fase 1—starting 12 de septiembre de 2021 (sujeto a cambios)**
+        **Fase 1—a partir del 12 de septiembre de 2021 (sujeto a cambios)**
 
         * Dashboards:
-          * Resumen
-          * Vista general V2
+          * Visión general
+          * Descripción general V2
           * Reorientación
           * Eventos
-          * Personalizar
+          * Personalizado
         * Informes de estadísticas agregadas a través de Pull API
 
-        **Fase 2—starting 6 de octubre de 2021 (previsto)**
+        **Fase 2—comienza el October 6, 2021 (planned)**
 
         * Dashboards:
-          * La actividad del partner
+          * Actividad de la app durante un intervalo de fechas seleccionado
           * Reporte Cohorte
         * API: Cohorte
       </td>
@@ -89,7 +89,7 @@ x-zendesk:
         Qué no cambia
       </td>
       <td>
-        Master API y raw data
+        API maestra y raw data
       </td>
     </tr>
     <tr>
@@ -97,8 +97,8 @@ x-zendesk:
         Acción requerida
       </td>
       <td>
-        * Cuando visualices o descargues datos, ten en cuenta el cambio en la actualización de los datos.
-        * Si usas el Dashboard general para probar la integración del SDK o la integración con un partner de ad network, los eventos de instalación tardarán más en mostrarse. Considera usar los Reportes de raw data para verificar tus pruebas de integración.
+        * Cuando veas o descargues datos, ten en cuenta el cambio en la tasa de actualización de los datos.
+        * Si utilizas el Dashboard general para probar la integración del SDK o la integración con un partner de ad network, los eventos de instalación tardarán más en mostrarse. Considera usar reportes de raw data para verificar tus pruebas de integración.
       </td>
     </tr>
   </tbody>
@@ -106,9 +106,9 @@ x-zendesk:
 
 <div id="see-also" />
 
-> 📄 **Consulte también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support">Actualización de datos de AppsFlyer</Anchor>
 > * Novedades en AppsFlyer
 
-<div data-zendesk-anchors="data-freshness-rate-per-event-type=tasa-de-actualizaci%C3%B3n-de-los-datos-por-tipo-de-evento h_01HDP21Y0H5S3R4GR5411R6D4Y=tasa-de-actualizaci%C3%B3n-de-los-datos-por-tipo-de-evento h_01HDPE9QAQ41ADC9DQGSK80288=consulte-tambi%C3%A9n" />
+<div data-zendesk-anchors="data-freshness-rate-per-event-type=tasa-de-actualizaci%C3%B3n-de-los-datos-por-tipo-de-evento h_01HDP21Y0H5S3R4GR5411R6D4Y=tasa-de-actualizaci%C3%B3n-de-los-datos-por-tipo-de-evento h_01HDPE9QAQ41ADC9DQGSK80288=ver-tambi%C3%A9n" />

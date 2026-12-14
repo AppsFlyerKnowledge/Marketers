@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2018-10-02T08:41:24Z'
-  edited_at: '2026-08-12T11:58:49Z'
+  edited_at: '2026-12-10T14:03:30Z'
   id: 360001521405
   locale: es
   section: 3rd-party platforms
@@ -60,7 +60,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -104,11 +104,11 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a Eulerian mediante po
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Eulerian.  <br />Obtén el ID de evento correspondiente de Eulerian y configúralo en el campo de texto. |
-| **Enviar ingresos** | **Si esta opción no está marcada** - AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada**: AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
+| **Enviar ingresos** | **Si esta opción no está marcada**: AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada**: AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
 
 6. Haz clic en **Guardar**.
 

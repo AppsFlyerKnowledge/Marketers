@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-10-05T06:49:59Z'
-  edited_at: '2026-12-07T01:41:24Z'
+  edited_at: '2026-12-10T14:27:59Z'
   id: 360013960577
   locale: es
   section: Audiences
@@ -158,12 +158,12 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | Mobavenue | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobavenue.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobisummer (Tec-Do) | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobisummer.png" width="103px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Moboost | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moboostlt.png" width="103px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Mobpower | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobpower2.png" width="69px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobusi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobusi.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Mobvista | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobvista.png" width="135px" /> | ID del anunciante, clave API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MobWonder | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobwonder.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MobYoung | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/mobyoung.png?v=1" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Modificar | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/modify.png?v=1" width="119px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MoEngage | <Image alt="moengage_logo.png" src="https://files.readme.io/a1557a6521ad6c94d5972a08f540a40cc4ec53137eabe3b1848c3696ec7a9c5f-31237648114833.png" width="98px" /> | Instrucciones de conexión para [MoEngage](/docs/audiences-partner-connections#moengage) | <ul><li>CUID</li></ul> |
 | Moloco | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/moloco.png" width="135px" /> | Clave de la API<br /><br />**Nota:** Esta es una clave de API dedicada para la integración de Audiences de AppsFlyer. Pídeselo a tu representante de Moloco. | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | MoPub Acquire | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/crossinstall.png" width="80px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
@@ -234,20 +234,20 @@ Una conexión de partners te permite enviar de forma sencilla y continua tus aud
 | VYBS | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/vybsafl.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Whistle Feed | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wvaluemarjqg.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 | Wider Planet | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/widerplanet.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| WingsApps | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wingsapps.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
-| X Ads (anteriormente Twitter Ads) | <Image alt="x logo.png" src="https://files.readme.io/be1e5b0210a1d7d8aaef398b8a3a6e41ddfb6d66c4e360df6294c309fa507fec-44611769729809.png" width="68px" /> | Instrucciones de conexión para [X Ads](/docs/audiences-partner-connections#x-formerly-twitter) | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li><li>Correo electrónico (con hash)</li><li>Teléfono (hash)</li></ul> |
-| Xapads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xapads.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Xiaomi Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xiaomiglobal.png?v=1" width="85px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Xtend | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xtendbw.png?v=1" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Xysea | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xysea.png" width="111px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Yandex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yandex.png" width="59px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li><li>Teléfono (hash)</li><li>Correo electrónico (con hash)</li></ul> |
-| Yeahmobi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yeahmobi.png" width="135px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Yesokads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yesokads.png" width="135px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| YouAppi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youappi.png" width="118px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Youenads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youenads.png" width="118px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Zhizhen | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/batcloud.png" width="118px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Zoneads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoneads.png" width="118px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
-| Zoomd DSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoomd.png" width="118px" /> | Clave de API | <ul><li>Identificador de anunciante (IDFA)</li><li>GAID</li></ul> |
+| WingsApps | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/wingsapps.png?v=1" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| X Ads (anteriormente Twitter Ads) | <Image alt="x logo.png" src="https://files.readme.io/be1e5b0210a1d7d8aaef398b8a3a6e41ddfb6d66c4e360df6294c309fa507fec-44611769729809.png" width="68px" /> | Instrucciones de conexión para [X Ads](/docs/audiences-partner-connections#x-formerly-twitter) | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li><li>Correo electrónico (con hash)</li><li>Teléfono (hash)</li></ul> |
+| Xapads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xapads.png?v=1" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Xiaomi Ads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xiaomiglobal.png?v=1" width="85px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Xtend | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xtendbw.png?v=1" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Xysea | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/xysea.png" width="111px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Yandex | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yandex.png" width="59px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li><li>Teléfono (hash)</li><li>Correo electrónico (con hash)</li></ul> |
+| Yeahmobi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yeahmobi.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Yesokads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/yesokads.png" width="135px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| YouAppi | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youappi.png" width="118px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Youenads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/youenads.png" width="118px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Zhizhen | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/batcloud.png" width="118px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Zoneads | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoneads.png" width="118px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
+| Zoomd DSP | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/zoomd.png" width="118px" /> | Clave de la API | <ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> |
 
 <div id="we-love-working-with-new-audiences-partners" />
 
@@ -275,7 +275,7 @@ AppsFlyer crea y sincroniza **Traits** con tu **fuente de datos** seleccionada e
    Aparece la selección **Fuentes de datos**.
 6. Registra el ID de la fuente de datos para usarlo más tarde.
 7. En el menú de la izquierda, ve a **Administración** > **Grupos**.
-8. Ve a la pestaña **Permissions** (Permisos).
+8. Ve a la pestaña **Permisos**.
 
    <Image align="center" alt="" src="https://files.readme.io/b565e39220e13f58ee603ab2874bd4743b30f98f8395d1ad6b79f556b8fe3cd0-31237648132753.png" />
 9. Crea un nuevo grupo.
@@ -287,7 +287,7 @@ AppsFlyer crea y sincroniza **Traits** con tu **fuente de datos** seleccionada e
 13. Crea un nuevo usuario para ser utilizado por AppsFlyer Audiences y completa los campos obligatorios según sea necesario.
 14. En **Grupos asignados**, selecciona el grupo que has creado anteriormente.
 15. Anota el **correo electrónico** y la **contraseña** del usuario creado.
-16. Haga clic en **Guardar**.
+16. Haz clic en **Guardar**.
 17. En AppsFlyer, ve a **Audiencias**.
 18. Selecciona una audiencia específica en la pestaña **> Conectar** .
 19. Haz clic en **+ Nueva conexión.**
@@ -477,7 +477,7 @@ No es necesario configurar un parámetro dedicado para el ID Externo de Braze si
 
 <Accordion title="Facebook">
 
-**Requisitos previos:**
+**Requisito previo:**
 
 Tu rol en Facebook Business Manager debe ser Admin o Anunciante, incluyendo la capacidad de gestión de campañas.
 
@@ -514,7 +514,7 @@ Para habilitar a AppsFlyer para enviar audiencias a Google Ads, deben completars
   * **Compatible con**: Campañas de Aplicaciones Universales para engagement (UACe)
   * **No es compatible con**:  Campañas de Aplicaciones Universales (UAC)
 
-| Acción No | Nota | Realizado por |
+| Acción No | Descripción | Realizado por |
 | --- | --- | --- |
 | 1 | <ul><li>Conecta las audiencias a tu cuenta de Google Ads.</li><li>Requisito previo: credenciales de acceso a Google Ads.</li></ul> | Usuario de la cuenta o Administrador |
 | 2 | Registra (aprueba) los términos de Google Customer Match de AppsFlyer en la página de Audiences en la plataforma de AppsFlyer | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) |
@@ -567,7 +567,7 @@ Para habilitar a AppsFlyer para enviar audiencias a Google Ads, deben completars
 4. Selecciona **Httpool**.
 5. Haz clic en **Iniciar sesión en Httpool**.  
    Aparece una nueva marca de tiempo.
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -669,7 +669,7 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 
 **Para conectar Audiences a Slack**:
 
-1. En AppsFlyer, ve a la pestaña **Audiences** > **Connections**.
+1. En AppsFlyer, ve a **Audiences** > pestaña **Conexiones**.
 2. Haz clic en **+ Nueva conexión**.
 3. Introduce un nombre de **conexión**.
 4. Selecciona **Slack**.
@@ -687,7 +687,7 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 
 **Para conectar Audiences a Snapchat**
 
-1. En AppsFlyer, ve a la pestaña **Audiences** > **Connections**.
+1. En AppsFlyer, ve a **Audiences** > pestaña **Conexiones**.
 2. Haz clic en **+ Nueva conexión**.
 3. Introduce un nombre de **conexión**.
 4. Selecciona **Snapchat**.
@@ -714,7 +714,7 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 2. Obtén tu **clave de API de reportes de publisher** en la página **Configuración de la App** de Tapjoy.
 
    <Image align="center" alt="" src="https://files.readme.io/4aee504ce72061784c47b5bb84ac7e2bf73bf7c7dcb5b78ef83fb11e807a366a-31237653547665.png" />
-3. En AppsFlyer, ve a **Audiences**. Selecciona una audiencia y ve a la pestaña **Conectar** .
+3. En AppsFlyer, ve a **Audiencias**. Selecciona una audiencia y ve a la pestaña **Conectar** .
 4. Haz clic en **+ Conexión de partners**.
 5. Introduce un nombre de **conexión**.
 6. Selecciona **Tapjoy**.
@@ -727,7 +727,7 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 
 <div id="tiktok-for-business" />
 
-<Accordion title="TikTok para empresas">
+<Accordion title="TikTok for Business">
 
 **Requisito previo**:
 
@@ -736,16 +736,16 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 **Para conectar Audiences a TikTok:**
 
 1. Obtén las credenciales de inicio de sesión de TikTok for Business de tu gerente de cuenta de TikTok.
-2. En AppsFlyer, ve a la pestaña **Audiences** > **Connections**.
+2. En AppsFlyer, ve a **Audiences** > pestaña **Conexiones**.
 3. Haz clic en **+ Nueva conexión**.
-4. Ingresa un nombre de **conexión**.
+4. Introduce un nombre de **conexión**.
 5. Selecciona **TikTok**.
 6. Haz clic en **Iniciar sesión en TikTok for Business**.  
    Se abre la ventana TikTok for Business para desarrolladores.
 7. En **TikTok for Business**, selecciona una cuenta autorizada.
 8. Haz clic **Agree to Authorize.**   
    Después de unos segundos, se muestra la ventana de Audiences de AppsFlyer.
-9. Haga clic en **Guardar**.
+9. Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -757,7 +757,7 @@ AppsFlyer carga un archivo CSV de ID de dispositivos en tu Slack.
 
 1. En AppsFlyer, ve a **Audiences** > **Connections**.
 2. Haz clic en **+ Nueva conexión**.
-3. Ingresa un nombre de **conexión**.
+3. Introduce un nombre de **conexión**.
 4. Selecciona **VK Ads**.
 5. Haz clic en **Iniciar sesión en VK Ads**.
 6. Selecciona una cuenta publicitaria.

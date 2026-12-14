@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2015-12-24T10:20:01Z'
-  edited_at: '2026-08-12T11:50:31Z'
+  edited_at: '2026-12-10T13:56:02Z'
   id: 207040496
   locale: es
   section: Dashboards
@@ -32,7 +32,7 @@ x-zendesk:
 
 Lectura relacionada: <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview#cohort-flavors">Diferencias entre los tipos de cohorte</Anchor>
 
-Para utilizar la cohorte, selecciona usuarios de una o más aplicaciones y segméntalos por tiempo de conversión. Se encuentran disponibles métricas de la cohorte como ingresos, ROI y tasas de conversión de eventos. La cohorte se puede desglosar más, con fines comparativos, en dimensiones como campaña o fuente de medios. De este modo, se pueden descubrir patrones o cambios en el rendimiento sobre los ciclos de vida de los usuarios o de las campañas. Consulta <Anchor target="_blank" href="https://www.appsflyer.com/blog/cohort-report-mobile-marketing-kpis/?utm_campaign=Blog%20Subscription%2003-2019&utm_source=hs_email&utm_medium=email&utm_content=76370689&_hsenc=p2ANqtz-8SX49xuEw2WX_Vrlh11_zxlDFvlfMpBzSQm1I-nFhc0WbZDf0ACC-VEi4qmKhesHCsUNdhU50Oinl-urwnGAOZMwwHSTp6UgdChCi7ARayJFUFTus&_hsmi=76370689">Casos de uso de la cohorte</Anchor>.
+Para utilizar la cohorte, selecciona usuarios de una o más aplicaciones y segméntalos por tiempo de conversión. Se encuentran disponibles métricas de la cohorte como ingresos, ROI y tasas de conversión de eventos. La cohorte se puede desglosar más, con fines comparativos, en dimensiones como campaña o fuente de medios. De este modo, se pueden descubrir patrones o cambios en el rendimiento sobre los ciclos de vida de los usuarios o de las campañas. Consulta <Anchor target="_blank" href="https://www.appsflyer.com/blog/cohort-report-mobile-marketing-kpis/?utm_campaign=Blog%20Subscription%2003-2019&utm_source=hs_email&utm_medium=email&utm_content=76370689&_hsenc=p2ANqtz-8SX49xuEw2WX_Vrlh11_zxlDFvlfMpBzSQm1I-nFhc0WbZDf0ACC-VEi4qmKhesHCsUNdhU50Oinl-urwnGAOZMwwHSTp6UgdChCi7ARayJFUFTus&_hsmi=76370689">Casos de uso de la cohorte</Anchor>.
 
 <div id="tip" />
 
@@ -95,7 +95,7 @@ Para utilizar la cohorte, selecciona usuarios de una o más aplicaciones y segm�
 * Puedes guardar uno o más reportes.
 * Solo tú puedes acceder a tu sección de Mis reportes.
 
-| Característica | Característica |
+| Función | Descripción |
 | --- | --- |
 | Mis reportes | ![MyReports.png](https://files.readme.io/8f49c0e6dee55427bf3a64149ac48f67547967b8cd24aa8de3e34b760708f992-32127933340305.png)<br /><br />Selecciona un reporte para mostrar los datos más actuales disponibles. |
 | Guardar cambios | Guarda el reporte. Nota: Se sobrescribe el reporte actualmente seleccionado. |
@@ -165,7 +165,7 @@ Tipo de tendencia:
 
 <div id="user-lifetime-performance" />
 
-#### **Usuarios (4)**
+#### **Tipo de tendencia: rendimiento de la vida útil del usuario**
 
 * Cada columna de la tabla o punto del gráfico representa otro período de cohorte (hora/día/semana/mes). El período de conversión se denomina período de cohorte 0. El primer período posterior a la conversión es el período de cohorte 1, y así sucesivamente. Esto permite comparar el rendimiento del usuario posterior a la conversión, empezando por el día de la conversión, denominado día 0 de la cohorte.
 * Puedes seleccionar para qué períodos de cohorte quieres obtener datos, hasta el máximo de cada opción de granularidad (hora/día/semana/mes).
@@ -210,7 +210,7 @@ Utiliza el control de datos parciales/completos para seleccionar el modo de visu
 
 | Dimensión | Comentarios | Agrupar por | Filtrar por |
 | --- | --- | --- | --- |
-| <span id="ad"></span>Anuncio |  | ✓ | ✓ |
+| <span id="ad"></span>Versión |  | ✓ | ✓ |
 | <span id="ad-id"></span>ID de anuncio |  | ✓ | ✓ |
 | <span id="adset"></span>Conjunto de anuncios |  | ✓ | ✓ |
 | <span id="adset-id"></span>ID de conjunto de anuncios |  | ✓ | ✓ |
@@ -219,16 +219,16 @@ Utiliza el control de datos parciales/completos para seleccionar el modo de visu
 | <span id="attributed-touchtype"></span>Tipo de toque atribuido | Valores: clic, impresión o NA (orgánico) | ✓ | ✓ |
 | <span id="campaign"></span>Campaña |  | ✓ | ✓ |
 | <span id="campaign-id"></span>ID de campaña |  | ✓ | ✓ |
-| <span id="channel"></span>Canal |  | ✓ | ✓ |
+| <span id="channel"></span>Ejemplo |  | ✓ | ✓ |
 | <span id="conversion-type"></span>Tipo de conversión | Tipo de la cohorte:<ul><li>**Adquisición de usuarios**: instalación</li><li>**Retargeting**: re-engagement, reatribución</li></ul> | ✓ | ✓ |
 | <span id="country-geo"></span>Geografía | En función de la dirección IP del usuario | ✓ | ✓ |
-| <span id="time-in-the-case-of-daily-granularity-is-the-date-hourly-granularity-is-the-hour-of-the-day-weekly-granularity-is-the-week-of-the-year-monthly-granularity-is-the-month-of-the-year"></span>Momento. En el caso de:<ul><li>La granularidad diaria es la fecha</li><li>La granularidad horaria es la hora del día</li><li>La granularidad semanal es la semana del año</li><li>La granularidad mensual es el mes del año</li></ul> | Depende del tipo de la cohorte:<ul><li>**Adquisición de usuarios y unificado**: la hora en que la aplicación se inició por primera vez.</li><li>**Retargeting**: la hora en que la aplicación se inició por primera vez después del re-engagement.</li></ul> | ✓ | **X** |
+| <span id="time-in-the-case-of-daily-granularity-is-the-date-hourly-granularity-is-the-hour-of-the-day-weekly-granularity-is-the-week-of-the-year-monthly-granularity-is-the-month-of-the-year"></span>Momento. En el caso de:<ul><li>La granularidad diaria es la fecha</li><li>La granularidad horaria es la hora del día</li><li>La granularidad semanal es la semana del año</li><li>La granularidad mensual es el mes del año</li></ul> | Tipo de la cohorte:<ul><li>**Adquisición de usuarios y unificado**: la hora en que la aplicación se inició por primera vez.</li><li>**Retargeting**: la hora en que la aplicación se inició por primera vez después del re-engagement.</li></ul> | ✓ | . |
 | <span id="install-app-store"></span>Tienda de aplicaciones de la instalación | Relevante para las aplicaciones que implementan la <Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution">atribución de múltiples tiendas</Anchor> de Android. Ponte en contacto con tu CSM para habilitar esta dimensión. | ✓ | ✓ |
 | <span id="keywords"></span>Palabras clave | Busca palabras clave proporcionadas por los partners integrados | ✓ | ✓ |
 | <span id="media-source"></span>Fuente de medios |  | ✓ | ✓ |
-| <span id="revenue-type"></span>Tipo de ingresos | Compra en la aplicación o ingresos por anuncios | **X** | ✓ |
+| <span id="revenue-type"></span>Tipo de ingresos | Compra en la aplicación o ingresos por anuncios | . | ✓ |
 | <span id="site-id"></span>ID de sitio |  | ✓ | ✓ |
-| <span id="sub-param-1"></span>Subparámetro 1 |  | ✓ | ✓ |
+| <span id="sub-param-1"></span>Subparámetro 1 |  | ✓ | ✓ |
 
 </Accordion>
 
@@ -238,11 +238,11 @@ Utiliza el control de datos parciales/completos para seleccionar el modo de visu
 
 | Métrica | Descripción |
 | --- | --- |
-| Instalaciones asistidas | Número de instalaciones durante el rango de tiempo seleccionado |
+| Instalaciones | Número de instalaciones durante el rango de tiempo seleccionado |
 | Conversiones de retargeting | Número de conversiones de retargeting (reatribuciones y re-engagements) durante el rango de tiempo seleccionado |
 | Recuento | Número de instalaciones, re-engagements y reatribuciones durante el rango de tiempo seleccionado |
-| Costo (3) | <ul><li>Costo de la campaña reportado a AppsFlyer a través de clic y/o la API</li><li>Siempre<ul><li>Observaciones</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
-| eCPI | Costo efectivo promedio por instalación (atribución): Costo / atribuciones |
+| Costo | <ul><li>Costo de la campaña reportado a AppsFlyer a través de clic y/o la API</li><li>Siempre<ul><li>Observaciones</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
+| eCPI promedio | Costo efectivo promedio por instalación (atribución): Costo / atribuciones |
 | Ingresos | Ingresos informados a AppsFlyer (acumulados o del día, según tu configuración) |
 | Cantidad | Número de veces que se produjo el evento de ingresos (acumulado o del día, según tu configuración) |
 | OPCIONAL | Ingresos promedio por usuario: Ingresos / usuarios únicos |
@@ -252,10 +252,10 @@ Utiliza el control de datos parciales/completos para seleccionar el modo de visu
 | Sesiones (2) | Número de veces del día que se inicia la aplicación, se coloca en primer plano en el dispositivo u otra medida establecida por el desarrollador |
 | Sesiones promedio (del día) | Media de veces que un usuario inicia la aplicación, se lleva al primer plano del dispositivo u otra medida establecida por el desarrollador (en el día) |
 | Retención | Tasa de retención: Número de usuarios únicos del día que abrieron la aplicación / conversiones * 100 |
-| ROI (Retorno de la Inversión) | <ul><li>Retorno de la inversión: (Ingresos - costo) / costo * 100</li><li>Las métricas relacionadas con los costos no están disponibles<ul><li>Selecciona un tipo de tendencia:</li><li>Selecciona la granularidad.</li></ul></li></ul> |
-| ROAS (Retorno de la Inversión Publicitaria) | <ul><li>Retorno del gasto en publicidad: Ingresos / Costo * 100</li><li>Siempre<ul><li>Tipo de granularidad</li><li>Para la granularidad diaria, el número máximo de días es 180.</li></ul></li></ul> |
-| Recuento de desinstalaciones | <ul><li>Número de usuarios de la aplicación que la instalan y luego la desinstalan (relevante solo para la adquisición de usuarios).</li><li>Siempre/Opcional<ul><li>El tipo de vista está unificado.</li><li>Período permitido</li></ul></li></ul> |
-| Recuento promedio de desinstalaciones | <ul><li>Número promedio de usuarios de la aplicación que la instalan y luego la desinstalan (relevante solo para la adquisición de usuarios)</li><li>Siempre<ul><li>Diferencias entre los tipos de cohorte</li><li>Opciones de granularidad</li></ul></li></ul> |
+| ROI | <ul><li>Retorno de la inversión: (Ingresos - costo) / costo * 100</li><li>Siempre<ul><li>Observaciones</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
+| ROAS (Retorno de la Inversión Publicitaria) | <ul><li>Retorno del gasto en publicidad: Ingresos / Costo * 100</li><li>Siempre<ul><li>Observaciones</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
+| Recuento de desinstalaciones | <ul><li>Número de usuarios de la aplicación que la instalan y luego la desinstalan (relevante solo para la adquisición de usuarios).</li><li>Siempre<ul><li>El tipo de vista está unificado.</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
+| Recuento promedio de desinstalaciones | <ul><li>Número promedio de usuarios de la aplicación que la instalan y luego la desinstalan (relevante solo para la adquisición de usuarios)</li><li>Siempre<ul><li>El tipo de vista está unificado.</li><li>Selecciona de 1 a 72 horas de las 72 horas anteriores</li></ul></li></ul> |
 | Recuento de IAE | Número de veces que se realizó el evento in-app (acumulado o del día, según tu configuración) |
 | eCPI promedio | Número promedio de veces que se realizó el evento in-app (acumulado o del día, según tu configuración) |
 | Ingresos de IAE | Ingresos generados por el evento in-app (acumulados o del día, según tu configuración) |
@@ -286,7 +286,7 @@ Utiliza el control de datos parciales/completos para seleccionar el modo de visu
 
 <div id="use-cases" />
 
-<Accordion title="CASOS DE USO">
+<Accordion title="Casos de uso">
 
 <div id="revenue-sum-by-geo" />
 
@@ -333,30 +333,30 @@ Un anunciante define af\_purchase de un evento in-app. El gráfico de cohortes m
 | --- | --- |
 | Acceso de la red de publicidad a cohortes | No disponible |
 | Acceso de agencias | Disponible:<ul><li>Limitado a una aplicación.</li><li>Las cuentas híbridas no pueden acceder a la Cohorte.</li><li>Requiere permiso de acceso para cada aplicación en particular.</li><li>No se pueden seleccionar múltiples aplicaciones.</li><li>El acceso a datos orgánicos no es posible.</li></ul> |
-| Transparencia de Agencias | Disponible a partir del 10 de enero de 2021 |
-| Zona horaria específica de la aplicación | <ul><li>Disponible</li><li>Excepción: en todos los casos siguientes, AppsFlyer ignora la zona horaria específica de la aplicación y utiliza la zona horaria por defecto que es UTC +0:<ul><li>El reporte de cohortes contiene datos de múltiples aplicaciones, y las aplicaciones tienen diferentes zonas horarias.</li><li>Todas las aplicaciones tienen la misma zona horaria, y la zona horaria de por lo menos una de las aplicaciones cambió durante el periodo del reporte de cohortes. Para determinar el periodo del reporte:<ul><li>Fecha de inicio: la primera fecha en el rango de fechas de conversión</li><li>Fecha de finalización: se calcula sumando el número de días de la duración que se muestra hasta la última fecha del intervalo de fechas de conversión. Ejemplo: Última fecha: 1 de enero de 2019. Duración del reporte: 30 días. Fecha de finalización: 31 de enero de 2019</li></ul></li><li>Los datos semanales y mensuales se mostrarán en la zona horaria UTC</li></ul></li></ul> |
+| Transparencia de agencia | Disponible a partir del 10 de enero de 2021 |
+| Zona horaria específica de la aplicación | <ul><li>Disponible</li><li>Excepción: en todos los casos siguientes, AppsFlyer ignora la zona horaria específica de la aplicación y utiliza la zona horaria por defecto que es UTC +0:<ul><li>El reporte de cohortes contiene datos de múltiples aplicaciones, y las aplicaciones tienen diferentes zonas horarias.</li><li>Todas las aplicaciones tienen la misma zona horaria, y la zona horaria de por lo menos una de las aplicaciones cambió durante el periodo del reporte de cohortes. Para determinar el periodo del reporte:<ul><li>Fecha de inicio: la primera fecha en el rango de fechas de conversión</li><li>Fecha de finalización: se calcula sumando el número de días de la duración que se muestra hasta la última fecha del intervalo de fechas de conversión. Ejemplo: Última fecha: ENE 1, 2019 Duración del informe: 30 días Fecha de finalización. Duración del reporte: 30 días. Fecha de finalización: 31 de enero de 2019</li></ul></li><li>Los datos semanales y mensuales se mostrarán en la zona horaria UTC</li></ul></li></ul> |
 | Costo | <ul><li>**Métricas relacionadas con los costos:** en la Cohorte, los datos de costos se incluyen solo si hay una atribución asociada (instalación, re-engagement o reatribución). En otras palabras, si una campaña incurre en costos basados en clics e impresiones, pero no tiene atribuciones, el costo no se incluye en los reportes de cohorte. Este principio es cierto para todos los niveles de la jerarquía publicitaria.</li><li>Costo: AppsFlyer no reporta los datos de costos de las palabras clave que contienen letras mayúsculas en el reporte de cohorte o la API de cohorte.</li></ul> |
 | Moneda específica de la aplicación | <ul><li>Disponible</li><li>Excepción: todas las aplicaciones deben usar la misma divisa. Si no lo hacen, se usa USD.</li></ul> |
 | Archivos de descarga CSV: | <ul><li>Máximo 10 000 filas</li><li>Ejemplo: Tendencia del rendimiento de la vida útil del usuario vs. KPI por tendencia del momento de atribución</li><li>Límite de 10 exportaciones de CSV por minuto y 100 por día (por usuario).</li></ul> |
-| CohortGraph.png | Los gráficos muestran los primeros 5 o 10 clasificados por la cantidad de usuarios de la aplicación en la cohorte. Esto independiente de la dimensión que se muestra. |
+| Gráficos | Los gráficos muestran los primeros 5 o 10 clasificados por la cantidad de usuarios de la aplicación en la cohorte. Esto independiente de la dimensión que se muestra. |
 | Tabla | Las tablas muestran hasta 50 filas. Los usuarios, el costo y el promedio de eCPI (costo efectivo por instalación) siempre se muestran independientemente de la métrica seleccionada. |
 | Reinstalaciones | <ul><li>Reinstalaciones: si los eventos posteriores a la reinstalación se consideran orgánicos no atribuidos, no se incluyen en la Cohorte.<ul><li>Se incluirán solo a partir del 26 de mayo de 2024. <Anchor target="_blank" href="/marketers/es/docs/bulletin-cohort-data-includes-unattributed-sessions-and-events">Más información</Anchor></li><li>El tiempo de instalación se basa en el campo <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary#device-info::dfd9504e">device\_download\_time</Anchor>.</li><li>No se cuentan para las mediciones de usuarios únicos y de retención.</li></ul></li><li>Si los eventos post-reinstalación se atribuyen a la primera instalación, siempre se incluyen. <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls#inapp-events-and-how-they-are-attributed">Aprender más</Anchor></li></ul> |
 | Consultas de datos | Límite de 20 consultas de datos por minuto y 500 por día (por usuario). El cambio de periodo de tiempo, agrupación, KPI, etc. se considera una nueva consulta. |
-| datos orgánicos | Incluidos |
+| Datos orgánicos | Incluidos |
 | Datos no orgánicos | Incluidos |
 | Actualización de los datos | <ul><li><Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#eod">Tiempo real</Anchor></li><li>Excepciones:<ul><li>Cohortes diarias:<ul><li>Las métricas de costo, ingresos por publicidad y desinstalaciones se actualizan diariamente.</li><li>Las desinstalaciones se calculan una vez al día mediante el reloj UTC.</li></ul></li><li>Cohortes semanales y mensuales:<ul><li>No hay datos en tiempo real disponibles. Los datos solo se mostrarán después de que se haya completado (es decir, al final de la semana o mes).<br />Sin embargo, se mostrarán datos en aquellos casos en que algunos datos de instalación se hayan completado, por ejemplo si algunos datos han finalizado (tiempo post-instalación) y otros aún no se han iniciado.</li></ul></li></ul></li></ul> |
-| Historial de datos | <ul><li>Cohorte diaria: 2 años</li><li>Cohortes semanales/mensuales: 3 años</li></ul> |
+| Datos históricos | <ul><li>Cohortes diarias: 2 años</li><li>Cohortes semanales/mensuales: 3 años</li></ul> |
 | Geografía | <ul><li>Disponible</li><li>Cuando se desconoce la geolocalización (N/A), los datos de ingresos por publicidad no se muestran al agrupar por geolocalización.</li></ul> |
 | Recuento de sesiones | El recuento de sesiones para el día 0 en la vista de retargeting podría ser inferior al recuento de usuarios.<br />Hay algunas razones por las que esto puede suceder. Las más comunes son:<ul><li>La sesión de re-engagement ya se atribuyó antes de registrar el re-engagement. En este caso, no se atribuirá a la sesión de retargeting.</li><li>Filtrado por otros ajustes como el **Tiempo mínimo entre sesiones**. En este caso, se registra el re-engagement. Sin embargo, las sesiones se filtran y no se registran.</li></ul> |
 | Datos unificados y de retargeting | Los datos mensuales de la sesión solo están disponibles a partir del 1 de septiembre de 2021. |
-| Ingresos por anuncios | <ul><li>No disponible al visualizar cohortes con granularidad horaria.</li><li>Puede haber discrepancias entre los importes de los ingresos por publicidad que se muestran en los paneles control de Cohorte y General. Esto ocurre cuando las redes reportan los ingresos en UTC y las aplicaciones tienen una configuración de zona horaria diferente.</li><li>Para los eventos af\_ad\_revenue, la métrica de usuarios únicos no está disponible cuando el tipo de agregación es:<ul><li>"Acumulativa".</li><li>"En el día" para fechas entre el 5 de octubre de 2022 y el 16 de febrero de 2023.</li></ul></li></ul> |
+| Ingresos publicitarios | <ul><li>No disponible al visualizar cohortes con granularidad horaria.</li><li>Puede haber discrepancias entre los importes de los ingresos por publicidad que se muestran en los paneles control de Cohorte y General. Esto ocurre cuando las redes reportan los ingresos en UTC y las aplicaciones tienen una configuración de zona horaria diferente.</li><li>Para los eventos af\_ad\_revenue, la métrica de usuarios únicos no está disponible cuando el tipo de agregación es:<ul><li>"Acumulativa".</li><li>"On day" para fechas entre el 5 de octubre de 2022 y el 16 de febrero de 2023.</li></ul></li></ul> |
 | Granularidad de semana y mes | <ul><li>La granularidad de semana y mes solo está disponible en el panel de control de la cohorte.</li><li>Las métricas de **usuarios únicos** y **tasa de conversión** no están disponibles si los datos incluyen instalaciones anteriores a noviembre de 2022.</li><li>Los datos históricos solo están disponibles a partir del año 2021 y en adelante.</li><li>Días posteriores a la instalación: Para cohortes que incluyen instalaciones de enero de 2021 a diciembre de 2022, el tiempo posterior a la instalación está limitado a un año (lo que significa 52 semanas o 12 meses). Para cohortes que incluyen instalaciones posteriores, los datos posteriores a la instalación están disponibles por hasta 3 años (lo que significa 156 semanas o 36 meses).</li></ul> |
-| Periodo de cohorte | <ul><li>El día de conversión se denomina día 0 posterior a la conversión. El siguiente como día 1 posterior a la conversión y así sucesivamente.</li><li>En AppsFlyer un período de cohorte no toma en cuenta la marca de tiempo de instalación específica. Más bien, las horas de cohorte se redondean a la hora más cercana, y los días, semanas y meses de cohorte se basan en el día, semana o mes calendario. Esto puede causar discrepancias al comparar los datos de cohortes de AppsFlyer con los datos de cohorte de otras redes, donde todos los períodos de cohorte están determinados por la marca de tiempo de instalación específica (es decir, una hora es 60 minutos después de la instalación, un día es el período post-instalación de 24 horas después de la marca de tiempo de instalación, etc.).</li><li>La consulta del periodo máximo de cohorte (intervalo de tiempo) es de 60 días para granularidad diaria, 60 horas para la horaria, 12 meses para la mensual y 26 semanas para la semanal.</li></ul> |
+| Periodo de cohorte | <ul><li>El día de conversión se denomina día 0 posterior a la conversión. El siguiente periodo posterior a la conversión se denomina 1 (Hora 1, Día 1, Semana 1 o Mes 1), y así sucesivamente.</li><li>En AppsFlyer un período de cohorte no toma en cuenta la marca de tiempo de instalación específica. Más bien, las horas de cohorte se redondean a la hora más cercana, y los días, semanas y meses de cohorte se basan en el día, semana o mes calendario. Esto puede causar discrepancias al comparar los datos de cohortes de AppsFlyer con los datos de cohorte de otras redes, donde todos los períodos de cohorte están determinados por la marca de tiempo de instalación específica (es decir, una hora es 60 minutos después de la instalación, un día es el período post-instalación de 24 horas después de la marca de tiempo de instalación, etc.).</li><li>La consulta del periodo máximo de cohorte (intervalo de tiempo) es de 60 días para granularidad diaria, 60 horas para la horaria, 12 meses para la mensual y 26 semanas para la semanal.</li></ul> |
 | "event\_name" | Recomendación: Elige nombres descriptivos para tus eventos in-app, no simplemente «Revenue». Un evento in-app llamado «Revenue» a veces puede generar confusión e interferir con otras métricas de ingresos. |
-| Calificación | Al filtrar por campañas, puedes seleccionar hasta 100 valores. |
+| Filtros | Al filtrar por campañas, puedes seleccionar hasta 100 valores. |
 | Datos parciales | Los datos parciales solo están disponibles para marcos de tiempo diarios; no para marcos horarios, semanales ni mensuales. |
-| KPIdays.jpg | Los 1.000 principales eventos in-app (por recuento de eventos) se muestran en orden alfabético en el menú desplegable de la configuración del análisis de cohorte. |
+| Eventos | Los 1.000 principales eventos in-app (por recuento de eventos) se muestran en orden alfabético en el menú desplegable de la configuración del análisis de cohorte. |
 
 </Accordion>
 
-<div data-zendesk-anchors="cohort-dashboard=panel-de-control-de-cohorte-y-retenci%C3%B3n 01H7T5AGP75A36TVWSM7H81E8P=panel-de-control-de-cohorte-y-retenci%C3%B3n 01H7T5AGP7SGPZNK8VTDYBTY2B=consejo using-cohort=uso-de-la-cohorte 01H7T5AGP7XDKN85TR0J4V8TP3=uso-de-la-cohorte 01H7T5AGP7FDZNVM9PDBQJPMA0=setting-up-an-analysis using-my-reports%E2%80%94save-and-select-reports=using-my-reports-save-and-select-reports 01H7T5AGP8KRZ9207DCYGRGGC0=using-my-reports-save-and-select-reports 01H7T5AGP84HVD2BQ9Z8S13D5K=export-the-cohort-to-a-csv-file cohort-concepts=principios-de-la-cohorte 01H8K817ZPJTRBP1KK90FVV57T=principios-de-la-cohorte 01H8K817ZPZTG476KZ83F6Z460=cohort-periods h_01JJH967X8P2NF3AFBSNMBD7B4=view-types 01H8K817ZPBVTGT5R18XGQHYT2=trend-types user-lifetime-performance=usuarios-4 01H8VNMYN0149T418BXM8RGBN9=usuarios-4 kpi-by-attribution-time=kpi-por-momento-de-atribuci%C3%B3n 01H8VNRGMWS8SSDM5KX08EDAS2=kpi-por-momento-de-atribuci%C3%B3n example-user-lifetime-performance-trend-vs-kpi-by-attribution-time-trend=no-est%C3%A1-disponible-para-la-tendencia-de-kpi-por-momento-de-atribuci%C3%B3n 01H8K98XE9T23QGB440GHRB8E8=no-est%C3%A1-disponible-para-la-tendencia-de-kpi-por-momento-de-atribuci%C3%B3n 01H7T5AGP8PN12P2C4RGGQ0R95=partial-data 01H7T5AGP8XNG1CW2FPJSEEJ45=list-of-dimensions-for-grouping-and-filtering time-in-the-case-of%0A%20%20%0A%20%20daily-granularity-is-the-date%0A%20%20hourly-granularity-is-the-hour-of-the-day%0A%20%20weekly-granularity-is-the-week-of-the-year%0A%20%20monthly-granularity-is-the-month-of-the-year=time-in-the-case-of-daily-granularity-is-the-date-hourly-granularity-is-the-hour-of-the-day-weekly-granularity-is-the-week-of-the-year-monthly-granularity-is-the-month-of-the-year 01H7T5AGP708H7JGTS1RJ07H27=metrics-available information=informaci%C3%B3n-adicional 01H7T5AGP8J9AQ1BREYZ0JWWZ4=informaci%C3%B3n-adicional 01H7T5AGP83FRX1H9WVMS485MT=cohort-for-agencies 01H7T5AGP8JF0EAX8WEFNSEKM9=use-cases revenue-sum-by-country=suma-de-ingresos-por-pa%C3%ADs 01H7T5AGP8R6913GPXWM6DGASF=suma-de-ingresos-por-pa%C3%ADs inapp-event-conversion=conversi%C3%B3n-de-eventos-in-app 01H7T5AGP80W5J1VEZ40MHGPPF=conversi%C3%B3n-de-eventos-in-app 01H7T5AGP85T7H25863GXJCVCW=faq 01H7T5AGP90NADB7YXTFEMTSAX=traits-and-limitations" />
+<div data-zendesk-anchors="cohort-dashboard=panel-de-control-de-cohorte-y-retenci%C3%B3n 01H7T5AGP75A36TVWSM7H81E8P=panel-de-control-de-cohorte-y-retenci%C3%B3n 01H7T5AGP7SGPZNK8VTDYBTY2B=consejo using-cohort=uso-de-la-cohorte 01H7T5AGP7XDKN85TR0J4V8TP3=uso-de-la-cohorte 01H7T5AGP7FDZNVM9PDBQJPMA0=setting-up-an-analysis using-my-reports%E2%80%94save-and-select-reports=using-my-reports-save-and-select-reports 01H7T5AGP8KRZ9207DCYGRGGC0=using-my-reports-save-and-select-reports 01H7T5AGP84HVD2BQ9Z8S13D5K=export-the-cohort-to-a-csv-file cohort-concepts=principios-de-la-cohorte 01H8K817ZPJTRBP1KK90FVV57T=principios-de-la-cohorte 01H8K817ZPZTG476KZ83F6Z460=cohort-periods h_01JJH967X8P2NF3AFBSNMBD7B4=view-types 01H8K817ZPBVTGT5R18XGQHYT2=trend-types user-lifetime-performance=tipo-de-tendencia-rendimiento-de-la-vida-%C3%BAtil-del-usuario 01H8VNMYN0149T418BXM8RGBN9=tipo-de-tendencia-rendimiento-de-la-vida-%C3%BAtil-del-usuario kpi-by-attribution-time=kpi-por-momento-de-atribuci%C3%B3n 01H8VNRGMWS8SSDM5KX08EDAS2=kpi-por-momento-de-atribuci%C3%B3n example-user-lifetime-performance-trend-vs-kpi-by-attribution-time-trend=no-est%C3%A1-disponible-para-la-tendencia-de-kpi-por-momento-de-atribuci%C3%B3n 01H8K98XE9T23QGB440GHRB8E8=no-est%C3%A1-disponible-para-la-tendencia-de-kpi-por-momento-de-atribuci%C3%B3n 01H7T5AGP8PN12P2C4RGGQ0R95=partial-data 01H7T5AGP8XNG1CW2FPJSEEJ45=list-of-dimensions-for-grouping-and-filtering time-in-the-case-of%0A%20%20%0A%20%20daily-granularity-is-the-date%0A%20%20hourly-granularity-is-the-hour-of-the-day%0A%20%20weekly-granularity-is-the-week-of-the-year%0A%20%20monthly-granularity-is-the-month-of-the-year=time-in-the-case-of-daily-granularity-is-the-date-hourly-granularity-is-the-hour-of-the-day-weekly-granularity-is-the-week-of-the-year-monthly-granularity-is-the-month-of-the-year 01H7T5AGP708H7JGTS1RJ07H27=metrics-available information=informaci%C3%B3n-adicional 01H7T5AGP8J9AQ1BREYZ0JWWZ4=informaci%C3%B3n-adicional 01H7T5AGP83FRX1H9WVMS485MT=cohort-for-agencies 01H7T5AGP8JF0EAX8WEFNSEKM9=use-cases revenue-sum-by-country=suma-de-ingresos-por-pa%C3%ADs 01H7T5AGP8R6913GPXWM6DGASF=suma-de-ingresos-por-pa%C3%ADs inapp-event-conversion=conversi%C3%B3n-de-eventos-in-app 01H7T5AGP80W5J1VEZ40MHGPPF=conversi%C3%B3n-de-eventos-in-app 01H7T5AGP85T7H25863GXJCVCW=faq 01H7T5AGP90NADB7YXTFEMTSAX=traits-and-limitations" />

@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-11-15T12:35:48Z'
-  edited_at: '2026-08-12T12:03:11Z'
+  edited_at: '2026-12-10T14:07:27Z'
   id: 217924503
   locale: es
   section: Windows platform
@@ -42,7 +42,7 @@ x-zendesk:
 4. Aparecerán tres opciones de prueba:
 
 * Instalación no orgánica
-* Eventos dentro de la aplicación
+* Eventos in-app
 * Enlaces profundos
 
 <Image align="center" alt="" src="https://files.readme.io/7b2af46dc66530db91c31466b08121673f067ea9188d5bbf7e5f4a4137cbc6e4-115011326025.png" />

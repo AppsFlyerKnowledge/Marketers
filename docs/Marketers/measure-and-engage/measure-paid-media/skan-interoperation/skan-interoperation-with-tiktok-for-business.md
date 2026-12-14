@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-03-14T12:05:58Z'
-  edited_at: '2026-08-12T12:21:06Z'
+  edited_at: '2026-12-10T14:23:02Z'
   id: 360018499098
   locale: es
   section: SKAN interoperation
@@ -27,7 +27,7 @@ x-zendesk:
 
 ## Interoperabilidad de SKAN: AppsFlyer &lt;-> TikTok
 
-Si trabajas con varios partners de ad networks, es mejor configurarlo en AppsFlyer. Al hacerlo, las métricas de rendimiento de SKAN, enriquecidas con otras métricas como el costo, están disponibles a través de la plataforma de AppsFlyer.
+Si trabajas con varios partners de ad networks, es mejor configurarlo en AppsFlyer. Al hacerlo, las métricas de rendimiento de SKAN, enriquecidas con otras métricas como costo, estarán disponibles a través de la plataforma de AppsFlyer.
 
 <div id="scope-of-skan-interoperability-with-tiktok" />
 
@@ -89,8 +89,8 @@ La interoperabilidad se logra a través de la configuración en los dashboards d
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Guía de soluciones SKAN de AppsFlyer</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Guía de la solución SKAN de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="skan-interoperability-appsflyer-tiktok=interoperabilidad-de-skan-appsflyer---tiktok h_01HDNYZ0CT1MGCRSSP3MXTJK5V=interoperabilidad-de-skan-appsflyer---tiktok scope-of-skan-interoperability-with-tiktok=alcance-de-la-interoperabilidad-de-skan-con-tiktok h_01HDNYZ0CT5NZHDHDBDSCFG911=alcance-de-la-interoperabilidad-de-skan-con-tiktok tiktok-for-business-guidance=orientaci%C3%B3n-de-tiktok-for-business 01HR1TPFCSXRGYC610AR7KMTS5=orientaci%C3%B3n-de-tiktok-for-business campaign-limits-for-dedicated-ios-14-campaigns=l%C3%ADmites-de-campa%C3%B1a-para-campa%C3%B1as-dedicadas-de-ios-14 h_01HDNYZ0CT7RNDAEWYKBHS6PET=l%C3%ADmites-de-campa%C3%B1a-para-campa%C3%B1as-dedicadas-de-ios-14 enabling-interoperation=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNYZ0CTJGY3GPC9F907NEPT=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNZ1BW5EBP0JCX84MTYPQ6K=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="skan-interoperability-appsflyer-tiktok=interoperabilidad-de-skan-appsflyer---tiktok h_01HDNYZ0CT1MGCRSSP3MXTJK5V=interoperabilidad-de-skan-appsflyer---tiktok scope-of-skan-interoperability-with-tiktok=alcance-de-la-interoperabilidad-de-skan-con-tiktok h_01HDNYZ0CT5NZHDHDBDSCFG911=alcance-de-la-interoperabilidad-de-skan-con-tiktok tiktok-for-business-guidance=orientaci%C3%B3n-de-tiktok-for-business 01HR1TPFCSXRGYC610AR7KMTS5=orientaci%C3%B3n-de-tiktok-for-business campaign-limits-for-dedicated-ios-14-campaigns=l%C3%ADmites-de-campa%C3%B1a-para-campa%C3%B1as-dedicadas-de-ios-14 h_01HDNYZ0CT7RNDAEWYKBHS6PET=l%C3%ADmites-de-campa%C3%B1a-para-campa%C3%B1as-dedicadas-de-ios-14 enabling-interoperation=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNYZ0CTJGY3GPC9F907NEPT=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNZ1BW5EBP0JCX84MTYPQ6K=ver-tambi%C3%A9n" />

@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-09-16T13:14:19Z'
-  edited_at: '2026-08-22T00:33:36Z'
+  edited_at: '2026-12-10T14:26:26Z'
   id: 360002522337
   locale: es
   section: Email service providers
@@ -183,7 +183,7 @@ El SDK necesita resolver el OneLink detrás del dominio de clic para obtener los
 Para resolver dominios de clic:
 
 1. Asegúrate de que la versión de tu SDK sea al menos 4.9.0.
-2. Enumera los dominios de clic en la propiedad del SDK `resolveDeepLinkURLs`. Esta propiedad debe configurarse antes de la inicialización del SDK. Para obtener más información, consulta la documentación del SDK <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide#resolve-wrapped-deep-link-urls">aquí</Anchor>.  
+2. Enumera los dominios de clic en la propiedad del SDK `resolveDeepLinkURLs`. Esta propiedad debe establecerse antes de la inicialización del SDK. Para obtener más información, consulta la documentación del SDK <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide#resolve-wrapped-deep-link-urls">aquí</Anchor>.  
 
    ```java
    AppsFlyerLib.getInstance().setResolveDeepLinkURLs("clickdomain.com", "myclickdomain.com", "anotherclickdomain.com");
@@ -200,7 +200,7 @@ El SDK necesita resolver el OneLink detrás del dominio de clic para obtener los
 Para resolver dominios de clic:
 
 1. Asegúrate de que la versión de tu SDK sea al menos 4.9.0.
-2. Enumera los dominios de clic en la propiedad del SDK `resolveDeepLinkURLs`. Esta propiedad debe configurarse antes de la inicialización del SDK. Para obtener más información, consulta la documentación del SDK <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide#resolve-wrapped-deep-link-urls">aquí</Anchor>.  
+2. Enumera los dominios de clic en la propiedad del SDK `resolveDeepLinkURLs`. Esta propiedad debe establecerse antes de la inicialización del SDK. Para obtener más información, consulta la documentación del SDK <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide#resolve-wrapped-deep-link-urls">aquí</Anchor>.  
 
    <Tabs>
    <Tab title="Objective-C">

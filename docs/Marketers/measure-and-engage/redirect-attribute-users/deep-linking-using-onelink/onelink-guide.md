@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2017-10-19T08:53:16Z'
-  edited_at: '2026-08-12T12:24:09Z'
+  edited_at: '2026-12-10T14:25:59Z'
   id: 115005248543
   locale: es
   section: Deep linking using OneLink
@@ -37,7 +37,7 @@ El paquete de experiencia del cliente y deep linking de AppsFlyer impulsado por 
 * Interactuar con tus clientes en distintos puntos de contacto online y offline.
 * Aumentar las conversiones proporcionando a los usuarios las mejores experiencias contextuales desde cualquier punto de contacto; desde el clic hasta la instalación de la aplicación.
 * Obtener una atribución y mediciones precisas con respecto a los resultados de tu campaña.
-* Enviar nuevos usuarios sin tu aplicación a la tienda de aplicaciones o URL web correcta, independientemente del dispositivo, sistema operativo, canal o plataforma.
+* Enviar a los nuevos usuarios sin tu aplicación a la tienda de aplicaciones o a la URL web correctas, independientemente del dispositivo, sistema operativo, canal o plataforma.
 * Enviar a los usuarios existentes con tu aplicación instalada directamente a la aplicación (usando enlaces de aplicaciones, enlaces universales y esquemas URI).
 * Enlazar a los usuarios a páginas o experiencias específicas in-app.
 
@@ -72,7 +72,7 @@ Para proporcionar a tus usuarios la experiencia de cliente deseada desde el enla
     * Si estos no están definidos, los usuarios tendrán la misma configuración predeterminada que los nuevos usuarios sin tu aplicación instalada (URL web o tienda de aplicaciones).
 
     **Nota**: Una plantilla de OneLink no es un enlace donde se puede hacer clic; es la base para generar muchos enlaces personalizados. En función de la plantilla, puedes crear muchos enlaces personalizados de OneLink para que los usuarios hagan clic. Es raro necesitar más de una o dos plantillas de OneLink durante la vida útil de una aplicación (sin contar con las pruebas).
-* <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Crear un enlace OneLink</Anchor>. <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Creando un enlace OneLink</Anchor> Se trata del enlace clicable o del QR code escaneable que aparece en tus anuncios. Durante la configuración del enlace, puedes definir la experiencia del cliente deseada y agregar los parámetros deseados.
+* <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Crear un enlace OneLink</Anchor>. Se trata del enlace clicable o del QR code escaneable que aparece en tus anuncios. Durante la configuración del enlace, puedes definir la experiencia del cliente deseada y agregar los parámetros deseados.
 
 La siguiente tabla describe los detalles de las tareas del marketer y del desarrollador y proporciona enlaces a sus recursos.
 

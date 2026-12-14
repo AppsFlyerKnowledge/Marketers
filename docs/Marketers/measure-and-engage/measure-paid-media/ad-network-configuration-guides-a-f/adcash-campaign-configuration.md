@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-11-06T08:15:21Z'
-  edited_at: '2026-08-12T12:12:30Z'
+  edited_at: '2026-12-10T14:16:11Z'
   id: 216519003
   locale: es
   section: Ad network configuration guides (A-F)
@@ -37,7 +37,7 @@ x-zendesk:
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Adcash incluye 3 pestañas activas: Integración, Enlace de atribución y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -83,7 +83,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a Adcash mediante post
 2. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 3. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Adcash.  <br />Obtén el ID de evento correspondiente de Adcash e introdúcelo en el campo de texto. |
@@ -101,7 +101,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -113,9 +113,9 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre de anuncio**: define nombres de anuncios para comparar diferentes creativos dentro de conjuntos de anuncios específicos de campañas específicas de Adcash.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio**: configura el parámetro de ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de datos sin procesar, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de atribución de AppsFlyer**</Anchor>.
@@ -124,13 +124,13 @@ Agrega cualquier otro parámetro al enlace de atribución simplemente escribién
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Adcash.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -180,4 +180,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-adcash=configuraci%C3%B3n-de-adcash h_01HJR5XJE7Q9RNPPF86QX7RBZM=configuraci%C3%B3n-de-adcash h_01HJR5XJE7T4ECXFCG58T9Q856=consejo h_01HJR5XJE7AR07Y75GBM6JRXBT=integration-tab activate-partner=activar-socio h_01HJR5XJE7AHST79EBMKXQ2B62=activar-socio general-settings=configuraci%C3%B3n-general h_01HJR5XJE7ZCWWKD8PE6192JXF=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJR5XJE76R9VRV34QFMAEVCB=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJR5XJE7VZ1KC0MJJMWC87S2=configuraci%C3%B3n-de-eventos-in-app h_01HJR5XJE7HGJ190GEEYCF61YQ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJR5XJE74T0HF0KVQNF6D3NR=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJR5XJE72JNRGC4SHV32CYM1=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJR5XJE8J29TB6GQMEKYHCPF=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJR5XJE88YGHBF3FC73EMTEB=cost-tab h_01HJR5XJE8R0BP3EVJ50W9MV1Y=ad-revenue-tab h_01HJR5XJE8ZQ6X5KYYWGGM8VKH=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJR5XJE8B4W3E3SAT89YQVR3=permisos-de-ad-network" />
+<div data-zendesk-anchors="setting-up-adcash=configuraci%C3%B3n-de-adcash h_01HJR5XJE7Q9RNPPF86QX7RBZM=configuraci%C3%B3n-de-adcash h_01HJR5XJE7T4ECXFCG58T9Q856=consejo h_01HJR5XJE7AR07Y75GBM6JRXBT=integration-tab activate-partner=activar-socio h_01HJR5XJE7AHST79EBMKXQ2B62=activar-socio general-settings=configuraci%C3%B3n-general h_01HJR5XJE7ZCWWKD8PE6192JXF=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJR5XJE76R9VRV34QFMAEVCB=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJR5XJE7VZ1KC0MJJMWC87S2=configuraci%C3%B3n-de-eventos-in-app h_01HJR5XJE7HGJ190GEEYCF61YQ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJR5XJE74T0HF0KVQNF6D3NR=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJR5XJE72JNRGC4SHV32CYM1=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJR5XJE8J29TB6GQMEKYHCPF=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJR5XJE88YGHBF3FC73EMTEB=cost-tab h_01HJR5XJE8R0BP3EVJ50W9MV1Y=ad-revenue-tab h_01HJR5XJE8ZQ6X5KYYWGGM8VKH=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJR5XJE8B4W3E3SAT89YQVR3=permisos-de-ad-network" />

@@ -19,7 +19,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2019-01-01T10:12:13Z'
-  edited_at: '2026-09-01T00:09:04Z'
+  edited_at: '2026-12-10T14:01:34Z'
   id: 360000732237
   locale: es
   section: Attribution concepts
@@ -44,7 +44,7 @@ También, **Administrador**
 
 <div id="ad" />
 
-#### Anuncio
+#### Versión
 
 AppsFlyer registra el nombre de una creatividad utilizada para promocionar un producto, marca o servicio.
 
@@ -69,13 +69,13 @@ Contiene uno o más anuncios que comparten objetivos similares (como diferentes 
 
 <div id="ad-network" />
 
-#### Red de publicidad
+#### Red publicitaria
 
 (EN: Ad network) Reúne aplicaciones y sitios web como fuentes de medios de tráfico para los marketers. Las ad networks agregan el espacio publicitario del publisher y lo combinan con la demanda del marketer. <Anchor target="_blank" href="/partners/es/docs/ad-network-onboarding">[Artículo]</Anchor>
 
 <div id="ad-revenue" />
 
-#### Ingresos por anuncios
+#### Ingresos publicitarios
 
 Los ingresos por publicidad son el dinero que las aplicaciones generan a partir de la publicidad in-app. Usa los datos de ingresos por publicidad en AppsFlyer para ver automáticamente el ROI de los usuarios de diferentes fuentes de medios. <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution">[Artículo]</Anchor>
 
@@ -122,7 +122,7 @@ También, **Propietario de la cuenta**
 
 <div id="advertiser" />
 
-#### AppsFlyer
+#### Anunciante
 
 Relacionado con **Marketer** y **propietario de la app**  
  Es propietario de una app o un sitio web y la promociona/comercializa a través de varios canales para aumentar las conversiones.
@@ -192,7 +192,7 @@ Cuando un usuario hace clic en un Android App Link, el sistema operativo Android
 
 <div id="android-id" />
 
-#### ID de Android
+#### ID de aplicación
 
 (EN: Android ID) ID de dispositivo que no se puede restablecer y que se encuentra en dispositivos Android con Google Play Services.   
 Antes de Android 10: si el GAID no está disponible, este ID se puede usar con fines de atribución.   
@@ -206,7 +206,7 @@ Consulta <Anchor target="_blank" href="https://www.google.com/url?q=https://deve
 
 <div id="api-call" />
 
-#### Llamada de API
+#### Llamada a la API
 
 (EN: API call) Un proceso que tiene lugar cuando envías una solicitud. La solicitud se transfiere, se procesa y se devuelven comentarios.
 
@@ -230,7 +230,7 @@ iOS app ID = ID + ID de App Store de 9/10 dígitos, como ***id123456789***
 
 <div id="app-owner" />
 
-#### Propietario de aplicación
+#### Propietario de la aplicación
 
 Relacionado con, **Anunciante** y **Marketer**  
  Es el propietario de una App y la anuncia/comercializa en varias plataformas para aumentar la base de usuarios.
@@ -247,7 +247,7 @@ En los artículos de la base de conocimiento de AppsFlyer, se refiere a la plata
 
 <div id="appsflyer-id" />
 
-#### ID de AppsFlyer
+#### ID de aplicación
 
 (EN: AppsFlyer ID) Identificador único de la aplicación generado por AppsFlyer en la instalación. Se genera un ID nuevo si se elimina una aplicación y luego se vuelve a instalar. El ID aparece en todos los eventos atribuidos por AppsFlyer.
 
@@ -278,7 +278,7 @@ En los artículos de la base de conocimiento de AppsFlyer, se refiere a la plata
 
 <div id="assisted-installs" />
 
-#### Instalaciones asistidas
+#### Atribución de reinstalación en el mismo dispositivo.
 
 También, **Atribución multi-touch**  
  engagement, a través de fuentes de medios, que contribuyen al último engagement atribuido antes de una instalación. <Anchor target="_blank" href="/marketers/es/docs/measure-assisted-installs">[Artículo]</Anchor>
@@ -337,7 +337,7 @@ Versión más corta de una URL que se basa en un nombre de marca o un término r
 
 <div id="bundle-id" />
 
-#### ID de paquete
+#### ID del paquete
 
 (EN: Bundle ID) Identificador único que Apple usa para identificar aplicaciones individuales. Se puede registrar, modificar y eliminar.    
  *Ejemplo:* no se puede enviar una aplicación a iTunes antes de que se le haya asignado un Bundle ID.
@@ -372,7 +372,7 @@ Versión más corta de una URL que se basa en un nombre de marca o un término r
 
 <div id="channel" />
 
-#### Canal
+#### Ejemplo
 
 Segmentación del tráfico dentro de las fuentes de medios, en particular Google Ads y anuncios de Meta.  
  *Ejemplos:* YouTube para Google, Instagram para anuncios de Meta
@@ -450,7 +450,7 @@ Secuencia de eventos de conversión, desde ver un anuncio hasta realizar una acc
 
 <div id="conversion-rate" />
 
-#### tasa de conversión
+#### Tasa de conversión
 
 Porcentaje de usuarios que avanzan a lo largo de la cadena de conversión, de un paso a otro. <Anchor target="_blank" href="/marketers/es/docs/about-conversion-rates">[Artículo]</Anchor>
 
@@ -500,7 +500,7 @@ También, **cookie web**, **cookie de Internet**,\n o **cookie del navegador**
 
 <div id="creative" />
 
-#### Creatividad
+#### Creativo
 
 (EN: Creative) El concepto, diseño y material gráfico que se emplean en un anuncio determinado. En la página **Banners inteligentes**, los marketers establecen imágenes de banners, textos y botones para la creatividad de cada banner, sin necesidad de un desarrollador web. <Anchor target="_blank" href="/marketers/es/docs/smart-banners-mobile-web-to-app-for-marketers">[Artículo]</Anchor>
 
@@ -581,7 +581,7 @@ Función de AppsFlyer para la entrega de raw data a un bucket de AWS (repositori
 
 <div id="daumau-rate" />
 
-#### Tasa de DAU/MAU
+#### Tasa DAU/MAU
 
 (EN: DAU/MAU rate) Mide la adherencia de tu producto. Por ejemplo, cuántos usuarios visitan o interactúan con un producto o servicio durante un intervalo determinado.
 
@@ -611,7 +611,7 @@ Identificador único y token de autenticación utilizados para configurar un SDK
 
 <div id="device-id" />
 
-#### ID de dispositivos
+#### Identificador de dispositivo
 
 Identificador único en forma de IDFA, GAID, y OAID restablecibles por el usuario, o IMEI y SSAID no restablecibles. AppsFlyer puede usar este ID para fines de atribución de dispositivos.
 
@@ -759,7 +759,7 @@ Nombre general de los métodos del SDK que, tras la instalación, obtienen datos
 
 <div id="geo" />
 
-#### Geolocalización
+#### Geografía
 
 También, **País**  
  *Ejemplo:* En el Dashboard general, usa el filtro de geolocalización para ver datos específicos del país.
@@ -807,7 +807,7 @@ También, **País**
 
 <div id="install" />
 
-#### Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+#### Instalación
 
 (EN: Install) En AppsFlyer, una instalación queda registrada cuando un usuario descarga, instala e inicia una aplicación móvil.
 
@@ -820,7 +820,7 @@ Clase de fraude móvil que utiliza malware móvil para robar la atribución de i
 
 <div id="install-referrer" />
 
-#### Referente de instalación
+#### Referencia de instalación
 
 Método de atribución que usa un parámetro de referente de *Google Play*. <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#install-referrer-android-only">[Artículo]</Anchor>
 
@@ -840,7 +840,7 @@ Método de atribución que usa un parámetro de referente de *Google Play*. <An
 
 <Accordion title="K">
 
-Información del dispositivo
+Palabras clave
 
 (EN: Keywords) Se utilizan en publicidad en línea. Un marketer paga para que aparezca un anuncio cuando una persona usa una palabra o frase determinada en una búsqueda en Internet. Los datos de palabras clave están disponibles en AppsFlyer desde Google Ads, Apple Search Ads y búsquedas orgánicas. [Artículo]
 
@@ -910,9 +910,7 @@ Período máximo de tiempo, desde el engagement hasta la instalación, durante e
 
 (EN: Macros) Parámetros utilizados por partners en enlaces de atribución y postbacks. Las macros, cuando se colocan en un postback, se reemplazan automáticamente por datos relacionados con el usuario. <Anchor target="_blank" href="/partners/es/docs/postback-macros-for-ad-networks#macros-solo-para-eventos-in-app">[Artículo]</Anchor>
 
-<div id="marketer" />
-
-#### Comercializador
+#### Marketer
 
 Relacionado con **anunciante** y **propietario de la aplicación**  
  La persona que trabaja para el propietario de la aplicación, utiliza AppsFlyer y ejecuta campañas de marketing a través de varios canales para aumentar las conversiones.
@@ -1098,7 +1096,7 @@ Notificación de instalación o evento in-app enviada desde un anunciante a un p
 
 <div id="probabilistic-modeling" />
 
-#### Modelado probabilístico
+#### El modelado probabilístico click-through siempre está activado.
 
 Método de atribución estadística para medios propios que aprovecha el aprendizaje automático para estimar el rendimiento de la campaña.
 
@@ -1120,7 +1118,7 @@ En AppsFlyer, una fuente de medios, un sitio o una aplicación que vende espacio
 
 <div id="pull-api" />
 
-#### API pull
+#### API Pull
 
 (EN: Pull API) API basada en URL que obtiene datos agregados y raw data de AppsFlyer. <Anchor target="_blank" href="/marketers/es/docs/pull-api-aggregate-data">[Artículo]</Anchor>
 
@@ -1144,13 +1142,15 @@ Código de barras bidimensional que puede escanearse y convertirse en un enlace.
 
 <Accordion title="R">
 
-#### Raw Data
+<div id="raw-data" />
+
+#### Datos sin procesar
 
 (EN: Raw data) Datos a nivel del usuario proporcionados por AppsFlyer que describen eventos específicos como instalaciones, compras, visitas al sitio web y postbacks a partners. <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">[Artículo]</Anchor>
 
 <div id="re-attribution" />
 
-#### Reatribución
+#### Re-atribución
 
 (EN: Re-attribution) Antiguo usuario de la aplicación vuelve a instalar la aplicación después de participar en una campaña de retargeting (para esta misma aplicación). <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">[Artículo]</Anchor>
 
@@ -1230,9 +1230,7 @@ Incluye funciones avanzadas que animan a la audiencia a interactuar e implicarse
  Métrica que mide el rendimiento de la campaña calculando los ingresos generados por unidad de gasto en anuncios.  
  *Fórmula:* Ingresos producidos por publicidad / Gasto de publicidad = Retorno del gasto de publicidad (ROAS).
 
-<div id="roi" />
-
-#### ROI (Retorno de la Inversión)
+#### ROI
 
 (EN: ROI) **Retorno de la inversión**Métrica disponible en el panel de control general de AppsFlyer y reportes agregados.  
  *Fórmula:* (Ingresos-costo) / Costo * 100 <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#cost-data-availability-and-reports">[Artículo]</Anchor>
@@ -1392,13 +1390,13 @@ Persona que descarga, instala e inicia una app usando su dispositivo móvil.
 
 <div id="user-acquisition" />
 
-#### La adquisición de usuarios
+#### Adquisición de usuarios
 
 (EN: User acquisition) Campañas publicitarias destinadas a conseguir usuarios nuevos.
 
 <div id="user-agent" />
 
-#### Agente de usuario
+#### Cadena
 
 Información técnica para dispositivos de usuario, como tipo de navegador, sistema operativo y versión de software. AppsFlyer lo utiliza para la atribución de modelos probabilísticos.
 
@@ -1466,4 +1464,4 @@ Partners integrados de AppsFlyer que se especializan en obtener tráfico de anun
 
 </Accordion>
 
-<div data-zendesk-anchors="account-owner=propietario-de-cuenta h_01HEN8SDX13CRX1MY8QCX8BX6W=propietario-de-cuenta ad=anuncio h_01HEN8SDX1S487D5W08WDYXRKV=anuncio ad-cost=costo-del-anuncio h_01HEN8SDX2ZPWN1RZW9NNAV96E=costo-del-anuncio ad-group=grupo-de-anuncios h_01HEN8SDX29BHHZ9GYRY9PEV8S=grupo-de-anuncios ad-hierarchy=jerarqu%C3%ADa-de-anuncios h_01HEN8SDX2B51PP9Y0M91YATSG=jerarqu%C3%ADa-de-anuncios ad-network=red-de-publicidad h_01HEN8SDX2JKZ1QC4W4355G7F5=red-de-publicidad ad-revenue=ingresos-por-anuncios h_01HEN8SDX2Q1JGRS23WVS8ACX4=ingresos-por-anuncios ad-set=conjunto-de-anuncios h_01HEN8SDX2K782M8N8XFYDEJWT=conjunto-de-anuncios ad-spend=gasto-publicitario h_01HEN8SDX2XF6S4RTPWQM0BV7D=gasto-publicitario ad-types=tipos-de-anuncios h_01HEN8SDX29QWRFAHJEM79H66E=tipos-de-anuncios adnetwork-integration=integraci%C3%B3n-con-redes-de-publicidad h_01HEN8SDX2CT683CHFSSC50PWS=integraci%C3%B3n-con-redes-de-publicidad admin=administrador h_01HEN8SDX20AFPW4XB8W5E13PS=administrador advanced-privacy=privacidad-avanzada h_01HEN8SDX2E8V28683JDKCRQ0Y=privacidad-avanzada advertiser=appsflyer h_01HEN8SDX2CS48EFE03K8S24YP=appsflyer advertising-id=id-de-publicidad h_01HEN8SDX2YADZ9DQYJQWVNAR6=id-de-publicidad h_01HEN8SDX2FSAK73W7WMR9Y1B1=adwords affiliate-networks=redes-de-afiliados h_01HEN8SDX23X5GP45FVAYYXF8K=redes-de-afiliados agency=agencia h_01HEN8SDX2GG35YXPMQECFC9MP=agencia aggregate-data=datos-agregados h_01HEN8SDX2GS79MYAB2CTPZDRF=datos-agregados aggregated-advancedprivacy=privacidad-avanzada-agregada h_01HEN8SDX228V0T803NT78YTAF=privacidad-avanzada-agregada allinstalls-network=redes-que-rastrean-todas-las-instalaciones h_01HEN8SDX269P5Z09NQ2QFWDAA=redes-que-rastrean-todas-las-instalaciones alllaunches-network=redes-que-rastrean-todos-los-inicios h_01HEN8SDX2MBW9XXKHTSXYH9C3=redes-que-rastrean-todos-los-inicios analytics-platform=plataforma-de-anal%C3%ADticas h_01HEN8SDX2QXNQEBPGX9XPJGPG=plataforma-de-anal%C3%ADticas android-app-link=enlace-de-aplicaci%C3%B3n-de-android h_01HEN8SDX2R9KGKX3F89WHEJGB=enlace-de-aplicaci%C3%B3n-de-android android-id=id-de-android h_01HEN8SDX202FR3ZGWTS7P8XKW=id-de-android h_01HEN8SDX253ZCWFE2YPD338SH=api api-call=llamada-de-api h_01HEN8SDX26FQJP40XTPX6K7CQ=llamada-de-api app-id-android-ios=id-de-aplicaci%C3%B3n-android-y-ios h_01HEN8SDX20Q00W2EJ97ANXBZ9=id-de-aplicaci%C3%B3n-android-y-ios app-launch=lanzamiento-de-la-aplicaci%C3%B3n h_01HEN8SDX22FS72WKQB9VCA149=lanzamiento-de-la-aplicaci%C3%B3n app-owner=propietario-de-aplicaci%C3%B3n h_01HEN8SDX26NBVDQTG6DTBK34H=propietario-de-aplicaci%C3%B3n appstore-analytics=anal%C3%ADticas-de-las-tiendas-de-aplicaciones h_01HEN8SDX2J6XHCR2VW4GTXA86=anal%C3%ADticas-de-las-tiendas-de-aplicaciones appsflyer=appsflyer-1 h_01HEN8SDX2RNJMDD8Y0HPTS60N=appsflyer-1 appsflyer-id=id-de-appsflyer h_01HEN8SDX2PJM4DWMX5FK9EXEA=id-de-appsflyer h_01HEN8SDX2HARPH83FDJ8RBCNN=arpdau arpu=opcional h_01HEN8SDX2V2D5HTGXKHEVN9ZH=opcional h_01HEN8SDX20PZNYV7VQ68AX7AK=arppu h_01HEN8SDX3VSGWREJFF29DSQSC=aso assisted-installs=instalaciones-asistidas h_01HEN8SDX3JDJPJHJ8983PR80Y=instalaciones-asistidas attribution=atribuci%C3%B3n h_01HEN8SDX34FCSPE0AJWPTHQSK=atribuci%C3%B3n attribution-link=enlace-de-atribuci%C3%B3n h_01HEN8SDX305EHK40YCHS9E5KV=enlace-de-atribuci%C3%B3n audiences=audiencias h_01HEN8SDX38MRMC184HQPM6C84=audiencias h_01HEN8SDX3ZNJGT3W69RM45FQA=banner bi-system=sistema-de-business-intelligence h_01HEN8SDX3GFHDQ77RFGHDKM8N=sistema-de-business-intelligence bid=oferta h_01HEN8SDX3J5NEBQHG73K5H5GK=oferta brand-bundle=paquete-de-marca h_01HEN8SDX45TRA9FXD3DA2Z3ZQ=paquete-de-marca branded-link=enlace-de-marca h_01HEN8SDX4S7NPDB9M8KT6TCAQ=enlace-de-marca bundle-id=id-de-paquete h_01HEN8SDX41RE0ECZ08D2QRVM7=id-de-paquete h_01HEN8SDX4Y2JKY2TMBF6JDPRZ=cac campaign=campa%C3%B1a h_01HEN8SDX49817AMNZNGZ75ZGF=campa%C3%B1a campaign-id=id-de-campa%C3%B1a h_01HEN8SDX4Q7YZR2FP12Y5ZDGD=id-de-campa%C3%B1a carrier=operador h_01HEN8SDX4BVYE29YRRY7991NG=operador channel=canal h_01HEN8SDX4XE2D4JNH4FHXWV49=canal churn=abandono h_01HEN8SDX4K32KABGYCXYFH1E6=abandono click=clic h_01HEN8SDX4DWGPF3XZFFDBE4MF=clic click-flooding=inundaci%C3%B3n-de-clics h_01HEN8SDX4JA1S2XB2GRC7WBWC=inundaci%C3%B3n-de-clics click-url=url-de-clic h_01HEN8SDX4M8EK5M0R436X0TCN=url-de-clic client=cliente h_01HEN8SDX431AYK22N120YGBNW=cliente h_01HEN8SDX49SCP4PAFA9K530JJ=coa cohort-analysis=an%C3%A1lisis-de-cohortes h_01HEN8SDX42HFKR2SG5W5T80VJ=an%C3%A1lisis-de-cohortes contributor=contribuyente h_01HEN8SDX4955H0NFN7VRFKGSH=contribuyente conversion=conversi%C3%B3n h_01HEN8SDX4PX3EZT0KYFMFZSRV=conversi%C3%B3n conversion-chain=cadena-de-conversi%C3%B3n h_01HEN8SDX4NVR5QR15V9VQP2F9=cadena-de-conversi%C3%B3n conversion-event=evento-de-conversi%C3%B3n h_01HEN8SDX4CG0Q88798ANFKJTF=evento-de-conversi%C3%B3n conversion-rate=tasa-de-conversi%C3%B3n h_01HEN8SDX4J7BADYKM6G8RPYRZ=tasa-de-conversi%C3%B3n conversion-types=tipos-de-conversi%C3%B3n h_01HEN8SDX4PVM1AM4BJ8PVC04F=tipos-de-conversi%C3%B3n h_01HEN8SDX4R2YJ9001EHHRJFSQ=cookies-http h_b6dda915-a18c-400e-9680-bfe6ee1b9618=cpa h_245fa59f-e321-4b19-b80a-32ab163f4127=cpc h_752531f0-7f67-434a-82a3-874c910bf441=cpi h_1204d4f6-f4d8-4f4e-bc71-8f044bd1432b=cpm h_01HEN8SDX40067S6P49GQBBFK6=cpv creative=creatividad h_01HEN8SDX4PDDMB9Y38J2KF87H=creatividad h_01HEN8SDX4PR5ZW8CYTBK4JJSJ=crm crosspromotion-attribution=atribuci%C3%B3n-de-promociones-cruzadas h_01HEN8SDX47P20MCDFQBG7KKM8=atribuci%C3%B3n-de-promociones-cruzadas h_01HEN8SDX4PHZRTGEJN28QK2H7=csm csv-file=archivo-csv h_01HEN8SDX4AY2QMDNZW1JN3WG5=archivo-csv h_01HEN8SDX4FG94VX8TF4T9ZKQV=cta h_01HEN8SDX4QCRC5HR1WWJ4ZYC3=cti h_01HEN8SDX41V4YRJKSA4PPXJT2=ctit h_01HEN8SDX4YRP2H443JN2TMMG1=ctr h_01HEN8SDX4XRGXFC2FCVR1K64B=ctv h_01HEN8SDX48RQZ74D3ASH6614T=cuid h_01HEN8SDX4W57D69HH4SNTPBVT=cv data-locker=casillero-de-datos h_01HEN8SDX40DKMPC96R8MR5PE0=casillero-de-datos h_01HEN8SDX534RQXZZCBESVKAX8=dau daumau-rate=tasa-de-daumau h_01HEN8SDX5XGZBETHQEWE500V7=tasa-de-daumau deeplinking=enlaces-profundos h_01HEN8SDX5TBHA338N2VM5FRNK=enlaces-profundos deferred-deeplinking=enlaces-profundos-diferidos h_01HEN8SDX5NRG7VGF0Q06PRAXH=enlaces-profundos-diferidos deprecation-notice=aviso-de-desuso h_01HEN8SDX51W1DQMRY1RDYME5F=aviso-de-desuso dev-key=clave-de-desarrollador h_01HEN8SDX5QYS7N33ZVCCJZ4XF=clave-de-desarrollador device-id=id-de-dispositivos h_01HEN8SDX5S9FNBPRDGG7WSS94=id-de-dispositivos direct-publisher=publisher-directo h_01HEN8SDX5DXH9D3GA21BE9CJ7=publisher-directo h_01HEN8SDX52V9PEGKFTB0BRHS1=dma domain=dominio h_01HEN8SDX5DKHSYZA5H5002AVD=dominio h_01HEN8SDX5PBRPCV9TH5TD9694=dsp dual-consent=doble-consentimiento h_01HEN8SDX55CKZH56BAKNEH1FY=doble-consentimiento earned=obtenido h_01HEN8SDX59WSESQH3KZAB07WH=obtenido ecpa=costo-efectivo-por-adquisici%C3%B3n-ecpa h_01HEN8SDX5EFS8BTBFYE9S05PK=costo-efectivo-por-adquisici%C3%B3n-ecpa h_01HEN8SDX55G2HG22966045JMM=ecpc ecpi=ipc-electr%C3%B3nico h_01HEN8SDX5WBCBHFPE551ZNZ3K=ipc-electr%C3%B3nico h_01HEN8SDX5JHVYGHRESRAD9FMG=ecpm engagement=participaci%C3%B3n h_01HEN8SDX5DGEVT9DX8BGE8G5Q=participaci%C3%B3n h_01HEN8SDX5PS54X45D228MKSJN=erpa h_01HEN8SDX549Q05QGBD2EDHYM0=esp event=evento h_01HEN8SDX5RHZ1RNS8NQ8N1ED6=evento event-counter=contador-de-eventos h_01HEN8SDX5B958HZ7JCQS2YSH7=contador-de-eventos event-cvr=cvr-de-eventos h_01HEN8SDX5EXJFKCVATQTQVS1V=cvr-de-eventos event-time=hora-del-evento h_01HEN8SDX5D8W372DY5GW47984=hora-del-evento fraud=fraude h_01HEN8SDX54MS58C47EG8MNM4W=fraude gaid=gna-company h_01HEN8SDX5XP88TXJ5XHFHZKT4=gna-company h_01HEN8SDX52X53R1B2Z3AETPHC=gcd geo=geolocalizaci%C3%B3n h_01HEN8SDX5WQ3FGZV03C7YZBF1=geolocalizaci%C3%B3n id-matching=emparejamiento-de-id h_01HEN8SDX5146H05V3TRCEC7C6=emparejamiento-de-id idfa=identificador-de-anunciante-idfa h_01HEN8SDX54A7DCJY6B9E4QH5C=identificador-de-anunciante-idfa h_01HEN8SDX54771KFHXCHAPGZF8=idfv h_01HEN8SDX5XRAN7XJMJVHBC1V5=imei impression=impresi%C3%B3n h_01HEN8SDX5CZAXW025YVV0G34S=impresi%C3%B3n inapp-events=eventos-in-app h_01HEN8SDX5Z6CV6AT4A4M8PJE5=eventos-in-app install=solo-disponible-en-reportes-avanzados h_01HEN8SDX5XVV3WYG56RNPRHJE=solo-disponible-en-reportes-avanzados install-hijacking=secuestro-de-instalaciones h_01HEN8SDX54XEEKRA0NVZCE2FX=secuestro-de-instalaciones install-referrer=referente-de-instalaci%C3%B3n h_01HEN8SDX51JXNARDV17VCS4RK=referente-de-instalaci%C3%B3n integrated-partner=partner-integrado h_01HEN8SDX5ZTQTQW88WDN59Y7X=partner-integrado integrated-partner-types=tipos-de-partners-integrados h_01HEN8SDX54RXCDDH7E9G38SGE=tipos-de-partners-integrados landing-page=p%C3%A1gina-de-destino h_01HEN8SDX6VCM4H2T5M0RAEX1P=p%C3%A1gina-de-destino lastclick-attributions=atribuciones-al-%C3%BAltimo-clic h_01HEN8SDX68HKMZ4KHA509BAWF=atribuciones-al-%C3%BAltimo-clic h_01HEN8SDX6382B9SH0D1EE0V0F=lat link-management=gesti%C3%B3n-de-enlaces h_01HEN8SDX648ARRJ94Y17MRKA0=gesti%C3%B3n-de-enlaces localization=localizaci%C3%B3n h_01HEN8SDX615FPYS8F251181KE=localizaci%C3%B3n lookback-window=ventana-retrospectiva h_01HEN8SDX6YCQJNFJTNFAAN3BE=ventana-retrospectiva loyal-user=usuario-fiel h_01HEN8SDX6F3JFJ72HARJNMFZR=usuario-fiel ltv=caracter%C3%ADstica h_01HEN8SDX63AWJM064929J05C6=caracter%C3%ADstica h_01HEN8SDX66X31YR1TTND9DFCS=macros marketer=comercializador h_01HEN8SDX6XH8HEE8VADNY46ZQ=comercializador marketing-automation=automatizaci%C3%B3n-de-marketing h_01HEN8SDX6E2422J2VWXJJTYWC=automatizaci%C3%B3n-de-marketing master-api=api-maestra h_01HEN8SDX61T183Z5HGRA1R5AM=api-maestra h_01HEN8SDX63DSDVBPKR9RRT9RM=mau media-source=fuente-de-medios h_01HEN8SDX6BHDD2FFYGR6K1FVY=fuente-de-medios mediation-network=plataforma-de-mediaci%C3%B3n h_01HEN8SDX6KBQX4FEVHWT7EG60=plataforma-de-mediaci%C3%B3n fmp=partners-de-gesti%C3%B3n-de-campa%C3%B1as-de-meta h_01HEN8SDX6HZKMXC87QX8MCJR6=partners-de-gesti%C3%B3n-de-campa%C3%B1as-de-meta mmp=mcp h_01HEN8SDX6AJDYPN0SHFFZTWED=mcp 01K07Q4NW3J45EHMS7B7P41AD5=mmp mobile-app=aplicaci%C3%B3n-m%C3%B3vil h_01HEN8SDX6SH76VX72F3ZV3JN0=aplicaci%C3%B3n-m%C3%B3vil monetization-network=attributed_touch-_time h_01HEN8SDX6A712J62ZHQV676D8=attributed_touch-_time multiplatform=multiplataforma h_01HEN8SDX6XEW6ZR5SHBBHJBKD=multiplataforma multitouch-attribution=atribuci%C3%B3n-multi-toque h_01HEN8SDX6Y6GEX191MYQB3HX1=atribuci%C3%B3n-multi-toque native-ad=anuncio-nativo h_01HEN8SDX6V5WJD0VQRFRQC855=anuncio-nativo native-app=aplicaci%C3%B3n-nativa h_01HEN8SDX65DRV75S0J6ZG0EBZ=aplicaci%C3%B3n-nativa h_01HEN8SDX6ZD002916GJNCDZD6=noi h_01HEN8SDX62YK0HCSKC9HB045Q=oaid onelink%E2%84%A2=onelink h_01HEN8SDX6A7T0G6RR499ABA8M=onelink onelink%E2%84%A2-id=id-de-onelink h_01HEN8SDX6XREN51ZDG2FRQVW9=id-de-onelink onelink%E2%84%A2-template=plantilla-de-onelink h_01HEN8SDX65TNGHEH6DVZ8Y5RM=plantilla-de-onelink organic-install=instalaci%C3%B3n-org%C3%A1nica h_01HEN8SDX6WF5NS11WTK2CPMXP=instalaci%C3%B3n-org%C3%A1nica h_01HEN8SDX6D90KJA2FGBX7P3J9=ott owned-media=medios-propios h_01HEN8SDX6CK2YY6TX7AFMD57D=medios-propios package-id=id-de-paquete-1 h_01HEN8SDX6EE40X59B2Z2HZBRT=id-de-paquete-1 paid=paga h_01HEN8SDX6KN197MMBWJG94C7J=paga h_01HEN8SDX6MS4VJFFWHJEDYXMN=pba pid=pid-no-integrados h_01HEN8SDX6A3N1A2EGBEGE1YN5=pid-no-integrados h_01HEN8SDX6ZXY44SY0Z2FGWZ4F=postback h_01HEN8SDX6EHRZ4EGT49ABF5QA=ppc probabilistic-modeling=modelado-probabil%C3%ADstico h_01HEN8SDX6534FRMZ4QVPAMMZK=modelado-probabil%C3%ADstico programmatic-advertising=publicidad-estructurada h_01HEN8SDX62CC461QBM4NAP6BB=publicidad-estructurada protect360=las-alertas-de-protect360-se-actualizan-a-la-hora-utc-diaria h_01HEN8SDX7FVTAQNC1H00E3HJ5=las-alertas-de-protect360-se-actualizan-a-la-hora-utc-diaria h_01HEN8SDX72FFBA6GB3QWQWYW8=publisher pull-api=api-pull h_01HEN8SDX720DXVKMN32TX0CWP=api-pull push-api=api-push h_01HEN8SDX7TZCBJYAQRCDJNH4X=api-push qr-code=c%C3%B3digo-qr h_01HEN8SDX7Y4WWA5X6WESAD8WT=c%C3%B3digo-qr h_01HEN8SDX7DT4SYE7038DWD8F6=raw-data reattribution=reatribuci%C3%B3n h_01HEN8SDX7B1KV0MJP7J69AKBZ=reatribuci%C3%B3n reattribution-window=ventana-de-reatribuci%C3%B3n h_01HEN8SDX7KZMED0GZ8KYSA0N8=ventana-de-reatribuci%C3%B3n h_01HEN8SDX77FRCVX6VT62TNBYG=reengagement registered-device=dispositivo-registrado h_01HEN8SDX7DCAHZAB7VC6E092K=dispositivo-registrado request=solicitud h_01HEN8SDX7Z51T0RCVQQJ48SXF=solicitud retargeting=reorientaci%C3%B3n h_01HEN8SDX79FQRPHMFDBEZ8FMX=reorientaci%C3%B3n retargeting-network=red-de-retargeting h_01HEN8SDX7YQ32DJR4W90DKCR4=red-de-retargeting retention-report=reporte-de-retenci%C3%B3n h_01HEN8SDX7BDSF0JZE0KYSPSSE=reporte-de-retenci%C3%B3n revenue=ingresos h_01HEN8SDX7EYBRAQZHYW2VHYK2=ingresos revenue-attribution=atribuci%C3%B3n-de-ingresos h_01HEN8SDX7FCP26JW3T1M8C0PJ=atribuci%C3%B3n-de-ingresos revenue-event=evento-generador-de-ingresos h_01HEN8SDX7QYH0ZMFYWMJ8XEPX=evento-generador-de-ingresos rich-media-ad=anuncio-enriquecido h_01HEN8SDX7FD7Y6ES4FQT23WPE=anuncio-enriquecido roas=roas-retorno-de-la-inversi%C3%B3n-publicitaria h_01HEN8SDX7CES5N0V552KGFH5W=roas-retorno-de-la-inversi%C3%B3n-publicitaria roi=roi-retorno-de-la-inversi%C3%B3n h_01HEN8SDX7HM0SF48X644DS3GB=roi-retorno-de-la-inversi%C3%B3n h_01HEN8SDX7FVGWHBSWM00723TH=san h_01HEN8SDX7TNCRH3GJ02JF88YB=sdk segmentation=segmentaci%C3%B3n h_01HEN8SDX7T1RY6Z4HAPMJYXA4=segmentaci%C3%B3n session=sesi%C3%B3n h_01HEN8SDX7NNPZ6HA562T7QGEJ=sesi%C3%B3n singleplatform=plataforma-%C3%BAnica h_01HEN8SDX7NVZQTZKEXY1Y9FNZ=plataforma-%C3%BAnica single-source-of-truth-ssot=%C3%BAnica-fuente-de-verdad-ssot h_01HEN8SDX7JGGCNSE6AKQSM227=%C3%BAnica-fuente-de-verdad-ssot h_01HEN8SDX7MKB1BV2WAWNDQGZM=skadnetwork skan=sk%C3%A1n h_01HEN8SDX7724Y7SXCQ8KRT0G0=sk%C3%A1n h_01HEN8SDX7SR4JH8TV6S6GRW9T=slug smart-banner=banner-inteligente h_01HEN8SDX7T8A5Z5RHXYPM7MNS=banner-inteligente srn=nombres-de-srn-reservados h_01HEN8SDX783XE97MJ3F99R956=nombres-de-srn-reservados h_01HEN8SDX73GSJ00WG3EXP5FMP=ssp subdomain=subdominio h_01HEN8SDX7BP8747RSWVWTG4E6=subdominio sunset-date=fecha-de-baja h_01HEN8SDX7V90JQ6A8NDNMXXFS=fecha-de-baja h_01HEN8SDX7DRVPG5GD3ADYS75G=targeting account-user=usuario-de-la-cuenta h_01HEN8SDX7Y9M1PYVQBQGZ4WP7=usuario-de-la-cuenta touch-time=tiempo-de-toque h_01HEN8SDX727346Z5E4Q13VTXA=tiempo-de-toque touch-type=tipo-de-toque h_01HEN8SDX77Q54AKBDX4CKGRFG=tipo-de-toque touchpoint=punto-de-contacto h_01HEN8SDX7Q7F3C3291KR4JNJJ=punto-de-contacto h_01HEN8SDX7P2CDZPDSHQSMCY6T=udid uninstall-measurement=medici%C3%B3n-de-desinstalaciones h_01HEN8SDX8J66DR158FQPYET27=medici%C3%B3n-de-desinstalaciones unique-user=usuario-%C3%BAnico h_01HEN8SDX8E816PCQX7D4SN1X6=usuario-%C3%BAnico universal-links=enlaces-universales h_01HEN8SDX8100A9JKAW8VNHFC4=enlaces-universales user=usuario h_01JQ6GFZQWFNEH39SFVQMM82Z3=usuario user-acquisition=la-adquisici%C3%B3n-de-usuarios h_01HEN8SDX8FVQVKT3HFH0J6WQW=la-adquisici%C3%B3n-de-usuarios user-agent=agente-de-usuario h_01HEN8SDX8995ZVWTMVWRM0B3S=agente-de-usuario user-invite-attribution=atribuci%C3%B3n-de-invitaciones-de-usuarios h_01HEN8SDX8GYFG1CSA6S7GAX1B=atribuci%C3%B3n-de-invitaciones-de-usuarios validation-rules=reglas-de-validaci%C3%B3n h_01HEN8SDX8ZFG16E6TY7KWHJSG=reglas-de-validaci%C3%B3n verticals=verticales h_01HEN8SDX8PGY44XZ80JM3GZ42=verticales video-ad=anuncio-de-video h_01HEN8SDX8H82QRWR81ECK27HC=anuncio-de-video visitor-website=visitante-sitio-web h_01HEN8SDX8GW7AC0V3APY9J0MX=visitante-sitio-web h_01HEN8SDX87ACVFRN8BA517GD9=vta web-app=aplicaci%C3%B3n-web h_01HEN8SDX8PZS5S4VN5QGQ9MC8=aplicaci%C3%B3n-web x-marketing-partners=partners-de-marketing-de-x h_01HFV2G10B63FN5CHWXA0C8MDH=partners-de-marketing-de-x" />
+<div data-zendesk-anchors="account-owner=propietario-de-cuenta h_01HEN8SDX13CRX1MY8QCX8BX6W=propietario-de-cuenta ad=versi%C3%B3n h_01HEN8SDX1S487D5W08WDYXRKV=versi%C3%B3n ad-cost=costo-del-anuncio h_01HEN8SDX2ZPWN1RZW9NNAV96E=costo-del-anuncio ad-group=grupo-de-anuncios h_01HEN8SDX29BHHZ9GYRY9PEV8S=grupo-de-anuncios ad-hierarchy=jerarqu%C3%ADa-de-anuncios h_01HEN8SDX2B51PP9Y0M91YATSG=jerarqu%C3%ADa-de-anuncios ad-network=red-publicitaria h_01HEN8SDX2JKZ1QC4W4355G7F5=red-publicitaria ad-revenue=ingresos-publicitarios h_01HEN8SDX2Q1JGRS23WVS8ACX4=ingresos-publicitarios ad-set=conjunto-de-anuncios h_01HEN8SDX2K782M8N8XFYDEJWT=conjunto-de-anuncios ad-spend=gasto-publicitario h_01HEN8SDX2XF6S4RTPWQM0BV7D=gasto-publicitario ad-types=tipos-de-anuncios h_01HEN8SDX29QWRFAHJEM79H66E=tipos-de-anuncios adnetwork-integration=integraci%C3%B3n-con-redes-de-publicidad h_01HEN8SDX2CT683CHFSSC50PWS=integraci%C3%B3n-con-redes-de-publicidad admin=administrador h_01HEN8SDX20AFPW4XB8W5E13PS=administrador advanced-privacy=privacidad-avanzada h_01HEN8SDX2E8V28683JDKCRQ0Y=privacidad-avanzada advertiser=anunciante h_01HEN8SDX2CS48EFE03K8S24YP=anunciante advertising-id=id-de-publicidad h_01HEN8SDX2YADZ9DQYJQWVNAR6=id-de-publicidad h_01HEN8SDX2FSAK73W7WMR9Y1B1=adwords affiliate-networks=redes-de-afiliados h_01HEN8SDX23X5GP45FVAYYXF8K=redes-de-afiliados agency=agencia h_01HEN8SDX2GG35YXPMQECFC9MP=agencia aggregate-data=datos-agregados h_01HEN8SDX2GS79MYAB2CTPZDRF=datos-agregados aggregated-advancedprivacy=privacidad-avanzada-agregada h_01HEN8SDX228V0T803NT78YTAF=privacidad-avanzada-agregada allinstalls-network=redes-que-rastrean-todas-las-instalaciones h_01HEN8SDX269P5Z09NQ2QFWDAA=redes-que-rastrean-todas-las-instalaciones alllaunches-network=redes-que-rastrean-todos-los-inicios h_01HEN8SDX2MBW9XXKHTSXYH9C3=redes-que-rastrean-todos-los-inicios analytics-platform=plataforma-de-anal%C3%ADticas h_01HEN8SDX2QXNQEBPGX9XPJGPG=plataforma-de-anal%C3%ADticas android-app-link=enlace-de-aplicaci%C3%B3n-de-android h_01HEN8SDX2R9KGKX3F89WHEJGB=enlace-de-aplicaci%C3%B3n-de-android android-id=id-de-aplicaci%C3%B3n h_01HEN8SDX202FR3ZGWTS7P8XKW=id-de-aplicaci%C3%B3n h_01HEN8SDX253ZCWFE2YPD338SH=api api-call=llamada-a-la-api h_01HEN8SDX26FQJP40XTPX6K7CQ=llamada-a-la-api app-id-android-ios=id-de-aplicaci%C3%B3n-android-y-ios h_01HEN8SDX20Q00W2EJ97ANXBZ9=id-de-aplicaci%C3%B3n-android-y-ios app-launch=lanzamiento-de-la-aplicaci%C3%B3n h_01HEN8SDX22FS72WKQB9VCA149=lanzamiento-de-la-aplicaci%C3%B3n app-owner=propietario-de-la-aplicaci%C3%B3n h_01HEN8SDX26NBVDQTG6DTBK34H=propietario-de-la-aplicaci%C3%B3n appstore-analytics=anal%C3%ADticas-de-las-tiendas-de-aplicaciones h_01HEN8SDX2J6XHCR2VW4GTXA86=anal%C3%ADticas-de-las-tiendas-de-aplicaciones h_01HEN8SDX2RNJMDD8Y0HPTS60N=appsflyer appsflyer-id=id-de-aplicaci%C3%B3n-1 h_01HEN8SDX2PJM4DWMX5FK9EXEA=id-de-aplicaci%C3%B3n-1 h_01HEN8SDX2HARPH83FDJ8RBCNN=arpdau arpu=opcional h_01HEN8SDX2V2D5HTGXKHEVN9ZH=opcional h_01HEN8SDX20PZNYV7VQ68AX7AK=arppu h_01HEN8SDX3VSGWREJFF29DSQSC=aso assisted-installs=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo h_01HEN8SDX3JDJPJHJ8983PR80Y=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo attribution=atribuci%C3%B3n h_01HEN8SDX34FCSPE0AJWPTHQSK=atribuci%C3%B3n attribution-link=enlace-de-atribuci%C3%B3n h_01HEN8SDX305EHK40YCHS9E5KV=enlace-de-atribuci%C3%B3n audiences=audiencias h_01HEN8SDX38MRMC184HQPM6C84=audiencias h_01HEN8SDX3ZNJGT3W69RM45FQA=banner bi-system=sistema-de-business-intelligence h_01HEN8SDX3GFHDQ77RFGHDKM8N=sistema-de-business-intelligence bid=oferta h_01HEN8SDX3J5NEBQHG73K5H5GK=oferta brand-bundle=paquete-de-marca h_01HEN8SDX45TRA9FXD3DA2Z3ZQ=paquete-de-marca branded-link=enlace-de-marca h_01HEN8SDX4S7NPDB9M8KT6TCAQ=enlace-de-marca bundle-id=id-del-paquete h_01HEN8SDX41RE0ECZ08D2QRVM7=id-del-paquete h_01HEN8SDX4Y2JKY2TMBF6JDPRZ=cac campaign=campa%C3%B1a h_01HEN8SDX49817AMNZNGZ75ZGF=campa%C3%B1a campaign-id=id-de-campa%C3%B1a h_01HEN8SDX4Q7YZR2FP12Y5ZDGD=id-de-campa%C3%B1a carrier=operador h_01HEN8SDX4BVYE29YRRY7991NG=operador channel=ejemplo h_01HEN8SDX4XE2D4JNH4FHXWV49=ejemplo churn=abandono h_01HEN8SDX4K32KABGYCXYFH1E6=abandono click=clic h_01HEN8SDX4DWGPF3XZFFDBE4MF=clic click-flooding=inundaci%C3%B3n-de-clics h_01HEN8SDX4JA1S2XB2GRC7WBWC=inundaci%C3%B3n-de-clics click-url=url-de-clic h_01HEN8SDX4M8EK5M0R436X0TCN=url-de-clic client=cliente h_01HEN8SDX431AYK22N120YGBNW=cliente h_01HEN8SDX49SCP4PAFA9K530JJ=coa cohort-analysis=an%C3%A1lisis-de-cohortes h_01HEN8SDX42HFKR2SG5W5T80VJ=an%C3%A1lisis-de-cohortes contributor=contribuyente h_01HEN8SDX4955H0NFN7VRFKGSH=contribuyente conversion=conversi%C3%B3n h_01HEN8SDX4PX3EZT0KYFMFZSRV=conversi%C3%B3n conversion-chain=cadena-de-conversi%C3%B3n h_01HEN8SDX4NVR5QR15V9VQP2F9=cadena-de-conversi%C3%B3n conversion-event=evento-de-conversi%C3%B3n h_01HEN8SDX4CG0Q88798ANFKJTF=evento-de-conversi%C3%B3n conversion-rate=tasa-de-conversi%C3%B3n h_01HEN8SDX4J7BADYKM6G8RPYRZ=tasa-de-conversi%C3%B3n conversion-types=tipos-de-conversi%C3%B3n h_01HEN8SDX4PVM1AM4BJ8PVC04F=tipos-de-conversi%C3%B3n h_01HEN8SDX4R2YJ9001EHHRJFSQ=cookies-http h_b6dda915-a18c-400e-9680-bfe6ee1b9618=cpa h_245fa59f-e321-4b19-b80a-32ab163f4127=cpc h_752531f0-7f67-434a-82a3-874c910bf441=cpi h_1204d4f6-f4d8-4f4e-bc71-8f044bd1432b=cpm h_01HEN8SDX40067S6P49GQBBFK6=cpv creative=creativo h_01HEN8SDX4PDDMB9Y38J2KF87H=creativo h_01HEN8SDX4PR5ZW8CYTBK4JJSJ=crm crosspromotion-attribution=atribuci%C3%B3n-de-promociones-cruzadas h_01HEN8SDX47P20MCDFQBG7KKM8=atribuci%C3%B3n-de-promociones-cruzadas h_01HEN8SDX4PHZRTGEJN28QK2H7=csm csv-file=archivo-csv h_01HEN8SDX4AY2QMDNZW1JN3WG5=archivo-csv h_01HEN8SDX4FG94VX8TF4T9ZKQV=cta h_01HEN8SDX4QCRC5HR1WWJ4ZYC3=cti h_01HEN8SDX41V4YRJKSA4PPXJT2=ctit h_01HEN8SDX4YRP2H443JN2TMMG1=ctr h_01HEN8SDX4XRGXFC2FCVR1K64B=ctv h_01HEN8SDX48RQZ74D3ASH6614T=cuid h_01HEN8SDX4W57D69HH4SNTPBVT=cv data-locker=casillero-de-datos h_01HEN8SDX40DKMPC96R8MR5PE0=casillero-de-datos h_01HEN8SDX534RQXZZCBESVKAX8=dau daumau-rate=tasa-daumau h_01HEN8SDX5XGZBETHQEWE500V7=tasa-daumau deeplinking=enlaces-profundos h_01HEN8SDX5TBHA338N2VM5FRNK=enlaces-profundos deferred-deeplinking=enlaces-profundos-diferidos h_01HEN8SDX5NRG7VGF0Q06PRAXH=enlaces-profundos-diferidos deprecation-notice=aviso-de-desuso h_01HEN8SDX51W1DQMRY1RDYME5F=aviso-de-desuso dev-key=clave-de-desarrollador h_01HEN8SDX5QYS7N33ZVCCJZ4XF=clave-de-desarrollador device-id=identificador-de-dispositivo h_01HEN8SDX5S9FNBPRDGG7WSS94=identificador-de-dispositivo direct-publisher=publisher-directo h_01HEN8SDX5DXH9D3GA21BE9CJ7=publisher-directo h_01HEN8SDX52V9PEGKFTB0BRHS1=dma domain=dominio h_01HEN8SDX5DKHSYZA5H5002AVD=dominio h_01HEN8SDX5PBRPCV9TH5TD9694=dsp dual-consent=doble-consentimiento h_01HEN8SDX55CKZH56BAKNEH1FY=doble-consentimiento earned=obtenido h_01HEN8SDX59WSESQH3KZAB07WH=obtenido ecpa=costo-efectivo-por-adquisici%C3%B3n-ecpa h_01HEN8SDX5EFS8BTBFYE9S05PK=costo-efectivo-por-adquisici%C3%B3n-ecpa h_01HEN8SDX55G2HG22966045JMM=ecpc ecpi=ipc-electr%C3%B3nico h_01HEN8SDX5WBCBHFPE551ZNZ3K=ipc-electr%C3%B3nico h_01HEN8SDX5JHVYGHRESRAD9FMG=ecpm engagement=participaci%C3%B3n h_01HEN8SDX5DGEVT9DX8BGE8G5Q=participaci%C3%B3n h_01HEN8SDX5PS54X45D228MKSJN=erpa h_01HEN8SDX549Q05QGBD2EDHYM0=esp event=evento h_01HEN8SDX5RHZ1RNS8NQ8N1ED6=evento event-counter=contador-de-eventos h_01HEN8SDX5B958HZ7JCQS2YSH7=contador-de-eventos event-cvr=cvr-de-eventos h_01HEN8SDX5EXJFKCVATQTQVS1V=cvr-de-eventos event-time=hora-del-evento h_01HEN8SDX5D8W372DY5GW47984=hora-del-evento fraud=fraude h_01HEN8SDX54MS58C47EG8MNM4W=fraude gaid=gna-company h_01HEN8SDX5XP88TXJ5XHFHZKT4=gna-company h_01HEN8SDX52X53R1B2Z3AETPHC=gcd geo=geograf%C3%ADa h_01HEN8SDX5WQ3FGZV03C7YZBF1=geograf%C3%ADa id-matching=emparejamiento-de-id h_01HEN8SDX5146H05V3TRCEC7C6=emparejamiento-de-id idfa=identificador-de-anunciante-idfa h_01HEN8SDX54A7DCJY6B9E4QH5C=identificador-de-anunciante-idfa h_01HEN8SDX54771KFHXCHAPGZF8=idfv h_01HEN8SDX5XRAN7XJMJVHBC1V5=imei impression=impresi%C3%B3n h_01HEN8SDX5CZAXW025YVV0G34S=impresi%C3%B3n inapp-events=eventos-in-app h_01HEN8SDX5Z6CV6AT4A4M8PJE5=eventos-in-app install=instalaci%C3%B3n h_01HEN8SDX5XVV3WYG56RNPRHJE=instalaci%C3%B3n install-hijacking=secuestro-de-instalaciones h_01HEN8SDX54XEEKRA0NVZCE2FX=secuestro-de-instalaciones install-referrer=referencia-de-instalaci%C3%B3n h_01HEN8SDX51JXNARDV17VCS4RK=referencia-de-instalaci%C3%B3n integrated-partner=partner-integrado h_01HEN8SDX5ZTQTQW88WDN59Y7X=partner-integrado integrated-partner-types=tipos-de-partners-integrados h_01HEN8SDX54RXCDDH7E9G38SGE=tipos-de-partners-integrados landing-page=p%C3%A1gina-de-destino h_01HEN8SDX6VCM4H2T5M0RAEX1P=p%C3%A1gina-de-destino lastclick-attributions=atribuciones-al-%C3%BAltimo-clic h_01HEN8SDX68HKMZ4KHA509BAWF=atribuciones-al-%C3%BAltimo-clic h_01HEN8SDX6382B9SH0D1EE0V0F=lat link-management=gesti%C3%B3n-de-enlaces h_01HEN8SDX648ARRJ94Y17MRKA0=gesti%C3%B3n-de-enlaces localization=localizaci%C3%B3n h_01HEN8SDX615FPYS8F251181KE=localizaci%C3%B3n lookback-window=ventana-retrospectiva h_01HEN8SDX6YCQJNFJTNFAAN3BE=ventana-retrospectiva loyal-user=usuario-fiel h_01HEN8SDX6F3JFJ72HARJNMFZR=usuario-fiel ltv=caracter%C3%ADstica h_01HEN8SDX63AWJM064929J05C6=caracter%C3%ADstica h_01HEN8SDX66X31YR1TTND9DFCS=macros h_01HEN8SDX6XH8HEE8VADNY46ZQ=marketer marketing-automation=automatizaci%C3%B3n-de-marketing h_01HEN8SDX6E2422J2VWXJJTYWC=automatizaci%C3%B3n-de-marketing master-api=api-maestra h_01HEN8SDX61T183Z5HGRA1R5AM=api-maestra h_01HEN8SDX63DSDVBPKR9RRT9RM=mau media-source=fuente-de-medios h_01HEN8SDX6BHDD2FFYGR6K1FVY=fuente-de-medios mediation-network=plataforma-de-mediaci%C3%B3n h_01HEN8SDX6KBQX4FEVHWT7EG60=plataforma-de-mediaci%C3%B3n fmp=partners-de-gesti%C3%B3n-de-campa%C3%B1as-de-meta h_01HEN8SDX6HZKMXC87QX8MCJR6=partners-de-gesti%C3%B3n-de-campa%C3%B1as-de-meta mmp=mcp h_01HEN8SDX6AJDYPN0SHFFZTWED=mcp 01K07Q4NW3J45EHMS7B7P41AD5=mmp mobile-app=aplicaci%C3%B3n-m%C3%B3vil h_01HEN8SDX6SH76VX72F3ZV3JN0=aplicaci%C3%B3n-m%C3%B3vil monetization-network=attributed_touch-_time h_01HEN8SDX6A712J62ZHQV676D8=attributed_touch-_time multiplatform=multiplataforma h_01HEN8SDX6XEW6ZR5SHBBHJBKD=multiplataforma multitouch-attribution=atribuci%C3%B3n-multi-toque h_01HEN8SDX6Y6GEX191MYQB3HX1=atribuci%C3%B3n-multi-toque native-ad=anuncio-nativo h_01HEN8SDX6V5WJD0VQRFRQC855=anuncio-nativo native-app=aplicaci%C3%B3n-nativa h_01HEN8SDX65DRV75S0J6ZG0EBZ=aplicaci%C3%B3n-nativa h_01HEN8SDX6ZD002916GJNCDZD6=noi h_01HEN8SDX62YK0HCSKC9HB045Q=oaid onelink%E2%84%A2=onelink h_01HEN8SDX6A7T0G6RR499ABA8M=onelink onelink%E2%84%A2-id=id-de-onelink h_01HEN8SDX6XREN51ZDG2FRQVW9=id-de-onelink onelink%E2%84%A2-template=plantilla-de-onelink h_01HEN8SDX65TNGHEH6DVZ8Y5RM=plantilla-de-onelink organic-install=instalaci%C3%B3n-org%C3%A1nica h_01HEN8SDX6WF5NS11WTK2CPMXP=instalaci%C3%B3n-org%C3%A1nica h_01HEN8SDX6D90KJA2FGBX7P3J9=ott owned-media=medios-propios h_01HEN8SDX6CK2YY6TX7AFMD57D=medios-propios package-id=id-de-paquete h_01HEN8SDX6EE40X59B2Z2HZBRT=id-de-paquete paid=paga h_01HEN8SDX6KN197MMBWJG94C7J=paga h_01HEN8SDX6MS4VJFFWHJEDYXMN=pba pid=pid-no-integrados h_01HEN8SDX6A3N1A2EGBEGE1YN5=pid-no-integrados h_01HEN8SDX6ZXY44SY0Z2FGWZ4F=postback h_01HEN8SDX6EHRZ4EGT49ABF5QA=ppc probabilistic-modeling=el-modelado-probabil%C3%ADstico-click-through-siempre-est%C3%A1-activado h_01HEN8SDX6534FRMZ4QVPAMMZK=el-modelado-probabil%C3%ADstico-click-through-siempre-est%C3%A1-activado programmatic-advertising=publicidad-estructurada h_01HEN8SDX62CC461QBM4NAP6BB=publicidad-estructurada protect360=las-alertas-de-protect360-se-actualizan-a-la-hora-utc-diaria h_01HEN8SDX7FVTAQNC1H00E3HJ5=las-alertas-de-protect360-se-actualizan-a-la-hora-utc-diaria h_01HEN8SDX72FFBA6GB3QWQWYW8=publisher pull-api=api-pull h_01HEN8SDX720DXVKMN32TX0CWP=api-pull push-api=api-push h_01HEN8SDX7TZCBJYAQRCDJNH4X=api-push qr-code=c%C3%B3digo-qr h_01HEN8SDX7Y4WWA5X6WESAD8WT=c%C3%B3digo-qr raw-data=datos-sin-procesar h_01HEN8SDX7DT4SYE7038DWD8F6=datos-sin-procesar reattribution=re-atribuci%C3%B3n h_01HEN8SDX7B1KV0MJP7J69AKBZ=re-atribuci%C3%B3n reattribution-window=ventana-de-reatribuci%C3%B3n h_01HEN8SDX7KZMED0GZ8KYSA0N8=ventana-de-reatribuci%C3%B3n h_01HEN8SDX77FRCVX6VT62TNBYG=reengagement registered-device=dispositivo-registrado h_01HEN8SDX7DCAHZAB7VC6E092K=dispositivo-registrado request=solicitud h_01HEN8SDX7Z51T0RCVQQJ48SXF=solicitud retargeting=reorientaci%C3%B3n h_01HEN8SDX79FQRPHMFDBEZ8FMX=reorientaci%C3%B3n retargeting-network=red-de-retargeting h_01HEN8SDX7YQ32DJR4W90DKCR4=red-de-retargeting retention-report=reporte-de-retenci%C3%B3n h_01HEN8SDX7BDSF0JZE0KYSPSSE=reporte-de-retenci%C3%B3n revenue=ingresos h_01HEN8SDX7EYBRAQZHYW2VHYK2=ingresos revenue-attribution=atribuci%C3%B3n-de-ingresos h_01HEN8SDX7FCP26JW3T1M8C0PJ=atribuci%C3%B3n-de-ingresos revenue-event=evento-generador-de-ingresos h_01HEN8SDX7QYH0ZMFYWMJ8XEPX=evento-generador-de-ingresos rich-media-ad=anuncio-enriquecido h_01HEN8SDX7FD7Y6ES4FQT23WPE=anuncio-enriquecido roas=roas-retorno-de-la-inversi%C3%B3n-publicitaria h_01HEN8SDX7CES5N0V552KGFH5W=roas-retorno-de-la-inversi%C3%B3n-publicitaria h_01HEN8SDX7HM0SF48X644DS3GB=roi h_01HEN8SDX7FVGWHBSWM00723TH=san h_01HEN8SDX7TNCRH3GJ02JF88YB=sdk segmentation=segmentaci%C3%B3n h_01HEN8SDX7T1RY6Z4HAPMJYXA4=segmentaci%C3%B3n session=sesi%C3%B3n h_01HEN8SDX7NNPZ6HA562T7QGEJ=sesi%C3%B3n singleplatform=plataforma-%C3%BAnica h_01HEN8SDX7NVZQTZKEXY1Y9FNZ=plataforma-%C3%BAnica single-source-of-truth-ssot=%C3%BAnica-fuente-de-verdad-ssot h_01HEN8SDX7JGGCNSE6AKQSM227=%C3%BAnica-fuente-de-verdad-ssot h_01HEN8SDX7MKB1BV2WAWNDQGZM=skadnetwork skan=sk%C3%A1n h_01HEN8SDX7724Y7SXCQ8KRT0G0=sk%C3%A1n h_01HEN8SDX7SR4JH8TV6S6GRW9T=slug smart-banner=banner-inteligente h_01HEN8SDX7T8A5Z5RHXYPM7MNS=banner-inteligente srn=nombres-de-srn-reservados h_01HEN8SDX783XE97MJ3F99R956=nombres-de-srn-reservados h_01HEN8SDX73GSJ00WG3EXP5FMP=ssp subdomain=subdominio h_01HEN8SDX7BP8747RSWVWTG4E6=subdominio sunset-date=fecha-de-baja h_01HEN8SDX7V90JQ6A8NDNMXXFS=fecha-de-baja h_01HEN8SDX7DRVPG5GD3ADYS75G=targeting account-user=usuario-de-la-cuenta h_01HEN8SDX7Y9M1PYVQBQGZ4WP7=usuario-de-la-cuenta touch-time=tiempo-de-toque h_01HEN8SDX727346Z5E4Q13VTXA=tiempo-de-toque touch-type=tipo-de-toque h_01HEN8SDX77Q54AKBDX4CKGRFG=tipo-de-toque touchpoint=punto-de-contacto h_01HEN8SDX7Q7F3C3291KR4JNJJ=punto-de-contacto h_01HEN8SDX7P2CDZPDSHQSMCY6T=udid uninstall-measurement=medici%C3%B3n-de-desinstalaciones h_01HEN8SDX8J66DR158FQPYET27=medici%C3%B3n-de-desinstalaciones unique-user=usuario-%C3%BAnico h_01HEN8SDX8E816PCQX7D4SN1X6=usuario-%C3%BAnico universal-links=enlaces-universales h_01HEN8SDX8100A9JKAW8VNHFC4=enlaces-universales user=usuario h_01JQ6GFZQWFNEH39SFVQMM82Z3=usuario user-acquisition=adquisici%C3%B3n-de-usuarios h_01HEN8SDX8FVQVKT3HFH0J6WQW=adquisici%C3%B3n-de-usuarios user-agent=cadena h_01HEN8SDX8995ZVWTMVWRM0B3S=cadena user-invite-attribution=atribuci%C3%B3n-de-invitaciones-de-usuarios h_01HEN8SDX8GYFG1CSA6S7GAX1B=atribuci%C3%B3n-de-invitaciones-de-usuarios validation-rules=reglas-de-validaci%C3%B3n h_01HEN8SDX8ZFG16E6TY7KWHJSG=reglas-de-validaci%C3%B3n verticals=verticales h_01HEN8SDX8PGY44XZ80JM3GZ42=verticales video-ad=anuncio-de-video h_01HEN8SDX8H82QRWR81ECK27HC=anuncio-de-video visitor-website=visitante-sitio-web h_01HEN8SDX8GW7AC0V3APY9J0MX=visitante-sitio-web h_01HEN8SDX87ACVFRN8BA517GD9=vta web-app=aplicaci%C3%B3n-web h_01HEN8SDX8PZS5S4VN5QGQ9MC8=aplicaci%C3%B3n-web x-marketing-partners=partners-de-marketing-de-x h_01HFV2G10B63FN5CHWXA0C8MDH=partners-de-marketing-de-x" />

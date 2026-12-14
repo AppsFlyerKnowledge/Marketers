@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-01-24T08:47:31Z'
-  edited_at: '2026-09-17T00:29:46Z'
+  edited_at: '2026-12-10T14:23:50Z'
   id: 4417694142481
   locale: es
   section: Snap (Snapchat)
@@ -40,7 +40,7 @@ Cuando hayas activado Snapchat y obtenido el Snap Account ID, configura el partn
 3. Haz clic en el logotipo del partner que necesites para abrir la ventana de configuración.
 4. Activa **Activar partner**.
 5. Pega el **Snap account ID** obtenido del dashboard de Snapchat (con los guiones) en el campo **Snap Account ID**.
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 
 <div id="default-postbacks" />
 
@@ -55,7 +55,7 @@ Selecciona **Eventos atribuidos a cualquier partner u orgánico** para que tod
 
 <div id="in-app-events" />
 
-### Eventos dentro de la aplicación
+### Eventos in-app
 
 1. Para enviar postbacks de eventos in-app al partner de marketing de Snapchat que estás configurando, activa Postback de eventos in-app en **ON**.
 2. Añade individualmente los eventos in-app (eventos de SDK) que quieras enviar al partner y <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#mapeo-de-eventos">mapéalos según sea necesario.</Anchor>
@@ -68,8 +68,8 @@ Selecciona **Eventos atribuidos a cualquier partner u orgánico** para que tod
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/skan-interoperation-with-snapchat">Interoperabilidad de Snapchat y SKAdNetwork de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="setting-up-a-snapchat-marketing-partner=configurar-un-partner-de-marketing-de-snapchat h_01HDNZAAS11ADG02FXNPSYYH69=configurar-un-partner-de-marketing-de-snapchat default-postbacks=postbacks-predeterminados h_01HDNZAAS1M2317CKQ13SP11KM=postbacks-predeterminados inapp-events=eventos-dentro-de-la-aplicaci%C3%B3n h_01HDNZAAS1JZPHS32PNFFCR12A=eventos-dentro-de-la-aplicaci%C3%B3n h_01HDNZAAS1PRWK6EVQTTV3YNQM=importante h_01HDNZBZARD9E54VAFVSRQFWEH=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="setting-up-a-snapchat-marketing-partner=configurar-un-partner-de-marketing-de-snapchat h_01HDNZAAS11ADG02FXNPSYYH69=configurar-un-partner-de-marketing-de-snapchat default-postbacks=postbacks-predeterminados h_01HDNZAAS1M2317CKQ13SP11KM=postbacks-predeterminados inapp-events=eventos-in-app h_01HDNZAAS1JZPHS32PNFFCR12A=eventos-in-app h_01HDNZAAS1PRWK6EVQTTV3YNQM=importante h_01HDNZBZARD9E54VAFVSRQFWEH=ver-tambi%C3%A9n" />

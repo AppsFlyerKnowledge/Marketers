@@ -1,5 +1,5 @@
 ---
-title: Eventos recomendados para apps de eCommerce
+title: Eventos recomendados para apps de comercio electrónico
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-19T06:32:18Z'
-  edited_at: '2026-08-12T12:01:12Z'
+  edited_at: '2026-12-10T14:05:44Z'
   id: 360019347957
   locale: es
   section: In-app events
@@ -36,14 +36,14 @@ Registrar estos eventos puede ayudarte a determinar:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="https://evgen.appsflyer.com/?vertical=ecommerce">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
 > * Para cada evento recomendado incluido en este artículo, hay <Anchor target="_blank" href="https://evgen.appsflyer.com/?vertical=ecommerce&view=code">ejemplos de código</Anchor> para desarrolladores de iOS, Android y Unity.
 > * Encontrarás instrucciones detalladas para tu desarrollador en el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**centro para desarrolladores de AppsFlyer**</Anchor>.
 >
-> Para más información sobre la grabación de eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía de eventos in-app</Anchor>.
+> Para más información sobre cómo registrar eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía Eventos in-app enriquecidos</Anchor>.
 
 <Image align="center" alt="Flowchart_for_recommended_events e-Commerce_app_user_journey" src="https://files.readme.io/81af149c4fbe9185af3dad4057147dbf9882eb30d30b0724f2ffad2714517084-360020063077.png" />
 
@@ -51,13 +51,13 @@ Registrar estos eventos puede ayudarte a determinar:
 
 ## Estructuras recomendadas para eventos predefinidos
 
-La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de eCommerce. Cada estructura incluye un nombre de evento predefinido y los parámetros del evento sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
+La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de eCommerce. Cada estructura incluye un tipo de evento predefinido y los parámetros del evento predefinidos sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
 
 <div id="complete-registration-af_complete_registration" />
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -67,17 +67,17 @@ Cuando el usuario completa el proceso de registro.
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
-| af\_registration\_method | Tipo de método de registro | Correo electrónico, Meta Ads |
+| af\_registration\_method | El tipo de método de registro | Correo electrónico, Meta Ads |
 
 </Accordion>
 
 <div id="login-af_login" />
 
-<Accordion title="Iniciar sesión (af_login)">
+<Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -95,7 +95,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Búsqueda (af_search)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir qué buscan los usuarios y qué resultados de búsqueda son los más relevantes y conducen a una compra.
 
@@ -108,7 +108,7 @@ Una de los siguientes:
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_search\_string | Término de búsqueda | Vestido rojo, zapatillas para correr |
 | af\_content\_list | Lista de IDs de contenido | 001, 092 |
@@ -119,7 +119,7 @@ Una de los siguientes:
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Finalidad**
+**Objetivo**
 
 Determinar la tasa de visualizaciones de productos específicos. Este evento puede ayudarte a:
 
@@ -133,11 +133,11 @@ Cuando el usuario ve la página de detalles de un producto específico.
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_price | Precio del producto | 2000 |
 | af\_content | International Article Number (EAN) cuando corresponda, u otro identificador de producto o contenido<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | ABC123 |
-| af\_content\_id | ID del producto<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | 102 |
+| af\_content\_id | Un grupo de anuncios dentro de una campaña proveniente de la primera atribución asistida<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | 102 |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | Zapatos |
 | af\_currency | La divisa que figura en la página de detalles del producto | THB, USD |
 
@@ -147,7 +147,7 @@ Cuando el usuario ve la página de detalles de un producto específico.
 
 <Accordion title="Vista de lista (af_list_view)">
 
-**Finalidad**
+**Objetivo**
 
 Registra qué listas (por ejemplo, productos recién agregados, productos relacionados o productos recomendados) ven más los compradores.
 
@@ -157,7 +157,7 @@ Cuando el usuario ve una lista específica.
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | Productos relacionados, recomendados, novedades |
 | af\_content\_list | Lista de ID de contenido de la categoría | 001, 092 |
@@ -168,7 +168,7 @@ Cuando el usuario ve una lista específica.
 
 <Accordion title="Añadir a la lista de deseos (af_add_to_wishlist)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar qué productos y categorías agregan los compradores a sus listas de deseos. Cuando sepas cuáles productos se agregan con frecuencia a las listas de deseos, podrás ofrecerlos en ofertas especiales o con descuentos y así alentar a los compradores a comprarlos. También podrás usar la función de retargeting de usuarios según los productos que agregan a su lista de deseos.
 
@@ -178,10 +178,10 @@ Cuando el usuario agrega artículos a su lista de deseos
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_price | Precio del producto | 600 |
-| af\_content\_id | ID del producto | 300 |
+| af\_content\_id | Un grupo de anuncios dentro de una campaña proveniente de la primera atribución asistida | 300 |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | Zapatos, electrónica |
 | af\_currency | La divisa que se muestra en la página de detalles del producto | GBP |
 
@@ -191,7 +191,7 @@ Cuando el usuario agrega artículos a su lista de deseos
 
 <Accordion title="Añadir al carrito (af_add_to_cart)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar cuando un usuario agrega productos a su carrito. Este evento puede ayudarte a determinar:
 
@@ -205,11 +205,11 @@ Cuando el usuario agrega un producto al carrito.
 
 **Parámetros del evento**
 
-| Nombre del campo | Nota | Valor de ejemplo |
+| Nombre de campo | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_price | Precio del producto | 350, 1000 |
 | af\_content | International Article Number (EAN) cuando corresponda, u otro identificador de producto o contenido<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | ABC123 |
-| af\_content\_id | ID del producto<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | 001, 092 |
+| af\_content\_id | Un grupo de anuncios dentro de una campaña proveniente de la primera atribución asistida<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | 001, 092 |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | Camisa, zapatos |
 | af\_currency | Moneda del producto | THB, USD |
 | af\_quantity | Cuántos artículos del mismo producto se agregaron al carrito | 2, 5 |
@@ -220,7 +220,7 @@ Cuando el usuario agrega un producto al carrito.
 
 <Accordion title="Inicio de pago (af_initiated_checkout)">
 
-**Finalidad**
+**Objetivo**
 
 Entender cómo se comportan los compradores cuando realizan el checkout. Este evento puede ayudarte a determinar:
 
@@ -233,7 +233,7 @@ Cuando el usuario inicie el checkout, pero no lo haya finalizado aún.
 
 **Parámetros del evento**
 
-| Nombre del campo | Nota | Valor de ejemplo |
+| Nombre de campo | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_price | Precio total del carrito | 4000 |
 | af\_content\_id | ID de los productos en el carrito | 221, 124 |
@@ -247,11 +247,11 @@ Cuando el usuario inicie el checkout, pero no lo haya finalizado aún.
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Conocer las tendencias de compra en tu aplicación. Este evento puede ayudarte a:
 
-* Determinar el LTV de tus usuarios y el ROI de tus campañas en todas las agencias y ad networks.
+* Determinar el valor de vida útil (LTV) de tus usuarios y el ROI de tus campañas en todas las agencias y redes de publicidad.
 * Determinar qué ofertas son las más populares entre tus usuarios.
 * Establecer referencias cruzadas entre las campañas y los artículos comprados a fin de optimizar el targeting de las campañas.
 
@@ -261,14 +261,14 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Los ingresos estimados de la compra | 1205.99 |
 | af\_price | Importe total de la compra | 4000 |
 | af\_content | International Article Number (EAN) cuando corresponda, u otro identificador de producto o contenido<br /><br />Parámetro requerido para **anuncios dinámicos** de Meta Ads | ABC123 |
 | af\_content\_id | ID del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads** | 121, 262 |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | grupo\_de\_productos |
-| af\_currency | Código de la moneda | AUD |
+| af\_currency | Código de moneda | AUD |
 | af\_quantity | Cantidad de artículos en el carrito | 2, 5 |
 | af\_order\_id | El ID del pedido que se genera después de la compra | X123ABC |
 | af\_receipt\_id | ID de pedido<br /><br />**Parámetro obligatorio para CRITEO y Google Ad Words para la validación de compra** | X123ABC |
@@ -285,7 +285,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Primera compra (first_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Igual que el evento [Compra](/docs/recommended-ecommerce-app-events#purchase-af_purchase). Además, este evento puede ayudarte a determinar:
 
@@ -299,7 +299,7 @@ Cuando el usuario completa su primera compra.
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ingresos de la compra | 1205.99 |
 | af\_price | Importe total de la compra | 4000 |
@@ -317,7 +317,7 @@ Cuando el usuario completa su primera compra.
 
 <Accordion title="Eliminar del carrito (remove_from_cart)">
 
-**Finalidad**
+**Objetivo**
 
 La atribución de este evento puede ayudarte a:
 
@@ -331,7 +331,7 @@ Cuando el usuario elimina un artículo del carrito.
 
 **Parámetros del evento**
 
-| Nombre | Nota | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_content\_id | ID del artículo o producto | 521 |
 | af\_content\_type | Categoría del artículo<br /><br />**Parámetro requerido para anuncios dinámicos de Meta Ads**  <br />  <br />**Nota:** Al mapear `af_content_type` a `fb_content_type` de Meta, los únicos valores admitidos son `product` o `product_group`. | Zapatos |

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-07-26T10:33:54Z'
-  edited_at: '2026-09-17T00:25:47Z'
+  edited_at: '2026-12-10T14:19:39Z'
   id: 360001340429
   locale: es
   section: Apple Ads
@@ -36,8 +36,8 @@ x-zendesk:
 
 Tanto los anunciantes como las agencias pueden habilitar la atribución de Apple Ads.
 
-* **Anunciantes:** sigan las instrucciones que aparecen a continuación para habilitar la atribución de Apple Ads.
-* **Agencias:** <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup#agency-setup">sigan estas instrucciones</Anchor> para habilitar la atribución de Apple Ads.
+* **Anunciantes:** siguen las instrucciones que aparecen a continuación para habilitar la atribución para Apple Ads.
+* **Agencias:** <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup#agency-setup">sigan estas instrucciones</Anchor> para habilitar la atribución para Apple Ads.
 
 <div id="configuring-bidalgo" />
 
@@ -60,7 +60,7 @@ Tanto los anunciantes como las agencias pueden habilitar la atribución de Apple
    3. Selecciona Bidalgo - Apple Ads partner de marketing.
    4. Activa **Activar partner.**
    5. Introduce el **Apple Ads Campaign ID** de Bidalgo que obtuviste en el paso anterior. Ingresa solo los dígitos (números).
-   6. Haga clic en **Guardar**.
+   6. Haz clic en **Guardar**.
 
 <div id="default-postbacks" />
 
@@ -80,7 +80,7 @@ Las instalaciones y los re-engagements se envían automáticamente cuando se act
 
    
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | Nombre de evento del SDK | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor. **Consejo:** Si no encuentras el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | Enviar ingresos | Selecciona una de las siguientes opciones: Sin valores y sin ingresos, Valores y sin ingresos, o Valores e ingresos. |

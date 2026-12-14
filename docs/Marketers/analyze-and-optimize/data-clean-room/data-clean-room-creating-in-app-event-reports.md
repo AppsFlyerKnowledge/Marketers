@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-09-22T12:03:40Z'
-  edited_at: '2026-08-12T11:52:35Z'
+  edited_at: '2026-12-10T13:58:06Z'
   id: 9312610473233
   locale: es
   section: Data Clean Room
@@ -43,7 +43,7 @@ x-zendesk:
    * Puede ser cualquier nombre que te ayude a identificar el reporte en la plataforma DCR.
    * **Nota:** **Importante:** Asegúrate de que el nombre del reporte sea diferente de todos los demás reportes de tu cuenta, de lo contrario no podrás [guardar el reporte](/docs/data-clean-room-creating-in-app-event-reports#configure-report-settings-and-save-the-report).
    * Requisitos del nombre del reporte:
-     * Longitud: 2-80 caracteres
+     * Longitud: de 2 a 80 caracteres
      * Caracteres válidos:
        * letras **(A-Z, a-z)**
        * números **(0-9)**, *no pueden ser el primer carácter de un nombre*
@@ -72,7 +72,7 @@ Especifica los datos de origen que se utilizarán para el reporte:
 
 | Instalaciones | Eventos in-app relacionados con las atribuciones de instalaciones<ul><li>Una instalación se registra cuando un usuario descarga, instala e inicia una aplicación móvil.</li></ul> |
 | --- | --- |
-| Reengagements | Eventos in-app relacionados con reengagements<ul><li>Un reengagement se registra cuando un usuario inactivo de una aplicación específica interactúa con una campaña de retargeting para la aplicación y posteriormente la abre.</li></ul> |
+| Reenganches | Eventos in-app relacionados con reengagements<ul><li>Un reengagement se registra cuando un usuario inactivo de una aplicación específica interactúa con una campaña de retargeting para la aplicación y posteriormente la abre.</li></ul> |
 | Reatribuciones | Eventos in-app relacionados con las reatribuciones<ul><li>Una reatribución se registra cuando un antiguo usuario de una aplicación específica (que la había desinstalado) participa en una campaña de retargeting para la aplicación y, posteriormente, la reinstala.</li></ul> |
 
 <div id="data-sources" />
@@ -112,7 +112,7 @@ Puedes asignar a cualquiera de estos identificadores de datos de eventos in-app 
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > No todas las fuentes de medios permiten la coincidencia mediante el CUID. Se recomienda encarecidamente utilizar el ID de AppsFlyer.
 
@@ -133,7 +133,7 @@ Si el reporte incluye más de una fuente personalizada, solo es necesario asigna
 > * El identificador de fuente personalizada n.º 1, **AF**, se asigna directamente al identificador clave del evento in-app **af\_id**.
 > * La fuente personalizada n.º 2 se asigna indirectamente: **user\_code** --> **AF** --> **af\_id**.
 > * La fuente personalizada n.º 3 se asigna indirectamente (a través de una cadena más larga):
->   **user\_id** --> **user\_code** --> **AF** --> **af\_id**.
+>   **user\_id** --> **user\_code** --> **AF** --> **af\_id.**
 > * El identificador de fuente personalizada n.º 4 **ID** se asigna directamente al identificador clave del evento in-app **af\_id**.
 >   * Ten en cuenta que podría haberse asignado indirectamente en su lugar (a través del identificador de fuente personalizada n.º 3 **user\_id**), pero cualquiera de las dos opciones funciona bien.
 >
@@ -212,9 +212,9 @@ Las dimensiones del reporte de eventos in-app pueden incluir:
 
 #### **[Opcional] Personalización de nombres para mostrar de las dimensiones**
 
-De forma predeterminada, los nombres de las dimensiones se muestran en el reporte exactamente como se nombran en los datos de eventos in-app o en las fuentes personalizadas. Si lo deseas, puede personalizar los nombres de las dimensiones para el reporte.
+De forma predeterminada, los nombres de las dimensiones se muestran en el reporte exactamente como se nombran en los datos de eventos in-app o en las fuentes personalizadas. Si lo deseas, puedes personalizar los nombres de las dimensiones para el reporte.
 
-**Para personalizar los nombres para mostrar de las dimensiones:**
+**Para personalizar los nombres de visualización de las dimensiones:**
 
 1. En la lista **Dimensiones del reporte**, coloca el cursor sobre el nombre de la dimensión cuyo nombre para mostrar deseas editar.
 2. Haz clic en el botón Editar ![edit_button.png](https://files.readme.io/f4ef4722724c776ce4034ab07492a4ac80825f6f15350911c1cbb51ac4843092-10754262613649.png) que se muestra a la derecha de la dimensión.
@@ -238,7 +238,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 > Supongamos que has configurado un reporte de acuerdo con las siguientes dimensiones (en orden):
 >
 > * **Dimensiones de eventos in-app:**
->   * media source
+>   * fuente de medios
 >   * campaña única
 >   * adset\_name
 >   * id\_adset
@@ -251,7 +251,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 >
 >
 >
-> | Fuente de  <br />medios | campaña única | Nombre del  <br />conjunto de anuncios | ID de  <br />anuncio | Tipo de  <br />usuario | rev  <br />D0 | Ingresos  <br />D7 | cuenta | ¿Reportable? |
+> | medios  <br />fuente | campaña única | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > | fuente\_de\_medios | UA\_100 | verde | kjh867 | comprador | 1 | 4 | 120 | ✓ |
 > | fuente\_de\_medios | UA\_101 | verde | jkj987 | ultra | 2 | 23 | 220 | ✓ |
@@ -271,7 +271,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 >
 >
 >
-> | Fuente de  <br />medios | campaña única | Nombre del  <br />conjunto de anuncios | ID de  <br />anuncio | Tipo de  <br />usuario | rev  <br />D0 | Ingresos  <br />D7 | cuenta | ¿Reportable? |
+> | medios  <br />fuente | campaña única | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > | fuente\_de\_medios | UA\_100 | verde | kjh867 | comprador | 1 | 4 | 120 | ✓ |
 > | fuente\_de\_medios | UA\_101 | verde | jkj987 | ultra | 2 | 23 | 220 | ✓ |
@@ -282,9 +282,9 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 > **Resultados:**
 >
 > * La última fila ahora combina los datos que anteriormente habían estado en 3 filas. Ahora, la fila combinada tiene un recuento de usuarios igual a **y**, y se puede reportar.
-> * La dimensión que se eliminó ahora se reporta como RESTRICTED.
+> * La dimensión que se eliminó ahora se reporta como RESTRINGIDO.
 > * Si todavía hubiera habido filas no reportables (menos de **y** usuarios), DCR continuaría analizando los datos de forma iterativa, eliminando una dimensión tras otra hasta que:
->   * pueda reportar todas las filas; o
+>   * puedas reportar todas las filas; o
 >   * se quede sin dimensiones de eventos in-app para eliminar
 >
 > **Nota:** De forma predeterminada, DCR aplica el reagrupamiento solo a **[dimensiones predeterminadas de eventos in-app](/docs/data-clean-room-creating-in-app-event-reports#default-inapp-event-dimensions)** (no a las dimensiones de eventos in-app extraídas ni a las dimensiones de fuentes personalizadas). Si los datos se agrupan por una dimensión de evento in-app predeterminada, el resultado sería una fila que contiene menos de **y** usuarios, y los datos de esa fila se notificarían como RESTRICTED.
@@ -372,7 +372,7 @@ Al igual que para las [dimensiones del reporte](/docs/data-clean-room-creating-i
 
 #### **[Opcional] Personalización de nombres para mostrar de las métricas**
 
-De forma predeterminada, los nombres de las métricas se muestran en el reporte exactamente como se nombran en los datos de eventos in-app o en las fuentes personalizadas. Si lo deseas, puede personalizar los nombres de las métricas para el reporte.
+De forma predeterminada, los nombres de las métricas se muestran en el reporte exactamente como se nombran en los datos de eventos in-app o en las fuentes personalizadas. Si lo deseas, puedes personalizar los nombres de las métricas para el reporte.
 
 **Para personalizar los nombres para mostrar de las métricas:**
 
@@ -415,12 +415,12 @@ Los reportes sin fuentes personalizadas se ejecutan de acuerdo con la programaci
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Las opciones de programación están deshabilitadas para los reportes que utilizan fuentes personalizadas. Este tipo de reporte se ejecuta cada vez que se detectan nuevas versiones de todas las <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-creating-attribution-data-reports#fuentes-personalizadas">fuentes personalizadas que utilizas</Anchor>:
 >
 > * Para las fuentes ubicadas en **almacenes de datos** (BigQuery y Snowflake), DCR reconoce que se ha creado una nueva versión de una fuente cuando detecta un nuevo valor en <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-working-with-sources#table-columns">la columna `v` de la tabla de fuentes</Anchor>.
->   * **Nota:** **Importante:** Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
+>   * **Nota:** Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
 > * Para las fuentes ubicadas en **buckets de almacenamiento en la nube** (Amazon S3 y GCS), DCR reconoce que se ha creado una nueva versión de una fuente cuando detecta que <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-working-with-sources#actualización-de-las-fuentes-para-activar-el-procesamiento-de-reportes">se ha cargado una nueva versión de un archivo de fuente</Anchor> junto con el archivo \_SUCCESS que lo acompaña.
 >
 > AppsFlyer busca continuamente nuevas versiones de fuentes para la **fecha actual y 2 días antes**.
@@ -481,7 +481,7 @@ Además de las dimensiones extraídas de **event\_value** y las dimensiones de t
 * moneda\_ingresos\_evento
 * geo\_region
 * is\_attributed
-* palabras clave
+* Palabras clave
 * match\_type
 * modelo
 * Socio

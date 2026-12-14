@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2023-09-14T13:52:36Z'
-  edited_at: '2026-08-12T11:50:13Z'
+  edited_at: '2026-12-10T13:55:44Z'
   id: 18565403047569
   locale: es
   section: Creative Optimization
@@ -43,7 +43,7 @@ Una vez que se agrega una integración de partner:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para ver los datos de costos de AppsFlyer (como el ROAS), se requiere una <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview">suscripción a ROI360</Anchor>.
 
@@ -130,7 +130,7 @@ Esta sección describe cómo configurar integraciones con cada partner.
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > La API de reportes a nivel de activos de AppLovin solo devuelve datos del día anterior. No admite períodos de lookback históricos. Por este motivo, cuando activas la integración, AppsFlyer solo puede empezar a recopilar datos a nivel de recurso a partir de la fecha de activación. Como resultado, la cobertura completa de los datos se genera de forma gradual y, por lo general, se completa en un plazo de 30 días desde la activación.
 
@@ -145,7 +145,7 @@ Esta sección describe cómo configurar integraciones con cada partner.
 * Permisos de administrador de cuentas publicitarias para las aplicaciones relevantes que deseas integrar.
 * Para que podamos extraer todos los datos de creatividades de Google, el mismo usuario que integró <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview">ROI360</Anchor> debería ser el que integre también la Optimización Creativa. Si no hay una suscripción a ROI360, entonces debes tener permisos de administrador para todas las aplicaciones y cuentas de anuncios relevantes en Google AdWords.
 
-**Nota:**
+**Note:**
 
 * La integración con Google Ads es por usuario, lo que significa que varios usuarios pueden tener integraciones activas simultáneamente.
 
@@ -279,7 +279,7 @@ Esta sección describe cómo configurar integraciones con cada partner.
 
 1. Inicia sesión en **Optimización Creativa** y realiza una de las siguientes acciones:
    * Si no tienes ninguna integración de partner, haz clic en + **Agregar nueva integración**.
-   * De lo contrario, haz clic en el icono ⋮ en la parte superior derecha del dashboard para acceder a **Integraciones Creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
+   * De lo contrario, haz clic en el ícono ⋮  de la parte superior derecha del dashboard para acceder a **Integraciones creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
 2. Haz clic en **+ Nueva integración**.
 3. En la lista **Partner**, selecciona **Moloco**.
 4. Selecciona las aplicaciones que estás promocionando.
@@ -349,7 +349,7 @@ Esta sección describe cómo configurar integraciones con cada partner.
 
 1. Inicia sesión en **Optimización Creativa** y realiza una de las siguientes acciones:
    * Si no tienes ninguna integración de partner, haz clic en + **Agregar nueva integración**.
-   * De lo contrario, haz clic en el icono ⋮ en la parte superior derecha del dashboard para acceder a **Integraciones Creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
+   * De lo contrario, haz clic en el ícono ⋮  de la parte superior derecha del dashboard para acceder a **Integraciones creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
 2. Haz clic en **+ Nueva integración**.
 3. En la lista **Partner**, selecciona **Remerge**.
 4. Selecciona las aplicaciones que estás promocionando.
@@ -392,7 +392,7 @@ Esta sección describe cómo configurar integraciones con cada partner.
 
 1. **Inicia sesión en Optimización Creativa** y realiza una de las siguientes acciones:
    * Si no tienes ninguna integración de partner, haz clic en + **Agregar nueva integración**.
-   * De lo contrario, haz clic en el icono ⋮ en la parte superior derecha del dashboard para acceder a **Integraciones Creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
+   * De lo contrario, haz clic en el ícono ⋮  de la parte superior derecha del dashboard para acceder a **Integraciones creativas**.![Icono de menú principal y barra de filtros.jpg](https://files.readme.io/b70e69e0624f5592d3bbfc0b4be148d7ba6bc06ce496529ff1708e9dbc489915-21381993469969.jpg)
 2. Haz clic en **+ Nueva integración**.
 3. En la lista de **partners**, selecciona **Smadex**.
 4. Selecciona las aplicaciones que estás promocionando.
@@ -603,7 +603,7 @@ Una vez agregado, el dashboard muestra el estado de todas tus integraciones actu
 | Columna | Descripción |
 | --- | --- |
 | Fuente de medios | El nombre del partner integrado, por ejemplo, Meta Ads o ironsource\_int. Expande la columna de partner para ver todas las diferentes conexiones del partner. Por ejemplo, cada usuario podría tener su propia conexión. |
-| Aplicación | La lista de aplicaciones por partner integrado y conexión de usuario específica. |
+| App | La lista de aplicaciones por partner integrado y conexión de usuario específica. |
 | Actualización de integración | La fecha en que se actualizaron por última vez las configuraciones de integración de partner. |
 | Estado de la cobertura | La cantidad de datos de rendimiento creativo de la integración de partner disponibles en los dashboards y reportes de Optimización Creativa:<ul><li>**Baja**: A todas las aplicaciones incluidas en esta integración les faltan datos.</li><li>**Parcial**: A algunas aplicaciones incluidas en esta integración les faltan datos.</li><li>**Alta**: Todas las aplicaciones incluidas en esta integración tienen datos.</li><li>**En curso**: Espera hasta 24 horas para obtener una actualización del estado.</li><li>**No hay datos**: No hay datos de este partner durante los últimos 30 días.</li></ul>Haz clic en el estado para ver el desglose del estado de cobertura por aplicación. El estado por aplicación significa diferentes cosas dependiendo de si eres suscriptor de ROI360 o no.<br /><br />**Para no suscriptores de ROI360:**<ul><li>**Alta**: La aplicación tiene muchos datos disponibles. Esto significa que las creatividades retiradas cubren más del 85% del total de instalaciones de aplicaciones (según lo informado por AppsFlyer) en los últimos 30 días.</li><li>**Baja**: Faltan datos en la aplicación. Lo que significa que las creatividades retiradas cubren menos del 85% del total de instalaciones de aplicaciones (según lo informado por AppsFlyer) en los últimos 30 días.</li></ul>**Para suscriptores de ROI360:**<ul><li>**Alta**: Las creatividades cubrieron más del 85% del costo medido por AppsFlyer ROI360 en los últimos 30 días.</li><li>**Baja**: Los anuncios creativos retirados cubrieron menos del 85% del costo medido por AppsFlyer ROI360 en los últimos 30 días.<br />**Ejemplo**:<ul><li>AppsFlyer obtiene datos para la fuente de medios "Red A" con un gasto total en anuncios de $100.</li><li>La Creatividad 1 tuvo un gasto en anuncios de $85 y la Creatividad 2 tuvo $15.</li><li>Si AppsFlyer extrae datos de la Creatividad 1, eso cubre el 85% del costo, por lo que es una cobertura "alta".</li><li>Si AppsFlyer extrae solo datos de la Creatividad 2, eso cubre solo el 15% del costo, por lo que es una cobertura "baja".</li></ul></li></ul>**Tanto para suscriptores de ROI360 como para no suscriptores de ROI360:**<ul><li>**En curso**: Espera hasta 24 horas para obtener una actualización del estado.</li><li>**Pocos datos**: Asegúrate de que el partner esté integrado correctamente, siguiendo las [instrucciones específicas del partner](/docs/creative-optimization-partner-integrations#disponibilidad-de-datos).</li><li>**No hay datos**: No hay datos de esta aplicación durante los últimos 30 días.<ul><li>Asegúrate de que la configuración general de AppsFlyer esté completa y funcionando (no específicamente para Creative).</li><li>Asegúrate de que tu aplicación esté activa y haya tráfico.<br />Si la integración la gestiona una agencia, asegúrate de que la integración sea correcta, siguiendo las [instrucciones de la agencia](/docs/creative-optimization-partner-integrations#agencies).</li></ul></li></ul> |
 
@@ -673,4 +673,4 @@ Una vez que se configuran ciertas integraciones de partners, sus credenciales a 
 
 </Accordion>
 
-<div data-zendesk-anchors="about-creative-partner-integrations=sobre-las-integraciones-de-partners h_01HAP6JQEFKAFK96WDBN0MERB6=sobre-las-integraciones-de-partners media-partner-integrations=disponibilidad-de-datos h_01HEQ2QR21MZB57S6MQ5ZWZ7ZQ=disponibilidad-de-datos h_01K4M4JF53A3J1R5VACNVN4X8A=nota h_01HC7W736NDRRAJ95Z28JS2J46=integraciones-de-partners-de-medios h_01HBAZ8724YYFVQWYV5F8F4F5S=adikteev 01H7SZ8RA055S4M11TTX1J0E55=adjoe 01H7SZ8RA0A52YQEMYX0GV44AB=applovin h_01KY4CAH2MKX650JS1R0N8X6B4=nota-1 01H7SZ8RA0980TH09EP2ED9WSF=google-ads 01H7SZ8RA0DRWC76119ED96KHP=ironsource 01H7SZ8RA0428ZPRYD99GWRMK0=liftoff 01H7SZ8RA06V5BR4ABV0ZVK82Z=facebook-ads h_01JXCRAESXDAHGGJ71EB32NAPD=mintegral 01H7SZ8RA06G1W04NSEHSPSV2D=moloco h_01KRGPVZH0Z0DHEEJNP4ST5CD9=personaly 01J9V2ZJR6KYJERPR2Y2XNCREP=reddit 01H7SZ8RA0CDR1M5V2F177TG84=remerge h_01KRGPVZH00WKJ4VJN8QHAW3YS=revx h_01HZEP4F6M2W5HC76WVFP5Z5C0=smadex 01H7SZ8RA1H0Q47N1W3NST4PZW=snap 01H7SZ8RA1E221TK8VRWEF1FA4=tiktok 01H8VVCC8GW5AZ3M475XFZY9JW=notas 01H7SZ8RA1YTA3MGVJMXVTP78Y=unity-ads instructions-for-retrieving-the-credentials=instrucciones-para-recuperar-las-credenciales h_01GT6Z998RCBQWKDC9YGPJQGN6=instrucciones-para-recuperar-las-credenciales to-select-a-service-account-organization-role=para-seleccionar-un-rol-de-cuenta-de-servicio-organizaci%C3%B3n h_01GT6ZFTGKMR18DTNVX706DH1R=para-seleccionar-un-rol-de-cuenta-de-servicio-organizaci%C3%B3n to-add-a-unity-connection-to-the-creative-dashboard=para-agregar-una-integraci%C3%B3n-de-unity-al-dashboard-de-creatividades h_01GT6ZS52ZWY47BCT2NJVCFFEP=para-agregar-una-integraci%C3%B3n-de-unity-al-dashboard-de-creatividades 01J9V2ZJSKN37WSGKA6D12MYBH=x-ads 01H7SZ8RA1E37649AAH1DNRXA9=youappi agency-integrations=informaci%C3%B3n-adicional h_01HC7WCZ143S29PGTVNFEX962Y=informaci%C3%B3n-adicional 01J9WK9A78RP6BKX6860MAABFM=creative-integrations-dashboard h_01HC7WCE9EJK3NDJQE88RZ3T0Z=agencies add-an-agency-integration=agrega-una-integraci%C3%B3n-de-agencia h_01K5PE1K1G75KEF9HXMAW9YP2F=agrega-una-integraci%C3%B3n-de-agencia grant-dashboard-access=concede-acceso-al-dashboard-a-una-agencia h_01K5PE1WK5AE2MX235B8FA4YJ0=concede-acceso-al-dashboard-a-una-agencia 01J9WKGYM1D04ZT14EPZ13VE4P=update-credentials" />
+<div data-zendesk-anchors="about-creative-partner-integrations=sobre-las-integraciones-de-partners h_01HAP6JQEFKAFK96WDBN0MERB6=sobre-las-integraciones-de-partners media-partner-integrations=disponibilidad-de-datos h_01HEQ2QR21MZB57S6MQ5ZWZ7ZQ=disponibilidad-de-datos h_01K4M4JF53A3J1R5VACNVN4X8A=advertencia h_01HC7W736NDRRAJ95Z28JS2J46=integraciones-de-partners-de-medios h_01HBAZ8724YYFVQWYV5F8F4F5S=adikteev 01H7SZ8RA055S4M11TTX1J0E55=adjoe 01H7SZ8RA0A52YQEMYX0GV44AB=applovin h_01KY4CAH2MKX650JS1R0N8X6B4=advertencia-1 01H7SZ8RA0980TH09EP2ED9WSF=google-ads 01H7SZ8RA0DRWC76119ED96KHP=ironsource 01H7SZ8RA0428ZPRYD99GWRMK0=liftoff 01H7SZ8RA06V5BR4ABV0ZVK82Z=facebook-ads h_01JXCRAESXDAHGGJ71EB32NAPD=mintegral 01H7SZ8RA06G1W04NSEHSPSV2D=moloco h_01KRGPVZH0Z0DHEEJNP4ST5CD9=personaly 01J9V2ZJR6KYJERPR2Y2XNCREP=reddit 01H7SZ8RA0CDR1M5V2F177TG84=remerge h_01KRGPVZH00WKJ4VJN8QHAW3YS=revx h_01HZEP4F6M2W5HC76WVFP5Z5C0=smadex 01H7SZ8RA1H0Q47N1W3NST4PZW=snap 01H7SZ8RA1E221TK8VRWEF1FA4=tiktok 01H8VVCC8GW5AZ3M475XFZY9JW=notas 01H7SZ8RA1YTA3MGVJMXVTP78Y=unity-ads instructions-for-retrieving-the-credentials=instrucciones-para-recuperar-las-credenciales h_01GT6Z998RCBQWKDC9YGPJQGN6=instrucciones-para-recuperar-las-credenciales to-select-a-service-account-organization-role=para-seleccionar-un-rol-de-cuenta-de-servicio-organizaci%C3%B3n h_01GT6ZFTGKMR18DTNVX706DH1R=para-seleccionar-un-rol-de-cuenta-de-servicio-organizaci%C3%B3n to-add-a-unity-connection-to-the-creative-dashboard=para-agregar-una-integraci%C3%B3n-de-unity-al-dashboard-de-creatividades h_01GT6ZS52ZWY47BCT2NJVCFFEP=para-agregar-una-integraci%C3%B3n-de-unity-al-dashboard-de-creatividades 01J9V2ZJSKN37WSGKA6D12MYBH=x-ads 01H7SZ8RA1E37649AAH1DNRXA9=youappi agency-integrations=informaci%C3%B3n-adicional h_01HC7WCZ143S29PGTVNFEX962Y=informaci%C3%B3n-adicional 01J9WK9A78RP6BKX6860MAABFM=creative-integrations-dashboard h_01HC7WCE9EJK3NDJQE88RZ3T0Z=agencies add-an-agency-integration=agrega-una-integraci%C3%B3n-de-agencia h_01K5PE1K1G75KEF9HXMAW9YP2F=agrega-una-integraci%C3%B3n-de-agencia grant-dashboard-access=concede-acceso-al-dashboard-a-una-agencia h_01K5PE1WK5AE2MX235B8FA4YJ0=concede-acceso-al-dashboard-a-una-agencia 01J9WKGYM1D04ZT14EPZ13VE4P=update-credentials" />

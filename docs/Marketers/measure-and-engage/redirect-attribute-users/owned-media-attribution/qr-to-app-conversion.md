@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2020-11-04T09:49:23Z'
-  edited_at: '2026-08-12T12:25:02Z'
+  edited_at: '2026-12-10T14:26:49Z'
   id: 360015119718
   locale: es
   section: Owned media attribution
@@ -56,7 +56,7 @@ Los códigos QR se pueden crear de una de las siguientes opciones:
 * Para atribución: <Anchor target="_blank" href="/marketers/es/docs/integrate-the-appsflyer-sdk">El SDK de AppsFlyer ya está integrado</Anchor> en cada una detus aplicaciones móviles.
   * Si el SDK aún no está instalado en tus aplicaciones, aún es posible crear un enlace de redirección que funcione, pero no será posible establecer un deep link, un deep link diferido o medir las instalaciones en tu dashboard.
 
-* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> configurada.
+* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> configurada.
 
 **Para configurar un código QR para la conversión de desktop web a aplicación**:
 
@@ -81,22 +81,22 @@ Los códigos QR se pueden crear de una de las siguientes opciones:
 
 <Image align="center" alt="OnelinkQRFinal__1_.gif" src="https://files.readme.io/6eb996db8c8bcdb8ac46380151fc54c8ef5b686999aaaef3d1a951d627eadc70-11902870808081.gif" />
 
-Puedes personalizar los códigos QR generados a través de OneLink de la siguiente manera:
+Puedes personalizar los QR codes generados a través de OneLink de la siguiente manera:
 
-* Agregar tu logotipo al código QR.
+* Agregar tu logotipo al QR code.
 * Cambiar el color del código QR.
 
 **Nota**:
 
-* **Nota**: La personalización del código QR se realiza a nivel de plantilla, no a nivel de enlace individual. Por lo tanto, las personalizaciones afectan a todos los códigos QR basados en la plantilla editada.
-* **Nota**: Los códigos QR creados a través de Smart Script no se pueden personalizar.
+* La personalización del QR code se realiza a nivel de plantilla, no a nivel de enlace individual. Por lo tanto, las personalizaciones afectan a todos los QR codes basados en la plantilla editada.
+* Nota: Los códigos QR creados a través de Smart Script no se pueden personalizar.
 
-**Para personalizar tu código QR**:
+**Para personalizar tu QR code**:
 
 1. En el dashboard de AppsFlyer, ve a  **Experiencias y deep linking** > **Administración de OneLink**.
 2. Selecciona la plantilla que deseas editar y haz clic en **Personalizar código QR**.  
-   Se abre el editor de códigos QR.
-3. Enter the URL where your logo is hosted. For example: https://yourbrand.com/logo.png.
+   Se abre el editor de QR code.
+3. Introduce la URL en la que está alojado tu logotipo. Por ejemplo: https://yourbrand.com/logo.png.
 
    Requisitos del logo:
 
@@ -104,7 +104,7 @@ Puedes personalizar los códigos QR generados a través de OneLink de la siguien
    * Cuadrado o circular con fondo transparente
    * Dimensiones mínimas: 400 x 400 px
    * Para imprimir, usa la máxima resolución de imagen
-4. Configura el color del código QR.
+4. Configura el color del QR code.
 5. Haz clic en **Guardar**.
 
 </Accordion>
@@ -187,14 +187,14 @@ Tienes las siguientes opciones:
 * **QR code de OneLink API v2:**
   * Siga las <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors#qr-codes">instrucciones del código QR de Smart Script</Anchor>.
 * **Creación masiva de códigos QR (a través de la página Enlaces masivos):**
-  * Para configurar un código QR para la conversión de QR a aplicación:
+  * Configuración dinámica del código QR
   * Se puede exportar como SVG o PNG
   * Admite un nombrado de archivos contextual
   * Basado en URL cortas
 * **Integración con Smart Script V2.1+**
   * Basado en URL largas generadas dinámicamente
   * Los códigos QR se crean en consecuencia
-  * Ir al anuncio con el código QR.
+  * Configuración dinámica del código QR
 
 </Accordion>
 
@@ -204,7 +204,7 @@ Tienes las siguientes opciones:
 
 Sí. Podrás hacer lo siguiente:
 
-* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> configurada.
+* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> configurada.
 * Para atribución: <Anchor target="_blank" href="/marketers/es/docs/integrate-the-appsflyer-sdk">El SDK de AppsFlyer ya está integrado</Anchor> en cada una detus aplicaciones móviles.
 
 </Accordion>

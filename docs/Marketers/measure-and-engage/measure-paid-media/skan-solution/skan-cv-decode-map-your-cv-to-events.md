@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2020-10-26T20:31:40Z'
-  edited_at: '2026-08-12T12:21:36Z'
+  edited_at: '2026-12-10T14:23:33Z'
   id: 360014696297
   locale: es
   section: SKAN solution
@@ -56,7 +56,7 @@ La implementación de la decodificación de CV personalizada requiere subir un a
 
 <Accordion title="Decodificar las reglas de los escenarios de asignación">
 
-Ten en cuenta lo siguiente:
+Ten en cuenta:
 
 * Intervalo de valores de conversión precisos: de 1 a 63
 * Rango de valores de conversión aproximado: Bajo, medio y alto
@@ -133,8 +133,8 @@ Si te integras con Anuncios de Meta, sigue las siguientes reglas:
 | event\_c |  |  |  | `{xyz}` |
 | event\_d |  |  |  |  |
 | event\_e |  |  |  |  |
-| evento\_f |  |  |  |  |
-| evento\_g |  |  |  |  |
+| event\_f |  |  |  |  |
+| event\_g |  |  |  |  |
 
 <div id="example-d-fine-conversion-value-62" />
 
@@ -145,9 +145,9 @@ Si te integras con Anuncios de Meta, sigue las siguientes reglas:
 | instalar |  |  |  |  |
 | af\_compra | 13.5 | 10 | 17 | `{fgh}` |
 | af\_compra | 13.5 | 10 | 17 | `{fgh}` |
-| evento\_a |  |  |  | `{klm}` |
-| evento\_a |  |  |  | `{klm}` |
-| evento\_a |  |  |  | `{klm}` |
+| event\_a |  |  |  | `{klm}` |
+| event\_a |  |  |  | `{klm}` |
+| event\_a |  |  |  | `{klm}` |
 
 </Accordion>
 
@@ -222,7 +222,7 @@ Los valores de conversión se asignan a uno o más eventos in-app.
 | coarse\_conversion\_value | Relevante solo para SKAN 4 | String:<ul><li>baja</li><li>mediano</li><li>alto</li></ul> | El mismo valor de conversión aproximado se puede mostrar más de una vez. |
 | nombre\_del\_evento | Sí | Cadena | Evento in-app. No tiene que ser un evento que ya exista en AppsFlyer.<br /><br />¡Atención! Los nombres de los eventos in-app <mark>distinguen entre mayúsculas y minúsculas.</mark><br /><br />[Práctica recomendada]: Nombre del evento para los ingresos af\_skad\_revenue. |
 | event\_value | No | Cadena | Cadena establecida por el desarrollador que contiene los datos que el anunciante debe decodificar en sus sistemas. Por lo general, tiene el formato de un JSON. |
-| min\_revenue | No | Entero o flotante | Usa min\_revenue y max\_revenue para establecer un rango de ingresos en USD.<ul><li>Si no quieres asociar los ingresos a un valor de conversión, deja min\_revenue y max\_revenue en blanco.</li><li>El valor establecido en min\_revenue no es inclusivo. Es decir, mayor que 0. Similar a 0.0001</li><li>El valor establecido en max\_value es inclusivo.</li><li>Ejemplo: Si min\_revenue es 0 y max\_revenue es 4, significa que el rango es 0.0001-4</li><li>max\_revenue debe ser mayor que min\_revenue</li></ul>**¡Atención!** **Nota:** Si generas el archivo con Excel, antes de guardarlo, cambia el formato de la columna a coma y no a moneda para evitar que Excel incruste el símbolo $ en el archivo CSV. |
+| min\_revenue | No | Entero o flotante | Usa min\_revenue y max\_revenue para establecer un rango de ingresos en USD.<ul><li>Si no quieres asociar los ingresos a un valor de conversión, deja min\_revenue y max\_revenue en blanco.</li><li>El valor establecido en min\_revenue no es inclusivo. Es decir, mayor que 0. Similar a 0.0001</li><li>El valor establecido en max\_value es inclusivo.</li><li>Ejemplo: Si min\_revenue es 0 y max\_revenue es 4, significa que el rango es 0.0001-4</li><li>max\_revenue debe ser mayor que min\_revenue</li></ul>**¡Atención!** Si generas el archivo con Excel, antes de guardarlo, cambia el formato de la columna a coma y no a moneda para evitar que Excel incruste el símbolo $ en el archivo CSV. |
 | max\_revenue | No |  | Si completas min\_revenue: max\_revenue debe tener un valor superior a 0.<br /><br />Consulta min\_revenue para obtener la explicación. |
 | ~~event\_revenue\_usd~~ | No |  | En desuso desde el 7 de julio de 2021. Usa min\_revenue y max\_revenue |
 | Contador de eventos | Sí | Entero | <ul><li>Número de veces que el evento se duplica durante la decodificación. Por lo general, representa la cantidad de veces que el usuario realizó una acción determinada.</li><li>Valor mínimo 1.</li></ul>Ejemplo: Si el usuario realizó un evento determinado 5 veces, se generan 5 eventos.<br /><br />Consideraciones: Si envías ingresos, el importe total en USD declarado se multiplica por el valor de event\_counter. Es decir, si min\_revenue = 0, max\_revenue = 3 y event\_counter = 4, los ingresos totales declarados son 1,5 X 4 = 6.<br /><br />Vea los ejemplos. |
@@ -235,14 +235,14 @@ Los valores de conversión se asignan a uno o más eventos in-app.
 
 <Accordion title="Cargar archivo de esquema de valores de conversión">
 
-**Antes de comenzar**:
+Antes de comenzar:
 
 * Prepare el archivo CSV del esquema de valores de conversión.
 * Si te integras con los Anuncios de Meta y mides los ingresos, verifica que tu esquema cumpla con [las reglas relacionadas con Meta.](/docs/skan-cv-decode-map-your-cv-to-events#reglas-específicas-de-meta) Si no lo haces, los Anuncios de Meta no podrán interpretar el esquema.
 
 **Para habilitar la medición SKAN mediante la medición de decodificación:**
 
-1. En AppsFlyer, ve a **Ajustes** > **SKAN Conversion Studio**.
+1. En AppsFlyer, ve a **Configuración** > **SKAN Conversion Studio.**
 2. Haz clic en Opciones () y selecciona **Cargar archivo de asignación de decodificación**.
 3. Si aún no te has actualizado a SKAN 4, elige subir un archivo para SKAN 4 o antes de SKAN 4. Una vez que actualices a SKAN 4, la opción para otras versiones no estará disponible.
 4. Realiza una de las siguientes acciones:
@@ -297,7 +297,7 @@ Puedes corregir esto formateando las celdas en Excel.
 
 1. Borra **Usar separador de 1000 (,).** Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 2. (Opcional) Establece el número de **decimales**. El valor predeterminado es 2. El máximo permitido es 5.
-3. Haz clic en **Aceptar**.  
+3. Haz clic en **OK**.  
    Las celdas se formatean correctamente.
 
 </Accordion>
@@ -334,7 +334,7 @@ Si Excel crea un archivo CSV con un punto y coma ";" u otro carácter como delim
 
 * Esto ocurre cuando la configuración regional de tu computadora se establece en un idioma/región que no es el inglés.
 * Este tema es particularmente frecuente cuando se selecciona alemán en la configuración regional.
-* La solución difiere según el sistema operativo de tu computadora (macOS o Windows).
+* La solución difiere según el sistema operativo de tu ordenador (macOS o Windows).
 * Para resolver este problema, busca la guía más reciente de <Anchor target="_blank" href="https://support.office.com/en-us/article/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba#ID0EAAFAAA=Office_2016-2010">Microsoft</Anchor> u otros foros para encontrar una solución. Utiliza los siguientes términos de búsqueda: *Sistema operativo (macOS o Windows) Delimitador de cambios de Excel para archivos CSV.*
 
 </Accordion>

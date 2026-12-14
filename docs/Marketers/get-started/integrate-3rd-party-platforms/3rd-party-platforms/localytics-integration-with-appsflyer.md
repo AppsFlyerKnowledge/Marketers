@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-07-27T11:09:25Z'
-  edited_at: '2026-08-12T11:59:09Z'
+  edited_at: '2026-12-10T14:03:50Z'
   id: 210748626
   locale: es
   section: 3rd-party platforms
@@ -60,7 +60,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <Image align="center" alt="" src="https://files.readme.io/5064c48a0851c34c51b4cfd28e2808a11e6d8d271f1cd735616f6de0d827cea8-360001902809.png" />
@@ -98,11 +98,11 @@ Selecciona **Events attributed to any partner or organic** para enviar postbacks
 
 Una vez que hayas completado la configuración, AppsFlyer envía los siguientes datos a Localytics por cada instalación orgánica y no orgánica:
 
-* ID de dispositivo (IDFA / Google Advertising ID)
+* ID de dispositivo (IDFA / ID de publicidad de Google)
 * Fuente de medios
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 </Accordion>
 

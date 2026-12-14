@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-03-09T20:17:19Z'
-  edited_at: '2026-11-02T01:06:42Z'
+  edited_at: '2026-12-10T14:05:06Z'
   id: 115001256006
   locale: es
   section: Android platform
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > Para garantizar una transición fluida, se anima a los desarrolladores de aplicaciones a actualizar a la última versión del SDK antes de la fecha de finalización del soporte.
 
@@ -55,7 +55,7 @@ La siguiente tabla proporciona notas de lanzamiento para las versiones compatibl
 | 6.18.1 | 15-10-2025 | <ul><li>Se ha corregido un problema en el Purchase Connector por el que las validaciones de compra que fallaban debido a problemas de conectividad se almacenaban en caché y no se volvían a intentar, lo que podía dar lugar a la falta de datos de compra.</li></ul> |
 | 6.18.0 | 18-08-2025 | <ul><li>Obsoleto</li></ul> |
 | 6.17.6 | 05-08-2025 | <ul><li>Se ha corregido un problema por el que el SDK no enviaba el valor de AF\_STORE establecido por la aplicación.</li></ul> |
-| 6.17.5 | Versión | <ul><li>Mejoras y correcciones de estabilidad</li><li>https://dev.appsflyer.com/hc/docs/unified-deep-linking-udl</li></ul> |
+| 6.17.5 | Versión | <ul><li>Obsoleto</li><li>https://dev.appsflyer.com/hc/docs/unified-deep-linking-udl</li></ul> |
 | 6.17.4 | 15-07-2025 | <ul><li>Se actualizó la integración entre el SDK y el módulo de seguridad avanzada. Esta versión es compatible con el módulo de seguridad v2.0.0 y superior.</li><li>Si estás utilizando el módulo de seguridad avanzada y deseas actualizar el SDK a la versión 6.17.4, también debes actualizar el módulo de seguridad a la versión 2.0.0.</li></ul> |
 | 6.17.3 | 02-03-2025 | <ul><li>Actualización técnica: Mejoras de estabilidad y rendimiento</li></ul> |
 | 6.17.2 | 17-02-2025 | <ul><li>Actualización técnica: Actualizado a targetSDKVersion 35</li></ul> |
@@ -88,7 +88,7 @@ Las siguientes versiones del SDK han alcanzado el estado de **finalización del 
 | 6.12.2 | 28-08-2024 | <ul><li>Se ha corregido un error que podía provocar que la aplicación fallara en algunos dispositivos en Android 8.1.0 y Android 11.</li></ul> |
 | 6.12.1 | 16-05-2022 | <ul><li>Se ha corregido un problema que hacía que la apertura de la Play Store se retrasara en la promoción cruzada.</li><li>Se ha corregido un error que provocaba que la aplicación fallara en algunos dispositivos.</li></ul> |
 | 6.12.0 | 25-04-2023 | <ul><li>En desuso: utiliza la versión 6.12.1.</li></ul> |
-| 6.11.2 | 06-06-2023 | <ul><li>Se ha corregido un error que provocaba que la aplicación fallara en algunos dispositivos.</li></ul> |
+| 6.11.2 | 16-05-2022 | <ul><li>Se ha corregido un error que provocaba que la aplicación fallara en algunos dispositivos.</li></ul> |
 | 6.11.1 | 01-03-2023 | <ul><li>En desuso: utiliza la versión 6.12.1.</li><li>Se corrigió un error por el que la aplicación a veces fallaba después de inicializar el SDK.</li></ul> |
 | 6.11.0 | 13-02-2023 | <ul><li>Se ha corregido un problema que a veces provocaba que la aplicación se congelara en algunos dispositivos cuando el SDK intentaba obtener el Google Play Referrer.</li></ul> |
 | 6.10.3 | 24-04-2025 | Mantenimiento del SDK |
@@ -129,8 +129,8 @@ Las siguientes versiones del SDK han alcanzado el estado de **finalización del 
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-sdk-version-control-policy">Política de control de versiones del SDK de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="h_01JVHFG6PN34YFWNZKX2CYHJV8=importante end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto android-sdk-v6=lanzamientos-del-sdk-para-android h_01H9ZPCP8RWF24WAZ6YYMA1GS0=lanzamientos-del-sdk-para-android deprecated-versions=versiones-del-sdk-no-compatibles 01JHFAXXV51DHADQ7P2Q6RHFX0=versiones-del-sdk-no-compatibles h_01HDNZ774ME3SVT89JS7R4MSKE=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01JVHFG6PN34YFWNZKX2CYHJV8=dos-puntos- end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto android-sdk-v6=lanzamientos-del-sdk-para-android h_01H9ZPCP8RWF24WAZ6YYMA1GS0=lanzamientos-del-sdk-para-android deprecated-versions=versiones-del-sdk-no-compatibles 01JHFAXXV51DHADQ7P2Q6RHFX0=versiones-del-sdk-no-compatibles h_01HDNZ774ME3SVT89JS7R4MSKE=ver-tambi%C3%A9n" />

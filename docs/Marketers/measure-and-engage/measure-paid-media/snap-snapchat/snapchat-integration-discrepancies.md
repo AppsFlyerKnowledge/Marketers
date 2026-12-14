@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-01-24T08:57:20Z'
-  edited_at: '2026-08-12T12:21:50Z'
+  edited_at: '2026-12-10T14:23:47Z'
   id: 4417686973841
   locale: es
   section: Snap (Snapchat)
@@ -58,13 +58,13 @@ De forma predeterminada, Ads Manager usa la zona horaria PST, mientras que AppsF
 
 <div id="solution" />
 
-> 👍 **SOLUCIÓN**
+> 👍 **Solución**
 >
 > Configura PST como zona horaria de cada app en AppsFlyer. Haz clic <Anchor target="_blank" href="/marketers/es/docs/changing-app-time-zone-settings">aquí</Anchor> para ver los detalles sobre cómo cambiar la zona horaria de las apps existentes.
 
 <div id="multi-channel-source-attribution" />
 
-### Atribución de fuentes multicanal
+### Atribución de Fuentes Multicanal
 
 Un usuario puede interactuar con un anuncio de la misma app en varias plataformas, especialmente en campañas multiplataforma muy grandes. Cuando el usuario instala la app, varias plataformas pueden atribuirse la instalación.
 
@@ -82,7 +82,7 @@ Esto puede dar lugar a discrepancias de hasta el 40% entre AppsFlyer y Snapchat 
 
 <div id="solution-1" />
 
-> 👍 **SOLUCIÓN**
+> 👍 **Solución**
 >
 > Snapchat es solo una aplicación móvil, mientras que otras plataformas tienen varias aplicaciones móviles o ad networks/intercambios de anuncios para móviles. Debido a su alcance adicional en varias propiedades, es posible que la competencia gane el último toque y, aun así, Snapchat siga generando un valor significativo.
 >

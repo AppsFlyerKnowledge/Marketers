@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-20T07:38:24Z'
-  edited_at: '2026-08-12T11:57:43Z'
+  edited_at: '2026-12-10T14:02:26Z'
   id: 210084473
   locale: es
   section: Attribution scenarios
@@ -135,8 +135,8 @@ La atribución por impresiones puede activarse por fuente de medios. Sin embargo
 
 **Para desactivar la atribución por impresiones:**
 
-1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas**.
-2. Selecciona un partner integrado.
+1. En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Integraciones Activas**.
+2. Selecciona el partner integrado.
 3. En la pestaña Integración, desactiva **Atribución de instalaciones por impresiones**.
 4. Haz clic en **Guardar integración**.
 

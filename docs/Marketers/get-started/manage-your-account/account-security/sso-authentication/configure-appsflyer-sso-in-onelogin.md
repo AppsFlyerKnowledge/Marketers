@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-05-04T07:41:06Z'
-  edited_at: '2026-08-12T12:03:58Z'
+  edited_at: '2026-12-10T14:08:13Z'
   id: 15044997313041
   locale: es
   section: SSO authentication
@@ -42,7 +42,7 @@ La primera fase de la configuración del proceso de SSO de AppsFlyer se realiza 
 4. En el campo **Display Name**, introduce el nombre que se mostrará en la lista de aplicaciones del plugin de OneLogin.
 5. [Opcional] **App logo**: añade un logotipo para que aparezca junto al nombre de la aplicación.
 6. [Opcional] Añade una descripción.
-7. Haga clic en **Guardar**. Aparece un mensaje de confirmación en la parte superior.
+7. Haz clic en **Guardar**. Aparece un mensaje de confirmación en la parte superior.
 8. Ve a la pestaña **Configuration** del menú lateral.
 9. Define la integración según los siguientes campos:
    * **Audience (EntityID):** introduce este enlace: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com</Anchor>
@@ -58,17 +58,17 @@ La primera fase de la configuración del proceso de SSO de AppsFlyer se realiza 
    * **Elemento de firma SAML:** Selecciona **Ambos**.
    * **Cifrar aserción**: marca esta casilla.
    * **Método de cifrado SAML:** Selecciona **AES-256-CBC**.
-10. Haga clic en **Guardar**.
+10. Haz clic en **Guardar**.
 11. **Cifrado de aserción:** 
     1. Abre <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/sso-metadata">la URL de metadatos de SSO</Anchor> y copia el valor del certificado de cifrado.
     2. Vuelve a la pestaña **Configuration** y pégalo en el cuadro de texto **SAML encryption**.
-    3. Haga clic en **Guardar**.
+    3. Haz clic en **Guardar**.
 
 </Accordion>
 
 <div id="get-idp-sso-metadata" />
 
-<Accordion title="Obtener metadatos SSO del IdP">
+<Accordion title="Obtén los metadatos de SSO del IdP">
 
 1. En la aplicación seleccionada (**Applications** > **<Anchor target="_blank" href="https://appsflyer-dev.onelogin.com/admin2/apps">Applications</Anchor>**), selecciona **SSO** en el menú lateral.
 2. Copia la **URL del emisor** y pégala en una pestaña nueva para descargar los metadatos de SSO.
@@ -98,7 +98,7 @@ La primera fase de la configuración del proceso de SSO de AppsFlyer se realiza 
    <Image align="center" alt="onelogin_assign_app.png" src="https://files.readme.io/a1769673f3f167f728a00fb1cccb951bd246798fd7327c51b021f73987bc8fb2-15552909316241.png" width="326px" />
 4. En el menú superior, ve a **Applications** > **<Anchor target="_blank" href="https://appsflyer-dev.onelogin.com/admin2/apps">Applications</Anchor>**.
 5. Selecciona la aplicación que acabas de crear.
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 
 </Accordion>
 

@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-11-12T14:15:08Z'
-  edited_at: '2026-08-22T00:15:13Z'
+  edited_at: '2026-12-10T14:07:25Z'
   id: 360001559405
   locale: es
   section: SDK integration planning
@@ -125,7 +125,7 @@ Para errores de integración, comunícate con tu desarrollador.
 
 <Accordion title="Probar deep links (retargeting)">
 
-**Antes de empezar:**
+**Antes de comenzar:**
 
 * Abre la aplicación de prueba al menos 3 veces.
 * Para probar deep linking (retargeting), se debes definir OneLink para tu aplicación. Para obtener más información, consulta la <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">guía de configuración de OneLink</Anchor>.
@@ -263,7 +263,7 @@ Probar eventos in-app te permite verificar que se muestran los ingresos asociado
 2. Abre el dashboard de actividades de la aplicación y comprueba que los eventos estén allí.  
    Deberías ver los eventos, los ingresos (si están asociados a los eventos) y la fuente de medios con la cual están relacionados. Es posible que debas esperar hasta 60-70 minutos para que los eventos aparezcan en el dashboard.
 
-**¡Consejo!** Considera descargar el <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">reporte de raw data de eventos in-app</Anchor> para verificar que los eventos se atribuyan correctamente. Este reporte tarda varios minutos en descargarse.
+**Consejo!** Considera descargar el <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">reporte de raw data de eventos in-app</Anchor> para verificar que los eventos se atribuyan correctamente. Este reporte tarda varios minutos en descargarse.
 
 **Para descargar el reporte:**
 
@@ -320,7 +320,7 @@ Antes de ejecutar las pruebas de retargeting, se requiere la siguiente configura
      ```
      https://app.appsflyer.com/<app_id>?pid=Test&c=Test&is_retargeting=true&advertising_id=<GAID>
      ```
-   * Recupera la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">URL larga del enlace personalizado</Anchor> de una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>. Asegúrate de activar la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">Campaña de retargeting</Anchor>. La siguiente imagen muestra un ejemplo de una URL larga personalizada: ![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
+   * Recupera la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">URL larga del enlace personalizado</Anchor> de una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>. Asegúrate de activar la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">Campaña de retargeting</Anchor>. La siguiente imagen muestra un ejemplo de una URL larga personalizada: ![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
 
 Ahora puedes seguir probando la reatribución y el reengagement.
 
@@ -328,7 +328,7 @@ Ahora puedes seguir probando la reatribución y el reengagement.
 
 <Accordion title="Probar la reatribución">
 
-**Antes de empezar:**
+**Antes de comenzar:**
 
 * Sigue las [instrucciones](/docs/testing-the-sdk-integration-for-marketers#prerequisites-to-run-retargeting-tests) para configurar pruebas de retargeting.
 * Asegúrate de que tu dispositivo de prueba **no** esté registrado.
@@ -359,7 +359,7 @@ Ahora puedes seguir probando la reatribución y el reengagement.
 > A continuación se describen formas alternativas de verificar los resultados de las pruebas:
 >
 > * Si tienes acceso a reportes de raw data, descarga el Reporte de raw data de conversiones. Este reporte tarda varios minutos en descargarse. **Para descargar el reporte:**
->   1. En AppsFlyer, en el menú lateral, selecciona **Reporte** > **Exportación de Raw Data**.
+>   1. En AppsFlyer, en el menú lateral, selecciona **Reporte** > **Exportación de raw data**.
 >   2. En la lista **Retargeting**, haz clic en **Conversiones (re-engagements y reatribuciones)** y, a continuación, descarga el reporte.
 > * Si tienes acceso a los registros de depuración, puedes usar la API de prueba de integración de SDK para recuperar los resultados de atribución de una instalación específica.
 
@@ -367,7 +367,7 @@ Ahora puedes seguir probando la reatribución y el reengagement.
 
 <Accordion title="Probar el re-engagement">
 
-**Antes de empezar:**
+**Antes de comenzar:**
 
 * Sigue las [instrucciones](/docs/testing-the-sdk-integration-for-marketers#prerequisites-to-run-retargeting-tests) para configurar pruebas de retargeting.
 * Para fines de prueba, define el tiempo mínimo entre conversiones en **None**. Esto permite que todas las conversiones de reactivación se registren y atribuyan durante las pruebas. ![Testing_Reattribution_window](https://files.readme.io/ec8c7c923093dbed0e99aa5ef57d0239217ead5a9db41f42fe4af8a70eb04551-4406211661841.png)
@@ -390,11 +390,11 @@ Asegúrate de que tu aplicación esté configurada para <Anchor target="_blank" 
 
    <Image align="center" alt="Testing_SDK_Re-engagement" src="https://files.readme.io/5b64b671c8071f871d9835e8df4d89c18d06c85fe996f7227b6ddf429552fccd-small-31828933643153.png" />
 
-**¡Consejo!** Considera descargar el reporte de raw data de conversiones para verificar que la reactivación se haya atribuido a la fuente de medios correcta. Este reporte tarda varios minutos en descargarse.
+**Consejo!** Considera descargar el reporte de raw data de conversiones para verificar que la reactivación se haya atribuido a la fuente de medios correcta. Este reporte tarda varios minutos en descargarse.
 
 **Para descargar el reporte:**
 
-1. En AppsFlyer, en el menú lateral, selecciona **Reporte** > **Exportación de Raw Data**.
+1. En AppsFlyer, en el menú lateral, selecciona **Reporte** > **Exportación de raw data**.
 2. En la sección **Retargeting**, descarga el reporte de **Conversiones (re-engagements y reatribuciones)**.
 
 </Accordion>
@@ -434,10 +434,10 @@ Entre los casos de prueba especiales se incluyen los siguientes:
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | Enlaces de prueba | Si usas un dispositivo de prueba registrado, elimina el parámetro `af_inactivity_window` del enlace de prueba. De lo contrario, la instalación puede atribuirse incorrectamente como *orgánica* en lugar de atribuirse al enlace de prueba. |
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H88X11QS2VYFXJGC95TXC6PN=visi%C3%B3n-general testing-using-the-sdk-integration-tests-page=probando-mediante-la-p%C3%A1gina-de-pruebas-de-integraci%C3%B3n-del-sdk h_01HYX9R159XMZKMH1MBMBH9K9J=probando-mediante-la-p%C3%A1gina-de-pruebas-de-integraci%C3%B3n-del-sdk prepare-a-test-device=prepara-un-dispositivo-de-prueba h_01J9GTS4S2RXJAMYGG6XJ5HFRZ=prepara-un-dispositivo-de-prueba perform-the-integration-tests=realizar-las-pruebas-de-integraci%C3%B3n h_01J9GTW7RAGZXE7GK5BWGBA7N5=realizar-las-pruebas-de-integraci%C3%B3n testing-using-attribution-links=pruebas-mediante-enlaces-de-atribuci%C3%B3n 01H88X11QT0WDRW5GZDCR7MZ3D=pruebas-mediante-enlaces-de-atribuci%C3%B3n testing-retargeting-using-attribution-links=c%C3%B3mo-probar-el-retargeting-mediante-enlaces-de-atribuci%C3%B3n 01H88X11QTQ94BAJGEE1V11F6X=c%C3%B3mo-probar-el-retargeting-mediante-enlaces-de-atribuci%C3%B3n testing-organic-installs=pruebas-de-instalaciones-org%C3%A1nicas h_01HYX9R1594DD9BEZ6PMV9PJM8=pruebas-de-instalaciones-org%C3%A1nicas Testing%20CTV=prueba-ctv 01H88X11QT72F71N49G65BAEAE=prueba-ctv traits-and-limitations=especificaciones-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H88X11QS2VYFXJGC95TXC6PN=visi%C3%B3n-general testing-using-the-sdk-integration-tests-page=probando-mediante-la-p%C3%A1gina-de-pruebas-de-integraci%C3%B3n-del-sdk h_01HYX9R159XMZKMH1MBMBH9K9J=probando-mediante-la-p%C3%A1gina-de-pruebas-de-integraci%C3%B3n-del-sdk prepare-a-test-device=prepara-un-dispositivo-de-prueba h_01J9GTS4S2RXJAMYGG6XJ5HFRZ=prepara-un-dispositivo-de-prueba perform-the-integration-tests=realizar-las-pruebas-de-integraci%C3%B3n h_01J9GTW7RAGZXE7GK5BWGBA7N5=realizar-las-pruebas-de-integraci%C3%B3n testing-using-attribution-links=pruebas-mediante-enlaces-de-atribuci%C3%B3n 01H88X11QT0WDRW5GZDCR7MZ3D=pruebas-mediante-enlaces-de-atribuci%C3%B3n testing-retargeting-using-attribution-links=c%C3%B3mo-probar-el-retargeting-mediante-enlaces-de-atribuci%C3%B3n 01H88X11QTQ94BAJGEE1V11F6X=c%C3%B3mo-probar-el-retargeting-mediante-enlaces-de-atribuci%C3%B3n testing-organic-installs=pruebas-de-instalaciones-org%C3%A1nicas h_01HYX9R1594DD9BEZ6PMV9PJM8=pruebas-de-instalaciones-org%C3%A1nicas Testing%20CTV=prueba-ctv 01H88X11QT72F71N49G65BAEAE=prueba-ctv traits-and-limitations=rasgos-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=rasgos-y-limitaciones" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-02T10:07:00Z'
-  edited_at: '2026-09-17T00:25:15Z'
+  edited_at: '2026-12-10T14:19:05Z'
   id: 4412602890641
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -92,7 +92,7 @@ Cuando Yahoo Japan Search Ads atribuye una conversión, nos proporciona los par�
 | campaign\_tracking\_id | id\_campaña |
 | ad\_group\_tracking\_id | id\_anuncio |
 | ad\_tracking\_id | id\_adset |
-| palabra clave | palabras clave |
+| palabra clave | Palabras clave |
 | match\_type | keyword\_match\_type |
 | account\_id | network\_account\_id |
 
@@ -119,7 +119,7 @@ Completa las secciones de la siguiente manera:
         Paso
       </th>
       <th>
-        Sección.
+        Sección
       </th>
       <th>
         Descripción
@@ -136,7 +136,7 @@ Completa las secciones de la siguiente manera:
         Activar socio
       </td>
       <td>
-        **Pré-requisitos:**
+        **Requisitos previos:**
 
         Obtén el <Anchor target="_blank" href="https://ads-help.yahoo.co.jp/yahooads/search/articledetail?lan=en&aid=44102">ID de enlace</Anchor> de Yahoo Japan Search Ads.
 
@@ -164,14 +164,14 @@ Completa las secciones de la siguiente manera:
         **Para asignar los eventos predefinidos de Yahoo Japan Search Ads a eventos in-app de AppsFlyer:**
 
         1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners** > **Integraciones activas**.
-        2. ¡Selecciona **Yahoo! ¡Anuncios de búsqueda (Yahoo! JAPAN Sponsored Search) - Nueva API**.
+        2. ¡Selecciona **Yahoo! Anuncios de búsqueda (Yahoo! JAPAN Sponsored Search) - Nueva API**.
         3. Activa **Postback de evento in-app.**
         4. Haz clic **Añadir evento** para añadir un evento de la aplicación a la lista.
         5. Completa los parámetros según sea necesario.
         6. Haz clic en **Guardar integración**.
         7. En **Yahoo Japan Search Ads**, configura los nuevos ajustes de conversión para que coincidan con los eventos in-app configurados. Obtén más información sobre la configuración en Yahoo Japan Search Ads.
 
-        | Nombre del parámetro | Nota |
+        | Nombre de parámetro | Descripción |
         | --- | --- |
         | <span id="sdk-event-name"></span>Nombre de evento SDK | El nombre del evento, tal como lo recibe AppsFlyer ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor. |
         | <span id="partner-event-identifier"></span>Identificador de evento de partner | Los eventos predefinidos de Yahoo Japan Search Ads. Las configuraciones de asignación predeterminadas sugeridas aparecen en la tabla de la sección anterior. |
@@ -200,8 +200,8 @@ Las agencias pueden ejecutar campañas con Yahoo Japan Search Ads en tu nombre.
 
 | Procedimiento realizado por | Procedimiento |
 | --- | --- |
-| AppsFlyer | <ol><li>Comprueba que has completado la [integración del anunciante de Yahoo Japan Search Ads](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners** > **Integraciones activas**.</li><li>Selecciona una agencia.</li><li>Ve a la pestaña **Permisos** y activa **Permisos de agencia**.</li></ol> |
-| El código de moneda de los ingresos del evento reportado al SDK. | <ol><li>En AppsFlyer, ve a **Colaborar** > **Integraciones de partners** > **Integraciones activas**.</li><li>Selecciona **Yahoo! Search Ads (Yahoo! JAPÓN Búsqueda patrocinada) - API nueva.**</li><li>Ve a la pestaña **Integración**.</li><li>Verifica que **Activar Partner** esté **encendido.** Si no es así, el anunciante debe completar la [integración de Yahoo Japan Search Ads del anunciante](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections)</li><li>Comprueba que el resto de la configuración, como las ventanas de lookback y la asignación de eventos in-app, sea correcta. Si es necesario, pídele al anunciante que haga cambios.</li><li>Introduce tu **ID de cliente de Yahoo Japan Search Ads**. El ID está disponible en la <Anchor target="_blank" href="https://ads-help.yahoo.co.jp/yahooads/search/articledetail?lan=en&aid=36745&o=default#:~:text=How%20to%20check%20Account%20ID">herramienta de gestión de campañas</Anchor>. Ten en cuenta que solo se puede conectar un ID de cliente.</li><li>Haga clic en **Guardar**.</li></ol> |
+| Anunciante | <ol><li>Comprueba que has completado la [integración del anunciante de Yahoo Japan Search Ads](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections).</li><li>En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners** > **Integraciones activas**.</li><li>Selecciona una agencia.</li><li>Ve a la pestaña **Permisos** y activa **Permisos de agencia**.</li></ol> |
+| Agencia | <ol><li>En AppsFlyer, ve a **Colaborar** > **Integraciones de partners** > **Integraciones activas**.</li><li>¡Selecciona **Yahoo! Anuncios de búsqueda (Yahoo! JAPÓN Búsqueda patrocinada) - API nueva.**</li><li>Ve a la pestaña **Integración**.</li><li>Verifica que **Activar Partner** esté **encendido.** Si no es así, el anunciante debe completar la [integración de Yahoo Japan Search Ads del anunciante](/docs/yahoo-japan-search-ads-campaign-configuration#yahoo-japan-search-ads-integration-tab-sections)</li><li>Comprueba que el resto de la configuración, como las ventanas de lookback y la asignación de eventos in-app, sea correcta. Si es necesario, pídele al anunciante que haga cambios.</li><li>Introduce tu **ID de cliente de Yahoo Japan Search Ads**. El ID está disponible en la <Anchor target="_blank" href="https://ads-help.yahoo.co.jp/yahooads/search/articledetail?lan=en&aid=36745&o=default#:~:text=How%20to%20check%20Account%20ID">herramienta de gestión de campañas</Anchor>. Ten en cuenta que solo se puede conectar un ID de cliente.</li><li>Haz clic en **Guardar**.</li></ol> |
 
 </Accordion>
 
@@ -233,7 +233,7 @@ Consulta la tabla siguiente para conocer las discrepancias y cómo minimizarlas.
 
 **Diferencias en los modelos de atribución**
 
-| Causa | Nota | Consejo de AppsFlyer |
+| Causa | Descripción | Consejo de AppsFlyer |
 | --- | --- | --- |
 | Asignación incorrecta de eventos in-app | La asignación entre AppsFlyer y Yahoo Japan Search Ads no es correcta. | <ul><li>Verifica el ID del enlace,</li><li>Comprueba que los eventos in-app de AppsFlyer estén asignados correctamente a los eventos de Yahoo Japan Search Ads.</li></ul> |
 

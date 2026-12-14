@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2025-10-31T13:58:16Z'
-  edited_at: '2026-09-17T00:30:11Z'
+  edited_at: '2026-12-10T14:24:15Z'
   id: 40500157955601
   locale: es
   section: TikTok for Business
@@ -47,11 +47,11 @@ Antes de activar la integración de TikTok Web, asegúrate de tener una cuenta c
 
 **Para activar la integración de partners:**
 
-1. En AppsFlyer, desde el menú lateral, abre **Collaborate** > **Partner Integrations > Marketplace** tab.
+1. En AppsFlyer, en el menú lateral, abre **Collaborate** > **Partner Integrations > Marketplace** tab.
 2. Busca **TikTok Web** (`tiktokweb_int`).
-3. Haz clic **Integrate**. Se te dirige a la página de configuración.
+3. Haz clic **Integrar**. Se te redirige a la página de configuración.
 4. En la pestaña **Integración** , activa **Activar partner**. El interruptor debe permanecer (<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación.
+5. Completa la configuración usando las pestañas relevantes, como se describe en la siguiente sección.
 
 <div id="setting-up-tiktok-web-in-appsflyer" />
 
@@ -77,7 +77,7 @@ Para configurar la integración, primero debes activar el **Activar partner** i
 
 #### Configuración general
 
-* **Pixel ID:** Ingresa el Pixel ID. Puedes generarlo u obtenerlo desde TikTok Ads Manager siguiendo las instrucciones detalladas [AQUÍ](https://business-api.tiktok.com/portal/docs?id=1771100865818625).
+* **ID de píxel:** Ingresa el ID de píxel. Puedes generarlo u obtenerlo desde TikTok Ads Manager siguiendo las instrucciones detalladas [AQUÍ](https://business-api.tiktok.com/portal/docs?id=1771100865818625).
 * **Token de acceso:** Ingresa el token de acceso. Para generarlo u obtenerlo, sigue [estas instrucciones](https://business-api.tiktok.com/portal/docs?id=1771100865818625)
 * **Limitar el uso que TikTok Ads hace de la información personal de los usuarios (CCPA):** Activa este interruptor para habilitar el cumplimiento de las <Anchor target="_blank" href="/marketers/es/docs/send-opendsr-api-requests">leyes de protección de datos</Anchor>.
 
@@ -114,25 +114,25 @@ Los postbacks de las instalaciones se envían automáticamente solo a TikTok Web
 
 <div id="in-app-event-postbacks" />
 
-#### Habilitar la atribución por impresiones
+#### Postbacks de eventos in-app
 
 Configura la asignación de postbacks de eventos in-app enviados a TikTok Web. Estos eventos se pueden ver en el TikTok Ads Manager
 
-1. Activa **Postbacks de eventos in-app**.
+1. Activa **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
-| **Nombre del parámetro** | **Nota** |
+| **Nombre de parámetro** | **Descripción** |
 | --- | --- |
-| Evento de AppsFlyer | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<ul><li>Haz clic en Agregar elemento, escribe el nombre del evento y haz clic.</li></ul> |
-| Asignado al evento asociado | El nombre o ID único de cada evento, tal como lo define el partner.<ul><li>Selecciona en el menú desplegable el evento predefinido para Partners más adecuado</li></ul> |
-| Para usuarios de | Solo para este socio: Los postbacks de eventos in-app se envían solo para eventos atribuidos a este socio, es decir, el usuario que lo realizó vino de este socio. |
-| Incluye | Valores e ingresos: Todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento), se envían en el postback. |
+| Evento de AppsFlyer | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<ul><li>Haz clic en Agregar elemento, escribe el nombre del evento y haz clic.</li></ul> |
+| asignado al evento de partner | El ID o nombre único de cada evento, tal y como lo defina el partner.<ul><li>Selecciona en el menú desplegable el evento predefinido para Partners más adecuado</li></ul> |
+| para usuarios de | Solo para este socio: Los postbacks de eventos in-app se envían solo para eventos atribuidos a este socio, es decir, el usuario que lo realizó vino de este socio. |
+| Incluyendo | Valores e ingresos: Todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento), se envían en el postback. |
 
-3. [Opcional] Haz clic en el ícono **Add condition** icon to <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">set conditions</Anchor> for an event.
+3. [Opcional] Haz clic en el **Agregar condición** icono para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">configurar condiciones</Anchor> para un evento.
 4. Establece la **ventana de postbacks de eventos in-app**, si es necesario (lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">configuración de la ventana de postbacks de eventos in-app</Anchor>).
 5. Haz clic en **Guardar integración**.
 6. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con el partner:
-   1. <span class="af-ol-a"></span>En la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   1. <span class="af-ol-a"></span>En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
    2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos de integración para la aplicación seleccionada.
 
@@ -142,7 +142,7 @@ Configura la asignación de postbacks de eventos in-app enviados a TikTok Web. E
 
 <Accordion title="Pestaña de enlaces de atribución">
 
-La generación de un enlace de atribución en la interfaz de usuario de AppsFlyer no está disponible actualmente. Sin embargo, puedes usar una página de aterrizaje multiplataforma con SmartScript o crear un enlace de atribución directa para tu aplicación (consulta la tabla a continuación).
+La generación de un enlace de atribución en la interfaz de usuario de AppsFlyer no está disponible actualmente. Sin embargo, puedes usar una landing page multiplataforma con SmartScript o crear un enlace de atribución directa para tu aplicación (consulta la tabla a continuación).
 
 <Table>
   <thead>
@@ -154,7 +154,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         Acciones
       </th>
       <th>
-        ¿Quién participa?
+        ¿Quiénes están involucrados?
       </th>
     </tr>
   </thead>
@@ -175,7 +175,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         * Opcional: Utiliza las macros de URL dinámicas de TikTok en lugar de codificar manualmente los valores. [Saber más](https://ads.tiktok.com/help/article/track-offsite-web-events-with-utm-parameters)
       </td>
       <td>
-        Marketer (puede requerir la asistencia del desarrollador)
+        Marketer (puede requerir ayuda del desarrollador)
       </td>
     </tr>
     <tr>
@@ -209,7 +209,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         **Nota**: La plantilla incluye algunos parámetros de URL dinámicos admitidos por TikTok. Si lo prefieres, puedes reemplazarlos por valores reales manualmente.
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
   </tbody>
@@ -253,7 +253,7 @@ Actualmente, no se otorgan permisos a TikTok Web.
 
 Cuando configuras tu nueva campaña:
 
-* Selecciona **Website** como ubicación de conversión.
+* Selecciona **Sitio web** como ubicación de conversión.
 * Cuando nombres tu píxel de conversión de TikTok, introduce el mismo ID de píxel que introdujiste para `tiktokweb_int` en el *AppsFlyer Partner Marketplace*.
 * Cuando ingresas la URL del sitio web como destino de tu anuncio, la URL debe ser para una de las siguientes opciones:
   * Página de aterrizaje web (recomendada cuando tienes una aplicación en múltiples plataformas)
@@ -265,13 +265,13 @@ Cuando configuras tu nueva campaña:
 
 Aunque los eventos de conversión basados en web se envían a TikTok con el PID original `tiktokweb_int`, se reportan en el dashboard de AppsFlyer y en los reportes de raw data con el PID `tiktokglobal_int`. Esto se aplica tanto a los eventos de conversión primarios como a los eventos de asistencia a la conversión.
 
-Esta vista unificada de reportes te permite analizar el rendimiento de campañas web y app en un solo lugar, incluidos reportes completos de costos web y móvil.
+Esta vista unificada de reportes te permite analizar el rendimiento de las campañas web y de app en un solo lugar, incluidos reportes completos de costos web y móviles.
 
 <div id="view-in-the-dashboard" />
 
 ### Ver en el dashboard
 
-Todas las atribuciones Web-to-app de TikTok aparecen en `tiktokglobal_int` en los dashboards de resumen y actividad. Esto proporciona una vista única y consolidada de los resultados de campañas en todas las plataformas. Utiliza filtros y desgloses estándar para comparar el tráfico de la app y de la web dentro de tus datos de TikTok Ads.
+Todas las atribuciones Web-to-app de TikTok aparecen bajo `tiktokglobal_int` en los dashboards Overview y Activity. Esto proporciona una vista única y consolidada de los resultados de campañas en todas las plataformas. Utiliza filtros y desgloses estándar para comparar el tráfico de app y web dentro de tus datos de TikTok Ads.
 
 <div id="view-in-raw-data-and-api-reports" />
 
@@ -281,10 +281,10 @@ Las exportaciones de raw data y las respuestas de la API incluyen el PID `tiktok
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Clics e impresiones (limitación temporal) | Los clics e impresiones de las campañas dirigidas a apps de PC & consola no están disponibles temporalmente en TikTok SRN. |
 
-<div data-zendesk-anchors="h_01K8X90869H29Q9N873FAT8BM4=advertencia overview=visi%C3%B3n-general h_01K8X90869QTX2RG0KHHM8EHAT=visi%C3%B3n-general prerequisite=requisitos-previos h_01K8X9086AJ6B9BKNF0EZQASCJ=requisitos-previos activating-partner-in-appsflyer=activaci%C3%B3n-del-partner-en-appsflyer h_01K8X9086ADTE56DR3MK8MXAFR=activaci%C3%B3n-del-partner-en-appsflyer setting-up-tiktok-web-in-appsflyer=configuraci%C3%B3n-de-tiktok-web-en-appsflyer h_01K8X9086AMHZR7GADTH8N07DZ=configuraci%C3%B3n-de-tiktok-web-en-appsflyer h_01K8X9086AHN8761VPM4QA7E6S=integration-tab activate-partner=activar-socio h_01K8XAAM5SH1XXNX0DNGGS5NHT=activar-socio general-settings=configuraci%C3%B3n-general h_01K8XAATC3M5NW722QD93DRN94=configuraci%C3%B3n-general h_01K8X9086A2FFDCRE2JHXQHGET=nota enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01K8XAB2SK68WTGYZY7EGHR4SZ=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados h_01K8XABK08NCFQSRN41ASKQ7SY=postbacks-predeterminados inapp-event-postbacks=habilitar-la-atribuci%C3%B3n-por-impresiones h_01K8XAC3NAYY8S012K2W60TKBJ=habilitar-la-atribuci%C3%B3n-por-impresiones h_01K8X9086A001XKD94G50XY708=attribution-link-tab h_01K88N0TDSFDX5J22YWZPF2J1N=consejo h_01K8X9086AFH7J75J9K1QRV1DR=cost-tab h_01K8X9086ACM5WBH6GW243A0PZ=ad-revenue-tab h_01K8X9086AEHV42XZZKA0ATBH2=permissions-tab setting-up-campaigns-in-tiktok-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-tiktok-web-para-aplicaciones-de-pc-y-consola h_01K8X9086AARVTEDRMQW32BABF=configuraci%C3%B3n-de-campa%C3%B1as-en-tiktok-web-para-aplicaciones-de-pc-y-consola TikTok-view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=especificaciones-y-limitaciones h_01KB58BEK7MDZGT7G7RQ9VK9MZ=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="h_01K8X90869H29Q9N873FAT8BM4=advertencia overview=visi%C3%B3n-general h_01K8X90869QTX2RG0KHHM8EHAT=visi%C3%B3n-general prerequisite=requisitos-previos h_01K8X9086AJ6B9BKNF0EZQASCJ=requisitos-previos activating-partner-in-appsflyer=activaci%C3%B3n-del-partner-en-appsflyer h_01K8X9086ADTE56DR3MK8MXAFR=activaci%C3%B3n-del-partner-en-appsflyer setting-up-tiktok-web-in-appsflyer=configuraci%C3%B3n-de-tiktok-web-en-appsflyer h_01K8X9086AMHZR7GADTH8N07DZ=configuraci%C3%B3n-de-tiktok-web-en-appsflyer h_01K8X9086AHN8761VPM4QA7E6S=integration-tab activate-partner=activar-socio h_01K8XAAM5SH1XXNX0DNGGS5NHT=activar-socio general-settings=configuraci%C3%B3n-general h_01K8XAATC3M5NW722QD93DRN94=configuraci%C3%B3n-general h_01K8X9086A2FFDCRE2JHXQHGET=nota enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01K8XAB2SK68WTGYZY7EGHR4SZ=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados h_01K8XABK08NCFQSRN41ASKQ7SY=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01K8XAC3NAYY8S012K2W60TKBJ=postbacks-de-eventos-in-app h_01K8X9086A001XKD94G50XY708=attribution-link-tab h_01K88N0TDSFDX5J22YWZPF2J1N=consejo h_01K8X9086AFH7J75J9K1QRV1DR=cost-tab h_01K8X9086ACM5WBH6GW243A0PZ=ad-revenue-tab h_01K8X9086AEHV42XZZKA0ATBH2=permissions-tab setting-up-campaigns-in-tiktok-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-tiktok-web-para-aplicaciones-de-pc-y-consola h_01K8X9086AARVTEDRMQW32BABF=configuraci%C3%B3n-de-campa%C3%B1as-en-tiktok-web-para-aplicaciones-de-pc-y-consola TikTok-view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=rasgos-y-limitaciones h_01KB58BEK7MDZGT7G7RQ9VK9MZ=rasgos-y-limitaciones" />

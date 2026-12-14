@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-10-03T08:08:37Z'
-  edited_at: '2026-08-12T11:50:56Z'
+  edited_at: '2026-12-10T13:56:26Z'
   id: 360002669837
   locale: es
   section: Dashboards
@@ -44,7 +44,7 @@ Considera los escenarios de casos de uso en la tabla a continuación para el an�
 
 | Tipo de instalación | Trayectoria hacia la instalación | consideraciones |
 | --- | --- | --- |
-| Instalaciones Totales | Todas las instalaciones se involucran, en algún momento, con una fuente de medios web. | <ul><li>¿Cuál es la contribución del marketing web en relación con todas las instalaciones de la aplicación?</li><li>¿Cómo se distribuyen los esfuerzos de marketing web entre las fuentes y los canales de medios?</li><li>¿Realizan alguna contribución los Smart Banners? ¿Cuál?</li></ul> |
+| Instalaciones totales | Todas las instalaciones se involucran, en algún momento, con una fuente de medios web. | <ul><li>¿Cuál es la contribución del marketing web en relación con todas las instalaciones de la aplicación?</li><li>¿Cómo se distribuyen los esfuerzos de marketing web entre las fuentes y los canales de medios?</li><li>¿Realizan alguna contribución los Smart Banners? ¿Cuál?</li></ul> |
 | Instalaciones orgánicas | La aplicación se instala sin involucrarse con una fuente de medios móvil. | <ul><li>¿Qué parte, si es que hay alguna, de las instalaciones orgánicas están impulsadas puramente por el tráfico web?</li><li>¿Cuáles son los canales de medios predominantes?</li><li>¿Cuál es la proporción entre los tipos de medios pagados, propios y obtenidos?</li></ul> |
 | Instalaciones no orgánicas | Las trayectorias de los usuarios comienzan en la web. La aplicación se instala después de involucrarse con una campaña móvil. | <ul><li>¿Qué volumen de instalaciones no orgánicas está influenciado por la web?</li><li>¿Qué tipos y canales de medios web influyen en las instalaciones no orgánicas?</li><li>¿Tus fuentes de medios móviles pagados se superponen con las fuentes de medios web?</li></ul> |
 
@@ -56,7 +56,7 @@ Considera los escenarios de casos de uso en la tabla a continuación para el an�
 
 | Opción 1 | Opción 2 |
 | --- | --- |
-| <ol><li>**Mis aplicaciones** > **Ver paquetes de marca**</li><li>Haz clic en el panel de control de la PBA.</li><li>Ve a la pestaña **Instalaciones asistidas por web**.</li></ol> | <ol><li>Aprende más sobre los otros paneles de control de la PBA: <Anchor target="_blank" href="/marketers/es/docs/pba-website-attribution-dashboard">Atribución de sitio web</Anchor> \| Rutas de conversión</li><li>Ve al menú de navegación > **Atribución basada en las personas** > pestaña **Instalaciones asistidas por web**.</li></ol> |
+| <ol><li>**Mis aplicaciones** > **Ver paquetes de marca**</li><li>Haz clic en el panel de control de la PBA.</li><li>Ve a la pestaña **Instalaciones asistidas por web**.</li></ol> | <ol><li>Aprende más sobre los otros paneles de control de la PBA: <Anchor target="_blank" href="/marketers/es/docs/pba-website-attribution-dashboard">Atribución de sitio web</Anchor> \| Rutas de conversión</li><li>Ve a la pestaña **Instalaciones asistidas por web**.</li></ol> |
 
 <div id="website-assisted-installs-and-reinstalls" />
 
@@ -72,14 +72,14 @@ Para obtener más información sobre la actualización de los datos, consulta <
 
 <div id="dashboard-features" />
 
-<Accordion title="Funciones del panel de control">
+<Accordion title="Funciones del dashboard">
 
 Usa las funciones del panel de control para:
 
 * Comprender y optimizar el impacto de las campañas de tráfico web en las instalaciones de tu aplicación.
 * Mejorar la colaboración entre las campañas de instalaciones de aplicaciones no orgánicas y el marketing web.
 
-| Característica | Descripción |
+| Función | Descripción |
 | --- | --- |
 | Selector de fecha y filtros | ![Headfilter_us-en.jpg](https://files.readme.io/f86fd4671a8b2013bb2635f8553ba1bcb55bdade079da7ffbe1c5db55c29a832-360009607497.jpg)<ul><li>Configura un rango de fechas; incluirá aplicaciones instaladas durante ese tiempo.</li><li>Los datos filtrados incluyen la visita más reciente a la web antes de la instalación.</li><li>Obtén más información sobre <Anchor target="_blank" href="/marketers/es/docs/using-pba-dashboards">establecer filtros y agrupaciones.</Anchor></li></ul> |
 | Filtros | Filtra las instalaciones usando la visita web, la instalación de aplicaciones o ambas usando el filtro de fuente de medios. Puedes configurar varias instancias del filtro de fuente de medios.<br /><br /><Image alt="WebAssistMediaSource.jpg" src="https://files.readme.io/601e7ebf05da3a01f6d210ebd7fad9b2cc0e38bfe244457b84908e7cca07f2bf-360019757857.jpg" width="245px" /><br /><br />Ejemplo: Configura el filtro de fuente de medios de visita web en Google Search.<br /><br />**Para configurar el filtro de fuente de medios de Google Search:**<ol><li>Agrega + tipo de filtro **Fuente de medios**.</li><li>Selecciona **Conversión**.</li><li>Seleccione **Google Search**.</li></ol> |

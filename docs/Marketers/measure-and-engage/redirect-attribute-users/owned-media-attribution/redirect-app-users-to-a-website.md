@@ -32,7 +32,7 @@ Los anunciantes pueden publicar URL de OneLink que dirijan a páginas web extern
 
 **Para configurar la redirección de app a web**:
 
-1. Configura una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
+1. Configura una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
    * En la sección **When app is installed**, asegúrate de no configurar ningún método para abrir la app (Universal Links, App Links o esquema URI).
 2. Crea un <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">enlace personalizado de OneLink</Anchor>.
    * En la sección **When app isn’t installed**, asegúrate de que la configuración de redirección apunte a la URL web deseada.

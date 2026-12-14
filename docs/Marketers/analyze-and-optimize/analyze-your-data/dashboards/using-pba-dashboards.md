@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2020-04-21T04:53:54Z'
-  edited_at: '2026-08-12T11:51:11Z'
+  edited_at: '2026-12-10T13:56:40Z'
   id: 360007630318
   locale: es
   section: Dashboards
@@ -64,7 +64,7 @@ Refina los resultados del dashboard PBA usando el selector de fecha (A), los fil
 
 #### Dimensiones de filtro disponibles por dashboard
 
-<table><tbody><tr><th>Filtro</th><th>Descripción/valores</th><th>Atribución del sitio web </th><th>Instalaciones asistidas por web</th><th>Rutas de<br/>conversión</th></tr><tr><td>Selector de fecha</td><td><p>La fecha en la que se produjo uno de los siguientes eventos de conversión de PBA: </p><ul><li>Instalación de aplicaciones</li><li>Conversión web</li><li>Conversión móvil</li></ul></td><td><p>Sí</p></td><td><p>Sí</p></td><td><p>Sí</p></td></tr><tr><td>Geografía </td><td><p>Lista de países/territorios </p></td><td>Sí</td><td><span>Sí (1)</span></td><td><p><span>Sí (2)</span></p></td></tr><tr><td>Contador máximo de eventos</td><td>Orgánico, banner inteligente, enlace personalizado, pagado</td><td>--</td><td><span>Sí</span></td><td><span>--</span></td></tr><tr><td>Valor de ejemplo: store_commission</td><td>Anuncio, directo, correo electrónico, referencia, búsqueda orgánica, social</td><td>Sí</td><td><span>Sí</span></td><td><span>Sí (2)</span></td></tr><tr><td>Plataforma móvil</td><td>Android, iOS</td><td>--</td><td><span>Sí</span></td><td><span>--</span></td></tr><tr><td>Nombre de la app </td><td><p>Fuente de medios a la que se atribuye el evento<span></span></p></td><td><p>Sí</p></td><td><span>Sí(1)</span></td><td><span> <font>Sí (2)</font> </span></td></tr><tr><td><p>Media Type</p></td><td><p>Incluye pagado, <a href="./owned-media-attribution" target="_blank">owned</a> y ganado</p></td><td><p>Sí</p></td><td>Sí</td><td>Sí (2)</td></tr><tr><td><p>Eventos de conversión</p></td><td><p>Muestra las rutas que llevan al evento de conversión para la ruta de conversión</p></td><td><p>Sí</p></td><td><p>--</p></td><td><p><span>Sí</span></p></td></tr><tr><td><p>Longitud de la ruta (pasos) </p></td><td><p>Número de pasos en la vista actual de la ruta de conversión: fuente de medios, canal de medios, tipo de medio</p></td><td><p>--</p></td><td><p>--</p></td><td><p>Sí</p></td></tr><tr><td><p>Duración de la ruta (días)</p></td><td>Duración de la conversión desde el primer punto de contacto</td><td>--</td><td>--</td><td>Sí</td></tr><tr><td colspan="5"><p><strong>(1)</strong> En el dashboard de instalaciones asistidas por web, asocias el filtro con la fuente de medios web o la fuente de medios móvil. Puedes configurar varias instancias del filtro. Caso de ejemplo</p></td></tr></tbody></table>
+<table><tbody><tr><th>Filtrar</th><th>Descripción/valores</th><th>Atribución del sitio web </th><th>Instalaciones asistidas por web</th><th>Rutas de<br/>conversión</th></tr><tr><td>Selector de fecha</td><td><p>La fecha en la que se produjo uno de los siguientes eventos de conversión de PBA: </p><ul><li>Instalación de aplicaciones</li><li>Conversión web</li><li>Conversión móvil</li></ul></td><td><p>SÍ</p></td><td><p>SÍ</p></td><td><p>SÍ</p></td></tr><tr><td>Geografía </td><td><p>Lista de países/territorios </p></td><td>SÍ</td><td><span>Sí (1)</span></td><td><p><span>Sí (2)</span></p></td></tr><tr><td>Tipo de instalación</td><td>Orgánico, banner inteligente, enlace personalizado, pagado</td><td>--</td><td><span>SÍ</span></td><td><span>--</span></td></tr><tr><td>Valor de ejemplo: store_commission</td><td>Anuncio, directo, correo electrónico, referencia, búsqueda orgánica, social</td><td>SÍ</td><td><span>SÍ</span></td><td><span>Sí (2)</span></td></tr><tr><td>Plataforma móvil</td><td>Android, iOS</td><td>--</td><td><span>SÍ</span></td><td><span>--</span></td></tr><tr><td>Fuente de medios </td><td><p>Fuente de medios a la que se atribuye el evento<span></span></p></td><td><p>SÍ</p></td><td><span>Sí(1)</span></td><td><span> <font>Sí (2)</font> </span></td></tr><tr><td><p>Media Type</p></td><td><p>Incluye pagado, <a href="./owned-media-attribution" target="_blank">owned</a> y ganado</p></td><td><p>SÍ</p></td><td>SÍ</td><td>Sí (2)</td></tr><tr><td><p>Eventos de conversión</p></td><td><p>Muestra las rutas que llevan al evento de conversión para la ruta de conversión</p></td><td><p>SÍ</p></td><td><p>--</p></td><td><p><span>SÍ</span></p></td></tr><tr><td><p>Longitud de la ruta (pasos) </p></td><td><p>Número de pasos en la vista actual de la ruta de conversión: fuente de medios, canal de medios, tipo de medio</p></td><td><p>--</p></td><td><p>--</p></td><td><p>SÍ</p></td></tr><tr><td><p>Duración de la ruta (días)</p></td><td>Duración de la conversión desde el primer punto de contacto</td><td>--</td><td>--</td><td>SÍ</td></tr><tr><td colspan="5"><p><strong>(1)</strong> En el dashboard de instalaciones asistidas por web, asocias el filtro con la fuente de medios web o la fuente de medios móvil. Puedes configurar varias instancias del filtro. Caso de ejemplo</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -89,15 +89,15 @@ Los datos del dashboard se agrupan, por ejemplo, por fuente de medios, dispositi
 >
 > **¿Cómo?** Agrupa por *fuente de medios* y, a continuación, mira una campaña dirigida al mismo público objetivo.
 
-| Grupo | Nota | Instalaciones asistidas por web | Atribución del sitio web |
+| Grupo | Descripción | Instalaciones asistidas por web | Atribución del sitio web |
 | --- | --- | --- | --- |
-| Tipo de dispositivo | Incluye smartphone, tablet, desktop, TV y otros (dispositivos no reconocidos) | Sí | Sí |
-| Representa el ID del publisher proveniente de la primera atribución asistida. | <ul><li>Se usa para diferenciar entre KPI web y KPI móviles</li><li>Dashboard Website Attribution: combina el sistema operativo y la plataforma. Por ejemplo, Android/Web, iOS/Web, Windows/Web, Linux/Web</li><li>Web-Assisted Installs: iOS, Android, Windows</li></ul> | Sí | N/A |
-| Geografía | <ul><li>Ver tendencias de tráfico y engagement por país</li><li>Los resultados pueden tener un impacto directo en las decisiones de inversión por país</li></ul> | Sí | Sí |
-| Fuente de medios/campaña | **Nombre de la app**<br /><br />Fuente de medios atribuida a una conversión<ul><li>Para ver datos detallados de la campaña, haz clic siguiendo la jerarquía de la campaña: campaña > conjunto de anuncios > anuncio</li><li>Los niveles de jerarquía disponibles varían entre las distintas fuentes de medios</li></ul>**Nombres de campañas**<ul><li>Nombres de campañas disponibles en función de los parámetros de la URL.</li><li>Los nombres de campañas no están disponibles en todos los casos.</li></ul> | Sí | Sí |
-| Valor de ejemplo: store\_commission | Anuncio, directo, correo electrónico, referencia, búsqueda orgánica, social | N/A | Sí |
-| Media Type | Incluye pagado, <Anchor target="_blank" href="/marketers/es/docs/owned-media-attribution">propio</Anchor>, ganado | N/A | Sí |
-| Destino de engagement |  | N/A | Sí |
+| Tipo de dispositivo | Incluye smartphone, tablet, desktop, TV y otros (dispositivos no reconocidos) | SÍ | SÍ |
+| Representa el ID del publisher proveniente de la primera atribución asistida. | <ul><li>Se usa para diferenciar entre KPI web y KPI móviles</li><li>Dashboard Website Attribution: combina el sistema operativo y la plataforma. Por ejemplo, Android/Web, iOS/Web, Windows/Web, Linux/Web</li><li>Web-Assisted Installs: iOS, Android, Windows</li></ul> | SÍ | N/A |
+| Geografía | <ul><li>Ver tendencias de tráfico y engagement por país</li><li>Los resultados pueden tener un impacto directo en las decisiones de inversión por país</li></ul> | SÍ | SÍ |
+| Fuente de medios/campaña | **Fuente de medios**<br /><br />Fuente de medios atribuida a una conversión<ul><li>Para ver datos detallados de la campaña, haz clic siguiendo la jerarquía de la campaña: campaña > conjunto de anuncios > anuncio</li><li>Los niveles de jerarquía disponibles varían entre las distintas fuentes de medios</li></ul>**Nombres de campañas**<ul><li>Nombres de campañas disponibles en función de los parámetros de la URL.</li><li>Los nombres de campañas no están disponibles en todos los casos.</li></ul> | SÍ | SÍ |
+| Valor de ejemplo: store\_commission | Anuncio, directo, correo electrónico, referencia, búsqueda orgánica, social | N/A | SÍ |
+| Media Type | Incluye pagado, <Anchor target="_blank" href="/marketers/es/docs/owned-media-attribution">owned</Anchor> y ganado | N/A | SÍ |
+| Plataforma |  | N/A | SÍ |
 
 </Accordion>
 
@@ -105,7 +105,7 @@ Los datos del dashboard se agrupan, por ejemplo, por fuente de medios, dispositi
 
 <Accordion title="Otros ajustes">
 
-| Ajustes | Nota |
+| Configuración | Descripción |
 | --- | --- |
 | Paquete de marca | Los dashboards de PBA tienen datos a nivel de paquete de marca. Los paquetes constan de un sitio web, 1 aplicación Android y 1 aplicación iOS.<ul><li>Puedes seleccionar paquetes si tus <Anchor target="_blank" href="/marketers/es/docs/pba-brand-bundles-and-settings#preguntas-frecuentes">permisos</Anchor> te permiten ver o editar las aplicaciones que forman el paquete.</li><li>Usa el selector para cambiar entre paquetes.</li><li><Anchor target="_blank" href="/marketers/es/docs/pba-brand-bundles-and-settings">Crear y editar paquetes.</Anchor></li></ul> |
 | Configuración de la PBA | <ul><li>Configurar eventos de conversión</li><li>Cambiar la configuración del paquete</li></ul> |
@@ -118,7 +118,7 @@ Los datos del dashboard se agrupan, por ejemplo, por fuente de medios, dispositi
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 Los dashboards y reportes de PBA se actualizan <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#eod">diariamente</Anchor> según la zona horaria UTC.
 

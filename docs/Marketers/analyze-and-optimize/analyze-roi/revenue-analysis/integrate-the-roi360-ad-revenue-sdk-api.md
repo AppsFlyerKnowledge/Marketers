@@ -21,7 +21,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-01-12T09:09:07Z'
-  edited_at: '2026-08-12T11:48:58Z'
+  edited_at: '2026-12-10T13:54:27Z'
   id: 4416353506833
   locale: es
   section: Revenue analysis
@@ -44,7 +44,7 @@ Los ingresos publicitarios se informan a AppsFlyer con granularidad agregada (v�
 * Admite SKAN.
 * Está destinado para AppsFlyer SDK V6.15+. Para versiones anteriores del SDK, se utiliza un conector SDK en vez de la API. Esta documentación incluye enlaces para desarrolladores cuando son pertinentes.
 
-**Nota:**
+**Note:**
 
 * Las impresiones de ingresos publicitarios se recopilan y procesan en AppsFlyer, pero no se contabilizan en su paquete de aplicaciones.
 * Hay un <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue-unity">complemento de ingresos publicitarios de AppsFlyer para Unity</Anchor>.
@@ -79,7 +79,7 @@ La lista de redes de mediación y monetización de ingresos publicitarios compat
 * customMediation (cuando la solución de mediación no está en la lista de socios de mediación compatibles)
 * directMonetizationNetwork (cuando la aplicación se integra directamente con redes de monetización sin mediación)
 
-**Actualización de datos**
+**Actualización de los datos**
 
 La API del SDK **envía los datos de ingresos a la plataforma en el momento en que se muestra el anuncio. Para clientes premium de ROI360, los datos están disponibles en:**
 
@@ -101,11 +101,11 @@ La API del SDK **envía los datos de ingresos a la plataforma en el momento en q
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Observaciones |
 | --- | --- |
 | Admob | <ul><li>Para activar iLTV para Admob, siga <Anchor target="_blank" href="https://support.google.com/admob/answer/11322405#getstarted">este enlace</Anchor></li><li>Para Android y Unity, el SDK iLTV de Admob reporta los ingresos por impresiones en <Anchor target="_blank" href="https://developers.google.com/android/reference/com/google/android/gms/ads/AdValue#public-long-getvaluemicros">microunidades</Anchor>. Para que el monto correcto de ingresos publicitarios en USD se muestre en AppsFlyer, antes de enviar el monto a AppsFlyer, divida la cantidad obtenida del controlador de eventos iLTV por 1 millón.</li></ul> |
 | Valor de los ingresos por publicidad | La API del SDK no procesa los eventos de impresión con valores de ingresos superiores a 10 $ (o el equivalente en otras monedas). |
 
-<div data-zendesk-anchors="impressionlevel-ad-revenue-reporting-by-sdk-API=informe-de-ingresos-publicitarios-a-nivel-de-impresiones-mediante-la-api-del-sdk 01H8HHAQHK6CDK8X2Y6N4GANNC=informe-de-ingresos-publicitarios-a-nivel-de-impresiones-mediante-la-api-del-sdk reporting-ad-revenue-using-the-sdk-API=informe-de-ingresos-publicitarios-mediante-la-api-del-sdk 01H8HHAQHKQ3H3R21Z1JYNJ2EE=informe-de-ingresos-publicitarios-mediante-la-api-del-sdk implementing-generic-appsflyer-ad-revenue-sdk-API=implementaci%C3%B3n-de-la-api-del-sdk-de-ingresos-publicitarios-de-appsflyer 01H8HHAQHKCXKPJJE8EDT1J9CR=implementaci%C3%B3n-de-la-api-del-sdk-de-ingresos-publicitarios-de-appsflyer traits-and-limitations=caracter%C3%ADsticas-y-limitaciones 01H8HHAQHMCSVQ2ZAT3G7XJKAN=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="impressionlevel-ad-revenue-reporting-by-sdk-API=informe-de-ingresos-publicitarios-a-nivel-de-impresiones-mediante-la-api-del-sdk 01H8HHAQHK6CDK8X2Y6N4GANNC=informe-de-ingresos-publicitarios-a-nivel-de-impresiones-mediante-la-api-del-sdk reporting-ad-revenue-using-the-sdk-API=informe-de-ingresos-publicitarios-mediante-la-api-del-sdk 01H8HHAQHKQ3H3R21Z1JYNJ2EE=informe-de-ingresos-publicitarios-mediante-la-api-del-sdk implementing-generic-appsflyer-ad-revenue-sdk-API=implementaci%C3%B3n-de-la-api-del-sdk-de-ingresos-publicitarios-de-appsflyer 01H8HHAQHKCXKPJJE8EDT1J9CR=implementaci%C3%B3n-de-la-api-del-sdk-de-ingresos-publicitarios-de-appsflyer traits-and-limitations=rasgos-y-limitaciones 01H8HHAQHMCSVQ2ZAT3G7XJKAN=rasgos-y-limitaciones" />

@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:42:56Z'
-  edited_at: '2026-08-12T11:58:51Z'
+  edited_at: '2026-12-10T14:03:33Z'
   id: 207447143
   locale: es
   section: 3rd-party platforms
@@ -42,7 +42,7 @@ La plataforma cuenta con la confianza de más de 40.000 desarrolladores de juego
 
 ## Configuración de GameAnalytics
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de [ponerte en contacto con el partner](#) y abrir una cuenta con ellos. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
@@ -65,7 +65,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, tendrás que activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, tendrás que activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -104,19 +104,19 @@ En esta sección puedes asignar tus eventos de AppsFlyer a Game Analytics median
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK integrado con tu aplicación o desde eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento tal como se define del lado de Game Analytics.  <br />Obtén el ID de evento correspondiente de Game Analytics e introdúcelo en el campo de texto. |
 | **Enviar ingresos** | **Si esta opción no está marcada**: AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada**: AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 Una vez guardada esta configuración, AppsFlyer empieza a enviar los siguientes datos a Game Analytics para cada instalación no orgánica:
 
 * game\_key
 * Fuente de medios
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 
 </Accordion>
 

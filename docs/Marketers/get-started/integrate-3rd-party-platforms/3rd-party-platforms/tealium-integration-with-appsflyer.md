@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-11-22T16:09:24Z'
-  edited_at: '2026-08-12T11:59:44Z'
+  edited_at: '2026-12-10T14:04:27Z'
   id: 10820404821393
   locale: es
   section: 3rd-party platforms
@@ -32,7 +32,7 @@ Al integrar Tealium con AppsFlyer, los clientes móviles pueden aprovechar el SD
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 

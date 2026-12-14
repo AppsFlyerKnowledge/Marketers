@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-24T09:21:54Z'
-  edited_at: '2026-08-12T11:59:41Z'
+  edited_at: '2026-12-10T14:04:25Z'
   id: 4411720533905
   locale: es
   section: 3rd-party platforms
@@ -60,9 +60,8 @@ Después de que Tapcart haya integrado el SDK de AppsFlyer en tu aplicación, lo
 
 **Para habilitar deeplinking con AppsFlyer, necesitas proporcionar a Tapcart los siguientes parámetros:**
 
-1. **Clave de desarrollador** Identificador único y token de autenticación utilizado para configurar un SDK, cifrar sus mensajes y autenticar un cliente, una cuenta o un programa de llamada a una API.  
-   Las aplicaciones en la misma cuenta generalmente tienen la misma clave de desarrollador. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/app-settings#sdk-authentication-dev-key">clave de desarrollador</Anchor>.
-2. **ID de plantilla de OneLink:** Este es el ID para la plantilla de OneLink utilizada para generar tus URLs de OneLink. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">crear una plantilla de OneLink</Anchor>.  
+1. **Clave de desarrollador** Identificador único y token de autenticación utilizado para configurar un SDK, cifrar sus mensajes y autenticar un cliente, una cuenta o un programa de llamada a una API.Las aplicaciones en la misma cuenta generalmente tienen la misma clave de desarrollador. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/app-settings#sdk-authentication-dev-key">clave de desarrollador</Anchor>.
+2. **ID de plantilla de OneLink:** Este es el ID para la plantilla de OneLink utilizada para generar tus URLs de OneLink. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">crear una plantilla de OneLink</Anchor>.  
    **Para obtener el ID de una plantilla específica:**  
    1. En AppsFlyer, ve a **Experiencias y Deep Linking** > **Enlaces personalizados de OneLink**.
    2. En el menú de **plantilla de OneLink**, selecciona la plantilla requerida.

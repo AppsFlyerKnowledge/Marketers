@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:36:06Z'
-  edited_at: '2026-08-12T11:59:07Z'
+  edited_at: '2026-12-10T14:03:48Z'
   id: 207040626
   locale: es
   section: 3rd-party platforms
@@ -58,7 +58,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -91,7 +91,7 @@ AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de
 
 Selecciona **Events attributed to any partner or organic** para enviar postbacks a Liquid de cualquier usuario que descargue la app, o selecciona **Off**.
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 Una vez guardada esta configuración, AppsFlyer empieza a enviar los siguientes datos a Liquid para cada instalación orgánica y no orgánica:
 

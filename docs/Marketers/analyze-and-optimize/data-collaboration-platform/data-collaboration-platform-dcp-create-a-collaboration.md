@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-01-28T14:17:59Z'
-  edited_at: '2026-08-12T11:53:42Z'
+  edited_at: '2026-12-10T13:59:11Z'
   id: 32192739295377
   locale: es
   section: Data Collaboration Platform
@@ -37,7 +37,7 @@ Esta sección describe cómo crear una nueva colaboración.
 
 <div id="step-1-access-collaborations" />
 
-<Accordion title="1. Acceder a las colaboraciones">
+<Accordion title="Paso 1. Acceder a las colaboraciones">
 
 **Para acceder a las colaboraciones de DCP:**
 

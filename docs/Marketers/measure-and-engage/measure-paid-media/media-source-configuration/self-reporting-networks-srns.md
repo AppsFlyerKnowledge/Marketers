@@ -21,7 +21,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2018-10-22T05:21:45Z'
-  edited_at: '2026-08-12T12:19:50Z'
+  edited_at: '2026-12-10T14:21:51Z'
   id: 360001546905
   locale: es
   section: Media source configuration
@@ -40,7 +40,7 @@ x-zendesk:
 | <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup">Apple Search Ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/iossearchads.png" width="131px" /> |
 | <Anchor target="_blank" href="/marketers/es/docs/google-ads-adwords-integration-setup-for-advertisers">Anuncios de Google</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/googleadwords.png?v=1" width="47px" /> |
 | <Anchor target="_blank" href="/marketers/es/docs/google-marketing-platform-display-video-360-dv360-integration">Plataforma de Marketing de Google</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/doubleclick.png?v=1" width="45px" /> |
-| <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">Meta Ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/facebook.png?v=1" width="67px" /> |
+| <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">Meta ads</Anchor> | <Image alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/facebook.png?v=1" width="67px" /> |
 | <Anchor target="_blank" href="/marketers/es/docs/roku-integration-with-appsflyer">Roku</Anchor> | <Image alt="roku.png" src="https://files.readme.io/4909a45e611700e5c2a69f94710226e65e10faf620e3a7939a2c038bea1736ca-33565070184337.png" width="150px" /> |
 | <Anchor target="_blank" href="/marketers/es/docs/snapchat-advanced-srn-integration-setup">Snapchat—SRN Avanzado</Anchor> | <Image alt="snapchat_logo.png" src="https://files.readme.io/c9b62d55d5c1497011d7411a21dca6f1668308bbe2806ab238b71742c421b182-32259457816209.png" width="41px" /> |
 | Tencent Social Ads | <Image alt="blobid0.jpg" src="https://files.readme.io/6d6e9661c9d81f80ffeedfdf4850a84f3cc183faa49a514d1d3bb116641738da-32259428896017.jpg" width="80px" /> |
@@ -82,7 +82,7 @@ Las SRN avanzadas efectúan la atribución de la misma manera que las SRNs. Sin 
 
 <div id="install-attribution" />
 
-### Atribución de instalación.
+### Atribución de instalación
 
 Antes de instalar una aplicación, los usuarios potenciales ven e interactúan con varios anuncios. En general, los proveedores de atribución ofrecen a los anunciantes una atribución de último toque, lo que significa que se atribuye una instalación al último clic realizado antes de la instalación efectiva.
 

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-07-10T09:41:19Z'
-  edited_at: '2026-09-30T00:03:38Z'
+  edited_at: '2026-12-10T13:59:50Z'
   id: 26596474431761
   locale: es
   section: Protect your traffic
@@ -66,7 +66,7 @@ Sigue estas instrucciones para configurar una regla de serie de eventos:
 6. Define la fuente de tráfico en la que se ejecutará la regla
 7. Elige las condiciones. Actualmente, las opciones son:
    1. Geografía
-   2. Modelo de dispositivo
+   2. Modelo del dispositivo
 8. Tu identificador único se configura automáticamente según la aplicación que hayas seleccionado: **IDFA** para iOS o **ID de anunciante** para Android. También puedes cambiarlo por **ID de usuario del cliente** en cualquiera de las dos plataformas.
 9. Define la secuencia de eventos: añade al menos 2 eventos, en el orden en que un usuario real debería completarlos
 10. Opcionalmente, establece un intervalo mínimo entre cada par de eventos. Si no lo estableces, se aplica de forma predeterminada un mínimo de 1 segundo
@@ -85,7 +85,7 @@ Sigue estas instrucciones para configurar una regla de serie de eventos:
 
 Cuando una regla de Serie de eventos bloquea una instalación o un evento in-app, los detalles se registran en tus reportes de raw data. Ve a **Raw Data > Protect360 & Validation Rules** para encontrar los eventos bloqueados y usa los campos siguientes para identificar cuáles ha bloqueado esta regla.
 
-| Informe | Campos clave |
+| Reporte | Campos clave |
 | --- | --- |
 | Instalaciones posteriores a la atribución | <ul><li>Motivo del fraude = bots de validación</li><li>Submotivo del fraude = reglas de validación pa</li><li>Valor del motivo de bloqueo = nombre de la regla</li></ul> |
 | Eventos in-app posteriores a la atribución | <ul><li>fraud\_reason = bots de validación</li><li>fraud\_sub\_reason = reglas de validación pa</li></ul> |
@@ -136,8 +136,8 @@ El usuario debe realizar los eventos en este orden:
 
 El usuario realiza los eventos en este orden:
 
-* Día 0: se realizó la instalación
-* Día 1: se envió el evento A
+* Día 0: Se produjo la instalación
+* Día 1: Se envió el evento A
 * Día 2: se envió el evento C
 * Día 3: se envió el evento B
 
@@ -213,7 +213,7 @@ El usuario debe realizar los eventos en este orden:
 * Evento B
 * Evento C
 
-**Realmente realizado**
+**Realizado realmente**
 
 El usuario realiza los eventos en este orden:
 
@@ -293,13 +293,13 @@ El usuario debe realizar los eventos en este orden:
 * Evento B
 * Evento C
 
-**Realmente realizado**
+**Realizado realmente**
 
 El usuario realiza los eventos en este orden:
 
-* Día 0: se produjo la instalación
-* Día 1: se envió el evento A
-* Día 2: se envió el evento B
+* Día 0: Se produjo la instalación
+* Día 1: Se envió el evento A
+* Día 2: Se envió el evento B
 * Día 3: se envió el evento B
 * Day4: se envió el evento C
 
@@ -333,7 +333,7 @@ Fraude. Dado que el mismo evento (evento B) se produjo dos veces, presumimos fra
 
 </Accordion>
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 * Se pueden definir hasta 100 eventos en cada regla.
 * Al llegar a 80 eventos, se muestra una advertencia. Al llegar a 100 eventos, se alcanza el límite y la regla debe dividirse para añadir más.

@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:37:56Z'
-  edited_at: '2026-08-12T11:58:43Z'
+  edited_at: '2026-12-10T14:03:25Z'
   id: 207040636
   locale: es
   section: 3rd-party platforms
@@ -62,7 +62,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás activar la opción siguiente. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás activar la opción siguiente. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -103,7 +103,7 @@ AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de
 
 Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks de cualquier usuario que descargue la App a Convertro o selecciona **Off**.
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 <div id="in-app-event-settings" />
 
@@ -121,20 +121,20 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a Convertro mediante p
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Convertro.  <br />Obtén el ID de evento correspondiente de Convertro y configúralo en el campo de texto. |
 | **Enviar ingresos** | **Si esta opción no está marcada**: AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada**: AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 Una vez guardada esta configuración, AppsFlyer empieza a enviar los siguientes datos a Convertro para cada instalación orgánica y no orgánica:
 
 * Parámetros de Convertro
 * ID de dispositivo para Android y iOS
 * Fuente de medios
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 * Hora del clic
 * IP del usuario
 * Agente de usuario

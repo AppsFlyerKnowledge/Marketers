@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-06-17T13:21:47Z'
-  edited_at: '2026-08-12T11:58:30Z'
+  edited_at: '2026-12-10T14:03:13Z'
   id: 36292113943825
   locale: es
   section: 3rd-party platforms
@@ -45,7 +45,7 @@ Esta guía te explica cómo configurar la integración de Appcharge.
 * Tienes una cuenta de Appcharge activa. Si no es así, ponte en contacto con el partner (Appcharge) y abre una cuenta con ellos antes de configurar la integración.
 * Tu cuenta de AppsFlyer incluye los permisos necesarios para configurar integraciones de partners.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
 1. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
    **Nota:** El selector debe estar encendido <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner.
@@ -60,11 +60,11 @@ Busca al partner y selecciónalo.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 En tu primera visita, tendrás que activar el conmutador **Activar partner** para configurar la integración. El conmutador debe estar activado mientras trabajes con Appcharge. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación del partner</Anchor>.
 
@@ -103,7 +103,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a tus partners mediant
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Los enlaces de atribución no están disponibles para Appcharge.
 
@@ -111,7 +111,7 @@ Los enlaces de atribución no están disponibles para Appcharge.
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no se admiten en la integración con Appcharge.
 
@@ -119,7 +119,7 @@ Los datos de costos no se admiten en la integración con Appcharge.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos publicitarios">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los datos de ingresos publicitarios no se admiten en la integración con Appcharge.
 
@@ -152,4 +152,4 @@ Soporte para PC/consolas: la integración de AppsFlyer con Appcharge no admite a
 
 Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>.
 
-<div data-zendesk-anchors="integration-types=acerca-de-appcharge h_01J3DB8MCNQKKKCV1M39KN7Q0H=acerca-de-appcharge setting-up-appcharge=configura-la-integraci%C3%B3n h_01HST42K52JKQ70F7Y5PHDZAZ5=configura-la-integraci%C3%B3n h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=activar-partner h_01HST42K52RCTSGRNRCJ1C70NP=activar-partner advanced-privacy=privacidad-avanzada h_01HST42K52BBJ6JS5KM0WCN6CF=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01HST47F5BXWV5W8BNHS9M2MTN=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab identifying-appcharge-events-in-appsflyer=identificar-eventos-de-appcharge-en-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=identificar-eventos-de-appcharge-en-appsflyer h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations" />
+<div data-zendesk-anchors="integration-types=acerca-de-appcharge h_01J3DB8MCNQKKKCV1M39KN7Q0H=acerca-de-appcharge setting-up-appcharge=configura-la-integraci%C3%B3n h_01HST42K52JKQ70F7Y5PHDZAZ5=configura-la-integraci%C3%B3n h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=activar-socio h_01HST42K52RCTSGRNRCJ1C70NP=activar-socio advanced-privacy=privacidad-avanzada h_01HST42K52BBJ6JS5KM0WCN6CF=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01HST47F5BXWV5W8BNHS9M2MTN=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab identifying-appcharge-events-in-appsflyer=identificar-eventos-de-appcharge-en-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=identificar-eventos-de-appcharge-en-appsflyer h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations" />

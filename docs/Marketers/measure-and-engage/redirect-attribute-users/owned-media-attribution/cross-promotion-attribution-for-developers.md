@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2021-11-09T09:21:34Z'
-  edited_at: '2026-10-27T03:49:32Z'
+  edited_at: '2026-12-10T14:26:42Z'
   id: 4410480466065
   locale: es
   section: Owned media attribution
@@ -31,7 +31,7 @@ x-zendesk:
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Los anuncios móviles normales activan una URL cuando se hace clic en ellos. Los anuncios móviles de promoción cruzada no tienen un enlace; en su lugar, activan el método ***logAndOpenStore*** del SDK de AppsFlyer.
 
@@ -148,7 +148,7 @@ En iOS, se genera un enlace de atribución y se devuelve al método `onOpenStore
 
 > 📘 **Note**
 >
-> **Nota**
+> **Advertencia**
 >
 > Puedes añadir cualquiera de estos <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#parámetros-del-enlace-de-atribución">parámetros de enlace de atribución</Anchor> al enlace generado.
 

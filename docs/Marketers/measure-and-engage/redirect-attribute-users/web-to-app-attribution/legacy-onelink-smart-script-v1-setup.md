@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2022-01-02T17:00:19Z'
-  edited_at: '2026-08-12T12:25:18Z'
+  edited_at: '2026-12-10T14:27:05Z'
   id: 4415354290321
   locale: es
   section: Web-to-app attribution
@@ -29,7 +29,7 @@ x-zendesk:
 
 <div id="setup" />
 
-## instalación
+## Configuración
 
 Hay dos versiones de Smart Script de OneLink:
 
@@ -41,9 +41,9 @@ Hay dos versiones de Smart Script de OneLink:
 
 <Accordion title="Responsabilidades">
 
-| **¿Quién participa?**<ul><li>**Anunciante**:<ul><li>Decide qué debe contener la URL saliente. Esto incluye qué datos de atribución se añadirán al enlace y los datos necesarios para el Deep Linking. Ya sea manipulando la URL entrante o forzando ciertos valores.</li><li>Se asegura de que todas las campañas que llevan al sitio web móvil tengan direcciones URL entrantes con parámetros para los que funciona el script.</li></ul></li><li>**Desarrollador web**:<ul><li>Configura los datos para inicializar el script.</li><li>Introduce los setters necesarios para generar las URL salientes de OneLink en función de los parámetros de URL entrantes proporcionados por el responsable de marketing. Esto incluye parámetros obligatorios y opcionales.</li><li>Inserta el script en el sitio web o en páginas específicas.</li></ul></li></ul> |
+| **¿Quiénes están involucrados?**<ul><li>**Anunciante**:<ul><li>Decide qué debe contener la URL saliente. Esto incluye qué datos de atribución se añadirán al enlace y los datos necesarios para el Deep Linking. Ya sea manipulando la URL entrante o forzando ciertos valores.</li><li>Se asegura de que todas las campañas que llevan al sitio web móvil tengan direcciones URL entrantes con parámetros para los que funciona el script.</li></ul></li><li>**Desarrollador web**:<ul><li>Configura los datos para inicializar el script.</li><li>Introduce los setters necesarios para generar las URL salientes de OneLink en función de los parámetros de URL entrantes proporcionados por el responsable de marketing. Esto incluye parámetros obligatorios y opcionales.</li><li>Inserta el script en el sitio web o en páginas específicas.</li></ul></li></ul> |
 | --- |
-| **Prerrequisitos**<ul><li>Una cuenta de AppsFlyer con una aplicación como mínimo.</li><li>Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> que sirve como valor del [parámetro OneLinkURL](/docs/legacy-onelink-smart-script-v1-setup#parameters).</li></ul> |
+| **Requisitos previos**<ul><li>Una cuenta de AppsFlyer con una aplicación como mínimo.</li><li>Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> que sirve como valor del [parámetro OneLinkURL](/docs/legacy-onelink-smart-script-v1-setup#parameters).</li></ul> |
 
 **Para implementar el script en la página web**:
 
@@ -62,7 +62,7 @@ Hay dos versiones de Smart Script de OneLink:
 
 #### Parámetros/valores proporcionados al desarrollador para implementar el Smart Script
 
-| Parámetro/valor | Nota | Registra tus respuestas (para que el desarrollador las utilice) |
+| Parámetro/valor | Observaciones | Registra tus respuestas (para que el desarrollador las utilice) |
 | --- | --- | --- |
 | oneLinkURL (obligatorio) | <ul><li>Proporciona el dominio de la plantilla OneLink + el ID de la plantilla. **Nota:** ¡No es una URL de enlace personalizada de OneLink!</li><li>Ejemplo: **yourbrand.onelink.me/A1b2**</li><li>Ejemplo de dominio de marca: **click.yourbrand.com/A1b2**</li></ul> |  |
 | pidKeysList (fuentes de medios) | <ul><li>Enumera todos los parámetros de fuente de medios de la URL entrante que se colocarán como parámetro de fuente de medios (pid) en la URL saliente.</li><li>Ejemplo: ['af\_pid', 'utm\_source']</li></ul> |  |
@@ -78,7 +78,7 @@ Hay dos versiones de Smart Script de OneLink:
 
 <div id="use-cases" />
 
-## CASOS DE USO
+## Casos de uso
 
 Las siguientes secciones proporcionan casos de uso de Smart Script para algunos escenarios comunes de campañas/fuentes de medios.
 
@@ -111,7 +111,7 @@ Con el etiquetado automático habilitado, la URL contiene el *GCLID* parámet
 
 1. Haz una lista de los nombres de los parámetros de fuente de medios y campaña que están en los enlaces entrantes.  
    Por ejemplo: **utm\_source** y **utm\_campaign**.
-2. Indica cómo llamar al parámetro que lleva el <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9744275?hl=en">GCLID</Anchor>.  
+2. Selecciona un parámetro en la URL saliente para que contenga el GCLID.  
    **¡Nota**! Para que se muestre en los reportes de raw data de AppsFlyer, el parámetro debe ser uno de **af\_sub[1-5]**.
 3. Proporciona estos en la [lista de parámetros](/docs/legacy-onelink-smart-script-v1-setup#parameters) al desarrollador web.
 
@@ -179,7 +179,7 @@ Los enlaces de atribución de AppsFlyer pueden utilizarse cuando la fuente de me
 
 <div id="desktop" />
 
-<Accordion title="Ordenador">
+<Accordion title="Escritorio">
 
 La mayoría de los casos de uso en este artículo Son de usuarios que provienen de dispositivos móviles. Por lo tanto, cuando se les dirige desde el sitio web móvil a una tienda de aplicaciones, pueden descargar inmediatamente su aplicación.
 
@@ -187,7 +187,7 @@ Sin embargo, los usuarios de escritorio no deben ser enviados inmediatamente a u
 
 **Para configurar el script para los usuarios de escritorio**:
 
-* En tu <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>, establece una URL de destino para **Cuando se hace clic en el enlace en el escritorio**. La URL debe redirigir a una página web/de aterrizaje dedicada. La página de aterrizaje puede contener un formulario web en el que se rellenan los datos para recibir un SMS o un correo electrónico con un enlace para descargar la aplicación. Eres tú quien debes crear el formulario web y proporcionar la URL del mismo en el script.
+* En tu <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>, establece una URL de destino para **Cuando se hace clic en el enlace en el escritorio**. La URL debe redirigir a una página web/de aterrizaje dedicada. La página de aterrizaje puede contener un formulario web en el que se rellenan los datos para recibir un SMS o un correo electrónico con un enlace para descargar la aplicación. Eres tú quien debes crear el formulario web y proporcionar la URL del mismo en el script.
 
 **Resultado:** El script detecta el dispositivo o la plataforma en la que se encuentra el usuario. Si es de escritorio, el script genera una URL saliente de OneLink que redirige al usuario a tu página web/de aterrizaje dedicada.
 
@@ -199,10 +199,10 @@ Consulta también <Anchor target="_blank" href="/marketers/es/docs/qr-to-app-con
 
 <Accordion title="Limitaciones">
 
-| Limitación | Nota |
+| Limitación | Observaciones |
 | --- | --- |
 | Administrador de etiquetas | Smart Script no se puede implementar mediante un administrador de etiquetas. Consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors">OneLink Smart Script V2</Anchor> o <Anchor target="_blank" href="/marketers/es/docs/smart-banners-mobile-web-to-app-for-marketers">Smart Banners</Anchor> como solución alternativa de atribución Web-to-app. |
 
 </Accordion>
 
-<div data-zendesk-anchors="setup=instalaci%C3%B3n h_01HDNWHSY8HM30HV1PAF5C3M4E=instalaci%C3%B3n h_01HDNWHSY8J65EB1RZCFP1606H=responsibilities h_01HDNWHSY8CH29FQ2V5DCG2XSP=parameters parametersvalues-provided-to-the-developer-to-implement-the-smart-script=par%C3%A1metrosvalores-proporcionados-al-desarrollador-para-implementar-el-smart-script h_01HDNWHSY8WSPX47VB43MC516Q=par%C3%A1metrosvalores-proporcionados-al-desarrollador-para-implementar-el-smart-script use-cases=casos-de-uso h_01HDNWHSY8N77ZH4CK49ZQ2KZB=casos-de-uso facebook-ads%E2%80%94crossplatform-attribution=facebook-ads-crossplatform-attribution h_01HDNWHSY85QFABA6FAX1XTEPE=facebook-ads-crossplatform-attribution google-ads%E2%80%94gclid-and-utm-parameters=google-ads-gclid-and-utm-parameters h_01HDNWHSY878JTPZSN719KF1Y5=google-ads-gclid-and-utm-parameters h_01HDNWHSY8BJH39TAN46W7HE4G=nota h_01HDNWHSY8NER2M8X4DGHCWYPJ=srns-owned-media-and-other-media-source-links h_01HDNWHSY828Q587S28GYB85VR=ejemplo h_01HDNWHSY8K1AFSEA1RY04KXJ9=appsflyer-attribution-links h_01HDNWHSY8DDTA6VATN0XXBEY5=ejemplo-1 h_01HDNWHSY821DADGKATKH12PSJ=desktop h_01HDNWHSY80QA9CC4S2BPBTJYG=limitations" />
+<div data-zendesk-anchors="setup=configuraci%C3%B3n h_01HDNWHSY8HM30HV1PAF5C3M4E=configuraci%C3%B3n h_01HDNWHSY8J65EB1RZCFP1606H=responsibilities h_01HDNWHSY8CH29FQ2V5DCG2XSP=parameters parametersvalues-provided-to-the-developer-to-implement-the-smart-script=par%C3%A1metrosvalores-proporcionados-al-desarrollador-para-implementar-el-smart-script h_01HDNWHSY8WSPX47VB43MC516Q=par%C3%A1metrosvalores-proporcionados-al-desarrollador-para-implementar-el-smart-script use-cases=casos-de-uso h_01HDNWHSY8N77ZH4CK49ZQ2KZB=casos-de-uso facebook-ads%E2%80%94crossplatform-attribution=facebook-ads-crossplatform-attribution h_01HDNWHSY85QFABA6FAX1XTEPE=facebook-ads-crossplatform-attribution google-ads%E2%80%94gclid-and-utm-parameters=google-ads-gclid-and-utm-parameters h_01HDNWHSY878JTPZSN719KF1Y5=google-ads-gclid-and-utm-parameters h_01HDNWHSY8BJH39TAN46W7HE4G=nota h_01HDNWHSY8NER2M8X4DGHCWYPJ=srns-owned-media-and-other-media-source-links h_01HDNWHSY828Q587S28GYB85VR=ejemplo h_01HDNWHSY8K1AFSEA1RY04KXJ9=appsflyer-attribution-links h_01HDNWHSY8DDTA6VATN0XXBEY5=ejemplo-1 h_01HDNWHSY821DADGKATKH12PSJ=desktop h_01HDNWHSY80QA9CC4S2BPBTJYG=limitations" />

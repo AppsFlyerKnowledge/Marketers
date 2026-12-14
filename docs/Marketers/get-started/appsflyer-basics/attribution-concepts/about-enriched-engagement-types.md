@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-21T13:45:23Z'
-  edited_at: '2026-11-26T01:13:04Z'
+  edited_at: '2026-12-10T14:01:13Z'
   id: 21837486015889
   locale: es
   section: Attribution concepts
@@ -57,7 +57,7 @@ El framework de Tipos de Engagement Enriquecidos no afecta la prioridad de atrib
 
 La tabla a continuación especifica la <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#prioridades-de-los-métodos-de-atribución-cascada-de-atribución">prioridad de atribución</Anchor> y la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows#ventanas-de-lookback">ventana de lookback</Anchor> de cada tipo de engagement:
 
-<table><thead><tr><th>Participación</th><th>Tipo de engagement</th><th>Prioridad de atribución\*</th><th>Ventana de lookback\*\*</th></tr></thead><tbody><tr><td rowspan="2">Descargar</td><td>Precarga</td><td>1</td><td>1h-180d | predeterminado: 90d</td></tr><tr><td>click_to_download</td><td>2</td><td>1h-30d | predeterminado: 7d</td></tr><tr><td rowspan="2">Clic</td><td>click_to_app</td><td>2</td><td>1h-30d | predeterminado: 7d</td></tr><tr><td>engaged_click</td><td>2</td><td>1h-7d | predeterminado: 2d </td></tr><tr><td rowspan="3">Impresión</td><td>engaged_view</td><td>2</td><td>1h-7d | predeterminado: 2d</td></tr><tr><td>Ver</td><td>3</td><td>1h-24h | predeterminado: 24 horas</td></tr><tr><td>listening</td><td>3</td><td>1h-24h | predeterminado: 24 horas</td></tr></tbody></table>
+<table><thead><tr><th>Participación</th><th>Tipo de interacción atribuida</th><th>Prioridad de atribución\*</th><th>Ventana de lookback\*\*</th></tr></thead><tbody><tr><td rowspan="2">Descargar</td><td>Precarga</td><td>1</td><td>1h-180d | predeterminado: 90d</td></tr><tr><td>click_to_download</td><td>2</td><td>1h-30d | predeterminado: 7d</td></tr><tr><td rowspan="2">Clic</td><td>click_to_app</td><td>2</td><td>1h-30d | predeterminado: 7d</td></tr><tr><td>engaged_click</td><td>2</td><td>1h-7d | predeterminado: 2d </td></tr><tr><td rowspan="3">Impresión</td><td>engaged_view</td><td>2</td><td>1h-7d | predeterminado: 2d</td></tr><tr><td>Ver</td><td>3</td><td>1h-24h | predeterminado: 24 horas</td></tr><tr><td>listening</td><td>3</td><td>1h-24h | predeterminado: 24 horas</td></tr></tbody></table>
 
 *Cuando no se informa un tipo de engagement, se establece la prioridad predeterminada (2 para clics, 3 para impresiones).
 
@@ -138,7 +138,7 @@ La tabla a continuación enumera las redes que están calificadas por AppsFlyer 
 
 <div id="raw-data-reports" />
 
-### Reportes de raw data
+### SKAN general
 
 `engagement_type` se incluirán en los reportes de raw data siempre que los reporte la ad network. También estará disponible para los datos de los contribuyentes.
 
@@ -215,11 +215,11 @@ Las engaged views se miden y reportan incluso si los interruptores de **view-thr
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Observaciones |
 | --- | --- |
 | <span id="cross-platform-engaged-view-support"></span>Soporte de engaged view multiplataforma | Los tipos de engagement mejorados aún no son compatibles en casos de uso multiplataforma. Incluso cuando se envía `engaged_view` en la URL de impresión, los partners y anunciantes verán `view` en los datos de atribución. |
 | <span id="owned-media-support"></span>Soporte de medios propios | Actualmente no se admiten medios propios. Los enlaces utilizados en medios propios no deben incluir el parámetro `af_engagement_type`. |
 
-<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HNCNA03SZ0MJFQ9XHDFXNTA1=introducci%C3%B3n enriched-engagement-types=cu%C3%A1les-son-los-tipos-de-engagement-enriquecido h_01HNCNBR7KMT1KQBG5CPZY8YQY=cu%C3%A1les-son-los-tipos-de-engagement-enriquecido eet-attribution-priority-and-lookback-window=prioridad-de-atribuci%C3%B3n-eet-y-ventana-de-lookback h_01HNCVYDH17NGA8SH5XNWR4P9X=prioridad-de-atribuci%C3%B3n-eet-y-ventana-de-lookback allowed-networks=qu%C3%A9-redes-pueden-reportar-sobre-view-engaged-y-engaged-clicks h_01J00XFV136HPEHVQNPD934409=qu%C3%A9-redes-pueden-reportar-sobre-view-engaged-y-engaged-clicks 01JENXRAMPFXTMF7SKDN2Y0E5M=nota set%C2%A0engaged-enrichment-attribution=establecer-ventanas-de-lookback-para-engaged-clicks-y-engaged-views h_01J5B6EVM9P3M1SVR3K7WWK02J=establecer-ventanas-de-lookback-para-engaged-clicks-y-engaged-views h_01J5B97RCQQG6GN4PCKTQWVF54=nota-1 reporting=ver-y-analizar-datos-de-eet h_01J00XFV13YN8QNFZJTGM78EG2=ver-y-analizar-datos-de-eet raw-data=reportes-de-raw-data h_01J00XFV132M8TM6EGFZ7A7C3A=reportes-de-raw-data 01JFCPX6WKCWY9RM470H23EDQ0=nota-2 dashboards=paneles-de-control h_01J00XFV13W0SD4MD7H4BT1RC9=paneles-de-control 01JFCPX6WNCFC0R0N90G4HFYZX=nota-3 how-to-calculate-installs-per-mille-ipm=c%C3%B3mo-calcular-instalaciones-por-mil-ipm h_01JHG3EQN6FNJAHX1S91JE3MPT=c%C3%B3mo-calcular-instalaciones-por-mil-ipm faqs=preguntas-frecuentes 01JFCKK7FK0B5Z7QCZNSX14WF2=preguntas-frecuentes h_01HNFTS74KF3YFA0SWRGEQAGYQ=what-kinds-of-campaigns-are-relevant-for-enriched-engagement-types h_01HNYY1S6YQ6YNR6RSY7B8H4EM=are-engaged_clicks-and-engaged_views-included-in-the-aggregate-numbers-of-clicks-and-impressions-on-the-overview-dashboard h_01HQG5Y4JVNCB60AXR9K2GGD0H=why-cant-i-see-the-engagement-type-in-metas-gp_referrer-conversions h_01JJP3TT2QMH5Y94C4Q7V6HFP1=why-cant-i-see-the-engagement-type-i2 cross-platform-traits-limitations=caracter%C3%ADsticas-y-limitaciones traits-and-limitations=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HNCNA03SZ0MJFQ9XHDFXNTA1=introducci%C3%B3n enriched-engagement-types=cu%C3%A1les-son-los-tipos-de-engagement-enriquecido h_01HNCNBR7KMT1KQBG5CPZY8YQY=cu%C3%A1les-son-los-tipos-de-engagement-enriquecido eet-attribution-priority-and-lookback-window=prioridad-de-atribuci%C3%B3n-eet-y-ventana-de-lookback h_01HNCVYDH17NGA8SH5XNWR4P9X=prioridad-de-atribuci%C3%B3n-eet-y-ventana-de-lookback allowed-networks=qu%C3%A9-redes-pueden-reportar-sobre-view-engaged-y-engaged-clicks h_01J00XFV136HPEHVQNPD934409=qu%C3%A9-redes-pueden-reportar-sobre-view-engaged-y-engaged-clicks 01JENXRAMPFXTMF7SKDN2Y0E5M=nota set%C2%A0engaged-enrichment-attribution=establecer-ventanas-de-lookback-para-engaged-clicks-y-engaged-views h_01J5B6EVM9P3M1SVR3K7WWK02J=establecer-ventanas-de-lookback-para-engaged-clicks-y-engaged-views h_01J5B97RCQQG6GN4PCKTQWVF54=nota-1 reporting=ver-y-analizar-datos-de-eet h_01J00XFV13YN8QNFZJTGM78EG2=ver-y-analizar-datos-de-eet raw-data=skan-general h_01J00XFV132M8TM6EGFZ7A7C3A=skan-general 01JFCPX6WKCWY9RM470H23EDQ0=nota-2 dashboards=paneles-de-control h_01J00XFV13W0SD4MD7H4BT1RC9=paneles-de-control 01JFCPX6WNCFC0R0N90G4HFYZX=nota-3 how-to-calculate-installs-per-mille-ipm=c%C3%B3mo-calcular-instalaciones-por-mil-ipm h_01JHG3EQN6FNJAHX1S91JE3MPT=c%C3%B3mo-calcular-instalaciones-por-mil-ipm faqs=preguntas-frecuentes 01JFCKK7FK0B5Z7QCZNSX14WF2=preguntas-frecuentes h_01HNFTS74KF3YFA0SWRGEQAGYQ=what-kinds-of-campaigns-are-relevant-for-enriched-engagement-types h_01HNYY1S6YQ6YNR6RSY7B8H4EM=are-engaged_clicks-and-engaged_views-included-in-the-aggregate-numbers-of-clicks-and-impressions-on-the-overview-dashboard h_01HQG5Y4JVNCB60AXR9K2GGD0H=why-cant-i-see-the-engagement-type-in-metas-gp_referrer-conversions h_01JJP3TT2QMH5Y94C4Q7V6HFP1=why-cant-i-see-the-engagement-type-i2 cross-platform-traits-limitations=rasgos-y-limitaciones traits-and-limitations=rasgos-y-limitaciones" />

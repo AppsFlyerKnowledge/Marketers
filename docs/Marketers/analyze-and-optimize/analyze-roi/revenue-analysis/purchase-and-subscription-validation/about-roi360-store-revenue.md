@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T16:34:39Z'
-  edited_at: '2026-10-07T00:01:57Z'
+  edited_at: '2026-12-10T13:54:02Z'
   id: 42138855425297
   locale: es
   section: Purchase and subscription validation
@@ -108,7 +108,7 @@ Las siguientes secciones muestran los eventos relacionados con IAP que AppsFlyer
 
 <Accordion title="Compra (af_purchase)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un usuario realiza una compra.
 
@@ -145,7 +145,7 @@ Se registra cuando un usuario realiza una compra.
 
 <Accordion title="Compra gratuita (af_purchase_free)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un usuario realiza una compra que no tiene importe de ingreso. Todos los parámetros de ingresos mostrarán 0.
 
@@ -182,7 +182,7 @@ Se registra cuando un usuario realiza una compra que no tiene importe de ingreso
 
 <Accordion title="Compra cancelada (af_purchase_canceled)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un usuario cancela una compra.
 
@@ -210,7 +210,7 @@ Se registra cuando un usuario cancela una compra.
 
 <Accordion title="Compra pendiente (af_purchase_pending)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un usuario realiza una compra pero el pago aún no se ha procesado.
 
@@ -238,7 +238,7 @@ Se registra cuando un usuario realiza una compra pero el pago aún no se ha proc
 
 <Accordion title="Reembolso (af_purchase_refund)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se reembolsa una compra.
 
@@ -279,7 +279,7 @@ Se registra cuando se reembolsa una compra.
 
 <Accordion title="Compra de prueba (af_purchase_sandbox_sdk)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se prueba una compra registrada a través del SDK en un entorno de pruebas.
 
@@ -307,7 +307,7 @@ Se registra cuando se prueba una compra registrada a través del SDK en un entor
 
 <Accordion title="Compra de prueba (af_purchase_sandbox_s2s)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se prueba una compra registrada a través de S2S en un entorno de pruebas.
 
@@ -352,7 +352,7 @@ Todos los eventos generados:
 
 <Accordion title="Prueba iniciada (af_ars_trial_started)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un suscriptor comienza un período de prueba.
 
@@ -383,7 +383,7 @@ Se registra cuando un suscriptor comienza un período de prueba.
 
 <Accordion title="Prueba cancelada (af_ars_trial_canceled)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un abonado cancela la renovación automática de la suscripción durante el periodo de prueba. Si un usuario no restablece la renovación automática dentro del periodo de prueba, se produce un evento de churn.
 
@@ -414,7 +414,7 @@ Se registra cuando un abonado cancela la renovación automática de la suscripci
 
 <Accordion title="Prueba abandonada (af_ars_trial_churned)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un abonado se da de baja tras un periodo de prueba. Esto sucede después de la cancelación de la renovación automática y la expiración del período de prueba. También puede deberse a un problema técnico o de facturación con la renovación que provoque la pérdida de clientes.
 
@@ -446,7 +446,7 @@ Se registra cuando un abonado se da de baja tras un periodo de prueba. Esto suce
 
 <Accordion title="Prueba convertida (af_ars_trial_converted)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando comienza una renovación a precio completo, después de un período de prueba.
 
@@ -490,7 +490,7 @@ Se registra cuando comienza una renovación a precio completo, después de un pe
 
 <Accordion title="Suscripción iniciada (af_ars_subscription_started)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se inicia una suscripción con descuento o a precio completo.
 
@@ -540,7 +540,7 @@ Se registra cuando se inicia una suscripción con descuento o a precio completo.
 
 <Accordion title="Suscripción cancelada (af_ars_subscription_canceled)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se cancela una suscripción de renovación automática en medio de un período de facturación. Si un usuario no restaura la renovación automática dentro del mismo período de facturación, sigue un evento de abandono.
 
@@ -571,7 +571,7 @@ Se registra cuando se cancela una suscripción de renovación automática en med
 
 <Accordion title="Suscripción en pausa (af_ars_subscription_paused) - Solo Android">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un usuario detiene una suscripción activa.
 
@@ -601,7 +601,7 @@ Se registra cuando un usuario detiene una suscripción activa.
 
 <Accordion title="Suscripción reanudada (af_ars_subscription_resumed)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se reanuda una suscripción de precio completo después de una suscripción abandonada o reembolsada.
 
@@ -640,7 +640,7 @@ Se registra cuando se reanuda una suscripción de precio completo después de un
 
 <Accordion title="Suscripción abandonada (af_ars_subscription_churned)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un abonado se da de baja. Esto suele ocurrir tras la cancelación de la renovación automática o la expiración del período de facturación. También puede deberse a un problema técnico o de facturación, y la renovación puede provocar una pérdida de clientes.
 
@@ -672,7 +672,7 @@ Se registra cuando un abonado se da de baja. Esto suele ocurrir tras la cancelac
 
 <Accordion title="Suscripción reembolsada (af_ars_subscription_refunded)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se emite un reembolso al suscriptor.
 
@@ -719,7 +719,7 @@ Se registra cuando se emite un reembolso al suscriptor.
 
 <Accordion title="Gracia de facturación de la suscripción (af_ars_subscription_billing_grace)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando una renovación de la suscripción falla por un problema de facturación y el suscriptor entra en el periodo de gracia de facturación.
 
@@ -750,7 +750,7 @@ Se registra cuando una renovación de la suscripción falla por un problema de f
 
 <Accordion title="Suscripción renovada (af_ars_subscription_renewed)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando tiene lugar una suscripción con renovación automática.
 
@@ -789,7 +789,7 @@ Se registra cuando tiene lugar una suscripción con renovación automática.
 
 <Accordion title="Suscripción modificada (af_ars_subscription_xgraded)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando un suscriptor actualiza, baja de categoría o cambia de producto.
 
@@ -828,7 +828,7 @@ Se registra cuando un suscriptor actualiza, baja de categoría o cambia de produ
 
 <Accordion title="Suscriptor existente (af_ars_existing_subscriber)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se notifica al conector del SDK sobre un suscriptor en medio de un ciclo de facturación, antes de recibir una notificación de seguimiento del servidor que transfiere al suscriptor a otra etapa del ciclo de vida relevante. Este evento generalmente se genera durante tu periodo de onboarding y adopción del conector del SDK.
 
@@ -862,7 +862,7 @@ Se registra cuando se notifica al conector del SDK sobre un suscriptor en medio 
 
 <Accordion title="Compra de prueba (af_ars_sandbox_sdk)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se prueba una compra registrada a través del SDK en un entorno de pruebas.
 
@@ -900,7 +900,7 @@ Se registra cuando se prueba una compra registrada a través del SDK en un entor
 
 <Accordion title="Compra de prueba (af_ars_sandbox_s2s)">
 
-**Nota**
+**Descripción**
 
 Se registra cuando se prueba una compra registrada a través de S2S en un entorno de pruebas.
 
@@ -959,39 +959,39 @@ Consulta el <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dict
 
 En la siguiente tabla se describen los parámetros de raw data disponibles en los eventos ARS y VIAP.
 
-| Parámetro | Nota | Producto |
+| Parámetro | Observaciones | Producto |
 | --- | --- | --- |
 | af\_cancelation\_date\_ms | Push API: siempre contiene ambos campos, USD y moneda seleccionada. | IAP |
-| af\_cuids | <ul><li>Limitar el seguimiento de anuncios</li><li>El array de CUIDs se muestra independientemente de los ID de dispositivo. De esta manera, los mismos CUIDs pueden mostrarse para más de un ID de dispositivo.</li></ul> | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| ID de descuento de af | El ID de la oferta presentado al usuario durante la compra inicial. El ID se completa solo cuando hay un código de descuento. | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| tipo de descuento af | El tipo de descuento utilizado por el usuario. Posibles valores:<ul><li>IOS<ul><li>Valor real del click-ID proveniente de la URL de destino, utilizado para enviar señales y resolver la jerarquía completa de la campaña mediante APIs de partners.</li><li>promocional</li><li>offer\_codes</li><li>win\_back</li></ul></li><li>Android<ul><li>El ID devuelto por la ad network como identificador de palabra clave.</li><li>one\_time\_code</li><li>vanity\_code</li></ul></li></ul> | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| af\_environment | **Clics**: | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_expires\_date\_ms | ciudad | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| af\_purchase\_currency | Ingresos netos calculados en función de todos los factores considerados. Consulta af\_net\_revenue\_factors. | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_country | <ul><li><Anchor target="_blank" href="https://www.nationsonline.org/oneworld/country_code_list.htm">Código ISO de dos letras del país</Anchor> al que se aplica el impuesto.</li><li>Ejemplo: CA</li><li>Nota: Para el Reino Unido, el código aplicado es UK, no GB.</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_factors | <ul><li>Una matriz que representa todas las razones factorizadas que producen la cantidad reportada de net\_revenue.</li><li>Ejemplo de valor: store\_commission</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_postal\_code | <ul><li>Si es verdadero, la campaña recibe la atribución por generar la instalación.</li><li>Regla de motivo de bloqueo (obsoleta)</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_subdivision | <ul><li>Para algunos países, puede existir un estado/subdivisión adicional. Esto se maneja según los <Anchor target="_blank" href="https://service.unece.org/trade/locode/2023-1%20SubdivisionCodes.htm">códigos de subdivisión ISO 3166-2</Anchor>.</li><li>MARCA DE TIEMPO</li><li>Si es verdadero, la app se volvió a descargar.</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_tax\_exclusive | <ul><li>Entorno</li><li>MARCA DE TIEMPO</li><li>Verdadero significa que el impuesto se suma a los ingresos totales declarados.</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_tax\_name | <ul><li>UA: Reinstalar</li><li>Campaña del contributor[n]</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_net\_revenue\_tax\_rate | <ul><li>PBA - evento</li><li>Ubicación del anuncio que contiene el enlace de la siguiente manera:</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_offer\_id | <ul><li>El ID de la oferta aplicado a la transacción, cuando corresponda (por ejemplo, en ofertas con descuento o promocionales).</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_order\_id | <ul><li>El ID del pedido de la transacción</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_original\_transaction\_id | <ul><li>Plataforma del dispositivo: android, ios, windowsphone, smartcast, tizen, roku, webos, vidaa, playstation, xbox, switch, steam, epic, nativepc, quest</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_original\_transaction\_id | <ul><li>El ID original de la transacción</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_period\_type | <ul><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li><li>Posibles valores:<ul><li>Prueba</li><li>intro</li><li>Normal</li></ul></li></ul> | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| af\_product\_id | Valores posibles: preload, click\_to\_download, click\_to\_app, engaged\_click, engaged\_view, view, listening, click\_unspecified, impression\_unspecified | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_purchase\_date\_ms | Redireccionamiento | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
+| af\_cuids | <ul><li>Limitar el seguimiento de anuncios</li><li>El array de CUIDs se muestra independientemente de los ID de dispositivo. De esta manera, los mismos CUIDs pueden mostrarse para más de un ID de dispositivo.</li></ul> | Suscripción |
+| ID de descuento de af | El ID de la oferta presentado al usuario durante la compra inicial. El ID se completa solo cuando hay un código de descuento. | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| tipo de descuento af | El tipo de descuento utilizado por el usuario. Posibles valores:<ul><li>IOS<ul><li>Valor real del click-ID proveniente de la URL de destino, utilizado para enviar señales y resolver la jerarquía completa de la campaña mediante APIs de partners.</li><li>promocional</li><li>offer\_codes</li><li>win\_back</li></ul></li><li>Android<ul><li>El ID devuelto por la ad network como identificador de palabra clave.</li><li>one\_time\_code</li><li>vanity\_code</li></ul></li></ul> | Suscripción |
+| af\_environment | El entorno desde el cual se reciben los datos, ya sea producción o sandbox. | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_expires\_date\_ms | ciudad | Suscripción |
+| af\_purchase\_currency | Ingresos netos calculados en función de todos los factores considerados. Consulta af\_net\_revenue\_factors. | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_country | <ul><li><Anchor target="_blank" href="https://www.nationsonline.org/oneworld/country_code_list.htm">Código ISO de dos letras del país</Anchor> al que se aplica el impuesto.</li><li>Ejemplo: CA</li><li>Nota: Para el Reino Unido, el código aplicado es UK, no GB.</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_factors | <ul><li>Una matriz que representa todas las razones factorizadas que producen la cantidad reportada de net\_revenue.</li><li>Ejemplo de valor: store\_commission</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_postal\_code | <ul><li>Si es verdadero, la campaña recibe la atribución por generar la instalación.</li><li>Regla de motivo de bloqueo (obsoleta)</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_subdivision | <ul><li>Para algunos países, puede existir un estado/subdivisión adicional. Esto se maneja según los <Anchor target="_blank" href="https://service.unece.org/trade/locode/2023-1%20SubdivisionCodes.htm">códigos de subdivisión ISO 3166-2</Anchor>.</li><li>MARCA DE TIEMPO</li><li>Si es verdadero, la app se volvió a descargar.</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_tax\_exclusive | <ul><li>Entorno</li><li>MARCA DE TIEMPO</li><li>Verdadero significa que el impuesto se suma a los ingresos totales declarados.</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_tax\_name | <ul><li>UA: Reinstalar</li><li>Campaña del contributor[n]</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_net\_revenue\_tax\_rate | <ul><li>PBA - evento</li><li>Ubicación del anuncio que contiene el enlace de la siguiente manera:</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_offer\_id | <ul><li>El ID de la oferta aplicado a la transacción, cuando corresponda (por ejemplo, en ofertas con descuento o promocionales).</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_order\_id | <ul><li>El ID del pedido de la transacción</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_original\_transaction\_id | <ul><li>Plataforma del dispositivo: android, ios, windowsphone, smartcast, tizen, roku, webos, vidaa, playstation, xbox, switch, steam, epic, nativepc, quest</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_original\_transaction\_id | <ul><li>El ID original de la transacción</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_period\_type | <ul><li>Tipo de período de suscripción o prueba.</li><li>Posibles valores:<ul><li>Prueba</li><li>intro</li><li>Normal</li></ul></li></ul> | Suscripción |
+| af\_product\_id | Valores posibles: preload, click\_to\_download, click\_to\_app, engaged\_click, engaged\_view, view, listening, click\_unspecified, impression\_unspecified | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_purchase\_date\_ms | Redireccionamiento | <ul><li>IAP</li><li>Suscripción</li></ul> |
 | af\_purchase\_option\_id | <ul><li>Nuevas instalaciones</li><li>Solo para Android</li></ul> | IAP |
 | af\_purchase\_option\_type | El tipo de opción de compra de la transacción. Valores posibles (Android):<ul><li>comprar</li><li>alquilar</li></ul> | IAP |
-| af\_purchase\_state | Posibles valores:<ul><li>Idéntico a [idfv](#device-info::8471310d).</li><li>El valor representa la fuente de anuncios web atribuibles.</li><li>ID de publicidad para dispositivos Android</li></ul> | IAP |
-| af\_purchase\_token | <ul><li>Si este campo está vacío, la ad network no pudo completarlo.</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_motivo | [sin cambios] | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_refunded\_transaction\_ids | <ul><li>Enlace</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| tienda\_af | sin valores | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| af\_subscription\_ownership\_type | FAMILY\_SHARED significa que el usuario tiene acceso mediante el uso compartido familiar. PURCHASED significa que el usuario que pagó realizó la compra. | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| id\_transacción\_af | <ul><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
-| store\_commission | <ul><li>Entero</li><li>Cadena</li><li>Cadena</li></ul> | <ul><li>IAP</li><li>Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.</li></ul> |
+| af\_purchase\_state | Posibles valores:<ul><li>Comprado</li><li>El valor representa la fuente de anuncios web atribuibles.</li><li>ID de publicidad para dispositivos Android</li></ul> | IAP |
+| af\_purchase\_token | <ul><li>Si este campo está vacío, la ad network no pudo completarlo.</li><li>Solo para Android</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_motivo | [sin cambios] | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_refunded\_transaction\_ids | <ul><li>Enlace</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| tienda\_af | sin valores | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| af\_subscription\_ownership\_type | FAMILY\_SHARED significa que el usuario tiene acceso mediante el uso compartido familiar. PURCHASED significa que el usuario que pagó realizó la compra. | Suscripción |
+| id\_transacción\_af | <ul><li>El ID de la transacción</li><li>Sólo iOS</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
+| store\_commission | <ul><li>Entero</li><li>Cadena</li><li>Cadena</li></ul> | <ul><li>IAP</li><li>Suscripción</li></ul> |
 
 </Accordion>
 
@@ -1060,22 +1060,22 @@ Cuando se visualizan los ingresos netos en los reportes, los siguientes parámet
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Especificación | Producto | Nota |
+| Especificación | Producto | Observaciones |
 | --- | --- | --- |
-| Suscripciones a plazos (Android) | Ingresos por suscripción | No compatible |
-| Transacciones de suscripción  <br />pendientes (Android) | Ingresos por suscripción | No compatible |
-| Nuevas suscripciones | Ingresos por suscripción | Solo registrados a través del SDK de compra de AppsFlyer |
-| Cambio de precio | Ingresos por suscripción | Si los ingresos por suscripción no reciben una notificación generada por el SDK con el nuevo precio del producto, siguen reportando el precio anterior del producto como ingresos. Una vez que se recibe el nuevo precio del producto desde el SDK de compra, se registra. |
-| Ingresos brutos | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | Compatible |
-| Ejemplo | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | Compatible con raw data y con My Dashboards (como las métricas Net) |
+| Suscripciones a plazos (Android) | Ingresos por suscripciones | No es compatible |
+| Transacciones de suscripción  <br />pendientes (Android) | Ingresos por suscripciones | No es compatible |
+| Nuevas suscripciones | Ingresos por suscripciones | Solo registrados a través del SDK de compra de AppsFlyer |
+| Cambio de precio | Ingresos por suscripciones | Si los ingresos por suscripción no reciben una notificación generada por el SDK con el nuevo precio del producto, siguen reportando el precio anterior del producto como ingresos. Una vez que se recibe el nuevo precio del producto desde el SDK de compra, se registra. |
+| Ingresos brutos | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | Compatible |
+| Ejemplo | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | Compatible con raw data y con My Dashboards (como las métricas Net) |
 | Reembolsos | IAP | Se pueden reportar hasta 180 días después de la compra original. |
-| Eliminación de duplicados | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | Compatible con transacciones reportadas hasta 180 días después de la fecha del evento. |
-| Modo estricto del SDK | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | Las suscripciones ROI360 y el IAP son compatibles con el modo estricto del SDK desde el:<ul><li>AppsFlyer iOS purchase SDK connector V6.13.0</li><li>Unity purchase SDK connector V2.0.1</li></ul> |
-| Truemoney | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | Los ingresos se reportan en la divisa original (usando el parámetro event\_revenue) y en USD (usando el parámetro event\_revenue\_usd). |
-| Actualización de datos | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | <ul><li>Reporte de ingresos de la tienda a nivel de transacción: Por hora</li><li>Reporte de ingresos de tienda a nivel de dispositivo: Cada 8 horas</li></ul> |
-| StoreKit 2 | <ul><li>IAP</li><li>Ingresos por suscripción</li></ul> | <ul><li>StoreKit 2 es compatible a partir de la versión 6.16.2 del conector de SDK de compras.</li><li>Asegúrate de que tu app use las credenciales actualizadas de App Store descritas <Anchor target="_blank" href="/marketers/es/docs/bulletin-update-app-store-credentials-for-ios-roi360-receipt-validation">aquí</Anchor>.</li></ul> |
+| Eliminación de duplicados | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | Compatible con transacciones reportadas hasta 180 días después de la fecha del evento. |
+| Modo estricto del SDK | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | Las suscripciones ROI360 y el IAP son compatibles con el modo estricto del SDK desde el:<ul><li>AppsFlyer iOS purchase SDK connector V6.13.0</li><li>Unity purchase SDK connector V2.0.1</li></ul> |
+| Truemoney | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | Los ingresos se reportan en la divisa original (usando el parámetro event\_revenue) y en USD (usando el parámetro event\_revenue\_usd). |
+| Actualización de los datos | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | <ul><li>Reporte de ingresos de la tienda a nivel de transacción: Por hora</li><li>Reporte de ingresos de tienda a nivel de dispositivo: Cada 8 horas</li></ul> |
+| StoreKit 2 | <ul><li>IAP</li><li>Ingresos por suscripciones</li></ul> | <ul><li>StoreKit 2 es compatible a partir de la versión 6.16.2 del conector de SDK de compras.</li><li>Asegúrate de que tu app use las credenciales actualizadas de App Store descritas <Anchor target="_blank" href="/marketers/es/docs/bulletin-update-app-store-credentials-for-ios-roi360-receipt-validation">aquí</Anchor>.</li></ul> |
 | Productos puntuales de Google | IAP | <ul><li>Opciones de compra compatibles: Comprar y alquilar</li><li>Reserva anticipada: No compatible</li></ul> |
 
 </Accordion>

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2022-06-23T12:02:02Z'
-  edited_at: '2026-08-12T12:21:41Z'
+  edited_at: '2026-12-10T14:23:39Z'
   id: 7086372479505
   locale: es
   section: SKAN solution
@@ -44,16 +44,16 @@ Los datos modelados SKAN resuelven estos problemas:
 
 | Tipo de datos | Disponibilidad | Observaciones |
 | --- | --- | --- |
-| Valores de conversión nulos | <ul><li>Vista general del panel de control de Única fuente de verdad</li><li>Panel de control de SKAN</li><li>API del reporte de estadísticas agregadas de rendimiento SKAN</li><li>API de la fecha de llegada del postback agregado de SKAN</li></ul> |  |
-| LTV de ingresos | Vista general del panel de control de Única fuente de verdad | Hasta 30 días en el reporte de SSOT Data Locker (D7 sigue mostrándose en el dashboard) |
-| LTV del evento in-app | Vista general del panel de control de Única fuente de verdad | El modelado de LTV de ingresos está actualmente limitado a 7 días |
-| Geolocalización | Vista general del panel de control de Única fuente de verdad |  |
+| Valores de conversión nulos | <ul><li>Panel de vista general para la Fuente Única de Verdad</li><li>Dashboard de SKAN</li><li>API del reporte de rendimiento agregado de SKAN</li><li>API de fecha de llegada de postbacks agregados de SKAN</li></ul> |  |
+| LTV de ingresos | Panel de vista general para la Fuente Única de Verdad | Hasta 30 días en el reporte de SSOT Data Locker (D7 sigue mostrándose en el dashboard) |
+| LTV del evento in-app | Panel de vista general para la Fuente Única de Verdad | El modelado de LTV de ingresos está actualmente limitado a 7 días |
+| Geografía | Panel de vista general para la Fuente Única de Verdad |  |
 
 <div id="null-conversion-values" />
 
 <Accordion title="Valores de conversión nulos">
 
-A veces, el valor de conversión (CV) tiene un valor nulo porque Apple retiene el CV real para preservar la privacidad del usuario. En AppsFlyer, un CV nulo se cuenta como una instalación. Ten en cuenta lo siguiente:
+A veces, el valor de conversión (CV) tiene un valor nulo porque Apple retiene el CV real para preservar la privacidad del usuario. En AppsFlyer, un CV nulo se cuenta como una instalación. Ten en cuenta:
 
 * Nulo y cero tienen significados diferentes:
   * Cero: el usuario instaló la aplicación pero no realizó ninguna acción medible durante la ventana de actividad. En consecuencia, la métrica es precisa y no está modelada.
@@ -73,10 +73,10 @@ Valores de conversión modelados:
 Métricas modeladas disponibles en función del valor de conversión:
 
 * Ingresos
-* Eventos ocurridos
+* Ocurrencias de los eventos
 * Costo Efectivo por Adquisición (eCPA)
 * OPCIONAL
-* ROI (Retorno de la Inversión)
+* ROI
 * ROAS (Retorno de la Inversión Publicitaria)
 
 </Accordion>
@@ -146,7 +146,7 @@ Para SKAN versión 4+:
 
 <div id="geo" />
 
-<Accordion title="Geolocalización">
+<Accordion title="Geografía">
 
 Los postbacks de SKAN no incluyen una dimensión de geolocalización. Por lo tanto, los datos de SKAN no se pueden agrupar por geolocalización usando solo postbacks de SKAN. Sin embargo, AppsFlyer es capaz de modelar geolocalizaciones de instalación de SKAN para proporcionar la dimensión y agrupación por geolocalización para los datos de SKAN.
 

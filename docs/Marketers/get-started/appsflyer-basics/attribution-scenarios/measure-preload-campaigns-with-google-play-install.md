@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-07-25T11:31:06Z'
-  edited_at: '2026-08-12T11:57:37Z'
+  edited_at: '2026-12-10T14:02:21Z'
   id: 4404557237649
   locale: es
   section: Attribution scenarios
@@ -110,7 +110,7 @@ Cuando se incluyen en un postback, las macros contienen datos relevantes para el
   * **SDK**: el SDK de AppsFlyer incorporado en la aplicación o la API de servidor a servidor
   * **AppsFlyer**: tras el procesamiento por parte de AppsFlyer.
 
-| Macro postbacks para partners de precarga (nombre del parámetro) | Fuente | Descripción |
+| Macro postbacks para partners de precarga (nombre del parámetro) | Comentario | Descripción |
 | --- | --- | --- |
 | nombre\_aplicación | SDK | Nombre de la aplicación configurado por el anunciante |
 | código\_de\_país | AppsFlyer | Código de país con ISO 3166 (alfa-2) Ejemplo: US, CN |
@@ -118,7 +118,7 @@ Cuando se incluyen en un postback, las macros contienen datos relevantes para el
 | Indicador de atribución AF | SDK | Idioma (configuración regional) reportado por el dispositivo y establecido por el sistema operativo del dispositivo. |
 | id\_aplicación | SDK | Identificador único de aplicación en Appsflyer. |
 | version\_app | SDK | Versión de la aplicación establecida por el desarrollador de la aplicación en el código de la aplicación |
-| tipo\_de\_dispositivo | SDK | Nombre del modelo comercial del dispositivo. Ejemplo: SM-GM284 o iPhone7 |
+| tipo\_de\_dispositivo | SDK | El nombre comercial del modelo del dispositivo. Ejemplo: SM-GM284 o iPhone7 |
 | versión\_sistema\_operativo | SDK | Versión del sistema operativo del dispositivo |
 
 <div id="postback-example" />

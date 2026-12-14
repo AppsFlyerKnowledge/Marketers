@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-06-09T16:49:57Z'
-  edited_at: '2026-11-26T01:23:41Z'
+  edited_at: '2026-12-10T14:24:06Z'
   id: 6722785184913
   locale: es
   section: TikTok for Business
@@ -41,17 +41,17 @@ Una integración avanzada de SRN significa que todo el tráfico que incluye un I
 
 **Requisito previo:** Antes de configurar la integración, <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contacta con el partner</Anchor> y abre una cuenta con ellos.
 
-**Para activar o editar la integración:**
+**Para activar la integración:**
 
 1. **Para activar:** En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    **Para editar:** En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas**.
 2. Busca **TikTok for Business** y selecciónalo.
 3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
-4. En la pestaña **Integración**, selecciona la aplicación para la integración y activa **Activar partner**.  
+4. En la pestaña **Integración**, selecciona la Aplicación para la integración y activa **Activar partner**.  
    **Nota:** El conmutador debe estar <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado)</Anchor> mientras trabajes con el partner.
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
-La ventana de configuración incluye las siguientes pestañas: Integración, enlace de atribución, costo, ingresos por publicidad y permisos. La pestaña **Enlace de atribución** no está disponible para TikTok for Business; las demás pestañas son opcionales.
+La ventana de configuración incluye las siguientes pestañas: Integración, enlace de atribución, coste, ingresos por publicidad y permisos. La pestaña **Enlace de atribución** no está disponible para TikTok for Business; las demás pestañas son opcionales.
 
 > 📘 **Note**
 >
@@ -61,13 +61,13 @@ La ventana de configuración incluye las siguientes pestañas: Integración, enl
 >
 > Los anuncios que provienen de <Anchor target="_blank" href="https://www.tiktok.com/business/en/blog/introducing-tiktok-search-ads-toggle">Search Ads Toggle de TikTok</Anchor> están incluidos en toda la atribución de TikTok. AppsFlyer no recibe datos sobre términos de búsqueda o palabras clave específicos.
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña **Integración** incluye varias secciones, como se describe a continuación.
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 Para configurar la integración, primero debes activar el conmutador **Activar partner**. Para más información sobre <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activar y desactivar partners</Anchor>, consulta las integraciones.
 
@@ -132,17 +132,17 @@ Configura cómo enviar postbacks para las **instalaciones** de la aplicación. E
 
 <div id="share-organicnon-organic-indication" />
 
-#### Compartir si la instalación es orgánica o no orgánica
+#### Compartir indicación de orgánico/no orgánico
 
 Si activas la opción **Compartir si la instalación es orgánica o no orgánica** y se envían postbacks de instalación de todas las fuentes de medios, incluidas las orgánicas, TikTok recibe una indicación de si cada instalación es orgánica o no orgánica. Esta opción está desactivada de forma predeterminada y no tiene efecto cuando los postbacks predeterminados están configurados como **Solo este partner**.
 
 <div id="install-attribution" />
 
-#### Atribución de instalación.
+#### Atribución de instalación
 
 Configura las diferentes ventanas de atribución para atribuir nuevas instalaciones (primeros lanzamientos) de usuarios que vieron, hicieron clic o interactuaron con tu anuncio. Ten en cuenta que solo las instalaciones dentro de la ventana de lookback pueden atribuirse a TikTok for Business.
 
-1. Establece la **ventana de lookback de instalaciones por clic** en 1-23 horas o 1-30 días. **Nota:** Nota: TikTok for Business recomienda alinearse con ellos estableciendo la ventana de lookback por click-through en 7 días.
+1. Establece la **ventana retrospectiva de instalaciones por clics** en 1 a 23 horas o 1 a 30 días. **Nota:** Nota: TikTok for Business recomienda alinearse con ellos estableciendo la ventana de lookback por click-through en 7 días.
 
 > 📘 **Note**
 >
@@ -156,7 +156,7 @@ Configura las diferentes ventanas de atribución para atribuir nuevas instalacio
 > TikTok for Business está implementando medidas avanzadas de privacidad de datos para proteger a los usuarios de sus servicios. A partir del 23 de octubre de 2021, TikTok for Business ofrece a los anunciantes datos limitados de atribución por view-through a nivel de dispositivo. Para fuentes a nivel de usuario, como reportes de raw data, mensajes de Push API, reportes de Pull API, la página Datos exportados y Data Locker, se completan los siguientes campos:
 >
 > * Fuente de medios (bytedanceglobal\_int)
-> * Canal
+> * Ejemplo
 > * Tipo de toque atribuido (impresión)
 > * Hora de toque atribuida (informada solo como fecha, "dd/mm/aaaa")
 > * La campaña se reporta como "restringida". Estos datos no están disponibles en GCD. Los reportes de datos agregados siguen mostrando las conversiones por impresiones.
@@ -165,13 +165,13 @@ Configura las diferentes ventanas de atribución para atribuir nuevas instalacio
 
 <div id="reinstall-attribution" />
 
-#### Atribución de reinstalaciones
+#### Reinstalación
 
 La atribución de reinstalación te permite medir a los usuarios que reinstalan tu aplicación durante su ventana de reatribución y atribuirlos a clics e impresiones elegibles de TikTok.
 
 Cuando está activada, las reinstalaciones se cuentan como nuevas conversiones en las campañas de TikTok y se informan de manera consistente con tus configuraciones de atribución de instalación existentes. Para más información sobre las reinstalaciones, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
 
-* Para habilitar la atribución de reinstalación, en la pestaña **Integración**, activa la **Atribución de reinstalación**.
+* El selector de **Atribución de reinstalaciones** está activado de forma predeterminada para las nuevas integraciones.
 
 > 📘 **Note**
 >
@@ -185,7 +185,7 @@ Cuando está activada, las reinstalaciones se cuentan como nuevas conversiones e
 
 Configura las diferentes ventanas de atribución para atribuir las nuevas interacciones de tus usuarios existentes que vieron, hicieron clic o interactuaron con tu anuncio. Ten en cuenta que solo las nuevas interacciones dentro de la ventana de lookback se pueden atribuir a TikTok for Business.
 
-1. Establece la **ventana de lookback por click-through de re-engagement** en 1-23 horas o 1-30 días. **Nota:** TikTok for Business recomienda alinearse con ellos configurando la ventana de lookback por click-through de re-engagement en 7 días.
+1. Establece la **ventana retrospectiva de re-engagements por clics** en de 1 a 23 horas o de 1 a 30 días. **Nota:** TikTok for Business recomienda alinearse con ellos configurando la ventana de lookback por click-through de re-engagement en 7 días.
 
 > 📘 **Note**
 >
@@ -193,7 +193,7 @@ Configura las diferentes ventanas de atribución para atribuir las nuevas intera
 
 1. [Opcional] Activa la **atribución por view-through de re-engagement** y configura las ventanas de lookback:
    * **Ventana de lookback por view-through de re-engagement** entre 1 y 24 horas. **Nota:** TikTok for Business recomienda alinearse con ellos configurando la ventana de lookback por view-through de re-engagement en 1 día.
-2. Establece la **Ventana de re-engagements** en 1 a 23 horas, 1 a 90 días o **de por vida**.
+2. Establece la **Ventana de re-enagements** en 1 a 23 horas, 1 a 90 días o **de por vida**.
 
 > ❗️ **Warning**
 >
@@ -203,15 +203,15 @@ Aprende más sobre las <Anchor target="_blank" href="/marketers/es/docs/retarget
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### Ignorar usuarios activos para retargeting
+#### Ignorar usuarios activos para el retargeting
 
-Establece el período de tiempo de la ventana para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar los re-engagements y reatribuciones</Anchor> de los usuarios que lanzaron tu aplicación. Esto significa que su actividad durante el periodo de la ventana no se registra en AppsFlyer.
+Establece un período de tiempo para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar las re-engagements y reatribuciones</Anchor> de los usuarios que han iniciado tu aplicación. Esto significa que su actividad durante el periodo de la ventana no se registra en AppsFlyer.
 
 > 📘 **Note**
 >
-> **Se registran** las conversiones de re-engagements y reatribución de los usuarios que estuvieron **inactivos** durante el período establecido.
+> Se registran las conversiones de re-engagement y reatribución de usuarios que estuvieron **inactivos** en el periodo seleccionado **se registran**.
 
-1. Activa **Ignorar usuarios activos para el retargeting**.
+1. Activa **Ignorar usuarios activos para retargeting**.
 2. Configura la ventana de inactividad.
 
 <div id="in-app-event-postbacks" />
@@ -220,15 +220,15 @@ Establece el período de tiempo de la ventana para <Anchor target="_blank" href=
 
 Configura la asignación de eventos in-app con eventos de TikTok for Business, enviados a través de postbacks:
 
-1. Activa **postbacks de eventos in-app**.
+1. Activa los **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
 | Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibe AppsFlyer, procede del SDK integrado en tu aplicación o de eventos de servidor a servidor.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer** y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizada</Anchor>.</li></ul> |
-| **Asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Cuadro desplegable:** Selecciona el evento predefinido de TikTok más adecuado.</li><li>**Tal cual**: Si eliges **Personalizado** en el menú desplegable, AppsFlyer envía los eventos tal como están, sin asignarlos a ninguno de los eventos predefinidos de TikTok. Ten en cuenta que TikTok no utiliza eventos personalizados para la Optimización, sino solo con fines de reportar, por lo que TikTok no recomienda esta configuración. Para más información sobre los eventos estándar y personalizados de TikTok, consulta la <Anchor target="_blank" href="https://ads.tiktok.com/help/article/standard-events-parameters">documentación de TikTok</Anchor>.</li></ul> |
-| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner** (predeterminado): Envía postbacks solo cuando este evento se atribuya a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: Envía postbacks para eventos atribuidos a cualquier partner, así como eventos orgánicos. TikTok for Business recomienda seleccionar **todas las fuentes de medios, incluidas las orgánicas,** para una mejor optimización.</li></ul> |
-| **Incluye** | <ul><li>**Sin valores ni ingresos** (predeterminado): Envía solo el evento en sí sin ningún valor de evento.</li><li>**Valores & sin ingresos**: Envía todos los parámetros, excepto el valor de ingresos.</li><li>**Valores & ingresos**: Envía todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento). TikTok for Business recomienda seleccionar **Valores & ingresos** para una mejor optimización.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibe AppsFlyer, procede del SDK integrado en tu aplicación o de eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Cuadro desplegable:** Selecciona el evento predefinido de TikTok más adecuado.</li><li>**Tal cual**: Si eliges **Personalizado** en el menú desplegable, AppsFlyer envía los eventos tal como están, sin asignarlos a ninguno de los eventos predefinidos de TikTok. Ten en cuenta que TikTok no utiliza eventos personalizados para la Optimización, sino solo con fines de reportar, por lo que TikTok no recomienda esta configuración. Para más información sobre los eventos estándar y personalizados de TikTok, consulta la <Anchor target="_blank" href="https://ads.tiktok.com/help/article/standard-events-parameters">documentación de TikTok</Anchor>.</li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner** (predeterminado): Envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, así como para eventos orgánicos. TikTok for Business recomienda seleccionar **todas las fuentes de medios, incluidas las orgánicas,** para una mejor optimización.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin valores ni ingresos** (predeterminado): Envía solo el evento en sí sin ningún valor de evento.</li><li>**Valores & sin ingresos**: Envía todos los parámetros, excepto el valor de ingresos.</li><li>**Valores & ingresos**: Envía todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento). TikTok for Business recomienda seleccionar **Valores & ingresos** para una mejor optimización.</li></ul> |
 
 3. [Opcional] Haz clic en el icono **Agregar condición** <Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 4. Haz clic en **Guardar integración**.
@@ -247,7 +247,7 @@ Configura la asignación de eventos in-app con eventos de TikTok for Business, e
 
 </Accordion>
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Los enlaces de Atribución no son relevantes para las <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">SRNs</Anchor> ni para las SRNs avanzadas.
 
@@ -257,7 +257,7 @@ Las SRNs realizan la Atribución en su propia plataforma. La Atribución de las 
 
 <Accordion title="Pestaña de costos (para costos, clics e impresiones)">
 
-Esta integración proporciona datos agregados sobre costos, clics e impresiones de tus campañas, conjuntos de anuncios, anuncios y geolocalizaciones/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad networks</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.
+Esta integración proporciona datos agregados sobre costos, clics e impresiones de tus campañas, conjuntos de anuncios, anuncios y geolocalizaciones/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.
 
 **Nota:** Los datos sobre clics e impresiones se incluyen en la integración. Sin embargo, los **datos de Costo requieren una** <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">**suscripción a ROI360**</Anchor> **subscription**.
 
@@ -290,7 +290,7 @@ Esta integración proporciona datos agregados sobre costos, clics e impresiones 
 
 </Accordion>
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Para enviar tus datos de ingresos por publicidad a TikTok para la optimización de adquisición de usuarios (UA), puedes configurar <Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners">postbacks de ingresos por publicidad o señales de UA</Anchor>.
 
@@ -351,12 +351,12 @@ Las agencias que trabajan en nombre de los anunciantes pueden activar la integra
 
 Se aplican las siguientes limitaciones cuando una agencia trabaja con esta integración:
 
-| Rasgo | Descripción |
+| Caducado | Descripción |
 | --- | --- |
 | El acceso depende del anunciante | Una agencia puede acceder a la integración de TikTok for Business solo después de que el anunciante con el que trabaja la haya activado de su lado. |
 | Parámetros de atribución de solo lectura | A partir del 1 de enero de 2024, los parámetros de atribución que se muestran en la página de integración de la agencia se heredan de la integración del anunciante en modo de **solo lectura**. Esto significa que la agencia puede ver cómo el anunciante configuró las ventanas de lookback de atribución, pero no puede configurarlas por su cuenta. |
 | Sin control sobre Advanced Data Sharing | Una agencia no puede activar la configuración Advanced Data Sharing, incluso si se le concede permiso. Esta configuración está limitada únicamente al anunciante. |
-| Configuración del postback de eventos in-app | Con el <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#configure-inapp-event-postbacks::8743ba60">permiso</Anchor> del anunciante, una agencia puede configurar postbacks de eventos in-app. |
+| Configuración de postbacks de eventos in-app | Con el <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#configure-inapp-event-postbacks::8743ba60">permiso</Anchor> del anunciante, una agencia puede configurar postbacks de eventos in-app. |
 | Se recomienda la alineación del mapeo | Al asignar postbacks de eventos in-app, recomendamos asegurarse de que la configuración de asignación sea idéntica tanto para la agencia como para el marketer. |
 
 **Para configurar TikTok for Business para agencias:**
@@ -365,7 +365,7 @@ Se aplican las siguientes limitaciones cuando una agencia trabaja con esta integ
 2. Busca **TikTok for Business** y selecciónalo.
 3. Introduce el **ID de aplicación de TikTok**.
 4. Ingresa el **ID de cuenta de TikTok** de tu agencia. Esto identifica el tráfico de la agencia y lo distingue del anunciante.
-5. Haz clic en **Save Integration**.
+5. Haz clic en **Guardar integración**.
 
    <Image align="center" alt="tiktok.png" src="https://files.readme.io/b13ee9cd005b97c37019154a0caa10e03b846e7405777d9fc0e3db11bfb233b4-33379202036369.png" width="664px" />
 
@@ -377,7 +377,7 @@ Se aplican las siguientes limitaciones cuando una agencia trabaja con esta integ
 
 ## Enviar eventos in-app complejos a TikTok
 
-Para enviar eventos in-app complejos, es decir, eventos con varios elementos, a TikTok, te recomendamos usar el nuevo objeto de evento `af_order_info`. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/item-level-order-data-for-ad-networks-af-order-info">Datos de pedidos a nivel de artículo para ad networks (af\_order\_info)</Anchor>.
+Para enviar eventos in-app complejos, es decir, eventos con varios elementos, a TikTok, te recomendamos usar el nuevo objeto de evento `af_order_info`. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/item-level-order-data-for-ad-networks-af-order-info">Datos de pedidos a nivel de artículo para ad network (af\_order\_info)</Anchor>.
 
 TikTok admite hasta 7 campos dentro de este objeto, lo que permite a los anunciantes compartir varios puntos de datos sobre cada elemento incluido en el evento.
 
@@ -397,8 +397,8 @@ A diferencia de las campañas estándar de TikTok, que incluyen tres niveles (ca
 
 1. Campaña
 2. Conjunto de anuncios
-3. El valor puede tener hasta 4 dígitos.
-4. Creatividad
+3. Versión
+4. Creativo
 
 <div id="how-smart-plus-data-is-reported-in-appsflyer" />
 
@@ -410,8 +410,8 @@ AppsFlyer mapea los datos de la campaña Smart Plus de TikTok de la siguiente ma
 | --- | --- | --- |
 | Campaña | Campaña | Mapeado directamente |
 | Grupo de anuncios | Conjunto de anuncios | Mapeado directamente |
-| El valor puede tener hasta 4 dígitos. | No correponde | No mapeado en AppsFlyer |
-| Creatividad | El valor puede tener hasta 4 dígitos. | Mapeado al nivel de anuncio de AppsFlyer |
+| Versión | No aplicable | No mapeado en AppsFlyer |
+| Creativo | Versión | Mapeado al nivel de anuncio de AppsFlyer |
 
 > 📘 **Note**
 >
@@ -425,4 +425,4 @@ AppsFlyer mapea los datos de la campaña Smart Plus de TikTok de la siguiente ma
 > * Las visualizaciones con engagement y los clics con engagement tienen la prioridad de un clic y usan la ventana de lookback de clics.
 > * Saber más <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">AQUÍ</Anchor>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8VVCC8G3ZXZJMHSMJ67GMG4=visi%C3%B3n-general set-up-tiktok-for-business-integration=configura-tiktok-for-business 01H8VVCC8GPY4SEFGK30Q1BJZ6=configura-tiktok-for-business activate-partner=activar-partner 01H8VVCC8G0KR4AA2HD9S8QBKD=activar-partner advanced-data-sharing=compartici%C3%B3n-avanzada-de-datos 01H8VVCC8G0Z6ZHC10KVY9CGGQ=compartici%C3%B3n-avanzada-de-datos h_01_advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada general-settings=configuraci%C3%B3n-general 01H8VVCC8GSDPSNN0AJPVZPR8P=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01H8VVCC8GW677RN6R6CV35KGG=postbacks-predeterminados h_NEW_ID=compartir-si-la-instalaci%C3%B3n-es-org%C3%A1nica-o-no-org%C3%A1nica share-organic-non-organic-indication=compartir-si-la-instalaci%C3%B3n-es-org%C3%A1nica-o-no-org%C3%A1nica install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reinstall-attribution=atribuci%C3%B3n-de-reinstalaciones h_01K6D37PG96P2MG99BETK25GYA=atribuci%C3%B3n-de-reinstalaciones reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-retargeting inapp-event-postbacks=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app for-roi360-subscribers=para-suscriptores-de-roi360 01H8VVCC8HWDC9A03FRY5BC87Y=para-suscriptores-de-roi360 deep-linking-with-tiktok-for-business=enlaces-profundos-con-tiktok-for-business h_01JJM8MPX2X37WVR86S7786S06=enlaces-profundos-con-tiktok-for-business access-tiktok-conversion-data-via-appsflyers-gcd-api-for-deep-linking=accede-a-los-datos-de-conversi%C3%B3n-de-tiktok-a-trav%C3%A9s-de-la-api-gcd-de-appsflyer-para-deep-linking h_01HVQR1TC5WVRDS24R9ZKD2HW2=accede-a-los-datos-de-conversi%C3%B3n-de-tiktok-a-trav%C3%A9s-de-la-api-gcd-de-appsflyer-para-deep-linking measure-app-activity-for-nonapp-campaigns=web-a-app-mide-la-actividad-de-la-app-para-campa%C3%B1as-que-no-son-de-app h_01J7MYAMBQ8M0JN005FSXQDZNS=web-a-app-mide-la-actividad-de-la-app-para-campa%C3%B1as-que-no-son-de-app set-up-tiktok-for-business-for-agencies=configura-tiktok-for-business-para-agencias 01H8VVCC8HVNNQ9PJS4ZQCVDNS=configura-tiktok-for-business-para-agencias agency-limitations=limitaciones-para-agencias h_01HHVGS94CB9XC0T63VFDZ18JS=limitaciones-para-agencias send-complex-in-app-events-to-tiktok=enviar-eventos-in-app-complejos-a-tiktok h_01M22GT5M1VJ691TX74VN18SYX=enviar-eventos-in-app-complejos-a-tiktok smart-plus-campaigns-reporting=reporte-de-campa%C3%B1as-smart-plus h_01K9AGYS6XCDS3193ZAK7Z208F=reporte-de-campa%C3%B1as-smart-plus how-smart-plus-campaigns-are-structured=c%C3%B3mo-est%C3%A1n-estructuradas-las-campa%C3%B1as-smart-plus h_01K9AGYS6XSXJ9DD6XYDHVYMYK=c%C3%B3mo-est%C3%A1n-estructuradas-las-campa%C3%B1as-smart-plus how-smart-plus-data-is-reported-in-appsflyer=c%C3%B3mo-se-reportan-los-datos-de-smart-plus-en-appsflyer h_01K9AGYS6XYT763ST1H1T4SXT8=c%C3%B3mo-se-reportan-los-datos-de-smart-plus-en-appsflyer" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8VVCC8G3ZXZJMHSMJ67GMG4=visi%C3%B3n-general set-up-tiktok-for-business-integration=configura-tiktok-for-business 01H8VVCC8GPY4SEFGK30Q1BJZ6=configura-tiktok-for-business activate-partner=activar-socio 01H8VVCC8G0KR4AA2HD9S8QBKD=activar-socio advanced-data-sharing=compartici%C3%B3n-avanzada-de-datos 01H8VVCC8G0Z6ZHC10KVY9CGGQ=compartici%C3%B3n-avanzada-de-datos h_01_advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada general-settings=configuraci%C3%B3n-general 01H8VVCC8GSDPSNN0AJPVZPR8P=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01H8VVCC8GW677RN6R6CV35KGG=postbacks-predeterminados h_NEW_ID=compartir-indicaci%C3%B3n-de-org%C3%A1nicono-org%C3%A1nico share-organic-non-organic-indication=compartir-indicaci%C3%B3n-de-org%C3%A1nicono-org%C3%A1nico install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reinstall-attribution=reinstalaci%C3%B3n h_01K6D37PG96P2MG99BETK25GYA=reinstalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-el-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-el-retargeting inapp-event-postbacks=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app for-roi360-subscribers=para-suscriptores-de-roi360 01H8VVCC8HWDC9A03FRY5BC87Y=para-suscriptores-de-roi360 deep-linking-with-tiktok-for-business=enlaces-profundos-con-tiktok-for-business h_01JJM8MPX2X37WVR86S7786S06=enlaces-profundos-con-tiktok-for-business access-tiktok-conversion-data-via-appsflyers-gcd-api-for-deep-linking=accede-a-los-datos-de-conversi%C3%B3n-de-tiktok-a-trav%C3%A9s-de-la-api-gcd-de-appsflyer-para-deep-linking h_01HVQR1TC5WVRDS24R9ZKD2HW2=accede-a-los-datos-de-conversi%C3%B3n-de-tiktok-a-trav%C3%A9s-de-la-api-gcd-de-appsflyer-para-deep-linking measure-app-activity-for-nonapp-campaigns=web-a-app-mide-la-actividad-de-la-app-para-campa%C3%B1as-que-no-son-de-app h_01J7MYAMBQ8M0JN005FSXQDZNS=web-a-app-mide-la-actividad-de-la-app-para-campa%C3%B1as-que-no-son-de-app set-up-tiktok-for-business-for-agencies=configura-tiktok-for-business-para-agencias 01H8VVCC8HVNNQ9PJS4ZQCVDNS=configura-tiktok-for-business-para-agencias agency-limitations=limitaciones-para-agencias h_01HHVGS94CB9XC0T63VFDZ18JS=limitaciones-para-agencias send-complex-in-app-events-to-tiktok=enviar-eventos-in-app-complejos-a-tiktok h_01M22GT5M1VJ691TX74VN18SYX=enviar-eventos-in-app-complejos-a-tiktok smart-plus-campaigns-reporting=reporte-de-campa%C3%B1as-smart-plus h_01K9AGYS6XCDS3193ZAK7Z208F=reporte-de-campa%C3%B1as-smart-plus how-smart-plus-campaigns-are-structured=c%C3%B3mo-est%C3%A1n-estructuradas-las-campa%C3%B1as-smart-plus h_01K9AGYS6XSXJ9DD6XYDHVYMYK=c%C3%B3mo-est%C3%A1n-estructuradas-las-campa%C3%B1as-smart-plus how-smart-plus-data-is-reported-in-appsflyer=c%C3%B3mo-se-reportan-los-datos-de-smart-plus-en-appsflyer h_01K9AGYS6XYT763ST1H1T4SXT8=c%C3%B3mo-se-reportan-los-datos-de-smart-plus-en-appsflyer" />

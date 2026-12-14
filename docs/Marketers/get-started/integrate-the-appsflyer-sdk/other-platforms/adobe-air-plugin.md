@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-12-09T11:32:45Z'
-  edited_at: '2026-08-12T12:02:19Z'
+  edited_at: '2026-12-10T14:06:39Z'
   id: 207032226
   locale: es
   section: Other platforms
@@ -260,7 +260,7 @@ appsFlyer.setAndroidIdData("AndroidIDString");
         Nombre
       </th>
       <th>
-        Nota
+        Descripción
       </th>
       <th>
         Firma/ejemplo

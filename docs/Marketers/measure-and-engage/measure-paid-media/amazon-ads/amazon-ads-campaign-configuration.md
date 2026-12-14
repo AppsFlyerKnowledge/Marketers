@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-01-04T10:14:20Z'
-  edited_at: '2026-11-26T01:21:21Z'
+  edited_at: '2026-12-10T14:19:18Z'
   id: 11904659502737
   locale: es
   section: Amazon Ads
@@ -27,17 +27,17 @@ x-zendesk:
 
 ## Activar socio
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el conmutador **Activate partner**.   
-   **Nota:** El conmutador **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas pertinentes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="complete-the-setup-in-amazon-ads" />
 
@@ -62,13 +62,13 @@ La integración con Amazon Ads admite la atribución de clics e impresiones. La 
 
 <Accordion title="Pestaña de Integración">
 
-La pestaña **Integración** incluye varias secciones, como se describe a continuación.
+La pestaña **Integración** incluye una serie de secciones, como se describe a continuación.
 
 <div id="activate-partner-1" />
 
 #### Activar socio
 
-Para configurar la integración, primero debes [activar](/docs/amazon-ads-campaign-configuration#activar-socio) el conmutador **Activar socio**. Obtenga más información sobre cómo <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activar y desactivar integraciones de socios</Anchor>.
+Para configurar la integración, primero debes [activar](/docs/amazon-ads-campaign-configuration#activar-socio) el selector **Activar partner**. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activación y desactivación de integraciones de partners</Anchor>.
 
 <div id="general-settings" />
 
@@ -108,7 +108,7 @@ Configure ventanas de atribución por clic y visualización para las instalacion
 
 <div id="re-engagement-attribution" />
 
-#### Atribución de reengagement
+#### Atribución de re-engagement
 
 Active el **alternador de atribución de reengagement** y configure las diferentes ventanas de atribución para asignar los reengagements de sus usuarios existentes que vieron, hicieron clic ***o interactuaron*** con su anuncio. Recuerde que solo los reengagements dentro de la ventana retrospectiva pueden ser atribuidos a Amazon Ads.
 
@@ -120,7 +120,7 @@ Active el **alternador de atribución de reengagement** y configure las diferent
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### Ignorar usuarios activos para retargeting
+#### Ignorar usuarios activos para el retargeting
 
 Establece un período de tiempo para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar las re-engagements y reatribuciones</Anchor> de los usuarios que han iniciado tu aplicación. Esto significa que su actividad durante este período no se registra en AppsFlyer.
 
@@ -143,14 +143,14 @@ Configura la correspondencia de eventos in-app con eventos de Amazon Ads, enviad
 **Para configurar postbacks de eventos in-app:**
 
 1. Activa los **postbacks de eventos in-app**.
-2. Haz clic en **Agregar evento** para añadir un evento SDK o de servidor a lista. La siguiente tabla describe los campos a completar:
+2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento tal como lo recibe AppsFlyer desde el SDK integrado en tu app o desde eventos de servidor a servidor.<br />**Consejo**: ¿No encuentras el evento que buscas?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **evento AppsFlyer** y luego haz clic en **Crear personalizado**. Leer más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">la asignación de eventos personalizados.</Anchor></li></ul> |
-| **Asignado al evento del partner** | El nombre o ID único de cada evento, definido por el partner. Selecciona de la lista de eventos predefinidos del partner, el que corresponde al evento de tu app (evento AppsFlyer).<br /><br />**Notas:**<ul><li>**Nota:** Puedes seleccionar OTROS para eventos que no correspondan directamente con el evento de tu app.</li><li>Cuando la medición de re-engagement esté habilitada, te recomendamos no asignar el evento `af_app_opened` en absoluto, o asignarlo solo a `OTHER`. Esto evitará posibles duplicaciones al enviar este evento.</li></ul> |
-| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: Envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: Envía postbacks para eventos atribuidos a cualquier partner, así como eventos orgánicos.</li></ul> |
-| **incluyendo** | <ul><li>**Sin datos (por defecto)**: Envía solo el evento en sí sin ningún valor de evento.</li><li>**Valores e ingresos**: Envía todos los parámetros del evento, **incluido** el valor de ingresos (si está presente en el evento).</li><li>**Valores sin ingresos**: Envía todos los parámetros **excepto** el valor de ingresos.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **evento AppsFlyer** y luego haz clic en **Crear personalizado**. Leer más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">la asignación de eventos personalizados.</Anchor>.</li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Selecciona de la lista de eventos predefinidos del partner, el que corresponde al evento de tu app (evento AppsFlyer).<br /><br />**Notas:**<ul><li>Puedes seleccionar OTROS para eventos que no correspondan directamente con el evento de tu app.</li><li>Cuando la medición de re-engagement esté habilitada, te recomendamos no asignar el evento `af_app_opened` en absoluto, o asignarlo solo a `OTHER`. Esto evitará posibles duplicaciones al enviar este evento.</li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuya a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, así como para eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin los valores del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
    <div id="note-2" />
 
@@ -160,16 +160,16 @@ Configura la correspondencia de eventos in-app con eventos de Amazon Ads, enviad
 
 3. [Opcional] Haz clic en el icono **Agregar condiciónaltconditional-iae-postbacks-icon.pngalt para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.**
 4. Haz clic en **Guardar integración**.
-5. [Opcional] Tras guardar la integración, mientras permanezcas en la página de configuración, puedes integrar más aplicaciones con el socio:
-   1. Desde la esquina superior izquierda, bajo el nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
-   2. Selecciona una aplicación diferente del desplegable.
+5. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con el partner:
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los [pasos de integración](/docs/amazon-ads-campaign-configuration#integration-tab) para la aplicación seleccionada.
 
 </Accordion>
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Los enlaces de atribución no son relevantes para Amazon Ads. La atribución se realiza combinando los datos de engagement de Amazon Ads con los datos de AppsFlyer, usando las ventanas de lookback de clics y de view-through configuradas en la [pestaña Integración](#integration-tab).
 
@@ -185,7 +185,7 @@ Los datos de costos, clics e impresiones no están disponibles para Amazon Ads.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no están disponibles para Amazon Ads.
 
@@ -201,14 +201,14 @@ Selecciona qué permisos otorgar a Amazon Ads para acceder a tus datos y realiza
 
 > 📘 **Nota:**
 >
-> * Cuando la integración esté <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">desactivada</Anchor> mientras el interruptor de Permisos aún está activado, los permisos permanecen concedidos.
-> * Aprende más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">cómo conceder permisos</Anchor>.
+> * Cuando la integración se <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">desactiva</Anchor> mientras el selector Permisos aún está activado, se siguen otorgando permisos.
+> * Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">concesión de permisos</Anchor>.
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/setting-up-amazon-fire-tv-ad-attribution">Configuración de atribución de anuncios de Amazon Fire TV</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/attribution-discrepancies-between-amazon-ads-and-appsflyer">Discrepancias de atribución entre AppsFlyer y Amazon Ads</Anchor>
@@ -224,7 +224,7 @@ Selecciona qué permisos otorgar a Amazon Ads para acceder a tus datos y realiza
 
 <div id="raw-data-restrictions" />
 
-## Restricciones de datos en bruto
+## Restricciones de raw data
 
 Los datos en bruto de Amazon Ads están <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">restringidos en la plataforma AppsFlyer</Anchor>. Por lo tanto, la fuente de medios se informa como “restringida” y los detalles de la campaña se muestran como nulos. Del mismo modo que con cualquier SRN, los clics y las impresiones de Amazon Ads no se incluyen en los informes de datos en bruto.
 
@@ -244,7 +244,7 @@ Amazon Ads está actualizando su política de consentimiento de los usuarios de 
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > La política actualizada de consentimiento de la UE se aplica solo a los datos (instalaciones, re-engagements y eventos in-app) de usuarios de la UE, el Reino Unido o Suiza (CH).
 
@@ -256,29 +256,29 @@ Para cumplirla, envía la información de consentimiento DMA de AppsFlyer usando
 
 Actualmente, AppsFlyer admite dos métodos para compartir el consentimiento DMA:
 
-| Emitido | Nota |
+| Método | Detalles |
 | --- | --- |
 | **Manual** | El único campo que requiere Amazon es `ad_user_data_enabled`. |
 | <Anchor target="_blank" href="https://iabeurope.eu/transparency-consent-framework/">**TCF**</Anchor> **(Marco de transparencia y consentimiento)** | Si usas una plataforma de gestión del consentimiento (CMP), asegúrate de que el ID del proveedor de Amazon Ads (**793**) esté incluido en la lista de proveedores permitidos. |
 
 <div id="note-5" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Amazon también admite señales de consentimiento a través de la <Anchor target="_blank" href="https://iabtechlab.com/gpp/">Global Privacy Platform (GPP)</Anchor>, pero AppsFlyer no admite actualmente este método.
 
 <div id="see-also-1" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/send-consent-for-dma-compliance">Envía el consentimiento DMA a través del SDK de AppsFlyer</Anchor>
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/s2s-events-api3-overview">Envía el consentimiento DMA a través de S2S de AppsFlyer</Anchor> (busca `consent_data`)
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | Agencias | La integración de Amazon Ads no es compatible con agencias en este momento, por lo que solo se puede gestionar desde la cuenta del anunciante. |
 | Impresiones, clics y costo | Los datos de impresiones, clics y costo todavía no están disponibles para esta integración. |
@@ -297,4 +297,4 @@ Actualmente, AppsFlyer admite dos métodos para compartir el consentimiento DMA:
 > * Las visualizaciones con engagement tienen la misma prioridad que un clic y usan la ventana de lookback de clics.
 > * Saber más <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">aquí</Anchor>.
 
-<div data-zendesk-anchors="activate-partner=activar-socio 01H88VAJH3B5ESK12D3ATMMVZ8=activar-socio complete-the-setup-in-amazon-ads=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela h_01KMG57HR62CC9TX495SG3WSRD=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela setting-up-amazon-dsp-integration=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=nota 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=activar-socio-1 01H88VAJH34GP7FK1KTJGRDPM7=activar-socio-1 general-settings=configuraci%C3%B3n-general 01H88VAJH3F2FJK5YP3M2V7RWD=configuraci%C3%B3n-general install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H88VAJH3SSG6ZNV7XQ46W5CX=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-reengagement h_01J4RC3GR8B04RNFSD61QK45C0=atribuci%C3%B3n-de-reengagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-retargeting h_01HMXNJVHK9C3FT8E04RE0TH99=nota-1 inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01JEXXHXMEC5M7N1BDSGS3ZZ51=nota-2 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=nota-3 h_01HDNZ59NQEDFC3D8JYGENR1NR=v%C3%A9ase-tambi%C3%A9n deferred-deep-linking=enlaces-profundos-diferidos 01J9G5FQGB0219RGWVW06BQPG7=enlaces-profundos-diferidos raw-data-restrictions=restricciones-de-datos-en-bruto 01JBY7HD39BA9ZNR2N2TYYPBW3=restricciones-de-datos-en-bruto ctvtomobile-attribution=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil h_01JZG6S5TB1888XG9560MKEBF3=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil support-amazon-eu-consent-policy=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73P9FRX51SR3RS4YWVP=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73PDB7FM1RG0VV99707=nota-4 dma-consent-methods=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PNPYT0TRWF089VE9R=nota-5 h_01KP0DJ73PC4ABGRPRDAR7BW5B=v%C3%A9ase-tambi%C3%A9n-1 traits-and-limitations=especificaciones-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="activate-partner=activar-socio 01H88VAJH3B5ESK12D3ATMMVZ8=activar-socio complete-the-setup-in-amazon-ads=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela h_01KMG57HR62CC9TX495SG3WSRD=busque-la-nueva-integraci%C3%B3n-del-socio-y-selecci%C3%B3nela setting-up-amazon-dsp-integration=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-amazon-ads 01H88VAJH3BYZSXQGGZZJQ9N0C=nota 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::b746d215=activar-socio-1 01H88VAJH34GP7FK1KTJGRDPM7=activar-socio-1 general-settings=configuraci%C3%B3n-general 01H88VAJH3F2FJK5YP3M2V7RWD=configuraci%C3%B3n-general install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H88VAJH3SSG6ZNV7XQ46W5CX=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement h_01J4RC3GR8B04RNFSD61QK45C0=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-el-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-el-retargeting h_01HMXNJVHK9C3FT8E04RE0TH99=nota-1 inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01JEXXHXMEC5M7N1BDSGS3ZZ51=nota-2 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab 01H88VAJH3XYP81GTFBWDBXECP=nota-3 h_01HDNZ59NQEDFC3D8JYGENR1NR=ver-tambi%C3%A9n deferred-deep-linking=enlaces-profundos-diferidos 01J9G5FQGB0219RGWVW06BQPG7=enlaces-profundos-diferidos raw-data-restrictions=restricciones-de-raw-data 01JBY7HD39BA9ZNR2N2TYYPBW3=restricciones-de-raw-data ctvtomobile-attribution=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil h_01JZG6S5TB1888XG9560MKEBF3=atribuci%C3%B3n-de-ctv-a-m%C3%B3vil support-amazon-eu-consent-policy=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73P9FRX51SR3RS4YWVP=soporte-para-la-pol%C3%ADtica-de-consentimiento-de-amazon-en-la-ue h_01KP0DJ73PDB7FM1RG0VV99707=advertencia dma-consent-methods=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PG0JMWG3WAWCKXE1S=m%C3%A9todos-de-consentimiento-dma h_01KP0DJ73PNPYT0TRWF089VE9R=advertencia-1 h_01KP0DJ73PC4ABGRPRDAR7BW5B=ver-tambi%C3%A9n-1 traits-and-limitations=rasgos-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=rasgos-y-limitaciones" />

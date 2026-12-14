@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-12-31T13:05:33Z'
-  edited_at: '2026-08-22T00:13:00Z'
+  edited_at: '2026-12-10T14:05:15Z'
   id: 360000726098
   locale: es
   section: Conversion data
@@ -30,7 +30,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Información general
+## Visión general
 
 La siguiente guía contiene varios escenarios de conversión de usuarios y sus correspondientes cargas útiles de datos de conversión:
 
@@ -59,7 +59,7 @@ En la tabla que sigue, se enumeran los campos que siempre existen para las conve
 | --- | --- | --- |
 | `fuente_de_medios` | Fuente de medios | Publisher atribuido. Equivalente al parámetro `pid` en los enlaces de atribución |
 | `hora_de_instalación` | Horario de instalación |  |
-| `click_time` | Tiempo de toque atribuido | La hora en que ocurrió un clic o impresión en UTC |
+| `click_time` | Si es falso, se reconoce que la campaña contribuyó a la instalación, pero no se incluye en ningún dashboard ni reporte de SKAN. | La hora en que ocurrió un clic o impresión en UTC |
 | `is_first_launch` | N/D | `true`, `false` |
 | `af_status` | El raw data se divide en reportes separados: orgánicos, no orgánicos | `"No orgánicas"` |
 | `af_siteid` | ID de sitio |  |
@@ -79,7 +79,7 @@ En la tabla que sigue, se enumeran los campos que siempre existen para las conve
 
 Los campos de la tabla que sigue están disponibles en algunos casos, dependiendo de cómo la SRN rellena el evento individual.
 
-<table><thead><tr><th>Nombre de los campos de carga útil</th><th>Nombre del campo de raw data</th><th>Observaciones</th><th> </th></tr></thead><tbody><tr><td><code>af_canal</code></td><td>Canal</td><td><p>SRN que rellenan este parámetro:</p><ul><li>AppLovin</li><li>Anuncios de Google</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok para empresas</li><li>Anuncios X</li></ul><p>Ejemplo: Facebook—Instagram, Google—YouTube </p></td><td> </td></tr><tr><td><code>orig_cost</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td><code>af_cpi</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td colspan="4"><p><strong>Nota</strong></p><p>(1) Los campos de costo se rellenan con valores compartidos por la red de publicidad. Para que la red de publicidad comparta el costo con AppsFlyer, debes habilitar la integración de costos en la página <a href="./roi360-cost-aggregation-overview#ad-networks-supporting-cost-api" target="_blank"><strong>Integraciones activas</strong></a>. Algunas SRN admiten costos compartidos de forma masiva. En este caso, los campos de costo a nivel de evento se devuelven como 0. </p></td></tr></tbody></table>
+<table><thead><tr><th>Nombre de los campos de carga útil</th><th>Nombre del campo de raw data</th><th>Observaciones</th><th> </th></tr></thead><tbody><tr><td><code>af_canal</code></td><td>Ejemplo</td><td><p>SRN que rellenan este parámetro:</p><ul><li>AppLovin</li><li>Anuncios de Google</li><li>Meta ads</li><li>Snapchat</li><li>TikTok for Business</li><li>Anuncios X</li></ul><p>Ejemplo: Facebook—Instagram, Google—YouTube </p></td><td> </td></tr><tr><td><code>orig_cost</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td><code>af_cpi</code></td><td> </td><td>Nota (1)</td><td> </td></tr><tr><td colspan="4"><p><strong>Advertencia</strong></p><p>(1) Los campos de costo se rellenan con valores compartidos por la red de publicidad. Para que la red de publicidad comparta el costo con AppsFlyer, debes habilitar la integración de costos en la página <a href="./roi360-cost-aggregation-overview#ad-networks-supporting-cost-api" target="_blank"><strong>Integraciones activas</strong></a>. Algunas SRN admiten costos compartidos de forma masiva. En este caso, los campos de costo a nivel de evento se devuelven como 0. </p></td></tr></tbody></table>
 
 <div id="additional-fields" />
 
@@ -129,34 +129,34 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 * **No disponible:** raw data
 
 <Tabs>
-<Tab title="Anuncios Meta">
+<Tab title="Meta ads">
 
 <div id="meta-ads-conversion-data" />
 
 ### Datos de conversión de Anuncios de Meta
 
-| Nombre de campo | Comentarios | Fuente de datos |
+| Nombre de campo | Observaciones | Fuente de datos |
 | --- | --- | --- |
 | `match_type` | `srn`, `gp_referrer`, `probabilistic` | AF |
 | `fuente_de_medios` | Siempre `Facebook Ads` | AF |
-| `agencia` | `null` o contiene el nombre de la agencia cuando se ejecutan <Anchor target="_blank" href="/partners/es/docs/about-agency-accounts#configuraciones-de-srn">campañas de anuncios de Meta</Anchor> | Anuncios Meta |
-| `http_referrer` | Siempre `null` | Anuncios Meta |
-| `retargeting_conversion_type` |  | AF |
+| `agencia` | `null` o contiene el nombre de la agencia cuando se ejecutan <Anchor target="_blank" href="/partners/es/docs/about-agency-accounts#configuraciones-de-srn">campañas de anuncios de Meta</Anchor> | Meta ads |
+| `http_referrer` | Siempre `null` | Meta ads |
+| `tipo_conversion_retargeting` |  | AF |
 | `af_canal` |  | Anuncios de Meta (publisher\_platform) |
-| `af_status` | Siempre `no orgánico` | AF |
-| `ad_id` | Solo para uso interno de Anuncios de Meta. | Anuncios de Meta (ad\_id) |
+| `af_status` | Siempre `null` | AF |
+| `id_adset` | Solo para uso interno de Anuncios de Meta. | Anuncios de Meta (ad\_id) |
 | `click_time` |  | AF |
 | `hora_de_instalación` |  | AF |
 | `is_first_launch` | `true`, `false` | Dispositivo |
-| `adset_id` | Disponible en el raw data: ID de conjunto de anuncios | Anuncios de Meta (campaign\_id) |
+| `id_anuncio` | Disponible en el raw data: ID de conjunto de anuncios | Anuncios de Meta (campaign\_id) |
 | `is_fb` | Siempre `true` | AF |
 | `campaña única` | Disponible en el raw data: Nombre de la campaña | Anuncios de Meta (campaign\_group\_name) |
-| `campaign_id` | Disponible en el raw data: ID de campaña | Anuncios de Meta (campaign\_group\_id) |
-| `is_paid` | Siempre `true` | Anuncios Meta |
+| `id_campaña` | Disponible en el raw data: ID de campaña | Anuncios de Meta (campaign\_group\_id) |
+| `is_paid` | Siempre `true` | Meta ads |
 | `adgroup` | Disponible en el raw data: Anuncio | Anuncios de Meta (adgroup\_name) |
 | `adgroup_id` | Disponible en el raw data: ID de anuncio | Anuncios de Meta (adgroup\_id) |
 | `conjunto de anuncios` | Disponible en el raw data: Conjunto de anuncios | Anuncios de Meta (campaign\_name) |
-| `af_siteid` | **Asignación de af\_siteid:**  <br />  <br />***publisher\_platform*** → ***af\_siteid***  <br />Facebook → ""  <br />Instagram → Instagram  <br />AudienceNetwork → AudienceNetwork  <br />Messenger → Messenger  <br />unknown → unknown  <br />"" + is\_instagram=true → Instagram  <br />"" + is\_external=true → AudienceNetwork | Anuncios Meta |
+| `af_siteid` | **Asignación de af\_siteid:**  <br />  <br />***publisher\_platform*** → ***af\_siteid***  <br />Facebook → ""  <br />Instagram → Instagram  <br />AudienceNetwork → AudienceNetwork  <br />Messenger → Messenger  <br />unknown → unknown  <br />"" + is\_instagram=true → Instagram  <br />"" + is\_external=true → AudienceNetwork | Meta ads |
 | `af_sub[1-5]` | Siempre `null` | Anunciante |
 
 **Nota:** Los campos relacionados con los costos no están disponibles porque los anuncios de Meta no comparten datos de costos en el momento de la conversión. Si se habilita el <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup#cost-clicks-and-impressions">costo compartido</Anchor>, los anuncios de Meta comparten datos de costos con AppsFlyer varias veces al día.
@@ -179,7 +179,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 
 ### Datos de conversión de Apple Search Ads
 
-<table><thead><tr><th>Nombre de campo</th><th>Observaciones</th></tr></thead><tbody><tr><td><code>match_type</code></td><td>Siempre <code>"srn"</code> </td></tr><tr><td><code>fuente_de_medios</code></td><td>Siempre <code>"Apple Search Ads"</code> </td></tr><tr><td><del><code>adset</code></del></td><td>Nota (2)</td></tr><tr><td><code>id_anuncio</code></td><td> </td></tr><tr><td><del><code>af_adset</code></del></td><td>Nota (2)</td></tr><tr><td><code>af_adset_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Nota (1)</td></tr><tr><td><del><code>af_keywords</code></del></td><td>Nota (2)—Usar ID de palabras clave</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Siempre <code>"Non-organic"</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agencia</code></td><td> <code>null</code> o valor de <code>af_prt</code> </td></tr><tr><td><del><code>campaign</code></del></td><td>Nota (2)</td></tr><tr><td><code>id_campaña</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Nota (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>hora_de_instalación</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Nota (1)</td></tr><tr><td><code>tipo_conversion_retargeting</code></td><td> </td></tr><tr><td colspan="3"> <strong>Notas</strong><br/>(1) Apple Search Ads admite costo compartido de forma masiva, no en los datos de conversión.<br/>(2) En desuso a partir del 15 de febrero de 2021, debido a la adopción por parte de Apple Search Ads de la API AdServices. </td></tr></tbody></table>
+<table><thead><tr><th>Nombre de campo</th><th>Observaciones</th></tr></thead><tbody><tr><td><code>match_type</code></td><td>Siempre <code>"srn"</code> </td></tr><tr><td><code>fuente_de_medios</code></td><td>Siempre <code>"Apple Search Ads"</code> </td></tr><tr><td><del><code>adset</code></del></td><td>Nota (2)</td></tr><tr><td><code>id_anuncio</code></td><td> </td></tr><tr><td><del><code>af_adset</code></del></td><td>Nota (2)</td></tr><tr><td><code>af_adset_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Nota (1)</td></tr><tr><td><del><code>af_keywords</code></del></td><td>Nota (2)—Usar ID de palabras clave</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Siempre <code>null</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agencia</code></td><td> <code>null</code> o valor de <code>af_prt</code> </td></tr><tr><td><del><code>campaign</code></del></td><td>Nota (2)</td></tr><tr><td><code>id_campaña</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Nota (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>hora_de_instalación</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Nota (1)</td></tr><tr><td><code>tipo_conversion_retargeting</code></td><td> </td></tr><tr><td colspan="3"> <strong>Notas</strong><br/>(1) Apple Search Ads admite costo compartido de forma masiva, no en los datos de conversión.<br/>(2) En desuso a partir del 15 de febrero de 2021, debido a la adopción por parte de Apple Search Ads de la API AdServices. </td></tr></tbody></table>
 
 </Tab>
 
@@ -189,7 +189,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 
 ### Datos de conversión de Snapchat
 
-| AppsFlyer | Anunciante |
+| Nombre de campo | Observaciones |
 | --- | --- |
 | `match_type` | `srn`, `gp_referrer`, `id_matching`, `probabilistic`   <br />Como SRN avanzada, admite todos los tipos de coincidencia. |
 | `fuente_de_medios` | `"snapchat_int"` |
@@ -203,7 +203,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 | `af_canal` |  |
 | `af_cpi` |  |
 | `af_siteid` |  |
-| `af_status` | Siempre `"Non-organic"` |
+| `af_status` | Siempre `null` |
 | `af_sub[1-5]` |  |
 | `af_viewthrough_lookback` |  |
 | `agencia` |  |
@@ -239,7 +239,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 | `af_adset_id` |  |
 | `af_canal` |  |
 | `af_siteid` |  |
-| `af_status` | Siempre `"Non-organic"` |
+| `af_status` | Siempre `null` |
 | `af_sub[1-5]` |  |
 | `agencia` | Siempre `null` |
 | `campaña única` |  |
@@ -274,7 +274,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 | `af_adset_id` |  |
 | `af_canal` | Siempre `"srn"` |
 | `af_siteid` |  |
-| `af_status` | Siempre `"Non-organic"` |
+| `af_status` | Siempre `null` |
 | `af_sub[1-5]` |  |
 | `agencia` |  |
 | `campaña única` |  |
@@ -297,7 +297,7 @@ Si ejecutas campañas en Anuncios de Meta y no firmas los términos de servicio 
 
 ### Datos de conversión de plataformas publicitarias de Oath
 
-<table><thead><tr><th>Nombre de campo</th><th>Observaciones</th></tr></thead><tbody><tr><td><code>match_type</code></td><td>Siempre <code>"srn"</code> </td></tr><tr><td><code>fuente_de_medios</code></td><td>Siempre <code>"yahoogemini_int"</code> </td></tr><tr><td><code>conjunto de anuncios</code></td><td> </td></tr><tr><td><code>id_anuncio</code></td><td> </td></tr><tr><td><code>af_anuncio</code></td><td> </td></tr><tr><td><code>id_del_anuncio_af</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Nota (1)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Siempre <code>"Non-organic"</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agencia</code></td><td> </td></tr><tr><td><code>campaña única</code></td><td> </td></tr><tr><td><code>id_campaña</code></td><td> </td></tr><tr><td><code>tipo_campaña</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Nota (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>hora_de_instalación</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Nota (1)</td></tr><tr><td><code>tipo_conversion_retargeting</code></td><td> </td></tr><tr><td colspan="2"> <strong>Nota</strong><br/>(1) Oath admite costos compartidos pero envía los datos relacionados con los costos en masa, no en los datos de conversión.</td></tr></tbody></table>
+<table><thead><tr><th>Nombre de campo</th><th>Observaciones</th></tr></thead><tbody><tr><td><code>match_type</code></td><td>Siempre <code>"srn"</code> </td></tr><tr><td><code>fuente_de_medios</code></td><td>Siempre <code>"yahoogemini_int"</code> </td></tr><tr><td><code>conjunto de anuncios</code></td><td> </td></tr><tr><td><code>id_anuncio</code></td><td> </td></tr><tr><td><code>af_anuncio</code></td><td> </td></tr><tr><td><code>id_del_anuncio_af</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Nota (1)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Siempre <code>null</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agencia</code></td><td> </td></tr><tr><td><code>campaña única</code></td><td> </td></tr><tr><td><code>id_campaña</code></td><td> </td></tr><tr><td><code>tipo_campaña</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Nota (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>hora_de_instalación</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Nota (1)</td></tr><tr><td><code>tipo_conversion_retargeting</code></td><td> </td></tr><tr><td colspan="2"> <strong>Nota</strong><br/>(1) Oath admite costos compartidos pero envía los datos relacionados con los costos en masa, no en los datos de conversión.</td></tr></tbody></table>
 
 </Tab>
 </Tabs>
@@ -463,7 +463,7 @@ Lo que esto significa es que no hay forma de determinar, a nivel de SDK, si una 
 
 > 📘 **Note**
 >
-> **Nota**
+> **Advertencia**
 >
 > Establecer el nombre de la campaña de tal manera que indique el retargeting **no es un método infalible**. Ver [ejemplos para aprender más](#ejemplos-de-adquisición-y-reatribución-de-usuarios-mixtos).
 
@@ -734,7 +734,7 @@ Cuando se utilizan enlaces universales o enlaces de aplicaciones, el OneLink y l
 
   > 🚧 **Important**
   >
-  > **Importante:**
+  > **Dos puntos (:)**
   >
   > El campo `shortlink` no aparece en la carga útil cuando se usa el OneLink largo.
   >
@@ -743,7 +743,7 @@ Cuando se utilizan enlaces universales o enlaces de aplicaciones, el OneLink y l
 
 > 📘 **Note**
 >
-> **Nota**
+> **Advertencia**
 >
 > El uso de enlaces universales y enlaces de aplicaciones solo es posible con OneLink.
 
@@ -801,7 +801,7 @@ Ejemplo:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Recomendamos usar la versión corta de OneLink. Haz clic <Anchor target="_blank" href="/marketers/es/docs/understand-onelink-short-vs-long-urls">aquí</Anchor> para obtener más información.
 
@@ -830,7 +830,7 @@ Otra razón para utilizar la versión corta de OneLink es la estructura de los d
 >
 > **Ejemplo**
 >
-> 1. Un usuario instala tu aplicación y luego la desinstala. La acción de instalación pone al usuario en una <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window">ventana de reatribución</Anchor>. Configuras una campaña de adquisición de usuarios (no de retargeting) con anuncios de Meta. También estableces la integración de AppsFlyer con Anuncios de Meta para permitir el retargeting.
+> 1. Un usuario instala tu aplicación y luego la desinstala. La acción de instalación pone al usuario en una <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window">ventana de reatribución</Anchor>. Configuras una campaña de adquisición de usuarios (sin retargeting) con Meta anuncios. También estableces la integración de AppsFlyer con Anuncios de Meta para permitir el retargeting.
 >
 >    Mientras aún está en la ventana de reatribución, el usuario ve el anuncio, hace clic en él y reinstala la aplicación. Desde el punto de vista de AppsFlyer, el usuario es un usuario reatribuido.
 >
@@ -843,4 +843,4 @@ Otra razón para utilizar la versión corta de OneLink es la estructura de los d
 > 2. Tomemos el mismo ejemplo, solo que esta vez el usuario se encuentra fuera de la ventana de reatribución. En este caso, la instalación es una nueva instalación no orgánica.
 > 3. Veamos otro ejemplo. Estableces una campaña de retargeting en Anuncios de Meta. Algunos usuarios se cruzan con la campaña e instalan la aplicación. Sin embargo, estos usuarios instalan la aplicación por primera vez. Dichos usuarios no se consideran usuarios reatribuidos. En cambio, AppsFlyer los considera como usuarios que provienen de una campaña de adquisición de usuarios.
 
-<div data-zendesk-anchors="overview=informaci%C3%B3n-general h_01HCY86CKDJK9TNHPAZB0QX2ZX=informaci%C3%B3n-general nonorganic-conversion-data-payload-fields=campos-de-carga-%C3%BAtil-de-datos-de-conversi%C3%B3n-no-org%C3%A1nicos h_01HCY86CKDEMB3428YHCNJQA5R=campos-de-carga-%C3%BAtil-de-datos-de-conversi%C3%B3n-no-org%C3%A1nicos fields-always-available=campos-siempre-disponibles h_01HCY86CKDBQRGAY7GHNBJE4WK=campos-siempre-disponibles fields-available-in-some-cases=campos-disponibles-en-algunos-casos h_01HCY86CKDYQMYB9BQ4MXWP8A5=campos-disponibles-en-algunos-casos additional-fields=campos-adicionales h_01HCY86CKD47M85AZVEA5C4JH7=campos-adicionales limitations=limitaciones h_01HCY86CKEFX646H9BSKSFGZ36=limitaciones h_01HCY86CKEZ2483XB461M2C9EC=custom-parameter-names ua-conversion-data-with-srns=datos-de-conversi%C3%B3n-de-ua-con-srn h_01EGKTQN6XDYHA60P2WKHBBVFT=datos-de-conversi%C3%B3n-de-ua-con-srn a-note-about-facebook=una-nota-sobre-anuncios-de-meta h_01HCY86CKENFEGX53G9G4SGPSK=una-nota-sobre-anuncios-de-meta facebook-conversion-data=datos-de-conversi%C3%B3n-de-anuncios-de-meta h_01HCY86CKE658H36F3VJQMATQK=datos-de-conversi%C3%B3n-de-anuncios-de-meta h_01HCY86CKF6FY96PAWB5Y7YXSQ=google-ads-conversion-data h_01HCY86CKFMNNNJZTPGK4870YN=apple-search-ads-conversion-data h_01HCY86CKF26JRT64JR9JZEAKJ=snapchat-conversion-data h_01HCY86CKFM94SQWYARCM0GEJ9=twitter-conversion-data h_01HSQRQSK8W9K6871K0EWHDF76=tiktok-conversion-data h_01HCY86CKFS5SJBECSY42VRJWP=oath-ad-platforms-conversion-data ua-conversion-with-other-ad-networks=conversi%C3%B3n-de-ua-con-otras-redes-de-publicidad h_01HCY86CKFB0GEJRTYSXN9YZ08=conversi%C3%B3n-de-ua-con-otras-redes-de-publicidad h_01HCY86CKFY787RD4BHQDVEVFV=applovin attribution-link=enlace-de-atribuci%C3%B3n h_01HCY86CKFXM5XXJZSPXPB6397=enlace-de-atribuci%C3%B3n payload=carga-%C3%BAtil h_01HCY86CKFDDXWT2KKFTKKBGHM=carga-%C3%BAtil h_01HCY86CKFV55GYY7C51D7F72S=ironsource attribution-link::a45a1b4a=enlace-de-atribuci%C3%B3n-1 h_01HCY86CKFYGEYR2TRPSD87KDA=enlace-de-atribuci%C3%B3n-1 payload::81867f5c=carga-%C3%BAtil-1 h_01HCY86CKFKKFQDG1P42R1FSDJ=carga-%C3%BAtil-1 retargeting-conversion-data=datos-de-conversi%C3%B3n-de-retargeting h_01EHQ74JS84509GT6M93SZA4HX=datos-de-conversi%C3%B3n-de-retargeting reattribution-with-srns=reatribuci%C3%B3n-con-srn h_01HCY86CKFAVWP1W0ZNEN5P30A=reatribuci%C3%B3n-con-srn reattribution-with-regular-ad-networks=reatribuci%C3%B3n-con-redes-de-publicidad-regulares h_01HCY86CKF1PV8MRR902RAHQGW=reatribuci%C3%B3n-con-redes-de-publicidad-regulares h_01HCY86CKF1RGK01VTV3EEHQVM=retargeting-campaign-with-criteo attribution-link::c16e96bb=enlace-de-atribuci%C3%B3n-2 h_01HCY86CKFSKBBMFKA8NN8XTPC=enlace-de-atribuci%C3%B3n-2 conversion-data-payload=carga-%C3%BAtil-de-los-datos-de-conversi%C3%B3n h_01HCY86CKG2YQQC629SC3RAFKE=carga-%C3%BAtil-de-los-datos-de-conversi%C3%B3n reattribution-with-deferred-deep-linking=reatribuci%C3%B3n-con-enlaces-profundos-diferidos h_01HCY86CKGXV50H79R0YH1GB2C=reatribuci%C3%B3n-con-enlaces-profundos-diferidos h_01HCY86CKG12YRGFEEJ27DQART=deferred-deep-linking-with-srns conversion-data-for-deferred-deep-linking-with-facebook=datos-de-conversi%C3%B3n-para-enlace-profundo-diferido-con-anuncios-de-meta h_01HCY86CKGX9VHSV3ASKXMFM0X=datos-de-conversi%C3%B3n-para-enlace-profundo-diferido-con-anuncios-de-meta h_01HCY86CKG3XWM4X0YH7WYCEH4=deferred-deep-linking-with-attribution-links uri-schemes=esquemas-uri h_01HCY86CKGDM2NE1FCRC92K8R0=esquemas-uri ios-universal-links-and-android-app-links=enlaces-universales-de-ios-y-enlaces-de-aplicaciones-de-android h_01HCY86CKGY1NE4214DES0Y2AV=enlaces-universales-de-ios-y-enlaces-de-aplicaciones-de-android reengagement-with-srns=re-engagement-con-srn h_01HCY86CKG4TRYR6TWYYVB0FJE=re-engagement-con-srn reengagement-with-regular-ad-networks=re-engagement-con-redes-de-publicidad-regulares h_01HCY86CKGM2JS7C9T71R6GPH1=re-engagement-con-redes-de-publicidad-regulares reengagement-with-deep-linking=re-engagement-con-enlaces-profundos h_01HCY86CKG0NPQAA2ZRWWNKGQD=re-engagement-con-enlaces-profundos h_01HCY86CKGEBHQVFRGJH96KDFJ=reengagement-deep-linking-with-srns h_01HCY86CKGJ9HG7AGB5MFP33RK=reengagement-deep-linking-with-ad-networks alternative-conversion-data-sources=fuentes-de-datos-de-conversi%C3%B3n-alternativas h_01HCY86CKG3N6ZXV70G4VMZ0X5=fuentes-de-datos-de-conversi%C3%B3n-alternativas examples-of-mixed-user-acquisition-and-reattribution=ejemplos-de-adquisici%C3%B3n-y-reatribuci%C3%B3n-de-usuarios-mixtos h_01HCY86CKGK9DVVB7T6CVNB8ZN=ejemplos-de-adquisici%C3%B3n-y-reatribuci%C3%B3n-de-usuarios-mixtos" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HCY86CKDJK9TNHPAZB0QX2ZX=visi%C3%B3n-general nonorganic-conversion-data-payload-fields=campos-de-carga-%C3%BAtil-de-datos-de-conversi%C3%B3n-no-org%C3%A1nicos h_01HCY86CKDEMB3428YHCNJQA5R=campos-de-carga-%C3%BAtil-de-datos-de-conversi%C3%B3n-no-org%C3%A1nicos fields-always-available=campos-siempre-disponibles h_01HCY86CKDBQRGAY7GHNBJE4WK=campos-siempre-disponibles fields-available-in-some-cases=campos-disponibles-en-algunos-casos h_01HCY86CKDYQMYB9BQ4MXWP8A5=campos-disponibles-en-algunos-casos additional-fields=campos-adicionales h_01HCY86CKD47M85AZVEA5C4JH7=campos-adicionales limitations=limitaciones h_01HCY86CKEFX646H9BSKSFGZ36=limitaciones h_01HCY86CKEZ2483XB461M2C9EC=custom-parameter-names ua-conversion-data-with-srns=datos-de-conversi%C3%B3n-de-ua-con-srn h_01EGKTQN6XDYHA60P2WKHBBVFT=datos-de-conversi%C3%B3n-de-ua-con-srn a-note-about-facebook=una-nota-sobre-anuncios-de-meta h_01HCY86CKENFEGX53G9G4SGPSK=una-nota-sobre-anuncios-de-meta facebook-conversion-data=datos-de-conversi%C3%B3n-de-anuncios-de-meta h_01HCY86CKE658H36F3VJQMATQK=datos-de-conversi%C3%B3n-de-anuncios-de-meta h_01HCY86CKF6FY96PAWB5Y7YXSQ=google-ads-conversion-data h_01HCY86CKFMNNNJZTPGK4870YN=apple-search-ads-conversion-data h_01HCY86CKF26JRT64JR9JZEAKJ=snapchat-conversion-data h_01HCY86CKFM94SQWYARCM0GEJ9=twitter-conversion-data h_01HSQRQSK8W9K6871K0EWHDF76=tiktok-conversion-data h_01HCY86CKFS5SJBECSY42VRJWP=oath-ad-platforms-conversion-data ua-conversion-with-other-ad-networks=conversi%C3%B3n-de-ua-con-otras-redes-de-publicidad h_01HCY86CKFB0GEJRTYSXN9YZ08=conversi%C3%B3n-de-ua-con-otras-redes-de-publicidad h_01HCY86CKFY787RD4BHQDVEVFV=applovin attribution-link=enlace-de-atribuci%C3%B3n h_01HCY86CKFXM5XXJZSPXPB6397=enlace-de-atribuci%C3%B3n payload=carga-%C3%BAtil h_01HCY86CKFDDXWT2KKFTKKBGHM=carga-%C3%BAtil h_01HCY86CKFV55GYY7C51D7F72S=ironsource attribution-link::a45a1b4a=enlace-de-atribuci%C3%B3n-1 h_01HCY86CKFYGEYR2TRPSD87KDA=enlace-de-atribuci%C3%B3n-1 payload::81867f5c=carga-%C3%BAtil-1 h_01HCY86CKFKKFQDG1P42R1FSDJ=carga-%C3%BAtil-1 retargeting-conversion-data=datos-de-conversi%C3%B3n-de-retargeting h_01EHQ74JS84509GT6M93SZA4HX=datos-de-conversi%C3%B3n-de-retargeting reattribution-with-srns=reatribuci%C3%B3n-con-srn h_01HCY86CKFAVWP1W0ZNEN5P30A=reatribuci%C3%B3n-con-srn reattribution-with-regular-ad-networks=reatribuci%C3%B3n-con-redes-de-publicidad-regulares h_01HCY86CKF1PV8MRR902RAHQGW=reatribuci%C3%B3n-con-redes-de-publicidad-regulares h_01HCY86CKF1RGK01VTV3EEHQVM=retargeting-campaign-with-criteo attribution-link::c16e96bb=enlace-de-atribuci%C3%B3n-2 h_01HCY86CKFSKBBMFKA8NN8XTPC=enlace-de-atribuci%C3%B3n-2 conversion-data-payload=carga-%C3%BAtil-de-los-datos-de-conversi%C3%B3n h_01HCY86CKG2YQQC629SC3RAFKE=carga-%C3%BAtil-de-los-datos-de-conversi%C3%B3n reattribution-with-deferred-deep-linking=reatribuci%C3%B3n-con-enlaces-profundos-diferidos h_01HCY86CKGXV50H79R0YH1GB2C=reatribuci%C3%B3n-con-enlaces-profundos-diferidos h_01HCY86CKG12YRGFEEJ27DQART=deferred-deep-linking-with-srns conversion-data-for-deferred-deep-linking-with-facebook=datos-de-conversi%C3%B3n-para-enlace-profundo-diferido-con-anuncios-de-meta h_01HCY86CKGX9VHSV3ASKXMFM0X=datos-de-conversi%C3%B3n-para-enlace-profundo-diferido-con-anuncios-de-meta h_01HCY86CKG3XWM4X0YH7WYCEH4=deferred-deep-linking-with-attribution-links uri-schemes=esquemas-uri h_01HCY86CKGDM2NE1FCRC92K8R0=esquemas-uri ios-universal-links-and-android-app-links=enlaces-universales-de-ios-y-enlaces-de-aplicaciones-de-android h_01HCY86CKGY1NE4214DES0Y2AV=enlaces-universales-de-ios-y-enlaces-de-aplicaciones-de-android reengagement-with-srns=re-engagement-con-srn h_01HCY86CKG4TRYR6TWYYVB0FJE=re-engagement-con-srn reengagement-with-regular-ad-networks=re-engagement-con-redes-de-publicidad-regulares h_01HCY86CKGM2JS7C9T71R6GPH1=re-engagement-con-redes-de-publicidad-regulares reengagement-with-deep-linking=re-engagement-con-enlaces-profundos h_01HCY86CKG0NPQAA2ZRWWNKGQD=re-engagement-con-enlaces-profundos h_01HCY86CKGEBHQVFRGJH96KDFJ=reengagement-deep-linking-with-srns h_01HCY86CKGJ9HG7AGB5MFP33RK=reengagement-deep-linking-with-ad-networks alternative-conversion-data-sources=fuentes-de-datos-de-conversi%C3%B3n-alternativas h_01HCY86CKG3N6ZXV70G4VMZ0X5=fuentes-de-datos-de-conversi%C3%B3n-alternativas examples-of-mixed-user-acquisition-and-reattribution=ejemplos-de-adquisici%C3%B3n-y-reatribuci%C3%B3n-de-usuarios-mixtos h_01HCY86CKGK9DVVB7T6CVNB8ZN=ejemplos-de-adquisici%C3%B3n-y-reatribuci%C3%B3n-de-usuarios-mixtos" />

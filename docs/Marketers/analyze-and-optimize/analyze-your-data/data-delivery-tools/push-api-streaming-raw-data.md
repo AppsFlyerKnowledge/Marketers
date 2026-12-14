@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2013-04-24T15:19:42Z'
-  edited_at: '2026-08-22T00:04:33Z'
+  edited_at: '2026-12-10T13:56:52Z'
   id: 207034356
   locale: es
   section: Data delivery tools
@@ -33,7 +33,7 @@ x-zendesk:
 
 <div id="push-api" />
 
-## API Push
+## API push
 
 La Push API transmite el raw data generado por la atribución de AppsFlyer y la atribución de SKAdNetwork (SKAN) como mensajes a tus servidores. Puedes seleccionar los tipos y el contenido de los mensajes y establecer los endpoints de destino.
 
@@ -45,7 +45,7 @@ Los tipos de mensajes disponibles, la actualización de los datos y los campos d
 
 Características del mensaje
 
-| Características | Detalles |
+| Característica | Detalles |
 | --- | --- |
 | Segregación de tipos de mensajes | <ul><li>Los mensajes se pueden segregar por endpoint (máximo de 6 endpoint por aplicación) o puedes determinar el tipo de mensaje examinando el valor de los campos enumerados:<ul><li>nombre\_del\_evento</li><li>tipo\_de\_conversión</li><li>tipo\_campaña</li></ul></li><li>Los valores de los campos, por tipo de mensaje, se indican en la tabla a seguir.</li></ul>**Ejemplo:**<br /><br />Un mensaje contiene lo siguiente:<ul><li>conversion\_type=install</li><li>campaign\_type=organic</li><li>event\_name=install</li></ul>Usa la tabla para determinar que este evento es el evento de instalación de un usuario orgánico. |
 | Actualización de los datos | Los mensajes se envían poco después de que el evento se registra en la plataforma de AppsFlyer. Esto suele ser en cuestión de minutos. |
@@ -76,7 +76,7 @@ Lectura relacionada: <Anchor target="_blank" href="/marketers/es/docs/skan-raw-d
 
 Características del mensaje:
 
-| Características | Detalles |
+| Característica | Detalles |
 | --- | --- |
 | Segregación de tipos de mensajes | <ul><li>Todos los mensajes se envían a un endpoint que has configurado.</li><li>Para determinar el tipo de mensaje, usa el campo event\_type.<br />Nota: con el campo event\_type, también puedes determinar el campo event\_name y el campo skad\_redownload.</li><li>Los valores del campo event\_type se indican en la [siguiente tabla](/docs/push-api-streaming-raw-data#tipos-de-mensajes-para-la-atribución-de-skan).</li></ul>Ejemplo:<br /><br />Un mensaje contiene lo siguiente:<ul><li>tipo de evento: skad-re-download</li></ul>A partir de esto, podemos determinar que:<ul><li>Este es un evento de redescarga</li><li>event\_name: install</li><li>skad\_redownload: true</li></ul> |
 | Actualización de los datos | <ul><li>Instalaciones, redescarga y eventos in-app:<ul><li>Procesado a diario</li><li>Enviados a tu endpoint el día siguiente a la recepción del postback de iOS por parte de AppsFlyer</li><li>Seguramente recibirán mensajes de eventos de 08:00 a 11:00 UTC (la hora exacta varía)</li><li>Ejemplo: Los postbacks recibidos el lunes se envían a partir del martes a las 08:00 UTC</li></ul></li><li>Copia de postbacks de iOS y postbacks: Los mensajes se envían poco después de que llegan a AppsFlyer</li></ul> |
@@ -137,7 +137,7 @@ Asegúrate de que tu servidor cumpla con los siguientes requisitos:
 | Versiones del TLS | <ul><li>TLS 1.1</li><li>TLS 1.2+ Ver <Anchor target="_blank" href="/marketers/es/docs/appsflyer-https-ssl-encryption-policy-support#mensajes-salientes-appsflyer-como-cliente">cifras admitidas</Anchor></li></ul> |
 | Puertos | Puertos: 80, 443 |
 
-[Práctica recomendada]: ¡**Importante**! Se utiliza un mecanismo de tiempo de espera que tiene una duración de 4 segundos. Si AppsFlyer no recibe un mensaje de OK durante este tiempo, AppsFlyer lo considera como un error en el envío del mensaje.
+[Práctica recomendada]: Se utiliza un mecanismo de tiempo de espera que tiene una duración de 4 segundos. Si AppsFlyer no recibe un mensaje de OK durante este tiempo, AppsFlyer lo considera como un error en el envío del mensaje.
 
 </Accordion>
 
@@ -181,7 +181,7 @@ Asegúrate de que tu servidor cumpla con los siguientes requisitos:
 3. Selecciona un método HTTP: **POST** o **GET**
 4. Ingresa la **URL del endpoint**. Si recibes el mensaje de que esta URL no es segura, contacta con el soporte técnico de AppsFlyer.
 5. Selecciona uno o más tipos de eventos. **Nota**: Si los mensajes de eventos in-app están deshabilitados, significa que no se han atribuido eventos in-app hasta el momento.
-6. Selecciona los campos para completar el mensaje de la Push API. Nota:
+6. Selecciona los campos para completar el mensaje de la Push API. Note:
    * Los campos obligatorios siempre se envían: Estos son: ID de la aplicación, nombre del evento, hora del evento, IDFA para iOS o ID de publicidad para Android.
    * Usa los controles representados en la figura a continuación para seleccionar campos opcionales. ![PushAPIFieldSelect1.jpg](https://files.readme.io/316bdfcb4740d870875176e7806f969c89784406c3abc5ca34c9fa0c675a5497-360007416298.jpg)
      * Los campos más comunes ya están seleccionados de forma predeterminada. Puedes cancelar las selecciones.
@@ -202,8 +202,7 @@ Asegúrate de que tu servidor cumpla con los siguientes requisitos:
    Aparece un mensaje de resultado de la prueba debajo del botón **Enviar prueba**.   
    Se envía un mensaje de prueba al endpoint. Si la prueba falla, asegúrate de que <Anchor target="_blank" href="/marketers/es/docs/appsflyer-server-ip-address-ranges-allowlisting">las direcciones IP de AppsFlyer estén en la lista de permitidos</Anchor>.   
    ¡Nota! Esto solo estará disponible para:
-   * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión.   
-     ¡**Importante**! Se utiliza un mecanismo de tiempo de espera que tiene una duración de 2 segundos. Si AppsFlyer no recibe un mensaje de OK durante este tiempo, AppsFlyer lo considera como un error en el envío del mensaje.
+   * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión. Se utiliza un mecanismo de tiempo de espera que tiene una duración de 2 segundos. Si AppsFlyer no recibe un mensaje de OK durante este tiempo, AppsFlyer lo considera como un error en el envío del mensaje.
    * Comprueba que tu endpoint recibió el mensaje de prueba.  
      [Ver una copia del mensaje enviado.](https://docs.google.com/spreadsheets/d/e/2PACX-1vScQf189h3Ry0BU-ejbZYkMZCJRdXXYeOwuNxPEHwY77vCVYWW9P9xCTUSJKmTvVbp_yzLidXD0WGLm/pub?gid=0&single=true&output=csv)
 
@@ -217,7 +216,7 @@ Asegúrate de que tu servidor cumpla con los siguientes requisitos:
 
 **Para agregar un endpoint de la Push API de SKAdNetwork:**
 
-1. Ve a **Reporte > Acceso a la API. Ve a** Reporte > Acceso a la API **Desplázate hacia abajo hasta la sección Push API.**
+1. Ve a **Reporte > Acceso a la API.** Desplázate hacia abajo hasta la sección Push API.
 2. Selecciona **SKAdNetwork** como entidad atribuidora.
 3. Haz clic en **Agregar endpoint.**   
    **Nota**: Puedes definir de 1 a 3 endpoint de SKAdNetwork por aplicación.
@@ -250,7 +249,7 @@ Puedes personalizar un encabezado de autorización que se enviará con tus mensa
 
 **Para modificar la configuración del endpoint:**
 
-1. Ve a **Reporte > Acceso a la API. Ve a** Reporte > Acceso a la API **Desplázate hacia abajo hasta la sección Push API.**
+1. Ve a **Reporte > Acceso a la API.** Desplázate hacia abajo hasta la sección Push API.
 2. Localiza el endpoint a modificar.
 3. Haz las modificaciones.
 4. Haz clic en **Guardar**.
@@ -263,9 +262,10 @@ Puedes personalizar un encabezado de autorización que se enviará con tus mensa
 
 **Para eliminar un endpoint**:
 
-1. Ve a **Reporte > Acceso a la API. Ve a** Reporte > Acceso a la API **Desplázate hacia abajo hasta la sección Acceso a la Push API.**
+1. Ve a **Reporte > Acceso a la API.** Desplázate hacia abajo hasta la sección de acceso a Push API.
 2. Haz clic en **Eliminar endpoint**.
 3. Haz clic en **Guardar**.  
+
    Se elimina el endpoint.
 
 </Accordion>
@@ -339,8 +339,8 @@ Solo obtendrás un evento duplicado si has habilitado ambos:
 | <span id="size-limitations"></span>Limitaciones de tamaño | No aplicable |
 | <span id="organic"></span>Orgánico | Sí |
 | <span id="nonorganic"></span>No orgánico | Sí |
-| <span id="data-freshness"></span>Actualización de los datos | Continuo |
-| <span id="historical-data"></span>Datos históricos | No admitido. Si faltan datos, utiliza la Pull API para obtener los datos. En el caso de SKAN, puedes obtener algunos datos históricos a través de Data Locker (limitado por la ventana de disponibilidad de Data Locker). |
+| <span id="data-freshness"></span>Actualización de los datos | Continua |
+| <span id="historical-data"></span>Datos históricos | No es compatible. Si faltan datos, utiliza la Pull API para obtener los datos. En el caso de SKAN, puedes obtener algunos datos históricos a través de Data Locker (limitado por la ventana de disponibilidad de Data Locker). |
 | <span id="account-owneruser-access"></span>Acceso del propietario/usuario de la cuenta | Solo el **propietario de la cuenta** de AppsFlyer puede realizar cambios en la configuración de la Push API.<ul><li>Cada cuenta de AppsFlyer tiene **solo un** propietario de cuenta. Este es el primer usuario de AppsFlyer (creado en el momento de abrir la cuenta).</li></ul>Los demás usuarios de la cuenta pueden ver la configuración de la Push API, pero no pueden realizar cambios. |
 | <span id="authentication-token-in-test-messages"></span>Token de autenticación en mensajes de prueba | Los encabezados de los [mensajes de prueba](#para-probar-el-endpoint) no incluyen el token de autenticación. |
 
@@ -362,9 +362,9 @@ https://your.server.com?consumer_key=abc456
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">Comparación de herramientas de entrega de raw data</Anchor>
 > * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/put_app-app-id">Configuración de la Push API usando una API</Anchor>
 
-<div data-zendesk-anchors="push-api=api-push 01H89PJFBPXVKJGGH18CJBJ41W=api-push 01H89PJFBP45FQDHT4YGS58NP8=appsflyer-attribution-messages available-message-types=tipos-de-mensajes-disponibles 01H89PJFBP9DEX520BDGC5PANQ=tipos-de-mensajes-disponibles unique-fields=campos-exclusivos 01H89PJFBPBK09Q7CRPMM4G7PJ=campos-exclusivos 01H89PJFBQM4NKFSFF8XGMX9XT=skan-attribution-messages message-types-for-skan-attribution=tipos-de-mensajes-para-la-atribuci%C3%B3n-de-skan 01H89PJFBQBFCK5QVWW2X09H28=tipos-de-mensajes-para-la-atribuci%C3%B3n-de-skan set-up-push-api-endpoints=configurar-los-endpoints-de-push-api 01H89PJFBQZ2FW3ST5V4FW91GS=configurar-los-endpoints-de-push-api 01H89PJFBQ6WP7ERP0DJ69QZ1G=precauci%C3%B3n push-api-setup-checklist=lista-de-verificaci%C3%B3n-de-configuraci%C3%B3n-de-la-push-api 01H89PJFBQ625A7G3QT5HQJXMW=lista-de-verificaci%C3%B3n-de-configuraci%C3%B3n-de-la-push-api 01H89PJFBQGW8ZV76Z0HTNX2AB=serverside-requirements-your-server serverside-requirements=requisitos-del-lado-del-servidor 01H89PJFBQ2BC5GHX403RD2RAT=requisitos-del-lado-del-servidor 01H89PJFBQ4FXB7ABMFVHX326H=push-api-planning-checklist-for-appsflyer-attribution endpoint-planning-table=tabla-de-planificaci%C3%B3n-de-los-endpoints 01H89PJFBQJXWWPQDKZ387VYX3=tabla-de-planificaci%C3%B3n-de-los-endpoints 01H89PJFBQZE6KJDHXRB8GK7TF=set-up-appsflyer-attribution-endpoint add-an-appsflyer-attribution-endpoint=para-agregar-un-endpoint-de-atribuci%C3%B3n-de-appsflyer h_01JFSS65G8GTZNMY257QCV922M=para-agregar-un-endpoint-de-atribuci%C3%B3n-de-appsflyer test-the-endopoint=para-probar-el-endpoint h_01JFSS6YVP1WFWXSZ7HP7GTDA2=para-probar-el-endpoint 01H89PJFBQQS31C6AF245SSJ61=set-up-skadnetwork-attribution-endpoint h_01HSDW5XQ28T3SQJTN5PBSBCFT=configure-authentication-token additional-procedures%E2%80%94managing-endpoints=procedimientos-adicionales-gesti%C3%B3n-de-endpoints 01H89PJFBQ7WV3NM7JR5Z9QEFB=procedimientos-adicionales-gesti%C3%B3n-de-endpoints 01H89PJFBQ9RZXNHGNNYV5MP7P=change-an-endpoint 01H89PJFBQGE1WESD7ZEMBEFNE=delete-an-endpoint troubleshooting-traits-and-limitations=soluci%C3%B3n-de-problemas-rasgos-y-limitaciones 01H89PJFBQJDGT1FVHKG9DETHJ=soluci%C3%B3n-de-problemas-rasgos-y-limitaciones 01H89PJFBQAAZYF7YWKC7TP884=test-message-fails 01H89PJFBQHQJSHE09GC599AQ6=duplicate-retargeting-inapp-events 01H89PJFBRDET8T8CTAP1GW0J9=inapp-event-message-selection-is-disabled 01H89PJFBRH58FX1FTH37DP3HC=missing-push-messages-and-cloudfront 01H89PJFBR3CJSR2AEFP3HT5JE=endpoint-error-messages 01H89PJFBRZXXEMPBGBPB35MQ9=specifications-and-limitations h_01JQY6KXYBGXTSVDC18H5CZCWR=can-i-include-custom-headers-with-the-push-api-request h_01HE7SH7XFMPJ13DKCZ04RCJDD=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="push-api=api-push 01H89PJFBPXVKJGGH18CJBJ41W=api-push 01H89PJFBP45FQDHT4YGS58NP8=appsflyer-attribution-messages available-message-types=tipos-de-mensajes-disponibles 01H89PJFBP9DEX520BDGC5PANQ=tipos-de-mensajes-disponibles unique-fields=campos-exclusivos 01H89PJFBPBK09Q7CRPMM4G7PJ=campos-exclusivos 01H89PJFBQM4NKFSFF8XGMX9XT=skan-attribution-messages message-types-for-skan-attribution=tipos-de-mensajes-para-la-atribuci%C3%B3n-de-skan 01H89PJFBQBFCK5QVWW2X09H28=tipos-de-mensajes-para-la-atribuci%C3%B3n-de-skan set-up-push-api-endpoints=configurar-los-endpoints-de-push-api 01H89PJFBQZ2FW3ST5V4FW91GS=configurar-los-endpoints-de-push-api 01H89PJFBQ6WP7ERP0DJ69QZ1G=precauci%C3%B3n push-api-setup-checklist=lista-de-verificaci%C3%B3n-de-configuraci%C3%B3n-de-la-push-api 01H89PJFBQ625A7G3QT5HQJXMW=lista-de-verificaci%C3%B3n-de-configuraci%C3%B3n-de-la-push-api 01H89PJFBQGW8ZV76Z0HTNX2AB=serverside-requirements-your-server serverside-requirements=requisitos-del-lado-del-servidor 01H89PJFBQ2BC5GHX403RD2RAT=requisitos-del-lado-del-servidor 01H89PJFBQ4FXB7ABMFVHX326H=push-api-planning-checklist-for-appsflyer-attribution endpoint-planning-table=tabla-de-planificaci%C3%B3n-de-los-endpoints 01H89PJFBQJXWWPQDKZ387VYX3=tabla-de-planificaci%C3%B3n-de-los-endpoints 01H89PJFBQZE6KJDHXRB8GK7TF=set-up-appsflyer-attribution-endpoint add-an-appsflyer-attribution-endpoint=para-agregar-un-endpoint-de-atribuci%C3%B3n-de-appsflyer h_01JFSS65G8GTZNMY257QCV922M=para-agregar-un-endpoint-de-atribuci%C3%B3n-de-appsflyer test-the-endopoint=para-probar-el-endpoint h_01JFSS6YVP1WFWXSZ7HP7GTDA2=para-probar-el-endpoint 01H89PJFBQQS31C6AF245SSJ61=set-up-skadnetwork-attribution-endpoint h_01HSDW5XQ28T3SQJTN5PBSBCFT=configure-authentication-token additional-procedures%E2%80%94managing-endpoints=procedimientos-adicionales-gesti%C3%B3n-de-endpoints 01H89PJFBQ7WV3NM7JR5Z9QEFB=procedimientos-adicionales-gesti%C3%B3n-de-endpoints 01H89PJFBQ9RZXNHGNNYV5MP7P=change-an-endpoint 01H89PJFBQGE1WESD7ZEMBEFNE=delete-an-endpoint troubleshooting-traits-and-limitations=soluci%C3%B3n-de-problemas-rasgos-y-limitaciones 01H89PJFBQJDGT1FVHKG9DETHJ=soluci%C3%B3n-de-problemas-rasgos-y-limitaciones 01H89PJFBQAAZYF7YWKC7TP884=test-message-fails 01H89PJFBQHQJSHE09GC599AQ6=duplicate-retargeting-inapp-events 01H89PJFBRDET8T8CTAP1GW0J9=inapp-event-message-selection-is-disabled 01H89PJFBRH58FX1FTH37DP3HC=missing-push-messages-and-cloudfront 01H89PJFBR3CJSR2AEFP3HT5JE=endpoint-error-messages 01H89PJFBRZXXEMPBGBPB35MQ9=specifications-and-limitations h_01JQY6KXYBGXTSVDC18H5CZCWR=can-i-include-custom-headers-with-the-push-api-request h_01HE7SH7XFMPJ13DKCZ04RCJDD=ver-tambi%C3%A9n" />

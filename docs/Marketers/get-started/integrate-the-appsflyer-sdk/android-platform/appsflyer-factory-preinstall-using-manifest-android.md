@@ -21,7 +21,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2014-10-13T11:14:04Z'
-  edited_at: '2026-08-12T12:00:31Z'
+  edited_at: '2026-12-10T14:05:09Z'
   id: 207032166
   locale: es
   section: Android platform
@@ -30,7 +30,7 @@ x-zendesk:
 ---
 > **En resumen:** Atribuye las instalaciones de aplicaciones a los fabricantes de los dispositivos para las aplicaciones agregadas a los dispositivos antes de salir de fábrica. **Nota**: Consulta <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#preload-campaigns">todos los demás métodos de atribución de precarga</Anchor>.
 
-<Image align="center" alt="pre-install-intro-breakdown.png" src="https://files.readme.io/28b0a0dc5bde0b600011b16de97501fa358e4b710c532118ba6bc09c2c5dc1ce-49753458858385.png" />
+<Image align="center" alt="pre-install-intro-breakdown.png" src="https://files.readme.io/f14231089f68ffa90dc90700397463d363c08b8266e0d18677e9ccf3c28b0828-360002653365.png" />
 
 <div id="introduction" />
 
@@ -48,7 +48,7 @@ Las campañas de preinstalación también pueden ser una colaboración con fuent
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > AppsFlyer cuenta una instalación una vez que una aplicación se inicia por primera vez. Por lo tanto, el número de preinstalaciones mostradas es el número de usuarios que inician tu aplicación, y no el número de dispositivos en los que está preinstalada.
 
@@ -76,13 +76,13 @@ Las preinstalaciones aparecen en el panel de control de AppsFlyer bajo la fuente
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Puedes especificar diferentes nombres de campaña para las preinstalaciones con el [método API del SDK](/docs/appsflyer-factory-preinstall-using-manifest-android#sdk-api-method).
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > A partir del 24 de mayo de 2022:
 >
@@ -136,7 +136,7 @@ com.appsflyer.sampleapp={"pid":"huawei", "c":"special_campaign","af_adset":"some
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Es importante tener en cuenta el siguiente comportamiento al utilizar esta opción:
 >
@@ -157,7 +157,7 @@ A continuación, el fabricante edita el archivo de propiedades del sistema para 
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Para este paso se necesitan permisos root. También se necesitan permisos root para probar la configuración de preinstalación. Consulta la [sección Pruebas](/docs/appsflyer-factory-preinstall-using-manifest-android#probar-la-configuración-de-preinstalación) para obtener más información.
 
@@ -223,7 +223,7 @@ AppsFlyerLib.getInstance().setPreinstallAttribution(android.os.Build.MANUFACTURE
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * El parámetro de fuente de medios es obligatorio.
 > * La propiedad `android.os.Build.MANUFACTURER` contiene el nombre del fabricante configurado por el sistema operativo. El uso de esta propiedad no garantiza que se obtenga el nombre del fabricante en el mismo formato en todos los dispositivos de ese fabricante. Asegúrate de que esta propiedad contiene el nombre del fabricante tal y como se espera.
@@ -303,7 +303,7 @@ En algunos casos, es posible que la instalación no se atribuya a la fuente de m
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Compatible con SDK versión 4.5.0 o posterior.
 
@@ -329,7 +329,7 @@ El método de ruta te permite especificar una ruta a un archivo que contiene el 
 
    <div id="important-2" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > Es importante tener en cuenta los siguientes comportamientos al utilizar esta opción:
    >
@@ -370,7 +370,7 @@ Algunos fabricantes prefieren colocar el archivo en una ruta no predeterminada. 
 
 <div id="important-3" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > La ruta no predeterminada requiere SDK versión 4.8 o posterior
 >
@@ -399,7 +399,7 @@ Esta sección muestra cómo probar y verificar la configuración de preinstalaci
 
 <div id="important-4" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Antes de empezar las pruebas, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/registering-test-devices">poner en la lista de permitidos los dispositivos</Anchor> que vas a utilizar para las pruebas.
 > Además, asegúrate de establecer el registro de depuración en true en la clase AFApplication.
@@ -420,9 +420,9 @@ Esta sección muestra cómo probar y verificar la configuración de preinstalaci
 
 Crea tu aplicación en Android Studio e instálala en el dispositivo de prueba. Una vez iniciada la aplicación, abre el Logcat en Android Studio y filtra por "AppsFlyer". Deberías ver la instalación atribuida con todos los detalles. Véanse las capturas de pantalla siguientes a modo de ilustración:
 
-<Image align="center" alt="pre_install_logcat.png" src="https://files.readme.io/ad4055ead94d755f9db9d72ed458a305660548b871ca53f63297f81c11b56bad-49753458859281.png" />
+<Image align="center" alt="pre_install_logcat.png" src="https://files.readme.io/f02d39fcb7b17654286b1d79670ef80060696e28918425c7893d392e479c5de1-360002653385.png" />
 
-<Image align="center" alt="pre_install_logcat_2.png" src="https://files.readme.io/92fc8a4e500975cb353c87b1533e15257abe8422bf07a035b4c3056e51d220e6-49753442960145.png" />
+<Image align="center" alt="pre_install_logcat_2.png" src="https://files.readme.io/ce57427b0fb286e632d416378bb65f98370122e6d026ecba99e602524b8351d6-360002655609.png" />
 
 </Accordion>
 
@@ -436,13 +436,13 @@ Accede a tu cuenta de AppsFlyer y abre el panel de control de la aplicación que
 
 1. En la página de resumen, filtra por fuentes de medios y elige la fuente de medios:  
 
-   <Image align="center" alt="choose_media_source.png" src="https://files.readme.io/7aa7e0e4a5d1c4b8428ec4fe934f673ec8304da97ae9d2cc41c2b6f4eac3147b-49753458860689.png" />
+   <Image align="center" alt="choose_media_source.png" src="https://files.readme.io/6d9ac04a23b97e12c1103e1d8dd7976949485777a89b2545e2704803b486829e-360002655629.png" />
 2. En el ***Desglose por campaña*** puedes ver que la instalación atribuida a "my media source" procede de una campaña de preinstalación:  
 
     <Image align="center" alt="" src="https://files.readme.io/3e60def526507a2429137762c87ee39149c9a37ff463ce6d3945adc1c4d056bc-360002653405.png" />
    También puedes verificar que la instalación se atribuye correctamente consultando el ***Reporte agregado de desempeño***. En él, puedes ver la fuente de medios y la campaña. Véase la siguiente captura de pantalla donde "My Media Source" es la fuente de medios y la campaña es Pre-install:  
 
-    <Image align="center" alt="" src="https://files.readme.io/9238b9b19220a40bef2b33dc21277da27e58792af2e6a123fadb640e77e0bf57-49753442961809.png" />
+    <Image align="center" alt="" src="https://files.readme.io/d02e89d215e864ad8e96fff97c9dd279d906486ed2036ed27dc5e229ff8935b3-360002653425.png" />
 3. Repite el proceso para todos los fabricantes o fuentes de medios con los que colabores para las campañas de preinstalación.
 
 </Accordion>
@@ -475,7 +475,7 @@ Si la fuente de medios o el fabricante con el que colaboras es un <Anchor target
 
 Para ello, asegúrate de que el nombre de la fuente de medios es equivalente al pid de la fuente de medios tal y como está configurado por AppsFlyer.
 
-Por ejemplo, si estás colaborando con nombre\_mercado, su pid es nombre\_mercado\_int. Puedes ver el pid examinando el <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#atribución-por-clic">enlace de atribución de un partner integrado</Anchor>.
+Por ejemplo, si estás colaborando con nombre\_mercado, su pid es nombre\_mercado\_int. Puedes ver el pid examinando el <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#atribución-click-through">enlace de atribución de un partner integrado</Anchor>.
 
 </Accordion>
 

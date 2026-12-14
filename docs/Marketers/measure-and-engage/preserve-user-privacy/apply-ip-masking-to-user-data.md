@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-05-23T12:59:55Z'
-  edited_at: '2026-08-12T12:23:34Z'
+  edited_at: '2026-12-10T14:25:25Z'
   id: 208879066
   locale: es
   section: Preserve user privacy
@@ -51,7 +51,7 @@ Al activar el enmascaramiento de IP:
 >
 >
 >
-> | Submotivo de fraude | ID de usuario | Dirección IP |
+> | Fecha de instalación | ID de usuario | Dirección IP |
 > | --- | --- | --- |
 > | 2 de enero | Usuario\_A | 192.0.2.1 |
 > | 7 de enero | Usuario\_B | 192.0.2.33 |

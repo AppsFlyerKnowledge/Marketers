@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-05-07T09:17:43Z'
-  edited_at: '2026-08-12T11:56:55Z'
+  edited_at: '2026-12-10T14:01:37Z'
   id: 360001523657
   locale: es
   section: Attribution concepts

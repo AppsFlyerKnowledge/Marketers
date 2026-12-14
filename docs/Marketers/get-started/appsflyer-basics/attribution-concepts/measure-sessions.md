@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2018-03-14T12:13:13Z'
-  edited_at: '2026-08-12T11:57:11Z'
+  edited_at: '2026-12-10T14:01:53Z'
   id: 360000520785
   locale: es
   section: Attribution concepts
@@ -40,7 +40,7 @@ El número de sesiones, es decir de inicios, realizadas por los usuarios es una 
 * Retención
 * Usuarios fieles que usan la configuración predeterminada de 3 aperturas de la aplicación
 
-**¡Atención!** **Nota:** En el caso de las sesiones orgánicas, la métrica está disponible en los paneles de control Actividad y Cohorte, pero no está disponible en el panel de control General.
+**¡Atención!** En el caso de las sesiones orgánicas, la métrica está disponible en los paneles de control Actividad y Cohorte, pero no está disponible en el panel de control General.
 
 <div id="sessions-calculation" />
 
@@ -55,7 +55,7 @@ El *evento af\_app\_opened* se muestra como *launch* en el raw data de las sesio
 El SDK reporta una sesión cuando se produce alguna de las siguientes situaciones:
 
 * Un usuario inicia la aplicación.
-* Cuando la aplicación pasa de segundo a primer plano. El desarrollador puede modificar el comportamiento de los reportes llamando a [setMinTimeBetweenSessions.](/docs/measure-sessions#session-reporting-by-the-app-sdk)
+* Cuando la aplicación pasa de segundo a primer plano. El desarrollador puede modificar el comportamiento de los reportes llamando a [setMinTimeBetweenSessions.](/docs/measure-sessions#session-reporting-by-the-app-sdk) .
 * Un reporte de sesiones explícito del desarrollador en aplicaciones de Android. Por ejemplo, esto lo implementan las aplicaciones de utilidades que siempre están en segundo plano.
 
 **Métrica de sesiones**
@@ -66,7 +66,7 @@ La métrica de sesiones se cuenta desde la primera sesión. La métrica de sesio
 
 ## Mecanismo de tiempo mínimo entre sesiones
 
-El mecanismo afecta al recuento de sesiones. **¡Atención!** **Nota:** Ten en cuenta que si el tiempo mínimo entre sesiones es largo, más de una hora, y los usuarios no abren la aplicación muchas veces al día, algunas métricas relacionadas con la sesión, como DAU y retención, pueden verse afectadas. Esto es especialmente cierto en el caso de las aplicaciones en las que los usuarios suelen abrir la aplicación una vez al día. 
+El mecanismo afecta al recuento de sesiones. **¡Atención!** Ten en cuenta que si el tiempo mínimo entre sesiones es largo, más de una hora, y los usuarios no abren la aplicación muchas veces al día, algunas métricas relacionadas con la sesión, como DAU y retención, pueden verse afectadas. Esto es especialmente cierto en el caso de las aplicaciones en las que los usuarios suelen abrir la aplicación una vez al día. 
 
 <div id="description-and-example" />
 
@@ -139,7 +139,7 @@ Puedes enviar postbacks de sesiones a partners para que se envíe un <Anchor tar
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > La asignación de `af_app_opened` solo es compatible con los partners que tengan **Enviar sesiones** habilitado.
 

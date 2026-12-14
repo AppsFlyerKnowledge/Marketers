@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-04T15:30:57Z'
-  edited_at: '2026-08-12T12:15:30Z'
+  edited_at: '2026-12-10T14:18:10Z'
   id: 208277926
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -37,7 +37,7 @@ x-zendesk:
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de RationalHeads incluye 3 pestañas activas: Integración, enlace de atribución y permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -94,7 +94,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a RationalHeads median
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo definido en RationalHeads.  <br />Obtén el ID de evento correspondiente de RationalHeads y configúralo en el campo de texto. |
@@ -112,7 +112,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -124,22 +124,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio**: establece nombres de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos, dentro de campañas específicas de RationalHeads.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar la cantidad de ID de sitio que usas y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder los límites del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeros lanzamientos) que tengan lugar dentro de la ventana de lookback pueden atribuirse a RationalHeads.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -189,4 +189,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-rationalheads=configurar-rationalheads h_01HJRZB6JCPYZZJ3QWS9BRJPSX=configurar-rationalheads h_01HJRZB6JC4GDCV3RVGJBFTPAT=consejo h_01HJRZB6JCE5G700RRHGJY3M4A=integration-tab general-settings=configuraci%C3%B3n-general h_01HJRZB6JCXARZ29M8RCP30VBD=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJRZB6JCXR6ZHH3YV05W6JY1=postbacks-predeterminados activate-partner=activar-socio h_01HJRZB6JCW3C1AWRS4041SKJP=activar-socio inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJRZB6JDH6A108JYXEST4AQY=configuraci%C3%B3n-de-eventos-in-app h_01HJRZB6JDG7YQD0ANE4W8C55C=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJRZB6JDM91MC9B4VXCHEW6Z=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJRZB6JDQ148X9J0XCFPVZD1=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJRZB6JDZ27KM6N7GVZX54CW=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJRZB6JDJG6HVCEXMC5S30NM=cost-tab h_01HJRZB6JDTJE0K27Y4XTJG7QX=ad-revenue-tab h_01HJRZB6JDD32KPQ13CTEEMEBB=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJRZB6JD6412B28R5N8MRVH3=permisos-de-ad-network" />
+<div data-zendesk-anchors="setting-up-rationalheads=configurar-rationalheads h_01HJRZB6JCPYZZJ3QWS9BRJPSX=configurar-rationalheads h_01HJRZB6JC4GDCV3RVGJBFTPAT=consejo h_01HJRZB6JCE5G700RRHGJY3M4A=integration-tab general-settings=configuraci%C3%B3n-general h_01HJRZB6JCXARZ29M8RCP30VBD=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJRZB6JCXR6ZHH3YV05W6JY1=postbacks-predeterminados activate-partner=activar-socio h_01HJRZB6JCW3C1AWRS4041SKJP=activar-socio inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJRZB6JDH6A108JYXEST4AQY=configuraci%C3%B3n-de-eventos-in-app h_01HJRZB6JDG7YQD0ANE4W8C55C=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJRZB6JDM91MC9B4VXCHEW6Z=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJRZB6JDQ148X9J0XCFPVZD1=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJRZB6JDZ27KM6N7GVZX54CW=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJRZB6JDJG6HVCEXMC5S30NM=cost-tab h_01HJRZB6JDTJE0K27Y4XTJG7QX=ad-revenue-tab h_01HJRZB6JDD32KPQ13CTEEMEBB=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJRZB6JD6412B28R5N8MRVH3=permisos-de-ad-network" />

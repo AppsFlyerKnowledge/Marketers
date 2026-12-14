@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-01-24T20:13:58Z'
-  edited_at: '2026-12-01T13:36:28Z'
+  edited_at: '2026-12-10T14:22:23Z'
   id: 207033826
   locale: es
   section: Meta ads
@@ -85,7 +85,7 @@ A partir del 17 de junio de 2025, Meta ha reactivado el reporte de **Medición M
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Se requiere que un administrador de tu aplicación de desarrollador de Meta acepte los términos de AMM de Meta.
 > * Los datos a nivel de dispositivo con visibilidad completa de atribución solo están disponibles para nuevos dispositivos atribuidos después de que se hayan aceptado los términos de AMM.
@@ -99,11 +99,12 @@ A partir del 17 de junio de 2025, Meta ha reactivado el reporte de **Medición M
 
 <Accordion title="Configura la integración activa de Meta Ads">
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.
+1. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
+   **Nota:** El selector debe estar encendido <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner.
 2. Busca Meta Ads y luego selecciónalo.
-3. Haz clic en **Integrate**. Serás enviado a la página de configuración de integración.
+3. Haz clic en **Integrate**. Se te dirigirá a la página de configuración de la integración.
 4. En la pestaña **Integración**, haz clic en **Activar partner**.  
-   **Nota: <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">El conmutador debe permanecer encendido (</Anchor><Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.**
+   **Nota: <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">El conmutador debe permanecer activado (</Anchor><Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.**
 5. En **Configuración general**:
 
    <Image align="center" alt="" src="https://files.readme.io/f03cc930c7242970294546ffbddb9c648d6eaeecc23b93aa1fadc945a6d777f8-30354101883281.png" />
@@ -125,7 +126,7 @@ A partir del 17 de junio de 2025, Meta ha reactivado el reporte de **Medición M
 * Para que coincida con la ventana de lookback por clic de los anuncios de Meta, configúrala en 7 días.  
   (Ten en cuenta que [hay algunos casos específicos en los que el valor predeterminado es diferente](https://www.facebook.com/business/help/395050428485124?id=428636648170202)).
 * Para que coincida con la ventana de lookback por view-through de Meta Ads, configúrala en un día.
-* Para habilitar la atribución de reinstalación, activa el interruptor de **Atribución de reinstalación**. La atribución de reinstalaciones te permite medir a los usuarios que reinstalan tu app durante su ventana de reatribución. No es necesario activar la atribución por impresiones o configurar ventanas de lookback para la atribución de reinstalaciones, ya que toma la configuración de la atribución de instalaciones. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
+* El selector de **Atribución de reinstalaciones** está activado de forma predeterminada para las nuevas integraciones. La atribución de reinstalaciones te permite medir a los usuarios que reinstalan tu app durante su ventana de reatribución. No es necesario configurar una ventana de lookback independiente, ya que la atribución de reinstalaciones utiliza los valores definidos en la configuración de atribución de instalaciones. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
 
 </Accordion>
 
@@ -160,14 +161,14 @@ Como resultado, es posible que veas un aumento de las instalaciones atribuidas a
 
 #### **Campos de atribución de campaña disponibles a través del referente:**
 
-* ID del anuncio
-* Nombre del anuncio
-* ID del conjunto de anuncios
-* Nombre del conjunto de anuncios
+* ID de anuncio
+* Nota
+* ID de conjunto de anuncios
+* web: El enlace está disponible dentro de un sitio web móvil.
 * ID de campaña
 * Nombre de la campaña
 * ID de cuenta
-* Canal
+* Ejemplo
 
 <div id="note-1" />
 
@@ -207,7 +208,7 @@ Para recibir los datos de instalaciones por impresiones se requiere un targeting
 
 #### Datos cifrados de la API de referencia de Google Play o el referente de instalación de Meta
 
-Tanto la API de referencia de Google Play como el referente de instalación de Meta cifran los datos. Estos datos se pueden descifrar usando una clave disponible en tu cuenta de desarrollador de Meta. Debes proporcionarnos la clave de descifrado indicada en la fila de acciones requeridas. La clave de descifrado debe enviarse solo una vez por aplicación.
+Tanto la API de referencia de Google Play como el referente de instalación de Meta cifran los datos. Estos datos se pueden descifrar usando una clave disponible en tu cuenta de desarrollador de Meta. Debes proporcionarnos la clave de descifrado que se describe en la fila de acciones requeridas. La clave de descifrado debe enviarse solo una vez por aplicación.
 
 Ten en cuenta que si la clave no se proporciona o se eliminó, hay algunos casos en los que aún se atribuye a Meta Ads la instalación en función del referente, incluso sin los campos de atribución de la campaña (mencionados en la lista anterior). Esto sucede cuando:
 
@@ -217,9 +218,9 @@ Ten en cuenta que si la clave no se proporciona o se eliminó, hay algunos casos
 
 **Para obtener tu clave de descifrado de Meta:**
 
-1. Inicia sesión en tu portal de desarrollador de Meta.
+1. Inicia sesión en tu portal del desarrollador de Meta.
 2. Dirígete a **Mis Aplicaciones** en la esquina superior derecha.
-3. Selecciona la aplicación para la que deseas acceder a tu clave de descifrado.
+3. Selecciona la aplicación para la que te gustaría acceder a tu clave de descifrado.
 4. Ve a **Configuración** > **Básico** en el lado izquierdo de la página. ![](https://files.readme.io/253be6d4cd2a75cc2c038c5b14ed3df067612c46bea174475adba3d196f25789-30354101891985.png)
 5. Desplázate hacia abajo hasta la sección Android y verás tu clave de descifrado con la etiqueta clave de descifrado de referente de instalación debajo del campo “Nombres de paquete”. Nota: Esta es la misma sección en la que configuraste el nombre de tu paquete y Google Play Store.
 
@@ -235,13 +236,13 @@ Ten en cuenta que si la clave no se proporciona o se eliminó, hay algunos casos
 
 <div id="cost-clicks-and-impressions" />
 
-<Accordion title="Costos, clics e impresiones">
+<Accordion title="Costo, clics e impresiones">
 
 Esta integración te permite medir datos agregados sobre costo, clics e impresiones de tus campañas, adsets, anuncios y geolocalizaciones/países de Meta. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad network</Anchor> para obtener todos los detalles sobre las dimensiones, métricas y funciones compatibles.
 
 Para activar la integración de costos con Meta, consulta las directrices de <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Configurar la API de costo de ROI360 para medir datos de costo</Anchor>.
 
-**Nota:** Los datos de clics e impresiones se incluyen en la integración de SRN en el marketplace. Sin embargo, **los datos de costo requieren una suscripción a** <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> . .
+**Nota:** Los datos de clics e impresiones se incluyen en la integración de SRN en el marketplace. Sin embargo, **los datos de costo requieren una suscripción a** <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">**ROI360**</Anchor> . Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
 Para eliminar la integración de costos de Meta, consulta las siguientes directrices: <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#h_01M43Y9WQ89XKB2CN2EY4TG2AD">Configurar la API de costo de ROI360 para medir datos de costo</Anchor>
 
@@ -283,23 +284,23 @@ Aprende más sobre cómo enriquecer tus datos con datos de <Anchor target="_blan
    Al habilitar la asignación de eventos in-app de Meta Ads para una aplicación **por primera vez**, **af\_app\_open** se asigna automáticamente a **fb\_mobile\_activate\_app**.
 2. Completa los siguientes parámetros:
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
-| **Asignado al evento de partner** | El ID o nombre único de cada evento, tal y como se defina en Meta Ads. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** Obtén el ID de evento correspondiente de Meta Ads</li><li>**Cuadro desplegable:** Selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: Envía los eventos tal como están, sin asignación de nombres.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como se defina en Meta Ads. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** Obtén el ID de evento correspondiente de Meta Ads</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
 | **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuya a Meta Ads.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envían postbacks de eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
-| **incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 3. Para agregar un evento de SDK o de servidor a servidor a la lista, haz clic en **Agregar evento**.
 
 **Limitaciones con respecto a los nombres de eventos:**
 
 * Restricción de longitud para los nombres de eventos: 2-40 caracteres
-* Los caracteres siguientes no están permitidos:
+* Los siguientes caracteres no están permitidos:
   * Dos puntos (:)
   * Punto (.)
   * Juegos de caracteres no latinos (inglés): A partir del 12 de enero de 2020, Meta Ads rechaza los caracteres chinos. AppsFlyer no ha probado otros conjuntos de caracteres y debes usarlos solo después de verificar con Meta Ads si estos son compatibles en los postbacks.
-* Los nombres de eventos distinguen entre mayúsculas y minúsculas. Para evitar discrepancias, asegúrate de usar las mayúsculas y minúsculas correctas en los nombres de eventos para todas las fuentes de medios y versiones de la aplicación.
+* Los nombres de eventos distinguen entre mayúsculas y minúsculas. Para evitar discrepancias, asegúrate de usar las mayúsculas y minúsculas correctas en los nombres de eventos para todas las fuentes de medios y versiones de aplicaciones.
 
 <div id="note-2" />
 
@@ -325,7 +326,7 @@ La atribución de retargeting de AppsFlyer para Meta Ads permite a los anunciant
 5. Establece el **control deslizante de la ventana de lookback de re-engagement por view-through** al valor deseado (hasta 24 horas). Este es el período de tiempo a partir de una impresión de un anuncio, durante el cual se debe iniciar la aplicación para que la impresión se registre como un re-engagement.![](https://files.readme.io/82028408b7475e6ad5bcd35f2d597b7f5344b9eca432157559265cf73bdb952c-30354145625873.png)
 6. Configura la **Ventana de re-engagement**.  
    Ese es el período en el que los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting como fuente principal.  
-   Puedes configurar el valor en días (1-90), horas (hasta 23) o incluso de por vida. El valor predeterminado es de 30 días.  
+   Puede establecer el valor en días (1-90), horas (hasta 23) o incluso durante toda la vida. El valor por defecto es de 30 días.  
    <Image align="center" alt="" src="https://files.readme.io/6f589562cd6248697ffa8d5ebb4a72e2fdad118df6abf517e43b4fa23c3332ec-30354101914385.png" />
 
 Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">atribución de retargeting de AppsFlyer</Anchor>.
@@ -364,7 +365,7 @@ Este método atribuye instalaciones de click-through y view-through de iOS, así
 
 <div id="advanced_matching_data_sharing" />
 
-<Accordion title="Uso compartido de datos de Advanced Matching">
+<Accordion title="Uso compartido de datos de coincidencia avanzada">
 
 Cuando el **uso compartido de datos de Advanced Matching** está activado, los campos de Advanced Matching, como el correo electrónico con hash, el número de teléfono con hash, el nombre con hash, el apellido con hash y el ID de login de Facebook, se comparten con Meta si estos campos se incluyen en la información del evento enviada a AppsFlyer. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/advanced-matching-data-sharing">Uso compartido de datos de Advanced Matching</Anchor>.
 
@@ -386,17 +387,17 @@ Antes de seleccionar un objetivo de campaña, asegúrate de que tu aplicación u
 
 La tabla siguiente describe qué objetivos de campaña de Meta Ads admiten deep links directos y deep links diferidos (DDL), junto con las instrucciones de configuración y las limitaciones de cada uno.
 
-| Propiedades de la campaña | Direct deep link | Deep link diferido (DDL) | instalación | Limitaciones y requisitos previos |
+| Objetivo de la campaña | Direct deep link | Deep link diferido (DDL) | Configuración | Limitaciones y requisitos previos |
 | --- | --- | --- | --- | --- |
 | Promoción de app / Instalación | Compatible | Compatible | Introduce la URL de DDL en el campo **Deferred Deep Link** en el nivel del anuncio, en la sección **Destination**. | <ul><li>En iOS, DDL solo es compatible en <Anchor target="_blank" href="/marketers/es/docs/meta-ads-aggregate-event-measurement-aem-for-ios">aplicaciones con AEM habilitado</Anchor> o aplicaciones con consentimiento doble (Meta + App)</li><li>DDL requiere el SDK de Facebook para iOS y Android.</li></ul> |
-| Ventas | Compatible | No compatible | Configúralo en el nivel del conjunto de anuncios, en **Conversion**, o usa la configuración del catálogo. Si es necesario, puedes sustituir los deep links del catálogo por una URL de sitio web. | <ul><li>Requiere que **Enable Install Tracking** esté activo.</li><li>El destino debe ser una aplicación móvil.</li></ul> |
-| Tráfico | Compatible | No compatible | Configúralo en el nivel del conjunto de anuncios, en **Conversion**. Admite alternativas de respaldo a la App Store o a un sitio web. | <ul><li>Requiere que **Habilitar el tracking de instalaciones** esté activo.</li></ul> |
-| Awareness | Compatible | No compatible | Configúralo en el nivel de anuncio, en la sección **Destino**. | <ul><li>Requiere que **Habilitar el tracking de instalaciones** esté activo.</li></ul> |
-| Leads | Compatible | No compatible | Configúralo en el nivel de conjunto de anuncios, en **Conversión**. | <ul><li>Requiere que **Habilitar el tracking de instalaciones** esté activo.</li></ul> |
+| Ventas | Compatible | No es compatible | Configúralo en el nivel del conjunto de anuncios, en **Conversion**, o usa la configuración del catálogo. Si es necesario, puedes sustituir los deep links del catálogo por una URL de sitio web. | <ul><li>Requiere que **Enable Install Tracking** esté activo.</li><li>El destino debe ser una aplicación móvil.</li></ul> |
+| Tráfico | Compatible | No es compatible | Configúralo en el nivel del conjunto de anuncios, en **Conversion**. Admite alternativas de respaldo a la App Store o a un sitio web. | <ul><li>Requiere que **Enable Install Tracking** esté activo.</li></ul> |
+| Awareness | Compatible | No es compatible | Configúralo en el nivel de anuncio, en la sección **Destino**. | <ul><li>Requiere que **Enable Install Tracking** esté activo.</li></ul> |
+| Leads | Compatible | No es compatible | Configúralo en el nivel del conjunto de anuncios, en **Conversion**. | <ul><li>Requiere que **Enable Install Tracking** esté activo.</li></ul> |
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">Guía de OneLink</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Crea un enlace de OneLink para tus campañas</Anchor>
@@ -547,9 +548,9 @@ AppsFlyer confirma que nuestra integración MMP con Meta Ads siempre implementa 
 
 <div id="see-also-1" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * Para consideraciones relacionadas con iOS 14, <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads">Interoperabilidad de Meta Ads SKAN</Anchor>.
 > * <Anchor target="_blank" href="/marketers/es/docs/configuring-meta-campaign-management-partners">Configuración de partners de gestión de campañas de Meta</Anchor> (<Anchor target="_blank" href="/marketers/es/docs/bidalgo-meta-campaign-management-partner-configuration">Bidalgo</Anchor> / <Anchor target="_blank" href="/marketers/es/docs/kenshoo-meta-campaign-management-partner-configuration">Kenshoo</Anchor> / <Anchor target="_blank" href="/marketers/es/docs/adquant-meta-campaign-management-partner-configuration">Adquant</Anchor> / <Anchor target="_blank" href="/marketers/es/docs/webpals-mobile-meta-campaign-management-partner-configuration">Webpals</Anchor>)
 
-<div data-zendesk-anchors="facebook-ads-setup-guide=gu%C3%ADa-para-configurar-meta-ads 01H7YJVNMSZ4WG4HWBZF648HZN=gu%C3%ADa-para-configurar-meta-ads basic-facebook-attribution-setup=configuraci%C3%B3n-b%C3%A1sica-de-atribuci%C3%B3n-de-meta-ads 01H7YJVNMTFW076FAJZGJWT4R9=configuraci%C3%B3n-b%C3%A1sica-de-atribuci%C3%B3n-de-meta-ads h_01JXYJW7AFB53PY7WHGM05HDMH=create-and-retreive-facebook-app-id h_01JKX03GC8ZSMGCSX84381QW0A=enable-meta-ads-device-level-data h_01JYPKG2RH3R08604V7B3NC5WQ=importante h_01JXYHEFW19DJXXXRNN186E07B=set-the-meta-ads-active-integration %5Boptional%5D-configure-recommended-settings=optional--configure-recommended-settings h_01JXYHEFW15E6K39JY2VBCN79E=optional--configure-recommended-settings advanced-facebook-attribution-setup=configuraci%C3%B3n-de-atribuci%C3%B3n-avanzada-para-meta-ads 01H7YJVNMTHF800PD5CEWPFS49=configuraci%C3%B3n-de-atribuci%C3%B3n-avanzada-para-meta-ads h_01JKX03GC8B4VKC6KJT4CZ9VT8=getting-userlevel-data-for-android-installs h_01JKX2BE00WYHMJ3RX1FK8DQV5=google-play-install-referrer-api h_01JKX2BNRDHHNJCN257H3QBZ65=meta-install-referrer h_01JKX03GC8JRZSD13TVDDM1MWE=nota campaign-attribution-fields-available-via-the-referrer=campos-de-atribuci%C3%B3n-de-campa%C3%B1a-disponibles-a-trav%C3%A9s-del-referente h_01JKX2CF8RE4T5R3V83FS1PBQR=campos-de-atribuci%C3%B3n-de-campa%C3%B1a-disponibles-a-trav%C3%A9s-del-referente h_01JKX03GC9BG4GFDKR7JHG31BQ=nota-1 meta-install-referrer%E2%80%94faq=meta-install-referrer--preguntas-frecuentes h_01JKX2DSY85X6570AHYKHM34KS=meta-install-referrer--preguntas-frecuentes encrypted-data-from-google-play-referrer-api-or-meta-install-referrer=datos-cifrados-de-la-api-de-referencia-de-google-play-o-el-referente-de-instalaci%C3%B3n-de-meta h_01JKX2E4A44QHKADG4S8ZM9KC5=datos-cifrados-de-la-api-de-referencia-de-google-play-o-el-referente-de-instalaci%C3%B3n-de-meta 01H7YJVNMTBN9RJ6Q7TJ1AJ0XX=cost-clicks-and-impressions 01H7YJVNMTGRBQG54DVMJDHDKS=notas cost-data-sync-status=estado-de-sincronismo-de-datos-de-costos 01H7YJVNMTRQAYG7TY29AX4MZS=estado-de-sincronismo-de-datos-de-costos 01H7YJVNMTNRREKWY96CK9JJKV=inapp-event-mapping 01H7YJVNMT2DRVR26F8CDDTWHP=nota-2 01H7YJVNMV5AZ9G2KCKEFF1CSV=retargeting-attribution whatsapp-retargeting-campaign-attribution=atribuci%C3%B3n-de-campa%C3%B1as-de-retargeting-de-whatsapp h_01KBZ2CAGX18ZZPXQGMPTEPSCP=atribuci%C3%B3n-de-campa%C3%B1as-de-retargeting-de-whatsapp 01H7YJVNMVSA4Y33MW6Q8Y777Y=advanced_data_sharing 01JDH9Y65409Y5E162NWJA25E3=nota-3 h_01KPK96J1G0BY3PPEBN9RB005V=use-deep-links-in-meta-ads-campaigns h_01KPK96J1GZE9ZHQB5NHFCVAG6=v%C3%A9ase-tambi%C3%A9n h_01JKTYRMD70ZGN31FSQ7BXF1HB=comply-with-california-consumer-privacy-act-ccpa 01H7YJVNMVWRG10SZY1B33H5EA=ad-revenue-recording record-meta-audience-network-ad-revenue=registrar-los-ingresos-por-publicidad-de-meta-audience-network 01H7YJVNMV1TTHKMMX4TFB2BF3=registrar-los-ingresos-por-publicidad-de-meta-audience-network 01H7YJVNMVMW5BXWEP8BPX4D7E=permissions aggregate-event-measurement-aem-for-ios=medici%C3%B3n-de-eventos-agregados-aem-para-ios 01H7YJVNMVGFYMHE5FACTD9NS0=medici%C3%B3n-de-eventos-agregados-aem-para-ios meta-ads-integration-troubleshooting=soluci%C3%B3n-de-problemas-de-integraci%C3%B3n-de-meta-ads 01H7YJVNMVCAQ6ETKBGCAM31B9=soluci%C3%B3n-de-problemas-de-integraci%C3%B3n-de-meta-ads 01H7YJVNMV3YRF59RX87TJCT8D=no-idfa-collection 01H7YJVNMVHCYVWKDW5WWPX1A5=wrong-facebook-app-id 01H7YJVNMVE9QJAXQBD4P14C88=app-status-on-meta-ads 01H7YJVNMVBRVTT9HH7KM8P33B=wrong-type-of-meta-ads-campaign h_01JKTYRMD7YPGJRZXR4Y66BAHG=aem-attribution-is-not-working 01H7YJVNMV4G3VP40E6VFD7SJD=meta-ads-app-install ios-14-updates-relating-to-facebook=actualizaciones-de-ios-14-relacionadas-con-meta-ads 01H7YJVNMVQP5PR6XDHTCPXVDC=actualizaciones-de-ios-14-relacionadas-con-meta-ads h_01HDP0Y4CZBZEK5VZ6FG3T31JB=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="facebook-ads-setup-guide=gu%C3%ADa-para-configurar-meta-ads 01H7YJVNMSZ4WG4HWBZF648HZN=gu%C3%ADa-para-configurar-meta-ads basic-facebook-attribution-setup=configuraci%C3%B3n-b%C3%A1sica-de-atribuci%C3%B3n-de-meta-ads 01H7YJVNMTFW076FAJZGJWT4R9=configuraci%C3%B3n-b%C3%A1sica-de-atribuci%C3%B3n-de-meta-ads h_01JXYJW7AFB53PY7WHGM05HDMH=create-and-retreive-facebook-app-id h_01JKX03GC8ZSMGCSX84381QW0A=enable-meta-ads-device-level-data h_01JYPKG2RH3R08604V7B3NC5WQ=importante h_01JXYHEFW19DJXXXRNN186E07B=set-the-meta-ads-active-integration %5Boptional%5D-configure-recommended-settings=optional--configure-recommended-settings h_01JXYHEFW15E6K39JY2VBCN79E=optional--configure-recommended-settings advanced-facebook-attribution-setup=configuraci%C3%B3n-de-atribuci%C3%B3n-avanzada-para-meta-ads 01H7YJVNMTHF800PD5CEWPFS49=configuraci%C3%B3n-de-atribuci%C3%B3n-avanzada-para-meta-ads h_01JKX03GC8B4VKC6KJT4CZ9VT8=getting-userlevel-data-for-android-installs h_01JKX2BE00WYHMJ3RX1FK8DQV5=google-play-install-referrer-api h_01JKX2BNRDHHNJCN257H3QBZ65=meta-install-referrer h_01JKX03GC8JRZSD13TVDDM1MWE=nota campaign-attribution-fields-available-via-the-referrer=campos-de-atribuci%C3%B3n-de-campa%C3%B1a-disponibles-a-trav%C3%A9s-del-referente h_01JKX2CF8RE4T5R3V83FS1PBQR=campos-de-atribuci%C3%B3n-de-campa%C3%B1a-disponibles-a-trav%C3%A9s-del-referente h_01JKX03GC9BG4GFDKR7JHG31BQ=nota-1 meta-install-referrer%E2%80%94faq=meta-install-referrer--preguntas-frecuentes h_01JKX2DSY85X6570AHYKHM34KS=meta-install-referrer--preguntas-frecuentes encrypted-data-from-google-play-referrer-api-or-meta-install-referrer=datos-cifrados-de-la-api-de-referencia-de-google-play-o-el-referente-de-instalaci%C3%B3n-de-meta h_01JKX2E4A44QHKADG4S8ZM9KC5=datos-cifrados-de-la-api-de-referencia-de-google-play-o-el-referente-de-instalaci%C3%B3n-de-meta 01H7YJVNMTBN9RJ6Q7TJ1AJ0XX=cost-clicks-and-impressions 01H7YJVNMTGRBQG54DVMJDHDKS=notas cost-data-sync-status=estado-de-sincronismo-de-datos-de-costos 01H7YJVNMTRQAYG7TY29AX4MZS=estado-de-sincronismo-de-datos-de-costos 01H7YJVNMTNRREKWY96CK9JJKV=inapp-event-mapping 01H7YJVNMT2DRVR26F8CDDTWHP=nota-2 01H7YJVNMV5AZ9G2KCKEFF1CSV=retargeting-attribution whatsapp-retargeting-campaign-attribution=atribuci%C3%B3n-de-campa%C3%B1as-de-retargeting-de-whatsapp h_01KBZ2CAGX18ZZPXQGMPTEPSCP=atribuci%C3%B3n-de-campa%C3%B1as-de-retargeting-de-whatsapp 01H7YJVNMVSA4Y33MW6Q8Y777Y=advanced_data_sharing 01JDH9Y65409Y5E162NWJA25E3=nota-3 h_01KPK96J1G0BY3PPEBN9RB005V=use-deep-links-in-meta-ads-campaigns h_01KPK96J1GZE9ZHQB5NHFCVAG6=ver-tambi%C3%A9n h_01JKTYRMD70ZGN31FSQ7BXF1HB=comply-with-california-consumer-privacy-act-ccpa 01H7YJVNMVWRG10SZY1B33H5EA=ad-revenue-recording record-meta-audience-network-ad-revenue=registrar-los-ingresos-por-publicidad-de-meta-audience-network 01H7YJVNMV1TTHKMMX4TFB2BF3=registrar-los-ingresos-por-publicidad-de-meta-audience-network 01H7YJVNMVMW5BXWEP8BPX4D7E=permissions aggregate-event-measurement-aem-for-ios=medici%C3%B3n-de-eventos-agregados-aem-para-ios 01H7YJVNMVGFYMHE5FACTD9NS0=medici%C3%B3n-de-eventos-agregados-aem-para-ios meta-ads-integration-troubleshooting=soluci%C3%B3n-de-problemas-de-integraci%C3%B3n-de-meta-ads 01H7YJVNMVCAQ6ETKBGCAM31B9=soluci%C3%B3n-de-problemas-de-integraci%C3%B3n-de-meta-ads 01H7YJVNMV3YRF59RX87TJCT8D=no-idfa-collection 01H7YJVNMVHCYVWKDW5WWPX1A5=wrong-facebook-app-id 01H7YJVNMVE9QJAXQBD4P14C88=app-status-on-meta-ads 01H7YJVNMVBRVTT9HH7KM8P33B=wrong-type-of-meta-ads-campaign h_01JKTYRMD7YPGJRZXR4Y66BAHG=aem-attribution-is-not-working 01H7YJVNMV4G3VP40E6VFD7SJD=meta-ads-app-install ios-14-updates-relating-to-facebook=actualizaciones-de-ios-14-relacionadas-con-meta-ads 01H7YJVNMVQP5PR6XDHTCPXVDC=actualizaciones-de-ios-14-relacionadas-con-meta-ads h_01HDP0Y4CZBZEK5VZ6FG3T31JB=ver-tambi%C3%A9n-1" />

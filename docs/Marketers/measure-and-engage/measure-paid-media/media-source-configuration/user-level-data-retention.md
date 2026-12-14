@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2020-02-23T15:35:57Z'
-  edited_at: '2026-11-03T01:57:47Z'
+  edited_at: '2026-12-10T14:21:58Z'
   id: 360006091197
   locale: es
   section: Media source configuration
@@ -29,7 +29,7 @@ x-zendesk:
 
 <div id="caution" />
 
-> ❗️ **Importante**
+> ❗️ **Precaución**
 >
 > AppsFlyer proporciona las explicaciones de restricción de datos, en este artículo, solo con fines informativos.  *Nada de lo que se indica aquí es asesoramiento legal. Se proporciona para tu información y comodidad.*
 
@@ -98,4 +98,4 @@ Ten en cuenta lo siguiente:
 >
 > En el caso de los SRN, los períodos de retención de esta tabla solo se aplican a los datos proporcionados directamente por el SRN. No se aplican a la atribución realizada mediante los enlaces de atribución W2A de AppsFlyer (`googleads_int`, `metaweb_int`, `tiktokweb_int`, `snapweb_int`).
 
-<div data-zendesk-anchors="h_01H95FY07TRAAD3K0A0TSG3RB6=importante data-retention-and-deletion-obligations=obligaciones-de-conservaci%C3%B3n-y-eliminaci%C3%B3n-de-datos h_01H95FY07TABPC769R7TYGY5DD=obligaciones-de-conservaci%C3%B3n-y-eliminaci%C3%B3n-de-datos availability-of-userlevel-data-to-advertisers=disponibilidad-de-datos-a-nivel-de-usuario-para-los-anunciantes h_01H95FY07T2Q9QAGW5A5S6KP6J=disponibilidad-de-datos-a-nivel-de-usuario-para-los-anunciantes data-retention=retenci%C3%B3n-de-datos h_01H95FY07TXS63FVDJC2NEFXYC=retenci%C3%B3n-de-datos partner-data-retention-periods=periodos-de-conservaci%C3%B3n-de-los-datos-de-partners h_01H95FY07TZ4N0RRJRGJ6FN2EK=periodos-de-conservaci%C3%B3n-de-los-datos-de-partners h_01KRKAWSHH2WFZT9Q5M0FSBBAB=nota" />
+<div data-zendesk-anchors="h_01H95FY07TRAAD3K0A0TSG3RB6=precauci%C3%B3n data-retention-and-deletion-obligations=obligaciones-de-conservaci%C3%B3n-y-eliminaci%C3%B3n-de-datos h_01H95FY07TABPC769R7TYGY5DD=obligaciones-de-conservaci%C3%B3n-y-eliminaci%C3%B3n-de-datos availability-of-userlevel-data-to-advertisers=disponibilidad-de-datos-a-nivel-de-usuario-para-los-anunciantes h_01H95FY07T2Q9QAGW5A5S6KP6J=disponibilidad-de-datos-a-nivel-de-usuario-para-los-anunciantes data-retention=retenci%C3%B3n-de-datos h_01H95FY07TXS63FVDJC2NEFXYC=retenci%C3%B3n-de-datos partner-data-retention-periods=periodos-de-conservaci%C3%B3n-de-los-datos-de-partners h_01H95FY07TZ4N0RRJRGJ6FN2EK=periodos-de-conservaci%C3%B3n-de-los-datos-de-partners h_01KRKAWSHH2WFZT9Q5M0FSBBAB=nota" />

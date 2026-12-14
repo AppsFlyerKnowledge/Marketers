@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-02-02T17:40:13Z'
-  edited_at: '2026-09-11T00:27:50Z'
+  edited_at: '2026-12-10T14:21:28Z'
   id: 360017595598
   locale: es
   section: Google Marketing Platform (GMP)
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Consulta el boletín sobre <Anchor target="_blank" href="/marketers/es/docs/bulletin-supporting-the-new-google-eu-consent-policy">cómo respaldar la nueva política de consentimiento de Google de la UE</Anchor>.
 
@@ -36,7 +36,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Resumen general
+## Visión general
 
 La integración GMP-DV360 utiliza el ID de enlace para la medición de la conversión. Puedes trabajar directamente con GMP-DV360, a través de una agencia o de ambas formas, mediante las siguientes integraciones:
 
@@ -45,7 +45,7 @@ La integración GMP-DV360 utiliza el ID de enlace para la medición de la conver
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Recuerda lo siguiente:
 >
@@ -84,7 +84,7 @@ La siguiente tabla describe las soluciones de integración GMP:
 
 ## Configuración de GMP-DV360 para anunciantes
 
-**Requisitos previos** 
+**Prerrequisitos**
 
 Antes de configurar la integración, asegúrate de:
 
@@ -104,19 +104,19 @@ Antes de configurar la integración, asegúrate de:
 
 **Para configurar una nueva integración:**  
   
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** una cuenta con el partner. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
-   (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el selector **Activate partner**.   
-   **Nota:** el selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 Cuando AppsFlyer consulta GMP-DV360, devuelve los parámetros que aparecen en su respuesta. Estos se asignan a los parámetros de AppsFlyer y al raw data como se detalla en la siguiente tabla.
 
@@ -131,7 +131,7 @@ Cuando AppsFlyer consulta GMP-DV360, devuelve los parámetros que aparecen en su
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 Para configurar la integración, primero debes activar el selector **Activar partner**. Aprende más sobre integraciones de <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activación y desactivación de partners</Anchor>
 
@@ -147,7 +147,7 @@ Para configurar la integración, primero debes activar el selector **Activar par
 
 <div id="install-attribution" />
 
-#### Atribución de instalación.
+#### Atribución de instalación
 
 Configura las distintas ventanas de atribución para atribuir las nuevas instalaciones (primeros lanzamientos) de los usuarios que han visto o hecho clic en tu anuncio. Esto significa el tiempo máximo desde el clic o la vista hasta la instalación. Solo las instalaciones realizadas en la ventana retrospectiva pueden atribuirse a Google Marketing Platform: Display & Video 360 (DV360).
 
@@ -173,7 +173,7 @@ Aprende más sobre las <Anchor target="_blank" href="/marketers/es/docs/retarget
 
 <div id="re-engagement-window" />
 
-#### Ventana de recaptación
+#### Ventana de re-engagement
 
 Establece la ventana de tiempo durante la cual los eventos in-app se atribuyen principalmente a la conversión del reengagement. <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide#setup-reengagement-window">Aprender más</Anchor>.
 
@@ -181,17 +181,17 @@ Establece la ventana de tiempo durante la cual los eventos in-app se atribuyen p
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### Ignorar a los usuarios activos para el retargeting
+#### Ignorar usuarios activos para el retargeting
 
-Establece el período de tiempo de la ventana para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar los re-engaments y reatribuciones</Anchor> de los usuarios que lanzaron tu aplicación. Esto significa que su actividad durante el período de tiempo no se registra en AppsFlyer.
+Establece el período de tiempo de la ventana para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar los re-engaments y reatribuciones</Anchor> de los usuarios que lanzaron tu aplicación. Esto significa que su actividad durante este período no se registra en AppsFlyer.
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > **Se registran las conversiones de re-engagements y reatribución de los usuarios que estuvieron** inactivos durante **el período establecido.**
 
-1. Activa **Ignorar usuarios activos para el retargeting**.
+1. Activa **Ignorar usuarios activos para retargeting**.
 2. Configura la ventana de inactividad.
 
 <div id="in-app-event-postbacks" />
@@ -200,26 +200,26 @@ Establece el período de tiempo de la ventana para <Anchor target="_blank" href=
 
 Configura la asignación de los eventos in-app con los eventos de GMP-DV360 enviados mediante postbacks:
 
-1. Activa **postbacks de eventos in-app**.
+1. Activa los **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
 | Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos server-to-server.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
-| **Asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Cuadro desplegable:** Selecciona el evento de AppsFlyer predefinido más adecuado.</li></ul>**Nota:**<ul><li>Se recomienda seleccionar un evento estándar de la lista. Sin embargo, para varios eventos CUSTOM, es mejor especificarlos de forma exclusiva, como CUSTOM\_1 y CUSTOM\_2. Esto ayudará a distinguir entre eventos en DV360/CM360.</li><li>Los eventos de AppsFlyer (como`af_purchase`, etc.) siempre se envían con `u` variables, por ejemplo,. `u24=` Esto te ayuda a identificarlos en el CM360, incluso cuando se envían como personalizados.</li><li>CM360 permite un máximo de 10 eventos en total, que pueden ser eventos personalizados o estándar.</li></ul> |
-| **Para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner** (predeterminado): Envía postbacks solo cuando este evento se atribuya a GMP-DV360.</li><li>**Todas las fuentes de medios, incluidas las orgánicas.** : Envía postbacks para eventos atribuidos a cualquier partner, así como eventos orgánicos.</li></ul> |
-| **Incluye** | <ul><li>**Sin valores ni ingresos** (predeterminado):  envía solo el evento en sí sin ningún valor de evento.</li><li>**Valores y sin ingresos**: envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de los ingresos (si existe en el evento).</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li></ul>**Note:**<ul><li>Se recomienda seleccionar un evento estándar de la lista. Sin embargo, para varios eventos CUSTOM, es mejor especificarlos de forma exclusiva, como CUSTOM\_1 y CUSTOM\_2. Esto ayudará a distinguir entre eventos en DV360/CM360.</li><li>Los eventos de AppsFlyer (como`af_purchase`, etc.) siempre se envían con `u` variables, por ejemplo,. Esto te ayuda a identificarlos en el CM360, incluso cuando se envían como personalizados.</li><li>CM360 permite un máximo de 10 eventos en total, que pueden ser eventos personalizados o estándar.</li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner** (predeterminado): Envía postbacks solo cuando este evento se atribuya a GMP-DV360.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, así como para eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin valores ni ingresos** (predeterminado): Envía solo el evento en sí sin ningún valor de evento.</li><li>**Valores y sin ingresos**: envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li></ul> |
 
 3. [Opcional] Haz clic en el icono de **Agregar condición**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 4. Haz clic en **Guardar integración**.
 5. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con GMP-DV360:
-   1. En la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
    2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos de integración para la aplicación seleccionada.
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Solo para aplicaciones iOS: El control sobre los datos compartidos con el partner a través de postbacks y <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions">reportes</Anchor> depende del estado en el que se active la opción **Privacidad avanzada (para iOS 14.5 y versiones posteriores)**.
 
@@ -267,7 +267,7 @@ AppsFlyer admite el envío de parámetros adicionales (parámetros u), limitados
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Es posible **usar los enlaces de atribución de AppsFlyer con DV360 solo para registrar clics e impresiones**. Estos enlaces NO se emplean para la atribución, y cualquier información adicional que contengan no se analiza ni se utiliza con ningún propósito.
 
@@ -275,7 +275,7 @@ Si quieres medir el número de clics de DV360 en AppsFlyer, debes agregar una di
 
 <div id="important-1" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > El uso de enlaces de atribución para **DV360** no es obligatorio.
 >
@@ -309,7 +309,7 @@ A partir del 7 de septiembre de 2026, los clics y las impresiones dejarán de re
 
 <div id="note-5" />
 
-> 📘 **Anunciante**
+> 📘 **Advertencia**
 >
 > Los clics y las impresiones de esta integración se reportan en:
 >
@@ -327,7 +327,7 @@ A partir del 7 de septiembre de 2026, los clics y las impresiones dejarán de re
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no son compatibles con esta integración.
 
@@ -345,8 +345,8 @@ Las agencias pueden realizar campañas con GMP-DV360 en tu nombre.
 
 | Procedimiento realizado por | Procedimiento |
 | --- | --- |
-| AppsFlyer | <ol><li>Comprueba que has completado la integración entre GMP-DV360 del anunciante.</li><li>En AppsFlyer, en el menú lateral, selecciona Colaborar> **Integraciones activas**.</li><li>Selecciona una agencia.</li><li>Ve a la pestaña de **Permisos** , and desactiva **Permisos de agencias**.</li><li>[Opcional] En la pestaña **Integración**, activa la función de **Postback de eventos in-app**. Esto permite a la agencia activar o desactivar los postbacks por su parte.</li></ol> |
-| Agencia | <ol><li>En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas**.</li><li>Selecciona **Google Marketing Platform - Display & Video 360 (DV360).**</li><li>Ve a la pestaña **Integración**.<br />Se muestra el estado de la integración con GMP. ![mceclip2.png](https://files.readme.io/153226084274c9e2bf0c5cfdca65f7d36076a2020c605e21177c8c71613b69f6-360017196637.png)</li><li>Verifica que **Activar Partner** esté **encendido.** Si este no es el caso, el anunciante debe completar la integración de [Integración de GMP-DV360 del anunciante](#configuración-de-gmp-dv360-para-anunciantes).</li><li>Comprueba que los ajustes restantes, como las ventanas retrospectivas y la asignación de eventos in-app, sean correctos. Si es necesario, pídele al anunciante que haga cambios.</li><li>Introduce uno o varios **ID de anunciante de DBM**. El identificador está disponible en tu <Anchor target="_blank" href="https://support.google.com/displayvideo/answer/3423704?hl=en&ref_topic=9133452">panel de control de GMP</Anchor>.</li><li>Haz clic en **Guardar**.</li></ol> |
+| Anunciante | <ol><li>Comprueba que has completado la integración entre GMP-DV360 del anunciante.</li><li>En AppsFlyer, en el menú lateral, selecciona Colaborar> **Integraciones activas**.</li><li>Selecciona una agencia.</li><li>Ve a la pestaña de **Permisos** , and desactiva **Permisos de agencias**.</li><li>[Opcional] En la pestaña **Integración**, activa la función de **Postback de eventos in-app**. Esto permite a la agencia activar o desactivar los postbacks por su parte.</li></ol> |
+| Agencia | <ol><li>En AppsFlyer, en el menú lateral, selecciona Colaborar> **Integraciones activas**.</li><li>Selecciona **Google Marketing Platform - Display & Video 360 (DV360).**</li><li>Ve a la pestaña **Integración**.<br />Se muestra el estado de la integración con GMP. ![mceclip2.png](https://files.readme.io/153226084274c9e2bf0c5cfdca65f7d36076a2020c605e21177c8c71613b69f6-360017196637.png)</li><li>Verifica que **Activar Partner** esté **encendido.** Si este no es el caso, el anunciante debe completar la integración de [Integración de GMP-DV360 del anunciante](#configuración-de-gmp-dv360-para-anunciantes).</li><li>Comprueba que los ajustes restantes, como las ventanas retrospectivas y la asignación de eventos in-app, sean correctos. Si es necesario, pídele al anunciante que haga cambios.</li><li>Introduce uno o varios **ID de anunciante de DBM**. El identificador está disponible en tu <Anchor target="_blank" href="https://support.google.com/displayvideo/answer/3423704?hl=en&ref_topic=9133452">panel de control de GMP</Anchor>.</li><li>Haz clic en **Guardar**.</li></ol> |
 
 <div id="gmp-dv360-discrepancies" />
 
@@ -361,10 +361,10 @@ Consulta los posibles motivos de las discrepancias y cómo minimizarlos:
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data">Configurar la API de costos de ROI360 para medir los datos de costos</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">Atribución de Retargeting de AppsFlyer</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration">Mapeo de eventos personalizados</Anchor>
 
-<div data-zendesk-anchors="h_01HMEH8VW3PYCZ6GC4T5BYBS3V=importante overview=resumen-general 01H8E4ZJNRMXY183TQCPW15ZQB=resumen-general 01H8DYEV7JPV80T3YAJQQHBA6C=nota data-sharing-between-appsflyer-and-gmp=intercambio-de-datos-entre-appsflyer-y-gmp---dv360 h_01HQ0QJJRMYP3E6B5FVA0V6861=intercambio-de-datos-entre-appsflyer-y-gmp---dv360 advertiser-gmp-integration=configuraci%C3%B3n-de-gmp-dv360-para-anunciantes 01H8DYEV7KYNB2FJG7N1CTEE86=configuraci%C3%B3n-de-gmp-dv360-para-anunciantes h_01KC714WNQWGCM1C1MC8S2PZXH=nota-1 h_01HPYMRJ1WVVKCHKKEA6WD0XZP=integration-tab 01H8VVCC8G0KR4AA2HD9S8QBKD=activar-partner general-settings=configuraci%C3%B3n-general 01H8VVCC8GSDPSNN0AJPVZPR8P=configuraci%C3%B3n-general install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement h_01K4AFW71RG9YE5EJE1FQCN4SE=nota-2 reengagement-window=ventana-de-recaptaci%C3%B3n h_01HQ06JCJZD6AMFR2B6GTMSM9S=ventana-de-recaptaci%C3%B3n ignore-active-users-for-retargeting=ignorar-a-los-usuarios-activos-para-el-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-a-los-usuarios-activos-para-el-retargeting h_01HMXNJVHK9C3FT8E04RE0TH99=nota-3 inapp-event-postbacks=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app 01H8VVCC8HDMTY1P2SG31HD61K=nota-4 parameter-mapping=asignaci%C3%B3n-de-par%C3%A1metros h_01HBBJQZSTT1HFENXNACMHFC18=asignaci%C3%B3n-de-par%C3%A1metros 01H8VVCC8H53ZRMDBNK1436NAX=attribution-link-tab h_01HBBJQZSW45X3SM92H4FS94HM=importante-1 01H8VVCC8H74GDVCNAXT0741MG=cost-tab-for-cost-clicks-and-impressions h_01_dv360_cutover_discrepancy=anunciante 01H8VVCC8H90ANM70QAHKTQQ1S=ad-revenue-tab setting-up-gmp-dv360-for-agencies=configuraci%C3%B3n-de-gmp-dv360-para-agencias 01H8VVCC8HVNNQ9PJS4ZQCVDNS=configuraci%C3%B3n-de-gmp-dv360-para-agencias agency-setup=configuraci%C3%B3n-de-agencias 01H8DYEV7MNFFY9ESFF2S3ETEB=configuraci%C3%B3n-de-agencias gmp-discrepancies=discrepancias-entre-gmp-dv360 01H8DYEV7MTPJMY12AVHX45YFF=discrepancias-entre-gmp-dv360 h_01KYS9JJ9RSTDPHRZWW47DN438=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HMEH8VW3PYCZ6GC4T5BYBS3V=importante overview=visi%C3%B3n-general 01H8E4ZJNRMXY183TQCPW15ZQB=visi%C3%B3n-general 01H8DYEV7JPV80T3YAJQQHBA6C=nota data-sharing-between-appsflyer-and-gmp=intercambio-de-datos-entre-appsflyer-y-gmp---dv360 h_01HQ0QJJRMYP3E6B5FVA0V6861=intercambio-de-datos-entre-appsflyer-y-gmp---dv360 advertiser-gmp-integration=configuraci%C3%B3n-de-gmp-dv360-para-anunciantes 01H8DYEV7KYNB2FJG7N1CTEE86=configuraci%C3%B3n-de-gmp-dv360-para-anunciantes h_01KC714WNQWGCM1C1MC8S2PZXH=nota-1 h_01HPYMRJ1WVVKCHKKEA6WD0XZP=integration-tab 01H8VVCC8G0KR4AA2HD9S8QBKD=activar-socio general-settings=configuraci%C3%B3n-general 01H8VVCC8GSDPSNN0AJPVZPR8P=configuraci%C3%B3n-general install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement h_01K4AFW71RG9YE5EJE1FQCN4SE=nota-2 reengagement-window=ventana-de-re-engagement h_01HQ06JCJZD6AMFR2B6GTMSM9S=ventana-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-el-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-el-retargeting h_01HMXNJVHK9C3FT8E04RE0TH99=nota-3 inapp-event-postbacks=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app 01H8VVCC8HDMTY1P2SG31HD61K=nota-4 parameter-mapping=asignaci%C3%B3n-de-par%C3%A1metros h_01HBBJQZSTT1HFENXNACMHFC18=asignaci%C3%B3n-de-par%C3%A1metros 01H8VVCC8H53ZRMDBNK1436NAX=attribution-link-tab h_01HBBJQZSW45X3SM92H4FS94HM=dos-puntos- 01H8VVCC8H74GDVCNAXT0741MG=cost-tab-for-cost-clicks-and-impressions h_01_dv360_cutover_discrepancy=advertencia 01H8VVCC8H90ANM70QAHKTQQ1S=ad-revenue-tab setting-up-gmp-dv360-for-agencies=configuraci%C3%B3n-de-gmp-dv360-para-agencias 01H8VVCC8HVNNQ9PJS4ZQCVDNS=configuraci%C3%B3n-de-gmp-dv360-para-agencias agency-setup=configuraci%C3%B3n-de-agencias 01H8DYEV7MNFFY9ESFF2S3ETEB=configuraci%C3%B3n-de-agencias gmp-discrepancies=discrepancias-entre-gmp-dv360 01H8DYEV7MTPJMY12AVHX45YFF=discrepancias-entre-gmp-dv360 h_01KYS9JJ9RSTDPHRZWW47DN438=ver-tambi%C3%A9n" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-07-01T07:53:57Z'
-  edited_at: '2026-08-12T12:11:27Z'
+  edited_at: '2026-12-10T14:15:17Z'
   id: 360001917778
   locale: es
   section: People Based Attribution (PBA)
@@ -98,7 +98,7 @@ Los campos de raw data se completan en parte a partir de los datos que se origin
 | hora\_de\_instalación | La hora de instalación de la aplicación más reciente | aaaa-mm-dd hh:mm:ss | 17/9/2020 0:09:25 |
 | ip | Dirección IP del visitante | Cadena | 24.7.104.115 |
 | Indicador de atribución AF | Reportado por agente de usuario | Cadena | English |
-| media\_channel | Atribuido a la visita al sitio web | Cadena | Anuncio |
+| media\_channel | Atribuido a la visita al sitio web | Cadena | Versión |
 | fuente\_de\_medios | Atribuido a la visita al sitio web | Cadena | googleadwords\_int |
 | media\_type | Atribuido a la visita al sitio web | Cadena | Paga |
 | oaid | Identificador de publicidad | Cadena | df07c7dc-cea7-4a89-b328-810ff5acb15d |
@@ -136,7 +136,7 @@ Los campos de raw data se completan en parte a partir de los datos que se origin
 
 **![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Para habilitar los reportes de PBA, el administrador de la cuenta debe configurar Data Locker:**
 
-1. Ve a **Integración** > **Data Locker**.
+1. En AppsFlyer, en el menú lateral, selecciona **Reporte >** Data Locker.
 2. Selecciona todos los reportes en la sección Atribución basada en personas.
 3. Haz clic en **Guardar configuración**.
 
@@ -193,7 +193,7 @@ Utiliza este procedimiento para:
 
 **Copia de datos de PBA de Data Locker**
 
-**Antes de comenzar**:
+ Antes de comenzar:
 
 * <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#cyberduck">Instala y configura Cyber-Duck.</Anchor>
 

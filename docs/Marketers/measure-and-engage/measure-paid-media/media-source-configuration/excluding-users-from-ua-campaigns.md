@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2020-05-03T10:11:31Z'
-  edited_at: '2023-02-15T15:01:47Z'
+  edited_at: '2026-12-10T14:21:35Z'
   id: 360007949158
   locale: es
   section: Media source configuration
@@ -30,7 +30,7 @@ x-zendesk:
 
 ## Problemas y consecuencias
 
-Si tu aplicación recibe tráfico de varias fuentes de medios, estas fuentes pueden **apuntar a tus usuarios existentes en sus campañas de UA**.
+Si tu aplicación recibe tráfico de varias fuentes de medios, estas fuentes puedenapuntar a tus usuarios existentes en sus campañas de UA.
 
 El rendimiento de la campaña puede verse afectado por los siguientes motivos:
 
@@ -61,7 +61,7 @@ Hay varias formas de agregar este raw data a tu sistema de Business Intelligence
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En el intervalo de tiempo entre el envío manual de la siguiente lista a las redes de publicidad, las campañas de UA pueden apuntar a los usuarios más nuevos de la aplicación.
 

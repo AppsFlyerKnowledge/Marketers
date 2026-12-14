@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Social-to-App
   created_at: '2023-07-03T11:56:14Z'
-  edited_at: '2026-08-12T12:24:04Z'
+  edited_at: '2026-12-10T14:25:54Z'
   id: 16678138044689
   locale: es
   section: Deep linking using OneLink
@@ -69,9 +69,9 @@ El Link Discovery muestra la siguiente información sobre una URL:
 | Especificación | Observaciones |
 | --- | --- |
 | Enlaces compatibles con Link Discovery | <ul><li>URLs cortas o largas creadas a través de AppsFlyer, ya sean enlaces de plataforma única o enlaces multiplataforma creados a través de OneLink.</li><li>Enlaces creados en la interfaz de usuario de AppsFlyer y mediante API, SDK y creación en masa.</li><li>Enlaces con dominios de marca.</li></ul> |
-| Agencias | No compatible |
-| Redes publicitarias | No compatible |
-| URLs de impresiones | No compatible |
-| Enlaces multiplataforma | No compatible |
+| Agencias | No es compatible |
+| Redes publicitarias | No es compatible |
+| URLs de impresiones | No es compatible |
+| Enlaces multiplataforma | No es compatible |
 
 <div data-zendesk-anchors="what-is-app-attribution=uso-de-link-discovery h_01HKW0CMGXXFKEY7W0NCN1SH76=uso-de-link-discovery benefits=ventajas h_01HKW0CMGXEAYPDFMR4QCS9F52=ventajas information-available-via-link-discovery=informaci%C3%B3n-disponible-a-trav%C3%A9s-del-link-discovery h_01HKW0CMGXHZ2NYP6YVPW6QNX3=informaci%C3%B3n-disponible-a-trav%C3%A9s-del-link-discovery using-link-discovery=uso-del-link-discovery h_01HKW0CMGXD4Z0J7CCKJFZNVCG=uso-del-link-discovery specifications-and-limitations=especificaciones-y-limitaciones h_01HKW0CMGXX4VXBHFGG3TGGPRV=especificaciones-y-limitaciones" />

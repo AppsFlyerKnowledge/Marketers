@@ -21,7 +21,7 @@ x-zendesk:
     - Agencies
     - Smart Banners and Scripts
   created_at: '2020-12-16T17:28:55Z'
-  edited_at: '2026-08-12T12:25:15Z'
+  edited_at: '2026-12-10T14:27:02Z'
   id: 360016643258
   locale: es
   section: Web-to-app attribution
@@ -149,6 +149,7 @@ La segunda parte se ocupa de **notificar a Google Ads** sobre estas instalacione
 >
 > Esta solución GCLID no es oficialmente compatible ni recomendada por Google.
 > En caso de que Google deje de utilizar el parámetro GCLID, cambiaremos el script para admitir los cambios.
+>
 > Recomendamos seguir este artículo haciendo clic en el botón ***Seguir*** en el encabezado del artículo para estar informado cuando haya una actualización del artículo o del script adjunto.
 
 <div id="instructions-1" />
@@ -697,13 +698,11 @@ function generateUrl(isDebug) {
    >
    > **De forma predeterminada, los botones de *descarga* deberían dirigir a las páginas de las aplicaciones en iTunes y Google Play**. Si estos enlaces se mantienen sin cambios (por ejemplo, el visitante proviene del enlace de atribución de AF o de los Anuncios de Meta), ***generateURL*** devuelve ' '. De lo contrario, devuelve la URL que se utilizará con AMBOS botones de descarga (en este caso también se podría usar un solo botón de ***descarga*** para cubrir ambas aplicaciones con OneLink).
 
-2. Sustituye el valor del parámetro ***OneLinkURL*** por tu propia URL básica de OneLink en el formato exacto del marcador de posición.`https://yourapp.onelink.me/abcd`  
-   OBLIGATORIO para atribuir los visitantes de todas las SRN (excepto los anuncios de pago de Anuncios de Meta) y para los visitantes orgánicos móviles.
+2. Sustituye el valor del parámetro ***OneLinkURL*** por tu propia URL básica de OneLink en el formato exacto del marcador de posición.OBLIGATORIO para atribuir los visitantes de todas las SRN (excepto los anuncios de pago de Anuncios de Meta) y para los visitantes orgánicos móviles.
 3. Sustituye el valor del parámetro ***webFormURL*** por el enlace de tu propio formulario web. El formulario web debe poder recibir el correo electrónico o el SMS del usuario y enviar al dispositivo móvil del usuario un mensaje con una URL de OneLink para descargar la aplicación.  
    OBLIGATORIO para atribuir a los visitantes de escritorio.
 4. Sustituye el valor del parámetro ***PartnerIDParam*** si deseas que los usuarios orgánicos móviles se atribuyan a una fuente de medios distinta a «sitio web».
-5. De forma predeterminada, los usuarios se atribuyen a la página web en la que se encuentran cuando hacen clic en el botón ***Descargar***, a menos que se especifique otro nombre de campaña en la URL de la página de destino (`&c={CAMPAIGN_NAME}`). Para cambiarlo, sustituye el valor del parámetro ***campaignParam.***  
-   Opcional para TODOS los escenarios, excepto los anuncios de pago de Anuncios de Meta.
+5. De forma predeterminada, los usuarios se atribuyen a la página web en la que se encuentran cuando hacen clic en el botón ***Descargar***, a menos que se especifique otro nombre de campaña en la URL de la página de destino (`&c={CAMPAIGN_NAME}`). Para cambiarlo, sustituye el valor del parámetro ***campaignParam.** Opcional para TODOS los escenarios, excepto los anuncios de pago de Anuncios de Meta.*
 
 <div id="viewing-the-results" />
 
@@ -715,11 +714,11 @@ Al igual que con cualquier fuente de medios, puedes ver los resultados de tu pá
 
 Si tu embudo de marketing móvil siempre lleva a tu página de destino, estas fuentes de medios representan lo siguiente:
 
-| **Fuente** | **Descripción** |
+| **Comentario** | **Descripción** |
 | --- | --- |
 | **orgánica** | Usuarios que no accedieron a la página de destino o que no interactuaron con ella. Como alternativa, los usuarios que sí interactuaron pero no fueron atribuidos por varios motivos, por ejemplo, pasaron la ventana retrospectiva de atribución antes de lanzar la aplicación. |
 | **sitio web** | Usuarios móviles orgánicos que visitan tu página de destino o sitio web e instalan después |
-| **Anuncios de Meta** | Usuarios de Anuncios de Meta de pago |
+| **Meta ads** | Usuarios de Anuncios de Meta de pago |
 | **fbpost\_lp** | Usuarios de publicaciones virales de Anuncios de Meta no pagas |
 | **google\_lp** | Usuarios de Google Ads |
 | **[SRN]\_lp** | Usuarios de otras SRN, es decir,. Usuarios de otras SRN, como Twitter (twitter\_lp), Snapchat (snapchat\_lp), Doubleclick (doubleclick\_lp) u Oath (oath\_lp) |
@@ -739,7 +738,7 @@ AppsFlyer ofrece una variedad de plantillas de página de destino para aplicacio
 
 Si no has implementado OneLink para tu aplicación:
 
-1. Configura <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">la plantilla de OneLink</Anchor>.
+1. Configura <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">la plantilla de OneLink</Anchor>.
 2. Crea una <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">URL de OneLink</Anchor> basada en la plantilla.
 3. En el script, reemplaza https://yourapp.onelink.me/abcd por tu URL de OneLink.
 

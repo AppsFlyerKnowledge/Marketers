@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2017-02-01T09:59:23Z'
-  edited_at: '2026-08-12T11:56:28Z'
+  edited_at: '2026-12-10T14:01:08Z'
   id: 115000610363
   locale: es
   section: Attribution concepts
@@ -56,20 +56,20 @@ Consulta la siguiente tabla para ver:
 | --- | --- | --- | --- | --- |
 | 1 | Impresión | El usuario ve un anuncio web o móvil. | AppsFlyer |  |
 | 2 | Clic | <ul><li>El usuario hace clic en un anuncio y es redirigido a una página anunciada o a una actividad de la aplicación.</li><li>O bien, el usuario visita la página de la tienda de la aplicación sin hacer clic.</li></ul> | AppsFlyer |  |
-| tasa de conversión | **Tasa de clics (clics/impresiones)\*100** | <ul><li>Mide los usuarios que hacen clic después de ver un anuncio.</li><li>Para calcular, utiliza las métricas de impresiones y clics en AppsFlyer.</li></ul> |  | <ul><li>Mejora la afinidad de tus creatividades y tus audiencias objetivo: imágenes, copia, localización y targeting.</li><li>Experimenta con nuevas audiencias y fuentes de medios.</li></ul> |
+| Tasa de conversión | **Tasa de clics (clics/impresiones)\*100** | <ul><li>Mide los usuarios que hacen clic después de ver un anuncio.</li><li>Para calcular, utiliza las métricas de impresiones y clics en AppsFlyer.</li></ul> |  | <ul><li>Mejora la afinidad de tus creatividades y tus audiencias objetivo: imágenes, copia, localización y targeting.</li><li>Experimenta con nuevas audiencias y fuentes de medios.</li></ul> |
 | 3 | App Store | El usuario llega a la página de la aplicación en la tienda de aplicaciones. | App Store |  |
-| tasa de conversión | **Tasa de clics a la tienda de aplicaciones (visitas/clics en la tienda de aplicaciones)\*100** | Mide cuántos usuarios hicieron clic en el anuncio y permitieron que la página de la aplicación en la tienda de aplicaciones se cargara por completo. | App Store | Mejora el tiempo de carga de la página de la tienda de aplicaciones. Elimina los elementos grandes que ralentizan la página. |
+| Tasa de conversión | **Tasa de clics a la tienda de aplicaciones (visitas/clics en la tienda de aplicaciones)\*100** | Mide cuántos usuarios hicieron clic en el anuncio y permitieron que la página de la aplicación en la tienda de aplicaciones se cargara por completo. | App Store | Mejora el tiempo de carga de la página de la tienda de aplicaciones. Elimina los elementos grandes que ralentizan la página. |
 | 4 | Descargar | El usuario descarga la aplicación desde la tienda de aplicaciones. | App Store |  |
-| tasa de conversión | **Tasa de la tienda de aplicaciones a la descarga (descargas/visitas a la tienda de aplicaciones)\*100** | Mide cuántos usuarios descargan la aplicación después de visitar la página en la tienda de aplicaciones. | App Store | <ul><li>Mejora la mensajería de la página de la tienda de aplicaciones.</li><li>Prueba diferentes llamadas a la acción.</li></ul> |
+| Tasa de conversión | **Tasa de la tienda de aplicaciones a la descarga (descargas/visitas a la tienda de aplicaciones)\*100** | Mide cuántos usuarios descargan la aplicación después de visitar la página en la tienda de aplicaciones. | App Store | <ul><li>Mejora la mensajería de la página de la tienda de aplicaciones.</li><li>Prueba diferentes llamadas a la acción.</li></ul> |
 | 5 | Instalación | El usuario instala y abre la aplicación en su dispositivo.<ul><li>~10 % menos de instalaciones en comparación con las descargas.</li><li>Ejemplo: si AppsFlyer muestra 200 instalaciones de campaña, aproximadamente 220 usuarios descargaron la aplicación.</li></ul> | AppsFlyer |  |
-| tasa de conversión | **Tasa de clics a instalación (instalaciones/clics)\*100** | Mide cuántos usuarios instalaron la aplicación después de hacer clic en el anuncio. | AppsFlyer | <ul><li>Mejora la segmentación de la audiencia.</li><li>Reduce el tiempo de instalación de la aplicación.</li></ul> |
+| Tasa de conversión | **Tasa de clics a instalación (instalaciones/clics)\*100** | Mide cuántos usuarios instalaron la aplicación después de hacer clic en el anuncio. | AppsFlyer | <ul><li>Mejora la segmentación de la audiencia.</li><li>Reduce el tiempo de instalación de la aplicación.</li></ul> |
 | 6 | Evento in-app | El usuario realiza una acción en la aplicación, como una compra. | AppsFlyer |  |
-| tasa de conversión | **Tasa de conversión de eventos (Event CVR)**<br /><br />**(eventos in-app/instalaciones)\*100** | <ul><li>Mide cuántos usuarios realizan un evento in-app después de la instalación. <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary#cvr-de-eventos">[Artículo]</Anchor></li><li>Ejemplos: registra, realiza una compra, completa un nivel, etc.</li><li>Habilita los cálculos de costo por acción (CPA).</li></ul> | AppsFlyer | <ul><li>Proporciona mensajería oportuna y llamadas a la acción.</li><li>Mejora la interfaz de usuario.</li><li>Organiza las campañas de retargeting mediante enlaces profundos. <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">[Artículo]</Anchor></li></ul> |
+| Tasa de conversión | **Tasa de conversión de eventos (Event CVR)**<br /><br />**(eventos in-app/instalaciones)\*100** | <ul><li>Mide cuántos usuarios realizan un evento in-app después de la instalación. <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary#cvr-de-eventos">[Artículo]</Anchor></li><li>Ejemplos: registra, realiza una compra, completa un nivel, etc.</li><li>Habilita los cálculos de costo por acción (CPA).</li></ul> | AppsFlyer | <ul><li>Proporciona mensajería oportuna y llamadas a la acción.</li><li>Mejora la interfaz de usuario.</li><li>Organiza las campañas de retargeting mediante enlaces profundos. <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">[Artículo]</Anchor></li></ul> |
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://www.appsflyer.com/blog/measurement-analytics/mobile-app-metrics/">Todo lo que necesitas saber sobre los KPI de marketing de aplicaciones</Anchor>
 
-<div data-zendesk-anchors="marketing-funnel-stages=etapas-del-embudo-de-marketing h_01HE0CXZY2STAERN0SYZJ2QY4K=etapas-del-embudo-de-marketing marketing-funnel-stages-and-conversion-rates=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n h_01HE0CXZY2PZH6WAEEZFNFVT45=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n marketing-funnel-stages-and-conversion-rates::74b1530a=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n-1 h_01HE0CXZY24CB2YHT4ZQEKQAXX=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n-1 h_01HE0CYPNSBRP4JYZV4NDV2HX8=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="marketing-funnel-stages=etapas-del-embudo-de-marketing h_01HE0CXZY2STAERN0SYZJ2QY4K=etapas-del-embudo-de-marketing marketing-funnel-stages-and-conversion-rates=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n h_01HE0CXZY2PZH6WAEEZFNFVT45=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n marketing-funnel-stages-and-conversion-rates::74b1530a=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n-1 h_01HE0CXZY24CB2YHT4ZQEKQAXX=etapas-del-embudo-de-marketing-y-tasas-de-conversi%C3%B3n-1 h_01HE0CYPNSBRP4JYZV4NDV2HX8=ver-tambi%C3%A9n" />

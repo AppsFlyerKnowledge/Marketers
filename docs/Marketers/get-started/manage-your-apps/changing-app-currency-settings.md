@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-12-24T08:22:42Z'
-  edited_at: '2026-08-12T12:04:57Z'
+  edited_at: '2026-12-10T14:09:08Z'
   id: 42223406543249
   locale: es
   section: Manage your apps
@@ -87,7 +87,7 @@ Si cambias la moneda de tu aplicación el **1 de octubre**, así es como se ven 
 | **Método de reporte** | **Antes del 1 de oct** | **Abarca el 1 de oct** | **Después del 1 de oct** |
 | --- | --- | --- | --- |
 | **LTV & cohorte (D0–180)** | Monedas mixtas (inexactas) | Monedas mixtas (inexactas) | Preciso |
-| **ACTIVIDAD** | Muestra la moneda anterior | Monedas mixtas (inexactas) | Preciso |
+| **Actividad de la app durante un intervalo de fechas seleccionado** | Muestra la moneda anterior | Monedas mixtas (inexactas) | Preciso |
 | **Métricas orgánicas del día 7** | Preciso hasta 7 días antes del cambio | Monedas mixtas (inexactas) | Preciso |
 
 </Accordion>

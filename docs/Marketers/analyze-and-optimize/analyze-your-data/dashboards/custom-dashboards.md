@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2016-09-15T11:06:24Z'
-  edited_at: '2026-08-12T11:50:34Z'
+  edited_at: '2026-12-10T13:56:04Z'
   id: 212750286
   locale: es
   section: Dashboards
@@ -45,7 +45,7 @@ Puedes personalizar un panel de control moviendo y dimensionando widgets.
 | --- | --- |
 | Cambiar el tamaño del widget | Arrastra la esquina inferior derecha de un widget para cambiar su tamaño. |
 | Posición del widget | Arrastra y suelta un widget para cambiar su ubicación en un panel de control. |
-| Acciones | Coloca el cursor sobre un widget en la esquina superior derecha y haz clic en acciones. Las siguientes acciones están disponibles por widget:<ul><li>Editar</li><li>Duplicar</li><li>Borrar</li><li>Exportar CSV</li></ul> |
+| Acciones | Coloca el cursor sobre un widget en la esquina superior derecha y haz clic en acciones. Las siguientes acciones están disponibles por widget:<ul><li>Editar</li><li>Duplicar</li><li>Eliminar</li><li>Exportar CSV</li></ul> |
 
 <div id="procedures" />
 
@@ -60,7 +60,7 @@ Puedes personalizar un panel de control moviendo y dimensionando widgets.
 | Duplicar | Realiza una copia del panel de control actual |
 | Cambiar nombre | Cambiar el nombre del panel de control |
 | Exportar PNG | Crea y descarga un archivo PNG |
-| Borrar | Eliminar el panel de control |
+| Eliminar | Eliminar el panel de control |
 
 </Accordion>
 
@@ -125,24 +125,24 @@ Puedes personalizar un panel de control moviendo y dimensionando widgets.
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 <div id="traits-and-limitations::6693dfa7" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
 | Acceso a la red de publicidad para reportar | No |
-| Agencias | No compatible |
-| Transparencia de agencias | Sí |
+| Agencias | No es compatible |
+| Transparencia de agencia | Sí |
 | Zona horaria específica de la aplicación | Si todas las aplicaciones alojadas en la cuenta tienen la misma configuración de zona horaria, los datos se muestran utilizando la zona horaria específica de la aplicación. Si este no es el caso: los datos se muestran en UTC. |
 | Moneda específica de la aplicación | Si todas las aplicaciones alojadas en la cuenta tienen la misma configuración de moneda, los datos se muestran en la moneda específica de la aplicación. Si este no es el caso, los datos se muestran en USD. |
 | Datos de costos | Solo están disponibles si hay al menos 1 instalación grabada. <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#cost-data-availability-and-reports">Aprender más</Anchor> |
 | Datos orgánicos | Disponible |
 | Datos no orgánicos | Disponible |
 | Costo Efectivo por Adquisición (eCPA) | <ul><li>En los paneles de control personalizados, la fórmula de eCPA es: Gasto total / Número de acciones = eCPA</li><li>Esto difiere de otros paneles de control, incluido el en resumen general, donde la fórmula es: Gasto total / **usuarios únicos** que realizaron una acción = eCPA</li></ul> |
-| Actualización de datos | <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#continuous-aka-realtime">En tiempo real</Anchor>. Equivalente al panel de control general |
+| Actualización de los datos | <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#continuous-aka-realtime">En tiempo real</Anchor>. Equivalente al panel de control general |
 | Acceso de usuario a la cuenta | Sí |
 | Limitaciones | <ul><li>La opción de exportación de página completa a PDF no está disponible.</li><li>La exportación a PNG no es compatible con los siguientes navegadores: Edge, Firefox 69 (máx.).</li><li>La búsqueda de una campaña específica se limita a los casos en los que hay menos de 100 campañas. Si es necesario, delimita el periodo de tiempo y vuelve a buscar.</li><li>Disponibilidad de KPI: Están disponibles los KPI LTV de adquisición de usuarios. Los KPI de retargeting, retención, actividad y Protect360 no están disponibles. ¡Atención! Nota: Nota: no compares las métricas del panel de control personalizado con las métricas de la vista general unificada o de retargeting.</li><li>No se admiten cambios de nombre de campaña.</li></ul> |
 | Zonas horarias | <ul><li>Si todas las aplicaciones de la cuenta tienen el mismo nombre de zona horaria, los datos se muestran utilizando la zona horaria de la aplicación. De lo contrario, se utilizará UTC.</li></ul> |
@@ -150,4 +150,4 @@ Puedes personalizar un panel de control moviendo y dimensionando widgets.
 
 </Accordion>
 
-<div data-zendesk-anchors="custom-dashboards=paneles-de-control-personalizados h_01HKW1YXVNE5R4XA2T089WP4SV=paneles-de-control-personalizados dashboard-personalization=personalizaci%C3%B3n-del-panel-de-control h_01HKW1YXVN36YFAQNHXBDS8Z50=personalizaci%C3%B3n-del-panel-de-control procedures=procedimientos h_01HKW1YXVNK44TB98N3S1N0B8N=procedimientos h_01HKW1YXVNX1J1BFHW2KMS0XEV=managing-dashboards h_01HKW1YXVNRFR7F3G3G870NPP0=add-a-custom-dashboard h_01HKW1YXVNRS55CTY4461NGEM1=managing-widgets h_01HKW1YXVN94CWPFFGWM6SYBAD=export-widget-data traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01HKW1YXVNSNAT7FGWH7BGBKH1=caracter%C3%ADsticas-y-limitaciones h_01HKW1YXVNTWXPZKD79MTPH556=traits-and-limitations::6693dfa7" />
+<div data-zendesk-anchors="custom-dashboards=paneles-de-control-personalizados h_01HKW1YXVNE5R4XA2T089WP4SV=paneles-de-control-personalizados dashboard-personalization=personalizaci%C3%B3n-del-panel-de-control h_01HKW1YXVN36YFAQNHXBDS8Z50=personalizaci%C3%B3n-del-panel-de-control procedures=procedimientos h_01HKW1YXVNK44TB98N3S1N0B8N=procedimientos h_01HKW1YXVNX1J1BFHW2KMS0XEV=managing-dashboards h_01HKW1YXVNRFR7F3G3G870NPP0=add-a-custom-dashboard h_01HKW1YXVNRS55CTY4461NGEM1=managing-widgets h_01HKW1YXVN94CWPFFGWM6SYBAD=export-widget-data traits-and-limitations=rasgos-y-limitaciones h_01HKW1YXVNSNAT7FGWH7BGBKH1=rasgos-y-limitaciones h_01HKW1YXVNTWXPZKD79MTPH556=traits-and-limitations::6693dfa7" />

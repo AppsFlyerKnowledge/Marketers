@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-01-19T15:00:21Z'
-  edited_at: '2026-08-12T12:23:40Z'
+  edited_at: '2026-12-10T14:25:31Z'
   id: 4417197430289
   locale: es
   section: Preserve user privacy
@@ -129,11 +129,11 @@ Con carácter general, los datos recopilados son necesarios para la realización
 
 <div id="purpose" />
 
-## Finalidad
+## Objetivo
 
 Google ha proporcionado una lista de propósitos de los cuales los desarrolladores de aplicaciones deben elegir como se detalla en la tabla siguiente. Debes identificar el propósito relevante.
 
-| Finalidad | Notas |
+| Objetivo | Notas |
 | --- | --- |
 | Funcionalidad de la aplicación | Selecciona esta opción si usas los datos para habilitar cualquier función en la aplicación. |
 | Analíticas | Sí |
@@ -145,11 +145,11 @@ Google ha proporcionado una lista de propósitos de los cuales los desarrollador
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > Para aprender más sobre cómo prepararse para la sección de seguridad de Google Play y cómo completar el formulario requerido, lee estos artículos:
 >
 > * <Anchor target="_blank" href="https://android-developers.googleblog.com/2021/07/new-google-play-safety-section.html">Preparación para la nueva sección de seguridad de Google Play</Anchor>
 > * <Anchor target="_blank" href="https://support.google.com/googleplay/android-developer/answer/10787469">Proporcionar información para la sección de seguridad de datos de Google Play</Anchor>
 
-<div data-zendesk-anchors="disclaimer=advertencia h_01HDP3NTTKH3X3585J3DM6MCDC=advertencia introduction=introducci%C3%B3n h_01HDP3NTTK1BDTZTHNWRM3411D=introducci%C3%B3n audience=audiencia h_01HDP3NTTKQE2N0HZDNGK2ZQPC=audiencia google-safety-form-questionnaire=formulario-de-seguridad-de-google-cuestionario h_01HDP3NTTKK6DJSF49326V3BEG=formulario-de-seguridad-de-google-cuestionario data-collection-and-security=recopilaci%C3%B3n-y-seguridad-de-datos h_01HDP3NTTK89K8YPT6C7S9QM3W=recopilaci%C3%B3n-y-seguridad-de-datos data-types=tipos-de-datos h_01HDP3NTTK9DYZTQ2B64QMKGX8=tipos-de-datos ephemeral-processing=procesamiento-ef%C3%ADmero h_01HDP3NTTKT7C0TGVCZJ4GR9BF=procesamiento-ef%C3%ADmero user-choice=elecci%C3%B3n-del-usuario h_01HDP3NTTK4CT8MJ1S84MAG8VD=elecci%C3%B3n-del-usuario purpose=finalidad h_01HDP3NTTKD3MND388MWCC6PAT=finalidad h_01HDP3RBENN69F150ESQMSVP3Q=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="disclaimer=advertencia h_01HDP3NTTKH3X3585J3DM6MCDC=advertencia introduction=introducci%C3%B3n h_01HDP3NTTK1BDTZTHNWRM3411D=introducci%C3%B3n audience=audiencia h_01HDP3NTTKQE2N0HZDNGK2ZQPC=audiencia google-safety-form-questionnaire=formulario-de-seguridad-de-google-cuestionario h_01HDP3NTTKK6DJSF49326V3BEG=formulario-de-seguridad-de-google-cuestionario data-collection-and-security=recopilaci%C3%B3n-y-seguridad-de-datos h_01HDP3NTTK89K8YPT6C7S9QM3W=recopilaci%C3%B3n-y-seguridad-de-datos data-types=tipos-de-datos h_01HDP3NTTK9DYZTQ2B64QMKGX8=tipos-de-datos ephemeral-processing=procesamiento-ef%C3%ADmero h_01HDP3NTTKT7C0TGVCZJ4GR9BF=procesamiento-ef%C3%ADmero user-choice=elecci%C3%B3n-del-usuario h_01HDP3NTTK4CT8MJ1S84MAG8VD=elecci%C3%B3n-del-usuario purpose=objetivo h_01HDP3NTTKD3MND388MWCC6PAT=objetivo h_01HDP3RBENN69F150ESQMSVP3Q=ver-tambi%C3%A9n" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2021-12-13T09:57:23Z'
-  edited_at: '2026-09-04T00:33:41Z'
+  edited_at: '2026-12-10T14:27:13Z'
   id: 4413588932241
   locale: es
   section: Web-to-app attribution
@@ -49,7 +49,7 @@ Para configurar Smart Script, puedes:
 
 #### Alcance del trabajo
 
-**¿Quién está involucrado?**
+**¿Quiénes están involucrados?**
 
 * **Anunciante**:
   * Decide qué debe contener la URL saliente basándose en los argumentos en el script que procesa la URL entrante. Esto determina la atribución y los datos de enlaces profundos que se incorporan a la URL saliente, ya sea manipulando la URL entrante o forzando ciertos valores.
@@ -65,7 +65,7 @@ Para configurar Smart Script, puedes:
 **Requisitos previos**
 
 * Una cuenta de AppsFlyer con una aplicación como mínimo.
-* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> que sirve como valor del [parámetro OneLinkURL](/docs/set-up-smart-script-to-convert-web-visitors#arguments).
+* Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> que sirve como valor del [parámetro OneLinkURL](/docs/set-up-smart-script-to-convert-web-visitors#arguments).
 
 <div id="how-to-create-a-onelink-smart-script" />
 
@@ -88,9 +88,9 @@ Para configurar Smart Script, puedes:
         * Ejemplo: any\_param\_name, utm\_param\_name. Si se encuentra utm\_param\_name en la URL entrante, su valor se utilizará como el valor del parámetro de URL saliente seleccionado.
         * La secuencia de comandos inteligente busca en la lista de parámetros de izquierda a derecha y asigna la primera coincidencia a la URL del parámetro saliente.
         * Los desarrolladores hacen referencia a esta lista de parámetros como claves.
-      * Valor predeterminado: Ingrese el valor predeterminado deseado para el valor del parámetro saliente para cuando no se encuentra un parámetro de URL entrante o si no incluye ningún parámetro de URL entrante.
+      * Valor predeterminado: introduce el valor predeterminado deseado para el valor del parámetro saliente cuando no se encuentra un parámetro de URL entrante o si no enumeras ningún parámetro de URL entrante.
         * Ejemplo: Ejemplo: para el parámetro saliente, si el parámetro URL entrante enumera any\_paramname, utm\_paramname, cuando no se encuentra ningún parámetro en la lista, el valor predeterminado se utilizará como el valor del parámetro saliente.
-      * URL saliente:
+      * Valores de sustitución: configura uno o más valores de la URL entrante junto a los valores de la URL saliente con los que deseas que sean sustituidos.
         * Ejemplo: Ejemplo: Para el parámetro de campaña, si el valor en la URL entrante es campaign\_name, el valor en la URL saliente puede cambiarse a new\_campaign\_name.
    3. [Opcional] Haz clic en + Nuevo parámetro para asignar parámetros adicionales. Consulta todos los argumentos adicionales (configuraciones de parámetros) que puedes utilizar.
 7. [Opcional] Activa la **Fuente de medios para instalaciones de búsqueda orgánica**, en la sección de **mapeo de referentes** de **Web**, para establecer automáticamente la fuente de medios del tráfico de búsqueda orgánica cuando aún no se haya resuelto en la sección de mapeo de parámetros de URL. [Saber más](#seo-referrer-mapping)
@@ -113,7 +113,7 @@ Para configurar Smart Script, puedes:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Cada vez que actualices el script, deberás implementarlo de nuevo.
 
@@ -135,7 +135,7 @@ Para configurar Smart Script, puedes:
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Cada vez que actualices el script, deberás implementarlo de nuevo.
 
@@ -177,7 +177,7 @@ El Smart Script de OneLink utiliza argumentos para generar una URL saliente basa
 
 #### Argumentos (parámetros y valores) para implementar el Smart Script
 
-<table><thead><tr><th colspan="2">Argumento</th><th>Observaciones</th><th>Registra tus respuestas (para que las utilices tú o tu desarrollador)</th></tr></thead><tbody><tr><td colspan="2">oneLinkURL (obligatorio)</td><td><ul><li>Proporciona el dominio de la plantilla OneLink + el ID de la plantilla. <strong>Nota:</strong> ¡No es una URL de enlace personalizada de OneLink!</li><li>Ejemplo: <strong>yourbrand.onelink.me/A1b2</strong> </li><li>Ejemplo de dominio de marca: <strong>click.yourbrand.com/A1b2</strong> </li></ul></td><td> </td></tr><tr><td rowspan="9"><p>afParameters</p><p>(obligatorio)</p></td><td><p>Fuente demedios</p><p>(obligatorio)</p></td><td><ul><li>Objeto de configuración de la fuente de medios.</li><li>Ejemplo:<ul><li>Claves: ['incoming_mediasource’' 'utm_source']</li><li>Valor por defecto: ['any_source']</li><li>Sobrescribir valores: `{twitter: 'twitter_int', orig_src: 'new_src',  seo:'false'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>campaña</td><td><ul><li>Objeto de configuración de la campaña.</li><li>Ejemplo:<ul><li>Claves: ['incoming_campaign', 'utm_campaign']</li><li>Valor predeterminado: ['any_campaign_name']</li><li>Anular valores: {campaign_name: 'new_campaign_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>canal</td><td><ul><li>Objeto de configuración del canal.</li><li>Ejemplo:<ul><li>Claves: ['incoming_channel', 'utm_channel']</li><li>Valor predeterminado: ['any_video']</li><li>Anular valores: {video: 'new_video'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>anuncio</td><td><ul><li>Objeto de configuración del anuncio.</li><li>Ejemplo:<ul><li>Claves: ['incoming_ad', 'utm_ad']</li><li>Valor predeterminado: ['any_ad_name']</li><li>Anular valores: {ad_name: 'new_ad_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>adSet</td><td><ul><li>Objeto de configuración del conjunto de anuncios.</li><li>Ejemplo:<ul><li>Claves: ['incoming_adset', 'utm_adset']</li><li>Valor predeterminado: ['any_ad_name']</li><li>Anular valores: {adset_name: 'new_adset_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>deepLinkValue</td><td><ul><li>Objeto de configuración de <strong>deep_link_value</strong>.</li><li>Ejemplo:<ul><li>Claves: ['product_id', 'page_name']</li><li>Valor predeterminado: 'new_offers_page'</li><li>Anular valores: {twenty_percent_off: 'thirty_percent_off'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>afSub1-5</td><td>Objeto de configuración de <strong>af_sub[1-5]</strong>.</td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>googleClickIdKey</td><td>Selecciona un parámetro en la URL saliente para que contenga el GCLID.`<br />`<span>[Práctica recomendada]: Seleccione <strong>af_sub[1-5]</strong>para que los datos se muestren en los informes de datos sin procesar de AppsFlyer.</span> </td><td> </td></tr><tr><td> <span>Otros parámetros de consulta (personalizados)</span>`<br />` </td><td><ul><li>Enumera cualquier otro parámetro que desees incluir en la URL saliente de OneLink para la atribución o los enlaces profundos, junto con sus objetos de configuración.</li><li>El nombre del parámetro personalizado es identificado por el desarrollador como paramKey en el objeto de configuración.<span></span> </li><li>Ejemplo:<ul><li>paramKey: 'deep_link_sub1'</li><li>Claves: ['page_id']</li><li>Valor predeterminado: 'page1'</li><li>Anular valores: {page12: 'new_page12'}`</li></ul></li></ul></td><td><p>Clave de parámetro:</p><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr></tbody></table>
+<table><thead><tr><th colspan="2">Argumento</th><th>Observaciones</th><th>Registra tus respuestas (para que las utilices tú o tu desarrollador)</th></tr></thead><tbody><tr><td colspan="2">oneLinkURL (obligatorio)</td><td><ul><li>Proporciona el dominio de la plantilla OneLink + el ID de la plantilla. <strong>Nota:</strong> ¡No es una URL de enlace personalizada de OneLink!</li><li>Ejemplo: <strong>yourbrand.onelink.me/A1b2</strong> </li><li>Ejemplo de dominio de marca: <strong>click.yourbrand.com/A1b2</strong> </li></ul></td><td> </td></tr><tr><td rowspan="9"><p>afParameters</p><p>(obligatorio)</p></td><td><p>Fuente demedios</p><p>(obligatorio)</p></td><td><ul><li>Objeto de configuración de la fuente de medios.</li><li>Ejemplo:<ul><li>Claves: ['incoming_mediasource’' 'utm_source']</li><li>Valor por defecto: ['any_source']</li><li>Sobrescribir valores: `{twitter: 'twitter_int', orig_src: 'new_src',  seo:'false'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>campaña única</td><td><ul><li>Objeto de configuración de la campaña.</li><li>Ejemplo:<ul><li>Claves: ['incoming_campaign', 'utm_campaign']</li><li>Valor predeterminado: ['any_campaign_name']</li><li>Anular valores: {campaign_name: 'new_campaign_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>channel</td><td><ul><li>Objeto de configuración del canal.</li><li>Ejemplo:<ul><li>Claves: ['incoming_channel', 'utm_channel']</li><li>Valor predeterminado: ['any_video']</li><li>Anular valores: {video: 'new_video'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>anuncio</td><td><ul><li>Objeto de configuración del anuncio.</li><li>Ejemplo:<ul><li>Claves: ['incoming_ad', 'utm_ad']</li><li>Valor predeterminado: ['any_ad_name']</li><li>Anular valores: {ad_name: 'new_ad_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>adSet</td><td><ul><li>Objeto de configuración del conjunto de anuncios.</li><li>Ejemplo:<ul><li>Claves: ['incoming_adset', 'utm_adset']</li><li>Valor predeterminado: ['any_ad_name']</li><li>Anular valores: {adset_name: 'new_adset_name'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>deepLinkValue</td><td><ul><li>Objeto de configuración de <strong>deep_link_value</strong>.</li><li>Ejemplo:<ul><li>Claves: ['product_id', 'page_name']</li><li>Valor predeterminado: 'new_offers_page'</li><li>Anular valores: {twenty_percent_off: 'thirty_percent_off'}</li></ul></li></ul></td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>afSub1-5</td><td>Objeto de configuración de <strong>af_sub[1-5]</strong>.</td><td><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr><tr><td>googleClickIdKey</td><td>Selecciona un parámetro en la URL saliente para que contenga el GCLID.`<br />`<span>[Práctica recomendada]: Seleccione <strong>af_sub[1-5]</strong>para que los datos se muestren en los informes de datos sin procesar de AppsFlyer.</span> </td><td> </td></tr><tr><td> <span>Otros parámetros de consulta (personalizados)</span>`<br />` </td><td><ul><li>Enumera cualquier otro parámetro que desees incluir en la URL saliente de OneLink para la atribución o los enlaces profundos, junto con sus objetos de configuración.</li><li>El nombre del parámetro personalizado es identificado por el desarrollador como paramKey en el objeto de configuración.<span></span> </li><li>Ejemplo:<ul><li>paramKey: 'deep_link_sub1'</li><li>Claves: ['page_id']</li><li>Valor predeterminado: 'page1'</li><li>Anular valores: {page12: 'new_page12'}`</li></ul></li></ul></td><td><p>Clave de parámetro:</p><p>Claves:</p><p>Valor predeterminado:</p><p>Valores de anulación:</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -224,7 +224,7 @@ Dado que en este caso estás redireccionando clientes potenciales desde Google A
 
 También puedes asignar los IDs de clic a otros parámetros de salida (**af\_sub[1-5]**) para que estén disponibles en los reportes de raw data de AppsFlyer.
 
-**¡Nota!**
+**¡Atención!**
 
 * Esto se aplica a las campañas de instalación. En el caso de las campañas de búsqueda que no son de ACI, es decir, las campañas de re-engagement, se puede atribuir a Google como fuente de medios, a pesar del resultado del Smart Script.
 * Si se encuentra un GCLID, el script busca la palabra clave del parámetro entrante. Si se encuentra, coloca el valor de la palabra clave en la URL saliente como el valor de af\_keywords.
@@ -234,7 +234,7 @@ Con el etiquetado automático habilitado,la URL contiene el parámetro*GCLID*.
 
 **Para configurar el script para asignar el GCLID de Google Ads a otros parámetros**:
 
-1. Indica cómo llamar al parámetro que lleva el <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9744275?hl=en">GCLID</Anchor>.  
+1. Selecciona un parámetro en la URL saliente para que contenga el GCLID.  
    **¡Nota**! Para que se muestre en los reportes de raw data de AppsFlyer, el parámetro debe ser uno de **af\_sub[1-5]**.
 2. Proporciona esto en la [lista de argumentos](/docs/set-up-smart-script-to-convert-web-visitors#arguments) al desarrollador web. El resultado será que en la URL saliente, el GCLID será el valor del parámetro **af\_sub[1-5]** .
 
@@ -249,7 +249,7 @@ Con el etiquetado automático habilitado,la URL contiene el parámetro*GCLID*.
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Esta solución GCLID no es oficialmente compatible ni recomendada por Google. En caso de que Google deje de utilizar el parámetro GCLID, cambiaremos el script para admitir los cambios. Sigue este artículo, haciendo clic en el botón **Seguir** en la cabecera del artículo, para recibir notificaciones cuando haya una actualización del artículo o del script adjunto.
 
@@ -263,8 +263,7 @@ Los meta anuncios llevan identificadores de clic, llamados Identificador único.
 
 **Para configurar el script para asignar FBCLID a otros parámetros:**
 
-1. Selecciona un parámetro en la URL saliente para que contenga el GCLID.  
-    [Práctica recomendada]: Seleccione **af\_sub[1-5]** para que los datos se muestren en los informes de datos sin procesar de AppsFlyer.
+1. Selecciona un parámetro en la URL saliente para que contenga el GCLID. [Práctica recomendada]: Seleccione **af\_sub[1-5]** para que los datos se muestren en los informes de datos sin procesar de AppsFlyer.
 2. Proporciona esto en la [lista de argumentos](/docs/set-up-smart-script-to-convert-web-visitors#arguments) al desarrollador web. El resultado será que en la URL saliente, el FBCLID será el valor del parámetro **af\_sub[1-5]** .
 
 </Accordion>
@@ -381,7 +380,7 @@ Sin embargo, los usuarios de escritorio no deben ser enviados inmediatamente a u
 
 **Para configurar el script para los usuarios de escritorio**:
 
-* En tu <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>, establece una URL de destino para **Cuando se hace clic en el enlace en el escritorio**. La URL debe redirigir a una página web/de aterrizaje dedicada. La página de aterrizaje puede contener un formulario web en el que se rellenan los datos para recibir un SMS o un correo electrónico con un enlace para descargar la aplicación. Eres tú quien debes crear el formulario web y proporcionar la URL del mismo en el script.
+* En tu <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>, establece una URL de destino para **Cuando se hace clic en el enlace en el escritorio**. La URL debe redirigir a una página web/de aterrizaje dedicada. La página de aterrizaje puede contener un formulario web en el que se rellenan los datos para recibir un SMS o un correo electrónico con un enlace para descargar la aplicación. Eres tú quien debes crear el formulario web y proporcionar la URL del mismo en el script.
 
 **Resultado:** El script detecta el dispositivo o la plataforma en la que se encuentra el usuario. Si es de escritorio, el script genera una URL saliente de OneLink que redirige al usuario a tu página web/de aterrizaje dedicada.
 
@@ -437,13 +436,13 @@ El script inteligente OneLink se puede utilizar para contar impresiones en su si
 
 **Para atribuir nuevas instalaciones a estas impresiones (atribución por impresiones):**
 
-1. Asegúrate de usar Smart Script 2.3+ al configurar tu Smart Script.
+1. Asegúrate de usar el Smart Script 2.3+ cuando configures tu Smart Script.
 2. Dile a tu desarrollador que llame la función de impresión en el Smart Script.
 3. Asegúrate de que la <Anchor target="_blank" href="/marketers/es/docs/measure-view-through-engagements">atribución por impresiones esté activada</Anchor>.
 
 <div id="important-2" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > A partir del 1 de febrero de 2023 (lanzamiento estable de Chrome 110), Google ha realizado algunos cambios para reducir los datos de usuario-agente. Para obtener correctamente las las atribuciones por impresiones usando el Smart Script de OneLink, debes usar el OneLink Smart Script versión 2.3 y superior.
 
@@ -459,7 +458,7 @@ El script inteligente OneLink se puede utilizar para contar impresiones en su si
 
 <div id="will-the-incoming-url-for-onelink-link-generation-work-if-the-user-browses-to-a-different-page-on-the-website" />
 
-#### ¿La URL entrante para la generación de enlaces de OneLink funcionará si el usuario navega a una página diferente en el sitio web?
+#### **¿La URL entrante para la generación de enlaces de OneLink funcionará si el usuario navega a una página diferente en el sitio web?**
 
 Sí. Los parámetros de URL entrantes se almacenan durante la sesión de navegación y se aplican a los parámetros salientes del enlace de OneLink generado por Smart Script. Para obtener más información sobre la implementación, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_script_v2#preserve-incoming-url-parameters-across-pages">consulta nuestro centro de desarrollo</Anchor>.
 
@@ -501,7 +500,7 @@ Smart Script usa Javascript y debería funcionar en todos los navegadores.
 
 <Accordion title="Especificaciones y limitaciones">
 
-| **Especificación** | **Nota** |
+| **Especificaciones** | **Observaciones** |
 | --- | --- |
 | Esquema URI | Incluso si se establece un esquema URI en la plantilla de OneLink para abrir la aplicación para los usuarios existentes, para los enlaces creados con Smart Script, el desarrollador debe agregar el parámetro af\_dp con el esquema URI a las URL como un <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/onelink-smart-script-v2web-to-app-url-generator#set-additional-custom-parameters">parámetro personalizado</Anchor>. |
 | **en la dirección URL entrante**| Smart Script encuentra problemas al manejar direcciones URL entrantes que incluyen un símbolo hash ('#') que precede a los parámetros de consulta (indicado por un '?' signo). En tales casos, Smart Script revierte a los valores predeterminados. |

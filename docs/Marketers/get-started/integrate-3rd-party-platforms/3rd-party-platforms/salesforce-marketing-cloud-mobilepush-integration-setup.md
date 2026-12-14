@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-11-14T06:37:05Z'
-  edited_at: '2026-08-12T11:59:30Z'
+  edited_at: '2026-12-10T14:04:15Z'
   id: 10590769196817
   locale: es
   section: 3rd-party platforms
@@ -34,7 +34,7 @@ Salesforce Marketing Cloud MobilePush te permite crear y enviar mensajes push di
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -70,7 +70,7 @@ La mayor parte de la configuración se realiza en Salesforce (pasos 1-4). El pas
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Al crear una notificación push en Salesforce Marketing Cloud, se debe agregar una <Anchor target="_blank" href="https://help.salesforce.com/s/articleView?id=sf.mc_mp_custom_keys.htm&type=5">clave personalizada</Anchor> para que AppsFlyer pueda atribuir correctamente los atributos PID y de campaña correctos. Utiliza `AF_xxxxxxxxx` como clave personalizada.
 
@@ -82,7 +82,7 @@ La mayor parte de la configuración se realiza en Salesforce (pasos 1-4). El pas
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Asegúrate de que la clave personalizada `AF_xxxxxxxxx` que introdujiste en el [paso 4](/docs/salesforce-marketing-cloud-mobilepush-integration-setup#paso-4-configurar-las-notificaciones-push-de-la-aplicación) tenga el mismo valor que la introducida en la función `ddPushNotificationDeepLinkPath`.
 

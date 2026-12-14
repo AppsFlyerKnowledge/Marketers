@@ -21,7 +21,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:46:00Z'
-  edited_at: '2026-08-22T00:11:58Z'
+  edited_at: '2026-12-10T14:04:22Z'
   id: 207040656
   locale: es
   section: 3rd-party platforms
@@ -40,7 +40,7 @@ La integración funciona notificando a Swrve las instalaciones a su API mediante
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -87,7 +87,7 @@ Appsflyer.setCustomerUserID(SwrveComponent.Instance.SDK.UserId);
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
 1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.

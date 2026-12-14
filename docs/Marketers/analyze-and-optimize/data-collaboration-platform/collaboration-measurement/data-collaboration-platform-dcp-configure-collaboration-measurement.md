@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-01-27T09:58:46Z'
-  edited_at: '2026-08-12T11:53:16Z'
+  edited_at: '2026-12-10T13:58:46Z'
   id: 32147174933905
   locale: es
   section: Collaboration measurement
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 Después de <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement">preparar los datos de conversión, engagement y asignación de campañas</Anchor>, puedes configurar DCP para utilizarlos en la medición y la atribución:
 
@@ -150,4 +150,4 @@ Para configurar una <Anchor target="_blank" href="/marketers/es/docs/data-collab
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01K3EHANCCZ703MMMM5PTEF68B=descripci%C3%B3n-general open-measurement-settings=iniciar-la-configuraci%C3%B3n-de-la-medici%C3%B3n h_01JJKK3CQ8F9Q7VM7MM9AFKNN5=iniciar-la-configuraci%C3%B3n-de-la-medici%C3%B3n select-campaign-type-onsite-offsite-or-both=selecciona-el-tipo-de-campa%C3%B1a-on-site-off-site-o-ambas h_01K3EHANCCW8PQ8NWC6ZHWCMGT=selecciona-el-tipo-de-campa%C3%B1a-on-site-off-site-o-ambas assign-configuration-task=asignar-una-tarea-de-configuraci%C3%B3n h_01K3EHANCCW97TV88ECVMQKF2N=asignar-una-tarea-de-configuraci%C3%B3n h_01K3EHANCD71R47V88DR61CTMV=assign-a-configuration-task-to-a-collaborator h_01K3EHANCDF1HMTV8X35Q1RHTS=remove-the-configuration-task-assignment-from-a-collaborator configure-onsite-campaign-measurement=configurar-la-medici%C3%B3n-de-campa%C3%B1as-on-site-y-off-site h_01K3EHANCD936QN2MKFY5QSDBZ=configurar-la-medici%C3%B3n-de-campa%C3%B1as-on-site-y-off-site h_01KJWCMN3XRTS3361N08RT1SD6=configure-onsite-campaign-measurement::4f9b35af h_01KJWCMN3XRXW6A71P5678AHH1=configure-offsite-campaign-measurement h_01KJWCMN3XKD8YJVPQEZ53K819=configure-combined-onsite-and-offsite-campaign-measurement" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01K3EHANCCZ703MMMM5PTEF68B=visi%C3%B3n-general open-measurement-settings=iniciar-la-configuraci%C3%B3n-de-la-medici%C3%B3n h_01JJKK3CQ8F9Q7VM7MM9AFKNN5=iniciar-la-configuraci%C3%B3n-de-la-medici%C3%B3n select-campaign-type-onsite-offsite-or-both=selecciona-el-tipo-de-campa%C3%B1a-on-site-off-site-o-ambas h_01K3EHANCCW8PQ8NWC6ZHWCMGT=selecciona-el-tipo-de-campa%C3%B1a-on-site-off-site-o-ambas assign-configuration-task=asignar-una-tarea-de-configuraci%C3%B3n h_01K3EHANCCW97TV88ECVMQKF2N=asignar-una-tarea-de-configuraci%C3%B3n h_01K3EHANCD71R47V88DR61CTMV=assign-a-configuration-task-to-a-collaborator h_01K3EHANCDF1HMTV8X35Q1RHTS=remove-the-configuration-task-assignment-from-a-collaborator configure-onsite-campaign-measurement=configurar-la-medici%C3%B3n-de-campa%C3%B1as-on-site-y-off-site h_01K3EHANCD936QN2MKFY5QSDBZ=configurar-la-medici%C3%B3n-de-campa%C3%B1as-on-site-y-off-site h_01KJWCMN3XRTS3361N08RT1SD6=configure-onsite-campaign-measurement::4f9b35af h_01KJWCMN3XRXW6A71P5678AHH1=configure-offsite-campaign-measurement h_01KJWCMN3XKD8YJVPQEZ53K819=configure-combined-onsite-and-offsite-campaign-measurement" />

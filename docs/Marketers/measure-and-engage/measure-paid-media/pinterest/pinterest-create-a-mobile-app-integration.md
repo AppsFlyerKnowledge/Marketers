@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-11-09T12:51:03Z'
-  edited_at: '2026-09-11T00:29:03Z'
+  edited_at: '2026-12-10T14:22:43Z'
   id: 216912786
   locale: es
   section: Pinterest
@@ -35,25 +35,25 @@ x-zendesk:
 
 ## Configurar Pinterest
 
-**Requisito previo:** Una cuenta con el Partners. Si no tienes una cuenta, ponte en contacto con el Partners para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el interruptor **Activar partner**.   
-   **Nota:** El interruptor **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-### Activar partner
+### Activar socio
 
 En la **primera visita**, tendrás que activar el botón **Activar partner** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para más detalles sobre la activación de partners, <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">haz</Anchor> clic aquí.
@@ -68,7 +68,7 @@ La siguiente es la configuración general de la pestaña de integración de Pint
 
 Actívala si quieres atribuir las instalaciones por impresiones directas desde Pinterest. El control deslizante de la ventana de lookback view-through está disponible en la pestaña del enlace de atribución (se describe a continuación).
 
-**Uso compartido de datos de Advanced Matching**
+**Uso compartido de datos de coincidencia avanzada**
 
 Activa esta opción para compartir con Pinterest los campos de Advanced Matching, como el correo electrónico con hash, el número de teléfono con hash, el nombre con hash y el apellido con hash, si estos campos se incluyen en la información del evento enviada a AppsFlyer. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/advanced-matching-data-sharing">Uso compartido de datos de Advanced Matching</Anchor>.
 
@@ -92,15 +92,15 @@ Puedes encontrar el ID de tu cuenta de anuncios y el token de acceso directament
 
 #### ID de etiqueta
 
-Para obtener el ID de la etiqueta y establecer los postbacks de eventos in-app:
+**Para obtener el ID de la etiqueta y establecer los postbacks de eventos in-app:**
 
 1. En tu cuenta comercial de Pinterest, ve a **Anuncios** > **Conversiones** y copia el **ID de la etiqueta**.  
-   Haz clic en **Crear etiqueta** si aún no tienes una y completa el proceso de creación. Copia la nueva etiqueta.
+   Haz clic en Crear etiqueta si aún no tienes una y completa el proceso de creación. Copia la nueva etiqueta.
 2. En AppsFlyer, en la configuración de integración de Pinterest, desplázate a **Configuraciones de eventos in-app** e ingresa el ID de la etiqueta de Pinterest.
 
 <div id="in-app-event-postbacks" />
 
-### Habilitar la atribución por impresiones
+### Postbacks de eventos in-app
 
 En esta sección, puedes asignar tus eventos de AppsFlyer con Pinterest mediante postbacks.
 
@@ -109,7 +109,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con Pinterest mediante
 3. Configura la ventana de postbacks de eventos in-app.
 4. Selecciona la configuración de postback y los mapeos para los eventos.
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | <span id="appsflyer-event-name"></span>**Nombre del evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK integrado con tu aplicación o desde eventos de servidor a servidor.  <br /> **Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | <span id="partner-event-name"></span>**Nombre del evento del partner** | El nombre o ID único de cada evento tal y como se define en Pinterest.  <br /> Obtén el ID de evento correspondiente de Pinterest y configúralo en el campo de texto. |
@@ -122,9 +122,10 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con Pinterest mediante
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
-Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>.  
+Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>.  
+
 <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
 
 **Para generar un enlace de atribución,** sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">estas instrucciones</Anchor>.
@@ -152,7 +153,7 @@ Utiliza este campo si el enlace tiene por objeto establecer deep links entre los
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Una vez que hayas establecido el coste de Pinterest, no cambies el nombre de ninguna campaña, conjunto de anuncios o anuncio único que se esté ejecutando, ni utilices macros dinámicas con el parámetro del nombre de la campaña, ya que pueden provocar discrepancias importantes o la falta de datos de costes.
 
@@ -160,7 +161,7 @@ Una vez que hayas establecido el coste de Pinterest, no cambies el nombre de nin
 
 ### Habilitar y probar la integración de Pinterest
 
-AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">la tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
+AppsFlyer obtiene los detalles de los costos por API. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas. **Nota:** Los datos de costos requieren una suscripción a ROI360.
 
 **Para habilitar la API de costos**:
 
@@ -168,9 +169,9 @@ AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_
 
 <div id="cost-data-sync-status" />
 
-### Estado de sincronización de datos de costos
+### Estado de sincronismo de datos de costos
 
-<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el dashboard de estado de la integración de costos (e ingresos por publicidad) o en el dashboard de la ad network individual. 
+<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el panel de control de estado de la integración de costos (e ingresos por publicidad) o en el panel de control de la red de publicidad individual.
 
 <div id="stop-pinterest-cost-sync" />
 
@@ -182,7 +183,7 @@ AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Este partner no admite ingresos por publicidad.
 
@@ -206,4 +207,4 @@ Obtén más información sobre los <Anchor target="_blank" href="/marketers/es/d
 
 Mensaje de error de la pestaña de costos: *La ausencia de datos coincidentes* significa que la cuenta de Pinterest que conectaste a AppsFlyer no es la cuenta de Pinterest correcta. No se encontraron datos que coincidan con la aplicación. Debes iniciar sesión en Pinterest con credenciales diferentes
 
-<div data-zendesk-anchors="h_01H95QTA3ZZ9GJW9EN1VZ01TH2=nota set-up-pinterest=configurar-pinterest h_01H95QTA3Z5HXW39AHAF8FMFWH=configurar-pinterest h_01H95QTA3ZNQWBRA86E6TRQ46Y=integration-tab activate-partner=activar-partner h_01H95QTA3ZGEM34HY1A7NC8NX7=activar-partner general-settings=configuraci%C3%B3n-general h_01H95QTA3Z0NW9V51D8J7MHEX0=configuraci%C3%B3n-general inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01JTDP2T0BFP5WP03X5EMXVAWA=configuraci%C3%B3n-de-eventos-in-app %5Blegacy%5D-set-tag-id=id-de-etiqueta h_01JTMX6DD0G101KC0HQ0D34S48=id-de-etiqueta inapp-event-postbacks=habilitar-la-atribuci%C3%B3n-por-impresiones h_01JTDP2T0BTW986GN5HSWPR3JH=habilitar-la-atribuci%C3%B3n-por-impresiones h_01H95QTA3ZT7PVGAJW5AKPC186=attribution-link-tab attribution-link-for-retargeting-campaigns=enlace-de-atribuci%C3%B3n-para-la-campa%C3%B1a-de-retargeting h_01H95QTA3ZPQZ422AB2JBZAS07=enlace-de-atribuci%C3%B3n-para-la-campa%C3%B1a-de-retargeting deep-link-url=url-de-deep-link h_01H95QTA3ZT23CYTCE2V3728MD=url-de-deep-link h_01H95QTA3ZYHQED2T5B2FA5PV8=nota-1 h_01H95QTA3Z3XJDM5YRXFK7DA0E=cost-tab enabling-and-testing-pinterest-integration=habilitar-y-probar-la-integraci%C3%B3n-de-pinterest h_01H95QTA3ZZ56R8EZBJY1ESX5W=habilitar-y-probar-la-integraci%C3%B3n-de-pinterest cost-data-sync-status=estado-de-sincronizaci%C3%B3n-de-datos-de-costos h_01H95QTA3ZST8WS3TAR79H06FM=estado-de-sincronizaci%C3%B3n-de-datos-de-costos stop-pinterest-cost-sync=detener-la-sincronizaci%C3%B3n-de-costos-de-pinterest h_01H95QTA3ZFCJ82E3YDMP7S716=detener-la-sincronizaci%C3%B3n-de-costos-de-pinterest h_01H95QTA3ZM2REWR2A5DHK1DSA=ad-revenue-tab h_01H95QTA3ZM4WPHV3MB00WZXSB=permissions-tab troubleshooting=resoluci%C3%B3n-de-problemas h_01H95QTA3ZP20DSJQGY4QQX0Z7=resoluci%C3%B3n-de-problemas" />
+<div data-zendesk-anchors="h_01H95QTA3ZZ9GJW9EN1VZ01TH2=nota set-up-pinterest=configurar-pinterest h_01H95QTA3Z5HXW39AHAF8FMFWH=configurar-pinterest h_01H95QTA3ZNQWBRA86E6TRQ46Y=integration-tab activate-partner=activar-socio h_01H95QTA3ZGEM34HY1A7NC8NX7=activar-socio general-settings=configuraci%C3%B3n-general h_01H95QTA3Z0NW9V51D8J7MHEX0=configuraci%C3%B3n-general inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01JTDP2T0BFP5WP03X5EMXVAWA=configuraci%C3%B3n-de-eventos-in-app %5Blegacy%5D-set-tag-id=id-de-etiqueta h_01JTMX6DD0G101KC0HQ0D34S48=id-de-etiqueta inapp-event-postbacks=postbacks-de-eventos-in-app h_01JTDP2T0BTW986GN5HSWPR3JH=postbacks-de-eventos-in-app h_01H95QTA3ZT7PVGAJW5AKPC186=attribution-link-tab attribution-link-for-retargeting-campaigns=enlace-de-atribuci%C3%B3n-para-la-campa%C3%B1a-de-retargeting h_01H95QTA3ZPQZ422AB2JBZAS07=enlace-de-atribuci%C3%B3n-para-la-campa%C3%B1a-de-retargeting deep-link-url=url-de-deep-link h_01H95QTA3ZT23CYTCE2V3728MD=url-de-deep-link h_01H95QTA3ZYHQED2T5B2FA5PV8=nota-1 h_01H95QTA3Z3XJDM5YRXFK7DA0E=cost-tab enabling-and-testing-pinterest-integration=habilitar-y-probar-la-integraci%C3%B3n-de-pinterest h_01H95QTA3ZZ56R8EZBJY1ESX5W=habilitar-y-probar-la-integraci%C3%B3n-de-pinterest cost-data-sync-status=estado-de-sincronismo-de-datos-de-costos h_01H95QTA3ZST8WS3TAR79H06FM=estado-de-sincronismo-de-datos-de-costos stop-pinterest-cost-sync=detener-la-sincronizaci%C3%B3n-de-costos-de-pinterest h_01H95QTA3ZFCJ82E3YDMP7S716=detener-la-sincronizaci%C3%B3n-de-costos-de-pinterest h_01H95QTA3ZM2REWR2A5DHK1DSA=ad-revenue-tab h_01H95QTA3ZM4WPHV3MB00WZXSB=permissions-tab troubleshooting=resoluci%C3%B3n-de-problemas h_01H95QTA3ZP20DSJQGY4QQX0Z7=resoluci%C3%B3n-de-problemas" />

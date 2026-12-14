@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-10-27T07:37:21Z'
-  edited_at: '2026-08-12T11:57:08Z'
+  edited_at: '2026-12-10T14:01:50Z'
   id: 10164066030737
   locale: es
   section: Attribution concepts
@@ -41,7 +41,7 @@ La siguiente tabla muestra lo que AppsFlyer llamaría diferentes reinstalaciones
 
 | Fuente de la reinstalación | ¿Es válida la ventana de reatribución? | ¿El usuario interactuó con una campaña de retargeting antes de reinstalar? | ¿El usuario interactuó con una campaña de UA antes de reinstalar? | Cómo se llama |
 | --- | --- | --- | --- | --- |
-| De una campaña de retargeting | Sí | Sí | No | Reatribución |
+| De una campaña de retargeting | Sí | Sí | No | Re-atribución |
 | De una fuente orgánica o no orgánica | Sí | No | Sí o No | Reinstalación |
 | De una fuente orgánica o no orgánica | No | No | Sí o No | Nueva instalación |
 
@@ -73,7 +73,7 @@ Sucede lo siguiente:
 
 <div id="reattribution" />
 
-<Accordion title="Reatribución">
+<Accordion title="Re-atribución">
 
 Después de la primera instalación de la aplicación, el usuario la desinstala, luego se involucra con una campaña de retargeting y la reinstala durante la <Anchor target="_blank" href="/marketers/es/docs/set-up-re-attribution-window#ventana-de-reatribución">ventana de reatribución</Anchor>.
 
@@ -116,7 +116,7 @@ Reinstalación
   * Para la mayoría de los eventos in-app originados en un SDK, se utiliza la fecha de descarga de la aplicación para agregar datos; no la fecha de la reinstalación.
   * Para eventos de ingresos por publicidad (af\_ad\_revenue) enviados por el conector del SDK, se utiliza la fecha de la reinstalación para agregar datos.
 
-Reatribución
+Re-atribución
 
 * Todos los eventos in-app se atribuyen a la fuente de medios de retargeting.
 
@@ -128,7 +128,7 @@ Reatribución
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > El modo de primera instalación se aplica automáticamente a las aplicaciones añadidas a AppsFlyer el 31 de julio de 2024 o después. Para las aplicaciones añadidas antes de esta fecha, te recomendamos que contactes con AppsFlyer para migrar tus aplicaciones existentes al modo de primera instalación.
 
@@ -143,7 +143,7 @@ Proporciona a los anunciantes una mejor imagen de cómo están involucrados los 
 
 <div id="note-1" />
 
-> 📘 **Prerrequisitos**
+> 📘 **Nota:**
 >
 > Los datos de KPI orgánicos en el panel de control pueden mostrar un valor más bajo con la **atribución de eventos posteriores a la reinstalación** establecida en **Atribuido a la primera instalación**, ya que algunos de esos números ahora pueden atribuirse a una fuente de medios no orgánica.
 
@@ -161,7 +161,7 @@ Al día siguiente (día 1), el usuario reinstala la aplicación y realiza una co
 
 Dado que el usuario ya realizó una compra antes de reinstalar, no habrá un recuento adicional de usuarios únicos.
 
-| Fuente de medios | usuario(s) | Af\_purchase:<br /><br />Usuarios únicos<br /><br />Día 0 | Af\_purchase:<br /><br />Usuarios únicos<br /><br />Día 1 (acumulativo) | Ingresos<br /><br />Día 0 | Ingresos<br /><br />Día 1 (acumulativo) |
+| Fuente de medios | usuarios | Af\_purchase:<br /><br />Usuarios únicos<br /><br />Día 0 | Af\_purchase:<br /><br />Usuarios únicos<br /><br />Día 1 (acumulativo) | Ingresos<br /><br />Día 0 | Ingresos<br /><br />Día 1 (acumulativo) |
 | --- | --- | --- | --- | --- | --- |
 | Media\_source\_A | 1 | 1 | 1 | $10 | $15 |
 
@@ -219,7 +219,7 @@ Puedes verificar en tu reporte de raw data que tus eventos in-app posteriores a 
 
 ## Cómo aparecen los datos en los paneles de control de AppsFlyer
 
-<table><thead><tr><th colspan="2"> </th><th>Reinstalación no orgánica</th><th>Reinstalación orgánica </th><th>Reatribución</th></tr></thead><tbody><tr><td colspan="2">La reinstalación en sí</td><td>No visto</td><td>No visto</td><td>Fuente de medios de retargeting\*</td></tr><tr><td rowspan="2">Atribuciones de eventos in-app en el futuro</td><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos como in-apps orgánicos</strong> </td><td>Orgánicos sin atribuir</td><td>Orgánicos sin atribuir</td><td>Fuente de medios de retargeting</td></tr><tr><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos a la primera instalación</strong> </td><td>Primera fuente de medios</td><td>Primera fuente de medios</td><td>Campaña de retargeting</td></tr><tr><td colspan="5">\*Solo en el panel de control general.</td></tr></tbody></table>
+<table><thead><tr><th colspan="2"> </th><th>Reinstalación no orgánica</th><th>Reinstalación orgánica </th><th>Re-atribución</th></tr></thead><tbody><tr><td colspan="2">La reinstalación en sí</td><td>No visto</td><td>No visto</td><td>Fuente de medios de retargeting\*</td></tr><tr><td rowspan="2">Atribuciones de eventos in-app en el futuro</td><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos como in-apps orgánicos</strong> </td><td>Orgánicos sin atribuir</td><td>Orgánicos sin atribuir</td><td>Fuente de medios de retargeting</td></tr><tr><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos a la primera instalación</strong> </td><td>Primera fuente de medios</td><td>Primera fuente de medios</td><td>Campaña de retargeting</td></tr><tr><td colspan="5">\*Solo en el panel de control general.</td></tr></tbody></table>
 
 <div id="reinstalls-raw-data-reports" />
 
@@ -229,7 +229,7 @@ Puedes verificar en tu reporte de raw data que tus eventos in-app posteriores a 
 
 > 🚧 **Prerrequisitos**
 >
-> Requiere habilitarlo. Comunícate con tu CSM para discutirlo.
+> Requiere habilitarlo. Ponte en contacto con tu CSM para discutirlo.
 
 * <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQtlerXtCVImurv-JyuG7JMPvLN6p2w79pmbMNBx6WBnLwnYq5bUqXiUuoy2l_UTzEjIr8UkDdclRxf/pub?output=csv">Reporte de ejemplo de reinstalaciones como un archivo CSV</Anchor>
 
@@ -237,7 +237,7 @@ Puedes verificar en tu reporte de raw data que tus eventos in-app posteriores a 
 
 #### Cómo se atribuyen los eventos de instalación e in-app
 
-<table><thead><tr><th colspan="2"> </th><th>Reinstalación no orgánica</th><th>Reinstalación orgánica </th><th>Reatribución</th><th>Instalación no orgánica</th><th>Instalación orgánica</th></tr></thead><tbody><tr><td colspan="2">Atribuido a </td><td>Campaña de UA</td><td>Orgánico</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr><tr><td rowspan="2">Atribución de eventos en el futuro</td><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos como in-apps orgánicos</strong> </td><td>Orgánico</td><td>Orgánico</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr><tr><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos a la primera instalación</strong> </td><td>Primera instalación</td><td>Primera instalación</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr></tbody></table>
+<table><thead><tr><th colspan="2"> </th><th>Reinstalación no orgánica</th><th>Reinstalación orgánica </th><th>Re-atribución</th><th>Instalación no orgánica</th><th>Instalación orgánica</th></tr></thead><tbody><tr><td colspan="2">Atribuido a </td><td>Campaña de UA</td><td>Orgánico</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr><tr><td rowspan="2">Atribución de eventos en el futuro</td><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos como in-apps orgánicos</strong> </td><td>Orgánico</td><td>Orgánico</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr><tr><td>Eventos posteriores a la reinstalación establecidos en <strong>Atribuidos a la primera instalación</strong> </td><td>Primera instalación</td><td>Primera instalación</td><td>Campaña de retargeting</td><td>Campaña de UA</td><td>Orgánico</td></tr></tbody></table>
 
 <div id="availability-of-reinstall-reports" />
 
@@ -251,9 +251,9 @@ Puedes verificar en tu reporte de raw data que tus eventos in-app posteriores a 
 
 | Método de entrega de reportes | Reinstalación no orgánica | Reinstalación orgánica |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Exportar datos</Anchor> | ✓ | ✓ |
-| <Anchor target="_blank" href="/marketers/es/docs/pull-api-aggregate-data">API pull</Anchor> | ✓ | ✓ |
+| <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Los datos históricos solo están disponibles a partir del año 2021.</Anchor> | ✓ | ✓ |
+| <Anchor target="_blank" href="/marketers/es/docs/pull-api-aggregate-data">API Pull</Anchor> | ✓ | ✓ |
 | <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Casillero de datos</Anchor> | ✓ | ✓ |
 | API push | ✓ | ✓ |
 
-<div data-zendesk-anchors="what-is-a-reinstall=qu%C3%A9-es-una-reinstalaci%C3%B3n 01H7SZVZPGHBQ7VM8TMWRD3CE4=qu%C3%A9-es-una-reinstalaci%C3%B3n why-are-reinstalls-important=por-qu%C3%A9-son-importantes-las-reinstalaciones 01H7SZVZPG6T2AW9B3EMT29AQQ=por-qu%C3%A9-son-importantes-las-reinstalaciones reinstall-flow-and-outcome=flujo-de-reinstalaci%C3%B3n-y-resultado 01H7SZVZPGVQCNCQ7TCZMYM33T=flujo-de-reinstalaci%C3%B3n-y-resultado 01H7SZVZPGCDP3GRK1BWZ04MR6=reinstall 01H7SZVZPG8WNTK30YXNZ44VTS=reattribution inapp-events=eventos-in-app 01H7SZVZPGBYRWZGAZRT36EFGH=eventos-in-app h_01K47GSZ90CKBGPCZFGQBD1PMK=postreinstall-events-attribution-state 01H7SZVZPH4AE1PZK8V5JG6C6X=unattributed-organic-inapps 01H7SZVZPH7KPM7T42GHZ7N69S=attributed-to-the-first-install h_01KHJV7J6H5KKMZVZN8XPW4CEZ=nota 01H7SZVZPH5YGSMPGW7NPKXJAF=prerrequisitos with-attributed-to-the-first-install-enabled=ejemplos-de-atribuci%C3%B3n-en-el-modo-de-primera-instalaci%C3%B3n 01H7SZVZPHH3DS9J4VRD70VTX6=ejemplos-de-atribuci%C3%B3n-en-el-modo-de-primera-instalaci%C3%B3n h_01K47KBXE2NXXQFMS4RPJ0RA4T=confirm-inapps-are-attributed-to-the-original-install 01H7SZVZPH8MSBQ92XWFK0HWGQ=limitations how-does-the-data-appear-in-the-appsflyer-dashboards=c%C3%B3mo-aparecen-los-datos-en-los-paneles-de-control-de-appsflyer 01H7SZVZPHHQS4NHEDATD7ZP9V=c%C3%B3mo-aparecen-los-datos-en-los-paneles-de-control-de-appsflyer reinstalls-raw-data-reports=reportes-de-raw-data-de-reinstalaciones 01H7SZVZPHPWN8REBQ5CWVFNJT=reportes-de-raw-data-de-reinstalaciones 01H7SZVZPHCVDPDDYD6HHNFMMK=prerrequisitos-1 how-the-install-and-inapp-events-are-attributed=c%C3%B3mo-se-atribuyen-los-eventos-de-instalaci%C3%B3n-e-in-app 01H7SZVZPHQT8XS3ZBA4W682GB=c%C3%B3mo-se-atribuyen-los-eventos-de-instalaci%C3%B3n-e-in-app availability-of-reinstall-reports=disponibilidad-de-reportes-de-reinstalaci%C3%B3n 01H7SZVZPH6NY7FMG9YHDBB95R=disponibilidad-de-reportes-de-reinstalaci%C3%B3n" />
+<div data-zendesk-anchors="what-is-a-reinstall=qu%C3%A9-es-una-reinstalaci%C3%B3n 01H7SZVZPGHBQ7VM8TMWRD3CE4=qu%C3%A9-es-una-reinstalaci%C3%B3n why-are-reinstalls-important=por-qu%C3%A9-son-importantes-las-reinstalaciones 01H7SZVZPG6T2AW9B3EMT29AQQ=por-qu%C3%A9-son-importantes-las-reinstalaciones reinstall-flow-and-outcome=flujo-de-reinstalaci%C3%B3n-y-resultado 01H7SZVZPGVQCNCQ7TCZMYM33T=flujo-de-reinstalaci%C3%B3n-y-resultado 01H7SZVZPGCDP3GRK1BWZ04MR6=reinstall 01H7SZVZPG8WNTK30YXNZ44VTS=reattribution inapp-events=eventos-in-app 01H7SZVZPGBYRWZGAZRT36EFGH=eventos-in-app h_01K47GSZ90CKBGPCZFGQBD1PMK=postreinstall-events-attribution-state 01H7SZVZPH4AE1PZK8V5JG6C6X=unattributed-organic-inapps 01H7SZVZPH7KPM7T42GHZ7N69S=attributed-to-the-first-install h_01KHJV7J6H5KKMZVZN8XPW4CEZ=nota 01H7SZVZPH5YGSMPGW7NPKXJAF=nota-1 with-attributed-to-the-first-install-enabled=ejemplos-de-atribuci%C3%B3n-en-el-modo-de-primera-instalaci%C3%B3n 01H7SZVZPHH3DS9J4VRD70VTX6=ejemplos-de-atribuci%C3%B3n-en-el-modo-de-primera-instalaci%C3%B3n h_01K47KBXE2NXXQFMS4RPJ0RA4T=confirm-inapps-are-attributed-to-the-original-install 01H7SZVZPH8MSBQ92XWFK0HWGQ=limitations how-does-the-data-appear-in-the-appsflyer-dashboards=c%C3%B3mo-aparecen-los-datos-en-los-paneles-de-control-de-appsflyer 01H7SZVZPHHQS4NHEDATD7ZP9V=c%C3%B3mo-aparecen-los-datos-en-los-paneles-de-control-de-appsflyer reinstalls-raw-data-reports=reportes-de-raw-data-de-reinstalaciones 01H7SZVZPHPWN8REBQ5CWVFNJT=reportes-de-raw-data-de-reinstalaciones 01H7SZVZPHCVDPDDYD6HHNFMMK=prerrequisitos how-the-install-and-inapp-events-are-attributed=c%C3%B3mo-se-atribuyen-los-eventos-de-instalaci%C3%B3n-e-in-app 01H7SZVZPHQT8XS3ZBA4W682GB=c%C3%B3mo-se-atribuyen-los-eventos-de-instalaci%C3%B3n-e-in-app availability-of-reinstall-reports=disponibilidad-de-reportes-de-reinstalaci%C3%B3n 01H7SZVZPH6NY7FMG9YHDBB95R=disponibilidad-de-reportes-de-reinstalaci%C3%B3n" />

@@ -26,7 +26,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T10:54:37Z'
-  edited_at: '2026-08-17T11:49:40Z'
+  edited_at: '2026-12-10T14:01:30Z'
   id: 207447053
   locale: es
   section: Attribution concepts
@@ -44,7 +44,7 @@ x-zendesk:
 La **atribución** consiste en determinar qué ha motivado a un usuario a instalar una aplicación o a realizar acciones posteriores, como el reengagement o la reatribución. El resultado de la atribución puede ser:
 
 * **Una fuente de medios no orgánica**: El usuario interactuó (comúnmente mediante una impresión o un clic) con una fuente de medios.
-* **Orgánico**: El usuario no interactuó con una fuente de medios. ¡Nota importante! Para simplificar, a menudo hablamos de un usuario *atribuido orgánicamente*. Sabemos que esto no es totalmente exacto, ya que los usuarios que instalan orgánicamente no están atribuidos.
+* **Orgánico**: El usuario no interactuó con una fuente de medios. ¡Atención! Para simplificar, a menudo hablamos de un usuario *atribuido orgánicamente*. Sabemos que esto no es totalmente exacto, ya que los usuarios que instalan orgánicamente no están atribuidos.
 
 La atribución es fundamental para optimizar la adquisición de usuarios, las estrategias de reengagement y sus resultados.
 
@@ -71,7 +71,7 @@ En AppsFlyer, un evento atribuible ocurre cuando pasa cualquiera de lo siguiente
 
 AppsFlyer utiliza varios métodos de atribución, enumerados en la tabla a seguir:
 
-<table><tbody><tr><td>Emitido</td><td>Utiliza el ID del dispositivo</td><td>Técnica</td><td>Atribuido por</td><td>Android (Google Play y tiendas de terceros)</td><td>apps de iOS,</td><td>Universal Windows Platform (UWP)</td><td>Plataformas CTV, PC y consola (3)</td></tr><tr><td> <a href="#install-referrer-android-only">Referencia</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí (2)</td><td>No</td><td>Sí</td><td>No</td></tr><tr><td> <a href="#device-id-matching">Coincidencia de ID de dispositivo</a> (1)</td><td>Sí</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td> <a href="#probabilistic-modeling">Modelado probabilístico</a> (1)</td><td>No</td><td>Probabilístico</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>No</td><td>Sí</td></tr><tr><td> <a href="#preload-campaigns">Precarga</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td></tr><tr><td><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork (SKAN)</a></td><td>No</td><td>Determinista</td><td>Apple</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td> <a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a> (1)</td><td>No</td><td>Determinista</td><td>Apple</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td> <a href="#deep-link">Enlace profundo</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td colspan="8">(1) A veces se denomina el método de Atribución «clásico» en los dashboard y reportes de AppsFlyer.<br/>(2) Compatible con algunas tiendas de terceros.<br/>(3) Consulta la <a href="./ctv-pc-and-console-platform-attribution-concepts#plataformas-compatibles" target="_blank">lista completa de plataformas CTV, PC y consola</a>.</td></tr></tbody></table>
+<table><tbody><tr><td>Método</td><td>Utiliza el ID del dispositivo</td><td>Técnica</td><td>Atribuido por</td><td>Android (Google Play y tiendas de terceros)</td><td>apps de iOS,</td><td>Universal Windows Platform (UWP)</td><td>Plataformas CTV, PC y consola (3)</td></tr><tr><td> <a href="#install-referrer-android-only">Referencia</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí (2)</td><td>No</td><td>Sí</td><td>No</td></tr><tr><td> <a href="#device-id-matching">Coincidencia de ID de dispositivo</a> (1)</td><td>Sí</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>Sí</td><td>Sí</td></tr><tr><td> <a href="#probabilistic-modeling">Modelado probabilístico</a> (1)</td><td>No</td><td>Probabilístico</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>No</td><td>Sí</td></tr><tr><td> <a href="#preload-campaigns">Precarga</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>No</td><td>Sí</td><td>No</td></tr><tr><td><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork (SKAN)</a></td><td>No</td><td>Determinista</td><td>Apple</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td> <a href="./apple-ads-integration-setup" target="_blank">Apple Search Ads</a> (1)</td><td>No</td><td>Determinista</td><td>Apple</td><td>No</td><td>Sí</td><td>No</td><td>No</td></tr><tr><td> <a href="#deep-link">Enlace profundo</a> (1)</td><td>No</td><td>Determinista</td><td>AppsFlyer</td><td>Sí</td><td>Sí</td><td>Sí</td><td>No</td></tr><tr><td colspan="8">(1) A veces se denomina el método de Atribución «clásico» en los dashboard y reportes de AppsFlyer.<br/>(2) Compatible con algunas tiendas de terceros.<br/>(3) Consulta la <a href="./ctv-pc-and-console-platform-attribution-concepts#plataformas-compatibles" target="_blank">lista completa de plataformas CTV, PC y consola</a>.</td></tr></tbody></table>
 
 <div id="attribution-method-priorities-attribution-waterfall" />
 
@@ -176,7 +176,7 @@ Consulta las siguientes secciones para obtener un desglose completo de los méto
 
 <Accordion title="Medios propios">
 
-<table><thead><tr><th rowspan="2">Fuente de medios</th><th rowspan="2">Característica</th><th colspan="2">A diferencia de otros métodos de atribución, el objetivo del algoritmo de aprendizaje automático de AAP es maximizar la precisión del rendimiento agregado de la campaña, y no la precisión de la atribución del usuario final.</th></tr><tr><th>Android</th><th>apps de iOS,</th></tr></thead><tbody><tr><td>Medios propios: correo electrónico (incluidos ESPs), SMS, publicaciones en redes sociales, influencers/afiliados, medios impresos, etc.</td><td><a href="./onelink-guide" target="_blank"><span>OneLink</span></a></td><td><ul><li>Referencia de instalación</li><li>Modelado probabilístico</li></ul></td><td>Modelado probabilístico</td></tr><tr><td rowspan="2">Sitio web móvil/landing page propia con tráfico entrante, ya sea de pago u orgánico</td><td><a href="./smart-banners-mobile-web-to-app-for-marketers" target="_blank">Banners inteligentes</a></td><td><ul><li>Referencia de instalación</li><li>Modelado probabilístico</li></ul></td><td>Modelado probabilístico</td></tr><tr><td><a href="./onelink-smart-script-overview" target="_blank">Smart Script de OneLink</a></td><td><ul><li>Referencia de instalación</li><li>Modelado probabilístico</li></ul></td><td>Modelado probabilístico</td></tr><tr><td rowspan="2">Aplicaciones móviles propias</td><td><a href="./user-invite-attribution" target="_blank">Invitaciones/referencias de usuarios</a></td><td><ul><li>Referencia de instalación</li><li>Modelado probabilístico</li></ul></td><td>Modelado probabilístico</td></tr><tr><td><a href="./cross-promotion-attribution-for-marketers" target="_blank">Promoción cruzada</a></td><td><ul><li>Referencia de instalación</li><li>Coincidencia de ID de dispositivo</li></ul></td><td>Coincidencia de ID de dispositivo usando IDFV (iOS)</td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Fuente de medios</th><th rowspan="2">Función</th><th colspan="2">Método de atribución</th></tr><tr><th>Android</th><th>apps de iOS,</th></tr></thead><tbody><tr><td>Medios propios: correo electrónico (incluidos ESPs), SMS, publicaciones en redes sociales, influencers/afiliados, medios impresos, etc.</td><td><a href="./onelink-guide" target="_blank"><span>OneLink</span></a></td><td><ul><li>Referencia de instalación</li><li>El modelado probabilístico click-through siempre está activado.</li></ul></td><td>El modelado probabilístico click-through siempre está activado.</td></tr><tr><td rowspan="2">Sitio web móvil/landing page propia con tráfico entrante, ya sea de pago u orgánico</td><td><a href="./smart-banners-mobile-web-to-app-for-marketers" target="_blank">Banners inteligentes</a></td><td><ul><li>Referencia de instalación</li><li>El modelado probabilístico click-through siempre está activado.</li></ul></td><td>El modelado probabilístico click-through siempre está activado.</td></tr><tr><td><a href="./onelink-smart-script-overview" target="_blank">Smart Script de OneLink</a></td><td><ul><li>Referencia de instalación</li><li>El modelado probabilístico click-through siempre está activado.</li></ul></td><td>El modelado probabilístico click-through siempre está activado.</td></tr><tr><td rowspan="2">Aplicaciones móviles propias</td><td><a href="./user-invite-attribution" target="_blank">Invitaciones/referencias de usuarios</a></td><td><ul><li>Referencia de instalación</li><li>El modelado probabilístico click-through siempre está activado.</li></ul></td><td>El modelado probabilístico click-through siempre está activado.</td></tr><tr><td><a href="./cross-promotion-attribution-for-marketers" target="_blank">Promoción cruzada</a></td><td><ul><li>Referencia de instalación</li><li>Coincidencia de ID de dispositivo</li></ul></td><td>Coincidencia de ID de dispositivo usando IDFV (iOS)</td></tr></tbody></table>
 
 </Accordion>
 
@@ -184,7 +184,7 @@ Consulta las siguientes secciones para obtener un desglose completo de los méto
 
 <Accordion title="Medios de pago">
 
-<table><thead><tr><th rowspan="2">Fuente de medios</th><th colspan="3">Prioridades de métodos de atribución 23.png</th></tr><tr><th>Android</th><th>apps de iOS,</th><th><strong>Plataformas CTV, PC y consolas</strong></th></tr></thead><tbody><tr><td><a href="./self-reporting-networks-srns" target="_blank">SRN</a></td><td>Coincidencia de ID de dispositivo</td><td><ul><li>Coincidencia de ID de dispositivo</li><li>SKAdNetwork (iOS 14+)</li></ul></td><td>Coincidencia de ID de dispositivo</td></tr><tr><td><ul><li>Ad networks (no SRN) a través de <a href="./set-up-an-integrated-partner#attribution-link-tab" target="_blank">enlaces de atribución para partners</a> </li><li><span>Plataformas CTV, PC y consolas</span></li></ul></td><td><ul><li>Referencia de instalación</li><li>Coincidencia de ID de dispositivo</li><li>Modelado probabilístico</li></ul></td><td><ul><li>Coincidencia de ID de dispositivo</li><li>Modelado probabilístico </li><li>SKAdNetwork (iOS 14+)</li></ul></td><td> </td></tr><tr><td><a href="./appsflyer-factory-preinstall-using-manifest-android" target="_blank">Preinstalado en el dispositivo</a></td><td>Preinstalaciones</td><td>--</td><td> </td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Fuente de medios</th><th colspan="3">Método de atribución</th></tr><tr><th>Android</th><th>apps de iOS,</th><th><strong>Plataformas CTV, PC y consola</strong></th></tr></thead><tbody><tr><td><a href="./self-reporting-networks-srns" target="_blank">SRN</a></td><td>Coincidencia de ID de dispositivo</td><td><ul><li>Coincidencia de ID de dispositivo usando IDFV (iOS)</li><li>SKAdNetwork (iOS 14+)</li></ul></td><td>Coincidencia de ID de dispositivo</td></tr><tr><td><ul><li>Ad networks (no SRN) a través de <a href="./set-up-an-integrated-partner#attribution-link-tab" target="_blank">enlaces de atribución para partners</a> </li><li><span>Plataformas CTV, PC y consola</span></li></ul></td><td><ul><li>Referencia de instalación</li><li>Coincidencia de ID de dispositivo</li><li>El modelado probabilístico click-through siempre está activado.</li></ul></td><td><ul><li>Coincidencia de ID de dispositivo usando IDFV (iOS)</li><li>El modelado probabilístico click-through siempre está activado. </li><li>SKAdNetwork (iOS 14+)</li></ul></td><td> </td></tr><tr><td><a href="./appsflyer-factory-preinstall-using-manifest-android" target="_blank">Preinstalado en el dispositivo</a></td><td>Preinstalaciones</td><td>--</td><td> </td></tr></tbody></table>
 
 </Accordion>
 
@@ -205,7 +205,7 @@ Al hacer clic en el anuncio, se abre una ventana de lookback con una duración p
 * Una ventana de lookback de siete días se considera el estándar de la industria. Establece la duración de la ventana según tu acuerdo con la fuente de medios.
 * Alinea las ventanas de lookback del SRN con la duración determinada por el propio SRN.
 
-<table><thead><tr><th rowspan="2"> <strong>Tipo de atribución</strong> </th><th rowspan="2"> <strong>Método de atribución</strong> </th><th rowspan="2">Rango</th><th rowspan="2">Rango</th></tr></thead><tbody><tr><td rowspan="2"><p>Click-Through</p><p>(Todos los partners integrados)</p></td><td>Referente, coincidencia de ID</td><td>1–30 días</td><td>7 días</td></tr><tr><td>af_model</td><td>La Privacidad Avanzada Agregada (AAP) es un método clásico de atribución en el cual los resultados del rendimiento de las campañas se exponen de forma agregada, evitando así la posibilidad de registrar usuarios en aplicaciones y sitios web propiedad de distintas empresas, y la capacidad de identificar de manera única a un usuario o dispositivo.</td><td><ul><li>Agregado</li><li>Determinada por AppsFlyer</li></ul></td></tr></tbody></table>
+<table><thead><tr><th rowspan="2"> <strong>Tipo de atribución</strong> </th><th rowspan="2"> <strong>Método de atribución</strong> </th><th rowspan="2">Rango</th><th rowspan="2">Predeterminado</th></tr></thead><tbody><tr><td rowspan="2"><p>Click-Through</p><p>(Todos los partners integrados)</p></td><td>Referente, coincidencia de ID</td><td>1–30 días</td><td>7 días</td></tr><tr><td>El modelado probabilístico click-through siempre está activado.</td><td>La Privacidad Avanzada Agregada (AAP) es un método clásico de atribución en el cual los resultados del rendimiento de las campañas se exponen de forma agregada, evitando así la posibilidad de registrar usuarios en aplicaciones y sitios web propiedad de distintas empresas, y la capacidad de identificar de manera única a un usuario o dispositivo.</td><td><ul><li>Agregado</li><li>Determinada por AppsFlyer</li></ul></td></tr></tbody></table>
 
 <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">Obtén más información sobre las ventanas de lookback</Anchor>
 
@@ -226,11 +226,11 @@ Esto resulta especialmente útil para las ad networks de video, que tradicionalm
 
 En los casos donde se produce tanto un clic como una impresión, el **clic siempre prevalece**, ya que representa un engagement activo.
 
-<table><thead><tr><th><strong>Tipo de coincidencia en raw data</strong></th><th><strong>Método de atribución</strong></th><th><strong>Rango</strong></th><th> <strong>Predeterminado</strong><br/> </th></tr></thead><tbody><tr><td rowspan="2"><p>View-through (para <a href="./measure-view-through-engagements#view-vta-partner-list" target="_blank">partners integrados seleccionados</a>)</p></td><td>Coincidencia de ID de dispositivo</td><td>0-24 horas</td><td>1 día</td></tr><tr><td>Parámetros del modelado probabilístico para ad networks</td><td>0-24 horas</td><td><ul><li>af_os_version</li><li>/docs/about-link-structure-and-parameters#af_model</li></ul></td></tr></tbody></table>
+<table><thead><tr><th><strong>Tipo de atribución</strong></th><th><strong>Método de atribución</strong></th><th><strong>Rango</strong></th><th> <strong>Predeterminado</strong><br/> </th></tr></thead><tbody><tr><td rowspan="2"><p>View-through (para <a href="./measure-view-through-engagements#view-vta-partner-list" target="_blank">partners integrados seleccionados</a>)</p></td><td>Coincidencia de ID de dispositivo</td><td>0-24 horas</td><td>1 día</td></tr><tr><td>El modelado probabilístico click-through siempre está activado.</td><td>0-24 horas</td><td><ul><li>Agregado</li><li>Determinada por AppsFlyer</li></ul></td></tr></tbody></table>
 
 **Para activar la atribución view-through:**
 
-* Configura la ventana de lookback en la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#ventana-retrospectiva-de-atribución-por-visualización">ventana de configuración</Anchor>.
+* Configura la ventana de lookback en la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#ventana-de-lookback-de-atribución-view-through">ventana de configuración</Anchor>.
 
 <Anchor target="_blank" href="/marketers/es/docs/measure-view-through-engagements">Atribución de promoción cruzada.</Anchor>
 
@@ -250,10 +250,10 @@ Los clics comprometidos se producen cuando los usuarios hacen clic en un anuncio
 
 | Tipo de atribución | Método de atribución | Rango | Predeterminado |
 | --- | --- | --- | --- |
-| Inicialmente, al hacer clic o al ver un anuncio (si está habilitado) | El SDK de AppsFlyer recopila IDFV por defecto. | AAP (iOS 14.5+) | Sí |
-|  | Modelado probabilístico (antes de iOS 14.5) | La Privacidad Avanzada Agregada (AAP) es un método clásico de atribución en el cual los resultados del rendimiento de las campañas se exponen de forma agregada, evitando así la posibilidad de registrar usuarios en aplicaciones y sitios web propiedad de distintas empresas, y la capacidad de identificar de manera única a un usuario o dispositivo. | <ul><li>Adaptativo</li><li>/docs/about-link-structure-and-parameters#af\_ip</li></ul> |
+| Inicialmente, al hacer clic o al ver un anuncio (si está habilitado) | Coincidencia de ID de dispositivo | AAP (iOS 14.5+) | Sí |
+|  | El modelado probabilístico click-through siempre está activado. | La Privacidad Avanzada Agregada (AAP) es un método clásico de atribución en el cual los resultados del rendimiento de las campañas se exponen de forma agregada, evitando así la posibilidad de registrar usuarios en aplicaciones y sitios web propiedad de distintas empresas, y la capacidad de identificar de manera única a un usuario o dispositivo. | <ul><li>Agregado</li><li>Determinada por AppsFlyer</li></ul> |
 
-<Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">Para aplicaciones de CTV, PC y consola, la ventana de atribución se determina por el parámetro de enlace `af_lookback_window`, pero no puede exceder los 7 días.</Anchor>
+<Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">Obtén más información sobre las ventanas de lookback</Anchor>
 
 </Accordion>
 
@@ -268,16 +268,16 @@ Las visualizaciones comprometidas se producen cuando los usuarios ven un anuncio
 * La visualización comprometida es compatible con determinados Partners integrados.
 * Las visualizaciones comprometidas comparten la misma prioridad de atribución que los clics comprometidos y click-to-app.
 
-| Audiences. | Método de atribución | Rango | Rango |
+| Tipo de atribución | Método de atribución | Rango | Predeterminado |
 | --- | --- | --- | --- |
-| [Privacidad avanzada agregada (AAP)](#aggregated-advanced-privacy-aap) (1) | Coincidencia de ID | AAP (iOS 14.5+) | Consejo |
-|  | Modelado probabilístico | 0–24 horas | <ul><li>Adaptativo</li><li>Determinado por AppsFlyer</li></ul> |
+| [Privacidad avanzada agregada (AAP)](#aggregated-advanced-privacy-aap) (1) | Coincidencia de ID de dispositivo | AAP (iOS 14.5+) | Sí |
+|  | El modelado probabilístico click-through siempre está activado. | La Privacidad Avanzada Agregada (AAP) es un método clásico de atribución en el cual los resultados del rendimiento de las campañas se exponen de forma agregada, evitando así la posibilidad de registrar usuarios en aplicaciones y sitios web propiedad de distintas empresas, y la capacidad de identificar de manera única a un usuario o dispositivo. | <ul><li>Agregado</li><li>Determinada por AppsFlyer</li></ul> |
 
 **Las ad networks que implementan la atribución mediante modelado probabilístico deben enviar los siguientes parámetros a través del enlace de atribución o mediante los encabezados de solicitud HTTP:**
 
-* <Anchor target="_blank" href="https://developer.apple.com/documentation/uikit/uidevice/1620059-identifierforvendor">Según Apple,</Anchor> *el valor de esta propiedad es el mismo para las aplicaciones que provienen del mismo proveedor y se ejecutan en el mismo dispositivo.*
+* Configura la ventana de lookback en la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#ventana-de-lookback-de-atribución-view-through">ventana de configuración</Anchor>.
 
-<Anchor target="_blank" href="/marketers/es/docs/measure-view-through-engagements">Obtén más información sobre la atribución view-through</Anchor>
+<Anchor target="_blank" href="/marketers/es/docs/measure-view-through-engagements">Atribución de promoción cruzada.</Anchor>
 
 </Accordion>
 
@@ -287,7 +287,7 @@ Las visualizaciones comprometidas se producen cuando los usuarios ven un anuncio
 
 <div id="in-app-events" />
 
-<Accordion title="Y nuevamente cuando se inicia la aplicación">
+<Accordion title="Eventos in-app">
 
 AppsFlyer utiliza el ID del dispositivo o ID único de AppsFlyer para atribuciones (como una instalación, reinstalación o reatribución de la app) para **atribuir eventos in-app a la fuente de medios**. Los anunciantes pueden utilizar esta información para seguir los viajes de los usuarios en los raw data de su app. En el agregado diario, el ID del dispositivo/ID de AppsFlyer se utiliza para calcular el número de usuarios únicos, por ejemplo, la cantidad de usuarios únicos que realizan un evento in-app.
 

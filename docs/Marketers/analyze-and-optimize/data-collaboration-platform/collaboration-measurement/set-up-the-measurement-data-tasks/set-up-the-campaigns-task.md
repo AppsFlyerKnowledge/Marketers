@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T11:31:27Z'
-  edited_at: '2026-08-12T11:53:00Z'
+  edited_at: '2026-12-10T13:58:30Z'
   id: 38190881693969
   locale: es
   section: Set up the measurement data tasks
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de poder configurar la tarea de campañas, el propietario de la colaboración debe asignársela al colaborador que sea propietario de la plataforma donde se generan los eventos de conversión. Para obtener más información, consulta Asignar tareas de configuración
 
@@ -47,7 +47,7 @@ Para configurar la fuente de campaña en DCP:
 2. Haz clic en **Campañas**.
 3. En el cuadro de diálogo **Campañas**, haz clic en **+ Nueva fuente de campaña**.
 4. En el cuadro de diálogo **Nueva fuente de campaña**, introduce un nombre en el campo **Nombre de la fuente** de acuerdo con los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#requisitos-y-directrices">requisitos y directrices</Anchor>.
-5. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+5. **Nota**:
 
 </Accordion>
 
@@ -104,7 +104,7 @@ Define la ubicación de la fuente de la campaña en tu servicio en la nube.
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube">Amazon S3 y GCS</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#ubicación-de-la-fuente-como-archivos-locales">Sistema de archivos local</Anchor>
 3. Selecciona cómo deben gestionarse los datos nuevos. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Configurar el método de sincronización de la fuente</Anchor>.
-4. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+4. **Nota**:
 
 </Accordion>
 
@@ -137,7 +137,7 @@ Para asignar los campos de fuente personalizados de las campañas, sigue estos p
 
 1. Asigna los campos de **Campos de fuente** a sus campos correspondientes de **Campos de DCP**.
    * Para ver una lista de campos y descripciones, consulta El esquema de campañas.
-2. Haga clic en **Guardar**. Se muestra el mensaje **campaign\_mapping source created**.
+2. Haz clic en **Guardar**. Se muestra el mensaje **campaign\_mapping source created**.
 
 </Accordion>
 
@@ -153,4 +153,4 @@ Para alinear el nombre del colaborador:
 
 </Accordion>
 
-<div data-zendesk-anchors="prerequisites=prerrequisitos h_01K3BEVMGMPENVYY18EB0ANQCP=prerrequisitos set-up-the-campaigns-task=configurar-la-tarea-de-campa%C3%B1as h_01K3BEVMGM6EEP6DY54HDDVKTR=configurar-la-tarea-de-campa%C3%B1as h_01K3BEVMGMC9C09FJTRVMS2J32=1-prepare-campaign-data h_01K3BEVMGMT28RXKBN31EBAFYJ=2-open-campaigns-settings h_01K3BEVMGMGV8GVGKZFDCSC0DF=nota h_01K3BEVMGM2D9TA52F9F36Z31W=3-set-campaign-data-provision-method h_01K3BEVMGM67JV6VT6TBXTYACC=4-set-source-location h_01K3BEVMGNNFYFF939RHB8Z8E1=5-map-campaign-fields h_01K3BEVMGN4MAV9B0HP2TK5XCC=5-align-collaborator-name" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01K3BEVMGMPENVYY18EB0ANQCP=requisitos-previos set-up-the-campaigns-task=configurar-la-tarea-de-campa%C3%B1as h_01K3BEVMGM6EEP6DY54HDDVKTR=configurar-la-tarea-de-campa%C3%B1as h_01K3BEVMGMC9C09FJTRVMS2J32=1-prepare-campaign-data h_01K3BEVMGMT28RXKBN31EBAFYJ=2-open-campaigns-settings h_01K3BEVMGMGV8GVGKZFDCSC0DF=nota h_01K3BEVMGM2D9TA52F9F36Z31W=3-set-campaign-data-provision-method h_01K3BEVMGM67JV6VT6TBXTYACC=4-set-source-location h_01K3BEVMGNNFYFF939RHB8Z8E1=5-map-campaign-fields h_01K3BEVMGN4MAV9B0HP2TK5XCC=5-align-collaborator-name" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-04-12T14:19:36Z'
-  edited_at: '2026-08-12T11:54:05Z'
+  edited_at: '2026-12-10T13:59:34Z'
   id: 45669216166417
   locale: es
   section: Data Collaboration Platform
@@ -148,13 +148,13 @@ Google DV360 (Display & Video 360)
 **Nombre del partner de medios en DCP:**  
 DV360
 
-**Requisitos de configuración de la conexión y de permisos de la cuenta del partner de medios:**
+**Requisitos de configuración de la conexión y de permisos de cuenta del Partner de medios:**
 
 * Cuenta de DV360 activa
 * Acceso de usuario: acceso de nivel partner o de nivel anunciante con permisos suficientes
 * Ingesta de audiencias habilitada: la cuenta debe permitir cargas de audiencias de origen 1st-party
-* Autorización del partner: cuenta aprobada para trabajar con el partner (a través de un representante de Google)
-* Enlace del partner: conexión de backend creada por Google
+* Autorización del Partner: cuenta aprobada para trabajar con el Partner (a través de un representante de Google)
+* Enlace del Partner: conexión de backend creada por Google
 
 **Cómo funciona:**
 
@@ -178,7 +178,7 @@ Después de eso, DCP carga las audiencias automáticamente a través del enlace 
 * La conexión permanece activa a menos que se revoque o cambien los permisos (refleja el comportamiento de Google Ads)
 * Las pertenencias a audiencias siguen las políticas de Google Customer Match, incluida la ventana de caducidad de 540 días
 
-**Actualidad de las audiencias:**
+**Actualización de las audiencias:**
 
 * Validación operativa recomendada: cada 60–90 días
 * Actualización recomendada de audiencias: preferiblemente diaria; máximo 7 días entre actualizaciones para las campañas activas
@@ -186,7 +186,7 @@ Después de eso, DCP carga las audiencias automáticamente a través del enlace 
 **Requisitos o limitaciones adicionales:**
 
 * Las listas de Customer Match requieren un mínimo de 1.000 usuarios activos con coincidencia antes de poder usarse para publicar anuncios.
-* Consentimiento de la UE (DMA): Debes añadir que, para los usuarios del Espacio Económico Europeo (EEE), es estrictamente obligatorio enviar señales de consentimiento explícito concedido (ad\_user\_data y ad\_personalization) para usar Customer Match. Si se deniega el consentimiento o falta, el usuario no se procesará.
+* Consentimiento de la UE (DMA): Debes añadir que, para los usuarios del Espacio Económico Europeo (EEE), es estrictamente obligatorio enviar señales de consentimiento explícito concedido (ad\_user\_data y ad\_personalization) para usar Customer Match. Si se deniega el consentimiento o no está disponible, el usuario no se procesará.
 
 </Accordion>
 
@@ -200,7 +200,7 @@ Meta Ads Manager (Facebook / Instagram)
 **Nombre del partner de medios en DCP:**  
 Meta Ads
 
-**Requisitos de configuración de la conexión del partner de medios y de permisos de la cuenta:**
+**Requisitos de configuración de la conexión y de permisos de cuenta del Partner de medios:**
 
 * Cuenta personal válida de Meta (Facebook)
 * Business Manager creado y vinculado a tu cuenta personal
@@ -231,7 +231,7 @@ Después de completar la configuración:
 **Recursos oficiales:**  
 <Anchor target="_blank" href="https://www.facebook.com/business/help/1143109949216644/">Ayuda de Meta Business</Anchor>
 
-**Tipos de campaña admitidos:**
+**Tipos de campaña compatibles:**
 
 Las audiencias personalizadas creadas en el DCP se pueden activar en los siguientes tipos de campaña de Meta:
 
@@ -248,7 +248,7 @@ Las audiencias del DCP (Custom Audiences) se pueden usar para el targeting direc
 
 * Por lo general, las conexiones son de larga duración, pero pueden interrumpirse por restablecimientos de contraseña, cambios en la MFA o la seguridad, permisos revocados, cambios de propiedad en Business Manager o revisiones de políticas de Meta
 
-**Recencia de las audiencias:**
+**Actualización de las audiencias:**
 
 * Validación operativa recomendada: cada 60–90 días
 * Actualización de audiencias recomendada: diaria para campañas de conversión/ciclo de vida; cada 3–7 días es aceptable para campañas de reconocimiento
@@ -265,7 +265,7 @@ TikTok Ads Manager
 **Nombre del partner de medios en el DCP:**  
 TikTok
 
-**Requisitos de configuración de la conexión y permisos de la cuenta del partner de medios:**
+**Requisitos de configuración de la conexión y de permisos de cuenta del Partner de medios:**
 
 Cuenta del Administrador de anuncios de TikTok.  
 Cuenta de anunciante aprobada y activa.  
@@ -292,7 +292,7 @@ Después de completar la configuración:
 **Recursos oficiales:**  
 <Anchor target="_blank" href="https://ads.tiktok.com/help/article/invite-partners-into-tiktok-business-center?lang=en">Ayuda sobre el acceso de partners en TikTok Business Center</Anchor>
 
-**Tipos de campaña admitidos:**
+**Tipos de campaña compatibles:**
 
 Las audiencias personalizadas creadas en el DCP se pueden activar en los siguientes tipos de campaña de TikTok:
 
@@ -300,7 +300,7 @@ Las audiencias personalizadas creadas en el DCP se pueden activar en los siguien
 * **Tráfico** – Se usa para impulsar a los usuarios a un sitio web o una landing page
 * **Visualizaciones de vídeo** – Se usa para maximizar el engagement con el vídeo
 * **Generación de leads** – Se usa para recopilar leads directamente en TikTok
-* **Promoción de apps** – Se usa para la instalación de la app y el re-engagement
+* **Promoción de aplicaciones** – Se utiliza para la instalación de la app y el re-engagement
 * **Conversiones (conversiones en el sitio web)** – Se usa para impulsar acciones como compras o registros
 
 Las audiencias del DCP (audiencias personalizadas) se pueden usar para el targeting directo en todos los tipos de campaña de TikTok, con soporte para casos de uso de embudo completo, desde el reconocimiento hasta la conversión.
@@ -309,12 +309,12 @@ Las audiencias del DCP (audiencias personalizadas) se pueden usar para el target
 
 * La autorización OAuth o empresarial puede caducar o revocarse debido a cambios en los permisos o en la administración
 
-**Actualización de audiencias:**
+**Actualización de las audiencias:**
 
 * Validación recomendada del token y de los permisos: trimestral
 * Actualización recomendada de audiencias: preferiblemente a diario; máximo 7 días para audiencias activas
 
-**Requisitos adicionales / limitaciones:**
+**Requisitos o limitaciones adicionales:**
 
 * Tamaño mínimo de la audiencia: una audiencia personalizada requiere un mínimo estricto de 1.000 usuarios totales coincidentes para poder aplicarse a un grupo de anuncios
 
@@ -330,13 +330,13 @@ Administrador de anuncios de Pinterest
 **Nombre del partner de medios en DCP:**  
 Pinterest
 
-**Requisitos de configuración de la conexión del partner de medios y de permisos de la cuenta:**
+**Requisitos de configuración de la conexión y de permisos de cuenta del Partner de medios:**
 
 * Cuenta activa de Pinterest Business  
   Cuenta del Administrador de anuncios vinculada a la empresa
 * **Acceso de usuario:**
   * Acceso de administrador o analista (con permisos de audiencias) a la cuenta de anuncios
-* **Permisos de audiencias:**
+* **Permisos de audiencia:**
   * Capacidad para crear y gestionar listas de clientes (audiencias)
 * **Acceso del partner:**
   * Se debe conceder al partner (DCP) acceso a la cuenta de anuncios a través de Business Manager
@@ -345,7 +345,7 @@ Pinterest
 
 Se requiere un administrador o un usuario (con permisos suficientes) durante la configuración para conectar el DCP y conceder permisos.  
 
-Una vez completada la configuración:
+Después de completar la configuración:
 
 * El DCP puede cargar y actualizar audiencias automáticamente
 
@@ -384,16 +384,16 @@ The Trade Desk (TTD)
 **Nombre del Partner de medios en DCP:**  
 The Trade Desk
 
-**Requisitos de configuración de la conexión y de permisos de la cuenta del Partner de medios:**
+**Requisitos de configuración de la conexión y de permisos de cuenta del Partner de medios:**
 
 * Cuenta de The Trade Desk (TTD) activa
 * **Acceso de usuario:**
   * Acceso de nivel Admin o Trader a la cuenta
-* **Permisos de audiencias:**
+* **Permisos de audiencia:**
   * Capacidad para crear y gestionar audiencias first-party (segmentos de datos)
 * **Intercambio de datos habilitado:**
   * La cuenta debe permitir el Onboarding de datos o la ingestión de audiencias desde Partners externos (como los DCP)
-* **Autorización del Partner:**
+* **Autorización de Partners:**
   * El Partner (DCP) debe estar aprobado y vinculado como proveedor de datos en TTD
 * **Credenciales de API (obligatorias)** Necesarias para la carga y activación de audiencias mediante API:
   * Genéralas en la sección «First Party Data Credentials» de TTD (o pídeselas al administrador de tu cuenta de TTD):
@@ -432,7 +432,7 @@ Las audiencias de DCP en The Trade Desk se usan para el targeting directo en tod
 * Las credenciales de API suelen tener una larga duración hasta que se rotan o revocan manualmente
 * Rotación de credenciales recomendada: cada 6–12 meses, según la política de seguridad
 
-**Actualidad de las audiencias:**
+**Actualización de las audiencias:**
 
 * Actualización de audiencias recomendada: diaria o semanal, según el caso de uso de activación y la volatilidad del segmento
 
@@ -469,7 +469,7 @@ Sigue las instrucciones detalladas <Anchor target="_blank" href="/marketers/es/d
 5. Ingresa un nombre de conexión.
 6. Inicia sesión en la cuenta del partner de medios con tus credenciales y sigue sus instrucciones para habilitar el acceso a AppsFlyer.
 7. Haz clic en **Seleccionar ID de cuenta** y selecciona la cuenta relevante para esta conexión.
-8. Haga clic en **Guardar**. La nueva conexión se añade a la lista de partners.
+8. Haz clic en **Guardar**. La nueva conexión se añade a la lista de partners.
 
 </Accordion>
 

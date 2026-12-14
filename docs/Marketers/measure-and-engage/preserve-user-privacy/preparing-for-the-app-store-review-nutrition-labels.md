@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2014-04-12T13:28:26Z'
-  edited_at: '2026-08-12T12:23:45Z'
+  edited_at: '2026-12-10T14:25:36Z'
   id: 207032086
   locale: es
   section: Preserve user privacy
@@ -93,9 +93,9 @@ Por lo tanto, los desarrolladores de aplicaciones deben seleccionar **Sí** cuan
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://www.appsflyer.com/services-privacy-policy/">Política de privacidad del servicio AppsFlyer</Anchor>: Cómo AppsFlyer maneja y utiliza los datos.
 > * <Anchor target="_blank" href="https://developer.apple.com/app-store/app-privacy-details/">Datos de privacidad de la app en la App Store de Apple</Anchor>.
 
-<div data-zendesk-anchors="nutrition-labels-and-the-app-store-review=etiquetas-de-nutrici%C3%B3n-y-revisi%C3%B3n-de-la-app-store h_01HE7T7J409620K5KX5XKPEQVZ=etiquetas-de-nutrici%C3%B3n-y-revisi%C3%B3n-de-la-app-store data-types-collected=tipos-de-datos-recopilados h_01HE7T7J4004XVJTMF6S964DVB=tipos-de-datos-recopilados data-use-purposes=fines-del-uso-de-datos h_01HE7T7J4098NNW8D0BCD3EFBJ=fines-del-uso-de-datos data-linked-to-an-identity=datos-vinculados-a-una-identidad h_01HE7T7J41BJG9GTBWMVKG7031=datos-vinculados-a-una-identidad h_01HE7TES34MEF1XR4B6BDEMJW4=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="nutrition-labels-and-the-app-store-review=etiquetas-de-nutrici%C3%B3n-y-revisi%C3%B3n-de-la-app-store h_01HE7T7J409620K5KX5XKPEQVZ=etiquetas-de-nutrici%C3%B3n-y-revisi%C3%B3n-de-la-app-store data-types-collected=tipos-de-datos-recopilados h_01HE7T7J4004XVJTMF6S964DVB=tipos-de-datos-recopilados data-use-purposes=fines-del-uso-de-datos h_01HE7T7J4098NNW8D0BCD3EFBJ=fines-del-uso-de-datos data-linked-to-an-identity=datos-vinculados-a-una-identidad h_01HE7T7J41BJG9GTBWMVKG7031=datos-vinculados-a-una-identidad h_01HE7TES34MEF1XR4B6BDEMJW4=ver-tambi%C3%A9n" />

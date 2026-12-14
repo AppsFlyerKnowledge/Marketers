@@ -20,7 +20,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:33:01Z'
-  edited_at: '2026-08-12T11:59:18Z'
+  edited_at: '2026-12-10T14:03:59Z'
   id: 207447103
   locale: es
   section: 3rd-party platforms
@@ -35,7 +35,7 @@ La integración entre AppsFlyer y Mixpanel te permite importar la información d
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -43,21 +43,21 @@ La integración entre AppsFlyer y Mixpanel te permite importar la información d
 
 ## Configuración de Mixpanel
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de [ponerte en contacto con el partner](#) y abrir una cuenta con ellos. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
-1. **Para activarla:** En AppsFlyer, en el menú lateral, selecciona**Colaborar** > **Partner Marketplace**.  
-   **Para editarla**: En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas**.
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca al partner (`rokuads_int`) y selecciónalo.
-4. En la pestaña **Integración**, selecciona la aplicación para la integración y activa **Activar partner**.  
-    **Nota:** El conmutador debe permanecer ON (activado) mientras trabajes con el partner. **Nota:** El selector debe permanecer <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor> mientras trabajes con el partner.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del encabezado de la ventana de configuración del partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
 
@@ -88,7 +88,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
   <div id="note" />
 
-  > 📘 **Nota**
+  > 📘 **Nota:**
   >
   > Para que los postbacks de instalación se envíen a Mixpanel, al menos uno de los dos puntos de conexión, **Eventos** o **Personas**, debe estar activado.
 
@@ -112,7 +112,7 @@ En esta sección, debes asignar los eventos de AppsFlyer a Mixpanel mediante pos
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Mixpanel captura eventos in-app usando su propio SDK. El único evento que se puede enviar a Mixpanel y que no es capturado por ellos es af\_uninstall.
 
@@ -154,7 +154,7 @@ Los enlaces de atribución no están disponibles para este partner.
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no son compatibles con la integración con este partner.
 
@@ -162,7 +162,7 @@ Los datos de costos no son compatibles con la integración con este partner.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no se admiten en la integración con este partner.
 
@@ -240,7 +240,7 @@ A continuación se muestra un ejemplo de los pasos de integración:
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si no estás utilizando ningún proceso de registro dentro de tu aplicación, implementa los pasos 1-3 como se ha descrito anteriormente.
 

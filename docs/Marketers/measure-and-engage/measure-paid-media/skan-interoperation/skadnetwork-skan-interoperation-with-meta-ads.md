@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-01-17T10:08:28Z'
-  edited_at: '2026-09-17T00:28:55Z'
+  edited_at: '2026-12-10T14:22:54Z'
   id: 360017095198
   locale: es
   section: SKAN interoperation
@@ -55,12 +55,12 @@ Otras consideraciones:
 * En el contexto de la atribución de AppsFlyer (dashboard general):
   * Las instalaciones de usuarios con consentimiento generadas por Meta ads se atribuyen correctamente.
   * Los usuarios sin consentimiento se atribuyen como orgánicos.
-* <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#ios-145-srn-attribution">Implicaciones de iOS 14.5 en el reporte SRN</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#ios-145-srn-attribution">Implicaciones de iOS 14.5 en los reportes de SRN</Anchor>
 * Nuestra integración MMP con Meta ads siempre implementa *Advertiser Tracking Enabled*. (Esta información se proporciona de acuerdo con la lista de verificación de la aplicación de Meta ads para iOS 14 de febrero de 2021).
 
 <div id="considerations" />
 
-#### Consideraciones
+#### consideraciones
 
 * Una vez habilitada la interoperabilidad, cada vez que cambies configuraciones de medición no necesitarás repetir el procedimiento de integración MMP descrito en este artículo. Esto significa que no necesitas volver a copiar la URL de conexión MMP.
 * En AppsFlyer, si desactivas la medición SKAN, Meta ads ya no podrá obtener el mapeo de CV.
@@ -148,7 +148,7 @@ Para la atribución de eventos in-app:
         1
       </td>
       <td>
-        Requisitos previos de la app
+        Requisitos previos de la aplicación
       </td>
       <td>
         * Implementa el <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">SDK</Anchor> más reciente de AppsFlyer en tu app.
@@ -159,17 +159,17 @@ Para la atribución de eventos in-app:
         2
       </td>
       <td>
-        Revisión de configuración SKAN
+        Revisión de la configuración de SKAN
       </td>
       <td>
         Verifica que la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">solución SKAN</Anchor> de AppsFlyer esté configurada y activada. Esto permite que el SDK de AppsFlyer invoque las APIs de SKAN y configure el CV.
 
-        **Para ver la configuración SKAN**:
+        **Para ver los ajustes de SKAN**:
 
         1. En AppsFlyer, ve a **Settings** > **SKAN Conversion Studio**.
         2. Haz clic en el ícono de opciones ⋮ y verifica que **medición de SKAN** esté activado.  
            ![Measurement_mode_on_facebook_ads.png](https://files.readme.io/310ec3b7cb313dfbf00e073ab808231f48a995e7e6a5c482ccd6c997a3714483-40032652602257.png)
-        3. Selecciona tu modo de medición preferido.  
+        3. Selecciona el modo de medición que prefieras.  
            Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
         4. Toma nota de los nombres exactos de los eventos configurados. Los necesitarás en el siguiente paso. **Nota:** Los nombres distinguen entre mayúsculas y minúsculas.
       </td>
@@ -184,7 +184,7 @@ Para la atribución de eventos in-app:
       <td>
         Revisa y, si es necesario, realiza cambios en el mapeo de eventos in-app.
 
-        **Para ver y configurar mapeo de eventos in-app**:
+        **Para ver y configurar asignaciones de eventos in-app**:
 
         1. En AppsFlyer, ve a **Colaborar > Integraciones de Partners > Integraciones activas**.
         2. Selecciona **Meta ads**.
@@ -228,7 +228,7 @@ Para la atribución de eventos in-app:
         2. En configuración, haz clic en **Configurar eventos**.
 
            <Image alt="mceclip0.jpg" src="https://files.readme.io/208040fdd63fcd80ddc2cac6d0f49ff6b78f5f788f85a5022f5e3c747f268ef9-40032591379217.jpg" width="503px" />
-        3. En el Administrador de eventos, selecciona **Importar desde la aplicación de partner**. **Paso 1**:
+        3. En el Administrador de eventos, selecciona **Importar desde la aplicación de partner**. Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
            <Image alt="mceclip1.png" src="https://files.readme.io/61d55b6fe05055fbc9b8db5a412c6da7d80807abec4b6b31a7b357fb76fcdf34-40032652611729.png" width="503px" />
         4. Se mostrará un campo para pegar la **URL de conexión MMP**.   
@@ -272,16 +272,16 @@ Para la atribución de eventos in-app:
 
 <div id="turning-off-the-skan-integration" />
 
-<Accordion title="Desactivar la integración SKAN">
+<Accordion title="Desactivar la integración de SKAN">
 
 Al desactivar la integración de Meta ads, no es suficiente desactivar el botón **Activar partner**; también debes eliminar por separado las conexiones SKAN para detener el registro de datos SKAN.
 
-**Para desactivar la integración SKAN:**
+**Para desactivar la integración de SKAN:**
 
 1. En AppsFlyer, ve a **Colaborar > Integraciones de Partners > Integraciones activas.**
 2. Busca y selecciona Meta ads.
 3. Ve a la pestaña **SKAN**.
-4. Haz clic en el ícono de eliminar para la cuenta que deseas quitar.
+4. Haz clic en el icono de eliminación de la cuenta que deseas eliminar.
 
 </Accordion>
 
@@ -293,9 +293,9 @@ Al desactivar la integración de Meta ads, no es suficiente desactivar el botón
 | --- | --- |
 | Nombres de eventos in-app | Hasta el 15 de agosto de 2021, los nombres de eventos en el dashboard utilizaban los nombres de eventos de Meta ads. A partir de ahora, esto ya no será así. |
 | Métricas de usuarios convertidos en modo ingresos | [Obsoleto desde el 16 de agosto de 2021]<br /><br />~~En modo de ingresos, la métrica de usuarios convertidos (usuarios que pagan) no considera la cantidad de usuarios que reportan ingresos mediante campañas de Meta ads debido a la convención de nombres de ingresos mencionada en la sección anterior (nombres de eventos in-app) mencionada en la sección anterior (nombres de eventos in-app)~~ |
-| Disponibilidad más temprana de datos | En la primera sincronización de datos después de la integración, así como en sincronizaciones posteriores, AppsFlyer recibe datos de Meta ads retroactivamente hasta los últimos 7 días. |
-| Fecha de instalación | AppsFlyer y Meta ads difieren en la forma en que determinan la fecha de instalación. Tenga en cuenta:<ul><li>Los postbacks SKAN de iOS no contienen una marca de tiempo real de instalación.</li><li>Meta ads considera el momento de llegada del postback como el momento de instalación y toma en cuenta la zona horaria de la app en Meta ads al establecer la fecha.</li><li>AppsFlyer deriva el momento de instalación según la <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#activity-window">configuración de la ventana de actividad</Anchor>. Ni la zona horaria de la app ni la zona horaria de la cuenta publicitaria de Meta ads se consideran en el cálculo.</li></ul> |
-| Actualización de datos | <ul><li>Recopilamos datos SKAN de Meta ads a la 01:00 UTC</li><li>Los dashboards y datos agregados se actualizan 7 horas después.</li></ul> |
+| Disponibilidad de datos más temprana | En la primera sincronización de datos después de la integración, así como en sincronizaciones posteriores, AppsFlyer recibe datos de Meta ads retroactivamente hasta los últimos 7 días. |
+| Fecha de instalación | AppsFlyer y Meta ads difieren en la forma en que determinan la fecha de instalación. Ten en cuenta:<ul><li>Los postbacks SKAN de iOS no contienen una marca de tiempo real de instalación.</li><li>Meta ads considera el momento de llegada del postback como el momento de instalación y toma en cuenta la zona horaria de la app en Meta ads al establecer la fecha.</li><li>AppsFlyer deriva el momento de instalación según la <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#activity-window">configuración de la ventana de actividad</Anchor>. Ni la zona horaria de la app ni la zona horaria de la cuenta publicitaria de Meta ads se consideran en el cálculo.</li></ul> |
+| Actualización de los datos | <ul><li>Recopilamos datos SKAN de Meta ads a la 01:00 UTC</li><li>Los paneles de control y los datos agregados se actualizan 7 horas después.</li></ul> |
 
 </Accordion>
 
@@ -327,12 +327,12 @@ El permiso ads\_read proporciona a los clientes de Meta ads acceso vía API a da
 | <span id="not-seeing-skan-inapp-events-from-meta"></span>¿No ves eventos in-app SKAN provenientes de Meta? | Si ves instalaciones pero no eventos in-app provenientes de campañas SKAN de Meta, esta checklist te ayudará a identificar qué falta.<br /><br />Nota: Si no estás viendo instalaciones, primero revisa la checklist de instalaciones.<br /><br />**<span id="quick-fix-checklist"></span>Checklist rápida de solución**<br /><br />**Paso 1**<ol><li>Confirma el mapeo de eventos SKAN en AppsFlyer.</li><li>Ve a **Configuración** > **SKAN Conversion Studio**.</li><li>Asegúrate de que los eventos in-app que deseas medir estén correctamente mapeados.</li></ol>**Paso 2**<ol><li>Revisa el mapeo de eventos de integración de Meta Ads.</li><li>En AppsFlyer, ve a **Colaborar > Integraciones de Partners > Integraciones activas** y selecciona **Meta ads**.</li></ol><ul><li>Asegúrate de que los mismos nombres de eventos (sensibles a mayúsculas y minúsculas) del SKAN Conversion Studio estén mapeados bajo postbacks de eventos in-app hacia Meta.</li><li>Si estás midiendo ingresos, asegúrate de que af\_skad\_revenue esté incluido y mapeado a fb\_mobile\_purchase.</li></ul>**¿<span id="still-not-working"></span>Sigue sin funcionar?**<br /><br />**>Verificación de volumen mínimo de instalaciones**<ul><li>Necesitas una cantidad mínima de instalaciones por campaña por día provenientes de Meta para que se muestren datos post-instalación de SKAN.</li><li>Las instalaciones por debajo de este umbral aparecen con valores de conversión (CVs) nulos y no se pueden decodificar datos de eventos.</li></ul>Meta no revela este umbral, pero puedes revisar la tasa de Null Conversion value en el dashboard SKAN de tu campaña. Si es ~100%, necesitas aumentar el número de instalaciones. Ajusta los filtros de la audiencia objetivo o incrementa las instalaciones de campaña. |
 | <span id="facebook-cant-connect"></span>Meta ads no puede conectarse | **Síntoma**<br /><br />En Meta ads, si recibes el mensaje *no podemos conectarnos. Verifica que estés utilizando la URL correcta. Si el problema continúa, contacta a tu partner app para obtener ayuda.*<br /><br />**Acción correctiva**<br /><br />En AppsFlyer, verifica que hayas habilitado el mapeo de eventos in-app y mapeado tus eventos de AppsFlyer a los eventos de Meta ads. (Descrito en la sección anterior sobre mapeo de eventos in-app)<br /><br />[Guía actualizada el 20 de abril de 2021] |
 | <span id="event-priority"></span>Prioridad de eventos | P: ¿Cómo configuro la prioridad de eventos en Meta ads?<br /><br />R: No es necesario configurar prioridades en Meta ads. Esta funcionalidad de prioridad está relacionada con apps que utilizan el SDK de Facebook para configurar el CV. En tu caso, el SDK de AppsFlyer es quien configura el CV. Ignora la opción de prioridad en Meta ads. AppsFlyer mide 6 eventos de conversión sin prioridad.<br /><br />[Guía actualizada el 20 de abril de 2021] |
-| <span id="event-occurrences"></span>Ocurrencias de eventos | P: ¿Por qué veo más ocurrencias de eventos en AppsFlyer que en Meta ads?<br /><br />R: Meta ads solo contabiliza entre 0 y 1 ocurrencia de eventos. Por lo tanto, incluso si defines más ocurrencias dentro de un rango, las ocurrencias adicionales solo serán contabilizadas por AppsFlyer. |
+| <span id="event-occurrences"></span>Ocurrencias de los eventos | P: ¿Por qué veo más ocurrencias de eventos en AppsFlyer que en Meta ads?<br /><br />R: Meta ads solo contabiliza entre 0 y 1 ocurrencia de eventos. Por lo tanto, incluso si defines más ocurrencias dentro de un rango, las ocurrencias adicionales solo serán contabilizadas por AppsFlyer. |
 | <span id="import-from-partner-app-is-disabled"></span>La importación desde la aplicación del partner está deshabilitada | ![ImportFromPartnerApp.png](https://files.readme.io/c124696c4a8bca7c0d95d812f5390e9672adbfd6fc510a6fa573972f5441cd02-40032591386129.png)<br /><br />**Síntoma**<br /><br />En Meta ads, si **importar desde la app del partner** está deshabilitado, significa que la app nunca envió un evento a Meta ads utilizando un SDK de MMP.<br /><br />**Acción correctiva**<br /><br />Realiza una de las siguientes acciones:<ul><li>Comienza a enviar eventos a Meta ads utilizando el SDK de MMP lo antes posible.</li><li>Comienza a enviar eventos a Meta ads utilizando el SDK de Facebook o App Events API y utiliza uno de los otros flujos para configurar el esquema de conversiones.</li></ul>Una vez hecho esto, después de que los primeros eventos se registren en Meta ads, configura la integración con AppsFlyer.<br /><br />[Guía actualizada el 25 de abril de 2021] |
 | <span id="ranges-cant-overlap-and-must-be-in-consecutive-order"></span>Los rangos no pueden superponerse y deben estar en orden consecutivo | **Síntoma**<br /><br />Estás utilizando el modo de medición personalizado SKAN de AppsFlyer. Al importar el esquema de medición a Meta ads aparece el siguiente mensaje: *Los rangos no pueden superponerse y deben estar en orden consecutivo.*<br /><br />**Acción correctiva**<br /><br />Los valores de ingresos en el esquema de conversiones personalizado deben estar en orden ascendente consecutivo.<br /><br />[Guía actualizada el 26 de abril de 2021] |
 | <span id="sending-events-to-facebook"></span>Envío de eventos a Meta ads | **P**: ¿Tiene sentido enviar postbacks adicionales de eventos para eventos no seleccionados en la opción de medición CV hacia Meta ads?<br /><br />**A**: Para usuarios con consentimiento, envía el rango completo de eventos para maximizar la capacidad de optimización de Meta ads. |
 | <span id="map-multiple-events-to-the-same-facebook-event"></span>Mapear múltiples eventos al mismo evento de Meta ads | **P**: ¿Puedo mapear múltiples eventos in-app a un único evento de Meta ads?<br /><br />**A**: Si múltiples eventos se mapean a un único evento estándar de Meta ads, Meta ads no podrá diferenciar entre ellos. Por lo tanto, Meta ads optimizará hacia el único evento que reconoce. |
-| <span id="no-data-to-pull"></span>No hay datos para extraer | **P:** ¿Por qué el estado de conexión muestra “No hay datos para extraer: Comprueba tus permisos para compartir metadatos"?<br /><br />**A**: O bien aún no hay datos SKAN o necesitas iniciar sesión en Meta Ads utilizando un rol de usuario administrador en la cuenta.<br /><br />P: Recibí un mensaje de "No hay datos para extraer: Verifica tus permisos para compartir datos en Meta". Aunque veo detalles de Meta Ads, ¿todo está bien?<br /><br />**A**: Sí. Aunque este mensaje de error pueda aparecer, todo está bien y tus datos serán extraídos. |
+| <span id="no-data-to-pull"></span>No hay datos que extraer | **P:** ¿Por qué el estado de conexión muestra “No hay datos para extraer: Comprueba tus permisos para compartir metadatos"?<br /><br />**A**: O bien aún no hay datos SKAN o necesitas iniciar sesión en Meta Ads utilizando un rol de usuario administrador en la cuenta.<br /><br />P: Recibí un mensaje de "No hay datos para extraer: Verifica tus permisos para compartir datos en Meta". Aunque veo detalles de Meta Ads, ¿todo está bien?<br /><br />**A**: Sí. Aunque este mensaje de error pueda aparecer, todo está bien y tus datos serán extraídos. |
 | <span id="facebook-data-is-not-in-the-dashboard"></span>Los datos de Meta ads no aparecen en el dashboard | **Síntoma**<br /><br />En la pestaña de integración SKAN aparece el mensaje *Error al extraer datos*.<br /><br />![FacebookSKAdIntegration.png](https://files.readme.io/42538a59d27815b95b71ec136ebc45b8d918eebf6a2235c90fef59c467128fb2-40032591388177.png)<br /><br />**Acción correctiva**<br /><br />Verifica que la cuenta conectada sea una cuenta Facebook admin o una cuenta de anunciante de Meta ads con permiso ads\_read. |
 | <span id="there-is-an-error-in-facebook-when-you-try-to-run-ios-14-campaigns"></span>Hay un error en Meta ads cuando intentas ejecutar campañas iOS 14 | **Síntoma**<br /><br />Todo lo siguiente es verdadero:<ul><li>Recibes un mensaje de error en Meta ads cuando intentas ejecutar una campaña iOS 14</li><li>Recientemente agregaste una nueva app o una app dirigida a niños a la App Store.</li></ul>Esto ocurre porque Meta ads no sabe que estás utilizando un SDK que incluye soporte SKAN. Es decir, el SDK de AppsFlyer.<br /><br />**Acción correctiva**<ol><li>En AppsFlyer, ve a **Colaborar > Integraciones de Partners > Integraciones activas**.</li><li>Busca y selecciona **Meta Ads**.</li><li>Desde la pestaña **Integración**, desactiva **Activar partner.**</li><li>Haz clic en **Guardar integración.**</li><li>Espera 15 segundos.</li><li>Activa **Activar partner.**</li><li>Haz clic en **Guardar integración.**</li><li>Espera hasta 24 horas para que Meta ads reciba la señal.</li></ol> |
 | <span id="revenue-reported-by-facebook"></span>Ingresos reportados por Meta Ads | [Actualizado el 12 de julio de 2021]<br /><br />Meta ads deriva los ingresos a partir del CV utilizando tu configuración SKAN. Sin embargo, este no es un cálculo directo y Meta ads utiliza algoritmos para determinar los ingresos.<br /><br />Un síntoma de esto es que los ingresos tengan valores no redondeados incluso si mides ingresos en dólares enteros. |
@@ -346,8 +346,8 @@ El permiso ads\_read proporciona a los clientes de Meta ads acceso vía API a da
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Guía de la solución de AppsFlyer SKANetwork</Anchor>
 
-<div data-zendesk-anchors="skan-interoperability-appsflyer-facebook=interoperabilidad-skan-appsflyer---meta-ads h_01H8XRMVR4JK6ZCGPQJE4D3T26=interoperabilidad-skan-appsflyer---meta-ads scope-of-skan-interoperability-with-meta-ads=alcance-de-la-interoperabilidad-skan-con-meta-ads h_01H8XRMVR4Q7HAJV0B7QB5MDPH=alcance-de-la-interoperabilidad-skan-con-meta-ads considerations=consideraciones h_01H8XRMVR43KEGWARYMD45S0VY=consideraciones facebook-app-install-ads-guidance=gu%C3%ADa-de-meta-ads-para-anuncios-de-instalaci%C3%B3n-de-apps h_01H8XRMVR48NWM47043YWT63HK=gu%C3%ADa-de-meta-ads-para-anuncios-de-instalaci%C3%B3n-de-apps interoperation-procedures=procedimientos-de-interoperabilidad h_01H8XRMVR4NVDZ23572F6KJTA9=procedimientos-de-interoperabilidad h_01H8XRMVR4D07SWXS1TWK42DS3=allow-facebook-to-share-skadnetwork-data-with-appsflyer h_01H8XRMVR5HKXWYB3XN11V48Y0=share-cv-schema-with-facebook enabling-appsflyer-skadnetwork-interoperation-with-facebook=habilitar-la-interoperabilidad-skan-de-appsflyer-con-meta-ads h_01H8XRMVR56T3X9MJ6KVJF0Z8W=habilitar-la-interoperabilidad-skan-de-appsflyer-con-meta-ads h_01H8XRMVR5GY77K7GJ4TXGWEHS=nota inapp-event-mapping-guide=gu%C3%ADa-de-mapeo-de-eventos-in-app h_01H8XRMVR5T28Q0E8KP6BZ6CGH=gu%C3%ADa-de-mapeo-de-eventos-in-app additional-information=informaci%C3%B3n-adicional h_01H8XRMVR5WXZ88676PAW9BKC9=informaci%C3%B3n-adicional h_01H8XRMVR5AW2HZD6JFDYJRNFJ=turning-off-the-skan-integration h_01H8XRMVR5HZ2BBP4XXDEFYT34=measurement-and-timing-differences-between-appsflyer-and-facebook h_01H8XRMVR58DFA2SX20ZEKZRC3=verifying-the-ads_read-permission h_01H8XRMVR5Z9H83X0TAYS50CJ9=troubleshooting-discrepancies-and-faq h_01K7P24YAYSPB84PV0ZGBJ0QB0=quick-fix-checklist h_01K7P2811MRTVRC0D6YGVSXY4C=still-not-working h_01HE7SMBXBCEQM7KF2RG3V16KV=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="skan-interoperability-appsflyer-facebook=interoperabilidad-skan-appsflyer---meta-ads h_01H8XRMVR4JK6ZCGPQJE4D3T26=interoperabilidad-skan-appsflyer---meta-ads scope-of-skan-interoperability-with-meta-ads=alcance-de-la-interoperabilidad-skan-con-meta-ads h_01H8XRMVR4Q7HAJV0B7QB5MDPH=alcance-de-la-interoperabilidad-skan-con-meta-ads considerations=consideraciones h_01H8XRMVR43KEGWARYMD45S0VY=consideraciones facebook-app-install-ads-guidance=gu%C3%ADa-de-meta-ads-para-anuncios-de-instalaci%C3%B3n-de-apps h_01H8XRMVR48NWM47043YWT63HK=gu%C3%ADa-de-meta-ads-para-anuncios-de-instalaci%C3%B3n-de-apps interoperation-procedures=procedimientos-de-interoperabilidad h_01H8XRMVR4NVDZ23572F6KJTA9=procedimientos-de-interoperabilidad h_01H8XRMVR4D07SWXS1TWK42DS3=allow-facebook-to-share-skadnetwork-data-with-appsflyer h_01H8XRMVR5HKXWYB3XN11V48Y0=share-cv-schema-with-facebook enabling-appsflyer-skadnetwork-interoperation-with-facebook=habilitar-la-interoperabilidad-skan-de-appsflyer-con-meta-ads h_01H8XRMVR56T3X9MJ6KVJF0Z8W=habilitar-la-interoperabilidad-skan-de-appsflyer-con-meta-ads h_01H8XRMVR5GY77K7GJ4TXGWEHS=nota inapp-event-mapping-guide=gu%C3%ADa-de-mapeo-de-eventos-in-app h_01H8XRMVR5T28Q0E8KP6BZ6CGH=gu%C3%ADa-de-mapeo-de-eventos-in-app additional-information=informaci%C3%B3n-adicional h_01H8XRMVR5WXZ88676PAW9BKC9=informaci%C3%B3n-adicional h_01H8XRMVR5AW2HZD6JFDYJRNFJ=turning-off-the-skan-integration h_01H8XRMVR5HZ2BBP4XXDEFYT34=measurement-and-timing-differences-between-appsflyer-and-facebook h_01H8XRMVR58DFA2SX20ZEKZRC3=verifying-the-ads_read-permission h_01H8XRMVR5Z9H83X0TAYS50CJ9=troubleshooting-discrepancies-and-faq h_01K7P24YAYSPB84PV0ZGBJ0QB0=quick-fix-checklist h_01K7P2811MRTVRC0D6YGVSXY4C=still-not-working h_01HE7SMBXBCEQM7KF2RG3V16KV=ver-tambi%C3%A9n" />

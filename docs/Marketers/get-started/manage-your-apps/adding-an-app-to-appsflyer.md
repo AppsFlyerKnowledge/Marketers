@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-01-20T08:57:00Z'
-  edited_at: '2026-08-12T12:04:49Z'
+  edited_at: '2026-12-10T14:09:00Z'
   id: 207377436
   locale: es
   section: Manage your apps
@@ -72,7 +72,7 @@ Después de [acceder al asistente para añadir una aplicación](#acceder-al-asis
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Solo los administradores y los <Anchor target="_blank" href="/marketers/es/docs/user-management">usuarios de cuenta con los permisos necesarios</Anchor> pueden añadir aplicaciones.
 > * A medida que sigues los pasos para añadir una aplicación (a continuación), las opciones disponibles variarán en función de las elecciones previas que hayas realizado.
@@ -129,7 +129,7 @@ Utiliza esta opción para las siguientes plataformas:
         **URL de Google Play** (copiada de Google Play)
 
         * **Ejemplo:** https://play.google.com/store/apps/details?id=com.appsflyer.adNetworkTest&hl=es&gl=ES
-        * **¡Importante!**
+        * **Dos puntos (:)**
           * Si tu aplicación **no** está listada en la tienda Google Play de EE.UU., :
             * La URL debe incluir el código de país de cualquier tienda donde esté listado, como mostrado en el ejemplo arriba: **&gl=`{código_de_país}`.** Si no incluyes el código del país, lo harás recibir un error al intentar agregar la aplicación.
             * El código de idioma es opcional: **&hl=`{language_code}`**
@@ -187,7 +187,7 @@ Utiliza esta opción para las siguientes plataformas:
 
         <div id="important" />
 
-        > 🚧 **¡Importante!**
+        > 🚧 **Dos puntos (:)**
         >
         > Si tu aplicación está disponible en más de una fuente (es decir, cualquier combinación de Google Play, tiendas de third-party o ubicaciones fuera de la tienda), es vital considerar las opciones para la <Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution">configuración de la atribución de Android en múltiples tiendas</Anchor>.
       </td>
@@ -236,7 +236,7 @@ Utiliza esta opción para las siguientes plataformas:
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Una aplicación web es aquella en la que defines un sitio web para incluirlo en un paquete de marca para nuestra función de Atribución Basada en Personas (PBA).
 >
@@ -262,7 +262,7 @@ Incluir –
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Una vez que creas una aplicación web, no puedes editar sus propiedades (URL y nombre de la aplicación) sin eliminarla y volver a crearla, **lo que significa que también debes <Anchor target="_blank" href="/marketers/es/docs/pba-brand-bundles-and-settings#what-happens-if-i-delete-a-bundle">eliminar el paquete de marca</Anchor> del que forma parte.**
 
@@ -359,7 +359,7 @@ Cada clave de desarrollo de PBA solo se puede asignar a **UNA** aplicación web.
 **Zona horaria**: La zona horaria utilizada para los informes de la aplicación.
 
 * Formato de zona horaria IANA (p. ej., America/New\_York, Europe/London, Asia/Tokyo)
-* Seleccionado en el menú desplegable
+* Se selecciona en el desplegable
 * Campo requerido
 
 4. Haz clic en **Crear aplicación**.
@@ -373,7 +373,7 @@ Cada **Web Dev Key heredada solo se puede reutilizar para una** nueva aplicació
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para obtener toda la información sobre la configuración de atribución web, <Anchor target="_blank" href="/marketers/es/docs/configure-web-performance-measurement-settings">consulta aquí</Anchor>.
 
@@ -573,13 +573,13 @@ Seleccione la moneda en la que se mostrarán los datos de esta aplicación en el
 
 <div id="important-2" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Tenga cuidado al seleccionar la moneda que desea usar para la aplicación. No podrá cambiarla una vez que se hayan registrado los costos y los ingresos.
 
 <div id="select-timezone" />
 
-#### **Seleccionar zona horaria**
+#### **Seleccionar la zona horaria**
 
 Alinee la zona horaria seleccionada aquí con la zona horaria que configure con otros socios de atribución (como anuncios de Meta y Google Ads). Esto garantiza la mayor coincidencia posible entre los datos informados en el panel de AppsFlyer y los que recibe de estos socios.
 
@@ -627,7 +627,7 @@ Si tu desarrollador crea una **aplicación de depuración**, de **sandbox** o de
 
 <div id="note-8" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para las aplicaciones de iOS que aún no se han publicado en la App Store y todavía no tienen un ID de App Store válido, puedes continuar con la prueba del SDK añadiendo la aplicación con un **ID ficticio de la App Store de iOS**. Esto permite la integración y la prueba del SDK sin necesidad de contar con una ficha real en la tienda de aplicaciones.
 
@@ -708,4 +708,4 @@ Puedes añadir o eliminar aplicaciones de una línea de productos. Para obtener 
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8Y09SSKZS2RHM35JT16ESKM=visi%C3%B3n-general entering-the-wizard-for-adding-an-app=acceder-al-asistente-para-a%C3%B1adir-una-aplicaci%C3%B3n 01H8Y0K9EHWH05DB5K02ASJG11=acceder-al-asistente-para-a%C3%B1adir-una-aplicaci%C3%B3n 01H8F2TENNWXADKVZFHY9SE8JC=nota adding-an-app=agregar-una-aplicaci%C3%B3n 01H8ECFB7V0DCNE0ZKPZ2GCVMP=agregar-una-aplicaci%C3%B3n 01H81661SR41SQFZZ0AW6K2EDM=nota-1 enter-app-details=introduce-los-detalles-de-la-aplicaci%C3%B3n 01H815FE64VZZS9WGJSC8VY74D=introduce-los-detalles-de-la-aplicaci%C3%B3n 01H815FE64CXEHWTV40NVYQHGJ=android-androidtv-fire h_01KRB930DZ2NRYBZSERSG7WB3A=nota-2 01H815FE641Q6N5JY5846QE59Y=importante 01H815FE64X0SPA71TBQ9T4ZVB=ios-tvos-macos 01H815FE64ZZA2N1XQFBRXVF41=windows-xbox 01H815FE64XZKDJW1CX5R1JE1T=web-pba 01H815FE646GWA7KJ83KTGHH05=nota-3 01H815FE65R1Z06TJR0DNC8PFY=importante-1 h_01KGEPG8V7ZZ6V2EYYPES0QM77=web before-you-begin=antes-de-comenzar h_01KGPM33BA6AJSX32CTN808AXM=antes-de-comenzar to-add-a-web-app=nota-4 h_01KGPM3GTYJJ0ARD3R1XHVAQ8F=nota-4 h_01KGPM5TTNSECSWEAQY5VH7DTY=nota-5 01H815FE65X37H40AN99EZJ940=roku h_01KDJP1G4QZHAKH13M5D3CD793=amazon-vega-os 01H815FE654W6D4FCANR1DET8A=vizio-smartcast 01H815FE65J6T610QQXWJS0CJS=samsung-tizen 01H815FE65CRW81AD1006KHGV4=lg-webos 01H815FE65ESQZ56C8B4HG9P8M=playstation 01H815FE65483DV8MD4STH3QTR=vidaa 01H815FE655PZS1H9YW95X1R53=steam 01H815FE655XP075WYRVVFKD4F=meta-quest 01H815FE65XJEVHNT45SHGWJS4=nintendo-switch 01H815FE6598PD87PNBE7MFEQ8=xbox 01H815FE658WJCB1ZCPGAD4GGS=epic-games 01H815FE652P3HCWY2PEDJJARM=native-pc enter-additional-information-not-applicable-to-web-apps=introduzca-informaci%C3%B3n-adicional-no-aplicable-a-aplicaciones-web 01H815FE65AWE8VKV9FYJ7N8MV=introduzca-informaci%C3%B3n-adicional-no-aplicable-a-aplicaciones-web select-currency=seleccionar-moneda h_01HHCFD94K6PGQRED6Z6KXKRQF=seleccionar-moneda 01H815FE65X7BCFKH1EEFA91GQ=importante-2 select-timezone=seleccionar-zona-horaria h_01HHCFDE25S92GZ9TPGQW4PXHV=seleccionar-zona-horaria h_01HMNSSBP2EFXCVW290MKW1EFV=nota-6 define-app-audience=definir-el-p%C3%BAblico-objetivo-de-la-aplicaci%C3%B3n h_01HHCFDRNFDERZZV3TT8BVXMB4=definir-el-p%C3%BAblico-objetivo-de-la-aplicaci%C3%B3n h_01H9MYF17VNBETQ0HS745EJ85H=nota-7 manage-your-apps-in-bulk-via-api=gestiona-tus-aplicaciones-en-bloque-a-trav%C3%A9s-de-la-api h_01HR3Z81NXCAZKK26HWCN5VD9D=gestiona-tus-aplicaciones-en-bloque-a-trav%C3%A9s-de-la-api h_01HR3ZJW7YD4B8WV0NW9MX6EVP=nota-8 add-debug-or-testing-app=a%C3%B1adir-una-aplicaci%C3%B3n-de-depuraci%C3%B3n-o-de-prueba h_01K2F8JX66F614HF8D5MWQ26P7=a%C3%B1adir-una-aplicaci%C3%B3n-de-depuraci%C3%B3n-o-de-prueba ios-dummy-app-id-note=nota-9 h_01K2F8JX662XEY0A47DZG6DHWQ=nota-9 about-pending-apps=acerca-de-las-aplicaciones-en-estado-pendiente 01H815FE65MYPABC3DTVEMA8E9=acerca-de-las-aplicaciones-en-estado-pendiente troubleshooting=resoluci%C3%B3n-de-problemas 01H815FE655HS8EA4R00D0VCYD=resoluci%C3%B3n-de-problemas 01H815FE65V2GYP0Q612512DE0=app-wasnt-added 01H815FE65A0HPTVVCT42QQA6M=app-not-in-the-store 01H815FE65EN3PBSH5BKRGNNXD=cant-access-marketplace 01H815FE65FR4ATDA4CVX2FW9N=something-went-wrong h_01JNK9HB2ZWQ78XK9B33QWHV49=my-ios-app other-information=otra-informaci%C3%B3n h_01K7KSRWCB1Y89T21JFJR42VAJ=otra-informaci%C3%B3n h_01K7KSPDSSG8CRCQB5V545Y12Z=product-line" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8Y09SSKZS2RHM35JT16ESKM=visi%C3%B3n-general entering-the-wizard-for-adding-an-app=acceder-al-asistente-para-a%C3%B1adir-una-aplicaci%C3%B3n 01H8Y0K9EHWH05DB5K02ASJG11=acceder-al-asistente-para-a%C3%B1adir-una-aplicaci%C3%B3n 01H8F2TENNWXADKVZFHY9SE8JC=nota adding-an-app=agregar-una-aplicaci%C3%B3n 01H8ECFB7V0DCNE0ZKPZ2GCVMP=agregar-una-aplicaci%C3%B3n 01H81661SR41SQFZZ0AW6K2EDM=advertencia enter-app-details=introduce-los-detalles-de-la-aplicaci%C3%B3n 01H815FE64VZZS9WGJSC8VY74D=introduce-los-detalles-de-la-aplicaci%C3%B3n 01H815FE64CXEHWTV40NVYQHGJ=android-androidtv-fire h_01KRB930DZ2NRYBZSERSG7WB3A=nota-1 01H815FE641Q6N5JY5846QE59Y=dos-puntos- 01H815FE64X0SPA71TBQ9T4ZVB=ios-tvos-macos 01H815FE64ZZA2N1XQFBRXVF41=windows-xbox 01H815FE64XZKDJW1CX5R1JE1T=web-pba 01H815FE646GWA7KJ83KTGHH05=advertencia-1 01H815FE65R1Z06TJR0DNC8PFY=dos-puntos--1 h_01KGEPG8V7ZZ6V2EYYPES0QM77=web before-you-begin=antes-de-comenzar h_01KGPM33BA6AJSX32CTN808AXM=antes-de-comenzar to-add-a-web-app=nota-2 h_01KGPM3GTYJJ0ARD3R1XHVAQ8F=nota-2 h_01KGPM5TTNSECSWEAQY5VH7DTY=advertencia-2 01H815FE65X37H40AN99EZJ940=roku h_01KDJP1G4QZHAKH13M5D3CD793=amazon-vega-os 01H815FE654W6D4FCANR1DET8A=vizio-smartcast 01H815FE65J6T610QQXWJS0CJS=samsung-tizen 01H815FE65CRW81AD1006KHGV4=lg-webos 01H815FE65ESQZ56C8B4HG9P8M=playstation 01H815FE65483DV8MD4STH3QTR=vidaa 01H815FE655PZS1H9YW95X1R53=steam 01H815FE655XP075WYRVVFKD4F=meta-quest 01H815FE65XJEVHNT45SHGWJS4=nintendo-switch 01H815FE6598PD87PNBE7MFEQ8=xbox 01H815FE658WJCB1ZCPGAD4GGS=epic-games 01H815FE652P3HCWY2PEDJJARM=native-pc enter-additional-information-not-applicable-to-web-apps=introduzca-informaci%C3%B3n-adicional-no-aplicable-a-aplicaciones-web 01H815FE65AWE8VKV9FYJ7N8MV=introduzca-informaci%C3%B3n-adicional-no-aplicable-a-aplicaciones-web select-currency=seleccionar-moneda h_01HHCFD94K6PGQRED6Z6KXKRQF=seleccionar-moneda 01H815FE65X7BCFKH1EEFA91GQ=dos-puntos--2 select-timezone=seleccionar-la-zona-horaria h_01HHCFDE25S92GZ9TPGQW4PXHV=seleccionar-la-zona-horaria h_01HMNSSBP2EFXCVW290MKW1EFV=nota-3 define-app-audience=definir-el-p%C3%BAblico-objetivo-de-la-aplicaci%C3%B3n h_01HHCFDRNFDERZZV3TT8BVXMB4=definir-el-p%C3%BAblico-objetivo-de-la-aplicaci%C3%B3n h_01H9MYF17VNBETQ0HS745EJ85H=nota-4 manage-your-apps-in-bulk-via-api=gestiona-tus-aplicaciones-en-bloque-a-trav%C3%A9s-de-la-api h_01HR3Z81NXCAZKK26HWCN5VD9D=gestiona-tus-aplicaciones-en-bloque-a-trav%C3%A9s-de-la-api h_01HR3ZJW7YD4B8WV0NW9MX6EVP=nota-5 add-debug-or-testing-app=a%C3%B1adir-una-aplicaci%C3%B3n-de-depuraci%C3%B3n-o-de-prueba h_01K2F8JX66F614HF8D5MWQ26P7=a%C3%B1adir-una-aplicaci%C3%B3n-de-depuraci%C3%B3n-o-de-prueba ios-dummy-app-id-note=advertencia-3 h_01K2F8JX662XEY0A47DZG6DHWQ=advertencia-3 about-pending-apps=acerca-de-las-aplicaciones-en-estado-pendiente 01H815FE65MYPABC3DTVEMA8E9=acerca-de-las-aplicaciones-en-estado-pendiente troubleshooting=resoluci%C3%B3n-de-problemas 01H815FE655HS8EA4R00D0VCYD=resoluci%C3%B3n-de-problemas 01H815FE65V2GYP0Q612512DE0=app-wasnt-added 01H815FE65A0HPTVVCT42QQA6M=app-not-in-the-store 01H815FE65EN3PBSH5BKRGNNXD=cant-access-marketplace 01H815FE65FR4ATDA4CVX2FW9N=something-went-wrong h_01JNK9HB2ZWQ78XK9B33QWHV49=my-ios-app other-information=otra-informaci%C3%B3n h_01K7KSRWCB1Y89T21JFJR42VAJ=otra-informaci%C3%B3n h_01K7KSPDSSG8CRCQB5V545Y12Z=product-line" />

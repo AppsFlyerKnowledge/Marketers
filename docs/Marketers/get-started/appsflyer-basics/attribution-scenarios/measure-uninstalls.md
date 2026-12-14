@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-10-14T08:03:47Z'
-  edited_at: '2026-08-22T00:09:56Z'
+  edited_at: '2026-12-10T14:02:23Z'
   id: 4408933557137
   locale: es
   section: Attribution scenarios
@@ -31,7 +31,7 @@ Para comprender el valor de los usuarios de tu aplicación, es esencial analizar
 
 <div id="how-does-it-work" />
 
-### ¿Cómo funciona?
+### ¿Cómo Funciona?
 
 1. <span class="af-ol-a"></span>AppsFlyer envía una solicitud diaria de API a Firebase Cloud Messaging (FCM) y Apple Push Notification Services (APNS).
 2. Luego, FCM y APNS envían una notificación push silenciosa para verificar si la aplicación sigue instalada en un determinado dispositivo.
@@ -40,7 +40,7 @@ Para comprender el valor de los usuarios de tu aplicación, es esencial analizar
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Las métricas de desinstalación están disponibles en el dashboard unificado y en la vista de adquisición de usuarios.
 
@@ -60,7 +60,7 @@ Al comparar la calidad de los usuarios adquiridos de diferentes fuentes (medios 
 >
 > **Ejemplo**
 >
-> Eres un especialista en marketing de aplicaciones de juegos para PlayIt Gaming International. Acabas de lanzar una nueva aplicación y estás ejecutando campañas en dos fuentes de medios distintas (fuente de medios A y fuente de medios B).
+> Eres un responsable de marketing de aplicaciones de juegos para PlayIt Gaming International. Acabas de lanzar una nueva aplicación y estás ejecutando campañas en dos fuentes de medios distintas (fuente de medios A y fuente de medios B).
 >
 > Cuando revisas el panel de control, ves que aunque la fuente de medios A tiene la mayor cantidad de instalaciones (10.390), también tiene la tasa de desinstalación más alta (30%).
 >
@@ -89,7 +89,7 @@ Enviar postbacks de eventos de desinstalación a las redes publicitarias con las
 > * Usuarios que ya han demostrado tener un menor valor para tu aplicación.
 > * Usuarios que desinstalan tus aplicaciones con regularidad.
 >
-> Esto permite que la fuente de medios A optimice la segmentación de la audiencia, asegurándose de que el presupuesto de tu campaña no se desperdicie en usuarios que no necesitan ver ciertos anuncios.
+> Esto permite que la fuente de medios A optimice el targeting de la audiencia para asegurarse de que el presupuesto de tu campaña no se desperdicie en los usuarios que no necesitan ver ciertos anuncios de la campaña.
 
 </Accordion>
 
@@ -130,11 +130,11 @@ El flujo para el especialista en marketing y el desarrollador es el siguiente:
 
 | Tarea | Propietario |
 | --- | --- |
-| [Conectar Firebase Cloud Messaging (FCM) con AppsFlyer](/docs/measure-uninstalls#conectar-firebase-cloud-messaging-a-appsflyer-android) | marketer |
-| [Configurar la medición de desinstalaciones en AppsFlyer](/docs/measure-uninstalls#configura-la-medición-de-desinstalación-en-appsflyer) | marketer |
-| <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">Integra con el SDK</Anchor> | Desarrollador Android |
-| [Probar la medición de desinstalaciones](/docs/measure-uninstalls#prueba-de-medición-de-desinstalación) | marketer |
-| [Opcional] [Asigna el evento de desinstalación](/docs/measure-uninstalls#mapeo-del-evento-de-desinstalación) a los partners relevantes en el dashboard | marketer |
+| [Conectar Firebase Cloud Messaging (FCM) con AppsFlyer](/docs/measure-uninstalls#conectar-firebase-cloud-messaging-a-appsflyer-android) | Marketer |
+| [Configurar la medición de desinstalación en AppsFlyer](/docs/measure-uninstalls#configurar-la-medición-de-desinstalación-en-appsflyer) | Marketer |
+| <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">Integrarse con el SDK</Anchor> | Desarrollador Android |
+| [Probar la medición de desinstalación](/docs/measure-uninstalls#prueba-de-medición-de-desinstalación) | Marketer |
+| [Opcional] [Mapear el evento de desinstalación](/docs/measure-uninstalls#mapeo-del-evento-de-desinstalación) a los socios relevantes en el panel de control | Marketer |
 
 </Tab>
 
@@ -143,10 +143,10 @@ El flujo para el especialista en marketing y el desarrollador es el siguiente:
 | Tarea | Propietario |
 | --- | --- |
 | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement-ios#creating-a-p12-certificate">Generar certificado P12</Anchor> | Desarrollador de iOS |
-| [Configurar la medición de desinstalación en AppsFlyer](/docs/measure-uninstalls#configura-la-medición-de-desinstalación-en-appsflyer) | Comercializador |
+| [Configurar la medición de desinstalación en AppsFlyer](/docs/measure-uninstalls#configurar-la-medición-de-desinstalación-en-appsflyer) | Marketer |
 | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">Integrarse con el SDK</Anchor> | Desarrollador de iOS |
-| [Probar la medición de desinstalación](/docs/measure-uninstalls#prueba-de-medición-de-desinstalación) | Comercializador |
-| [Opcional] [Mapear el evento de desinstalación](/docs/measure-uninstalls#mapeo-del-evento-de-desinstalación) a los socios relevantes en el panel de control | Comercializador |
+| [Probar la medición de desinstalación](/docs/measure-uninstalls#prueba-de-medición-de-desinstalación) | Marketer |
+| [Opcional] [Mapear el evento de desinstalación](/docs/measure-uninstalls#mapeo-del-evento-de-desinstalación) a los socios relevantes en el panel de control | Marketer |
 
 </Tab>
 </Tabs>
@@ -205,7 +205,7 @@ La medición de desinstalación en Android está disponible al configurar la med
 
       > 📘 **Note**
       >
-      > **Nota:**
+      > **Advertencia**
       >
       > AppsFlyer utiliza notificaciones push silenciosas únicamente para medir desinstalaciones o identificar usuarios inactivos, no para ningún otro fin.
 
@@ -218,7 +218,7 @@ La medición de desinstalación en Android está disponible al configurar la med
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > La API HTTP heredada fue discontinuada por Firebase el 20 de junio de 2023 y se eliminará el 21 de junio de 2024. Si utilizas la API heredada, te recomendamos encarecidamente que [uses la API HTTP v1](/docs/measure-uninstalls#http-v1). <Anchor target="_blank" href="https://firebase.google.com/docs/cloud-messaging/http-server-ref">Más información</Anchor>
 
@@ -238,7 +238,7 @@ La medición de desinstalación con Firebase Messaging es compatible con Android
 
 <div id="configure-uninstall-measurement-in-appsflyer" />
 
-### Configura la medición de desinstalación en AppsFlyer.
+### Configurar la medición de desinstalación en AppsFlyer
 
 <Tabs>
 <Tab title="Android">
@@ -247,7 +247,7 @@ La medición de desinstalación con Firebase Messaging es compatible con Android
 
 Para configurar la medición de desinstalación en AppsFlyer:
 
-1. En AppsFlyer, en el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
+1. En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
 2. Si es necesario, activa **Medición de desinstalación**.
 3. Selecciona **HTTP V1 e introduce el ID del proyecto que preparaste anteriormente.**
 
@@ -257,7 +257,7 @@ Para configurar la medición de desinstalación en AppsFlyer:
 
    > 📘 **Note**
    >
-   > **Nota:**
+   > **Advertencia**
    >
    > Si, tras probar la conexión, aparece el mensaje de error **El ID del proyecto no es válido o faltan permisos de acceso**, revisa la configuración de la conexión en FCM. Para obtener más información, consulta [Conecta Firebase Cloud Messaging con AppsFlyer (Android)](#conectar-firebase-cloud-messaging-a-appsflyer-android) en este artículo.  
    > y asegúrate de que los permisos y el ID del proyecto estén establecidos correctamente
@@ -273,7 +273,7 @@ Para configurar la medición de desinstalación en AppsFlyer:
 **Para configurar la medición de desinstalación en AppsFlyer:**
 
 1. Obtén el archivo P12 de tu desarrollador.
-2. En AppsFlyer, en el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
+2. En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
 3. Desplázate hacia abajo hasta la sección Desinstalar.
 4. Activa **Medición de desinstalación**.
 
@@ -373,17 +373,17 @@ Si se proporciona y valida un certificado P12, la medición de desinstalación d
 
 #### **Para desactivar la medición de desinstalaciones**:
 
-1. En AppsFlyer, en el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
+1. En AppsFlyer, desde el menú lateral, selecciona **Configuración** > **Configuración de la aplicación**.
 2. Ve a **Atribución** > **Medición de desinstalación** y desactiva **Habilitar medición de desinstalación.**
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| En | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | CUID | El CUID no se envía en los postbacks de desinstalación. |
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HB8CXQ4824V2WEPYGK8YS4DC=visi%C3%B3n-general how-does-it-work=c%C3%B3mo-funciona h_01HB8CXQ48JEJECC1HR79DXCRK=c%C3%B3mo-funciona how-to-use-uninstall-data=c%C3%B3mo-utilizar-los-datos-de-desinstalaci%C3%B3n h_01HB8CXQ48E2SRN95MH4E2H7ZH=c%C3%B3mo-utilizar-los-datos-de-desinstalaci%C3%B3n h_01HB8CXQ48HX9RH50G45FZMZTK=compare-the-quality-of-sources h_01HB8CXQ488E22GPCEBE69VQ3M=share-uninstall-data-with-ad-networks-for-optimization h_01HB8CXQ48JTET73GH0QQBX5HF=exclude-uninstalls-from-retargeting-campaigns setting-up-uninstall-measurement=configuraci%C3%B3n-de-la-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ4810HTB45FAS5ZVRHF=configuraci%C3%B3n-de-la-medici%C3%B3n-de-desinstalaci%C3%B3n implementation-procedures=procedimientos-de-implementaci%C3%B3n h_01HB8CXQ489HRF72VRZ4G532GX=procedimientos-de-implementaci%C3%B3n connect-firebase-cloud-messaging-to-appsflyer-android=conectar-firebase-cloud-messaging-a-appsflyer-android h_01HB8CXQ48ZD5Y0RKTG1W51TKW=conectar-firebase-cloud-messaging-a-appsflyer-android h_01HB8CXQ4865MNVG0VERSNSE3F=http-v1 h_01HB8CXQ48H079WQ6Q6G0XSQC7=legacy-http configure-uninstall-measurement-in-appsflyer=configura-la-medici%C3%B3n-de-desinstalaci%C3%B3n-en-appsflyer h_01HB8CXQ48CVA9B8B78W0H357C=configura-la-medici%C3%B3n-de-desinstalaci%C3%B3n-en-appsflyer testing-uninstall-measurement=prueba-de-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ48SW2TT5Z85XD3XWT6=prueba-de-medici%C3%B3n-de-desinstalaci%C3%B3n mapping-the-uninstall-event=mapeo-del-evento-de-desinstalaci%C3%B3n h_01HB8CXQ499ABX9ZGDFB1VAE8W=mapeo-del-evento-de-desinstalaci%C3%B3n limitations=limitaciones h_01HB8CXQ49F2ARQTEV8Q032P9V=limitaciones turning-off-uninstall-measurement=desactivar-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ49Y5NCG7GK93HXHYMD=desactivar-medici%C3%B3n-de-desinstalaci%C3%B3n to-turn-off-uninstall-measurement=para-desactivar-la-medici%C3%B3n-de-desinstalaciones h_01HB8CXQ49WXZS4M6CK5XG1BCX=para-desactivar-la-medici%C3%B3n-de-desinstalaciones h_01HB8CXQ4916CJ9NDZWGWQHKSA=traits-and-limitations" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HB8CXQ4824V2WEPYGK8YS4DC=visi%C3%B3n-general how-does-it-work=c%C3%B3mo-funciona h_01HB8CXQ48JEJECC1HR79DXCRK=c%C3%B3mo-funciona how-to-use-uninstall-data=c%C3%B3mo-utilizar-los-datos-de-desinstalaci%C3%B3n h_01HB8CXQ48E2SRN95MH4E2H7ZH=c%C3%B3mo-utilizar-los-datos-de-desinstalaci%C3%B3n h_01HB8CXQ48HX9RH50G45FZMZTK=compare-the-quality-of-sources h_01HB8CXQ488E22GPCEBE69VQ3M=share-uninstall-data-with-ad-networks-for-optimization h_01HB8CXQ48JTET73GH0QQBX5HF=exclude-uninstalls-from-retargeting-campaigns setting-up-uninstall-measurement=configuraci%C3%B3n-de-la-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ4810HTB45FAS5ZVRHF=configuraci%C3%B3n-de-la-medici%C3%B3n-de-desinstalaci%C3%B3n implementation-procedures=procedimientos-de-implementaci%C3%B3n h_01HB8CXQ489HRF72VRZ4G532GX=procedimientos-de-implementaci%C3%B3n connect-firebase-cloud-messaging-to-appsflyer-android=conectar-firebase-cloud-messaging-a-appsflyer-android h_01HB8CXQ48ZD5Y0RKTG1W51TKW=conectar-firebase-cloud-messaging-a-appsflyer-android h_01HB8CXQ4865MNVG0VERSNSE3F=http-v1 h_01HB8CXQ48H079WQ6Q6G0XSQC7=legacy-http configure-uninstall-measurement-in-appsflyer=configurar-la-medici%C3%B3n-de-desinstalaci%C3%B3n-en-appsflyer h_01HB8CXQ48CVA9B8B78W0H357C=configurar-la-medici%C3%B3n-de-desinstalaci%C3%B3n-en-appsflyer testing-uninstall-measurement=prueba-de-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ48SW2TT5Z85XD3XWT6=prueba-de-medici%C3%B3n-de-desinstalaci%C3%B3n mapping-the-uninstall-event=mapeo-del-evento-de-desinstalaci%C3%B3n h_01HB8CXQ499ABX9ZGDFB1VAE8W=mapeo-del-evento-de-desinstalaci%C3%B3n limitations=limitaciones h_01HB8CXQ49F2ARQTEV8Q032P9V=limitaciones turning-off-uninstall-measurement=desactivar-medici%C3%B3n-de-desinstalaci%C3%B3n h_01HB8CXQ49Y5NCG7GK93HXHYMD=desactivar-medici%C3%B3n-de-desinstalaci%C3%B3n to-turn-off-uninstall-measurement=para-desactivar-la-medici%C3%B3n-de-desinstalaciones h_01HB8CXQ49WXZS4M6CK5XG1BCX=para-desactivar-la-medici%C3%B3n-de-desinstalaciones h_01HB8CXQ4916CJ9NDZWGWQHKSA=traits-and-limitations" />

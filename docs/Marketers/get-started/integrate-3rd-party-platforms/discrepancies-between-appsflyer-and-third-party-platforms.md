@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-10-16T08:59:17Z'
-  edited_at: '2026-08-22T00:12:29Z'
+  edited_at: '2026-12-10T14:04:54Z'
   id: 19384888063249
   locale: es
   section: Integrate 3rd-party platforms
@@ -29,7 +29,7 @@ Debido a las políticas de intercambio de datos de las fuentes de medios, no tod
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Los datos agregados y de analíticas están disponibles desde la plataforma de AppsFlyer sin limitación.
 
@@ -58,16 +58,16 @@ Los postbacks para eventos de raw data restringidos por fuentes de medios, como 
 Para eventos distintos de los eventos raw data restringidos, las siguientes ad networks requieren que los anunciantes oculten la fuente de medios al compartir postbacks con plataformas de terceros. AppsFlyer hace esto **sustituyendo la fuente de medios original por atribución orgánica**. Esto significa que los postbacks de dichos eventos enviados a plataformas de terceros no incluyen atribución a la fuente de medios, lo que lleva a una menor atribución en su plataforma en comparación con AppsFlyer:
 
 * Amazon
-* Anuncios Meta
+* Meta ads
 * Pinterest
 * Snapchat (<Anchor target="_blank" href="https://businesshelp.snapchat.com/en-US/article/attribution-terms">TOS</Anchor>)
 * Anuncios X
 * Bing
-* Yahoo (Oath: plataformas publicitarias / Yahoo Gemini)
+* Yahoo (Oath: Plataformas de Anuncios / Yahoo Gemini)
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Para Meta ads, el comportamiento de los postbacks depende de si el anunciante aceptó los términos de Advanced Mobile Measurement (AMM):
 >
@@ -101,13 +101,13 @@ Todos los demás eventos que no están restringidos o cuya fuente de medios no e
 >
 > **Ejemplo 1**
 >
-> Un anunciante utiliza Meta ads para publicar un anuncio. También trabaja con Mixpanel para comprender mejor cómo los usuarios interactúan y se comportan dentro de su app. El anunciante comprueba para ver el número de instalaciones atribuidas a los Meta Ads en el último mes:
+> Un anunciante utiliza Meta ads para publicar un anuncio. También trabaja con Mixpanel para comprender mejor cómo los usuarios interactúan y se comportan dentro de su app. El anunciante revisa la cantidad de instalaciones atribuidas a Meta ads durante el último mes:
 >
 >
 >
 > | En AppsFlyer | En Mixpanel |
 > | --- | --- |
-> | El anunciante ve 100 instalaciones atribuidas a Meta Ads.<br /><br />30 de las instalaciones fueron atribuidas mediante el parámetro `gp_referrer`. Estos eventos no están restringidos y aparecen en los reportes de raw data. | El anunciante ve solo 30 instalaciones atribuidas como orgánico.<br /><br />Mixpanel no recibe postbacks para los 70 eventos restringidos. Los postbacks de las 30 instalaciones atribuidas mediante el parámetro `gp_referrer` se envían como orgánicos. |
+> | El anunciante ve 100 instalaciones atribuidas a Meta ads.<br /><br />30 de las instalaciones fueron atribuidas mediante el parámetro `gp_referrer`. Estos eventos no están restringidos y aparecen en los reportes de raw data. | El anunciante ve solo 30 instalaciones atribuidas como orgánico.<br /><br />Mixpanel no recibe postbacks para los 70 eventos restringidos. Los postbacks de las 30 instalaciones atribuidas mediante el parámetro `gp_referrer` se envían como orgánicos. |
 
 </Tab>
 

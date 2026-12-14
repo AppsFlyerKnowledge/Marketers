@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2026-05-27T08:43:46Z'
-  edited_at: '2026-08-12T12:04:04Z'
+  edited_at: '2026-12-10T14:08:18Z'
   id: 47096696016529
   locale: es
   section: SSO authentication
@@ -33,7 +33,7 @@ Recomendamos añadir al menos un administrador de confianza como usuario con exc
 
 <div id="prerequisites" />
 
-## **Prerrequisitos**
+## **Requisitos previos**
 
 * SSO debe estar configurado para la cuenta.
 * Para gestionar SSO y los usuarios con excepciones, debes tener el permiso **Seguridad de login** establecido en **Gestionar**.
@@ -87,7 +87,7 @@ Para editar usuarios con excepciones:
 3. Abre la sección **Usuarios con excepciones**.
 4. Haz clic en **Editar usuarios con excepciones**.
 5. Añade usuarios, elimina usuarios o actualiza métodos de login alternativos.
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 7. En el cuadro de diálogo **¿Guardar cambios?** dialog, haz clic en **Guardar cambios**.
 
 Los usuarios con excepciones añadidos anteriormente aparecen con su método de login alternativo actual.
@@ -112,7 +112,7 @@ El usuario se elimina de la lista inmediatamente.
 
 <Accordion title="Métodos alternativos de login">
 
-| **Método de inicio de sesión** | **Nota** |
+| **Método de inicio de sesión** | **Descripción** |
 | --- | --- |
 | Nombre de usuario & contraseña | Permite que el usuario con excepciones inicie sesión con su nombre de usuario y contraseña de AppsFlyer. |
 | appsflyer firma-de-certificado.jpg | Permite que el usuario con excepciones inicie sesión con una aplicación de autenticación. SMS no es compatible. |
@@ -155,9 +155,9 @@ Los usuarios nuevos que se creen después de la migración deben iniciar sesión
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| **Caducado** | **Nota** |
+| **Caducado** | **Descripción** |
 | --- | --- |
 | Aplicación de SSO | El SSO sigue aplicándose en la cuenta. Los usuarios de excepción son excepciones controladas a nivel de usuario. |
 | Métodos alternativos de inicio de sesión compatibles | Los usuarios de excepción pueden usar **Nombre de usuario & contraseña** o la **aplicación Authenticator**. |
@@ -168,4 +168,4 @@ Los usuarios nuevos que se creen después de la migración deben iniciar sesión
 
 </Accordion>
 
-<div data-zendesk-anchors="about-exception-users=informaci%C3%B3n-sobre-los-usuarios-con-excepciones h_01KSM9MR6FEJH62VN5BPG7C8C8=informaci%C3%B3n-sobre-los-usuarios-con-excepciones prerequisites=prerrequisitos h_01KSM9MR6GG6K3JVYEDKKSARH5=prerrequisitos h_01KSM9RZPTBKSBH788FNP1PMDH=add-exception-users-during-sso-setup h_01KSM9RZPT9WGSMX5K10BA9WSY=add-login-methods-for-multiple-users h_01KSM9RZPTXDTM7Y0RV2PVRAX7=edit-exception-users-after-sso-activation h_01KSM9RZPT1G9MJ4BQYTSKPZ0F=delete-exception-users h_01KSM9RZPT3CZR4QGMWAH534H5=alternative-login-methods h_01KSM9RZPTJ988PFQA68DVE73G=handle-partial-activation-failures h_01KSM9RZPVS8AVWAD7EPGCG6F9=reset-passwords-for-sso-accounts h_01KSM9RZPV36BQWH360QSP98SY=migrate-from-legacy-unforce-sso h_01KSMA3KYT6F2FSB2QGDPV4CAM=traits-and-limitations" />
+<div data-zendesk-anchors="about-exception-users=informaci%C3%B3n-sobre-los-usuarios-con-excepciones h_01KSM9MR6FEJH62VN5BPG7C8C8=informaci%C3%B3n-sobre-los-usuarios-con-excepciones prerequisites=requisitos-previos h_01KSM9MR6GG6K3JVYEDKKSARH5=requisitos-previos h_01KSM9RZPTBKSBH788FNP1PMDH=add-exception-users-during-sso-setup h_01KSM9RZPT9WGSMX5K10BA9WSY=add-login-methods-for-multiple-users h_01KSM9RZPTXDTM7Y0RV2PVRAX7=edit-exception-users-after-sso-activation h_01KSM9RZPT1G9MJ4BQYTSKPZ0F=delete-exception-users h_01KSM9RZPT3CZR4QGMWAH534H5=alternative-login-methods h_01KSM9RZPTJ988PFQA68DVE73G=handle-partial-activation-failures h_01KSM9RZPVS8AVWAD7EPGCG6F9=reset-passwords-for-sso-accounts h_01KSM9RZPV36BQWH360QSP98SY=migrate-from-legacy-unforce-sso h_01KSMA3KYT6F2FSB2QGDPV4CAM=traits-and-limitations" />

@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-16T11:31:38Z'
-  edited_at: '2026-08-12T11:58:25Z'
+  edited_at: '2026-12-10T14:03:07Z'
   id: 207033976
   locale: es
   section: 3rd-party platforms
@@ -152,7 +152,7 @@ Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes da
 
 * ID de dispositivo (IDFA / ID de publicidad de Google)
 * Fuente de medios
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 
 </Accordion>
 

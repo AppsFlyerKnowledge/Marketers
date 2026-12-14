@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-09-12T08:13:46Z'
-  edited_at: '2026-08-12T12:18:32Z'
+  edited_at: '2026-12-10T14:20:38Z'
   id: 115004639203
   locale: es
   section: China market
@@ -200,7 +200,7 @@ Fuentes de medios integradas en China:
 | Netease Music | Música en la nube de NetEase | neteasemusic\_int | ![neteasemusic_logo.png](https://files.readme.io/1c0c44266cc436f12830533a3d2c0baf31fb75ea1d45f619c8483be1fdfa45d3-24508112434321.png) |
 | Yixia | Xiaokaxiu（Tecnología Yixia） | yixia\_int | ![yixia_logo.png](https://files.readme.io/6b8da43a2ca3f60203bfb11fec0f033dc826b0f0cdee79022f7d528d699819ce-24508112464401.png) |
 | Shenqi | Shenqi Huyu | shenqi\_int | ![shenqi_logo.png](https://files.readme.io/1e2993b062f451509894db887a13bce8c26dc31106404cfef72fe1c3ce1cab7f-24508128524817.jpg) |
-| Tangguo | Chuannuo（Anuncios Tangguo） | tangguo\_int | n/a |
+| Tangguo | Chuannuo（Anuncios Tangguo） | tangguo\_int | n/d |
 | Hotmobi | Hotmobi | hotmobi\_int | <Image alt="hotmobi_logo.png" src="https://files.readme.io/ed50450f617a051d6691c7871e523f4846e949107e4b45d31b72b2be7608365d-24508112495633.png" width="120px" /> |
 | Zplay | 掌游天下 | zplay\_int | <Image alt="zplay_logo.png" src="https://files.readme.io/bd9f0fbe94a246a22411ea58fc59a1557c126eff3291c595a4a76c30050a884b-24508128544017.png" width="120px" /> |
 | Yumi Mobi | 玉米移动 | yumimobi\_int | <Image alt="yumimobi.png" src="https://files.readme.io/f09c0ccdad641f2b9dd1e56d808471861f4ac6ca9df2662f3e397a0f7a8940b4-24508128550289.png" width="120px" /> |

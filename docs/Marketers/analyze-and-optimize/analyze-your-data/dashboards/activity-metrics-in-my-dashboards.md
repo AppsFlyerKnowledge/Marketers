@@ -14,7 +14,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2025-09-09T10:46:09Z'
-  edited_at: '2026-11-12T03:59:30Z'
+  edited_at: '2026-12-10T13:55:56Z'
   id: 38874924986001
   locale: es
   section: Dashboards
@@ -95,7 +95,7 @@ Puedes encontrar instrucciones detalladas <Anchor target="_blank" href="/markete
 | OPCIONAL | Ingresos medios por usuario.<br /><br />Fórmula: Ingresos / Usuarios únicos (usuarios = atribuciones) |
 | Ganancia bruta | Ingresos - Costos |
 | ROAS (Retorno de la Inversión Publicitaria) | Retorno sobre el gasto publicitario<br /><br />Fórmula: Ingresos / Costo * 100 |
-| ROI (Retorno de la Inversión) | Retorno de la inversión<br /><br />Fórmula: (Ingresos - Costo) / Costo * 100 |
+| ROI | Retorno de la inversión<br /><br />Fórmula: (Ingresos - Costo) / Costo * 100 |
 | Ejemplo | Ingresos netos generados por este evento específico (después de las comisiones de la tienda de aplicaciones y los impuestos). |
 | ARPU neto | Ingresos promedio de este evento por atribución.<br /><br />Fórmula: Ingresos netos / usuarios únicos (usuarios = atribuciones) |
 | Beneficio neto | Ingresos netos - Costo |
@@ -123,30 +123,31 @@ Consulta <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-rev
 Puede agrupar y filtrar métricas de actividad usando:
 
 * Desglose diario del tiempo
-  * Anuncio
-  * ID del anuncio
+  * Versión
+  * ID de anuncio
   * Conjunto de anuncios
-  * ID del conjunto de anuncios
-  * Aplicación
+  * ID de conjunto de anuncios
+  * App
   * Tipo de atribución
   * Tipo de interacción atribuida
   * Campaña
   * ID de campaña
-  * Canal
+  * Ejemplo
   * Geografía
   * Fecha
   * Palabras clave
   * Fuente de medios
   * Agencia
   * ID de sitio
-  * Destino de engagement
+  * Plataforma
+  * Grupo de plataforma
   * Subparámetro 1
   * Comentario
   * Tipo de interacción atribuida
   * Destino de engagement
   * Tienda de aplicaciones de la instalación
 * Desglose mensual del tiempo
-  * Aplicación
+  * App
   * Campaña
   * ID de campaña
   * Geografía
@@ -158,10 +159,10 @@ Puede agrupar y filtrar métricas de actividad usando:
 
 ## Especificaciones y limitaciones
 
-| **Especificaciones** | **Nota** |
+| **Especificaciones** | **Observación** |
 | --- | --- |
 | Granularidad temporal | En las aplicaciones web, CTV y de PC y consola, los datos de cohorte y actividad solo están disponibles con granularidad diaria. Los desgloses semanales y mensuales no son compatibles con estas plataformas. |
-| Ingresos de anuncios | Los datos en tiempo real no son compatibles. |
+| Ingresos publicitarios | Los datos en tiempo real no son compatibles. |
 | Métricas de ingresos netos: periodos | Compatible con las métricas de actividad y cohorte. No es compatible con LTV. |
 | Métricas de ingresos netos: ingresos por publicidad | Los eventos de ingresos por publicidad no se incluyen en las métricas de ingresos netos.<br /><br />**Consejo:** Para ver los ingresos netos que incluyen ingresos por anuncios, crea una métrica personalizada que añada los ingresos por anuncios a los ingresos netos, por ejemplo: Ingresos netos + Ingresos (evento: af\_ad\_revenue). Consulta <Anchor target="_blank" href="/marketers/es/docs/beta-set-up-custom-metrics-in-my-dashboards">Configurar métricas personalizadas en My Dashboards</Anchor>. |
 | Métricas de ingresos netos - fuente de atribución | No es compatible con SKAN ni con SSOT. |
@@ -173,7 +174,6 @@ Puede agrupar y filtrar métricas de actividad usando:
 | Eventos de desinstalación | No incluido en los datos de actividad |
 | Datos históricos | Hasta 3 años (diariamente) |
 | Agrupación geográfica | Basado en la geolocalización en el momento de la instalación; limitado a las 62 principales geolocalizaciones |
-| Métricas de sesión | <ul><li>Los datos de actividad están unificados para UA y retargeting a partir del 1 de febrero de 2025</li></ul> |
 | Usuarios únicos de eventos en la aplicación y Usuarios activos | **Usuarios únicos de eventos en la aplicación** y **Usuarios activos** en Mis Tableros se basan en un algoritmo de estimación estadística que reduce el conteo duplicado y proporciona una vista consistente de la actividad del usuario. |
 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=advertencia about-activity-metrics=acerca-de-las-m%C3%A9tricas-de-actividad h_01K4Q11V7F3KCHT69SC90J54Q6=acerca-de-las-m%C3%A9tricas-de-actividad dashboard-information=informaci%C3%B3n-del-dashboard h_01K4Q11V7MV95K09VC3D0190V3=informaci%C3%B3n-del-dashboard available-activity-metrics=m%C3%A9tricas-de-actividad-disponibles h_01K4Q11V7QY8DB1FNRG3AJBDWR=m%C3%A9tricas-de-actividad-disponibles available-inapp-metrics=m%C3%A9tricas-disponibles-en-la-aplicaci%C3%B3n h_01K4Q11V7Z4Y4TWT5E2J0354JA=m%C3%A9tricas-disponibles-en-la-aplicaci%C3%B3n supported-filter-and-group-by-dimensions=dimensiones-de-filtro-y-agrupaci%C3%B3n-soportadas h_01K4Q11V86S336QH6ZG5XS5AWG=dimensiones-de-filtro-y-agrupaci%C3%B3n-soportadas specifications-and-limitations=especificaciones-y-limitaciones h_01K4Q11V8DCBT4CY5MJZ44X7SX=especificaciones-y-limitaciones" />

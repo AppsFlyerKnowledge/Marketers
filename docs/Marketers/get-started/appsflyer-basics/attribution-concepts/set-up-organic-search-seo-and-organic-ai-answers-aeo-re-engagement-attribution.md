@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-05-07T13:34:36Z'
-  edited_at: '2026-09-16T00:09:20Z'
+  edited_at: '2026-12-10T14:02:01Z'
   id: 15123194526353
   locale: es
   section: Attribution concepts
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción
+## Visión general
 
 La atribución de re-engagement de búsqueda orgánica (SEO) y respuestas orgánicas de IA (AEO) es una solución de atribución que permite a los clientes de AppsFlyer atribuir los re-engagements (es decir, las aperturas de aplicaciones móviles por parte de usuarios que ya tienen tu app instalada) a varios motores de búsqueda orgánica y motores de respuestas de IA.
 
@@ -127,7 +127,7 @@ La atribución de búsqueda orgánica también es compatible con los siguientes 
 
 </Accordion>
 
-<Accordion title="PREGUNTAS FRECUENTES">
+<Accordion title="Preguntas frecuentes">
 
 <Accordion title="¿La atribución de SEO orgánica incurre en alguna tarifa adicional?">
 
@@ -175,14 +175,14 @@ Para saber cómo configurar Smart Script para recopilar el referente web, consul
 
 </Accordion>
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Rasgo | Description |
+| Caducado | Descripción |
 | --- | --- |
 | Navegadores | La atribución de búsqueda orgánica no es compatible con:<ul><li>Firefox en Android</li><li>Cualquier navegador excepto Safari en iOS.</li></ul> |
 | Aplicaciones SwiftUI (iOS) | La atribución de búsqueda orgánica no es compatible con las aplicaciones de iOS creadas con SwiftUI. |
-| Ventana de reenganche | La búsqueda orgánica tiene una ventana fija de re-engagement de 30 días. El tamaño de la ventana no se puede modificar. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide#ventanas-de-inclusión">la guía de atribución de retargeting</Anchor>. |
+| Especifica el formato de la dirección IP proporcionada en el campo ip\_address\_value (por ejemplo, IPv4, IPv6). | La búsqueda orgánica tiene una ventana fija de re-engagement de 30 días. El tamaño de la ventana no se puede modificar. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide#ventanas-de-inclusión">la guía de atribución de retargeting</Anchor>. |
 
 </Accordion>
 
-<div data-zendesk-anchors="organic-search-attribution=descripci%C3%B3n h_01H9G0W21SRDC6ZSR1E8AQFZFC=descripci%C3%B3n flow=flujo h_01H9G0W21S4RB56PNV9DAYZPB2=flujo setup=configuraci%C3%B3n h_01H9G0W21S6Z0A5QXC52KSYVQS=configuraci%C3%B3n data-availability=disponibilidad-de-datos h_01H9G0W21S7KVJ2Z5DRPCHZF4Z=disponibilidad-de-datos additional-information=informaci%C3%B3n-adicional h_01H9G0W21SERW2HC44KD77FNCG=informaci%C3%B3n-adicional" />
+<div data-zendesk-anchors="organic-search-attribution=visi%C3%B3n-general h_01H9G0W21SRDC6ZSR1E8AQFZFC=visi%C3%B3n-general flow=flujo h_01H9G0W21S4RB56PNV9DAYZPB2=flujo setup=configuraci%C3%B3n h_01H9G0W21S6Z0A5QXC52KSYVQS=configuraci%C3%B3n data-availability=disponibilidad-de-datos h_01H9G0W21S7KVJ2Z5DRPCHZF4Z=disponibilidad-de-datos additional-information=informaci%C3%B3n-adicional h_01H9G0W21SERW2HC44KD77FNCG=informaci%C3%B3n-adicional" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2026-01-26T12:08:32Z'
-  edited_at: '2026-11-26T01:12:11Z'
+  edited_at: '2026-12-10T13:59:26Z'
   id: 43205325114897
   locale: es
   section: Data Collaboration Platform
@@ -126,7 +126,7 @@ Esta estructura debe representarse como **matrices nativas**.
 * Evita cambios continuos en el esquema
 * Maximiza el potencial de coincidencia (para conjuntos de datos de colaboradores y para la coincidencia de partners de medios de activación) al permitir varios identificadores por usuario
 
-**La mejor opción**
+**Más adecuado para**
 
 * Parquet (S3/GCS)
 * BigQuery
@@ -272,7 +272,7 @@ Esta sección proporciona información adicional y detallada sobre temas relevan
 
 Los datos transaccionales/de evento pueden tener varias filas por usuario:
 
-| ID de la transacción | ID de usuario | Fecha de la transacción | Cantidad | Categoría |
+| ID de transacción | ID de usuario | Fecha de la transacción | Cantidad | Categoría |
 | --- | --- | --- | --- | --- |
 | t\_001 | 123 | 01-12-2025 | 120.00 | Alimentación |
 | t\_002 | 123 | 12-15-2025 | 45.00 | Farmacia |
@@ -306,7 +306,7 @@ A veces, un solo usuario puede tener más de un correo electrónico o teléfono 
 
 **Qué debe contener la muestra de identidad (esquema)**
 
-| Campo | Tipo de valor esperado | Notas |
+| Campo | Cadena | Notas |
 | --- | --- | --- |
 | user\_id | string | Una fila por usuario |
 | hashed\_emails | Matriz de cadenas | Identificador multivalor (recomendado) |
@@ -321,12 +321,12 @@ Parquet ofrece soporte nativo para listas, por lo que se recomienda cuando los u
 
 **Esquema de identidad de ejemplo (BigQuery)**
 
-| Campo | Tipo de valor esperado | Modo |
+| Campo | Cadena | Modo |
 | --- | --- | --- |
 | user\_id | STRING | NULLABLE |
-| hashed\_emails | CADENA | REPETIDO (ARRAY) |
-| hashed\_phones | CADENA | REPETIDO (ARRAY) |
-| maid | CADENA | ADMITE NULOS |
+| hashed\_emails | STRING | REPETIDO (ARRAY) |
+| hashed\_phones | STRING | REPETIDO (ARRAY) |
+| maid | STRING | NULLABLE |
 
 Las matrices son nativas en BigQuery (campos REPEATED). Este es el enfoque recomendado cuando existen varios correos electrónicos o teléfonos.
 
@@ -336,7 +336,7 @@ Las matrices son nativas en BigQuery (campos REPEATED). Este es el enfoque recom
 
 **Esquema de identidad de ejemplo (Snowflake)**
 
-| Campo | Tipo de valor esperado | Notas |
+| Campo | Cadena | Notas |
 | --- | --- | --- |
 | ID\_USUARIO | VARCHAR | Una fila por usuario |
 | CORREOS\_ELECTRÓNICOS\_HASHEADOS | ARRAY | Identificador multivalor |
@@ -406,18 +406,18 @@ Estructurar previamente una vista lista para la colaboración (especialmente vis
 | Google | Correo electrónico, teléfono, IDFA, GAID, ID de Android, ID de cliente | Un solo tipo | Carga un tipo de identificador por audiencia | 1. Email 2. Teléfono 3. IDs móviles 4. ID de cliente |
 | TikTok | Correo electrónico, teléfono, IDFA, GAID, ID de Android | Todos los tipos admitidos | Carga todos los tipos de identificador admitidos | No aplica: los carga todos |
 | Pinterest | Correo electrónico, teléfono, IDFA, GAID | Un solo tipo | Carga un tipo de identificador por audiencia | 1. Email 2. Teléfono 3. IDs móviles |
-| Infillion | Correo electrónico, teléfono, IDFA, GAID, MM-UUID | Todos los tipos admitidos | Carga todos los tipos admitidos agrupados en hasta 3 archivos | N/A: los carga todos |
+| Infillion | Correo electrónico, teléfono, IDFA, GAID, MM-UUID | Todos los tipos admitidos | Carga todos los tipos admitidos agrupados en hasta 3 archivos | No aplica: los carga todos |
 | TheTradeDesk | Correo electrónico, teléfono | Un solo tipo | Carga un tipo de identificador por audiencia | 1. Email 2. Teléfono |
 | AppsFlyer Data Locker | Todos los identificadores disponibles | Todos los tipos combinados | Entrega todos los identificadores en un único archivo combinado | N/A: los entrega todos |
 
-| Destino de engagement | ¿Puedes enviar varios ID por usuario? | ¿Pueden hacer coincidir cualquiera de ellos? | ¿Pueden combinar varios ID? | Modelo de coincidencia (práctico) | Notas |
+| Plataforma | ¿Puedes enviar varios ID por usuario? | ¿Pueden hacer coincidir cualquiera de ellos? | ¿Pueden combinar varios ID? | Modelo de coincidencia (práctico) | Notas |
 | --- | --- | --- | --- | --- | --- |
 | Meta | Sí | Sí | Sí | Determinista, cualquier ID / combinación | Se evalúan correo electrónico, teléfono, MAID y fbp/fbc; comportamiento de «cualquiera de ellos» más sólido |
 | Google | Sí | Limitado | No | Determinista, priorizado | Un ID resuelve al usuario; los ID no se combinan para formar una coincidencia |
 | TikTok | Sí | Sí | Sí | Determinista, cualquier ID / combinación | Muy similar a Meta; ttclid es potente para eventos |
 | Pinterest | Sí | Parcial | Limitado | Determinista, centrado en ID | Principalmente correo electrónico + MAID; refuerzo cruzado entre ID limitado |
 | The Trade Desk (TTD) | Sí | A través de un grafo de ID | Sí (a través del grafo) | Determinístico a través del grafo de identidad | UID2 + MAID + cookies resueltos a través del grafo EUID/UID2 |
-| Infillion | Sí | A través del grafo de ID | Sí (a través del grafo) | Determinístico a través del grafo de Partners | Se basa en OmniID o en la resolución de identidad de Partners |
+| Infillion | Sí | A través de un grafo de ID | Sí (a través del grafo) | Determinístico a través del grafo de Partners | Se basa en OmniID o en la resolución de identidad de Partners |
 
 **Conclusiones para la planificación de la activación**
 
@@ -458,7 +458,7 @@ Antes de aplicar hash a cualquier dato, casi todas las plataformas exigen los si
 | Partner de medio | Pautas de correo electrónico | Pautas del número de teléfono | Pautas del ID móvil (MAID) | Matices específicos de la plataforma & lógica de coincidencia | Referencia relevante |
 | --- | --- | --- | --- | --- | --- |
 | Google Ads / DV360 | Formato: minúsculas, recorta los espacios en blanco. Incluye el dominio. Regla de Gmail: para @gmail.com / @googlemail.com, elimina los puntos (.) antes de la "@" y los sufijos después del (+). Hashing: SHA-256 (codificación hexadecimal). | Formato: E.164 (p. ej., +16505551212). Debe incluir el código de país. Hashing: SHA-256. | Formato: IDFA (iOS) o GAID (Android). Hashing: no aplicar hash. | Prioridad de coincidencia: determinista y priorizada (1. Correo electrónico, 2. Teléfono, 3. ID móviles). No combina varios ID para formar una coincidencia (resolución de un solo ID). DV360 PAIR: DV360 también da soporte al protocolo PAIR para la conciliación segura entre publisher y anunciante. | <Anchor target="_blank" href="https://developers.google.com/google-ads/api/docs/remarketing/audience-segments/customer-match/get-started">Primeros pasos con Customer Match (API de Google Ads)</Anchor> |
-| Meta (Facebook/ Instagram) | Formato: en minúsculas, recorta los espacios en blanco. Hashing: SHA-256 obligatorio.<br /><br />**Nota:** Meta no elimina los puntos de las direcciones de correo electrónico como parte de la normalización del Hashing. Antes del Hashing para Meta, solo se deben aplicar las minúsculas y el recorte de espacios en blanco. Enviar un correo electrónico con Hashing sin puntos («Hashed email (no dots)» en la asignación de fuente de DCP) no coincidirá con el hash propio de Meta y dará como resultado tasas de coincidencia más bajas para usuarios de dominios de correo electrónico. Esta variante de ID está pensada para partners que sí requieren eliminar los puntos (p. ej., Google Ads) y no debe usarse para activaciones de Meta/Facebook. | Formato: elimina símbolos, letras y ceros iniciales. Incluye el código de país (p. ej., 16505551212). Hashing: SHA-256. | Formato: IDFA o GAID. Hashing: no aplicar hash. En minúsculas, conserva los guiones. | Lógica de coincidencia: usa una lógica de «cualquiera de ellos»; combina varios ID (correo electrónico, teléfono, MAID, etc.) para resolver un usuario, lo que proporciona una sólida consolidación entre ID.<br /><br />CAPI: requiere client\_ip\_address y client\_user\_agent sin hash para la coincidencia en navegador. | <Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/customer-information-parameters/">Parámetros de información del cliente - Conversions API</Anchor> |
+| Meta (Facebook/ Instagram) | Formato: minúsculas, recorta los espacios en blanco. Hashing: SHA-256 obligatorio.<br /><br />**Nota:** Meta no elimina los puntos de las direcciones de correo electrónico como parte de la normalización del Hashing. Antes del Hashing para Meta, solo se deben aplicar las minúsculas y el recorte de espacios en blanco. Enviar un correo electrónico con Hashing sin puntos («Hashed email (no dots)» en la asignación de fuente de DCP) no coincidirá con el hash propio de Meta y dará como resultado tasas de coincidencia más bajas para usuarios de dominios de correo electrónico. Esta variante de ID está pensada para partners que sí requieren eliminar los puntos (p. ej., Google Ads) y no debe usarse para activaciones de Meta/Facebook. | Formato: elimina símbolos, letras y ceros iniciales. Incluye el código de país (p. ej., 16505551212). Hashing: SHA-256. | Formato: IDFA o GAID. Hashing: no aplicar hash. En minúsculas, conserva los guiones. | Lógica de coincidencia: usa una lógica de «cualquiera de ellos»; combina varios ID (correo electrónico, teléfono, MAID, etc.) para resolver un usuario, lo que proporciona una sólida consolidación entre ID.<br /><br />CAPI: requiere client\_ip\_address y client\_user\_agent sin hash para la coincidencia en navegador. | <Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/customer-information-parameters/">Parámetros de información del cliente - Conversions API</Anchor> |
 | TikTok | Formato: en minúsculas, elimina todos los espacios. Hashing: SHA-256. | Formato: E.164 (+[código de país][número]). También se acepta sin +. Hashing: SHA-256. | Formato: GAID (Android) o IDFA (iOS). Caso: todo en mayúsculas o todo en minúsculas. Hashing: SHA-256 o MD5. | Lógica de coincidencia: al igual que Meta, usa una lógica de coincidencia determinista de «cualquiera de ellos», en la que basta con cualquier ID válido individual.<br /><br />Tamaño de la audiencia: se requiere un mínimo de 1.000 usuarios coincidentes para activar una audiencia personalizada. | <Anchor target="_blank" href="https://ads.tiktok.com/help/article/how-to-create-a-custom-audience-with-a-customer-file">Cómo crear una audiencia personalizada con un archivo de clientes</Anchor> |
 | The Trade Desk (UID2) | Formato: la misma «regla de Gmail» que Google (eliminar puntos/signo +). Codificación: codifica en Base64 los bytes sin procesar (el resultado tiene 44 caracteres). | Formato: E.164. Hashing: SHA-256. Codificación: codifica en Base64 los bytes sin procesar. | Formato: AAID (en minúsculas) / IDFA (en mayúsculas). Hashing: SHA-256, MD5 o SHA-1. | Lógica de coincidencia: determinista mediante el grafo de identidad. La coincidencia depende de la participación en el grafo, en lugar de la cobertura bruta de ID.<br /><br />Matiz crítico: debes codificar en Base64 los bytes sin procesar del hash. La codificación de la cadena hexadecimal fallará. |  |
 | Pinterest | Formato: debe incluir «@». Hashing: SHA-256, MD5 o SHA-1. | Formato: E.164. Elimina los caracteres especiales (espacios, guiones). Hashing: SHA-256, MD5 o SHA-1. | Formato: IDFA o GAID. Hashing: SHA-256, MD5 o SHA-1. | Lógica de coincidencia: «centrada en el ID». La coincidencia se basa principalmente en el correo electrónico y el MAID. Aportar otros ID tiene un «beneficio limitado», ya que el refuerzo cruzado entre ID es débil en comparación con Meta. Comportamiento de carga: carga un tipo de identificador por audiencia. | Directrices para la ingesta y estructuración de datos del DCP |

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2025-01-01T09:21:05Z'
-  edited_at: '2026-08-22T00:03:32Z'
+  edited_at: '2026-12-10T13:55:50Z'
   id: 31400289569169
   locale: es
   section: Dashboards
@@ -129,7 +129,7 @@ Puedes eliminar una métrica personalizada ya sea desde el dashboard o desde den
 | Caducado | Observaciones |
 | --- | --- |
 | Accesibilidad a nivel de cuenta | Todos los miembros de la cuenta pueden crear, ver, editar y eliminar cualquier métrica personalizada. Esto incluye métricas creadas por otros usuarios. |
-| Límite de métricas personalizadas | <ul><li>Las métricas personalizadas tienen un límite de 100 métricas personalizadas por cuenta.</li><li>Actualmente, las métricas personalizadas solo se admiten con el desglose diario. No se admiten los desgloses semanales y mensuales.</li></ul> |
+| Métricas personalizadas | <ul><li>Las métricas personalizadas tienen un límite de 100 métricas personalizadas por cuenta.</li><li>Actualmente, las métricas personalizadas solo se admiten con el desglose diario. No se admiten los desgloses semanales y mensuales.</li></ul> |
 | Complejidad de la fórmula | Máximo 5 métricas por fórmula de métrica personalizada. |
 | Restricción de anidamiento | Las métricas personalizadas no se pueden usar como componentes en otras fórmulas de métricas personalizadas. |
 

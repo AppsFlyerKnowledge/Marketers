@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para eWallet
+title: Eventos recomendados para aplicaciones eWallet
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-06-10T11:36:07Z'
-  edited_at: '2026-08-12T12:01:18Z'
+  edited_at: '2026-12-10T14:05:50Z'
   id: 4402425586065
   locale: es
   section: In-app events
@@ -42,7 +42,7 @@ Registrar estos eventos puede ayudarte a determinar:
 > * Para cada evento recomendado incluido en este artículo, hay <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ewallet&view=code">ejemplos de código</Anchor> para desarrolladores de iOS, Android y Unity.
 > * Puedes encontrar instrucciones detalladas para tu desarrollador en el **<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">centro para desarrolladores de AppsFlyer</Anchor>.**
 >
-> Para obtener más información sobre la grabación de eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía de eventos in-app</Anchor>.
+> Para más información sobre cómo registrar eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía Eventos in-app enriquecidos</Anchor>.
 
 <Image align="center" alt="Flowchart_for_recommended_events e-Wallet_app_user_journey" src="https://files.readme.io/cf1f91f9c89d1f45448a6172e48b7f59fdce767f00c893d91b12a5f2d043945f-4404610923409.png" />
 
@@ -50,13 +50,13 @@ Registrar estos eventos puede ayudarte a determinar:
 
 ## Estructuras recomendadas para eventos predefinidos
 
-La siguiente sección proporciona una lista de las estructuras de eventos que son típicas de la vertical de eWallet. Cada estructura incluye un nombre de evento predefinido y los parámetros del evento sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
+La siguiente sección proporciona una lista de las estructuras de eventos que son típicas de la vertical de eWallet. Cada estructura incluye un tipo de evento predefinido y los parámetros del evento predefinidos sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
 
 <div id="complete-registration-af_complete_registration" />
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -76,7 +76,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -94,7 +94,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Finalidad**
+**Objetivo**
 
 Determina la tasa de visualización de un contenido específico. Este evento puede ayudarte a:
 
@@ -124,7 +124,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Recarga completa de monedero digital (wallet_complete_topup)">
 
-**Finalidad**
+**Objetivo**
 
 La recarga de fondos se puede usar para comprar cualquier paquete o cualquier otro servicio que se ofrezca dentro de la aplicación. Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber qué cantidades están dispuestas a depositar en sus cuentas y usar los montos de recarga para dirigirte a los usuarios con campañas personalizadas dentro de sus presupuestos de recarga.
 
@@ -145,7 +145,7 @@ Cuando el usuario complete la recarga desde su banco o tarjeta de crédito a la 
 
 <Accordion title="Transacción de pago completada ( payment_transaction_completed )">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -170,7 +170,7 @@ Cuando se completa la transacción de una compra específica
 
 <Accordion title="Pago de facturas exitoso (bill_payment_success)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar el tipo de servicio más popular para el que los usuarios utilizan eWallet para pagar sus facturas (por ejemplo, facturas de agua, facturas de electricidad o saldos de tarjetas de crédito).
 
@@ -182,7 +182,7 @@ Cuando el usuario utiliza la billetera electrónica para realizar pagos, como fa
 
 | Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
-| merchant\_name | Nombre del comerciante | Proveedor de electricidad |
+| merchant\_name | Nombre del vendedor | Proveedor de electricidad |
 | payment\_amount | Total pagado | 100 |
 | categoría | Tipo de servicio | Electricidad |
 
@@ -192,7 +192,7 @@ Cuando el usuario utiliza la billetera electrónica para realizar pagos, como fa
 
 <Accordion title="Promoción (promoción)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar:
 
@@ -215,7 +215,7 @@ Cuando el usuario selecciona la promoción disponible en la aplicación
 
 <Accordion title="Canjeo de cupones (voucher_redeem)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar:
 
@@ -231,7 +231,7 @@ Cuando se canjea un código de promoción de usuario
 | Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | voucher\_ID | ID del bono | 1735103 |
-| merchant\_name | Nombre del comerciante | cineplex |
+| merchant\_name | Nombre del vendedor | cineplex |
 
 </Accordion>
 
@@ -239,7 +239,7 @@ Cuando se canjea un código de promoción de usuario
 
 <Accordion title="Selecciona un comerciante ( select_merchant )">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar qué comerciante es el más popular y luego usar estos datos para intentar que comerciantes similares se unan al servicio eWallet.
 
@@ -251,7 +251,7 @@ Cuando el usuario selecciona un comerciante de la lista de comerciantes disponib
 
 | Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
-| merchant\_name | Nombre del comerciante | cineplex |
+| merchant\_name | Nombre del vendedor | cineplex |
 | tipo | Tipo de negocio | cine |
 | cantidad | Moneda utilizada por el anunciante | USD (Dólar estadounidense) |
 | merchant\_ID | ID específico adjunto a una empresa que indica a los sistemas de procesamiento de pagos involucrados en una transacción a dónde enviar qué fondos | 123456 |
@@ -262,7 +262,7 @@ Cuando el usuario selecciona un comerciante de la lista de comerciantes disponib
 
 <Accordion title="El escaneo del código de barras se realizó correctamente ( scan_barcode_success )">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -277,7 +277,7 @@ Cuando el usuario escanea el código QR de cada comerciante que visitó mediante
 
 | Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
-| merchant\_name | Nombre del comerciante | cineplex |
+| merchant\_name | Nombre del vendedor | cineplex |
 | merchant\_ID | ID específico adjunto a una empresa que indica a los sistemas de procesamiento de pagos involucrados en una transacción a dónde enviar qué fondos | 123456 |
 
 </Accordion>

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2023-06-25T16:57:02Z'
-  edited_at: '2026-08-12T11:49:01Z'
+  edited_at: '2026-12-10T13:54:30Z'
   id: 16464765619985
   locale: es
   section: Revenue analysis
@@ -31,7 +31,7 @@ Con ROI360 Revenue ETL, tus datos de ingresos se envían a través de Data Locke
 
 La siguiente tabla muestra los reportes de ingresos disponibles. **Nota**: Con la excepción de los reportes de ingresos por publicidad heredados [versión única], todos los reportes requieren una suscripción al paquete ROI360 Advanced.
 
-| Reporte | Tipo de integración | Descripción | Actualización de datos |
+| Reporte | Tipo de integración | Descripción | Actualización de los datos |
 | --- | --- | --- | --- |
 | [Ingresos por publicidad [versionados]](/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level):<ul><li>Ingresos por publicidad atribuidos [versión única x+1]</li><li>Ingresos por publicidad orgánicos [versión única x+1]</li><li>Ingresos por publicidad de retargeting [versión única x+1]</li></ul> | <ul><li>Nivel de impresión (por SDK)</li><li>Nivel de dispositivo (por API S2S)</li><li>Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S)</li></ul> | <ul><li>Contiene datos de ingresos por publicidad.</li><li>Versión única (sin más actualizaciones de datos).</li><li>Si hay integraciones de API y SDK, los reportes solo contienen datos de API.</li></ul> | <ul><li>Diariamente (disponible el día x+1) <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#data-freshness">Aprender más</Anchor></li></ul> |
 | [Ingresos por publicidad antigua [versión única]](/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level):<ul><li>Ingresos por publicidad atribuidos [versionado]</li><li>Ingresos orgánicos por publicidad [versionado]</li><li>Ingresos por publicidad de retargeting [versionado]</li></ul> | <ul><li>Nivel de impresión (por SDK)</li><li>Nivel de dispositivo (por API S2S)</li><li>Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S)</li></ul> | <ul><li>Contiene los datos de ingresos por publicidad más actualizados.</li><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#version-folders">Versionado</Anchor></li></ul> | <ul><li>Intradía. <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#data-freshness">Aprender más</Anchor></li><li>Los datos se actualizan entre 4 horas y 14 días después de la impresión del anuncio.</li></ul> |
@@ -287,7 +287,7 @@ bucket
 | SDK | Día X | 23:00-24:00 | 00:00 — 23:00 |
 | SDK | Día X+1 | 04:00-05:00 | 00:00 — 24:00 |
 | S2S | Día X+1 | 10:00-11:00 | 00:00 — 24:00 |
-| S2S | Día X+1 | 18:00-19:00 | 00:00 — 24:00 |
+| S2S | Día X+1 | 12:00-13:00 | 00:00 — 24:00 |
 | S2S | Día X+2 | 00:00-01:00 | 00:00 — 24:00 |
 | S2S | Día X+2 | 13:00-14:00 | 00:00 — 24:00 |
 | S2S | Día X+3 | 06:00-07:00 | 00:00 — 24:00 |

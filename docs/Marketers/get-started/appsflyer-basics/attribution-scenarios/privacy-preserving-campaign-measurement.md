@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-11-28T07:10:15Z'
-  edited_at: '2026-08-12T11:57:45Z'
+  edited_at: '2026-12-10T14:02:29Z'
   id: 20489739742609
   locale: es
   section: Attribution scenarios
@@ -38,7 +38,7 @@ En la actual era centrada en la privacidad, las plataformas y las tecnologías l
 AppsFlyer proporciona los siguientes métodos de medición:
 
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#install-referrer-android-only">Coincidencia de referencia de la instalación</Anchor> (solo para Android)
-* <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#probabilistic-modeling">Modelado probabilístico</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#probabilistic-modeling">El modelado probabilístico click-through siempre está activado.</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#deep-link">Deep Linking</Anchor> (solo para retargeting)
 
 </Accordion>
@@ -51,10 +51,10 @@ Las **ad networks no SRN** se pueden medir con los métodos de atribución adici
 
 **La mayoría de las** <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">**SRN**</Anchor> requieren un ID publicitario para la medición; sin embargo, algunas, como se especifica a continuación, admiten otros métodos de medición de campañas que preservan la privacidad.
 
-| nombres de SRN reservados | Emitido |
+| nombres de SRN reservados | Método |
 | --- | --- |
 | SRN avanzadas (como Tiktok y Snapchat) | En función de los clics y las impresiones de la SRN avanzada |
-| Meta Ads | <ul><li><Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup#medición-de-eventos-agregados-aem-para-ios">Uso de AEM para dispositivos iOS</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Uso de los siguientes parámetros para dispositivos Android:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
+| Meta ads | <ul><li><Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup#medición-de-eventos-agregados-aem-para-ios">Uso de AEM para dispositivos iOS</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup#getting-userlevel-data-for-android-installs">Uso de los siguientes parámetros para dispositivos Android:</Anchor><ul><li>`gp_referrer`</li><li>`fb_referrer`</li><li>`ig_referrer`</li></ul></li></ul> |
 | Anuncios de Google | Uso del parámetro `gbraid` para dispositivos iOS |
 | Apple Search Ads | Uso de la <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup#asa-attribution">atribución de ASA</Anchor> |
 | <ul><li>Anuncios de Google</li><li>Anuncios de Meta</li><li>Snapchat</li><li>TikTok</li><li>Anuncios X</li><li>Yahoo! Japan Japan</li></ul> | <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">SKÁN</Anchor> |
@@ -107,9 +107,9 @@ En determinados escenarios con restricciones de privacidad, la cobertura de la m
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/preserve-user-privacy">Preservar la privacidad del usuario</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide#privacidad-del-usuario">Privacidad del usuario en el nivel del SDK</Anchor>
 
-<div data-zendesk-anchors="eeee=visi%C3%B3n-general h_01HMBEZD0P31S8N9ZERB17ZHPT=visi%C3%B3n-general h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="eeee=visi%C3%B3n-general h_01HMBEZD0P31S8N9ZERB17ZHPT=visi%C3%B3n-general h_01HGAC6QR6XJ20K92DE8KQ02P3=what-methods-of-attribution-dont-require-collecting-device-ids 01HMEBCTBWJX03WEHY3QTR3RAS=what-networks-can-be-attributed-without-using-a-device-id h_01HGAC6QR7VXFNPENAXTAV97Y7=can-i-measure-retargeting-without-using-the-device-id h_01HGAC6QR7E298ZTH8G4TTD7EC=can-i-measure-viewthrough h_01HMRHWVEQCHS7QBJHPZS3B8KZ=can-deep-linking-be-done-without-a-device-id h_01HGAC6QR752QPT4MSDQ7TWAXT=what-are-the-implications-of-childdirected-app-limitations-on-attribution h_01HGAC6QR7R4ZTWJEMSKHACNPF=ver-tambi%C3%A9n" />

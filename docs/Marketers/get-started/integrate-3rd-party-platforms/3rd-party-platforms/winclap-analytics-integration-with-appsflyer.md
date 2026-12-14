@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-09-04T11:07:12Z'
-  edited_at: '2026-09-17T00:11:32Z'
+  edited_at: '2026-12-10T14:04:32Z'
   id: 360002403537
   locale: es
   section: 3rd-party platforms
@@ -37,17 +37,17 @@ La configuración se realiza desde la página **Integraciones activas**, pero pa
 
 > 📘 **Nota:**
 >
-> **Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+> **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 >
-> **Para configurar una nueva integración:**
+> **Para activar o editar la integración:**
 >
-> 1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de partners > Marketplace** .
->    (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de partners > Integraciones activas**.)
+> 1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.
+>    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 > 2. Selecciona la aplicación correspondiente.
-> 3. Busca el partner y selecciona **Integrar**.
-> 4. En la pestaña **Integración**, activa el conmutador **Activar partner**.
->    **Nota:** El conmutador **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-> 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>.
+> 3. Haz clic en **Configurar integración**.
+> 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.
+>     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+> 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La configuración de Winclap Analytics utiliza solo la pestaña ***Integración***.
 
@@ -82,20 +82,20 @@ Para los **re-engagements**, los postbacks se pueden enviar para ***Solo este p
 Una vez guardada esta configuración, AppsFlyer envía los siguientes datos a Winclap Analytics para cada instalación, tanto orgánica como no orgánica:
 
 * ID de clic
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 * Agente de usuario
 * Horario del clic
 * IP
 * País
-* Ciudad en la conversión
+* Ciudad
 * Subanunciante
 * ID de dispositivo para Android & iOS
 * Operador
-* API de ingresos reales
-* Identificación de la aplicación
+* Idioma
+* Entero
 * Versión de la aplicación
-* Nombre de aplicación
-* Tiempo de instalación
+* Nombre de la aplicación
+* Horario de instalación
 
 <div id="in-app-events-settings" />
 
@@ -110,9 +110,9 @@ En esta sección, puedes asignar qué eventos in-app enviar a Winclap Analytics 
 3. Haz clic en ***Agregar evento*** para añadir un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Nombre de evento SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: ¿No encuentras el evento que buscas? Escribe su nombre de evento del SDK, haz clic en **Crear personalizado** y asigna normalmente. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>. |
+| **Nombre de evento SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: ¿No encuentras el evento que buscas? Escribe su nombre de evento del SDK, haz clic en **Crear personalizado** y asigna normalmente. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento, tal como lo define Winclap.  <br />Obtén de Winclap el ID correspondiente de cada uno de los eventos que quieras reportarles e introdúcelo en este campo. |
 | **Opción de envío** | Selecciona la opción de envío para el evento:  <br />**Solo este partner** para eventos que provienen **solo** de usuarios atribuidos a este partner  <br />**Todas las fuentes de medios, incluidas las orgánicas** para que toda tu base de usuarios esté disponible para reportarla al partner |
 | **Enviar datos de eventos** | <ul><li>**Sin valores ni ingresos:** envía solo el evento en sí sin el valor del evento.</li><li>**Con valores y sin ingresos:** envía todos los parámetros, excepto el valor de ingresos.</li><li>**Con valores e ingresos**: envía todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento).</li></ul> |
@@ -122,25 +122,25 @@ En esta sección, puedes asignar qué eventos in-app enviar a Winclap Analytics 
 Una vez guardada esta configuración, AppsFlyer envía los siguientes datos a Winclap Analytics para cada evento no orgánico:
 
 * ID de clic
-* Tasa del impuesto sobre los ingresos netos
-* Valor del evento
-* Modelo de dispositivo: iPhone7
+* Nombre del evento
+* Google Play Store
+* Ingresos del evento
 * Evento in-app
 * Ingresos del evento en USD
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 * Agente de usuario
 * Horario del clic
 * IP
 * País
-* Ciudad en la conversión
-* Sub publisher
+* Ciudad
+* Subanunciante
 * ID de dispositivo para Android & iOS
 * Operador
-* API de ingresos reales
-* Identificación de la aplicación
+* Idioma
+* Entero
 * Versión de la aplicación
-* Nombre de aplicación
-* Tiempo de instalación
+* Nombre de la aplicación
+* Horario de instalación
 
 </Accordion>
 

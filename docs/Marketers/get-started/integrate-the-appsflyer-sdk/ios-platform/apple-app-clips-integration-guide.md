@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-10-09T00:42:10Z'
-  edited_at: '2026-08-12T12:01:57Z'
+  edited_at: '2026-12-10T14:06:21Z'
   id: 360014262358
   locale: es
   section: iOS platform
@@ -39,7 +39,7 @@ x-zendesk:
 
 <div id="considerations" />
 
-### Consideraciones
+### consideraciones
 
 * Los App Clips pueden tener un tamaño de hasta 10 MB. El SDK de AppsFlyer ocupa aproximadamente 1,5 MB.
 * No hay identificadores de publicidad disponibles.
@@ -75,7 +75,7 @@ Los datos analíticos y el raw data de los App Clips están disponibles en la pl
 | Descarga y ejecuta la aplicación completa | Evento in-app | Nombre del evento in-app = af\_app\_clip\_to\_full\_app | <ul><li>Nombre del evento in-app = af\_app\_clip\_to\_full\_app</li><li><Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary#app::5a1697f1">app\_type=full\_app</Anchor></li></ul> |
 | Uso continuo de la aplicación completa | [Opcional] El desarrollador envía un evento in-app | Evento in-app | <ul><li>Evento in-app enviado por el desarrollador</li><li><Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary#app::5a1697f1">app\_type=full\_app</Anchor></li></ul> |
 
-**Panel de control de cohorte**
+**Dashboard de cohorte**
 
 Consulta el rendimiento de los App Clips en el <Anchor target="_blank" href="/marketers/es/docs/cohort-and-retention-dashboard#trend-type%E2%80%94user-lifetime-performance">panel de control de cohorte</Anchor>, donde puedes:
 
@@ -92,7 +92,7 @@ El siguiente procedimiento detalla lo que tú y el desarrollador de iOS deben ha
 
 #### Alcance del trabajo
 
-| **¿Quién está involucrado?**<ul><li>**Anunciante**:<ul><li>Configura los App Clips de Apple en plantillas de OneLink.</li><li>Coloca los enlaces de OneLink en el portal Apple App Store Connect.</li><li>Visualiza las métricas en el panel de control y los reportes de AppsFlyer.</li></ul></li><li>**Desarrollador de iOS**:<ul><li>Crea el App Clip.</li><li>Integra el SDK de AppsFlyer en App Clip.</li></ul></li></ul> |
+| **¿Quiénes están involucrados?**<ul><li>**Anunciante**:<ul><li>Configura los App Clips de Apple en plantillas de OneLink.</li><li>Coloca los enlaces de OneLink en el portal Apple App Store Connect.</li><li>Visualiza las métricas en el panel de control y los reportes de AppsFlyer.</li></ul></li><li>**Desarrollador de iOS**:<ul><li>Crea el App Clip.</li><li>Integra el SDK de AppsFlyer en App Clip.</li></ul></li></ul> |
 | --- |
 | **Requisitos previos**<ul><li>Una cuenta de AppsFlyer con una aplicación como mínimo.</li><li>Una plantilla de OneLink con enlaces universales y un enlace de OneLink configurado para dirigir a los usuarios a tu aplicación completa.<br />**Recomendación**: La plantilla y la invocación del enlace que utilizas para el App Clip envían a todos los usuarios sin tu aplicación completa al App Clip. Por lo tanto, considera tener una plantilla y un enlace personalizado independientes para los casos en los que desees enviar a esos usuarios al App Store, en lugar del App Clip.</li></ul> |
 
@@ -125,11 +125,11 @@ Envía los siguientes enlaces a tu desarrollador de iOS y dile que siga las inst
 
 <div id="configure-onelink" />
 
-<Accordion title="Configuración de OneLink">
+<Accordion title="Configurar OneLink">
 
 **Requisitos previos**:
 
-* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Plantilla de OneLink</Anchor> para tu aplicación completa con enlaces universales de iOS configurados.
+* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Plantilla de OneLink</Anchor> para tu aplicación completa con enlaces universales de iOS configurados.
 * <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">Enlace de OneLink</Anchor>.
 * **Recomendación**: La plantilla y la invocación del enlace que utilizas para el App Clip envían a todos los usuarios sin tu aplicación completa al App Clip. Por lo tanto, considera tener una plantilla y un enlace personalizado independientes para los casos en los que desees enviar a esos usuarios al App Store, en lugar del App Clip.
 
@@ -202,11 +202,11 @@ Envía los siguientes enlaces a tu desarrollador de iOS y dile que siga las inst
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 <div id="traits-and-limitations::26141033" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Característica/limitación | Descripción |
 | --- | --- |
@@ -219,8 +219,8 @@ Envía los siguientes enlaces a tu desarrollador de iOS y dile que siga las inst
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://www.appsflyer.com/resources/guides/ios-14-app-clips/">Solución de atribución de AppsFlyer para App Clips de Apple</Anchor>
 
-<div data-zendesk-anchors="app-clip-integration=integraci%C3%B3n-de-app-clips h_01HDNZQTCBXY0Y3QYCBNVH7EAW=integraci%C3%B3n-de-app-clips considerations=consideraciones h_01HDNZQTCBPJWY6H2M452QH644=consideraciones h_01HDNZQTCB7NB682YTSMNCJSDP=ejemplo metrics-and-reporting=m%C3%A9tricas-y-reportes h_01HDNZQTCBNG3TYRAA7GVPF39P=m%C3%A9tricas-y-reportes app-clip-implementation=implementaci%C3%B3n-de-app-clips h_01HDNZQTCBJK7SB96G8A4DHR34=implementaci%C3%B3n-de-app-clips scope-of-work=alcance-del-trabajo h_01HDNZQTCB1AKW9QFRRM9VVN4D=alcance-del-trabajo h_01HDNZQTCBN04J3GA8H64V70YY=develop-app-clip h_01HDNZQTCBHHENFYJK7MFJTZ14=integrate-sdk h_01HDNZQTCBN9QV4MZAAWMV164Y=configure-onelink h_01HDNZQTCC6F8TTM2FRQK6DB2E=configure-app-store-connect h_01HDNZQTCCN2BX9NZ4027ZCEFB=testing traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01HDNZQTCCMW2YNK1G34EBM7DM=caracter%C3%ADsticas-y-limitaciones h_01HDNZQTCCV0S78NRK00PK4S0J=traits-and-limitations::26141033 h_01HDNZS83EKJNZGG1QEVS9RMCA=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="app-clip-integration=integraci%C3%B3n-de-app-clips h_01HDNZQTCBXY0Y3QYCBNVH7EAW=integraci%C3%B3n-de-app-clips considerations=consideraciones h_01HDNZQTCBPJWY6H2M452QH644=consideraciones h_01HDNZQTCB7NB682YTSMNCJSDP=ejemplo metrics-and-reporting=m%C3%A9tricas-y-reportes h_01HDNZQTCBNG3TYRAA7GVPF39P=m%C3%A9tricas-y-reportes app-clip-implementation=implementaci%C3%B3n-de-app-clips h_01HDNZQTCBJK7SB96G8A4DHR34=implementaci%C3%B3n-de-app-clips scope-of-work=alcance-del-trabajo h_01HDNZQTCB1AKW9QFRRM9VVN4D=alcance-del-trabajo h_01HDNZQTCBN04J3GA8H64V70YY=develop-app-clip h_01HDNZQTCBHHENFYJK7MFJTZ14=integrate-sdk h_01HDNZQTCBN9QV4MZAAWMV164Y=configure-onelink h_01HDNZQTCC6F8TTM2FRQK6DB2E=configure-app-store-connect h_01HDNZQTCCN2BX9NZ4027ZCEFB=testing traits-and-limitations=rasgos-y-limitaciones h_01HDNZQTCCMW2YNK1G34EBM7DM=rasgos-y-limitaciones h_01HDNZQTCCV0S78NRK00PK4S0J=traits-and-limitations::26141033 h_01HDNZS83EKJNZGG1QEVS9RMCA=ver-tambi%C3%A9n" />

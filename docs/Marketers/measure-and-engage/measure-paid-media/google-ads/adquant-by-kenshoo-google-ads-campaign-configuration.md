@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2018-12-09T07:43:55Z'
-  edited_at: '2026-08-12T12:18:45Z'
+  edited_at: '2026-12-10T14:20:49Z'
   id: 360000654357
   locale: es
   section: Google Ads
@@ -59,7 +59,7 @@ Busca al partner y selecciónalo.
 
 <div id="in-app-events" />
 
-### Eventos dentro de la aplicación
+### Eventos in-app
 
 1. Para enviar postbacks de eventos in-app a Adquant by Kenshoo, activa In-App Events Postback en **ON**.
 
@@ -76,4 +76,4 @@ Busca al partner y selecciónalo.
 > * Desactivar la atribución para Google Ads evita enviar postbacks a Google Ads Partners.
 > * Puedes configurar varias cuentas de Google Ads (CID) para enviar postbacks (paso 5) separando cada CID con una coma.
 
-<div data-zendesk-anchors="setting-up-adquant-by-kenshoo=configuraci%C3%B3n-de-adquant-by-kenshoo h_01HKA1JQRK5BVGW13P72YEXZT7=configuraci%C3%B3n-de-adquant-by-kenshoo h_01HKA1JQRKGDMZHTVSPVDSV463=nota inapp-events=eventos-dentro-de-la-aplicaci%C3%B3n h_01HKA1JQRK4YNEXKAHVBYP3EC1=eventos-dentro-de-la-aplicaci%C3%B3n h_01HKA1JQRKZJJ4RXCCVSS1BG7Z=nota-importante" />
+<div data-zendesk-anchors="setting-up-adquant-by-kenshoo=configuraci%C3%B3n-de-adquant-by-kenshoo h_01HKA1JQRK5BVGW13P72YEXZT7=configuraci%C3%B3n-de-adquant-by-kenshoo h_01HKA1JQRKGDMZHTVSPVDSV463=nota inapp-events=eventos-in-app h_01HKA1JQRK4YNEXKAHVBYP3EC1=eventos-in-app h_01HKA1JQRKZJJ4RXCCVSS1BG7Z=nota-importante" />

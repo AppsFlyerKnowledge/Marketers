@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-11-28T13:57:14Z'
-  edited_at: '2026-08-17T11:43:09Z'
+  edited_at: '2026-12-10T13:54:44Z'
   id: 30468586765841
   locale: es
   section: Revenue analysis
@@ -54,7 +54,7 @@ Para configurar las reglas de tipos impositivos con la API de Net Revenue, sigue
 
    <Accordion title="apps de iOS,">
 
-   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-ios-configura-las-claves-de-app-store-connect">1. Configurar claves de App Store Connect</Anchor>
+   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-ios-configura-las-claves-de-app-store-connect">Paso 1. Configurar claves de App Store Connect</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-2-ios-configura-las-notificaciones-del-servidor-de-app-store">2. Configurar las notificaciones del servidor de la App Store</Anchor>
 
    </Accordion>
@@ -63,7 +63,7 @@ Para configurar las reglas de tipos impositivos con la API de Net Revenue, sigue
 
    <Accordion title="Android">
 
-   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos">1. Configurar la clave de cuenta de servicio y los permisos</Anchor>
+   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos">Paso 1. Configurar la clave de cuenta de servicio y los permisos</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-2-android-configura-las-notificaciones-del-servidor-de-google-play">2. Configurar las notificaciones del servidor de Google Play</Anchor>
 
    </Accordion>
@@ -79,12 +79,12 @@ Para configurar las reglas de tipos impositivos con la API de Net Revenue, sigue
 
 | Parámetro | Obligatorio | Observaciones |
 | --- | --- | --- |
-| `tax_name` | Sí | <ul><li>Nombre que aparece en la factura del cliente que describe el tipo específico de impuesto.</li><li>Ejemplo: Ventas, VAT, GST</li></ul> |
-| `tax_rate` | Sí | <ul><li>El valor debe ser superior a 0. Número de hasta 4 decimales que representa el porcentaje de impuesto a recaudar.</li><li>Ejemplo: 7.25</li></ul> |
-| `tax_exclusive` | No | <ul><li>Parámetro booleano, verdadero o falso.</li><li>Falso significa que el impuesto está incluido en los ingresos totales.</li><li>El impuesto sobre los medios reales se añade a los ingresos totales declarados. Por ejemplo, en EE.UU. o Canadá, donde el precio no incluye el impuesto sobre ventas.</li><li>El valor predeterminado es falso.</li></ul> |
+| `tax_name` | Sí | <ul><li>UA: Reinstalar</li><li>Campaña del contributor[n]</li></ul> |
+| `tax_rate` | Sí | <ul><li>El valor debe ser superior a 0. Número de hasta 4 decimales que representa el porcentaje de impuesto a recaudar.</li><li>Ubicación del anuncio que contiene el enlace de la siguiente manera:</li></ul> |
+| `tax_exclusive` | No | <ul><li>Entorno</li><li>MARCA DE TIEMPO</li><li>Verdadero significa que el impuesto se suma a los ingresos totales declarados. Por ejemplo, en EE.UU. o Canadá, donde el precio no incluye el impuesto sobre ventas.</li><li>El valor predeterminado es falso.</li></ul> |
 | `País` | No | <ul><li><Anchor target="_blank" href="https://www.nationsonline.org/oneworld/country_code_list.htm">Código ISO de dos letras del país</Anchor> al que se aplica el impuesto.</li><li>Ejemplo: CA</li><li>Nota: Para el Reino Unido, el código aplicado es UK, no GB.</li></ul> |
-| `subdivision` | No | <ul><li>Para algunos países, puede existir un estado/subdivisión adicional.</li><li>Se maneja de acuerdo con los <Anchor target="_blank" href="https://service.unece.org/trade/locode/2022-2%20SubdivisionCodes.htm">códigos de subdivisión ISO 3166-2.</Anchor></li><li>Debe incluir el código de país y el código de subdivisión.</li><li>Ejemplo: US-CA</li></ul> |
-| `postal_code` | No | <ul><li>Cadena de letras y/o números</li><li>Ejemplo: L4J8E3</li></ul> |
+| `subdivision` | No | <ul><li>Para algunos países, puede existir un estado/subdivisión adicional.</li><li>Se maneja de acuerdo con los <Anchor target="_blank" href="https://service.unece.org/trade/locode/2022-2%20SubdivisionCodes.htm">códigos de subdivisión ISO 3166-2.</Anchor></li><li>Debe incluir el código de país y el código de subdivisión.</li><li>Si es verdadero, la app se volvió a descargar.</li></ul> |
+| `postal_code` | No | <ul><li>Cadena de letras y/o números</li><li>Regla de motivo de bloqueo (obsoleta)</li></ul> |
 | `deduction_order` | No | <ul><li>Valor enumerado: **0**, **1** o **2**:<ul><li>0 significa que la comisión de la tienda se deduce primero de los ingresos brutos y los impuestos se deducen del monto restante.</li><li>1 significa que la comisión de la tienda se deduce primero de los ingresos brutos y los impuestos se deducen del monto restante.</li><li>2 significa que tanto el impuesto como la comisión de la tienda se deducen de los ingresos totales.</li></ul></li></ul> |
 
 <div id="set-up-store-commission-rates" />
@@ -120,7 +120,7 @@ Antes de usar la API:
 
    <Accordion title="apps de iOS,">
 
-   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-ios-configura-las-claves-de-app-store-connect">1. Configurar claves de conexión de la App Store</Anchor>
+   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-ios-configura-las-claves-de-app-store-connect">Paso 1. Configurar claves de App Store Connect</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-2-ios-configura-las-notificaciones-del-servidor-de-app-store">2. Configurar las notificaciones del servidor de la App Store</Anchor>
 
    </Accordion>
@@ -129,7 +129,7 @@ Antes de usar la API:
 
    <Accordion title="Android">
 
-   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos">1. Configurar la clave de cuenta de servicio y los permisos</Anchor>
+   * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos">Paso 1. Configurar la clave de cuenta de servicio y los permisos</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-store-revenue#paso-2-android-configura-las-notificaciones-del-servidor-de-google-play">2. Configurar las notificaciones del servidor de Google Play</Anchor>
 
    </Accordion>

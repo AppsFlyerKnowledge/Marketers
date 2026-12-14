@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-03-12T06:15:54Z'
-  edited_at: '2026-09-11T00:23:35Z'
+  edited_at: '2026-12-10T14:17:08Z'
   id: 360000423105
   locale: es
   section: Ad network configuration guides (A-F)
@@ -29,17 +29,17 @@ x-zendesk:
 
 ## Configuración de RZR
 
-**Requisito previo:** una cuenta con el Partners. Si no tienes una cuenta, contacta con el Partners para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el selector **Activate partner**.   
-   **Nota:** el selector **debe permanecer activado (activo) mientras trabajes con el Partners**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -85,22 +85,22 @@ x-zendesk:
 
 **Para configurar postbacks de eventos in-app:**
 
-1. Activa **Postbacks de eventos in-app**.
-2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. En la siguiente tabla se describen los campos que debes completar:
+1. Activa los **postbacks de eventos in-app**.
+2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
-| **Asignado al evento de socio** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
 | **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuya a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, así como para eventos orgánicos.</li></ul> |
-| **incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin los valores del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin los valores del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 3. [Opcional] Haz clic en el icono de **Agregar condición**<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 4. Haz clic en **Guardar integración**.
-5. [Opcional] Tras guardar la integración, mientras permanezcas en la página de configuración, puedes integrar más aplicaciones con el socio:
-   1. Desde la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
-   2. Selecciona una aplicación diferente de la lista desplegable.
-   3. Repite los pasos de integración para la aplicación seleccionada.
+5. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con el partner:
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   2. Selecciona una aplicación diferente en la lista desplegable.
+   3. Repite los <Anchor target="_blank" href="/marketers/es/docs/amazon-ads-campaign-configuration#integration-tab">pasos de integración</Anchor> para la aplicación seleccionada.
 
 </Accordion>
 
@@ -114,7 +114,7 @@ x-zendesk:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 <span id="01ECJ9TJKFJRJ2BYN069CK80C8"></span>En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -124,7 +124,7 @@ x-zendesk:
 * <span id="01ECJ9TJKGSVH0XGW2R8HRDA4T"></span>**Conjunto de anuncios** - define nombres de conjuntos de anuncios para comparar diferentes conjuntos de anuncios dentro de campañas específicas de Aarki. **Parámetro de enlace de atribución:** af\_adset
 * <span id="01ECJ9TJKGC25XCE8GEB04ZE0P"></span>**Nombre del anuncio** - configura nombres de conjuntos de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos en campañas específicas de Aarki. **Parámetro del enlace de atribución:** af\_ad
 * <span id="01ECJ9TJKGWG1QBKJ9MVW4Q5FG"></span>**ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit"><span id="01ECJ9TJKGEPHEXZ60NAN9JPWG"></span>superar las limitaciones del ID de sitio</Anchor>. **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* <span id="01ECJ9TJKGQPS0GAY5SY562VFS"></span>**Parámetros de suscriptor**: utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de datos sin procesar, lo que los hace muy útiles para realizar la agregación o el filtrado de datos. **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
+* <span id="01ECJ9TJKGQPS0GAY5SY562VFS"></span>**Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de datos sin procesar, lo que los hace muy útiles para realizar la agregación o el filtrado de datos. **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 <span id="01ECJ9TJKGQN0Y1H6F2WNHRBCV"></span>Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**<span id="01ECJ9TJKG3AQCMW2FDDZ7HWWB"></span>sobre la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
@@ -162,9 +162,9 @@ x-zendesk:
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-<span id="01ECJ9TJKHGWANE9EGZZ0KKEX9"></span>Este control deslizante te permite establecer el **tiempo máximo entre el clic y la instalación**. Solo las instalaciones (primeros inicios) que se produzcan dentro de la ventana de lookback pueden atribuirse a RZR.
+<span id="01ECJ9TJKHGWANE9EGZZ0KKEX9"></span>Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeros inicios) que se produzcan dentro de la ventana de lookback pueden atribuirse a RZR.
 
 <span id="01ECJ9TJKHF1JQM37P7SAYP8G6"></span>**Parámetro del enlace de atribución:** af\_click\_lookback
 
@@ -180,11 +180,11 @@ x-zendesk:
 
 ### Ventana de lookback de atribución view-through
 
-<span id="01ECJ9TJKJVDX13ZVFH8T5BVG7"></span>Este control deslizante te permite establecer el **tiempo máximo entre la impresión y la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de esta ventana de lookback, tras la impresión de un anuncio, se atribuyen a RZR, siempre que no haya habido ningún otro clic en el anuncio correspondiente.
+<span id="01ECJ9TJKJVDX13ZVFH8T5BVG7"></span>Este control deslizante te permite establecer el **tiempo máximo de la impresión a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de esta ventana de lookback, tras la impresión de un anuncio, se atribuyen a RZR, siempre que no haya habido ningún otro clic en el anuncio correspondiente.
 
 <span id="01ECJ9TJKJ1JEA3HME63V9EWA0"></span>Puedes personalizar este valor para que sea de 1-23 horas o de 1-7 días.
 
-<span id="01ECJ9TJKJB20VJH63A8NK3KGB"></span>**Parámetro de enlace de atribución:** af\_viewthrough\_lookback
+<span id="01ECJ9TJKJB20VJH63A8NK3KGB"></span>**Parámetro del enlace de atribución:** af\_viewthrough\_lookback
 
 <span id="01ECJ9TJKJNTQ7AJVYKVWYMJNZ"></span>Más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows"><span id="01ECJ9TJKJX8GHDCAW0QQYD4BV"></span>atribución view-through aquí</Anchor>.
 
@@ -236,9 +236,9 @@ AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_b
 
 ### Permisos de ad network
 
-* <span id="01ECJ9TJKQAHY9CZ2H3W09GQPZ"></span>***<span id="01ECJ9TJKQXT4HNE0HKH13F4SX"></span>Permitir la configuración de la integración*** - permite que el partner configure la pestaña de integración (excepto los postbacks de eventos in-app)
+* <span id="01ECJ9TJKQAHY9CZ2H3W09GQPZ"></span>***<span id="01ECJ9TJKQXT4HNE0HKH13F4SX"></span>Permitir configurar la integración*** - permite que el partner configure la pestaña de integración (excepto los postbacks de eventos in-app)
 * <span id="01ECJ9TJKQKZVDT6A960BMPW5Q"></span>***Permitir la configuración de postbacks de eventos in-app***: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña de integración.
-* <span id="01ECJ9TJKRKVWZG0WYVK1533A9"></span><span id="01ECJ9TJKQYN16W3C8YYFM14XP"></span>***Permitir el acceso a tu reporte de retención***: solo para los propios datos de retención del partner.
+* <span id="01ECJ9TJKQYN16W3C8YYFM14XP"></span>***Permitir el acceso a tu reporte de retención***: solo para los propios datos de retención del partner.
 * <span id="01ECJ9TJKQQSP4G7H71AZBQMXW"></span>***Permitir acceso a tus datos agregados de usuarios fieles***: solo a los datos de usuarios fieles propios del partner.
 * <span id="01ECJ9TJKQXG55YJGYJV9AZFNH"></span>***Permitir acceso a tus datos agregados de eventos in-app**:* solo a los datos de eventos in-app propios del partner.
 * <span id="01ECJ9TJKQ9809CG0G2QK43RGQ"></span>***Permitir acceso a tus datos agregados de ingresos***: solo a los datos de ingresos atribuidos al partner.
@@ -252,13 +252,13 @@ AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_b
 
 <span id="01ECJ9TJKRNETK1FH4ZRSNE1V4"></span>Utiliza estos selectores para otorgar permisos a una agencia para que gestione su propia configuración para tu aplicación:
 
-* <span id="01ECJ9TJKRADJZ8B7KNZH0HSQQ"></span>***<span id="01ECJ9TJKR3ZRZX5W0KD91BFV3"></span>Selector principal*** - actívalo para mostrar las opciones de permisos de la agencia
-* <span id="01ECJ9TJKRMQDVQV6EJAEC8DPG"></span>***Permitir la configuración de postbacks de eventos in-app*** - permite que la agencia configure en la pestaña de integración la asignación de postbacks de eventos in-app a sí misma
+* <span id="01ECJ9TJKRADJZ8B7KNZH0HSQQ"></span>***<span id="01ECJ9TJKR3ZRZX5W0KD91BFV3"></span>Selector principal*** - Actívalo para mostrar las opciones de permisos de la agencia
+* <span id="01ECJ9TJKRMQDVQV6EJAEC8DPG"></span>***Permitir la configuración de postbacks de eventos in-app*** - permite que la agencia configure la asignación de postbacks de eventos in-app a sí misma en la pestaña de integración
 * <span id="01ECJ9TJKRF7NMH6E1NDZ57S0E"></span>***Permitir el acceso a datos agregados orgánicos.***
-* ***Permitir el acceso a tu reporte de retención*** - solo para los propios datos de retención de la agencia
+* <span id="01ECJ9TJKRKVWZG0WYVK1533A9"></span>***Permitir el acceso a tu reporte de retención*** - solo a los propios datos de retención de la agencia
 
 <span id="01ECJ9TJKRS878CPXQYSBAJCA1"></span>Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-la-agencia"><span id="01ECJ9TJKRMD549KXA59E682CH"></span>permisos a las agencias</Anchor>.
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-aarki=configuraci%C3%B3n-de-rzr h_01HJR5M5C0P759S4X5SSJCY501=configuraci%C3%B3n-de-rzr h_01J4KVYPZMZWJKV6KZQHNBZV0T=integration-tab activate-partner=activar-socio 01ECJ9TJKE15MJE7WS26VP52A0=activar-socio h_01J4KWRE6ECKEWEG4WP10N3BF7=nota general-settings=configuraci%C3%B3n-general 01ECJ9TJKFGQQVWA7SA3PRS690=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01ECJ9TJKF7G9KMGMGMAD414ZF=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app 01ECJ9TJKFWH38NKYPDEZR4FRV=configuraci%C3%B3n-de-eventos-in-app h_01J4KVYPZMF0CZMR1PTS97JNNJ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n 01ECJ9TJKFD91X9DQXB8PV3840=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting 01ECJ9TJKGJF1FS642MEM6WX4A=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-por-clic 01ECJ9TJKHWMXAZYWNMVPDS8NY=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n 01ECJ9TJKJ0EQE45TB9S0WS2ZB=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through 01ECJ9TJKJ72AN26F2FQ8VVKQ4=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones 01ECJ9TJKJZV9PADNEETA6GFRZ=enlace-de-atribuci%C3%B3n-de-impresiones h_01J4KVYPZMEDPXBXYFVT85AJ67=cost-tab warning=advertencia 01ECJ9TJKQ8A7BFZR3MJ5H35CA=advertencia h_01J4KVYPZMQHGHDPEE1Q5M1KX8=ad-revenue-tab h_01J4KVYPZMRFMNCR61M4Z4388Y=permissions-tab ad-network-permissions=permisos-de-ad-network 01ECJ9TJKQ9E3A5863Z3TRVAWZ=permisos-de-ad-network agency-permissions=permisos-de-la-agencia 01ECJ9TJKQ0SAV4ZJB8DFRTE5C=permisos-de-la-agencia" />
+<div data-zendesk-anchors="setting-up-aarki=configuraci%C3%B3n-de-rzr h_01HJR5M5C0P759S4X5SSJCY501=configuraci%C3%B3n-de-rzr h_01J4KVYPZMZWJKV6KZQHNBZV0T=integration-tab activate-partner=activar-socio 01ECJ9TJKE15MJE7WS26VP52A0=activar-socio h_01J4KWRE6ECKEWEG4WP10N3BF7=nota general-settings=configuraci%C3%B3n-general 01ECJ9TJKFGQQVWA7SA3PRS690=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01ECJ9TJKF7G9KMGMGMAD414ZF=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app 01ECJ9TJKFWH38NKYPDEZR4FRV=configuraci%C3%B3n-de-eventos-in-app h_01J4KVYPZMF0CZMR1PTS97JNNJ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n 01ECJ9TJKFD91X9DQXB8PV3840=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting 01ECJ9TJKGJF1FS642MEM6WX4A=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-click-through 01ECJ9TJKHWMXAZYWNMVPDS8NY=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n 01ECJ9TJKJ0EQE45TB9S0WS2ZB=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through 01ECJ9TJKJ72AN26F2FQ8VVKQ4=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones 01ECJ9TJKJZV9PADNEETA6GFRZ=enlace-de-atribuci%C3%B3n-de-impresiones h_01J4KVYPZMEDPXBXYFVT85AJ67=cost-tab warning=advertencia 01ECJ9TJKQ8A7BFZR3MJ5H35CA=advertencia h_01J4KVYPZMQHGHDPEE1Q5M1KX8=ad-revenue-tab h_01J4KVYPZMRFMNCR61M4Z4388Y=permissions-tab ad-network-permissions=permisos-de-ad-network 01ECJ9TJKQ9E3A5863Z3TRVAWZ=permisos-de-ad-network agency-permissions=permisos-de-la-agencia 01ECJ9TJKQ0SAV4ZJB8DFRTE5C=permisos-de-la-agencia" />

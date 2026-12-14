@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-06-03T08:06:04Z'
-  edited_at: '2026-09-08T00:22:50Z'
+  edited_at: '2026-12-10T14:16:08Z'
   id: 207033946
   locale: es
   section: Ad network configuration guides (A-F)
@@ -31,17 +31,17 @@ x-zendesk:
 
 ## Configuración de Criteo (legacy)
 
-**Requisito previo:** una cuenta con el Partners. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar Partners**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Criteo (Legacy) incluye 4 pestañas: Integración, Enlace de atribución, Enriquecimiento de datos y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -64,7 +64,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar los partners
 
-En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="note" />
@@ -95,7 +95,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con Criteo (Legacy) me
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Criteo (Legacy).  <br />Obtén el ID de evento correspondiente de Criteo (Legacy) e introdúcelo en el campo de texto. |
@@ -113,7 +113,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -146,7 +146,7 @@ Cuando el retargeting está habilitado, se muestra la siguiente configuración.
 Selecciona la opción ***enlace de atribución estándar*** si:
 
 * No necesitas un enlace profundo con la URL o
-* Planea utilizar solo <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">esquemas de URI</Anchor> para Deep Linking
+* Planeas utilizar solo <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">esquemas de URI</Anchor> para deep linking
 
 selecciona ***Usar OneLink*** para:
 
@@ -169,7 +169,7 @@ Defina el plazo posterior al re-engagement, durante el cual los eventos in-app d
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeros inicios) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Criteo (Legacy).
 
@@ -208,7 +208,7 @@ Usa estos selectores para otorgarle permisos a una ad network para que maneje su
 * ***Permitir el acceso a tu reporte de retención***: solo para los propios datos de retención del partner.
 * ***Permitir acceso a tus datos agregados de usuarios fieles***: solo a los datos de usuarios fieles propios del partner.
 * ***Permitir acceso a tus datos agregados de eventos in-app**:* solo a los datos de eventos in-app propios del partner.
-* ***Permitir el acceso a tus datos agregados de ingresos*a** - solo a los datos de ingresos atribuidos al partner
+* ***Permitir acceso a tus datos agregados de ingresos***: solo a los datos de ingresos atribuidos al partner.
 * ***Permitir el acceso a tu panel de control Protect360***: solo a los datos de Protect360 propios del partner, y siempre que la característica esté habilitada para el anunciante.
 
 Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">permisos a la red de publicidad</Anchor>.
@@ -229,4 +229,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-criteo-legacy=configuraci%C3%B3n-de-criteo-legacy h_01HKWB5RYT5Y39MWXD6F57T4MN=configuraci%C3%B3n-de-criteo-legacy h_01HKWB5RYT26M2R3HMG35A51GA=consejo h_01HKWB5RYV88ATKSS55B29GT6F=integration-tab activate-partners=activar-los-partners h_01HKWB5RYVSMPRK7RD6QN8BANB=activar-los-partners h_01HKWB5RYVSK56GNW4805XDFCT=nota default-postbacks=postbacks-predeterminados h_01HKWB5RYV68B5XWQA5D9W4ZM9=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKWB5RYVCPM15F8DWBZ3BEMZ=configuraci%C3%B3n-de-eventos-in-app h_01HKWB5RYV9TKBY8V3R4N8FWNM=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKWB5RYVKXJT3MFGS7A8EKB9=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HKWB5RYVYMY772BDY4Z83N84=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKWB5RYV6Z028TM6YF0X6PWQ=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB5RYVGK3DT0AB89YPZS22=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB5RYVZ367Y3GY329608G3=cost-tab h_01HKWB5RYVNTRC44XVZ3H7M2H5=permissions-tab agency-permissions=permisos-de-la-agencia h_01HKWB5RYV6MSCFCB387342NJ4=permisos-de-la-agencia" />
+<div data-zendesk-anchors="setting-up-criteo-legacy=configuraci%C3%B3n-de-criteo-legacy h_01HKWB5RYT5Y39MWXD6F57T4MN=configuraci%C3%B3n-de-criteo-legacy h_01HKWB5RYT26M2R3HMG35A51GA=consejo h_01HKWB5RYV88ATKSS55B29GT6F=integration-tab activate-partners=activar-los-partners h_01HKWB5RYVSMPRK7RD6QN8BANB=activar-los-partners h_01HKWB5RYVSK56GNW4805XDFCT=nota default-postbacks=postbacks-predeterminados h_01HKWB5RYV68B5XWQA5D9W4ZM9=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKWB5RYVCPM15F8DWBZ3BEMZ=configuraci%C3%B3n-de-eventos-in-app h_01HKWB5RYV9TKBY8V3R4N8FWNM=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKWB5RYVKXJT3MFGS7A8EKB9=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HKWB5RYVYMY772BDY4Z83N84=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKWB5RYV6Z028TM6YF0X6PWQ=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB5RYVGK3DT0AB89YPZS22=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB5RYVZ367Y3GY329608G3=cost-tab h_01HKWB5RYVNTRC44XVZ3H7M2H5=permissions-tab agency-permissions=permisos-de-la-agencia h_01HKWB5RYV6MSCFCB387342NJ4=permisos-de-la-agencia" />

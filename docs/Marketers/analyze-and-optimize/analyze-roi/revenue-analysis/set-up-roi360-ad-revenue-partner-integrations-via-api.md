@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-10-16T14:53:47Z'
-  edited_at: '2026-11-20T01:04:13Z'
+  edited_at: '2026-12-10T13:54:41Z'
   id: 9901416616465
   locale: es
   section: Revenue analysis
@@ -25,36 +25,36 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **At a glance:** Crea, actualiza, consulta y elimina integraciones de ingresos por anuncios con partners para varias aplicaciones a la vez mediante la Ad Revenue Integrations API.
+> **At a glance:** Crea, actualiza, consulta y elimina integraciones con partners de ingresos por anuncios de varias aplicaciones a la vez con la API de integraciones de ingresos por anuncios.
 
 > 📘 **Note**
 >
-> Necesitas ROI360.
+> Requiere ROI360.
 
 <div id="about-the-api" />
 
 ## Acerca de la API
 
-Utiliza la Ad Revenue Integrations API para gestionar en bloque las integraciones de ingresos por anuncios, en lugar de hacerlo una por una en la plataforma. Con una sola llamada a la API, puedes:
+Usa la API de integraciones de ingresos por anuncios para gestionar integraciones de ingresos por anuncios de forma masiva, en lugar de hacerlo una a una en la plataforma. Con una sola llamada a la API, puedes:
 
 * Crear o actualizar integraciones para una o varias aplicaciones y uno o varios partners
-* Obtener las integraciones de aplicaciones concretas o de todas las aplicaciones de tu cuenta
-* Eliminar las integraciones de aplicaciones concretas con todos los partners o solo con algunos
+* Consultar las integraciones de aplicaciones concretas o de todas las aplicaciones de tu cuenta
+* Eliminar las integraciones de aplicaciones concretas para todos los partners o solo para algunos
 
-Puedes configurar un tipo de integración para cada combinación de aplicación y partner:
+Para cada aplicación y partner, puedes configurar un tipo de integración:
 
-| Tipo de integración (como aparece en la plataforma) | Valor de la API | Credenciales del partner | Evento fuente |
+| Tipo de integración (en la plataforma) | Valor de la API | Credenciales del partner | Evento de origen |
 | --- | --- | --- | --- |
-| Nivel agregado por API S2S | `aggregate_s2s` | Requerido | Requerido |
-| Nivel de dispositivo por API S2S | `dispositivo_s2s` | Requerido | - |
-| Nivel de impresión por SDK | `impression_sdk` | - | - |
-| Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S) | `impression_sdk_and_dispositivo_s2s` | Requerido | - |
+| Nivel agregado por API S2S | `aggregate_s2s` | Obligatorio | Obligatorio |
+| Nivel de dispositivo por API S2S | `device_s2s` | Obligatorio | - |
+| Nivel de impresión (por SDK) | `impression_sdk` | - | - |
+| Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S) | `impression_sdk_and_device_s2s` | Obligatorio | - |
 
 Para saber más sobre cada tipo de integración, consulta <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution">Tipos de integración para la atribución de ingresos por publicidad</Anchor>.
 
 <div id="before-you-begin" />
 
-## Antes de comenzar
+## Antes de comenzar:
 
 * Obtén el token de la API V2. Solo el administrador de la cuenta puede recuperarlo. <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">Más información</Anchor>
 * Decide qué partners y tipos de integración necesitas para cada aplicación. No todos los partners son compatibles con todos los tipos de integración. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#af-accordion-13">lista de partners integrados de ingresos por publicidad</Anchor>.
@@ -76,25 +76,25 @@ Se aplican las mismas reglas que en la plataforma. Por ejemplo, si usas una plat
 
 ## Cuándo entran en vigor los cambios
 
-| Acción | Entra en vigor |
+| Acción | Entrada en vigor |
 | --- | --- |
-| Crear nueva integración | Inmediatamente |
-| Actualizar una integración existente (incluido un cambio de tipo de integración) | A las 00:00 UTC del día siguiente |
-| Eliminar una integración | Inmediatamente |
+| Crear una nueva integración | Inmediatamente |
+| Actualizar una integración existente (incluido cambiar el tipo de integración) | A las 00:00 UTC del día siguiente |
+| Eliminar integración | Inmediatamente |
 
 <div id="specs-and-limitations" />
 
 ## Especificaciones y limitaciones
 
-| Especificación | Comentarios |
+| Especificaciones | Observaciones |
 | --- | --- |
-| Límite por llamada | Hasta 1.000 integraciones en una sola llamada de creación o actualización. |
+| Límite de llamadas | Hasta 1.000 integraciones en una sola llamada de creación o actualización. |
 | Todo o nada | Si falla una integración en una llamada, no se aplica ninguna de las integraciones de esa llamada. |
-| Actualización | Una actualización sustituye por completo la integración existente de esa aplicación y ese partner (tipo de integración, credenciales y evento fuente). |
-| Activar / desactivar | No admitido. Para detener una integración, elimínala. |
+| Actualizar | Una actualización sustituye por completo la integración existente de esa aplicación y ese partner (tipo de integración, credenciales y evento fuente). |
+| Activar / desactivar | No es compatible. Para detener una integración, elimínala. |
 | Credenciales | No se devuelve en la API Get integrations. |
-| Estado y Probar conexión | Solo está disponible en la plataforma. |
-| Partners con OAuth | Las integraciones a nivel agregado mediante la API S2S para anuncios de Meta, Google AdMob y Google Ad Manager utilizan OAuth, por lo que solo puedes configurarlas en la plataforma. Las integraciones de Google AdMob a nivel de impresión mediante el SDK se pueden configurar a través de la API. |
-| API v1.0 | Ya no está disponible. Si la usaste, consulta <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/adrevenue-integrations-v2-overview#migrating-from-api-v10">Migrating from API v1.0</Anchor>. |
+| Estado y Probar conexión | Disponible solo en la plataforma. |
+| Partners que usan OAuth | Las integraciones a nivel agregado mediante la API S2S para Meta ads, Google AdMob y Google Ad Manager utilizan OAuth, por lo que solo puedes configurarlas en la plataforma. Las integraciones de Google AdMob a nivel de impresión mediante el SDK se pueden configurar a través de la API. |
+| API v1.0 | Ya no está disponible. Si la has usado, consulta <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/adrevenue-integrations-v2-overview#migrating-from-api-v10">Migrating from API v1.0</Anchor>. |
 
 <div data-zendesk-anchors="h_01M7Q5YRV84ZB53RN272R6DMXS=acerca-de-la-api h_01M7Q5YRV8RNTSCXFJN6CVYA1R=antes-de-comenzar h_01M7Q5YRV8SDXX547RNRB3WAQD=configura-integraciones-mediante-api h_01M7Q5YRV8XETQHWV928BHM9D6=cu%C3%A1ndo-entran-en-vigor-los-cambios h_01M7Q5YRV8TK6RHDSH5QSKJMTM=especificaciones-y-limitaciones" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-12-08T06:38:30Z'
-  edited_at: '2026-08-22T00:07:22Z'
+  edited_at: '2026-12-10T13:59:48Z'
   id: 30754984040977
   locale: es
   section: Protect your traffic
@@ -38,7 +38,7 @@ Este estado permite a los anunciantes detectar fraudes sin aplicar acciones de f
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Solo los <Anchor target="_blank" href="/marketers/es/docs/user-management#gestionar-roles">roles Admin, Marketing Lead, Team Manager y Security</Anchor> pueden acceder al Fraud Protection Studio.
 
@@ -77,7 +77,7 @@ FPS tiene dos modos, **implemented** y **tagged**. Los anunciantes pueden cambia
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En el modo tagged, todas las detecciones de fraude que sean tagged pero que sigan siendo válidas se consideran válidas según la configuración del cliente y, por lo tanto, no se acreditarán al plan de consumo.
 
@@ -119,7 +119,7 @@ FPS es una página de configuración que te permite especificar cuándo deseas q
 
 Para empezar:
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Configuración > Protect360 > Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. Selecciona la tarjeta en el menú de la izquierda. Las opciones actuales son:
@@ -142,7 +142,7 @@ Descarga la muestra de datos del reporte de inundación de clics
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > * Cuando se selecciona la detección tagged, se incluyen en los reportes de raw data, es decir, no en los reportes de fraude.
 > * El tagged de la inundación de clics se realiza a nivel de aplicación y evitará el bloqueo o la aplicación posterior a la atribución. Por lo tanto, al etiquetarlo, se expone a abusos en tus instalaciones no orgánicas y orgánicas.
@@ -151,7 +151,7 @@ Descarga la muestra de datos del reporte de inundación de clics
 
 #### Cómo acceder a inundación de clics
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Configuración > Protect360 > Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. En el menú de la izquierda, selecciona la tarjeta **Inundación de Clics**
@@ -228,7 +228,7 @@ Descarga la muestra de datos del reporte de nuevo lanzamiento
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Un paquete de detección consiste en una o varias actualizaciones de detección que se agrupan y lanzan juntas.
 
@@ -246,7 +246,7 @@ Descarga la muestra de datos del reporte de nuevo lanzamiento
 
 #### Cómo acceder a los nuevos lanzamientos
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Configuración > Protect360 > Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. En el menú de la izquierda, selecciona **Nuevo Lanzamiento**.
@@ -273,7 +273,7 @@ Las versiones futuras te permiten establecer el número de días que deseas que 
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Esto solo afecta a los paquetes futuros. Los paquetes de detección que están actualmente en vigor no se retrasarán ni cambiarán.
 > * Seleccionar 0 días en el cuadro desplegable equivale a seleccionar [Implementar ahora](/docs/beta-fraud-protection-studio#para-implementar-el-paquete-actual-si-está-en-estado-tagged) y anula la configuración de los [lanzamientos futuros](/docs/beta-fraud-protection-studio#cómo-acceder-a-los-nuevos-lanzamientos) de este paquete.
@@ -302,7 +302,7 @@ La sección Nuevo lanzamiento actual te permite ver:
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Esto anula la configuración de [lanzamiento futuro](/docs/beta-fraud-protection-studio#cómo-acceder-a-los-nuevos-lanzamientos) de este paquete.
 
@@ -318,17 +318,17 @@ Etiquetar una detección en la tarjeta App Detection Evaluation afecta a toda la
 
 En la página App Detection Evaluation puedes [ver y ajustar el estado de detección](/docs/beta-fraud-protection-studio#cómo-acceder-a-inundación-de-clics) entre implemented y tagged, además de consultar los datos del [estado de detección actual](/docs/beta-fraud-protection-studio#analyze-click-flood-by-media-source).
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > * Cuando se selecciona la detección etiquetada, los datos se incluyen en los reportes de raw data, es decir, no en los reportes de fraude.
-> * La configuración de tagged de App Detection Evaluation se aplica a nivel de la app e impide el bloqueo o la implementación posterior a la atribución de las lógicas de Protect360. Por lo tanto, al etiquetarla, tus instalaciones orgánicas y no orgánicas quedan expuestas a actividades fraudulentas.
+> * La configuración de tagged de App Detection Evaluation se aplica a nivel de la app e impide el bloqueo o la implementación posterior a la atribución de las lógicas de Protect360. Por lo tanto, al etiquetarlo, se expone a abusos en tus instalaciones no orgánicas y orgánicas.
 > * Cualquier regla de validación definida y activada permanecerá siempre en modo implemented. Para pausar la implementación de una regla de validación, ve a la página de reglas de validación y desactívala allí.
 
 <div id="how-to-access-app-detection-evaluation" />
 
 #### **Cómo acceder a App Detection Evaluation**
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Settings > Protect360 >Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. En el menú de la izquierda, selecciona la tarjeta **App Detection Evaluation**.
@@ -347,7 +347,7 @@ La página App Detection Evaluation se divide en dos secciones.
   * **Nivel de aplicación**  
     Modo de detección tagged:
     * **Tasa de tagged**: representa (*la cantidad de lógica etiquetada mediante App Detection Evaluation*) dividida entre (*el total de atribuciones de la app*).
-  * **Total de instalaciones**
+  * **Instalaciones totales**
   * **Total de detecciones**
   * **Detección implementada**: te ayuda antes de decidir cambiar el [estado de detección](/docs/beta-fraud-protection-studio#cómo-acceder-a-inundación-de-clics) de implemented a tagged.
     * Lógicas de Protect360: esto muestra qué parte de la detección se debe a las lógicas de Protect360. Al cambiar a etiquetado, esta es la cantidad prevista de detección que se convertirá en detección etiquetada
@@ -398,7 +398,7 @@ De forma predeterminada, esta detección se publica en [modo tagged](/docs/beta-
 
 La página sobre el secuestro de re-engagement se divide en dos secciones.
 
-* [Estado de detección](/docs/beta-fraud-protection-studio#cómo-acceder-a-inundación-de-clics): permite elegir el modo de [detección](/docs/beta-fraud-protection-studio#modos-de-fps). Puedes elegir entre implementeds y taggeds
+* [Estado de detección](/docs/beta-fraud-protection-studio#cómo-acceder-a-inundación-de-clics): te permite elegir el modo de [detección](/docs/beta-fraud-protection-studio#modos-de-fps). Puedes elegir entre implementeds y taggeds
 * [Estado de detección actual](/docs/beta-fraud-protection-studio#estado-de-detección-actual): muestra cómo habría afectado la activación de secuestro de re-engagement a tus instalaciones y eventos relacionados durante los últimos 14 días (sin incluir el día actual).  
   **Nota:** Dado que la detección de secuestro por re-enganche funciona después de la atribución, los datos de los últimos 7 días pueden ser parciales y seguir actualizándose retroactivamente.  
 
@@ -422,11 +422,9 @@ La página sobre el secuestro de re-engagement se divide en dos secciones.
 
 La detección basada en eventos in-app marca de forma determinista las instalaciones como fraude después de la atribución mediante el análisis de anomalías de comportamiento en los eventos in-app. Identifica esquemas de fraude sofisticados, como bots que imitan un engagement real, pero muestran flujos de eventos y patrones temporales inusuales después de la instalación.
 
-<div id="how-to-access-1" />
-
 #### Cómo acceder
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Configuración > Protect360 > Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. En el menú de la izquierda, selecciona la tarjeta **detección integrada in-app**.
@@ -466,9 +464,11 @@ Revisa en tiempo real las detecciones de Advanced Security Module sobre posibles
 
 <div id="how-to-access-2" />
 
+<div id="how-to-access-1" />
+
 #### Cómo acceder
 
-1. Inicia sesión en AppsFlyer.
+1. Envíanos tus comentarios con el mensaje "Envía comentarios a AppsFlyer" y contacta con el equipo de soporte de AppsFlyer.
 2. En el menú de la izquierda, ve a **Configuración > Protect360 > Fraud Protection Studio**.
 3. Usa el menú desplegable de aplicaciones en la parte superior de la página para seleccionar la aplicación que deseas configurar.
 4. En el menú de la izquierda, selecciona la tarjeta **Advanced Security Module**.
@@ -489,7 +489,7 @@ Las detecciones se muestran con uno de los siguientes estados:
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para consultar la configuración completa, los requisitos y la información detallada, consulta <Anchor target="_blank" href="/marketers/es/docs/beta-advanced-security-protect360-module">[Beta] Advanced Security Protect360 Module</Anchor>.
 
@@ -520,18 +520,18 @@ Al final del período de evaluación, la detección tagged se convierte automát
 Los datos taggeds están disponibles en los siguientes reportes de **reportes de raw data**:
 
 * Instalaciones Tagged
-  * En tiempo real
+  * Tiempo real
 * Instalaciones Tagged
   * Después de la atribución
 * Eventos in-app Tagged
-  * En tiempo real
+  * Tiempo real
 * Eventos in-app Tagged
 * Después de la atribución
 
 El siguiente reporte tagged también está disponible en **Data Locker**:
 
 * Instalaciones Tagged
-  * En tiempo real
+  * Tiempo real
 * Eventos in-app Tagged
   * Tiempo real
 
@@ -587,4 +587,4 @@ Sí. Estos datos están disponibles en los nuevos reportes específicos de la p�
 
 </Accordion>
 
-<div data-zendesk-anchors="why-flexible-protection=sobre-fraud-protection-studio 01JEQR86DC1CK03DKCZH760N4M=sobre-fraud-protection-studio h_01JK3BGVNMYFQYQGRPJBVN2A7Z=importante how-flexible-protection-works=c%C3%B3mo-funciona-fraud-protection-studio 01JEQR86DEG7RTRNYFP02WHJGQ=c%C3%B3mo-funciona-fraud-protection-studio 01JETRN5S347ZXV8CGZJDHQH56=key-concepts fps-modes=modos-de-fps h_01JEWZEBBA9VAPCKR87NJ5AK3C=modos-de-fps 01JEWZQ7PBD6W4J15W0HE2Q4MJ=nota where-is-tagged-detection-reflected=d%C3%B3nde-se-refleja-la-detecci%C3%B3n-tagged 01JEWZT9N34FZ9SE8H7EGCMPBZ=d%C3%B3nde-se-refleja-la-detecci%C3%B3n-tagged how-to-use-flexible-protection=c%C3%B3mo-utilizar-fraud-protection-studio 01JEQR86ECSYTM7RN3YPYRSAGE=c%C3%B3mo-utilizar-fraud-protection-studio 01JETF4NJX02APNK1TDV91JQAB=general 01JETF4NJZ7P5M5RTCEFFD0WEP=click-flood-detection 01JFSPDB630RE494JG1W618TKR=importante-1 adjust-detection-status=c%C3%B3mo-acceder-a-inundaci%C3%B3n-de-clics 01JEQVJS6YTQD299X39Q8E3506=c%C3%B3mo-acceder-a-inundaci%C3%B3n-de-clics click-flood-page=p%C3%A1gina-de-inundaci%C3%B3n-de-clics h_01JJKE1ZKE5WDRSPKS8JE9MRRG=p%C3%A1gina-de-inundaci%C3%B3n-de-clics detection-status=estado-de-detecci%C3%B3n h_01JZQ81MW4HMY9B782Y7PWVE8Y=estado-de-detecci%C3%B3n h_01JJKE1ZKEJ4QM2HTT37FERA92=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n current-detection-status=estado-de-detecci%C3%B3n-actual 01JEQVZCNSTXY4V8H2Y1QP224C=estado-de-detecci%C3%B3n-actual 01JETF4NK2KT4MY2G6WMWGMVKB=new-releases 01JFQPRZ5NGEAFBWB1FS0D6DCT=nota-1 how-this-works=c%C3%B3mo-funciona h_01JEXC0ABSTCEA939DGQ5SDJBJ=c%C3%B3mo-funciona how-to-set-the-tagged-mode-time-period-for-future-packages=c%C3%B3mo-acceder-a-los-nuevos-lanzamientos h_01JEXC2HAR2S6BWK28N8W3HHSZ=c%C3%B3mo-acceder-a-los-nuevos-lanzamientos new-releases-page=p%C3%A1gina-de-nuevos-lanzamientos h_01JJKE1ZKE0K1W2VE3KHQ639B1=p%C3%A1gina-de-nuevos-lanzamientos h_01JJKE1ZKE13D7EC6BMN3JJNGW=c%C3%B3mo-configurar-el-per%C3%ADodo-de-tiempo-del-modo-tagged-para-paquetes-futuros 01JF50BVZ75ZSXTJEKAV4HVSTZ=nota-2 how-to-evaluate-and-implement-current-active-packages=c%C3%B3mo-evaluar-e-implementar-los-paquetes-activos-actuales h_01JEXC3DESR10WVV34ED30B7BH=c%C3%B3mo-evaluar-e-implementar-los-paquetes-activos-actuales to-implement-the-current-package-if-in-tagged-status=para-implementar-el-paquete-actual-si-est%C3%A1-en-estado-tagged h_01JF505FK4NP88WYXP8PVQRYDS=para-implementar-el-paquete-actual-si-est%C3%A1-en-estado-tagged 01JF50BVZ9QPT5W41P8KQAREKV=nota-3 h_01JQXFMBGXWKXMFFAPHN5V66Q7=app-detection-evaluation h_01JQXPVD4MXPYQQZXNTM2H9BNA=importante-2 how-to-access-app-detection-evaluation=c%C3%B3mo-acceder-a-app-detection-evaluation h_01JQXG4GJ2DB8HM26K3E1WA3A1=c%C3%B3mo-acceder-a-app-detection-evaluation app-detection-evaluation-page=p%C3%A1gina-app-detection-evaluation h_01JQXG6QDSTAPCJDMQVQMXS86W=p%C3%A1gina-app-detection-evaluation how-to-adjust-the-detection-status=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n-1 h_01JQXG6QEAM0Y67G504JV2SA5R=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n-1 h_01JWAVMSW1K6R4FJ8J9AYYNHQW=reengagement-hijacking-detection how-this-works::a0e9054=c%C3%B3mo-funciona-1 h_01JWAVPAVKM9RSXFMZN9CM36ER=c%C3%B3mo-funciona-1 how-to-access=c%C3%B3mo-acceder h_01JWAVPAVK7ZT471AQAFKAS64K=c%C3%B3mo-acceder reengagement-hijacking-page=p%C3%A1gina-de-secuestro-de-re-engagement h_01JWAVPAVKKB4JSP41P967EESS=p%C3%A1gina-de-secuestro-de-re-engagement h_01JZMAX35E1KT04VTKAFB8FAF3=inapp-based-detection how-to-access::db81debe=c%C3%B3mo-acceder-1 h_01JZMAZET0JXYEDGKE0B797TQ7=c%C3%B3mo-acceder-1 the-inapp-based-detection-page=la-p%C3%A1gina-de-detecci%C3%B3n-integrada-in-app h_01JZMB0NET3Y8CFVZ1WP0WDPMJ=la-p%C3%A1gina-de-detecci%C3%B3n-integrada-in-app advanced-security-module=h_01K0ASM01ADVSECMOD01 h_01K0ASM02ADVSECMOD02=c%C3%B3mo-acceder-2 h_01K0ASM07ADVSECMOD07=p%C3%A1gina-de-advanced-security-module the-advanced-security-module-page=p%C3%A1gina-de-advanced-security-module h_01K0ASM13ADVSECMOD13=nota-4 faqs=preguntas-frecuentes 01JEQR86EMZQFNSZ5NWZ08F5YQ=preguntas-frecuentes 01JETRQMEJHZMHAKHHX5SZ028N=can-i-tag-detection-for-specific-partnersmedia-sources 01JETRQMEKJ27S5GGVR73H6WZB=what-happens-when-the-tagging-period-ends 01JETRQMEMKV8K7EQMS1BJB989=where-can-i-see-tagged-installs 01JETRQMEM6BMEXGYJM6WVE313=can-tagged-detection-be-adjusted-for-appspecific-settings 01JF79M50ZZ7HP0XCW1F4YJH7R=can-i-see-tagged-inapp-events 01JF79M50ZTMM1Y2YW8ARTYVTN=who-can-change-set-up-or-view-fps 01JF79M510HGEVC1WTWXAHSAQH=are-tagged-installs-credited-back-to-the-consumption-plan 01JF79M510B5WW067Q4T4FDVSC=are-tagged-installs-considered-as-fraud 01JF79M5105Z9AH95K6VVANANM=can-i-see-how-many-installs-are-tagged-only-by-the-click-flood-tagging" />
+<div data-zendesk-anchors="why-flexible-protection=sobre-fraud-protection-studio 01JEQR86DC1CK03DKCZH760N4M=sobre-fraud-protection-studio h_01JK3BGVNMYFQYQGRPJBVN2A7Z=dos-puntos- how-flexible-protection-works=c%C3%B3mo-funciona-fraud-protection-studio 01JEQR86DEG7RTRNYFP02WHJGQ=c%C3%B3mo-funciona-fraud-protection-studio 01JETRN5S347ZXV8CGZJDHQH56=key-concepts fps-modes=modos-de-fps h_01JEWZEBBA9VAPCKR87NJ5AK3C=modos-de-fps 01JEWZQ7PBD6W4J15W0HE2Q4MJ=advertencia where-is-tagged-detection-reflected=d%C3%B3nde-se-refleja-la-detecci%C3%B3n-tagged 01JEWZT9N34FZ9SE8H7EGCMPBZ=d%C3%B3nde-se-refleja-la-detecci%C3%B3n-tagged how-to-use-flexible-protection=c%C3%B3mo-utilizar-fraud-protection-studio 01JEQR86ECSYTM7RN3YPYRSAGE=c%C3%B3mo-utilizar-fraud-protection-studio 01JETF4NJX02APNK1TDV91JQAB=general 01JETF4NJZ7P5M5RTCEFFD0WEP=click-flood-detection 01JFSPDB630RE494JG1W618TKR=dos-puntos--1 adjust-detection-status=c%C3%B3mo-acceder-a-inundaci%C3%B3n-de-clics 01JEQVJS6YTQD299X39Q8E3506=c%C3%B3mo-acceder-a-inundaci%C3%B3n-de-clics click-flood-page=p%C3%A1gina-de-inundaci%C3%B3n-de-clics h_01JJKE1ZKE5WDRSPKS8JE9MRRG=p%C3%A1gina-de-inundaci%C3%B3n-de-clics detection-status=estado-de-detecci%C3%B3n h_01JZQ81MW4HMY9B782Y7PWVE8Y=estado-de-detecci%C3%B3n h_01JJKE1ZKEJ4QM2HTT37FERA92=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n current-detection-status=estado-de-detecci%C3%B3n-actual 01JEQVZCNSTXY4V8H2Y1QP224C=estado-de-detecci%C3%B3n-actual 01JETF4NK2KT4MY2G6WMWGMVKB=new-releases 01JFQPRZ5NGEAFBWB1FS0D6DCT=advertencia-1 how-this-works=c%C3%B3mo-funciona h_01JEXC0ABSTCEA939DGQ5SDJBJ=c%C3%B3mo-funciona how-to-set-the-tagged-mode-time-period-for-future-packages=c%C3%B3mo-acceder-a-los-nuevos-lanzamientos h_01JEXC2HAR2S6BWK28N8W3HHSZ=c%C3%B3mo-acceder-a-los-nuevos-lanzamientos new-releases-page=p%C3%A1gina-de-nuevos-lanzamientos h_01JJKE1ZKE0K1W2VE3KHQ639B1=p%C3%A1gina-de-nuevos-lanzamientos h_01JJKE1ZKE13D7EC6BMN3JJNGW=c%C3%B3mo-configurar-el-per%C3%ADodo-de-tiempo-del-modo-tagged-para-paquetes-futuros 01JF50BVZ75ZSXTJEKAV4HVSTZ=advertencia-2 how-to-evaluate-and-implement-current-active-packages=c%C3%B3mo-evaluar-e-implementar-los-paquetes-activos-actuales h_01JEXC3DESR10WVV34ED30B7BH=c%C3%B3mo-evaluar-e-implementar-los-paquetes-activos-actuales to-implement-the-current-package-if-in-tagged-status=para-implementar-el-paquete-actual-si-est%C3%A1-en-estado-tagged h_01JF505FK4NP88WYXP8PVQRYDS=para-implementar-el-paquete-actual-si-est%C3%A1-en-estado-tagged 01JF50BVZ9QPT5W41P8KQAREKV=advertencia-3 h_01JQXFMBGXWKXMFFAPHN5V66Q7=app-detection-evaluation h_01JQXPVD4MXPYQQZXNTM2H9BNA=dos-puntos--2 how-to-access-app-detection-evaluation=c%C3%B3mo-acceder-a-app-detection-evaluation h_01JQXG4GJ2DB8HM26K3E1WA3A1=c%C3%B3mo-acceder-a-app-detection-evaluation app-detection-evaluation-page=p%C3%A1gina-app-detection-evaluation h_01JQXG6QDSTAPCJDMQVQMXS86W=p%C3%A1gina-app-detection-evaluation how-to-adjust-the-detection-status=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n-1 h_01JQXG6QEAM0Y67G504JV2SA5R=c%C3%B3mo-ajustar-el-estado-de-detecci%C3%B3n-1 h_01JWAVMSW1K6R4FJ8J9AYYNHQW=reengagement-hijacking-detection how-this-works::a0e9054=c%C3%B3mo-funciona-1 h_01JWAVPAVKM9RSXFMZN9CM36ER=c%C3%B3mo-funciona-1 how-to-access=c%C3%B3mo-acceder h_01JWAVPAVK7ZT471AQAFKAS64K=c%C3%B3mo-acceder reengagement-hijacking-page=p%C3%A1gina-de-secuestro-de-re-engagement h_01JWAVPAVKKB4JSP41P967EESS=p%C3%A1gina-de-secuestro-de-re-engagement h_01JZMAX35E1KT04VTKAFB8FAF3=inapp-based-detection how-to-access::db81debe=c%C3%B3mo-acceder-2 h_01JZMAZET0JXYEDGKE0B797TQ7=c%C3%B3mo-acceder-2 the-inapp-based-detection-page=la-p%C3%A1gina-de-detecci%C3%B3n-integrada-in-app h_01JZMB0NET3Y8CFVZ1WP0WDPMJ=la-p%C3%A1gina-de-detecci%C3%B3n-integrada-in-app advanced-security-module=h_01K0ASM01ADVSECMOD01 h_01K0ASM02ADVSECMOD02=c%C3%B3mo-acceder-2 h_01K0ASM07ADVSECMOD07=p%C3%A1gina-de-advanced-security-module the-advanced-security-module-page=p%C3%A1gina-de-advanced-security-module h_01K0ASM13ADVSECMOD13=advertencia-4 faqs=preguntas-frecuentes 01JEQR86EMZQFNSZ5NWZ08F5YQ=preguntas-frecuentes 01JETRQMEJHZMHAKHHX5SZ028N=can-i-tag-detection-for-specific-partnersmedia-sources 01JETRQMEKJ27S5GGVR73H6WZB=what-happens-when-the-tagging-period-ends 01JETRQMEMKV8K7EQMS1BJB989=where-can-i-see-tagged-installs 01JETRQMEM6BMEXGYJM6WVE313=can-tagged-detection-be-adjusted-for-appspecific-settings 01JF79M50ZZ7HP0XCW1F4YJH7R=can-i-see-tagged-inapp-events 01JF79M50ZTMM1Y2YW8ARTYVTN=who-can-change-set-up-or-view-fps 01JF79M510HGEVC1WTWXAHSAQH=are-tagged-installs-credited-back-to-the-consumption-plan 01JF79M510B5WW067Q4T4FDVSC=are-tagged-installs-considered-as-fraud 01JF79M5105Z9AH95K6VVANANM=can-i-see-how-many-installs-are-tagged-only-by-the-click-flood-tagging" />

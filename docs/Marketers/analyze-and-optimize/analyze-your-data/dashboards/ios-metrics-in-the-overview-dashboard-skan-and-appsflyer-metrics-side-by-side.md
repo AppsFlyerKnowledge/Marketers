@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-08-02T07:18:18Z'
-  edited_at: '2026-08-12T11:50:45Z'
+  edited_at: '2026-12-10T13:56:15Z'
   id: 4404976682257
   locale: es
   section: Dashboards
@@ -82,7 +82,7 @@ Este artículo contiene una guía basada en nuestro conocimiento del mercado y e
 
 | Pregunta | ¿Cuántos usuarios se convirtieron y cuál es el ROI? |
 | --- | --- |
-| Consideraciones | <ul><li>La determinación de las métricas de ingresos y tasas de conversión requiere que el rendimiento de los usuarios se mida a lo largo del tiempo.</li><li>SKAN limita la medición a 12 a 72 horas después de la instalación, mientras que la medición de AppsFlyer es ilimitada (LTV).</li><li>La atribución de AppsFlyer solo contiene métricas de usuarios que han dado su consentimiento.</li></ul> |
+| consideraciones | <ul><li>La determinación de las métricas de ingresos y tasas de conversión requiere que el rendimiento de los usuarios se mida a lo largo del tiempo.</li><li>SKAN limita la medición a 12 a 72 horas después de la instalación, mientras que la medición de AppsFlyer es ilimitada (LTV).</li><li>La atribución de AppsFlyer solo contiene métricas de usuarios que han dado su consentimiento.</li></ul> |
 | Remedio | Considera si las métricas de atribución de AppsFlyer representan con precisión a toda la población de usuarios (incluidos los usuarios reportados a través de SKAN). Si es así, úsalas para extrapolar las métricas de eficacia de la campaña, como las métricas de ROI y tasa de conversión.<br /><br />**Para calcular el número de usuarios que han realizado la conversión:**<ol><li>Usa la métrica de tasa de conversión de AppsFlyer (por evento).</li><li>Multiplica la tasa de conversión por el número real de usuarios, obtenido tal y como se describe en la sección de precisión de la campaña.</li></ol>**Para calcular los ingresos y el ROI de la campaña:**<ol><li>Derive el número real de usuarios (a) tal y como se describe en la sección de precisión de la campaña.</li><li>Usa la métrica ARPU (b) proporcionada por la atribución de AppsFlyer.</li><li>Calcula los ingresos de la campaña con la fórmula: a * b</li><li>Usa el costo de la campaña tal y como se muestra en el panel de control.</li><li>ROI = (ingresos de la campaña - coste de la campaña)/(coste de la campaña * 100)</li></ol> |
 | Ejemplo | **Calcular el ROI**<br /><br />![SBSCost.png](https://files.readme.io/052c862e0a93c4e938f84b22e04e8b088bf50acbf047b821ca6cd20f5b9eae57-4409270882577.png)<br /><br />**Ejemplo de cálculo del ROI para la campaña a:**<ol><li>Número supuesto de usuarios 2000</li><li>Métrica de ARPU en el panel de control: 0,76 USD</li><li>Ingresos de la campaña = 0,76 USD = 1.520,00 USD</li><li>Costo de campaña : 905,88 USD</li><li>ROI= (1.520,00 USD - 905,88 USD) / (905,88 USD * 100) = 68 %</li></ol> |
 | Consejo | Utiliza tu herramienta de análisis de productos de BI para comparar el rendimiento de los usuarios que dan su consentimiento con el de toda la población de usuarios de la aplicación. Si los resultados son diferentes, debes ajustar el cálculo de la reparación para tener en cuenta este hecho. |
@@ -136,7 +136,7 @@ Este artículo contiene una guía basada en nuestro conocimiento del mercado y e
 5. [Opcional] Para añadir o eliminar un evento in-app:
    1. Selecciona Eventos In-App.
    2. Agrega o elimina los eventos in-app necesarios.
-6. Haz clic en**Aplicar**.   
+6. Haz clic en **Aplicar**.   
    Se muestran las métricas y los eventos in-app seleccionados.
 
 </Accordion>
@@ -145,7 +145,7 @@ Este artículo contiene una guía basada en nuestro conocimiento del mercado y e
 
 <Accordion title="Diferencias relacionadas con el tiempo">
 
-<table><thead><tr><th>Diferencia</th><th>AppsFlyer</th><th>SKÁN</th></tr></thead><tbody><tr><td>Historial de datos</td><td><p>Disponible; sin limitación</p></td><td><p>Disponible; sin limitación. </p></td></tr><tr><td>Zona horaria</td><td><p>Zona horaria específica de la aplicación</p></td><td>UTC </td></tr><tr><td>Actualización de datos </td><td>Se actualiza de forma continua con una latencia de hasta 60 minutos</td><td><p>Las actualizaciones se hacen todos los días antes de las 08:00 UTC. </p><p><span>La latencia depende de la duración de la ventana de actividad. Valor predeterminado: De 2 a 5 días; en el caso de las campañas publicadas por la campaña de Google Ads, hasta 13 días.</span></p></td></tr><tr><td>Fecha de instalación</td><td>Fecha en que se produjo la instalación </td><td>Derivado de la hora de llegada del postback. (1) </td></tr><tr><td>Duración de la medición</td><td>Ilimitado; basado en LTV</td><td><p>Limitado a la duración de la ventana de actividad de 12 a 72 horas. Predeterminado: 24 horas</p></td></tr><tr><td>Ventana de atribución retrospectiva</td><td><ul><li>Determinado por el anunciante o el SRN</li><li>Haz clic para abrir: 7 días</li></ul></td><td><ul><li>Determinado por Apple</li><li>Clic para descargar 30 días.</li><li>Descargar para abrir: 60 días</li></ul></td></tr><tr><td colspan="3"><p>Notas</p><p>(1) Actualizaciones de datos de Google Ads con un retraso de hasta 13 días.</p></td></tr></tbody></table>
+<table><thead><tr><th>Diferencia</th><th>AppsFlyer</th><th>SKÁN</th></tr></thead><tbody><tr><td>Datos históricos</td><td><p>Disponible; sin limitación</p></td><td><p>Disponible; sin limitación. </p></td></tr><tr><td>Zona horaria</td><td><p>Zona horaria específica de la aplicación</p></td><td>UTC </td></tr><tr><td>Actualización de los datos </td><td>Se actualiza de forma continua con una latencia de hasta 60 minutos</td><td><p>Las actualizaciones se hacen todos los días antes de las 08:00 UTC. </p><p><span>La latencia depende de la duración de la ventana de actividad. Valor predeterminado: De 2 a 5 días; en el caso de las campañas publicadas por la campaña de Google Ads, hasta 13 días.</span></p></td></tr><tr><td>Fecha de instalación</td><td>Fecha en que se produjo la instalación </td><td>Derivado de la hora de llegada del postback. (1) </td></tr><tr><td>Duración de la medición</td><td>Ilimitado; basado en LTV</td><td><p>Limitado a la duración de la ventana de actividad de 12 a 72 horas. Predeterminado: 24 horas</p></td></tr><tr><td>Ventana de atribución retrospectiva</td><td><ul><li>Determinado por el anunciante o el SRN</li><li>Haz clic para abrir: 7 días</li></ul></td><td><ul><li>Determinado por Apple</li><li>Clic para descargar 30 días.</li><li>Descargar para abrir: 60 días</li></ul></td></tr><tr><td colspan="3"><p>Notas</p><p>(1) Actualizaciones de datos de Google Ads con un retraso de hasta 13 días.</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -170,13 +170,13 @@ En el caso de las métricas de costos, se aplica lo siguiente:
 
 | Diferencia | AppsFlyer | SKÁN |
 | --- | --- | --- |
-| Plataforma | Todos | apps de iOS, |
-| Tipos de atribución | <ul><li>Instalaciones</li><li>Reenganches</li><li>Re-Atribuciones</li></ul> | <ul><li>Instalaciones</li><li>Redescargas</li></ul> |
-| Ingresos por publicidad | Disponible | <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#recording-ad-revenue">Limitado; depende del partner de mediación</Anchor>. |
+| Plataforma | Todas | apps de iOS, |
+| Tipos de atribución | <ul><li>Instalaciones</li><li>Reenganches</li><li>Re-atribuciones</li></ul> | <ul><li>Instalaciones</li><li>Redescargas</li></ul> |
+| Ingresos publicitarios | Disponible | <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#recording-ad-revenue">Limitado; depende del partner de mediación</Anchor>. |
 | Apple Search Ads | Disponible | No se aplica a la atribución de SKAN |
 | Medios propios | Disponible | No se aplica a la atribución de SKAN |
 | De la web a la aplicación | Disponible | Disponible para la atribución SKAN 4 |
-| Truemoney | Divisa específica de la aplicación | USD (Dólar estadounidense) |
+| Truemoney | Moneda específica de la aplicación | USD (Dólar estadounidense) |
 
 </Accordion>
 
@@ -184,7 +184,7 @@ En el caso de las métricas de costos, se aplica lo siguiente:
 
 <Accordion title="Consideraciones sobre la correspondencia">
 
-<table><thead><tr><th>Consideraciones</th><th>AppsFlyer</th><th>SKÁN</th></tr></thead><tbody><tr><td>Transparencia de agencias</td><td>Compatible</td><td><p>Atribuido a la fuente multimedia que trajo la instalación. Las agencias pueden indicar a las fuentes de medios que pongan su <em><a href="/partners/es/docs/getting-started-agency-onboarding" target="_blank">prt</a>,</em> como prefijo a los nombres de las campañas, en cuyo caso puedes identificar el tráfico dirigido por las agencias.</p></td></tr><tr><td>Cambios del nombre de campaña</td><td><ul><li>Compatible</li><li>El nombre más reciente publicado por la red de publicidad determina el nombre de la campaña utilizado para todas las instalaciones asociadas a un identificador de campaña determinado. Esto incluye las instalaciones grabadas anteriormente. </li></ul></td><td><ul><li>No compatible</li><li>Se utiliza el nombre de la campaña que aparece cuando el usuario instala la aplicación. Esto no cambia con el tiempo. En consecuencia, se pueden asociar varios nombres con un ID de campaña determinado. </li></ul></td></tr><tr><td>Dimensiones admitidas</td><td>Ninguna limitación</td><td><p><strong>Disponible</strong>: Geolocalización, anuncio, ID de anuncio, canal, conjunto de anuncios, ID de sitio.</p><p><strong>Agencia:</strong> No en este momento.</p><p>Si seleccionas una dimensión que no es compatible, los datos de SKAN se muestran como ninguno.</p></td></tr><tr><td>Métricas de instalación de SRN</td><td>Limitado a los usuarios que dan su consentimiento; por lo tanto, se espera que las métricas informadas por AppsFlyer sean inferiores a las métricas informadas por SKAN y a las métricas proporcionadas por el propio SRN. </td><td>Todas las instalaciones atribuidas a SKAN. Suele ser superior a la métrica de AppsFlyer. </td></tr><tr><td>Campañas SKAN ocultas</td><td colspan="2"><p>La tabla del panel de control contiene un número limitado de filas. Las filas restantes se combinan en la fila designada como <em>otras</em>.</p><p>Para ver un desglose de esta fila, exporta toda la tabla a una hoja de cálculo. </p></td></tr></tbody></table>
+<table><thead><tr><th>Consideraciones</th><th>AppsFlyer</th><th>SKÁN</th></tr></thead><tbody><tr><td>Transparencia de agencia</td><td>Compatible</td><td><p>Atribuido a la fuente multimedia que trajo la instalación. Las agencias pueden indicar a las fuentes de medios que pongan su <em><a href="/partners/es/docs/getting-started-agency-onboarding" target="_blank">prt</a>,</em> como prefijo a los nombres de las campañas, en cuyo caso puedes identificar el tráfico dirigido por las agencias.</p></td></tr><tr><td>Multiplataforma</td><td><ul><li>Compatible</li><li>El nombre más reciente publicado por la red de publicidad determina el nombre de la campaña utilizado para todas las instalaciones asociadas a un identificador de campaña determinado. Esto incluye las instalaciones grabadas anteriormente. </li></ul></td><td><ul><li>No es compatible</li><li>Se utiliza el nombre de la campaña que aparece cuando el usuario instala la aplicación. Esto no cambia con el tiempo. En consecuencia, se pueden asociar varios nombres con un ID de campaña determinado. </li></ul></td></tr><tr><td>Dimensiones admitidas</td><td>Ninguna limitación</td><td><p><strong>Disponible</strong>: Geolocalización, anuncio, ID de anuncio, canal, conjunto de anuncios, ID de sitio.</p><p><strong>Agencia:</strong> No en este momento.</p><p>Si seleccionas una dimensión que no es compatible, los datos de SKAN se muestran como ninguno.</p></td></tr><tr><td>Métricas de instalación de SRN</td><td>Limitado a los usuarios que dan su consentimiento; por lo tanto, se espera que las métricas informadas por AppsFlyer sean inferiores a las métricas informadas por SKAN y a las métricas proporcionadas por el propio SRN. </td><td>Todas las instalaciones atribuidas a SKAN. Suele ser superior a la métrica de AppsFlyer. </td></tr><tr><td>Campañas SKAN ocultas</td><td colspan="2"><p>La tabla del panel de control contiene un número limitado de filas. Las filas restantes se combinan en la fila designada como <em>otras</em>.</p><p>Para ver un desglose de esta fila, exporta toda la tabla a una hoja de cálculo. </p></td></tr></tbody></table>
 
 </Accordion>
 

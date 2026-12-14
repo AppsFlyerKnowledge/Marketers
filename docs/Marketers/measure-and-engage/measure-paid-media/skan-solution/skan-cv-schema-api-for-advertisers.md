@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2022-08-24T12:59:10Z'
-  edited_at: '2026-08-12T12:21:39Z'
+  edited_at: '2026-12-10T14:23:36Z'
   id: 8610329713553
   locale: es
   section: SKAN solution
@@ -37,7 +37,7 @@ x-zendesk:
 | Método HTTP | `GET` |
 | Tipo de contenido de la respuesta | `text/plain` |
 | Autorización | Se requiere la cabecera HTTP `Authorization`, que contiene el token de API V2.0 (token Bearer).<br /><br />![AppsFlyerAdmin_us-en.png](https://files.readme.io/466e632ed4068c94ee10e1f72e3451e6133f7029554358d60b7433c267538bba-21590572168721.png)Un usuario administrador <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">obtiene el token V2 en el dashboard,</Anchor> from la barra superior, abre el menú de la cuenta (lista desplegable de la dirección de correo electrónico) > **Security Center** > **AppsFlyer API and S2S tokens**. |
-| Limitación de velocidad | <ul><li>Las consultas devuelven hasta 50K filas</li><li>10 llamadas por minuto</li></ul> |
+| Limitación de tasa | <ul><li>Las consultas devuelven hasta 50K filas</li><li>10 llamadas por minuto</li></ul> |
 | Fecha del último cambio de configuración | <ul><li>En el modo de decodificación, la fecha aparece en el nombre del archivo.</li><li>En todos los demás modos, la fecha aparece en la columna last\_config\_change.</li></ul> |
 
 <div id="request-example-curl" />
@@ -54,7 +54,7 @@ GET 'https://hq1.appsflyer.com/api/skan-pull-cs-api/v1/conversion-studio-schema/
 
 <div id="report-name" />
 
-<Accordion title="Nombre del informe">
+<Accordion title="Nombre del reporte">
 
 La API devuelve un archivo CSV con el siguiente esquema de nomenclatura:
 
@@ -66,13 +66,13 @@ Para todos los demás modos: `conversion_schema_report_custom_encode`
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
-| Acceso a la red publicitaria | Si es un partner de análisis, solicita permiso al anunciante. |
-| Acceso a la agencia | No disponible |
-| Acceso del usuario a la cuenta | El token de autorización está disponible para un usuario administrador en el panel de control. |
+| Acceso a la red de publicidad | Si es un partner de análisis, solicita permiso al anunciante. |
+| Acceso de agencias | No disponible |
+| Acceso de usuario a la cuenta | El token de autorización está disponible para un usuario administrador en el dashboard. |
 
 </Accordion>
 
@@ -80,14 +80,14 @@ Para todos los demás modos: `conversion_schema_report_custom_encode`
 
 <Accordion title="Códigos de respuesta HTTP y resolución de problemas">
 
-| HTTP | Respuesta | Nota |
+| HTTP | Respuesta | Observaciones |
 | --- | --- | --- |
 | 200 | Correcto | Datos válidos devueltos (CSV) |
 | 400 | Solicitud incorrecta | Solicitud no válida |
 | 401 | No autorizado | Falta el token de autorización o no es válido<br /><br />Asegúrate de usar el token correctamente |
-| 401 | Demasiadas solicitudes | Se ha excedido el límite de frecuencia |
+| 401 | Demasiadas solicitudes | Se ha superado el límite de solicitudes |
 | 403 | No hay permiso | No tienes permisos para acceder a este reporte. Si eres un partner de análisis, pide al anunciante que te dé permiso. |
-| 404 | No encontrado | <ul><li>Resuelve cualquier problema relacionado con la red o el cortafuegos.</li><li>Asegúrate de que las <Anchor target="_blank" href="/marketers/es/docs/appsflyer-server-ip-address-ranges-allowlisting">direcciones IP de AppsFlyer estén en la lista de permitidas</Anchor></li></ul> |
+| 404 | No encontrado | <ul><li>Resuelve cualquier problema relacionado con la red o con el cortafuegos.</li><li>Asegúrate de que las <Anchor target="_blank" href="/marketers/es/docs/appsflyer-server-ip-address-ranges-allowlisting">direcciones IP de AppsFlyer estén en la lista de permitidas</Anchor></li></ul> |
 
 </Accordion>
 

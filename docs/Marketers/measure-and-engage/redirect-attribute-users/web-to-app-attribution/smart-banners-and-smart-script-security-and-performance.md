@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2024-01-30T14:54:37Z'
-  edited_at: '2026-11-27T02:17:34Z'
+  edited_at: '2026-12-10T14:27:16Z'
   id: 22082177372561
   locale: es
   section: Web-to-app attribution
@@ -31,10 +31,10 @@ En estas preguntas y respuestas, abordamos consultas habituales sobre Smart Bann
 
 <Accordion title="¿Qué datos captura el smart banner cuando alguien hace clic en él o lo visualiza?">
 
-| Tus datos | Nota |
+| Tus datos | Observaciones |
 | --- | --- |
 | IP del cliente | La IP se utiliza para calcular la ubicación (país, región y estado) |
-| gp\_referrer (Google Play Referrer string) |  |
+| Hora del evento |  |
 | Agente de usuario |  |
 | Página del sitio web | La URL desde la que se originó la llamada al SDK web |
 | Protocolo HTTP | HTTP/HTTPS |

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T10:28:45Z'
-  edited_at: '2026-08-22T00:12:13Z'
+  edited_at: '2026-12-10T14:04:37Z'
   id: 4410481509393
   locale: es
   section: Firebase and Google Tag Manager
@@ -37,7 +37,7 @@ Los siguientes pasos son para Google Tag Manager en aplicaciones móviles. Si la
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Los pasos descritos en esta sección se refieren a un evento de compra, pero son relevantes para cualquier evento que quieras enviar.
 
@@ -72,7 +72,7 @@ Siempre que Google Tag Manager envía un evento a AppsFlyer, debe enviarlo con e
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Para iOS, debe configurarse un Parámetro del Evento adicional. Sigue el mismo flujo mencionado anteriormente. Crea una variable y nómbrala "Apple App ID". En el campo Parámetro del Evento, introduce "apple\_app\_id" y guarda.
 
@@ -98,7 +98,7 @@ La mayoría de los eventos dentro de la app requieren parámetros de valor de ev
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > El ejemplo aquí muestra cómo crear variables de parámetro del evento para los parámetros de evento de Ingresos y Precio. Puedes crear variables de parámetro del evento para cualquier tipo de parámetro del evento, de acuerdo con el evento que se envíe.
 
@@ -143,7 +143,7 @@ Ahora que las variables necesarias y el activador del evento están configurados
 
    > 🚧 **Important**
    >
-   > **Importante:**
+   > **Dos puntos (:)**
    >
    > Para iOS, configura la variable personalizada "apple\_app\_id" en el campo ***Application ID*** .
 

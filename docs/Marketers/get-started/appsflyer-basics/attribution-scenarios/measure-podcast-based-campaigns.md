@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2019-12-22T15:49:12Z'
-  edited_at: '2026-08-12T11:57:34Z'
+  edited_at: '2026-12-10T14:02:18Z'
   id: 360004494318
   locale: es
   section: Attribution scenarios

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-04-13T08:28:00Z'
-  edited_at: '2026-08-12T12:10:09Z'
+  edited_at: '2026-12-10T14:14:06Z'
   id: 14504812967057
   locale: es
   section: Promoting Console apps
@@ -40,11 +40,11 @@ La integración de la API de Xbox admite:
 
 La siguiente tabla enumera las tareas necesarias para integrar tu aplicación Xbox con AppsFlyer.
 
-| Tarea | Acciones | ¿Quién está involucrado? |
+| Tarea | Acciones | ¿Quiénes están involucrados? |
 | --- | --- | --- |
-| Configuración de la aplicación | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crea una cuenta de AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu aplicación Xbox en AppsFlyer</Anchor></li></ul> | Comercializador |
-| Integración de la API con tu aplicación (a través de S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.<ul><li>Primera apertura</li><li>Eventos in-app</li><li>Sesiones</li></ul>**Nota**:<ul><li>Las primeras aperturas de aplicaciones deben informarse antes de las sesiones y eventos in-app.</li><li>Para el `device_ids` parámetro, selecciona el tipo `custom`.</li><li>Envía eventos usando la API. Díle a tu desarrollador qué eventos enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.</li></ul>Para reportar sobre interacciones con medios propios, integra la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API de interacción con impresiones.</Anchor> | Desarrolladores de aplicaciones |
-| Configuración de reportes | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más insights sobre la disponibilidad de datos en dashboards y reportes</Anchor> | Marketer/Ingeniero de datos |
+| Configuración de la aplicación | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crear una cuenta AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu aplicación Xbox en AppsFlyer</Anchor></li></ul> | Marketer |
+| Integración API con tu aplicación (a través de S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.<ul><li>Primeras aperturas</li><li>Eventos in-app</li><li>Sesiones</li></ul>**Nota**:<ul><li>Las primeras aperturas de aplicaciones deben informarse antes de las sesiones y eventos in-app.</li><li>Para el parámetro `device_ids`, selecciona el tipo `custom`.</li><li>Envía eventos usando la API. Dile a tu desarollador qué eventos enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.</li></ul>Para informar sobre interacciones con medios propios, integra la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API de interacción con impresiones.</Anchor> | Desarrolladores de aplicaciones |
+| Configuración de reportes | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más información sobre la disponibilidad de datos en dashboard y reportes</Anchor> | Marketer/Ingeniero de datos |
 
 <div id="traits-and-limitations" />
 
@@ -59,8 +59,8 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación Xb
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Resumen general de la plataforma de CTV, PC y consola</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Descripción general de las plataformas CTV, PC y consolas</Anchor>
 
-<div data-zendesk-anchors="about-playstation-attribution=acerca-de-la-atribuci%C3%B3n-de-xbox 01H7Z1NEAJMRWKHS4K168V0753=acerca-de-la-atribuci%C3%B3n-de-xbox integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1NEAJJY4ZRVKY74ACXAAR=procedimientos-de-integraci%C3%B3n 01H7Z1NEAJRA11P7NG05KRKR8Q=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-playstation-attribution=acerca-de-la-atribuci%C3%B3n-de-xbox 01H7Z1NEAJMRWKHS4K168V0753=acerca-de-la-atribuci%C3%B3n-de-xbox integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1NEAJJY4ZRVKY74ACXAAR=procedimientos-de-integraci%C3%B3n 01H7Z1NEAJRA11P7NG05KRKR8Q=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=ver-tambi%C3%A9n" />

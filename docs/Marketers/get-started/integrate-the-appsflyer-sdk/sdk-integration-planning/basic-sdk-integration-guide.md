@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-08-22T16:09:08Z'
-  edited_at: '2026-08-22T00:15:00Z'
+  edited_at: '2026-12-10T14:07:10Z'
   id: 207032066
   locale: es
   section: SDK integration planning
@@ -319,7 +319,7 @@ Cuando un usuario abre la aplicación, el estado de la ATT es **notDetermined.**
 * Si el usuario **rechaza** la solicitud de la ATT: El SDK se activa y envía eventos en caché sin IDFA sin esperar a que finalice el tiempo de espera.
 * Si el período de espera finaliza y el estado de la ATT sigue siendo **notDetermined:** El SDK se activa y envía eventos en caché sin IDFA.
 
-**Consideraciones**
+**consideraciones**
 
 * Llamar a [`requestTrackingAuthorization`](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/3547037-requesttrackingauthorization) sin configurar `waitForATTUserAuthorization` resultará en el envío de inicios y eventos sin IDFA para dispositivos iOS 14+.
 * Si el usuario coloca la aplicación en segundo plano durante el período de espera:
@@ -364,9 +364,9 @@ Consulta el Hub de Desarrolladores para [instrucciones sobre cómo personalizar 
 >
 > Para admitir completamente la atribución SKAN, actualiza a iOS SDK V6.2.3+.
 
-SKAN es una clase utilizada por iOS para validar instalaciones de aplicaciones promovidas por anunciantes. El proceso de validación de instalación de la aplicación involucra tanto la aplicación fuente como la aplicación anunciada.
+SKAN es una clase utilizada por iOS para validar instalaciones de aplicaciones promovidas por anunciantes. El proceso de validación de la instalación de la aplicación implica la aplicación fuente y la aplicación anunciada.
 
-Una aplicación fuente es aquella que participa en campañas publicitarias mostrando anuncios de una ad network. La configuración de tu aplicación para mostrar anuncios no está cubierta por el SDK de AppsFlyer. Para configurarla, sigue las [instrucciones de Apple](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_a_source_app).
+Una aplicación fuente es aquella que participa en campañas publicitarias mostrando anuncios de una ad network. La configuración de tu aplicación para mostrar anuncios no está dentro del alcance del SDK de AppsFlyer. Para configurarla, sigue las [instrucciones de Apple](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_a_source_app).
 
 Para la aplicación anunciada (la que incorpora el SDK de AppsFlyer), la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">solución SKAN</Anchor> de AppsFlyer utiliza SKAN para proporcionar la atribución mientras AppsFlyer recopila, traduce y agrega los datos, protegiendo la privacidad del usuario. Cuando la aplicación se inicia por primera vez, la plataforma de AppsFlyer utiliza la configuración establecida por el marketer para indicar al SDK cómo establecer el valor de conversión de SKAN.
 
@@ -375,7 +375,7 @@ Para emplear la solución SKAN:
 * El marketer debe configurar la medición SKAN en AppsFlyer. El desarrollador no tiene que llevar a cabo ninguna tarea.
 * El SDK de AppsFlyer llama automáticamente a las APIs de SKAN necesarias.
 * Asegúrate de deshabilitar las llamadas al SKAN en otros SDKs si confías en AppsFlyer para la atribución SKAN.
-* Ni el desarrollador ni el marketer necesitan realizar ninguna otra acción o proceso de registro en la App Store.
+* No se requiere ninguna otra acción o proceso de registro por parte del desarrollador o del marketer en el App Store.
 
 Para desactivar la atribución SKAN, dile a tu desarrollador que lo desactive en el SDK.
 
@@ -511,11 +511,11 @@ La siguiente tabla describe los métodos disponibles para obtener datos de atrib
 
 | Método | ¿Quién está involucrado? | Resultados de retorno | Método de recuperación | Datos de atribución | Datos de deep linking | Disponibilidad |
 | --- | --- | --- | --- | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/es/docs/push-api-streaming-raw-data">**API Push**</Anchor> | • Marketer • Desarrollador back-end | Normalmente en cuestión de minutos | Back-end | Sí | N/A | Premium |
-| <Anchor target="_blank" href="/marketers/es/docs/pull-api-raw-data">**API Pull**</Anchor> | • Marketer • Desarrollador back-end | • Periódico (no en tiempo real). • Puede programar descargas de informes de datos sin procesar. | Back-end | Y | Y | Premium para reportes de raw data |
-| <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">**Casillero de datos**</Anchor> | • Marketer • Desarrollador back-end | Los reportes de horarios están disponibles en un plazo de 1 a 3 horas. | Almacenamiento en la nube mediante una de las siguientes opciones: • Espacio propiedad de AppsFlyer en AWS • Almacenamiento propio (AWS o GCS) | Y | Y | Premium |
-| <Anchor target="_blank" href="/marketers/es/docs/conversion-data-payloads-and-scenarios#información-general">**Obtener datos de conversión (GCD)**</Anchor> | • Marketer • Desarrollador de aplicaciones móviles <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#legacy-use-only-gcd-api-for-deep-linking">Ver documentación para desarrolladores</Anchor> | Hasta 5 segundos | SDK | Sí | Y | Todas las cuentas |
-| <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">**Deep Linking Unificada (UDL)**</Anchor> | • Marketer • Desarrollador de aplicaciones móviles <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">Ver documentación para desarrolladores</Anchor> | Hasta 1 segundo | SDK | N/A | Sí | Todas las cuentas |
+| <Anchor target="_blank" href="/marketers/es/docs/push-api-streaming-raw-data">**API push**</Anchor> | • Marketer • Desarrollador back-end | Normalmente en cuestión de minutos | Back-end | SÍ | N/A | Premium |
+| <Anchor target="_blank" href="/marketers/es/docs/pull-api-raw-data">**API Pull**</Anchor> | • Marketer • Desarrollador back-end | • Periódico (no en tiempo real). • Puede programar descargas de informes de datos sin procesar. | Back-end | SÍ | SÍ | Premium para reportes de raw data |
+| <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">**Casillero de datos**</Anchor> | • Marketer • Desarrollador back-end | Los reportes de horarios están disponibles en un plazo de 1 a 3 horas. | Almacenamiento en la nube mediante una de las siguientes opciones: • Espacio propiedad de AppsFlyer en AWS • Almacenamiento propio (AWS o GCS) | SÍ | SÍ | Premium |
+| <Anchor target="_blank" href="/marketers/es/docs/conversion-data-payloads-and-scenarios#visión-general">**Obtener datos de conversión (GCD)**</Anchor> | • Marketer • Desarrollador de aplicaciones móviles <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#legacy-use-only-gcd-api-for-deep-linking">Ver documentación para desarrolladores</Anchor> | Hasta 5 segundos | SDK | SÍ | SÍ | Todas las cuentas |
+| <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">**Deep Linking Unificada (UDL)**</Anchor> | • Marketer • Desarrollador de aplicaciones móviles <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">Ver documentación para desarrolladores</Anchor> | Hasta 1 segundo | SDK | N/A | SÍ | Todas las cuentas |
 
 Ten en cuenta lo siguiente para los usuarios que no dan su permiso en iOS 14.5+:
 

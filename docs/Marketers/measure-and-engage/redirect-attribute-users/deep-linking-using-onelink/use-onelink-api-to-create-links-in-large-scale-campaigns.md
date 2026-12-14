@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - QR-to-App
   created_at: '2018-06-27T12:00:29Z'
-  edited_at: '2026-10-29T01:24:08Z'
+  edited_at: '2026-12-10T14:26:15Z'
   id: 360001250345
   locale: es
   section: Deep linking using OneLink
@@ -57,7 +57,7 @@ La API de OneLink es una función premium que te permite convertir cualquier can
 **Para configurar la API de OneLink:**
 
 1. Copia el <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens#tipos-de-token">token de la API de OneLink</Anchor>.
-2. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor>.
+2. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor>.
 3. Copia el ID de la plantilla de OneLink.   
    <Image align="center" alt="" src="https://files.readme.io/b25f9c4dfe6f4a5a39e9b0a4d1b82d68330f8c0853248284564ac46c72d4d423-360019487418.jpg" />
 4. Comparte el ID de la plantilla y el token de API con el desarrollador y pídele que siga estas <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/onelinkapi_v2_overview">instrucciones</Anchor>.
@@ -74,7 +74,7 @@ En AppsFlyer, en el menú lateral, selecciona **Engage** > **API de OneLink**.
 
 <div id="use-cases" />
 
-## CASOS DE USO
+## Casos de uso
 
 Los siguientes casos de uso destacan formas habituales de usar la API de OneLink para crear viajes fluidos y contextuales hacia tu aplicación.
 
@@ -120,7 +120,7 @@ Habilita enlaces cortos compartibles para programas de referencias de influencer
 
 <div id="traits-and-limitations" />
 
-## **Características y limitaciones**
+## **Rasgos y limitaciones**
 
 En esta sección se enumeran algunos de los principales atributos y limitaciones de la API de OneLink. Dile al desarrollador que siga las <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/onelink_rest_api">instrucciones del centro de desarrollo</Anchor>.
 
@@ -129,4 +129,4 @@ En esta sección se enumeran algunos de los principales atributos y limitaciones
 | Límite de cuota de la API | <ul><li>El límite para usar la API de OneLink para crear, editar o eliminar enlaces de OneLink es de 7,5 millones al mes (zona horaria UTC), por cuenta.</li><li>Las solicitudes POST, PUT y DELETE cuentan para este límite. Las solicitudes GET y las solicitudes GET de QR no cuentan para la cuota.</li><li>No se atienden todas las solicitudes que se realizan después de superar esta cuota y no se crean los enlaces; la llamada a la API recibe el código de estado de error 429 con el mensaje «Se ha superado la cuota mensual».</li><li>Puedes comprobar cuánto de la cuota se ha usado o queda disponible de una de estas formas:<br />• Visita la página de la API de OneLink en la plataforma de AppsFlyer para ver el historial de uso de los últimos 4 meses, o<br />• Usa la API GET de cuota para recuperar el estado actual de tu cuota.<br />También puedes usar la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get-onelink-v2-link-quota">API GET de cuota</Anchor> para activar alertas internas cuando tu uso se acerque al umbral definido.</li></ul> |
 | Visibilidad de los enlaces | <ul><li>Los enlaces creados mediante la API no aparecen en la lista de enlaces personalizados de OneLink en el dashboard de AppsFlyer.</li></ul>af\_dp |
 
-<div data-zendesk-anchors="onelink-api=api-de-onelink h_01HJR5MAKKNH236MVDZ03X1B1P=api-de-onelink h_01HJR5MAKKTDRPS0WQ44VN594X=ejemplo get-started=comienza h_01KATK4KWTGSHTW5BEY8TEE5JD=comienza dashboard=panel-de-control h_01KATKWCPHZB1MKCJ8DVDYZ1B3=panel-de-control use-cases=casos-de-uso h_01KAGQNZZA0NM19KV29QZ9ZDKP=casos-de-uso h_01KBJ92FSTKCH9KXGWKJAF1DFH=crossplatform-journeys-ctv-desktop-webtoapp h_01KBJ92FST51NKDB465N76EX3M=crmpowered-channels-sms-email-whatsapp h_01KBJ92FST5H7V5S13TZ502VJV=offline-and-qrbased-engagement h_01KBJ92FST4FP4ZES5T643DD3R=referral-and-advocate-sharing traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KAGQP00QZ2VBE9EY3SNPHGBP=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="onelink-api=api-de-onelink h_01HJR5MAKKNH236MVDZ03X1B1P=api-de-onelink h_01HJR5MAKKTDRPS0WQ44VN594X=ejemplo get-started=comienza h_01KATK4KWTGSHTW5BEY8TEE5JD=comienza dashboard=panel-de-control h_01KATKWCPHZB1MKCJ8DVDYZ1B3=panel-de-control use-cases=casos-de-uso h_01KAGQNZZA0NM19KV29QZ9ZDKP=casos-de-uso h_01KBJ92FSTKCH9KXGWKJAF1DFH=crossplatform-journeys-ctv-desktop-webtoapp h_01KBJ92FST51NKDB465N76EX3M=crmpowered-channels-sms-email-whatsapp h_01KBJ92FST5H7V5S13TZ502VJV=offline-and-qrbased-engagement h_01KBJ92FST4FP4ZES5T643DD3R=referral-and-advocate-sharing traits-and-limitations=rasgos-y-limitaciones h_01KAGQP00QZ2VBE9EY3SNPHGBP=rasgos-y-limitaciones" />

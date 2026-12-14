@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-12-02T10:01:48Z'
-  edited_at: '2026-08-12T12:05:27Z'
+  edited_at: '2026-12-10T14:09:35Z'
   id: 30563700129297
   locale: es
   section: Marketer onboarding
@@ -33,7 +33,7 @@ La migración de Adjust a AppsFlyer proporciona una transición fluida a una pla
 
 #### Compara las mediciones entre AppsFlyer y Adjust
 
-Al considerar la migración, es posible que desees comparar las medidas de atribución de AppsFlyer y Adjust en las mismas campañas y fuentes de medios. Sin embargo, no todas las fuentes de medios admiten la medición con más de un MMP. Aquellos que sí lo hagan pueden tener ciertas limitaciones y desafíos para evitar discrepancias en la atribución. Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/measuring-attribution-with-multiple-mmps">medición de la atribución con varios MMPs</Anchor>.
+Al considerar la migración, es posible que desees comparar las medidas de atribución de AppsFlyer y Adjust en las mismas campañas y fuentes de medios. Sin embargo, no todas las fuentes de medios soportan la medición con más de un MMP. Aquellos que sí lo hagan pueden tener ciertas limitaciones y desafíos para evitar discrepancias en la atribución. Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/measuring-attribution-with-multiple-mmps">medición de la atribución con varios MMPs</Anchor>.
 
 <div id="tasks" />
 
@@ -46,11 +46,11 @@ Puedes trabajar en estas tareas simultáneamente, lo que significa que los marke
 * Completar todas las tareas antes de lanzar tu aplicación actualizada con el SDK de AppsFlyer.
 * Detener las campañas de marketing existentes antes de realizar la migración del ID de dispositivo.
 
-<table><thead><tr><th>Paso</th><th>¿Quién participa?</th><th>Tiempo estimado</th><th>Observaciones</th></tr></thead><tbody><tr><td>1. Crear una cuenta AppsFlyer</td><td>Usuario del dashboard de AppsFlyer/Marketer</td><td>2 horas</td><td> </td></tr><tr><td>2. Agrega la aplicación en AppsFlyer</td><td>Usuario del dashboard de AppsFlyer/Marketer</td><td>2 horas</td><td> </td></tr><tr><td>3. Integrar el SDK</td><td>Desarrolladores de aplicaciones</td><td>1 día + 1 semana de pruebas e iteraciones</td><td><ul><li> <strong>Recomendado</strong>: Integra el SDK de AppsFlyer en una aplicación de preproducción para realizar pruebas.</li><li>La aplicación de producción debe actualizarse en las tiendas de aplicaciones después de que se completen todas las demás tareas.</li></ul></td></tr><tr><td>4. Migrar dispositivos (opcional)</td><td>Ingeniero de datos</td><td>1-2 semanas</td><td rowspan="2"><ul><li>Considera pausar las campañas existentes antes de la migración y reanudarlas después de actualizar la versión de la aplicación. </li><li>Considera repetir la migración de dispositivos en la fecha final de migración para garantizar una cobertura completa. </li></ul></td></tr><tr><td>5. Migrar campañas</td><td>Gerente de UA/marketer</td><td>De 1 a 3 días para cada fuente de medios</td></tr><tr><td>6. Configurar la generación de reportes de datos</td><td>Ingeniero de datos</td><td>3-6 semanas</td><td> </td></tr></tbody></table>
+<table><thead><tr><th>Paso</th><th>¿Quiénes están involucrados?</th><th>Tiempo estimado</th><th>Observaciones</th></tr></thead><tbody><tr><td>1. Crear una cuenta AppsFlyer</td><td>Usuario del dashboard de AppsFlyer/Marketer</td><td>2 horas</td><td> </td></tr><tr><td>2. Agrega la aplicación en AppsFlyer</td><td>Usuario del dashboard de AppsFlyer/Marketer</td><td>2 horas</td><td> </td></tr><tr><td>3. Integrar el SDK</td><td>Desarrolladores de aplicaciones</td><td>1 día + 1 semana de pruebas e iteraciones</td><td><ul><li> <strong>Recomendado</strong>: Integra el SDK de AppsFlyer en una aplicación de preproducción para realizar pruebas.</li><li>La aplicación de producción debe actualizarse en las tiendas de aplicaciones después de que se completen todas las demás tareas.</li></ul></td></tr><tr><td>4. Migrar dispositivos (opcional)</td><td>Ingeniero de datos</td><td>1-2 semanas</td><td rowspan="2"><ul><li>Considera pausar las campañas existentes antes de la migración y reanudarlas después de actualizar la versión de la aplicación. </li><li>Considera repetir la migración de dispositivos en la fecha final de migración para garantizar una cobertura completa. </li></ul></td></tr><tr><td>5. Migrar campañas</td><td>Gerente de UA/marketer</td><td>De 1 a 3 días para cada fuente de medios</td></tr><tr><td>6. Configurar la generación de reportes de datos</td><td>Ingeniero de datos</td><td>3-6 semanas</td><td> </td></tr></tbody></table>
 
 <div id="step-1-create-an-appsflyer-account" />
 
-<Accordion title="1. Crear una cuenta AppsFlyer">
+<Accordion title="Paso 1. Crear una cuenta AppsFlyer">
 
 **Para crear una cuenta de AppsFlyer**:
 
@@ -172,7 +172,7 @@ Las SRNs responden a los MMPs (partners de medición móvil) cuando se les pregu
 
 <div id="non-srn-ad-networks" />
 
-#### Ad networks no SRNs
+#### Redes de publicidad no SRN
 
 Los enlaces de atribución de ad networks registran los engagements de los usuarios y se usan posteriormente para atribuir los engagements, que se convierten en instalaciones reales.
 
@@ -189,7 +189,7 @@ Los enlaces de atribución de ad networks registran los engagements de los usuar
 Los medios propios se refieren a los enlaces de atribución que utilizas en:
 
 * Uso compartido de contenido
-* Aplicaciones de CTV, PC y consola
+* De la web a la aplicación
 * Correo electrónico
 * SMS
 * Publicaciones en redes sociales
@@ -197,7 +197,7 @@ Los medios propios se refieren a los enlaces de atribución que utilizas en:
 * Comunidades de internet (Quora, etc.)
 * y más...
 
-Para estas campañas, AppsFlyer usa <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">enlaces de OneLink.</Anchor>  Los enlaces de OneLink redireccionan a los usuarios según su dispositivo a la tienda de aplicaciones correcta, directamente a la aplicación o a una URL web/landing page.
+Para estas campañas, AppsFlyer usa <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">enlaces de OneLink. Los enlaces de OneLink redireccionan a los usuarios según su dispositivo a la tienda de aplicaciones correcta, directamente a la aplicación o a una URL web/landing page.</Anchor>
 
 **Para cambiar tus enlaces de Adjust por enlaces OneLink de AppsFlyer**:
 
@@ -223,7 +223,7 @@ Los métodos de reportes incluyen:
 
 * Paneles de control
 * Exportar reportes
-* API Push
+* API push
 * API Pull
 * Casillero de datos
 
@@ -249,7 +249,7 @@ Los eventos y sesiones integrados en la aplicación de los dispositivos migrados
 
 #### Estructura del archivo CSV de migración de dispositivos atribuidos
 
-| Columna  <br />nombre | Nota | Obligatorio | Ejemplos |
+| Columna  <br />nombre | Descripción | Obligatorio | Ejemplos |
 | --- | --- | --- | --- |
 | app\_id | ID de aplicación tal como aparece en el dashboard de AppsFlyer | Sí | <ul><li>Android: com.great.app1</li><li>iOS: id123456789</li></ul> |
 | plataforma | Plataforma del dispositivo: iOS o Android | Sí | <ul><li>ios</li><li>Android</li></ul> |
@@ -258,7 +258,7 @@ Los eventos y sesiones integrados en la aplicación de los dispositivos migrados
 | install\_time | La hora de instalación original de la aplicación con el formato UTC <Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor>:  <br />**yyyy-mm-ddTHH:MM:SS.SSS** | No | 2018-01-22T08:45:33.412 |
 | media\_source | <ul><li>Elige entre:<ul><li>AppsFlyer partner ID</li><li>Fuente de medios personalizada (no puede ser un ID de partner).</li></ul></li><li>Para obtener la lista de ID de partners que requiere AppsFlyer:<ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">Habilita todos los partners integrados relevantes.</Anchor></li><li>Ejecuta la API para <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">obtener las integraciones activas</Anchor> para obtener una lista de todas las integraciones activas.</li><li>Utiliza el **media\_source\_name** de la API como valor **media\_source** en el CSV.</li><li>Excepciones:<ul><li>Para Apple Search Ads, usa **Apple Search Ads**.</li><li>Para Twitter, usa **twitter**.</li></ul></li></ul></li><li>Formato: Los valores distinguen entre mayúsculas y minúsculas.</li></ul> | Sí | No orgánico: facebook\_int, googleadwords\_int<br /><br />Orgánico: organic |
 | integrated\_partner | <ul><li>Indica si la fuente de medios es un partner integrado o no. Esto significa una fuente de medios orgánica o personalizada.</li><li>Formato: Los valores distinguen entre mayúsculas y minúsculas</li></ul> | Sí | <ul><li>Sí</li><li>no (si media\_source es personalizado)</li></ul> |
-| campaign | Para obtener detalles de atribución más granulares, suministra el nombre original de la campaña.<br /><br />Formato: cadena | No |  |
+| campaign | Para obtener detalles de atribución más granulares, suministra el nombre original de la campaña.<br /><br />Formato: Cadena | No |  |
 | campaign\_id | Para obtener información más detallada sobre la atribución, introduce el identificador de la campaña original.<br /><br />Formato: Strings no permiten espacios | No |  |
 
 **Reglas de archivo CSV:**
@@ -309,4 +309,4 @@ Los dispositivos migrados a AppsFlyer con este método se atribuyen, pero no se 
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=sobre-la-migraci%C3%B3n-a-appsflyer 01H8EDSTP8N4GZJQ5J609C3DHM=sobre-la-migraci%C3%B3n-a-appsflyer compare-measurement-between-appsflyer-and-adjust=compara-las-mediciones-entre-appsflyer-y-adjust h_01HQJ10ZFJR43KBYMD9A07CJ99=compara-las-mediciones-entre-appsflyer-y-adjust tasks=tareas 01H8EDSTP8YGDZBPEY1976JP8C=tareas 01JE3EC4C847ZEK769Y9G237KG=step-1-create-an-appsflyer-account 01JE3EC4C9V83D0V46EJK49JZ2=step-2-add-your-app 01JE3EC4CAKY4FQBPPZSJFP5V5=step-3-integrate-the-sdk step-4-migrate-devices%E2%80%94optional=step-4-migrate-devices-optional 01JE3EC4CPT4KAER27C8C0DHH7=step-4-migrate-devices-optional 01H8EDSTP93QJA4XZB6TDWWH1V=ejemplo 01JA2CAMW3HCHC4B9FX7517FJ6=nota 01JE3EJ5DVXF1VT28ZCGR7SMF3=step-5-migrate-campaigns srns=srn 01JE3EXVNRMA2MFVPSJZ2RMR09=srn 01H8EDSTP9ZGMHSM44BWGF1FJN=nota-1 nonsrn-ad-networks=ad-networks-no-srns 01JE3EXVNTWK4ZJS55WXHFKSMX=ad-networks-no-srns owned-media=medios-propios 01JE3EXVNTS4FVXN370G1CR8Z9=medios-propios skan=sk%C3%A1n 01JE3EXVP4TSMGSZD4B460RSQA=sk%C3%A1n 01JE3F6VXDG9MDCVWN81RSHXVG=step-6-set-up-data-reporting additional-information=informaci%C3%B3n-adicional 01JE3E5VHV2WCFWABC9FYQW3VG=informaci%C3%B3n-adicional 01JE3FG6K95QT60C36R88WGDG4=attributed-migration attributed-device-migration-csv-structure=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-atribuidos 01H8EDSTP9HABKEZJXMB84CDDE=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-atribuidos 01JE3FG6MKNJMTHSR5B2ZMQP1K=nonattributed-migration nonattributed-device-migration-csv-file-structure=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-no-atribuidos 01H8EDSTP9AFDMQS6BPQJY19ZH=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-no-atribuidos" />
+<div data-zendesk-anchors="overview=sobre-la-migraci%C3%B3n-a-appsflyer 01H8EDSTP8N4GZJQ5J609C3DHM=sobre-la-migraci%C3%B3n-a-appsflyer compare-measurement-between-appsflyer-and-adjust=compara-las-mediciones-entre-appsflyer-y-adjust h_01HQJ10ZFJR43KBYMD9A07CJ99=compara-las-mediciones-entre-appsflyer-y-adjust tasks=tareas 01H8EDSTP8YGDZBPEY1976JP8C=tareas 01JE3EC4C847ZEK769Y9G237KG=step-1-create-an-appsflyer-account 01JE3EC4C9V83D0V46EJK49JZ2=step-2-add-your-app 01JE3EC4CAKY4FQBPPZSJFP5V5=step-3-integrate-the-sdk step-4-migrate-devices%E2%80%94optional=step-4-migrate-devices-optional 01JE3EC4CPT4KAER27C8C0DHH7=step-4-migrate-devices-optional 01H8EDSTP93QJA4XZB6TDWWH1V=ejemplo 01JA2CAMW3HCHC4B9FX7517FJ6=nota 01JE3EJ5DVXF1VT28ZCGR7SMF3=step-5-migrate-campaigns srns=srn 01JE3EXVNRMA2MFVPSJZ2RMR09=srn 01H8EDSTP9ZGMHSM44BWGF1FJN=nota-1 nonsrn-ad-networks=redes-de-publicidad-no-srn 01JE3EXVNTWK4ZJS55WXHFKSMX=redes-de-publicidad-no-srn owned-media=medios-propios 01JE3EXVNTS4FVXN370G1CR8Z9=medios-propios skan=sk%C3%A1n 01JE3EXVP4TSMGSZD4B460RSQA=sk%C3%A1n 01JE3F6VXDG9MDCVWN81RSHXVG=step-6-set-up-data-reporting additional-information=informaci%C3%B3n-adicional 01JE3E5VHV2WCFWABC9FYQW3VG=informaci%C3%B3n-adicional 01JE3FG6K95QT60C36R88WGDG4=attributed-migration attributed-device-migration-csv-structure=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-atribuidos 01H8EDSTP9HABKEZJXMB84CDDE=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-atribuidos 01JE3FG6MKNJMTHSR5B2ZMQP1K=nonattributed-migration nonattributed-device-migration-csv-file-structure=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-no-atribuidos 01H8EDSTP9AFDMQS6BPQJY19ZH=estructura-del-archivo-csv-de-migraci%C3%B3n-de-dispositivos-no-atribuidos" />

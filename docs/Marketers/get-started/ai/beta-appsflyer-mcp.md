@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - MCP
   created_at: '2025-06-19T07:19:33Z'
-  edited_at: '2026-11-26T01:12:50Z'
+  edited_at: '2026-12-10T14:00:49Z'
   id: 36349070304785
   locale: es
   section: AI
@@ -81,7 +81,7 @@ Usa este método para sesiones interactivas, análisis exploratorio e informes p
 
 <div id="bearer-token-authentication" />
 
-### Autenticación con token Bearer
+### Autenticación mediante token Bearer
 
 La autenticación con token Bearer permite que las herramientas no interactivas se conecten a AppsFlyer MCP mediante un token de AppsFlyer MCP. El token se pasa en el encabezado de la solicitud:
 
@@ -105,7 +105,7 @@ Usa Claude Chat y Claude Cowork con login de OAuth basado en el navegador. Estas
 
 <div id="note-1" />
 
-> 📘 **Característica**
+> 📘 **Advertencia**
 >
 > En los planes Team y Enterprise, solo los propietarios o administradores pueden añadir integraciones para toda la organización.
 
@@ -133,13 +133,11 @@ Usa Claude Chat y Claude Cowork con login de OAuth basado en el navegador. Estas
    <Image align="center" alt="" src="https://files.readme.io/5f27783a0743f9005c5df4f580455777aa3ef612feb220d1058664ee63431cf3-46334217789073.png" width="25%" />
 2. Si la integración de AppsFlyer se configuró correctamente, verás una lista de herramientas en el menú.
 
-<div id="note-5" />
-
 <div id="add-appsflyer-mcp-to-claude-code" />
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > **Empieza más rápido con Cowork: guárdalo como una Skill.** Si tu equipo trabaja en Claude Cowork, usa el <Anchor target="_blank" href="https://github.com/AppsFlyerKnowledge/appsflyer-ai-agents-examples/tree/main/Claude/AppsFlyer%20Cowork%20Starter%20Kit">kit de inicio de Claude Cowork para profesionales del marketing</Anchor> para configurarlo más rápido. El kit de inicio incluye un plan de activación, plantillas listas para usar y prompts para copiar y pegar para trabajar con tus datos de AppsFlyer mediante IA desde el primer día, para que no tengas que crear desde cero tus primeros flujos de trabajo, reportes o briefs.
 
@@ -171,7 +169,7 @@ Usa Claude Code con autenticación mediante token Bearer para automatización, p
    claude mcp list
    ```
 6. Confirma que `appsflyer` aparece en la lista de servidores MCP configurados.
-7. Haz una pregunta sobre AppsFlyer. Por ejemplo,
+7. Haz una pregunta sobre AppsFlyer. Por ejemplo:
 
    ```text
    ¿El servidor MCP de AppsFlyer almacena mis datos o credenciales?
@@ -207,7 +205,7 @@ Para habilitar el acceso al servidor MCP de AppsFlyer desde tu entorno de desarr
      }
    }
    ```
-3. **Reinicia el Cursor IDE** para aplicar la nueva configuración.
+3. Reinicia el Cursor IDE para aplicar la nueva configuración.
 4. **Identifícate** cuando se te indique mediante acceso para obtener acceso a los servicios de MCP.
 
 </Accordion>
@@ -244,7 +242,7 @@ Hay dos formas de usar ChatGPT con AppsFlyer.
 1. Haz clic en este enlace: [GPT personalizado](https://chatgpt.com/g/g-68b6a92eb8e0819194cbb81e1e635c0d-appsflyer) de AppsFlyer para agregar el GPT personalizado a tu cuenta.
 2. Para facilitar el acceso, se recomienda guardar el GPT en tu barra lateral.
 3. Abre el GPT personalizado.
-4. Preguntas Frecuentes Por ejemplo,
+4. Preguntas Frecuentes Por ejemplo:
 
    ```text
    Comienza a hacer preguntas como:  
@@ -257,7 +255,7 @@ Hay dos formas de usar ChatGPT con AppsFlyer.
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Puede que se requiera configuración de administrador para añadir y publicar un conector en tu organización.
 
@@ -286,7 +284,7 @@ Usa Gemini CLI con login de OAuth basado en el navegador.
 
 #### Para agregar el AppsFlyer MCP a Gemini CLI:
 
-1. /docs/beta-appsflyer-mcp#analyze-skan-performance
+1. ¿Puede cualquier usuario hacer lo que quiera con el MCP de AppsFlyer?
 
    ```bash
    GPT personalizado: el mejor por simplicidad y escala: un asistente de AppsFlyer con un solo clic, accesible para cualquier cliente de ChatGPT (incluidos los usuarios gratuitos).
@@ -302,10 +300,10 @@ Usa Gemini CLI con login de OAuth basado en el navegador.
    auth
    ```
 4. Completa el flujo de autenticación en tu navegador y, después, vuelve a la terminal.
-5. Haz una pregunta sobre AppsFlyer. Por ejemplo,
+5. Haz una pregunta sobre AppsFlyer. Por ejemplo:
 
    ```text
-   ¿Debo tener una cuenta de AppsFlyer para usarlo?
+   ¿El servidor MCP de AppsFlyer almacena mis datos o credenciales?
    ```
 
 <div id="troubleshoot-gemini-cli-authentication" />
@@ -351,7 +349,7 @@ Usa Copilot CLI con login de OAuth basado en navegador.
    ```
 6. Introduce los siguientes datos del servidor MCP:
 
-| Campo | value |
+| Campo | Valor |
 | --- | --- |
 | Nombre del servidor | `appsflyer` |
 | Tipo de servidor | `HTTP` |
@@ -361,10 +359,10 @@ Usa Copilot CLI con login de OAuth basado en navegador.
 7. Pulsa **Ctrl+S** para guardar la configuración.
 8. Cuando se te pida, completa el flujo de autenticación de AppsFlyer en tu navegador.
 9. Vuelve al Terminal.
-10. Haz una pregunta sobre AppsFlyer. Por ejemplo,
+10. Haz una pregunta sobre AppsFlyer. Por ejemplo:
 
     ```text
-    ¿Qué certificaciones de seguridad posee AppsFlyer?
+    ¿El servidor MCP de AppsFlyer almacena mis datos o credenciales?
     ```
 
 </Accordion>
@@ -390,7 +388,7 @@ Para conectar tu plataforma de automatización o agente a AppsFlyer MCP, usa la 
 
 <div id="note-4" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Nunca compartas ni publiques tu token públicamente. Trátalo como una credencial privada. Tu token MCP otorga acceso directo a tu entorno MCP.
 
@@ -411,7 +409,7 @@ Para conectar tu plataforma de automatización o agente a AppsFlyer MCP, usa la 
 
 El MCP de AppsFlyer también es compatible con conexiones a las siguientes plataformas:
 
-| Platform | URI de redirección | Referencia |
+| Plataforma | URI de redirección | Referencia |
 | --- | --- | --- |
 | Microsoft 365 Copilot | `https://teams.microsoft.com/api/platform/v1.0/oAuthRedirect` | <Anchor target="_blank" href="https://github.com/MicrosoftDocs/m365copilot-docs/blob/main/docs/plugin-mcp-apps.md">Microsoft 365 Copilot: plugins & aplicaciones de MCP</Anchor> |
 | Microsoft Azure AI Foundry | `https://cas.services.azure-ai.net/app/oauth/redirect` | <Anchor target="_blank" href="https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/mcp-authentication">Azure AI Foundry: autenticación de MCP</Anchor> |
@@ -465,7 +463,7 @@ El MCP de AppsFlyer te brinda un conjunto de herramientas y recursos diseñados 
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Las respuestas generadas a través del MCP de AppsFlyer solo son confiables cuando se utilizan para los casos de uso compatibles que se enumeran a continuación. AppsFlyer no ha validado las respuestas fuera de estos casos de uso y pueden ser inexactas o engañosas. No podemos garantizar la precisión o corrección de las respuestas generadas por IA que están fuera del alcance previsto de la integración del MCP de AppsFlyer.
 
@@ -497,7 +495,9 @@ Explora los datos agregados de rendimiento de marketing en tiempo real. Puedes i
 
 **Respuesta esperada de la IA:** La IA realiza una comparación semana tras semana de las tasas de retención del D1 entre la semana pasada y la anterior, agrupadas por fuente de medios.
 
-> 📘 **Nota:**
+<div id="note-5" />
+
+> 📘 **Advertencia**
 >
 > **Empieza más rápido con Cowork: guárdalo como una Skill.** Si tu equipo trabaja en Claude Cowork, usa el <Anchor target="_blank" href="https://github.com/AppsFlyerKnowledge/appsflyer-ai-agents-examples/tree/main/Claude/AppsFlyer%20Cowork%20Starter%20Kit">kit de inicio de Claude Cowork para profesionales del marketing</Anchor> para configurarlo más rápido. El kit de inicio incluye un plan de activación, plantillas listas para usar y prompts para copiar y pegar para trabajar con tus datos de AppsFlyer mediante IA desde el primer día, para que no tengas que crear desde cero tus primeros flujos de trabajo, reportes o briefs.
 
@@ -939,7 +939,7 @@ Quiero una tarea que me avise cada vez que se active una nueva integración de p
 Esta es la lógica:
 1. Cada vez que se ejecute, llama a attribution_get_app_partner_integrations con <app_id> y guarda la lista completa de valores de partner_id e is_active devueltos.
 2. Compárala con la lista guardada en la ejecución anterior. Esta herramienta no tiene ningún campo de «fecha de alta». La única forma de detectar cuáles son «nuevos» es comparar la lista de esta ejecución con la anterior, no mediante un filtro de la API.
-3. Para cada partner_id activo que aparezca en la lista de hoy, pero no en la anterior, y que no corresponda a una agencia, llama a attribution_get_app_partner_integration_configuration para obtener su configuración inicial. Esa herramienta no puede consultar las integraciones de agencias. Enuméralas por partner_id e indica que no se ha podido comprobar su configuración.
+3. Para cada partner_id activo que aparezca en la lista de hoy, pero no en la anterior, y que no corresponda a una agencia, llama a attribution_get_app_partner_integration_configuration para obtener su configuración inicial. Esa herramienta no puede consultar las integraciones de agencias, así que enuméralas por partner_id e indica que no se ha podido comprobar su configuración.
 4. Indícame el nombre del partner, su partner_type y un resumen de una línea de su configuración inicial.
 
 Usa este formato:
@@ -1009,7 +1009,7 @@ Quiero comprobar <app name(s)> para detectar integraciones de partner que parece
 
 Esta es la lógica:
 1. Para cada aplicación, llama a get_app_settings y anota su fecha «Última actualización». Llama a attribution_get_app_partner_integrations (para todos los tipos de partner) y conserva solo las integraciones en las que is_active sea true.
-2. Para cada integración activa que no sea de tipo agencia, llama a attribution_get_app_partner_integration_configuration sin el filtro include. Esa herramienta no permite consultar las integraciones de agencia. Inclúyelas en una lista por partner_id e indica que no se ha podido comprobar su configuración.
+2. Para cada integración activa que no sea de tipo agencia, llama a attribution_get_app_partner_integration_configuration sin el filtro include. Esa herramienta no puede consultar las integraciones de agencias, así que enuméralas por partner_id e indica que no se ha podido comprobar su configuración.
 3. Señala las aplicaciones cuya fecha «Última actualización» sea anterior a hoy en más de <12 months>. Indica que se trata de la fecha de la aplicación, no de la integración.
 4. Para cada integración cuya configuración puedas consultar, señala cualquiera de estos indicios:
    - inapp_events_settings.enabled es false, pero sigue habiendo eventos asignados
@@ -1283,13 +1283,13 @@ Cada herramienta se asigna a una categoría funcional, como analizar el rendimie
 
 Consulta la tabla a continuación para obtener una lista completa de herramientas y sus asignaciones de categorías.
 
-<table><thead><tr><th>Categoría</th><th>¿Por qué no funciona la herramienta?</th><th>Descripción</th></tr></thead><tbody><tr><td><a href="An%C3%A1lisis">Analizar el rendimiento</a></td><td>fetch_aggregated_data</td><td>Recupera datos agregados del dashboard de aplicaciones móviles y sitios web con rangos de fechas, agrupaciones, métricas y filtros personalizados.</td></tr><tr><td><a href="#analiza-el-rendimiento-creativo">Analiza el rendimiento creativo</a></td><td>get_creative_performance</td><td>Recupera datos de performance agregados a nivel de creativo (gasto, instalaciones, CPI, ROAS, cohortes de retención y de ingresos) en redes, campañas y aplicaciones, desglosados por nombre del creativo, tipo, tamaño, duración, antigüedad, end card, nombre del evento in-app y más. Incluye enlaces de recursos para las vistas previas de creativos.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analizar la incrementalidad para experimentos de UA</a></td><td>incrementality_list_experiments</td><td>Enumera los experimentos de incrementalidad filtrados por estado, aplicación, país, fuente de medios e intervalo de fechas.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Obtiene los resultados de un experimento específico, incluidos el lift, las conversiones incrementales, el factor de incrementalidad y el costo por conversión incremental.</td></tr><tr><td rowspan="2"><a href="./beta-appsflyer-mcp#audiences-management">Gestión de aplicaciones</a></td><td>get_apps</td><td>Enumera todas las aplicaciones permitidas organizadas por estado anclado/no anclado con solicitudes de transferencia.</td></tr><tr><td>get_app_settings</td><td>Obtiene todos los ajustes de configuración de la aplicación, incluidas las ventanas de atribución, los controles de privacidad, la gestión de sesiones y las configuraciones específicas de la plataforma.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Gestión de integraciones de Partners</a></td><td>atribución_get_app_partner_integrations</td><td>Enumera las integraciones activas con partners de una aplicación, incluido el nombre, el tipo de partner y la plataforma.</td></tr><tr><td>atribución_get_app_partner_integración_configuration</td><td>Obtiene la configuración completa de una integración de partner específica, incluida la configuración de atribución, el uso compartido de datos y las asignaciones de eventos in-app.</td></tr><tr><td><a href="./beta-appsflyer-mcp#cost-configuration-integration">Integración de configuración de costos</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Obtén una visión clara del estado de las integraciones de costos activas junto con las integraciones de costos faltantes en tu cuenta para hacer que el informe de costos sea más completo y preciso.</td></tr><tr><td><a href="#ad-revenue-integrations">Integraciones de ingresos por publicidad</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Comprueba qué integraciones están habilitadas, supervisa su estado, detecta deficiencias de configuración y ayuda a mantener la coherencia de los datos de ingresos por anuncios.</td></tr><tr><td><a href="An%C3%A1lisis">Rendimiento de SKAN</a></td><td>skan_get_app_data</td><td>Recupera datos de rendimiento de SKAN agregados. Los datos pueden agruparse por red, campaña o evento, y analizarse en rangos de fechas personalizados.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Análisis de detecciones de Protect360</a></td><td>get_p360_available_filters</td><td>Obtiene el intervalo de fechas válido, los valores de los filtros y las opciones de agrupación de la cuenta para las herramientas de Protect360. La IA llama a esta herramienta antes que a cualquier otra de Protect360 para obtener los límites válidos del intervalo de fechas y los valores exactos de los filtros que debe usar en las llamadas posteriores.</td></tr><tr><td>get_p360_kpis</td><td>Obtiene los principales KPI de Protect360 para el periodo seleccionado en una única consulta agregada. Incluyen el total de atribuciones fraudulentas, desglosado entre detección en tiempo real y detección posterior a la atribución, las atribuciones etiquetadas, los eventos in-app etiquetados, el total de spoofing de atribución, los eventos in-app bloqueados y las métricas de integridad del dispositivo.</td></tr><tr><td>get_p360_breakdown</td><td>Obtiene las métricas de fraude de Protect360 en una tabla agrupada por la dimensión que elijas: fuente de medios, agencia, campaña, geo, ID del sitio, tipo de atribución, motivo del fraude o app. Úsala para desglosar el volumen y la tasa de fraude según la jerarquía del tráfico, o para ver qué tipo o motivo de fraude impulsa más detecciones.</td></tr><tr><td>get_p360_over_time</td><td>Obtiene las métricas de fraude de Protect360 como una serie temporal diaria para que puedas ver cómo evoluciona el fraude durante el periodo seleccionado. Para cada día se muestran las instalaciones bloqueadas y detectadas, las atribuciones etiquetadas, los tipos de atribución, las instalaciones orgánicas frente a las no orgánicas, el fraude en eventos in-app y el spoofing de atribución.</td></tr><tr><td>get_p360_top_fraude</td><td>Obtiene las cinco primeras posiciones de los rankings de fraude: las fuentes de medios con mayor tasa o volumen de instalaciones fraudulentas, o las fuentes con mayor actividad de fraude en eventos in-app. Úsala para ver rápidamente qué fuentes impulsan más el fraude en un periodo determinado, sin tener que ejecutar un desglose completo.</td></tr><tr><td rowspan="4"><a href='Haz%20clic%20en%20tu%20nombre%20(abajo%20a%20la%20izquierda)%20&gt;%20&lt;strong%20data-start="1494"%20data-end="1506"&gt;Configuraci%C3%B3n,&lt;/strong&gt;%20o%20en%20un%20chat%20nuevo,%20haz%20clic%20en%20&lt;strong&gt;B%C3%BAsqueda%20y%20herramientas&lt;/strong&gt;%20&gt;%20&lt;strong&gt;Administrar%20conectores&lt;/strong&gt;.'>Gestión de OneLink</a></td><td>get_onelink_templates</td><td>Enumera todas las plantillas de OneLink (configuraciones de enrutamiento básicas).</td></tr><tr><td>get_onelink_template_links</td><td>Obtiene todos los enlaces de OneLink creados a partir de una plantilla específica.</td></tr><tr><td>get_onelink_details</td><td>Obtiene detalles de configuración completos para un OneLink específico.</td></tr><tr><td>discover_onelink</td><td>Detecta los parámetros, las capacidades y el comportamiento de redirección de un enlace a partir de una URL corta o larga.</td></tr><tr><td> </td><td>create_onelink_link</td><td>Crea un nuevo enlace corto en una plantilla de OneLink existente. Requiere la confirmación del usuario antes de que se cree el enlace.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Enumera los Smart Banners de la cuenta con metadatos, y permite filtrarlos por estado activo y fecha de creación.</p><p><strong>Nota:</strong> list_smart_banners devuelve como máximo 30 banners por cuenta, ordenados primero por los banners activos y después por la fecha de la última modificación.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Obtiene el rendimiento de Smart Banner para ID de banner específicos, con granularidad total o diaria.</td></tr><tr><td rowspan="3"><a href="Requisito%20previo%20-%20Se%20necesita%20administrador">Gestión de audiencias</a></td><td>list_active_audiences</td><td>Enumera todas las audiencias activas que se calculan diariamente.</td></tr><tr><td>list_audiences_connections</td><td>Enumera todas las integraciones de partners publicitarios para los datos de audiencia.</td></tr><tr><td>get_audience_connections</td><td>Obtiene conexiones de partners para una audiencia específica.</td></tr><tr><td><a href="Admitido%20en%20planes%20Pro,%20Max,%20Team%20y%20Enterprise%20en%20web%20y%20de%20ordenador.">Base de conocimientos y soporte para desarrolladores</a></td><td>get_public_knowledge</td><td>Busca documentación en la base de conocimientos de AppsFlyer y en el DevHub.</td></tr><tr><td><a href="Actualizaci%C3%B3n">Herramienta de feedback</a></td><td>send_feedback</td><td>Envía comentarios sobre las herramientas o el sistema.</td></tr><tr><td><a href="./beta-appsflyer-mcp#user-management-and-role-control">Gestión de usuarios y control de roles</a></td><td>get_users</td><td>Enumera usuarios y roles de AppsFlyer.</td></tr></tbody></table>
+<table><thead><tr><th>Categoría</th><th>Herramienta</th><th>Descripción</th></tr></thead><tbody><tr><td><a href="An%C3%A1lisis">Analizar el rendimiento</a></td><td>fetch_aggregated_data</td><td>Recupera datos agregados del dashboard de aplicaciones móviles y sitios web con rangos de fechas, agrupaciones, métricas y filtros personalizados.</td></tr><tr><td><a href="#analiza-el-rendimiento-creativo">Analiza el rendimiento creativo</a></td><td>get_creative_performance</td><td>Recupera datos de performance agregados a nivel de creativo (gasto, instalaciones, CPI, ROAS, cohortes de retención y de ingresos) en redes, campañas y aplicaciones, desglosados por nombre del creativo, tipo, tamaño, duración, antigüedad, end card, nombre del evento in-app y más. Incluye enlaces de recursos para las vistas previas de creativos.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analiza la incrementalidad de los experimentos de UA</a></td><td>incrementality_list_experiments</td><td>Enumera los experimentos de incrementalidad filtrados por estado, aplicación, país, fuente de medios e intervalo de fechas.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Obtiene los resultados de un experimento específico, incluidos el lift, las conversiones incrementales, el factor de incrementalidad y el costo por conversión incremental.</td></tr><tr><td rowspan="2"><a href="./beta-appsflyer-mcp#audiences-management">Gestión de aplicaciones</a></td><td>get_apps</td><td>Enumera todas las aplicaciones permitidas organizadas por estado anclado/no anclado con solicitudes de transferencia.</td></tr><tr><td>get_app_settings</td><td>Obtiene todos los ajustes de configuración de la aplicación, incluidas las ventanas de atribución, los controles de privacidad, la gestión de sesiones y las configuraciones específicas de la plataforma.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Gestión de integraciones de Partners</a></td><td>atribución_get_app_partner_integrations</td><td>Enumera las integraciones activas con partners de una aplicación, incluido el nombre, el tipo de partner y la plataforma.</td></tr><tr><td>atribución_get_app_partner_integración_configuration</td><td>Obtiene la configuración completa de una integración de partner específica, incluida la configuración de atribución, el uso compartido de datos y las asignaciones de eventos in-app.</td></tr><tr><td><a href="./beta-appsflyer-mcp#cost-configuration-integration">Integración de configuración de costos</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Obtén una visión clara del estado de las integraciones de costos activas junto con las integraciones de costos faltantes en tu cuenta para hacer que el informe de costos sea más completo y preciso.</td></tr><tr><td><a href="#ad-revenue-integrations">Integraciones de ingresos por publicidad</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Comprueba qué integraciones están habilitadas, supervisa su estado, detecta deficiencias de configuración y ayuda a mantener la coherencia de los datos de ingresos por anuncios.</td></tr><tr><td><a href="An%C3%A1lisis">Rendimiento de SKAN</a></td><td>skan_get_app_data</td><td>Recupera datos de rendimiento de SKAN agregados. Los datos pueden agruparse por red, campaña o evento, y analizarse en rangos de fechas personalizados.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Análisis de detección de Protect360</a></td><td>get_p360_available_filters</td><td>Obtiene el intervalo de fechas válido, los valores de los filtros y las opciones de agrupación de la cuenta para las herramientas de Protect360. La IA llama a esta herramienta antes que a cualquier otra de Protect360 para obtener los límites válidos del intervalo de fechas y los valores exactos de los filtros que debe usar en las llamadas posteriores.</td></tr><tr><td>get_p360_kpis</td><td>Obtiene los principales KPI de Protect360 para el periodo seleccionado en una única consulta agregada. Incluyen el total de atribuciones fraudulentas, desglosado entre detección en tiempo real y detección posterior a la atribución, las atribuciones etiquetadas, los eventos in-app etiquetados, el total de spoofing de atribución, los eventos in-app bloqueados y las métricas de integridad del dispositivo.</td></tr><tr><td>get_p360_breakdown</td><td>Obtiene las métricas de fraude de Protect360 en una tabla agrupada por la dimensión que elijas: fuente de medios, agencia, campaña, geo, ID del sitio, tipo de atribución, motivo del fraude o app. Úsala para desglosar el volumen y la tasa de fraude según la jerarquía del tráfico, o para ver qué tipo o motivo de fraude impulsa más detecciones.</td></tr><tr><td>get_p360_over_time</td><td>Obtiene las métricas de fraude de Protect360 como una serie temporal diaria para que puedas ver cómo evoluciona el fraude durante el periodo seleccionado. Para cada día se muestran las instalaciones bloqueadas y detectadas, las atribuciones etiquetadas, los tipos de atribución, las instalaciones orgánicas frente a las no orgánicas, el fraude en eventos in-app y el spoofing de atribución.</td></tr><tr><td>get_p360_top_fraude</td><td>Obtiene las cinco primeras posiciones de los rankings de fraude: las fuentes de medios con mayor tasa o volumen de instalaciones fraudulentas, o las fuentes con mayor actividad de fraude en eventos in-app. Úsala para ver rápidamente qué fuentes impulsan más el fraude en un periodo determinado, sin tener que ejecutar un desglose completo.</td></tr><tr><td rowspan="4"><a href='Haz%20clic%20en%20tu%20nombre%20(abajo%20a%20la%20izquierda)%20&gt;%20&lt;strong%20data-start="1494"%20data-end="1506"&gt;Configuraci%C3%B3n,&lt;/strong&gt;%20o%20en%20un%20chat%20nuevo,%20haz%20clic%20en%20&lt;strong&gt;B%C3%BAsqueda%20y%20herramientas&lt;/strong&gt;%20&gt;%20&lt;strong&gt;Administrar%20conectores&lt;/strong&gt;.'>Gestión de OneLink</a></td><td>get_onelink_templates</td><td>Enumera todas las plantillas de OneLink (configuraciones de enrutamiento básicas).</td></tr><tr><td>get_onelink_template_links</td><td>Obtiene todos los enlaces de OneLink creados a partir de una plantilla específica.</td></tr><tr><td>get_onelink_details</td><td>Obtiene detalles de configuración completos para un OneLink específico.</td></tr><tr><td>discover_onelink</td><td>Detecta los parámetros, las capacidades y el comportamiento de redirección de un enlace a partir de una URL corta o larga.</td></tr><tr><td> </td><td>create_onelink_link</td><td>Crea un nuevo enlace corto en una plantilla de OneLink existente. Requiere la confirmación del usuario antes de que se cree el enlace.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Enumera los Smart Banners de la cuenta con metadatos, y permite filtrarlos por estado activo y fecha de creación.</p><p><strong>Nota:</strong> list_smart_banners devuelve como máximo 30 banners por cuenta, ordenados primero por los banners activos y después por la fecha de la última modificación.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Obtiene el rendimiento de Smart Banner para ID de banner específicos, con granularidad total o diaria.</td></tr><tr><td rowspan="3"><a href="Requisito%20previo%20-%20Se%20necesita%20administrador">Gestión de audiencias</a></td><td>list_active_audiences</td><td>Enumera todas las audiencias activas que se calculan diariamente.</td></tr><tr><td>list_audiences_connections</td><td>Enumera todas las integraciones de partners publicitarios para los datos de audiencia.</td></tr><tr><td>get_audience_connections</td><td>Obtiene conexiones de partners para una audiencia específica.</td></tr><tr><td><a href="Admitido%20en%20planes%20Pro,%20Max,%20Team%20y%20Enterprise%20en%20web%20y%20de%20ordenador.">Base de conocimientos y soporte para desarrolladores</a></td><td>get_public_knowledge</td><td>Busca documentación en la base de conocimientos de AppsFlyer y en el DevHub.</td></tr><tr><td><a href="Actualizaci%C3%B3n">Herramienta de feedback</a></td><td>send_feedback</td><td>Envía comentarios sobre las herramientas o el sistema.</td></tr><tr><td><a href="./beta-appsflyer-mcp#user-management-and-role-control">Gestión de usuarios y control de roles</a></td><td>get_users</td><td>Enumera usuarios y roles de AppsFlyer.</td></tr></tbody></table>
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Descripción |
 | --- | --- |
@@ -1317,7 +1317,7 @@ Si la conexión de AppsFlyer MCP no funciona, sigue los pasos correspondientes a
 
 <div id="h_troubleshoot-browser-based-oauth-login" />
 
-<Accordion title="Login de OAuth basado en el navegador">
+<Accordion title="Inicio de sesión OAuth basado en navegador">
 
 Usa esta sección para clientes que se conectan mediante login en el navegador, como Gemini CLI, Copilot CLI, ChatGPT, Claude.ai y Claude Desktop.
 
@@ -1326,7 +1326,7 @@ Usa esta sección para clientes que se conectan mediante login en el navegador, 
 3. **Reinicia la sesión.** Reinicia la sesión de tu CLI, chat o aplicación. A continuación, vuelve a conectarte al servidor MCP.
 4. **Verifica la configuración del servidor MCP.** Confirma los siguientes valores:
 
-| Campo | value |
+| Campo | Valor |
 | --- | --- |
 | Tipo de servidor | `HTTP` |
 | URL | `https://mcp.appsflyer.com/auth/mcp` |
@@ -1337,7 +1337,7 @@ Usa esta sección para clientes que se conectan mediante login en el navegador, 
 
 <div id="h_troubleshoot-bearer-token-authentication" />
 
-<Accordion title="Autenticación con token Bearer">
+<Accordion title="Autenticación mediante token Bearer">
 
 Usa esta sección para Claude Code, n8n, Make, agentes alojados por tu cuenta y otras herramientas de automatización.
 
@@ -1356,7 +1356,7 @@ Usa esta sección para Claude Code, n8n, Make, agentes alojados por tu cuenta y 
    ```
 4. **Verifica la configuración del servidor MCP.** Confirma los siguientes valores:
 
-| Campo | value |
+| Campo | Valor |
 | --- | --- |
 | URL | `https://mcp.appsflyer.com/auth/mcp` |
 | Transporte | `HTTP` |
@@ -1406,4 +1406,4 @@ Si el problema persiste:
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01K9CJ9WQ3JJSYWDMNJ5GP7N04=disclaimer what-is-appsflyer-mcp=qu%C3%A9-es-el-mcp-de-appsflyer h_01JY3G849QAT2GC714FR6CADH2=qu%C3%A9-es-el-mcp-de-appsflyer h_set-up-appsflyer-mcp=configuraci%C3%B3n-del-mcp-de-appsflyer set-up-appsflyer-mcp=configuraci%C3%B3n-del-mcp-de-appsflyer h_01KT8Y9JEJEZ26BRHK530JDB0D=advertencia h_authentication-methods=m%C3%A9todos-de-autenticaci%C3%B3n authentication-methods=m%C3%A9todos-de-autenticaci%C3%B3n h_browser-based-oauth-login=inicio-de-sesi%C3%B3n-oauth-basado-en-navegador browser-based-oauth-login=inicio-de-sesi%C3%B3n-oauth-basado-en-navegador h_bearer-token-authentication=autenticaci%C3%B3n-con-token-bearer bearer-token-authentication=autenticaci%C3%B3n-con-token-bearer h_set-up-by-client=configuraci%C3%B3n-por-el-cliente set-up-by-client=configuraci%C3%B3n-por-el-cliente claude-ai-and-claude-desktop=h_claude-ai-and-claude-desktop h_01KT8Y9JEJQNXK3SZ7M0ETH5RN=caracter%C3%ADstica h_set-up-claude-ai-and-desktop=configura-claude-chat-y-cowork set-up-claude-ai-and-desktop=configura-claude-chat-y-cowork h_test-claude-connection=probar-la-conexi%C3%B3n-de-claude test-claude-connection=probar-la-conexi%C3%B3n-de-claude h_01M09YV6XHR3DPYSHZA127XB50=nota claude-code=h_claude-code h_add-appsflyer-mcp-to-claude-code=nota add-appsflyer-mcp-to-claude-code=nota cursor-ide=h_cursor-ide vs-code=h_vs-code chatgpt=h_chatgpt custom-gpt-available-for-all-packages-including-free-enterprise=c%C3%B3mo-agregar-el-gpt-personalizado-de-appsflyer mcp-in-chatgpt-supported-for-chatgpt-users-on-all-paid-plans=usando-el-conector-de-appsflyer-en-chatgpt h_01KT8Y9JEJ806MVHJACM0VNM0K=nota-1 gemini-cli=h_gemini-cli h_add-appsflyer-mcp-to-gemini-cli=para-agregar-el-appsflyer-mcp-a-gemini-cli add-appsflyer-mcp-to-gemini-cli=para-agregar-el-appsflyer-mcp-a-gemini-cli h_troubleshoot-gemini-cli-authentication=solucionar-problemas-de-autenticaci%C3%B3n-de-gemini-cli troubleshoot-gemini-cli-authentication=solucionar-problemas-de-autenticaci%C3%B3n-de-gemini-cli copilot-cli=h_copilot-cli h_add-appsflyer-mcp-to-copilot-cli=es-seguro-el-mcp-de-appsflyer add-appsflyer-mcp-to-copilot-cli=es-seguro-el-mcp-de-appsflyer third-party-and-self-hosted-platforms=h_third-party-and-self-hosted-platforms h_mcp-connection-details=detalles-de-conexi%C3%B3n-mcp mcp-connection-details=detalles-de-conexi%C3%B3n-mcp h_01KT8Y9JEKZRB56RZJXMMN4WV0=nota-2 h_example-use-cases=ejemplos-de-casos-de-uso example-use-cases=ejemplos-de-casos-de-uso other-platforms=h_other-platforms use-multiple-accounts-or-agencies=h_use-multiple-accounts-or-agencies h_switch-between-accounts=cambiar-entre-cuentas-oauth-basado-en-navegador switch-between-accounts=cambiar-entre-cuentas-oauth-basado-en-navegador h_connect-multiple-accounts-simultaneously=una-vez-habilitado-puedes-comenzar-a-hacer-preguntas-como connect-multiple-accounts-simultaneously=una-vez-habilitado-puedes-comenzar-a-hacer-preguntas-como using-appsflyer-mcp=uso-del-mcp-de-appsflyer h_01JY3G1ZEC5Q30KP49RAA7EHRS=uso-del-mcp-de-appsflyer use-cases-and-prompts=casos-de-uso-y-prompts h_01JY3WMZ41HHQ4G13DGV8DPJMW=casos-de-uso-y-prompts h_01JZHT6BA2NX8GXNV8675XNVWT=importante h_01JY3WZE6G2WB6DCWV68G1T36D=analyze-performance h_01M09YV6XJ7AM6S502BT2A594T=nota-3 analyze-web-performance=h_analyze-web-performance analyze-creative-performance=h_analyze-creative-performance analyze-incrementality-experiments=h_analyze-incrementality-experiments h_01K7P0A6V86FZ3YQTQ4N5JZ4ZX=analyze-skan-performance protect360-detection-analytics=h_protect360-detection-analytics h_protect360-fraud-composition=composici%C3%B3n-del-fraude protect360-fraud-composition=composici%C3%B3n-del-fraude h_protect360-concentration-by-source=concentraci%C3%B3n-por-fuente protect360-concentration-by-source=concentraci%C3%B3n-por-fuente h_protect360-biggest-movers=mayores-cambios protect360-biggest-movers=mayores-cambios h_protect360-validation-rules-outcomes=resultados-de-las-reglas-de-validaci%C3%B3n protect360-validation-rules-outcomes=resultados-de-las-reglas-de-validaci%C3%B3n h_protect360-tagged-detections=detecci%C3%B3n-tagged protect360-tagged-detections=detecci%C3%B3n-tagged h_protect360-attribution-spoofing=suplantaci%C3%B3n-de-atribuci%C3%B3n protect360-attribution-spoofing=suplantaci%C3%B3n-de-atribuci%C3%B3n h_01JY3VJEQMRDFAFTKZMPZ90RHP=onelink-management h_01JY3VJEQMXD32NSEE0E0FWG60=knowledge-base-and-developer-support h_01K01CE5NQ56HRT967F78ETKMS=apps-management automate-partner-integration-checks=h_automate-partner-integration-checks check-portfolio-integration-hygiene=h_check-portfolio-integration-hygiene check-configuration-consistency-across-apps=h_check-configuration-consistency-across-apps watch-for-new-integrations=h_watch-for-new-integrations verify-a-partner-before-launch=h_verify-a-partner-before-launch audit-forgotten-configurations=h_audit-forgotten-configurations break-down-integrations-by-partner-type=h_break-down-integrations-by-partner-type h_01K01CE5NQBW6AADMHEPBQQN7S=audiences-management h_01JY3VJEQNYKZ3Z724XM9JRWZF=feedback-tool h_01K9SHEQBWKK6AC0GD0YQVVJJ9=cost-configuration-integration h_01KGM1A7V6NB16A1Q07V5FQG2M=ad-revenue-integrations h_01K338G5KA09TESMNC6Z88RJCP=user-management-and-role-control other-information=otra-informaci%C3%B3n h_01JZHTJ1FQMXX9GSAN31E8HAYF=otra-informaci%C3%B3n privacy-and-security=h_privacy-and-security h_data-processing=procesamiento-de-datos data-processing=procesamiento-de-datos h_credentials=credenciales credentials=credenciales h_permissions=permisos permissions=permisos h_read-only-access=acceso-de-lectura-y-escritura read-only-access=acceso-de-lectura-y-escritura h_ai-provider-data-usage=uso-de-datos-del-proveedor-de-ia ai-provider-data-usage=uso-de-datos-del-proveedor-de-ia h_certifications=certificaciones certifications=certificaciones h_01K044H4H18ED75GYQWMPDRA4R=tool-mapping h_01K01DT8656BQM1GW0HDHXGCY2=traits-and-limitations h_troubleshoot-connection-issues=solucionar-problemas-de-conexi%C3%B3n troubleshoot-connection-issues=solucionar-problemas-de-conexi%C3%B3n troubleshoot-browser-based-oauth-login=h_troubleshoot-browser-based-oauth-login troubleshoot-bearer-token-authentication=h_troubleshoot-bearer-token-authentication access-and-permission-issues=h_access-and-permission-issues general-connection-checks=h_general-connection-checks" />
+<div data-zendesk-anchors="h_01K9CJ9WQ3JJSYWDMNJ5GP7N04=disclaimer what-is-appsflyer-mcp=qu%C3%A9-es-el-mcp-de-appsflyer h_01JY3G849QAT2GC714FR6CADH2=qu%C3%A9-es-el-mcp-de-appsflyer h_set-up-appsflyer-mcp=configuraci%C3%B3n-del-mcp-de-appsflyer set-up-appsflyer-mcp=configuraci%C3%B3n-del-mcp-de-appsflyer h_01KT8Y9JEJEZ26BRHK530JDB0D=advertencia h_authentication-methods=m%C3%A9todos-de-autenticaci%C3%B3n authentication-methods=m%C3%A9todos-de-autenticaci%C3%B3n h_browser-based-oauth-login=inicio-de-sesi%C3%B3n-oauth-basado-en-navegador browser-based-oauth-login=inicio-de-sesi%C3%B3n-oauth-basado-en-navegador h_bearer-token-authentication=autenticaci%C3%B3n-mediante-token-bearer bearer-token-authentication=autenticaci%C3%B3n-mediante-token-bearer h_set-up-by-client=configuraci%C3%B3n-por-el-cliente set-up-by-client=configuraci%C3%B3n-por-el-cliente claude-ai-and-claude-desktop=h_claude-ai-and-claude-desktop h_01KT8Y9JEJQNXK3SZ7M0ETH5RN=advertencia-1 h_set-up-claude-ai-and-desktop=configura-claude-chat-y-cowork set-up-claude-ai-and-desktop=configura-claude-chat-y-cowork h_test-claude-connection=probar-la-conexi%C3%B3n-de-claude test-claude-connection=probar-la-conexi%C3%B3n-de-claude h_01M09YV6XHR3DPYSHZA127XB50=advertencia-5 claude-code=h_claude-code h_add-appsflyer-mcp-to-claude-code=advertencia-2 add-appsflyer-mcp-to-claude-code=advertencia-2 cursor-ide=h_cursor-ide vs-code=h_vs-code chatgpt=h_chatgpt custom-gpt-available-for-all-packages-including-free-enterprise=c%C3%B3mo-agregar-el-gpt-personalizado-de-appsflyer mcp-in-chatgpt-supported-for-chatgpt-users-on-all-paid-plans=usando-el-conector-de-appsflyer-en-chatgpt h_01KT8Y9JEJ806MVHJACM0VNM0K=advertencia-3 gemini-cli=h_gemini-cli h_add-appsflyer-mcp-to-gemini-cli=para-agregar-el-appsflyer-mcp-a-gemini-cli add-appsflyer-mcp-to-gemini-cli=para-agregar-el-appsflyer-mcp-a-gemini-cli h_troubleshoot-gemini-cli-authentication=solucionar-problemas-de-autenticaci%C3%B3n-de-gemini-cli troubleshoot-gemini-cli-authentication=solucionar-problemas-de-autenticaci%C3%B3n-de-gemini-cli copilot-cli=h_copilot-cli h_add-appsflyer-mcp-to-copilot-cli=es-seguro-el-mcp-de-appsflyer add-appsflyer-mcp-to-copilot-cli=es-seguro-el-mcp-de-appsflyer third-party-and-self-hosted-platforms=h_third-party-and-self-hosted-platforms h_mcp-connection-details=detalles-de-conexi%C3%B3n-mcp mcp-connection-details=detalles-de-conexi%C3%B3n-mcp h_01KT8Y9JEKZRB56RZJXMMN4WV0=advertencia-4 h_example-use-cases=ejemplos-de-casos-de-uso example-use-cases=ejemplos-de-casos-de-uso other-platforms=h_other-platforms use-multiple-accounts-or-agencies=h_use-multiple-accounts-or-agencies h_switch-between-accounts=cambiar-entre-cuentas-oauth-basado-en-navegador switch-between-accounts=cambiar-entre-cuentas-oauth-basado-en-navegador h_connect-multiple-accounts-simultaneously=una-vez-habilitado-puedes-comenzar-a-hacer-preguntas-como connect-multiple-accounts-simultaneously=una-vez-habilitado-puedes-comenzar-a-hacer-preguntas-como using-appsflyer-mcp=uso-del-mcp-de-appsflyer h_01JY3G1ZEC5Q30KP49RAA7EHRS=uso-del-mcp-de-appsflyer use-cases-and-prompts=casos-de-uso-y-prompts h_01JY3WMZ41HHQ4G13DGV8DPJMW=casos-de-uso-y-prompts h_01JZHT6BA2NX8GXNV8675XNVWT=dos-puntos- h_01JY3WZE6G2WB6DCWV68G1T36D=analyze-performance h_01M09YV6XJ7AM6S502BT2A594T=advertencia-5 analyze-web-performance=h_analyze-web-performance analyze-creative-performance=h_analyze-creative-performance analyze-incrementality-experiments=h_analyze-incrementality-experiments h_01K7P0A6V86FZ3YQTQ4N5JZ4ZX=analyze-skan-performance protect360-detection-analytics=h_protect360-detection-analytics h_protect360-fraud-composition=composici%C3%B3n-del-fraude protect360-fraud-composition=composici%C3%B3n-del-fraude h_protect360-concentration-by-source=concentraci%C3%B3n-por-fuente protect360-concentration-by-source=concentraci%C3%B3n-por-fuente h_protect360-biggest-movers=mayores-cambios protect360-biggest-movers=mayores-cambios h_protect360-validation-rules-outcomes=resultados-de-las-reglas-de-validaci%C3%B3n protect360-validation-rules-outcomes=resultados-de-las-reglas-de-validaci%C3%B3n h_protect360-tagged-detections=detecci%C3%B3n-tagged protect360-tagged-detections=detecci%C3%B3n-tagged h_protect360-attribution-spoofing=suplantaci%C3%B3n-de-atribuci%C3%B3n protect360-attribution-spoofing=suplantaci%C3%B3n-de-atribuci%C3%B3n h_01JY3VJEQMRDFAFTKZMPZ90RHP=onelink-management h_01JY3VJEQMXD32NSEE0E0FWG60=knowledge-base-and-developer-support h_01K01CE5NQ56HRT967F78ETKMS=apps-management automate-partner-integration-checks=h_automate-partner-integration-checks check-portfolio-integration-hygiene=h_check-portfolio-integration-hygiene check-configuration-consistency-across-apps=h_check-configuration-consistency-across-apps watch-for-new-integrations=h_watch-for-new-integrations verify-a-partner-before-launch=h_verify-a-partner-before-launch audit-forgotten-configurations=h_audit-forgotten-configurations break-down-integrations-by-partner-type=h_break-down-integrations-by-partner-type h_01K01CE5NQBW6AADMHEPBQQN7S=audiences-management h_01JY3VJEQNYKZ3Z724XM9JRWZF=feedback-tool h_01K9SHEQBWKK6AC0GD0YQVVJJ9=cost-configuration-integration h_01KGM1A7V6NB16A1Q07V5FQG2M=ad-revenue-integrations h_01K338G5KA09TESMNC6Z88RJCP=user-management-and-role-control other-information=otra-informaci%C3%B3n h_01JZHTJ1FQMXX9GSAN31E8HAYF=otra-informaci%C3%B3n privacy-and-security=h_privacy-and-security h_data-processing=procesamiento-de-datos data-processing=procesamiento-de-datos h_credentials=credenciales credentials=credenciales h_permissions=permisos permissions=permisos h_read-only-access=acceso-de-lectura-y-escritura read-only-access=acceso-de-lectura-y-escritura h_ai-provider-data-usage=uso-de-datos-del-proveedor-de-ia ai-provider-data-usage=uso-de-datos-del-proveedor-de-ia h_certifications=certificaciones certifications=certificaciones h_01K044H4H18ED75GYQWMPDRA4R=tool-mapping h_01K01DT8656BQM1GW0HDHXGCY2=traits-and-limitations h_troubleshoot-connection-issues=solucionar-problemas-de-conexi%C3%B3n troubleshoot-connection-issues=solucionar-problemas-de-conexi%C3%B3n troubleshoot-browser-based-oauth-login=h_troubleshoot-browser-based-oauth-login troubleshoot-bearer-token-authentication=h_troubleshoot-bearer-token-authentication access-and-permission-issues=h_access-and-permission-issues general-connection-checks=h_general-connection-checks" />

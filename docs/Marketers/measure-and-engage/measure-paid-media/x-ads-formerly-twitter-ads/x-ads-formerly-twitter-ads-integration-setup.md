@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:33:40Z'
-  edited_at: '2026-11-23T01:14:00Z'
+  edited_at: '2026-12-10T14:24:24Z'
   id: 4410472471825
   locale: es
   section: X Ads (formerly Twitter Ads)
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Observaciones
+## Visión general
 
 X Ads es una Red Avanzada de Autorreporte (SRN), que permite a AppsFlyer atribuir eventos de conversión para todos los usuarios, incluso aquellos sin un ID de publicidad.
 
@@ -50,6 +50,8 @@ X Ads es una Red Avanzada de Autorreporte (SRN), que permite a AppsFlyer atribui
 <div id="connecting-your-x-ads-account-to-appsflyer" />
 
 ## Conexión de tu cuenta de X Ads a AppsFlyer
+
+<div id="h_01HDJVBAEZATGM580CNC7BCVTN" />
 
 <div id="note" />
 
@@ -85,7 +87,7 @@ Para ver una descripción detallada del encabezado de la página de configuraci�
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña **Integración** está dividida en diferentes secciones, tal como se describe a continuación. El <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">partner debe estar activado</Anchor> al momento de la primera visita para permitir su configuración.
 
@@ -111,7 +113,7 @@ Cuando el interruptor de AP está ACTIVADO:
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * El interruptor de Privacidad Avanzada está **activado por defecto** al activar la integración de X Ads.
 > * Según X Ads, mantener la Privacidad Avanzada en **ON** puede resultar en **subreportes** de eventos de campaña y limitar la optimización del rendimiento en X Ads.
@@ -140,9 +142,9 @@ Puedes personalizar este valor para que sea de 1-23 horas o de 1-7 días. Te re
 
 ### Configuración de reinstalación
 
-Para habilitar la atribución de reinstalación, activa el interruptor de **Atribución de reinstalación**. La atribución de reinstalaciones te permite medir a los usuarios que reinstalan tu app durante su ventana de reatribución.
+El selector de **Atribución de reinstalaciones** está activado de forma predeterminada para las nuevas integraciones. La atribución de reinstalaciones te permite medir a los usuarios que reinstalan tu app durante su ventana de reatribución.
 
-No es necesario configurar ventanas de lookback para la atribución de reinstalación, ya que los valores se toman de la configuración de atribución de instalación. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
+No es necesario configurar una ventana de lookback independiente, ya que la atribución de reinstalaciones utiliza los valores definidos en la configuración de atribución de instalaciones. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">Medir reinstalaciones</Anchor>.
 
 <div id="re-engagement-settings" />
 
@@ -152,7 +154,7 @@ Para las campañas de retargeting en X Ads, AppsFlyer admite la medición de re-
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Asegúrate de que el retargeting esté habilitado para la aplicación en la página de ajustes de la aplicación. Para más detalles, haz clic <Anchor target="_blank" href="/marketers/es/docs/app-settings#reengagement-attribution">aquí</Anchor>.
 
@@ -188,7 +190,7 @@ Define la duración de la **Ventana de re-engagement** (el período dentro del c
 
 #### Ignorar usuarios activos para el retargeting
 
-Configura un periodo de inactividad para evitar registrar conversiones de retargeting en usuarios activos durante el periodo especificado. Saber más sobre el <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window">Período de inactividad para retargeting</Anchor>.
+Configura un periodo de inactividad para evitar registrar conversiones de retargeting en usuarios activos durante el periodo especificado. Más información sobre el <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window">Período de inactividad para retargeting</Anchor>.
 
 <div id="in-app-event-postback-settings" />
 
@@ -200,17 +202,17 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con tus partners a tra
 
 **Para configurar postbacks de eventos in-app:**
 
-1. Configura el **ID de partner** (si es necesario).
+1. Establece el **ID de partner** (si es necesario).
 2. Habilita los **postbacks de eventos in-app.**
-3. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
+3. Haga clic en **Agregar evento** para añadir un evento SDK o de servidor a servidor a la lista.
 4. Completa los parámetros requeridos de acuerdo a la tabla a continuación.
 
 | Parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
-| **Asignado al evento de partner** | El nombre o ID único de cada evento, tal como lo define el partner. Selecciona el evento predefinido más adecuado de AppsFlyer en el menú desplegable. |
-| **para usuarios de** | Selecciona la opción de envío para el evento:<br /><br /><br /><br />**<span id="h_01HDJVBAEZATGM580CNC7BCVTN"></span>Nota:**<br />Para que X Ads reciba los postbacks atribuidos a la agencia, debes seleccionar **Todas las fuentes de medios, incluidas las orgánicas**. De lo contrario, X Ads no recibirá tales postbacks.<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envían postbacks de eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
-| **incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Seleccione el evento predefinido más adecuado de AppsFlyer en el menú desplegable. |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<br /><br /><br /><br />**Nota:**<br />Para que X Ads reciba los postbacks atribuidos a la agencia, debes seleccionar **Todas las fuentes de medios, incluidas las orgánicas**. De lo contrario, X Ads no recibirá tales postbacks.<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envían postbacks de eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 5. [Opcional] Haz clic en <Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para establecer condiciones para enviar ciertos eventos in-app.  
    Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">postbacks de eventos in-app condicionales</Anchor>.
@@ -219,13 +221,13 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con tus partners a tra
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 X Ads no utiliza enlaces de atribución para la atribución.
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para todas las <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">redes de autorreporte (SRN)</Anchor>, como Meta Ads, Apple Search Ads, Google Ads, X Ads, etc., esta pestaña no es funcional ya que no utilizan enlaces de atribución externos.
 
@@ -233,25 +235,25 @@ X Ads no utiliza enlaces de atribución para la atribución.
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 La integración de costos proporciona los siguientes datos agregados:
 
-* Datos de costos para tus campañas, conjuntos de anuncios, anuncios, canal y geo/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad networks</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.  
-  **Nota:** Los datos de costos requieren una suscripción a <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor> .
+* Datos de costos para tus campañas, conjuntos de anuncios, anuncios, canal y geo/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.  
+  **Nota:** Los datos de costos requieren una suscripción a <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>.
 * Datos sobre clics, impresiones y datos enriquecidos (palabras clave, nombres de campañas y conjunto de anuncios).
 
 **Para habilitar la API de costos**:
 
 * Sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">estas instrucciones de integración</Anchor>.
 
-<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el dashboard de estado de la integración de costos (e ingresos por publicidad) o en el dashboard de la ad network individual.
+<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el panel de control de estado de la integración de costos (e ingresos por publicidad) o en el panel de control de la red de publicidad individual.
 
 </Accordion>
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos publicitarios">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos publicitarios no están disponibles para X-Ads.
 
@@ -314,7 +316,7 @@ Para medir la actividad de la aplicación de campañas que no son de aplicación
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Esta funcionalidad es actualmente **compatible solo en Android**.
 
@@ -330,8 +332,8 @@ X Ads enriquece los postbacks de SKAN con los siguientes campos de datos:
 
 * Nombre de la campaña
 * ID de campaña
-* Nombre del conjunto de anuncios
-* ID del adset
+* web: El enlace está disponible dentro de un sitio web móvil.
+* ID de conjunto de anuncios
 
 </Accordion>
 
@@ -364,20 +366,20 @@ Los siguientes campos en la integración SRN avanzada para X Ads **reemplazan** 
 | **PID no integrados.** | Twitter | Twitter |
 | **Nombre de la campaña** | Nombre de la campaña | Nombre de la campaña |
 | **ID de campaña** | ID de campaña  <br />(base36: dashboard diferente de X, por ejemplo, 21I3V9) | ID de campaña  <br />(base10: igual que el dashboard de X, por ejemplo, 123456789) |
-| **Nombre de conjunto de anuncios** | ID de artículo de línea  <br />(base36: dashboard diferente de X, por ejemplo, 21I3V9) | Nombre del artículo de línea |
-| **ID del adset** | ID de artículo de línea  <br />(base36: dashboard diferente de X, por ejemplo, 21I3V9) | ID de artículo de línea  <br />(base10: igual que el dashboard de X, por ejemplo, 123456789) |
+| **Nombre del conjunto de anuncios** | ID de artículo de línea  <br />(base36: dashboard diferente de X, por ejemplo, 21I3V9) | Nombre del artículo de línea |
+| **ID de conjunto de anuncios** | ID de artículo de línea  <br />(base36: dashboard diferente de X, por ejemplo, 21I3V9) | ID de artículo de línea  <br />(base10: igual que el dashboard de X, por ejemplo, 123456789) |
 | **Nombre del anuncio** | ID del Tweet | Nombre del anuncio  <br />(si está disponible) |
-| **ID del anuncio** | ID del Tweet | ID del Tweet |
+| **ID de anuncio** | ID del Tweet | ID del Tweet |
 | **Tipo de coincidencia** | srn | id\_matching / probabilistic |
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | Atribución de pre-roll no soportada | X Ads no admite la atribución MMP para campañas de pre-roll. |
 | Nombre del anuncio "Sin título" | El nombre del anuncio no es un campo obligatorio en el modelo de datos de anuncios de X (anteriormente Twitter), por lo que puede estar ausente. Cuando el nombre del anuncio no está definido en el Administrador de anuncios de X, AppsFlyer lo mostrará como **'Sin título.'** |
 | Costo | Para X Ads, los datos de costo de las campañas exclusivas de SKAN (campañas que solo tienen instalaciones de SKAN y ninguna instalación "normal") no están disponibles para las agencias. La integración de costo debe ser configurada por el anunciante. Y solo el anunciante puede ver los datos. |
 
-<div data-zendesk-anchors="overview=observaciones h_01JV7CGQNZNEM3P98K6KSYKB0D=observaciones xads-attribution-flow-in-appsflyer=flujo-de-atribuci%C3%B3n-de-x-ads-en-appsflyer h_01JZG83EKX39SF8355EW62C462=flujo-de-atribuci%C3%B3n-de-x-ads-en-appsflyer connecting-your-X-Ads-ads-account-to-appsflyer=conexi%C3%B3n-de-tu-cuenta-de-x-ads-a-appsflyer h_01HDJVCRYQESA17XZ83GS81YZ3=conexi%C3%B3n-de-tu-cuenta-de-x-ads-a-appsflyer h_01JV7D6AWYQ981HY6C130B021B=nota X-Ads-ads-attribution-setup=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-x-ads h_01HDJVBAEZ5W3JH1BN7WXJ08P6=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-x-ads h_01HDJVBAEZSFKRXAKQJP58N550=integration-tab ad-account-connected=cuenta-de-anuncios-conectada h_01HDJVBAEZD89BSGHQTPR84HSC=cuenta-de-anuncios-conectada xads_advanced_privacy_toggle=privacidad-avanzada advanced-privacy=privacidad-avanzada h_01JV7HVQJ2GTP74G6JYB300E71=nota-1 clickthrough-attribution=atribuci%C3%B3n-click-through h_01HDJVBAEZFJWQ6FD4Q4GSPD76=atribuci%C3%B3n-click-through viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HDJVBAEZ2H91WBHNSMRQYQ7H=ventana-de-lookback-de-atribuci%C3%B3n-view-through reinstall-settings=configuraci%C3%B3n-de-reinstalaci%C3%B3n h_01HDJVBAF0XRWRZJQSS4STH7YN=configuraci%C3%B3n-de-reinstalaci%C3%B3n reengagement-settings=configuraci%C3%B3n-de-re-engagement h_01HDJVBAEZZR1W06YH4XJSBKHV=configuraci%C3%B3n-de-re-engagement h_01JV9YQ7ZHRDD2NA5ENQXJQ31V=importante reengagement-clickthrough-lookback-window=ventana-de-lookback-por-click-through-de-re-engagement h_01HDJVBAEZ59ERYD2WQQYK6T37=ventana-de-lookback-por-click-through-de-re-engagement reengagement-viewthrough-lookback-window=ventana-de-lookback-por-view-through-de-re-engagement h_01HDJVBAEZSCK7430NJ8AMQYVY=ventana-de-lookback-por-view-through-de-re-engagement reengagement-window=ventana-de-re-engagement h_01HDJVBAEZCMWY5X47FEEFXTBX=ventana-de-re-engagement ignore-active-users=ignorar-usuarios-activos-para-el-retargeting h_01JVC3PWDR9KHEFBQF5NWHCQJN=ignorar-usuarios-activos-para-el-retargeting inapp-event-postback-settings=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HDJVBAEZ5ZM9RDXPWTJPPYVA=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HDJVBAEZR1Q2SVE9MEQ9EXKP=attribution-link-tab h_01HDJVBAEZ7R7BKFAZYXXBGS5Y=nota-2 h_01HDJVBAEZYSWN59VNXTDEWX93=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab h_01HDJVBAF0KEVSWJ0EW54AEAWV=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HDJVBAF0BMSCKF6J9NJ019YJ=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HDJVBAF0W3ZE7J93CRE8EBRP=permisos-de-la-agencia x-ad-features=caracter%C3%ADsticas-de-x-ads h_01JZWQA6DXRZ17SRVT4HM2MQSH=caracter%C3%ADsticas-de-x-ads h_01JZWQA6DX3BRNG8B5CJGA57AM=mobile-app-promotion-on-x-ads h_01JZWQA6DX7W9102P5S6KWJ1WB=webtoapp-measuring-app-activity-for-nonapp-campaigns-android-only h_01JZWQA6DX8AX5XG3W4A6XB53S=importante-1 h_01H9QR6TH74PKBGM5RC4M118GE=twitter-ads-and-appsflyer-skan-interoperation h_01H9QR6TH74R50K00H7FYN61KC=twitter-user-privacy x-ads-data-differences=nombres-de-par%C3%A1metros-srn-avanzados advanced-srn-parameter-names=nombres-de-par%C3%A1metros-srn-avanzados traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01JYGPBHHNQARG3GRMQJA95JKD=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01JV7CGQNZNEM3P98K6KSYKB0D=visi%C3%B3n-general xads-attribution-flow-in-appsflyer=flujo-de-atribuci%C3%B3n-de-x-ads-en-appsflyer h_01JZG83EKX39SF8355EW62C462=flujo-de-atribuci%C3%B3n-de-x-ads-en-appsflyer connecting-your-X-Ads-ads-account-to-appsflyer=conexi%C3%B3n-de-tu-cuenta-de-x-ads-a-appsflyer h_01HDJVCRYQESA17XZ83GS81YZ3=conexi%C3%B3n-de-tu-cuenta-de-x-ads-a-appsflyer h_01JV7D6AWYQ981HY6C130B021B=nota X-Ads-ads-attribution-setup=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-x-ads h_01HDJVBAEZ5W3JH1BN7WXJ08P6=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-x-ads h_01HDJVBAEZSFKRXAKQJP58N550=integration-tab ad-account-connected=cuenta-de-anuncios-conectada h_01HDJVBAEZD89BSGHQTPR84HSC=cuenta-de-anuncios-conectada xads_advanced_privacy_toggle=privacidad-avanzada advanced-privacy=privacidad-avanzada h_01JV7HVQJ2GTP74G6JYB300E71=advertencia clickthrough-attribution=atribuci%C3%B3n-click-through h_01HDJVBAEZFJWQ6FD4Q4GSPD76=atribuci%C3%B3n-click-through viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HDJVBAEZ2H91WBHNSMRQYQ7H=ventana-de-lookback-de-atribuci%C3%B3n-view-through reinstall-settings=configuraci%C3%B3n-de-reinstalaci%C3%B3n h_01HDJVBAF0XRWRZJQSS4STH7YN=configuraci%C3%B3n-de-reinstalaci%C3%B3n reengagement-settings=configuraci%C3%B3n-de-re-engagement h_01HDJVBAEZZR1W06YH4XJSBKHV=configuraci%C3%B3n-de-re-engagement h_01JV9YQ7ZHRDD2NA5ENQXJQ31V=importante reengagement-clickthrough-lookback-window=ventana-de-lookback-por-click-through-de-re-engagement h_01HDJVBAEZ59ERYD2WQQYK6T37=ventana-de-lookback-por-click-through-de-re-engagement reengagement-viewthrough-lookback-window=ventana-de-lookback-por-view-through-de-re-engagement h_01HDJVBAEZSCK7430NJ8AMQYVY=ventana-de-lookback-por-view-through-de-re-engagement reengagement-window=ventana-de-re-engagement h_01HDJVBAEZCMWY5X47FEEFXTBX=ventana-de-re-engagement ignore-active-users=ignorar-usuarios-activos-para-el-retargeting h_01JVC3PWDR9KHEFBQF5NWHCQJN=ignorar-usuarios-activos-para-el-retargeting inapp-event-postback-settings=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HDJVBAEZ5ZM9RDXPWTJPPYVA=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HDJVBAEZATGM580CNC7BCVTN=nota h_01HDJVBAEZR1Q2SVE9MEQ9EXKP=attribution-link-tab h_01HDJVBAEZ7R7BKFAZYXXBGS5Y=advertencia-1 h_01HDJVBAEZYSWN59VNXTDEWX93=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab h_01HDJVBAF0KEVSWJ0EW54AEAWV=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HDJVBAF0BMSCKF6J9NJ019YJ=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HDJVBAF0W3ZE7J93CRE8EBRP=permisos-de-la-agencia x-ad-features=caracter%C3%ADsticas-de-x-ads h_01JZWQA6DXRZ17SRVT4HM2MQSH=caracter%C3%ADsticas-de-x-ads h_01JZWQA6DX3BRNG8B5CJGA57AM=mobile-app-promotion-on-x-ads h_01JZWQA6DX7W9102P5S6KWJ1WB=webtoapp-measuring-app-activity-for-nonapp-campaigns-android-only h_01JZWQA6DX8AX5XG3W4A6XB53S=dos-puntos- h_01H9QR6TH74PKBGM5RC4M118GE=twitter-ads-and-appsflyer-skan-interoperation h_01H9QR6TH74R50K00H7FYN61KC=twitter-user-privacy x-ads-data-differences=nombres-de-par%C3%A1metros-srn-avanzados advanced-srn-parameter-names=nombres-de-par%C3%A1metros-srn-avanzados traits-and-limitations=rasgos-y-limitaciones h_01JYGPBHHNQARG3GRMQJA95JKD=rasgos-y-limitaciones" />

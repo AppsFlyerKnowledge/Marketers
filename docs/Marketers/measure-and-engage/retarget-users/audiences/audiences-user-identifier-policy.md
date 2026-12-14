@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-12-23T15:39:55Z'
-  edited_at: '2026-08-12T12:26:18Z'
+  edited_at: '2026-12-10T14:28:02Z'
   id: 360016791118
   locale: es
   section: Audiences
@@ -55,7 +55,7 @@ Por defecto, Audiences comparte los siguientes identificadores con socios:
 
 También puedes configurar audiencias para enviar los siguientes identificadores a los Partners que los admitan:
 
-* Correo electrónico (encriptado)
+* Correo electrónico (con hash)
 * Número de teléfono (encriptado)
 * OAID y IMEI (ambos relevantes solo para tiendas Android no Google Play)
 
@@ -72,7 +72,7 @@ Para más información (incluidos los requisitos para usar identificadores espec
 
 <Accordion title="Tabla de identificadores">
 
-<table><thead><tr><th>Identificador</th><th>Sistema Operativo</th><th>¿Se comparte por defecto?</th><th>Requisitos de uso/<br/>Notas<br/><br/> </th></tr></thead><tbody><tr><td>Identificador de anunciante (IDFA)</td><td>apps de iOS,</td><td>Ver nota<br/>(derecha)</td><td>Por defecto, solo se comparte para usuarios con <a href="./audiences-user-identifier-policy#ios">estado ATT: autorizado o no determinado</a> </td></tr><tr><td>GNA Company</td><td>Android</td><td>Sí</td><td>Ninguno</td></tr><tr><td>OAID</td><td>Android<br/>(no Google Play)</td><td>N/A</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Debe configurarse</a> en el SDK de AppsFlyer</td></tr><tr><td>IMEI</td><td>Android<br/>(no Google Play)</td><td>N/A</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Debe configurarse</a> en el SDK de AppsFlyer</td></tr><tr><td>CUID</td><td>iOS<br/>Android</td><td>N/A</td><td><ul><li>Generado por el anunciante y <a href="./customer-user-id-field-cuid" target="_blank">reportado a AppsFlyer</a> usando las API o SDK de AppsFlyer</li><li>No se comparte con socios publicitarios, pero puede ser útil para tus propósitos internos</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>IDFV</td><td>apps de iOS,</td><td>N/A</td><td><ul><li>No se comparte con socios publicitarios, pero puede ser útil para tus propósitos internos</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>Correo electrónico (con hash)</td><td>iOS<br/>Android</td><td>N/A</td><td rowspan="2"><ul><li> <a href="./audiences-configure-additional-identifiers-for-partner-audience-creation" target="_blank">Se debe configurar</a> a través del <span>SDK de AppsFlyer o la API S2S-mobile</span> </li><li>Debe cifrarse con el algoritmo de hash SHA256</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>Número de teléfono (con hash)</td><td>iOS<br/>Android</td><td>N/A</td></tr></tbody></table>
+<table><thead><tr><th>Identificador</th><th>Sistema Operativo</th><th>¿Se comparte por defecto?</th><th>Requisitos de uso/<br/>Notas<br/><br/> </th></tr></thead><tbody><tr><td>Identificador de anunciante (IDFA)</td><td>apps de iOS,</td><td>Ver nota<br/>(derecha)</td><td>Por defecto, solo se comparte para usuarios con <a href="./audiences-user-identifier-policy#ios">estado ATT: autorizado o no determinado</a> </td></tr><tr><td>GNA Company</td><td>Android</td><td>SÍ</td><td>Ninguno</td></tr><tr><td>OAID</td><td>Android<br/>(no Google Play)</td><td>N/A</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Debe configurarse</a> en el SDK de AppsFlyer</td></tr><tr><td>IMEI</td><td>Android<br/>(no Google Play)</td><td>N/A</td><td> <a href="./android-oaid-implementation-in-the-sdk" target="_blank">Debe configurarse</a> en el SDK de AppsFlyer</td></tr><tr><td>CUID</td><td>iOS<br/>Android</td><td>N/A</td><td><ul><li>Generado por el anunciante y <a href="./customer-user-id-field-cuid" target="_blank">reportado a AppsFlyer</a> usando las API o SDK de AppsFlyer</li><li>No se comparte con socios publicitarios, pero puede ser útil para tus propósitos internos</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>IDFV</td><td>apps de iOS,</td><td>N/A</td><td><ul><li>No se comparte con socios publicitarios, pero puede ser útil para tus propósitos internos</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>Correo electrónico (con hash)</td><td>iOS<br/>Android</td><td>N/A</td><td rowspan="2"><ul><li> <a href="./audiences-configure-additional-identifiers-for-partner-audience-creation" target="_blank">Se debe configurar</a> a través del <span>SDK de AppsFlyer o la API S2S-mobile</span> </li><li>Debe cifrarse con el algoritmo de hash SHA256</li><li>Sujeto a los <a href="https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm">Términos de uso de identificadores adicionales</a> </li></ul></td></tr><tr><td>Número de teléfono (encriptado)</td><td>iOS<br/>Android</td><td>N/A</td></tr></tbody></table>
 
 </Accordion>
 
@@ -84,7 +84,7 @@ La política de identificador de usuario solo puede ser establecida por un usuar
 
 **Para establecer o modificar tu política, sigue estos pasos:**
 
-1. En AppsFlyer, desde el menú lateral, selecciona **Interactuar** > **Audiencias**.
+1. En AppsFlyer, desde el menú lateral, elija **Interactuar** > **Audiencias**.
 2. Haz clic en el icono de configuración (engranaje) en la esquina superior derecha.
 3. En la ventana **Política de identificador de usuario**, selecciona las configuraciones que cumplan con las políticas de privacidad de tu organización.
    * Si eliges permitir la compartición de identificadores distintos de IDFA, GAID, OAID e IMEI, primero debes revisar y aceptar los [Términos de uso de identificadores adicionales.](https://drive.google.com/uc?export=download&id=1zhgHG6aFOxTO51PVbAN3Rseymd2im_Cm)
@@ -156,7 +156,7 @@ Como parte de la aplicación de la Ley de Mercados Digitales (DMA) por parte de 
   * **Importar audiencia estándar** - AppsFlyer agregará los datos de consentimiento que recopile del SDK y eliminará los dispositivos no especificados o sin consentimiento de la audiencia antes de enviarlos a Google.
   * **Importar audiencia “tal cual”** - Al importar una audiencia “tal cual” a través de <Anchor target="_blank" href="/marketers/es/docs/audiences-import-audience-segments-from-internal-systems#import-a-csv-file">CSV</Anchor> o <Anchor target="_blank" href="/marketers/es/docs/audiences-import-audience-segments-from-internal-systems#use-the-import-audience-api">API</Anchor>, dos campos de consentimiento adicionales deberán ser añadidos. Estos campos son:
 
-| Campo de AppsFlyer (1) | Campo de Google (2) | Valores | Campo explicado |
+| Campo de AppsFlyer (1) | Campo de Google (2) | Los valores | Campo explicado |
 | --- | --- | --- | --- |
 | <span id="ad_personalization"></span>personalización de anuncios habilitada | personalización de anuncios | verdadero/falso | ¿El usuario dio su consentimiento a Google para usar sus datos en publicidad personalizada? |
 | <span id="ad_user_data"></span>datos de usuario de anuncios habilitados | datos\_de\_usuario\_de\_anuncios | verdadero/falso | ¿El usuario dio su consentimiento para enviar sus datos a Google? |
@@ -165,10 +165,10 @@ Si los campos de consentimiento no se rellenan con valores, se enviarán a Googl
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > La aplicación de la Ley de Mercados Digitales por parte de Google se aplica a plataformas tanto de Android como de iOS.
 
 </Accordion>
 
-<div data-zendesk-anchors="background=acerca-de h_01HKA2FS9VBCSV8FP8FH79H4R0=acerca-de user-identifiers=identificadores-de-usuario h_01HKA2FS9VSVJD54R14GC7G0P4=identificadores-de-usuario h_01HNZH99Z8NA9607VHSYH5XVW0=shared-identifiers h_01HKA2FS9V1KBK9BJAJ63FP6CV=identifiers-table setting-accountlevel-user-identifier-policy=configuraci%C3%B3n-de-la-pol%C3%ADtica-de-identificador-de-usuario-a-nivel-de-cuenta h_01HKA2FS9WNGGRP3NX5NKV15SK=configuraci%C3%B3n-de-la-pol%C3%ADtica-de-identificador-de-usuario-a-nivel-de-cuenta user-identifier-policy-options=regulaciones-de-privacidad h_01HKA2FS9W5NSKKRK2VCZARG15=regulaciones-de-privacidad h_01HNZJ1ET6F87AHHVQK17QHZDD=ios h_01HNZJ1ET67JQQCPYSM3H6Y9VW=android h_01HNZN8MWETDCMGWKJ0MMM8JK4=eu-digital-markets-act importing-audiences=importaci%C3%B3n-de-audiencias h_01HPGV1GYT8DW0GYWTC031TNVH=importaci%C3%B3n-de-audiencias h_01HNZEAJT00KKEBDPR7FD0TJNR=nota" />
+<div data-zendesk-anchors="background=acerca-de h_01HKA2FS9VBCSV8FP8FH79H4R0=acerca-de user-identifiers=identificadores-de-usuario h_01HKA2FS9VSVJD54R14GC7G0P4=identificadores-de-usuario h_01HNZH99Z8NA9607VHSYH5XVW0=shared-identifiers h_01HKA2FS9V1KBK9BJAJ63FP6CV=identifiers-table setting-accountlevel-user-identifier-policy=configuraci%C3%B3n-de-la-pol%C3%ADtica-de-identificador-de-usuario-a-nivel-de-cuenta h_01HKA2FS9WNGGRP3NX5NKV15SK=configuraci%C3%B3n-de-la-pol%C3%ADtica-de-identificador-de-usuario-a-nivel-de-cuenta user-identifier-policy-options=regulaciones-de-privacidad h_01HKA2FS9W5NSKKRK2VCZARG15=regulaciones-de-privacidad h_01HNZJ1ET6F87AHHVQK17QHZDD=ios h_01HNZJ1ET67JQQCPYSM3H6Y9VW=android h_01HNZN8MWETDCMGWKJ0MMM8JK4=eu-digital-markets-act importing-audiences=importaci%C3%B3n-de-audiencias h_01HPGV1GYT8DW0GYWTC031TNVH=importaci%C3%B3n-de-audiencias h_01HNZEAJT00KKEBDPR7FD0TJNR=advertencia" />

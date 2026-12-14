@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T14:53:41Z'
-  edited_at: '2026-11-28T01:42:44Z'
+  edited_at: '2026-12-10T14:33:00Z'
   id: 50431751712529
   locale: es
   section: Email service providers
@@ -41,7 +41,7 @@ Hay dos opciones de integración:
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 <Tabs>
 <Tab title="apps de iOS,">
@@ -63,9 +63,9 @@ Hay dos opciones de integración:
 
 ## Configura Deep Linking estándar de correo electrónico de SFMC
 
-**Configura la integración:**
+**Para configurar la integración:**
 
-<Accordion title="Paso 1: Configura tu dominio de registro de clics en SFMC">
+<Accordion title="Paso 1: Establece tu dominio de registro de clics en SFMC">
 
 Para configurar un dominio de registro de clics, sigue las guías oficiales de SFMC para:
 
@@ -80,22 +80,22 @@ Para que los enlaces universales de iOS funcionen correctamente, el dominio de r
 
 </Accordion>
 
-<Accordion title="Paso 3: Configura el deep linking en SFMC">
+<Accordion title="Paso 3: Establece enlaces profundos en SFMC">
 
 Para habilitar el enlace profundo desde los correos electrónicos de SFMC:
 
 1. Inicia sesión en tu cuenta de SFMC y ve a la vista **Email Studio**
 2. Haz clic en la pestaña **Administrar**
-3. En el menú lateral, haz clic en **Deep Linking**. En esta vista, puedes configurar nuevas integraciones de enlaces profundos con tu aplicación, o modificar las existentes.
+3. En el menú lateral, haz clic en **enlaces profundos**. En esta vista, puedes configurar nuevas integraciones de enlaces profundos con tu aplicación, o modificar las existentes.
 
    <Image align="center" alt="[SE NECESITA TEXTO ALT: describe la pantalla de configuración de Deep Linking de SFMC]" src="https://files.readme.io/4b7e68abb76163329ab5d487425c4dfe3ee903bb3360893c9b59f40f73486858-50431735587345.png" width="3348px" />
-4. Para crear una configuración, haz clic en el botón **Crear** e introduce tu AppID. El valor AppID es una combinación de tu ID de equipo de desarrollador de Apple y el ID de paquete. Ambos valores pueden recuperarse desde tu cuenta de desarrollador de Apple.
+4. Para crear una nueva configuración, haz clic en el botón **Crear** e introduce tu AppID. El valor AppID es una combinación de tu ID de equipo de desarrollador de Apple y el ID de paquete. Ambos valores pueden recuperarse desde tu cuenta de desarrollador de Apple.
 
    <div id="example" />
 
    > 📄 **Ejemplo**
    >
-   > Si el prefijo del ID de equipo es *5UABCDFGH* y el ID del paquete es *com.your.app*, introduce el siguiente valor:  
+   > Dado el prefijo de ID de equipo *5UABCDFGH* y el ID de paquete *com.your.app*, debe introducirse el siguiente valor:  
    > 5UABCDFGH.com.your.app
    >
    > <Image align="center" alt="[SE NECESITA TEXTO ALT: describe la pantalla de configuración de Deep Linking de SFMC que se muestra aquí]" src="https://files.readme.io/4f5500c6f538b2b8e00db0bae1bcac240fc49b30419f4f4a8b07fb0bd3cf8f4a-50431735587985.png" width="1234px" />
@@ -108,9 +108,9 @@ Para habilitar el enlace profundo desde los correos electrónicos de SFMC:
 
 </Accordion>
 
-<Accordion title="Paso 4: Configura tu SDK de AppsFlyer">
+<Accordion title="Paso 4: Configura tu SDK AppsFlyer">
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Si aún no lo has hecho, asegúrate de configurar tu aplicación para que admita <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">deep linking con OneLink</Anchor>.
 
@@ -125,7 +125,7 @@ Después de configurar tu dominio de registro de clics para que admita enlaces u
    AppsFlyerLib.shared().resolveDeepLinkURLs = ["example.com", "click.example.com"]
    ```
 
-   * **¡Importante!** Si utilizas Movable Ink (MI) junto con Salesforce, debes obtener el CNAME de MI y los dominios internos de tu gestor de cuentas de MI y añadirlos a `setResolveDeepLinkURLs`, además del enlace de clic de Salesforce. Por ejemplo,
+   * **Nota:** Si utilizas Movable Ink (MI) junto con Salesforce, debes obtener el CNAME de MI y los dominios internos de tu gestor de cuentas de MI y añadirlos a `setResolveDeepLinkURLs`, además del enlace de clic de Salesforce. Por ejemplo:
 
      ```swift
      AppsFlyerLib.shared().resolveDeepLinkURLs = ["salesforce-click.example.com", "mi.example.com", "example.micpn.com"]
@@ -145,7 +145,7 @@ Después de configurar tu dominio de registro de clics para que admita enlaces u
 
 | Parámetro | Descripción | Notas |
 | --- | --- | --- |
-| pid | Fuente de medios | Fuente mediática representativa |
+| PID | Fuente de medios | Fuente mediática representativa |
 | C | Nombre de la campaña | La campaña que se atribuirá |
 | af\_dp | URL de enlace profundo | Redireccionamiento de enlaces profundos para los usuarios |
 | af\_web\_dp | Redireccionamiento de escritorio | Redireccionamiento para usuarios de ordenadores de mesa |
@@ -188,35 +188,35 @@ Crea un enlace de atribución independiente para cada campaña.
 
 <Image align="center" alt="[SE NECESITA TEXTO ALT: actualmente el nombre de archivo es SFMC-AF-app1-en_us.png; describe la pantalla de la app OneLink que se muestra]" src="https://files.readme.io/21d7961d03e822dd2a4ccb426dc7b5c85c3700f81a9530bc8950a67e3f1d6237-50431735591185.png" width="684px" />
 
-**Para crear un enlace de OneLink:**
+**Para crear un enlace OneLink:**
 
-1. En **Salesforce**, abre la aplicación **AppsFlyer** OneLink.
+1. En **Salesforce**, abre la app **AppsFlyer** OneLink.
 2. Haz clic en **Añadir OneLink**.
-3. Introduce un nombre en el campo **Nombre del enlace**. Considere:
+3. Introduce un nombre en el campo **Link name**. Ten en cuenta:
    * Elige un nombre fácil de identificar.
-   * El nombre del enlace se utilizará al añadir enlaces OneLink a las campañas de correo electrónico.
-4. En el campo **URL base**, introduce la versión larga de la URL de OneLink que has copiado de la página **Enlaces personalizados de AppsFlyer OneLink**. Por ejemplo: `https://example.onelink.me/ABcd`.
-   * Usa la versión larga de la URL para asegurarte de que la aplicación analiza y configura los parámetros del enlace.
+   * El nombre del enlace se utilizará al aplicar OneLinks a campañas de correo electrónico.
+4. En el campo **Base URL**, introduce la URL OneLink de versión larga copiada de la página **AppsFlyer OneLink custom links**. Por ejemplo: `https://example.onelink.me/ABcd`.
+   * Utiliza una URL de versión larga para asegurarte de que la aplicación analice y configure los parámetros del enlace.
    * Consulta cómo <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#testing">copiar la URL de un enlace existente</Anchor> o <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">crear un enlace OneLink</Anchor>.
    * Asegúrate de que el parámetro `pid` del enlace OneLink tenga el valor `sfmcemail_int` (`pid=sfmcemail_int`). Sin ese valor, los [postbacks](#sincronización-avanzada-de-datos-de-eventos-in-app-de-sfmc) no funcionan.
 5. [Opcional] Para añadir más parámetros, haz clic en **Añadir parámetro**. Consulta la <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#parámetros-del-enlace-de-atribución">lista de parámetros recomendados</Anchor>.
-6. [Opcional] Para configurar una macro interna de Salesforce Marketing Cloud, haz clic en el icono situado a la derecha de un parámetro.
-   * Se recomienda que configures una **Subscriber key** para cada parámetro de **OneLink**.
-   * Esto te permite vincular las conversiones atribuidas a los correos electrónicos con tus datos de Salesforce.
+6. [Opcional] Para configurar una macro interna de Marketing Cloud de Salesforce, haz clic en el icono situado a la derecha de un parámetro.
+   * Se recomienda configurar una **Subscriber key** para cada parámetro de **OneLink**.
+   * Esto te permite conectar las conversiones atribuidas por correo electrónico con tus datos de Salesforce.
 7. Haz clic en **Generar enlace**.
 
 </Accordion>
 
 <Accordion title="Paso 4: Envía correos electrónicos que contengan enlaces de atribución personalizados">
 
-1. En **Salesforce Email Studio**, crea una plantilla o un correo electrónico nuevos.
+1. En **Salesforce Email Studio**, crea una nueva plantilla o un nuevo correo electrónico.
 2. Haz clic en el icono **Editar**, después en la pestaña **Contenido** y, por último, selecciona **Bloques**.
-3. Desplázate hacia abajo hasta encontrar **Botón CB de AppsFlyer** o **Imagen CB de AppsFlyer**.
+3. Desplázate hacia abajo hasta encontrar **AppsFlyer Button CB** o **AppsFlyer Image CB**.
 
    <Image align="center" alt="[SE NECESITA TEXTO ALT: describe el panel de bloques de contenido que se muestra actualmente en el archivo sf_email_edit_onelink_new.PNG]" src="https://files.readme.io/565a80933451dbdb1606b20f8d71964019a36f14ffd0b0ba295649a96b056cf0-50431751706641.png" width="396px" />
 4. Arrastra la imagen o el botón al cuerpo del correo electrónico.
 5. Haz clic en la imagen o el botón para editarlo/la.
-6. En el campo **Título**, asigna un nombre a la imagen o al botón.
+6. En el campo **Title**, asigna un nombre a la imagen o al botón.
 7. Selecciona un **enlace de OneLink**.
 
    <Image align="center" alt="[SE NECESITA TEXTO ALT: describe el selector de enlaces de OneLink que se muestra]" src="https://files.readme.io/1d22268b5ced4d753cb6812decdccd960e92d9d8156213f76fc67db98b52c9c7-50431751707665.png" width="415px" />
@@ -278,7 +278,7 @@ Cuando un usuario realiza un evento in-app (por ejemplo, al completar una compra
 
 | Configuración | A quién incluye | Caso de uso principal |
 | --- | --- | --- |
-| **Solo este socio** | Nuevos usuarios adquiridos mediante un clic en un correo electrónico de SFMC | Adquisición impulsada por correo electrónico, confirmación de la instalación y recorridos posteriores a la instalación |
+| **Solo este partner** | Nuevos usuarios adquiridos mediante un clic en un correo electrónico de SFMC | Adquisición impulsada por correo electrónico, confirmación de la instalación y recorridos posteriores a la instalación |
 | **Todas las fuentes de medios, incluidas las orgánicas** | Todos los usuarios, independientemente de la fuente de adquisición | Marketing de ciclo de vida, creación de audiencias y recorridos de retargeting basados en el comportamiento en la aplicación |
 
 6. Haz clic en **Guardar integración**.
@@ -331,35 +331,35 @@ El conector de SFMC crea dos Data Extensions en tu cuenta: una para instalacione
 | --- | --- | --- |
 | Tipo de Toque | Sí |  |
 | Tiempo de toque | Sí |  |
-| eventName | Sí |  |
+| Nombre del evento | Sí |  |
 | Fuente del evento | Sí |  |
-| Media Source | Sí |  |
-| Channel | Sí |  |
+| Fuente de medios | Sí |  |
+| Ejemplo | Sí |  |
 | Campaña | Sí |  |
-| Campaign ID | Sí |  |
+| ID de campaña | Sí |  |
 | Sub Param 1 a 5 | Sí | Se asigna a af\_sub1 hasta af\_sub5 en OneLink |
 | Región | Sí |  |
 | Código del país | Sí |  |
-| State | Sí |  |
-| CITY | Sí |  |
-| Código postal | Sí |  |
+| Estado | Sí |  |
+| Ciudad | Sí |  |
+| Código Postal | Sí |  |
 | DMA | Sí |  |
 | IP | Sí |  |
 | ID de AF | Sí | El identificador único de dispositivo de AppsFlyer |
 | IDFV | Sí |  |
 | Tipo de dispositivo | Sí |  |
 | Categoría del dispositivo | Sí |  |
-| Platform | Sí |  |
-| Versión OS de la instalación | Sí |  |
+| Plataforma | Sí |  |
+| Versión del sistema operativo | Sí |  |
 | Versión de la aplicación | Sí |  |
 | Versión del SDK | Sí |  |
-| Identificación de la aplicación | Sí |  |
-| App Name | Sí |  |
+| Entero | Sí |  |
+| Nombre de la aplicación | Sí |  |
 | Es retargeting | Sí |  |
 | Tipo de coincidencia | Sí |  |
-| User Agent | Sí |  |
+| Agente de usuario | Sí |  |
 | Hora de la Instalación | Sí |  |
-| Event Time | Sí |  |
+| Hora del evento | Sí |  |
 | Valor de enlace profundo | Sí |  |
 | deep\_link\_sub1 a sub10 | No | Existe en el esquema, no se escribe |
 | Identificador de anunciante (IDFA) | No | Existe en el esquema, no se escribe (identificador de dispositivo de iOS) |
@@ -371,11 +371,11 @@ Todos los campos de instalación anteriores, además de:
 
 | Campo | Escrito | Notas |
 | --- | --- | --- |
-| Es atribución primaria | No | Existe en el esquema, no está escrito |
-| Ventana de re-engagement | No | Existe en el esquema, pero no se escribe |
-| Valor del evento | No | Existe en el esquema, no está escrito |
-| Divisa de ingresos del evento | No | Existe en el esquema, no está escrito |
-| Ingresos del evento en USD | No | Existe en el esquema, no está escrito |
+| Es atribución primaria | No | Existe en el esquema, no se escribe |
+| Ventana de re-engagement | No | Existe en el esquema, no se escribe |
+| Valor del evento | No | Existe en el esquema, no se escribe |
+| Divisa de ingresos del evento | No | Existe en el esquema, no se escribe |
+| Ingresos del eventos en USD | No | Existe en el esquema, no se escribe |
 
 </Accordion>
 
@@ -387,4 +387,4 @@ Todos los campos de instalación anteriores, además de:
 * **Aparecen eventos, pero no hay contactos coincidentes**: Asegúrate de pasar af\_sub1=%%\_subscriberkey%% en tus OneLinks para que los postbacks puedan coincidir con los contactos de SFMC.
 * **La Data Extension no se ha creado**: ponte en contacto con tu CSM o con el soporte de AppsFlyer para confirmar que el conector se ha aprovisionado correctamente para tu cuenta.
 
-<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=sobre-la-integraci%C3%B3n h_01M1EKQ4FWVTQ3R02AE6QREKKK=comparaci%C3%B3n-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=prerrequisitos h_01M1EKQ4FW115929RS4BR442QF=configura-deep-linking-est%C3%A1ndar-de-correo-electr%C3%B3nico-de-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=ejemplo h_01HE7RCE5N1WQA3XEN9W1QY29K=nota h_01M1EKQ4FW5Q23VEPA4YJK9MQF=env%C3%ADa-correos-electr%C3%B3nicos-con-deep-linking-de-correo-electr%C3%B3nico-est%C3%A1ndar-de-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=configura-la-integraci%C3%B3n-avanzada-de-intercambio-de-aplicaciones-de-sfmc h_01HA51F56HX6VQDYNAQAADKBHJ=ejemplo-1 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=sincronizaci%C3%B3n-avanzada-de-datos-de-eventos-in-app-de-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=c%C3%B3mo-funciona h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=campos-de-datos-de-postback h_01M1EKQ4FW366GDCCXJS7TDEQS=resoluci%C3%B3n-de-problemas" />
+<div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=sobre-la-integraci%C3%B3n h_01M1EKQ4FWVTQ3R02AE6QREKKK=comparaci%C3%B3n-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=requisitos-previos h_01M1EKQ4FW115929RS4BR442QF=configura-deep-linking-est%C3%A1ndar-de-correo-electr%C3%B3nico-de-sfmc h_01HE7RCE5NE25563AAGBH0EPZC=ejemplo h_01HE7RCE5N1WQA3XEN9W1QY29K=advertencia h_01M1EKQ4FW5Q23VEPA4YJK9MQF=env%C3%ADa-correos-electr%C3%B3nicos-con-deep-linking-de-correo-electr%C3%B3nico-est%C3%A1ndar-de-sfmc h_01M1EKQ4FW91474YRH5GZ0K805=configura-la-integraci%C3%B3n-avanzada-de-intercambio-de-aplicaciones-de-sfmc h_01HA51F56HX6VQDYNAQAADKBHJ=ejemplo-1 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=sincronizaci%C3%B3n-avanzada-de-datos-de-eventos-in-app-de-sfmc h_01M1EKQ4FWVP1A3J89BGQBV8A8=c%C3%B3mo-funciona h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=campos-de-datos-de-postback h_01M1EKQ4FW366GDCCXJS7TDEQS=resoluci%C3%B3n-de-problemas" />

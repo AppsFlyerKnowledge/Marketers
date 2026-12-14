@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2023-05-10T10:21:14Z'
-  edited_at: '2026-10-20T03:44:24Z'
+  edited_at: '2026-12-10T14:13:52Z'
   id: 15199908310801
   locale: es
   section: Overview
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## General
+## Visión general
 
 Los enlaces de atribución directa de plataformas CTV, PC y consola permiten a los anunciantes redireccionar a los usuarios y recopilar datos después de los clics. Estos enlaces de atribución directa son enlaces de AppsFlyer que admiten la redirección y la atribución **de una sola aplicación de destino en una sola plataforma a la vez**. El destino de la redirección es el valor del parámetro af\_r incluido en el enlace.
 
@@ -38,7 +38,7 @@ Alternativamente, se pueden crear enlaces a través de S2S utilizando la <Anchor
 
 ### Enlace de atribución
 
-| Propiedad | Valores |
+| Propiedad | Los valores |
 | --- | --- |
 | URL base | engagements.appsflyer.com/v1.0/c2s/click/app/ |
 | Parámetros de ruta obligatorios | <ul><li>platform<br />Ejemplo: steam</li><li>app\_id<br />Ejemplo: 123456</li></ul> |
@@ -51,27 +51,27 @@ Alternativamente, se pueden crear enlaces a través de S2S utilizando la <Anchor
 
 ### Parámetros
 
-| Parámetro | Nombre para mostrar en exportación de raw data y en API Pull | Descripción | Tipo de dato |
+| Parámetro | Nombre para mostrar en exportación de raw data y en API Pull | Descripción | Tipo de campo |
 | --- | --- | --- | --- |
 | Identificador de origen | Plataforma | <ul><li>Parámetro de ruta que especifica la plataforma de la aplicación.</li><li>Posibles valores:<ul><li>smartcast</li><li>tizen</li><li>roku</li><li>webos</li><li>vidaa</li><li>playstation</li><li>steam</li><li>quest</li><li>battlenet</li><li>epic</li><li>switch</li><li>xbox</li><li>nativepc</li></ul></li></ul> | Cadena |
-| id\_aplicación | ID de aplicación | <ul><li>Parámetro de ruta que especifica el ID de la aplicación para la que estás publicando.</li><li>Ejemplo: `ap123456`</li><li>No agregues un prefijo de plataforma al valor de ID de aplicación. Por ejemplo, si el ID de aplicación es `ap123456` y la plataforma es `platformX`, no uses `platformX_ap123456` como valor de `app_id`.</li></ul> | Cadena |
+| id\_aplicación | Entero | <ul><li>Parámetro de ruta que especifica el ID de la aplicación para la que estás publicando.</li><li>Ejemplo: `ap123456`</li><li>No agregues un prefijo de plataforma al valor de ID de aplicación. Por ejemplo, si el ID de aplicación es `ap123456` y la plataforma es `platformX`, no uses `platformX_ap123456` como valor de `app_id`.</li></ul> | Cadena |
 | media\_source | Fuente de medios | Este es el identificador de parter único según se define en la plataforma de AppsFlyer.  <br />No se permiten los siguientes caracteres especiales: ;, *, !, @, #, ?, $, ^, :, &, ~, \`, =, +, ’, >, &lt;, /, \{, \}, %. | Cadena |
 | af\_campaign | Campaña | Nombre de la campaña | Cadena |
 | af\_campaign\_id | ID de campaña | ID de campaña | Cadena |
 | af\_request\_id | N/D | Identificador que identifica de forma única una solicitud de un socio. | Cadena |
-| af\_conjunto de anuncios | Conjunto de anuncios | Nombre del conjunto de anuncios | Cadena |
-| af\_adset\_id | ID del conjunto de anuncios | ID del conjunto de anuncios | Cadena |
-| af\_anuncio | Anuncio | Nombre del anuncio | Cadena |
-| id\_del\_anuncio\_af | ID del anuncio | ID del anuncio | Cadena |
+| af\_conjunto de anuncios | Conjunto de anuncios | web: El enlace está disponible dentro de un sitio web móvil. | Cadena |
+| af\_adset\_id | ID de conjunto de anuncios | ID de conjunto de anuncios | Cadena |
+| af\_anuncio | Versión | Nota | Cadena |
+| id\_del\_anuncio\_af | ID de anuncio | ID de anuncio | Cadena |
 | af\_campaign\_type | Tipo de campaña | Elige entre:<ul><li>user\_acquisition</li><li>redireccionamiento</li></ul> | Cadena |
-| af\_prt | Fuente de medios | <ul><li>Nombre de la cuenta de la agencia que permite atribuir instalaciones a la agencia</li><li>**¡Importante!** No uses este parámetro antes de asegurarte de que los **permisos de la agencia** estén habilitados.</li></ul> | Cadena |
-| af\_siteid | ID del sitio | <span id="query-getImpressionAppPlatformApp_id_af_siteid__description"></span>ID único que identifica al publisher que muestra el anuncio. | Cadena |
+| af\_prt | Fuente de medios | <ul><li>Nombre de la cuenta de la agencia que permite atribuir instalaciones a la agencia</li><li>**Precaución**: No utilices este parámetro antes de asegurarte de que los **Permisos de agencia** estén habilitados</li></ul> | Cadena |
+| af\_siteid | ID de sitio | <span id="query-getImpressionAppPlatformApp_id_af_siteid__description"></span>ID único que identifica al publisher que muestra el anuncio. | Cadena |
 | af\_sub\_siteid | ID del subsitio | <span id="query-getImpressionAppPlatformApp_id_af_sub_siteid__description"></span>ID de anunciante/subred de publicidad. | Cadena |
 | af\_click\_id | N/D | <span id="query-getImpressionAppPlatformApp_id_af_click_id__description"></span>Identificador de transacción único de la red publicitaria | Cadena |
 | af\_lookback\_window | N/D | <ul><li>Número configurable de días/horas para el período de atribución de la ventana de lookback. Valores de parámetro disponibles:<ul><li>Clics: 1d-7d (días).</li><li>Impresiones: 1d-7d (días) O 1h-23h (horas).</li></ul></li><li>Validación: 3 caracteres como máximo, utilizando el esquema anterior.</li><li>Validación: 3 caracteres como máximo, utilizando el esquema anterior.</li></ul> | Cadena |
 | af\_ad\_placement | N/D | <span id="query-getImpressionAppPlatformApp_id_af_ad_placement__description"></span>Identificador de transacción único de la red publicitaria | Cadena |
 | af\_ad\_type | Tipo de anuncio | <ul><li>Tipo de anuncio. Usa la siguiente convención de nomenclatura:<ul><li>**text:** una unidad de anuncio que contiene solo texto, por ejemplo, un resultado de búsqueda.</li><li>**banner:** un formato básico que aparece en la parte superior o inferior de la pantalla del dispositivo.</li><li>**interstitial:** un anuncio de página completa que aparece durante los descansos en la experiencia actual.</li><li>**video:** un video estándar, es decir, no recompensado.</li><li>**rewarded\_video:** una unidad de anuncio que ofrece recompensas in-app a cambio de ver un video.</li><li>**playable:** una unidad de anuncio que contiene una vista previa interactiva de la experiencia de la aplicación.</li><li>**audio:** un anuncio de audio.</li></ul></li><li>Distingue entre mayúsculas y minúsculas.</li></ul> | Cadena |
-| af\_canal | Canal | <span id="query-getImpressionAppPlatformApp_id_af_channel__description"></span>El canal de origen de medios a través del cual se distribuyen los anuncios, por ejemplo, UAC\_Search, UAC\_Display, Instagram, Meta Audience Network, etc. | Cadena |
+| af\_canal | Ejemplo | <span id="query-getImpressionAppPlatformApp_id_af_channel__description"></span>El canal de origen de medios a través del cual se distribuyen los anuncios, por ejemplo, UAC\_Search, UAC\_Display, Instagram, Meta Audience Network, etc. | Cadena |
 | af\_model | Modelo del dispositivo | Modelo del dispositivo | Cadena 64 |
 | af\_os\_version | N/D | <ul><li>Versión del sistema operativo del dispositivo</li><li>Solo se permiten dígitos y puntos</li><li>Ejemplo: 8.1.0</li></ul> | Cadena |
 | af\_device\_id\_type | N/D | <span id="query-getImpressionAppPlatformApp_id_af_device_id_type__description"></span>Tipo de identificador de dispositivo. Elige entre:<ul><li>VIDA</li><li>TIFA</li><li>rida</li><li>lgudid</li><li>fire</li><li>advertising\_id</li><li>fire</li><li>custom</li></ul> | Cadena |
@@ -82,8 +82,8 @@ Alternativamente, se pueden crear enlaces a través de S2S utilizando la <Anchor
 
 ## Rasgos y limitaciones
 
-| Rasgo | Comentarios |
+| Caducado | Observaciones |
 | --- | --- |
 | Atribución de agencia | <ul><li>Flujo de CTV-PC-consola a móvil: se admite la atribución de agencia.</li><li>Flujo de móvil a CTV-PC-consola: no se admite la atribución de agencia.</li></ul> |
 
-<div data-zendesk-anchors="overview=general 01H7Z1003GTTMRY072BXWDFNP0=general attribution-link=enlace-de-atribuci%C3%B3n 01H7Z1003G0WYBCK3530064WM1=enlace-de-atribuci%C3%B3n attribution-link-parameters=par%C3%A1metros 01H7Z1003GNC551PDCKKFQMPVN=par%C3%A1metros traits-and-limitations=rasgos-y-limitaciones h_01HVED5DJPFR5XCWYDSYCHMCR6=rasgos-y-limitaciones" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H7Z1003GTTMRY072BXWDFNP0=visi%C3%B3n-general attribution-link=enlace-de-atribuci%C3%B3n 01H7Z1003G0WYBCK3530064WM1=enlace-de-atribuci%C3%B3n attribution-link-parameters=par%C3%A1metros 01H7Z1003GNC551PDCKKFQMPVN=par%C3%A1metros traits-and-limitations=rasgos-y-limitaciones h_01HVED5DJPFR5XCWYDSYCHMCR6=rasgos-y-limitaciones" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-03-24T10:10:37Z'
-  edited_at: '2026-08-12T11:58:08Z'
+  edited_at: '2026-12-10T14:02:50Z'
   id: 33732395637905
   locale: es
   section: The AppsFlyer platform
@@ -65,7 +65,7 @@ Para optar por una notificación en particular, debe:
 * **Estar disponible en la cuenta de AppsFlyer de tu empresa.** Si no hay una notificación disponible en la cuenta de tu empresa, no se verá el botón para activarla.
   * Por ejemplo, si tu empresa no se suscribe a la función de Push API de AppsFlyer, el conmutador relacionado con esta función no será visible.
 * **Disponible para ti, según tus permisos de usuario.** Si una notificación está relacionada con una capacidad o función a la que no se te han asignado permisos, el botón para activar y desactivar estará deshabilitado.
-  * * Por ejemplo, si no tienes permisos para agregar o editar partners integrados, el botón para activar o desactivar una notificación relacionada con la configuración de partners integrados está deshabilitado.
+  * Por ejemplo, si no tienes permisos para agregar o editar partners integrados, el botón para activar o desactivar una notificación relacionada con la configuración de partners integrados está deshabilitado.
 
 <div id="when-will-i-receive-notifications" />
 
@@ -121,7 +121,7 @@ Algunas notificaciones están disponibles solo por correo electrónico. Estos aj
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Todos los correos electrónicos de notificación de AppsFlyer se envían desde [notifications@appsflyer.com](mailto:notifications@appsflyer.com)
 
@@ -171,4 +171,4 @@ Para configurar las notificaciones de Slack, primero debes conectar Slack:
 
 </Accordion>
 
-<div data-zendesk-anchors="accessing-email-notifications=accediendo-y-configurando-las-preferencias-de-notificaci%C3%B3n h_01HKA254W4XDVNP816N46N59ZV=accediendo-y-configurando-las-preferencias-de-notificaci%C3%B3n to-access-notifications=para-acceder-a-las-notificaciones h_01JQ66J4YSCSX7ZGG81XHGJ3MM=para-acceder-a-las-notificaciones configuring-notifications=configuraci%C3%B3n-de-notificaciones h_01HKA254W497H0SKTZ33CVSA4P=configuraci%C3%B3n-de-notificaciones what-notifications-can-i-receive=qu%C3%A9-notificaciones-puedo-recibir h_01HKA254W47XRG1D3HZ6VBZ2BH=qu%C3%A9-notificaciones-puedo-recibir when-will-i-receive-notifications=cu%C3%A1ndo-recibir%C3%A9-notificaciones h_01JQ66BX52MV5WQ7RXH6SY3QHK=cu%C3%A1ndo-recibir%C3%A9-notificaciones h_01JQ6EYTZ13FHYERT48K3J25SV=example where-will-i-receive-notifications=cu%C3%A1ndo-recibir%C3%A9-notificaciones-1 h_01HKA254W4Z95M335V7KWAJA6N=cu%C3%A1ndo-recibir%C3%A9-notificaciones-1 h_01JQ667RAW19658DVMZNFXNAJK=bell-notification h_01JQ667RAWCAVYBZD3J0T8XH2G=email-notification h_01JJGTDQFM1WE9G3XWSN9S7Z02=nota emailonly-notifications=notificaciones-solo-por-correo-electr%C3%B3nico h_01JQ6EQR8JRBZ2ECJ7SHHWDWFC=notificaciones-solo-por-correo-electr%C3%B3nico h_01JQ667RAW48YQ64VXW899EW3X=slack-notification" />
+<div data-zendesk-anchors="accessing-email-notifications=accediendo-y-configurando-las-preferencias-de-notificaci%C3%B3n h_01HKA254W4XDVNP816N46N59ZV=accediendo-y-configurando-las-preferencias-de-notificaci%C3%B3n to-access-notifications=para-acceder-a-las-notificaciones h_01JQ66J4YSCSX7ZGG81XHGJ3MM=para-acceder-a-las-notificaciones configuring-notifications=configuraci%C3%B3n-de-notificaciones h_01HKA254W497H0SKTZ33CVSA4P=configuraci%C3%B3n-de-notificaciones what-notifications-can-i-receive=qu%C3%A9-notificaciones-puedo-recibir h_01HKA254W47XRG1D3HZ6VBZ2BH=qu%C3%A9-notificaciones-puedo-recibir when-will-i-receive-notifications=cu%C3%A1ndo-recibir%C3%A9-notificaciones h_01JQ66BX52MV5WQ7RXH6SY3QHK=cu%C3%A1ndo-recibir%C3%A9-notificaciones h_01JQ6EYTZ13FHYERT48K3J25SV=example where-will-i-receive-notifications=cu%C3%A1ndo-recibir%C3%A9-notificaciones-1 h_01HKA254W4Z95M335V7KWAJA6N=cu%C3%A1ndo-recibir%C3%A9-notificaciones-1 h_01JQ667RAW19658DVMZNFXNAJK=bell-notification h_01JQ667RAWCAVYBZD3J0T8XH2G=email-notification h_01JJGTDQFM1WE9G3XWSN9S7Z02=advertencia emailonly-notifications=notificaciones-solo-por-correo-electr%C3%B3nico h_01JQ6EQR8JRBZ2ECJ7SHHWDWFC=notificaciones-solo-por-correo-electr%C3%B3nico h_01JQ667RAW48YQ64VXW899EW3X=slack-notification" />

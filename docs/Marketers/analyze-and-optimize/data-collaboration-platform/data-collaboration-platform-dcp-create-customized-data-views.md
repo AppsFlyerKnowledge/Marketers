@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-11-22T12:57:55Z'
-  edited_at: '2026-08-12T11:53:48Z'
+  edited_at: '2026-12-10T13:59:17Z'
   id: 30296051098897
   locale: es
   section: Data Collaboration Platform
@@ -51,13 +51,13 @@ La herramienta Data View Builder incluye las siguientes funciones:
 
 Para empezar a crear una vista de datos, sigue los pasos a continuación:
 
-**Prerrequisitos**
+**Requisitos previos**
 
 Una <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">cuenta</Anchor> de AppsFlyer con acceso a DCP.
 
 <div id="set-the-data-view-general-details" />
 
-<Accordion title="1. Configurar los detalles generales de la vista de datos">
+<Accordion title="Paso 1. Configurar los detalles generales de la vista de datos">
 
 1. En AppsFlyer, desde el menú lateral, ve a **Colaborar** > **Data Clean Room**.
 
@@ -75,9 +75,9 @@ Una <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">cuenta</An
 #### Requisitos y directrices sobre nomenclatura
 
 * Asegúrate de que el nombre sea único entre todas las demás fuentes y subfuentes de tu cuenta. De lo contrario, no podrás guardarlo.
-* Para las integraciones en la nube, no es necesario que el nombre coincida con el nombre del archivo.
+* No es necesario que coincida con el nombre del archivo.
 * Requisitos del nombre:
-  * Longitud: 2-80 caracteres
+  * Longitud: de 2 a 80 caracteres
   * Caracteres válidos:
     * Letras (A-Z, a-z)
     * Números (0-9), *no pueden ser el primer carácter de un nombre;*
@@ -102,7 +102,9 @@ Puedes aplicar filtros para acotar los datos utilizando atributos seleccionados,
 4. Introduce un valor.
 5. [Opcional] Haz clic en **+ Condición** para agregar una condición al filtro.
 
-> 📘 **Note**
+<div id="note" />
+
+> 📘 **Nota:**
 >
 > * Puedes agregar tantas condiciones como sea necesario, utilizando las operaciones AND y OR.
 > * Se procesan múltiples condiciones según el orden lógico estándar, dando prioridad a las operaciones AND sobre las OR.
@@ -194,7 +196,9 @@ Deseas datos sobre las últimas compras realizadas por usuarios ubicados en Alem
 
 La estructura de la vista de datos incluye campos de la fuente de datos original y cualquier campo de datos personalizado creado dentro del Data View Builder. Desde aquí puedes eliminar campos (excepto el campo identificador) o reorganizar su pedido.
 
-> 📘 **Note**
+<div id="note-1" />
+
+> 📘 **Nota:**
 >
 > * El ajuste del tipo de campo solo se puede realizar desde la fuente original, no desde la vista de datos.
 > * Si has creado un campo nuevo que utiliza una función de agregación, los campos disponibles en la selección solo serán los que estén en el apartado **Agrupar por** de la función.
@@ -257,7 +261,9 @@ Haz clic en **Guardar** en la parte inferior de la página.
 Puedes <Anchor target="_blank" href="You%20can%20share%20(associate)%20your%20data%20view%20in%20a%20collaboration,%20enabling%20a%20brand%20collaborator%20to%20view%20and%20perform%20actions%20with%20it%20(based%20on%20the%20permissions%20you%20set).">asociar tu vista de datos a una colaboración</Anchor>, lo que permite a los colaboradores de marca verla y realizar acciones con ella (según los permisos que configures).  
 **Nota:** Para asociar una vista de datos a una colaboración, debes ser el creador de la colaboración o haber sido invitado a ella.
 
-> 📘 **Note**
+<div id="note-2" />
+
+> 📘 **Nota:**
 >
 > Si has creado esta vista de datos para agregar una fuente transaccional para la creación de audiencias, asegúrate de asociarla a la colaboración correspondiente. La vista de datos agregada debe estar asociada a la colaboración antes de que esté disponible como fuente en el Creador de audiencias. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration">Descubre cómo asociar fuentes a una colaboración</Anchor>.
 
@@ -265,7 +271,7 @@ Puedes <Anchor target="_blank" href="You%20can%20share%20(associate)%20your%20da
 
 <div id="use-cases" />
 
-## CASOS DE USO
+## Casos de uso
 
 En esta sección se describen algunos casos de uso habituales de las vistas de datos.
 
@@ -296,7 +302,9 @@ Las vistas de datos son útiles cuando necesitas adaptar y controlar el acceso a
 
 Los datos transaccionales hacen referencia a fuentes que contienen varios registros por usuario (por ejemplo, compras, pedidos o eventos). Si trabajas con una fuente de datos transaccionales, debes agregarla en un conjunto de datos a nivel de usuario antes de poder usarla para la creación de audiencias en el Creador de audiencias.
 
-> 📘 **Note**
+<div id="note-3" />
+
+> 📘 **Nota:**
 >
 > Cuando abres directamente una fuente de datos transaccionales o se te redirige aquí desde el Creador de audiencias, se muestra un banner que confirma que es necesaria la agregación. La vista de datos agregada también debe estar asociada a la colaboración correspondiente antes de estar disponible como fuente en el Creador de audiencias.
 
@@ -375,10 +383,12 @@ Comparte tu vista de datos con el colaborador y dale permisos.
    <Image align="center" alt="Editar permisos new.png" src="https://files.readme.io/58c785d7fdda52aa159153676d5875e718ceae2f31f987706b79509eb8251151-43752564819985.png" width="1330px" />
 5. Selecciona los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#permisos-de-uso-compartido">permisos de uso</Anchor> compartido pertinentes.
 
-> 📘 **Note**
+<div id="note-4" />
+
+> 📘 **Nota:**
 >
 > Solo puedes compartir vistas de datos creadas a partir de tus fuentes.
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=configurar-los-detalles-generales-de-la-vista-de-datos 01JD9Z4WKKDWS2EQND0SY7EADZ=configurar-los-detalles-generales-de-la-vista-de-datos data-view-functions=funciones-de-vista-de-datos 01JD9Z4WKMTZ18E13E6V3KZYB3=funciones-de-vista-de-datos the-data-view-builder=data-view-builder 01JD9Z4WKNREMCMB9PNSVVQ024=data-view-builder set-a-data-view=configurar-vista-de-datos 01JD9Z4WKRD4V4A07WT5YG42RZ=configurar-vista-de-datos 01JD9Z4WKWQJJE9Q8EMQY8NCMD=set-the-data-view-general-details naming-requirements=requisitos-y-directrices-sobre-nomenclatura 01JD9Z4WKX3BGN7V9V1V1YBYWT=requisitos-y-directrices-sobre-nomenclatura 01JDEVRX2EV64YQN2JE901CEK8=note 01JD9Z4WM1EQVKS9B4EHMTHW41=transform-aggregate-and-filter-data group-by=agrupar-por h_01KC69N1HAVXE2NVB6DZRJG91N=agrupar-por 01JD9Z4WMDV8B7P8W5E13J7HNJ=list-of-functions-and-use-case-examples transformation-functions=funciones-de-transformaci%C3%B3n h_01JDA45VWKH2ZKVBTK87VFVKTB=funciones-de-transformaci%C3%B3n example-transformation=ejemplo-transformaci%C3%B3n h_01JDA4611HFFEA17352NSNCJYX=ejemplo-transformaci%C3%B3n aggregate-functions=funciones-agregadas h_01JDA467NV99FDAXJCXYSD5PBF=funciones-agregadas example-aggregation=ejemplo-agregaci%C3%B3n h_01JDA46DWD6G3S4S5FM48KWQXA=ejemplo-agregaci%C3%B3n example-aggregation-with-a-condition=ejemplo-agregaci%C3%B3n-con-una-condici%C3%B3n 01JDETVS9XQ9XCNEFVCSC8GAJR=ejemplo-agregaci%C3%B3n-con-una-condici%C3%B3n 01JD9Z4WMJ9XFBXPJAM6RNRP96=select-fields 01JD9Z4WMJJGXG9XXSW6Q6S5KE=note-1 01JD9Z4WMKA2J94AYW9VXKKVKQ=adjust-field-types 01JD9Z4WMM4QQDP749R7H93Z67=remove-fields 01JD9Z4WMNHXCP4Q66C1TN67Y4=restoring-temporarily-removed-fields 01JD9Z4WMQGY8DCEWMPGX8FC2Y=save-your-data-view h_transactional_share_note=note-2 use-cases=casos-de-uso h_01JVSHYGNEFEKP713NNYSSZPS2=casos-de-uso h_01JVSHX282XSCWMN2JRZJ593KN=common-use-cases h_01KT964QX4EW74REN13T1TBKGN=transactional-data-sources h_transactional_banner_note=note-3 manage-data-views=guardar-vista-de-datos 01JD9Z4WMRFS0S408ZJ2YKBZF3=guardar-vista-de-datos 01JD9Z4WMT7GG4JV91JE5KAJ4X=edit-details 01JD9Z4WMZGV916XJ77V3NR1HK=delete-a-data-view 01JD9Z4WN3VX56JDWK937D1WXH=share-a-data-view 01JDA2A87RG8V8RZW4EB1B2K56=note-4" />
+<div data-zendesk-anchors="overview=configurar-los-detalles-generales-de-la-vista-de-datos 01JD9Z4WKKDWS2EQND0SY7EADZ=configurar-los-detalles-generales-de-la-vista-de-datos data-view-functions=funciones-de-vista-de-datos 01JD9Z4WKMTZ18E13E6V3KZYB3=funciones-de-vista-de-datos the-data-view-builder=data-view-builder 01JD9Z4WKNREMCMB9PNSVVQ024=data-view-builder set-a-data-view=configurar-vista-de-datos 01JD9Z4WKRD4V4A07WT5YG42RZ=configurar-vista-de-datos 01JD9Z4WKWQJJE9Q8EMQY8NCMD=set-the-data-view-general-details naming-requirements=requisitos-y-directrices-sobre-nomenclatura 01JD9Z4WKX3BGN7V9V1V1YBYWT=requisitos-y-directrices-sobre-nomenclatura 01JDEVRX2EV64YQN2JE901CEK8=nota 01JD9Z4WM1EQVKS9B4EHMTHW41=transform-aggregate-and-filter-data group-by=agrupar-por h_01KC69N1HAVXE2NVB6DZRJG91N=agrupar-por 01JD9Z4WMDV8B7P8W5E13J7HNJ=list-of-functions-and-use-case-examples transformation-functions=funciones-de-transformaci%C3%B3n h_01JDA45VWKH2ZKVBTK87VFVKTB=funciones-de-transformaci%C3%B3n example-transformation=ejemplo-transformaci%C3%B3n h_01JDA4611HFFEA17352NSNCJYX=ejemplo-transformaci%C3%B3n aggregate-functions=funciones-agregadas h_01JDA467NV99FDAXJCXYSD5PBF=funciones-agregadas example-aggregation=ejemplo-agregaci%C3%B3n h_01JDA46DWD6G3S4S5FM48KWQXA=ejemplo-agregaci%C3%B3n example-aggregation-with-a-condition=ejemplo-agregaci%C3%B3n-con-una-condici%C3%B3n 01JDETVS9XQ9XCNEFVCSC8GAJR=ejemplo-agregaci%C3%B3n-con-una-condici%C3%B3n 01JD9Z4WMJ9XFBXPJAM6RNRP96=select-fields 01JD9Z4WMJJGXG9XXSW6Q6S5KE=nota-1 01JD9Z4WMKA2J94AYW9VXKKVKQ=adjust-field-types 01JD9Z4WMM4QQDP749R7H93Z67=remove-fields 01JD9Z4WMNHXCP4Q66C1TN67Y4=restoring-temporarily-removed-fields 01JD9Z4WMQGY8DCEWMPGX8FC2Y=save-your-data-view h_transactional_share_note=nota-2 use-cases=casos-de-uso h_01JVSHYGNEFEKP713NNYSSZPS2=casos-de-uso h_01JVSHX282XSCWMN2JRZJ593KN=common-use-cases h_01KT964QX4EW74REN13T1TBKGN=transactional-data-sources h_transactional_banner_note=nota-3 manage-data-views=guardar-vista-de-datos 01JD9Z4WMRFS0S408ZJ2YKBZF3=guardar-vista-de-datos 01JD9Z4WMT7GG4JV91JE5KAJ4X=edit-details 01JD9Z4WMZGV916XJ77V3NR1HK=delete-a-data-view 01JD9Z4WN3VX56JDWK937D1WXH=share-a-data-view 01JDA2A87RG8V8RZW4EB1B2K56=nota-4" />

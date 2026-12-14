@@ -17,10 +17,10 @@ x-zendesk:
 ---
 - [Descripción general de reportes agregados y analíticos <span class="af-star">★</span>](/docs/aggregated-and-analytics-reporting-overview)
 - [Calcular usuarios activos diarios y mensuales (DAU y MAU)](/docs/calculate-daily-and-monthly-active-users-dau-and-mau)
-- [\[Beta cerrada\] Reportes agregados avanzados en Data Locker](/docs/advanced-aggregated-reports-in-data-locker)
+- [Reportes agregados avanzados en Data Locker](/docs/advanced-aggregated-reports-in-data-locker)
 - [Análisis de cohortes a través de Data Locker](/docs/cohort-analytics-via-data-locker)
 - [Disponibilidad de datos históricos agregados](/docs/historical-aggregate-data-availability)
-- [Cambios de nombres de campañas](/docs/campaign-name-changes)
+- [Multiplataforma](/docs/campaign-name-changes)
 - [Tabla dinámica—métricas de usuario](/docs/pivot-table-user-metrics)
 - [API de cohorte](/docs/cohort-api)
 - [API maestra: métricas de adquisición de usuarios a través de API](/docs/master-api-user-acquisition-metrics-via-api)

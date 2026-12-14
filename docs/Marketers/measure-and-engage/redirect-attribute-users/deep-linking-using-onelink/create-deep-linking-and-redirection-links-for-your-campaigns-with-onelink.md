@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Text-to-App
   created_at: '2016-05-22T10:03:37Z'
-  edited_at: '2026-11-03T13:55:20Z'
+  edited_at: '2026-12-10T14:25:51Z'
   id: 208874366
   locale: es
   section: Deep linking using OneLink
@@ -42,22 +42,22 @@ Los pasos necesarios para configurar un enlace se describen en detalle en la sec
 
 ## Crear un enlace de OneLink
 
-| **¿Quién está involucrado?**<ul><li>Solo se requiere un marketer para crear enlaces de OneLink con una experiencia que redirecciona a los usuarios a las tiendas de aplicaciones, la URL web o, una vez configurada la plantilla para abrir la aplicación con Android App Links e iOS Universal Links, a la página de inicio de la aplicación.</li><li>Para agregar deep linking y la funcionalidad de deferred deep linking a los enlaces, se requiere tanto un marketer como un desarrollador de Android/iOS.</li></ul> |
+| **¿Quiénes están involucrados?**<ul><li>Solo se requiere un marketer para crear enlaces de OneLink con una experiencia que redirecciona a los usuarios a las tiendas de aplicaciones, la URL web o, una vez configurada la plantilla para abrir la aplicación con Android App Links e iOS Universal Links, a la página de inicio de la aplicación.</li><li>Para agregar deep linking y la funcionalidad de deferred deep linking a los enlaces, se requiere tanto un marketer como un desarrollador de Android/iOS.</li></ul> |
 | --- |
-| **Prerrequisitos**<ul><li>Una cuenta de AppsFlyer con una aplicación como mínimo.</li><li>Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">plantilla de OneLink</Anchor> en la que basar tus enlaces.</li><li>Para la atribución: <Anchor target="_blank" href="/marketers/es/docs/integrate-the-appsflyer-sdk">El SDK de AppsFlyer ya debe estar instalado</Anchor> en cada una de tus aplicaciones móviles.<ul><li>Si el SDK aún no está instalado en tus aplicaciones, aún se puede crear un enlace de redireccionamiento que funcione, pero no se podrá medir las instalaciones en tu dashboard, deep link o deferred deep linking.</li></ul></li></ul> |
+| **Requisitos previos**<ul><li>Una cuenta de AppsFlyer con una aplicación como mínimo.</li><li>Una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">plantilla de OneLink</Anchor> en la que basar tus enlaces.</li><li>Para la atribución: <Anchor target="_blank" href="/marketers/es/docs/integrate-the-appsflyer-sdk">El SDK de AppsFlyer ya debe estar instalado</Anchor> en cada una de tus aplicaciones móviles.<ul><li>Si el SDK aún no está instalado en tus aplicaciones, aún se puede crear un enlace de redireccionamiento que funcione, pero no se podrá medir las instalaciones en tu dashboard, deep link o deferred deep linking.</li></ul></li></ul> |
 | **Tiempo requerido**<br /><br />30 minutos para la mayoría de los enlaces, pero aproximadamente 3 horas para los enlaces que requieren la función de deep linking o deferred deep linking. |
-| **Resultado**<ul><li>Un enlace que envía a los usuarios a la tienda de aplicaciones, página web o aplicación correctas en función de su dispositivo, y les da exactamente la experiencia que deseas que tengan.</li></ul> |
+| **Característica**<ul><li>Un enlace que envía a los usuarios a la tienda de aplicaciones, página web o aplicación correctas en función de su dispositivo, y les da exactamente la experiencia que deseas que tengan.</li></ul> |
 
 <div id="create-onelink-links-from-your-ai-tool" />
 
 ### **Crea enlaces de OneLink desde tu herramienta de IA**
 
-Puedes crear enlaces de OneLink describiéndolos en lenguaje natural, en el Asistente de IA de AppsFlyer o en una herramienta de IA conectada al <Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp">MCP de AppsFlyer</Anchor><Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp">.</Anchor> Por ejemplo: «Crea un enlace para nuestro boletín de correo electrónico de Black Friday que abra la página de rebajas en la aplicación». La IA asigna tu solicitud a los parámetros correctos, te hace preguntas de seguimiento si faltan detalles, te muestra los detalles del enlace y crea el enlace solo cuando lo apruebas. Los enlaces se crean en una plantilla de OneLink existente y aparecen en la gestión de OneLink como cualquier otro enlace. <Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp#onelink-management">Saber más</Anchor>
+Puedes crear enlaces de OneLink describiéndolos en lenguaje natural, en el Asistente de IA de AppsFlyer o en una herramienta de IA conectada al <Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp">MCP de AppsFlyer</Anchor><Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp">.</Anchor> Por ejemplo: «Crea un enlace para nuestro boletín de correo electrónico del Black Friday que abra la página de ofertas en la app». La IA asigna tu solicitud a los parámetros adecuados, hace preguntas de seguimiento si faltan detalles, te muestra los detalles del enlace y solo crea el enlace cuando lo apruebas. Los enlaces se crean en una plantilla de OneLink existente y aparecen en la gestión de OneLink como cualquier otro enlace. <Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp#onelink-management">Más información</Anchor>
 
 **Para crear un enlace de OneLink con el Asistente de IA:**
 
 1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **OneLink management**.
-2. Selecciona la plantilla de OneLink correspondiente y haz clic en **Link Generator**.
+2. Selecciona la plantilla de OneLink correspondiente y haz clic en **Generador de enlaces**.
 3. Selecciona una indicación sugerida o describe el enlace que necesitas.
 4. Revisa los detalles del enlace y apruébalo.
 5. Asegúrate de que tu <Anchor target="_blank" href="/marketers/es/docs/set-up-your-domain-redirect-allowlist">Lista de permitidos de redireccionamiento de dominio</Anchor> se actualiza con todos los dominios a los que deseas redireccionar a los usuarios.
@@ -82,9 +82,9 @@ Puedes crear enlaces de OneLink describiéndolos en lenguaje natural, en el Asis
    >
    > AppsFlyer bloquea los enlaces de atribución que usan nombres de <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#srns-integradas-con-appsflyer">SRN</Anchor> reservados como valores de PID en fuentes de medios de medios propios, como el correo electrónico y los SMS. Esta restricción no se aplica a las ASRNs.
 
-6. Haz clic en **Siguiente**.
+6. **Nota**:
 7. Completa la [configuración general](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings).
-8. Haz clic en **Siguiente**.
+8. **Nota**:
 9. [Opcional] Completa los procedimientos pertinentes a la experiencia de usuario que estás creando:
 
    
@@ -96,13 +96,13 @@ Puedes crear enlaces de OneLink describiéndolos en lenguaje natural, en el Asis
 | Aplicación a aplicación | Puedes crear enlaces dinámicos que funcionen en varias aplicaciones a través de <Anchor target="_blank" href="/marketers/es/docs/cross-promotion-attribution-for-marketers">cross-promotion</Anchor>. |
 | Referencia a aplicación | <ul><li>[Vista previa de redes sociales](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-media-preview-og-tags)</li><li>[Landing page de redes sociales](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page)</li><li>Puedes crear dinámicamente enlaces de referral-to-app a través del SDK en tu aplicación mediante la <Anchor target="_blank" href="/marketers/es/docs/user-invite-attribution">integración de la invitación de usuarios</Anchor>.</li></ul> |
 
-10. Haz clic en **Siguiente**.
+10. **Nota**:
 11. [Opcional] En **Deep linking and redirection**, completa la [configuración de Deep Linking/Deferred deep linking](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking). Omite esta sección si este enlace no está destinado a deep linking.
 12. [Opcional] En **Deep linking and redirection**, cambia la [configuración de la redirección](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#redirection). Omite esta sección si la configuración de redireccionamiento de la plantilla de OneLink es correcta.
-13. Haz clic en **Siguiente**.
+13. **Nota**:
 14. En **Additional parameters**, [añade parámetros predefinidos o personalizados](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#additional-parameters) a tu enlace para un análisis más granular. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre los parámetros de atribución</Anchor>
 15. Haz clic en **Generar enlace**.
-16. Asegúrate de que tu <Anchor target="_blank" href="/marketers/es/docs/set-up-your-domain-redirect-allowlist">lista de permitidos de redireccionamiento de dominio</Anchor> esté actualizada con todos los dominios a los que quieras redirigir a los usuarios.
+16. Asegúrate de que tu <Anchor target="_blank" href="/marketers/es/docs/set-up-your-domain-redirect-allowlist">Lista de permitidos de redireccionamiento de dominio</Anchor> se actualiza con todos los dominios a los que deseas redireccionar a los usuarios.
 
 <div id="experiences" />
 
@@ -138,15 +138,15 @@ La configuración general es una sección del proceso de creación de enlaces de
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > Para que el retargeting funcione, también debes habilitar el retargeting para la aplicación.
 
 4. [Opcional] Activa **Ignorar usuarios activos para el retargeting** y selecciona la ventana de inactividad.  
    Esto agrega el parámetro af\_inactivity\_window=[número de días] a tu enlace, y todos los usuarios activos durante el período se ignoran para el retargeting.
-5. Establece la ventana de re-engagement para determinar el período de tiempo posterior al re-engagement, donde los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting.
+5. Establezca la ventana de reenganche para definir el período durante el cual los eventos en la app del usuario se atribuyen a la fuente de medios de retargeting.
    * Puede establecer el valor en días (1-90), horas (hasta 23) o incluso durante toda la vida.
-   * La ventana de reengagement se agrega al enlace en el parámetro af\_reengagement\_window.
+   * La ventana de reenganche se añade al enlace en el parámetro af\_reengagement\_window.
 6. [Opcional] En la subsección **Marca del enlace**:
    * Selecciona un dominio diferente para reflejar tu marca. <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">Saber más</Anchor>
    * <span id="url-id"></span>Edita el ID de URL para resaltar la oferta de la campaña. El ID de URL debe tener un máximo de 50 caracteres y puede ser una combinación de letras y números. Por defecto, tiene 8 caracteres.
@@ -195,7 +195,7 @@ Estas etiquetas OG se pueden tomar automáticamente de la URL web o de la tienda
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * Puedes agregar los parámetros de etiqueta OG a tu enlace fuera de la interfaz de usuario de AppsFlyer.
 > * Si agregas etiquetas OG separadas para X (anteriormente Twitter), anularán la vista previa normal de AppsFlyer.
@@ -208,7 +208,7 @@ Estas etiquetas OG se pueden tomar automáticamente de la URL web o de la tienda
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Los iOS Universal Links ahora son compatibles con Meta Ads.
 >
@@ -218,7 +218,8 @@ Estas etiquetas OG se pueden tomar automáticamente de la URL web o de la tienda
 Las aplicaciones de redes sociales pueden romper la experiencia de los usuarios existentes que utilizan Universal Links. Esto puede superarse de la siguiente manera:
 
 * [**Recomendado**] Crear una landing page de redes sociales.  
-  Al crear una landing pages de aplicaciones de redes sociales, recomendamos que te asegures de tener configurado un esquema URI.**Nota:** X (antes Twitter) no es compatible con esquemas de URI para iOS. Se debe usar una página de destino de una aplicación social con enlaces universales para evitar problemas al abrir la aplicación.
+  Al crear una landing pages de aplicaciones de redes sociales, recomendamos que te asegures de tener configurado un esquema URI.  
+  **Nota:** X (antes Twitter) no es compatible con esquemas de URI para iOS. Se debe usar una página de destino de una aplicación social con enlaces universales para evitar problemas al abrir la aplicación.
 * [Alternativa] <Anchor target="_blank" href="/marketers/es/docs/onelink-troubleshooting-and-faq#deep-linking-forzado">Forzar la apertura de la aplicación</Anchor> usando el parámetro `af_force_deeplink=true`.  
   **Nota**: Este parámetro se habilita automáticamente para Kakaotalk, Naver, Naver-Blog, Chrome, Weibo y X.
 
@@ -245,7 +246,7 @@ Cuando el usuario interactúa con el CTA en la landing page:
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Las landing pages de las aplicaciones de redes sociales solo admiten la URL corta de OneLink.
 
@@ -284,7 +285,6 @@ La atribución se determina en función de tus ajustes de atribución.
 | <ul><li>Flyer</li><li>Póster</li><li>Blurry poster</li><li>Póster agrupado</li></ul> | 300 KB | 9:16 (vertical) |
 
    4. Si una o más imágenes no son una URL exacta, se mostrará un error y no podrás revisar la creatividad.  
-
       <Image align="center" alt="" src="https://files.readme.io/63223efc74994143111d5a5ef6b2d5fa7b84ac4f1033f8713d96cc293ba47588-30151216583697.png" />
 6. Para revisar la creatividad de la landing page, haz clic en **Revisar**.  
    Si es necesario realizar cambios, haz clic en**Volver al editor**.  
@@ -306,7 +306,7 @@ Deferred Deep Linking significa que ofreces a los nuevos usuarios una experienci
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > La configuración de deep linking y deferred deep linking requiere a tus desarrolladores de Android e iOS.
 
@@ -360,7 +360,7 @@ Deferred Deep Linking significa que ofreces a los nuevos usuarios una experienci
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Cuando los desarrolladores implementan los parámetros y valores dinámicos, el marketer puede usar la API de OneLink para generar automáticamente miles de enlaces personalizados. <Anchor target="_blank" href="/marketers/es/docs/use-onelink-api-to-create-links-in-large-scale-campaigns">Saber más</Anchor>
 
@@ -655,17 +655,17 @@ Para resolver esto, Mark envía a los usuarios un SMS que contiene una URL corta
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
-| <span id="onelink-characters"></span>Caracteres de OneLink | <ul><li>La longitud total de la URL no debe superar los 2.000 caracteres.</li><li>Nombre del enlace y fuente de medios: no deben superar los 150 caracteres</li><li>El ID de URL corta no debe superar los 50 caracteres.</li><li>Ver <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#special-characters">características y limitaciones</Anchor> adicionales del parámetro de redirección.</li></ul> |
+| <span id="onelink-characters"></span>Caracteres de OneLink | <ul><li>La longitud total de la URL no debe superar los 2000 caracteres</li><li>Nombre del enlace y fuente de medios: no deben superar los 150 caracteres</li><li>El ID de URL corta no debe superar los 50 caracteres.</li><li>Ver <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#special-characters">características y limitaciones</Anchor> adicionales del parámetro de redirección.</li></ul> |
 | <span id="maximum-links"></span>Máximo de enlaces | El número máximo de enlaces de OneLink que puedes crear en AppsFlyer es de 120.000 por cuenta. |
 | <span id="posting-onelink-urls-in-web-pages"></span>Publicar URL de OneLink en páginas web | Usando`target="_blank"`  en la etiqueta href HTML no da lugar a una redirección a Google Play o App Store. Si la URL de OneLink se coloca dentro de una etiqueta html **a** con el atributo **target="\_blank"**, se abre una página en blanco en Chrome en Android e iOS. Esto afecta la funcionalidad de OneLink. Asegúrate de que la etiqueta **a** no incluya el atributo de destino. |
 | <span id="agencies"></span>Agencias | Las agencias no pueden usar plantillas o enlaces de OneLink. Son solo para fuentes de medios personalizadas/propias. |
 | <span id="ad-networks"></span>Redes publicitarias | Las agencias no pueden usar plantillas o enlaces de OneLink. Son solo para fuentes de medios personalizadas/propias. |
 | <span id="social-media-preview-image"></span>Imagen de vista previa de redes sociales | <ul><li>Si el tipo de imagen no es compatible con la plataforma de redes sociales, no se muestra.</li><li>Para WhatsApp, la imagen no puede superar los 300 KB.</li></ul> |
-| <span id="desktop"></span>Ordenador | Cuando configuras la URL o la plantilla de OneLink para redireccionar a los usuarios de ordenador a una URL diferente, la URL web se agrega al enlace del parámetro `af_web_dp`. Cuando el enlace contiene `af_web_dp`, AppsFlyer no registra ningún clic cuando proviene de un ordenador. |
+| <span id="desktop"></span>Escritorio | Cuando configuras la URL o la plantilla de OneLink para redireccionar a los usuarios de ordenador a una URL diferente, la URL web se agrega al enlace del parámetro `af_web_dp`. Cuando el enlace contiene `af_web_dp`, AppsFlyer no registra ningún clic cuando proviene de un ordenador. |
 | <span id="af_enc_data"></span>af\_enc\_data | No se admite en las URLs de impresiones. |
 | <span id="android-social-apps-webview-deep-linking-redirection"></span>Aplicaciones de redes sociales de WebView | Debido a cambios recientes en varias aplicaciones sociales de Android, algunos flujos de deep linking y redirección a la tienda en la vista del navegador interno (WebView) se rompieron.<br /><br />**App Links de Android**<br /><br />Los App Links de Android actualmente no son compatibles cuando se hacen clic desde dentro del navegador de la aplicación de Facebook. Usar un esquema URI en los enlaces de este flujo funciona como antes.<br /><br />**Redirección de la tienda**<br /><br />Para acomodar los cambios y volver a habilitar la redirección de la tienda, tuvimos que introducir una interacción adicional con el usuario para las siguientes aplicaciones de redes sociales de Android:<ul><li>Versiones de Facebook superiores a v420</li><li>Instagram</li><li>Facebook Messenger</li><li>Snapchat</li></ul>El nuevo flujo del usuario requiere que los usuarios de las aplicaciones anteriores hagan clic en un botón de la landing page adicional para activar la redirección a Google Play Store y otras tiendas de third-party.<br /><br />Este botón se agrega automáticamente, sin requerir ninguna acción.<br /><br />**Notas:**<ul><li>Las versiones 420 y anteriores de Facebook funcionan como antes, sin interacción adicional del usuario.</li><li>Los App Links de Facebook (usando el esquema URI) en las publicaciones de Facebook funcionan como antes, sin necesidad de interacción adicional del usuario.</li><li>Los App Links en el chat de Instagram funcionan como antes, sin interacción adicional del usuario.</li><li>En el flujo de deep linking, cuando la aplicación no está instalada, existe una limitación conocida: un mensaje pop-up de error. Este mensaje no afecta el flujo; el usuario sigue siendo enviado a la tienda como se esperaba.</li></ul> |
 | <span id="onelink-link-previews-sometimes-fail-to-display-correctly-on-facebook-and-linkedin"></span>Vistas previas de enlaces de OneLink | **Descripción**  <br />Las vistas previas de enlaces de OneLink a veces no se muestran correctamente en Facebook y LinkedIn. El problema surge cuando el sitio web de destino no reconoce el `AppsFlyerBot-Previewer/1.0` user-agent en la solicitud de vista previa como procedente de un robot (o rastreador). En tales casos, el sitio web no responde con el contenido de vista previa con el etiquetado OG apropiado.<br /><br />**Solución**  <br />Puedes configurar tu landing page para tratar las páginas con el atributo `AppsFlyerBot-Previewer/1.0` user-agent como procedente de un robot por <Anchor target="_blank" href="https://moz.com/learn/seo/robotstxt">Actualización del archivo robot.txt de tu sitio web</Anchor>.<br /><br />El robot de vista previa también comprueba los parámetros de redirección de cada enlace con la lista de permitidos de redirección. Cuando un parámetro apunta a un dominio que no está en la lista, el robot ignora la URL, por lo que la vista previa permanece en blanco o genérica. Asegúrate de añadir a tu lista de permitidos de redirección todos los dominios de páginas de destino cuya vista previa esperas ver. |
@@ -676,4 +676,4 @@ Para resolver esto, Mark envía a los usuarios un SMS que contiene una URL corta
 
 </Accordion>
 
-<div data-zendesk-anchors="onelink-links-and-experiences=enlaces-y-experiencias-de-onelink h_01H8Y6DDT4M8XGAEJJVTHKHPKV=enlaces-y-experiencias-de-onelink create-a-onelink-link=crear-un-enlace-de-onelink h_01H8Y6DDT41C6JYKXET0NDRB1G=crear-un-enlace-de-onelink h_01M6BKDS4H25HN73V1P9MVERM6=crea-enlaces-de-onelink-desde-tu-herramienta-de-ia h_01M6BKEMS32CS07M7R2X9T811Y=crea-enlaces-de-onelink-en-gesti%C3%B3n-de-onelink h_01JRX3VWTVE77QVNG37BKPKHWW=nota h_01H8Y6DDT4C543RS2BXAGS487M=experiences h_01H8Y6DDT4WZ5FKZYBX2H08MFD=general-settings h_01KY2AWC72SCQKY3XEQGW2J269=importante enable-retargeting-for-the-app=habilitar-el-retargeting-para-la-aplicaci%C3%B3n h_01H8Y6DDT4R7785X5DRES66BKJ=habilitar-el-retargeting-para-la-aplicaci%C3%B3n h_01H8Y6DDT4JT9H0R13ZNGHJ79S=social-media-preview-og-tags h_01KY2AWC72V1JR1BBGKHPDQ7AF=nota-1 h_01H8Y6DDT4PHY2F5E3GK582P51=social-app-landing-page h_01H8Y6DDT463F5569B28DD17SV=importante-1 h_01H8Y6DDT4MMD1AW6D1PNGNX5X=nota-2 to-use-the-social-app-landing-page=para-usar-la-landing-page h_01H8Y6DDT4JB4RT438MAGNNX2S=para-usar-la-landing-page to-set-up-the-social-apps-landing-page=para-configurar-la-landing-page-debes-hacer-lo-siguiente h_01H8Y6DDT4G34S3RV3ZH64XT19=para-configurar-la-landing-page-debes-hacer-lo-siguiente h_01H8Y6DDT5XNJVYW2Y8F6JWPK2=deep-linking-and-deferred-deep-linking h_01KY2AWC73CNKHAF4HV26F132E=nota-3 h_01H8Y6DDT5JR3B3DMR87JCBZ69=consejos h_01H8Y6DDT5KSBE00WWDGQ5R1AQ=nota-4 h_01H8Y6DDT58FC3HMSRZBMGZZRJ=redirection h_01H8Y6DDT5AAQ3BZD8QB9H19QB=additional-parameters h_01H8Y6DDT5B6M7CETQRD9NKX8R=testing new-users-without-your-app-installed=nuevos-usuarios-sin-tu-aplicaci%C3%B3n-instalada h_01H8Y6DDT50DH5TGVVPJPJC4MG=nuevos-usuarios-sin-tu-aplicaci%C3%B3n-instalada existing-users-with-your-app-installed=usuarios-existentes-con-tu-aplicaci%C3%B3n-instalada h_01H8Y6DDT5KDEWS40XPYGYC8HK=usuarios-existentes-con-tu-aplicaci%C3%B3n-instalada additional-procedures=procedimientos-adicionales h_01H8Y6DDT5YR8JA5YMZFPMCC2X=procedimientos-adicionales h_01H8Y6DDT58EFS8S46D1AVP3T1=create-a-custom-impression-url h_01H8Y6DDT5S4NEJMNJR4K3QMNH=deep-linking-post-event h_01H8Y6DDT58Y6CS27M2W3MHYAD=deferred-deep-linking-with-ios-private-relay h_01H8Y6DDT5A7J07KNNRWCXCBH2=app-clipbased-solution flow=flujo h_01H8Y6DDT5VDKAR89B8N6D7YMB=flujo h_01H8Y6DDT62H71A8DPG00A3ZTN=clipboardbased-solution flow::21baf6ac=flujo-1 h_01H8Y6DDT638T7C9HQHZ1CJ726=flujo-1 requirements=requisitos h_01H8Y6DDT6JGP33AWFQV6Z8FF0=requisitos setup=configuraci%C3%B3n h_01H8Y6DDT61ENGJFZ1XS28GS1T=configuraci%C3%B3n additional-information=informaci%C3%B3n-adicional h_01H8Y6DDT679SGBTSM669F9FHV=informaci%C3%B3n-adicional h_01H8Y6DDT6TX4WTP2HYRF11DZ3=examples h_01H8Y6DDT6TQYRS81BMHARB62S=traits-and-limitations" />
+<div data-zendesk-anchors="onelink-links-and-experiences=enlaces-y-experiencias-de-onelink h_01H8Y6DDT4M8XGAEJJVTHKHPKV=enlaces-y-experiencias-de-onelink create-a-onelink-link=crear-un-enlace-de-onelink h_01H8Y6DDT41C6JYKXET0NDRB1G=crear-un-enlace-de-onelink h_01M6BKDS4H25HN73V1P9MVERM6=crea-enlaces-de-onelink-desde-tu-herramienta-de-ia h_01M6BKEMS32CS07M7R2X9T811Y=crea-enlaces-de-onelink-en-gesti%C3%B3n-de-onelink h_01JRX3VWTVE77QVNG37BKPKHWW=nota h_01H8Y6DDT4C543RS2BXAGS487M=experiences h_01H8Y6DDT4WZ5FKZYBX2H08MFD=general-settings h_01KY2AWC72SCQKY3XEQGW2J269=importante enable-retargeting-for-the-app=habilitar-el-retargeting-para-la-aplicaci%C3%B3n h_01H8Y6DDT4R7785X5DRES66BKJ=habilitar-el-retargeting-para-la-aplicaci%C3%B3n h_01H8Y6DDT4JT9H0R13ZNGHJ79S=social-media-preview-og-tags h_01KY2AWC72V1JR1BBGKHPDQ7AF=nota-1 h_01H8Y6DDT4PHY2F5E3GK582P51=social-app-landing-page h_01H8Y6DDT463F5569B28DD17SV=importante-1 h_01H8Y6DDT4MMD1AW6D1PNGNX5X=advertencia to-use-the-social-app-landing-page=para-usar-la-landing-page h_01H8Y6DDT4JB4RT438MAGNNX2S=para-usar-la-landing-page to-set-up-the-social-apps-landing-page=para-configurar-la-landing-page-debes-hacer-lo-siguiente h_01H8Y6DDT4G34S3RV3ZH64XT19=para-configurar-la-landing-page-debes-hacer-lo-siguiente h_01H8Y6DDT5XNJVYW2Y8F6JWPK2=deep-linking-and-deferred-deep-linking h_01KY2AWC73CNKHAF4HV26F132E=nota-2 h_01H8Y6DDT5JR3B3DMR87JCBZ69=consejos h_01H8Y6DDT5KSBE00WWDGQ5R1AQ=nota-3 h_01H8Y6DDT58FC3HMSRZBMGZZRJ=redirection h_01H8Y6DDT5AAQ3BZD8QB9H19QB=additional-parameters h_01H8Y6DDT5B6M7CETQRD9NKX8R=testing new-users-without-your-app-installed=nuevos-usuarios-sin-tu-aplicaci%C3%B3n-instalada h_01H8Y6DDT50DH5TGVVPJPJC4MG=nuevos-usuarios-sin-tu-aplicaci%C3%B3n-instalada existing-users-with-your-app-installed=usuarios-existentes-con-tu-aplicaci%C3%B3n-instalada h_01H8Y6DDT5KDEWS40XPYGYC8HK=usuarios-existentes-con-tu-aplicaci%C3%B3n-instalada additional-procedures=procedimientos-adicionales h_01H8Y6DDT5YR8JA5YMZFPMCC2X=procedimientos-adicionales h_01H8Y6DDT58EFS8S46D1AVP3T1=create-a-custom-impression-url h_01H8Y6DDT5S4NEJMNJR4K3QMNH=deep-linking-post-event h_01H8Y6DDT58Y6CS27M2W3MHYAD=deferred-deep-linking-with-ios-private-relay h_01H8Y6DDT5A7J07KNNRWCXCBH2=app-clipbased-solution flow=flujo h_01H8Y6DDT5VDKAR89B8N6D7YMB=flujo h_01H8Y6DDT62H71A8DPG00A3ZTN=clipboardbased-solution flow::21baf6ac=flujo-1 h_01H8Y6DDT638T7C9HQHZ1CJ726=flujo-1 requirements=requisitos h_01H8Y6DDT6JGP33AWFQV6Z8FF0=requisitos setup=configuraci%C3%B3n h_01H8Y6DDT61ENGJFZ1XS28GS1T=configuraci%C3%B3n additional-information=informaci%C3%B3n-adicional h_01H8Y6DDT679SGBTSM669F9FHV=informaci%C3%B3n-adicional h_01H8Y6DDT6TX4WTP2HYRF11DZ3=examples h_01H8Y6DDT6TQYRS81BMHARB62S=traits-and-limitations" />

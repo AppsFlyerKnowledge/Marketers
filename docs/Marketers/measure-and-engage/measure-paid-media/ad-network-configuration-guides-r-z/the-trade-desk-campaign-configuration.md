@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-05-13T07:34:13Z'
-  edited_at: '2026-09-16T00:25:08Z'
+  edited_at: '2026-12-10T14:18:38Z'
   id: 360000894849
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -102,7 +102,7 @@ En este paso, agregarás los rastreadores de clics e impresiones que se crearon 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si has elegido que las conversiones sean atribuidas por TTD (en el [Paso 1](/docs/the-trade-desk-campaign-configuration#step-1-define-conversion-events-in-ttd)), puedes editar las ventanas de atribución:
 >
@@ -117,31 +117,31 @@ En este paso, agregarás los rastreadores de clics e impresiones que se crearon 
 
 ## Integración de TTD con AppsFlyer
 
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el selector **Activate partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de TTD incluye tres pestañas activas: Integración, Enlace de atribución y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
-Para ver una descripción detallada del encabezado de la ventana de configuración de Partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-#### Activar el partner
+#### Activar socio
 
-En la primera visita, tendrás que activar el conmutador **Activar partner** para configurar la integración. El conmutador debe permanecer encendido durante todo el tiempo que se trabaje con TTD.  
+La configuración se realiza desde la página **Integraciones activas**, pero para encontrar al partner primero debes ir al <Anchor target="_blank" href="/marketers/es/docs/partner-integrations">marketplace</Anchor>. El conmutador debe permanecer encendido durante todo el tiempo que se trabaje con TTD.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="advanced-privacy" />
@@ -177,7 +177,7 @@ Envía postbacks automáticos a The Trade Desk después de las instalaciones y r
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Como red de instalaciones, The Trade Desk prefiere recibir postbacks de todas las nuevas instalaciones de tu app desde cualquier fuente, y recomienda seleccionar **Todas las fuentes de medios, incluidas las orgánicas** para enviar todos los postbacks de instalación a The Trade Desk.
 
@@ -192,19 +192,19 @@ Asigna eventos de AppsFlyer con TTD a través de postbacks. Si el envío de post
 **Para configurar postbacks de eventos in-app:**
 
 1. Introduce el **advertiserid** y el **Tracker\_ID**.
-2. Habilita **los postbacks de eventos in-app**.
-3. Configura la **ventana de postback de eventos in-app**, si es necesario (lee más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">la configuración de la ventana de postback de eventos in-app</Anchor>).
+2. Habilite los **postbacks de eventos in-app**.
+3. Establece la **ventana de postback de eventos in-app**, si es necesario (lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">configuración de la ventana de postback de eventos in-app</Anchor>).
 4. Si está disponible, selecciona si deseas enviar los eventos de forma automática o manual. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#send-events-as-they-are-unmapped">enviar todos los eventos tal como están</Anchor>.
-5. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
+5. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
 6. Completa los parámetros según sea necesario.
 7. [Opcional] Haz clic en<Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" />para establecer condiciones para enviar ciertos eventos in-app a TTD.  
-   Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">los postbacks de eventos in-app condicionales</Anchor>.
+   Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">postbacks de eventos in-app condicionales</Anchor>.
 
-| Nombre de Parámetro | Description |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **evento de AppsFlyer**, luego haz clic **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor></li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, luego haz clic en **Crear personalizado**. Leer más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">la asignación de eventos personalizados.</Anchor></li></ul> |
 | **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner, así como eventos orgánicos.</li></ul> |
-| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí, sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 </Accordion>
 
@@ -216,9 +216,9 @@ Genera y guarda enlaces de atribución y envíalos a TTD para atribuir campañas
 
 <div id="attribution-link-parameters" />
 
-#### Parámetros de enlaces de atribución
+#### Parámetros del enlace de atribución
 
-Agregar parámetros al enlace de atribución te permitirá realizar análisis detallados. Los parámetros que ya están definidos en el enlace de atribución pueden editarse agregándolos junto con sus valores nuevos en esta sección. Al guardar el enlace de atribución, se guardan todos los parámetros configurados en esta pestaña.
+Agregar parámetros al enlace de atribución te permitirá realizar análisis detallados. Puedes editar los parámetros ya definidos en el enlace de atribución, agregándolos junto con sus nuevos valores aquí. Al guardar el enlace de atribución, se guardan todos los parámetros configurados en esta pestaña.
 
 Selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -244,18 +244,18 @@ Puede agregar más parámetros para el enlace de atribución. Saber más sobre <
 
 Puedes medir el tráfico de CTV con AppsFlyer agregando los siguientes parámetros y valores:
 
-| Parámetro | value | Comentarios |
+| Parámetro | Valor | Comentarios |
 | --- | --- | --- |
 | Redirigir | false |  |
 | af\_xplatform\_vt\_lookback | 1 - 72 horas | Se puede ingresar cualquier valor entre 1 y 72 horas |
 
 <div id="click-through-attribution" />
 
-#### Atribución por clics
+#### Atribución click-through
 
 <Image align="center" alt="click-through_attribution_ttd_en-us.png" src="https://files.readme.io/9d8c4aed6aa5d8b3cba5b4e32a5245f4bd8b6d9cf50e8cc800dce66842487355-50612291014673.png" />
 
-Utiliza el control deslizante para establecer el tiempo máximo desde el clic hasta la instalación. Solo se atribuyen las instalaciones (primeros inicios) que ocurran dentro de la ventana retrospectiva.
+Utiliza el control deslizante para establecer el tiempo máximo desde el clic hasta la instalación. Solo se atribuyen las instalaciones (primeros inicios) que ocurren dentro de la ventana de lookback.
 
 Intervalo de ventana retrospectiva: 1-23 horas o 1-30 días.
 
@@ -267,7 +267,7 @@ Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-look
 
 <div id="view-through-attribution" />
 
-#### Atribución por view-through
+#### Atribución view-through
 
 <Image align="center" alt="view-through_attribution_ttd_en-us.png" src="https://files.readme.io/7435384719e46f0534149ef41612db6ee54c930bab8e8eadc1fd86ae84d5d777-50612307451921.png" />
 
@@ -285,7 +285,7 @@ Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-look
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña Costo">
+<Accordion title="Pestaña de costos">
 
 La integración de costos no está disponible para The Trade Desk.
 
@@ -293,7 +293,7 @@ La integración de costos no está disponible para The Trade Desk.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña Ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no están disponibles para The Trade Desk.
 
@@ -307,11 +307,11 @@ En esta pestaña, puedes seleccionar los permisos que quieres otorgarle a The Tr
 
 <Image align="center" alt="" src="https://files.readme.io/8d8c3d5eb38384d92e52afdc01b0631d8fe5c9590dd618386cbf6ce90fc978f3-50612307452817.png" />
 
-Utiliza estos selectores para otorgarle permisos a la red de publicidad para que gestione su propia configuración para tu aplicación:
+Usa estos selectores para otorgarle permisos a una ad network para que maneje su propia configuración de tu aplicación:
 
 <div id="ad-network-permissions" />
 
-#### **Permisos para red de anuncios**
+#### **Permisos de ad network**
 
 * **Permitir la configuración de la integración:** permite que TTD configure la pestaña de integración, excepto los postbacks de eventos in-app.
 * **Permitir la configuración de postback de eventos in-app:** permite que TTD configure y se asigne postbacks de eventos in-app en la pestaña de integración.
@@ -325,4 +325,4 @@ Saber más sobre cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-the-trade-desk-ttd=configuraci%C3%B3n-de-the-trade-desk-ttd h_01HH2DHQWXTB9K2R07SJP1AXER=configuraci%C3%B3n-de-the-trade-desk-ttd h_01HH2DHQWX9Y6R1J3HPYWTAC2Z=step-1-define-conversion-events-in-ttd h_01HH2DHQWXTZ5EMJNYRGJMY7QA=step-2-define-conversion-events-in-appsflyer h_01HH2DHQWXCWF0H1GJGJS2YYDA=step-3-map-defined-conversion-events-from-appsflyer step-4-add-click-and-impression-trackers%C2%A0to-campaign-creatives=step-4-add-click-and-impression-trackers-to-campaign-creatives h_01HH2DHQWX1Z10PTRM8S7538YX=step-4-add-click-and-impression-trackers-to-campaign-creatives h_01HH2DHQWXX1EEARNBC61W3CDK=nota integrating-ttd-with-appsflyer=integraci%C3%B3n-de-ttd-con-appsflyer h_01GFNDH51M6KYE39C7DJW3BJ8W=integraci%C3%B3n-de-ttd-con-appsflyer h_01GF8CKQYVDW5Z7141MJDGGW4C=integration-tab activate-partner=activar-el-partner h_01HH2DHQWYME21J7JV176N71P2=activar-el-partner advanced-privacy=privacidad-avanzada h_01HH2DHQWYFJB3ZCWVZZ048AQP=privacidad-avanzada general-settings=configuraci%C3%B3n-general h_01HH2DHQWYN3CZZCFT9X2R2N9J=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HH2DHQWY1GPVP5W5R4XV2H9C=postbacks-predeterminados h_01HH2DHQWY284121FR8HSFGH45=nota-1 inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HH2DHQWY0XM70BPE7222XE78=configuraci%C3%B3n-de-eventos-in-app h_01HH2DHQWY7X522JKKC4A45BHN=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HH2DHQWY4GXPMCV5JEBFERG6=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n default-parameters=par%C3%A1metros-por-defecto h_01HH2DHQWYZSECQWRQEKDB9KZH=par%C3%A1metros-por-defecto parameters-for-measuring-ctv=par%C3%A1metros-para-medir-el-ctv h_01HH2DHQWYZPKCY947MWK7GEAP=par%C3%A1metros-para-medir-el-ctv clickthrough-attribution=atribuci%C3%B3n-por-clics h_01HH2DHQWYCFGJK4ZT9CXFX3X3=atribuci%C3%B3n-por-clics viewthrough-attribution=atribuci%C3%B3n-por-view-through h_01HH2DHQWYP6S95MRAS39Q4RTT=atribuci%C3%B3n-por-view-through h_01HH2DHQWYP5GYN2GH3C839P3N=cost-tab h_01HH2DHQWYG3KZTE0HH7QV4H6X=ad-revenue-tab h_01HH2DHQWYA9HAWT5PV092T6E9=permissions-tab ad-network-permissions=permisos-para-red-de-anuncios h_01HH2DHQWYCWYQFBDA19Z9BA8W=permisos-para-red-de-anuncios" />
+<div data-zendesk-anchors="setting-up-the-trade-desk-ttd=configuraci%C3%B3n-de-the-trade-desk-ttd h_01HH2DHQWXTB9K2R07SJP1AXER=configuraci%C3%B3n-de-the-trade-desk-ttd h_01HH2DHQWX9Y6R1J3HPYWTAC2Z=step-1-define-conversion-events-in-ttd h_01HH2DHQWXTZ5EMJNYRGJMY7QA=step-2-define-conversion-events-in-appsflyer h_01HH2DHQWXCWF0H1GJGJS2YYDA=step-3-map-defined-conversion-events-from-appsflyer step-4-add-click-and-impression-trackers%C2%A0to-campaign-creatives=step-4-add-click-and-impression-trackers-to-campaign-creatives h_01HH2DHQWX1Z10PTRM8S7538YX=step-4-add-click-and-impression-trackers-to-campaign-creatives h_01HH2DHQWXX1EEARNBC61W3CDK=nota integrating-ttd-with-appsflyer=integraci%C3%B3n-de-ttd-con-appsflyer h_01GFNDH51M6KYE39C7DJW3BJ8W=integraci%C3%B3n-de-ttd-con-appsflyer h_01GF8CKQYVDW5Z7141MJDGGW4C=integration-tab activate-partner=activar-socio h_01HH2DHQWYME21J7JV176N71P2=activar-socio advanced-privacy=privacidad-avanzada h_01HH2DHQWYFJB3ZCWVZZ048AQP=privacidad-avanzada general-settings=configuraci%C3%B3n-general h_01HH2DHQWYN3CZZCFT9X2R2N9J=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HH2DHQWY1GPVP5W5R4XV2H9C=postbacks-predeterminados h_01HH2DHQWY284121FR8HSFGH45=nota-1 inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HH2DHQWY0XM70BPE7222XE78=configuraci%C3%B3n-de-eventos-in-app h_01HH2DHQWY7X522JKKC4A45BHN=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HH2DHQWY4GXPMCV5JEBFERG6=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n default-parameters=par%C3%A1metros-por-defecto h_01HH2DHQWYZSECQWRQEKDB9KZH=par%C3%A1metros-por-defecto parameters-for-measuring-ctv=par%C3%A1metros-para-medir-el-ctv h_01HH2DHQWYZPKCY947MWK7GEAP=par%C3%A1metros-para-medir-el-ctv clickthrough-attribution=atribuci%C3%B3n-click-through h_01HH2DHQWYCFGJK4ZT9CXFX3X3=atribuci%C3%B3n-click-through viewthrough-attribution=atribuci%C3%B3n-view-through h_01HH2DHQWYP6S95MRAS39Q4RTT=atribuci%C3%B3n-view-through h_01HH2DHQWYP5GYN2GH3C839P3N=cost-tab h_01HH2DHQWYG3KZTE0HH7QV4H6X=ad-revenue-tab h_01HH2DHQWYA9HAWT5PV092T6E9=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HH2DHQWYCWYQFBDA19Z9BA8W=permisos-de-ad-network" />

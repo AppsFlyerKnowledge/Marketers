@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-05-31T13:56:38Z'
-  edited_at: '2026-09-17T00:34:10Z'
+  edited_at: '2026-12-10T14:28:20Z'
   id: 360009305817
   locale: es
   section: Retargeting attribution
@@ -56,7 +56,7 @@ En los siguientes escenarios de retargeting, el período de inactividad se defin
 
 <div id="reattribution" />
 
-<Accordion title="Reatribución">
+<Accordion title="Re-atribución">
 
 El escenario del usuario se muestra en la figura siguiente. El usuario:
 
@@ -66,7 +66,7 @@ El escenario del usuario se muestra en la figura siguiente. El usuario:
 
 <Image align="center" alt="re-attribution_1_en-us.png" src="https://files.readme.io/7d9fa957758b19a7bd61a9f92428118009f0380d703e1641a15f0e531ce08a8a-10298371408017.png" />
 
-| Situación | Umbral de inactividad | Periodo de inactividad del usuario | Resultado |
+| Escenario | Umbral de inactividad | Periodo de inactividad del usuario | Resultado |
 | --- | --- | --- | --- |
 | A | 7 días | 8 días<br /><br />**El usuario estuvo inactivo** durante un período que superó el umbral de inactividad | <ul><li>**Re-atribución** (reinstalación de retargeting)</li><li>Atribuido a la fuente de medios de retargeting A</li></ul> |
 | B | 14 días | 5 días<br /><br />El usuario estaba activo. | <ul><li>**Reinstalación orgánica**</li><li>**Reinstalación no orgánica:** si el usuario interactuó con una fuente multimedia de UA.</li><li>La fuente de medios de retargeting A no se puede atribuir debido al umbral de inactividad del usuario.</li></ul> |
@@ -85,7 +85,7 @@ El escenario del usuario se muestra en la figura siguiente. El usuario:
 
 <Image align="center" alt="Re-engagement_scenarios_en-us.png" src="https://files.readme.io/dd527f12caa8b197fe0d1145ff0175a92d48ab4e7e4851e15f56faa617fe9e2e-10124778806929.png" />
 
-| Situación | Fuente multimedia Un umbral de inactividad | Periodo de inactividad del usuario | Resultado |
+| Escenario | Fuente multimedia Un umbral de inactividad | Periodo de inactividad del usuario | Resultado |
 | --- | --- | --- | --- |
 | A | 7 días | 8 días<br /><br />**El usuario estuvo inactivo** durante un período que superó el umbral de inactividad | <ul><li>**El re-engagement** se atribuye a la fuente de medios A</li></ul> |
 | B | 7 días | 4 días<br /><br />**El usuario usó la aplicación** dentro del período de inactividad establecido. | <ul><li>**Sesión ordinaria**</li><li>La fuente de medios de retargeting A no está atribuida</li></ul> |
@@ -125,8 +125,7 @@ Los SRN que admiten períodos de inactividad tienen esta función configurada en
 1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de Partners** > **Integraciones activas.**
 2. Selecciona una red de publicidad.
 3. Ve a la pestaña **Enlace de atribución**, desplázate hacia abajo y habilita **Ignorar usuario activo para el retargeting**.
-4. Establece **la ventana de inactividad** (de 1 a 30 días).  
-    El parámetro **Periodo de inactividad** `af_inactivity_window` se añade al enlace de atribución, por ejemplo, «&af\_inactivity\_window=7d». Si la función está deshabilitada, no aparece en el enlace de atribución.
+4. Establece **la ventana de inactividad** (de 1 a 30 días). El parámetro **Periodo de inactividad** `af_inactivity_window` se añade al enlace de atribución, por ejemplo, «&af\_inactivity\_window=7d». Si la función está deshabilitada, no aparece en el enlace de atribución.
 
 <Image align="center" alt="" src="https://files.readme.io/cec66a07874832ecd93d26a7275b81cd4cae2842b34d04c93427bb6344edd651-36538331525521.png" />
 
@@ -154,7 +153,7 @@ Agencia (permiso otorgado por el anunciante)
 
 <div id="non-srn" />
 
-#### Sin SRN
+#### No SRN
 
 partner (admite el retargeting)
 
@@ -167,10 +166,10 @@ partner (admite el retargeting)
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
-| Enlaces de prueba | Si utilizas un dispositivo de prueba registrado, asegúrate de eliminar el parámetro `af_inactivity_window` del enlace de prueba. De lo contrario, la instalación puede atribuirse incorrectamente como *Orgánico* en lugar de atribuirse al enlace de prueba. |
+| Enlaces de prueba | Si utilizas un dispositivo de prueba registrado, asegúrate de eliminar el parámetro `af_inactivity_window` del enlace de prueba. De lo contrario, la instalación puede atribuirse incorrectamente como *orgánica* en lugar de atribuirse al enlace de prueba. |
 
-<div data-zendesk-anchors="inactivity-period=periodo-de-inactividad h_01H9JS3QKW5S7VP9YW05CB6STR=periodo-de-inactividad retargeting-inactivity-terminology=terminolog%C3%ADa-de-inactividad-de-retargeting h_01H9JS3QKXMBS95RG06A9JXGT0=terminolog%C3%ADa-de-inactividad-de-retargeting scenarios=escenarios h_01H9JS3QKXWDX8Y58GX1G5HNYY=escenarios h_01H9JS3QKXN0E0MGD35173C9FR=reattribution h_01H9JS3QKXNS77EFYBZP94YQMT=reengagement partner-setup=configuraci%C3%B3n-de-partners h_01H9JS3QKXGNFM8499G52458B2=configuraci%C3%B3n-de-partners h_01H9JS3QKXCAHG91VS6VSVJTTT=srn h_01H9JS3QKX8R8AXHQWKX7FR9GZ=nonsrn-click-ad-networks h_01H9JS3QKXSDXA5Z7TWN2A7S5K=agencies srn::bd853114=nombres-de-srn-reservados h_01H9JS3QKX88HQYJ5881W7VXF2=nombres-de-srn-reservados nonsrn=sin-srn h_01H9JS3QKXRJ8W9H89JBVSZ3R3=sin-srn traits-and-limitations=especificaciones-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="inactivity-period=periodo-de-inactividad h_01H9JS3QKW5S7VP9YW05CB6STR=periodo-de-inactividad retargeting-inactivity-terminology=terminolog%C3%ADa-de-inactividad-de-retargeting h_01H9JS3QKXMBS95RG06A9JXGT0=terminolog%C3%ADa-de-inactividad-de-retargeting scenarios=escenarios h_01H9JS3QKXWDX8Y58GX1G5HNYY=escenarios h_01H9JS3QKXN0E0MGD35173C9FR=reattribution h_01H9JS3QKXNS77EFYBZP94YQMT=reengagement partner-setup=configuraci%C3%B3n-de-partners h_01H9JS3QKXGNFM8499G52458B2=configuraci%C3%B3n-de-partners h_01H9JS3QKXCAHG91VS6VSVJTTT=srn h_01H9JS3QKX8R8AXHQWKX7FR9GZ=nonsrn-click-ad-networks h_01H9JS3QKXSDXA5Z7TWN2A7S5K=agencies srn::bd853114=nombres-de-srn-reservados h_01H9JS3QKX88HQYJ5881W7VXF2=nombres-de-srn-reservados nonsrn=no-srn h_01H9JS3QKXRJ8W9H89JBVSZ3R3=no-srn traits-and-limitations=rasgos-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=rasgos-y-limitaciones" />

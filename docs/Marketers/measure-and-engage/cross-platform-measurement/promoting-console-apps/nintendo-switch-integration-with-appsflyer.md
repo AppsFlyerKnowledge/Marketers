@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-05-02T10:50:43Z'
-  edited_at: '2026-08-12T12:10:04Z'
+  edited_at: '2026-12-10T14:14:01Z'
   id: 14988397864593
   locale: es
   section: Promoting Console apps
@@ -57,7 +57,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
         Acciones
       </th>
       <th>
-        ¿Quién está involucrado?
+        ¿Quiénes están involucrados?
       </th>
     </tr>
   </thead>
@@ -68,12 +68,12 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
         Configuración de la aplicación
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crea una cuenta de AppsFlyer</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crear una cuenta AppsFlyer</Anchor>
         * <Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor>
         * <Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu aplicación de Nintendo Switch en AppsFlyer</Anchor>
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
         <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/pc-console-ctv-api-overview">Integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.
 
         * Primeras aperturas
-        * Eventos dentro de la aplicación
+        * Eventos in-app
         * Sesiones
 
         **Nota**:
@@ -102,7 +102,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
     </tr>
     <tr>
       <td>
-        Configuración de la landing page multiplataforma
+        Configuración de la página de destino multiplataforma
       </td>
       <td>
         **Recomendado**: La landing page multiplataforma que ejecuta AppsFlyer Smart Script te permite realizar atribución web-to-app. Es más recomendable cuando tu campaña promociona una aplicación que también está disponible en otras plataformas, como Epic y Native PC.
@@ -156,7 +156,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
         <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor>
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
     <tr>
@@ -175,9 +175,9 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | Reorientación | Actualmente no es compatible |
 | Datos de costos | Los datos de costos deben enviarse a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Ad Spend Ingestion</Anchor> mediante el método de subir el archivo por correo electrónico. |
@@ -186,8 +186,8 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación de
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Resumen general de la plataforma de CTV, PC y consola</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Descripción general de las plataformas CTV, PC y consolas</Anchor>
 
-<div data-zendesk-anchors="about-nintendo-switch-attribution=sobre-la-atribuci%C3%B3n-de-nintendo-switch 01H7Z1HPD0AB0VP6REMBF2HCR8=sobre-la-atribuci%C3%B3n-de-nintendo-switch example-attribution-flow=ejemplo-de-flujo-de-atribuci%C3%B3n h_01HP1QDGDAXV0Y7MVJYHW3H4SQ=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z19FJ54WZ7XV91Y36EKYQ6=marketing-touchpoint integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1HPD0VAMPEHBPN8MAT3ST=procedimientos-de-integraci%C3%B3n 01H7Z1HPD0CS7CTX2KS2RVD3VA=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-nintendo-switch-attribution=sobre-la-atribuci%C3%B3n-de-nintendo-switch 01H7Z1HPD0AB0VP6REMBF2HCR8=sobre-la-atribuci%C3%B3n-de-nintendo-switch example-attribution-flow=ejemplo-de-flujo-de-atribuci%C3%B3n h_01HP1QDGDAXV0Y7MVJYHW3H4SQ=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z19FJ54WZ7XV91Y36EKYQ6=marketing-touchpoint integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1HPD0VAMPEHBPN8MAT3ST=procedimientos-de-integraci%C3%B3n 01H7Z1HPD0CS7CTX2KS2RVD3VA=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=ver-tambi%C3%A9n" />

@@ -21,7 +21,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-12-24T10:21:25Z'
-  edited_at: '2026-08-12T11:57:05Z'
+  edited_at: '2026-12-10T14:01:47Z'
   id: 207040506
   locale: es
   section: Attribution concepts
@@ -32,7 +32,7 @@ x-zendesk:
 
 <div id="assisted-installs" />
 
-## Instalaciones asistidas
+## Atribución de reinstalación en el mismo dispositivo.
 
 Las <Anchor target="_blank" href="https://www.appsflyer.com/mobile-fraud-glossary/assisted-installs-mobile-advertising-assists/">instalaciones asistidas</Anchor> (también conocida como atribución multi-touch) son instalaciones en las que la fuente de medios/campaña no tuvo el último toque, pero sí llegó al usuario antes de la instalación y durante la ventana de atribución. Una instalación puede tener hasta 3 instalaciones asistidas.
 
@@ -78,7 +78,7 @@ Para cada una de las redes contribuyentes, el reporte de raw data incluye lo sig
 * Nombre de la agencia involucrada (partner), si hubiera una
 * Tipo de coincidencia (<Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary#attribution::cecc12c5">Igual que los tipos de coincidencia de instalación.</Anchor>)
 
-Consulta el <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reportes-del-viaje-del-usuario">raw data de la trayectoria del usuario.</Anchor>
+Consulta el <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reportes-de-trayectoria-del-usuario">raw data de la trayectoria del usuario.</Anchor>
 
 <div id="note" />
 
@@ -117,8 +117,8 @@ En resumen, `total_candidates` indica los engagement recibidos, que no son neces
 
 <div id="note-2" />
 
-> 📘 **Consideraciones para agencias**
+> 📘 **Nota:**
 >
 > El soporte de AppsFlyer no proporcionará explicaciones ni desgloses a nivel de engagement de `total_candidates` debido a la complejidad de la lógica de atribución.
 
-<div data-zendesk-anchors="assisted-installs=instalaciones-asistidas h_01HCBC922K9PCDXGDCCVEARADH=instalaciones-asistidas view-assisted-installs-metrics-in-the-overview-dashboard=ver-m%C3%A9tricas-de-instalaciones-asistidas-en-el-panel-de-control-general h_01HCBC922KRHB043FK1CQRKXDA=ver-m%C3%A9tricas-de-instalaciones-asistidas-en-el-panel-de-control-general why-are-assists-important=por-qu%C3%A9-son-importantes-las-asistencias h_01HCBC922KDAG8T27KK2JGRE7C=por-qu%C3%A9-son-importantes-las-asistencias assisted-installs-reporting=reportes-de-instalaciones-asistidas h_01HCBC922KJV54QW6G85SN2JM7=reportes-de-instalaciones-asistidas h_01KSFPXWNAX8FZ6H2ZKN1Z2TJQ=advertencia h_01HCBC922K5HKF94JCY7C88R88=advertencia-1 total-candidates-field=campo-de-candidatos-totales h_01K453B1K1X7QVJHPQ505P745N=consideraciones-para-agencias" />
+<div data-zendesk-anchors="assisted-installs=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo h_01HCBC922K9PCDXGDCCVEARADH=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo view-assisted-installs-metrics-in-the-overview-dashboard=ver-m%C3%A9tricas-de-instalaciones-asistidas-en-el-panel-de-control-general h_01HCBC922KRHB043FK1CQRKXDA=ver-m%C3%A9tricas-de-instalaciones-asistidas-en-el-panel-de-control-general why-are-assists-important=por-qu%C3%A9-son-importantes-las-asistencias h_01HCBC922KDAG8T27KK2JGRE7C=por-qu%C3%A9-son-importantes-las-asistencias assisted-installs-reporting=reportes-de-instalaciones-asistidas h_01HCBC922KJV54QW6G85SN2JM7=reportes-de-instalaciones-asistidas h_01KSFPXWNAX8FZ6H2ZKN1Z2TJQ=advertencia h_01HCBC922K5HKF94JCY7C88R88=advertencia-1 total-candidates-field=campo-de-candidatos-totales h_01K453B1K1X7QVJHPQ505P745N=nota" />

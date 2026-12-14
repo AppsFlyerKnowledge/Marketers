@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-05-07T12:17:52Z'
-  edited_at: '2026-08-12T12:03:14Z'
+  edited_at: '2026-12-10T14:07:30Z'
   id: 207032026
   locale: es
   section: Windows platform
@@ -149,7 +149,7 @@ public void TrackEvent(string eventName, IDictionary<string, Object> eventValues
 
 ### Registrar eventos de forma asíncrona
 
-Puedes registrar eventos de forma asíncrona. Esto es útil cuando la red no funciona o no responde. Puedes gestionar esos casos en la función de callback que pasas al método `TrackEventAsync`.
+Puedes registrar eventos de forma asíncrona. Esto es útil cuando la red no está disponible o no responde. Puedes gestionar esos casos en la función de callback que pasas al método `TrackEventAsync`.
 
 ```csharp
 tracker.TrackEventAsync(AppsFlyerLib.AFInAppEventType.PURCHASE, events, Callback);

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2022-01-04T03:33:13Z'
-  edited_at: '2026-08-12T11:51:58Z'
+  edited_at: '2026-12-10T13:57:29Z'
   id: 4415473374865
   locale: es
   section: Raw data reporting/APIs
@@ -39,7 +39,7 @@ El período de disponibilidad limita los raw data proporcionados por Pull API y 
 
 | Tipo de evento del reporte | Ejemplos de tipos de reportes | Período de disponibilidad predeterminado |
 | --- | --- | --- |
-| Atribuciones | Instalaciones orgánicas, instalaciones no orgánicas, conversiones de retargeting y desinstalaciones | 60 de los últimos 90 días |
+| Recuento | Instalaciones orgánicas, instalaciones no orgánicas, conversiones de retargeting y desinstalaciones | 60 de los últimos 90 días |
 | Eventos in-app | Eventos orgánicos in-app, eventos no orgánicos in-app y eventos in-app de retargeting | 31 de los últimos 90 días |
 
 <div id="aggregated-data-availability-window" />
@@ -54,8 +54,8 @@ Un período de disponibilidad limita los datos proporcionados por Pull API y la 
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/report-generation-quotas-rate-limitations">Cuotas de generación de reportes</Anchor>
 
-<div data-zendesk-anchors="data-availability-windows=per%C3%ADodos-de-disponibilidad-de-los-datos h_01HE0FT9CNECNKYMVX9ZJJ9DNV=per%C3%ADodos-de-disponibilidad-de-los-datos raw-data-availability-window=per%C3%ADodo-de-disponibilidad-de-los-raw-data h_01HE0FT9CNS4N1GD1AYRBSRWPF=per%C3%ADodo-de-disponibilidad-de-los-raw-data aggregated-data-availability-window=per%C3%ADodo-de-disponibilidad-de-los-datos-agregados h_01HE0FT9CPW91ASDH9MEW083ZH=per%C3%ADodo-de-disponibilidad-de-los-datos-agregados h_01HE7S7VH4PC6FQAYKP6A0G4YY=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="data-availability-windows=per%C3%ADodos-de-disponibilidad-de-los-datos h_01HE0FT9CNECNKYMVX9ZJJ9DNV=per%C3%ADodos-de-disponibilidad-de-los-datos raw-data-availability-window=per%C3%ADodo-de-disponibilidad-de-los-raw-data h_01HE0FT9CNS4N1GD1AYRBSRWPF=per%C3%ADodo-de-disponibilidad-de-los-raw-data aggregated-data-availability-window=per%C3%ADodo-de-disponibilidad-de-los-datos-agregados h_01HE0FT9CPW91ASDH9MEW083ZH=per%C3%ADodo-de-disponibilidad-de-los-datos-agregados h_01HE7S7VH4PC6FQAYKP6A0G4YY=ver-tambi%C3%A9n" />

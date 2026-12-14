@@ -7,7 +7,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-07-05T13:42:23Z'
-  edited_at: '2026-12-02T01:35:20Z'
+  edited_at: '2026-12-10T14:24:32Z'
   id: 48439655791249
   locale: es
   section: Measure paid media
@@ -65,11 +65,11 @@ Sigue estos pasos para configurar la atribución y los postbacks de eventos in-a
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 **Para activar la integración:**
 
@@ -90,7 +90,7 @@ Introduce las siguientes credenciales:
 
 <div id="advanced-privacy" />
 
-##### **Privacidad Avanzada**
+##### **Privacidad avanzada**
 
 El interruptor de Privacidad avanzada (AP) controla cómo se envían los eventos a OpenAI para los usuarios de iOS (14.5 y versiones posteriores) que no han puesto su IDFA a disposición (por parte del anunciante o del publisher):
 
@@ -187,7 +187,7 @@ Para más información, consulta Integrate AppsFlyer Web SDK.
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 ChatGPT Ads (OpenAI) admite enlaces de atribución.
 
@@ -232,7 +232,7 @@ Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Actualmente no existe una integración con la API de costos para ChatGPT Ads.
 
@@ -240,7 +240,7 @@ Actualmente no existe una integración con la API de costos para ChatGPT Ads.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 No es posible obtener datos de ingresos por anuncios desde ChatGPT Ads. Utiliza postbacks o señales de UA para compartir datos de ingresos por anuncios y optimizar las campañas.
 
@@ -271,11 +271,11 @@ Sigue estos pasos para configurar el reenvío de eventos del lado del servidor a
 
 <div id="integration-tab::2739744d" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner-1" />
 
-#### Activar partner
+#### Activar socio
 
 **Para activar la integración:**
 
@@ -313,7 +313,7 @@ Para asegurarte de que tus eventos coincidan con los eventos equivalentes en Cha
 
 <div id="h_01KWVSPJ9WATTRLNK" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 ChatGPT Ads (OpenAI) no utiliza enlaces de atribución externos para las integraciones de sitios web. El SDK web de AppsFlyer mide los eventos web y los reenvía directamente a la Conversions API de ChatGPT Ads, por lo que no es necesario configurar la atribución basada en enlaces.
 
@@ -321,7 +321,7 @@ ChatGPT Ads (OpenAI) no utiliza enlaces de atribución externos para las integra
 
 <div id="h_01KWVSPJ9WCOST" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no están disponibles para las integraciones de sitios web con ChatGPT Ads.
 
@@ -329,7 +329,7 @@ Los datos de costos no están disponibles para las integraciones de sitios web c
 
 <div id="h_01KWVSPJ9WADREV" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los datos de ingresos por anuncios no están disponibles para las integraciones de sitios web con ChatGPT Ads.
 
@@ -345,7 +345,7 @@ Los permisos no están disponibles para las integraciones de sitios web con Chat
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Descripción |
 | --- | --- |
@@ -353,8 +353,8 @@ Los permisos no están disponibles para las integraciones de sitios web con Chat
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">Integraciones de partners</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">Integraciones de socios</Anchor>
 
-<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n-con-chatgpt-ads h_01KWS8SS8RE2VQ275MFB7CT39J=sobre-la-integraci%C3%B3n-con-chatgpt-ads set-up-the%20integration=configura-la-integraci%C3%B3n h_01H95QTA3Z5HXW39AHAF8FMFWH=configura-la-integraci%C3%B3n integrate-your-mobile-app=integra-tu-app-m%C3%B3vil h_01KWVBQG0G85W6QJ8AT2520GTX=integra-tu-app-m%C3%B3vil h_01KWVK5J7FBA81238JD4AD0219=integration-tab activate-partner=activar-partner h_01H95QTA3ZGEM34HY1A7NC8NX7=activar-partner general-settings=configuraci%C3%B3n-general h_01KWVKHV36H34XCHYBFRHNF8TB=configuraci%C3%B3n-general h_01M39MMERMEBK470T0NDCVRN2E=privacidad-avanzada h_01M39MP266X5KME19RBVQZRDE6=compartici%C3%B3n-avanzada-de-datos-de-coincidencias-avanzadas default-postbacks=postbacks-predeterminados h_01KWVKZJ7AZ8Z4CFM8J0PV071A=postbacks-predeterminados inapp-event-settings=configuraci%C3%B3n-de-eventos-in-app h_01JTDP2T0BFP5WP03X5EMXVAWA=configuraci%C3%B3n-de-eventos-in-app inapp-event-postbacks=postbacks-de-eventos-in-app h_01KWVMZC74AQSN7BDQP2QQWBT4=postbacks-de-eventos-in-app h_01KWVK5J7FE0ZF74NGXKSASMBV=attribution-link-tab h_01_choose-your-attribution-type=elige-tu-tipo-de-atribuci%C3%B3n choose-your-attribution-type=elige-tu-tipo-de-atribuci%C3%B3n h_01_select-parameters=seleccionar-par%C3%A1metros select-parameters=seleccionar-par%C3%A1metros h_01M254BFC0V68RJ6B903D8XKD3=importante h_01KWVK5J7FK8BAQKEMNA35ABPY=cost-tab h_01KWVK5J7FQRYXQ9FGCWHWY16T=ad-revenue-tab h_01KWVK5J7G3E8NSNDG4CR9FA7N=permissions-tab integrate-your-website=integra-tu-sitio-web h_01KWVSJRYSQEH12C5RH7BN4CC2=integra-tu-sitio-web h_01KWVSPJ9WJERF84ZNGTS7P0HZ=integration-tab::2739744d activate-partner::3c5a91e7=activar-partner-1 h_01KWVSPJ9WBQ2AS5JZPTJZPTRG=activar-partner-1 inapp-event-settings::a3adef08=configuraci%C3%B3n-de-eventos-in-app-1 h_01KWVSPJ9WV7ZQZD00ZB7T639X=configuraci%C3%B3n-de-eventos-in-app-1 inapp-event-postbacks::c3d06354=postbacks-de-eventos-in-app-1 h_01KWVSPJ9WA7Q1M281Q5NBYHV7=postbacks-de-eventos-in-app-1 attribution-link-tab::3e2b1646=h_01KWVSPJ9WATTRLNK cost-tab::c486dc3c=h_01KWVSPJ9WCOST ad-revenue-tab::84884d8a=h_01KWVSPJ9WADREV permissions-tab::6f805250=h_01KWVSPJ9WPERM traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KX3DAS0FBTKGKE7CZJTDTY2X=caracter%C3%ADsticas-y-limitaciones h_01KWVT1XJ2FKP1CACRV24C1R8E=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n-con-chatgpt-ads h_01KWS8SS8RE2VQ275MFB7CT39J=sobre-la-integraci%C3%B3n-con-chatgpt-ads set-up-the%20integration=configura-la-integraci%C3%B3n h_01H95QTA3Z5HXW39AHAF8FMFWH=configura-la-integraci%C3%B3n integrate-your-mobile-app=integra-tu-app-m%C3%B3vil h_01KWVBQG0G85W6QJ8AT2520GTX=integra-tu-app-m%C3%B3vil h_01KWVK5J7FBA81238JD4AD0219=integration-tab activate-partner=activar-socio h_01H95QTA3ZGEM34HY1A7NC8NX7=activar-socio general-settings=configuraci%C3%B3n-general h_01KWVKHV36H34XCHYBFRHNF8TB=configuraci%C3%B3n-general h_01M39MMERMEBK470T0NDCVRN2E=privacidad-avanzada h_01M39MP266X5KME19RBVQZRDE6=compartici%C3%B3n-avanzada-de-datos-de-coincidencias-avanzadas default-postbacks=postbacks-predeterminados h_01KWVKZJ7AZ8Z4CFM8J0PV071A=postbacks-predeterminados inapp-event-settings=configuraci%C3%B3n-de-eventos-in-app h_01JTDP2T0BFP5WP03X5EMXVAWA=configuraci%C3%B3n-de-eventos-in-app inapp-event-postbacks=postbacks-de-eventos-in-app h_01KWVMZC74AQSN7BDQP2QQWBT4=postbacks-de-eventos-in-app h_01KWVK5J7FE0ZF74NGXKSASMBV=attribution-link-tab h_01_choose-your-attribution-type=elige-tu-tipo-de-atribuci%C3%B3n choose-your-attribution-type=elige-tu-tipo-de-atribuci%C3%B3n h_01_select-parameters=seleccionar-par%C3%A1metros select-parameters=seleccionar-par%C3%A1metros h_01M254BFC0V68RJ6B903D8XKD3=importante h_01KWVK5J7FK8BAQKEMNA35ABPY=cost-tab h_01KWVK5J7FQRYXQ9FGCWHWY16T=ad-revenue-tab h_01KWVK5J7G3E8NSNDG4CR9FA7N=permissions-tab integrate-your-website=integra-tu-sitio-web h_01KWVSJRYSQEH12C5RH7BN4CC2=integra-tu-sitio-web h_01KWVSPJ9WJERF84ZNGTS7P0HZ=integration-tab::2739744d activate-partner::3c5a91e7=activar-socio-1 h_01KWVSPJ9WBQ2AS5JZPTJZPTRG=activar-socio-1 inapp-event-settings::a3adef08=configuraci%C3%B3n-de-eventos-in-app-1 h_01KWVSPJ9WV7ZQZD00ZB7T639X=configuraci%C3%B3n-de-eventos-in-app-1 inapp-event-postbacks::c3d06354=postbacks-de-eventos-in-app-1 h_01KWVSPJ9WA7Q1M281Q5NBYHV7=postbacks-de-eventos-in-app-1 attribution-link-tab::3e2b1646=h_01KWVSPJ9WATTRLNK cost-tab::c486dc3c=h_01KWVSPJ9WCOST ad-revenue-tab::84884d8a=h_01KWVSPJ9WADREV permissions-tab::6f805250=h_01KWVSPJ9WPERM traits-and-limitations=rasgos-y-limitaciones h_01KX3DAS0FBTKGKE7CZJTDTY2X=rasgos-y-limitaciones h_01KWVT1XJ2FKP1CACRV24C1R8E=ver-tambi%C3%A9n" />

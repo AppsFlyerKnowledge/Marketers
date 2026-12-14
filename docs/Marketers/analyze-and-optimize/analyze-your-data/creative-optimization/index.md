@@ -17,7 +17,7 @@ x-zendesk:
 ---
 - [\[Beta\] Optimización creativa con MCP de AppsFlyer](/docs/beta-creative-optimization-with-appsflyer-mcp)
 - [Optimización creativa: guía de Onboarding](/docs/creative-optimization-onboarding-guide)
-- [Guía de Optimización Creativa](/docs/creative-optimization-guide)
+- [Guía de optimización creativa](/docs/creative-optimization-guide)
 - [Optimización creativa: Dashboard general](/docs/creative-optimization-overview-dashboard)
 - [Optimización Creativa: Dashboard Discovery AI](/docs/creative-optimization-discovery-ai-dashboard)
 - [Optimización Creativa: integraciones de partners](/docs/creative-optimization-partner-integrations)

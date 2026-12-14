@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-02-05T08:47:53Z'
-  edited_at: '2026-08-12T12:10:54Z'
+  edited_at: '2026-12-10T14:14:48Z'
   id: 43541863890961
   locale: es
   section: AppsFlyer Web Attribution
@@ -53,20 +53,20 @@ Para acceder a los ajustes de atribución de tu aplicación web:
 
 ## Referencia rápida
 
-| Ajustes | Predeterminado | Opciones | Editable | Qué controla |
+| Configuración | Predeterminado | Opciones | Editable | Qué controla |
 | --- | --- | --- | --- | --- |
-| Nombre de aplicación | Entrada del usuario | 1–100 caracteres | Sí | Nombre visible en AppsFlyer |
+| Nombre de la aplicación | Entrada del usuario | 1–100 caracteres | Sí | Nombre visible en AppsFlyer |
 | URL completa (dominio principal) | Entrada del usuario | 1–500 caracteres | No | Identificador de la App y dominio principal excluido |
 | ID de SDK web | Generado automáticamente | 1–550 caracteres | No | Identificador del SDK para la recopilación de eventos |
 | Truemoney | Seleccionado por el usuario | Códigos ISO | Sí | Reportes de ingresos y ROI |
 | Zona horaria | Seleccionado por el usuario | Zonas IANA | Limitado | Marcas temporales de los informes |
-| Evento de adquisición de usuarios | Primera visita | Tasa del impuesto sobre los ingresos netos | Sí | Cuándo se considera que se ha adquirido un usuario |
+| Evento de adquisición de usuarios | Primera visita | Nombre del evento | Sí | Cuándo se considera que se ha adquirido un usuario |
 | Ventana de lookback (UA) | 30 días. | 1 hora–90 días | Sí | Hasta dónde retroceder para encontrar un punto de contacto de UA |
-| Ventana de reengagement | 30 días. | 1 hora–90 días | Sí | Durante cuánto tiempo el retargeting recibe la atribución |
+| Ventana de re-engagement | 30 días. | 1 hora–90 días | Sí | Durante cuánto tiempo el retargeting recibe la atribución |
 | Ventana de inactividad (re-engagement) | Desactivado | 0–30 días | Sí | Inactividad mínima para retargeting |
-| Ventana de atribuciones | Duración | Opciones predefinidas | Sí | Durante cuánto tiempo los eventos se atribuyen a UA |
+| Ventana de atribución | Duración | Opciones predefinidas | Sí | Durante cuánto tiempo los eventos se atribuyen a UA |
 | Ventana de inactividad (re-acquisition) | 90 días | 1–180 días | Sí | Cuándo se considera que los usuarios han hecho churn |
-| Evento de readquisición | Visita | Tasa del impuesto sobre los ingresos netos | Sí | Qué hace que los usuarios que se han dado de baja vuelvan |
+| Evento de readquisición | Visita | Nombre del evento | Sí | Qué hace que los usuarios que se han dado de baja vuelvan |
 | Dominios excluidos | Solo primario | Hasta 100 | Sí | Dominios ignorados para la atribución |
 
 **Restricción:**  
@@ -78,7 +78,7 @@ La ventana de inactividad de re-engagement debe ser **menor o igual que** la ven
 
 La configuración básica de la aplicación web es la siguiente:
 
-* Nombre de aplicación
+* Nombre de la aplicación
 * URL completa
 * ID de SDK web
 * Truemoney
@@ -94,7 +94,7 @@ La configuración de adquisición de usuarios (UA) determina cómo AppsFlyer ide
 
 <div id="user-acquisition-event" />
 
-<Accordion title="Evento de adquisición de usuario">
+<Accordion title="Evento de adquisición de usuarios">
 
 El evento que desencadena la adquisición de usuarios. Esta es una acción empresarial importante que define cuándo consideras que un usuario está realmente "adquirido".
 
@@ -190,7 +190,7 @@ La configuración de re-engagement controla cómo AppsFlyer atribuye la activida
 
 <div id="reengagement-window-item" />
 
-<Accordion title="Ventana de reengagement">
+<Accordion title="Ventana de re-engagement">
 
 Cuánto tiempo sigue AppsFlyer atribuyendo eventos a ese punto de contacto de marketing después de una conversión de re-engagement.
 
@@ -276,7 +276,7 @@ La configuración de re-adquisición determina cuándo se considera que los usua
 
 <div id="inactivity-window-reacquisition" />
 
-<Accordion title="Ventana de inactividad (re-adquisición)">
+<Accordion title="Ventana de inactividad (re-acquisition)">
 
 El período de inactividad total tras el cual un usuario se marca como «abandonado». Los usuarios que han abandonado pueden readquirirse, lo que genera una nueva conversión de adquisición de usuarios.
 
@@ -349,7 +349,7 @@ Muchos eventos de adquisición de usuarios son acciones que solo pueden realizar
 
 <div id="attribution-window" />
 
-## Ventana de atribuciones
+## Ventana de atribución
 
 <div id="time-period" />
 
@@ -541,4 +541,4 @@ Hay dos tipos de exclusiones de dominios externos:
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01KGPFHN8MKTPX5VYDEV30M9A7=visi%C3%B3n-general who-should-configure-these-settings=qui%C3%A9n-debe-configurar-estos-ajustes h_01KGPFK1RNA7ZTJRACJ6M97EAB=qui%C3%A9n-debe-configurar-estos-ajustes accessing-web-attribution-settings=acceder-a-los-ajustes-de-atribuci%C3%B3n-web h_01KGPFM0DJDMVDXZC2B6G6DVX5=acceder-a-los-ajustes-de-atribuci%C3%B3n-web quick-reference=referencia-r%C3%A1pida h_01KGPFT1W65R724WCNDPBHY3F6=referencia-r%C3%A1pida basic-settings=configuraci%C3%B3n-b%C3%A1sica h_01KGPGJG092S1TEDB1T9JNBASE=configuraci%C3%B3n-b%C3%A1sica user-acquisition-settings=configuraci%C3%B3n-de-adquisici%C3%B3n-de-usuarios h_01KGPGE592EK59XXVKTTFDGX16=configuraci%C3%B3n-de-adquisici%C3%B3n-de-usuarios h_01KGPGRTEFA0PJ3DB7MR4W85EB=user-acquisition-event why-customize=por-qu%C3%A9-personalizarlo h_01KGPHMJWF6Z1VV0KH301TYAS5=por-qu%C3%A9-personalizarlo common-alternatives-by-industry=alternativas-habituales-por-industria h_01KGPHMSEDGJ2E6NSB1ZCR5CCW=alternativas-habituales-por-industria how-it-works=c%C3%B3mo-funciona h_01KGPHN5M5GBBMPBYRMYHB9F0E=c%C3%B3mo-funciona example-scenario-ua-event-sign_up=ejemplo-de-escenario-evento-de-ua--sign_up h_01KGPHQES3SF5AKBNYD8CY3RG8=ejemplo-de-escenario-evento-de-ua--sign_up h_01KGPGRTEFYRAZD7Z9NYDKV907=lookback-window-user-acquisition how-it-works::69b3417c=c%C3%B3mo-funciona-1 h_01KGPHX2JNAWZ8VJZ25CRWP1ER=c%C3%B3mo-funciona-1 example-1-30day-lookback=ejemplo-1-lookback-de-30-d%C3%ADas h_01KGPHX8JMG7FMRS1MYFYS6JRV=ejemplo-1-lookback-de-30-d%C3%ADas example-2-window-expired=ejemplo-2-ventana-expirada h_01KGPHXT83JHJ6J0APVN7NRJ3E=ejemplo-2-ventana-expirada reengagement-settings=configuraci%C3%B3n-de-re-engagement h_01KGPJ1ZMXXJJNCBB52CHY95Z2=configuraci%C3%B3n-de-re-engagement reengagement-window%C2%A0item=reengagement-window-item h_01KGPJ58N3712E1NZ4E6JVGAY2=reengagement-window-item how-it-works::dafb60ec=c%C3%B3mo-funciona-2 h_01KGPJFG3X578XCP5X353RRVR1=c%C3%B3mo-funciona-2 example-within-window=ejemplo-dentro-de-la-ventana h_01KGPJG6WSYX2R0VVQYXXWZSMA=ejemplo-dentro-de-la-ventana h_01KGPJ58N3QH9RKXTVZXCZ1WGW=inactivity-window-for-reengagement how-it-works::4a4cf0f=c%C3%B3mo-funciona-3 h_01KGPJK3H2JF7PV1ATQB3TE9AX=c%C3%B3mo-funciona-3 example-7day-inactivity-window=ejemplo-ventana-de-inactividad-de-7-d%C3%ADas h_01KGPJKDMY4FRAJSMHE19GGJCA=ejemplo-ventana-de-inactividad-de-7-d%C3%ADas reacquisition-settings=configuraci%C3%B3n-de-re-adquisici%C3%B3n h_01KGPJMJDX83SBA77A7BSRZ87V=configuraci%C3%B3n-de-re-adquisici%C3%B3n h_01KGPJPC0QXYFD6Q09XF7T3XA9=inactivity-window-reacquisition how-it-works::9c91010b=c%C3%B3mo-funciona-4 h_01KGPJV8EJR94H1P7GZXMP8HSR=c%C3%B3mo-funciona-4 example-90day-window=ejemplo-ventana-de-90-d%C3%ADas h_01KGPJVHCNBZHD9ZXW288CGG9H=ejemplo-ventana-de-90-d%C3%ADas h_01KGPJPC0QY2726Z583AQ7G5W2=reacquisition-event how-it-works::587eebec=c%C3%B3mo-funciona-5 h_01KGPJY5PA9907PXBRC2QHNJ6T=c%C3%B3mo-funciona-5 example-reacquisition-event-sign_in=ejemplo-evento-de-readquisici%C3%B3n--sign_in h_01KGPJYWG31QJ1G5A09QC00AMY=ejemplo-evento-de-readquisici%C3%B3n--sign_in attribution-window=ventana-de-atribuciones h_01KGPK8H7P5AT59S0GQ9ZK0F01=ventana-de-atribuciones h_01KGPK1CSV5XGKHX3XVS37QFKS=time-period excluded-domains=dominios-excluidos h_01KGPKA56KQRJKRS54HBR50NJN=dominios-excluidos h_01KGPKCY1EBCMYDDYS6SZEK1ZR=domain-types primary-required-automatic=primario-obligatorio-autom%C3%A1tico h_01KGPKJQ7M82KW5VE9ESYNNFEQ=primario-obligatorio-autom%C3%A1tico internal-optional=interno-opcional h_01KGPKJV9B2BHDR64JD24VHH1X=interno-opcional external-optional=externa-opcional h_01KGPKJZQYZESHHH3D0NA2WC9F=externa-opcional external-listed-by-you=externo-listado-por-ti h_01KGPKK4THXQ88AXT58GZ2MHHE=externo-listado-por-ti external-listed-by-appsflyer=externo-listado-por-appsflyer h_01KGPKK96ZAZSKVPBX60FC888X=externo-listado-por-appsflyer h_01KGPKCY1ETKF1NQ2BP6Z3JH4T=adding-excluded-domains h_01KGPKCY1EE01631ZEYGC6FEJH=requirements-and-validation domain-format=formato-del-dominio h_01KGPKKXRA59A4RDY4QE1M0Q66=formato-del-dominio examples=ejemplos h_01KGPKM213203KA8CEBHZ9KJP3=ejemplos limits=l%C3%ADmites h_01KGPKM8AMQ5BA88ZCSTRJ2JV7=l%C3%ADmites migrating-from-peoplebased-attribution-pba=migraci%C3%B3n-desde-la-atribuci%C3%B3n-basada-en-personas-pba h_01KGPKPGSF3VSBTQJR6JN80BF4=migraci%C3%B3n-desde-la-atribuci%C3%B3n-basada-en-personas-pba h_01KGPKQPWC1GYYGYYD6PCDWX29=key-differences h_01KGPKQPWD00B08Z76ZYGRP4AT=migration-steps" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01KGPFHN8MKTPX5VYDEV30M9A7=visi%C3%B3n-general who-should-configure-these-settings=qui%C3%A9n-debe-configurar-estos-ajustes h_01KGPFK1RNA7ZTJRACJ6M97EAB=qui%C3%A9n-debe-configurar-estos-ajustes accessing-web-attribution-settings=acceder-a-los-ajustes-de-atribuci%C3%B3n-web h_01KGPFM0DJDMVDXZC2B6G6DVX5=acceder-a-los-ajustes-de-atribuci%C3%B3n-web quick-reference=referencia-r%C3%A1pida h_01KGPFT1W65R724WCNDPBHY3F6=referencia-r%C3%A1pida basic-settings=configuraci%C3%B3n-b%C3%A1sica h_01KGPGJG092S1TEDB1T9JNBASE=configuraci%C3%B3n-b%C3%A1sica user-acquisition-settings=configuraci%C3%B3n-de-adquisici%C3%B3n-de-usuarios h_01KGPGE592EK59XXVKTTFDGX16=configuraci%C3%B3n-de-adquisici%C3%B3n-de-usuarios h_01KGPGRTEFA0PJ3DB7MR4W85EB=user-acquisition-event why-customize=por-qu%C3%A9-personalizarlo h_01KGPHMJWF6Z1VV0KH301TYAS5=por-qu%C3%A9-personalizarlo common-alternatives-by-industry=alternativas-habituales-por-industria h_01KGPHMSEDGJ2E6NSB1ZCR5CCW=alternativas-habituales-por-industria how-it-works=c%C3%B3mo-funciona h_01KGPHN5M5GBBMPBYRMYHB9F0E=c%C3%B3mo-funciona example-scenario-ua-event-sign_up=ejemplo-de-escenario-evento-de-ua--sign_up h_01KGPHQES3SF5AKBNYD8CY3RG8=ejemplo-de-escenario-evento-de-ua--sign_up h_01KGPGRTEFYRAZD7Z9NYDKV907=lookback-window-user-acquisition how-it-works::69b3417c=c%C3%B3mo-funciona-1 h_01KGPHX2JNAWZ8VJZ25CRWP1ER=c%C3%B3mo-funciona-1 example-1-30day-lookback=ejemplo-1-lookback-de-30-d%C3%ADas h_01KGPHX8JMG7FMRS1MYFYS6JRV=ejemplo-1-lookback-de-30-d%C3%ADas example-2-window-expired=ejemplo-2-ventana-expirada h_01KGPHXT83JHJ6J0APVN7NRJ3E=ejemplo-2-ventana-expirada reengagement-settings=configuraci%C3%B3n-de-re-engagement h_01KGPJ1ZMXXJJNCBB52CHY95Z2=configuraci%C3%B3n-de-re-engagement reengagement-window%C2%A0item=reengagement-window-item h_01KGPJ58N3712E1NZ4E6JVGAY2=reengagement-window-item how-it-works::dafb60ec=c%C3%B3mo-funciona-2 h_01KGPJFG3X578XCP5X353RRVR1=c%C3%B3mo-funciona-2 example-within-window=ejemplo-dentro-de-la-ventana h_01KGPJG6WSYX2R0VVQYXXWZSMA=ejemplo-dentro-de-la-ventana h_01KGPJ58N3QH9RKXTVZXCZ1WGW=inactivity-window-for-reengagement how-it-works::4a4cf0f=c%C3%B3mo-funciona-3 h_01KGPJK3H2JF7PV1ATQB3TE9AX=c%C3%B3mo-funciona-3 example-7day-inactivity-window=ejemplo-ventana-de-inactividad-de-7-d%C3%ADas h_01KGPJKDMY4FRAJSMHE19GGJCA=ejemplo-ventana-de-inactividad-de-7-d%C3%ADas reacquisition-settings=configuraci%C3%B3n-de-re-adquisici%C3%B3n h_01KGPJMJDX83SBA77A7BSRZ87V=configuraci%C3%B3n-de-re-adquisici%C3%B3n h_01KGPJPC0QXYFD6Q09XF7T3XA9=inactivity-window-reacquisition how-it-works::9c91010b=c%C3%B3mo-funciona-4 h_01KGPJV8EJR94H1P7GZXMP8HSR=c%C3%B3mo-funciona-4 example-90day-window=ejemplo-ventana-de-90-d%C3%ADas h_01KGPJVHCNBZHD9ZXW288CGG9H=ejemplo-ventana-de-90-d%C3%ADas h_01KGPJPC0QY2726Z583AQ7G5W2=reacquisition-event how-it-works::587eebec=c%C3%B3mo-funciona-5 h_01KGPJY5PA9907PXBRC2QHNJ6T=c%C3%B3mo-funciona-5 example-reacquisition-event-sign_in=ejemplo-evento-de-readquisici%C3%B3n--sign_in h_01KGPJYWG31QJ1G5A09QC00AMY=ejemplo-evento-de-readquisici%C3%B3n--sign_in attribution-window=ventana-de-atribuci%C3%B3n h_01KGPK8H7P5AT59S0GQ9ZK0F01=ventana-de-atribuci%C3%B3n h_01KGPK1CSV5XGKHX3XVS37QFKS=time-period excluded-domains=dominios-excluidos h_01KGPKA56KQRJKRS54HBR50NJN=dominios-excluidos h_01KGPKCY1EBCMYDDYS6SZEK1ZR=domain-types primary-required-automatic=primario-obligatorio-autom%C3%A1tico h_01KGPKJQ7M82KW5VE9ESYNNFEQ=primario-obligatorio-autom%C3%A1tico internal-optional=interno-opcional h_01KGPKJV9B2BHDR64JD24VHH1X=interno-opcional external-optional=externa-opcional h_01KGPKJZQYZESHHH3D0NA2WC9F=externa-opcional external-listed-by-you=externo-listado-por-ti h_01KGPKK4THXQ88AXT58GZ2MHHE=externo-listado-por-ti external-listed-by-appsflyer=externo-listado-por-appsflyer h_01KGPKK96ZAZSKVPBX60FC888X=externo-listado-por-appsflyer h_01KGPKCY1ETKF1NQ2BP6Z3JH4T=adding-excluded-domains h_01KGPKCY1EE01631ZEYGC6FEJH=requirements-and-validation domain-format=formato-del-dominio h_01KGPKKXRA59A4RDY4QE1M0Q66=formato-del-dominio examples=ejemplos h_01KGPKM213203KA8CEBHZ9KJP3=ejemplos limits=l%C3%ADmites h_01KGPKM8AMQ5BA88ZCSTRJ2JV7=l%C3%ADmites migrating-from-peoplebased-attribution-pba=migraci%C3%B3n-desde-la-atribuci%C3%B3n-basada-en-personas-pba h_01KGPKPGSF3VSBTQJR6JN80BF4=migraci%C3%B3n-desde-la-atribuci%C3%B3n-basada-en-personas-pba h_01KGPKQPWC1GYYGYYD6PCDWX29=key-differences h_01KGPKQPWD00B08Z76ZYGRP4AT=migration-steps" />

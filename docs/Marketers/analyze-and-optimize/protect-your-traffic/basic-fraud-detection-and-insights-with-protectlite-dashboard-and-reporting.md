@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Protect360 / Fraud protection
   created_at: '2021-01-25T09:47:02Z'
-  edited_at: '2026-08-12T11:54:40Z'
+  edited_at: '2026-12-10T13:59:56Z'
   id: 360017223058
   locale: es
   section: Protect your traffic
@@ -58,9 +58,9 @@ Las funciones del panel de control se describen en las siguientes secciones.
 Las siguientes opciones de filtrado y agrupación están disponibles:
 
 * Filtros básicos:
-  * Nombre de aplicación
+  * Nombre de la aplicación
   * Tipo de fuente: No orgánico y/o orgánico
-  * Nombre de la app
+  * Fuente de medios
   * Geografía
   * Rango de fechas (<Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#protect360-dashboard">ver soporte de zona horaria</Anchor>)
 * Filtros ampliados: haz clic en la flecha azul, a la derecha del selector de fecha:
@@ -167,10 +167,10 @@ La estructura dinámica de la tabla te permite:
 
 #### Contenido de la tabla de desglose de casos de fraude identificados
 
-| Columna de la tabla | Nota |
+| Columna de la tabla | Descripción |
 | --- | --- |
 | Agrupaciones | <ul><li>[Predeterminado] La tabla y el panel de control están agrupados por fuente de medios.</li><li>Al seleccionar una fuente de medios específica, la agrupación se realiza automáticamente por ID del sitio y fuente de medios.</li><li>Los grupos opcionales incluyen campaña, geolocalización, canal, agencia y combinaciones de estos grupos.</li><li>Si seleccionas una agrupación con dimensiones que solo se aplican al tráfico no-orgánico , la tabla muestra N/A para la orgánica fuente de medios.</li></ul> |
-| **Instalaciones asistidas** | **Desglose principal de las instalaciones bloqueadas por fraude y reglas de validación** |
+| **Instalaciones** | **Desglose principal de las instalaciones bloqueadas por fraude y reglas de validación** |
 | Total (A) | <ul><li>Total de instalaciones = Todas las instalaciones de la app, incluidas las instalaciones fraudulentas y las instalaciones identificadas mediante reglas de validación.</li><li>Las instalaciones regulares están disponibles por fuente de medios (no orgánicas) en el Panel de control de información general.</li></ul> |
 | Instalaciones identificadas (B) | <ul><li>Número total de instalaciones identificadas y bloqueadas en tiempo real</li><li>Las instalaciones orgánicas bloqueadas no se muestran en el dashboard. Para ver las instalaciones orgánicas bloqueadas, usa los reportes de raw data.</li><li>[Predeterminado] La tabla está ordenada por este KPI en forma descendente.</li></ul> |
 | **% de instalaciones identificadas** (B/A) | Instalaciones identificadas / Total de instalaciones |
@@ -188,7 +188,7 @@ La estructura dinámica de la tabla te permite:
 | **Clics** | **Clics legítimos de la fuente.**<br /><br />Nota: **Nota:** Todos los tipos de atribución deben seleccionarse en la barra de filtros para que los datos de clics se muestren en la tabla (de lo contrario se mostrará como N/A). Asegúrate de ajustar tus selecciones de filtro de igual manera. |
 | Total (E) | Número total de clics legítimos recibidos de la fuente. |
 | Bloqueos | Clics bloqueados debido a la limitación de clics |
-| **ID de transacción de reembolso** | **Impresiones de la fuente.**<br /><br />**Nota:** **Nota:** Todos los tipos de atribución deben seleccionarse en la barra de filtros para que los datos de impresiones se muestren en la tabla (de lo contrario se mostrará como N/A). Asegúrate de ajustar tus selecciones de filtro de igual manera. |
+| **Impresiones** | **Impresiones de la fuente.**<br /><br />**Nota:** **Nota:** Todos los tipos de atribución deben seleccionarse en la barra de filtros para que los datos de impresiones se muestren en la tabla (de lo contrario se mostrará como N/A). Asegúrate de ajustar tus selecciones de filtro de igual manera. |
 | Total | Número total de impresiones legítimas y fraudulentas recibidas de la fuente |
 | Bloqueos | Impresiones bloqueadas debido a fraude (incluidas las limitadas) |
 
@@ -196,13 +196,13 @@ La estructura dinámica de la tabla te permite:
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
 | Acceso para anunciantes | Todos los usuarios de la cuenta. |
-| Acceso a la red publicitaria | <ul><li>El dashboard de ProtectLITE y el acceso al raw data requieren <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-ad-network">permiso del anunciante</Anchor></li><li>El anunciante debe tener la ad network como partner integrado.</li></ul> |
-| Acceso a la agencia | El dashboard de ProtectLITE y el acceso al raw data requieren <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-ad-network">permiso del anunciante</Anchor> |
+| Acceso a la red de publicidad | <ul><li>El dashboard de ProtectLITE y el acceso al raw data requieren <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-ad-network">permiso del anunciante</Anchor></li><li>El anunciante debe tener la ad network como partner integrado.</li></ul> |
+| Acceso de agencias | El dashboard de ProtectLITE y el acceso al raw data requieren <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-ad-network">permiso del anunciante</Anchor> |
 | Transparencia de agencia | Agencia transparente: Puede ver fuentes de medios específicas<br /><br />Agencia no transparente: Puede ver fuentes de medios específicas |
 
 </Accordion>

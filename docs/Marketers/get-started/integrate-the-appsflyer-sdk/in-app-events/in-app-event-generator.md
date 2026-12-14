@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-11-08T12:47:30Z'
-  edited_at: '2026-08-12T12:00:55Z'
+  edited_at: '2026-12-10T14:05:31Z'
   id: 10457123447953
   locale: es
   section: In-app events
@@ -97,8 +97,8 @@ Mediante el uso del generador de eventos in-app, los marketers pueden:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * Panel de control de eventos
 
-<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HE7T0ZA12E7KHS7WBQ757KF1=introducci%C3%B3n using-the-inapp-event-generator=uso-del-generador-de-eventos-in-app h_01HE7T0ZA2A1KS4NF43GRZB87X=uso-del-generador-de-eventos-in-app creating-a-new-event-set=creaci%C3%B3n-de-un-nuevo-conjunto-de-eventos h_01HE7T0ZA2KQ44P40Y028VVA4K=creaci%C3%B3n-de-un-nuevo-conjunto-de-eventos updating-an-existing-event-set=actualizaci%C3%B3n-de-un-conjunto-de-eventos-existente h_01HE7T0ZA2P2WZ07CT880ZSK0Z=actualizaci%C3%B3n-de-un-conjunto-de-eventos-existente adding-events=adici%C3%B3n-de-eventos h_01HE7T0ZA2Z3D3J014E7E0T13X=adici%C3%B3n-de-eventos adding-parameters=adici%C3%B3n-de-par%C3%A1metros h_01HE7T0ZA2KAH7N44EQ9W5BH5G=adici%C3%B3n-de-par%C3%A1metros h_01HE7T4ZR4AY2J71B3PJKJP490=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HE7T0ZA12E7KHS7WBQ757KF1=introducci%C3%B3n using-the-inapp-event-generator=uso-del-generador-de-eventos-in-app h_01HE7T0ZA2A1KS4NF43GRZB87X=uso-del-generador-de-eventos-in-app creating-a-new-event-set=creaci%C3%B3n-de-un-nuevo-conjunto-de-eventos h_01HE7T0ZA2KQ44P40Y028VVA4K=creaci%C3%B3n-de-un-nuevo-conjunto-de-eventos updating-an-existing-event-set=actualizaci%C3%B3n-de-un-conjunto-de-eventos-existente h_01HE7T0ZA2P2WZ07CT880ZSK0Z=actualizaci%C3%B3n-de-un-conjunto-de-eventos-existente adding-events=adici%C3%B3n-de-eventos h_01HE7T0ZA2Z3D3J014E7E0T13X=adici%C3%B3n-de-eventos adding-parameters=adici%C3%B3n-de-par%C3%A1metros h_01HE7T0ZA2KAH7N44EQ9W5BH5G=adici%C3%B3n-de-par%C3%A1metros h_01HE7T4ZR4AY2J71B3PJKJP490=ver-tambi%C3%A9n" />

@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2020-06-28T08:40:00Z'
-  edited_at: '2026-09-11T00:24:31Z'
+  edited_at: '2026-12-10T14:18:05Z'
   id: 360010605858
   locale: es
   section: Ad network configuration guides (G-Q)
@@ -52,17 +52,17 @@ Petal Ads Global requiere el uso de **OAID** para la atribución. Consulta <Anch
 
 ### Configuración de la integración con Petal Ads Global
 
-**Requisito previo:** una cuenta con el Partners. Si no tienes una cuenta, ponte en contacto con el Partners para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el conmutador **Activar partner**.   
-   **Nota:** el conmutador **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -105,7 +105,7 @@ Configura los postbacks de eventos in-app que se envían a Petal Ads Global.
 3. Para agregar un evento SDK a la lista, haz clic en **Agregar evento**.
 4. Selecciona los siguientes parámetros para cada evento:
 
-| Nombre del parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK o desde eventos de servidor a servidor.  <br />**Consejo**: si no ves el evento que quieres en la lista, actívalo en un dispositivo con una instalación no orgánica y vuelve a comprobarlo. |
 | **Identificador de evento de partner** | Introduce el nombre único o el ID de cada evento tal y como se define en Petal Ads Global. Selecciona el evento predefinido más adecuado entre 68 opciones para tu evento SDK, por ejemplo:<ul><li>`browse` (navegación)</li><li>`collection` (añadir a favoritos)</li><li>`addToCart` (añadir al carrito)</li><li>`preOrder` (realización de pedido)</li><li>`register` (registro)</li><li>`retain` (retención al día siguiente)</li><li>`paid` (pagado)</li><li>`custom` (evento de tipo personalizado)</li></ul> |
@@ -126,17 +126,17 @@ Genera y guarda enlaces de atribución y envíalos al partner para que te atribu
 **Para generar un enlace de atribución,** sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">estas instrucciones</Anchor>.  
 Al generar el enlace de atribución, selecciona los parámetros de la siguiente lista y asígnalos al nombre de los parámetros de Petal Ads Global detallado en la tabla.
 
-**Parámetros de enlaces de atribución**
+**Parámetros del enlace de atribución**
 
-| Parámetro | Nombre del parámetro | Macro de Petal Ads Global | Nota |
+| Parámetro | Nombre de parámetro | Macro de Petal Ads Global | Descripción |
 | --- | --- | --- | --- |
-| Apps asociadas que pertenecen a una plantilla OneLink relacionada para atribución multiplataforma | c  <br />af\_c\_id | \_\_CID\_\_ | Añádelo para comparar diferentes campañas en funcionamiento en Petal Ads Global. |
+| Campaña | c  <br />af\_c\_id | \_\_CID\_\_ | Añádelo para comparar diferentes campañas en funcionamiento en Petal Ads Global. |
 | Conjunto de anuncios | af\_adset  <br />af\_adset\_id | \_\_ADSETID\_\_ | Úsalo para diferenciar los conjuntos de anuncios. |
-| El valor puede tener hasta 4 dígitos. | af\_ad  <br />af\_ad\_id | \_\_ADID\_\_ | Úsalo para diferenciar entre creativos dentro del conjunto de anuncios. |
-| ID del sitio y del subsitio | af\_siteid  <br />af\_subsiteid | \_\_SITEID\_\_ | Úsalo para atribuir instalaciones a publishers específicos.<br /><br />**¡Práctica aconsejable!** Si hay varios publishers,<ul><li>Limita el número de ID de sitio en uso.</li><li>Usa el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar la limitación del ID de sitio</Anchor>.</li></ul> |
-| Canal | af\_canal | \_\_CHANNEL\_\_ | Úsalo para diferenciar las ubicaciones de los anuncios.<br /><br />huaweiadsglobal<br /><br />huaweiappgalleryglobal<br /><br />Si el valor está en blanco, entonces anuncios de búsqueda de Huawei. |
-| Parámetros de suscriptor | af\_sub1, af\_sub2, af\_sub3, af\_sub4 y af\_sub5 |  | Se usa para insertar valores útiles adicionales.<ul><li>Los parámetros se analizan y se incluyen en el Reporte de raw data.</li><li>Úsalos para realizar la agregación o el filtrado de datos.</li></ul> |
-| Tipo de anuncio | af\_ad\_type | \_\_APP\_STATUS\_\_ | se usa para distinguir si la aplicación se activó anteriormente.<ul><li>si la campaña se usa para hacer targeting a los usuarios que instalaron la aplicación pero nunca la abrieron, el parámetro será</li></ul>af\_ad\_type=installed<ul><li>si la campaña se usa para hacer targeting a los usuarios que nunca instalaron la aplicación, el parámetro será</li></ul>af\_ad\_type=notinstalled |
+| Versión | af\_ad  <br />af\_ad\_id | \_\_ADID\_\_ | Úsalo para diferenciar entre creativos dentro del conjunto de anuncios. |
+| ID del sitio y del subsitio | af\_siteid  <br />af\_subsiteid | \_\_SITEID\_\_ | Se usa para atribuir instalaciones a publishers específicos.<br /><br />**¡Buena práctica!** Si hay varios publishers,<ul><li>Limita el número de ID de sitio en uso.</li><li>Usa el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar la limitación del ID de sitio</Anchor>.</li></ul> |
+| Ejemplo | af\_canal | \_\_CHANNEL\_\_ | Úsalo para diferenciar las ubicaciones de los anuncios.<br /><br />huaweiadsglobal<br /><br />huaweiappgalleryglobal<br /><br />Si el valor está en blanco, entonces anuncios de búsqueda de Huawei. |
+| Parámetros de suscriptor | af\_sub1, af\_sub2, af\_sub3, af\_sub4, and af\_sub5 |  | Se usa para insertar valores útiles adicionales.<ul><li>Los parámetros se analizan y se incluyen en el Reporte de raw data.</li><li>Úsalos para realizar la agregación o el filtrado de datos.</li></ul> |
+| Los ingresos del evento convertidos a la moneda preferida del cliente; consulta currency\_customer. | af\_ad\_type | \_\_APP\_STATUS\_\_ | se usa para distinguir si la aplicación se activó anteriormente.<ul><li>si la campaña se usa para hacer targeting a los usuarios que instalaron la aplicación pero nunca la abrieron, el parámetro será</li></ul>af\_ad\_type=installed<ul><li>si la campaña se usa para hacer targeting a los usuarios que nunca instalaron la aplicación, el parámetro será</li></ul>af\_ad\_type=notinstalled |
 
 </Accordion>
 
@@ -192,9 +192,9 @@ En esta pestaña, puedes seleccionar los permisos que quieres otorgar a Petal Ad
 
 #### Reporte de datos en Petal Ads Global y preguntas frecuentes sobre discrepancias de datos
 
-| Métrica | Fuente de datos | Preguntas frecuentes | Nota |
+| Métrica | Fuente de datos | Preguntas frecuentes | Descripción |
 | --- | --- | --- | --- |
-| ID de transacción de reembolso | Huawei | Impresiones de Huawei &lt; impresiones de AF | AppsFlyer registra todas las impresiones que Huawei envía a AF, mientras que Petal Ads Global realiza cierto procesamiento de datos antes de mostrar las impresiones en el dashboard de Petal Ads Global. |
+| Impresiones | Huawei | Impresiones de Huawei &lt; impresiones de AF | AppsFlyer registra todas las impresiones que Huawei envía a AF, mientras que Petal Ads Global realiza cierto procesamiento de datos antes de mostrar las impresiones en el dashboard de Petal Ads Global. |
 | Clics | Huawei | Clics de Huawei &lt; clics de AF | AppsFlyer registra todos los clics que Huawei envía a AF, mientras que Petal Ads Global realiza cierto procesamiento de datos antes de mostrar los clics en el dashboard de Petal Ads Global. |
 | Descargas | Huawei | n/d | AF no tiene esta métrica. |
 | Activaciones | Las activaciones proceden de AppsFlyer; Activations HMS procede de Huawei | Activaciones de Huawei > instalaciones de AF | Las activaciones de Huawei son las instalaciones de AF. La discrepancia en los datos se debe a distintas lógicas de reporte de datos. <br /><br />Por ejemplo, un usuario descargó la aplicación desde AppGallery el 24 de diciembre y la abrió por primera vez el 25 de diciembre. En este caso, AF registrará la instalación el 25 de diciembre, mientras que Petal Ads Global registrará esta activación el 24 de diciembre. |

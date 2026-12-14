@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2023-10-09T16:40:55Z'
-  edited_at: '2026-11-24T01:49:04Z'
+  edited_at: '2026-12-10T14:22:17Z'
   id: 19228737402129
   locale: es
   section: Meta ads
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 AppsFlyer es compatible con la solución de <Anchor target="_blank" href="https://www.facebook.com/business/help/721422165168355">Medición de eventos agregados de Anuncios de Meta (AEM)</Anchor>. Esta solución permite medir los eventos web y de aplicaciones en dispositivos iOS 14 o posteriores mediante los siguientes métodos de atribución:
 
@@ -116,7 +116,7 @@ Cuando una aplicación es apta para AEM en Meta Ads, **Aggregated Event Measurem
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si tienes problemas con la elegibilidad para AEM, consulta [Comprueba si los eventos de tu app son aptos para AEM](#verifica-si-los-eventos-de-tu-app-son-elegibles-para-aem).
 
@@ -133,7 +133,7 @@ Cuando una aplicación es apta para AEM en Meta Ads, **Aggregated Event Measurem
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Todos los eventos incluyen las instalaciones, aperturas de la aplicación y eventos in-app.
 > * Antes de habilitar **Advanced data sharing**, asegúrate de que poner estos datos a disposición de Meta Ads, incluido cualquier uso de tus datos por parte de terceros, cumpla con las políticas o normativas de la plataforma a las que estés sujeto. Los datos puestos a disposición podrían incluir direcciones IP, anon\_ids (si están disponibles), vendor\_id y user agents.
@@ -156,7 +156,7 @@ Utiliza la siguiente tabla como una lista de verificación rápida para habilita
 | --- | --- | --- | --- |
 | **Remarketing AEM (re-engagements)** | Atribución de re-engagement | Integración de partner (Meta ads) | Habilita AEM para remarketing (atribución de re-engagement). |
 | **Promoción de apps AEM (instalaciones)** | Intercambio avanzado de datos | Integración de partner (Meta ads) | Habilita AEM para la promoción de apps, incluido poner a disposición eventos de usuarios cuando no hay un ID del anunciante disponible, hacer que se puedan medir mediante Meta y aceptar atribuciones no determinísticas (cuando corresponda). |
-| **Promoción de apps AEM (instalaciones)** | Habilitar la atribución view-through mediante modelado probabilístico | Configuración de la aplicación | Habilitar la atribución view-through mediante modelado probabilístico |
+| **Promoción de apps AEM (instalaciones)** | Atribución por visualización mediante modelado probabilístico | Configuración de la aplicación | Habilitar la atribución view-through mediante modelado probabilístico |
 
 <div id="troubleshooting" />
 
@@ -170,7 +170,7 @@ Si Meta Ads marca los eventos de tu app como no aptos y muestra errores como **�
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Después de completar los pasos a continuación, espera un tiempo para que los cambios surtan efecto. Meta Ads puede tardar hasta **2–3 días** en reflejar la elegibilidad para AEM.
 
@@ -233,7 +233,7 @@ Para campañas de re-engagement:
 
 <div id="still-not-working" />
 
-#### ¿Aún no funciona?
+#### ¿Sigue sin funcionar?
 
 Si algunos eventos específicos siguen siendo no elegibles:
 
@@ -262,8 +262,8 @@ Cuando AAP está habilitado, las instalaciones atribuidas mediante la Medición 
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Cuando **Uso compartido avanzado de datos** está activado, Meta puede reclamar y atribuir instalaciones mediante la Medición de eventos agregados (AEM) incluso cuando no hay datos de consentimiento disponibles, también en los casos en los que no se recopila nunca ningún IDFA. Sin embargo, los resultados de AEM pueden mejorar a medida que haya más señales de IDFA disponibles, por lo que te recomendamos enviar tantos eventos con consentimiento como sea posible.
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01HCAM4CEVRCG13CA32B0GM9QS=descripci%C3%B3n-general app-aem-for-reengagement=aem-de-aplicaciones-para-re-engagement 01H88ZM20H99W37M0H6XXQVMQA=aem-de-aplicaciones-para-re-engagement attribution-flow=flujo-de-atribuci%C3%B3n 01H7YJVNMV7QSZJWKZZA9042K6=flujo-de-atribuci%C3%B3n attribution-data-parameters=par%C3%A1metros-de-datos-de-atribuci%C3%B3n 01H7YJVNMVPPCD08Z2R0V5GCMY=par%C3%A1metros-de-datos-de-atribuci%C3%B3n h_attribution_deeplink_note=advertencia faqs-on-deep-link-reengagement-attribution=preguntas-frecuentes-sobre-la-atribuci%C3%B3n-de-re-engagement-de-enlaces-profundos 01H7YJVNMV4ZKMWKD06RC6GKFW=preguntas-frecuentes-sobre-la-atribuci%C3%B3n-de-re-engagement-de-enlaces-profundos 01H7YJVNMVSGMNJ3K84MCENXYG=what-must-the-advertiser-do-to-enable-this-attribution 01H7YJVNMVP7ZRCKXDRRH7GZBY=what-about-agencies-and-meta-campaign-management-partners are-there-any-restrictions-on-data-from-this%20attribution=are-there-any-restrictions-on-data-from-this-attribution 01H7YJVNMVQF0B0DV2NQYQVYHK=are-there-any-restrictions-on-data-from-this-attribution app-aem-for-app-promotion=aem-de-aplicaciones-para-promoci%C3%B3n-de-aplicaciones 01H88ZM20HQFMG962AZGYA98FR=aem-de-aplicaciones-para-promoci%C3%B3n-de-aplicaciones aem-eligibility=elegibilidad-de-aem 01H7YJVNMVPB054VFS60KH9N7W=elegibilidad-de-aem h_01HR886Q0KPM99FCQXD6RDPSBK=nota aem-data-sharing=compartici%C3%B3n-de-datos-de-aem 01H88ZM20HK2HY32M4BKZ4N0B9=compartici%C3%B3n-de-datos-de-aem 01H7YK9CHHNARCD7M2VZRMEW6S=nota-1 check-eligibility=verifica-si-los-eventos-de-tu-app-son-elegibles-para-aem 01JBHQSHF8NA4SGVJ3WYPRN9B3=verifica-si-los-eventos-de-tu-app-son-elegibles-para-aem enable-aem-toggles-summary=habilitar-aem-resumen h_01KJ28ETP9GK6TBTJK8SBZ5PFW=habilitar-aem-resumen faqs-and-troubleshooting=resoluci%C3%B3n-de-problemas 01H7YK9CHHZN78CBHFTQ7E9RKQ=resoluci%C3%B3n-de-problemas h_01K720W9MYXFTYG18368SKHGGC=troubleshooting-ineligible-events-in-meta-aem h_01K720W9MYDKK5Q2J1M8VT9JFP=importante h_01K722GQSB92J5KFFYQNP5WR29=step-1-advanced-data-sharing-is-enabled h_01K722GQSBV3GY2ZNN29ENG7Q2=step-2-ip-masking-is-disabled h_01K722GQSBVTSC09EPPCZQ6WN3=step-3-servertoserver-s2s-events-include-required-parameters h_01K722GQSBSX06A56ZX8RJ6YKT=step-4-review-att-consent-rate h_01K722GQSB26TN65JVJD6R7BAV=step-5-postback-mapping-configuration h_01K722GQSBTD4J9TZHBRGYS1XV=step-6-check-reengagement-settings-if-relevant still-not-working=a%C3%BAn-no-funciona h_01K722GQSB8CXSSCVZPA3R3CJX=a%C3%BAn-no-funciona need-help=necesitas-ayuda h_01K722GQSBBB8KS8JNRBJZ4WWT=necesitas-ayuda why-can%27t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement=why-can-t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement h_01K4ADBT26D2KD5MH568542XSV=why-can-t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement h_01M5VSB77G1VDKA6SJC81XNNFX=nota-2" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HCAM4CEVRCG13CA32B0GM9QS=visi%C3%B3n-general app-aem-for-reengagement=aem-de-aplicaciones-para-re-engagement 01H88ZM20H99W37M0H6XXQVMQA=aem-de-aplicaciones-para-re-engagement attribution-flow=flujo-de-atribuci%C3%B3n 01H7YJVNMV7QSZJWKZZA9042K6=flujo-de-atribuci%C3%B3n attribution-data-parameters=par%C3%A1metros-de-datos-de-atribuci%C3%B3n 01H7YJVNMVPPCD08Z2R0V5GCMY=par%C3%A1metros-de-datos-de-atribuci%C3%B3n h_attribution_deeplink_note=advertencia faqs-on-deep-link-reengagement-attribution=preguntas-frecuentes-sobre-la-atribuci%C3%B3n-de-re-engagement-de-enlaces-profundos 01H7YJVNMV4ZKMWKD06RC6GKFW=preguntas-frecuentes-sobre-la-atribuci%C3%B3n-de-re-engagement-de-enlaces-profundos 01H7YJVNMVSGMNJ3K84MCENXYG=what-must-the-advertiser-do-to-enable-this-attribution 01H7YJVNMVP7ZRCKXDRRH7GZBY=what-about-agencies-and-meta-campaign-management-partners are-there-any-restrictions-on-data-from-this%20attribution=are-there-any-restrictions-on-data-from-this-attribution 01H7YJVNMVQF0B0DV2NQYQVYHK=are-there-any-restrictions-on-data-from-this-attribution app-aem-for-app-promotion=aem-de-aplicaciones-para-promoci%C3%B3n-de-aplicaciones 01H88ZM20HQFMG962AZGYA98FR=aem-de-aplicaciones-para-promoci%C3%B3n-de-aplicaciones aem-eligibility=elegibilidad-de-aem 01H7YJVNMVPB054VFS60KH9N7W=elegibilidad-de-aem h_01HR886Q0KPM99FCQXD6RDPSBK=advertencia-1 aem-data-sharing=compartici%C3%B3n-de-datos-de-aem 01H88ZM20HK2HY32M4BKZ4N0B9=compartici%C3%B3n-de-datos-de-aem 01H7YK9CHHNARCD7M2VZRMEW6S=advertencia-2 check-eligibility=verifica-si-los-eventos-de-tu-app-son-elegibles-para-aem 01JBHQSHF8NA4SGVJ3WYPRN9B3=verifica-si-los-eventos-de-tu-app-son-elegibles-para-aem enable-aem-toggles-summary=habilitar-aem-resumen h_01KJ28ETP9GK6TBTJK8SBZ5PFW=habilitar-aem-resumen faqs-and-troubleshooting=resoluci%C3%B3n-de-problemas 01H7YK9CHHZN78CBHFTQ7E9RKQ=resoluci%C3%B3n-de-problemas h_01K720W9MYXFTYG18368SKHGGC=troubleshooting-ineligible-events-in-meta-aem h_01K720W9MYDKK5Q2J1M8VT9JFP=dos-puntos- h_01K722GQSB92J5KFFYQNP5WR29=step-1-advanced-data-sharing-is-enabled h_01K722GQSBV3GY2ZNN29ENG7Q2=step-2-ip-masking-is-disabled h_01K722GQSBVTSC09EPPCZQ6WN3=step-3-servertoserver-s2s-events-include-required-parameters h_01K722GQSBSX06A56ZX8RJ6YKT=step-4-review-att-consent-rate h_01K722GQSB26TN65JVJD6R7BAV=step-5-postback-mapping-configuration h_01K722GQSBTD4J9TZHBRGYS1XV=step-6-check-reengagement-settings-if-relevant still-not-working=sigue-sin-funcionar h_01K722GQSB8CXSSCVZPA3R3CJX=sigue-sin-funcionar need-help=necesitas-ayuda h_01K722GQSBBB8KS8JNRBJZ4WWT=necesitas-ayuda why-can%27t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement=why-can-t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement h_01K4ADBT26D2KD5MH568542XSV=why-can-t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement h_01M5VSB77G1VDKA6SJC81XNNFX=advertencia-3" />

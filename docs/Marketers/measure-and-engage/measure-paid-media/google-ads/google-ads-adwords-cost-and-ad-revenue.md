@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-01-20T10:01:42Z'
-  edited_at: '2026-08-22T00:28:17Z'
+  edited_at: '2026-12-10T14:20:56Z'
   id: 4417309205521
   locale: es
   section: Google Ads
@@ -111,7 +111,7 @@ La integración de ingresos de Google Ads (AdWords) está en desuso desde el 30 
 
 </Accordion>
 
-**Consulta también**
+**Ver también**
 
 * Para conocer las consideraciones relacionadas con iOS 14, consulta <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">Interoperabilidad de SKAdNetwork de Google Ads con AppsFlyer</Anchor>.
 

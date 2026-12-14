@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-09-04T06:41:51Z'
-  edited_at: '2026-09-11T00:10:42Z'
+  edited_at: '2026-12-10T14:03:28Z'
   id: 212247706
   locale: es
   section: 3rd-party platforms
@@ -27,7 +27,7 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -37,7 +37,7 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > El userID del SDK de deltaDNA, tanto si se genera automáticamente como si lo proporciona el juego, debe establecerse como ID de usuario del cliente en el SDK de AppsFlyer para garantizar que los datos de atribución recibidos de AppsFlyer se apliquen al usuario correcto. Esto solo debe hacerse en compilaciones del juego integradas con el entorno LIVE en el lado de deltaDNA.
 
@@ -87,7 +87,7 @@ Sigue las instrucciones a continuación para configurar la integración con delt
 1. **Para activar:** En AppsFlyer, en el menú lateral, selecciona la pestaña **Collaborate** > **Partner Integrations > Marketplace**.  
    **Para editar**: En AppsFlyer, en el menú lateral, selecciona la pestaña **Collaborate** > **Partner Integrations > Active Integrations**.
 2. Busca **deltaDNA** y selecciónalo.
-3. Haz clic en **Configurar integración**. Serás redirigido a la página de configuración de integración.
+3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
 4. En la pestaña **Integración**, selecciona la Aplicación para la integración y activa **Activar partner**.  
    **Nota:** El conmutador debe estar <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado)</Anchor> mientras trabajes con el partner.
 5. Introduce la Enviorment\_key obtenida de la consola de deltaDNA (consulta la sección 2).
@@ -98,13 +98,13 @@ Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes da
 
 * Clave del entorno
 * ID de usuario
-* Tiempo de instalación
+* Hora de la Instalación
 * Fuente de medios
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* Nombre de la campaña
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > deltaDNA rechaza los postbacks de instalación de AppsFlyer si no se ha definido ningún ID de usuario del cliente ni UserID.
 

@@ -17,7 +17,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T10:49:59Z'
-  edited_at: '2026-08-26T00:22:19Z'
+  edited_at: '2026-12-10T14:14:51Z'
   id: 43510758321809
   locale: es
   section: AppsFlyer Web Attribution
@@ -28,7 +28,7 @@ x-zendesk:
 
 > ❗️ **Warning**
 >
-> **¡Importante!** Debes tener una suscripción a Data Locker para usar los reportes de medición del rendimiento web en Data Locker.
+> **Nota:** Debes tener una suscripción a Data Locker para usar los reportes de medición del rendimiento web en Data Locker.
 
 <div id="about-the-web-performance-measurement-reports" />
 
@@ -54,7 +54,7 @@ La interfaz de Informes avanzados de Data Locker también muestra **Engagements*
 
 Antes de exportar datos de medición del rendimiento web, selecciona el reporte correspondiente en Data Locker.
 
-1. En AppsFlyer, desde el menú lateral, selecciona **Exportar > Data Locker**.
+1. En AppsFlyer, en el menú lateral, selecciona **Reporte > Data Locker**.
 2. Haz clic en la pestaña **Informes avanzados**.
 3. Selecciona **Eventos de usuario final** o **Conversiones** en la lista de reportes de medición del rendimiento web.
 4. Haz clic en **Guardar configuración**.
@@ -114,7 +114,7 @@ Para obtener más información sobre cómo descargar los datos del reporte desde
 
 <div id="bi-developer-considerations" />
 
-## Consideraciones para desarrolladores de BI
+## Consideraciones del desarrollador de BI
 
 <Accordion title="Diferencias clave: Web frente a móvil">
 
@@ -125,10 +125,10 @@ La atribución web difiere de la atribución móvil tanto en los identificadores
 | Filtro de plataforma | `platform = 'IOS'` o `platform = 'ANDROID'` | `platform = 'WEBSITE'` |
 | Identificador de usuario (valor) | `appsflyer_id` (basado en el dispositivo) | `appsflyer_id_value` (basado en cookies) |
 | Tipo de identificador | Varía según el dispositivo | `appsflyer_id_type` siempre es `web_id` |
-| Evento de adquisición | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. | First Visit es el valor predeterminado, pero la adquisición de usuarios se puede personalizar |
+| Evento de adquisición | Instalación | First Visit es el valor predeterminado, pero la adquisición de usuarios se puede personalizar |
 | Reengagement | `RE-ENGAGEMENT` | `REVISITA` |
-| Reatribución | Compatible | No compatible: la web solo tiene adquisición de usuarios y revisitas |
-| Identificación de la aplicación | ID de la app (por ejemplo, `id123456789`) | Dominio con prefijo (por ejemplo, `website-www.example.com`) |
+| Re-atribución | Compatible | No compatible: la web solo tiene adquisición de usuarios y revisitas |
+| Entero | ID de la app (por ejemplo, `id123456789`) | Dominio con prefijo (por ejemplo, `website-www.example.com`) |
 
 </Accordion>
 
@@ -233,10 +233,10 @@ WHERE platform = 'WEBSITE'
 
 Utiliza el campo `is_organic`:
 
-| Tipo de tráfico | Filtro |
+| Tipo de tráfico | Filtrar |
 | --- | --- |
-| Utilizando la dirección IP del dispositivo reportada por el SDK. | `is_organic = true` |
-| No orgánicas | `is_organic = false` |
+| Orgánico | `is_organic = true` |
+| No orgánico | `is_organic = false` |
 
 </Accordion>
 
@@ -452,7 +452,7 @@ ORDER BY cohort_date, cohort_users DESC
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
 Los siguientes campos **no son compatibles con los datos web** y siempre estarán vacíos:
 
@@ -466,9 +466,9 @@ Los siguientes campos **no son compatibles con los datos web** y siempre estará
 
 <div id="see-also" />
 
-## Consulte también
+## Ver también
 
-* <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">Acerca de los informes avanzados de Data Locker</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">Acerca de los reportes avanzados de Data Locker</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Data Locker para marketers</Anchor>
 
-<div data-zendesk-anchors="about-the-data-locker-web-attribution-reports=acerca-de-los-reportes-de-medici%C3%B3n-de-rendimiento-web h_01KGM4FT90X1K2V8M8GJV6EW5K=acerca-de-los-reportes-de-medici%C3%B3n-de-rendimiento-web h_01_select-web-performance-measurement-report=selecciona-un-reporte-de-medici%C3%B3n-del-rendimiento-web select-a-web-performance-measurement-report=selecciona-un-reporte-de-medici%C3%B3n-del-rendimiento-web report-fields=campos-de-reporte h_01KGM4FT90WP73N1D75WWNT2TE=campos-de-reporte report-timing-and-data-freshness=frecuencia-del-reporte-y-actualizaci%C3%B3n-de-los-datos h_01KGM4FT90B6W7KBS9K1FSSETD=frecuencia-del-reporte-y-actualizaci%C3%B3n-de-los-datos here%E2%80%99s-how-each-batch-works=as%C3%AD-es-como-funciona-cada-lote h_01KGM4FT91MCGCBYSHE18JHQ96=as%C3%AD-es-como-funciona-cada-lote when-will-these-events-appear-in-the-report=cu%C3%A1ndo-aparecer%C3%A1n-estos-eventos-en-el-reporte h_01KGM4FT91XF7HCM8E8TQ56D0D=cu%C3%A1ndo-aparecer%C3%A1n-estos-eventos-en-el-reporte example-what-the-1000-am-batch-does=ejemplo-qu%C3%A9-hace-el-lote-de-las-1000 h_01KGM4FT91D90DWYGSE3SES2ZY=ejemplo-qu%C3%A9-hace-el-lote-de-las-1000 download-report-data-from-your-cloud-bucket=descarga-los-datos-del-reporte-desde-tu-cloud-bucket h_01KGM4FT91NECKXMDW60A4B9X5=descarga-los-datos-del-reporte-desde-tu-cloud-bucket bi-developer-considerations=consideraciones-para-desarrolladores-de-bi h_01KGM4FT91C2KP050ZAYW6K8FD=consideraciones-para-desarrolladores-de-bi filter-summary-table=tabla-de-resumen-de-filtros h_01KGM4FT91MSN2SN7TKNJZ54V4=tabla-de-resumen-de-filtros example-count-distinct-users=ejemplo-contar-usuarios-distintos h_01KGM4FT91VDR0FWTMAPW6GM83=ejemplo-contar-usuarios-distintos traits-and-limitations=especificaciones-y-limitaciones h_01KGM4FT91QZR30KJAQ87AG691=especificaciones-y-limitaciones h_01_web-perf-see-also=consulte-tambi%C3%A9n see-also=consulte-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-the-data-locker-web-attribution-reports=acerca-de-los-reportes-de-medici%C3%B3n-de-rendimiento-web h_01KGM4FT90X1K2V8M8GJV6EW5K=acerca-de-los-reportes-de-medici%C3%B3n-de-rendimiento-web h_01_select-web-performance-measurement-report=selecciona-un-reporte-de-medici%C3%B3n-del-rendimiento-web select-a-web-performance-measurement-report=selecciona-un-reporte-de-medici%C3%B3n-del-rendimiento-web report-fields=campos-de-reporte h_01KGM4FT90WP73N1D75WWNT2TE=campos-de-reporte report-timing-and-data-freshness=frecuencia-del-reporte-y-actualizaci%C3%B3n-de-los-datos h_01KGM4FT90B6W7KBS9K1FSSETD=frecuencia-del-reporte-y-actualizaci%C3%B3n-de-los-datos here%E2%80%99s-how-each-batch-works=as%C3%AD-es-como-funciona-cada-lote h_01KGM4FT91MCGCBYSHE18JHQ96=as%C3%AD-es-como-funciona-cada-lote when-will-these-events-appear-in-the-report=cu%C3%A1ndo-aparecer%C3%A1n-estos-eventos-en-el-reporte h_01KGM4FT91XF7HCM8E8TQ56D0D=cu%C3%A1ndo-aparecer%C3%A1n-estos-eventos-en-el-reporte example-what-the-1000-am-batch-does=ejemplo-qu%C3%A9-hace-el-lote-de-las-1000 h_01KGM4FT91D90DWYGSE3SES2ZY=ejemplo-qu%C3%A9-hace-el-lote-de-las-1000 download-report-data-from-your-cloud-bucket=descarga-los-datos-del-reporte-desde-tu-cloud-bucket h_01KGM4FT91NECKXMDW60A4B9X5=descarga-los-datos-del-reporte-desde-tu-cloud-bucket bi-developer-considerations=consideraciones-del-desarrollador-de-bi h_01KGM4FT91C2KP050ZAYW6K8FD=consideraciones-del-desarrollador-de-bi filter-summary-table=tabla-de-resumen-de-filtros h_01KGM4FT91MSN2SN7TKNJZ54V4=tabla-de-resumen-de-filtros example-count-distinct-users=ejemplo-contar-usuarios-distintos h_01KGM4FT91VDR0FWTMAPW6GM83=ejemplo-contar-usuarios-distintos traits-and-limitations=rasgos-y-limitaciones h_01KGM4FT91QZR30KJAQ87AG691=rasgos-y-limitaciones h_01_web-perf-see-also=ver-tambi%C3%A9n see-also=ver-tambi%C3%A9n" />

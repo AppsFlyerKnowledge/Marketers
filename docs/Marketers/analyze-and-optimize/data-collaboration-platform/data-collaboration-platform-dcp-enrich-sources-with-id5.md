@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2026-01-08T07:53:48Z'
-  edited_at: '2026-11-26T01:12:07Z'
+  edited_at: '2026-12-10T13:59:20Z'
   id: 42626850533137
   locale: es
   section: Data Collaboration Platform
@@ -58,7 +58,7 @@ DCP usa los ID de ID5 devueltos para enriquecer tu fuente, lo que da como result
 
 En esta sección se describe cómo crear una conexión de ID5 en DCP y utilizarla para el enriquecimiento.
 
-**Pré-requisitos:**
+**Requisitos previos:**
 
 * Una cuenta de AppsFlyer con permisos de DCP
 * Un token de ID5 (proporcionado por tu gestor de cuentas de ID5)
@@ -81,7 +81,7 @@ Para usar el enriquecimiento de ID5, primero crea una conexión de **Data & Iden
 
    **<Image alt="Selecciona ID5.png" src="https://files.readme.io/a0c53243318fa7eed48ac5886ff5f3272bec0e6fd83a41117d53473757ab16d7-42729260095633.png" width="66.76%" />**
 5. Introduce tu token de ID5 (si procede).
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 
 Una vez guardada, la conexión estará disponible para tus fuentes y colaboraciones (sujeto a permisos).
 
@@ -128,7 +128,7 @@ Los propietarios de la colaboración pueden permitir que los colaboradores usen 
 6. Activa la **conexión de ID5**.
 
    <Image align="center" alt="Permisos de ID5.png" src="https://files.readme.io/f2831ec4f775b51ef419da33444198de6aabfde3b27d83cc9af623eaed4a865c-42789059643793.png" width="79.6%" />
-7. Haga clic en **Guardar**.
+7. Haz clic en **Guardar**.
 
 Luego, los colaboradores pueden asociar sus propias fuentes a la colaboración y enriquecerlas usando la conexión de ID5 del partner.
 
@@ -136,11 +136,11 @@ Luego, los colaboradores pueden asociar sus propias fuentes a la colaboración y
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
 En esta sección se describen algunas características y limitaciones clave.
 
-| Característica / limitación | Nota |
+| Característica / limitación | Descripción |
 | --- | --- |
 | Primer enriquecimiento y actualizaciones diarias | La primera ejecución del enriquecimiento empieza de inmediato y suele completarse en unas horas.<br /><br />Después de la ejecución inicial, el enriquecimiento continúa a diario a una hora de procesamiento fija, lo que garantiza asignaciones de identidad actualizadas.<br /><br />Puedes pausar el enriquecimiento en cualquier momento para detener las actualizaciones diarias. |
 | Dependencia de la fuente | Si se elimina la fuente original, la fuente enriquecida se elimina automáticamente. |
@@ -151,4 +151,4 @@ En esta sección se describen algunas características y limitaciones clave.
 | Requisito del identificador | Si la fuente no tiene HEM, MAID o IP + marca de tiempo, el enriquecimiento se desactiva. |
 | Conflictos de conexión | Una colaboración solo puede incluir una conexión de ID5. Si ambas partes tienen sus propias conexiones de ID5, no se podrá usar ninguna de ellas dentro de la colaboración. En este caso, cada parte debe enriquecer sus datos por separado en su propio entorno, y después solo se podrán usar en la colaboración las fuentes enriquecidas resultantes. |
 
-<div data-zendesk-anchors="about-id5-enrichment=sobre-el-enriquecimiento-con-id5 h_01KD7VPW5NX5QHVPJWX5YCGXAH=sobre-el-enriquecimiento-con-id5 how-id5-works=c%C3%B3mo-funciona-id5 h_01KD7VPW5NW24X53QQE2ZVDA2N=c%C3%B3mo-funciona-id5 get-started-with-id5-enrichment=comienza-con-el-enriquecimiento-de-id5 h_01KD7VPW5P0FEEAET9RXVPSECY=comienza-con-el-enriquecimiento-de-id5 h_01KD80FBKDHB6HKTTMXFDPGH5E=create-an-id5-connection h_01KD80FBKE4Q8TMNW7WFCN4QGC=enrich-a-source-with-id5 h_01KD80FBKE6TB00E8PZCFWST6M=grant-id5-permissions-in-a-collaboration traits-and-limitations=especificaciones-y-limitaciones h_01KD7VPW5P5XV61Z3X2CWZ7GV9=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="about-id5-enrichment=sobre-el-enriquecimiento-con-id5 h_01KD7VPW5NX5QHVPJWX5YCGXAH=sobre-el-enriquecimiento-con-id5 how-id5-works=c%C3%B3mo-funciona-id5 h_01KD7VPW5NW24X53QQE2ZVDA2N=c%C3%B3mo-funciona-id5 get-started-with-id5-enrichment=comienza-con-el-enriquecimiento-de-id5 h_01KD7VPW5P0FEEAET9RXVPSECY=comienza-con-el-enriquecimiento-de-id5 h_01KD80FBKDHB6HKTTMXFDPGH5E=create-an-id5-connection h_01KD80FBKE4Q8TMNW7WFCN4QGC=enrich-a-source-with-id5 h_01KD80FBKE6TB00E8PZCFWST6M=grant-id5-permissions-in-a-collaboration traits-and-limitations=rasgos-y-limitaciones h_01KD7VPW5P5XV61Z3X2CWZ7GV9=rasgos-y-limitaciones" />

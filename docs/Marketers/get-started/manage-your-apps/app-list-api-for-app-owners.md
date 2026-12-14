@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2020-08-17T18:07:10Z'
-  edited_at: '2026-08-12T12:04:52Z'
+  edited_at: '2026-12-10T14:09:03Z'
   id: 360011999877
   locale: es
   section: Manage your apps
@@ -40,7 +40,7 @@ Las siguientes secciones incluyen la información necesaria para usar la API.
 
 <Accordion title="Aspectos básicos de la lista de API">
 
-<table><thead><tr><th>Categoría</th><th>Elemento</th><th><span>Nota</span></th></tr></thead><tbody><tr><td rowspan="3">Solicitud</td><td>Método HTTP</td><td><code>GET</code></td></tr><tr><td>Ruta</td><td><span>https://hq1.appsflyer.com/api/mng/apps</span></td></tr><tr><td>Encabezado de autorización </td><td><ul><li>El encabezado de autorización obligatorio contiene un token de portador. </li><li>Un usuario administrador obtiene el token en el Dashboard de la siguiente manera: <a href="./managing-appsflyer-tokens" target="_blank">El administrador va a la lista desplegable de correo electrónico &gt; tokens de API para obtener el token V2.0</a> </li></ul></td></tr><tr><td rowspan="3"> Respuesta</td><td>Resultados</td><td>Devuelve en un JSON</td></tr><tr><td>Límite de solicitud</td><td><ul><li>20 solicitudes/minuto</li><li>100 solicitudes/día</li></ul></td></tr><tr><td>Límite de registros</td><td>1.000 registros/solicitud. Si se van a devolver más de 1.000 registros, usa solicitudes de paginación de seguimiento descritas en este artículo.</td></tr></tbody></table>
+<table><thead><tr><th>Categoría</th><th>Elemento</th><th><span>Descripción</span></th></tr></thead><tbody><tr><td rowspan="3">Solicitud</td><td>Método HTTP</td><td><code>GET</code></td></tr><tr><td>Ruta</td><td><span>https://hq1.appsflyer.com/api/mng/apps</span></td></tr><tr><td>Encabezado de autorización </td><td><ul><li>El encabezado de autorización obligatorio contiene un token de portador. </li><li>Un usuario administrador obtiene el token en el Dashboard de la siguiente manera: <a href="./managing-appsflyer-tokens" target="_blank">El administrador va a la lista desplegable de correo electrónico &gt; tokens de API para obtener el token V2.0</a> </li></ul></td></tr><tr><td rowspan="3"> Respuesta</td><td>Resultados</td><td>Devuelve en un JSON</td></tr><tr><td>Límite de solicitud</td><td><ul><li>20 solicitudes/minuto</li><li>100 solicitudes/día</li></ul></td></tr><tr><td>Límite de registros</td><td>1.000 registros/solicitud. Si se van a devolver más de 1.000 registros, usa solicitudes de paginación de seguimiento descritas en este artículo.</td></tr></tbody></table>
 
 </Accordion>
 
@@ -50,7 +50,7 @@ Las siguientes secciones incluyen la información necesaria para usar la API.
 
 La solicitud de la API consta del método, la ruta, el parámetro capabilities obligatorio y los parámetros de paginación opcionales. El token se incluye en el encabezado Authorization.
 
-**Emitido**
+**Método**
 
 ```http
 GET https://hq1.appsflyer.com/api/mng/apps
@@ -116,11 +116,11 @@ Parámetros del mecanismo de paginación (opcionales):
 
 <Accordion title="Respuesta JSON">
 
-| **Clave** | **Nota** |
+| **Clave** | **Descripción** |
 | --- | --- |
 | ID | ID de la aplicación, por ejemplo: `id123456789`, `com.myapp.com` |
-| type | Devuelve siempre `app` |
-| conjunto de anuncios | Nombre de aplicación |
+| tipo | Devuelve siempre `app` |
+| conjunto de anuncios | Nombre de la aplicación |
 | Identificador de origen | iOS o Android |
 | moneda | Código de moneda específico de la aplicación |
 | time\_zone | Zona horaria específica de la aplicación |

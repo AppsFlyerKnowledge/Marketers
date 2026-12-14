@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2018-11-21T16:07:58Z'
-  edited_at: '2026-08-12T12:03:45Z'
+  edited_at: '2026-12-10T14:07:59Z'
   id: 360000603117
   locale: es
   section: Account management
@@ -51,7 +51,7 @@ AppsFlyer recoge información de instalaciones y eventos para tus fuentes de med
 * **No SRN:**  
   1. No SRN:  
      1. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#desactivar-la-integración-de-un-partner">Desactiva la integración de partners</Anchor>.
-  3. Los clics e instalaciones entrantes desde el enlace de atribución de AppsFlyer en tus anuncios se siguen registrando y atribuyendo. Asegúrate de que los anuncios mostrados a los clientes potenciales ya no contengan una atribución de AppsFlyer.
+  2. Los clics e instalaciones entrantes desde el enlace de atribución de AppsFlyer en tus anuncios se siguen registrando y atribuyendo. Asegúrate de que los anuncios mostrados a los clientes potenciales ya no contengan una atribución de AppsFlyer.
 * **Medios propios:**
   * Deja de usar enlaces personalizados relevantes de OneLink.
 

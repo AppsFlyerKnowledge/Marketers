@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2025-08-18T11:36:01Z'
-  edited_at: '2026-08-12T11:53:11Z'
+  edited_at: '2026-12-10T13:58:41Z'
   id: 38191067035153
   locale: es
   section: Set up the measurement data tasks
@@ -25,7 +25,7 @@ Antes de poder compartir conversiones aptas con tus Partners de medios de la <An
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de poder configurar la tarea de Partners de medios, el propietario de la colaboración debe asignársela al colaborador que sea propietario de la cuenta de terceros (p. ej., Facebook o Google). Para obtener más información, consulta Asignar tareas de configuración
 
@@ -102,7 +102,7 @@ Consulta la documentación de Meta Ads sobre <Anchor target="_blank" href="https
 Para configurar el ID de la acción de conversión de Google Ads, sigue estos pasos:
 
 1. En la lista desplegable **Seleccionar conexión**, selecciona una conexión de Meta Ads.
-2. En el cuadro de diálogo **Conectar Partners de medios**, rellena **al menos uno** de los siguientes campos con los ID de Meta o Pixel. **Nota:** Puedes dejar algunos recursos sin asignar. Sin embargo, no se atribuirán los recursos sin un ID de acción de conversión.
+2. En el cuadro de diálogo **Conectar Partners de medios**, rellena **al menos uno** de los siguientes campos con los ID de Meta o Pixel. **Nota:** Puedes dejar algunos recursos sin asignar. Sin embargo, los recursos sin ID de acción de conversión no se atribuirán.
 
    * **Meta Pixel:** El ID que se usa para los eventos de conversión creados en el sitio web del colaborador.
    * **ID del conjunto de datos (por aplicación):** El ID que se usa para los eventos de conversión creados en la aplicación del colaborador.
@@ -127,10 +127,10 @@ Para configurar el ID de la acción de conversión de Google Ads, sigue estos pa
    > * Tener **acceso** al conjunto de datos.
    > * Tener concedido **ads\_read** permiso.
 
-3. Haz clic **Listo** para volver al cuadro de diálogo principal.
-4. Confirma que la conexión aparezca en la lista y, a continuación, haz clic **Guardar**.
-5. En la **Configuración de medición** página, verifica que el partner de medios muestre una marca de verificación verde y el estado como **Conectado**.
+3. Haz clic **Hecho** para volver al cuadro de diálogo principal.
+4. Confirma que la conexión aparece en la lista y, después, haz clic **Guardar**.
+5. En la página **Configuración de medición** verifica que el partner de medio muestre una marca de verificación verde y el estado **Conectado**.
 
 </Accordion>
 
-<div data-zendesk-anchors="prerequisites=prerrequisitos h_01K3G4VZX9X67EG0AA7GASSR51=prerrequisitos h_01K3G4VZX9QBCX8NGQJ6GV02CS=create-a-media-partner-connection h_01K3G4VZX90X7GFX0S274EP5Y4=nota h_01K3G4VZX9GX7JRZ7ZJPSG50VS=nota-1 h_01K3G4VZX9S8V2DVCNGNBHEFAD=set-the-google-ads-conversion-action-id-parameter h_01K3G4VZX93P0K0B0R4DR1JMB3=nota-2 h_01K3G4VZX9WC21793Q33431PCB=set-the-meta-ads-meta-pixel-and-dataset-id-parameters h_01K3G4VZX9KADAF2XXFEWVXG81=advertencia h_01K3G4VZXAQBHPPE91WM7R2REH=nota-3" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01K3G4VZX9X67EG0AA7GASSR51=requisitos-previos h_01K3G4VZX9QBCX8NGQJ6GV02CS=create-a-media-partner-connection h_01K3G4VZX90X7GFX0S274EP5Y4=nota h_01K3G4VZX9GX7JRZ7ZJPSG50VS=nota-1 h_01K3G4VZX9S8V2DVCNGNBHEFAD=set-the-google-ads-conversion-action-id-parameter h_01K3G4VZX93P0K0B0R4DR1JMB3=nota-2 h_01K3G4VZX9WC21793Q33431PCB=set-the-meta-ads-meta-pixel-and-dataset-id-parameters h_01K3G4VZX9KADAF2XXFEWVXG81=advertencia h_01K3G4VZXAQBHPPE91WM7R2REH=nota-3" />

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2018-12-09T07:49:24Z'
-  edited_at: '2026-08-12T11:50:59Z'
+  edited_at: '2026-12-10T13:56:29Z'
   id: 360000654377
   locale: es
   section: Dashboards
@@ -104,10 +104,10 @@ Usando el panel de control de atribución del sitio web, los anunciantes obtiene
         | <span id="visits"></span>Visitas | Sesiones de usuarios que visitan el sitio web |
         | <span id="unique-visitors"></span>Visitantes únicos | Visitantes únicos del sitio. Los usuarios únicos son determinados por la PBA utilizando el gráfico de usuarios privados de PBA. Para mantener la integridad del gráfico, debes implementar el <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#identifying-users-using-customer-user-id-cuid">CUID</Anchor>. El mismo usuario que llega al sitio utilizando diferentes navegadores se cuenta una sola vez. |
         | <span id="conversions"></span>Conversiones | Cantidad de eventos de conversión realizados |
-        | <span id="conversion-rate"></span>tasa de conversión | Fórmula: Conversiones / Visitas * 100 |
+        | <span id="conversion-rate"></span>Tasa de conversión | Fórmula: Conversiones / Visitas * 100 |
         | <span id="acpu"></span>ACPU | La cantidad promedio de conversiones por visitante único. Fórmula: Conversiones / Visitantes únicos |
         | <span id="revenue"></span>Ingresos | Ingresos de todos los eventos combinados |
-        | <span id="arpu"></span>OPCIONAL | Ingresos promedio por usuario. Fórmula: Ingresos / Usuarios únicos |
+        | <span id="arpu"></span>OPCIONAL | Ingresos medios por usuario. Fórmula: Ingresos / Usuarios únicos |
 
         | Métricas de eventos de conversión | Descripción |
         | --- | --- |

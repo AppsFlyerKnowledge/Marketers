@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para reservas de hoteles
+title: Eventos recomendados para apps de reserva de hoteles
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T14:49:54Z'
-  edited_at: '2026-08-12T12:01:32Z'
+  edited_at: '2026-12-10T14:06:01Z'
   id: 360019843558
   locale: es
   section: In-app events
@@ -38,7 +38,7 @@ Podrás atribuir preferencias como la puntuación del hotel, la temporada, el pa
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=hotel_booking">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
@@ -59,7 +59,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, qué métodos de registro prefieren tus usuarios y qué fuentes de medios atraen a los usuarios que efectivamente se registran.
 
@@ -79,7 +79,7 @@ Parámetros del evento
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -97,7 +97,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Búsqueda (af_search)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir qué buscan los usuarios y qué resultados de búsqueda son los más relevantes y conducen a una compra. Además, podrás ver lo que los usuarios de determinadas ubicaciones geográficas están buscando y apuntar a ellos en las distintas fuentes de medios.
 
@@ -122,7 +122,7 @@ Cuando el usuario realiza una búsqueda.
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar:
 
@@ -157,9 +157,9 @@ Cuando el usuario está viendo una propiedad.
 
 <div id="add-to-wishlist-af_add_to_wishlist" />
 
-<Accordion title="Agregar a la lista de deseos (af_add_to_wishlist)">
+<Accordion title="Añadir a la lista de deseos (af_add_to_wishlist)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar en qué hoteles y destinos los usuarios están interesados en reservar. Cuando sepas, por ejemplo, qué hoteles, regiones y las calificaciones de estrellas que buscan los usuarios, puedes utilizar estos datos para reorientar a los usuarios.
 
@@ -191,11 +191,11 @@ Cuando un usuario agrega un listado a su lista de deseos.
 
 <div id="initiated-checkout-af_initiated_checkout" />
 
-<Accordion title="Checkout iniciado (af_initiated_checkout)">
+<Accordion title="Inicio de pago (af_initiated_checkout)">
 
-**Finalidad**
+**Objetivo**
 
-Entiende cómo se comportan los compradores cuando realizan el checkout. Este evento puede ayudarte a determinar:
+Entender cómo se comportan los compradores cuando realizan el checkout. Este evento puede ayudarte a determinar:
 
 * Qué método de compra se utilizó, por ejemplo, tarjeta de crédito o billetera electrónica
 * Si los usuarios terminan el checkout.
@@ -230,7 +230,7 @@ Cuando el usuario agrega la información de su tarjeta de crédito o se conecta 
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Conocer las tendencias de compra en tu aplicación de reserva de hoteles. Este evento puede ayudarte a:
 
@@ -261,7 +261,7 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 
 <Accordion title="Reserva de viaje (af_travel_booking)">
 
-**Finalidad**
+**Objetivo**
 
 Determinar la tarifa de reserva general en tu aplicación. Este evento puede ayudarte a:
 
@@ -309,7 +309,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Primera compra (first_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Igual que el evento [Compra](/docs/recommended-hotel-booking-app-events#purchase-af_purchase). Además, este evento puede ayudarte a determinar:
 

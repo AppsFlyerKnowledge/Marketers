@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2021-11-09T09:33:43Z'
-  edited_at: '2026-08-12T12:25:32Z'
+  edited_at: '2026-12-10T14:27:19Z'
   id: 4410472474001
   locale: es
   section: Web-to-app attribution
@@ -25,7 +25,7 @@ x-zendesk:
 ---
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > El artículo original que aparece en la URL ha quedado obsoleto.
 >

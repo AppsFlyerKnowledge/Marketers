@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-09-20T07:14:26Z'
-  edited_at: '2026-08-12T12:16:57Z'
+  edited_at: '2026-12-10T14:19:13Z'
   id: 212932106
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -39,7 +39,7 @@ Para configurar tus campañas con YouAppi, sigue los pasos a continuación.
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La configuración de YouAppi incluye 4 pestañas activas: Integración, enlace de atribución, costo y permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -100,11 +100,11 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a YouAppi mediante pos
 2. Activa Postbacks de evento in-app.
 3. Selecciona la opción de envío para todos los eventos definidos por el SDK.  
    **- Solo eventos atribuidos a este partner** para eventos que provienen **únicamente** de usuarios atribuidos a este partner.  
-   **- Eventos atribuidos a cualquier partner u orgánico** para tener toda tu base de usuarios disponible para ser reportada al partner.
+   **- Eventos atribuidos a cualquier partner u orgánicos** para tener toda tu base de usuarios disponible para ser reportada al partner.
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos server-to-server.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Youappi.  <br />Obtén el ID de evento correspondiente de Youappi e introdúcelo en el campo de texto. |
@@ -122,7 +122,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -134,22 +134,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define el nombre del anuncio para comparar diferentes creatividades dentro de conjuntos de anuncios específicos de campañas específicas de YouAppi.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio** - configura el parámetro de ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar la cantidad de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de ID de sitio utilizados y usar el parámetro de ID de sub-sitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo del clic a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a YouAppi.
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a YouAppi.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -165,7 +165,7 @@ Este control deslizante te permite establecer el **tiempo máximo de la impresi�
 
 Puedes personalizar este valor para que sea de 1-23 horas o de 1-7 días.
 
-**Parámetro de enlace de atribución:** af\_viewthrough\_lookback
+**Parámetro del enlace de atribución:** af\_viewthrough\_lookback
 
 Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">atribución por impresiones</Anchor>.
 
@@ -230,10 +230,10 @@ Utiliza estos selectores para otorgar permisos a una agencia para que gestione s
 * ***Selector principal*** - Actívalo para mostrar las opciones de permisos de la agencia
 * ***Permitir el acceso a tu reporte de retención*** - solo a los propios datos de retención de la agencia
 * ***Permitir el acceso a datos agregados orgánicos.***
-* ***Permitir la configuración de postbacks de eventos in-app*** - permite que la agencia configure la asignación de postbacks de eventos in-app a sí misma en la pestaña de integración
+* ***Permitir configurar postbacks de eventos in-app*** - permite que la agencia configure en la pestaña de integración la asignación a sí misma de postbacks de eventos in-app
 
 Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-la-agencia">permisos a las agencias</Anchor>.
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-youappi=configuraci%C3%B3n-de-youappi h_01HK29DCA2B0VJM46KYCPWZ0V0=configuraci%C3%B3n-de-youappi h_01HK29DCA3XH6B98018C6G5MQY=consejo h_01HK29DCA3J3TVPAEEH00T1RS8=integration-tab activate-partner=activar-socio h_01HK29DCA3E890TQ7MZ8BEEA5J=activar-socio h_01HK29DCA3KGV3S44XQ52ZV8YM=nota general-settings=configuraci%C3%B3n-general h_01HK29DCA3SR6BGN8PD8X4R198=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HK29DCA390TAZGD1A1EM06VY=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HK29DCA3VQRZT8SYTQ5T0Z8F=configuraci%C3%B3n-de-eventos-in-app h_01HK29DCA3ESN9EA4RKE1F6HE9=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HK29DCA3CJ5J19D7MGN9ZAWB=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HK29DCA3BGEC5VVC2X00M6HQ=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HK29DCA30YW2PTWKF0HSPG9Q=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HK29DCA3DSF3D8GETECYCZXE=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HK29DCA33HGQRRNXN096W2HY=enlace-de-atribuci%C3%B3n-de-impresiones h_01HK29DCA3PRMEEYGB15JWD5N7=cost-tab h_01HK29DCA4KNSAG2XYZQNX26S9=ad-revenue-tab h_01HK29DCA4EV987C7GPPXSKS7V=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HK29DCA4ZEYMM46NYRH6VWW1=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HK29DCA4923EKBV6X8DBCWFZ=permisos-de-la-agencia" />
+<div data-zendesk-anchors="setting-up-youappi=configuraci%C3%B3n-de-youappi h_01HK29DCA2B0VJM46KYCPWZ0V0=configuraci%C3%B3n-de-youappi h_01HK29DCA3XH6B98018C6G5MQY=consejo h_01HK29DCA3J3TVPAEEH00T1RS8=integration-tab activate-partner=activar-socio h_01HK29DCA3E890TQ7MZ8BEEA5J=activar-socio h_01HK29DCA3KGV3S44XQ52ZV8YM=nota general-settings=configuraci%C3%B3n-general h_01HK29DCA3SR6BGN8PD8X4R198=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HK29DCA390TAZGD1A1EM06VY=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HK29DCA3VQRZT8SYTQ5T0Z8F=configuraci%C3%B3n-de-eventos-in-app h_01HK29DCA3ESN9EA4RKE1F6HE9=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HK29DCA3CJ5J19D7MGN9ZAWB=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HK29DCA3BGEC5VVC2X00M6HQ=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HK29DCA30YW2PTWKF0HSPG9Q=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HK29DCA3DSF3D8GETECYCZXE=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HK29DCA33HGQRRNXN096W2HY=enlace-de-atribuci%C3%B3n-de-impresiones h_01HK29DCA3PRMEEYGB15JWD5N7=cost-tab h_01HK29DCA4KNSAG2XYZQNX26S9=ad-revenue-tab h_01HK29DCA4EV987C7GPPXSKS7V=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HK29DCA4ZEYMM46NYRH6VWW1=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HK29DCA4923EKBV6X8DBCWFZ=permisos-de-la-agencia" />

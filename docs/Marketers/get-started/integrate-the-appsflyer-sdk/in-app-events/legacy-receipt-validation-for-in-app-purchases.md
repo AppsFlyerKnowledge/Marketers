@@ -21,7 +21,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-02-26T10:30:58Z'
-  edited_at: '2026-08-12T12:00:50Z'
+  edited_at: '2026-12-10T14:05:26Z'
   id: 207032106
   locale: es
   section: In-app events
@@ -42,17 +42,17 @@ x-zendesk:
 
 El flujo de validación de recibos es el siguiente:
 
-1. El usuario realiza una compra in-app.
-2. La tienda de aplicaciones notifica a la aplicación de la compra exitosa.
+1. El usuario hace una compra in-app.
+2. La tienda de aplicaciones notifica a la app que la compra se ha realizado correctamente.
 3. El desarrollador de la aplicación llama a la función de validación de recibos del SDK.
 
    ```
    validateAndLogInAppPurchase
    ```
 4. El SDK llama al servicio de validación de AppsFlyer.
-5. AppsFlyer valida la compra para asegurarse de que no sea fraudulenta.
+5. AppsFlyer valida la compra para asegurarse de que no es fraudulenta.
 6. Al tener éxito, AppsFlyer crea internamente un evento af\_purchase regular. De lo contrario, el evento creado se marca como fraudulento (disponible a través de Protect360).
-7. El servicio de validación de AppsFlyer transfiere la respuesta al SDK.
+7. El servicio de validación de AppsFlyer envía la respuesta al SDK.
 8. El SDK transfiere la respuesta de Validación de recibos a la aplicación (ya sea éxito o fallo).  
    Si la validación de recibos falla, el evento se muestra en el <Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports#inapp-level-blocked-reasons">reporte de raw data de eventos in-app bloqueados</Anchor> (disponible para los suscriptores de Protect360).
 

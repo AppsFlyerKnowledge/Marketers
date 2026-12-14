@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-07-05T08:30:48Z'
-  edited_at: '2026-08-12T12:15:56Z'
+  edited_at: '2026-12-10T14:18:17Z'
   id: 360001274325
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -50,16 +50,16 @@ La ventana de configuración de RTB House incluye 3 pestañas activas: Integraci
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
 
 <div id="activate-partner" />
 
-### Activar partner
+### Activar socio
 
 En la pestaña **Integración**, haz clic en **Activar partner**.  
- El activador debe estar activado mientras trabajes con el partner.  
+ El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="default-postbacks" />
@@ -70,7 +70,7 @@ Envía postbacks automáticos a RTB House luego de las instalaciones y reengagem
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Como red de TODAS las instalaciones, RTB House prefiere recibir postbacks de todas las nuevas instalaciones de tu aplicación desde CUALQUIER fuente, incluidas las orgánicas. Para hacerlo, selecciona **Eventos atribuidos a cualquier partner** para enviar todos los postbacks de instalación a RTB House.
 
@@ -109,7 +109,7 @@ Introduce la región de tu centro de datos de RTB House. Opciones posibles: **e
 
 <Accordion title="Pestaña de enlaces de atribución">
 
-Crea y guarda enlaces de atribución y envíalos al partner para que atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>.  
+Crea y guarda enlaces de atribución y envíalos al partner para que atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un OneLink.  
 <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
 
 **Para crear un enlace de atribución,** sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">estas instrucciones</Anchor>.
@@ -118,7 +118,7 @@ Crea y guarda enlaces de atribución y envíalos al partner para que atribuya ca
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no son compatibles con la integración con este partner.
 
@@ -126,7 +126,7 @@ Los datos de costos no son compatibles con la integración con este partner.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no se admiten en la integración con este partner.
 
@@ -140,9 +140,9 @@ En esta pestaña, puedes seleccionar los permisos que quieres otorgarle a RTB Ho
 
 <div id="ad-network-permissions" />
 
-### Permisos para red de publicidad
+### Permisos de ad network
 
-Utiliza estos selectores para otorgarle permisos a la red de publicidad para que gestione su propia configuración para tu aplicación:
+Usa estos selectores para otorgarle permisos a una ad network para que maneje su propia configuración de tu aplicación:
 
 * ***Permitir la configuración de la integración***: permite que el partner configure la pestaña de integración (excepto postbacks de eventos in-app).
 * ***Permitir la configuración de postbacks de eventos in-app***: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña de integración.
@@ -156,4 +156,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-rtb-house=configuraci%C3%B3n-de-rtb-house h_01HJRZXXH277REM62TJA907WX0=configuraci%C3%B3n-de-rtb-house h_01HJRZXXH2P8Q15V7DKQT7AVTT=consejo h_01HJRZXXH2DJ8WMYPQ0NV08R05=integration-tab activate-partner=activar-partner h_01HJRZXXH309BVZZ2VRRJQ02N8=activar-partner default-postbacks=postbacks-predeterminados h_01HJRZXXH3X46N8KQ8GTP4BYYP=postbacks-predeterminados h_01HJRZXXH3SDCH4K86YV4VC5VH=nota inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJRZXXH3HJP28D34NW8A8EZN=configuraci%C3%B3n-de-eventos-in-app region=regi%C3%B3n h_01HJRZXXH3E7STC8XVRDP39282=regi%C3%B3n inapp-event-postback-settings=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HJRZXXH3336ZJZZD1P8408GP=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HJRZXXH3R7F4QA9PYWY7EYZZ=attribution-link-tab h_01HJRZXXH30PDV0S32THB0C4FM=cost-tab h_01HJRZXXH37CHDD10ASEXPN7VH=ad-revenue-tab h_01HJRZXXH3CASE2ZTRJDSW9545=permissions-tab ad-network-permissions=permisos-para-red-de-publicidad h_01HJRZXXH3TJSTVG4Z8ZDQBATG=permisos-para-red-de-publicidad" />
+<div data-zendesk-anchors="setting-up-rtb-house=configuraci%C3%B3n-de-rtb-house h_01HJRZXXH277REM62TJA907WX0=configuraci%C3%B3n-de-rtb-house h_01HJRZXXH2P8Q15V7DKQT7AVTT=consejo h_01HJRZXXH2DJ8WMYPQ0NV08R05=integration-tab activate-partner=activar-socio h_01HJRZXXH309BVZZ2VRRJQ02N8=activar-socio default-postbacks=postbacks-predeterminados h_01HJRZXXH3X46N8KQ8GTP4BYYP=postbacks-predeterminados h_01HJRZXXH3SDCH4K86YV4VC5VH=nota inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJRZXXH3HJP28D34NW8A8EZN=configuraci%C3%B3n-de-eventos-in-app region=regi%C3%B3n h_01HJRZXXH3E7STC8XVRDP39282=regi%C3%B3n inapp-event-postback-settings=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HJRZXXH3336ZJZZD1P8408GP=configuraci%C3%B3n-de-postbacks-de-eventos-in-app h_01HJRZXXH3R7F4QA9PYWY7EYZZ=attribution-link-tab h_01HJRZXXH30PDV0S32THB0C4FM=cost-tab h_01HJRZXXH37CHDD10ASEXPN7VH=ad-revenue-tab h_01HJRZXXH3CASE2ZTRJDSW9545=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJRZXXH3TJSTVG4Z8ZDQBATG=permisos-de-ad-network" />

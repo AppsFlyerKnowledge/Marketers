@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-22T11:05:11Z'
-  edited_at: '2026-08-12T11:48:41Z'
+  edited_at: '2026-12-10T13:54:12Z'
   id: 42158608158353
   locale: es
   section: Purchase and subscription validation
@@ -45,7 +45,7 @@ Para configurar los ingresos de tienda de ROI360, completa los siguientes pasos 
 
 1. Configura las credenciales de la tienda (iOS y Android):
    * [iOS:](#paso-1-ios-configura-las-claves-de-app-store-connect) Configura las claves de App Store Connect (clave de compra in-app, ID de clave e ID del emisor) en AppsFlyer.
-   * [Android](#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos): Configura una cuenta de servicio de Google Cloud, establece los permisos necesarios en Google Play Console y sube a AppsFlyer la clave JSON de la cuenta de servicio.
+   * [Android](#paso-1-android-configurar-la-clave-de-cuenta-de-servicio-y-los-permisos): Configura una cuenta de servicio de Google Cloud, define los permisos necesarios en Google Play Console y sube la clave JSON de la cuenta de servicio a AppsFlyer.
 2. Configura las notificaciones de servidor (iOS y Android):
    * [iOS](#paso-2-ios-configura-las-notificaciones-del-servidor-de-app-store): Configura las notificaciones del servidor de App Store, ya sea enviándolas directamente a AppsFlyer (recomendado) o reenviándolas desde tu propio endpoint, y valida la integración.
    * [Android](#paso-2-android-configura-las-notificaciones-del-servidor-de-google-play): Configura las notificaciones para desarrolladores en tiempo real de Google Play (RTDN), ya sea permitiendo que Google Play envíe las notificaciones directamente a AppsFlyer (recomendado) o reenviándolas a través de Pub/Sub.
@@ -80,13 +80,13 @@ Para configurar las credenciales de iOS, sigue estos pasos:
 2. Ve a **Usuarios y acceso** > **Integraciones** y, en la lista de **Claves** , selecciona **Compra in-app**.
 
    <Image align="center" alt="" src="https://files.readme.io/8ca4e57e716ea28e4f72074bd5b927b3f1b99aadfbdf791565b31604644f3ed2-33372428310929.png" />
-3. Haz clic en + para generar una clave de compra in-app nueva.
+3. Haz clic en + para generar una nueva clave de compra in-app.
 
    <Image align="center" alt="" src="https://files.readme.io/b9d59f9c1cdd2c232b8f21bff95b800c107e700095622b8fdd9d4e1fcd1f798f-33405937633297.png" />
 4. Ingresa un nombre para tu clave de API.
 5. Haz clic en **Generar**.
 6. Haz clic en **Descargar clave de compra in-app** junto a la clave que acabas de generar para descargarla. **Nota**: Solo puedes descargar la clave una vez.
-7. Copia el **ID de clave** de la clave que acabas de generar y pégalo en la configuración de compras & suscripciones de AppsFlyer para **ID de clave**.
+7. Copia el **ID de clave** de la clave que acabas de generar y pégalo en la configuración de compras y suscripciones de AppsFlyer & para **ID de clave**.
 
    <Image align="center" alt="" src="https://files.readme.io/681a546b5eaf3dd8304d82f01316281aed269982860528244b1954499f04b290-33405907545361.png" />
 8. Copia el **ID del emisor**. **Nota**: Si el **ID del emisor** no se muestra en la parte superior de la página, crea una clave de API de App Store Connect (con cualquier nivel de acceso). Después de eso, el ID del emisor aparecerá en la parte superior de la página para la clave de compra in-app.
@@ -101,12 +101,12 @@ Para configurar las credenciales de iOS, sigue estos pasos:
 
 1. <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue#activa-los-ingresos-de-tienda-de-roi360">Activa los ingresos de tienda de ROI360</Anchor>.
 2. En el paso **Claves de App Store Connect** , haz clic en <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2%" /> **Cargar** en el campo **Clave de compra in-app** para cargar el archivo p8.
-3. En la sección titulada **Claves de App Store Connect**, pega los valores que copiaste de App Store Connect.
+3. En la sección titulada **Claves de App Store Connect keys**, pega los valores que copiaste de App Store Connect.
 
    * **ID de clave**
 
    * **ID del emisor**
-4. Haz clic en **Validar claves** para asegurarte de que las claves que has introducido sean correctas. **Nota: Es posible que Validar clave** no funcione si tu aplicación aún no se ha publicado en la App Store.
+4. Haz clic **Validar claves** para asegurarte de que las claves que has introducido sean correctas. **Nota: Es posible que Validar clave** no funcione si tu aplicación aún no se ha publicado en la App Store.
 5. haz clic en **Guardar y siguiente**
 
 </Accordion>
@@ -156,27 +156,27 @@ En el paso 1, puedes obtener las siguientes credenciales de App Store Connect e 
    3. Copia la dirección de correo electrónico.
 
       <Image align="center" alt="" src="https://files.readme.io/f4da7e559e22e85446c6e0bb582cdfbd1b85f47702fcf0b3e82397d8cee93e87-42144934515473.png" />
-   4. Haz clic en **Crear y continuar**.
+   4. Haz clic en **Create and continue**.
 
       <Image align="center" alt="" src="https://files.readme.io/56e4d0973444fddb36cfb69960de46b626ad158c92d196ed40eacac2dac0a505-42144939175313.png" />
    5. En el paso **Otorgar a esta cuenta de servicio acceso al proyecto** , selecciona el **Pub/sub** rol de suscriptor.
 
       <Image align="center" alt="" src="https://files.readme.io/70b71a09fd401220bb1f507ac8580fc6e446d8922fd8faab00e37a1ce7e265d0-42144934522769.png" />
-   6. Haz clic en **Continuar** > **Hecho**.
+   6. Haz clic **Continuar** > **Hecho**.
 
       <Image align="center" alt="" src="https://files.readme.io/27406f405e31a7ad613b49c92c304e39366b0aee313f6b9eb8c109c5bf5f4a33-42144934524049.png" />
 2. Descarga la **Clave privada de la cuenta de servicio**:
    1. <span class="af-ol-a"></span>En Google Cloud Platform, ve a la sección **Service accounts** , busca la cuenta que deseas (la que acabas de crear) en la lista y haz clic en el icono **More actions** .
-   2. Haz clic en **Gestionar claves**.
+   2. Haz clic en **Manage keys**.
 
       <Image align="center" alt="" src="https://files.readme.io/4b35fffa35f6b84112b4e6bdcb7656f3ddc1d72599140195f5a21158111f371f-42144934526353.png" />
-   3. Haz clic en **Agregar clave** > **Crear nueva clave**.
+   3. Haz clic en **Agregar clave** > **Crear nueva clave**.
 
       <Image align="center" alt="" src="https://files.readme.io/01b244c8fb818b9b479e154876de2a3a5ff258b2d7e83a91a2ea804791cd3e26-42144939182097.png" />
-   4. En la ventana emergente **Create private key** , en **Key type** , selecciona **JSON** y haz clic **Create** .
+   4. En la ventana emergente **Crear clave privada** para **Tipo de clave**, selecciona **JSON**, y haz clic **Crear**.
 
       <Image align="center" alt="" src="https://files.readme.io/713f0a2c0c2aca1bab8b965291d8e9839b1e183dac63e66721064be67b879c5f-42144939185297.png" />
-   5. Haz clic en **Crear**. Se descarga el archivo JSON de la clave privada.
+   5. Haz clic **Crear**. Se descarga el archivo JSON de la clave privada.
 
       <Image align="center" alt="" src="https://files.readme.io/ab22f49448fa2b2a392fc4a1e27e9570fcdecaa9aa9ae8f0f7056dedf70ef9ac-42144934528529.png" />
    6. Guarda el archivo de clave JSON, que se cargará en AppsFlyer más tarde.   
@@ -188,29 +188,29 @@ En el paso 1, puedes obtener las siguientes credenciales de App Store Connect e 
 
 <Accordion title="1.3. Establecer permisos de acceso a la API en Google Play Console">
 
-**Requisitos previos**: acceso a la Google Play Console.
+**Requisitos previos**: acceso a Google Play Console.
 
 **Nota**: Puede llevar un tiempo (a veces incluso 24 horas) después de configurar las credenciales y los permisos de la cuenta de servicio hasta poder utilizarlos. Esto puede provocar errores en pasos posteriores.
 
 **Para establecer permisos de acceso a la API en Google Play Console**:
 
-1. En Google Play Console, ve a **Usuarios y permisos**, busca la cuenta de servicio que has creado y haz clic en **Invitar a nuevos usuarios**.
+1. En Google Play Console, ve a **Usuarios y permisos**, busca la cuenta de servicio que has creado y haz clic **Invitar a nuevos usuarios**.
 
    <Image align="center" alt="" src="https://files.readme.io/cd78d8eb4daf7d81dbe429c75b5e433f0244e3f1a9373bd49392fe0a48e7fa74-42144939189265.png" />
-2. Introduce la **dirección de correo electrónico** que copiaste cuando configuraste tu cuenta de servicio en el paso 1.2.1.3.
+2. Introduce la **dirección de correo electrónico** que copiaste al configurar tu cuenta de servicio en el paso 1.2.1.3.
 
    <Image align="center" alt="" src="https://files.readme.io/93cf0394b19d75901fbc70eab570a4d34aec23b0d43ce85e5e18f1c2cf219407-42144934531217.png" />
 3. En la sección **Permisos** , ve a la pestaña **Permisos de cuenta** y selecciona ambas opciones:
 
    * Ver los datos financieros, los pedidos y las respuestas a la encuesta de cancelación.
    * Gestionar los pedidos y las suscripciones.![](https://files.readme.io/90e9603142babec1a86e3788db4b71f6efbd3bb6e3969c9e29153e3fa4b9597d-42144939195409.png)
-4. En la pestaña **Permisos de la aplicación** , haz clic **Agregar aplicación,** y, a continuación, selecciona tu aplicación. Agrega varias aplicaciones si es necesario.
+4. En la pestaña **Permisos de la aplicación** , haz clic en **Agregar aplicación,** luego selecciona tu aplicación. Agrega varias aplicaciones si es necesario.
 
    <Image align="center" alt="" src="https://files.readme.io/ad6e0b452d94a6bc7747f2b6386dd0fd52ed9ce654870ff26e866b9f7eb670e6-42144934538641.png" />
 5. Haz clic en **Invitar usuario.**
 
    <Image align="center" alt="" src="https://files.readme.io/207e877e404195eb6420a91aab5106843596d23bb4b59abbc825ac664cbeadea-42144934539537.png" />
-6. En la ventana emergente de confirmación, haz clic en **Enviar invitación**.
+6. En la ventana emergente de confirmación, haz clic **Enviar invitación**.
 
    <Image align="center" alt="" src="https://files.readme.io/ca5010e1312cb7cb99bef435f139ea9c44ecaccf491e0b6d2720119e39175bc6-42144934540433.png" />
 
@@ -220,7 +220,7 @@ En el paso 1, puedes obtener las siguientes credenciales de App Store Connect e 
 
 <Accordion title="1.4. Cargar la clave privada de la cuenta de servicio en AppsFlyer">
 
-Carga y valida la clave JSON de Google que descargaste en el [paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
+Carga y valida la clave JSON de Google que descargaste en [el paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 
 **Requisitos previos**: acceso de administrador a AppsFlyer.
 
@@ -228,11 +228,11 @@ Carga y valida la clave JSON de Google que descargaste en el [paso 1.2](#12-con
 
 1. <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue#activa-los-ingresos-de-tienda-de-roi360">Activa Store Revenue de ROI360</Anchor>.
 2. En el paso **Clave de cuenta de servicio y permisos** , en el campo **Cargar clave JSON de Google** , haz clic <Image alt="" src="https://files.readme.io/33006d5242412a3e5d81196002067c119f188b28456634b898d1f10b44dad2be-27881642552593.png" width="2.2%" />  **(icono de carga).**
-3. Carga el archivo JSON que descargaste en el [paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
+3. Carga el archivo JSON que descargaste en [el paso 1.2](#12-configure-your-service-account-in-the-google-cloud-platform).
 4. Haz clic en **Validar clave.** **Nota:**
    * Después de configurar las credenciales y los permisos de la cuenta de servicio, puede pasar algún tiempo (a veces incluso 24 horas) hasta que se puedan utilizar. Esto puede hacer que recibas errores al intentar validar la clave o realizar una prueba de validación.
-   * Para evitar el tiempo de espera de 24 horas, en la Google Play Console, ve a cualquier aplicación; luego, ve a **Monetize** > **Products** > **Subscriptions/In-app products**, y realiza un cambio. Por ejemplo, edita la descripción de tu producto y guárdalo. Esto debería actualizar instantáneamente las credenciales y permisos de la cuenta. Luego puedes deshacer los cambios.
-5. Haz clic en **Guardar y siguiente**.
+   * Para evitar el tiempo de espera de 24 horas, en la Google Play Console, ve a cualquier aplicación, luego ve a **Monetize** > **Products** > **Subscriptions/In-app products**, y realiza un cambio. Por ejemplo, edita la descripción de tu producto y guárdalo. Esto debería actualizar instantáneamente las credenciales y permisos de la cuenta. Luego puedes deshacer los cambios.
+5. Haz clic en **Guardar y Siguiente**.
 
 </Accordion>
 
@@ -305,7 +305,7 @@ Para enviar notificaciones directamente a AppsFlyer, configura AppsFlyer como en
 3. En la **App Information** sección, desplázate hasta **App Store Server Notifications**, y junto a **Sandbox Server URL**, haz clic en **Edit**.
 
    <Image align="center" alt="" src="https://files.readme.io/196fbb6bd2569e19566a75557c16b4853539d8eb491a3b9430d0139801e6b31c-33376298958481.png" />
-4. Pega [el endpoint de notificaciones del servidor de AppsFlyer copiado de AppsFlyer](#21-copy-the-appsflyer-server-notifications-endpoint), selecciona **Version 2 Notifications**, y haz clic en **Save**. **Nota:** Las notificaciones de la versión 1 ya no reciben soporte. Si el selector de versión de notificaciones no aparece en Apple Store Connect, significa que ya estás usando la versión 2.
+4. Pega [el endpoint de notificaciones del servidor de AppsFlyer copiado de AppsFlyer](#21-copy-the-appsflyer-server-notifications-endpoint), selecciona **Version 2 Notifications**, y haz clic en **Save**. **Nota:** Ya no se admiten las notificaciones de la versión 1. Si el selector de versión de notificaciones no aparece en App Store Connect, significa que ya estás usando la versión 2.
 
    <Image align="center" alt="" src="https://files.readme.io/8e267eb88e90ea23fa2594660cec6726e26ca89ba906ade8392f5f7a61c034cf-42158637553297.png" />
 
@@ -321,13 +321,13 @@ Esta opción no es la configuración recomendada y requiere una implementación 
 
 Para reenviar notificaciones del servidor desde tu endpoint a AppsFlyer, sigue estos pasos:
 
-1. En **App Store Connect**, en la **Información de la aplicación** sección, desplázate hasta **App Store Server Notifications**, y junto a **Production Server URL**, haz clic en **Editar**.
+1. En **App Store Connect**, en la **App Information** sección, desplázate hasta **App Store Server Notifications**, y junto a **Production Server URL**, haz clic en **Edit**.
 
    <Image align="center" alt="" src="https://files.readme.io/3c22959c2d38f25cf0d339bf88381281f13ea924e6db35e6d824837fc4e9483f-42158637544081.png" />
 2. Pega **la URL de tu endpoint del servidor**.
 
    <Image align="center" alt="" src="https://files.readme.io/506430461b1890bf1e2c0ed785618a606d7c4bd848a47003e3504f2b8c427695-42158608092561.png" />
-3. Selecciona **Version 2 Notifications. Nota:** Las notificaciones de la versión 1 ya **no reciben soporte**. Si el selector de versión de notificaciones no aparece en Apple Store Connect, significa que ya estás usando la versión 2.
+3. Selecciona **Version 2 Notifications. Nota:** Las notificaciones de la versión 1 ya **no reciben soporte**. Si el selector de versión de notificaciones no aparece en App Store Connect, significa que ya estás usando la versión 2.
 4. Haz clic en **Guardar**.
 5. En **App Store Connect**, en la **Información de la aplicación** sección, desplázate hasta **App Store Server Notifications**, y junto a **Sandbox Server URL**, haz clic en **Editar**.
 
@@ -438,7 +438,7 @@ Si quieres establecer AppsFlyer como suscriptor de tu tema PUB/SUB existente, co
 12. En **Período de vencimiento**, selecciona **Nunca vence**.
 
     <Image align="center" alt="" src="https://files.readme.io/ab7d994b97137d39f77ffb11d772b37dc9033550bdb7ba95d3c9c2ff748cb54a-42158608120209.png" />
-13. Haz clic en **Crear**.
+13. Haz clic **Crear**.
 
     <Image align="center" alt="" src="https://files.readme.io/bf8aed929c5f35847dda934677fc333ef111dc1f1281494582f1da4b776499c8-42158637592721.png" />
 14. Ve a la sección **Suscripciones** y haz clic en el nombre del tema que quieras.
@@ -450,7 +450,7 @@ Si quieres establecer AppsFlyer como suscriptor de tu tema PUB/SUB existente, co
 16. En **Google Play Console**, ve a **Monetizar con Play** > **Configuración de la monetización.** y en la **Google Play Billing** section, pega el nombre del tema que copiaste en el paso anterior en el campo Nombre del tema.
 
     <Image align="center" alt="" src="https://files.readme.io/d5368f4c9326e5c0a9d0f75167bd12ee1ddb58381379ceefedeaae3917806163-42158608128785.png" />
-17. Para **Contenido de la notificación**, selecciona **Suscripciones, compras anuladas y todos los productos de un solo uso**.
+17. Para **Contenido de la notificación**, selecciona **Suscripciones, compras anuladas y todos los productos de un solo uso**.
 
     <Image align="center" alt="" src="https://files.readme.io/6c1b473ee54c1db69e7359d99a86efee359113ed76d52d2cd2dfe05557f7ee91-42158637598737.png" />
 18. Haz clic **Guardar cambios**. Puede tardar un tiempo (a veces incluso 24 horas) en hacer efecto. Por lo tanto, espera antes de realizar la prueba.
@@ -496,7 +496,7 @@ Para implementar el conector del SDK, sigue estos pasos:
 1. En el paso **Implement SDK Connector**, copia el **mensaje predefinido** que aparece en el dashboard.
 2. Envíalo a tus desarrolladores. Incluye:
    * El nombre y el ID de aplicación
-   * Un enlace a <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/purchase-and-subscription-validation">la guía de integración del SDK</Anchor>.
+   * Un enlace a <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/purchase-and-subscription-validation">la guía de integración del SDK</Anchor>.
    * Instrucciones para configurar el entorno de sandbox (`sandbox = true`)
    * Pasos de prueba (utilizando **TestFlight**)
 
@@ -512,7 +512,7 @@ Este mensaje proporciona toda la información que tus desarrolladores necesitan 
 
 ## Paso 4: Verifica la implementación del SDK
 
-Prueba la integración de ingresos de compras in-app y suscripciones en un entorno sandbox para confirmar que el conector SDK esté correctamente integrado y que las notificaciones del servidor estén bien configuradas y AppsFlyer las reciba correctamente.
+Prueba la integración de ingresos por compras in-app y suscripciones en un entorno sandbox para confirmar que el conector del SDK está correctamente integrado y que las notificaciones del Servidor están correctamente configuradas y son recibidas por AppsFlyer.
 
 <div id="test-sdk-implementation" />
 
@@ -520,8 +520,8 @@ Prueba la integración de ingresos de compras in-app y suscripciones en un entor
 
 Para comprobar si AppsFlyer ha recibido cargas útiles válidas de eventos de compra y suscripción de tu aplicación en los últimos 7 días, sigue estos pasos:
 
-1. En el paso **Verifica la implementación del SDK**, haz clic en **Probar la implementación del SDK**.
-2. Revisa los resultados, incluida la marca de tiempo de la carga útil más reciente recibida por AppsFlyer.
+1. En el paso **Verificar implementación del SDK**, haz clic en **Probar implementación del SDK**.
+2. Revisa los resultados, incluida la marca de tiempo del payload más reciente que ha recibido AppsFlyer.
 
    <div id="note-4" />
 
@@ -529,7 +529,7 @@ Para comprobar si AppsFlyer ha recibido cargas útiles válidas de eventos de co
    >
    > Esta prueba solo confirma que las solicitudes llegan a AppsFlyer y no verifica que los datos estén completos ni que sean correctos.
 
-3. Para validar completamente la implementación, continúa con los pasos de prueba que aparecen a continuación.
+3. Para validar completamente la implementación, continúa con los pasos de prueba que se indican a continuación.
 
 </Accordion>
 
@@ -575,13 +575,13 @@ Asegúrate de que cada evento de compra en sandbox incluya:
 
   <Image align="center" alt="" src="https://files.readme.io/eda1b7d22391e763dc6e6e4bf7e0046f39bb6ebff815b93721601a96fc3d7e42-42138012409105.png" />
 
-**Para probar las compras in-app y los ingresos por suscripciones**:
+**Para probar los ingresos por compras in-app y suscripciones**:
 
 1. Dile a tus desarrolladores que sigan las instrucciones de <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-android-purchase-connector#-testing-the-integration">Android</Anchor>, <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector#-testing-the-implementation-in-sandbox">iOS</Anchor>, y <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-unity-purchase-connector/blob/master/docs/purchaseConnectorUnity.md#testing-the-implementation-in-sandbox">Unity</Anchor> para configurar el entorno sandbox en el conector SDK.
 2. Realiza compras de prueba o inicia una suscripción con <Anchor target="_blank" href="https://support.google.com/googleplay/android-developer/answer/6062777?hl=en">License Tester en Google Play</Anchor>. Para iOS, usa <Anchor target="_blank" href="https://developer.apple.com/testflight/">TestFlight</Anchor>. **Nota**: Un producto de suscripción solo se puede probar una vez por dispositivo. En la práctica, un dispositivo no puede registrar varias compras de prueba de la misma suscripción. Los intentos adicionales no se registrarán.
 3. Realiza un evento de prueba de reembolso, renovación de suscripción o cancelación de suscripción con <Anchor target="_blank" href="https://support.google.com/googleplay/android-developer/answer/6062777?hl=en">License Tester en Google Play</Anchor> y <Anchor target="_blank" href="https://developer.apple.com/testflight/">TestFlight en iOS</Anchor>. **Nota**: Si estás probando un producto de suscripción, deja tiempo para que AppsFlyer reciba una notificación del servidor de la tienda, lo que suele ocurrir unos minutos después de que se realice la compra inicial.
 4. En el paso **Verify SDK connector implementation**, haz clic en **Test SDK implementation** Indica si se ha recibido correctamente algún payload del SDK desde Purchase Connector en los últimos 7 días.
-5. Comprueba que los eventos de prueba se muestren de una de las siguientes formas:
+5. Verifica que los eventos de prueba se muestren de una de las siguientes maneras:
 
    * Ve el evento en el <Anchor target="_blank" href="/marketers/es/docs/testing-the-sdk-integration-for-marketers#view-live-events">Live event viewer</Anchor>.
 
@@ -605,7 +605,7 @@ Después de completar la configuración anterior y guardar el último paso, se t
    * **Avoid double-counting revenue from Family Sharing**: evita los ingresos duplicados de Family Sharing. Estos eventos se marcan con `purchase_ownership_type=FAMILY_SHARED` y reportan cero ingresos.
 3. Asegúrate de que el **Measure and attribute revenue for auto-renewing subscriptions** interruptor esté activado:
 4. El estado de las siguientes configuraciones:
-   * La **App Store key** configuración
+   * La configuración de la **App Store key**
    * La **Server notification endpoint** configuración
    * Implementa & prueba el conector SDK
 

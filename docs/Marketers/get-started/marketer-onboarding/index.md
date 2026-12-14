@@ -21,3 +21,4 @@ x-zendesk:
 - [Migración a AppsFlyer desde otros proveedores](/docs/migration-to-appsflyer-from-other-vendors)
 - [Medición de la atribución con múltiples MMPs](/docs/measuring-attribution-with-multiple-mmps)
 - [Migrar de Firebase Dynamic Links a AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

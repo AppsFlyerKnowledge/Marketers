@@ -20,7 +20,7 @@ x-zendesk:
     - CTV Attribution
     - Agencies
   created_at: '2019-01-23T14:07:37Z'
-  edited_at: '2026-08-12T12:10:23Z'
+  edited_at: '2026-12-10T14:14:19Z'
   id: 360000808118
   locale: es
   section: Promoting CTV apps
@@ -45,7 +45,7 @@ Requisitos: 
    Usa los métodos de configuración de una o varias aplicaciones.  
    
 
-| Método de configuración | Nota |
+| Método de configuración | Descripción |
 | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution#single-dashboard-apk-preparation">Aplicación única</Anchor> | Ver los resultados combinados de mercados fuera de la tienda para una sola app |
 | <Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution#dashboard-per-store-apk-preparation">Múltiples aplicaciones</Anchor> | <ul><li>Ver los resultados individuales de mercados fuera de la tienda para cada app</li><li>Para los anuncios de Amazon Fire: los datos de instalación de Amazon Appstore se asocian con cada app</li></ul> |

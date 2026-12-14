@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-06-11T06:13:55Z'
-  edited_at: '2026-10-07T00:17:44Z'
+  edited_at: '2026-12-10T14:27:41Z'
   id: 360009775517
   locale: es
   section: Audiences
@@ -41,7 +41,7 @@ Los datos de atributos de usuario se:
 
 Los datos de atributos de usuario **no se comparten con socios publicitarios.**
 
-Los atributos de usuario se alojan a nivel de aplicación o de cuenta, como se describe en este artículo. Si utilizas atributos a nivel de aplicación, el usuario de la cuenta necesita <Anchor target="_blank" href="/marketers/es/docs/user-management#descripción-general">permiso de aplicación</Anchor> para gestionar y usar los atributos.
+Los atributos de usuario se alojan a nivel de aplicación o de cuenta, como se describe en este artículo. Si utilizas atributos a nivel de aplicación, el usuario de la cuenta necesita <Anchor target="_blank" href="/marketers/es/docs/user-management#visión-general">permiso de aplicación</Anchor> para gestionar y usar los atributos.
 
 El siguiente escenario ofrece una explicación detallada de los atributos de usuario.
 
@@ -68,7 +68,7 @@ En Audiencias, crea atributos de usuario (deporte favorito y puntuación del jue
 
 #### Atributos de usuario del escenario
 
-| Name | Formato | Nivel |
+| Nombre | Formato | Nivel |
 | --- | --- | --- |
 | <span id="game-score"></span>Puntuación del juego | **Número**: Te permite establecer reglas como '*ScoreGameB es mayor que 29'*. | **A nivel de aplicación**: La puntuación del usuario se registra para cada juego jugado.<br /><br />Significado: ScoreGameA, ScoreGameB. |
 | <span id="favorite-sport"></span>Deporte favorito | **String:** Te permite establecer reglas como '*cuyo deporte favorito es el tenis*'.<br /><br />¡Atención! Los valores distinguen entre mayúsculas y minúsculas. | **A nivel de cuenta**: El deporte favorito del usuario es siempre el mismo independientemente de la aplicación.<br /><br />¡Atención! Un usuario puede tener solo un valor asociado con los atributos a nivel de cuenta. |
@@ -120,7 +120,7 @@ Para gestionar atributos a nivel de aplicación, el usuario de la cuenta debe te
    * **Nombre del atributo**
    * **Formato**
    * **Nivel**
-5. Haga clic en **Guardar**.
+5. Haz clic en **Guardar**.
 
 | Campo | Características |
 | --- | --- |
@@ -145,7 +145,7 @@ Para gestionar los atributos de usuario, ve a la pestaña **audiencias** > **Atr
 | <span id="search-and-filter"></span>Buscar y filtrar | Por nombre de atributo, nombre de la aplicación y nivel de atributo. |
 | <span id="sort-by"></span>Ordenar por | Haga clic en el encabezado de una columna para ordenar las filas de la tabla. |
 | <span id="zd-import-data"></span><span id="import-data"></span>Importar datos | <ul><li>[Importar datos mediante CSV](/docs/audiences-create-better-audiences-with-user-attribute-data#import-data-by-csv)</li><li>[Importar datos a través de API](/docs/audiences-create-better-audiences-with-user-attribute-data#import-data-by-api)</li></ul> |
-| <span id="change-api-import-key"></span>Cambiar la clave de importación de API | **Para cambiar la clave de importación de API:**<ol><li>Haga clic en **Importar datos**.</li><li>Seleccione **API**.</li><li>Haz clic en **Actualizar clave de importación**.</li></ol>**¡Atención!** ¡Nota! **Si los scripts tienen claves integradas, asegúrese de actualizarlos con la nueva clave.** |
+| <span id="change-api-import-key"></span>Cambiar la clave de importación de API | **Para cambiar la clave de importación de API:**<ol><li>Haga clic en **Importar datos**.</li><li>Seleccione **API**.</li><li>Haz clic en **Actualizar clave de importación**.</li></ol>**¡Atención!** Si los scripts tienen claves integradas, asegúrese de actualizarlos con la nueva clave. |
 
 Gestionar atributos de usuario
 
@@ -172,8 +172,8 @@ Gestionar atributos de usuario
 
 | Campo | Contenido | Formato | Agregar datos  <br />a través de CSV | Eliminar datos mediante CSV |
 | --- | --- | --- | --- | --- |
-| <span id="device_id"></span>id\_del\_dispositivo | Incluye uno de estos ID de usuario:<ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> | Texto | Es obligatorio **device\_id** o **customer\_id** | Es obligatorio indicar **device\_id** o **customer\_id**<br /><br />Para eliminar los datos existentes, no envíe |
-| <span id="customer_id"></span>id\_cliente | <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario del cliente</Anchor> | Texto | Es obligatorio indicar **device\_id** o **customer\_id** | Es obligatorio indicar **device\_id** o **customer\_id**<br /><br />Para eliminar los datos existentes, no envíe |
+| <span id="device_id"></span>id\_del\_dispositivo | Incluye uno de estos ID de usuario:<ul><li>Identificador de anunciante (IDFA)</li><li>GNA Company</li></ul> | Texto | Es obligatorio **device\_id** o **customer\_id** | Es obligatorio **device\_id** o **customer\_id**<br /><br />Para eliminar los datos existentes, no envíe |
+| <span id="customer_id"></span>id\_cliente | <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">Customer user ID</Anchor> | Texto | Es obligatorio **device\_id** o **customer\_id** | Es obligatorio **device\_id** o **customer\_id**<br /><br />Para eliminar los datos existentes, no envíe |
 | <span id="app_id"></span>id\_aplicación | **Atributo a nivel de aplicación:** App ID tal como aparece en el dashboard.<br /><br />Para las aplicaciones iOS, incluye el prefijo *ID*.<br /><br />**Atributo a nivel de cuenta**: Rellénalo siempre con * | Texto | Obligatorio | Obligatorio |
 | <span id="attribute_key"></span>clave de atributo | Nombre del atributo de usuario, exactamente como se muestra en la pestaña de atributos de usuario. | Texto | Obligatorio | Obligatorio |
 | <span id="attribute_value"></span>valor\_del\_atributo | Valor asignado<br /><br />[*Ver limitaciones](/docs/audiences-create-better-audiences-with-user-attribute-data#limitations) | Texto o número | Obligatorio | No enviar |
@@ -199,7 +199,7 @@ Los datos de atributos de usuario se agregan o eliminan mediante un archivo CSV.
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Este formato CSV sirve para importar datos de atributos de usuario. Si en su lugar vas a importar segmentos de audiencias, consulta <Anchor target="_blank" href="/marketers/es/docs/audiences-import-audience-segments-from-internal-systems">Importar segmentos de audiencia desde sistemas internos</Anchor>, que utiliza un formato CSV distinto y requiere una fila de encabezado.
 
@@ -268,7 +268,7 @@ https://hq1.appsflyer.com/api/user-attributes-import-api/set-user-data
 
 > 📘 **Nota:**
 >
-> Debes autenticar la solicitud mediante un encabezado Authorization Bearer con un <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens#appsflyer">token API V2.0</Anchor>
+> Debes autenticar la solicitud mediante un encabezado Authorization Bearer con un <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens#anunciante">token API V2.0</Anchor>
 
 **Ejemplo con múltiples IDs de dispositivos, claves de atributos y valores de atributos**
 
@@ -390,4 +390,4 @@ https://hq1.appsflyer.com/api/user-attributes-import-api/set-user-data
 
 </Accordion>
 
-<div data-zendesk-anchors="user-attributes=acerca-de-los-atributos-de-usuario h_01HDNZH1XVX5BYQBPG848M8QZM=acerca-de-los-atributos-de-usuario scenario%E2%80%94app-marketer-requirements=scenario-app-marketer-requirements h_01HDNZH1XV8AWVVGNYVA9G4PAG=scenario-app-marketer-requirements scenario-user-attributes=atributos-de-usuario-del-escenario h_01HDNZH1XW32ZJJRSANBQCTBV0=atributos-de-usuario-del-escenario implement-user-attributes=implementar-atributos-de-usuario h_01HDNZH1XWPBVDHJ7AGPT5ZM9W=implementar-atributos-de-usuario h_01HDNZH1XWYA9TQZ1B342A661R=set-up h_01HDNZH1XW0PPJF78EVFQTW3R7=add h_01HDNZH1XWGZ04TQXD5D50771A=manage h_01HDNZH1XWP8P1ZVJX11AXCS2P=delete import-data::b50dc884=importar-datos h_01HDNZH1XWCXV89YJV7EBJXNK5=importar-datos h_01HDNZH1XW87W1PV4C3PMY9QD6=import-field-specifications h_01HDNZH1XW3XC893Q8BQZQW2AG=import-data-by-csv h_01M45D4VCXXKXV25MQNAKW53ZW=nota h_01HDNZH1XX7PMGNTD683DD2B49=import-data-by-api h_01HDNZH1XXF6DSNKG19ZRZ01AZ=nota-1 h_01HDNZH1XX61DVGK96C2TDSYW9=limitations general-limitations=limitaciones-generales h_01HDNZH1XXZZFA3WHZEE5N24AB=limitaciones-generales attribute-value-limitations=limitaciones-de-los-valores-de-los-atributos h_01GZTGPK2FTHTV4NQ2HKV1HK00=limitaciones-de-los-valores-de-los-atributos api-import-limitations=limitaciones-de-importaci%C3%B3n-a-trav%C3%A9s-de-la-api h_01HDNZH1XX4JWSMSF4672ENWNS=limitaciones-de-importaci%C3%B3n-a-trav%C3%A9s-de-la-api csv-import-limitations=limitaciones-de-importaci%C3%B3n-csv h_01J3APYQ8MXG1SGREVN638R75N=limitaciones-de-importaci%C3%B3n-csv" />
+<div data-zendesk-anchors="user-attributes=acerca-de-los-atributos-de-usuario h_01HDNZH1XVX5BYQBPG848M8QZM=acerca-de-los-atributos-de-usuario scenario%E2%80%94app-marketer-requirements=scenario-app-marketer-requirements h_01HDNZH1XV8AWVVGNYVA9G4PAG=scenario-app-marketer-requirements scenario-user-attributes=atributos-de-usuario-del-escenario h_01HDNZH1XW32ZJJRSANBQCTBV0=atributos-de-usuario-del-escenario implement-user-attributes=implementar-atributos-de-usuario h_01HDNZH1XWPBVDHJ7AGPT5ZM9W=implementar-atributos-de-usuario h_01HDNZH1XWYA9TQZ1B342A661R=set-up h_01HDNZH1XW0PPJF78EVFQTW3R7=add h_01HDNZH1XWGZ04TQXD5D50771A=manage h_01HDNZH1XWP8P1ZVJX11AXCS2P=delete import-data::b50dc884=importar-datos h_01HDNZH1XWCXV89YJV7EBJXNK5=importar-datos h_01HDNZH1XW87W1PV4C3PMY9QD6=import-field-specifications h_01HDNZH1XW3XC893Q8BQZQW2AG=import-data-by-csv h_01M45D4VCXXKXV25MQNAKW53ZW=advertencia h_01HDNZH1XX7PMGNTD683DD2B49=import-data-by-api h_01HDNZH1XXF6DSNKG19ZRZ01AZ=nota h_01HDNZH1XX61DVGK96C2TDSYW9=limitations general-limitations=limitaciones-generales h_01HDNZH1XXZZFA3WHZEE5N24AB=limitaciones-generales attribute-value-limitations=limitaciones-de-los-valores-de-los-atributos h_01GZTGPK2FTHTV4NQ2HKV1HK00=limitaciones-de-los-valores-de-los-atributos api-import-limitations=limitaciones-de-importaci%C3%B3n-a-trav%C3%A9s-de-la-api h_01HDNZH1XX4JWSMSF4672ENWNS=limitaciones-de-importaci%C3%B3n-a-trav%C3%A9s-de-la-api csv-import-limitations=limitaciones-de-importaci%C3%B3n-csv h_01J3APYQ8MXG1SGREVN638R75N=limitaciones-de-importaci%C3%B3n-csv" />

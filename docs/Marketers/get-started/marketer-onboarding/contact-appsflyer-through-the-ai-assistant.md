@@ -14,7 +14,7 @@ x-zendesk:
     - AI Assistant
     - Marketers
   created_at: '2026-06-11T07:07:23Z'
-  edited_at: '2026-11-04T04:07:34Z'
+  edited_at: '2026-12-10T14:09:26Z'
   id: 47618405278609
   locale: es
   section: Marketer onboarding
@@ -45,7 +45,7 @@ El asistente de IA puede derivar tu solicitud al equipo correspondiente, como po
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Los partners y las agencias pueden ver opciones de menú diferentes de las que se describen en este artículo.
 
@@ -98,9 +98,9 @@ Después de abrir un ticket, AppsFlyer envía actualizaciones del ticket por cor
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Disponibilidad | Este flujo está disponible para profesionales del marketing, agencias y partners. |
 | Enrutamiento de tickets | El Asistente de IA puede derivar tiques a soporte, Customer Success, facturación, fraude o Soluciones para Partners. |
@@ -109,4 +109,4 @@ Después de abrir un ticket, AppsFlyer envía actualizaciones del ticket por cor
 | Preguntas de seguimiento | AI Assistant puede pedir más detalles antes de abrir un ticket. |
 | Asistente de IA desactivado | Los administradores pueden activar o desactivar el Asistente de IA para la cuenta. Si está desactivado, **Contacta con nuestro equipo** no abre el Asistente de IA y, en su lugar, se usa el flujo de contacto anterior. |
 
-<div data-zendesk-anchors="at-a-glance=resumen-general h_01KTTR49TFBRVCB21V8E3M41GX=resumen-general about-contacting-appsflyer=acerca-de-c%C3%B3mo-contactar-con-appsflyer h_01KTTR49TGBWGFH4XP8NC2PS3D=acerca-de-c%C3%B3mo-contactar-con-appsflyer h_01M6GKVD26NMDT4TB4V6F8JS4D=nota h_01M6GKVD266J08XR4874FVJWRX=ahorra-tiempo-con-el-asistente-de-ia open-the-ai-assistant-from-contact-our-team=abre-el-asistente-de-ia-desde-contacta-con-nuestro-equipo h_01KTTR49TKVXSKKJBW80X4R756=abre-el-asistente-de-ia-desde-contacta-con-nuestro-equipo ask-the-ai-assistant-to-open-a-ticket=pide-al-asistente-de-ia-que-abra-un-tique h_01KTTR49TMBG30E90JW5G6F0BW=pide-al-asistente-de-ia-que-abra-un-tique view-and-follow-up-on-tickets=ver-tickets-y-hacer-seguimiento h_01KTTR49TP4XEWR1VV2YC9KK3C=ver-tickets-y-hacer-seguimiento traits-and-limitations=especificaciones-y-limitaciones h_01KTTR49TPSVE2N1GRFXV66R0X=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="at-a-glance=resumen-general h_01KTTR49TFBRVCB21V8E3M41GX=resumen-general about-contacting-appsflyer=acerca-de-c%C3%B3mo-contactar-con-appsflyer h_01KTTR49TGBWGFH4XP8NC2PS3D=acerca-de-c%C3%B3mo-contactar-con-appsflyer h_01M6GKVD26NMDT4TB4V6F8JS4D=advertencia h_01M6GKVD266J08XR4874FVJWRX=ahorra-tiempo-con-el-asistente-de-ia open-the-ai-assistant-from-contact-our-team=abre-el-asistente-de-ia-desde-contacta-con-nuestro-equipo h_01KTTR49TKVXSKKJBW80X4R756=abre-el-asistente-de-ia-desde-contacta-con-nuestro-equipo ask-the-ai-assistant-to-open-a-ticket=pide-al-asistente-de-ia-que-abra-un-tique h_01KTTR49TMBG30E90JW5G6F0BW=pide-al-asistente-de-ia-que-abra-un-tique view-and-follow-up-on-tickets=ver-tickets-y-hacer-seguimiento h_01KTTR49TP4XEWR1VV2YC9KK3C=ver-tickets-y-hacer-seguimiento traits-and-limitations=rasgos-y-limitaciones h_01KTTR49TPSVE2N1GRFXV66R0X=rasgos-y-limitaciones" />

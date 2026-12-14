@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-10-18T19:06:54Z'
-  edited_at: '2026-11-02T01:14:42Z'
+  edited_at: '2026-12-10T14:21:43Z'
   id: 9960361873809
   locale: es
   section: Media source configuration
@@ -26,7 +26,7 @@ x-zendesk:
 
 <div id="about-partner-integrations" />
 
-## Sobre el Partner Integrations
+## Sobre las integraciones de partners
 
 **Partner Integrations** es tu centro principal para encontrar y gestionar partners dentro del ecosistema de AppsFlyer. Puedes explorar ad networks, agencias, partners tecnológicos, plataformas de análisis y otros partners integrados en un solo lugar. Utiliza la integración de partners para revisar las capacidades de los partners, evaluar su adecuación y activar aquellos que mejor respalden tus objetivos de negocio. También puedes gestionar las integraciones existentes para la app seleccionada.
 
@@ -41,7 +41,7 @@ La página **Partner Integrations** incluye dos pestañas:
 * **Integraciones activas:** Visualiza y gestiona tus integraciones activas de partners.
 * **Marketplace:** Explora o busca partners que se ajusten a tus necesidades.
 
-**Para comenzar:**
+**Para empezar:**
 
 1. **Acceder a Partner Integrations:** En AppsFlyer, desde el menú lateral, selecciona **Colaboración** > **Partner Integrations**.
 2. **Gestionar integraciones activas:** Visualiza y gestiona tus integraciones activas de partners.
@@ -69,7 +69,7 @@ La pestaña **Integraciones activas** te permite:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Las integraciones activas que se muestran en la pestaña “Integraciones activas” varían según la app seleccionada actualmente. Puedes ver qué partners están conectados a otras apps haciendo clic en el selector de apps (arriba a la izquierda) y seleccionando una app diferente.
 > * El número de integraciones activas para la app seleccionada se muestra en la pestaña.
@@ -117,7 +117,7 @@ Explora las tarjetas de partner para obtener información básica sobre cada par
 
 Utiliza los filtros de la parte superior de la página para encontrar partners relevantes para tu búsqueda. Utiliza los siguientes filtros para afinar tu búsqueda:
 
-| Filtro | Descripción |
+| Filtrar | Descripción |
 | --- | --- |
 | Tipo de partner | Buscar partners por tipo:<ul><li>Redes publicitarias</li><li>Agencias</li><li>Partner tecnológico</li></ul> |
 | Región objetivo | Filtra partners según su actividad en las regiones seleccionadas. |
@@ -183,7 +183,7 @@ AppsFlyer puede ayudarte a conectar con un partner enviándole un correo electr�
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * El botón **Preséntame** aparece únicamente si el partner proporcionó datos de contacto relevantes.
 > * Algunos partners prefieren ser contactados a través de su landing page. En este caso, aparece el botón **Contactar al partner** en lugar de **Preséntame**.
@@ -196,19 +196,19 @@ Después de [descubrir nuevos partners](#descubrir-partners) y conocer más sobr
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Antes de configurar una integración, asegúrate de contactar al partner y abrir una cuenta con él.
 >
 > Para configurar una integración con un nuevo partner:
 >
 > 1. En AppsFlyer, desde el menú lateral, selecciona **Colaboración** > **Partner Integrations**.
-> 2. Busca el partner y selecciónalo. Haz clic en la tarjeta del partner o en el botón **Integrar** para abrir la página de configuración de la integración.
+> 2. Busque al socio y selecciónelo. Haz clic en la tarjeta del partner o en el botón **Integrar** para abrir la página de configuración de la integración.
 > 3. Activa **Activar partner** y <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">configura el resto de las secciones de integración</Anchor>.
 
 <div id="invite-new-partners-to-appsflyer" />
 
-## Invitar nuevos partners a AppsFlyer
+## Invita a nuevos partners a AppsFlyer
 
 Si la ad network con la que trabajas aún no está integrada con AppsFlyer, puedes enviarle un enlace de invitación.
 
@@ -226,7 +226,7 @@ Antes de que nuevas integraciones de ad networks puedan añadirse al Marketplace
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Solo los <Anchor target="_blank" href="/marketers/es/docs/user-management#invita-a-nuevos-partners-a-appsflyer">administradores</Anchor> pueden invitar nuevos partners mediante el enlace de invitación.
 > * Esta opción está disponible para clientes con planes Growth y Enterprise.
@@ -240,4 +240,4 @@ Antes de que nuevas integraciones de ad networks puedan añadirse al Marketplace
 
 El partner recibirá un correo electrónico con un enlace de registro para iniciar el proceso de alta. Una vez que lo envíen, ejecutaremos automáticamente la verificación, y ambos recibirán una respuesta en un plazo de 48 horas (consulta [Verificación de Partners](#verificación-de-partners) arriba).
 
-<div data-zendesk-anchors="about-partner-integrations=sobre-el-partner-integrations h_01KPN37WSQH6HJAY4G3AESFCM8=sobre-el-partner-integrations quick-start=inicio-r%C3%A1pido h_01KGHNPTWBMZ85VETBZ4VE07BZ=inicio-r%C3%A1pido manage-active-integrations=gestionar-integraciones-activas h_01KGHNPTWBQ88VKS2A90GVS64T=gestionar-integraciones-activas h_01KQQ1C5FVA68RPJFX5GBEVXEC=nota what-you-can-do-from-the-active-integrations-tab=lo-que-puedes-hacer-desde-la-pesta%C3%B1a-integraciones-activas h_01KGHNPTWB7W7STV7A2S16755Z=lo-que-puedes-hacer-desde-la-pesta%C3%B1a-integraciones-activas discover-partners=descubrir-partners h_01KGHNPTWC4A6142DEM5C6MQ7G=descubrir-partners partner-cards=tarjetas-de-partner h_01KGHNPTWCZ76VYXHX4VE1QXJ1=tarjetas-de-partner filter-the-list-of-partners=filtrar-la-lista-de-partners h_01KGHNPTWCNB5QP8AR8T6M420S=filtrar-la-lista-de-partners search-for-partners=buscar-partners h_01KGHNPTWCDT9WYZKNBKHS7CF7=buscar-partners learn-about-partners=conocer-m%C3%A1s-sobre-los-partners h_01KGHNPTWCE9HVTV0KN9E8GEKM=conocer-m%C3%A1s-sobre-los-partners what-you-can-do-from-the-partner-page=lo-que-puedes-hacer-desde-la-p%C3%A1gina-del-partner h_01KGHNPTWCKY379EY4649EMPGS=lo-que-puedes-hacer-desde-la-p%C3%A1gina-del-partner what-you-can-see-on-the-partner-page=lo-que-puedes-ver-en-la-p%C3%A1gina-del-partner h_01KGHNPTWC73HH63YNFT13E1RG=lo-que-puedes-ver-en-la-p%C3%A1gina-del-partner contact-the-partner=contactar-al-partner h_01KGHNPTWCS7QX89XKTY917J24=contactar-al-partner h_01KQQ1J8V3BG9TCH6JR9BE8YYY=nota-1 integrate-with-a-new-partner=integrar-con-un-nuevo-partner h_01KGHNPTWCN2X3XVXKE1MXJRA6=integrar-con-un-nuevo-partner h_01KQQ1YC23M8HV6K9BHDWDBKJP=nota-2 invite-new-partners-to-appsflyer=invitar-nuevos-partners-a-appsflyer h_01KGHNPTWCZ2KK5A273F2PAEGC=invitar-nuevos-partners-a-appsflyer h_01M6B9KN95E7XQFBCC41WXF5VF=verificaci%C3%B3n-de-partners validation-period-for-new-integrations=per%C3%ADodo-de-validaci%C3%B3n-para-nuevas-integraciones h_01KGHNPTWCMDS1EH0RGYF7YR12=per%C3%ADodo-de-validaci%C3%B3n-para-nuevas-integraciones h_01KQQ1QS4CEHBQHYMMYMF9PK38=nota-3" />
+<div data-zendesk-anchors="about-partner-integrations=sobre-las-integraciones-de-partners h_01KPN37WSQH6HJAY4G3AESFCM8=sobre-las-integraciones-de-partners quick-start=inicio-r%C3%A1pido h_01KGHNPTWBMZ85VETBZ4VE07BZ=inicio-r%C3%A1pido manage-active-integrations=gestionar-integraciones-activas h_01KGHNPTWBQ88VKS2A90GVS64T=gestionar-integraciones-activas h_01KQQ1C5FVA68RPJFX5GBEVXEC=advertencia what-you-can-do-from-the-active-integrations-tab=lo-que-puedes-hacer-desde-la-pesta%C3%B1a-integraciones-activas h_01KGHNPTWB7W7STV7A2S16755Z=lo-que-puedes-hacer-desde-la-pesta%C3%B1a-integraciones-activas discover-partners=descubrir-partners h_01KGHNPTWC4A6142DEM5C6MQ7G=descubrir-partners partner-cards=tarjetas-de-partner h_01KGHNPTWCZ76VYXHX4VE1QXJ1=tarjetas-de-partner filter-the-list-of-partners=filtrar-la-lista-de-partners h_01KGHNPTWCNB5QP8AR8T6M420S=filtrar-la-lista-de-partners search-for-partners=buscar-partners h_01KGHNPTWCDT9WYZKNBKHS7CF7=buscar-partners learn-about-partners=conocer-m%C3%A1s-sobre-los-partners h_01KGHNPTWCE9HVTV0KN9E8GEKM=conocer-m%C3%A1s-sobre-los-partners what-you-can-do-from-the-partner-page=lo-que-puedes-hacer-desde-la-p%C3%A1gina-del-partner h_01KGHNPTWCKY379EY4649EMPGS=lo-que-puedes-hacer-desde-la-p%C3%A1gina-del-partner what-you-can-see-on-the-partner-page=lo-que-puedes-ver-en-la-p%C3%A1gina-del-partner h_01KGHNPTWC73HH63YNFT13E1RG=lo-que-puedes-ver-en-la-p%C3%A1gina-del-partner contact-the-partner=contactar-al-partner h_01KGHNPTWCS7QX89XKTY917J24=contactar-al-partner h_01KQQ1J8V3BG9TCH6JR9BE8YYY=advertencia-1 integrate-with-a-new-partner=integrar-con-un-nuevo-partner h_01KGHNPTWCN2X3XVXKE1MXJRA6=integrar-con-un-nuevo-partner h_01KQQ1YC23M8HV6K9BHDWDBKJP=advertencia-2 invite-new-partners-to-appsflyer=invita-a-nuevos-partners-a-appsflyer h_01KGHNPTWCZ2KK5A273F2PAEGC=invita-a-nuevos-partners-a-appsflyer h_01M6B9KN95E7XQFBCC41WXF5VF=verificaci%C3%B3n-de-partners validation-period-for-new-integrations=per%C3%ADodo-de-validaci%C3%B3n-para-nuevas-integraciones h_01KGHNPTWCMDS1EH0RGYF7YR12=per%C3%ADodo-de-validaci%C3%B3n-para-nuevas-integraciones h_01KQQ1QS4CEHBQHYMMYMF9PK38=advertencia-3" />

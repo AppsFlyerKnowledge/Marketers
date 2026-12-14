@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T13:07:29Z'
-  edited_at: '2026-08-12T12:00:47Z'
+  edited_at: '2026-12-10T14:05:23Z'
   id: 360019670857
   locale: es
   section: In-app events
@@ -37,7 +37,7 @@ La atribución de eventos puede ayudarte a:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=flight_booking">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
@@ -58,7 +58,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubre cuántos usuarios instalaron la aplicación y completaron el proceso de registro, qué métodos de registro prefieren tus usuarios.
 
@@ -78,7 +78,7 @@ Parámetros del evento
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -96,7 +96,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Reserva de viaje (af_travel_booking)">
 
-**Finalidad**
+**Objetivo**
 
 La capacidad de reservar vuelos es la función principal de la aplicación. Este evento puede ayudarte a determinar:
 
@@ -130,7 +130,7 @@ Cuando el usuario llega a la página de agradecimiento después de reservar con 
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a determinar:
 
@@ -156,7 +156,7 @@ Cuando un usuario hace clic en un resultado de búsqueda.
 
 <Accordion title="Búsqueda (af_search)">
 
-**Finalidad**
+**Objetivo**
 
 Las aplicaciones de reserva de vuelos permiten que los usuarios busquen vuelos y ofertas. Una manera de conocer las preferencias de los usuarios es registrar los parámetros de búsqueda. Este evento puede ayudarte a:
 
@@ -187,7 +187,7 @@ Después de que el usuario complete el formulario de búsqueda y haga clic en el
 
 <Accordion title="Agregar información de pago (af_add_payment_info)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar los intentos exitosos y no exitosos de agregar la información de pago cuando se reserva un vuelo.
 
@@ -207,7 +207,7 @@ Cuando un usuario hace clic en el botón para reservar un vuelo.
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Conocer las tendencias de compra en tu aplicación de reserva de vuelos. Este evento puede ayudarte a:
 
@@ -244,7 +244,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Primera compra (first_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Igual que el evento [Compra](/docs/recommended-flight-booking-app-events#purchase-af_purchase). Además, este evento puede ayudarte a determinar:
 

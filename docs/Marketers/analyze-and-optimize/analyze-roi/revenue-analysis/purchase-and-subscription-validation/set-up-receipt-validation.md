@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T15:14:21Z'
-  edited_at: '2026-10-25T01:10:17Z'
+  edited_at: '2026-12-10T13:54:09Z'
   id: 42137474889489
   locale: es
   section: Purchase and subscription validation
@@ -39,7 +39,7 @@ La validación de recibos heredada se desactivará el **7 de septiembre de 2026*
 | Configuración de ingresos | No es obligatorio | Obligatorio (página de configuración de ingresos) |
 | Fuente del valor de `af_revenue` | Valor pasado en la llamada del SDK | Valor bruto devuelto por la tienda; cualquier valor personalizado que se pase en la llamada del SDK llega al objeto `custom_data` del evento |
 | Granularidad del evento de compra | Un único evento `af_purchase` para todos los tipos de transacción | Eventos distintos por tipo de transacción: `af_purchase`, `af_ars_trial_started`, `af_ars_subscription_started` y variantes de sandbox |
-| Soporte de StoreKit 2 (iOS) | No compatible | Compatible |
+| Soporte de StoreKit 2 (iOS) | No es compatible | Compatible |
 | Filtrado de fraude | Limitado | Mejorado en Android e iOS |
 | Disponibilidad del SDK | Eliminado del SDK de AppsFlyer v7.0.0+ | Disponible a partir de Android v6.17.5, iOS v6.17.8 y plugins v6.17.8 |
 | Registro validado del evento de compra | Con soporte hasta el 7 de septiembre de 2026 | En curso |

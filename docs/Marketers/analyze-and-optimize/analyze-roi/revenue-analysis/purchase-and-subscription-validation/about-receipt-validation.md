@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T14:32:24Z'
-  edited_at: '2026-11-20T13:02:23Z'
+  edited_at: '2026-12-10T13:53:58Z'
   id: 42136725767569
   locale: es
   section: Purchase and subscription validation
@@ -121,11 +121,11 @@ Si actualmente usas los ingresos de tiendas de ROI360 y quieres cambiar a la val
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Característica | Observación |
+| Caducado | Observación |
 | --- | --- |
 | Tiendas compatibles | • Play Store  <br />• App Store  <br />• En cualquier otra tienda (third-party), tienes que enviar manualmente los eventos de compras in-app. |
 | Apps de iOS en sandbox | En las apps de iOS en sandbox, es decir, las que no están publicadas en App Store, "Validar la clave" siempre mostrará el estado no válido |
 
-<div data-zendesk-anchors="how-does-receipt-validation-work=c%C3%B3mo-funciona-la-validaci%C3%B3n-de-recibos h_01KD0PBEK0M2NEZJ95QXBA1H3W=c%C3%B3mo-funciona-la-validaci%C3%B3n-de-recibos enable-receipt-validation=activar-la-validaci%C3%B3n-de-recibos h_01KD0PBEK0BZNW8YP02EW0DHH4=activar-la-validaci%C3%B3n-de-recibos set-up-receipt-validation=configurar-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1GZSJQPTP0P2TJMNJ=configurar-la-validaci%C3%B3n-de-recibos inapp-purchase-events-and-parameters-for-receipt-validation=eventos-y-par%C3%A1metros-de-compras-in-app-para-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1DVMRXR64EMSWT75W=eventos-y-par%C3%A1metros-de-compras-in-app-para-la-validaci%C3%B3n-de-recibos switch-from-roi360-store-revenue-to-receipt-validation=cambiar-de-los-ingresos-de-tiendas-de-roi360-a-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1AKE1XM2XVTCNTJ68=cambiar-de-los-ingresos-de-tiendas-de-roi360-a-la-validaci%C3%B3n-de-recibos traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KD0PBEK1HQKTGM7JP2KYPJAR=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="how-does-receipt-validation-work=c%C3%B3mo-funciona-la-validaci%C3%B3n-de-recibos h_01KD0PBEK0M2NEZJ95QXBA1H3W=c%C3%B3mo-funciona-la-validaci%C3%B3n-de-recibos enable-receipt-validation=activar-la-validaci%C3%B3n-de-recibos h_01KD0PBEK0BZNW8YP02EW0DHH4=activar-la-validaci%C3%B3n-de-recibos set-up-receipt-validation=configurar-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1GZSJQPTP0P2TJMNJ=configurar-la-validaci%C3%B3n-de-recibos inapp-purchase-events-and-parameters-for-receipt-validation=eventos-y-par%C3%A1metros-de-compras-in-app-para-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1DVMRXR64EMSWT75W=eventos-y-par%C3%A1metros-de-compras-in-app-para-la-validaci%C3%B3n-de-recibos switch-from-roi360-store-revenue-to-receipt-validation=cambiar-de-los-ingresos-de-tiendas-de-roi360-a-la-validaci%C3%B3n-de-recibos h_01KD0PBEK1AKE1XM2XVTCNTJ68=cambiar-de-los-ingresos-de-tiendas-de-roi360-a-la-validaci%C3%B3n-de-recibos traits-and-limitations=rasgos-y-limitaciones h_01KD0PBEK1HQKTGM7JP2KYPJAR=rasgos-y-limitaciones" />

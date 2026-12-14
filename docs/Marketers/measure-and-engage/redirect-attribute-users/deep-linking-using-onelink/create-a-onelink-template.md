@@ -1,5 +1,5 @@
 ---
-title: Crear una plantilla de OneLink
+title: Crea una plantilla de OneLink
 metadata:
   keywords:
     - template
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Link Management
   created_at: '2014-11-03T12:35:49Z'
-  edited_at: '2026-09-02T00:32:43Z'
+  edited_at: '2026-12-10T14:25:48Z'
   id: 207032246
   locale: es
   section: Deep linking using OneLink
@@ -26,7 +26,7 @@ x-zendesk:
 
 ## Plantillas de OneLink
 
-<Embed title="Crear una plantilla de OneLink" typeOfEmbed="youtube" url="https://www.youtube.com/embed/d4AtCJ9122Q" providerUrl="https://www.youtube.com" />
+<Embed title="Crea una plantilla de OneLink" typeOfEmbed="youtube" url="https://www.youtube.com/embed/d4AtCJ9122Q" providerUrl="https://www.youtube.com" />
 
 Plantilla de OneLink:
 
@@ -39,7 +39,7 @@ Plantilla de OneLink:
 
 <div id="create-a-onelink-template" />
 
-## Crear una plantilla de OneLink
+## Crea una plantilla de OneLink
 
 | ¿Quiénes están involucrados? | Requisitos previos | Tiempo requerido | Característica |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Plantilla de OneLink:
 
    <div id="note" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > * Un buen nombre de plantilla de OneLink incluye el **nombre de la aplicación (por ejemplo, feed\_me) o el** caso de uso o la experiencia representados por OneLink (por ejemplo, pre\_launch\_landing\_page).
    > * El nombre no debe incluir el nombre de la campaña o del canal ni la fuente de medios (ya que no es el enlace del usuario final, sino la plantilla subyacente para crear muchos enlaces), o el nombre de la plataforma (Android, iOS, ya que las multiplicidad de plataformas suele ser el motivo para usar una plantilla de OneLink).
@@ -82,7 +82,7 @@ Plantilla de OneLink:
 
    **Ejemplo:**
 
-| Link | Resultado |
+| Enlace | Resultado |
 | --- | --- |
 | `[subdomain].onelink.me/[template_id]/[shortlink_id]` | Se atribuye como de costumbre. |
 | `[subdomain].onelink.me/[template_id]/[shortlink_id]?param=value` | Se añadió un parámetro, así que ese clic no se atribuye. |
@@ -95,7 +95,7 @@ Plantilla de OneLink:
    * Si has seleccionado una aplicación para Android y una aplicación para iOS, la plantilla está configurada de forma predeterminada para enviar nuevos usuarios de la aplicación a la tienda de aplicaciones correcta.
    * Si seleccionas solo una aplicación, Android o iOS, la plantilla estará configurada para enviar a TODOS los usuarios (iOS y Android, nuevos y existentes) al único destino definido.
    * Si seleccionas una aplicación de Android que no está en Google Play, debes introducir una URL a la que se redirige a los usuarios de Android.
-   * [Opcional] **Envía a tiendas de aplicaciones de third-party** si la aplicación está en otras tiendas además de Google Play. Asegúrate de que la aplicación de las demás tiendas tenga el mismo nombre de paquete que la aplicación de Android seleccionada en tu plantilla de OneLink. /span>
+   * [Opcional] **Envía a tiendas de aplicaciones de third-party** si la aplicación está en otras tiendas además de Google Play. Asegúrate de que la aplicación en las otras tiendas tenga el mismo nombre de paquete que la aplicación de Android seleccionada en tu plantilla de OneLink.
    * [Opcional] **Cambiar a una URL diferente**: En algunos casos, es posible que prefieras llevar a los nuevos usuarios a una experiencia web móvil en lugar de llevarlos directamente a la tienda de aplicaciones (o es posible que tu aplicación no aparezca en la tienda). Para implementar, introduce esa URL en el  campo  URL. **Nota**: Si configuras una redirección de third-party y una URL diferente, la redirección predeterminada es a la tienda de aplicaciones de terceros.
    * [Opcional] Activa **Display App Clip para los usuarios con Private Relay** (disponible en iOS 14 o versiones posteriores). <Anchor target="_blank" href="/marketers/es/docs/apple-app-clips-integration-guide">Saber más sobre App Clips</Anchor>.
 8. Omitir **cuando la aplicación esté instalada**. Esto se discutirá en el [procedimiento siguiente](/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users).
@@ -142,7 +142,7 @@ Para obtener la mejor experiencia de usuario, seguridad y cobertura de dispositi
    <Tabs>
    <Tab title="Enlaces universales de iOS">
 
-   Los Universal Links tienen el formato de los enlaces web habituales (p. ej., https://yourbrand.onelink.me o https://www.yourbrand.com) y, por lo tanto, requieren configurar un subdominio (como se explica en la [guía anterior](/docs/create-a-onelink-template#crear-una-plantilla-de-onelink)). OneLink también es totalmente compatible con <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">dominios de marca</Anchor>, pero eso no es necesario para completar esta guía.
+   Los Universal Links tienen el formato de los enlaces web habituales (p. ej., https://yourbrand.onelink.me o https://www.yourbrand.com) y, por lo tanto, requieren configurar un subdominio (como se explica en la [guía anterior](/docs/create-a-onelink-template#crea-una-plantilla-de-onelink)). OneLink también es totalmente compatible con <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">dominios de marca</Anchor>, pero eso no es necesario para completar esta guía.
 
    **Para iniciar la aplicación con Universal Links**:
 
@@ -162,9 +162,9 @@ Para obtener la mejor experiencia de usuario, seguridad y cobertura de dispositi
 
    <Tab title="Enlaces de aplicaciones de Android">
 
-   Los App Links tienen el formato de los enlaces web habituales (p. ej., https://yourbrand.onelink.me o https://www.yourbrand.com) y, por lo tanto, requieren configurar un subdominio (como se explica en la [guía anterior](/docs/create-a-onelink-template#crear-una-plantilla-de-onelink)). OneLink también es totalmente compatible con <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">dominios de marca</Anchor>, pero eso no es necesario para completar esta guía.
+   Los App Links tienen el formato de los enlaces web habituales (p. ej., https://yourbrand.onelink.me o https://www.yourbrand.com) y, por lo tanto, requieren configurar un subdominio (como se explica en la [guía anterior](/docs/create-a-onelink-template#crea-una-plantilla-de-onelink)). OneLink también es totalmente compatible con <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">dominios de marca</Anchor>, pero eso no es necesario para completar esta guía.
 
-   **Antes de comenzar**:
+   Antes de comenzar:
 
    Registra el subdominio que has elegido para esta plantilla de OneLink.
 
@@ -221,7 +221,7 @@ Para obtener la mejor experiencia de usuario, seguridad y cobertura de dispositi
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Cuando guardas o actualizas tu plantilla de OneLink, AppsFlyer genera automáticamente el archivo AASA y/o Digital Asset Links JSON para verificar el dominio de tu aplicación, y lo aloja por ti. Esto es fundamental para que tus Universal Links y App Links funcionen correctamente.
 > * Las actualizaciones de la plantilla de OneLink pueden tardar hasta 1 hora en surtir efecto.
@@ -266,7 +266,7 @@ Un favicon es el pequeño icono que aparece junto al título de tu enlace cuando
 
 <div id="note-2" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Este favicon solo aparece en las vistas previas de enlaces en las plataformas compatibles, y solo cuando se configura **Custom preview (image and tags)** a nivel de enlace. <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-media-preview-og-tags">Saber más</Anchor>
 
@@ -288,18 +288,18 @@ Un favicon es el pequeño icono que aparece junto al título de tu enlace cuando
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 <div id="key-traits-and-limitations" />
 
-<Accordion title="Características y limitaciones clave">
+<Accordion title="Características clave y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
 | Agencias | Las agencias no pueden crear plantillas y enlaces de OneLink. |
 | Agregar/editar plantillas de OneLink | Los usuarios de la cuenta requieren <Anchor target="_blank" href="/marketers/es/docs/user-management">permiso</Anchor> para agregar y editar plantillas de OneLink. |
 | Plantillas de OneLink | Hasta 600 plantillas de OneLink por cuenta. |
-| Ordenador | Cuando configuras la URL o la plantilla de OneLink para redireccionar a los usuarios de ordenador a una URL diferente, la URL web se agrega al enlace del parámetro `af_web_dp`. Cuando el enlace contiene `af_web_dp`, AppsFlyer no registra un clic si proviene de un ordenador. |
+| Escritorio | Cuando configuras la URL o la plantilla de OneLink para redireccionar a los usuarios de ordenador a una URL diferente, la URL web se agrega al enlace del parámetro `af_web_dp`. Cuando el enlace contiene `af_web_dp`, AppsFlyer no registra ningún clic cuando proviene de un ordenador. |
 | Redireccionar a tiendas de aplicaciones de terceros | Se pueden configurar varias tiendas de aplicaciones en la plantilla de OneLink solo si el nombre del paquete de aplicaciones es el mismo para todas las tiendas de aplicaciones. Para más información sobre la redirección de OneLink a tiendas de aplicaciones de Android de terceros, haz clic <Anchor target="_blank" href="/marketers/es/docs/bulletin-onelink-redirection-to-third-party-android-app-stores?query=3rd%20party%20store">aquí</Anchor>.<br /><br />**Nota**:<ul><li>Huawei y otras tiendas de terceros a veces requieren nombres de paquetes diferentes. Cuando este es el caso, la misma plantilla de OneLink no se puede usar en varias tiendas de aplicaciones.</li><li>Algunos dispositivos Xiaomi tienen la tienda GetApps, que utiliza el mismo esquema URI que Google Play. Esto significa que si tu intención es redireccionar a estos usuarios de dispositivos a Google Play, pero tu aplicación no existe en Xiaomi, el enlace enviará a GetApps.</li><li>Si el nombre del paquete es el mismo, pero el canal es diferente, la redirección funciona, pero la atribución no.</li><li><Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution">Aprender más</Anchor> sobre la atribución y los datos de las tiendas de aplicaciones de terceros.</li></ul> |
 | Actualizar una plantilla | <ul><li>Los cambios en la configuración de una plantilla de OneLink tardan hasta 1 hora en aplicarse.</li><li>Las plantillas de Onelink no se pueden editar si una aplicación asociada fue eliminada de la cuenta. En este caso, puedes:<ul><li>Crea una nueva plantilla.</li><li>Contacta a tu Customer Success Manager de AppsFlyer o escribe a hello@appsflyer.com para restaurar la aplicación eliminada.</li></ul></li></ul> |
 | Esquema URI | Consulta <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#chrome-browser-on-ios">aquí</Anchor>. |
@@ -314,4 +314,4 @@ Un favicon es el pequeño icono que aparece junto al título de tu enlace cuando
 
 Sigue las instrucciones para <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">crear enlaces de OneLink</Anchor> basados en tu plantilla.
 
-<div data-zendesk-anchors="onelink-templates=plantillas-de-onelink h_01H9Q4E7VQ0GKZ9HFF88190TYN=plantillas-de-onelink procedures=crear-una-plantilla-de-onelink h_01H9Q4E7VQYGZ1MH5SS3ZYZF1K=crear-una-plantilla-de-onelink h_01H9Q4E7VQ648CQ1VJTB1TC571=create-a-onelink-template-with-redirection-logic-for-new-app-users h_01H9Q4E7VQ15AAR1VXNKWR1XGT=nota h_01H9Q4E7VQ4NEWYAD6AMR9YKGY=add-redirection-logic-for-existing-app-users h_01H9Q4E7VR8164HR6MD0EAV2SN=nota-1 h_01H9Q4E7VR0F4B7CTF08YTG715=customize-qr-codes set-a-favicon-for-link-previews=h_favicon h_01KT6GG94CRBYFDWZ28BA8HEYY=nota-2 traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KZX85DYWA1TJ0AS3QV27VPA4=caracter%C3%ADsticas-y-limitaciones h_01H9Q4E7VR2B50EQE31DDG8GNZ=key-traits-and-limitations next-step=paso-siguiente h_01H9Q4E7VRJK31P9CSGJFCKQQF=paso-siguiente" />
+<div data-zendesk-anchors="onelink-templates=plantillas-de-onelink h_01H9Q4E7VQ0GKZ9HFF88190TYN=plantillas-de-onelink procedures=crea-una-plantilla-de-onelink h_01H9Q4E7VQYGZ1MH5SS3ZYZF1K=crea-una-plantilla-de-onelink h_01H9Q4E7VQ648CQ1VJTB1TC571=create-a-onelink-template-with-redirection-logic-for-new-app-users h_01H9Q4E7VQ15AAR1VXNKWR1XGT=advertencia h_01H9Q4E7VQ4NEWYAD6AMR9YKGY=add-redirection-logic-for-existing-app-users h_01H9Q4E7VR8164HR6MD0EAV2SN=advertencia-1 h_01H9Q4E7VR0F4B7CTF08YTG715=customize-qr-codes set-a-favicon-for-link-previews=h_favicon h_01KT6GG94CRBYFDWZ28BA8HEYY=advertencia-2 traits-and-limitations=rasgos-y-limitaciones h_01KZX85DYWA1TJ0AS3QV27VPA4=rasgos-y-limitaciones h_01H9Q4E7VR2B50EQE31DDG8GNZ=key-traits-and-limitations next-step=paso-siguiente h_01H9Q4E7VRJK31P9CSGJFCKQQF=paso-siguiente" />

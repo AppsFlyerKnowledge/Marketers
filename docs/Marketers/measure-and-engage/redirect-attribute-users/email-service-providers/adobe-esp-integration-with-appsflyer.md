@@ -9,7 +9,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-23T06:43:55Z'
-  edited_at: '2026-09-28T00:19:35Z'
+  edited_at: '2026-12-10T14:33:14Z'
   id: 51170889016977
   locale: es
   section: Email service providers
@@ -30,7 +30,7 @@ AppsFlyer aborda este problema con una solución de integración de ESP, que per
 
 Configura una integración de Adobe ESP con AppsFlyer para ofrecer experiencias de deep linking fluidas y seguras en tus campañas de correo electrónico, y lograr un engagement óptimo de los usuarios móviles y mejores tasas de conversión.
 
-La solución de integración de ESP de AppsFlyer es una función premium. Si quieres saber más o empezar, ponte en contacto con nosotros en [hello@appsflyer.com](mailto:hello@appsflyer.com).
+La solución de integración ESP de AppsFlyer es una función premium. Si quieres saber más o empezar, ponte en contacto con nosotros en [hello@appsflyer.com](mailto:hello@appsflyer.com).
 
 <div id="set-up-the-integration" />
 
@@ -40,21 +40,21 @@ La solución de integración de ESP de AppsFlyer es una función premium. Si qui
 
 <div id="prerequisites" />
 
-### Prerrequisitos
+### Requisitos previos
 
 Antes de empezar a configurar tu integración de Adobe ESP con AppsFlyer, necesitarás tener una cuenta de Adobe. Deberás proporcionar los siguientes elementos:
 
 * Un nuevo **dominio de seguimiento de clics** (descrito en el [Paso 1.](/docs/adobe-esp-integration-with-appsflyer#af-accordion-1))
-* El **endpoint del ESP**: el endpoint te lo proporciona el ESP para que puedas dirigir tus clics a sus servidores. Ejemplo de la estructura del endpoint de ESP: esp.endpoint.com.
+* El **endpoint de ESP**: El endpoint te lo proporciona el ESP para que puedas dirigir tus clics a sus servidores. Ejemplo de la estructura del endpoint de ESP: esp.endpoint.com.
 
 **Para configurar la integración, sigue estos pasos:**
 
 <Accordion title="Paso 1. Crea un dominio de seguimiento de clics en tu plataforma ESP (tarea de TI / administrador del sistema)">
 
 El dominio de seguimiento de clics (CTD) es el componente de dominio de la URL que aparece en los mensajes de correo electrónico.   
-Consiste en un subdominio y tu dominio principal, como mail.yourbrand.com. Distintos ESP pueden referirse a esto como marca de enlace, dominio de rastreo, dominio de clics, reescritura de enlaces, tracking de clics o white labeling.
+Consiste en un subdominio y tu dominio principal, como mail.yourbrand.com. Diferentes ESPs pueden referirse a esto como marca de enlace, dominio de rastreo, dominio de clics, reescritura de enlaces, seguimiento de clics o etiquetado blanco. Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
-**Es obligatorio crear un nuevo CTD**, aunque ya estés usando uno existente. Esto garantiza que no haya impacto en el tráfico de las campañas de correo electrónico actualmente activas.
+**Crear un nuevo CTD es obligatorio**, incluso si ya estás utilizando uno existente. Esto garantiza que no haya impacto en el tráfico de las campañas de correo electrónico actualmente activas.
 
 <div id="notes" />
 
@@ -65,21 +65,21 @@ Consiste en un subdominio y tu dominio principal, como mail.yourbrand.com. Disti
 
 </Accordion>
 
-<Accordion title="Paso 2. Usa una plantilla de OneLink para tu campaña de correo electrónico">
+<Accordion title="2. Usa una plantilla de OneLink para tu campaña de correo electrónico">
 
-Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> y configura Universal Links/App Links en "When app is installed". Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
+Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> y configura Universal Links/App Links bajo "**Cuando la aplicación está instalada**". Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
 
 *Si ya tienes una plantilla de OneLink existente configurada que habilita Universal Links/App Links, puedes usarla.
 
 </Accordion>
 
-<Accordion title="Paso 3. Configura tu integración ESP en AppsFlyer">
+<Accordion title="3. Configura tu integración ESP en AppsFlyer">
 
-Ahora es el momento de configurar tu integración ESP en AppsFlyer. Ten en cuenta que este paso y el siguiente ("[Paso 4. Configura tu app](#h_01J3W0Z1613XPYM75GH65R793W)") se pueden configurar al mismo tiempo.
+Ahora es el momento de configurar tu integración ESP en AppsFlyer. Ten en cuenta que este paso y el siguiente ("[Paso 4. Configura tu aplicación](#h_01J3W0Z1613XPYM75GH65R793W)") se pueden configurar al mismo tiempo.
 
 **Para configurar tu integración ESP en AppsFlyer:**
 
-1. En **AppsFlyer**, en el menú lateral, selecciona **Engage** > **integración de ESP**.
+1. En **AppsFlyer**, desde el menú lateral, selecciona **Engage** > **integración ESP**.
 
 <Image align="center" alt="Selección de integración de ESP en el menú Engage" src="https://files.readme.io/7b731446ce6158d5033020b63be5f386105e7899a8c1b291aa3cb13662a59ee5-27063684942481.png" width="196px" />
 
@@ -87,7 +87,7 @@ Ahora es el momento de configurar tu integración ESP en AppsFlyer. Ten en cuent
 
 <Image align="center" alt="Selección de tu ESP en la lista" src="https://files.readme.io/526fed3aaf1e6fdbf2404243619159984e298752fdf5913fd3a65cc5a2ed9e1d-27086632495761.png" width="482px" />
 
-3. Selecciona la plantilla de OneLink que quieras usar para campañas de correo electrónico y, después, haz clic en **Siguiente**.
+3. Selecciona la plantilla OneLink que deseas usar para campañas de correo electrónico, luego haz clic en **Siguiente**.
 
 <Image align="center" alt="Seleccionar una plantilla de OneLink para la integración de ESP" src="https://files.readme.io/4f96b999740be8596a424ce9108a8f702bda2a7ed025ec1869c553393432d87d-27086632499729.png" />
 
@@ -98,9 +98,9 @@ Necesitarás lo siguiente de tu ESP:
 * El dominio de seguimiento de clics que creaste en el paso 1.
 * Endpoint de ESP
 
-Haz clic en **Siguiente**.
+**Nota**:
 
-5. Introduce tu dominio de tracking de clics y el endpoint del ESP y, después, haz clic en **Validar conexión**. Esto valida que el dominio de seguimiento de clics apunte al endpoint que has registrado.
+5. Ingresa tu dominio de seguimiento de clics y el endpoint de ESP, luego haz clic en **Validar conexión**. Esto valida que el dominio de seguimiento de clics apunte al endpoint que has registrado.
 
 <Image align="center" alt="Introducir el dominio de tracking de clics y el endpoint del ESP" src="https://files.readme.io/d068b7de020bed7ba979b25e0fe866c40a118b00bbfde06a36a4c097485ac885-27086632503441.png" />
 
@@ -125,7 +125,7 @@ Tu integración ESP ha sido creada.
 
 </Accordion>
 
-<Accordion title="Paso 4. Configurar un enlace para cancelar la suscripción">
+<Accordion title="4. Configurar un enlace para cancelar la suscripción">
 
 **Si utilizas un enlace de Cancelar suscripción de Adobe, haz lo siguiente:**
 
@@ -157,15 +157,15 @@ AppsFlyer aloja archivos de asociación de aplicaciones para que tu aplicación 
 **Para configurar tu aplicación para acceder a los archivos:**
 
 **Para iOS**  
-**Requisito previo:** SDK desde la versión <Anchor target="_blank" href="/marketers/es/docs/appsflyer-ios-sdk-release-notes">v6.12.3</Anchor>  
-Configura tu aplicación para habilitar Universal Linking desde el mensaje de correo electrónico hasta tu aplicación.  
+**Requisito previo:** SDK <Anchor target="_blank" href="/marketers/es/docs/appsflyer-ios-sdk-release-notes">v6.12.3</Anchor>  
+Configura tu aplicación para habilitar el Universal Link desde el mensaje de correo electrónico a tu aplicación.  
 Saber más sobre cómo configurar <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_init_setup#procedures-for-ios-universal-links">Universal Links</Anchor>.  
-**Nota:** El dominio de clic debe añadirse a los dominios actuales ya definidos en los dominios asociados.
+**Nota:** El dominio de clic debe ser añadido a los dominios actuales ya definidos en los dominios asociados.
 
 **Para Android**  
-**Requisito previo:** SDK desde la versión <Anchor target="_blank" href="https://mvnrepository.com/artifact/com.appsflyer/af-android-sdk">v6.12.5</Anchor>  
-Configura tu aplicación para habilitar Android App Linking desde el mensaje de correo electrónico hasta tu aplicación. Saber más sobre cómo configurar Android <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary#enlace-de-aplicación-de-android">App Links</Anchor>.  
-**Nota:** El dominio de clic debe añadirse a los dominios actuales ya definidos en el manifiesto de Android.
+**Requisito previo:** SDK <Anchor target="_blank" href="https://mvnrepository.com/artifact/com.appsflyer/af-android-sdk">v6.12.5</Anchor>  
+Configura tu aplicación para habilitar App Links de Android desde el mensaje de correo electrónico a tu aplicación. Saber más sobre cómo configurar Android <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary#enlace-de-aplicación-de-android">App Links</Anchor>.  
+**Nota:** El dominio de clic debe ser añadido a los dominios actuales ya definidos en el Android Manifest.
 
 <div id="h_01J3WS4QWMRT8KSW6J3QHXM9TQ" />
 
@@ -179,16 +179,16 @@ Cuando se produzca un clic en un App Link o Universal Link, la aplicación debe 
 
 1. Proporciona el dominio de grabación de clic a la API SDK resolveDeepLinkURLs. Esta API debe ser llamada antes de la inicialización del SDK.
 
-* Para iOS, sigue estas <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_esp_2_setup">instrucciones</Anchor>.
+* Para iOS, por favor sigue estas <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_esp_2_setup">instrucciones</Anchor>.
 * Para Android, sigue estas <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_android_esp_2_setup#flow-description">instrucciones</Anchor>.
 
-2. Utiliza la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">API unificada de Deep Linking</Anchor> para obtener los parámetros del enlace profundo y gestionar los datos del enlace profundo.
+2. Utiliza la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">API Unificada de DeepLinking</Anchor> para obtener los parámetros del deep link y manejar los datos del deep link.
 
 <div id="configure-your-app-to-handle-weblinks-and-application-links" />
 
 #### **Configura tu aplicación para manejar enlaces web y enlaces de aplicación**
 
-El código proporcionado tiene como objetivo regular la funcionalidad de los enlaces envueltos dentro de una campaña de correo electrónico, abordando específicamente dos tipos: enlaces web destinados a abrir un sitio web y enlaces diseñados para abrir la app mediante un enlace universal o un App Link.  
+El código proporcionado tiene como objetivo regular la funcionalidad de los enlaces envueltos dentro de una campaña de correo electrónico, abordando específicamente dos tipos: Enlaces web destinados a abrir un sitio web y enlaces diseñados para abrir la aplicación a través de un Universal Link o App Link.  
 Para más información para desarrolladores, consulta las siguientes guías:
 
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_esp_2_setup">Deep linking en iOS con ESP 2.0</Anchor>
@@ -204,8 +204,8 @@ Esto asegurará que todos los enlaces HTTP se conviertan automáticamente a HTTP
 
 Puedes utilizar el siguiente mensaje de muestra al contactar con tu ESP:
 
-Hola, equipo:  
-¿Podríais habilitar el seguimiento de clics SSL para CTD XXX? Actualmente está configurado en HTTP en lugar de HTTPS.   
+Hola equipo,  
+¿Podrían habilitar el seguimiento de clics SSL para CTD XXX? Actualmente está configurado en HTTP en lugar de HTTPS.   
 Agradecemos su asistencia con esta actualización.
 
 </Accordion>
@@ -218,7 +218,7 @@ Agradecemos su asistencia con esta actualización.
 
 <Image align="center" alt="Creación de un enlace de OneLink «Email-to-app» en AppsFlyer" src="https://files.readme.io/4e30986e039ed4cc13b9963ef3d1bb7b933061176bed812dced45a7240023d54-27082280943761.png" width="652px" />
 
-**Mejor práctica:** Utiliza el mismo nombre de campaña tanto en la campaña de correo electrónico del ESP como en los enlaces de OneLink de AppsFlyer utilizados en esa campaña.
+**Mejores prácticas:** Utiliza el mismo nombre de campaña tanto en la campaña de correo electrónico de ESP como en los enlaces de OneLink de AppsFlyer utilizados en esa campaña.
 
 </Accordion>
 
@@ -243,22 +243,22 @@ Una vez que la prueba sea exitosa, estarás listo.
 
 <div id="faq" />
 
-## PREGUNTAS FRECUENTES
+## Preguntas frecuentes
 
-<Accordion title="¿Necesito crear un certificado SSL en algún momento?">
+<Accordion title="¿Tengo que crear un certificado SSL en algún momento?">
 
 No, AppsFlyer crea el certificado SSL por ti.
 
 </Accordion>
 
-<Accordion title="Si tienes la integración de ESP de AppsFlyer y el SDK implementados para el Deep Linking básico de OneLink, ¿necesitas añadir tanto el dominio de OneLink como el dominio de tracking de clics del ESP a Associated Domains de iOS?">
+<Accordion title="Si tengo la integración ESP de AppsFlyer y el SDK implementado para Deep Linking básico de OneLink, ¿tengo que añadir tanto el dominio de OneLink como el dominio de tracking de clics del ESP a los Associated Domains de iOS?">
 
 * Sí. Al configurar los enlaces universales/App Links de ESP y OneLink para Deep Linking, debes registrar ambos dominios en la capacidad Associated Domains de tu app:
   * **El dominio de OneLink** – necesario para el Deep Linking estándar con AppsFlyer.
-  * **El dominio de tracking de clics del ESP** – necesario para garantizar que los enlaces de correo electrónico impulsados por tu ESP (por ejemplo, Braze, Emarsys) se reconozcan y se les aplique Deep Linking correctamente.
-* **¿Quién aloja el archivo AASA para el dominio de tracking de clics?**  
-  En esta configuración, AppsFlyer aloja el archivo AASA para el dominio de tracking de clics utilizado en los enlaces de correo electrónico del ESP. Solo tienes que añadir ese dominio a los dominios asociados de tu app, y no necesitas gestionar tú mismo el alojamiento del AASA.
+  * **El dominio de tracking de clics del ESP** – necesario para garantizar que los enlaces de correo electrónico impulsados por tu ESP (por ejemplo, Braze, Emarsys) se reconozcan y se apliquen correctamente mediante Deep Linking.
+* **¿Quién aloja el archivo AASA del dominio de tracking de clics?**  
+  En esta configuración, AppsFlyer aloja el archivo AASA del dominio de tracking de clics que se usa en los enlaces de correo electrónico del ESP. Solo tienes que añadir ese dominio a los dominios asociados de tu app, y no necesitas gestionar tú mismo el alojamiento del AASA.
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=sobre-la-integraci%C3%B3n-de-adobe-esp h_01J3JHJCCASM6E5QYJB5VHQ8HK=sobre-la-integraci%C3%B3n-de-adobe-esp set-up-your-esp-integration-with-appsflyer=configura-la-integraci%C3%B3n h_01J3JHFRGA6BTMWSK7EEEVGS6T=configura-la-integraci%C3%B3n prerequisites=prerrequisitos h_01J3JJ74GYF5AJT9R2P2CXDXE1=prerrequisitos h_01JMYJG3CTGE9Y3SBFAECV326G=notas configure-your-app-to-support-associated-domains=configura-tu-aplicaci%C3%B3n-para-soportar-dominios-asociados h_01J3W8XR5QS227XNCD453RWYZ9=configura-tu-aplicaci%C3%B3n-para-soportar-dominios-asociados configure-your-app-to-support-deep-linking=configura-tu-aplicaci%C3%B3n-para-soportar-deep-linking h_01J3W8Y7FMSWPG7MFF6FMSXFM3=configura-tu-aplicaci%C3%B3n-para-soportar-deep-linking configure-your-app-to-handle-weblinks-and-application-links=configura-tu-aplicaci%C3%B3n-para-manejar-enlaces-web-y-enlaces-de-aplicaci%C3%B3n h_01J3W8ZMHSXQGJPQEVR62Q28X9=configura-tu-aplicaci%C3%B3n-para-manejar-enlaces-web-y-enlaces-de-aplicaci%C3%B3n faq=preguntas-frecuentes h_01K3R6V0K31816PVY95X5WZC4C=preguntas-frecuentes" />
+<div data-zendesk-anchors="overview=sobre-la-integraci%C3%B3n-de-adobe-esp h_01J3JHJCCASM6E5QYJB5VHQ8HK=sobre-la-integraci%C3%B3n-de-adobe-esp set-up-your-esp-integration-with-appsflyer=configura-la-integraci%C3%B3n h_01J3JHFRGA6BTMWSK7EEEVGS6T=configura-la-integraci%C3%B3n prerequisites=requisitos-previos h_01J3JJ74GYF5AJT9R2P2CXDXE1=requisitos-previos h_01JMYJG3CTGE9Y3SBFAECV326G=notas configure-your-app-to-support-associated-domains=configura-tu-aplicaci%C3%B3n-para-soportar-dominios-asociados h_01J3W8XR5QS227XNCD453RWYZ9=configura-tu-aplicaci%C3%B3n-para-soportar-dominios-asociados configure-your-app-to-support-deep-linking=configura-tu-aplicaci%C3%B3n-para-soportar-deep-linking h_01J3W8Y7FMSWPG7MFF6FMSXFM3=configura-tu-aplicaci%C3%B3n-para-soportar-deep-linking configure-your-app-to-handle-weblinks-and-application-links=configura-tu-aplicaci%C3%B3n-para-manejar-enlaces-web-y-enlaces-de-aplicaci%C3%B3n h_01J3W8ZMHSXQGJPQEVR62Q28X9=configura-tu-aplicaci%C3%B3n-para-manejar-enlaces-web-y-enlaces-de-aplicaci%C3%B3n faq=preguntas-frecuentes h_01K3R6V0K31816PVY95X5WZC4C=preguntas-frecuentes" />

@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T10:09:16Z'
-  edited_at: '2026-08-17T11:53:39Z'
+  edited_at: '2026-12-10T14:05:38Z'
   id: 4410481112081
   locale: es
   section: In-app events
@@ -52,7 +52,7 @@ Cada nombre de evento también incluye los parámetros típicos de eventos prede
 
 | AppsFlyer | af\_achievement\_unlocked |
 | --- | --- |
-| Meta Ads | fb\_mobile\_achievement\_unlocked |
+| Meta ads | fb\_mobile\_achievement\_unlocked |
 | Anuncios de Google | unlock\_achievement |
 | TikTok | UnlockAchievement |
 | Snap | ACHIEVEMENT\_UNLOCKED |
@@ -79,7 +79,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 | AppsFlyer | af\_ad\_click |
 | --- | --- |
-| Meta Ads | AdClick |
+| Meta ads | AdClick |
 | Anuncios de Google | - |
 | TikTok | InAppADClick |
 | Snap | AD\_CLICK |
@@ -106,7 +106,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_ad\_view |
 | --- | --- |
-| Meta Ads | AdImpression |
+| Meta ads | AdImpression |
 | Anuncios de Google | - |
 | TikTok | InAppADImpr |
 | Snap | AD\_VIEW |
@@ -135,7 +135,7 @@ Aparece en estos sectores: <Anchor target="_blank" href="/marketers/es/docs/reco
 
 | AppsFlyer | af\_add\_payment\_info |
 | --- | --- |
-| Meta Ads | fb\_mobile\_add\_payment\_info |
+| Meta ads | fb\_mobile\_add\_payment\_info |
 | Anuncios de Google | add\_payment\_info |
 | TikTok | AddPaymentInfo |
 | Snap | ADD\_BILLING |
@@ -164,7 +164,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 | AppsFlyer | af\_add\_to\_cart |
 | --- | --- |
-| Meta Ads | fb\_mobile\_add\_to\_cart |
+| Meta ads | fb\_mobile\_add\_to\_cart |
 | Anuncios de Google | añadir\_al\_carrito |
 | TikTok | AddToCart |
 | Snap | ADD\_CART |
@@ -190,7 +190,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 <Accordion title="Añadir a la lista de deseos (af_add_to_wishlist)">
 
-**Descripción**: Se utiliza para registrar eventos de añadir a la lista de deseos de artículos específicos. Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Se utiliza para registrar eventos de añadir a la lista de deseos de artículos específicos. Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en estas áreas:** <Anchor target="_blank" href="/marketers/es/docs/recommended-ecommerce-app-events#add-to-wishlist-af_add_to_wishlist">eCommerce</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-hotel-booking-app-events#add-to-wishlist-af_add_to_wishlist">Reservas de hotel</Anchor>
 
@@ -198,7 +198,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_add\_to\_wishlist |
 | --- | --- |
-| Meta Ads | fb\_mobile\_add\_to\_wishlist |
+| Meta ads | fb\_mobile\_add\_to\_wishlist |
 | Anuncios de Google | add\_to\_wishlist |
 | TikTok | AddToWishlist |
 | Snap | ADD\_TO\_WISHLIST |
@@ -234,7 +234,7 @@ Asignación de eventos de anuncios de Roku:
 
 <div id="complete-registration-af_complete_registration" />
 
-<Accordion title="Completar registro (af_complete_registration)">
+<Accordion title="Registro completo (af_complete_registration)">
 
 **Descripción**: Se utiliza para registrar métodos de registro de usuarios.
 
@@ -244,7 +244,7 @@ Asignación de eventos de anuncios de Roku:
 
 | AppsFlyer | af\_complete\_registration |
 | --- | --- |
-| Meta Ads | fb\_mobile\_complete\_registration |
+| Meta ads | fb\_mobile\_complete\_registration |
 | Anuncios de Google | sign\_up |
 | TikTok | Registro |
 | Snap | SIGN\_UP |
@@ -265,7 +265,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Descripción**: Se utiliza para registrar eventos de vista de contenido. Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Se utiliza para registrar eventos de vista de contenido. Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en estas áreas:** <Anchor target="_blank" href="/marketers/es/docs/recommended-ecommerce-app-events#content-view-af_content_view">eCommerce</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-flight-booking-app-events#content-view-af_content_view">Reserva de vuelos</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-hotel-booking-app-events#content-view-af_content_view">Reserva de hoteles</Anchor>
 
@@ -273,7 +273,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 | AppsFlyer | af\_content\_view |
 | --- | --- |
-| Meta Ads | fb\_mobile\_content\_view |
+| Meta ads | fb\_mobile\_content\_view |
 | Anuncios de Google | view\_item |
 | TikTok | ViewContent |
 | Snap | VIEW\_CONTENT |
@@ -326,7 +326,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 <Accordion title="Inicio de pago (af_initiated_checkout)">
 
-**Descripción**: Se utiliza para registrar eventos de gasto de créditos. Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Se utiliza para registrar eventos de gasto de créditos. Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en áreas:** <Anchor target="_blank" href="/marketers/es/docs/recommended-ecommerce-app-events#initiated-checkout-af_initiated_checkout">eCommerce</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-hotel-booking-app-events#initiated-checkout-af_initiated_checkout">Reservas de hotel</Anchor>
 
@@ -334,7 +334,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 | AppsFlyer | af\_initiated\_checkout |
 | --- | --- |
-| Meta Ads | fb\_mobile\_initiated\_checkout |
+| Meta ads | fb\_mobile\_initiated\_checkout |
 | Anuncios de Google | begin\_checkout |
 | TikTok | Checkout |
 | Snap | START\_CHECKOUT |
@@ -398,7 +398,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 | AppsFlyer | af\_invite |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | invite |
 | TikTok | - |
 | Snap | INVITE |
@@ -438,7 +438,7 @@ Aparece en estos sectores: <Anchor target="_blank" href="/marketers/es/docs/reco
 
 | AppsFlyer | af\_level\_achieved |
 | --- | --- |
-| Meta Ads | fb\_mobile\_level\_achieved |
+| Meta ads | fb\_mobile\_level\_achieved |
 | Anuncios de Google | level\_up |
 | TikTok | AchieveLevel |
 | Snap | LEVEL\_COMPLETE |
@@ -468,7 +468,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_list\_view |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | view\_item\_list |
 | TikTok | - |
 | Snap | LIST\_VIEW |
@@ -487,7 +487,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 <div id="login-af_login" />
 
-<Accordion title="Iniciar sesión (af_login)">
+<Accordion title="Acceso (af_login)">
 
 **Descripción**: Se utiliza para registrar eventos de inicio de sesión de usuarios
 
@@ -497,7 +497,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_login |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | Iniciar sesión |
 | TikTok | Iniciar sesión |
 | Snap | Iniciar sesión |
@@ -517,7 +517,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_opened\_from\_push\_notification |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | notification\_open |
 | TikTok | - |
 | Snap | - |
@@ -534,16 +534,16 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 **Descripción**: Se utiliza para registrar compras de suscripciones pagadas.
 
 * Para ver una lista de los símbolos de divisas compatibles con AppsFlyer, haz clic en <Anchor target="_blank" href="https://docs.openexchangerates.org/docs/supported-currencies">aquí</Anchor>.
-* **Descripción**: Se utiliza para registrar eventos de calificación de aplicaciones o artículos Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+* Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 * Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 Aparece en los sectores: <Anchor target="_blank" href="/marketers/es/docs/recommended-gaming-app-events#purchase-af_purchase">Videojuegos</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-ecommerce-app-events#purchase-af_purchase">eCommerce</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-online-education-app-events#purchase-af_purchase">Educación Online</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-healthcare-app-events#purchase-af_purchase">Salud</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-telecommunication-app-events#purchase-af_purchase">Telecomunicaciones</Anchor>
 
-**Mapa de eventos:**
+**Mapeo de eventos:**
 
 | AppsFlyer | af\_compra |
 | --- | --- |
-| Meta Ads | fb\_mobile\_purchase |
+| Meta ads | fb\_mobile\_purchase |
 | Anuncios de Google | in\_app\_purchase |
 | TikTok | Compra |
 | Snap | COMPRAR |
@@ -600,13 +600,13 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 <Accordion title="Rate (af_rate)">
 
-**Descripción**: Se utiliza para registrar eventos de inicio de pago. Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Se utiliza para registrar eventos de inicio de pago. Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Mapeo de eventos:**
 
 | AppsFlyer | af\_rate |
 | --- | --- |
-| Meta Ads | fb\_mobile\_rate |
+| Meta ads | fb\_mobile\_rate |
 | Anuncios de Google | submit\_rating |
 | TikTok | Calificación |
 | Snap | RATE |
@@ -636,7 +636,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_re\_engage |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | custom\_event |
 | Snap | - |
 | Anuncios X | RE\_ENGAGE |
@@ -663,9 +663,9 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 | AppsFlyer | af\_search |
 | --- | --- |
-| Meta Ads | fb\_mobile\_search |
+| Meta ads | fb\_mobile\_search |
 | Anuncios de Google | view\_search\_results |
-| TikTok | Búsqueda |
+| TikTok | Buscar |
 | Snap | Buscar |
 | Anuncios X | Buscar |
 | Anuncios de Amazon | Buscar |
@@ -722,7 +722,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 | AppsFlyer | af\_share |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | share |
 | TikTok | - |
 | Snap | Compartir |
@@ -742,7 +742,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 <Accordion title="Créditos gastados (af_spent_credits)">
 
-**Descripción**: Se utiliza para registrar eventos de reservas de viajes (y asociarles ingresos). Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Se utiliza para registrar eventos de reservas de viajes (y asociarles ingresos). Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en sectores:** <Anchor target="_blank" href="/marketers/es/docs/recommended-ride-hailing-app-events#spent-credits-af_spent_credits">Servicios de transporte</Anchor>
 
@@ -750,7 +750,7 @@ Haz clic en el enlace para ver la asignación con SRNs.
 
 | AppsFlyer | af\_spent\_credits |
 | --- | --- |
-| Meta Ads | fb\_mobile\_spent\_credits |
+| Meta ads | fb\_mobile\_spent\_credits |
 | Anuncios de Google | spend\_virtual\_currency |
 | TikTok | SpendCredits |
 | Snap | SPENT\_CREDITS |
@@ -781,7 +781,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_start\_trial |
 | --- | --- |
-| Meta Ads | Comenzar prueba |
+| Meta ads | Comenzar prueba |
 | Anuncios de Google | - |
 | TikTok | Comenzar prueba |
 | Snap | START\_TRIAL |
@@ -818,7 +818,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_subscribe |
 | --- | --- |
-| Meta Ads | Suscribirse |
+| Meta ads | Suscribirse |
 | Anuncios de Google | - |
 | TikTok | Suscribirse |
 | Snap | SUBSCRIBE |
@@ -841,7 +841,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 <Accordion title="Reserva de viaje (af_travel_booking)">
 
-**Descripción**: se usa para registrar eventos de reserva de viajes (y asociarles ingresos). **Descripción**: Se utiliza para registrar eventos de calificación de aplicaciones o artículos Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: se usa para registrar eventos de reserva de viajes (y asociarles ingresos). Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en estas verticales:** <Anchor target="_blank" href="/marketers/es/docs/recommended-flight-booking-app-events#travel-booking-af_travel_booking">Reserva de vuelo</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-hotel-booking-app-events#travel-booking-af_travel_booking">Reserva de hotel</Anchor>
 
@@ -849,7 +849,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_travel\_booking |
 | --- | --- |
-| Meta Ads | fb\_mobile\_purchase |
+| Meta ads | fb\_mobile\_purchase |
 | Anuncios de Google | ecommerce\_purchase |
 | TikTok | Compra |
 | Snap | RESERVE |
@@ -903,7 +903,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 <Accordion title="Finalización del tutorial (af_tutorial_completion)">
 
-**Descripción**: Moneda utilizada para la compra **Descripción**: Se utiliza para registrar eventos de calificación de aplicaciones o artículos Para reportar un evento que incluye varios elementos, haz clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
+**Descripción**: Moneda utilizada para la compra Para reportar un evento que incluye varios elementos, haga clic <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#can-i-add-multiple-items-to-a-single-transaction">aquí</Anchor>.
 
 **Aparece en estas verticales:** <Anchor target="_blank" href="/marketers/es/docs/recommended-gaming-app-events#tutorial-completion-af_tutorial_completion">Videojuegos</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/recommended-gaming-app-events#tutorial-completion-af_tutorial_completion">Educación en línea</Anchor>
 
@@ -911,7 +911,7 @@ Haz clic en los parámetros relevantes para las necesidades de su negocio para v
 
 | AppsFlyer | af\_tutorial\_completion |
 | --- | --- |
-| Meta Ads | fb\_mobile\_tutorial\_completion |
+| Meta ads | fb\_mobile\_tutorial\_completion |
 | Anuncios de Google | tutorial\_complete |
 | TikTok | CompleteTutorial |
 | Snap | COMPLETE\_TUTORIAL |
@@ -939,7 +939,7 @@ Haz clic en los enlaces para ver el mapeo a SRNs.
 
 | AppsFlyer | af\_update |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | app\_update |
 | Snap | - |
 | Anuncios X | UPDATE |
@@ -982,7 +982,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_adrev\_ad\_type |
 | --- | --- |
-| Meta Ads | ad\_type |
+| Meta ads | ad\_type |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1001,7 +1001,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_city |
 | --- | --- |
-| Meta Ads | fb\_city |
+| Meta ads | fb\_city |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1020,7 +1020,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_class |
 | --- | --- |
-| Meta Ads | fb\_travel\_class |
+| Meta ads | fb\_travel\_class |
 | Anuncios de Google | travel\_class |
 | Snap | - |
 | Anuncios X | - |
@@ -1039,7 +1039,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_content |
 | --- | --- |
-| Meta Ads | fb\_content |
+| Meta ads | fb\_content |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1060,7 +1060,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_content\_id |
 | --- | --- |
-| Meta Ads | fb\_content\_id |
+| Meta ads | fb\_content\_id |
 | Anuncios de Google | item\_id |
 | Snap | item\_ids |
 | Anuncios X | content\_id |
@@ -1081,7 +1081,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_content\_list |
 | --- | --- |
-| Meta Ads | fb\_content\_id |
+| Meta ads | fb\_content\_id |
 | Anuncios de Google | item\_id |
 | Snap | item\_ids |
 | Anuncios X | - |
@@ -1100,7 +1100,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_content\_type |
 | --- | --- |
-| Meta Ads | fb\_content\_type |
+| Meta ads | fb\_content\_type |
 | Anuncios de Google | item\_category |
 | Snap | item\_category |
 | Anuncios X | content\_type |
@@ -1119,7 +1119,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_country |
 | --- | --- |
-| Meta Ads | fb\_country |
+| Meta ads | fb\_country |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1138,7 +1138,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_currency |
 | --- | --- |
-| Meta Ads | fb\_currency |
+| Meta ads | fb\_currency |
 | Anuncios de Google | currency\_code |
 | Snap | moneda |
 | Anuncios X | price\_currency |
@@ -1158,8 +1158,8 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_customer\_user\_id |
 | --- | --- |
-| Meta Ads | - |
-| Anuncios de Google | customer\_user\_  <br />id |
+| Meta ads | - |
+| Anuncios de Google | id\_usuario\_cliente |
 | Snap | - |
 | Anuncios X | - |
 | TikTok | - |
@@ -1177,7 +1177,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_date\_a |
 | --- | --- |
-| Meta Ads | fb\_checkin\_date |
+| Meta ads | fb\_checkin\_date |
 | Anuncios de Google | start\_date |
 | Snap | - |
 | Anuncios X | - |
@@ -1196,7 +1196,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_date\_b |
 | --- | --- |
-| Meta Ads | fb\_checkout\_date |
+| Meta ads | fb\_checkout\_date |
 | Anuncios de Google | end\_date |
 | Snap | - |
 | Anuncios X | - |
@@ -1215,7 +1215,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_departing\_arrival\_date |
 | --- | --- |
-| Meta Ads | fb\_departing\_arrival\_date |
+| Meta ads | fb\_departing\_arrival\_date |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1234,7 +1234,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_departing\_ departure\_date |
 | --- | --- |
-| Meta Ads | fb\_departing\_ departure\_date |
+| Meta ads | fb\_departing\_ departure\_date |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1253,7 +1253,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_description |
 | --- | --- |
-| Meta Ads | fb\_description |
+| Meta ads | fb\_description |
 | Anuncios de Google | description |
 | Snap | description |
 | Anuncios X | description |
@@ -1272,7 +1272,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_destination\_a |
 | --- | --- |
-| Meta Ads | fb\_origin\_airport |
+| Meta ads | fb\_origin\_airport |
 | Anuncios de Google | origin |
 | Snap | - |
 | Anuncios X | - |
@@ -1291,7 +1291,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_destination\_b |
 | --- | --- |
-| Meta Ads | fb\_destination\_  <br />airport |
+| Meta ads | fb\_destination\_airport |
 | Anuncios de Google | destination |
 | Snap | - |
 | Anuncios X | - |
@@ -1310,7 +1310,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_destination\_list |
 | --- | --- |
-| Meta Ads | fb\_destination\_ids |
+| Meta ads | fb\_destination\_ids |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1329,7 +1329,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_hotel\_score |
 | --- | --- |
-| Meta Ads | fb\_hotel\_score |
+| Meta ads | fb\_hotel\_score |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1348,7 +1348,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_level |
 | --- | --- |
-| Meta Ads | fb\_level |
+| Meta ads | fb\_level |
 | Anuncios de Google | level\_up |
 | Snap | level |
 | Anuncios X | level |
@@ -1367,7 +1367,7 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 | AppsFlyer | af\_max\_rating\_value |
 | --- | --- |
-| Meta Ads | fb\_max\_rating\_value |
+| Meta ads | fb\_max\_rating\_value |
 | Anuncios de Google | max\_rating |
 | Snap | - |
 | Anuncios X | max\_rated\_value |
@@ -1382,13 +1382,13 @@ La siguiente sección proporciona una lista de parámetros de eventos predefinid
 
 **Descripción**: Ingresos netos reportados para el evento. El valor representa los ingresos netos según tu propia lógica de negocio; AppsFlyer no prescribe cómo se calcula y agrega el valor que envías. Ejemplos habituales: ingresos después de las comisiones de la tienda de aplicaciones y/o impuestos, margen bruto o ingresos después de comisiones bancarias o de servicio (eCommerce, finanzas, etc.). Se utiliza para las métricas de ingresos netos (ingresos netos, ROI neto, ROAS neto, ARPU neto y beneficio neto) en <Anchor target="_blank" href="/marketers/es/docs/my-dashboards">Mis dashboards</Anchor>.
 
-El valor está en la moneda de la transacción, expresada por af\_currency (USD de forma predeterminada). Las mismas reglas de formato que para af\_revenue: sin separadores de comas, símbolos de moneda, caracteres especiales ni texto (por ejemplo, 1234.56), con hasta cinco decimales.
+El valor está en la divisa de la transacción, indicada por af\_currency (USD de forma predeterminada). Las mismas reglas de formato que para af\_revenue: sin separadores de comas, símbolos de moneda, caracteres especiales ni texto (por ejemplo, 1234.56), con hasta cinco decimales.
 
 **Nota:** No hay ninguna constante del SDK predefinida para este parámetro, así que envíalo como parámetro personalizado con la clave af\_net\_revenue.
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En las apps con <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue">ROI360 store revenue</Anchor> activado, AppsFlyer rellena af\_net\_revenue automáticamente en los eventos de compra in-app y suscripción que registra, calculado como ingresos brutos menos las comisiones de la tienda de aplicaciones y los impuestos (Neto = Bruto - comisiones de la tienda - impuestos).
 
@@ -1404,7 +1404,7 @@ El valor está en la moneda de la transacción, expresada por af\_currency (USD 
 
 | AppsFlyer | af\_num\_adults |
 | --- | --- |
-| Meta Ads | fb\_num\_adults |
+| Meta ads | fb\_num\_adults |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1423,7 +1423,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_num\_children |
 | --- | --- |
-| Meta Ads | fb\_num\_children |
+| Meta ads | fb\_num\_children |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1442,7 +1442,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_num\_infants |
 | --- | --- |
-| Meta Ads | fb\_num\_infants |
+| Meta ads | fb\_num\_infants |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1461,7 +1461,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_order\_id |
 | --- | --- |
-| Meta Ads | fb\_order\_id |
+| Meta ads | fb\_order\_id |
 | Anuncios de Google | order\_id |
 | Snap | transaction\_id |
 | Anuncios X | - |
@@ -1480,10 +1480,10 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_payment\_info\_available |
 | --- | --- |
-| Meta Ads | fb\_payment\_info\_available |
+| Meta ads | fb\_payment\_info\_available |
 | Anuncios de Google | payment\_info\_available |
 | Snap | payment\_info\_available |
-| Anuncios X | user\_payment\_  <br />info |
+| Anuncios X | user\_payment\_info |
 | TikTok | - |
 | Criteo | - |
 
@@ -1499,7 +1499,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_preferred\_neighborhoods |
 | --- | --- |
-| Meta Ads | fb\_preferred\_neighborhoods |
+| Meta ads | fb\_preferred\_neighborhoods |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1518,7 +1518,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_preferred\_num\_stops |
 | --- | --- |
-| Meta Ads | fb\_preferred\_num\_stops |
+| Meta ads | fb\_preferred\_num\_stops |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1537,7 +1537,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_preferred\_price\_range |
 | --- | --- |
-| Meta Ads | fb\_preferred\_price\_range |
+| Meta ads | fb\_preferred\_price\_range |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1556,7 +1556,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_preferred\_star\_ratings |
 | --- | --- |
-| Meta Ads | fb\_preferred\_star\_ratings |
+| Meta ads | fb\_preferred\_star\_ratings |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1575,7 +1575,7 @@ Mapeo de parámetros:
 
 | AppsFlyer | af\_price |
 | --- | --- |
-| Meta Ads | fb\_price |
+| Meta ads | fb\_price |
 | Anuncios de Google | price |
 | Snap | price |
 | Anuncios X | price\_micro |
@@ -1602,7 +1602,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_quantity |
 | --- | --- |
-| Meta Ads | fb\_num\_items |
+| Meta ads | fb\_num\_items |
 | Anuncios de Google | cantidad |
 | Snap | number\_items |
 | Anuncios X | number\_items |
@@ -1621,7 +1621,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_rating\_value |
 | --- | --- |
-| Meta Ads | \_valueToSum |
+| Meta ads | \_valueToSum |
 | Anuncios de Google | value |
 | Snap | - |
 | Anuncios X | price\_micro |
@@ -1640,7 +1640,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_receipt\_id |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | transaction\_id |
 | Snap | - |
 | Anuncios X | - |
@@ -1659,7 +1659,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_region |
 | --- | --- |
-| Meta Ads | fb\_region |
+| Meta ads | fb\_region |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1678,7 +1678,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_registration\_method |
 | --- | --- |
-| Meta Ads | fb\_registration\_method |
+| Meta ads | fb\_registration\_method |
 | Anuncios de Google | registration\_method |
 | Snap | sign\_up\_method |
 | Anuncios X | registration\_method |
@@ -1697,7 +1697,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_purchase\_currency |
 | --- | --- |
-| Meta Ads | fb\_returning\_arrival\_date |
+| Meta ads | fb\_returning\_arrival\_date |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1716,7 +1716,7 @@ Los ingresos estimados que un anunciante espera de un usuario según sus primera
 
 | AppsFlyer | af\_returning\_departure\_date |
 | --- | --- |
-| Meta Ads | fb\_returning\_departure\_date |
+| Meta ads | fb\_returning\_departure\_date |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1745,7 +1745,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_revenue |
 | --- | --- |
-| Meta Ads | \_valueToSum |
+| Meta ads | \_valueToSum |
 | Anuncios de Google | value |
 | Snap | price |
 | Anuncios X | price\_micro |
@@ -1765,7 +1765,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_score |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | score |
@@ -1784,7 +1784,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_search\_string |
 | --- | --- |
-| Meta Ads | fb\_search\_string |
+| Meta ads | fb\_search\_string |
 | Anuncios de Google | search\_string |
 | Snap | search\_string |
 | Anuncios X | search\_string |
@@ -1803,7 +1803,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_subscription\_id |
 | --- | --- |
-| Meta Ads | subscription\_id |
+| Meta ads | subscription\_id |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1822,7 +1822,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_success |
 | --- | --- |
-| Meta Ads | fb\_success |
+| Meta ads | fb\_success |
 | Anuncios de Google | success |
 | Snap | success |
 | Anuncios X | - |
@@ -1841,7 +1841,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_suggested\_destinations |
 | --- | --- |
-| Meta Ads | fb\_suggested\_destinations |
+| Meta ads | fb\_suggested\_destinations |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1860,7 +1860,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_suggested\_ hotels |
 | --- | --- |
-| Meta Ads | fb\_suggested\_hotels |
+| Meta ads | fb\_suggested\_hotels |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1879,7 +1879,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_travel\_end |
 | --- | --- |
-| Meta Ads | fb\_travel\_end |
+| Meta ads | fb\_travel\_end |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1898,7 +1898,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_travel\_start |
 | --- | --- |
-| Meta Ads | fb\_travel\_start |
+| Meta ads | fb\_travel\_start |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1917,7 +1917,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_user\_score |
 | --- | --- |
-| Meta Ads | fb\_user\_score |
+| Meta ads | fb\_user\_score |
 | Anuncios de Google | - |
 | Snap | - |
 | Anuncios X | - |
@@ -1936,7 +1936,7 @@ Para obtener más información sobre cómo usar el parámetro de ingresos, haz c
 
 | AppsFlyer | af\_validated |
 | --- | --- |
-| Meta Ads | - |
+| Meta ads | - |
 | Anuncios de Google | VALIDATED |
 | Snap | success |
 | Anuncios X | - |
@@ -1974,8 +1974,8 @@ A continuación se muestra una lista de parámetros de eventos predefinidos que 
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration">Configuración de postbacks de eventos in-app</Anchor>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01H9HT8C713A4NV9WCB0FJZJ4R=visi%C3%B3n-general predefined-event-names=nombres-de-eventos-predefinidos h_01H9HT8C7189W1JXAR3J3KT8KV=nombres-de-eventos-predefinidos h_01H9HT8C71MV7V7C75MB6ESHMM=achievement-unlocked-af_achievement_unlocked h_01H9HT8C7171PB7KAC83MYBWQ8=ad-click-af_ad_click h_01H9HT8C72KJ6ZA663SH7HJ7MP=ad-view-af_ad_view h_01H9HT8C72HSM88DJG0PDV5140=add-payment-info-af_add_payment_info h_01H9HT8C72BWFSPKWDVQW926WG=add-to-cart-af_add_to_cart h_01H9HT8C7228B57XKAACPZG8NK=add-to-wishlist-af_add_to_wishlist h_01K0PJ4C3HP9DMJT1DFZ848WF0=app-open-af_app_opened h_01H9HT8C72DX0DXBDHRJFG19G2=complete-registration-af_complete_registration h_01H9HT8C72SPY9VQ9AD648AKZK=content-view-af_content_view h_01H9HT8C722T2VH6A9257Q7T4P=initiated-checkout-af_initiated_checkout h_01H9HT8C72F0RZ4JS9929SE465=invite-af_invite h_01K0PJ4C3H72BDTRH7WAYW4V7S=lead-lead h_01H9HT8C72VFGC08Q858EX7XTN=level-achieved-af_level_achieved h_01H9HT8C72DZW77YTQ9KB0XEVG=list-view-af_list_view h_01H9HT8C720W10QEBCTPAGMRFB=login-af_login h_01H9HT8C72QC4WV10Z4JZTZM7D=opened-from-push-notification-af_opened_from_push_notification h_01H9HT8C7263J0YSX5K10R497N=purchase-af_purchase h_01H9HT8C73MPYMG8KSYE04DKDZ=rate-af_rate h_01H9HT8C734DAC6GPJE58DB5JD=reengage-af_re_engage h_01H9HT8C73YSYBK0YSDPRWDBNW=search-af_search h_01H9HT8C734GJ07V67QC9V3TVC=share-af_share h_01H9HT8C73H4VT2M0P3M1SYG88=spent-credits-af_spent_credits h_01H9HT8C73YWDCKAZPY0BVRS6F=start-trial-af_start_trial h_01H9HT8C736BF2VNRCFSJSVXWS=nota h_01H9HT8C73N69S45H82NWQ5FN1=subscription-af_subscribe h_01H9HT8C73CD6HNT5GA6B4CHQ9=travel-booking-af_travel_booking h_01H9HT8C73NFDPS1P5AVXXZEX7=tutorial-completion-af_tutorial_completion h_01H9HT8C73JPH6Q9XFKA3GNYT8=update-af_update h_01H9HT8C74SGGK2FW92JH4BJPZ=nota-1 predefined-event-parameters=par%C3%A1metros-de-evento-predefinidos h_01H9HT8C74N4TJZ5ZVBTKAX810=par%C3%A1metros-de-evento-predefinidos h_01H9HT8C74VQ9ZWF079V50E5HE=nota-2 h_01H9HT8C74Y0BWS565DFTY75KJ=af_adrev_ad_type h_01H9HT8C742NHGXFKWSS4P07K2=af_city h_01H9HT8C7442PFZEK7QC6R0K67=af_class h_01H9HT8C7462KG3030WWZ2XGZW=af_content h_01H9HT8C74ZX07907NXFHKGJ91=af_content_id h_01H9HT8C744CMWSYHJB74JFSS5=af_content_list h_01H9HT8C74GKGG5V4X54BCAADC=af_content_type h_01H9HT8C74RD08Z9EBZTKY5KSD=af_country h_01H9HT8C75BJYK4R3WYSN4BF43=af_currency h_01H9HT8C752E2PK6QKTA2GNGH5=af_customer_user_id h_01H9HT8C75BN0A92X9BRY4A74T=af_date_a h_01H9HT8C75406KV9264ZZT9DKM=af_date_b h_01H9HT8C7526AEHJAA7FM7442E=af_departing_arrival_date h_01H9HT8C75W9X61ZH0849EPDBY=af_departing_departure_date h_01H9HT8C75VEV3C8CJBDN6X5HW=af_description h_01H9HT8C75Z8TBZEPEY9EGSR4Y=af_destination_a h_01H9HT8C751G216VB6GYTPEPE1=af_destination_b h_01H9HT8C75CVM0MHSKTK2CZ8HD=af_destination_list h_01H9HT8C75CVVDFABSTN5R4MWT=af_hotel_score h_01H9HT8C75GEMHE2NHEFK9J7NT=af_level h_01H9HT8C7505H4CMY70EMDQWSF=af_max_rating_value af_net_revenue=h_01NEWAFNETREVENUE0001 h_01NEWAFNETREVENUENOTE0001=nota-3 h_01H9HT8C75ST9XBDC3SR6XFDPB=af_num_adults h_01H9HT8C75NNZ5NP6PRPXDSKP8=af_num_children h_01H9HT8C757X70AAGNWFV0CKRY=af_num_infants h_01H9HT8C75A0HESE5FD10VD1P8=af_order_id h_01H9HT8C75B488VKY8SW9M4GG4=af_payment_info_available h_01H9HT8C75W7SRB0KF4E5FB2YF=af_preferred_neighborhoods h_01H9HT8C75GC61D1A0P6P42TMR=af_preferred_num_stops h_01H9HT8C76XRY6CD1TJEPCJJTR=af_preferred_price_range h_01H9HT8C76Y9ZQQ2X4EJT2DC14=af_preferred_star_ratings h_01H9HT8C76KCDRJKBWSM9JKFE1=af_price 01J9XHWVFHXPN6N3EZF1P8XWYM=af_projected_revenue h_01H9HT8C76Y5VXBKF3TBVVJG1C=af_quantity h_01H9HT8C768WXZ126Q425PHDWX=af_rating_value h_01H9HT8C76XX9J6FZ6RWQB6B6R=af_receipt_id h_01H9HT8C760S0F7QZMFYW1BKRD=af_region h_01H9HT8C76N4S3SGES5SQ2J4AC=af_registration_method h_01H9HT8C76ZR36A4CM2PY6PJ10=af_returning_arrival_date h_01H9HT8C760JPVXYC5WH9ZSDPX=af_returning_departure_date h_01H9HT8C76PYB14WPCQKSEK69J=af_revenue h_01H9HT8C762BGPRHFX228APEHR=importante h_01H9HT8C76P55HN8K6D7PHFS2J=af_score h_01H9HT8C76TB4KNTZVD6JVPEYQ=af_search_string h_01H9HT8C762R2PJ573W8TJFJHG=af_subscription_id h_01H9HT8C76VZ6FA20K471V0EKK=af_success h_01H9HT8C76029H94AY5EHCZX6X=af_suggested_destinations h_01H9HT8C76N6C694TCPVCK4EC3=af_suggested_hotels h_01H9HT8C765EM1SAEJ67FNXZDE=af_travel_end h_01H9HT8C76YP8VEM5E6WB9NQ7T=af_travel_start h_01H9HT8C771SYQWQ8VBTPA2V2E=af_user_score h_01H9HT8C771XFSQJX42QVBNZAJ=af_validated h_01HDNZ30NH2QXSHD7B4EMFG4T5=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01H9HT8C713A4NV9WCB0FJZJ4R=visi%C3%B3n-general predefined-event-names=nombres-de-eventos-predefinidos h_01H9HT8C7189W1JXAR3J3KT8KV=nombres-de-eventos-predefinidos h_01H9HT8C71MV7V7C75MB6ESHMM=achievement-unlocked-af_achievement_unlocked h_01H9HT8C7171PB7KAC83MYBWQ8=ad-click-af_ad_click h_01H9HT8C72KJ6ZA663SH7HJ7MP=ad-view-af_ad_view h_01H9HT8C72HSM88DJG0PDV5140=add-payment-info-af_add_payment_info h_01H9HT8C72BWFSPKWDVQW926WG=add-to-cart-af_add_to_cart h_01H9HT8C7228B57XKAACPZG8NK=add-to-wishlist-af_add_to_wishlist h_01K0PJ4C3HP9DMJT1DFZ848WF0=app-open-af_app_opened h_01H9HT8C72DX0DXBDHRJFG19G2=complete-registration-af_complete_registration h_01H9HT8C72SPY9VQ9AD648AKZK=content-view-af_content_view h_01H9HT8C722T2VH6A9257Q7T4P=initiated-checkout-af_initiated_checkout h_01H9HT8C72F0RZ4JS9929SE465=invite-af_invite h_01K0PJ4C3H72BDTRH7WAYW4V7S=lead-lead h_01H9HT8C72VFGC08Q858EX7XTN=level-achieved-af_level_achieved h_01H9HT8C72DZW77YTQ9KB0XEVG=list-view-af_list_view h_01H9HT8C720W10QEBCTPAGMRFB=login-af_login h_01H9HT8C72QC4WV10Z4JZTZM7D=opened-from-push-notification-af_opened_from_push_notification h_01H9HT8C7263J0YSX5K10R497N=purchase-af_purchase h_01H9HT8C73MPYMG8KSYE04DKDZ=rate-af_rate h_01H9HT8C734DAC6GPJE58DB5JD=reengage-af_re_engage h_01H9HT8C73YSYBK0YSDPRWDBNW=search-af_search h_01H9HT8C734GJ07V67QC9V3TVC=share-af_share h_01H9HT8C73H4VT2M0P3M1SYG88=spent-credits-af_spent_credits h_01H9HT8C73YWDCKAZPY0BVRS6F=start-trial-af_start_trial h_01H9HT8C736BF2VNRCFSJSVXWS=nota h_01H9HT8C73N69S45H82NWQ5FN1=subscription-af_subscribe h_01H9HT8C73CD6HNT5GA6B4CHQ9=travel-booking-af_travel_booking h_01H9HT8C73NFDPS1P5AVXXZEX7=tutorial-completion-af_tutorial_completion h_01H9HT8C73JPH6Q9XFKA3GNYT8=update-af_update h_01H9HT8C74SGGK2FW92JH4BJPZ=nota-1 predefined-event-parameters=par%C3%A1metros-de-evento-predefinidos h_01H9HT8C74N4TJZ5ZVBTKAX810=par%C3%A1metros-de-evento-predefinidos h_01H9HT8C74VQ9ZWF079V50E5HE=nota-2 h_01H9HT8C74Y0BWS565DFTY75KJ=af_adrev_ad_type h_01H9HT8C742NHGXFKWSS4P07K2=af_city h_01H9HT8C7442PFZEK7QC6R0K67=af_class h_01H9HT8C7462KG3030WWZ2XGZW=af_content h_01H9HT8C74ZX07907NXFHKGJ91=af_content_id h_01H9HT8C744CMWSYHJB74JFSS5=af_content_list h_01H9HT8C74GKGG5V4X54BCAADC=af_content_type h_01H9HT8C74RD08Z9EBZTKY5KSD=af_country h_01H9HT8C75BJYK4R3WYSN4BF43=af_currency h_01H9HT8C752E2PK6QKTA2GNGH5=af_customer_user_id h_01H9HT8C75BN0A92X9BRY4A74T=af_date_a h_01H9HT8C75406KV9264ZZT9DKM=af_date_b h_01H9HT8C7526AEHJAA7FM7442E=af_departing_arrival_date h_01H9HT8C75W9X61ZH0849EPDBY=af_departing_departure_date h_01H9HT8C75VEV3C8CJBDN6X5HW=af_description h_01H9HT8C75Z8TBZEPEY9EGSR4Y=af_destination_a h_01H9HT8C751G216VB6GYTPEPE1=af_destination_b h_01H9HT8C75CVM0MHSKTK2CZ8HD=af_destination_list h_01H9HT8C75CVVDFABSTN5R4MWT=af_hotel_score h_01H9HT8C75GEMHE2NHEFK9J7NT=af_level h_01H9HT8C7505H4CMY70EMDQWSF=af_max_rating_value af_net_revenue=h_01NEWAFNETREVENUE0001 h_01NEWAFNETREVENUENOTE0001=advertencia h_01H9HT8C75ST9XBDC3SR6XFDPB=af_num_adults h_01H9HT8C75NNZ5NP6PRPXDSKP8=af_num_children h_01H9HT8C757X70AAGNWFV0CKRY=af_num_infants h_01H9HT8C75A0HESE5FD10VD1P8=af_order_id h_01H9HT8C75B488VKY8SW9M4GG4=af_payment_info_available h_01H9HT8C75W7SRB0KF4E5FB2YF=af_preferred_neighborhoods h_01H9HT8C75GC61D1A0P6P42TMR=af_preferred_num_stops h_01H9HT8C76XRY6CD1TJEPCJJTR=af_preferred_price_range h_01H9HT8C76Y9ZQQ2X4EJT2DC14=af_preferred_star_ratings h_01H9HT8C76KCDRJKBWSM9JKFE1=af_price 01J9XHWVFHXPN6N3EZF1P8XWYM=af_projected_revenue h_01H9HT8C76Y5VXBKF3TBVVJG1C=af_quantity h_01H9HT8C768WXZ126Q425PHDWX=af_rating_value h_01H9HT8C76XX9J6FZ6RWQB6B6R=af_receipt_id h_01H9HT8C760S0F7QZMFYW1BKRD=af_region h_01H9HT8C76N4S3SGES5SQ2J4AC=af_registration_method h_01H9HT8C76ZR36A4CM2PY6PJ10=af_returning_arrival_date h_01H9HT8C760JPVXYC5WH9ZSDPX=af_returning_departure_date h_01H9HT8C76PYB14WPCQKSEK69J=af_revenue h_01H9HT8C762BGPRHFX228APEHR=importante h_01H9HT8C76P55HN8K6D7PHFS2J=af_score h_01H9HT8C76TB4KNTZVD6JVPEYQ=af_search_string h_01H9HT8C762R2PJ573W8TJFJHG=af_subscription_id h_01H9HT8C76VZ6FA20K471V0EKK=af_success h_01H9HT8C76029H94AY5EHCZX6X=af_suggested_destinations h_01H9HT8C76N6C694TCPVCK4EC3=af_suggested_hotels h_01H9HT8C765EM1SAEJ67FNXZDE=af_travel_end h_01H9HT8C76YP8VEM5E6WB9NQ7T=af_travel_start h_01H9HT8C771SYQWQ8VBTPA2V2E=af_user_score h_01H9HT8C771XFSQJX42QVBNZAJ=af_validated h_01HDNZ30NH2QXSHD7B4EMFG4T5=ver-tambi%C3%A9n" />

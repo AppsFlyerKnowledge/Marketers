@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-07T08:59:30Z'
-  edited_at: '2026-09-11T00:24:49Z'
+  edited_at: '2026-12-10T14:18:22Z'
   id: 360001378265
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -29,17 +29,17 @@ Para configurar tus campañas con Sojern for Advertisers, sigue los pasos a cont
 
 ## Configuración de Sojern for Advertisers para anunciantes
 
-**Requisito previo:** una cuenta con el Partners. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
-   (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar Partners**.   
-   **Nota:** el selector **debe permanecer activado (activo) mientras trabajes con el Partners**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -51,7 +51,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás activar el interruptor ***Activar partner*** para habilitar la configuración de los parámetros de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás activar el interruptor ***Activar partner*** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="note" />
@@ -94,7 +94,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a Sojern for Advertise
    Para obtener más información sobre los eventos in-app de Sojern for Advertisers, haz clic aquí.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según se define del lado de Sojern for Advertisers.  <br />Obtén el ID de evento correspondiente de Sojern for Advertisers y configúralo en el campo de texto. |
@@ -108,7 +108,7 @@ Sojern for Advertisers requiere la implementación de los siguientes eventos:
 
 **Hotel**
 
-| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
 | Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
 | Resultado de la búsqueda | BÚSQUEDA\_DE\_HOTEL | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
@@ -117,7 +117,7 @@ Sojern for Advertisers requiere la implementación de los siguientes eventos:
 
 **Vuelo**
 
-| Tipo de evento | Eventos de Sojern para anunciantes | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
 | Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
 | Resultado de la búsqueda | BÚSQUEDA\_DE\_VUELO | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
@@ -126,46 +126,46 @@ Sojern for Advertisers requiere la implementación de los siguientes eventos:
 
 **Crucero**
 
-| Tipo de evento | Eventos de Sojern para anunciantes | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
-| Página de inicio | HOME\_PAGE | af\_app\_opened | Apertura de la aplicación o paso a primer plano |
+| Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
 | Resultado de la búsqueda | CRUISE\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
-| Producto | CRUISE\_PRODUCT | af\_content\_view | Vista de un producto u opción específicos de los resultados de la búsqueda |
+| Producto | CRUISE\_PRODUCT | af\_content\_view | Vista de un producto/opción específico de los resultados de búsqueda |
 | Confirmación | CRUISE\_CONFIRMATION | af\_compra | Compra del/de los artículo(s) |
 
 **Coche**
 
-| Tipo de evento | Eventos de Sojern para anunciantes | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
-| Página de inicio | HOME\_PAGE | af\_app\_opened | Apertura de la aplicación o paso a primer plano |
+| Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
 | Resultado de la búsqueda | CAR\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
-| Producto | CAR\_PRODUCT | af\_content\_view | Vista de un producto u opción específicos de los resultados de la búsqueda |
-| Confirmación | CAR\_CONFIRMATION | af\_compra | Compra de los artículo(s) |
+| Producto | CAR\_PRODUCT | af\_content\_view | Vista de un producto/opción específico de los resultados de búsqueda |
+| Confirmación | CAR\_CONFIRMATION | af\_compra | Compra del/de los artículo(s) |
 
 **Entretenimiento**
 
-| Tipo de evento | Eventos de Sojern para anunciantes | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
-| Página de inicio | HOME\_PAGE | af\_app\_opened | Apertura de la aplicación o paso al primer plano |
-| Resultado de búsqueda | ENTERTAINMENT\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
-| Producto | ENTERTAINMENT\_PRODUCT | af\_content\_view | Vista de un producto u opción específicos a partir de los resultados de búsqueda |
-| Confirmación | ENTERTAINMENT\_CONFIRMATION | af\_compra | Compra de los artículo(s) |
+| Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
+| Resultado de la búsqueda | ENTERTAINMENT\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
+| Producto | ENTERTAINMENT\_PRODUCT | af\_content\_view | Vista de un producto/opción específico de los resultados de búsqueda |
+| Confirmación | ENTERTAINMENT\_CONFIRMATION | af\_compra | Compra del/de los artículo(s) |
 
 **Tren**
 
-| Tipo de evento | Eventos de Sojern para anunciantes | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
-| Página de inicio | HOME\_PAGE | af\_app\_opened | Apertura de la aplicación o paso al primer plano |
-| Resultado de búsqueda | RAIL\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
+| Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
+| Resultado de la búsqueda | RAIL\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
 | Producto | RAIL\_PRODUCT | af\_content\_view | Vista de un producto/opción específico de los resultados de búsqueda |
 | Confirmación | RAIL\_CONFIRMATION | af\_compra | Compra del/de los artículo(s) |
 
 **Vacaciones**
 
-| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Nota |
+| Tipo de evento | Eventos de Sojern for Advertisers | Evento del SDK | Descripción |
 | --- | --- | --- | --- |
-| Página de inicio | HOME\_PAGE | af\_app\_opened | La app se abre o pasa al primer plano |
-| Resultado de búsqueda | VACATION\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
+| Página de inicio | PÁGINA\_DE\_INICIO | af\_app\_opened | La aplicación se abre o se trae al primer plano |
+| Resultado de la búsqueda | VACATION\_SEARCH | af\_list\_view | Página de resultados de búsqueda que muestra una lista de opciones |
 | Producto | VACATION\_PRODUCT | af\_content\_view | Vista de un producto/opción específico de los resultados de búsqueda |
 | Confirmación | VACATION\_CONFIRMATION | af\_compra | Compra del/de los artículo(s) |
 
@@ -181,7 +181,7 @@ Sojern for Advertisers tiene cuatro tipos de eventos in-app:
 
 * Confirmación
 * Producto
-* Búsqueda
+* Buscar
 * Carrito
 
 A continuación se muestra un ejemplo de la búsqueda y la confirmación para el sector de hoteles y vuelos:
@@ -263,7 +263,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -275,22 +275,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio**: define nombres de conjuntos de anuncios para comparar distintos creativos dentro de conjuntos de anuncios específicos, dentro de campañas específicas de Sojern for Advertisers.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio**: configura el parámetro de ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te aconsejamos limitar el número de ID de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** y **ID de subsitio**: configura el parámetro de ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
-Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de atribución de AppsFlyer**</Anchor>.
+Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeros inicios) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Sojern for Advertisers.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -324,4 +324,4 @@ No hay disponible ninguna configuración de permisos para Sojern for Advertisers
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-sojern-for-advertisers=configuraci%C3%B3n-de-sojern-for-advertisers-para-anunciantes h_01HJS0FHZ6KE2Z93F3SWGEM5B8=configuraci%C3%B3n-de-sojern-for-advertisers-para-anunciantes h_01HJS0FHZ7Z9H58D8SWRCM64JH=integration-tab activate-partner=activar-socio h_01HJS0FHZ7SZ1EPN7PDH7EYP0T=activar-socio h_01HJS0FHZ778T3QF4XNM8FCHX0=nota general-settings=configuraci%C3%B3n-general h_01HJS0FHZ7EEAGSCDM4XXJVYC3=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJS0FHZ78EV1K8DVKN50VJ0B=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS0FHZ7AN3ZQYF4ZS3X4BVT=configuraci%C3%B3n-de-eventos-in-app event-types=tipos-de-evento h_01HJS0FHZ7EVPMN25Y1985NFSS=tipos-de-evento correct-configuration-of-inapp-events=configuraci%C3%B3n-correcta-de-los-eventos-in-app h_01HJS0FHZ8807QADT9Z35NAWFT=configuraci%C3%B3n-correcta-de-los-eventos-in-app h_01HJS0FHZ9J3MWRKF2YCWZ611Z=ejemplo h_01HJS0FHZ9ASEYGFWZ681EMZ47=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJS0FHZ9YVAG37CQQK33RNJ2=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJS0FHZ9R2SM91Y5WBP002M1=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS0FHZ9GVGWJEPJ337B1DHE=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS0FHZ9BXJHQWC9CQWNVANS=cost-tab h_01HJS0FHZ9TARRTF5WZZ6P2V30=ad-revenue-tab h_01HJS0FHZ9J271QZ8SKXKY6Z67=permissions-tab" />
+<div data-zendesk-anchors="setting-up-sojern-for-advertisers=configuraci%C3%B3n-de-sojern-for-advertisers-para-anunciantes h_01HJS0FHZ6KE2Z93F3SWGEM5B8=configuraci%C3%B3n-de-sojern-for-advertisers-para-anunciantes h_01HJS0FHZ7Z9H58D8SWRCM64JH=integration-tab activate-partner=activar-socio h_01HJS0FHZ7SZ1EPN7PDH7EYP0T=activar-socio h_01HJS0FHZ778T3QF4XNM8FCHX0=nota general-settings=configuraci%C3%B3n-general h_01HJS0FHZ7EEAGSCDM4XXJVYC3=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJS0FHZ78EV1K8DVKN50VJ0B=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS0FHZ7AN3ZQYF4ZS3X4BVT=configuraci%C3%B3n-de-eventos-in-app event-types=tipos-de-evento h_01HJS0FHZ7EVPMN25Y1985NFSS=tipos-de-evento correct-configuration-of-inapp-events=configuraci%C3%B3n-correcta-de-los-eventos-in-app h_01HJS0FHZ8807QADT9Z35NAWFT=configuraci%C3%B3n-correcta-de-los-eventos-in-app h_01HJS0FHZ9J3MWRKF2YCWZ611Z=ejemplo h_01HJS0FHZ9ASEYGFWZ681EMZ47=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJS0FHZ9YVAG37CQQK33RNJ2=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJS0FHZ9R2SM91Y5WBP002M1=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS0FHZ9GVGWJEPJ337B1DHE=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS0FHZ9BXJHQWC9CQWNVANS=cost-tab h_01HJS0FHZ9TARRTF5WZZ6P2V30=ad-revenue-tab h_01HJS0FHZ9J271QZ8SKXKY6Z67=permissions-tab" />

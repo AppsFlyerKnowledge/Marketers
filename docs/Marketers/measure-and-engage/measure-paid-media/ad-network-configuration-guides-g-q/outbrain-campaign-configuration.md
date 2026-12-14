@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-08-09T13:26:55Z'
-  edited_at: '2026-08-12T12:15:02Z'
+  edited_at: '2026-12-10T14:18:00Z'
   id: 115003981026
   locale: es
   section: Ad network configuration guides (G-Q)
@@ -31,7 +31,7 @@ La integración de AppsFlyer con Outbrain admite la atribución por clic.
 
 <Image align="center" alt="" src="https://cdn.appsflyer.com/marketplace/static/logo/outbrain.png?v=1" />
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de [ponerte en contacto con el partner](#) y abrir una cuenta con ellos. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
@@ -40,17 +40,17 @@ La integración de AppsFlyer con Outbrain admite la atribución por clic.
 2. Selecciona la aplicación correspondiente.
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración.   
-   **Nota importante:** El interruptor **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
+   **Nota importante:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
 Si es necesario, realiza cambios adicionales en la configuración según las campañas y los postbacks que ejecutes con el partner.
 
-| Pestaña de configuración | Nota |
+| Pestaña de configuración | Observaciones |
 | --- | --- |
 | **Integración** | Configura ajustes adicionales de <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">integración</Anchor> según sea necesario. |
 | **Enlace de atribución** | Genera <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">enlaces de atribución.</Anchor> |
-| **Coste** | No disponible para este partner |
-| **Cadena** | No disponible para este partner |
+| **Costo** | No disponible para este partner |
+| **Ingresos publicitarios** | No disponible para este partner |
 | **Permisos** | Configura los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">permisos</Anchor> de la ad network según sea necesario. |
 
 **Editar integración existente:**

@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2020-01-27T11:23:49Z'
-  edited_at: '2026-08-12T12:13:07Z'
+  edited_at: '2026-12-10T14:16:36Z'
   id: 360005208578
   locale: es
   section: Ad network configuration guides (A-F)
@@ -43,7 +43,7 @@ x-zendesk:
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -65,7 +65,7 @@ Conéctate a Aura from Unity activando y configurando los parámetros en la pest
    * Opción de envío: selecciona si quieres enviar **Solo eventos atribuidos a este partner** o **Eventos atribuidos a cualquier partner**, incluidas las instalaciones orgánicas.
    * Haz clic en **Añadir evento** para agregar un evento de SDK a la lista. Completa los parámetros descritos en la siguiente tabla.
 
-| Nombre de la configuración | Nota |
+| Nombre de la configuración | Descripción |
 | --- | --- |
 | Nombre de evento SDK | Nombre del evento recibido por AppsFlyer desde:<ul><li>SDK integrado en la aplicación</li><li>Eventos server-to-server (servidor a servidor)</li></ul>**Consejo:** si un evento necesario no aparece en la lista, realiza una instalación no orgánica en un dispositivo y vuelve a comprobarlo. |
 | Identificador de evento de partner | Nombre o ID de evento único, tal como lo define Aura from Unity.<br /><br />Elige un nombre de evento (de la lista desplegable) que coincida lo más posible con el evento. |
@@ -85,7 +85,7 @@ Genera y guarda enlaces de atribución y envíalos al partner para que te atribu
 
 <Accordion title="Pestaña de costos">
 
-AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">la tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
+AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener detalles completos sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
 
 **Para habilitar la API de costos**:
 

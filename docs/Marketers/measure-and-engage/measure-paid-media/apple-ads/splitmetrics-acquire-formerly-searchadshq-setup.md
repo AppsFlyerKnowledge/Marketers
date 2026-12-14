@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-08-15T08:21:04Z'
-  edited_at: '2026-09-17T00:25:52Z'
+  edited_at: '2026-12-10T14:19:44Z'
   id: 360002249257
   locale: es
   section: Apple Ads
@@ -26,16 +26,16 @@ x-zendesk:
 
 ## Activación de la atribución de Apple Ads
 
-Tanto los anunciantes como las agencias pueden activar la atribución para Apple Ads.
+Tanto los anunciantes como las agencias pueden habilitar la atribución para Apple Ads.
 
 <div id="note" />
 
 > 📘 **Nota:**
 >
-> Si el anunciante o la agencia desactiva la atribución para Apple Ads, se detiene la atribución de esta aplicación, incluido el envío de postbacks a los partners de marketing de Apple Ads.
+> Si el anunciante o la agencia deshabilita la atribución para Apple Ads, se detiene la atribución para esta aplicación, incluido el envío de postbacks a Apple Ads Partners de marketing.
 
-* **Anunciantes**: sigan las instrucciones que aparecen a continuación para activar la atribución para Apple Ads.
-* **Agencias**: <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup#agency-setup">sigan estas instrucciones</Anchor> para activar la atribución para Apple Ads.
+* **Anunciantes**: sigue las instrucciones que aparecen abajo para activar la atribución de Apple Ads.
+* **Agencias**: <Anchor target="_blank" href="/marketers/es/docs/apple-ads-integration-setup#agency-setup">sigue estas instrucciones</Anchor> para activar la atribución de Apple Ads.
 
 <div id="setting-up-splitmetrics-acquire-on-appsflyer" />
 
@@ -57,14 +57,14 @@ Antes de empezar a configurar SplitMetrics Acquire en AppsFlyer, obtén tu **cli
 **Para configurar SplitMetrics Acquire:**
 
 1. **En AppsFlyer, configura SplitMetrics Acquire:**
-   1. En AppsFlyer, en el menú lateral, selecciona **Collaboration** > **Partner Integrations** > **Active Integrations.**
+   1. En AppsFlyer, desde el menú lateral, selecciona **Colaboración** > **Integraciones de partners** > **Integraciones activas.**
    2. Busca SplitMetrics Acquire.  
       Aparece la lista de partners de marketing.
    3. Selecciona SplitMetrics Acquire.
    4. Activa **Activar partner.**
    5. Introduce el ID de cliente en el campo **client\_id**.
    6. Introduce el **Apple Ads Campaign ID** de SplitMetrics Acquire que recuperaste en el paso anterior. Ingresa solo los dígitos (números).
-   7. Haga clic en **Guardar**.
+   7. Haz clic en **Guardar**.
 2. Si quieres registrar atribuciones para Apple Ads, activa también la **integración de Apple Ads:**
    1. En AppsFlyer, en el menú lateral, selecciona **Collaboration** > **Partner Integrations** > **Partner Marketplace**.
    2. Busca y selecciona al partner. Serás dirigido a la página de configuración del partner.
@@ -78,13 +78,13 @@ Antes de empezar a configurar SplitMetrics Acquire en AppsFlyer, obtén tu **cli
 **Para configurar el postback que se debe enviar a SplitMetrics Acquire cuando se produzcan eventos in-app:**
 
 1. Introduce el client\_id.
-2. Activa **postback de eventos in-app**.
+2. Activa **In-app events postback**.
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
    
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | Nombre de evento del SDK | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor. **Consejo:** Si no encuentras el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | Enviar ingresos | Selecciona una de las siguientes opciones: Sin valores y sin ingresos, Valores & sin ingresos o Valores & ingresos. |

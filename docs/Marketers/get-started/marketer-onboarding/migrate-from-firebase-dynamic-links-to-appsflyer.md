@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2023-06-19T09:27:37Z'
-  edited_at: '2026-08-22T00:17:31Z'
+  edited_at: '2026-12-10T14:09:38Z'
   id: 16282289097105
   locale: es
   section: Marketer onboarding
@@ -44,11 +44,11 @@ Con el <Anchor target="_blank" href="https://firebase.google.com/support/dynamic
 Antes de empezar, necesitarás lo siguiente:
 
 * Tus enlaces dinámicos de Firebase
-* Tu desarrollador de aplicaciones
+* Desarrolladores de aplicaciones
 
 <div id="step-1-create-an-appsflyer-account" />
 
-<Accordion title="1. Creación de la cuenta">
+<Accordion title="Paso 1. Crear una cuenta AppsFlyer">
 
 * Crea una cuenta de AppsFlyer
 * Agrega usuarios a la cuenta con los permisos adecuados
@@ -74,7 +74,7 @@ Antes de empezar, necesitarás lo siguiente:
 
 Se necesita una plantilla para crear enlaces y experiencias de usuario final. Forma la base de la lógica de redireccionamiento de todos los enlaces de OneLink que crees para tus distintas campañas de marketing.
 
-* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor>
   * El marketer debe ser un usuario administrador de AppsFlyer o tener <Anchor target="_blank" href="/marketers/es/docs/user-management">permiso para agregar/editar plantillas de OneLink</Anchor>.
 
 </Accordion>
@@ -118,7 +118,7 @@ Integra el SDK de AppsFlyer en tu aplicación siguiendo los pasos a continuació
 
 <div id="step-5-understand-parameter-mapping" />
 
-<Accordion title="5. Comprensión de la asignación de parámetros">
+<Accordion title="Paso 5. Comprensión de la asignación de parámetros">
 
 **Para este paso, se necesita a tu desarrollador de apps**.Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
@@ -132,11 +132,11 @@ Usa esta tabla como referencia para todos los parámetros que usas actualmente c
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si un parámetro de Firebase no aparece en la lista, es porque AppsFlyer lo cubre en la configuración de la plantilla de OneLink sin necesidad de poner un parámetro en tus enlaces.
 
-<table><thead><tr><th>Agrupación</th><th>Firebase</th><th>AppsFlyer</th><th>Descripción</th></tr></thead><tbody><tr><td>Parámetros móviles</td><td>enlace CM360</td><td><ul><li>af_dp</li><li>deep_link_value</li></ul></td><td><ul><li> <strong>af_dp</strong>: esquema URI utilizado como método alternativo para iniciar aplicaciones iOS y Android.</li><li> <strong>deep_link_value</strong>: nombre del valor del contenido in-app específico al que se dirigirá a los usuarios.</li></ul></td></tr><tr><td> <br/><span>Parámetros de Android</span> </td><td>afl</td><td>af_android_url</td><td>Permite redirigir a los usuarios de Android a una página web personalizada (el dominio debe estar en la <a href="./set-up-your-domain-redirect-allowlist" target="_blank">lista de permitidos de redirección</a>)</td></tr><tr><td rowspan="2"> <span>Parámetros de iOS</span><br/><br/><br/> </td><td>ifl</td><td>af_ios_url</td><td>Permite redirigir a los usuarios de iOS a una página web personalizada.</td></tr><tr><td>efr</td><td>af_force_deeplink</td><td>Se utiliza para forzar que una aplicación iOS se abra utilizando el esquema URI af_dp. Sin esto, la aplicación no se abrirá utilizando el esquema URI.</td></tr><tr><td>URL de otra plataforma</td><td>ofl</td><td>af_web_dp</td><td>Permite redirigir a los usuarios de equipos de escritorio a una página web personalizada.</td></tr><tr><td rowspan="3"> <br/><span>Etiquetas sociales</span><br/><br/><br/> </td><td>st</td><td>af_og_title</td><td>Se utiliza para personalizar el título de los contenidos compartidos en las redes sociales.</td></tr><tr><td>sd</td><td>af_og_description</td><td>Se utiliza para personalizar la descripción de los contenidos compartidos en las redes sociales.</td></tr><tr><td>si</td><td>af_og_image</td><td>Se utiliza para personalizar la imagen de los contenidos compartidos en las redes sociales.</td></tr><tr><td rowspan="5"><p>Parámetros analíticos <br/><br/><br/><br/> </p></td><td>utm_source</td><td>PID</td><td>Fuente de medios</td></tr><tr><td>utm_medium</td><td>af_canal</td><td>Identifica los canales de fuentes de medios en los que se distribuyen tus anuncios.</td></tr><tr><td>utm_campaign</td><td>C</td><td>Nombre de la campaña</td></tr><tr><td>utm_term</td><td>af_palabras_clave</td><td>Lista de palabras clave para campañas orientadas a texto</td></tr><tr><td>utm_content</td><td>af_conjunto de anuncios</td><td>Colección de anuncios asociados a una campaña</td></tr></tbody></table>
+<table><thead><tr><th>Agrupación</th><th>Firebase</th><th>AppsFlyer</th><th>Descripción</th></tr></thead><tbody><tr><td>Parámetros móviles</td><td>enlace CM360</td><td><ul><li>af_dp</li><li>deep_link_value</li></ul></td><td><ul><li> <strong>af_dp</strong>: esquema URI utilizado como método alternativo para iniciar aplicaciones iOS y Android.</li><li> <strong>deep_link_value</strong>: nombre del valor del contenido in-app específico al que se dirigirá a los usuarios.</li></ul></td></tr><tr><td> <br/>Parámetros de Android</td><td>afl</td><td>af_android_url</td><td>Permite redirigir a los usuarios de Android a una página web personalizada (el dominio debe estar en la <a href="./set-up-your-domain-redirect-allowlist" target="_blank">lista de permitidos de redirección</a>)</td></tr><tr><td rowspan="2">Parámetros de iOS<br/><br/> </td><td>ifl</td><td>af_ios_url</td><td>Permite redirigir a los usuarios de iOS a una página web personalizada.</td></tr><tr><td>efr</td><td>af_force_deeplink</td><td>Se utiliza para forzar que una aplicación iOS se abra utilizando el esquema URI af_dp. Sin esto, la aplicación no se abrirá utilizando el esquema URI.</td></tr><tr><td>URL de otra plataforma</td><td>ofl</td><td>af_web_dp</td><td>Permite redirigir a los usuarios de equipos de escritorio a una página web personalizada.</td></tr><tr><td rowspan="3"> <br/>Etiquetas sociales<br/><br/> </td><td>st</td><td>af_og_title</td><td>Se utiliza para personalizar el título de los contenidos compartidos en las redes sociales.</td></tr><tr><td>sd</td><td>af_og_description</td><td>Se utiliza para personalizar la descripción de los contenidos compartidos en las redes sociales.</td></tr><tr><td>si</td><td>af_og_image</td><td>Se utiliza para personalizar la imagen de los contenidos compartidos en las redes sociales.</td></tr><tr><td rowspan="5"><p>Parámetros analíticos <br/><br/><br/><br/> </p></td><td>utm_source</td><td>PID</td><td>Fuente de medios</td></tr><tr><td>utm_medium</td><td>af_canal</td><td>Identifica los canales de fuentes de medios en los que se distribuyen tus anuncios.</td></tr><tr><td>utm_campaign</td><td>C</td><td>Nombre de la campaña</td></tr><tr><td>utm_term</td><td>af_palabras_clave</td><td>Lista de palabras clave para campañas dirigidas por texto.</td></tr><tr><td>utm_content</td><td>af_conjunto de anuncios</td><td>Colección de anuncios asociados a una campaña</td></tr></tbody></table>
 
 </Accordion>
 
@@ -164,9 +164,9 @@ Utiliza la siguiente tabla para determinar qué método funciona mejor para tu u
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">Dominios de marca</Anchor>
-> * <Anchor target="_blank" href="/marketers/es/docs/using-firebase-and-google-tag-manager-with-appsflyer-overview">Uso de Firebase y Google Tag Manager con AppsFlyer:</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/using-firebase-and-google-tag-manager-with-appsflyer-overview">Uso de Firebase y Google Tag Manager con AppsFlyer–Descripción general</Anchor>
 
-<div data-zendesk-anchors="overview=migraci%C3%B3n h_01J7ZPPQ340PNQ70FZAQY4GBZ1=migraci%C3%B3n 01H8K961JHRXNQHBVN930XW70Q=migraci%C3%B3n how-to-migrate-from-firebase-to-appsflyer=c%C3%B3mo-migrar-de-firebase-a-appsflyer 01H8K961JHCK0Z4GTTHCAKF98E=c%C3%B3mo-migrar-de-firebase-a-appsflyer h_01J5QWWGWGDBEF8RY3DZ5XAN3G=step-1-create-an-appsflyer-account h_01J5QWWGWGN17673GYFZWPNKQR=step-2-add-your-app h_01J5QWWGWGKJPRCG9N93B8KBYW=step-3-create-a-onelink-template h_01J5QWWGWGCQFHBQ9EC0QTPF4S=step-4-set-up-the-appsflyer-sdk appsflyer-sdk-integration-steps=pasos-para-la-integraci%C3%B3n-del-sdk-de-appsflyer h_01J5QXST2K890DV7QS6S9K3A01=pasos-para-la-integraci%C3%B3n-del-sdk-de-appsflyer h_01J5QWWGWGPRF5DRMMQ14BJCFA=step-5-understand-parameter-mapping 01H8K961JHBXVKXM0XQYY605EQ=nota h_01J5QWWGWG3ST19WDRZXN8FK8Q=step-6-create-onelink-links-with-mapped-parameters h_01HE7SZPKKQETH260G45V0D0HN=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=migraci%C3%B3n h_01J7ZPPQ340PNQ70FZAQY4GBZ1=migraci%C3%B3n 01H8K961JHRXNQHBVN930XW70Q=migraci%C3%B3n how-to-migrate-from-firebase-to-appsflyer=c%C3%B3mo-migrar-de-firebase-a-appsflyer 01H8K961JHCK0Z4GTTHCAKF98E=c%C3%B3mo-migrar-de-firebase-a-appsflyer h_01J5QWWGWGDBEF8RY3DZ5XAN3G=step-1-create-an-appsflyer-account h_01J5QWWGWGN17673GYFZWPNKQR=step-2-add-your-app h_01J5QWWGWGKJPRCG9N93B8KBYW=step-3-create-a-onelink-template h_01J5QWWGWGCQFHBQ9EC0QTPF4S=step-4-set-up-the-appsflyer-sdk appsflyer-sdk-integration-steps=pasos-para-la-integraci%C3%B3n-del-sdk-de-appsflyer h_01J5QXST2K890DV7QS6S9K3A01=pasos-para-la-integraci%C3%B3n-del-sdk-de-appsflyer h_01J5QWWGWGPRF5DRMMQ14BJCFA=step-5-understand-parameter-mapping 01H8K961JHBXVKXM0XQYY605EQ=nota h_01J5QWWGWG3ST19WDRZXN8FK8Q=step-6-create-onelink-links-with-mapped-parameters h_01HE7SZPKKQETH260G45V0D0HN=ver-tambi%C3%A9n" />

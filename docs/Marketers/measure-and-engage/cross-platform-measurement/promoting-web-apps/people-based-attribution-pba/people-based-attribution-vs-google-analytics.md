@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-03-28T07:22:04Z'
-  edited_at: '2023-02-15T15:01:25Z'
+  edited_at: '2026-12-10T14:15:29Z'
   id: 360001305617
   locale: es
   section: People Based Attribution (PBA)
@@ -69,7 +69,7 @@ Si Google Analytics se carga cuando los usuarios del SDK web rebotan o cuando lo
 
 <div id="solution" />
 
-#### SOLUCIÓN
+#### Solución
 
 Te recomendamos posicionar el SDK web de modo que se cargue lo antes posible.
 
@@ -89,7 +89,7 @@ El SDK web solo está presente en ciertas páginas. Google Analytics está prese
 
 <div id="solution-1" />
 
-#### SOLUCIÓN
+#### Solución
 
 Implementa el SDK web en todas las páginas de tu sitio web.
 
@@ -121,7 +121,7 @@ Si la configuración de la zona horaria en Google Analytics es diferente de la d
 
 <div id="solution-2" />
 
-#### SOLUCIÓN
+#### Solución
 
 Asegúrate de que la configuración de la zona horaria sea la misma tanto en AppsFlyer como en Google Analytics.
 
@@ -139,7 +139,7 @@ Tanto AppsFlyer como Google Analytics te permiten filtrar datos por fecha, fuent
 
 <div id="solution-3" />
 
-#### SOLUCIÓN
+#### Solución
 
 Cuando compares datos de los dos paneles de control, asegúrate de que no hayan filtros aplicados al conjunto de datos.
 
@@ -163,7 +163,7 @@ Si tienes diferentes ventanas retrospectivas en Google Analytics y la PBA, puede
 
 <div id="solution-4" />
 
-#### SOLUCIÓN
+#### Solución
 
 La ventana retrospectiva de la PBA es siempre de 30 días. Asegúrate de establecer una ventana retrospectiva de 30 días en Google Analytics cuando elijas <Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189">tu modelo de atribución</Anchor>.
 
@@ -181,7 +181,7 @@ Los diferentes modelos de atribución en la PBA y Google Analytics pueden origin
 
 <div id="solution-5" />
 
-#### SOLUCIÓN
+#### Solución
 
 Google Analytics ofrece <Anchor target="_blank" href="https://support.google.com/analytics/answer/1665189?hl=en">modelos de atribución predeterminados</Anchor> entre los cuales puedes elegir. Sin embargo, la PBA opera con un modelo de atribución de ventana retrospectiva de toque indirecto de 30 días. Asegúrate de elegir un último modelo de atribución de toque indirecto en Google Analytics.
 
@@ -199,7 +199,7 @@ Tanto el SDK de Google Analytics como el SDK web te permiten enviar eventos. Si 
 
 <div id="solution-6" />
 
-#### SOLUCIÓN
+#### Solución
 
 Cuando envíes eventos, verifica lo siguiente:
 

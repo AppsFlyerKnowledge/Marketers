@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2023-09-14T14:10:49Z'
-  edited_at: '2026-08-12T11:50:00Z'
+  edited_at: '2026-12-10T13:55:31Z'
   id: 18565941422993
   locale: es
   section: Creative Optimization
@@ -149,7 +149,7 @@ La búsqueda admite consultas en lenguaje natural en varias dimensiones del cont
 
 «Escena urbana callejera con coches de carreras»
 
-* ##### <span id="text"></span>**Característica**
+* ##### <span id="text"></span>**Texto**
 
   Busca mensajes, titulares o microtexto específicos.
 
@@ -375,7 +375,7 @@ Para creatividades y elementos, puedes abrir la pestaña **Similitudes** haciend
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
@@ -383,4 +383,4 @@ Para creatividades y elementos, puedes abrir la pestaña **Similitudes** haciend
 
 </Accordion>
 
-<div data-zendesk-anchors="about-the-creative-discovery-dashboard=sobre-el-dashboard-discovery-ai-de-la-optimizaci%C3%B3n-creativa h_01HAP6Q6MMXQS6PNQDBZKWJ0WJ=sobre-el-dashboard-discovery-ai-de-la-optimizaci%C3%B3n-creativa get-started=comienza h_01HASFAZQCAV1JM280ZZDHTGGB=comienza procedures%E2%80%94using-the-discovery-ai-dashboard=procedimientos-uso-del-dashboard-discovery-ai h_01JCFXW94MJKSN660VWCTV35FN=procedimientos-uso-del-dashboard-discovery-ai 01JCFY06PREVEB6FCMV29AFZ8G=set-up-the-dashboard 01JCFY06PSDM83T2N8JGH2QEF5=set-discovery-card-metrics filtering-quick-queries-and-sorting=conceptos h_01HASFAZQCKSBCX4X14ASFJEA3=conceptos 01JCG0C47TJYWWYB958J60J5BK=discovery-ai-search what-you-can-search-for=qu%C3%A9-puedes-buscar h_01KK6NC3DW69CHV9C47PDZC13V=qu%C3%A9-puedes-buscar h_01KK6NZ59ZQF7RCHWMXRX1KERH=visual h_01KK6NZTA0ZV5MYHWTQ9KWZ0FQ=caracter%C3%ADstica h_01KK6P0HZ0DZCPVR29MSB955A5=audio h_01KK6P0X2H2HCV23X0JR6GJ2AV=narrativa-y-conceptos-generales combining-properties=combinaci%C3%B3n-de-propiedades h_01KK6NC3DWTV3EVBNRZSXG8Y9Y=combinaci%C3%B3n-de-propiedades h_01KK6PP282MX5M9J9J5ZPYZ682=notas %5Bcoming-soon%5D-smart-tags=coming-soon--smart-tags 01JCG0C47TY74EEQE8Y46YP744=coming-soon--smart-tags h_01JJHENCAJMV5YSF3NX3GT9BFY=quick-queries 01JCG8BQCQVHVB8Q2VPPX1TCGP=discovery-tabs 01H7SZ8RA3SPR8VNMZSAS6Y8W2=creatives 01H7SZ8RA3QWYYATG40PWBRA8Z=scenes 01H7SZ8RA3AXNVCQ954G6HY1Z5=elements h_01J308YG5297XZKY0N72KWH2N9=texts 01JCG8MA4N5BFTC18PM2QFSAQZ=discovery-card-drilldown additional-information=informaci%C3%B3n-adicional h_01J1VPMV85CT5ZJNN3BW4FCW0D=informaci%C3%B3n-adicional h_01HA282W8WHHNDG75XZNSV2QQF=traits-and-limitations" />
+<div data-zendesk-anchors="about-the-creative-discovery-dashboard=sobre-el-dashboard-discovery-ai-de-la-optimizaci%C3%B3n-creativa h_01HAP6Q6MMXQS6PNQDBZKWJ0WJ=sobre-el-dashboard-discovery-ai-de-la-optimizaci%C3%B3n-creativa get-started=comienza h_01HASFAZQCAV1JM280ZZDHTGGB=comienza procedures%E2%80%94using-the-discovery-ai-dashboard=procedimientos-uso-del-dashboard-discovery-ai h_01JCFXW94MJKSN660VWCTV35FN=procedimientos-uso-del-dashboard-discovery-ai 01JCFY06PREVEB6FCMV29AFZ8G=set-up-the-dashboard 01JCFY06PSDM83T2N8JGH2QEF5=set-discovery-card-metrics filtering-quick-queries-and-sorting=conceptos h_01HASFAZQCKSBCX4X14ASFJEA3=conceptos 01JCG0C47TJYWWYB958J60J5BK=discovery-ai-search what-you-can-search-for=qu%C3%A9-puedes-buscar h_01KK6NC3DW69CHV9C47PDZC13V=qu%C3%A9-puedes-buscar h_01KK6NZ59ZQF7RCHWMXRX1KERH=visual h_01KK6NZTA0ZV5MYHWTQ9KWZ0FQ=texto h_01KK6P0HZ0DZCPVR29MSB955A5=audio h_01KK6P0X2H2HCV23X0JR6GJ2AV=narrativa-y-conceptos-generales combining-properties=combinaci%C3%B3n-de-propiedades h_01KK6NC3DWTV3EVBNRZSXG8Y9Y=combinaci%C3%B3n-de-propiedades h_01KK6PP282MX5M9J9J5ZPYZ682=notas %5Bcoming-soon%5D-smart-tags=coming-soon--smart-tags 01JCG0C47TY74EEQE8Y46YP744=coming-soon--smart-tags h_01JJHENCAJMV5YSF3NX3GT9BFY=quick-queries 01JCG8BQCQVHVB8Q2VPPX1TCGP=discovery-tabs 01H7SZ8RA3SPR8VNMZSAS6Y8W2=creatives 01H7SZ8RA3QWYYATG40PWBRA8Z=scenes 01H7SZ8RA3AXNVCQ954G6HY1Z5=elements h_01J308YG5297XZKY0N72KWH2N9=texts 01JCG8MA4N5BFTC18PM2QFSAQZ=discovery-card-drilldown additional-information=informaci%C3%B3n-adicional h_01J1VPMV85CT5ZJNN3BW4FCW0D=informaci%C3%B3n-adicional h_01HA282W8WHHNDG75XZNSV2QQF=traits-and-limitations" />

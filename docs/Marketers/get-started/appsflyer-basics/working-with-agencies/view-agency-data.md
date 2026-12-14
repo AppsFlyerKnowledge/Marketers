@@ -16,7 +16,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2017-07-04T11:04:11Z'
-  edited_at: '2026-08-12T11:58:13Z'
+  edited_at: '2026-12-10T14:02:56Z'
   id: 115003294203
   locale: es
   section: Working with agencies
@@ -38,7 +38,7 @@ Al trabajar con agencias, podrás ver el tráfico que han generado en los dashbo
 **Para ver el tráfico de las agencias en los reportes de raw data:**
 
 1. En AppsFlyer, en el menú lateral, selecciona **Reporte** > **Exportación de Raw Data**.
-2. Haz clic en **Crear reporte**.
+2. Selecciona **Creatividad** (bajo **Seleccionar reportes**) en la página de configuración de Data Locker.
 3. Selecciona un reporte que incluya la atribución de fuentes de medios.
 4. Haz clic en **Crear**.
 

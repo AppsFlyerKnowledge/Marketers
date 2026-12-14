@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-06-25T07:41:51Z'
-  edited_at: '2026-11-26T01:12:14Z'
+  edited_at: '2026-12-10T13:59:31Z'
   id: 26183285566353
   locale: es
   section: Data Collaboration Platform
@@ -46,7 +46,7 @@ Con acceso a un ecosistema colaborativo de más de 14.000 marcas globales y mile
 
 <div id="use-cases" />
 
-## CASOS DE USO
+## Casos de uso
 
 Consulta algunos ejemplos de casos de uso de colaboración.
 
@@ -137,7 +137,7 @@ Las fuentes hacen referencia a tus datos de first-party incorporados en la plata
 
 <div id="step-4-create-a-collaboration" />
 
-<Accordion title="4. Crea una colaboración">
+<Accordion title="4. Crear una colaboración">
 
 La colaboración es donde ocurre toda la actividad. Implica invitar a un colaborador, configurar los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-sharing-permissions">permisos</Anchor> que definen qué puede hacer tu colaborador con los datos compartidos y, por último, compartir tus datos. Aprende a <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration">crear una colaboración</Anchor>.
 
@@ -179,7 +179,7 @@ La Plataforma de Colaboración de Datos (DCP) funciona como el punto central par
 
 Comprende algunos términos clave relacionados con la plataforma de colaboración de datos.
 
-| Término | Nota |
+| Término | Descripción |
 | --- | --- |
 | <span id="audiences"></span><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">**Audiencias**</Anchor> | Archivos de datos segmentados creados en DCP a partir de conjuntos de datos combinados. Según los permisos acordados, la audiencia se usa para la activación, ya sea con partners de medios o enviándola a las conexiones en la nube del colaborador. |
 | <span id="data-connections"></span><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections">**Conexiones de datos**</Anchor> | Una conexión con los servicios en la nube en los que se almacenan tus datos de first-party. Se usa para compartir tus datos con colaboradores o para recibir audiencias creadas en DCP. |

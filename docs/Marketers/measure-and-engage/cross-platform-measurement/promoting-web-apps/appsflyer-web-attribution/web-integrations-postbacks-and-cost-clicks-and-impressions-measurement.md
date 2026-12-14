@@ -13,7 +13,7 @@ x-zendesk:
     - pm-gil-or
     - Marketers
   created_at: '2026-11-23T13:31:35Z'
-  edited_at: '2026-11-25T01:29:34Z'
+  edited_at: '2026-12-10T14:37:41Z'
   id: 53311983866385
   locale: es
   section: AppsFlyer Web Attribution
@@ -27,12 +27,12 @@ Los postbacks y el costo requieren integraciones independientes. Configura cada 
 | Integración | Qué hace | Dónde configurarlo |
 | --- | --- | --- |
 | Devoluciones de mensajes | Envía desde AppsFlyer a la ad network los eventos del sitio web que selecciones. | **Colaborar > Integraciones de partners** |
-| Coste | Recopila el costo de la ad network para generar informes en AppsFlyer. Requiere ROI360. | **Configuración > ROI360 > Configuración de costo** o la pestaña **Costo** del partner |
+| Costo | Recopila el costo de la ad network para generar informes en AppsFlyer. Requiere ROI360. | **Configuración > ROI360 > Configuración de costo** o la pestaña **Costo** del partner |
 | Clics e impresiones | Recopila clics e impresiones de la ad network para generar informes en AppsFlyer. No requiere ROI360. | la pestaña **Costo** del partner para clientes sin ROI360 |
 
 <div id="before-you-begin" />
 
-## Antes de comenzar
+## Antes de comenzar:
 
 * Crea una aplicación de sitio web en AppsFlyer y configura la medición web con la <Anchor target="_blank" href="/marketers/es/docs/onboard-web-performance-measurement#lista-de-comprobación-para-la-configuración-de-la-atribución-web-de-appsflyer">checklist de onboarding web</Anchor>.
 * Para los postbacks, asegúrate de que los eventos del sitio web que quieras reenviar se envíen a AppsFlyer mediante el <Anchor target="_blank" href="/marketers/es/docs/integrate-appsflyer-web-sdk#5-configurar-y-registrar-eventos">Web SDK</Anchor> o la <Anchor target="_blank" href="/marketers/es/docs/server-to-server-s2s-api-for-web-performance-measurement#medir-un-evento">Web S2S API</Anchor>.
@@ -44,10 +44,10 @@ Los postbacks y el costo requieren integraciones independientes. Configura cada 
 
 Las siguientes redes son compatibles con los postbacks de eventos del sitio web. Sigue la guía enlazada para configurar las credenciales de la red, la asignación de eventos y las campañas.
 
-| Red | Guía de configuración |
+| Ecomonline | Guía de configuración |
 | --- | --- |
 | Anuncios de Google | <Anchor target="_blank" href="/marketers/es/docs/google-ads-adwords-create-web-campaigns-for-website-apps#configura-la-integración-de-google-ads-en-appsflyer">Google Ads: crea campañas web para aplicaciones web</Anchor> |
-| Anuncios de Facebook | <Anchor target="_blank" href="/marketers/es/docs/meta-ads-create-web-campaigns-for-website-apps#parte-1-configura-la-integración-de-meta-ads-en-appsflyer">Meta Ads: crea campañas web para aplicaciones web</Anchor> |
+| Anuncios de Meta | <Anchor target="_blank" href="/marketers/es/docs/meta-ads-create-web-campaigns-for-website-apps#parte-1-configura-la-integración-de-meta-ads-en-appsflyer">Meta Ads: crea campañas web para aplicaciones web</Anchor> |
 | TikTok for Business | <Anchor target="_blank" href="/marketers/es/docs/tiktok-for-business-create-web-campaigns-for-website-apps#parte-1-configura-la-integración-de-tiktok-web-ads-en-appsflyer">TikTok: crea campañas web para aplicaciones web</Anchor> |
 | Snapchat | <Anchor target="_blank" href="/marketers/es/docs/snapchat-create-web-campaigns-for-website-apps#parte-1-configura-la-integración-de-anuncios-de-snapchat-en-appsflyer">Snapchat: crea campañas web para aplicaciones web</Anchor> |
 | Pinterest | <Anchor target="_blank" href="/marketers/es/docs/pinterest-create-a-website-app-integration#configurar-la-integración">Pinterest: crea una integración para una aplicación web</Anchor> |
@@ -75,14 +75,14 @@ Si ya envías eventos del sitio web a una ad network mediante su píxel del nave
 
 Las siguientes redes son compatibles con integraciones de costos para la web. En algunas redes, debes seleccionar integraciones distintas para recopilar costos y enviar postbacks web. Por ejemplo, Google Ads utiliza googleadwords\_int para los costos y googleads\_int para los postbacks web. Utiliza la integración de costos indicada en la siguiente tabla.
 
-| Red | Integración de costos | Guía de configuración |
+| Ecomonline | Integración de costos | Guía de configuración |
 | --- | --- | --- |
 | Anuncios de Google | googleadwords\_int | <Anchor target="_blank" href="/marketers/es/docs/google-ads-adwords-create-web-campaigns-for-website-apps#mide-los-datos-de-rendimiento-web-con-el-costo-web">Guía de Google Ads Web</Anchor> |
-| Anuncios de Facebook | facebook\_int | <Anchor target="_blank" href="/marketers/es/docs/meta-ads-create-web-campaigns-for-website-apps#medir-datos-de-atribución-web-con-costo-web">Guía de Meta Ads Web</Anchor> |
+| Anuncios de Meta | facebook\_int | <Anchor target="_blank" href="/marketers/es/docs/meta-ads-create-web-campaigns-for-website-apps#medir-datos-de-atribución-web-con-costo-web">Guía de Meta Ads Web</Anchor> |
 | TikTok for Business | tiktokglobal\_int | <Anchor target="_blank" href="/marketers/es/docs/tiktok-for-business-create-web-campaigns-for-website-apps#mide-el-costo-los-clics-y-las-impresiones">Guía de TikTok Web</Anchor> |
-| Snapchat | snapchat\_int | <Anchor target="_blank" href="/marketers/es/docs/snapchat-create-web-campaigns-for-website-apps#medir-datos-de-atribución-web-con-costo-web">Guía de Snapchat Web</Anchor> |
-| Display & Video 360 (DV360) | Selecciona DV360 en **Configuración de costos**. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#crear-una-nueva-integración-de-costos-por-api">Configurar la API de costos de ROI360</Anchor>; Configuración de costos de DV360 |
-| X Ads (anteriormente Twitter Ads) | Selecciona X Ads en **Configuración de costos**. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#crear-una-nueva-integración-de-costos-por-api">Configurar la API de costos de ROI360</Anchor>; <Anchor target="_blank" href="/marketers/es/docs/x-ads-formerly-twitter-ads-integration-setup#cost-tab">Configuración de costos de X Ads</Anchor> |
+| Snapchat | "snapchat\_int" | <Anchor target="_blank" href="/marketers/es/docs/snapchat-create-web-campaigns-for-website-apps#medir-datos-de-atribución-web-con-costo-web">Guía de Snapchat Web</Anchor> |
+| Display & Video 360 (DV360) | Selecciona DV360 en **Configuración de costos**. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#crear-una-nueva-integración-de-costos-de-api">Configurar la API de costos de ROI360</Anchor>; Configuración de costos de DV360 |
+| X Ads (anteriormente Twitter Ads) | Selecciona X Ads en **Configuración de costos**. | <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#crear-una-nueva-integración-de-costos-de-api">Configurar la API de costos de ROI360</Anchor>; <Anchor target="_blank" href="/marketers/es/docs/x-ads-formerly-twitter-ads-integration-setup#cost-tab">Configuración de costos de X Ads</Anchor> |
 
 Las referencias de DV360 y X Ads tratan sobre sus integraciones generales. Para las aplicaciones de sitio web, estas redes admiten la integración de costos, pero no figuran en la lista anterior de redes compatibles con postbacks web.
 

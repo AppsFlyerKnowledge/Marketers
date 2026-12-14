@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Retail Media Measurement
   created_at: '2025-08-18T10:13:32Z'
-  edited_at: '2026-08-12T11:53:03Z'
+  edited_at: '2026-12-10T13:58:33Z'
   id: 38187770114449
   locale: es
   section: Set up the measurement data tasks
@@ -25,7 +25,7 @@ Los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de poder configurar la tarea de Conversiones, el propietario de la colaboración debe asignársela al colaborador propietario de la plataforma en la que se generan los eventos de conversión. Para obtener más información, consulta Asignar tareas de configuración
 
@@ -52,9 +52,9 @@ En el contexto de las campañas off-site, los eventos de conversión se producen
 Para configurar las conversiones off-site, sigue estos pasos:
 
 1. [Preparar datos de conversión](#preparar-datos-de-conversi%C3%B3n)
-2. [Abrir la configuración de conversión](#abrir-configuracion-de-conversiones)
-3. [Establecer el método de suministro de datos](#establecer-metodo-de-provision-de-datos-de-conversion)
-4. [Establecer ubicación de la fuente](#establecer-ubicacion-de-la-fuente-de-conversiones)
+2. [Abrir la configuración de conversiones](#abrir-configuracion-de-conversiones)
+3. [Establecer el método de suministro de datos](#establecer-m%C3%A9todo-de-suministro-de-datos-de-conversi%C3%B3n)
+4. [Establecer ubicación de la fuente](#establecer-ubicaci%C3%B3n-de-la-fuente-de-conversi%C3%B3n)
 5. [Asignar campos de la fuente de conversión off-site](#asignar-campos-de-la-fuente-de-conversiones-off-site)
 
 <div id="set-up-on-site-and-off-site-conversions" />
@@ -65,11 +65,11 @@ En las configuraciones combinadas de campañas on-site y off-site, las conversio
 
 Para configurar las conversiones on-site y off-site, sigue estos pasos:
 
-1. [Preparar datos de conversión](#preparar-datos-de-conversiones)
-2. [Abrir la configuración de conversión](#abrir-configuracion-de-conversiones)
-3. [Establecer el método de suministro de datos](#establecer-metodo-de-provision-de-datos-de-conversion)
-4. [Establecer ubicación de la fuente](#establecer-ubicacion-de-la-fuente-de-conversiones)
-5. [Asignar campos de la fuente de conversión on-site](#asignar-campos-de-la-fuente-de-conversiones-on-site)
+1. [Preparar datos de conversión](#preparar-datos-de-conversi%C3%B3n)
+2. [Abrir la configuración de conversiones](#abrir-configuracion-de-conversiones)
+3. [Establecer el método de suministro de datos](#establecer-m%C3%A9todo-de-suministro-de-datos-de-conversi%C3%B3n)
+4. [Establecer ubicación de la fuente](#establecer-ubicaci%C3%B3n-de-la-fuente-de-conversi%C3%B3n)
+5. [Asignar campos de la fuente de conversión on-site](#asignar-campos-de-la-fuente-de-conversi%C3%B3n-on-site)
 6. [Asignar campos de la fuente de conversión off-site](#asignar-campos-de-la-fuente-de-conversiones-off-site)
 
 <div id="configuration-activities" />
@@ -119,7 +119,7 @@ Los datos de conversión se proporcionan a DCP a través de eventos in-app, una 
 * **Eventos in-app** — El origen de los datos del evento de conversión es el SDK de AppsFlyer integrado en tu aplicación móvil. El SDK envía eventos de conversión en tiempo real desde tu aplicación cada vez que el usuario realiza una actividad de conversión.
 * **Fuente personalizada** — El origen de los eventos de conversión es un archivo de fuente personalizado almacenado en tu nube.
 
-Para configurar el método de aprovisionamiento de datos de conversión en DCP, sigue estos pasos:
+Para configurar el método de suministro de conversiones en DCP, sigue estos pasos:
 
 1. En el cuadro de diálogo **Conversiones** , selecciona el tipo de aprovisionamiento de conversiones: eventos in-app, archivo de fuente personalizado o ambos.
 2. Según el método de aprovisionamiento, introduce los siguientes datos:
@@ -130,7 +130,7 @@ Para configurar el método de aprovisionamiento de datos de conversión en DCP, 
    * **Fuentes personalizadas:**
      1. Haz clic en + **Nueva fuente de conversión**.
      2. En el cuadro de diálogo **Nueva fuente de conversión** , introduce el nombre de la fuente de conversión en el campo **Nombre de la fuente** de acuerdo con los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#requisitos-y-directrices">requisitos y directrices</Anchor>.
-3. Haz clic **Siguiente**.
+3. Haz clic **Siguiente**.
 
 </Accordion>
 
@@ -148,8 +148,8 @@ Si se utiliza una fuente personalizada para proporcionar eventos de conversión,
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#fuentes-ubicadas-en-snowflake">Snowflake</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube">Amazon S3 y GCS</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#ubicación-de-la-fuente-como-archivos-locales">Sistema de archivos local</Anchor>
-3. Selecciona cómo se deben gestionar los datos nuevos. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Establecer el método de sincronización de la fuente</Anchor>.
-4. Haz clic **Siguiente**.
+3. Selecciona cómo deben gestionarse los datos nuevos. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Configurar el método de sincronización de la fuente</Anchor>.
+4. Haz clic **Siguiente**.
 
 </Accordion>
 
@@ -157,7 +157,7 @@ Si se utiliza una fuente personalizada para proporcionar eventos de conversión,
 
 <Accordion title="Asignar campos de la fuente de conversión on-site">
 
-Si se utiliza una fuente personalizada para proporcionar eventos de conversión a DCP, asigna los campos de tu fuente de conversión personalizada on-site a los campos de DCP correspondientes.
+Si se utiliza una fuente personalizada para proporcionar eventos de conversión a DCP, asigna los campos de tu fuente de conversión personalizada en el sitio a los campos correspondientes de DCP.
 
 <div id="note-1" />
 
@@ -171,26 +171,24 @@ Si los campos de la fuente de conversión todavía no se han cargado, puede que 
 
 Para cargar los campos de la fuente de conversión, sigue estos pasos:
 
-1. En el paso **Asignar campos de la fuente** , haz clic **Cargar campos desde la fuente**.
-2. Para obtener información sobre cómo cargar los campos manualmente, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-carga-tus-campos-de-la-fuente">Cargar los campos de la fuente</Anchor>.
+1. En el paso **Asignar campos de la fuente**, haz clic **Cargar campos desde la fuente**.
+2. Para obtener información sobre cómo cargar campos manualmente, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-carga-tus-campos-de-la-fuente">Cargar los campos de tu fuente</Anchor>.
 
 **Asignar automáticamente campos de conversión**
 
-Cuando se cargan los campos de la fuente de conversión, DCP los asigna automáticamente a sus campos de DCP correspondientes. La asignación automática puede tardar hasta 10 segundos. Un banner muestra el resultado de la asignación, indicando cuántos campos se asignaron y enumerando las columnas de la fuente que no se pudieron hacer coincidir.
+Cuando se cargan los campos de la fuente de conversión, DCP los asigna automáticamente a sus campos de DCP correspondientes. La asignación automática puede tardar hasta 10 segundos. Se muestra un banner con el resultado de la asignación, que indica cuántos campos se han asignado y enumera las columnas de fuente para las que no se ha encontrado ninguna coincidencia.
 
 Para volver a activar la asignación automática, haz clic en **Actualizar asignación**.
 
 **Asignar campos de conversión**
 
-Si los campos de la fuente de conversión están cargados, puedes asignarlos a los campos de DCP.
+Si se cargan los campos de fuente de conversión, puedes asignarlos a los campos de DCP.
 
 Para mapear los campos de fuente personalizados de conversión, sigue estos pasos
 
 1. Si estás configurando una **campaña** **combinada dentro y fuera del sitio**, despliega **Datos para la atribución dentro del sitio;** de lo contrario, sáltate este paso y pasa al siguiente.
 2. Mapea todos los campos obligatorios bajo **Obligatorios**.
 3. (Opcional) Despliega **Datos de enriquecimiento opcionales** para mapear campos adicionales.
-
-   <div id="note-5" />
 
    <div id="note-2" />
 
@@ -204,7 +202,7 @@ Para mapear los campos de fuente personalizados de conversión, sigue estos paso
 
 <div id="map-offsite-conversion-source-fields" />
 
-<Accordion title="Mapear campos de la fuente de conversión fuera del sitio">
+<Accordion title="Asignar campos de la fuente de conversión off-site">
 
 Si se usa una fuente personalizada para proporcionar eventos de conversión de campañas fuera del sitio, mapea los campos de tu fuente de conversión personalizada fuera del sitio con los campos de DCP correspondientes.
 
@@ -216,22 +214,22 @@ Si se usa una fuente personalizada para proporcionar eventos de conversión de c
 
 **Cargar campos de la fuente de conversión**
 
-Si los campos de la fuente de conversión aún no están cargados, puede que tengas que cargarlos manualmente para mapearlos con los campos de DCP.
+Si los campos de la fuente de conversión todavía no se han cargado, puede que tengas que cargarlos manualmente para asignarlos a los campos de DCP.
 
-Para cargar campos de la fuente de conversión, sigue estos pasos:
+Para cargar los campos de la fuente de conversión, sigue estos pasos:
 
-1. En el **paso Map source fields**, haz clic **Load fields from source**.
+1. En el paso **Asignar campos de la fuente**, haz clic **Cargar campos desde la fuente**.
 2. Para obtener información sobre cómo cargar campos manualmente, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-carga-tus-campos-de-la-fuente">Cargar los campos de tu fuente</Anchor>.
 
-**Mapear automáticamente campos de conversión**
+**Asignar automáticamente campos de conversión**
 
-Cuando se cargan los campos de la fuente de conversión, DCP los mapea automáticamente con los campos de DCP correspondientes. El mapeo automático puede tardar hasta 10 segundos. Un banner muestra el resultado del mapeo, indicando cuántos campos se han mapeado y enumerando las columnas de la fuente que no se han podido hacer coincidir.
+Cuando se cargan los campos de la fuente de conversión, DCP los asigna automáticamente a sus campos de DCP correspondientes. La asignación automática puede tardar hasta 10 segundos. Se muestra un banner con el resultado de la asignación, que indica cuántos campos se han asignado y enumera las columnas de fuente para las que no se ha encontrado ninguna coincidencia.
 
-Para volver a activar el mapeo automático, haz clic en **Actualizar mapeo**.
+Para volver a activar la asignación automática, haz clic en **Actualizar asignación**.
 
-**Mapear campos de conversión**
+**Asignar campos de conversión**
 
-Si los campos de la fuente de conversión están cargados, puedes mapearlos con los campos de DCP. Cuando compartes datos de conversión con plataformas externas como Meta o Google, AppsFlyer envía solo los campos que necesita cada partner para cotejar las conversiones con sus propios eventos de engagement de campaña.
+Si se cargan los campos de fuente de conversión, puedes asignarlos a los campos de DCP. Cuando compartes datos de conversión con plataformas externas como Meta o Google, AppsFlyer envía solo los campos que necesita cada partner para cotejar las conversiones con sus propios eventos de engagement de campaña.
 
 Los campos que se muestran aquí dependen de los tipos de fuente de conversión que seleccionaste durante la configuración:
 
@@ -242,30 +240,32 @@ Los campos que se muestran aquí dependen de los tipos de fuente de conversión 
 
    > 📘 **Nota:**
    >
-   > Cuando compartes datos de conversión con plataformas externas como Meta o Google, AppsFlyer envía solo los campos necesarios para que cada partner haga coincidir las conversiones con sus propios eventos de engagement de la campaña.
+   > Cuando compartes datos de conversión con plataformas externas como Meta o Google, AppsFlyer envía solo los campos que necesita cada partner para cotejar las conversiones con sus propios eventos de engagement de campaña.
 
 
    **Asignación de campos de Meta Ads**
 
-   Asigna los campos en **Source fields** a los campos correspondientes en **DCP fields**. Los campos de DCP que aparecen aquí reflejan los parámetros necesarios para Meta Ads.
+   Asigna los campos de **Campos de fuente** a sus campos correspondientes de **Campos de DCP**. Los campos de DCP que aparecen aquí reflejan los parámetros necesarios para Meta Ads.
 
    * Asigna los seis campos obligatorios en **Obligatorio**.
    * Despliega **Datos de enriquecimiento opcionales** para asignar campos adicionales (por ejemplo, nombre, IDFA y correo electrónico).
 
    **Asignación de campos de Google Ads**
 
-   Asigna los campos en **Source fields** a los campos correspondientes en **DCP fields**. Los campos de DCP que aparecen aquí reflejan los parámetros necesarios para Google Ads.
+   Asigna los campos de **Campos de fuente** a sus campos correspondientes de **Campos de DCP**. Los campos de DCP que aparecen aquí reflejan los parámetros necesarios para Google Ads.
 
    * Asigna los cinco campos obligatorios en **Obligatorio**.
    * Asigna al menos un identificador en **Se requiere al menos uno**.
    * Despliega **Datos de enriquecimiento opcionales** para asignar campos recomendados, como ingresos, agente de usuario del cliente o identificadores con hash.
 
+   <div id="note-5" />
+
    > 📘 **Nota:**
    >
-   > Si la campaña se combina con una campaña off-site, y asignas un campo (por ejemplo, ID de evento) que ya está asignado en un canal off-site, se te solicitará con el mensaje **¿Sobrescribir campo?** mensaje. Haz clic en **Sí, continuar** para confirmar y aplicar la asignación en todos los canales.
+   > Si la campaña está combinada con una campaña fuera del sitio, y mapeas un campo (por ejemplo, ID de evento) que ya está mapeado en un canal fuera del sitio, se te mostrará un **¿Sobrescribir campo?** mensaje. Haz clic **Sí, continuar** para confirmar y aplicar el mapeo en todos los canales.
 
 3. Haz clic en **Guardar** para completar la configuración de la fuente.
 
 </Accordion>
 
-<div data-zendesk-anchors="prerequisites=prerrequisitos h_01K38T7G97M4403CPYYVG4F0SG=prerrequisitos set-up-onsite-campaign-conversions=configurar-las-conversiones-de-campa%C3%B1as-on-site h_01K38T7G970AVGNTPN6JN7E5SC=configurar-las-conversiones-de-campa%C3%B1as-on-site set-up-offsite-campaign-conversions=configurar-las-conversiones-de-campa%C3%B1as-off-site h_01K38T7G97KP9NHFPPFG3F4992=configurar-las-conversiones-de-campa%C3%B1as-off-site set-up-onsite-and-offsite-conversions=configurar-conversiones-on-site-y-off-site h_01K38T7G97ZXZZQ48ZRY4A019F=configurar-conversiones-on-site-y-off-site configuration-activities=actividades-de-configuraci%C3%B3n h_01K38T7G975KF5036EZTNA4NYJ=actividades-de-configuraci%C3%B3n h_01K38T7G974NCK1XE35KG4CF79=prepare-conversion-data h_01K38T7G97156TM1AJD7HTNZ2K=open-conversion-settings h_01K38T7G97VGR60QBE1YP565XQ=nota h_01K38T7G975CFGND94MK9B4PZS=set-conversion-data-provision-method h_01K38T7G979CKD39QCFV7ZESY5=set-conversion-source-location h_01K38T7G97XNE4AS4YE64QWK80=map-onsite-conversion-source-fields h_01K38T7G9738EZBAM1XVMASGK0=nota-3 h_01K38T7G97HV111FQ6CQCQMXHH=nota-2 h_01K38T7G976GHY5W6YDHJD1DY7=map-offsite-conversion-source-fields h_01K38T7G97WFBS0HHX1ASR2F5W=nota-3 h_01K38T7G97MZF6RYY3YRG2EVPQ=nota-4 h_01K38T7G976MJZWGDYMK6EB76A=nota-5" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01K38T7G97M4403CPYYVG4F0SG=requisitos-previos set-up-onsite-campaign-conversions=configurar-las-conversiones-de-campa%C3%B1as-on-site h_01K38T7G970AVGNTPN6JN7E5SC=configurar-las-conversiones-de-campa%C3%B1as-on-site set-up-offsite-campaign-conversions=configurar-las-conversiones-de-campa%C3%B1as-off-site h_01K38T7G97KP9NHFPPFG3F4992=configurar-las-conversiones-de-campa%C3%B1as-off-site set-up-onsite-and-offsite-conversions=configurar-conversiones-on-site-y-off-site h_01K38T7G97ZXZZQ48ZRY4A019F=configurar-conversiones-on-site-y-off-site configuration-activities=actividades-de-configuraci%C3%B3n h_01K38T7G975KF5036EZTNA4NYJ=actividades-de-configuraci%C3%B3n h_01K38T7G974NCK1XE35KG4CF79=prepare-conversion-data h_01K38T7G97156TM1AJD7HTNZ2K=open-conversion-settings h_01K38T7G97VGR60QBE1YP565XQ=nota h_01K38T7G975CFGND94MK9B4PZS=set-conversion-data-provision-method h_01K38T7G979CKD39QCFV7ZESY5=set-conversion-source-location h_01K38T7G97XNE4AS4YE64QWK80=map-onsite-conversion-source-fields h_01K38T7G9738EZBAM1XVMASGK0=nota-3 h_01K38T7G97HV111FQ6CQCQMXHH=nota-5 h_01K38T7G976GHY5W6YDHJD1DY7=map-offsite-conversion-source-fields h_01K38T7G97WFBS0HHX1ASR2F5W=nota-3 h_01K38T7G97MZF6RYY3YRG2EVPQ=nota-4 h_01K38T7G976MJZWGDYMK6EB76A=nota-5" />

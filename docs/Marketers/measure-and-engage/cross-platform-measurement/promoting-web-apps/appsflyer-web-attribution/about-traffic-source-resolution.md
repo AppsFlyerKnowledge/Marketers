@@ -15,14 +15,14 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T13:46:22Z'
-  edited_at: '2026-11-30T01:34:13Z'
+  edited_at: '2026-12-10T14:14:42Z'
   id: 43518064765201
   locale: es
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/es/articles/43518064765201
 ---
-> **At a glance:** Usa la resolución de la fuente de tráfico para identificar la fuente de medios, la campaña y el canal iniciales de cada visita web, a partir de los parámetros de la URL y de los datos de referencia disponibles cuando se carga la página de destino. Esto proporciona a la atribución el contexto de la fuente de tráfico que necesita para atribuir con precisión los eventos web posteriores, incluido el evento de adquisición de usuarios.
+> **At a glance:** Usa la resolución de la fuente de tráfico para identificar la fuente de medios, la campaña y el canal iniciales de cada visita web, a partir de los parámetros de la URL y de los datos de referencia disponibles cuando se carga la página de destino. Esto proporciona a la atribución el contexto de la fuente de tráfico que necesita para atribuir con precisión los eventos web posteriores, incluido el evento de adquisición de usuario.
 
 <div id="what-is-traffic-source-resolution" />
 
@@ -125,7 +125,7 @@ Si el dominio no está excluido, AppsFlyer busca el parámetro `pid=` en la URL.
 | `pid=twitterweb_int` | Twitter |
 | `pid=googleads_int` | googleadwords\_int |
 | `pid=tiktokweb_int` | tiktokglobal\_int |
-| `pid=snapweb_int` | snapchat\_int |
+| `pid=snapweb_int` | "snapchat\_int" |
 
 </Accordion>
 
@@ -150,12 +150,12 @@ Si no se encuentra ningún PID en la URL, AppsFlyer evalúa los parámetros `utm
 | --- | --- | --- |
 | Google, googleads\_int | cpc / ppc / paidsearch / paid\_search / paid-search / search / paid | googleadwords\_int |
 | Google | cpm / display / banner / video / listing | dv360\_int |
-| dfa / dbm / dcm / doubleclick | CPM | dv360\_int |
+| dfa / dbm / dcm / doubleclick | Cadena | dv360\_int |
 | Facebook / FB / Meta, metaweb\_int, facebook\_int | cpc / ppc / cpm / cpa / paidsocial / paid-social / paid\_social / paid | Facebook Ads |
 | Bing / microsoft / ms | cpc / ppc / paidsearch / paid\_search / paid-search / search / paid | bingsearch\_int |
 | Yahoo / gemini | cpm / display / listing | yahoogemini\_int |
 | twitter, twitter\_int, twitterweb\_int | cpc / ppc / paid / paidsocial / paid-social / paid\_social | Twitter |
-| Snapchat / snap, snapweb\_int | swipe / cpc / ppc / paid / paidsocial / paid-social / paid\_social | snapchat\_int |
+| Snapchat / snap, snapweb\_int | swipe / cpc / ppc / paid / paidsocial / paid-social / paid\_social | "snapchat\_int" |
 | pinterest | cpc / ppc / paid / paidsocial / paid-social / paid\_social | pinterest\_int |
 | tiktok, tiktokweb\_int | cpc / ppc / paid / paidsocial / paid-social / paid\_social | tiktokglobal\_int |
 | iossearchads\_int | cualquiera / ninguno | Anuncios en la búsqueda de Apple |
@@ -163,11 +163,11 @@ Si no se encuentra ningún PID en la URL, AppsFlyer evalúa los parámetros `utm
 | chatgpt.com | ninguna de las anteriores* | chatgpt\_organic\_aeo (canal: aeo) |
 | perplexity | cualquiera / ninguno | perplexity\_organic\_aeo (canal: aeo) |
 
-*\*Si hay un* `oppref` *click ID presente, AppsFlyer omite esta fila y, en su lugar, resuelve la visita a partir de* `oppref` *(consulta los ID de clic).*
+*\*Si hay un* `oppref` *click ID, AppsFlyer omite esta fila y, en su lugar, resuelve la visita a partir de* `oppref` *(consulta Click IDs).*
 
 </Accordion>
 
-<Accordion title="4. ID de clic">
+<Accordion title="4. ID de clics">
 
 Si en la URL no hay ni un PID ni parámetros UTM, AppsFlyer intenta identificar la fuente de medios mediante **ID de clic**. Son identificadores únicos que determinadas ad networks añaden automáticamente a las URL.
 
@@ -179,7 +179,7 @@ AppsFlyer usa la siguiente asignación de ID de clic para atribuir la visita:
 | `msclkid` | bingsearch\_int |
 | `twclid` | Twitter |
 | `vmcid` | yahoogemini\_int |
-| `sccid` | snapchat\_int |
+| `sccid` | "snapchat\_int" |
 | `li_fat_id` | linkedin\_int |
 | `ttclid` | tiktokglobal\_int |
 | `tbclid` | taboola\_int |
@@ -197,7 +197,7 @@ AppsFlyer usa la siguiente asignación de ID de clic para atribuir la visita:
 
 </Accordion>
 
-<Accordion title="5. Referencia HTTP">
+<Accordion title="5. Modelo de costos">
 
 Si no se encuentran parámetros de consulta (PID, UTMs o click ID) en la URL, AppsFlyer usa el `http_referrer` para identificar la fuente de tráfico. Esto se basa en un mecanismo de análisis interno que extrae el host del dominio y lo asigna a una fuente de medios.
 
@@ -229,7 +229,7 @@ Los sitios de alojamiento compartido se resuelven en el dominio del proveedor. P
 
 | Si el host del dominio contiene… | Fuente de medios resuelta |
 | --- | --- |
-| `mail.` o `outlook.` | De correo electrónico |
+| `mail.` o `outlook.` | Correo electrónico |
 | `googleads.g.doubleclick.net` | googleadwords\_int |
 | `tpc.googlesyndication.com` | dv360\_int |
 
@@ -253,13 +253,13 @@ Los sitios de alojamiento compartido se resuelven en el dominio del proveedor. P
 | `sogou.com` | sogou\_organic\_seo |
 | `yahoo.co.jp` | yahoojapan\_organic\_seo |
 
-Todas las filas de esta tabla se asignan al canal `seo`.
+Todas las filas de esta tabla se resuelven en el canal `seo`.
 
 <div id="ai-answer-engine-referrer-mapping" />
 
-#### **Asignación de referentes de motores de respuesta de IA**
+#### **Asignación de referente del motor de respuestas de IA**
 
-| Si el host del dominio contiene… | Fuente de medios | Channel |
+| Si el host del dominio contiene… | Fuente de medios | Ejemplo |
 | --- | --- | --- |
 | `chatgpt.com`, `chat.openai.com` | chatgpt\_organic\_aeo | aeo |
 | `perplexity.ai` | perplexity\_organic\_aeo | aeo |
@@ -268,7 +268,7 @@ Todas las filas de esta tabla se asignan al canal `seo`.
 | `deepseek.com` | deepseek\_organic\_aeo | aeo |
 | `manus.im` | manus\_organic\_aeo | aeo |
 | `grok.com` | grok\_organic\_aeo | aeo |
-| `copilot.microsoft.com` | copilot\_organic\_aeo | aeo |
+| `copilot.microsoft.com` | copilot\_orgánico\_aeo | aeo |
 
 <div id="android-app-referrers" />
 
@@ -276,10 +276,10 @@ Todas las filas de esta tabla se asignan al canal `seo`.
 
 Si la visita procede de una aplicación de Android, el host del referente se asigna de la siguiente manera:
 
-| String del referente de la aplicación | Fuente de medios determinada |
+| String del referente de la aplicación | Fuente de medios resuelta |
 | --- | --- |
 | `com.google.android.googlequicksearchbox` | Google Search |
-| `com.google.android.gm` | De correo electrónico |
+| `com.google.android.gm` | Correo electrónico |
 | `com.linkedin.android` | linkedin |
 | `com.twitter.android` | twitter |
 | `org.telegram.messenger` | telegram |
@@ -296,13 +296,13 @@ AppsFlyer extrae la información de la campaña de los siguientes parámetros de
 
 | Parámetro(s) de URL | Se asigna a | Orden de prioridad |
 | --- | --- | --- |
-| `c`, `af_campaign`, `utm_campaign` | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. | <ol><li>`C`</li><li>`af_campaign`</li><li>`utm_campaign`</li></ol> |
-| `af_c_id`, `af_campaign_id` | Cadena | <ol><li>`af_c_id`</li><li>`af_campaign_id`</li></ol> |
+| `c`, `af_campaign`, `utm_campaign` | Nombre de la campaña | <ol><li>`C`</li><li>`af_campaign`</li><li>`utm_campaign`</li></ol> |
+| `af_c_id`, `af_campaign_id` | ID de campaña | <ol><li>`af_c_id`</li><li>`af_campaign_id`</li></ol> |
 | `af_conjunto de anuncios` | Nombre de conjunto de anuncios | — |
 | `af_adset_id` | ID de conjunto de anuncios | — |
 | `af_anuncio` | Nota | — |
-| `id_del_anuncio_af` | Retargeting: Primer inicio después del re-engagement o la reatribución. | — |
-| `af_palabras_clave` | Información del dispositivo | — |
+| `id_del_anuncio_af` | ID de anuncio | — |
+| `af_palabras_clave` | Palabras clave | — |
 
 <div id="step-4-channel-classification" />
 
@@ -326,7 +326,7 @@ Si no configuras un canal personalizado, AppsFlyer asigna uno con la informació
 
 AppsFlyer asigna un canal pagado cuando reconoce una fuente pagada o un `utm_medium` compatible. Para `messaging`, `organic_video` y `organic_social`, AppsFlyer busca coincidencias con nombres completos de fuentes reconocidas o con dominios reconocidos y sus subdominios. Por ejemplo, `instagram`, `ig`, `instagram.com` y `m.instagram.com` pueden coincidir con `organic_social`, pero `Instagram Bio` no. Las reglas de los canales de pago se evalúan antes que estas categorías.
 
-| Channel | Tráfico incluido |
+| Ejemplo | Tráfico incluido |
 | --- | --- |
 | `pagado_ai` | Tráfico de pago procedente de asistentes de IA compatibles, como ChatGPT. |
 | `pagado_social` | Tráfico social de pago, como el procedente de anuncios en Facebook, TikTok o LinkedIn. |
@@ -346,4 +346,4 @@ AppsFlyer asigna un canal pagado cuando reconoce una fuente pagada o un `utm_med
 * De forma predeterminada, el tráfico de Google Ads se agrupa en `paid`, que reúne la publicidad de búsqueda, display, shopping y vídeo.
 * Para grupos de informes más amplios, utiliza <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#add-custom-dimensions-to-your-dashboard">dimensiones personalizadas</Anchor> basadas en canal. Por ejemplo, agrupa `seo`, `aeo`, `organic_social` y `organic_video` en orgánico.
 
-<div data-zendesk-anchors="what-is-traffic-source-resolution=qu%C3%A9-es-la-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico h_01KGMEER6DX8W3ECBEBYP4DQV1=qu%C3%A9-es-la-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico the-traffic-source-resolution-flow=el-flujo-de-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico h_01KGMEER6DA4HMSZ3TVEAG84WZ=el-flujo-de-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico step-1-visit-recording=paso-1-registro-de-visitas h_01KGMEER6DV02F44C5ZPSBEQEX=paso-1-registro-de-visitas stage-1-referrer-classification=fase-1-clasificaci%C3%B3n-del-referrer h_01KSSEM5P8RX29CD6C6ZD2DVAT=fase-1-clasificaci%C3%B3n-del-referrer stage-2-session-evaluation-and-visit-recording=fase-2-evaluaci%C3%B3n-de-la-sesi%C3%B3n-y-registro-de-visitas h_01KSSEM5P8KBYDBCB7PAPGPX5M=fase-2-evaluaci%C3%B3n-de-la-sesi%C3%B3n-y-registro-de-visitas step-2-media-source-resolution=paso-2-resoluci%C3%B3n-de-la-fuente-de-medios h_01KGMEER6D082QTZGZYEXT6726=paso-2-resoluci%C3%B3n-de-la-fuente-de-medios how-utm-logic-works=c%C3%B3mo-funciona-la-l%C3%B3gica-de-utm h_01KGMF0E1XBSJCVDWGC4R8XMPX=c%C3%B3mo-funciona-la-l%C3%B3gica-de-utm utm-mapping-rules=reglas-de-asignaci%C3%B3n-de-utm h_01KGMF0JSBZ3WYM65R55BCDAMN=reglas-de-asignaci%C3%B3n-de-utm the-parsing-mechanism=el-mecanismo-de-an%C3%A1lisis h_01KGMEZA9ETGK6Z89GM111E64Z=el-mecanismo-de-an%C3%A1lisis referrer-mapping-rules=reglas-de-asignaci%C3%B3n-de-referentes h_01KGMEZESC451HVJT139BSXEA5=reglas-de-asignaci%C3%B3n-de-referentes search-engine-mapping=asignaci%C3%B3n-de-motores-de-b%C3%BAsqueda h_01KGMEZKCTASMNXZG13VTVECVH=asignaci%C3%B3n-de-motores-de-b%C3%BAsqueda ai-answer-engine-referrer-mapping=asignaci%C3%B3n-de-referentes-de-motores-de-respuesta-de-ia h_01M2G7SJBDHFPEZ0WREHHD2YQF=asignaci%C3%B3n-de-referentes-de-motores-de-respuesta-de-ia android-app-referrers=referentes-de-apps-de-android h_01KGMEZQYCDS23MVW3MQH9Q5JQ=referentes-de-apps-de-android step-3-campaign-resolution=paso-3-resoluci%C3%B3n-de-la-campa%C3%B1a h_01KGMEER6ES1AYT24MC4HZCX9X=paso-3-resoluci%C3%B3n-de-la-campa%C3%B1a step-4-channel-classification=paso-4-clasificaci%C3%B3n-de-canales h_01KGMEER6ETWGFFM3E17KHMDAF=paso-4-clasificaci%C3%B3n-de-canales h_01_overriding-the-channel-with-af-channel=sobrescribir-el-canal-con-af_channel overriding-the-channel-with-af_channel=sobrescribir-el-canal-con-af_channel h_01_default-channel-classification=clasificaci%C3%B3n-predeterminada-del-canal default-channel-classification=clasificaci%C3%B3n-predeterminada-del-canal" />
+<div data-zendesk-anchors="what-is-traffic-source-resolution=qu%C3%A9-es-la-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico h_01KGMEER6DX8W3ECBEBYP4DQV1=qu%C3%A9-es-la-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico the-traffic-source-resolution-flow=el-flujo-de-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico h_01KGMEER6DA4HMSZ3TVEAG84WZ=el-flujo-de-resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico step-1-visit-recording=paso-1-registro-de-visitas h_01KGMEER6DV02F44C5ZPSBEQEX=paso-1-registro-de-visitas stage-1-referrer-classification=fase-1-clasificaci%C3%B3n-del-referrer h_01KSSEM5P8RX29CD6C6ZD2DVAT=fase-1-clasificaci%C3%B3n-del-referrer stage-2-session-evaluation-and-visit-recording=fase-2-evaluaci%C3%B3n-de-la-sesi%C3%B3n-y-registro-de-visitas h_01KSSEM5P8KBYDBCB7PAPGPX5M=fase-2-evaluaci%C3%B3n-de-la-sesi%C3%B3n-y-registro-de-visitas step-2-media-source-resolution=paso-2-resoluci%C3%B3n-de-la-fuente-de-medios h_01KGMEER6D082QTZGZYEXT6726=paso-2-resoluci%C3%B3n-de-la-fuente-de-medios how-utm-logic-works=c%C3%B3mo-funciona-la-l%C3%B3gica-de-utm h_01KGMF0E1XBSJCVDWGC4R8XMPX=c%C3%B3mo-funciona-la-l%C3%B3gica-de-utm utm-mapping-rules=reglas-de-asignaci%C3%B3n-de-utm h_01KGMF0JSBZ3WYM65R55BCDAMN=reglas-de-asignaci%C3%B3n-de-utm the-parsing-mechanism=el-mecanismo-de-an%C3%A1lisis h_01KGMEZA9ETGK6Z89GM111E64Z=el-mecanismo-de-an%C3%A1lisis referrer-mapping-rules=reglas-de-asignaci%C3%B3n-de-referentes h_01KGMEZESC451HVJT139BSXEA5=reglas-de-asignaci%C3%B3n-de-referentes search-engine-mapping=asignaci%C3%B3n-de-motores-de-b%C3%BAsqueda h_01KGMEZKCTASMNXZG13VTVECVH=asignaci%C3%B3n-de-motores-de-b%C3%BAsqueda ai-answer-engine-referrer-mapping=asignaci%C3%B3n-de-referente-del-motor-de-respuestas-de-ia h_01M2G7SJBDHFPEZ0WREHHD2YQF=asignaci%C3%B3n-de-referente-del-motor-de-respuestas-de-ia android-app-referrers=referentes-de-apps-de-android h_01KGMEZQYCDS23MVW3MQH9Q5JQ=referentes-de-apps-de-android step-3-campaign-resolution=paso-3-resoluci%C3%B3n-de-la-campa%C3%B1a h_01KGMEER6ES1AYT24MC4HZCX9X=paso-3-resoluci%C3%B3n-de-la-campa%C3%B1a step-4-channel-classification=paso-4-clasificaci%C3%B3n-de-canales h_01KGMEER6ETWGFFM3E17KHMDAF=paso-4-clasificaci%C3%B3n-de-canales h_01_overriding-the-channel-with-af-channel=sobrescribir-el-canal-con-af_channel overriding-the-channel-with-af_channel=sobrescribir-el-canal-con-af_channel h_01_default-channel-classification=clasificaci%C3%B3n-predeterminada-del-canal default-channel-classification=clasificaci%C3%B3n-predeterminada-del-canal" />

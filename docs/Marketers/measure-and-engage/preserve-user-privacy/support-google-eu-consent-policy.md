@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2024-02-07T07:28:17Z'
-  edited_at: '2026-08-22T00:32:54Z'
+  edited_at: '2026-12-10T14:25:42Z'
   id: 22310731147153
   locale: es
   section: Preserve user privacy
@@ -46,7 +46,7 @@ Si los usuarios finales de tus aplicaciones a través de estas integraciones se 
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > La integración [antigua] de Google Marketing Platform DV360/CM (`doubleclick_int`) quedará obsoleta y no será compatible con la nueva política de consentimiento de la UE de Google. Si estás utilizando esta integración, te recomendamos que <Anchor target="_blank" href="/marketers/es/docs/bulletin-google-marketing-platform-gmp-integration-transition">cambies a la nueva integración DV360 (dv360\_int)</Anchor>.
 
@@ -100,10 +100,10 @@ Mira <Anchor target="_blank" href="https://appsflyer.wistia.com/medias/0tnlyre8a
 
 Los valores de consentimiento del usuario final se envían a Google para las integraciones relevantes de AppsFlyer (`googleadwords_int`y `dv360_int`) utilizando los siguientes campos:
 
-| Campo AppsFlyer | Campo Google (1) | Valores | Explicación |
+| Campo AppsFlyer | Campo Google (1) | Los valores | Campo explicado |
 | --- | --- | --- | --- |
 | <span id="gdpr_applies"></span>gdpr\_applies | eea | true/false (2) | ¿Se aplica la DMA a este usuario? |
-| <span id="ad_personalization"></span>personalización de anuncios habilitada | personalización de anuncios | verdadero/falso | ¿El usuario ha dado su consentimiento a Google para usar sus datos con fines de personalización de anuncios? |
+| <span id="ad_personalization"></span>personalización de anuncios habilitada | personalización de anuncios | verdadero/falso | ¿El usuario dio su consentimiento a Google para usar sus datos en publicidad personalizada? |
 | <span id="ad_user_data"></span>datos de usuario de anuncios habilitados | datos\_de\_usuario\_de\_anuncios | verdadero/falso | ¿El usuario dio su consentimiento para enviar sus datos a Google? |
 
 1. Consulta la <Anchor target="_blank" href="https://support.google.com/tagmanager/answer/13802165?hl=en">definición de Google para cada campo</Anchor>.
@@ -123,7 +123,7 @@ AppsFlyer permite a los anunciantes que creen que los requisitos de la DMA no se
 
 <div id="important" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > Antes de utilizar esta opción, es recomendable que obtengan la aprobación de sus equipos jurídicos y de privacidad para asegurarse de que se ajusta a sus políticas. Consulta el <Anchor target="_blank" href="https://support.google.com/tagmanager/answer/13802165?hl=en">artículo sobre el modo de consentimiento</Anchor> de Google para obtener definiciones de referencia.
 
@@ -258,10 +258,10 @@ Si tienes alguna duda o pregunta, puedes ponerte en contacto con nosotros:
 
 <div id="see-also" />
 
-> 📄 **Consulte también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/additional-sdk-integration-guide">Guía adicional de integración del SDK</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/bulletin-google-marketing-platform-gmp-integration-transition">Transición a la nueva integración de DV360</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/audiences-user-identifier-policy">Política de identificador de usuario de Audiencias</Anchor>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HP195KV35FD6X67WTMXJWWSZ=visi%C3%B3n-general relevant-integrations-and-continued-use-of-google-features=integraciones-relevantes-y-uso-continuo-de-las-funciones-de-google h_01HP1M37V1CYW5T5E4K1ES3NQA=integraciones-relevantes-y-uso-continuo-de-las-funciones-de-google 01HP1KN2H7NTS2V1S2PGF0C41N=which-integrations-are-involved h_01HP2HRPJR72Z0R5VEG5N36CN2=nota h_01HP1K1088SJK60QRSTQF4WF6S=what-must-i-do-to-continue-using-googles-features updating-the-appsflyer-sdk=actualizaci%C3%B3n-del-sdk-de-appsflyer h_01HP1Z2G2M56DDQS9T47GMCFHJ=actualizaci%C3%B3n-del-sdk-de-appsflyer h_01HP1ZASRQGABCEFV67P961XAV=what-steps-do-i-need-to-take-to-update-the-appsflyer-sdk how-consent-data-is-sent=enviando-datos-de-consentimiento h_01HP1KPSMCH3EG373BWVQZM4ZT=enviando-datos-de-consentimiento h_01HP1JJ2AYHYJET9GYMXA93E86=how-do-i-send-consent-data-to-appsflyer h_01HP1JJ2AYWRBREW5GD0KPDF1R=which-consent-values-does-appsflyer-send-to-google sending-consent-data%E2%80%94faq=enviando-datos-de-consentimientofaq h_01HR1X08VZ5MEAV01E9X54KAQS=enviando-datos-de-consentimientofaq h_01HP1JJ2AYZ57G0GMR8QRDTEZ7=do-i-have-control-over-consent-data-for-nonue-users h_01HP2MRPFA2ECJGAZ93NQHVD2J=importante 01HVE9TVZWTRW3VQ8TSXWA13QM=is-consent-needed-for-mobile-web-events h_01JVYS49FCZT3Z91KNACNR6GET=which-countries-does-googles-eu-consent-policy-cover h_01HRXZYZJBDTP8CHJDHQ187CTN=whats-the-recommended-way-to-ask-for-user-consent-in-a-compliant-way 01HR6SD3PBWN5X9AHT66ZADQ3R=how-is-appsflyer-translating-tcf-strings-to-google-dma-consent-flags 01J2V4XRKRSEPA6KPJFMSTHE1F=if-consent-data-is-sent-via-the-firebase-sdk-do-i-still-need-to-update-the-appsflyer-sdk what-i-can-do-on-my-side=prepar%C3%A1ndose-para-los-pr%C3%B3ximos-cambios 01HR1XYXRDVEW6H9Q3WP17E2N3=prepar%C3%A1ndose-para-los-pr%C3%B3ximos-cambios h_01HP1JJ2AYFHRRDYZS8YFYE6WP=how-can-i-prepare-for-the-upcoming-changes address-user-consent-in-the-european-economic-area-eea-and-in-the-uk=abordar-el-consentimiento-del-usuario-en-el-espacio-econ%C3%B3mico-europeo-eee h_01HPGNBQCTJFVZR99BY6E5J2JF=abordar-el-consentimiento-del-usuario-en-el-espacio-econ%C3%B3mico-europeo-eee verify-cmp-compliance-and-tcf-22-support=verifica-el-cumplimiento-de-la-cmp-y-el-soporte-de-tcf-2223 h_01HPGNC0HAMA7Z0B4DNV2QSFYG=verifica-el-cumplimiento-de-la-cmp-y-el-soporte-de-tcf-2223 implement-the-newest-sdkservertoserver-s2s-apis=implementa-las-nuevas-apis-sdkserver-to-server-s2s h_01HPGNCAG3M9XPHDTP03WHQQ9F=implementa-las-nuevas-apis-sdkserver-to-server-s2s transition-from-the-legacy-gmp-integration-doubleclick=transici%C3%B3n-desde-la-antigua-integraci%C3%B3n-gmp-doubleclick h_01HPGNCHP6SSFCVZ3P4AG0N1FB=transici%C3%B3n-desde-la-antigua-integraci%C3%B3n-gmp-doubleclick impact-on-my-advertising-activity=impacto-en-la-actividad-publicitariapreguntas-frecuentes h_01HP1PKNZN32TQYHGJNNM3JFVZ=impacto-en-la-actividad-publicitariapreguntas-frecuentes h_01HP1PKNZN0VJGYAPFHR5JVV5H=how-will-the-upcoming-change-impact-my-remarketing-campaigns h_01HP4K2ZJW11BFSKNPRH7FA092=how-will-the-upcoming-change-affect-my-audiences further-information-and-contact-details=saber-m%C3%A1s-y-detalles-de-contacto h_01HQ2VJES04CYF4J8YBB4GQS73=saber-m%C3%A1s-y-detalles-de-contacto h_01KZZYSDB33GZ47RSDRP9ACAH0=consulte-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HP195KV35FD6X67WTMXJWWSZ=visi%C3%B3n-general relevant-integrations-and-continued-use-of-google-features=integraciones-relevantes-y-uso-continuo-de-las-funciones-de-google h_01HP1M37V1CYW5T5E4K1ES3NQA=integraciones-relevantes-y-uso-continuo-de-las-funciones-de-google 01HP1KN2H7NTS2V1S2PGF0C41N=which-integrations-are-involved h_01HP2HRPJR72Z0R5VEG5N36CN2=advertencia h_01HP1K1088SJK60QRSTQF4WF6S=what-must-i-do-to-continue-using-googles-features updating-the-appsflyer-sdk=actualizaci%C3%B3n-del-sdk-de-appsflyer h_01HP1Z2G2M56DDQS9T47GMCFHJ=actualizaci%C3%B3n-del-sdk-de-appsflyer h_01HP1ZASRQGABCEFV67P961XAV=what-steps-do-i-need-to-take-to-update-the-appsflyer-sdk how-consent-data-is-sent=enviando-datos-de-consentimiento h_01HP1KPSMCH3EG373BWVQZM4ZT=enviando-datos-de-consentimiento h_01HP1JJ2AYHYJET9GYMXA93E86=how-do-i-send-consent-data-to-appsflyer h_01HP1JJ2AYWRBREW5GD0KPDF1R=which-consent-values-does-appsflyer-send-to-google sending-consent-data%E2%80%94faq=enviando-datos-de-consentimientofaq h_01HR1X08VZ5MEAV01E9X54KAQS=enviando-datos-de-consentimientofaq h_01HP1JJ2AYZ57G0GMR8QRDTEZ7=do-i-have-control-over-consent-data-for-nonue-users h_01HP2MRPFA2ECJGAZ93NQHVD2J=dos-puntos- 01HVE9TVZWTRW3VQ8TSXWA13QM=is-consent-needed-for-mobile-web-events h_01JVYS49FCZT3Z91KNACNR6GET=which-countries-does-googles-eu-consent-policy-cover h_01HRXZYZJBDTP8CHJDHQ187CTN=whats-the-recommended-way-to-ask-for-user-consent-in-a-compliant-way 01HR6SD3PBWN5X9AHT66ZADQ3R=how-is-appsflyer-translating-tcf-strings-to-google-dma-consent-flags 01J2V4XRKRSEPA6KPJFMSTHE1F=if-consent-data-is-sent-via-the-firebase-sdk-do-i-still-need-to-update-the-appsflyer-sdk what-i-can-do-on-my-side=prepar%C3%A1ndose-para-los-pr%C3%B3ximos-cambios 01HR1XYXRDVEW6H9Q3WP17E2N3=prepar%C3%A1ndose-para-los-pr%C3%B3ximos-cambios h_01HP1JJ2AYFHRRDYZS8YFYE6WP=how-can-i-prepare-for-the-upcoming-changes address-user-consent-in-the-european-economic-area-eea-and-in-the-uk=abordar-el-consentimiento-del-usuario-en-el-espacio-econ%C3%B3mico-europeo-eee h_01HPGNBQCTJFVZR99BY6E5J2JF=abordar-el-consentimiento-del-usuario-en-el-espacio-econ%C3%B3mico-europeo-eee verify-cmp-compliance-and-tcf-22-support=verifica-el-cumplimiento-de-la-cmp-y-el-soporte-de-tcf-2223 h_01HPGNC0HAMA7Z0B4DNV2QSFYG=verifica-el-cumplimiento-de-la-cmp-y-el-soporte-de-tcf-2223 implement-the-newest-sdkservertoserver-s2s-apis=implementa-las-nuevas-apis-sdkserver-to-server-s2s h_01HPGNCAG3M9XPHDTP03WHQQ9F=implementa-las-nuevas-apis-sdkserver-to-server-s2s transition-from-the-legacy-gmp-integration-doubleclick=transici%C3%B3n-desde-la-antigua-integraci%C3%B3n-gmp-doubleclick h_01HPGNCHP6SSFCVZ3P4AG0N1FB=transici%C3%B3n-desde-la-antigua-integraci%C3%B3n-gmp-doubleclick impact-on-my-advertising-activity=impacto-en-la-actividad-publicitariapreguntas-frecuentes h_01HP1PKNZN32TQYHGJNNM3JFVZ=impacto-en-la-actividad-publicitariapreguntas-frecuentes h_01HP1PKNZN0VJGYAPFHR5JVV5H=how-will-the-upcoming-change-impact-my-remarketing-campaigns h_01HP4K2ZJW11BFSKNPRH7FA092=how-will-the-upcoming-change-affect-my-audiences further-information-and-contact-details=saber-m%C3%A1s-y-detalles-de-contacto h_01HQ2VJES04CYF4J8YBB4GQS73=saber-m%C3%A1s-y-detalles-de-contacto h_01KZZYSDB33GZ47RSDRP9ACAH0=ver-tambi%C3%A9n" />

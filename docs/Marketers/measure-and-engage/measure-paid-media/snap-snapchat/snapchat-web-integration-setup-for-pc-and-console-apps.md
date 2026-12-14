@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2025-11-28T12:53:35Z'
-  edited_at: '2026-09-17T00:29:57Z'
+  edited_at: '2026-12-10T14:24:01Z'
   id: 41396370612497
   locale: es
   section: Snap (Snapchat)
@@ -51,7 +51,7 @@ Antes de activar la integración de Snapchat Ads web, asegúrate de tener una cu
 2. Busca **Snapchat Ads web** (`snapweb_int`).
 3. Haz clic **Integrar**. Se te redirige a la página de configuración.
 4. En la pestaña **Integración** , activa **Activar partner**. El interruptor debe permanecer (<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación.
+5. Completa la configuración usando las pestañas relevantes, como se describe en la siguiente sección.
 
 <div id="setting-up-snapchat-ads-web-in-appsflyer" />
 
@@ -73,7 +73,7 @@ Para configurar la integración, primero debes activar el **Activar partner** i
 
 **Configuración general**
 
-* **Pixel ID:** Ingresa el Pixel ID. Puedes crearlo u obtenerlo desde Snapchat Ads Manager siguiendo las instrucciones detalladas en la <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/pixel-website-install?language=en_US">documentación oficial de Snapchat Ads</Anchor>[.](https://businesshelp.snapchat.com/s/article/pixel-website-install?language=en_US)
+* **ID de píxel:** Ingresa el ID de píxel. Puedes crearlo u obtenerlo desde Snapchat Ads Manager siguiendo las instrucciones detalladas en la <Anchor target="_blank" href="https://businesshelp.snapchat.com/s/article/pixel-website-install?language=en_US">documentación oficial de Snapchat Ads</Anchor>[.](https://businesshelp.snapchat.com/s/article/pixel-website-install?language=en_US)
 * **Token de acceso:** Ingresa el token de acceso. Para generarlo u obtenerlo, sigue las instrucciones [in](https://businesshelp.snapchat.com/s/article/pixel-website-install?language=en_US) la <Anchor target="_blank" href="https://developers.snap.com/api/marketing-api/Conversions-API/GetStarted">documentación oficial de Snapchat Ads</Anchor>[.](https://developers.snap.com/api/marketing-api/Conversions-API/GetStarted)
 
 **Habilitar la atribución view-through**
@@ -96,25 +96,25 @@ Cuando un usuario hace clic en un anuncio de Snapchat en la web y llega a una la
 
 Los postbacks de instalaciones se envían automáticamente solo a Snapchat Ads web.
 
-**Habilitar la atribución por impresiones**
+**Postbacks de eventos in-app**
 
 Configura la asignación de postbacks de eventos in-app que se envían a Snapchat Ads web. Estos eventos se pueden ver en el [Snapchat Ads Manager](https://businesshelp.snapchat.com/s/topic/0TO8b000000KfssGAC/ads-manager?language=en_US).
 
-1. Activa **Postbacks de eventos in-app**.
+1. Activa **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla enumera y describe los campos:
 
-| **Nombre del parámetro** | **Nota** |
+| **Nombre de parámetro** | **Descripción** |
 | --- | --- |
-| Evento de AppsFlyer | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<ul><li>Haz clic en Agregar elemento e introduce el nombre del evento.</li></ul> |
-| Asignado al evento asociado | El ID o nombre único de cada evento, tal y como lo defina el partner.<ul><li>Selecciona de la lista el evento de socio predefinido más adecuado.</li></ul> |
-| Para usuarios de | Solo este partner: Los postbacks de eventos in-app se envían solo para los eventos atribuidos a este partner. |
-| Incluye | Valores e ingresos: Todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento), se envían en el postback. |
+| Evento de AppsFlyer | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<ul><li>Haz clic en Agregar elemento e introduce el nombre del evento.</li></ul> |
+| asignado al evento de partner | El ID o nombre único de cada evento, tal y como lo defina el partner.<ul><li>Selecciona de la lista el evento de socio predefinido más adecuado.</li></ul> |
+| para usuarios de | Solo este partner: Los postbacks de eventos in-app se envían solo para los eventos atribuidos a este partner. |
+| Incluyendo | Valores e ingresos: Todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento), se envían en el postback. |
 
 3. [Opcional] Haz clic en el **Agregar condición** icono para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">configurar condiciones</Anchor> para un evento. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">postbacks de eventos in-app condicionales</Anchor>.
 4. Configura la **ventana de postback de eventos in-app**. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">Configuración de la ventana de postback de eventos in-app</Anchor>.
 5. Haz clic en **Guardar integración**.
 6. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con el partner:
-   1. <span class="af-ol-a"></span>En la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   1. <span class="af-ol-a"></span>En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
    2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos de integración para la aplicación seleccionada.
 
@@ -136,7 +136,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         Acciones
       </th>
       <th>
-        ¿Quién participa?
+        ¿Quiénes están involucrados?
       </th>
     </tr>
   </thead>
@@ -158,7 +158,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         * Opcional: Puedes usar las macros de URL dinámicas de Snapchat en lugar de codificar manualmente los valores. Para más información, consulta la [documentación oficial de Snapchat](https://businesshelp.snapchat.com/s/article/add-url-macros?language=en_US).
       </td>
       <td>
-        Marketer (puede requerir la asistencia del desarrollador)
+        Marketer (puede requerir ayuda del desarrollador)
       </td>
     </tr>
     <tr>
@@ -190,7 +190,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
         **Nota**: La plantilla incluye algunos parámetros de URL dinámicos admitidos por Snapchat. Si lo prefieres, puedes reemplazarlos por valores reales manualmente.
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
   </tbody>
@@ -259,10 +259,10 @@ Todas las atribuciones web-to-app de Snapchat aparecen bajo `snapchat_int` en lo
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Clics e impresiones (limitación temporal) | Los clics e impresiones de las campañas dirigidas a aplicaciones de PC & consola no están disponibles temporalmente desde Snapchat SRN. |
 
-<div data-zendesk-anchors="h_01KB58BEK73PMXZXB8RA59YHM2=advertencia overview=visi%C3%B3n-general h_01KB58BEK78P4C35JYZXKJFPHW=visi%C3%B3n-general prerequisite=requisitos-previos h_01KB58BEK77YP1T2XCHZJ00V7S=requisitos-previos activating-partner-in-appsflyer=activaci%C3%B3n-del-partner-en-appsflyer h_01KB58BEK7A3MJT4C9ZA9ZFGDA=activaci%C3%B3n-del-partner-en-appsflyer setting-up-snapchat-ads-web-in-appsflyer=configuraci%C3%B3n-de-snapchat-ads-web-en-appsflyer h_01KB58BEK7CGYB1DZJCG2WMH0Y=configuraci%C3%B3n-de-snapchat-ads-web-en-appsflyer h_01KB58BEK7SE837F67MKRFY6K2=integration-tab h_01KB58BEK74Q2K3SNCPFQSCJ2B=attribution-link-tab h_01KB58BEK7WAVABV4YBR728FCF=cost-tab h_01KB58BEK7ESEZFARRQ3HB6P8H=ad-revenue-tab h_01KB58BEK7WXEFMSSB0QRE4E6B=permissions-tab setting-up-campaigns-in-snapchat-ads-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-snapchat-ads-web-para-aplicaciones-de-pc-y-consola h_01KB58BEK7D8760J2ZWJ9B1K3Y=configuraci%C3%B3n-de-campa%C3%B1as-en-snapchat-ads-web-para-aplicaciones-de-pc-y-consola view-webtoapp-attribution-data=ver-datos-de-atribuci%C3%B3n-web-to-app h_01KB58BEK7M96WYN7YMERH7CWW=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01KB58BEK70FB5SYQAV938CB5W=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01KB58BEK7YWM10A7RCNV7YDEM=ver-en-reportes-raw-data-y-api traits-and-limitations=especificaciones-y-limitaciones h_01KB58BEK7MDZGT7G7RQ9VK9MZ=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="h_01KB58BEK73PMXZXB8RA59YHM2=advertencia overview=visi%C3%B3n-general h_01KB58BEK78P4C35JYZXKJFPHW=visi%C3%B3n-general prerequisite=requisitos-previos h_01KB58BEK77YP1T2XCHZJ00V7S=requisitos-previos activating-partner-in-appsflyer=activaci%C3%B3n-del-partner-en-appsflyer h_01KB58BEK7A3MJT4C9ZA9ZFGDA=activaci%C3%B3n-del-partner-en-appsflyer setting-up-snapchat-ads-web-in-appsflyer=configuraci%C3%B3n-de-snapchat-ads-web-en-appsflyer h_01KB58BEK7CGYB1DZJCG2WMH0Y=configuraci%C3%B3n-de-snapchat-ads-web-en-appsflyer h_01KB58BEK7SE837F67MKRFY6K2=integration-tab h_01KB58BEK74Q2K3SNCPFQSCJ2B=attribution-link-tab h_01KB58BEK7WAVABV4YBR728FCF=cost-tab h_01KB58BEK7ESEZFARRQ3HB6P8H=ad-revenue-tab h_01KB58BEK7WXEFMSSB0QRE4E6B=permissions-tab setting-up-campaigns-in-snapchat-ads-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-snapchat-ads-web-para-aplicaciones-de-pc-y-consola h_01KB58BEK7D8760J2ZWJ9B1K3Y=configuraci%C3%B3n-de-campa%C3%B1as-en-snapchat-ads-web-para-aplicaciones-de-pc-y-consola view-webtoapp-attribution-data=ver-datos-de-atribuci%C3%B3n-web-to-app h_01KB58BEK7M96WYN7YMERH7CWW=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01KB58BEK70FB5SYQAV938CB5W=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01KB58BEK7YWM10A7RCNV7YDEM=ver-en-reportes-raw-data-y-api traits-and-limitations=rasgos-y-limitaciones h_01KB58BEK7MDZGT7G7RQ9VK9MZ=rasgos-y-limitaciones" />

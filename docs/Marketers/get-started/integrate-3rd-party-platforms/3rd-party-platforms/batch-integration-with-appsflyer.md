@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-01-28T10:06:24Z'
-  edited_at: '2026-08-22T00:10:49Z'
+  edited_at: '2026-12-10T14:03:18Z'
   id: 360000833437
   locale: es
   section: 3rd-party platforms
@@ -28,7 +28,7 @@ Batch permite a los anunciantes maximizar el engagement de los usuarios y, al mi
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -49,7 +49,7 @@ Es importante que introduzcas un ID de usuario de cliente real y no un valor de 
 
 #### Batch
 
-Establece el ID de usuario del cliente en el SDK de Batch.
+Configura el ID de usuario de cliente en el SDK de Batch.
 
 ```java
 Batch.User.editor()
@@ -59,7 +59,7 @@ Batch.User.editor()
 
 #### AppsFlyer
 
-Establece el ID de usuario del cliente en el SDK de AppsFlyer.
+Configura el ID de usuario de cliente en el SDK de AppsFlyer.
 
 ```java
 AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
@@ -106,7 +106,7 @@ editor.save()
 
 #### AppsFlyer
 
-Define el ID de usuario del cliente en el SDK de AppsFlyer.
+Configura el ID de usuario de cliente en el SDK de AppsFlyer.
 
 ```swift
 AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
@@ -124,7 +124,7 @@ AppsFlyerLib.getInstance().setCustomerUserId("user@example.com");
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
 1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.

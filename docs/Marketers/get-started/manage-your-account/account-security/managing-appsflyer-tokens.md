@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2020-01-01T09:50:22Z'
-  edited_at: '2026-09-28T00:07:42Z'
+  edited_at: '2026-12-10T14:08:42Z'
   id: 360004562377
   locale: es
   section: Account security
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > <Image align="center" alt="AppsFlyerAdmin_us-en.png" src="https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png" />
 >
@@ -71,7 +71,7 @@ Existen varios tipos para diferentes fines. Por defecto, se genera un token API 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si vas a integrar una función que requiere un token de API V2 específico (por ejemplo, el <Anchor target="_blank" href="/marketers/es/docs/beta-advanced-security-protect360-module">Advanced Security Module</Anchor>) y ya has alcanzado el límite de dos tokens, puedes reasignar un token de API V2 existente en lugar de solicitar uno nuevo: el mismo token puede servir para varios casos de uso.
 
@@ -101,7 +101,7 @@ Como administrador, puedes gestionar varios tokens: crear, renombrar y eliminar 
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > * Los tokens de API V2 están activos inmediatamente después de crearlos.
 > * Los tokens de tipo S2S, OneLink y otros pueden tardar hasta 30 minutos en activarse.
@@ -133,14 +133,14 @@ Casos prácticos para anunciantes y ad networks que utilizan el token API V2:
 
 <div id="advertiser" />
 
-### AppsFlyer
+### Anunciante
 
 | Token API V2 |
 | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/pull-api-raw-data">Obtener raw data desde la Pull API</Anchor> |
 | <Anchor target="_blank" href="/marketers/es/docs/pull-api-aggregate-data">Datos agregados de Pull API</Anchor> |
 | <Anchor target="_blank" href="/marketers/es/docs/app-list-api-for-app-owners">Obtener lista de aplicaciones</Anchor> |
-| <Anchor target="_blank" href="/marketers/es/docs/cohort-api">Cohorte</Anchor> |
+| <Anchor target="_blank" href="/marketers/es/docs/cohort-api">Reporte Cohorte</Anchor> |
 | <Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-performance-report-api">Reportes agregados de SKAdNetwork</Anchor> |
 | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_copy">Copiar la configuración de integración de partners</Anchor> |
 | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_v1-integration-params">Establecer la clave de descifrado del referente de instalación</Anchor> |
@@ -169,7 +169,7 @@ Casos de uso para anunciantes y anunciantes que utilizan el token S2S:
 
 <div id="advertiser-1" />
 
-### AppsFlyer
+### Anunciante
 
 | Token S2S |
 | --- |
@@ -186,7 +186,7 @@ Casos de uso para anunciantes y anunciantes que utilizan el token S2S:
 
 <div id="note-2" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Para la mayoría de los ad networks, la generación de tokens S2S ya no está disponible mediante autoservicio. Como resultado, los administradores no verán la opción para generar un token S2S en la interfaz de usuario. La generación de tokens mediante autoservicio solo está disponible para determinados partners gestionados.
 
@@ -204,4 +204,4 @@ Casos de uso para anunciantes que utilizan el token API de OneLink:
 
 Consulta el <Anchor target="_blank" href="/marketers/es/docs/beta-appsflyer-mcp">artículo AppsFlyer MCP</Anchor> para ver los casos de uso disponibles para los tokens MCP.
 
-<div data-zendesk-anchors="01HFNX0XS4RAB543NKR12B2W50=importante overview=sobre-los-tokens-de-appsflyer h_01HFY5D0E1H66CEB3KMJQEXV4K=sobre-los-tokens-de-appsflyer reaching-the-tokens-page=c%C3%B3mo-llegar-a-la-p%C3%A1gina-de-tokens h_01HFTT570KF3XM9MBSFYRDYN9S=c%C3%B3mo-llegar-a-la-p%C3%A1gina-de-tokens token-types=tipos-de-token h_01HFBR7KP8BZN7KH0BNJ982WK8=tipos-de-token h_01M36NWJZ03NKZVAC2SCTAWBFX=nota manage-your-tokens=gestiona-tus-tokens h_01HFY5D0E1AF4NYPX31W3VJYQC=gestiona-tus-tokens retrieving-api-tokens=recuperar-tokens h_01HBQN3T2HKEMNC8MSR0THYW2S=recuperar-tokens create-a-token=crear-un-token h_01HFY5D0E1FECQC1HN0EXWMXAV=crear-un-token h_01HFY5D0E1HJFKFPRT8WVNPHDG=nota-1 delete-a-token=borrar-un-token h_01HFY5D0E2B1KXGSFZR0AYAER5=borrar-un-token h_01HFY5D0E2KZYG0J2R7GR1R7W5=advertencia applications-of-the-api-v2-token=aplicaciones-del-token-api-v2 h_01HG64DMW7PYRXBMZN00EQN991=aplicaciones-del-token-api-v2 v20-token%E2%80%94advertiser-apis=appsflyer h_01HBQN7TBASK192P8D7AEWM9P6=appsflyer v20-token%E2%80%94ad-network-apis=red-publicitaria h_01HBQN7TBAWAHEQXMYK9V14G0M=red-publicitaria applications-of-the-s2s-token=aplicaciones-del-token-s2s h_01HG64M8K1PPY2Z2406MC78EEN=aplicaciones-del-token-s2s advertiser=appsflyer-1 h_01JSKCVT6ACKHECVJGZ0QVD8C6=appsflyer-1 h_01JSKD341C1EKE51Z16MMPG3Ckjh=red-publicitaria-1 ad-network=red-publicitaria-1 h_01KKBYBR8M9ZJWVB3MP1QG4FR4=nota-2 applications-for-the-onelink-token=aplicaciones-para-el-token-de-onelink h_01JSKCWS5406YQJP3RR9KAXJC9=aplicaciones-para-el-token-de-onelink applications-for-the-mcp-token=aplicaciones-del-token-mcp h_01K9YD2Y9M1C8QDBS5H048XYYD=aplicaciones-del-token-mcp" />
+<div data-zendesk-anchors="01HFNX0XS4RAB543NKR12B2W50=dos-puntos- overview=sobre-los-tokens-de-appsflyer h_01HFY5D0E1H66CEB3KMJQEXV4K=sobre-los-tokens-de-appsflyer reaching-the-tokens-page=c%C3%B3mo-llegar-a-la-p%C3%A1gina-de-tokens h_01HFTT570KF3XM9MBSFYRDYN9S=c%C3%B3mo-llegar-a-la-p%C3%A1gina-de-tokens token-types=tipos-de-token h_01HFBR7KP8BZN7KH0BNJ982WK8=tipos-de-token h_01M36NWJZ03NKZVAC2SCTAWBFX=advertencia manage-your-tokens=gestiona-tus-tokens h_01HFY5D0E1AF4NYPX31W3VJYQC=gestiona-tus-tokens retrieving-api-tokens=recuperar-tokens h_01HBQN3T2HKEMNC8MSR0THYW2S=recuperar-tokens create-a-token=crear-un-token h_01HFY5D0E1FECQC1HN0EXWMXAV=crear-un-token h_01HFY5D0E1HJFKFPRT8WVNPHDG=advertencia-1 delete-a-token=borrar-un-token h_01HFY5D0E2B1KXGSFZR0AYAER5=borrar-un-token h_01HFY5D0E2KZYG0J2R7GR1R7W5=advertencia-2 applications-of-the-api-v2-token=aplicaciones-del-token-api-v2 h_01HG64DMW7PYRXBMZN00EQN991=aplicaciones-del-token-api-v2 v20-token%E2%80%94advertiser-apis=anunciante h_01HBQN7TBASK192P8D7AEWM9P6=anunciante v20-token%E2%80%94ad-network-apis=red-publicitaria h_01HBQN7TBAWAHEQXMYK9V14G0M=red-publicitaria applications-of-the-s2s-token=aplicaciones-del-token-s2s h_01HG64M8K1PPY2Z2406MC78EEN=aplicaciones-del-token-s2s advertiser=anunciante-1 h_01JSKCVT6ACKHECVJGZ0QVD8C6=anunciante-1 h_01JSKD341C1EKE51Z16MMPG3Ckjh=red-publicitaria-1 ad-network=red-publicitaria-1 h_01KKBYBR8M9ZJWVB3MP1QG4FR4=advertencia-3 applications-for-the-onelink-token=aplicaciones-para-el-token-de-onelink h_01JSKCWS5406YQJP3RR9KAXJC9=aplicaciones-para-el-token-de-onelink applications-for-the-mcp-token=aplicaciones-del-token-mcp h_01K9YD2Y9M1C8QDBS5H048XYYD=aplicaciones-del-token-mcp" />

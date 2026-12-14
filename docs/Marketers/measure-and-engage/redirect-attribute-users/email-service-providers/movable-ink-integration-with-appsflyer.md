@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2024-09-05T11:55:13Z'
-  edited_at: '2026-08-12T12:24:40Z'
+  edited_at: '2026-12-10T14:26:29Z'
   id: 28109258392977
   locale: es
   section: Email service providers
@@ -33,14 +33,14 @@ Movable Ink es un partner de optimización de contenido dinámico que ofrece exp
 
 ## Configura la integración
 
-**Prerrequisitos**
+**Requisitos previos**
 
 * Para las campañas de correo electrónico, tendrás que tener implementada la integración con tu proveedor de servicios de correo electrónico (ESP).  
   Puedes consultar <Anchor target="_blank" href="/marketers/es/docs/email-service-provider-esp-integration-guide">aquí</Anchor> una lista de los ESP compatibles con AppsFlyer
 * Integración del fragmento de código del <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-urlresolver-client">resolver de URL</Anchor> de AppsFlyer en tus aplicaciones móviles (se encarga de resolver el enlace encapsulado de Movable Ink).
-* OneLink está configurado y es compatible con Universal Links/App Links. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Más información</Anchor>
+* OneLink está configurado y es compatible con Universal Links/App Links. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Más información</Anchor>
 
-**Configura la integración:**
+**Para configurar la integración:**
 
 1. **En Movable Ink:** Inicia sesión en tu cuenta de Movable Ink (si necesitas ayuda, ponte en contacto con tu representante de Movable Ink o con su equipo de experiencia del cliente).
 2. Crea tu contenido en **Studio** y finaliza la configuración de tu campaña.
@@ -61,7 +61,7 @@ Movable Ink es un partner de optimización de contenido dinámico que ofrece exp
 
    `https://{{onelink.domain}}/{{template_id}}?pid={{pid_value}}&c={{link_name}}deep_link_value={{mi_link_from_creative_tag}}`
 
-   **Fecha y hora del toque del contributor[n]**
+   **Ejemplo:**
 
    Aquí tienes un ejemplo de cómo queda un enlace después de añadir los parámetros obligatorios de la tabla siguiente.
 
@@ -69,7 +69,7 @@ Movable Ink es un partner de optimización de contenido dinámico que ofrece exp
 
    
 
-| Parámetro | Nota | Valor de ejemplo | Advertencia | Obtener de |
+| Parámetro | Descripción | Valor de ejemplo | Advertencia | Obtener de |
 | --- | --- | --- | --- | --- |
 | `{{onelink.domain}}` | Tu dominio de AppsFlyer | mink.onelink.com |  | UI de AppsFlyer |
 | `{{template_id}}` | ID de la plantilla de enlace configurada en AppsFlyer | 1a6f |  | UI de AppsFlyer |
@@ -87,8 +87,8 @@ Movable Ink es un partner de optimización de contenido dinámico que ofrece exp
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-Consulta más <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#características-y-limitaciones">características y limitaciones de los enlaces de atribución</Anchor>.
+Consulta más <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#rasgos-y-limitaciones">características y limitaciones de los enlaces de atribución</Anchor>.
 
-<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n h_01J8HQFV2ZYYN7G1FDA1DH1GV3=sobre-la-integraci%C3%B3n h_01J8HX53FVT1N4MG2HPE743RTS=sobre-la-integraci%C3%B3n set-up-the-integration=configura-la-integraci%C3%B3n h_01J710N8QBFHSX9BS6H0NFY918=configura-la-integraci%C3%B3n 01J9GSWGHBA01N227MCEV91YMV=advertencia traits-and-limitations=especificaciones-y-limitaciones h_01J9GAS3T6STFKHD4C6Z6GYFMF=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n h_01J8HQFV2ZYYN7G1FDA1DH1GV3=sobre-la-integraci%C3%B3n h_01J8HX53FVT1N4MG2HPE743RTS=sobre-la-integraci%C3%B3n set-up-the-integration=configura-la-integraci%C3%B3n h_01J710N8QBFHSX9BS6H0NFY918=configura-la-integraci%C3%B3n 01J9GSWGHBA01N227MCEV91YMV=advertencia traits-and-limitations=rasgos-y-limitaciones h_01J9GAS3T6STFKHD4C6Z6GYFMF=rasgos-y-limitaciones" />

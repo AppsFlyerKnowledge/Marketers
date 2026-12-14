@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - QR-to-App
   created_at: '2021-01-26T09:39:19Z'
-  edited_at: '2026-08-22T00:33:24Z'
+  edited_at: '2026-12-10T14:26:13Z'
   id: 360017132597
   locale: es
   section: Deep linking using OneLink
@@ -39,7 +39,8 @@ x-zendesk:
       **Notas**:
       * Los enlaces creados en una hoja de cálculo no son visibles (y no se pueden editar) en ninguna interfaz de usuario de AppsFlyer.
       * Este método de hoja de cálculo es diferente de <Anchor target="_blank" href="/marketers/es/docs/perform-onelink-bulk-actions-via-csv">Realizar acciones masivas de OneLink mediante CSV</Anchor>, que crea URL cortas en masa.
-    * No caducan, lo que significa que no hay límite de tiempo de vida (TTL).**Consideraciones sobre URL largas:**
+    * No caducan, lo que significa que no hay límite de tiempo de vida (TTL).  
+      **Consideraciones sobre URL largas:**
     * Las URL largas son transparentes, lo que significa que todos los parámetros del enlace son visibles para el público y pueden ser potencialmente manipulados.
     * Es posible que las URL largas no quepan en navegadores, SMS u otros lugares con limitaciones de caracteres.
 
@@ -56,9 +57,9 @@ x-zendesk:
 
 **Para crear una URL larga de OneLink fuera de la interfaz de usuario de AppsFlyer:**
 
-1. Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
+1. Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor>.
 2. Registra la URL base de OneLink, es decir, el dominio de la plantilla de OneLink + el ID de la plantilla.  
-   Ejemplo: 
+   Ejemplo:
    * Dominio de plantilla OneLink: `yourbrand.onelink.me`
    * ID de plantilla: `1a6f`
    * URL base de OneLink: `yourbrand.onelink.me/1a6f`

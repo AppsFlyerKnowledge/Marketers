@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2024-07-08T14:14:21Z'
-  edited_at: '2026-08-12T11:51:47Z'
+  edited_at: '2026-12-10T13:57:18Z'
   id: 26542697382417
   locale: es
   section: Data Locker
@@ -53,8 +53,8 @@ Para habilitar los reportes de Single Source of Truth o SSOT, completa uno de lo
 
 | ¿Actualmente obtienes datos a través de Data Locker? | Procedimiento |
 | --- | --- |
-| Sí | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Para agregar los reportes a Data Locker:<ol><li>En AppsFlyer, desde el menú lateral, selecciona **Exportar > Data Locker**.</li><li>Selecciona todos los reportes que deseas obtener.</li><li>Haz clic en **Guardar configuración**.<br />Los reportes estarán disponibles al día siguiente.</li></ol> |
-| No | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Para configurar Data Locker**:<ol><li>Completa la configuración inicial de Data Locker (<Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#set-up-data-locker">anunciante</Anchor> \| <Anchor target="_blank" href="/partners/es/docs/data-locker-for-partners">partner</Anchor>).</li><li>Agrega los reportes a Data Locker:<ol><li>En AppsFlyer, desde el menú lateral, selecciona **Exportar > Data Locker**.</li><li>Selecciona todos los reportes que deseas obtener.</li><li>Haz clic en **Guardar configuración**.<br />Los reportes estarán disponibles al día siguiente.</li></ol></li></ol> |
+| Sí | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Para agregar los reportes a Data Locker:<ol><li>En AppsFlyer, en el menú lateral, selecciona **Reporte > Data Locker**.</li><li>Selecciona todos los reportes que desees obtener.</li><li>Haz clic en **Guardar configuración**.<br />Los reportes estarán disponibles al día siguiente.</li></ol> |
+| No | ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)**Para configurar Data Locker**:<ol><li>Completa la configuración inicial de Data Locker (<Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#set-up-data-locker">anunciante</Anchor> \| <Anchor target="_blank" href="/partners/es/docs/data-locker-for-partners">partner</Anchor>).</li><li>Agrega los reportes a Data Locker:<ol><li>En AppsFlyer, en el menú lateral, selecciona **Reporte > Data Locker**.</li><li>Selecciona todos los reportes que desees obtener.</li><li>Haz clic en **Guardar configuración**.<br />Los reportes estarán disponibles al día siguiente.</li></ol></li></ol> |
 
 </Accordion>
 
@@ -64,12 +64,12 @@ Para habilitar los reportes de Single Source of Truth o SSOT, completa uno de lo
 
 | Nombre | Descripción |
 | --- | --- |
-| Reportes disponibles | Los siguientes reportes están disponibles:<ul><li>Adquisición de usuarios: atribuye las conversiones a los canales de adquisición de usuarios. Esto incluye la actividad posterior a la instalación que se produce durante las ventanas de re-engagement.</li><li>Retargeting: atribuye las conversiones a los canales de retargeting para los eventos que ocurren:<ul><li>Como resultado de reatribuciones.</li><li>Durante una ventana de re-engagement.</li></ul></li><li>Unificado: atribuye las conversiones al canal de último contacto, de acuerdo con las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Esto significa que la actividad posterior a la instalación que se produce durante los re-engagements se muestra en la fuente de medios de retargeting y no en la fuente multimedia de UA.</li></ul> |
-| Periodo del reporte | El reporte proporciona métricas de ingresos de cohorte hasta 30 días después de la instalación (D7, D14, D21, D30). Nota: Solo se admiten métricas de ingresos más allá del D7. |
+| Reportes disponibles | Los siguientes reportes están disponibles:<ul><li>Adquisición de usuarios: atribuye las conversiones a los canales de adquisición de usuarios. Esto incluye la actividad posterior a la instalación que se produce durante las ventanas de re-engagement.</li><li>Retargeting: atribuye las conversiones a los canales de retargeting para los eventos que ocurren:<ul><li>Como resultado de las reatribuciones.</li><li>Durante una ventana de re-engagement.</li></ul></li><li>Unificado: atribuye las conversiones al canal de último contacto, de acuerdo con las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Esto significa que la actividad posterior a la instalación que se produce durante los re-engagements se muestra en la fuente de medios de retargeting y no en la fuente multimedia de UA.</li></ul> |
+| Período de reporte | El reporte proporciona métricas de ingresos de cohorte hasta 30 días después de la instalación (D7, D14, D21, D30). Nota: Solo se admiten métricas de ingresos más allá del D7. |
 | Estructura de directorios | La estructura de directorios está organizada por fecha de instalación. Cada carpeta de fecha de instalación incluye varias versiones creadas a diario. Cada versión refleja los datos acumulativos actualizados para esta fecha de instalación. Esto significa que solo debes procesar la última versión del reporte disponible. [Saber más](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#estructura-de-directorios) |
 | Estructura del reporte | El esquema del reporte (incluidas las dimensiones y las métricas) es fijo y no se puede modificar. |
 | Zona horaria | UTC |
-| Actualización de datos | <ul><li>A diario.</li><li>Las métricas se calculan con los datos disponibles a medianoche en UTC, que es el final del día.</li><li>SLA: Los nuevos reportes estarán disponibles en Data Locker antes de las 16:00 UTC. Cada día se crea una nueva versión para las últimas 15 fechas de instalación. [Ver más](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#report-folder-hierarchy)</li></ul> |
+| Actualización de los datos | <ul><li>A diario.</li><li>Las métricas se calculan con los datos disponibles a medianoche en UTC, que es el final del día.</li><li>SLA: Los nuevos reportes estarán disponibles en Data Locker antes de las 16:00 UTC. Cada día se crea una nueva versión para las últimas 15 fechas de instalación. [Ver más](/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#report-folder-hierarchy)</li></ul> |
 
 </Accordion>
 
@@ -255,7 +255,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
   <thead>
     <tr>
       <th>
-        Nombre del campo
+        Nombre de campo
       </th>
       <th>
         Descripción
@@ -272,7 +272,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         id\_del\_anuncio\_af
       </td>
       <td>
-        Identificador de anuncios. Jerarquía de campañas.
+        Identificador de anuncios. Jerarquía de campañas
       </td>
       <td>
         string
@@ -294,7 +294,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         af\_adset\_id
       </td>
       <td>
-        Identificador del conjunto de anuncios. Jerarquía de campañas.
+        Identificador del conjunto de anuncios. Jerarquía de campañas
       </td>
       <td>
         string
@@ -383,12 +383,12 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         nombre\_del\_evento
       </td>
       <td>
-        Identifica el evento. Algunos nombres de eventos tienen un significado específico, mientras que otros se refieren a eventos in-app establecidos por el anunciante.
+        Identifica el evento. Algunos nombres de eventos tienen un significado específico, mientras que otros se relacionan con eventos in-app establecidos por el anunciante en la aplicación.
 
-        | nombre\_del\_evento | ¿Qué hizo el usuario? |
+        | nombre\_del\_evento | Qué hizo el usuario |
         | --- | --- |
         | af\_conversion | Usuario convertido. Utiliza conversion\_type para identificar si se trata de una instalación, una descarga repetida, una reatribución o un re-engagement. o re-engagement. |
-        | Evento in-app definido por el anunciante | Se realizó un evento in-app. |
+        | Evento in-app definido por el anunciante | Realizó un evento in-app en la aplicación. |
         | af\_ssot\_organic | Se utiliza para agregar ingresos orgánicos de todos los eventos.  <br />  <br />Nota: af\_ssot\_organic es un evento generado por el sistema que agrega todos los datos de ingresos orgánicos de las aplicaciones mediante el esquema de medición general de ingresos de SKAN. Este evento aparece cuando los ingresos granulares por eventos in-app específicos no están disponibles debido a limitaciones de SKAN. Garantiza que los ingresos orgánicos totales sigan siendo visibles, incluso cuando los eventos atribuidos no se puedan reportar individualmente. |
       </td>
       <td>
@@ -542,7 +542,7 @@ Nota: La misma lógica se aplica a los datos de SKAN para los días 14, 21 y 30.
 
 <div id="bi-developer-considerations" />
 
-## Consideraciones para desarrolladores de BI
+## Consideraciones del desarrollador de BI
 
 **Alcance de los datos en el reporte:**
 
@@ -570,7 +570,7 @@ Puedes cargar reportes unificados, de adquisición de usuarios y de retargeting 
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > El reporte incluye una dimensión, days\_post\_attribution, que asocia los ingresos y los datos de usuario únicos con el número específico de días posteriores a la instalación.
 
@@ -874,7 +874,7 @@ GROUP BY install_date;
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Nombre | Descripción |
 | --- | --- |
@@ -888,7 +888,7 @@ GROUP BY install_date;
 | Datos orgánicos | <ul><li>Disponible para las métricas de 30 días (D7-D30) post-instalación.</li></ul> |
 | Datos sobre los días posteriores a la conversión (instalación, reatribución y reengagement) | Métricas de ingresos disponibles para D7, D14, D21, D30. D14-D30 se entregan solo a través del reporte SSOT Data Locker. |
 | Transparencia de agencia | Compatible. Los datos de X Ads y Meta Ads son siempre transparentes. |
-| Cambios del nombre de campaña | No se admiten. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
+| Multiplataforma | No es compatible. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
 | Redes publicitarias | <ul><li>Puedes acceder a los reportes de SSOT de Data Locker para ver los datos atribuidos a su fuente de medios si:<ul><li>El anunciante tiene SSOT activado en Conversion Studio.</li><li>La ad network está ejecutando campañas de SKAN.</li><li>La ad network tiene los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">permisos</Anchor> necesarios del anunciante para acceder a los datos agregados.</li></ul></li></ul> |
 | Acceso de agencias | No disponible. Los usuarios de agencias pueden ver los datos de SSOT en el dashboard SSOT. |
 | Métricas D7 | <ul><li>Las métricas D7 para el tráfico orgánico están disponibles a partir del 16 de febrero de 2025.</li><li>Es posible que falten o que sean inferiores a las métricas del D2 si:<ul><li>El intervalo de fechas incluye fechas en las que no han pasado 8 días.</li><li>Los datos modelados no están disponibles (p. ej., menos de 14 días de datos de ingresos). <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#revenue-ltv">Saber más</Anchor>.</li><li>La configuración de SKAN Conversion Studio ha cambiado en los últimos 14 días.</li><li>Hay menos de 10 instalaciones para una fecha determinada.</li></ul></li></ul> |
@@ -902,4 +902,4 @@ GROUP BY install_date;
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01J454K90GWKME8F4JCDQKM3CK=qu%C3%A9-es-data-locker what-is-single-source-of-truth-ssot=qu%C3%A9-es-single-source-of-truth-ssot h_01J454K90GRCFR3PSAQRTX98B4=qu%C3%A9-es-single-source-of-truth-ssot benefits-of-ssot-reports-in-data-locker=ventajas-de-los-reportes-ssot-en-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=ventajas-de-los-reportes-ssot-en-data-locker h_01J46BV63AM52S5NFRJQ0CTG4M=setting-up-data-locker h_01J29BTC9CESJF592P616WMK46=ssot-report-facts directory-structure=estructura-de-directorios h_01J29MB7B7Q3PJ9YWFQESWN0KD=estructura-de-directorios h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure report-structure::673746b9=estructura-del-reporte h_01J29CQ5K4JBEP4X8YQ0V32WYR=estructura-del-reporte h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data bi-developer-considerations=consideraciones-para-desarrolladores-de-bi h_01J29MS6XV7XYTA9Q81454WEQN=consideraciones-para-desarrolladores-de-bi h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=importante h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01JR7TG1QB16TAKGE22HB4XAF8=nonorganic-d7-revenue h_01JR7TG1QCEDHS9NCRJCSJWSB2=organic-d7-revenue h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />
+<div data-zendesk-anchors="h_01J454K90GWKME8F4JCDQKM3CK=qu%C3%A9-es-data-locker what-is-single-source-of-truth-ssot=qu%C3%A9-es-single-source-of-truth-ssot h_01J454K90GRCFR3PSAQRTX98B4=qu%C3%A9-es-single-source-of-truth-ssot benefits-of-ssot-reports-in-data-locker=ventajas-de-los-reportes-ssot-en-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=ventajas-de-los-reportes-ssot-en-data-locker h_01J46BV63AM52S5NFRJQ0CTG4M=setting-up-data-locker h_01J29BTC9CESJF592P616WMK46=ssot-report-facts directory-structure=estructura-de-directorios h_01J29MB7B7Q3PJ9YWFQESWN0KD=estructura-de-directorios h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure report-structure::673746b9=estructura-del-reporte h_01J29CQ5K4JBEP4X8YQ0V32WYR=estructura-del-reporte h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data bi-developer-considerations=consideraciones-del-desarrollador-de-bi h_01J29MS6XV7XYTA9Q81454WEQN=consideraciones-del-desarrollador-de-bi h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=dos-puntos- h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01JR7TG1QB16TAKGE22HB4XAF8=nonorganic-d7-revenue h_01JR7TG1QCEDHS9NCRJCSJWSB2=organic-d7-revenue h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />

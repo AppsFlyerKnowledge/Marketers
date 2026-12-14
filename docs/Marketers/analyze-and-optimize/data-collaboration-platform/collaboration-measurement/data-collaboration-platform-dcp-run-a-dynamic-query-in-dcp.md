@@ -8,7 +8,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-10-15T11:14:42Z'
-  edited_at: '2026-10-20T03:54:59Z'
+  edited_at: '2026-12-10T14:34:25Z'
   id: 51953788887569
   locale: es
   section: Collaboration measurement
@@ -55,7 +55,7 @@ En las siguientes secciones se explica cómo acceder a los datos que te pertenec
 
    <div id="note" />
 
-   > 📘 **Nota:**
+   > 📘 **Advertencia**
    >
    > Esto ayuda a que tus filtros coincidan con datos reales antes de escribir la consulta. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">Plataforma de colaboración de datos (DCP): crea y gestiona fuentes</Anchor>.
 
@@ -63,7 +63,7 @@ En las siguientes secciones se explica cómo acceder a los datos que te pertenec
 
    <div id="note-1" />
 
-   > 📘 **Nota:**
+   > 📘 **Advertencia**
    >
    > Si también eres cliente de AppsFlyer, puedes consultar así tus datos de atribución de AF, pero los resultados solo se muestran agregados, aunque sean tus propios datos.
 
@@ -88,11 +88,11 @@ Cuando consultas datos compartidos en una colaboración, Dynamic Query puede acc
 
 ### Escribe tu consulta con datos de colaboración
 
-1. Explora los campos de la fuente en el panel de fuentes. Haz clic en un campo para previsualizar sus valores distintos.
+1. Explora los campos de la fuente en el panel Fuentes. Haz clic en un campo para previsualizar sus valores únicos.
 
    <div id="note-2" />
 
-   > 📘 **Nota:**
+   > 📘 **Advertencia**
    >
    > Esto ayuda a que tus filtros coincidan con datos reales antes de escribir la consulta. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">Plataforma de colaboración de datos (DCP): crea y gestiona fuentes</Anchor>.
 
@@ -204,7 +204,7 @@ Todas las consultas se ejecutan en uno de estos dos modos:
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > No confundas el modo de ejecución **Todos los datos** con el tipo de permiso **All Data**. Los tipos de permiso controlan a qué puede acceder un colaborador. Los modos de ejecución controlan cuánto de tu propia consulta se ejecuta.
 
@@ -242,9 +242,9 @@ Dynamic Query aplica protecciones de privacidad en varios niveles:
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Rasgo | Description |
+| Caducado | Descripción |
 | --- | --- |
 | Límite de visualización de resultados | 1.000 filas (100 filas por página, hasta 10 páginas) |
 | Límite de descarga | 1 millón de filas directamente, 10 millones de filas a través de tu cloud bucket; contacta con tu CSM para ampliarlo |
@@ -253,12 +253,12 @@ Dynamic Query aplica protecciones de privacidad en varios niveles:
 
 <div id="see-also" />
 
-## Consulte también
+## Ver también
 
 * <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-dynamic-query">Consulta dinámica de Data Clean Room</Anchor>
-* <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-guide">Guía de la Plataforma de colaboración de datos (DCP)</Anchor>
-* <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-sharing-permissions">Permisos para compartir de la Plataforma de colaboración de datos (DCP)</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-guide">Guía de la plataforma de colaboración de datos (DCP)</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-sharing-permissions">Permisos de uso compartido de la plataforma de colaboración de datos (DCP)</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration#step-4-associate-sources-optional">Plataforma de colaboración de datos (DCP): crear una colaboración</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary">Diccionario de campos de raw data</Anchor>
 
-<div data-zendesk-anchors="h_01M56WAZ8VZKYM6TP7AYGKQA52=acerca-de-dynamic-query h_01M56WAZ8VQ4D6NHCNJ463ZJE4=antes-de-empezar h_01M56WAZ8VPZPM8P1H0DNVTTA6=ejecuta-una-consulta-sobre-tus-propios-datos h_01M56WAZ8VQ4NNZEYAX4ZAZCFZ=accede-a-dynamic-query h_01M56WAZ8VPG7QEAPSSBG11N11=escribe-tu-consulta-sobre-tus-propios-datos h_01M56WAZ8VDWA030BB53YP1TR2=nota h_01M56WAZ8VBVRQV8B7J0TA21ZM=nota-1 h_01M56WAZ8V82DRQ92ZPC3KFZYJ=ejecuta-una-consulta-con-datos-de-colaboraci%C3%B3n h_01M56WAZ8VK33RR50SWQYV7KE0=accede-a-dynamic-query-en-una-colaboraci%C3%B3n h_01M56WAZ8WXRM23PDCTA11APA2=escribe-tu-consulta-con-datos-de-colaboraci%C3%B3n h_01M56WAZ8WM0ZHFDKTT7AZ1CG8=nota-2 h_01M56WAZ8W01XKEQDYVZCQ23ZZ=importante h_01M56WAZ8W348ZTS79F23MAP3C=explora-consultas-de-ejemplo h_01M56WAZ8WZ23RCK7TYQC2FPZD=ver-y-descargar-resultados-de-consultas h_01M56WAZ8WK936BRP4F7VHG954=nota-3 h_01M56WAZ8W471Z9B14ZJ3V41VC=privacidad-y-restricciones-de-las-consultas h_01M56WAZ8WCVFPD8JMHQ39HMEJ=caracter%C3%ADsticas-y-limitaciones h_01M56WAZ8WBY66ZBNHSNGFAJKD=consulte-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01M56WAZ8VZKYM6TP7AYGKQA52=acerca-de-dynamic-query h_01M56WAZ8VQ4D6NHCNJ463ZJE4=antes-de-empezar h_01M56WAZ8VPZPM8P1H0DNVTTA6=ejecuta-una-consulta-sobre-tus-propios-datos h_01M56WAZ8VQ4NNZEYAX4ZAZCFZ=accede-a-dynamic-query h_01M56WAZ8VPG7QEAPSSBG11N11=escribe-tu-consulta-sobre-tus-propios-datos h_01M56WAZ8VDWA030BB53YP1TR2=advertencia h_01M56WAZ8VBVRQV8B7J0TA21ZM=advertencia-1 h_01M56WAZ8V82DRQ92ZPC3KFZYJ=ejecuta-una-consulta-con-datos-de-colaboraci%C3%B3n h_01M56WAZ8VK33RR50SWQYV7KE0=accede-a-dynamic-query-en-una-colaboraci%C3%B3n h_01M56WAZ8WXRM23PDCTA11APA2=escribe-tu-consulta-con-datos-de-colaboraci%C3%B3n h_01M56WAZ8WM0ZHFDKTT7AZ1CG8=advertencia-2 h_01M56WAZ8W01XKEQDYVZCQ23ZZ=importante h_01M56WAZ8W348ZTS79F23MAP3C=explora-consultas-de-ejemplo h_01M56WAZ8WZ23RCK7TYQC2FPZD=ver-y-descargar-resultados-de-consultas h_01M56WAZ8WK936BRP4F7VHG954=advertencia-3 h_01M56WAZ8W471Z9B14ZJ3V41VC=privacidad-y-restricciones-de-las-consultas h_01M56WAZ8WCVFPD8JMHQ39HMEJ=rasgos-y-limitaciones h_01M56WAZ8WBY66ZBNHSNGFAJKD=ver-tambi%C3%A9n" />

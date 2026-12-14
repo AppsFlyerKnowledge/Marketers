@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-05-23T08:36:31Z'
-  edited_at: '2026-11-20T01:03:44Z'
+  edited_at: '2026-12-10T13:53:53Z'
   id: 25301111725329
   locale: es
   section: Overview
@@ -80,7 +80,7 @@ Cuando completes el onboarding de ingresos publicitarios, lo que incluye conecta
 | Conéctate a todas las redes de mediación y monetización de ingresos publicitarios con las que trabajas. | Obtener los datos de ingresos publicitarios de tus redes de mediación o monetización. | <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#connect-to-ad-revenue-integrated-partners">Conecta las integraciones de ingresos publicitarios</Anchor> en la interfaz de AppsFlyer. | Marketer |
 | Implementa la API del SDK de ingresos publicitarios a nivel de impresión. | <ul><li>Se aplica a los tipos de integración a nivel de SDK.</li><li>Obtener datos de ingresos publicitarios actualizados casi en tiempo real.</li></ul> | <ol><li>Integra la <Anchor target="_blank" href="/marketers/es/docs/integrate-the-roi360-ad-revenue-sdk-api">API del SDK de ingresos publicitarios de AppsFlyer ROI360</Anchor>.</li><li>Para ver los datos de ingresos publicitarios en el dashboard de SKAN, activa la <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#report-events-by-servertoserver-api">compatibilidad servidor a servidor de SKAdNetwork</Anchor>.</li></ol> | Desarrollador/Marketer |
 | Comparte los datos de ingresos publicitarios con los partners de UA. | Las ad networks de UA pueden usar los datos de ingresos publicitarios para optimizar sus campañas de UA. | <ol><li>Infórmate sobre los 2 <Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#sobre-el-uso-compartido-de-datos-de-ingresos-publicitarios-con-partners">métodos para compartir los datos de ingresos publicitarios con los partners de UA</Anchor>.</li><li><Anchor target="_blank" href="/marketers/es/docs/share-ad-revenue-data-with-partners#procedimientos">Implementa el método</Anchor> que elijas.</li></ol> | Marketer |
-| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos publicitarios en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos publicitarios</Anchor>. | Marketer / Desarrollador de BI |
+| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos publicitarios en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos publicitarios</Anchor>. | Marketer/Desarrollador de BI |
 
 </Accordion>
 
@@ -101,7 +101,7 @@ Cuando completes el onboarding de ingresos, lo que incluye configurar las notifi
 | Tarea | Objetivo | Acciones requeridas | ¿Quiénes están involucrados? |
 | --- | --- | --- | --- |
 | Implementa la solución de ingresos por compras in-app y suscripciones de ROI360. | Validar y medir automáticamente los ingresos de las compras in-app, las suscripciones con renovación automática y los eventos relacionados que llegan a través de App Store (iOS) o Google Play (Android). | Sigue <Anchor target="_blank" href="/marketers/es/docs/purchase-and-subscription-validation-overview">estas instrucciones</Anchor> para:<ol><li>Configurar la integración con Google Play.</li><li>Configurar la integración con App Store para iOS.</li><li>Integrar el conector del SDK de compras de AppsFlyer.</li><li>Probar la medición de los ingresos por compras in-app y suscripciones.</li><li>Publicar las versiones de la app con el conector del SDK.</li></ol> | Desarrollador/Marketer |
-| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos</Anchor>. | Marketer / Desarrollador de BI |
+| Configura los reportes de Revenue ETL. (Disponible para los suscriptores de ROI360 Advanced) | Enviar y ver los datos de ingresos en tu sistema de BI con la mejor granularidad disponible, actualizados varias veces al día. | Configura los <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">reportes de ETL de ingresos</Anchor>. | Marketer/Desarrollador de BI |
 
 </Accordion>
 

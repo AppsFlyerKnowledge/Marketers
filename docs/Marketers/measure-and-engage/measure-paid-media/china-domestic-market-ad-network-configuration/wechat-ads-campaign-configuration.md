@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-06-18T06:41:29Z'
-  edited_at: '2026-09-17T00:26:31Z'
+  edited_at: '2026-12-10T14:20:24Z'
   id: 115003044106
   locale: es
   section: China domestic market ad network configuration
@@ -42,7 +42,7 @@ En WeChat, haz lo siguiente:
 1. Rellena y verifica la clave de Tencent
 2. Elige el tipo de conversión de la lista:
 
-   * Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+   * Instalación
    * Registrarse.
    * Compra
    * Agregar al carrito
@@ -72,17 +72,17 @@ Si no tienes permiso para crear un objetivo de conversión, en WeChat puedes ver
 
 ## Configurar WeChat en AppsFlyer
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de partners > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de partners > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración.   
    **Nota importante:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
 La ventana de configuración de WeChat incluye 4 pestañas: Integración, Enlace de atribución, Enriquecimiento de datos y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -150,7 +150,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a WeChat mediante post
 6. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 7. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento, tal como se define del lado de WeChat.  <br />Obtén el ID de evento correspondiente de WeChat e introdúcelo en el campo de texto. |
@@ -168,7 +168,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -180,24 +180,24 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define los nombres de los conjuntos de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos, dentro de campañas específicas de WeChat.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio** - configura el parámetro de ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar la cantidad de ID de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
-  **Parámetros de enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
-  **Parámetros de enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+  **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+  **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
-<Image align="center" alt="parámetros-de-enlace-de-atribución.png" src="https://files.readme.io/9cc0845f4492c981fd1db843cb82caf48aecc446fac7800829ee43f858f67e64-360002880417.png" />
+<Image align="center" alt="attribution-link-parameters.png" src="https://files.readme.io/9cc0845f4492c981fd1db843cb82caf48aecc446fac7800829ee43f858f67e64-360002880417.png" />
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a WeChat.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <Image align="center" alt="" src="https://files.readme.io/86114a765dea30da658a676d1a7506c6ba385bdf8ebcf7241a1ce85f8c413077-50900402782737.png" />
 
@@ -233,4 +233,4 @@ No hay ninguna configuración de permisos disponible para este partner.
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HKW6Z36NGCWC0R6EQX49S34J=introducci%C3%B3n setting-up-your-campaign-on-wechat=configurar-tu-campa%C3%B1a-en-wechat h_01HKW6Z36NTSGCDQM553YMHHDH=configurar-tu-campa%C3%B1a-en-wechat setting-up-wechat-campaign-as-an-agency=configurar-una-campa%C3%B1a-de-wechat-como-agencia h_01HKW6Z36N8S8KSBNMR8A54RRN=configurar-una-campa%C3%B1a-de-wechat-como-agencia setting-up-wechat-on-appsflyer=configurar-wechat-en-appsflyer h_01HKW6Z36N3JSYEWJZH74M5WWJ=configurar-wechat-en-appsflyer h_01HKW6Z36PDGTT3EERY8F4VA79=integration-tab activate-partner=activar-socio h_01HKW6Z36P0EQF829NW3GDXKEN=activar-socio h_01HKW6Z36P806MHV6N3D1N9HW3=nota general-settings=configuraci%C3%B3n-general h_01HKW6Z36P51EG4BW7WA3JGSKN=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HKW6Z36P3D4EPKC6ZZK94YVF=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Z36PA90WEJMFH7BZMD72=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Z36PRBT2X6F5BHYW06E1=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKW6Z36P73H79MVFXQ29K2M6=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKW6Z36P95C7CT1J6YS5CQN8=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Z36PEAPM8RAKB0RM9RES=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Z36PEG0T9WQQRNY19EVG=cost-tab h_01HKW6Z36WE1SDC7KZHCMTPA0T=ad-revenue-tab h_01HKW6Z36W6QKR583X4Q4BNBZ4=permissions-tab" />
+<div data-zendesk-anchors="introduction=introducci%C3%B3n h_01HKW6Z36NGCWC0R6EQX49S34J=introducci%C3%B3n setting-up-your-campaign-on-wechat=configurar-tu-campa%C3%B1a-en-wechat h_01HKW6Z36NTSGCDQM553YMHHDH=configurar-tu-campa%C3%B1a-en-wechat setting-up-wechat-campaign-as-an-agency=configurar-una-campa%C3%B1a-de-wechat-como-agencia h_01HKW6Z36N8S8KSBNMR8A54RRN=configurar-una-campa%C3%B1a-de-wechat-como-agencia setting-up-wechat-on-appsflyer=configurar-wechat-en-appsflyer h_01HKW6Z36N3JSYEWJZH74M5WWJ=configurar-wechat-en-appsflyer h_01HKW6Z36PDGTT3EERY8F4VA79=integration-tab activate-partner=activar-socio h_01HKW6Z36P0EQF829NW3GDXKEN=activar-socio h_01HKW6Z36P806MHV6N3D1N9HW3=nota general-settings=configuraci%C3%B3n-general h_01HKW6Z36P51EG4BW7WA3JGSKN=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HKW6Z36P3D4EPKC6ZZK94YVF=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Z36PA90WEJMFH7BZMD72=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Z36PRBT2X6F5BHYW06E1=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKW6Z36P73H79MVFXQ29K2M6=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKW6Z36P95C7CT1J6YS5CQN8=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Z36PEAPM8RAKB0RM9RES=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Z36PEG0T9WQQRNY19EVG=cost-tab h_01HKW6Z36WE1SDC7KZHCMTPA0T=ad-revenue-tab h_01HKW6Z36W6QKR583X4Q4BNBZ4=permissions-tab" />

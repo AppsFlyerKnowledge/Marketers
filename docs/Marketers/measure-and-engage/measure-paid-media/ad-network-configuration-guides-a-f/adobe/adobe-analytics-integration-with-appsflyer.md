@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-07-05T07:20:10Z'
-  edited_at: '2026-09-24T00:11:03Z'
+  edited_at: '2026-12-10T14:16:03Z'
   id: 115003326706
   locale: es
   section: Adobe
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 Esta integración consiste en un flujo de datos bidireccional entre Adobe y AppsFlyer. Para que la integración sea exitosa, esta integración requiere la implementación de código en la aplicación. Se deben cumplir los requisitos de AppsFlyer y Adobe para que la integración sea completamente exitosa.
 
@@ -151,12 +151,12 @@ let customerUserID = AppsFlyerLib.shared().customerUserID
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de [pasar el ID de visitante de Adobe Marketing Cloud al SDK de AppsFlyer](/docs/adobe-analytics-integration-with-appsflyer#paso-1-comparte-el-id-de-adobe-experience-cloud-ecid-id-de-marketing-cloud-o-id-de-visitante-con-appsflyer).
 
-**Para activar o editar la integración:**
+**Para activar la integración:**
 
 1. En la pestaña  **Integración** , selecciona la aplicación para la integración y activa  **Activar socio** .  
    **Nota:** El selector debe estar activado  <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activated)</Anchor> mientras trabajes con el partner.
 2. Busca **Adobe Analytics** y selecciónelo.
-3. Haz clic en  **Configurar integración**. Serás redirigido a la página de configuración de integración.
+3. Haz clic en  **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
 4. **Para editar**: en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas.Nota:** El selector debe estar <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado)</Anchor> mientras trabajes con el partner.
 5. Configura los postbacks predeterminados enviados a Adobe Analytics. AppsFlyer puede enviar postbacks automáticos tanto para instalaciones como para re-engagements (incluidas las reatribuciones). Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">los postbacks predeterminados</Anchor>.
 6. Desde el <strong>SDK de Adobe Analytics</strong>, como parte del archivo <strong>ADBMobileConfig.XML</strong>, copia el <strong>Report\_Suite\_ID (resaltado en azul) y el</strong> Adobe\_Analytic\_Server\_URL (resaltado en verde) y pégalos en los campos correspondientes de la página de integración de Adobe Analytics en AppsFlyer.
@@ -215,4 +215,4 @@ A continuación se detallan los problemas de dominio y seguridad:
 3. El ID de REPORT SUITE se encuentra como la variable **rsids** en el archivo de configuración de las aplicaciones. Puedes asignar cualquier nombre a tu grupo de reportes.
 4. El ts= `{timestamp}` solo se usa si la configuración **OfflineEnabled** es verdadera en el archivo de configuración. Elimina este parámetro de la URL si **OfflineEnabled** está establecido en False o si tu grupo de reportes no tiene habilitada la **marca de tiempo**.
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01HA4ZWDM1MEW2VDFXYMAJ2QE2=descripci%C3%B3n-general setting-up-adobe-analytics-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-adobe-analytics h_01HA4ZWDM11RJ6GRJ7W8QMFACT=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-adobe-analytics prerequisite=requisitos-previos h_01HA4ZWDM1YK58Q56Y0S8PC1E2=requisitos-previos step-1-share-adobe-experience-cloud-id-ecid-marketing-cloud-id-or-visitor-id-with-appsflyer=paso-1-comparte-el-id-de-adobe-experience-cloud-ecid-id-de-marketing-cloud-o-id-de-visitante-con-appsflyer h_01HA4ZWDM1J65D32PVXY0ZD9YV=paso-1-comparte-el-id-de-adobe-experience-cloud-ecid-id-de-marketing-cloud-o-id-de-visitante-con-appsflyer h_01HA4ZWDM1RDRDGZ3X7WC0ACV1=setadditionaldata h_01HA4ZWDM1CAXZH7ZNJ0Z37EE1=setcustomeruserid step-2-configure-adobe-analytics-in-appsflyer=paso-2-configurar-adobe-analytic-en-appsflyer h_01HA4ZWDM26AVEQKC4CXF18D22=paso-2-configurar-adobe-analytic-en-appsflyer h_01HA4ZWDM23A6BFXDV2JH4NR2J=nota step-3-map-data-to-evars-in-adobe-analytics=paso-3-asigna-datos-a-evars-en-adobe-analytics h_01HA4ZWDM27S52KY36GS1QPKJ5=paso-3-asigna-datos-a-evars-en-adobe-analytics step-4-%5Boptional%5D-set-up-your-marketing-channel=paso-4-opcional-configura-tu-canal-de-marketing h_01HA4ZX6FG6RM5JNDKQP6GVAD1=paso-4-opcional-configura-tu-canal-de-marketing domain-and-security-details=detalles-de-dominio-y-seguridad h_01HA4ZWDM2NNFVPP1XYWKPS89A=detalles-de-dominio-y-seguridad" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HA4ZWDM1MEW2VDFXYMAJ2QE2=visi%C3%B3n-general setting-up-adobe-analytics-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-adobe-analytics h_01HA4ZWDM11RJ6GRJ7W8QMFACT=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-adobe-analytics prerequisite=requisitos-previos h_01HA4ZWDM1YK58Q56Y0S8PC1E2=requisitos-previos step-1-share-adobe-experience-cloud-id-ecid-marketing-cloud-id-or-visitor-id-with-appsflyer=paso-1-comparte-el-id-de-adobe-experience-cloud-ecid-id-de-marketing-cloud-o-id-de-visitante-con-appsflyer h_01HA4ZWDM1J65D32PVXY0ZD9YV=paso-1-comparte-el-id-de-adobe-experience-cloud-ecid-id-de-marketing-cloud-o-id-de-visitante-con-appsflyer h_01HA4ZWDM1RDRDGZ3X7WC0ACV1=setadditionaldata h_01HA4ZWDM1CAXZH7ZNJ0Z37EE1=setcustomeruserid step-2-configure-adobe-analytics-in-appsflyer=paso-2-configurar-adobe-analytic-en-appsflyer h_01HA4ZWDM26AVEQKC4CXF18D22=paso-2-configurar-adobe-analytic-en-appsflyer h_01HA4ZWDM23A6BFXDV2JH4NR2J=nota step-3-map-data-to-evars-in-adobe-analytics=paso-3-asigna-datos-a-evars-en-adobe-analytics h_01HA4ZWDM27S52KY36GS1QPKJ5=paso-3-asigna-datos-a-evars-en-adobe-analytics step-4-%5Boptional%5D-set-up-your-marketing-channel=paso-4-opcional-configura-tu-canal-de-marketing h_01HA4ZX6FG6RM5JNDKQP6GVAD1=paso-4-opcional-configura-tu-canal-de-marketing domain-and-security-details=detalles-de-dominio-y-seguridad h_01HA4ZWDM2NNFVPP1XYWKPS89A=detalles-de-dominio-y-seguridad" />

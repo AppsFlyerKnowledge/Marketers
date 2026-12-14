@@ -16,7 +16,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2024-03-19T14:29:53Z'
-  edited_at: '2026-11-23T01:01:18Z'
+  edited_at: '2026-12-10T13:56:20Z'
   id: 23461861877009
   locale: es
   section: Dashboards
@@ -146,7 +146,7 @@ Las dimensiones personalizadas te ayudan a:
 
 #### Dimensiones personalizadas sugeridas
 
-| **Dimensión sugerida** | **Texto descriptivo para la imagen** |
+| **Dimensión sugerida** | **Descripción** |
 | --- | --- |
 | Objetivo de la campaña | Clasifica las campañas por objetivo de optimización para comparar el rendimiento en paralelo. |
 | Regiones | Asigna geolocalizaciones individuales a regiones de negocio para analizar el rendimiento de geolocalización. |
@@ -205,8 +205,8 @@ Para crear una dimensión personalizada:
 4. Selecciona la dimensión base:
    * Campaña
    * Fuente de medios
-   * Channel
-   * Geolocalización
+   * Ejemplo
+   * Geografía
 5. Introduce un nombre y una descripción.
 6. Define los valores de la dimensión.
 7. Para cada valor, define las reglas que determinan cuándo se aplica el valor.
@@ -228,7 +228,7 @@ Para editar o eliminar una dimensión personalizada desde el área de dimensione
 2. Haz clic en el icono **Menú** > **Dimensiones personalizadas**.  
    <Image align="center" alt="" src="https://files.readme.io/6368f5ba2dcd0d9db622a5502f6f1ba120c506725f82fb522947fdf9652218b8-47097241547793.png" width="25%" />
 3. Selecciona la dimensión personalizada.
-4. Realice una de las siguientes acciones:
+4. Realiza una de las siguientes acciones:
    * Para editar la dimensión personalizada, actualiza la configuración y haz clic en **Guardar**.
    * Para eliminar la dimensión personalizada, haz clic en el icono **Eliminar**.
 
@@ -255,7 +255,7 @@ Las dimensiones personalizadas se pueden usar en todos los widgets de My Dashboa
 Para usar una dimensión personalizada en un widget:
 
 1. En AppsFlyer, ve a **My Dashboards**.
-2. Abre el Dashboard y el widget que quieres actualizar.
+2. Abre el dashboard y el widget que quieres actualizar.
 3. Abre la configuración del widget.
 4. Para agrupar los datos por una dimensión personalizada, selecciona la dimensión personalizada en **Agrupar por**.
 5. Para filtrar los datos por una dimensión personalizada, selecciona la dimensión personalizada en **Filtros**.  
@@ -268,16 +268,16 @@ Haz clic en **Guardar**.
 
 <div id="traits-and-limitations::b86d548" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| **Rasgo** | col b |
+| **Caducado** | col b |
 | --- | --- |
 | Disponibilidad | Las dimensiones personalizadas están disponibles para las cuentas de Anunciante y de agencia. No están disponibles para los usuarios de ad network. |
 | Dimensiones de origen | Las dimensiones personalizadas se pueden basar en las siguientes dimensiones: Campaña, fuente de medios, canal y geolocalización. |
-| Las métricas personalizadas | Las métricas personalizadas no son compatibles. |
-| Dimensiones personalizadas | Se pueden crear hasta 30 dimensiones personalizadas. |
-| Name | Los nombres de las dimensiones personalizadas deben tener entre 1 y 50 caracteres. Los caracteres compatibles son letras, números, espacios y los siguientes caracteres: \_ . : / = + - @. |
-| Description | Las descripciones de las dimensiones personalizadas son opcionales y pueden contener hasta 300 caracteres. |
+| Métricas personalizadas | Las métricas personalizadas no son compatibles. |
+| Dimensión personalizada | Se pueden crear hasta 30 dimensiones personalizadas. |
+| Nombre | Los nombres de las dimensiones personalizadas deben tener entre 1 y 50 caracteres. Los caracteres compatibles son letras, números, espacios y los siguientes caracteres: \_ . : / = + - @. |
+| Descripción | Las descripciones de las dimensiones personalizadas son opcionales y pueden contener hasta 300 caracteres. |
 | Grupos | Se pueden crear hasta 20 grupos por dimensión personalizada. |
 | CONDICIONES | Cada grupo puede incluir entre 1 y 20 condiciones. |
 | Operandos por condición | Cada condición puede incluir entre 1 y 10 operandos. |
@@ -285,7 +285,7 @@ Haz clic en **Guardar**.
 | Grupo Ninguno | Si no se encuentran valores coincidentes para la dimensión personalizada, los datos se agrupan en **Ninguno**. |
 | Prioridad de la regla | Si los datos coinciden con más de 1 valor, AppsFlyer aplica el primer valor coincidente según el orden de los valores. |
 | Distinción entre mayúsculas y minúsculas | Las reglas no distinguen entre mayúsculas y minúsculas. Las letras mayúsculas y minúsculas se tratan igual. |
-| Datos actualizados | No hay datos en tiempo real disponibles. |
+| Actualización de los datos | No hay datos en tiempo real disponibles. |
 
 </Accordion>
 
@@ -307,7 +307,7 @@ Como las filas se clasifican antes de mostrarse, cambiar la métrica puede modif
 
 Algunas métricas no son compatibles con **Resultados principales por**. Las siguientes métricas no son compatibles actualmente:
 
-* Límite de métricas personalizadas
+* Métricas personalizadas
 * Mapas de calor
 * Algunas métricas de cohorte
 
@@ -315,7 +315,7 @@ Algunas métricas no son compatibles con **Resultados principales por**. Las sig
 
 <div id="skan-data" />
 
-<Accordion title="Datos de SKAN">
+<Accordion title="Datos SKAN">
 
 <div id="skan-and-appsflyer-data-scope-differences" />
 
@@ -325,12 +325,12 @@ La siguiente tabla explica las diferencias clave entre los datos de SKAN y los d
 
 | Diferencia | AppsFlyer | SKÁN |
 | --- | --- | --- |
-| Destino de engagement | Todos | apps de iOS, |
-| Tipos de atribución | <ul><li>Instalaciones asistidas</li><li>Reenganches</li><li>Recuento</li></ul> | <ul><li>Instalaciones asistidas</li><li>Redescargas</li></ul> |
-| Los datos de cohorte no están disponibles para las ad networks. | disponible | <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#recording-ad-revenue">Limitado; depende del partner de mediación</Anchor>. |
-| Apple Search Ads | disponible | No se aplica a la atribución de SKAN |
-| Medios propios | disponible | No se aplica a la atribución de SKAN |
-| Aplicaciones de CTV, PC y consola | disponible | Disponible para la atribución SKAN 4 |
+| Plataforma | Todas | apps de iOS, |
+| Tipos de atribución | <ul><li>Instalaciones</li><li>Reenganches</li><li>Re-atribuciones</li></ul> | <ul><li>Instalaciones</li><li>Redescargas</li></ul> |
+| Ingresos publicitarios | Disponible | <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#recording-ad-revenue">Limitado; depende del partner de mediación</Anchor>. |
+| Apple Search Ads | Disponible | No se aplica a la atribución de SKAN |
+| Medios propios | Disponible | No se aplica a la atribución de SKAN |
+| De la web a la aplicación | Disponible | Disponible para la atribución SKAN 4 |
 | Truemoney | Moneda específica de la aplicación | USD (Dólar estadounidense) |
 
 Puedes explorar una amplia gama de **métricas de SKAdNetwork (SKAN)** directamente en My Dashboards, lo que te permite ver la mayor parte del **rendimiento de iOS (SKAN, Classic y SSOT)** en un solo lugar. Los usuarios avanzados que necesiten ventanas posteriores a la instalación más largas o datos CV nulos pueden seguir usando <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">**SKAN Overview**</Anchor> para obtener insights más completos.
@@ -341,33 +341,33 @@ Puedes explorar una amplia gama de **métricas de SKAdNetwork (SKAN)** directame
 
 | Categoría | Nombre de la métrica | Fórmula/notas | Periodo |
 | --- | --- | --- | --- |
-| Comenzar | Atribuciones | Incluye solo instalaciones, nuevas y redescargas | N/D |
-| Comenzar | Tasa de Conversión | Atribuciones de SKAN / Clics | N/D |
-| Comenzar | IPC electrónico | Atribuciones de SKAN / Costo | N/D |
-| Comenzar | IPM | (Atribuciones SKAN × 1000) / Impresiones | N/D |
-| Comenzar | Ingresos |  | D1-D2 |
-| Comenzar | OPCIONAL | Ingresos SKAN / Atribuciones SKAN | D1-D2 |
-| Comenzar | ROAS (Retorno de la Inversión Publicitaria) | Ingresos SKAN / Costo | D1-D2 |
-| Comenzar | ROI (Retorno de la Inversión) | (Ingresos SKAN 9 Costo) / Costo | D1-D2 |
+| Métricas | Recuento | Incluye solo instalaciones, nuevas y redescargas | N/D |
+| Métricas | tasa de conversión | Atribuciones de SKAN / Clics | N/D |
+| Métricas | IPC electrónico | Atribuciones de SKAN / Costo | N/D |
+| Métricas | IPM | (Atribuciones SKAN × 1000) / Impresiones | N/D |
+| Métricas | Ingresos |  | D1-D2 |
+| Métricas | OPCIONAL | Ingresos SKAN / Atribuciones SKAN | D1-D2 |
+| Métricas | ROAS (Retorno de la Inversión Publicitaria) | Ingresos SKAN / Costo | D1-D2 |
+| Métricas | ROI | (Ingresos SKAN 9 Costo) / Costo | D1-D2 |
 | Eventos in-app | Usuarios únicos |  | D1-D2 |
 | Eventos in-app | Recuento |  | D1-D2 |
 | Eventos in-app | Recuento promedio | Recuento de eventos SKAN / Atribuciones | D1-D2 |
-| Eventos in-app | Tasa de Conversión | Usuarios únicos de eventos SKAN / Atribuciones SKAN | D1-D2 |
+| Eventos in-app | tasa de conversión | Usuarios únicos de eventos SKAN / Atribuciones SKAN | D1-D2 |
 | Eventos in-app | CPA | Usuarios únicos de eventos SKAN / Costo | D1-D2 |
-| Eventos in-app | Ingresos totales | Ingresos de eventos SKAN | D1-D2 |
+| Eventos in-app | Ingresos | Ingresos de eventos SKAN | D1-D2 |
 
 <div id="supported-dimensions" />
 
 #### Dimensiones admitidas
 
-1. Identificación de la aplicación
+1. Entero
 2. Fuente de medios
 3. Campaña e ID de campaña
 4. Conjunto de anuncios
-5. ID del conjunto de anuncios
-6. Número de veces que se vio un anuncio
-7. Retargeting: Primer inicio después del re-engagement o la reatribución.
-8. El código de moneda de los ingresos del evento reportado al SDK.
+5. ID de conjunto de anuncios
+6. Versión
+7. ID de anuncio
+8. Agencia
 9. Tipo de interacción atribuida
 10. Tipo de atribución
 
@@ -387,99 +387,9 @@ Puedes explorar una amplia gama de **métricas de SKAdNetwork (SKAN)** directame
 
 <Accordion title="Dashboard multiplataforma">
 
-<div id="intro" />
+La medición multiplataforma vincula la actividad de un cliente en móvil, web, CTV, PC y consola mediante el Customer User ID (CUID). Usa el dashboard multiplataforma para analizar todo el recorrido del cliente con atribución a nivel de usuario.
 
-#### Introducción
-
-Tradicionalmente, la atribución se ha centrado en el dispositivo y ha asociado los eventos y las conversiones a dispositivos individuales. Con el nuevo modelo multiplataforma, esto puede pasar a una atribución basada en el usuario. Las interacciones de los usuarios en varios dispositivos y plataformas se unifican mediante un único identificador: el ID de usuario del cliente (CUID). Proporciona insights más claros sobre todo el viaje del usuario, mejora la precisión de la atribución y permite tomar decisiones de marketing mejor fundamentadas.
-
-<div id="prerequisites" />
-
-#### Prerrequisitos
-
-Para configurar la atribución multiplataforma, debes aplicar algunas configuraciones en AppsFlyer e implementar funciones específicas del SDK en el código de tu aplicación. 
-
-* En AppsFlyer, asigna tus aplicaciones a una línea de producto, opta por la atribución multiplataforma, la atribución multiplataforma de re-engagement y especifica la ventana de restauración de inactividad. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/product-line-group-apps-for-cross-platform-attribution#cómo-configurar-una-product-line">Configurar una línea de producto</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/beta-user-based-cross-platform-re-engagement-attribution">Atribución multiplataforma de re-engagement</Anchor>
-* En tu aplicación, configura el SDK de AppsFlyer para enviar eventos con CUID. Para obtener instrucciones para desarrolladores, consulta [Configurar ID de usuario del cliente](https://dev.appsflyer.com/hc/docs/set-customer-user-id).  
-  También puedes enviar CUID mediante la integración de servidor a servidor (S2S).
-
-<div id="dashboard-overview" />
-
-#### Información general del Dashboard
-
-Para ver el dashboard multiplataforma, selecciona la [plantilla multiplataforma](/docs/my-dashboards#dashboard-templates) o crea un [dashboard personalizado](/docs/my-dashboards#create-dashboard).
-
-A continuación se muestra una visión general de los componentes de la plantilla multiplataforma.
-
-Barra superior
-
-En la barra del menú superior, puedes seleccionar la línea de producto, el tipo de vista, el intervalo de fechas y otros filtros.
-
-Los tipos de vista actuales son **Unified** y **Adquisición de usuarios**.
-
-<Image align="center" alt="" src="https://files.readme.io/84478f6f3b8a92436a4297bcd71effb890a1c1fb4c38a1b79c8845d7e91c17b2-42050399326737.png" width="624px" />
-
-#### Widgets
-
-De forma predeterminada, la plantilla incluye los widgets que se indican a continuación. Sin embargo, puedes añadir, modificar o eliminar widgets de tu dashboard. <Anchor target="_blank" href="/marketers/es/docs/campaign-name-changes">Saber más</Anchor>
-
-* **Adquisiciones de usuarios** - Las adquisiciones de usuarios contabilizan los ID de usuario de cliente (CUID) distintos cuya primera adquisición se encuentra dentro del intervalo de fechas seleccionado, sin duplicados entre plataformas.
-* **Activaciones de plataforma** - Las activaciones de plataforma contabilizan el total de nuevos grupos de plataformas cuya atribución multiplataforma se produjo dentro del intervalo de fechas seleccionado, sumado entre usuarios. Para cada CUID, cada grupo de plataformas se contabiliza como máximo una vez.
-* **ROAS Día 30 -** Retorno del gasto en anuncios medido 30 días después de la fecha de atribución del usuario.
-* **Ingresos totales Día 30 -** Ingresos totales generados en los 30 días posteriores a la fecha de atribución.
-* **ARPU Día 30 -** Ingresos medios por usuario durante los 30 días posteriores a la fecha de atribución.
-* **Costo -** Gasto total en publicidad atribuido a las adquisiciones de usuarios durante el intervalo de fechas seleccionado.
-* **Adquisiciones de usuarios por grupo de plataformas -** Total de usuarios nuevos adquiridos en el intervalo de atribución seleccionado, por grupo de plataformas.
-* **Ingresos totales Día 30 por grupo de plataformas -** Ingresos totales del día 30 reportados en el intervalo de atribución seleccionado, por grupo de plataformas.
-* **Activaciones de plataforma por grupo de plataformas -** Total de nuevos grupos de plataformas activados, sumados entre usuarios, por grupo de plataformas.
-* **Adquisición de usuarios por aplicación y fuente -** Total de nuevos usuarios adquiridos en el intervalo de atribución seleccionado, por aplicación y fuente (orgánico/no orgánico).
-* **Re-engagements**: los re-engagements contabilizan el total de conversiones de re-engagement entre plataformas aptas atribuidas a la fuente de medios que hizo volver a un usuario existente, entre plataformas, dentro del intervalo de fechas seleccionado.  
-  **Nota:** Cuando la atribución de re-engagement entre plataformas está habilitada, los resultados del Dashboard pueden reflejar tanto la fuente de adquisición original como la fuente de medios a la que se atribuye el re-engagement entre plataformas, según la métrica, el widget y el contexto de atribución seleccionados.
-
-<div id="metrics-and-dimensions" />
-
-#### Las métricas SKAN no están disponibles cuando se seleccionan múltiples aplicaciones.
-
-Todas las métricas que se encuentran en [My Dashboards](/docs/my-dashboards#metrics) se pueden usar para la atribución entre plataformas. Hay algunas métricas y dimensiones únicas que solo son relevantes para la atribución entre plataformas.
-
-<div id="note" />
-
-> 📘 **Advertencia**
->
-> Nota: al añadir una métrica al Dashboard, asegúrate de seleccionar un método de atribución entre plataformas para reflejar la atribución basada en usuarios en lugar de la atribución basada en dispositivos.
->
-> Los datos están disponibles a partir del 1 de noviembre de 2025 o desde la fecha en que crees tu línea de producto y aceptes la atribución entre plataformas.
-
-Estas son:
-
-* **Plataforma**: la plataforma en la que se ejecuta la aplicación, como Android, iOS, Samsung, LG, Roku, etc.
-* **Grupo de plataformas**: una agrupación de todas las plataformas en grupos. Por ejemplo, un grupo de plataformas móviles estaría formado por Android e iOS. Un grupo de plataformas de CTV estaría formado por Roku, Samsung, LG, etc. <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#plataformas-compatibles">consulta aquí la lista completa</Anchor>.
-* Línea de producto: aplicaciones específicas de cada plataforma que pertenecen a una sola marca. Consulta más detalles <Anchor target="_blank" href="/marketers/es/docs/product-line-group-apps-for-cross-platform-attribution">aquí</Anchor>
-
-<div id="web-attribution-in-the-cross-platform-dashboard" />
-
-#### Atribución web en el Dashboard entre plataformas
-
-Las sesiones y los eventos web se incluyen en el Dashboard entre plataformas una vez que tu aplicación web forma parte de una línea de producto con la atribución entre plataformas habilitada (consulta los requisitos previos anteriores). La actividad web se une con la actividad móvil, de CTV, PC y consola mediante el CUID, para que veas el viaje completo del usuario en lugar de la visita web de forma aislada.
-
-Esto es lo que debes tener en cuenta al analizar datos web en este dashboard:
-
-* **El CUID impulsa las métricas a nivel de usuario**: sin un CUID en los eventos in-app web, esa actividad no se contabiliza en Adquisición de usuarios ni en Activaciones de plataforma. Las métricas de ingresos y de eventos siguen apareciendo independientemente del CUID.
-* **Los eventos anteriores a un evento personalizado de adquisición de usuarios se excluyen de las cohortes**: si has configurado un evento personalizado de adquisición de usuarios en lugar de la primera visita predeterminada, los eventos web que ocurran antes de ese evento se clasifican como `PRE_USER_ACQUISITION` y se excluyen de las métricas de cohortes, porque las cohortes se basan en la fecha de adquisición.
-* **Los resultados pueden diferir del reporte independiente de Atribución web**: una vez que la actividad web se integra en la visión completa entre plataformas, la atribución puede variar en comparación con el <Anchor target="_blank" href="/marketers/es/docs/export-web-performance-measurement-report-data-from-data-locker">reporte de Atribución web</Anchor>.
-* **Comprueba el método de atribución de cada métrica**: las métricas etiquetadas como Classic reflejan la atribución a nivel de dispositivo o de plataforma, no la vista entre plataformas (basada en CUID). Selecciona Entre plataformas para ver los datos web unidos en el viaje unificado del usuario.
-
-<div id="limitations-1" />
-
-#### **Limitaciones**
-
-| Nombre | Nota |
-| --- | --- |
-| No hay fila de "Totales" en la tabla (a diferencia del dashboard de Cohorte y Retención). | La agregación de cohortes se limita al nivel diario. |
-| Retargeting y re-engagement | A partir del 1 de mayo de 2026, las cohortes entre plataformas también pueden basarse en la fecha de re-engagement del usuario, es decir, la fecha de una nueva conversión atribuida al usuario después de su adquisición inicial.<br /><br />Esto se añade a la cohorte existente basada en la fecha de adquisición del usuario (la primera vez que AppsFlyer registra su CUID en la línea de producto). |
-| Grupo de plataforma | La agrupación y el filtrado por grupo de plataformas no son compatibles con las métricas de costo, clics e impresiones. |
-| Disponibilidad de datos | Los datos están disponibles a partir del 1 de noviembre de 2025 o de la fecha en que crees tu línea de producto y actives la atribución entre plataformas. |
-| Actualización de los datos | Diaria. Los datos pueden tardar hasta 8 horas después de la medianoche UTC en estar disponibles. |
+Para obtener información sobre la configuración, la plantilla multiplataforma, los tipos de vista, las métricas y las dimensiones, las limitaciones y el widget Recorridos, consulta <Anchor target="_blank" href="/marketers/es/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.
 
 </Accordion>
 
@@ -556,7 +466,7 @@ Las métricas disponibles para widgets (tablas, KPIs y gráficos) se describen e
 >
 > <Embed title="[Beta] My Dashboards" typeOfEmbed="youtube" url="https://www.youtube.com/embed/Rnuxb85PRmk?si=4yFRETz_9ACHQbKE" providerUrl="https://www.youtube.com" />
 
-<table><colgroup><col/><col/></colgroup><thead><tr><th>Métrica</th><th>Descripción</th></tr></thead><tbody><tr><td>Clics</td><td>Número de engagements por clic. Esta métrica incluye todos los tipos de engagement por clic, incluidos engaged_click, click_unspecified y click_to_app.</td></tr><tr><td>Impresiones</td><td>Número de engagements por impresión. Esta métrica incluye todos los tipos de engagement por impresión, incluidos view, engaged_view, impression_unspecified y listening.</td></tr><tr><td>IPM</td><td><p>Las atribuciones por mil miden el número de atribuciones por cada 1.000 impresiones. Fórmula: (Atribución \* 1000) / Impresiones<br/><br/><strong>Nota:</strong> </p><ul><li>El IPM se calcula en base a todos los tipos de atribuciones. Puede incluir instalaciones, reatribuciones y reengagements Puede incluir instalaciones, reatribuciones y reengagements Para calcularlo solo en base a instalaciones:<ul><li>En la <a href="./my-dashboards#add-widget">configuración del widget</a>, agrega el filtro <a href="./my-dashboards#group-by-dimensions">Tipo de atribución = Instalaciones</a> </li><li>En el dashboard de filtros del dashboard, establece <a href="./my-dashboards#view-dashboard">Tipo de vista = UA</a> </li></ul></li><li>IPM en un widget de KPI que incluye instalaciones orgánicas. Para excluir atribuciones orgánicas:<ul><li>En la <a href="./my-dashboards#add-widget">configuración del widget</a>, agrega el filtro <a href="./my-dashboards#group-by-dimensions">Fuente = No orgánica</a> </li><li>En el panel de filtros del dashboard, agrega el filtro <a href="./my-dashboards#view-dashboard">Fuente = No orgánica</a> </li></ul></li></ul></td></tr><tr><td>Costo</td><td>Costo de la campaña reportado a AppsFlyer a través de clic y/o API</td></tr><tr><td>Tasa de clic-to-install (%)</td><td>Tasa de conversión clic-to-install. La tasa excluye las instalaciones sin datos de clics disponibles en la fórmula: Atribuciones / Clics \* 100</td></tr><tr><td>CTR</td><td>Tasa de clic-through. Fórmula: Clics / Impresiones</td></tr><tr><td>Característica</td><td><ul><li>Número de instalaciones, reatribuciones y nuevas interacciones.</li><li>Para SKAN, el número de instalaciones y redescargas.</li><li>En los métodos de atribución entre plataformas, la métrica de adquisición de usuarios representa el número de ID de usuario de cliente distintos (CUID) cuya primera adquisición se encuentra dentro del intervalo de fechas seleccionado, sin duplicados entre plataformas.</li></ul></td></tr><tr><td>Atribución de reinstalación en el mismo dispositivo.</td><td>Interacciones que llevaron a instalaciones atribuidas eventualmente a otras fuentes de medios o campañas. Ejemplo: Un usuario hace clic en 2 anuncios. La instalación se atribuye al último punto de contacto; los puntos de contacto anteriores obtienen una instalación asistida.</td></tr><tr><td>IPC electrónico</td><td>Costo efectivo promedio por instalación (atribución). Fórmula: Costo / Atribuciones</td></tr><tr><td>CPM</td><td>Costo por mil (1000 impresiones). Fórmula: (Costo / Impresiones) \* 1000</td></tr><tr><td>CPC</td><td>Costo por clic. Fórmula: Costo / Clics</td></tr><tr><td>Ingresos totales</td><td>Ingresos por compras in-app, suscripciones y anuncios reportados a AppsFlyer.</td></tr><tr><td>Usuarios activos</td><td><p>El número de usuarios que abrieron la aplicación al menos una vez dentro del rango de tiempo elegido. </p><p>Si se selecciona la granularidad de tiempo diaria, es DAU. Si se selecciona mensual, es MAU. Para obtener información sobre cómo consultar informes de datos en bruto para DAU y MAU, consulte: Calcular usuarios activos diarios y mensuales (DAU y MAU)</p></td></tr><tr><td>Usuarios activos mensuales (el número de usuarios únicos que abrieron la aplicación al menos una vez) durante los últimos 31 días (no corresponde al mes del calendario) Disponible solo al ver en la zona horaria UTC.</td><td><p>Usuarios activos mensuales (el número de usuarios únicos que abrieron la aplicación al menos una vez) durante los últimos 31 días (no corresponde al mes del calendario) Disponible solo al ver en la zona horaria UTC.</p><p><strong>Nota</strong>: Los usuarios activos de los últimos 31 días deben aplicarse con un agrupamiento por fecha.</p></td></tr><tr><td>DAU/MAU</td><td><p>DAU/MAU mide la tasa de retención de usuarios. Fórmula: Usuarios activos diarios / Usuarios activos en los últimos 31 días. Disponible solo al ver en la zona horaria UTC.</p><p><strong>Nota</strong>: DAU/MAU debe aplicarse con un agrupamiento por fecha</p></td></tr><tr><td>OPCIONAL</td><td>Ingresos medios por usuario. Fórmula: Ingresos / Usuarios únicos (usuarios = atribuciones)</td></tr><tr><td>ROI (Retorno de la Inversión)</td><td>Retorno de la inversión Fórmula: (Ingresos - Costo) / Costo \* 100</td></tr><tr><td>ROAS (Retorno de la Inversión Publicitaria)</td><td>Retorno sobre el gasto publicitario Fórmula: Ingresos / Costo \* 100</td></tr><tr><td>Ganancia bruta</td><td>Ganancia bruta Fórmula: Ingresos - Costo</td></tr><tr><td>Ejemplo</td><td>Ingresos netos del periodo seleccionado, agregados a partir del parámetro de evento af_net_revenue. En las apps que usan los ingresos de tienda de ROI360, se trata de los ingresos brutos menos las comisiones de la tienda de aplicaciones y los impuestos (neto = bruto - comisiones de la tienda - impuestos); las apps que envían af_net_revenue por su cuenta definen el cálculo.</td></tr><tr><td>ARPU neto</td><td>Ingresos promedio de este evento por atribución. Fórmula: Ingresos del evento / Atribuciones</td></tr><tr><td>ROI neto</td><td>Retorno de la inversión basado en ingresos netos. Fórmula: (Ingresos netos - Costo) / Costo \* 100</td></tr><tr><td>ROAS neto</td><td>Retorno del gasto en anuncios basado en ingresos netos. Fórmula: Ingresos netos / Costo \* 100</td></tr><tr><td>Beneficio neto</td><td>Beneficio neto. Fórmula: Ingresos netos - Costo</td></tr><tr><td>Sesiones</td><td>Número de veces que se inicia la aplicación, se lleva al primer plano del dispositivo u otro método establecido por el desarrollador.</td></tr><tr><td>Sesiones promedio</td><td>Número de veces por atribución que se inicia la aplicación, se lleva al primer plano del dispositivo u otro método establecido por el desarrollador. Fórmula: Sesiones / Atribuciones</td></tr><tr><td>Tasa de retención (%)</td><td>Porcentaje diario de usuarios únicos con una sesión. Fórmula: Número diario de usuarios únicos con una sesión / Conversiones \* 100</td></tr><tr><td>Tasa de desinstalaciones (%)</td><td><ul><li>Porcentaje de desinstalaciones por atribución.  Fórmula: Desinstalaciones / Atribuciones \* 100</li><li>Basado en instalaciones atribuidas solo a través del método de atribución clásico.</li></ul></td></tr><tr><td>Desinstalar</td><td><ul><li>Número de usuarios de la aplicación que instalan la aplicación y posteriormente la desinstalan (eliminan).</li></ul></td></tr><tr><td>Observaciones</td><td>Número de atribuciones después de que los usuarios ven un anuncio (VTA)</td></tr><tr><td>Clics efectivos</td><td>Número de atribuciones después de que los usuarios hacen clic en un anuncio (CTA)</td></tr><tr><td>Activaciones de plataforma (entre plataformas)</td><td>El recuento de activaciones de plataforma incluye el total de nuevos grupos de plataformas cuya atribución entre plataformas se produjo dentro del intervalo de fechas seleccionado, sumado entre usuarios. Para cada CUID, cada grupo de plataformas se cuenta como máximo una vez.</td></tr><tr><td>Multiplataforma</td><td>cross-platform metrics that report unique users use Customer User ID (CUID) when available, and fall back to AppsFlyer ID when CUID is missing. Las adquisiciones de usuarios y las activaciones de plataforma siempre cuentan solo CUID distintos.<br/> </td></tr><tr><td colspan="2"><strong>Métricas de eventos</strong></td></tr><tr><td>Nombre del evento</td><td><p>El nombre del evento en la aplicación que se mostrará en un widget.</p><p><strong>Nota</strong>: Los nombres de los eventos son sensibles a mayúsculas y minúsculas. Por lo tanto, asegúrate de que el nombre del evento que selecciones en el dashboard coincida exactamente con el evento enviado a AppsFlyer. Por ejemplo, si tu aplicación envía "AF_purchase", no puedes seleccionar "af_purchase" ya que la capitalización no coincide.</p></td></tr><tr><td>Usuarios únicos</td><td>Número de usuarios únicos (atribuciones) que realizan el evento.</td></tr><tr><td>Tasa de conversión (%)</td><td>Porcentaje de usuarios únicos (atribuciones) que realizan el evento. Fórmula: Usuarios únicos del evento / Atribuciones x 100</td></tr><tr><td>Ingresos totales</td><td><ul><li>Ingresos generados por este evento específico</li><li>Para SKAN, basado en la configuración en SKAN Conversion Studio.</li></ul></td></tr><tr><td>Costo Efectivo por Adquisición (eCPA)</td><td>Costo efectivo por acción (evento). Fórmula: Costo / Usuarios únicos del evento</td></tr><tr><td>Recuento</td><td><ul><li>Cantidad de veces que se realizó el evento</li><li>Para SKAN, basado en la configuración en SKAN Conversion Studio.</li></ul></td></tr><tr><td>Recuento promedio</td><td>Número promedio de veces que se realizó este evento por atribución. Fórmula: Recuento de eventos / atribuciones</td></tr><tr><td>Ingresos promedio</td><td>Ingresos promedio de este evento por atribución. Fórmula: Ingresos por eventos / atribuciones</td></tr><tr><td colspan="2"><strong>Métricas de aplicaciones web</strong></td></tr><tr><td>Primeras visitas</td><td>Número de primeras visitas a una aplicación web. Se cuentan como filas en las que conversion_name = first_visit. Disponible solo para aplicaciones web.</td></tr><tr><td>Visitas repetidas</td><td>Número de visitas recurrentes no orgánicas a una aplicación web. Se cuentan como filas en las que conversion_name = revisit. Disponible solo para aplicaciones web.</td></tr><tr><td>Adquisiciones de usuarios</td><td>Disponible para atribución entre plataformas o apps web. En las apps web, Adquisición de usuarios refleja las primeras visitas, a menos que se configure un evento de adquisición de usuarios. En las apps móviles, Adquisición de usuarios equivale a instalaciones. Al ver varias aplicaciones juntas, Adquisición de usuarios = instalaciones + primeras visitas (o el evento web personalizado configurado por el cliente).</td></tr></tbody></table>
+<table><colgroup><col/><col/></colgroup><thead><tr><th>Métrica</th><th>Descripción</th></tr></thead><tbody><tr><td>Clics</td><td>Número de engagements por clic. Esta métrica incluye todos los tipos de engagement por clic, incluidos engaged_click, click_unspecified y click_to_app.</td></tr><tr><td>Impresiones</td><td>Número de engagements por impresión. Esta métrica incluye todos los tipos de engagement por impresión, incluidos view, engaged_view, impression_unspecified y listening.</td></tr><tr><td>IPM</td><td><p>Las atribuciones por mil miden el número de atribuciones por cada 1.000 impresiones. Fórmula: (Atribución \* 1000) / Impresiones<br/><br/><strong>Nota:</strong> </p><ul><li>El IPM se calcula en base a todos los tipos de atribuciones. Puede incluir instalaciones, reatribuciones y reengagements Puede incluir instalaciones, reatribuciones y reengagements Para calcularlo solo en base a instalaciones:<ul><li>En la <a href="./my-dashboards#add-widget">configuración del widget</a>, agrega el filtro <a href="./my-dashboards#group-by-dimensions">Tipo de atribución = Instalaciones</a> </li><li>En el dashboard de filtros del dashboard, establece <a href="./my-dashboards#view-dashboard">Tipo de vista = UA</a> </li></ul></li><li>IPM en un widget de KPI que incluye instalaciones orgánicas. Para excluir atribuciones orgánicas:<ul><li>En la <a href="./my-dashboards#add-widget">configuración del widget</a>, agrega el filtro <a href="./my-dashboards#group-by-dimensions">Fuente = No orgánica</a> </li><li>En el panel de filtros del dashboard, agrega el filtro <a href="./my-dashboards#view-dashboard">Fuente = No orgánica</a> </li></ul></li></ul></td></tr><tr><td>Costo</td><td>Costo de la campaña reportado a AppsFlyer a través de clic y/o API</td></tr><tr><td>Tasa de clic-to-install (%)</td><td>Tasa de conversión clic-to-install. La tasa excluye las instalaciones sin datos de clics disponibles en la fórmula: Atribuciones / Clics \* 100</td></tr><tr><td>CTR</td><td>Tasa de conversión. Fórmula: Clics / Impresiones</td></tr><tr><td>Recuento</td><td><ul><li>Número de instalaciones, reatribuciones y nuevas interacciones.</li><li>Para SKAN, el número de instalaciones y redescargas.</li><li>En los métodos de atribución entre plataformas, la métrica de adquisición de usuarios representa el número de ID de usuario de cliente distintos (CUID) cuya primera adquisición se encuentra dentro del intervalo de fechas seleccionado, sin duplicados entre plataformas.</li></ul></td></tr><tr><td>Atribución de reinstalación en el mismo dispositivo.</td><td>Interacciones que llevaron a instalaciones atribuidas eventualmente a otras fuentes de medios o campañas. Ejemplo: Un usuario hace clic en 2 anuncios. La instalación se atribuye al último punto de contacto; los puntos de contacto anteriores obtienen una instalación asistida.</td></tr><tr><td>IPC electrónico</td><td>Costo efectivo promedio por instalación (atribución). Fórmula: Costo / Atribuciones</td></tr><tr><td>CPM</td><td>Costo por mil (1000 impresiones). Fórmula: (Costo / Impresiones) \* 1000</td></tr><tr><td>CPC</td><td>Costo por clic. Fórmula: Costo / Clics</td></tr><tr><td>Ingresos totales</td><td>Ingresos por compras in-app, suscripciones y anuncios reportados a AppsFlyer.</td></tr><tr><td>Usuarios activos</td><td><p>El número de usuarios que abrieron la aplicación al menos una vez dentro del rango de tiempo elegido. </p><p>Si se selecciona la granularidad de tiempo diaria, es DAU. Si se selecciona mensual, es MAU. Para obtener información sobre cómo consultar informes de datos en bruto para DAU y MAU, consulte: Calcular usuarios activos diarios y mensuales (DAU y MAU)</p></td></tr><tr><td>Usuarios activos mensuales (el número de usuarios únicos que abrieron la aplicación al menos una vez) durante los últimos 31 días (no corresponde al mes del calendario) Disponible solo al ver en la zona horaria UTC.</td><td><p>Usuarios activos mensuales (el número de usuarios únicos que abrieron la aplicación al menos una vez) durante los últimos 31 días (no corresponde al mes del calendario) Disponible solo al ver en la zona horaria UTC.</p><p><strong>Nota</strong>: Los usuarios activos de los últimos 31 días deben aplicarse con un agrupamiento por fecha.</p></td></tr><tr><td>DAU/MAU</td><td><p>DAU/MAU mide la tasa de retención de usuarios. Fórmula: Usuarios activos diarios / Usuarios activos en los últimos 31 días. Disponible solo al ver en la zona horaria UTC.</p><p><strong>Nota</strong>: DAU/MAU debe aplicarse con un agrupamiento por fecha</p></td></tr><tr><td>OPCIONAL</td><td>Ingresos medios por usuario. Fórmula: Ingresos / Usuarios únicos (usuarios = atribuciones)</td></tr><tr><td>ROI</td><td>Retorno de la inversión Fórmula: (Ingresos - Costo) / Costo \* 100</td></tr><tr><td>ROAS (Retorno de la Inversión Publicitaria)</td><td>Retorno sobre el gasto publicitario Fórmula: Ingresos / Costo \* 100</td></tr><tr><td>Ganancia bruta</td><td>Ganancia bruta Fórmula: Ingresos - Costo</td></tr><tr><td>Ejemplo</td><td>Ingresos netos del periodo seleccionado, agregados a partir del parámetro de evento af_net_revenue. Para las aplicaciones que usan los ingresos de tienda de ROI360, se trata de los ingresos brutos menos las comisiones de la tienda de aplicaciones y los impuestos (neto = bruto - comisiones de la tienda - impuestos); las aplicaciones que envían af_net_revenue por su cuenta definen el cálculo.</td></tr><tr><td>ARPU neto</td><td>Ingresos promedio de este evento por atribución. Fórmula: Ingresos del evento / Atribuciones</td></tr><tr><td>ROI neto</td><td>Retorno de la inversión basado en ingresos netos. Fórmula: (Ingresos netos - Costo) / Costo \* 100</td></tr><tr><td>ROAS neto</td><td>Retorno del gasto publicitario, basado en ingresos netos. Fórmula: Ingresos netos / Costo \* 100</td></tr><tr><td>Beneficio neto</td><td>Beneficio neto. Fórmula: Ingresos netos - Costo</td></tr><tr><td>Sesiones</td><td>Número de veces que se inicia la aplicación, se lleva al primer plano del dispositivo u otro método establecido por el desarrollador.</td></tr><tr><td>Sesiones promedio</td><td>Número de veces por atribución que se inicia la aplicación, se lleva al primer plano del dispositivo u otro método establecido por el desarrollador. Fórmula: Sesiones / Atribuciones</td></tr><tr><td>Tasa de retención (%)</td><td>Porcentaje diario de usuarios únicos con una sesión. Fórmula: Número diario de usuarios únicos con una sesión / Conversiones \* 100</td></tr><tr><td>Tasa de desinstalaciones (%)</td><td><ul><li>Porcentaje de desinstalaciones por atribución.  Fórmula: Desinstalaciones / Atribuciones \* 100</li><li>Basado en instalaciones atribuidas solo a través del método de atribución clásico.</li></ul></td></tr><tr><td>Desinstalaciones</td><td><ul><li>Número de usuarios de la aplicación que instalan la aplicación y posteriormente la desinstalan (eliminan).</li></ul></td></tr><tr><td>Observaciones</td><td>Número de atribuciones después de que los usuarios ven un anuncio (VTA)</td></tr><tr><td>Clics efectivos</td><td>Número de atribuciones después de que los usuarios hacen clic en un anuncio (CTA)</td></tr><tr><td>Activaciones de plataforma (entre plataformas)</td><td>El recuento de activaciones de plataforma incluye el total de nuevos grupos de plataformas cuya atribución entre plataformas se produjo dentro del intervalo de fechas seleccionado, sumado entre usuarios. Para cada CUID, cada grupo de plataformas se contabiliza como máximo una vez. Para obtener más información, consulta <a href="./cross-platform-in-my-dashboards" target="_blank">Cross-platform in My Dashboards</a>.</td></tr><tr><td>Multiplataforma</td><td>cross-platform metrics that report unique users use Customer User ID (CUID) when available, and fall back to AppsFlyer ID when CUID is missing. Las adquisiciones de usuarios y las activaciones de plataforma siempre cuentan solo CUID distintos. Para obtener más información, consulta <a href="./cross-platform-in-my-dashboards" target="_blank">Cross-platform in My Dashboards</a>.<br/> </td></tr><tr><td colspan="2"><strong>Métricas de eventos</strong></td></tr><tr><td>Nombre del evento</td><td><p>El nombre del evento en la aplicación que se mostrará en un widget.</p><p><strong>Nota</strong>: Los nombres de los eventos son sensibles a mayúsculas y minúsculas. Por lo tanto, asegúrate de que el nombre del evento que selecciones en el dashboard coincida exactamente con el evento enviado a AppsFlyer. Por ejemplo, si tu aplicación envía "AF_purchase", no puedes seleccionar "af_purchase" ya que la capitalización no coincide.</p></td></tr><tr><td>Usuarios únicos</td><td>Número de usuarios únicos (atribuciones) que realizan el evento.</td></tr><tr><td>Tasa de conversión (%)</td><td>Porcentaje de usuarios únicos (atribuciones) que realizan el evento. Fórmula: Usuarios únicos del evento / Atribuciones x 100</td></tr><tr><td>Ingresos</td><td><ul><li>Ingresos generados por este evento específico</li><li>Para SKAN, basado en la configuración en SKAN Conversion Studio.</li></ul></td></tr><tr><td>Costo Efectivo por Adquisición (eCPA)</td><td>Costo efectivo por acción (evento). Fórmula: Costo / Usuarios únicos del evento</td></tr><tr><td>Recuento</td><td><ul><li>Cantidad de veces que se realizó el evento</li><li>Para SKAN, basado en la configuración en SKAN Conversion Studio.</li></ul></td></tr><tr><td>Recuento promedio</td><td>Número promedio de veces que se realizó este evento por atribución. Fórmula: Recuento de eventos / atribuciones</td></tr><tr><td>Ingresos promedio</td><td>Ingresos promedio de este evento por atribución. Fórmula: Ingresos por eventos / atribuciones</td></tr><tr><td colspan="2"><strong>Métricas de aplicaciones web</strong></td></tr><tr><td>Primeras visitas</td><td>Número de primeras visitas a una aplicación web. Se contabiliza en las filas donde conversion_name = first_visit. Disponible solo para aplicaciones web.</td></tr><tr><td>Revisitas</td><td>Número de visitas recurrentes no orgánicas a una aplicación web. Se contabiliza en las filas donde conversion_name = revisit. Disponible solo para aplicaciones web.</td></tr><tr><td>Adquisición de usuarios</td><td>Disponible para atribución multiplataforma o aplicaciones web. En las aplicaciones web, Adquisición de usuarios refleja Primeras visitas, a menos que se configure un evento de adquisición de usuarios. En las aplicaciones móviles, Adquisición de usuarios equivale a instalaciones. Al ver varias aplicaciones juntas, Adquisición de usuarios = instalaciones + primeras visitas (o el evento web personalizado configurado por el cliente).</td></tr></tbody></table>
 
 **Métricas de ingresos netos frente a brutos**
 
@@ -570,7 +480,7 @@ Las métricas de ingresos estándar (Ingresos, ROAS, ROI, ARPU, beneficio bruto)
 
 Un período es el marco de tiempo que deseas que una métrica particular mida. Las opciones de período se describen en la siguiente tabla.
 
-| Comenzar | Descripción |
+| Periodo | Descripción |
 | --- | --- |
 | Real | Actividad del usuario dentro del rango de fechas seleccionado, independientemente de cuándo se instaló la aplicación. |
 | Característica | El lifetime value (LTV) de los usuarios que instalaron la aplicación durante el rango de fechas seleccionado. |
@@ -586,8 +496,8 @@ Un período es el marco de tiempo que deseas que una métrica particular mida. L
 
 Para los datos de cohorte, puedes seleccionar entre las siguientes opciones de cálculo:
 
-* **Acumulativa**: El total acumulado o en curso de la métrica. Lo que significa que la Cohorte D3 muestra totales para los períodos de Cohorte 0-3.
-* **En el día**: El valor de la métrica solo para ese día. Lo que significa que la Cohorte D3 muestra solo las métricas que ocurrieron en D3 después de la instalación; sin contar lo que sucedió en los días anteriores.
+* Acumulado significa el total acumulado o actualizado de la métrica. Lo que significa que la Cohorte D3 muestra totales para los períodos de Cohorte 0-3.
+* **En el día**: el valor solo en el día de la cohorte especificada. Lo que significa que la Cohorte D3 muestra solo las métricas que ocurrieron en D3 después de la instalación; sin contar lo que sucedió en los días anteriores.
 
 </Accordion>
 
@@ -602,7 +512,7 @@ El método de atribución determina qué datos contribuyen a una métrica. Es de
 | Single Source of Truth (SSOT) | <ul><li>Combina atribuciones clásicas y SKAN para proporcionar datos unificados para todas las plataformas y campañas.</li><li>Selecciona si tú:<ul><li>Tienes datos de SKAN así como de cualquier otro método de atribución.</li><li>Quieres datos precisos y deduplicados.</li><li>Quieres datos enriquecidos y modelados.</li></ul></li></ul>**Nota**: Si seleccionas SSOT para aplicaciones de iOS, debes tener SSOT configurado en SKAN Conversion Studio. De lo contrario, pueden mostrarse datos incorrectos. |
 | Atribución clásica | <ul><li>Atribución en tiempo real y granular.</li><li>Selecciona si tú:<ul><li>Tienes datos para aplicaciones en plataformas Android, CTV, PC y consola.</li><li>Tienes datos de iOS que no dependen de SKAN.</li><li>Ejecutas campañas de retargeting.</li><li>Quieres datos completos de LTV.</li><li>Quieres métricas de retención y sesión.</li><li><Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">Descubre más sobre el modelo de atribución de AppsFlyer.</Anchor></li></ul></li></ul> |
 | SKÁN | <ul><li>Datos de atribución para campañas de iOS con datos de SKAN.</li><li>Selecciona si sabes que solo tienes datos de SKAN. Esto se aplica si tú:<ul><li>Solo tienes una aplicación de iOS que no implementa el aviso de la ATT para recopilar IDFA.</li><li>No ejecutas ninguna campaña de medios propios.</li><li>Ejecutas campañas solo utilizando SRNs.</li></ul></li></ul> |
-| Multiplataforma | <ul><li>Unifica las interacciones de los usuarios entre dispositivos y plataformas mediante un único ID de usuario del cliente (CUID).</li><li>Permite analizar a nivel de usuario, no de dispositivo.</li><li>Incluye métricas como Adquisición de usuarios, activaciones por plataforma e ingresos del día 30 por grupo de plataformas.</li><li>Requiere activar la atribución entre plataformas y configurar aplicaciones en la misma línea de producto.</li></ul> |
+| Multiplataforma | <ul><li>Unifica las interacciones de los usuarios entre dispositivos y plataformas mediante un único ID de usuario del cliente (CUID).</li><li>Permite analizar a nivel de usuario, no de dispositivo.</li><li>Incluye métricas como Adquisición de usuarios, activaciones por plataforma e ingresos del día 30 por grupo de plataformas.</li><li>Requiere activar la atribución entre plataformas y configurar aplicaciones en la misma línea de producto.</li><li>Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.</li></ul> |
 
 </Accordion>
 
@@ -618,34 +528,35 @@ Las dimensiones personalizadas también se pueden usar para agrupar y filtrar lo
 
 | Dimensión | Observaciones |
 | --- | --- |
-| Anuncio |  |
-| Retargeting: Primer inicio después del re-engagement o la reatribución. |  |
+| Versión |  |
+| ID de anuncio |  |
 | Conjunto de anuncios |  |
-| ID del anuncio |  |
-| Aplicación | Las aplicaciones disponibles en el filtro a nivel de widget se basan en las aplicaciones seleccionadas en el filtro a nivel de dashboard. |
+| ID de conjunto de anuncios |  |
+| App | Las aplicaciones disponibles en el filtro a nivel de widget se basan en las aplicaciones seleccionadas en el filtro a nivel de dashboard. |
 | Versión de la aplicación | La versión de la app instalada por el usuario. Disponible para tasa de retención, retención y atribuciones. Los datos solo están disponibles para días cerrados (no se admite tiempo real). |
 | Versión de SO | La versión del sistema operativo en funcionamiento en el dispositivo del usuario. Disponible para tasa de retención, retención y atribuciones. Los datos solo están disponibles para días cerrados (no se admite tiempo real). |
-| Tipo de toque atribuido | Clic o impresión |
+| Tipo de interacción atribuida | Clic o impresión |
 | Método de atribución |  |
 | Tipo de atribución | <ul><li>Instalaciones, re-engagements o reatribuciones.</li><li>Normalmente, las métricas relacionadas con costos no están disponibles para esta dimensión.</li></ul> |
 | Campaña |  |
 | ID de campaña |  |
-| Reproductor de vídeos de YouTube | No disponible para plataformas de CTV, PC y consola. |
+| Ejemplo | No disponible para plataformas de CTV, PC y consola. |
 | Geografía |  |
 | Fecha |  |
-| Tipo de engagement | El tipo de engagement registrado para el punto de contacto. Los valores disponibles pueden incluir:<ul><li>click\_to\_app</li><li>engaged\_click</li><li>clic\_no\_especificado</li><li>Ver</li><li>engaged\_view</li><li>No compatible</li><li>listening</li></ul>Nota: Si falta el parámetro engagement\_type o no coincide, puede tomar como valor predeterminado click\_unspecified o impression\_unspecified |
+| Tipo de interacción atribuida | El tipo de engagement registrado para el punto de contacto. Los valores disponibles pueden incluir:<ul><li>click\_to\_app</li><li>engaged\_click</li><li>clic\_no\_especificado</li><li>Ver</li><li>engaged\_view</li><li>No compatible</li><li>listening</li></ul>Nota: Si falta el parámetro engagement\_type o no coincide, puede tomar como valor predeterminado click\_unspecified o impression\_unspecified |
 | Semana | La granularidad semanal es la semana del año |
 | Mes | La granularidad mensual es el mes del año |
 | Fuente de medios |  |
 | Agencia |  |
-| ID del sitio |  |
-| Fuente | Orgánicas o no orgánicas |
+| ID de sitio |  |
+| Comentario | Orgánicas o no orgánicas |
 | Página del producto en la tienda | Solo aplicaciones para iOS. |
-| Instalación desde la tienda de aplicaciones | Se rellena en el contexto de la atribución de Android en varias tiendas. |
+| Tienda de aplicaciones de la instalación | Se rellena en el contexto de la atribución de Android en varias tiendas. |
 | Palabras clave | Busca palabras clave proporcionadas por los partners integrados<br /><br />**Nota**: Solo disponible para períodos de cohorte D0-D180. |
 | Tipo de ingresos | Compra en la aplicación o ingresos por anuncios.<br /><br />**Nota**: Solo disponible para períodos de cohorte D0-D180. |
-| Destino de engagement | La plataforma en la que se ejecuta la aplicación, como Android, iOS, Samsung, LG, Roku, etc. |
-| Grupo de plataforma | Una agrupación de todas las plataformas (consulta Plataforma más arriba) en grupos. Por ejemplo, un grupo de plataformas móviles estaría compuesto por Android e iOS. Un grupo de plataformas CTV estaría compuesto por Roku, Samsung, LG, etc. <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#plataformas-compatibles">consulta aquí la lista completa</Anchor>. |
+| Plataforma | La plataforma en la que se ejecuta la aplicación, como Android, iOS, Samsung, LG, Roku, etc. |
+| Grupo de plataforma | Una agrupación de todas las plataformas (consulta Plataforma más arriba) en grupos. Por ejemplo, un grupo de plataformas móviles estaría formado por Android e iOS. Un grupo de plataformas de CTV estaría formado por Roku, Samsung, LG, etc. <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#plataformas-compatibles">consulta aquí la lista completa</Anchor>. |
+| Línea de producto | Aplicaciones específicas de cada plataforma que pertenecen a una misma marca. Disponibles para la atribución multiplataforma. Consulta <Anchor target="_blank" href="/marketers/es/docs/product-line-group-apps-for-cross-platform-attribution">Product Line: Group apps for cross-platform attribution</Anchor>. |
 
 <div id="ssot-supported-dimension-metrics" />
 
@@ -653,15 +564,15 @@ Las dimensiones personalizadas también se pueden usar para agrupar y filtrar lo
 
 | Dimensión | Observaciones |
 | --- | --- |
-| ID de aplicación |  |
-| Tipo de toque atribuido | Clic o impresión |
+| Entero |  |
+| Tipo de interacción atribuida | Clic o impresión |
 | Tipo de atribución | <ul><li>Instalaciones, re-engagements o reatribuciones.</li><li>Normalmente, las métricas relacionadas con costos no están disponibles para esta dimensión.</li></ul> |
-| Cambios de nombre de la campaña |  |
+| Campaña |  |
 | ID de campaña |  |
 | Geo (modelado) |  |
 | Fecha |  |
-| Nombre de la app |  |
-| Fuente | Orgánicas o no orgánicas |
+| Fuente de medios |  |
+| Comentario | Orgánicas o no orgánicas |
 
 </Accordion>
 
@@ -676,7 +587,7 @@ Consulta a continuación qué agrupamientos se admiten para cada conjunto de mé
 
 #### Instalaciones, reatribuciones y re-engagements
 
-| **Comenzar** | **Desglose de tiempo** | **Solo relevante para instalaciones de adquisición de usuarios a través del método de atribución clásico.** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
 | - | Los datos parciales solo están disponibles para marcos de tiempo diarios; no para semanales o mensuales. | Clásico | Todas las dimensiones admitidas |
 
@@ -684,26 +595,26 @@ Consulta a continuación qué agrupamientos se admiten para cada conjunto de mé
 
 #### Costo, impresiones, clics, CTR, tasa de clic a instalación, IPM, eCPI
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones no admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| - | Diario | - | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| - | A diario | - | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
 
 #### Click Through, View Through
 
-| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones incompatibles** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| - | Diaria | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
+| - | A diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
 
 <div id="total-revenue-roas-roi-arpu-gross-profit-sessions" />
 
 #### Ingresos totales, ROAS, ROI, ARPU, beneficio bruto, sesiones
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones no admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| Característica | Diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
-| Real | Diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
-| D0–1 | Diario | SKÁN | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
-| D2, D7 | Diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| Característica | A diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
+| Real | A diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
+| D0–1 | A diario | SKÁN | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| D2, D7 | A diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
 
 Los ingresos netos, el ROAS neto, el ROI neto, el ARPU neto y el beneficio neto admiten los mismos desgloses que sus equivalentes brutos, solo para los **periodos de actividad y cohortes** (no LTV).
 
@@ -711,9 +622,9 @@ Los ingresos netos, el ROAS neto, el ROI neto, el ARPU neto y el beneficio neto 
 
 #### Ingresos totales, ROAS, ROI, ARPU, beneficio bruto, sesiones, tasa de retención
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones no admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| D0–180 | Diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
+| D0–180 | A diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
 | W0–156 | Semanalmente | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda |
 | M0–36 | Los desgloses de tiempo por semana y mes están disponibles solo para métricas de cohorte y para la métrica de actividad "Usuarios Activos" (que solo admite desglose mensual). | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
 
@@ -723,66 +634,66 @@ Nota: La tasa de retención solo está disponible para las métricas basadas en 
 
 #### Eventos in-app: usuarios únicos, recuento, ingresos, eCPI, tasa de conversión, recuento medio
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones no admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| Característica | Diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
-| Real | Diaria | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
-| D0–180 | Diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
+| Característica | A diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| Real | A diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
+| D0–180 | A diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
 | W0–156 | Semanalmente | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
 | M0–36 | Los desgloses de tiempo por semana y mes están disponibles solo para métricas de cohorte y para la métrica de actividad "Usuarios Activos" (que solo admite desglose mensual). | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda, tipo de engagement |
-| D0–1 | Diario | SKÁN | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
-| D2, D7 | Diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| D0–1 | A diario | SKÁN | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| D2, D7 | A diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
 
 <div id="active-users" />
 
 #### Usuarios activos
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| Real | Diario | Clásico | App, fuente de medios, campaña, ID de campaña, geolocalización, agencia |
+| Real | A diario | Clásico | App, fuente de medios, campaña, ID de campaña, geolocalización, agencia |
 | Real | Los desgloses de tiempo por semana y mes están disponibles solo para métricas de cohorte y para la métrica de actividad "Usuarios Activos" (que solo admite desglose mensual). | Clásico | App, fuente de medios, campaña, ID de campaña, geolocalización, agencia |
 
 <div id="active-users-last-31-days" />
 
 #### Usuarios activos en los últimos 31 días
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| Real | Diario | Clásico | Aplicación, fuente de medios, campaña, ID de campaña, GEO, agencia |
+| Real | A diario | Clásico | App, fuente de medios, campaña, ID de campaña, geolocalización, agencia |
 
 #### DAU/MAU
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| Real | Diario | Clásico | Aplicación, fuente de medios, campaña, ID de campaña, GEO, agencia |
+| Real | A diario | Clásico | App, fuente de medios, campaña, ID de campaña, geolocalización, agencia |
 | contenido de la celda de la fila 2 | contenido de la celda de la fila 2 | contenido de la celda de la fila 2 |  |
 
 <div id="uninstalls" />
 
 #### Desinstalaciones
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| Característica | Diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
-| D0–180 | Diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, instalación desde la tienda de aplicaciones, página del producto de la tienda |
-| W0–156 | Semanalmente | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, instalación desde la tienda de aplicaciones, página del producto de la tienda |
-| M0–36 | Los desgloses de tiempo por semana y mes están disponibles solo para métricas de cohorte y para la métrica de actividad "Usuarios Activos" (que solo admite desglose mensual). | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, instalación desde la tienda de aplicaciones, página del producto de la tienda |
+| Característica | A diario | Clásico | Línea de producto, plataforma, grupo de plataformas, tipo de conversión |
+| D0–180 | A diario | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda |
+| W0–156 | Semanalmente | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda |
+| M0–36 | Los desgloses de tiempo por semana y mes están disponibles solo para métricas de cohorte y para la métrica de actividad "Usuarios Activos" (que solo admite desglose mensual). | Clásico | Fuente, línea de producto, plataforma, grupo de plataformas, tienda de aplicaciones de instalación, página de producto de la tienda |
 
 <div id="assisted-installs" />
 
 #### Atribución de reinstalación en el mismo dispositivo.
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| - | Diaria | Clásico | Aplicación, fuente de medios, campaña |
+| - | A diario | Clásico | Aplicación, fuente de medios, campaña |
 
 <div id="skan-duplicates" />
 
 #### Duplicados de SKAN
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones admitidas** |
 | --- | --- | --- | --- |
-| - | Diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
+| - | A diario | Métricas orgánicas del día 7 | Línea de producto, plataforma, grupo de plataformas, tipo de conversión, versión de la aplicación, versión del SO |
 
 <div id="first-visits-re-visits" />
 
@@ -790,9 +701,9 @@ Nota: La tasa de retención solo está disponible para las métricas basadas en 
 
 Las primeras visitas y las revisitas no son compatibles con ningún periodo, desglose temporal ni método de atribución al agrupar o filtrar por las siguientes dimensiones.
 
-| **Comenzar** | **Desglose de tiempo** | **Prioridades de métodos de atribución 23.png** | **Dimensiones no admitidas** |
+| **Periodo** | **Desglose de tiempo** | **Método de atribución** | **Dimensiones no admitidas** |
 | --- | --- | --- | --- |
-| Todos | Todos | Todos | Página del producto de la tienda, grupo de plataformas, línea de producto, tipo de conversión |
+| Todas | Todas | Todas | Página del producto de la tienda, grupo de plataformas, línea de producto, tipo de conversión |
 
 <div id="multiple-metrics-in-a-table" />
 
@@ -1003,7 +914,7 @@ Puedes aplicar una de las siguientes opciones de formato a las celdas de tu tabl
 
 <div id="view-types" />
 
-<Accordion title="Disponible únicamente en el tipo de vista de adquisición de usuarios">
+<Accordion title="Tipo de cohorte">
 
 <Embed title="[Beta] My Dashboards" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/31zhcq4hv7" providerUrl="https://fast.wistia.com" />
 
@@ -1013,7 +924,7 @@ Los datos del dashboard se presentan mediante los tipos de vista Unificada, Adqu
 
 Estos tipos de vista contienen datos de LTV de la siguiente manera:
 
-* **Unificada:** muestra datos en la última fuente de medios en la que se hizo clic y que trajo al usuario de acuerdo con las reglas de AppsFlyer de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor>. Esto significa que el LTV durante los re-engagements se muestra bajo la fuente de medios de retargeting y no bajo la de UA.
+* **Unificada:** muestra datos en la última fuente de medios en la que se hizo clic y que trajo al usuario de acuerdo con las reglas de AppsFlyer de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor>. Lo que significa que el LTV que ocurre durante las nuevas interacciones se muestra debajo de la fuente de medios de retargeting y no bajo la fuente de medios de UA.
   * Muestra todos los datos de los eventos: nuevas instalaciones (orgánicas y no orgánicas), re-engagements, reatribuciones.
   * Los eventos de re-engagements y reatribuciones se atribuyen a la fuente de medios de retargeting y sus eventos de adquisición de usuarios paralelos se desduplican.
 * **Adquisición de usuarios:** atribuida a una fuente de medios de adquisición de usuarios, incluida la LTV, que se produce durante las ventanas de re-engagement.
@@ -1085,7 +996,7 @@ Las plantillas disponibles son:
 * **Resumen de marketing**. Diseñado para líderes de equipo, CMOs u otras personas a nivel de cuenta que necesitan analizar datos a un nivel menos granular. La plantilla muestra las características de análisis de múltiples aplicaciones y las métricas de alto nivel disponibles.
 * **Vista de la actividad.** Diseñado para el monitoreo de alto nivel, la plantilla de **vista de la actividad** ayuda a los marketers a evaluar rápidamente el rendimiento de la aplicación, identificar tendencias de engagement, analizar ingresos y detectar problemas temprano, lo que permite decisiones más rápidas y basadas en datos en campañas y plataformas.
 * **Vista de actividad.** Diseñada para el monitoreo de alto nivel, la plantilla de **vista de actividad** ayuda a los marketers a evaluar rápidamente el rendimiento de la aplicación, identificar tendencias de engagement, analizar ingresos y detectar problemas a tiempo, lo que permite tomar decisiones más rápidas y basadas en datos en campañas y plataformas.
-* **Entre plataformas**. Diseñado para proporcionar insights unificados basados en usuarios en todos los dispositivos y plataformas, el dashboard Cross-platform te ayuda a analizar todo el viaje del cliente mediante Customer User IDs (CUIDs), con métricas deduplicadas entre apps y plataformas para una Atribución precisa a nivel de usuario.
+* **Entre plataformas**. Diseñado para proporcionar insights unificados basados en usuarios en todos los dispositivos y plataformas, el dashboard Cross-platform te ayuda a analizar todo el viaje del cliente mediante Customer User IDs (CUIDs), con métricas deduplicadas entre apps y plataformas para una Atribución precisa a nivel de usuario. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.
 * **Medios propios.** Diseñado para ayudar a los marketers a medir el rendimiento de sus canales propios, como el correo electrónico, las redes sociales y la web. La plantilla proporciona una vista lista para usar de los KPI clave, incluida la actividad de los usuarios, la retención y los ingresos del ciclo de vida, lo que permite una comparación clara y la Optimización en todas las iniciativas de Medios propios.  
   Para ver insights de Medios propios:  
   1. Añade un filtro de fuente de medios.  
@@ -1113,8 +1024,8 @@ Después del **30 de junio de 2026**, los dashboards heredados Eventos, General 
 | Dashboard heredado | Usa esta plantilla o esta vista en My Dashboards | Úsalo para |
 | --- | --- | --- |
 | Eventos | Plantilla de Eventos | Analiza el rendimiento de los eventos in-app, los eventos de ingresos y los KPI basados en eventos. |
-| Saber más | Plantilla de Análisis de rendimiento o Resumen de marketing | Analiza el rendimiento de marketing, los resultados de las campañas y los KPI de negocio de alto nivel. |
-| Puedes activar/desactivar los mapas de calor en cualquier momento. | Vista de actividad | Analiza los datos de actividad, los usuarios activos, las sesiones y las tendencias de actividad. |
+| Visión general | Plantilla de Análisis de rendimiento o Resumen de marketing | Analiza el rendimiento de marketing, los resultados de las campañas y los KPI de negocio de alto nivel. |
+| Actividad de la app durante un intervalo de fechas seleccionado | Vista de actividad | Analiza los datos de actividad, los usuarios activos, las sesiones y las tendencias de actividad. |
 
 <div id="open-the-replacement-template-or-view" />
 
@@ -1162,7 +1073,7 @@ Los KPI disponibles en **My Dashboards** dependen de los **permisos otorgados po
 
 <div id="agency-access" />
 
-#### Acceso a la agencia
+#### Acceso de agencias
 
 Cuando los anunciantes otorgan **permisos de agencia**, las agencias pueden ver los datos de rendimiento atribuidos a las campañas que gestionan. El acceso a los eventos in-app y a los ingresos está disponible de forma predeterminada. Según los permisos adicionales, las agencias también pueden ver datos orgánicos y datos agregados.
 
@@ -1177,7 +1088,7 @@ Según los permisos otorgados, las agencias pueden ver las siguientes categoría
 
 <div id="ad-network-access" />
 
-#### Acceso a la red publicitaria
+#### Acceso a la red de publicidad
 
 Cuando los anunciantes otorgan **permisos de ad network**, las ad networks pueden ver datos de rendimiento relacionados con el tráfico que generan. A diferencia de las agencias, la visibilidad de los eventos in-app y los ingresos depende de los permisos específicos habilitados por el anunciante.
 
@@ -1209,7 +1120,7 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
         Caducado
       </th>
       <th>
-        Nota
+        Descripción
       </th>
     </tr>
   </thead>
@@ -1244,7 +1155,7 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
     </tr>
     <tr>
       <td>
-        Períodos de cohorte.
+        Cohorte in-app
       </td>
       <td>
         * El periodo de conversión se denomina 0 (Hora 0, Día 0, Semana 0 o Mes 0). El siguiente periodo posterior a la conversión se denomina 1 (Hora 1, Día 1, Semana 1 o Mes 1), y así sucesivamente.
@@ -1271,7 +1182,7 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
       </td>
       <td>
         * El grupo por nombre de evento debe ser la dimensión principal y no se puede eliminar.
-        * Las métricas de LTV tienen hasta 5 años.
+        * Las métricas solo son compatibles con el período de LTV.
         * Contar, usuarios únicos o métricas de ingresos están disponibles.
         * Fuentes de atribución: Clásico (predeterminado), SSOT (predeterminado en vistas SSOT), SKAN
       </td>
@@ -1290,9 +1201,7 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
         Multiplataforma
       </td>
       <td>
-        * Para ver datos entre plataformas, debes crear una línea de producto y optar por la atribución entre plataformas
-        * Actualización de datos: limitada a actualizaciones diarias.
-        * Métricas de asistencia: no disponibles para dashboards entre plataformas
+        Para conocer los requisitos y las limitaciones de la medición multiplataforma, consulta <Anchor target="_blank" href="/marketers/es/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.
       </td>
     </tr>
     <tr>
@@ -1329,7 +1238,7 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
     </tr>
     <tr>
       <td>
-        Datos parciales
+        Actualización de los datos
       </td>
       <td>
         Los datos en tiempo real no están disponibles para cohortes semanales y mensuales. Los datos en tiempo real tampoco están disponibles para las métricas de cohorte de las aplicaciones web, de CTV, de PC y de consola. Esto no se aplica a las métricas de LTV para aplicaciones de CTV y de PC y consola, que siguen estando disponibles en tiempo real.
@@ -1406,14 +1315,14 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
         Múltiples aplicaciones
       </td>
       <td>
-        * Se pueden seleccionar hasta 10 aplicaciones. Sin embargo, si se seleccionan más de 5 aplicaciones, solo las siguientes dimensiones están disponibles para agrupar y filtrar:
-          * Tipo de coincidencia en raw data
+        * Se pueden seleccionar hasta 100 aplicaciones. Sin embargo, si se seleccionan más de 5 aplicaciones, solo las siguientes dimensiones están disponibles para agrupar y filtrar:
+          * Tipo de atribución
           * Fuente de medios
           * Campaña
           * Geografía
           * Agencia
-          * Canal
-          * Fuente
+          * Ejemplo
+          * Comentario
       </td>
     </tr>
     <tr>
@@ -1565,8 +1474,8 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
         Modo heredado de in-apps orgánicos sin atribuir
       </td>
       <td>
-        Si tu aplicación usa el modo heredado **In-apps orgánicos sin atribuir** , es posible que los **Usuarios Activos** orgánicos en tiempo real aparezcan por debajo de lo esperado. Los valores se corrigen automáticamente cuando finaliza el día actual. Para obtener la visualización en tiempo real más precisa, te recomendamos cambiar a **modo de primera instalación**.  
-        Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls#unattributed-organic-inapps">modo de in-apps orgánicas no atribuidas</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls#attributed-to-the-first-install">modo de primera instalación</Anchor>.
+        Si tu aplicación usa el modo heredado **Unattributed organic in-apps** modo, los tiempo real **usuarios activos** orgánicos pueden aparecer por debajo de lo esperado. Los valores se corrigen automáticamente después de que termine el día actual. Para obtener la vista en tiempo real más precisa, te recomendamos cambiar a **first-install mode**.  
+        Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls#unattributed-organic-inapps">Unattributed organic in-apps mode</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls#attributed-to-the-first-install">first-install mode</Anchor>.
       </td>
     </tr>
   </tbody>
@@ -1574,4 +1483,4 @@ Los anunciantes gestionan el acceso de agencias y ad networks en la **pestaña P
 
 </Accordion>
 
-<div data-zendesk-anchors="about-my-dashboards=sobre-my-dashboards h_01HSE6E4XTVG6EKSF318D01BEW=sobre-my-dashboards get-started=comienza h_01HSE6E4XTRFV4ABNDV135B2BP=comienza procedures%E2%80%94set-up-your-dashboard=procedimientosusando-la-plataforma h_01HT2EG6X5NQCM9MD7R689WFCF=procedimientosusando-la-plataforma h_01HSZPQ31R0F4JV685WC2Z5WX8=create-dashboard h_01HSZPQ31S6TY5MZ70N9DFRQD0=add-widget h_01K0EZY2BYJQ8D2ABK1NA3VNPB=add-metric h_01KSHNVHZ6HC9AD3SVZ6771DKS=add-custom-dimensions-to-your-dashboard suggested-custom-dimensions=dimensiones-personalizadas-sugeridas h_01KSHNZS19EDZ174G6RT2DCXQ0=dimensiones-personalizadas-sugeridas pre-built-retargeting-campaigns-dimension=dimensi%C3%B3n-predefinida-de-campa%C3%B1as-de-retargeting h_01M5APVNWBBYS15VE7ET9V49YG=dimensi%C3%B3n-predefinida-de-campa%C3%B1as-de-retargeting example-use-cases=ejemplos-de-casos-de-uso h_01KSHNZS1BYJ2KYG2CFCSYA3AS=ejemplos-de-casos-de-uso procedures=procedimientos h_01KSHPQ8MASYKDY9DMX8H906QW=procedimientos h_01KSHNNAGKRN4VH0ZRHXDNWZBR=create-a-custom-dimension h_01KSHNNAGKJDHNRGSR7M74368R=edit-or-delete-a-custom-dimension h_01KSHNNAGKS88D6NDNFY1RPMY3=use-a-custom-dimension-in-a-widget h_01KSHNNAGKDJ32PK32V96ETH9Q=traits-and-limitations::b86d548 h_01KQ477EZD55HEHVXC39T0N22H=order-table-data-by-metric limitations::4059e7a7=limitaciones h_01KQ47B08EPZPXYB6SA8GXPZNQ=limitaciones h_01K5ZZFKAP5T1GQKBHATK4XA6X=skan-data skan-and-appsflyer-data-scope-differences=diferencias-en-el-alcance-de-los-datos-de-skan-y-appsflyer h_01KCNS97640WH2AEE2BX5YA4D7=diferencias-en-el-alcance-de-los-datos-de-skan-y-appsflyer available-skan-metrics=m%C3%A9tricas-de-skan-disponibles h_01K5ZZJGTGNC0RDKJN1MZJET8G=m%C3%A9tricas-de-skan-disponibles supported-dimensions=dimensiones-admitidas h_01K5ZZJGTMHH8DWNZ8Q0XQ9BE0=dimensiones-admitidas how-to-use=c%C3%B3mo-usarlo h_01K5ZZJGTMMS4TJNWVC2GGGPM9=c%C3%B3mo-usarlo h_01K9Y9XFD69DZCDD0QPGPRZ4E6=crossplatform-dashboard intro=introducci%C3%B3n h_01K9YA32D36H9G12V51N1D6DT7=introducci%C3%B3n prerequisites=prerrequisitos h_01K9YA2PSG21P694X2EWW8VZGC=prerrequisitos dashboard-overview=informaci%C3%B3n-general-del-dashboard h_01K9YA2PSJJMF34ZDZCS7K86KG=informaci%C3%B3n-general-del-dashboard h_01K9YA2PSKX2Y0X4A52QW5QG7F=widgets metrics-and-dimensions=las-m%C3%A9tricas-skan-no-est%C3%A1n-disponibles-cuando-se-seleccionan-m%C3%BAltiples-aplicaciones h_01K9YA2PSR8J4YXTKTM1WHDPS8=las-m%C3%A9tricas-skan-no-est%C3%A1n-disponibles-cuando-se-seleccionan-m%C3%BAltiples-aplicaciones h_01KX0XHZZRDSMZJETNX8HAG6KH=advertencia h_NEW_ID=atribuci%C3%B3n-web-en-el-dashboard-entre-plataformas web-attribution-in-cross-platform=atribuci%C3%B3n-web-en-el-dashboard-entre-plataformas limitations=limitaciones-1 h_01K9YA2PSSJ6P623J3G9H11446=limitaciones-1 h_01HTM4FT86HXQT6845D63GRCPW=view-dashboard h_01KQPT13R22WNGZDN9ZWHTJD35=my-dashboards-preferences theme=tema h_01KQPT5117YJYDHEV7Q1KK5XZM=tema autosave=guardado-autom%C3%A1tico h_01KQPT5QED6HT0KJ03A3QR0YBJ=guardado-autom%C3%A1tico data-labels=etiquetas-de-datos h_01KQPT8ZK96SP4KRAQQZ1EZQPG=etiquetas-de-datos concepts=conceptos h_01HT2EKBMP6C255FTAZSXGJ9S5=conceptos h_01HT2ERXJWAQ9AYCT3TMG22H4A=metrics h_01JNX32FZ03X7EXX2H5BZ8Q5MR=m%C3%A9tricas-personalizadas h_01HT2EMPAD9WVRF90QFRQBEBKV=periods h_01HT2EMPADSGATYMMWP5FJ2QX5=calculation h_01HT2ERXJXTCPZ50PQ2AFX5V9B=attribution-method h_01HT2ERXJXWS8SYAF11K2CS6PT=group-by-dimensions ssot-supported-dimension-metrics=m%C3%A9tricas-de-dimensiones-soportadas-por-ssot h_01JYKHSVE502QSPKFTGKMBHGZA=m%C3%A9tricas-de-dimensiones-soportadas-por-ssot h_01KH5WT9GG7N8Y0VCPTHJT8KA3=metrics-breakdown-support installs-reattributions-reengagements=instalaciones-reatribuciones-y-re-engagements h_01KH5X19Y38V52A0WDATJJ30KP=instalaciones-reatribuciones-y-re-engagements cost-impressions-clicks-ctr-clicktoinstall-rate-ipm-ecpi=costo-impresiones-clics-ctr-tasa-de-clic-a-instalaci%C3%B3n-ipm-ecpi h_01KH5X6EF48PYGB0GA4T89MAP4=costo-impresiones-clics-ctr-tasa-de-clic-a-instalaci%C3%B3n-ipm-ecpi h_01KH5X8X366P618T5CNGH74RY3=click-through-view-through total-revenue-roas-roi-arpu-grossprofit-sessions=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones h_01KH5XKVGX7GR56C20HPCHCTJE=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones total-revenue-roas-roi-arpu-grossprofit-sessions-retention-rate=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones-tasa-de-retenci%C3%B3n h_01KH5XW5RAR2SEWZCMPVPXCGJ2=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones-tasa-de-retenci%C3%B3n inapp-events-unique-users-count-revenue-ecpi-conversion-rate-average-count=eventos-in-app-usuarios-%C3%BAnicos-recuento-ingresos-ecpi-tasa-de-conversi%C3%B3n-recuento-medio h_01KH5Y49E6K2KFS3NX5EX0TN42=eventos-in-app-usuarios-%C3%BAnicos-recuento-ingresos-ecpi-tasa-de-conversi%C3%B3n-recuento-medio active-users=usuarios-activos h_01KH60ZDTRW2NV7HG4G3QQXHS4=usuarios-activos active-users-last-31-days=usuarios-activos-en-los-%C3%BAltimos-31-d%C3%ADas h_01KH6126RG34ECQZHXE7XCT4R5=usuarios-activos-en-los-%C3%BAltimos-31-d%C3%ADas h_01KH6148DH5APNTDVJJF2X5EM8=daumau uninstalls=desinstalaciones h_01KH6169WFG3XS2M865H1714Z6=desinstalaciones assisted-installs=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo h_01KH61AKF20CGENVFXSNVBFY8C=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo skan-duplicates=duplicados-de-skan h_01KH61CEHXTTRYW19SN37QQRVY=duplicados-de-skan h_NEW_FVRV_ID=primeras-visitas-y-revisitas first-visits-revisits=primeras-visitas-y-revisitas multiple-metrics-in-a-table=varias-m%C3%A9tricas-en-una-tabla h_01KH61E4J8MN8TQAZR8JYWY1WS=varias-m%C3%A9tricas-en-una-tabla multiple-groupings-in-a-table=varias-agrupaciones-en-una-tabla h_01KH61F4TD5ZYN82C1FQHF765K=varias-agrupaciones-en-una-tabla h_01JQ425AQ62G2X7NARN0N339A4=date-range-and-time-granularity dashboard-level=nivel-de-dashboard h_01JQ42ASVZE0EGKET51PZSMHNH=nivel-de-dashboard widget-level=nivel-de-widget h_01JQ42D1PZVJV29G5E7T4C3B74=nivel-de-widget h_01KADZ6ZQCXKK126C5ST86CPJP=stacked-area-charts h_01JYNM9Z09W799ZDFCMZM9GQGR=combo-charts 01J9GKX4G40DPKB2SQR4A0Y9KR=compare-to h_01KATH2DE2C6GNXX056876S8KR=compare-in-tables comparison-period-options=opciones-del-periodo-de-comparaci%C3%B3n h_01KATH56Q6P9Z4V8HRZG981TF4=opciones-del-periodo-de-comparaci%C3%B3n how-to-add-a-compare-to-in-tables=c%C3%B3mo-a%C3%B1adir-una-comparaci%C3%B3n-en-tablas h_01KATHCWPZHC456C5DWXBC2EHN=c%C3%B3mo-a%C3%B1adir-una-comparaci%C3%B3n-en-tablas use-case-example=ejemplos-de-casos-de-uso-1 h_01KATHF2DV34G0A8V063ZP99F1=ejemplos-de-casos-de-uso-1 h_01JYZWQ5KZ3TQ4DKPJBF4EW0EC=conditional-formatting available-formatting-types=tipos-de-formato-disponibles h_01KF0E9Z4SG9TZNQY3ZJMG9T12=tipos-de-formato-disponibles how-to-apply-conditional-formatting=c%C3%B3mo-aplicar-el-formato-condicional h_01KF0EPNEPCA2K6A0WD9Y76R88=c%C3%B3mo-aplicar-el-formato-condicional h_01G8QRAG5J7EXZC8NSSKP95KGX=view-types h_01KJ53F0KG44TJCVGQ3KSPVKNG=late-event-dates understand-event-dates-and-late-events=comprende-las-fechas-de-los-eventos-y-los-eventos-tard%C3%ADos h_01KJ53H1ASSKNYMJ3TJHFGRYDB=comprende-las-fechas-de-los-eventos-y-los-eventos-tard%C3%ADos h_01KJ53GPR604J068WMMHXG6NJF=qu%C3%A9-son-los-eventos-tard%C3%ADos h_01KJ53GPR69K8EGMHKCYRB8M7K=c%C3%B3mo-determinan-los-dashboards-la-fecha-del-evento h_01KJ53GPR86J5ZHVK97AN6JJQD=ejemplo-diferencias-en-la-fecha-del-evento-entre-utc-y-utc-8 additional-information=informaci%C3%B3n-adicional h_01HTM0KJA8979PBYGV4HMGDXWB=informaci%C3%B3n-adicional h_01J0JZXV1885HNZKTAVPTYMRBF=dashboard-templates h_01KRG7CHX5TRV8V57CTBRWS0NM=migration-to-my-dashboards-from-events-overview-and-activity-dashboards match-legacy-dashboards-to-my-dashboards=relaciona-los-dashboards-heredados-con-my-dashboards h_01KRG7CW0C8A6WGH10Y32GK4JR=relaciona-los-dashboards-heredados-con-my-dashboards open-the-replacement-template-or-view=abre-la-plantilla-o-vista-de-sustituci%C3%B3n h_01KRG7CW0EQF9PH5HSNNCPN765=abre-la-plantilla-o-vista-de-sustituci%C3%B3n h_01K91XBAWX1B3QP56DV21ZB5C9=export-data how-it-works=c%C3%B3mo-funciona h_01K91XPFMVFBFHA7R0PWC5K1FC=c%C3%B3mo-funciona h_01KD7NHPD68HB2YDM3NENTQW30=agency-and-ad-networks agency-access=acceso-a-la-agencia h_01KD7P33GZMS80BFDB3A1SCCES=acceso-a-la-agencia ad-network-access=acceso-a-la-red-publicitaria h_01KD7P3BTBTH9YD59P5NXVT3XN=acceso-a-la-red-publicitaria configure-settings=configurar-ajustes h_01KD7PA5MHPFEWR6WY1SKEEGVS=configurar-ajustes h_01HTM0KJA8TB44TSV5N2151N4N=traits-and-limitations" />
+<div data-zendesk-anchors="about-my-dashboards=sobre-my-dashboards h_01HSE6E4XTVG6EKSF318D01BEW=sobre-my-dashboards get-started=comienza h_01HSE6E4XTRFV4ABNDV135B2BP=comienza procedures%E2%80%94set-up-your-dashboard=procedimientosusando-la-plataforma h_01HT2EG6X5NQCM9MD7R689WFCF=procedimientosusando-la-plataforma h_01HSZPQ31R0F4JV685WC2Z5WX8=create-dashboard h_01HSZPQ31S6TY5MZ70N9DFRQD0=add-widget h_01K0EZY2BYJQ8D2ABK1NA3VNPB=add-metric h_01KSHNVHZ6HC9AD3SVZ6771DKS=add-custom-dimensions-to-your-dashboard suggested-custom-dimensions=dimensiones-personalizadas-sugeridas h_01KSHNZS19EDZ174G6RT2DCXQ0=dimensiones-personalizadas-sugeridas pre-built-retargeting-campaigns-dimension=dimensi%C3%B3n-predefinida-de-campa%C3%B1as-de-retargeting h_01M5APVNWBBYS15VE7ET9V49YG=dimensi%C3%B3n-predefinida-de-campa%C3%B1as-de-retargeting example-use-cases=ejemplos-de-casos-de-uso h_01KSHNZS1BYJ2KYG2CFCSYA3AS=ejemplos-de-casos-de-uso procedures=procedimientos h_01KSHPQ8MASYKDY9DMX8H906QW=procedimientos h_01KSHNNAGKRN4VH0ZRHXDNWZBR=create-a-custom-dimension h_01KSHNNAGKJDHNRGSR7M74368R=edit-or-delete-a-custom-dimension h_01KSHNNAGKS88D6NDNFY1RPMY3=use-a-custom-dimension-in-a-widget h_01KSHNNAGKDJ32PK32V96ETH9Q=traits-and-limitations::b86d548 h_01KQ477EZD55HEHVXC39T0N22H=order-table-data-by-metric limitations::4059e7a7=limitaciones h_01KQ47B08EPZPXYB6SA8GXPZNQ=limitaciones h_01K5ZZFKAP5T1GQKBHATK4XA6X=skan-data skan-and-appsflyer-data-scope-differences=diferencias-en-el-alcance-de-los-datos-de-skan-y-appsflyer h_01KCNS97640WH2AEE2BX5YA4D7=diferencias-en-el-alcance-de-los-datos-de-skan-y-appsflyer available-skan-metrics=m%C3%A9tricas-de-skan-disponibles h_01K5ZZJGTGNC0RDKJN1MZJET8G=m%C3%A9tricas-de-skan-disponibles supported-dimensions=dimensiones-admitidas h_01K5ZZJGTMHH8DWNZ8Q0XQ9BE0=dimensiones-admitidas how-to-use=c%C3%B3mo-usarlo h_01K5ZZJGTMMS4TJNWVC2GGGPM9=c%C3%B3mo-usarlo h_01K9Y9XFD69DZCDD0QPGPRZ4E6=crossplatform-dashboard h_01HTM4FT86HXQT6845D63GRCPW=view-dashboard h_01KQPT13R22WNGZDN9ZWHTJD35=my-dashboards-preferences theme=tema h_01KQPT5117YJYDHEV7Q1KK5XZM=tema autosave=guardado-autom%C3%A1tico h_01KQPT5QED6HT0KJ03A3QR0YBJ=guardado-autom%C3%A1tico data-labels=etiquetas-de-datos h_01KQPT8ZK96SP4KRAQQZ1EZQPG=etiquetas-de-datos concepts=conceptos h_01HT2EKBMP6C255FTAZSXGJ9S5=conceptos h_01HT2ERXJWAQ9AYCT3TMG22H4A=metrics h_01JNX32FZ03X7EXX2H5BZ8Q5MR=m%C3%A9tricas-personalizadas h_01HT2EMPAD9WVRF90QFRQBEBKV=periods h_01HT2EMPADSGATYMMWP5FJ2QX5=calculation h_01HT2ERXJXTCPZ50PQ2AFX5V9B=attribution-method h_01HT2ERXJXWS8SYAF11K2CS6PT=group-by-dimensions ssot-supported-dimension-metrics=m%C3%A9tricas-de-dimensiones-soportadas-por-ssot h_01JYKHSVE502QSPKFTGKMBHGZA=m%C3%A9tricas-de-dimensiones-soportadas-por-ssot h_01KH5WT9GG7N8Y0VCPTHJT8KA3=metrics-breakdown-support installs-reattributions-reengagements=instalaciones-reatribuciones-y-re-engagements h_01KH5X19Y38V52A0WDATJJ30KP=instalaciones-reatribuciones-y-re-engagements cost-impressions-clicks-ctr-clicktoinstall-rate-ipm-ecpi=costo-impresiones-clics-ctr-tasa-de-clic-a-instalaci%C3%B3n-ipm-ecpi h_01KH5X6EF48PYGB0GA4T89MAP4=costo-impresiones-clics-ctr-tasa-de-clic-a-instalaci%C3%B3n-ipm-ecpi h_01KH5X8X366P618T5CNGH74RY3=click-through-view-through total-revenue-roas-roi-arpu-grossprofit-sessions=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones h_01KH5XKVGX7GR56C20HPCHCTJE=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones total-revenue-roas-roi-arpu-grossprofit-sessions-retention-rate=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones-tasa-de-retenci%C3%B3n h_01KH5XW5RAR2SEWZCMPVPXCGJ2=ingresos-totales-roas-roi-arpu-beneficio-bruto-sesiones-tasa-de-retenci%C3%B3n inapp-events-unique-users-count-revenue-ecpi-conversion-rate-average-count=eventos-in-app-usuarios-%C3%BAnicos-recuento-ingresos-ecpi-tasa-de-conversi%C3%B3n-recuento-medio h_01KH5Y49E6K2KFS3NX5EX0TN42=eventos-in-app-usuarios-%C3%BAnicos-recuento-ingresos-ecpi-tasa-de-conversi%C3%B3n-recuento-medio active-users=usuarios-activos h_01KH60ZDTRW2NV7HG4G3QQXHS4=usuarios-activos active-users-last-31-days=usuarios-activos-en-los-%C3%BAltimos-31-d%C3%ADas h_01KH6126RG34ECQZHXE7XCT4R5=usuarios-activos-en-los-%C3%BAltimos-31-d%C3%ADas h_01KH6148DH5APNTDVJJF2X5EM8=daumau uninstalls=desinstalaciones h_01KH6169WFG3XS2M865H1714Z6=desinstalaciones assisted-installs=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo h_01KH61AKF20CGENVFXSNVBFY8C=atribuci%C3%B3n-de-reinstalaci%C3%B3n-en-el-mismo-dispositivo skan-duplicates=duplicados-de-skan h_01KH61CEHXTTRYW19SN37QQRVY=duplicados-de-skan h_NEW_FVRV_ID=primeras-visitas-y-revisitas first-visits-revisits=primeras-visitas-y-revisitas multiple-metrics-in-a-table=varias-m%C3%A9tricas-en-una-tabla h_01KH61E4J8MN8TQAZR8JYWY1WS=varias-m%C3%A9tricas-en-una-tabla multiple-groupings-in-a-table=varias-agrupaciones-en-una-tabla h_01KH61F4TD5ZYN82C1FQHF765K=varias-agrupaciones-en-una-tabla h_01JQ425AQ62G2X7NARN0N339A4=date-range-and-time-granularity dashboard-level=nivel-de-dashboard h_01JQ42ASVZE0EGKET51PZSMHNH=nivel-de-dashboard widget-level=nivel-de-widget h_01JQ42D1PZVJV29G5E7T4C3B74=nivel-de-widget h_01KADZ6ZQCXKK126C5ST86CPJP=stacked-area-charts h_01JYNM9Z09W799ZDFCMZM9GQGR=combo-charts 01J9GKX4G40DPKB2SQR4A0Y9KR=compare-to h_01KATH2DE2C6GNXX056876S8KR=compare-in-tables comparison-period-options=opciones-del-periodo-de-comparaci%C3%B3n h_01KATH56Q6P9Z4V8HRZG981TF4=opciones-del-periodo-de-comparaci%C3%B3n how-to-add-a-compare-to-in-tables=c%C3%B3mo-a%C3%B1adir-una-comparaci%C3%B3n-en-tablas h_01KATHCWPZHC456C5DWXBC2EHN=c%C3%B3mo-a%C3%B1adir-una-comparaci%C3%B3n-en-tablas use-case-example=ejemplos-de-casos-de-uso-1 h_01KATHF2DV34G0A8V063ZP99F1=ejemplos-de-casos-de-uso-1 h_01JYZWQ5KZ3TQ4DKPJBF4EW0EC=conditional-formatting available-formatting-types=tipos-de-formato-disponibles h_01KF0E9Z4SG9TZNQY3ZJMG9T12=tipos-de-formato-disponibles how-to-apply-conditional-formatting=c%C3%B3mo-aplicar-el-formato-condicional h_01KF0EPNEPCA2K6A0WD9Y76R88=c%C3%B3mo-aplicar-el-formato-condicional h_01G8QRAG5J7EXZC8NSSKP95KGX=view-types h_01KJ53F0KG44TJCVGQ3KSPVKNG=late-event-dates understand-event-dates-and-late-events=comprende-las-fechas-de-los-eventos-y-los-eventos-tard%C3%ADos h_01KJ53H1ASSKNYMJ3TJHFGRYDB=comprende-las-fechas-de-los-eventos-y-los-eventos-tard%C3%ADos h_01KJ53GPR604J068WMMHXG6NJF=qu%C3%A9-son-los-eventos-tard%C3%ADos h_01KJ53GPR69K8EGMHKCYRB8M7K=c%C3%B3mo-determinan-los-dashboards-la-fecha-del-evento h_01KJ53GPR86J5ZHVK97AN6JJQD=ejemplo-diferencias-en-la-fecha-del-evento-entre-utc-y-utc-8 additional-information=informaci%C3%B3n-adicional h_01HTM0KJA8979PBYGV4HMGDXWB=informaci%C3%B3n-adicional h_01J0JZXV1885HNZKTAVPTYMRBF=dashboard-templates h_01KRG7CHX5TRV8V57CTBRWS0NM=migration-to-my-dashboards-from-events-overview-and-activity-dashboards match-legacy-dashboards-to-my-dashboards=relaciona-los-dashboards-heredados-con-my-dashboards h_01KRG7CW0C8A6WGH10Y32GK4JR=relaciona-los-dashboards-heredados-con-my-dashboards open-the-replacement-template-or-view=abre-la-plantilla-o-vista-de-sustituci%C3%B3n h_01KRG7CW0EQF9PH5HSNNCPN765=abre-la-plantilla-o-vista-de-sustituci%C3%B3n h_01K91XBAWX1B3QP56DV21ZB5C9=export-data how-it-works=c%C3%B3mo-funciona h_01K91XPFMVFBFHA7R0PWC5K1FC=c%C3%B3mo-funciona h_01KD7NHPD68HB2YDM3NENTQW30=agency-and-ad-networks agency-access=acceso-de-agencias h_01KD7P33GZMS80BFDB3A1SCCES=acceso-de-agencias ad-network-access=acceso-a-la-red-de-publicidad h_01KD7P3BTBTH9YD59P5NXVT3XN=acceso-a-la-red-de-publicidad configure-settings=configurar-ajustes h_01KD7PA5MHPFEWR6WY1SKEEGVS=configurar-ajustes h_01HTM0KJA8TB44TSV5N2151N4N=traits-and-limitations" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-11-22T14:05:51Z'
-  edited_at: '2026-10-07T00:17:57Z'
+  edited_at: '2026-12-10T14:28:04Z'
   id: 4411552670993
   locale: es
   section: Audiences
@@ -34,7 +34,7 @@ La API de identificadores adicionales de audiencias se puede usar para añadir l
 * Número de teléfono cifrado
 * Número de teléfono E164 cifrado
 
-Luego puedes optar por enviar estos identificadores a tus socios de Audiencias (sujeto a tu <Anchor target="_blank" href="/marketers/es/docs/audiences-user-identifier-policy">política de identificadores de usuario a nivel de cuenta</Anchor>), lo que les permitirá identificar de manera más precisa tus audiencias objetivo. Ten en cuenta que no todos los socios publicitarios admiten todos los identificadores.
+Luego puedes optar por enviar estos identificadores a tus socios de Audiencias (sujeto a tu <Anchor target="_blank" href="/marketers/es/docs/audiences-user-identifier-policy">política de identificadores de usuario a nivel de cuenta</Anchor>), lo que les permitirá identificar de manera más precisa tus audiencias objetivo. Tenga en cuenta que no todos los socios publicitarios admiten todos los identificadores.
 
 <div id="when-should-i-use-this-api" />
 
@@ -44,7 +44,7 @@ Esta API está diseñada para usarse cuando necesitas cargar un gran volumen de 
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > **Cifrado:** Todos los valores de identificadores adicionales **deben** estar cifrados con hash SHA256. Los identificadores no cifrados no serán procesados.
 >
@@ -116,7 +116,7 @@ https://hq1.appsflyer.com/api/audience-bulk-api/v1/additional-identifiers/app/{a
 
 | Parámetro | Descripción | Obligatorio |
 | --- | --- | --- |
-| `{tipo_de_clave}` | El identificador usado como valor único para representar al usuario en cada fila de datos de la solicitud.<br /><br />El valor especificado aquí se aplica a todas las filas de la solicitud.<br /><br />Valores posibles:<ul><li>idfa</li><li>gaid</li><li>idfv</li><li>id\_usuario\_cliente</li><li>imei</li><li>oaid</li></ul> | Sí |
+| `{tipo_de_clave}` | El identificador usado como valor único para representar al usuario en cada fila de datos de la solicitud.<br /><br />El valor especificado aquí se aplica a todas las filas de la solicitud.<br /><br />Posibles valores:<ul><li>idfa</li><li>gaid</li><li>idfv</li><li>id\_usuario\_cliente</li><li>imei</li><li>oaid</li></ul> | Sí |
 | `{acción}` | agregar | No<br /><br />Valor por defecto: agregar |
 | `{valor_clave}` | Valor de identificador válido para el tipo de clave especificado | Sí |
 | \{identificadores\} | Objeto que contiene los nombres y valores de los identificadores a agregar:<ul><li>\{hashed\_emails\}</li><li>\{phone\_number\_sha256\}</li><li>\{phone\_number\_e164\_sha256\}</li></ul> | Sí<ul><li>Debe incluir un valor para al menos uno de estos tres identificadores</li></ul> |
@@ -207,7 +207,7 @@ https://hq1.appsflyer.com/api/audience-bulk-api/v1/additional-identifiers/app/{a
 
 | Parámetro | Descripción | Obligatorio |
 | --- | --- | --- |
-| `{tipo_de_clave}` | El identificador usado como valor único para representar al usuario en cada fila de datos de la solicitud.<br /><br />El valor especificado aquí se aplica a todas las filas de la solicitud.<br /><br />Valores posibles:<ul><li>idfa</li><li>gaid</li><li>idfv</li><li>id\_usuario\_cliente</li><li>imei</li><li>oaid</li></ul> | Sí |
+| `{tipo_de_clave}` | El identificador usado como valor único para representar al usuario en cada fila de datos de la solicitud.<br /><br />El valor especificado aquí se aplica a todas las filas de la solicitud.<br /><br />Posibles valores:<ul><li>idfa</li><li>gaid</li><li>idfv</li><li>id\_usuario\_cliente</li><li>imei</li><li>oaid</li></ul> | Sí |
 | `{valor_clave}` | Valor de identificador válido para el tipo de clave especificado | Sí |
 | `{acción}` | eliminar | No<br /><br />Valor por defecto: agregar |
 | \{identificadores\} | Un array que contiene los nombres de los identificadores cuyos valores deben eliminarse:<ul><li>\{hashed\_emails\}</li><li>\{phone\_number\_sha256\}</li><li>\{phone\_number\_e164\_sha256\}</li></ul> | Sí<ul><li>Debe incluir al menos uno de estos tres identificadores</li></ul> |
@@ -296,7 +296,7 @@ body:
 
 <div id="rate-limitations" />
 
-<Accordion title="Limitaciones de tasa">
+<Accordion title="Limitaciones de velocidad">
 
 * 5 solicitudes por segundo
 * 350 solicitudes por minuto

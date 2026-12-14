@@ -1,5 +1,5 @@
 ---
-title: '[Beta cerrada] Reportes agregados avanzados en Data Locker'
+title: Reportes agregados avanzados en Data Locker
 metadata:
   keywords:
     - Premium
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2024-03-06T10:46:12Z'
-  edited_at: '2026-08-12T11:49:28Z'
+  edited_at: '2026-12-10T13:54:58Z'
   id: 23127074968721
   locale: es
   section: Analytics and aggregate reporting/APIs
@@ -59,12 +59,12 @@ Para obtener reportes agregados avanzados, completa uno de los siguientes proced
 
 ### Reportar hechos
 
-| Resumen general | El reporte versionado por cohortes contiene todos los datos agregados, por cohortes, con la granularidad de todas las dimensiones de la campaña. El reporte se actualiza cada pocas horas para maximizar la actualidad y precisión de los datos.<br /><br /><Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT8NQKO287TxXpdTYpIASL55t4muIt9G3lnkEE436FQhNn5_14DfYgf0ztbm1VVZXI4ecPaGktdixS7/pub?output=xlsx">Descargar un reporte de muestra</Anchor> |
+| Visión general | El reporte versionado por cohortes contiene todos los datos agregados, por cohortes, con la granularidad de todas las dimensiones de la campaña. El reporte se actualiza cada pocas horas para maximizar la actualidad y precisión de los datos.<br /><br /><Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT8NQKO287TxXpdTYpIASL55t4muIt9G3lnkEE436FQhNn5_14DfYgf0ztbm1VVZXI4ecPaGktdixS7/pub?output=xlsx">Descargar un reporte de muestra</Anchor> |
 | --- | --- |
 | Reportes disponibles | Los siguientes reportes están disponibles para descargar. Los tipos de reportes se describen con más detalle en el dashboard de cohortes.<ul><li>**Adquisición de usuarios:** atribuida a una fuente de medios de adquisición de usuarios, incluido el LTV, que se produce durante las ventanas de re-engagement.</li><li>**Retargeting:** atribuido a una fuente de medios de retargeting para eventos que ocurren:<ul><li>Durante una ventana de re-engagement.</li><li>Como resultado de las reatribuciones.</li></ul></li><li>**Unificado:** muestra datos bajo la fuente de medios de último toque, trayendo al usuario según las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Lo que significa que el LTV que ocurre durante las nuevas interacciones se muestra debajo de la fuente de medios de retargeting y no bajo la fuente de medios de UA.</li></ul> |
 | Período de reporte | Usuarios que realizaron conversiones durante los 1.095 días anteriores. En otras palabras, cada día, los reportes incluyen eventos de usuarios que realizaron conversiones durante los 1.095 días anteriores. |
 | Estructura del reporte | El esquema del reporte (las dimensiones y métricas incluidas) es fijo y no se puede editar. |
-| Actualización de datos | <ul><li>A diario. Los reportes se envían cada pocas horas.</li><li>Los reportes son para los datos de ese día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos actuales del 18 de abril. [Saber más](/docs/advanced-aggregated-reports-in-data-locker#versiones-de-reportes-y-calidad-de-los-datos-1)</li></ul> |
+| Actualización de los datos | <ul><li>Intradía. Los reportes se envían cada pocas horas.</li><li>Los reportes son para los datos de ese día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos actuales del 18 de abril. [Saber más](/docs/advanced-aggregated-reports-in-data-locker#versiones-de-reportes-y-calidad-de-los-datos-1)</li></ul> |
 | Zona horaria | UTC |
 | Estructura de directorios y nombres de archivos | [Saber más](/docs/advanced-aggregated-reports-in-data-locker#estructura-del-reporte) |
 | Impacto de las políticas de retención de partners | Considera que algunos partners implementan una política de retención de datos. En este caso, los eventos que ocurren después del final del período de retención no se tienen en cuenta en los reportes de cohorte.<br /><br />Ejemplo: SRN A tiene una política de retención de datos de 180 días. Los eventos de usuario hasta el día 180 se atribuyen al SRN A. Los eventos que ocurren después de 180 días no se tienen en cuenta. |
@@ -227,7 +227,7 @@ El formato de los campos es el siguiente:
     </tr>
     <tr>
       <td>
-        canal
+        channel
       </td>
       <td>
         Jerarquía de campañas
@@ -278,7 +278,7 @@ El formato de los campos es el siguiente:
     </tr>
     <tr>
       <td>
-        palabras clave
+        Palabras clave
       </td>
       <td>
         Palabra(s) utilizada(s) en la búsqueda online del usuario. Según informa la red publicitaria.
@@ -360,7 +360,7 @@ bucket
 
 ### Versiones de reportes y calidad de los datos
 
-* A diario. Los reportes se envían cada pocas horas.
+* Intradía. Los reportes se envían cada pocas horas.
 * Los reportes son para todos los datos disponibles actualmente para el día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos disponibles hasta ese momento para el 18 de abril.
 * **Ingiere únicamente la última versión del reporte disponible.**
 
@@ -387,12 +387,12 @@ bucket
 
 ### Reportar hechos
 
-| Resumen general | El reporte versionado de la zona horaria de cohorte contiene todos los datos agregados, agrupados en cohortes, con la granularidad de todas las dimensiones de la campaña, según las zonas horarias localizadas. El reporte se actualiza cada pocas horas para maximizar la actualidad y precisión de los datos.<br /><br /><Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQk1cZkeJhlx3trW13SjGbD4aWX3LmXZJRDJRApuAJkjB7XAg4nSFUyN0_YoirX-QMHkhFeMHwEmiVj/pub?output=xlsx">Descargar un reporte de muestra</Anchor> |
+| Visión general | El reporte versionado de la zona horaria de cohorte contiene todos los datos agregados, agrupados en cohortes, con la granularidad de todas las dimensiones de la campaña, según las zonas horarias localizadas. El reporte se actualiza cada pocas horas para maximizar la actualidad y precisión de los datos.<br /><br /><Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQk1cZkeJhlx3trW13SjGbD4aWX3LmXZJRDJRApuAJkjB7XAg4nSFUyN0_YoirX-QMHkhFeMHwEmiVj/pub?output=xlsx">Descargar un reporte de muestra</Anchor> |
 | --- | --- |
 | Reportes disponibles | Los siguientes reportes están disponibles para descargar. Los tipos de reportes se describen con más detalle en el <Anchor target="_blank" href="/marketers/es/docs/cohort-and-retention-dashboard#cohort-principles">dashboard de cohortes.</Anchor><ul><li>**Adquisición de usuarios:** atribuida a una fuente de medios de adquisición de usuarios, incluido el LTV, que se produce durante las ventanas de re-engagement.</li><li>**Retargeting:** atribuido a una fuente de medios de retargeting para eventos que ocurren:<ul><li>Durante una ventana de re-engagement.</li><li>Como resultado de las reatribuciones.</li></ul></li><li>**Unificado:** muestra datos bajo la fuente de medios de último toque, trayendo al usuario según las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Lo que significa que el LTV que ocurre durante las nuevas interacciones se muestra debajo de la fuente de medios de retargeting y no bajo la fuente de medios de UA.</li></ul> |
 | Período de reporte | Usuarios que realizaron conversiones durante los 1.095 días anteriores. En otras palabras, cada día, los reportes incluyen eventos de usuarios que realizaron conversiones durante los 1.095 días anteriores.<br /><br />**Nota**: Si aún no ha comenzado un día en tu zona horaria local, los reportes con versiones de zona horaria llegarán sin datos. |
 | Estructura del reporte | El esquema del reporte (las dimensiones y métricas incluidas) es fijo y no se puede editar. |
-| Datos actualizados | <ul><li>A diario. Los reportes se envían cada pocas horas.</li><li>Los reportes son para los datos de ese día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos actuales del 18 de abril. [Saber más](/docs/advanced-aggregated-reports-in-data-locker#versiones-de-reportes-y-calidad-de-los-datos)</li></ul> |
+| Actualización de los datos | <ul><li>Intradía. Los reportes se envían cada pocas horas.</li><li>Los reportes son para los datos de ese día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos actuales del 18 de abril. [Saber más](/docs/advanced-aggregated-reports-in-data-locker#versiones-de-reportes-y-calidad-de-los-datos)</li></ul> |
 | Zona horaria | Cualquier zona horaria excepto UTC. Es decir, los reportes omiten datos de cualquier aplicación con configuración de zona horaria UTC en AppsFlyer. |
 | Estructura de directorios y nombres de archivos | [Saber más](/docs/advanced-aggregated-reports-in-data-locker#estructura-del-reporte-1) |
 | Impacto de las políticas de retención de partners | Considera que algunos partners implementan una política de retención de datos. En este caso, los eventos que ocurren después del final del período de retención no se tienen en cuenta en los reportes de cohorte.<br /><br />Ejemplo: SRN A tiene una política de retención de datos de 180 días. Los eventos de usuario hasta el día 180 se atribuyen al SRN A. Los eventos que ocurren después de 180 días no se tienen en cuenta.<br /><br />**Nota**: Los eventos se muestran en el dashboard general como orgánicos. |
@@ -475,7 +475,7 @@ El formato de los campos es el siguiente:
         * La fecha en que un usuario realiza un evento determinado.
         * Formato: aaaa-mm-dd
         * Ejemplo: La fecha en que un usuario realizó un evento determinado en la aplicación. En el caso de una conversión.
-        * Nota ¡Nota! Si event\_name es af\_conversion, la fecha del evento y la fecha de conversión serán iguales.
+        * ¡Atención! ¡Nota! Si event\_name es af\_conversion, la fecha del evento y la fecha de conversión serán iguales.
       </td>
     </tr>
     <tr>
@@ -517,7 +517,7 @@ El formato de los campos es el siguiente:
     </tr>
     <tr>
       <td>
-        campaña
+        campaña única
       </td>
       <td>
         Jerarquía de campañas
@@ -567,7 +567,7 @@ El formato de los campos es el siguiente:
     </tr>
     <tr>
       <td>
-        canal
+        channel
       </td>
       <td>
         Jerarquía de campañas
@@ -618,7 +618,7 @@ El formato de los campos es el siguiente:
     </tr>
     <tr>
       <td>
-        palabras clave
+        Palabras clave
       </td>
       <td>
         Palabra(s) utilizada(s) en la búsqueda online del usuario. Según informa la red publicitaria.
@@ -700,7 +700,7 @@ bucket
 
 ### Versiones de reportes y calidad de los datos
 
-* A diario. Los reportes se envían cada pocas horas.
+* Intradía. Los reportes se envían cada pocas horas.
 * Los reportes son para todos los datos disponibles actualmente para el día. Es decir, el 18 de abril, cada versión del reporte contiene todos los datos disponibles hasta ese momento para el 18 de abril.
 * Los casos de uso de reportes pueden ser diferentes según tu ubicación geográfica y zona horaria. [Saber más](/docs/advanced-aggregated-reports-in-data-locker#timezone-geos)
 * **Ingiere únicamente la última versión del reporte disponible.**
@@ -712,20 +712,20 @@ bucket
 | 3 | Día -1 a las 12h | Geos orientales - datos parciales del día 0 | Día -1 a las 16h |
 | 4 | Día -1 a las 20h | Geos orientales - datos parciales del día 0 | Día -1 a las 13h |
 | 5 | Día -1 a las 18h | Geos orientales - datos parciales del día 0 | Día -1 a las 23:59h |
-| 6 | Día -1 a las 23:59h | Geos orientales y centrales - datos parciales del día 0 | Día 0 a las 4 AM |
-| 7 | Día 0 a las 4h | Todas las geos - datos parciales del día 0 | Día 0 a las 8 AM |
-| 8 | Día 0 a las 8 AM | Todas las geos - datos parciales del día 0 | Día 0 a las 21h |
-| 9 | Día 0 a las 12 PM | Todas las geos - datos parciales del día 0 | Día 0 a las 16h |
-| 10 | Día 0 a las 20h | Todas las geos - datos parciales del día 0 | Día 0 a las 13h |
-| 11 | Día 0 a las 18h | <ul><li>Geos orientales - conversión completa y datos de eventos in-app para el día 0</li><li>Geos centrales y occidentales - datos parciales del día 0</li></ul> | Día 0 a las 11:59 PM |
-| 12 | Día 0 a las 11:59 PM | Geos centrales y occidentales - datos parciales del día 0 | Día 1 a las 4h |
-| 13 | Día 1 a las 4h | <ul><li>Geos centrales - conversión completa y datos de eventos in-app para el día 0</li><li>Geo occidentales - datos parciales del día 0</li><li>Cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S</li></ul> | Día 1 a las 8 AM |
+| 6 | Día -1 a las 23:59h | Geos orientales y centrales - datos parciales del día 0 | Día 0 a las 4h |
+| 7 | Día 0 a las 4h | Todas las geos - datos parciales del día 0 | Día 0 a las 8h |
+| 8 | Día 0 a las 8h | Todas las geos - datos parciales del día 0 | Día 0 a la 1 PM |
+| 9 | Día 0 a las 12h | Todas las geos - datos parciales del día 0 | Día 0 a las 6 PM |
+| 10 | Día 0 a las 4 PM | Todas las geos - datos parciales del día 0 | Día 0 a las 9 PM |
+| 11 | Día 0 a las 8 PM | <ul><li>Geos orientales - conversión completa y datos de eventos in-app para el día 0</li><li>Geos centrales y occidentales - datos parciales del día 0</li></ul> | Día 0 a las 11:59 PM |
+| 12 | Día 0 a las 11:59 PM | Geos centrales y occidentales - datos parciales del día 0 | Día 1 a las 4 AM |
+| 13 | Día 1 a las 4 AM | <ul><li>Geos centrales - conversión completa y datos de eventos in-app para el día 0</li><li>Geo occidentales - datos parciales del día 0</li><li>Cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S</li></ul> | Día 1 a las 8h |
 | 14 | Día 1 a las 8h | Geos occidentales: datos parciales del día 0 y cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S | Día 1 a las 21h |
-| 15 | Día 1 a las 13h | Geos occidentales: datos parciales del día 0 y cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S | Día 1 a las 6 PM |
-| 16 | Día 1 a las 12h | select conversion\_date, app\_id, media\_source, sum(if(days\_post\_attribution &lt;= 3, revenue\_usd, 0)) as revenue\_day3 from YOUR\_DATA\_LOCKER\_REPORT where conversion\_date between '2022-06-01' and '2023-05-31' and days\_post\_attribution &lt;= 3 and media\_source = 'Facebook Ads' and app\_id in (APP\_ID1, APP\_ID2, ...) group by 1,2,3 | Día 1 a las 16h |
+| 15 | Día 1 a las 13h | Geos occidentales: datos parciales del día 0 y cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S | Día 1 a las 18h |
+| 16 | Día 1 a las 13h | select conversion\_date, app\_id, media\_source, sum(if(days\_post\_attribution &lt;= 3, revenue\_usd, 0)) as revenue\_day3 from YOUR\_DATA\_LOCKER\_REPORT where conversion\_date between '2022-06-01' and '2023-05-31' and days\_post\_attribution &lt;= 3 and media\_source = 'Facebook Ads' and app\_id in (APP\_ID1, APP\_ID2, ...) group by 1,2,3 | Día 1 a las 18h |
 | 17 | ¡Consejo! Utiliza esto para calcular los días de retención y KPI | Geos occidentales: datos parciales del día 0 y cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S | ¡Consejo! Utiliza esto para calcular los días de retención y KPI |
 | 18 | Día 1 a las 18h | Geos occidentales: datos parciales del día 0 y cualquier dato de ingresos publicitarios disponible actualmente enviado a través de S2S | Día 1 a las 23:59h |
-| 19 | Día 1 a las 8 PM | Geos occidentales: conversión completa, datos de eventos in-app para el día 0 y datos completos de ingresos publicitarios enviados a través de S2S | Día 1 a las 11:59 PM |
+| 19 | Día 1 a las 8 PM | Geos occidentales: conversión completa, datos de eventos in-app para el día 0 y datos completos de ingresos publicitarios enviados a través de S2S | Día 1 a las 23:59h |
 | 20 | Día 1 a las 23:59h | Datos completos de conversión y eventos in-app para el día 0, y datos completos de ingresos publicitarios enviados a través de S2S, teniendo en cuenta cualquier problema potencial que pueda haber ocurrido en el lado de la red de ingresos publicitarios. | Día 2 a las 4h |
 | 21 | Día 8 a las 00:00h | Datos completos de conversión y eventos in-app para el día 0, y datos completos de ingresos publicitarios enviados a través de S2S, teniendo en cuenta cualquier problema potencial que pueda haber ocurrido en el lado de la red de ingresos publicitarios. | Día 8 a las 6h |
 
@@ -741,7 +741,7 @@ bucket
 
 Los casos de uso de reportes pueden ser diferentes según tu ubicación geográfica y zona horaria. Utiliza la siguiente tabla para comprender qué geos coinciden con qué zonas horarias.
 
-| Geolocalización | Zona horaria |
+| Geografía | Zona horaria |
 | --- | --- |
 | Oriental | UTC+12 - UTC+3 |
 | Central | UTC+2.5 - UTC-3 |
@@ -882,7 +882,7 @@ group by 1,2,3,4,5
 
 **Excel**
 
-| Fecha de conversión | Geolocalización | ID de campaña | ID de anuncio | ID de sitio | Día 0 af\_complete\_tutorial |
+| Fecha de conversión | Geografía | ID de campaña | ID de anuncio | ID de sitio | Día 0 af\_complete\_tutorial |
 | --- | --- | --- | --- | --- | --- |
 | 7 de noviembre de 2022 | Estados Unidos | 12345678 | 123456 | site\_123 | 45% |
 | 5 de noviembre de 2022 | Reino Unido | 98765432 | nulo | site\_654 | 70% |
@@ -919,7 +919,7 @@ group by 1,2,3,4,5
 
 **Excel**
 
-| ID de aplicación | Fecha de conversión | Fuente de medios | Nombre del evento | Total |
+| Entero | Fecha de conversión | Fuente de medios | Nombre del evento | Total |
 | --- | --- | --- | --- | --- |
 | id123456789 | 7 de noviembre de 2022 | adnet1\_int | af\_conversion | 105 |
 | id123456789 | 5 de noviembre de 2022 | adnet2\_int | af\_conversion | 216 |
@@ -955,7 +955,7 @@ group by 1,2,3
 
 **Excel**
 
-| Fecha de conversión | ID de aplicación | Fuente de medios | Ingresos<br /><br />Día 3 |
+| Fecha de conversión | Entero | Fuente de medios | Ingresos<br /><br />Día 3 |
 | --- | --- | --- | --- |
 | 7 de noviembre de 2022 | id123456789 | adnet1\_int | 400.45 |
 | 5 de noviembre de 2022 | id123456789 | adnet2\_int | 99.23 |
@@ -988,7 +988,7 @@ group by 1
 
 **Excel**
 
-| Calidad de los datos | ID de palabra clave | OPCIONAL<br /><br />Día 365 |
+| Fuente de medios | ID de palabra clave | OPCIONAL<br /><br />Día 365 |
 | --- | --- | --- |
 | adnet1\_int | 123456 | 57.019,93 |
 | adnet2\_int | 987654 | 64.867,84 |
@@ -1030,7 +1030,7 @@ limit 20
 
 **Excel**
 
-| Geolocalización | Conversiones totales | ARPU Día 7 para 2023-07-11 | ARPU Día 7 para 2023-07-12 | ARPU Día 7 para 2023-07-13 | ARPU Día 7 para 2023-07-14 | ARPU Día 7 para 2023-07-15 | ARPU Día 7 para 2023-07-16 |
+| Geografía | Conversiones totales | ARPU Día 7 para 2023-07-11 | ARPU Día 7 para 2023-07-12 | ARPU Día 7 para 2023-07-13 | ARPU Día 7 para 2023-07-14 | ARPU Día 7 para 2023-07-15 | ARPU Día 7 para 2023-07-16 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corea del Sur | 120.660 | $7.798,89 | $6.997,37 | $8.258,95 | $9.050,21 | $10.018,04 | $13.765,73 |
 | Canadá | 35.099 | $64.867,84 | $7.050,19 | $5.656,33 | $9.553,75 | $8.632,41 | $11.308,06 |
@@ -1073,7 +1073,7 @@ group by 1,2,3,4,5
 
 **Excel**
 
-| ID de aplicación | Fecha de conversión | Fuente de medios | Campaña | Conjunto de anuncios | Conversiones unificadas | D7 af\_purchase acumulativo | D7 tasa de conversión af\_purchase |
+| Entero | Fecha de conversión | Fuente de medios | Campaña | Conjunto de anuncios | Conversiones unificadas | D7 af\_purchase acumulativo | D7 tasa de conversión af\_purchase |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | id123456789 | 10-03-2025 | adnet1\_int | campaña\_1 | adset\_1 | 100 | 20 | 20% |
 | id123456789 | 2024-03-07 | adnet2\_int | campaña\_2 | adset\_2 | 200 | 10 | 5 % |
@@ -1083,18 +1083,18 @@ group by 1,2,3,4,5
 
 #### **9. Calcular DAU**
 
-En el siguiente ejemplo:
+En el siguiente ejemplo, nosotros:
 
 * Calcula el DAU de cada día en un intervalo de tiempo seleccionado, agrupado por fuente de medios, campaña y anuncio.
 * Los datos se filtran para que `event_name = 'af_session'`.
 * Suma los usuarios únicos 1 día a la vez, donde cada fecha es su propia dimensión (columna).
 
-**Nota**: Los eventos se muestran en el dashboard general como orgánicos.
+**Nota**:
 
 * No puedes sumar varios días (por ejemplo, para obtener WAU o MAU).
 * El DAU se basa en la actividad de los usuarios que convirtieron en los últimos 1.095 días. Esto difiere de los datos que pueden verse en el Dashboard de actividad y en los reportes, que no tienen este límite. Consulta «Días posteriores a la conversión» en la [sección de características y limitaciones](/docs/advanced-aggregated-reports-in-data-locker#traits-and-limitations).
 
-**Consulta SQL**
+**SQL**
 
 ```sql
 select
@@ -1118,13 +1118,13 @@ where
 group by 1,2,3,4,5
 ```
 
-**Ejemplo en Excel**
+**Excel**
 
-| Fuente de medios | Característica | Versión | DAU 6 de agosto | Nota: Si event\_name es af\_conversion, entonces la fecha del evento y la fecha de conversión serán las mismas. | DAU 8 agosto |
+| Fuente de medios | Campaña | Versión | DAU 6 de agosto | Nota: Si event\_name es af\_conversion, entonces la fecha del evento y la fecha de conversión serán las mismas. | DAU 8 agosto |
 | --- | --- | --- | --- | --- | --- |
 | adnet1\_int | campaña\_1 | adset\_1 | 475.250 | Calidad de los datos | Calidad de los datos |
 | adnet2\_int | campaña\_2 | adset\_2 | Nota: Si event\_name es af\_conversion, entonces la fecha del evento y la fecha de conversión serán las mismas. | beta\_feature.png | 401.232 |
-| adnet3\_int | campaña\_3 | conjunto de anuncios\_3 | 290.042 | 570.322 | Divisa |
+| adnet3\_int | campaña\_3 | adset\_3 | 290.042 | 570.322 | Divisa |
 
 </Accordion>
 
@@ -1132,17 +1132,17 @@ group by 1,2,3,4,5
 
 <Accordion title="Rasgos y limitaciones">
 
-| Versión |  |
+| Caducado |  |
 | --- | --- |
 | Datos de costos | <ul><li>No disponible. <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports">Utiliza Cost ETL</Anchor>.</li><li>Ver también <Anchor target="_blank" href="/marketers/es/docs/combine-cost-etl-and-cohort-reports-via-data-locker">combinar Cost ETL con reportes de cohorte</Anchor>.</li></ul> |
-| Cambios del nombre de campaña | No se admite. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
-| Datos actualizados | Intradía |
-| Ingresos por anuncios | Disponible |
+| Multiplataforma | No es compatible. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
+| Actualización de los datos | Intradía |
+| Ingresos publicitarios | Disponible |
 | Truemoney | USD y la moneda específica de la aplicación están disponibles por fila |
 | Zona horaria | La zona horaria específica de la aplicación está disponible con el reporte versionado de zona horaria. |
 | Datos orgánicos | Disponible |
 | Los datos de los días posteriores a la conversión (instalación, reatribución, re-engagement) están disponibles | 1.095 días. |
-| Transparencia de Agencias | <ul><li>Compatible</li><li>Los datos de X Ads y Meta Ads son siempre transparentes</li></ul> |
+| Transparencia de agencia | <ul><li>Compatible</li><li>Los datos de X Ads y Meta Ads son siempre transparentes</li></ul> |
 | Segregación de aplicaciones | Compatible |
 | Datos SKAN | No incluido. Es decir, los datos los proporcionan los postbacks de iOS. |
 | Datos de desinstalación | Las desinstalaciones se procesan diariamente. Por lo tanto, sólo aparecen en reportes que contienen datos completos de un día (sin datos parciales). |
@@ -1152,9 +1152,9 @@ group by 1,2,3,4,5
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/combine-cost-etl-and-cohort-reports-via-data-locker">Combinar ETL de costos y reportes de cohortes agregados avanzados</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/cohort-and-retention-dashboard">Dashboard de cohorte</Anchor>
 
-<div data-zendesk-anchors="advanced-aggregated-reports-in-data-locker=reportes-agregados-avanzados-en-data-locker h_01HWWH83KNSF4BRGTDJ0JD271G=reportes-agregados-avanzados-en-data-locker setup=configuraci%C3%B3n h_01HWWH83KN9CM7ZY43W01AV6TA=configuraci%C3%B3n reports-available=reportes-disponibles h_01HWWNY76W6RFKX33MXHE4GSBD=reportes-disponibles h_01HWWNR256DRMBNFX3NV8ATNAY=cohort-versioned-report report-facts=reportar-hechos h_01HVRBVXS47K91A6KVV33S1BY6=reportar-hechos report-structure=estructura-del-reporte h_01HWWH83KNE46SPK1MS99XX64D=estructura-del-reporte dimensions=dimensiones 01H7WG3CA14PQ2PJ58FX8TE6ZH=dimensiones metrics=m%C3%A9tricas 01H7WG3CA24VQKFVP99S82GCXZ=m%C3%A9tricas directory-and-filename-structure=estructura-de-directorios-y-nombres-de-archivos h_01HVRDKKQA17SMJFFAEDG7A2X2=estructura-de-directorios-y-nombres-de-archivos the-report-folder-hierarchy-in-aws=jerarqu%C3%ADa-de-carpetas-de-reportes h_01HETBAQVVA750VTE1ABSM2M47=jerarqu%C3%ADa-de-carpetas-de-reportes report-versions-and-data-freshness=versiones-de-reportes-y-calidad-de-los-datos h_01HWWH83KN51RR2VJ2F5N8YQ3J=versiones-de-reportes-y-calidad-de-los-datos h_01HWWNVFCWJ7DZCKKKSBMH9NM5=cohort-timezone-versioned-report report-facts::15e071f=reportar-hechos-1 h_01HWWH83KNPZETHR2TQS2E4QNT=reportar-hechos-1 report-structure::43ffff28=estructura-del-reporte-1 h_01HWWH83KNG0V2ZMZZ7CTV2GE7=estructura-del-reporte-1 01HWSX3FA0K39D9M5RQ7J36Q23=dimensiones-1 01HWSX3FA035Z8W6EPV4Q6E3JP=m%C3%A9tricas-1 01HWSX3FA189EMBJZ1P21YHC45=estructura-de-directorios-y-nombres-de-archivos-1 01HX97NC4F2WCJABSM2NBSBEDN=jerarqu%C3%ADa-de-carpetas-de-reportes-1 report-versions-and-data-freshness::e0755e26=versiones-de-reportes-y-calidad-de-los-datos-1 h_01HWWH83KPS2ANCQKS2B3V529Z=versiones-de-reportes-y-calidad-de-los-datos-1 additional-information=informaci%C3%B3n-adicional h_01HWWH83KPK8535X9EBZVJ9SQK=informaci%C3%B3n-adicional h_01HWWN6GAAD75HPC5GTE40QA37=timezone-geos 01H7WG3CA2C3HV8YT5ZMP9E0QY=bi-developer-considerations 01H7WG3CA2YF03SC6RBMCJYYVX=use-cases 1-Calculate-retention=1-calculando-la-retenci%C3%B3n h_01HMTZ0DZWN54HBQ0ZTY0VFNFM=1-calculando-la-retenci%C3%B3n 2-Calculate-arpu-of-multiple-inapp-events=2-calculando-el-arpu-de-m%C3%BAltiples-eventos-en-la-aplicaci%C3%B3n h_01HMTZ0DZWHZ77RYWYAQEJV7X5=2-calculando-el-arpu-de-m%C3%BAltiples-eventos-en-la-aplicaci%C3%B3n 3-Calculate-inapp-event-conversion-rate-for-a-specific-cohort-day=3-calculando-la-tasa-de-conversi%C3%B3n-de-eventos-in-app-para-un-d%C3%ADa-de-cohorte-espec%C3%ADfico h_01HMTZ0DZW7VA6T6MQY7BY1JZT=3-calculando-la-tasa-de-conversi%C3%B3n-de-eventos-in-app-para-un-d%C3%ADa-de-cohorte-espec%C3%ADfico 4-Calculate-daily-installs=4-calculando-instalaciones-diarias h_01HMTZ0DZWARZFAQ9R4VF56YN3=4-calculando-instalaciones-diarias 5-Calculate-revenue-from-facebook-ads=5-calculando-los-ingresos-de-los-anuncios-de-facebook h_01HMTZ0DZW74HWW6Z3VDWDMGRF=5-calculando-los-ingresos-de-los-anuncios-de-facebook 6-Calculate-arpu-per-asa-keyword-id-for-up-to-365-cohort-days=6-calculando-el-arpu-por-id-de-palabra-clave-de-asa-para-hasta-365-d%C3%ADas-de-cohorte h_01HMTZ0DZWSN83V0TEHVM2H5XS=6-calculando-el-arpu-por-id-de-palabra-clave-de-asa-para-hasta-365-d%C3%ADas-de-cohorte Calculate-arpu-days-0-7-by-attribution-time-per-geo=7-calculando-el-arpu-del-d%C3%ADa-7-por-tiempo-de-atribuci%C3%B3n-por-geo 01H8XYTJVQ1YFBHPWVPP9D7MJ8=7-calculando-el-arpu-del-d%C3%ADa-7-por-tiempo-de-atribuci%C3%B3n-por-geo 8-calculate-purchases-day-7-after-conversion=8-calculando-compras-del-d%C3%ADa-7-despu%C3%A9s-de-la-conversi%C3%B3n h_01J7N4VB83T4KZ6G0Q634ASMHV=8-calculando-compras-del-d%C3%ADa-7-despu%C3%A9s-de-la-conversi%C3%B3n 9-calculate-dau=9-calcular-dau h_01J55D2FFW0XSH3G6AXRS06RPV=9-calcular-dau 01H7WG3CA2Y59D2EVMN3YFFY1W=traits-and-limitations h_01HDNZ8A0QH74CGSEG6TKKARJP=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="advanced-aggregated-reports-in-data-locker=reportes-agregados-avanzados-en-data-locker h_01HWWH83KNSF4BRGTDJ0JD271G=reportes-agregados-avanzados-en-data-locker setup=configuraci%C3%B3n h_01HWWH83KN9CM7ZY43W01AV6TA=configuraci%C3%B3n reports-available=reportes-disponibles h_01HWWNY76W6RFKX33MXHE4GSBD=reportes-disponibles h_01HWWNR256DRMBNFX3NV8ATNAY=cohort-versioned-report report-facts=reportar-hechos h_01HVRBVXS47K91A6KVV33S1BY6=reportar-hechos report-structure=estructura-del-reporte h_01HWWH83KNE46SPK1MS99XX64D=estructura-del-reporte dimensions=dimensiones 01H7WG3CA14PQ2PJ58FX8TE6ZH=dimensiones metrics=m%C3%A9tricas 01H7WG3CA24VQKFVP99S82GCXZ=m%C3%A9tricas directory-and-filename-structure=estructura-de-directorios-y-nombres-de-archivos h_01HVRDKKQA17SMJFFAEDG7A2X2=estructura-de-directorios-y-nombres-de-archivos the-report-folder-hierarchy-in-aws=jerarqu%C3%ADa-de-carpetas-de-reportes h_01HETBAQVVA750VTE1ABSM2M47=jerarqu%C3%ADa-de-carpetas-de-reportes report-versions-and-data-freshness=versiones-de-reportes-y-calidad-de-los-datos h_01HWWH83KN51RR2VJ2F5N8YQ3J=versiones-de-reportes-y-calidad-de-los-datos h_01HWWNVFCWJ7DZCKKKSBMH9NM5=cohort-timezone-versioned-report report-facts::15e071f=reportar-hechos-1 h_01HWWH83KNPZETHR2TQS2E4QNT=reportar-hechos-1 report-structure::43ffff28=estructura-del-reporte-1 h_01HWWH83KNG0V2ZMZZ7CTV2GE7=estructura-del-reporte-1 01HWSX3FA0K39D9M5RQ7J36Q23=dimensiones-1 01HWSX3FA035Z8W6EPV4Q6E3JP=m%C3%A9tricas-1 01HWSX3FA189EMBJZ1P21YHC45=estructura-de-directorios-y-nombres-de-archivos-1 01HX97NC4F2WCJABSM2NBSBEDN=jerarqu%C3%ADa-de-carpetas-de-reportes-1 report-versions-and-data-freshness::e0755e26=versiones-de-reportes-y-calidad-de-los-datos-1 h_01HWWH83KPS2ANCQKS2B3V529Z=versiones-de-reportes-y-calidad-de-los-datos-1 additional-information=informaci%C3%B3n-adicional h_01HWWH83KPK8535X9EBZVJ9SQK=informaci%C3%B3n-adicional h_01HWWN6GAAD75HPC5GTE40QA37=timezone-geos 01H7WG3CA2C3HV8YT5ZMP9E0QY=bi-developer-considerations 01H7WG3CA2YF03SC6RBMCJYYVX=use-cases 1-Calculate-retention=1-calculando-la-retenci%C3%B3n h_01HMTZ0DZWN54HBQ0ZTY0VFNFM=1-calculando-la-retenci%C3%B3n 2-Calculate-arpu-of-multiple-inapp-events=2-calculando-el-arpu-de-m%C3%BAltiples-eventos-en-la-aplicaci%C3%B3n h_01HMTZ0DZWHZ77RYWYAQEJV7X5=2-calculando-el-arpu-de-m%C3%BAltiples-eventos-en-la-aplicaci%C3%B3n 3-Calculate-inapp-event-conversion-rate-for-a-specific-cohort-day=3-calculando-la-tasa-de-conversi%C3%B3n-de-eventos-in-app-para-un-d%C3%ADa-de-cohorte-espec%C3%ADfico h_01HMTZ0DZW7VA6T6MQY7BY1JZT=3-calculando-la-tasa-de-conversi%C3%B3n-de-eventos-in-app-para-un-d%C3%ADa-de-cohorte-espec%C3%ADfico 4-Calculate-daily-installs=4-calculando-instalaciones-diarias h_01HMTZ0DZWARZFAQ9R4VF56YN3=4-calculando-instalaciones-diarias 5-Calculate-revenue-from-facebook-ads=5-calculando-los-ingresos-de-los-anuncios-de-facebook h_01HMTZ0DZW74HWW6Z3VDWDMGRF=5-calculando-los-ingresos-de-los-anuncios-de-facebook 6-Calculate-arpu-per-asa-keyword-id-for-up-to-365-cohort-days=6-calculando-el-arpu-por-id-de-palabra-clave-de-asa-para-hasta-365-d%C3%ADas-de-cohorte h_01HMTZ0DZWSN83V0TEHVM2H5XS=6-calculando-el-arpu-por-id-de-palabra-clave-de-asa-para-hasta-365-d%C3%ADas-de-cohorte Calculate-arpu-days-0-7-by-attribution-time-per-geo=7-calculando-el-arpu-del-d%C3%ADa-7-por-tiempo-de-atribuci%C3%B3n-por-geo 01H8XYTJVQ1YFBHPWVPP9D7MJ8=7-calculando-el-arpu-del-d%C3%ADa-7-por-tiempo-de-atribuci%C3%B3n-por-geo 8-calculate-purchases-day-7-after-conversion=8-calculando-compras-del-d%C3%ADa-7-despu%C3%A9s-de-la-conversi%C3%B3n h_01J7N4VB83T4KZ6G0Q634ASMHV=8-calculando-compras-del-d%C3%ADa-7-despu%C3%A9s-de-la-conversi%C3%B3n 9-calculate-dau=9-calcular-dau h_01J55D2FFW0XSH3G6AXRS06RPV=9-calcular-dau 01H7WG3CA2Y59D2EVMN3YFFY1W=traits-and-limitations h_01HDNZ8A0QH74CGSEG6TKKARJP=ver-tambi%C3%A9n" />

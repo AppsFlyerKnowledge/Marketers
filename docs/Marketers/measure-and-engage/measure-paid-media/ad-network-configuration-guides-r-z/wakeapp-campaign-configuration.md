@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-06-30T12:39:52Z'
-  edited_at: '2026-09-08T00:25:31Z'
+  edited_at: '2026-12-10T14:18:58Z'
   id: 211506443
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -29,21 +29,21 @@ Para configurar tus campañas con WakeApp, sigue los pasos a continuación.
 
 ## Configuración de WakeApp
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas pertinentes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La configuración de WakeApp incluye 3 pestañas activas: Integración, Enlace de atribución y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
-Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="tip" />
 
@@ -86,7 +86,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a WakeApp mediante pos
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK integrado con tu aplicación o desde eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre único o el ID de cada evento, según lo define WakeApp.  <br />Obtén el ID de evento correspondiente de WakeApp e introdúcelo en el campo de texto. |
@@ -104,7 +104,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -116,22 +116,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define nombres de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos y de campañas específicas de WakeApp.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio** - configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar la cantidad de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de ID de sitio utilizados y usar el parámetro de ID de sub-sitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
 * **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
-Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de Atribución de AppsFlyer**</Anchor>.
+Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo del clic a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Wakeapp.
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Wakeapp.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -169,13 +169,13 @@ En esta pestaña, puedes seleccionar los permisos que quieres otorgarle a Wakeap
 
 Utiliza estos selectores para otorgar permisos a una agencia para que gestione su propia configuración para tu aplicación:
 
-* ***Selector principal*** - configúralo en On para mostrar las opciones de permisos para agencias
+* ***Selector principal*** - Actívalo para mostrar las opciones de permisos de la agencia
 * ***Permitir el acceso a tu reporte de retención*** - solo a los propios datos de retención de la agencia
 * ***Permitir el acceso a datos agregados orgánicos.***
-* ***Permitir la configuración de postbacks de eventos in-app*** - permite que la agencia configure en la pestaña de integración la asignación de postbacks de eventos in-app a sí misma
+* ***Permitir la configuración de postbacks de eventos in-app*** - permite que la agencia configure la asignación de postbacks de eventos in-app a sí misma en la pestaña de integración
 
 Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-la-agencia">permisos a las agencias</Anchor>.
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-wakeapp=configuraci%C3%B3n-de-wakeapp h_01HJZVGH83HTK5PZBCSTKC1ZYV=configuraci%C3%B3n-de-wakeapp h_01HJZVGH83T3H15CNPDEC0G580=consejo h_01HJZVGH836Y6104G1HJVG22NE=integration-tab activate-partner=activar-socio h_01HJZVGH83DXZ1JZ5B14DSAY47=activar-socio default-postbacks=postbacks-predeterminados h_01HJZVGH84EHZJEY0EERDK4WP1=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJZVGH840N0W4JXRM82K6936=configuraci%C3%B3n-de-eventos-in-app h_01HJZVGH844DSMXM6M07MG5GNC=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJZVGH84FZMXM843ZXQ1WKEX=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJZVGH849REDVA5HGEWJTZQH=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJZVGH84QASMHXVGCF0DGXN8=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJZVGH84AGW72MCGDMR4YXM2=cost-tab h_01HJZVGH84P75Z4N4EPD4121DY=ad-revenue-tab h_01HJZVGH84MAQKSTCFPEG70YF3=permissions-tab agency-permissions=permisos-de-la-agencia h_01HJZVGH84YD3AH66K633T6S00=permisos-de-la-agencia" />
+<div data-zendesk-anchors="setting-up-wakeapp=configuraci%C3%B3n-de-wakeapp h_01HJZVGH83HTK5PZBCSTKC1ZYV=configuraci%C3%B3n-de-wakeapp h_01HJZVGH83T3H15CNPDEC0G580=consejo h_01HJZVGH836Y6104G1HJVG22NE=integration-tab activate-partner=activar-socio h_01HJZVGH83DXZ1JZ5B14DSAY47=activar-socio default-postbacks=postbacks-predeterminados h_01HJZVGH84EHZJEY0EERDK4WP1=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJZVGH840N0W4JXRM82K6936=configuraci%C3%B3n-de-eventos-in-app h_01HJZVGH844DSMXM6M07MG5GNC=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJZVGH84FZMXM843ZXQ1WKEX=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJZVGH849REDVA5HGEWJTZQH=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJZVGH84QASMHXVGCF0DGXN8=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJZVGH84AGW72MCGDMR4YXM2=cost-tab h_01HJZVGH84P75Z4N4EPD4121DY=ad-revenue-tab h_01HJZVGH84MAQKSTCFPEG70YF3=permissions-tab agency-permissions=permisos-de-la-agencia h_01HJZVGH84YD3AH66K633T6S00=permisos-de-la-agencia" />

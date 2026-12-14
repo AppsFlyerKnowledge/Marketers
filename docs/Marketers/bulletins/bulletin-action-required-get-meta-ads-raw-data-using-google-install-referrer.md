@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-10-21T07:02:51Z'
-  edited_at: '2026-10-20T03:56:30Z'
+  edited_at: '2026-12-10T14:09:54Z'
   id: 4409322107537
   locale: es
   section: Bulletins
@@ -28,7 +28,7 @@ x-zendesk:
   <tbody>
     <tr>
       <td>
-        **¿Qué hay de nuevo?**
+        **Novedades**
       </td>
       <td>
         Obtén raw data de la campaña de Anuncios de Meta de los anuncios que dirigen a Google Play Store mediante el referente de instalación.
@@ -41,9 +41,9 @@ x-zendesk:
         **![Information_icon.png](https://files.readme.io/cc1ff74668360a2be64ec90db8f771d751b0a95847ecaee582c2e31c60e310cf-20445036062993.png)**
       </td>
       <td>
-        A partir del 29 de octubre de 2021, los datos de atribución a nivel de usuario (raw data) de los usuarios traídos por Meta Ads **después** de esta fecha están restringidos. Anuncios de Meta pone estos datos a disposición de MMP como AppsFlyer, pero no a disposición de los anunciantes.
+        A partir del 29 de octubre de 2021, los datos de atribución a nivel de usuario (raw data) de los usuarios traídos por Anuncios de Meta **después** de esta fecha están restringidos. Anuncios de Meta pone estos datos a disposición de MMP como AppsFlyer, pero no a disposición de los anunciantes.
 
-        Sin embargo, si el anuncio dirige a los usuarios a Google Play Store, los campos de atribución están disponibles para los anunciantes en la Referencia de instalación de Google, que debe <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrarse en tu aplicación.</Anchor> Los campos proporcionados a través del referente completan los reportes de raw data de AppsFlyer disponibles para ti y permiten que AppsFlyer atribuya a los usuarios que no tienen un ID de publicidad (habilitado para LAT).
+        Sin embargo, si el anuncio dirige a los usuarios a Google Play Store, los campos de atribución están disponibles para los anunciantes en el Referente de instalación de Google que debe <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide#attribute-apps-published-on-google-play">integrarse en tu aplicación.</Anchor> Los campos proporcionados a través del referente completan los reportes de raw data de AppsFlyer disponibles para ti y permiten que AppsFlyer atribuya a los usuarios que no tienen un ID de publicidad (habilitado para LAT).
 
         El uso del mecanismo de referente requiere AppsFlyer SDK V5.4+
 
@@ -53,14 +53,14 @@ x-zendesk:
 
         **Campos de atribución de campaña disponibles a través del referente:**
 
-        * Ad ID
-        * Nombre de anuncio
-        * ID de adset
-        * Nombre del conjunto de anuncios
-        * Campaign ID
+        * ID de anuncio
+        * Nota
+        * ID de conjunto de anuncios
+        * web: El enlace está disponible dentro de un sitio web móvil.
+        * ID de campaña
         * Nombre de la campaña
         * ID de cuenta
-        * Channel
+        * Ejemplo
         * Tipo de anuncio (este campo aún no está disponible)
 
         **Nota**:
@@ -83,7 +83,7 @@ x-zendesk:
         **Resumen de disponibilidad de datos**
       </td>
       <td>
-        <table><tbody><tr><th rowspan="2">Cómo se atribuye</th><th rowspan="2">Fuente de datos de atribución</th><th colspan="2">Datos disponibles para anunciantes </th><th>Comentarios</th></tr><tr><th>Datos sin procesar</th><th>Datos agregados</th><th> </th></tr><tr><td>Por clics</td><td>Referente (se implementa en las aplicaciones de Android descargadas de Google Play Store)</td><td>disponible</td><td>disponible</td><td><ul><li>Datos de atribución de usuarios LAT disponibles.</li><li>El referente tiene prioridad sobre los datos de MMP si ambos están disponibles.</li><li>No es aplicable a las campañas de re-engagement.</li></ul></td></tr><tr><td>Por clics</td><td>MMP API</td><td>Restringido\*</td><td>disponible</td><td> </td></tr><tr><td>Por impresiones</td><td>MMP API</td><td>Restringido\*</td><td>disponible</td><td>El mecanismo de referente no es compatible.</td></tr><tr><td colspan="5"><p><strong>Nota:</strong> Cuando la disponibilidad de los datos está restringida:</p><ul><li><ul><li>Las postbacks de eventos de instalación e in-app se envían solo a las redes de publicidad restrictivas. Los partners externos, como los partners de analíticas, no reciben postbacks para la atribución restringida. </li><li>Los postbacks no atribuidos (que no contienen campos de atribución) se envían a las redes de publicidad que se configuraron para recibir todos los eventos (incluidos los orgánicos y los no atribuidos). Esto incluye a los partners de administración de campañas de Meta.</li></ul></li></ul></td></tr></tbody></table>
+        <table><tbody><tr><th rowspan="2">Cómo se atribuye</th><th rowspan="2">Fuente de datos de atribución</th><th colspan="2">Datos disponibles para anunciantes </th><th>Observaciones</th></tr><tr><th>Datos sin procesar</th><th>Datos agregados</th><th> </th></tr><tr><td>Por clics</td><td>Referente (se implementa en las aplicaciones de Android descargadas de Google Play Store)</td><td>Disponible</td><td>Disponible</td><td><ul><li>Datos de atribución de usuarios LAT disponibles.</li><li>El referente tiene prioridad sobre los datos de MMP si ambos están disponibles.</li><li>No es aplicable a las campañas de re-engagement.</li></ul></td></tr><tr><td>Por clics</td><td>MMP API</td><td>Restringido\*</td><td>Disponible</td><td> </td></tr><tr><td>Impresiones</td><td>MMP API</td><td>Restringido\*</td><td>Disponible</td><td>El mecanismo de referente no es compatible.</td></tr><tr><td colspan="5"><p><strong>Nota:</strong> Cuando la disponibilidad de los datos está restringida:</p><ul><li><ul><li>Las postbacks de eventos de instalación e in-app se envían solo a las redes de publicidad restrictivas. Los partners externos, como los partners de analíticas, no reciben postbacks para la atribución restringida. </li><li>Los postbacks no atribuidos (que no contienen campos de atribución) se envían a las redes de publicidad que se configuraron para recibir todos los eventos (incluidos los orgánicos y los no atribuidos). Esto incluye a los partners de administración de campañas de Meta.</li></ul></li></ul></td></tr></tbody></table>
       </td>
     </tr>
     <tr>
@@ -97,23 +97,23 @@ x-zendesk:
 
         1. Inicia sesión en tu portal del desarrollador de Meta.
         2. Ve a **Mis aplicaciones** en la esquina superior derecha.
-        3. Selecciona la aplicación para la que deseas acceder a tu clave de descifrado.
+        3. Selecciona la aplicación para la que te gustaría acceder a tu clave de descifrado.
         4. Ve a **Configuración** > **Básica** en el lado izquierdo de la página.
 
            ![FBUIforKey.png](https://files.readme.io/7581629ac17217154300bc796fd54416c1b04c08353b21ae7b93662fe182f694-4409669308049.png)
-        5. Desplázate hacia abajo hasta la sección **Android** y verás tu clave de descifrado con la etiqueta **Clave de descifrado de la Referencia de instalación** debajo del campo **Nombres de paquete**. **Nota**: Esta es la misma sección en la que configuraste el nombre de tu paquete y Google Play Store.
+        5. Desplázate hacia abajo hasta la sección **Android** y verás tu clave de descifrado con la etiqueta **Clave de descifrado de referente de instalación** debajo del campo **Nombres de paquete**. **Nota**: Esta es la misma sección en la que configuraste el nombre de tu paquete y Google Play Store.
 
         **Para habilitar el mecanismo de referente en AppsFlyer.**
 
         1. [Obligatorio] Verifica que AppsFlyer SDK V5.4+ esté adoptado en tu aplicación. No confíes en versiones anteriores.
-        2. Realice una de las siguientes acciones:
+        2. Realiza una de las siguientes acciones:
            1. [Próximamente] Configura la clave de descifrado a través de la API.
            2. Para establecer la clave de descifrado a través de la interfaz de usuario:
               1. En AppsFlyer, ve a **Configuración** > **Integraciones activas**.
-              2. Selecciona Meta ads.  
+              2. Selecciona Anuncios de Meta.  
 
                  ![meta-ads-install-referrer-decryption-key.png](https://files.readme.io/adf6caa8d7cee493695eb8fb7db1b61c60e6a1cef0273e615c43a05ad8a9485d-13963525463825.png)
-           3. En la pestaña **Integración**, pega la clave en **Referencia de instalación** **Clave de descifrado**.
+           3. En la pestaña **Integración**, pega la clave en **Clave de descifrado** **del referente de instalación**.
            4. Haz clic en **Guardar integración**.
       </td>
     </tr>
@@ -122,9 +122,9 @@ x-zendesk:
         **Actualizar la clave de descifrado a través de API**
       </td>
       <td>
-        **[En breve]**
+        **[Próximamente]**
 
-        Lanzaremos una API que actualiza la clave de descifrado.
+        Haremos una API que actualice la clave de descifrado.
       </td>
     </tr>
     <tr>
@@ -133,7 +133,7 @@ x-zendesk:
       </td>
       <td>
         * Si los datos de atribución se obtienen a través del mecanismo de referente, los datos no están restringidos y están disponibles a través de los reportes de raw data.
-        * Si los datos de atribución se obtienen a través de la API, entonces los raw data de los usuarios traídos por Meta Ads se asignan a la fuente de medios *restringida*
+        * Si los datos de atribución se obtienen a través de la API, el raw data de los usuarios traídos por Anuncios de Meta se asigna a la fuente de medios *restringida*.
         * Este cambio no tiene ningún impacto en el raw data de los usuarios traídos antes del cambio. En otras palabras, antes del 29 de octubre de 2021, 08:00 UTC.
       </td>
     </tr>
@@ -142,7 +142,7 @@ x-zendesk:
         **Qué sigue igual**
       </td>
       <td>
-        AppsFlyer sigue recibiendo datos a nivel de dispositivo de los anuncios de Meta, lo que significa que nuestras capacidades de atribución e informes (incluyendo la atribución multitáctil, LTV, ROI, análisis de cohortes, informes de retención, protección contra fraudes, audiencias, y otros servicios) permanecen sin cambios. Consulta las <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview">herramientas de generación de reportes agregados y analíticos</Anchor>.
+        AppsFlyer continúa recibiendo datos de nivel de dispositivo de Anuncios de Meta, lo que significa que nuestras capacidades de atribución y reportes (incluida la atribución multi toque, el valor de vida útil (LTV), ROI, cohorte, reportes de retención, protección contra fraudes, audiencias y otros servicios) permanecen sin cambios. Consulta las <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview">herramientas de generación de reportes agregados y analíticos</Anchor>.
 
         **Nota**: Si nos proporcionas la clave de descifrado, podemos atribuir a los usuarios que no tienen un ID de publicidad (habilitado para LAT). Esto mejora la precisión de la atribución.
       </td>
@@ -152,12 +152,12 @@ x-zendesk:
         **Cambios en la atribución**
       </td>
       <td>
-        El Deferred Deep Linking a través de GCD estará disponible para las aplicaciones Android mediante el mecanismo de referente de instalación de Google. No está disponible para aplicaciones de iOS.
+        El Deferred Deep Linking a través de GCD estará disponible para las aplicaciones Android mediante el mecanismo de referente de instalación de Google. No está disponible para aplicaciones iOS.
       </td>
     </tr>
     <tr>
       <td>
-        **Preguntas ftecuentes**
+        **Preguntas Frecuentes**
       </td>
       <td>
         * **¿Es necesario actualizar la clave de descifrado del referente de instalación?**  

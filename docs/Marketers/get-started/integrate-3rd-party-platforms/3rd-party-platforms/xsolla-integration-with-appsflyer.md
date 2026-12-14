@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-03-25T06:20:28Z'
-  edited_at: '2026-11-23T01:04:54Z'
+  edited_at: '2026-12-10T14:04:35Z'
   id: 23593013687185
   locale: es
   section: 3rd-party platforms
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -45,26 +45,27 @@ Hay dos métodos de integración disponibles con Xsolla:
 
 ## Configuración de la integración de partners tecnológicos
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de [ponerte en contacto con el partner](#) y abrir una cuenta con ellos. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
-1. **Para activar:** En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
-   **Para editarla**: En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Integraciones Activas**.
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. En la pestaña **Integración**, selecciona la aplicación para la integración y selecciona **Activar partner**.
-4. En la primera visita, tendrás que activar el conmutador **Activar partner** para configurar la integración. El conmutador debe permanecer encendido durante todo el tiempo que se trabaje con Xsolla. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración solo hace uso de la pestaña **Integración**.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 La configuración se realiza desde la página **Integraciones activas**, pero para encontrar al partner primero debes ir al <Anchor target="_blank" href="/marketers/es/docs/partner-integrations">marketplace</Anchor>. El conmutador debe permanecer encendido durante todo el tiempo que se trabaje con Xsolla. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación del partner</Anchor>.
 
@@ -72,13 +73,13 @@ La configuración se realiza desde la página **Integraciones activas**, pero p
 
 #### Privacidad avanzada
 
-Para las aplicaciones de iOS, aparece el selector de <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">Privacidad avanzada</Anchor>. Cuando se activa, limita el intercambio de identificadores de usuario con el partner. Ten en cuenta que cuando la opción <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">Privacidad avanzada agregada</Anchor> está activada en la Configuración de la aplicación, la **Privacidad avanzada (para iOS 14.5+ y versiones posteriores)** está activada y bloqueada de forma predeterminada.
+Para las aplicaciones de iOS, aparece el selector de <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">Privacidad avanzada</Anchor>. Cuando se activa, limita el intercambio de identificadores de usuario con el partner. Ten en cuenta que cuando el selector <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">Privacidad avanzada agregada</Anchor> está activado en la Configuración de la aplicación, la **Privacidad avanzada (para iOS 14.5+ y versiones posteriores)** está activada y bloqueada de forma predeterminada.
 
 <div id="default-postbacks" />
 
 #### Postbacks predeterminados
 
-AppsFlyer envía postbacks predeterminados a Xsolla después de las instalaciones de los usuarios. Usa esta sección para <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">definir estos postbacks</Anchor>.
+AppsFlyer envía postbacks predeterminados a Xsolla después de las instalaciones de los usuarios. Usa esta sección para <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#f">definir estos postbacks</Anchor>.
 
 * **Desactivado:** Los postbacks de instalaciones no se envían a Xsolla.  
   **Nota:** La integración de Xsolla con AppsFlyer no requiere el envío de postbacks de instalación. Por lo tanto, se recomienda configurarlo en Desactivado.
@@ -94,16 +95,16 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con tus partners a tra
 
 <Image align="center" alt="xsolla-af-login-3.jpg" src="https://files.readme.io/6b694389980e67023a506e0fc8c302f0512d12681e44d3d3a414c511d6dd83e4-26908967996177.jpg" />
 
-1. Activa **postbacks de eventos in-app**.
-2. Haz clic en **Agregar evento** para añadir un SDK o un evento de servidor a servidor a la lista.
+1. Activa los **postbacks de eventos in-app**.
+2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
 3. Completa los siguientes parámetros:
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br /><br />**Nota:**<ul><li>Para Xsolla, asegúrate de agregar el evento `af_login` o cualquier otro evento que represente el inicio de sesión del usuario en la aplicación móvil, como se muestra en la captura de pantalla anterior.</li></ul> |
-| **Asignado al evento de partner** | Ingresa el nombre del evento correspondiente que deseas enviar a Xsolla. El nombre de Xsolla es flexible y se puede usar cualquier nombre en este campo. |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br /><br />**Note:**<ul><li>Para Xsolla, asegúrate de agregar el evento `af_login` o cualquier otro evento que represente el inicio de sesión del usuario en la aplicación móvil, como se muestra en la captura de pantalla anterior.</li></ul> |
+| **asignado al evento de partner** | Ingresa el nombre del evento correspondiente que deseas enviar a Xsolla. El nombre de Xsolla es flexible y se puede usar cualquier nombre en este campo. |
 | **para usuarios de** | Selecciona **Todas las fuentes de medios, incluidas las orgánicas** para enviar postbacks de los eventos atribuidos a cualquier partner y los eventos orgánicos. |
-| **incluyendo** | <ul><li>**Sin valores ni ingresos**: Envía solo el evento en sí, sin ningún parámetro (valores o ingresos).</li><li>**Valores y sin ingresos**: Envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: Envía todos los parámetros del evento, **incluido** el valor de los ingresos (si existe en el evento).</li></ul>Nota: La integración de Xsolla con AppsFlyer no requiere el envío de valores ni ingresos. Por lo tanto, se aplica cualquier opción seleccionada. |
+| **Incluyendo** | <ul><li>**Sin valores y sin ingresos**: envía solo el evento en sí sin parámetros (valores o ingresos).</li><li>**Valores y sin ingresos**: envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li></ul>Nota: La integración de Xsolla con AppsFlyer no requiere el envío de valores ni ingresos. Por lo tanto, se aplica cualquier opción seleccionada. |
 
 4. Haz clic en **Guardar integración**.
 
@@ -111,7 +112,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con tus partners a tra
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Los enlaces de atribución no están disponibles para Xsolla.
 
@@ -119,7 +120,7 @@ Los enlaces de atribución no están disponibles para Xsolla.
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no se admiten en la integración con Xsolla.
 
@@ -127,7 +128,7 @@ Los datos de costos no se admiten en la integración con Xsolla.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos publicitarios">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los datos de ingresos publicitarios no se admiten en la integración con Xsolla.
 
@@ -157,7 +158,7 @@ Esta integración mide las visitas y las compras en la tienda web, las atribuye 
 
 ### Configuración de la integración del SDK web
 
-**Configura la integración:**
+**Para configurar la integración:**
 
 1. **En AppsFlyer:** <Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer#web">Añade una aplicación de sitio web</Anchor>.
    1. Usa el dominio de tu tienda web como URL del sitio web. Por ejemplo, si el dominio de tu tienda web es www.webshop.com, úsalo como URL del sitio web.
@@ -213,8 +214,8 @@ Compatibilidad con PC/consolas: la integración de AppsFlyer con Xsolla no es co
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://developers.xsolla.com/solutions/web-shop/analytics/appsflyer/">Documentación de Xsolla</Anchor>
 
-<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=importante integration-types=tipos-de-integraci%C3%B3n h_01J3DB8MCNQKKKCV1M39KN7Q0H=tipos-de-integraci%C3%B3n setting-up-xsolla=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-partners-tecnol%C3%B3gicos h_01HST42K52JKQ70F7Y5PHDZAZ5=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-partners-tecnol%C3%B3gicos h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=activar-partner h_01HST42K52RCTSGRNRCJ1C70NP=activar-partner advanced-privacy=privacidad-avanzada h_01HST42K52BBJ6JS5KM0WCN6CF=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01HST47F5BXWV5W8BNHS9M2MTN=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab setting-up-the-web-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-web h_01M81DA102THXHZJ433JDP1WED=configuraci%C3%B3n-de-la-integraci%C3%B3n-web h_01M81DA102CT8PD9SWWB3NXBGF=importante-1 setting-up-the-web-sdk-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-del-sdk-web h_01M81DA1021HGD15W36C38G18R=configuraci%C3%B3n-de-la-integraci%C3%B3n-del-sdk-web migrating-an-existing-pba-integration=migraci%C3%B3n-de-una-integraci%C3%B3n-de-la-pba-existente h_01M81DA102SKWV7NNDR3FH38VN=migraci%C3%B3n-de-una-integraci%C3%B3n-de-la-pba-existente identifying-xsollas-events-in-appsflyer=identificaci%C3%B3n-de-eventos-de-xsolla-en-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=identificaci%C3%B3n-de-eventos-de-xsolla-en-appsflyer tech-partner-s2s-integration=integraci%C3%B3n-de-partners-tecnol%C3%B3gicos-s2s h_01JMHXS5MZ7B781WNNVYMDGGFY=integraci%C3%B3n-de-partners-tecnol%C3%B3gicos-s2s web-performance-measurement-integration=integraci%C3%B3n-de-medici%C3%B3n-del-performance-web h_01M81DA102SJ4P6F9P3Q9HMGQA=integraci%C3%B3n-de-medici%C3%B3n-del-performance-web h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HST42K52VQDWCWGP7TQVFB2X=importante integration-types=tipos-de-integraci%C3%B3n h_01J3DB8MCNQKKKCV1M39KN7Q0H=tipos-de-integraci%C3%B3n setting-up-xsolla=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-partners-tecnol%C3%B3gicos h_01HST42K52JKQ70F7Y5PHDZAZ5=configuraci%C3%B3n-de-la-integraci%C3%B3n-de-partners-tecnol%C3%B3gicos h_01HST42K52YZMTE3C2TBTK865M=integration-tab activate-partner=activar-socio h_01HST42K52RCTSGRNRCJ1C70NP=activar-socio advanced-privacy=privacidad-avanzada h_01HST42K52BBJ6JS5KM0WCN6CF=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01HST47F5BXWV5W8BNHS9M2MTN=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01HST42K53GSMD91ACXY9DMP7S=attribution-link-tab h_01HST42K53D0PPXTM7MHBQ8P04=cost-tab h_01HST42K53YS8N6G2V0279F5GA=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab setting-up-the-web-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-web h_01M81DA102THXHZJ433JDP1WED=configuraci%C3%B3n-de-la-integraci%C3%B3n-web h_01M81DA102CT8PD9SWWB3NXBGF=importante-1 setting-up-the-web-sdk-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n-del-sdk-web h_01M81DA1021HGD15W36C38G18R=configuraci%C3%B3n-de-la-integraci%C3%B3n-del-sdk-web migrating-an-existing-pba-integration=migraci%C3%B3n-de-una-integraci%C3%B3n-de-la-pba-existente h_01M81DA102SKWV7NNDR3FH38VN=migraci%C3%B3n-de-una-integraci%C3%B3n-de-la-pba-existente identifying-xsollas-events-in-appsflyer=identificaci%C3%B3n-de-eventos-de-xsolla-en-appsflyer h_01JMHXRGB60RVZ399FNHS18ZHZ=identificaci%C3%B3n-de-eventos-de-xsolla-en-appsflyer tech-partner-s2s-integration=integraci%C3%B3n-de-partners-tecnol%C3%B3gicos-s2s h_01JMHXS5MZ7B781WNNVYMDGGFY=integraci%C3%B3n-de-partners-tecnol%C3%B3gicos-s2s web-performance-measurement-integration=integraci%C3%B3n-de-medici%C3%B3n-del-performance-web h_01M81DA102SJ4P6F9P3Q9HMGQA=integraci%C3%B3n-de-medici%C3%B3n-del-performance-web h_01JN0HXSEJV9JPAXGSBM7B3X7X=traits-and-limitations h_01J1C78W0MP8KXFB4251FKWJBX=ver-tambi%C3%A9n" />

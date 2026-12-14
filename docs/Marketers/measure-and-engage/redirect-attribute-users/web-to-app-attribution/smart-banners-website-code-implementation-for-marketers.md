@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2022-01-10T11:25:54Z'
-  edited_at: '2026-08-12T12:25:35Z'
+  edited_at: '2026-12-10T14:27:21Z'
   id: 4416119954705
   locale: es
   section: Web-to-app attribution
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > El SDK web de AppsFlyer para Smart Banners v1 quedó en desuso el 8 de noviembre de 2023. Para mostrar Smart Banners en tu sitio web, necesitas actualizar a la v2. <Anchor target="_blank" href="/marketers/es/docs/bulletin-deprecation-of-appsflyer-smart-banner-web-sdk-v1">Aprender más</Anchor>
 
@@ -83,10 +83,10 @@ Para agregar el código a través de otras plataformas o para realizar cambios e
 **Para crear una propiedad (etiqueta) que aloje el código de los Smart Banners**:
 
 1. Ve a **Adobe Experience Cloud** > **Launch**.
-2. En **Adobe Experience Cloud Launch**, haz clic en **Go to Launch** (Ir a Launch).
-3. Haz clic en **New Property** (Nueva propiedad).
+2. En **Adobe Experience Cloud Launch**, haz clic en **Ir al lanzamiento**.
+3. Haz clic en **Nueva propiedad**.
 4. Asigna un nombre a tu propiedad.
-5. En **Plataform** (Plataforma), selecciona **Web**.
+5. En **Plataforma**, selecciona **Web**.
 6. Ingresa el dominio de tu sitio web.
 7. Haz clic en **Guardar**.
 
@@ -102,11 +102,11 @@ Para agregar el código a través de otras plataformas o para realizar cambios e
 2. Dale un nombre a la regla. Recomendado: **AppsFlyer Smart Banners**.
 3. En la sección **If** (Si), en **EVENTS** (EVENTOS), haz clic en **+Add** (+Agregar).
    * En **Tipo de evento**, selecciona **Central - Listo para DOM**.
-   * Haz clic en **Keep Changes** (Mantener cambios).
+   * Haz clic en **Mantener cambios**.
 4. En la sección **THEN** (ENTONCES), en **Actions** (Acciones), haz clic en **+Add** (+Agregar).
-   * En **Action Type** (Tipo de acción) > **Custom Code** (Código personalizado).
+   * En **Tipo de activación** > **Código personalizado**.
    * Selecciona **JavaScript** > **Abrir editor** y pega el fragmento de código del SDK de Smart Banners **sin las etiquetas &lt;script>**.
-   * Haz clic en **Keep Changes** (Mantener cambios) para cerrar el editor de códigos.
+   * Haz clic en **Mantener cambios** para cerrar el editor de códigos.
 5. Haz clic en **Guardar**.
 
 </Accordion>
@@ -117,11 +117,11 @@ Para agregar el código a través de otras plataformas o para realizar cambios e
 
 **Para añadir la etiqueta Adobe Launch a tu sitio web (que carga el código de Smart Banners)**:
 
-1. En la página **My web property** (Mi propiedad web), selecciona la pestaña **Environments** (Entornos).
+1. En la página **My sitio web**, selecciona la pestaña **Entornos**.
 2. Busca la fila con el entorno que deseas publicar (desarrollo o producción).
    * En el encabezado **INSTALL** (INSTALAR), haz clic en el ícono de la caja en la fila correspondiente; normalmente se trata de un entorno de producción.
    * Consulta la sección sobre la publicación del entorno **Adobe Launch**.
-3. En el cuadro de diálogo **Web Install Instructions** (Instrucciones de instalación web):
+3. En el cuadro **Instrucciones de instalación web**:
    * Copia el fragmento de código del script.
    * Cierra el cuadro de diálogo.
 4. Pega el fragmento de código en la etiqueta &lt;head> de tu sitio web.
@@ -134,16 +134,16 @@ Para agregar el código a través de otras plataformas o para realizar cambios e
 
 **Publica el entorno para activar la etiqueta de Adobe Launch**:
 
-1. En la página **My web property** (Mi propiedad web), ve a la pestaña **Publishing** (Publicación).
-2. En la sección **Development** (Desarrollo), haz clic en **Add New Library** (Agregar biblioteca nueva).
+1. En la página **Mi sitio web**, ve a la pestaña **Publicación**.
+2. En la sección **Desarrollo**, haz clic en **Agregar biblioteca nueva**.
    1. Asigna un nombre a la biblioteca y elige un entorno.
    2. En **Resource Changes** (Cambio de recursos), haz clic en **Add a Resource** (Agregar un recurso).
    3. Haz clic en **Reglas** > **Cargar Smart Banners** > **Últimos** > **Seleccionar y crear una revisión nueva**.
    4. Haz clic en **Guardar**.
-3. En la sección **Development** (Desarrollo):
+3. En la sección **Desarrollo**:
    1. Junto a la biblioteca recién creada, haz clic en el menú de acciones (3 puntos) y selecciona **Crear para desarrollo**.
    2. Haz clic de nuevo en el menú de acciones y selecciona **Enviar para aprobación**.
-4. En la sección **Submitted** (Enviado):
+4. En la sección **Enviado**:
    1. Haz clic en el menú de acciones y selecciona **Crear para escenario**.
    2. Haz clic de nuevo en el menú de acciones y selecciona **Aprobar para publicar**.
 5. En la sección **Aprobado**, haz clic en el menú de acciones y selecciona **Crear y publicar en producción.**  
@@ -201,7 +201,7 @@ Para implementar el código en tu sitio web de Wix:
 3. Haz clic en **Avanzado**.
 4. Haz clic en **Inyección de código**.
 5. En la sección **Encabezado**, pega el código de Smart Banners.
-6. Haz clic en Guardar.
+6. Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -221,8 +221,8 @@ Para implementar el código en tu sitio web de Wix:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#installation-and-integration">Integración de PBA con Smart Banners</Anchor>
 
-<div data-zendesk-anchors="h_01HBT97B1ZGKKTD0TN2J2W56ZQ=nota website-code-implementation=implementaci%C3%B3n-del-c%C3%B3digo-del-sitio-web h_01HBT97B1Z0F4B8E9GQWJEE6BH=implementaci%C3%B3n-del-c%C3%B3digo-del-sitio-web h_01HBT97B1ZKW36W9F0XQKM323P=google-tag-manager h_01HBT97B1ZX6VM1YER2HXTYQJ2=adobe-launch-tag-manager h_01HBT97B1ZPP0AKB5E31W36VC2=step-1-create-a-property-in-adobe-experience-cloud h_01HBT97B1ZK4T23MF4D6VGP4B8=step-2-add-smart-banners-code-to-the-adobe-launch-property h_01HBT97B1Z0W9VJ5FCW4605RDC=step-3-add-the-adobe-launch-tag-to-your-website h_01HBT97B1Z1W33DTT6NR4PQHQ0=step-4-publish-the-adobe-launch-environment h_01HBT97B1Z0NTYJKB2YFMX62P9=shopify h_01HBT97B1ZYVJ6PW7F811V5TAX=wix h_01HBT97B1ZS0FDM60M1GA04PRT=squarespace h_01HBT97B1ZKYB7XPGFG00PB2BT=wordpress h_01HE7SG3MJ4WTPMTXF0DA0M07D=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HBT97B1ZGKKTD0TN2J2W56ZQ=nota website-code-implementation=implementaci%C3%B3n-del-c%C3%B3digo-del-sitio-web h_01HBT97B1Z0F4B8E9GQWJEE6BH=implementaci%C3%B3n-del-c%C3%B3digo-del-sitio-web h_01HBT97B1ZKW36W9F0XQKM323P=google-tag-manager h_01HBT97B1ZX6VM1YER2HXTYQJ2=adobe-launch-tag-manager h_01HBT97B1ZPP0AKB5E31W36VC2=step-1-create-a-property-in-adobe-experience-cloud h_01HBT97B1ZK4T23MF4D6VGP4B8=step-2-add-smart-banners-code-to-the-adobe-launch-property h_01HBT97B1Z0W9VJ5FCW4605RDC=step-3-add-the-adobe-launch-tag-to-your-website h_01HBT97B1Z1W33DTT6NR4PQHQ0=step-4-publish-the-adobe-launch-environment h_01HBT97B1Z0NTYJKB2YFMX62P9=shopify h_01HBT97B1ZYVJ6PW7F811V5TAX=wix h_01HBT97B1ZS0FDM60M1GA04PRT=squarespace h_01HBT97B1ZKYB7XPGFG00PB2BT=wordpress h_01HE7SG3MJ4WTPMTXF0DA0M07D=ver-tambi%C3%A9n" />

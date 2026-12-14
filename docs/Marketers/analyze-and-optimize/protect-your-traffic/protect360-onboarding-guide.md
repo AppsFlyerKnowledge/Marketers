@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2025-04-21T09:58:52Z'
-  edited_at: '2026-08-12T11:55:25Z'
+  edited_at: '2026-12-10T14:00:18Z'
   id: 34554022072209
   locale: es
   section: Protect your traffic
@@ -49,11 +49,11 @@ En este paso, la atención se centra en enviar datos in-app a AppsFlyer, configu
 Existen dos formas de enviar datos de eventos in-app a AppsFlyer: SDK y servidor a servidor (S2S). Dependiendo del método utilizado, puede ser necesario realizar alguna acción:
 
 * **SDK**: No se requiere ninguna acción.
-* **Servidor a servidor (S2S)** Asegúrate de que los eventos se envíen a través de la API3. <Anchor target="_blank" href="/marketers/es/docs/bulletin-upgrading-the-appsflyer-s2s-api">Saber más sobre cómo hacerlo aquí.</Anchor>
+* **Servidor a servidor (S2S)** Asegúrate de que los eventos se envíen a través de la API3. <Anchor target="_blank" href="/marketers/es/docs/bulletin-upgrading-the-appsflyer-s2s-api">Saber más sobre cómo hacerlo aquí.</Anchor>.
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si no estás seguro de cuál utilizas, confirma con tus equipos de desarrollo o de operaciones de marketing
 
@@ -70,7 +70,7 @@ Comprender estas diferencias y las opciones disponibles es clave para tomar deci
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Puedes cambiar (<Anchor target="_blank" href="/marketers/es/docs/user-management">solo administrador</Anchor>) entre los modos **Implemented** y **Tagged** en cualquier momento para que coincidan con los objetivos empresariales en evolución. <Anchor target="_blank" href="/marketers/es/docs/beta-fraud-protection-studio#key-concepts">Saber más aquí.</Anchor>
 
@@ -88,7 +88,7 @@ Puedes exportar los datos de Protect360 de tres maneras: <Anchor target="_blank"
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Para obtener el valor completo de Protect360, exporta el <Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports#postattribution-reports">reporte posterior a la atribución</Anchor> cada 8 de cada mes, para que puedas reconsolidarte con los partners.
 
@@ -115,7 +115,7 @@ Para mostrar las instalaciones secuestradas correctamente en tu BI:
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para más información sobre tus datos **Tagged**, puedes ver los 4 reportes de raw data:
 >
@@ -166,7 +166,7 @@ Contacta con tu Customer Success Manager o Account Manager para obtener más inf
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para que las reglas sean lo más efectivas posible, se recomienda revisar tu estrategia de UA/marketing/compra de medios y evaluar qué tipos de instalaciones o eventos in-app coinciden con tus esfuerzos, para permitir o bloquear según tus necesidades. Por ejemplo, si no promocionas tu aplicación en el país (GEO) X, puedes crear una regla para bloquear automáticamente cualquier actividad de este tipo que llegue desde GEO X. Puedes crear varias reglas para alinear la protección con tu estrategia de marketing.
 
@@ -209,7 +209,7 @@ Revisa la [configuración de Fraud Protection Studio](/docs/protect360-onboardin
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Las instalaciones **Tagged** son un subconjunto de las válidas. Cambia al modo **Implemented** para bloquear en tiempo real según la detección de Protect360
 
@@ -245,4 +245,4 @@ Conacta con tu CSM o envía un correo electrónico a `<hello@appsflyer.com>`
 
 </Accordion>
 
-<div data-zendesk-anchors="what-to-expect=cronolog%C3%ADa-de-onboarding-y-qu%C3%A9-esperar h_01JSBWNSH94Q2FBXJ5JSB2JKQ6=cronolog%C3%ADa-de-onboarding-y-qu%C3%A9-esperar about-protect360=sobre-protect360 h_01JSBWNSHDZ8J3B70KYEG2T03X=sobre-protect360 setup-weeks-1%E2%80%933=setup-weeks-1-3 h_01JSBWJJMHSF6YQ5PDEWE0YTN5=setup-weeks-1-3 h_01JVVK5Z1HWN0TXKZVNNGK1CBV=nota fraud-protection-studio-settings=configuraci%C3%B3n-de-fraud-protection-studio h_01JSY4SNK5X23DBVD374FV12FG=configuraci%C3%B3n-de-fraud-protection-studio h_01JVVK5Z1HZAVV3ZEA1AM7KVAY=nota-1 data-connection-setup=configuraci%C3%B3n-de-conexi%C3%B3n-de-datos h_01JSY4SNK57K77TBXZB92QPBKA=configuraci%C3%B3n-de-conexi%C3%B3n-de-datos h_01JVVK5Z1H0TZH02S76M7JRKWQ=importante how-to-display-hijacked-installs-correctly-in-your-bi=c%C3%B3mo-mostrar-correctamente-las-instalaciones-secuestradas-en-tu-bi h_01JVVJBVB4FRATEHVZ2Q7EWC54=c%C3%B3mo-mostrar-correctamente-las-instalaciones-secuestradas-en-tu-bi raw-data-report=reporte-de-raw-data h_01JWDAV3K7JF8ATZP88D4NQRW4=reporte-de-raw-data h_01JVVK5Z1HB5AVVF3XV5Q9KNGA=nota-2 pull-api=api-pull h_01JWDAV8GC5N1859AD1PMEQXH9=api-pull data-locker=casillero-de-datos h_01JWDAVEVDAJD47WQYY0FNSPE9=casillero-de-datos validation-rules=reglas-de-validaci%C3%B3n h_01JSY4SNK5HAG08PAJQEPB7MQ4=reglas-de-validaci%C3%B3n h_01JVVK5Z1H05XX8BXECMXAJ4J7=nota-3 working-with-dashboards=trabajar-con-dashboards h_01JSY4SNK50RHSQ95E1E2ZK068=trabajar-con-dashboards optimization-weeks-3%E2%80%935=optimization-weeks-3-5 h_01JSBWJJMH4YW52GSBE6639BP4=optimization-weeks-3-5 campaign-optimization=optimizaci%C3%B3n-de-campa%C3%B1as h_01JV255GGVBY8XGQS28F0QZRVH=optimizaci%C3%B3n-de-campa%C3%B1as best-practices=mejores-pr%C3%A1cticas h_01JV6WFR7MN2X8KTN7RMTXQ5KX=mejores-pr%C3%A1cticas review-your-fraud-protection-settings=revisar-tu-configuraci%C3%B3n-de-protecci%C3%B3n-contra-el-fraude h_01JV6WGDRP200GHN6MJNZJ5MQE=revisar-tu-configuraci%C3%B3n-de-protecci%C3%B3n-contra-el-fraude h_01JVVK5Z1HXPM2G6HAMTYV7MY5=nota-4 reconciliation-weeks-5%E2%80%936=reconciliation-weeks-5-6 h_01JSBWJJMH1481TJW2EQMF118Q=reconciliation-weeks-5-6 fraud-data-reconciliation=reconciliaci%C3%B3n-de-datos-de-fraude h_01JV25RP3VAJBCEWWK2TEZFKB2=reconciliaci%C3%B3n-de-datos-de-fraude advanced-protection-setup-week-6-%5Boptional%5D=advanced-protection-setup-week-6--optional h_01JSBWJJMHZQNYE1N0W2BSJ37X=advanced-protection-setup-week-6--optional h_01JV260Y9M3M6CC48854YHQ01S=advanced-security-module" />
+<div data-zendesk-anchors="what-to-expect=cronolog%C3%ADa-de-onboarding-y-qu%C3%A9-esperar h_01JSBWNSH94Q2FBXJ5JSB2JKQ6=cronolog%C3%ADa-de-onboarding-y-qu%C3%A9-esperar about-protect360=sobre-protect360 h_01JSBWNSHDZ8J3B70KYEG2T03X=sobre-protect360 setup-weeks-1%E2%80%933=setup-weeks-1-3 h_01JSBWJJMHSF6YQ5PDEWE0YTN5=setup-weeks-1-3 h_01JVVK5Z1HWN0TXKZVNNGK1CBV=advertencia fraud-protection-studio-settings=configuraci%C3%B3n-de-fraud-protection-studio h_01JSY4SNK5X23DBVD374FV12FG=configuraci%C3%B3n-de-fraud-protection-studio h_01JVVK5Z1HZAVV3ZEA1AM7KVAY=advertencia-1 data-connection-setup=configuraci%C3%B3n-de-conexi%C3%B3n-de-datos h_01JSY4SNK57K77TBXZB92QPBKA=configuraci%C3%B3n-de-conexi%C3%B3n-de-datos h_01JVVK5Z1H0TZH02S76M7JRKWQ=dos-puntos- how-to-display-hijacked-installs-correctly-in-your-bi=c%C3%B3mo-mostrar-correctamente-las-instalaciones-secuestradas-en-tu-bi h_01JVVJBVB4FRATEHVZ2Q7EWC54=c%C3%B3mo-mostrar-correctamente-las-instalaciones-secuestradas-en-tu-bi raw-data-report=reporte-de-raw-data h_01JWDAV3K7JF8ATZP88D4NQRW4=reporte-de-raw-data h_01JVVK5Z1HB5AVVF3XV5Q9KNGA=advertencia-2 pull-api=api-pull h_01JWDAV8GC5N1859AD1PMEQXH9=api-pull data-locker=casillero-de-datos h_01JWDAVEVDAJD47WQYY0FNSPE9=casillero-de-datos validation-rules=reglas-de-validaci%C3%B3n h_01JSY4SNK5HAG08PAJQEPB7MQ4=reglas-de-validaci%C3%B3n h_01JVVK5Z1H05XX8BXECMXAJ4J7=advertencia-3 working-with-dashboards=trabajar-con-dashboards h_01JSY4SNK50RHSQ95E1E2ZK068=trabajar-con-dashboards optimization-weeks-3%E2%80%935=optimization-weeks-3-5 h_01JSBWJJMH4YW52GSBE6639BP4=optimization-weeks-3-5 campaign-optimization=optimizaci%C3%B3n-de-campa%C3%B1as h_01JV255GGVBY8XGQS28F0QZRVH=optimizaci%C3%B3n-de-campa%C3%B1as best-practices=mejores-pr%C3%A1cticas h_01JV6WFR7MN2X8KTN7RMTXQ5KX=mejores-pr%C3%A1cticas review-your-fraud-protection-settings=revisar-tu-configuraci%C3%B3n-de-protecci%C3%B3n-contra-el-fraude h_01JV6WGDRP200GHN6MJNZJ5MQE=revisar-tu-configuraci%C3%B3n-de-protecci%C3%B3n-contra-el-fraude h_01JVVK5Z1HXPM2G6HAMTYV7MY5=advertencia-4 reconciliation-weeks-5%E2%80%936=reconciliation-weeks-5-6 h_01JSBWJJMH1481TJW2EQMF118Q=reconciliation-weeks-5-6 fraud-data-reconciliation=reconciliaci%C3%B3n-de-datos-de-fraude h_01JV25RP3VAJBCEWWK2TEZFKB2=reconciliaci%C3%B3n-de-datos-de-fraude advanced-protection-setup-week-6-%5Boptional%5D=advanced-protection-setup-week-6--optional h_01JSBWJJMHZQNYE1N0W2BSJ37X=advanced-protection-setup-week-6--optional h_01JV260Y9M3M6CC48854YHQ01S=advanced-security-module" />

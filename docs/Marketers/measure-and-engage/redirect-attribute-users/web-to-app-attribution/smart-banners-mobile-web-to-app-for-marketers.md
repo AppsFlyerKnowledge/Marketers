@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2019-01-14T12:33:07Z'
-  edited_at: '2026-11-19T01:30:17Z'
+  edited_at: '2026-12-10T14:27:24Z'
   id: 360000764837
   locale: es
   section: Web-to-app attribution
@@ -60,7 +60,7 @@ El flujo es el siguiente:
 4. El usuario llega al contenido in-app, en el contexto de la promoción.
 5. El usuario se atribuye a la fuente de medios que mostró el anuncio original.
 
-**¿Quién está involucrado?**
+**¿Quiénes están involucrados?**
 
 * El desarrollador del sitio web solo tiene que <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#installation">introducir un fragmento de código en el HTML del sitio web</Anchor>.
 * Para el resto de acciones, solo se requiere al marketer.
@@ -80,7 +80,7 @@ Aproximadamente 20 minutos.
 
 ---
 
-**Resultado**
+**Característica**
 
 * Los visitantes del sitio web que hagan clic en el CTA se envían a la tienda de aplicaciones o página web correcta según su dispositivo.
 * Los usuarios de aplicaciones móviles que hacen clic en el CTA pueden obtener un deep link a la aplicación.
@@ -203,9 +203,9 @@ Los grupos de banners contienen uno o más banners. Desde aquí, podrás:
 
     Los usuarios existentes que hacen clic en los enlaces de banner sin retargeting (UA) impulsados por OneLink también inician la aplicación y tienen la misma experiencia de usuario. Sin embargo, sus re-engagements se registran como sesiones habituales, lo que significa que es imposible medir el éxito de la campaña de medios.
 11. [Opcional] Activa **Ignorar a los usuarios activos para el retargeting** y selecciona la ventana de inactividad. Esto agrega el parámetro af\_inactivity\_window=[número de días] a tus enlaces de grupos de Smart Banners, y todos los usuarios activos durante el periodo se ignoran para el retargeting.
-12. Establece la ventana de re-engagement para determinar el período de tiempo posterior al re-engagement, donde los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting.
+12. Establezca la ventana de reenganche para definir el período durante el cual los eventos en la app del usuario se atribuyen a la fuente de medios de retargeting.
     * Puede establecer el valor en días (1-90), horas (hasta 23) o incluso durante toda la vida.
-    * La ventana de reengagement se agrega al enlace en el parámetro af\_reengagement\_window.
+    * La ventana de reenganche se añade al enlace en el parámetro af\_reengagement\_window.
 13. <span id="dismissal-behaviour"></span>[Opcional] Configura el **Comportamiento de rechazo**, es decir, el tiempo mínimo permitido entre el rechazo de un banner del grupo por parte del usuario, hasta que el mismo banner se muestre otra vez al usuario. Selecciona una de las siguientes opciones:
     * A tiempo: 1 hora, 1 día o 1 semana.
     * Próxima sesión: es decir, la sesión que tiene lugar en una pestaña o ventana diferente, después de que el usuario cierre el banner.
@@ -365,8 +365,8 @@ Los datos de rendimiento del banner incluyen:
 * Cierre del banner
 * Clics
 * Instalaciones
-* Reengagements
-* Reatribuciones
+* Reenganches
+* Re-atribuciones
 * Tasa de clics (CTR). Fórmula: Clics/impresiones * 100
 * Tasa de conversión (CVR). Fórmula: Atribuciones/clics * 100
 
@@ -424,7 +424,7 @@ Si la respuesta a ambas preguntas es sí, es decir, hay reglas, y el usuario cal
 | --- | --- | --- |
 | Grupo de banners individuales | AppsFlyer divide uniformemente la visualización de todos los banners activos en todos tus grupos de banners entre todos los usuarios elegibles. | • Ejemplo 1: Hay 1 banner activo. Se muestra a todos los usuarios.<br /><br />• Ejemplo 2: Hay 2 banners. El 50% de los usuarios ve el banner 1 y el otro 50% ve el banner 2.<br /><br />• Ejemplo 3: Hay 3 banners, 1/3 de los usuarios elegibles ven cada banner.<br /><br />• Ejemplo 4: No hay banners activos. No se muestra nada. |
 | Varios grupos de banners con reglas idénticas | AppsFlyer divide uniformemente la visualización de todos los banners activos en todos tus grupos de banners entre todos los usuarios elegibles. | Hay 2 grupos de banners (A y B), cada uno con 3 banners (con un total de 6 banners). 1/6 de los usuarios elegibles ven cada uno de los banners. |
-| Varios grupos de banners con varias reglas | AppsFlyer divide uniformemente la visualización de todos los banners activos *del grupo de banners con reglas que describen y coinciden más específicamente con los usuarios*. Si los grupos de banners son igualmente específicos de diferentes formas, se muestran los banners de todos estos grupos de banners. | • Ejemplo 1: Hay 2 grupos de banners, A y B. El grupo de banners A está configurado para mostrarse en todo el mundo, y el grupo de banners B está configurado para mostrarse en Japón. El grupo de banners B es más específico, por lo que solo los banners de ese grupo se muestran a los usuarios de todo el mundo (excepto a los usuarios de Ucrania). Si el grupo de banners B no tiene banners activos, no se muestra nada.<br /><br />• Ejemplo 1: Hay 2 grupos de banners, A y B. El grupo de banners A está configurado para mostrarse en todo el mundo y el grupo de banners B está configurado para mostrarse en Japón. El grupo de banners B es más específico, por lo que solo los banners de ese grupo se muestran a los usuarios de Japón. Si el grupo no tiene banners activos, no se muestra nada.<br /><br />• Ejemplo 3: Hay 2 grupos de banners, A y B. El grupo de banners A se mostrará en Japón y el grupo de banners B se mostrará en abril. Ambos grupos de banners son igualmente específicos, pero de diferentes maneras. Por lo tanto, en Japón, en abril, se muestran banners de ambos grupos de banners, ya que ninguno de los dos tiene prioridad sobre el otro.<br /><br />• Ejemplo 4: Hay 2 grupos de banners, A y B. El grupo A está configurado para mostrarse en todos los navegadores y el grupo B, en todos excepto Safari. El grupo de banners B es más específico, por lo que solo se muestran los banners de ese grupo en todos los navegadores excepto Safari. Si el grupo de banners B no tiene banners activos, no se muestra nada. El grupo de banners A se muestra en Safari. |
+| Varios grupos de banners con varias reglas | AppsFlyer divide uniformemente la visualización de todos los banners activos *del grupo de banners con reglas que describen y coinciden más específicamente con los usuarios*. Si los grupos de banners son igualmente específicos de diferentes formas, se muestran los banners de todos estos grupos de banners. | • Ejemplo 1: Hay 2 grupos de banners, A y B. El grupo de banners A está configurado para mostrarse en todo el mundo, y el grupo de banners B está configurado para mostrarse en Japón. El grupo de banners B es más específico, por lo que solo los banners de ese grupo se muestran a los usuarios de todo el mundo (excepto a los usuarios de Ucrania). Si el grupo de banners B no tiene banners activos, no se muestra nada.<br /><br />• Ejemplo 1: Hay 2 grupos de banners, A y B. El grupo de banners A está configurado para mostrarse en todo el mundo y el grupo de banners B está configurado para mostrarse en Japón. El grupo de banners B es más específico, por lo que solo los banners de ese grupo se muestran a los usuarios de Japón. Si el grupo no tiene banners activos, no se muestra nada.<br /><br />• Ejemplo 3: Hay 2 grupos de banners, A y B. El grupo de banners A se mostrará en Japón y el grupo de banners B se mostrará en abril. Ambos grupos de banners son igualmente específicos, pero de diferentes maneras. Por lo tanto, en Japón, en abril, se muestran banners de ambos grupos de banners, ya que ninguno de los dos tiene prioridad sobre el otro.<br /><br />• Ejemplo 4: Hay 2 grupos de banners, A y B. El grupo A está configurado para mostrarse en todos los navegadores y el grupo B, en todos excepto Safari. El grupo de banners B es más específico, por lo que solo se muestran los banners de ese grupo en todos los navegadores excepto Safari. El grupo de banners B es más específico, por lo que solo los banners de ese grupo se muestran a los usuarios de Japón. El grupo de banners A se muestra en Safari. |
 
 </Accordion>
 
@@ -539,7 +539,7 @@ N.º Los datos de atribución no se eliminan si se elimina un Smart Banner.
 
 ## Solución de problemas, características y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | División de la visualización de banners | AppsFlyer divide uniformemente la visualización de banners activos para los usuarios. No es posible seleccionar qué banners específicos mostrar más o menos. Por ejemplo, si hay 2 banners en un grupo, cada uno se muestra al 50% de los usuarios. No se puede cambiar a una división de 70%-30%. |
 | Parámetros personalizados | • Los siguientes caracteres especiales no están permitidos en los parámetros personalizados: ;, *, !, @, #, ?, $, ^, :, &, ~, \`, =, +, ’, >, &lt;, / • Si defines un parámetro usando uno de estos caracteres especiales, el parámetro no se guarda. |

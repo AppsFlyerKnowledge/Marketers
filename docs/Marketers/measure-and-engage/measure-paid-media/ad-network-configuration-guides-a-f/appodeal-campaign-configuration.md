@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-12-17T19:36:02Z'
-  edited_at: '2026-08-12T12:13:05Z'
+  edited_at: '2026-12-10T14:16:34Z'
   id: 360004404977
   locale: es
   section: Ad network configuration guides (A-F)
@@ -32,7 +32,7 @@ x-zendesk:
 
 La integración de AppsFlyer con Appodeal admite la atribución de clics y la <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#ad-revenue-raw-data">atribución de ingresos publicitarios a nivel de usuario.</Anchor>
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de [ponerte en contacto con el partner](#) y abrir una cuenta con ellos. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
@@ -78,19 +78,19 @@ Para generar un enlace de atribución:
 
 **Parámetros típicos del enlace**
 
-| Parámetro | Nombre del parámetro | Nota |
+| Parámetro | Nombre de parámetro | Descripción |
 | --- | --- | --- |
-| Apps asociadas que pertenecen a una plantilla OneLink relacionada para atribución multiplataforma | C | Nombre de la campaña |
+| Campaña | C | Nombre de la campaña |
 | Conjunto de anuncios | af\_conjunto de anuncios | Se usa para diferenciar conjuntos de anuncios. |
 | Nota | af\_anuncio | Se usa para diferenciar entre creatividades dentro del conjunto de anuncios. |
-| Parámetros de seguimiento adicionales utilizados para la atribución. | af\_siteid  <br />af\_subsiteid | Se usa para atribuir instalaciones a publishers específicos.<br /><br />**¡Buena práctica!** Si hay varios publishers,<ul><li>Limita el número de ID de sitio en uso</li><li>Usa el parámetro de ID de subsite para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder el límite de ID de sitio</Anchor></li></ul> |
+| ID de sitio | af\_siteid  <br />af\_subsiteid | Se usa para atribuir instalaciones a publishers específicos.<br /><br />**¡Buena práctica!** Si hay varios publishers,<ul><li>Limita el número de ID de sitio en uso</li><li>Usa el parámetro de ID de subsite para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder el límite de ID de sitio</Anchor></li></ul> |
 | Parámetros de suscriptor | af\_sub1, af\_sub2, af\_sub3, af\_sub4, and af\_sub5 | Se usa para insertar valores.<ul><li>Los parámetros se analizan y se incluyen en el Reporte de raw data.</li><li>Úsalos para realizar agregación o filtrado de datos</li></ul> |
 
 </Accordion>
 
 <div id="cost" />
 
-<Accordion title="Coste">
+<Accordion title="Costo">
 
 Appodeal envía datos de costos de CPI a través del enlace de atribución.
 
@@ -98,7 +98,7 @@ Appodeal envía datos de costos de CPI a través del enlace de atribución.
 
 <div id="ad-revenue" />
 
-<Accordion title="Cadena">
+<Accordion title="Ingresos publicitarios">
 
 * Appodeal ofrece mediación de ingresos publicitarios con <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution#ad-revenue-raw-data">granularidad a nivel de usuario</Anchor>
 * Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-ad-revenue-attribution">atribución de ingresos publicitarios de AppsFlyer</Anchor>

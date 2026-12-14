@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2023-09-20T10:05:34Z'
-  edited_at: '2026-08-12T11:52:40Z'
+  edited_at: '2026-12-10T13:58:11Z'
   id: 18704719821329
   locale: es
   section: Data Clean Room
@@ -151,7 +151,7 @@ Los datos de atribución del sistema AppsFlyer existen en 8 tablas diferentes:
 
 **Grupo 1: instalaciones de apps y eventos de retargeting**
 
-| Nombre de la tabla | Nota | Fechas de disponibilidad de los datos |
+| Nombre de la tabla | Descripción | Fechas de disponibilidad de los datos |
 | --- | --- | --- |
 | Cadena | Un usuario descarga, instala e inicia una aplicación móvil | 180 días anteriores  <br />(sin incluir el día actual) |
 | re\_installs | Un usuario instala una aplicación, luego la desinstala y la vuelve a instalar durante la ventana de reatribución | 180 días anteriores  <br />(sin incluir el día actual) |
@@ -168,7 +168,7 @@ Los datos de atribución del sistema AppsFlyer existen en 8 tablas diferentes:
 
 **Grupo 3: Impresiones**
 
-| Nombre de la tabla | Nota | Fechas de disponibilidad de los datos |
+| Nombre de la tabla | Descripción | Fechas de disponibilidad de los datos |
 | --- | --- | --- |
 | Validación de compra de AppsFlyer | Un anuncio es visualizado por un usuario de la aplicación o un visitante del sitio web<ul><li>Datos disponibles solo para ad networks que no sean SRN</li></ul> | 5 días anteriores + día actual |
 

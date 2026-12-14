@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-04-03T07:18:07Z'
-  edited_at: '2026-08-12T12:10:33Z'
+  edited_at: '2026-12-10T14:14:29Z'
   id: 14241298075921
   locale: es
   section: Promoting Desktop apps
@@ -25,7 +25,7 @@ x-zendesk:
 
 ## Acerca de la atribución de juegos de Epic
 
-Los juegos que se ejecutan en Epic pueden integrarse con AppsFlyer mediante la API (tanto S2S como del lado del cliente) para recibir datos de atribución y mediciones de rendimiento sobre qué fuentes y campañas impulsan la apertura de la app y los eventos in-app. Los marketers confían en estos conocimientos para medir y optimizar las actividades de marketing.
+Los juegos que se ejecutan en Epic pueden integrarse con AppsFlyer mediante la API (tanto S2S como del lado del cliente) para recibir datos de atribución y mediciones de rendimiento sobre qué fuentes y campañas impulsan la apertura de la app y los eventos in-app. Los marketers confían en estos insights para medir y optimizar las actividades de marketing.
 
 <div id="example-attribution-flow" />
 
@@ -57,7 +57,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
         Acciones
       </th>
       <th>
-        ¿Quién participa?
+        ¿Quiénes están involucrados?
       </th>
     </tr>
   </thead>
@@ -69,11 +69,11 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
       </td>
       <td>
         * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crear una cuenta AppsFlyer</Anchor>
-        * <Anchor target="_blank" href="/marketers/es/docs/user-management">Añadir usuarios de cuenta con los permisos adecuados</Anchor>
+        * <Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor>
         * <Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu juego de Epic en AppsFlyer</Anchor>
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
     <tr>
@@ -88,7 +88,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
         <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-epic-sample">Integra la API de Epic de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.
 
         * Primeras aperturas
-        * Eventos dentro de la aplicación
+        * Eventos in-app
         * Sesiones
 
         **Nota**:
@@ -106,19 +106,19 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
         Si tienes una base de usuarios existente y, por lo tanto, deseas que la primera sesión se considere una sesión y no una instalación, el desarrollador puede utilizar el método `skipFirst=true`.
       </td>
       <td>
-        Tu desarrollador de aplicaciones
+        Desarrolladores de aplicaciones
       </td>
     </tr>
     <tr>
       <td>
-        Configuración de la landing page multiplataforma
+        Configuración de la página de destino multiplataforma
       </td>
       <td>
         **Recomendado**: La landing page multiplataforma que ejecuta AppsFlyer Smart Script te permite realizar atribución web-to-app. Es más recomendable cuando tu campaña promociona una aplicación que también está disponible en otras plataformas, como Epic y Steam.
 
-        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Más información sobre las landing pages multiplataforma</Anchor>
+        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Obtén más información sobre las landing page multiplataforma</Anchor>
 
-        <Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Más información sobre cómo configurar una landing page multiplataforma</Anchor>
+        <Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Aprende a configurar una landing page</Anchor>
 
         **Nota**:
 
@@ -146,7 +146,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
           Por ejemplo, `https://store.epicgames.com/en-us/p/12345678/`
       </td>
       <td>
-        Marketer (puede requerir la asistencia del desarrollador)
+        Marketer (puede requerir ayuda del desarrollador)
       </td>
     </tr>
     <tr>
@@ -159,7 +159,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
         <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor>
       </td>
       <td>
-        Comercializador
+        Marketer
       </td>
     </tr>
     <tr>
@@ -167,7 +167,7 @@ La siguiente tabla enumera las tareas necesarias para integrar tu juego de Epic 
         Configuración/visualización de datos de reportes
       </td>
       <td>
-        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más insights sobre la disponibilidad de datos en dashboards y reportes</Anchor>
+        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más información sobre la disponibilidad de datos en dashboard y reportes</Anchor>
       </td>
       <td>
         Marketer/Ingeniero de datos
@@ -184,17 +184,17 @@ Para eliminar todos los datos del SDK de AppsFlyer al desinstalar la aplicación
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Observaciones |
 | --- | --- |
 | Reorientación | Actualmente no es compatible |
-| Datos de costo | Los datos de costo deben enviarse a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Ad Spend Ingestion</Anchor> mediante el método de carga de archivos por correo electrónico. |
+| Datos de costos | Los datos de costo deben enviarse a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Ad Spend Ingestion</Anchor> mediante el método de carga de archivos por correo electrónico. |
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Resumen general de la plataforma de CTV, PC y consola</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Descripción general de las plataformas CTV, PC y consolas</Anchor>
 
-<div data-zendesk-anchors="about-steam-attribution=acerca-de-la-atribuci%C3%B3n-de-juegos-de-epic 01H7Z1F3SE03BXJD0WAJV8RE7Q=acerca-de-la-atribuci%C3%B3n-de-juegos-de-epic flow=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z1F3SETVXQKRQ71YAJACY3=ejemplo-de-flujo-de-atribuci%C3%B3n integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1F3SF4J2WJ2Y6QG3VGGVK=procedimientos-de-integraci%C3%B3n removing-appsflyer-data-when-uninstalling-the-app=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app h_01J3349MAA4J231B6FJ74V3PTB=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app traits-and-limitations=especificaciones-y-limitaciones h_01HF9WA5FJ6P4C357ZE231GMR0=especificaciones-y-limitaciones h_01HE7T4JX3RX3SZW2VPW5ZZY7E=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-steam-attribution=acerca-de-la-atribuci%C3%B3n-de-juegos-de-epic 01H7Z1F3SE03BXJD0WAJV8RE7Q=acerca-de-la-atribuci%C3%B3n-de-juegos-de-epic flow=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z1F3SETVXQKRQ71YAJACY3=ejemplo-de-flujo-de-atribuci%C3%B3n integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1F3SF4J2WJ2Y6QG3VGGVK=procedimientos-de-integraci%C3%B3n removing-appsflyer-data-when-uninstalling-the-app=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app h_01J3349MAA4J231B6FJ74V3PTB=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app traits-and-limitations=rasgos-y-limitaciones h_01HF9WA5FJ6P4C357ZE231GMR0=rasgos-y-limitaciones h_01HE7T4JX3RX3SZW2VPW5ZZY7E=ver-tambi%C3%A9n" />

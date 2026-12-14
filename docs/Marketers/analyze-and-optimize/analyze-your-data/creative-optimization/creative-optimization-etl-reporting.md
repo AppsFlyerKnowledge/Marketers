@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2023-10-10T14:33:17Z'
-  edited_at: '2026-08-12T11:50:03Z'
+  edited_at: '2026-12-10T13:55:34Z'
   id: 19253873174801
   locale: es
   section: Creative Optimization
@@ -46,7 +46,7 @@ El ETL de Optimización creativa utiliza <Anchor target="_blank" href="/marketer
 
 <div id="note" />
 
-> 📘 **Cadena**
+> 📘 **Advertencia**
 >
 > Standard Creative ETL tiene un esquema fijo y no admite eventos in-app, dimensiones de IA ni desgloses de retargeting/unificados. Si quieres un esquema totalmente personalizable, consulta [Custom Creative ETL](#custom-creative-etl) a continuación.
 
@@ -115,8 +115,8 @@ Los siguientes datos de la creatividad están disponibles en Data Locker.
 | Identificador de origen | Cadena |
 | Orientación | Cadena |
 | Cadena | Cadena |
-| Impresiones | Cadena |
-| clics | Cadena |
+| Validación de compra de AppsFlyer | Cadena |
+| Cadena | Cadena |
 | Cadena | Cadena |
 | Cadena | Cadena |
 | CVR | Cadena |
@@ -158,15 +158,15 @@ Consulta las <Anchor target="_blank" href="/marketers/es/docs/creative-optimizat
 
 <div id="note-1" />
 
-> 📘 **Cadena**
+> 📘 **Advertencia**
 >
 > Cuando un anuncio no tiene ninguna vista previa disponible, las columnas `asset_link` y `creative` no se rellenan.
 
 Los siguientes datos **no** están disponibles en Standard Creative ETL:
 
 * Dimensión personalizada
-* Cadena
-* https://files.readme.io/797989d738fddcce1de7a45a98e13b898d53817c285c839ff1fbb5a92522ccf0-19284078965009.jpg
+* Métricas personalizadas
+* Eventos in-app
 * Datos de IA (elementos y escenas)
 * Datos de retargeting
 
@@ -215,7 +215,7 @@ Selecciona o configura la conexión de Data Locker en la que se entregará tu re
 3. En la lista desplegable **Data Locker connections**, selecciona una conexión existente.
    * Si aún no tienes una conexión, haz clic en **+ New connection in Data Locker**. Esto abre la página de configuración de Data Locker. Una vez que hayas creado una conexión, vuelve a Creative ETL y selecciónala en el menú desplegable.
    * Puedes seleccionar varias conexiones si quieres que el mismo reporte se entregue a más de un destino.
-4. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+4. **Nota**:
 
 <div id="step-2---details" />
 
@@ -227,19 +227,19 @@ Define el nombre del reporte y el tipo de reporte.
 
    <div id="note-2" />
 
-   > 📘 **Cadena**
+   > 📘 **Advertencia**
    >
    > Usa solo letras, números y guiones bajos. El nombre debe tener entre 2 y 80 caracteres.
 
 6. Selecciona un **Tipo de reporte**:
 
-| En esta sección se describe cómo editar la configuración existente de Data Locker para agregar los reportes de Optimización creativa. | Nota |
+| En esta sección se describe cómo editar la configuración existente de Data Locker para agregar los reportes de Optimización creativa. | Descripción |
 | --- | --- |
 | La adquisición de usuarios | Nuevas instalaciones de usuarios atribuidas a medios pagados |
-| Cadena | Actividad de re-engagement y reatribución |
+| Reorientación | Actividad de re-engagement y reatribución |
 | Unificado | Vista combinada de Adquisición de usuarios y Retargeting en un único reporte |
 
-7. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+7. **Nota**:
 
 <div id="step-3---schema" />
 
@@ -257,7 +257,7 @@ Selecciona las dimensiones, métricas, dimensiones de IA y eventos in-app que qu
 
    <div id="note-3" />
 
-   > 📘 **Cadena**
+   > 📘 **Advertencia**
    >
    > Los campos **Event date** (fecha de atribución del evento), **App ID**, **Creative** y **Asset link** son obligatorios y no se pueden eliminar. Dos campos adicionales, `dt` (fecha de partición) y `version` (versión de ejecución para escenarios de backfill), siempre se incluyen en todos los reportes, pero están ocultos en la IU.
 
@@ -265,7 +265,7 @@ Selecciona las dimensiones, métricas, dimensiones de IA y eventos in-app que qu
 
     <div id="note-4" />
 
-    > 📘 **Nota**
+    > 📘 **Advertencia**
     >
     > Las dimensiones de IA solo se rellenan para los creativos que se han procesado mediante el pipeline de etiquetado con IA. Puede haber un retraso antes de que las etiquetas de IA estén disponibles para los creativos subidos recientemente.
 
@@ -293,11 +293,11 @@ Puedes modificar un reporte de Creative ETL personalizado existente, incluidos s
 1. En AppsFlyer, ve a **Export** > **Creative ETL**.
 2. En la lista de reportes, haz clic en el icono **Editar** (lápiz) del reporte que quieres modificar.
 3. Realiza los cambios en los tres pasos de configuración.
-4. Desde la barra superior, abre el menú de cuenta (menú desplegable de dirección de correo electrónico) > **Centro de seguridad**.
+4. Haz clic en **Guardar cambios**.
 
 <div id="note-5" />
 
-> 📘 **Cadena**
+> 📘 **Advertencia**
 >
 > Los cambios en el esquema solo se aplican a futuras ejecuciones del reporte. Los archivos entregados anteriormente no se actualizan de forma retroactiva.
 >
@@ -326,7 +326,7 @@ Las siguientes acciones están disponibles desde los iconos de acción de cada f
 
 <div id="note-6" />
 
-> 📘 **Cadena**
+> 📘 **Advertencia**
 >
 > Cada cuenta puede tener un máximo de **5 reportes activos de Custom Creative ETL**.
 
@@ -363,11 +363,11 @@ Consulta <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-market
 
 Los siguientes campos siempre se incluyen en todos los reportes de Custom Creative ETL y no se pueden eliminar.
 
-| Cadena | Cadena | Nota |
+| Campo | Cadena | Descripción |
 | --- | --- | --- |
 | `Cadena` | Cadena | La fecha a la que se atribuye el evento o la instalación |
 | `id_aplicación` | Cadena | ID de la aplicación de AppsFlyer |
-| `Data Locker - select Creative.jpg` | Cadena | Nombre de la creatividad |
+| `Creatividad` | Cadena | Nombre de la creatividad |
 | `asset_link` | Cadena | URL de la vista previa del recurso creativo. No se rellena cuando no hay ninguna vista previa disponible |
 | `dt` | Cadena (AAAA-MM-DD) | Fecha de partición, la fecha en la que los datos del reporte se escribieron en el almacenamiento |
 | `version` | Cadena | Identificador de versión de la ejecución; se incrementa en las reejecuciones de backfill del mismo `dt` |
@@ -378,16 +378,16 @@ Los siguientes campos siempre se incluyen en todos los reportes de Custom Creati
 
 Puedes seleccionar cualquier combinación de las siguientes dimensiones para incluirlas en tu reporte.
 
-| Cadena | Cadena | Nota |
+| Campo | Cadena | Descripción |
 | --- | --- | --- |
-| `nombre_aplicación` | Cadena | Nombre de aplicación |
+| `nombre_aplicación` | Cadena | Nombre de la aplicación |
 | `anuncio` | Cadena | Nota |
-| `id_adset` | Cadena | Retargeting: Primer inicio después del re-engagement o la reatribución. |
+| `id_adset` | Cadena | ID de anuncio |
 | `conjunto de anuncios` | Cadena | Nombre de conjunto de anuncios |
 | `id_anuncio` | Cadena | ID de conjunto de anuncios |
 | `agencia` | Cadena | Agencia responsable de la colocación del anuncio |
-| `campaña única` | Cadena | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
-| `id_campaña` | Cadena | Cadena |
+| `campaña única` | Cadena | Nombre de la campaña |
+| `id_campaña` | Cadena | ID de campaña |
 | `channel` | Cadena | Canal dentro de la jerarquía de la fuente de medios |
 | `Cadena` | Cadena | Número de días que un creativo ha estado en funcionamiento, calculado a partir de la primera impresión, clic o instalación recibidos por AppsFlyer |
 | `Cadena` | Cadena | Agrupa creativos de imagen y vídeo que comparten el mismo tema visual o concepto |
@@ -399,11 +399,11 @@ Puedes seleccionar cualquier combinación de las siguientes dimensiones para inc
 | `resolución_tarjeta_final` | Cadena | Resolución de la tarjeta final |
 | `end_card_type` | Cadena | Tipo de tarjeta final |
 | `visto_por_primera_vez` | Cadena | Fecha en la que se recibieron por primera vez datos de rendimiento del creativo |
-| `Cadena` | Cadena (ISO 3166-1 alfa-2) | Código de país |
+| `geolocalización` | Cadena (ISO 3166-1 alfa-2) | Código de país |
 | `fuente_de_medios` | Cadena | Fuente de medios (ad network) |
-| `Cadena` | Cadena | Orientación del creativo (vertical u horizontal) |
+| `Orientación` | Cadena | Orientación del creativo (vertical u horizontal) |
 | `Identificador de origen` | Cadena | Plataforma del dispositivo (iOS o Android) |
-| `Resolución` | Cadena | Data Locker - select Creative.jpg |
+| `Cadena` | Cadena | Data Locker - select Creative.jpg |
 | `Cadena` | Cadena | Clasificación del tipo de texto del creativo |
 
 <div id="ai-dimensions" />
@@ -412,35 +412,35 @@ Puedes seleccionar cualquier combinación de las siguientes dimensiones para inc
 
 Las dimensiones de IA las genera el motor de análisis de creativos con IA de AppsFlyer e incluyen etiquetas automáticas, etiquetas inteligentes y dimensiones personalizadas.
 
-| Grupo | Cadena | Nota |
+| Grupo | Cadena | Descripción |
 | --- | --- | --- |
 | Etiquetas automáticas | `at_` | Etiquetas generadas por IA para elementos creativos, escenas, emociones y atributos narrativos. Las etiquetas disponibles son específicas de la cuenta |
 | [Próximamente] Smart tags | `cd_ai_label` | Etiquetas inteligentes generadas por IA |
-| Cadena | `cd_` | Atributos creativos definidos por el usuario y configurados para tu cuenta |
+| Dimensión personalizada | `cd_` | Atributos creativos definidos por el usuario y configurados para tu cuenta |
 
 <div id="note-7" />
 
-> 📘 **Cadena**
+> 📘 **Advertencia**
 >
 > Las dimensiones de IA solo se completan para los creativos que se han procesado mediante el proceso de etiquetado de IA. Es posible que los creativos subidos recientemente no tengan las etiquetas de IA disponibles de inmediato.
 
 <div id="metrics" />
 
-##### Comenzar
+##### Métricas
 
-| Cadena | Tipo | Nota |
+| Campo | Cadena | Descripción |
 | --- | --- | --- |
-| `Cadena` | Entero | Cantidad de impresiones de anuncios |
+| `Validación de compra de AppsFlyer` | Entero | Cantidad de impresiones de anuncios |
 | `Cadena` | Entero | Cantidad de clics en anuncios |
-| `instalaciones` | Entero | Número de instalaciones atribuidas al creativo |
+| `Cadena` | Entero | Número de instalaciones atribuidas al creativo |
 | `reattributions` | Entero | Número de reatribuciones (retargeting) |
 | `reengagements` | Entero | Número de re-engagements (retargeting) |
-| `costo` | ID del anuncio | Gasto total en anuncios |
+| `Cadena` | ID del anuncio | Gasto total en anuncios |
 | `Cadena` | ID del anuncio | Tasa de clics (clics / impresiones) |
-| `Cadena` | ID del anuncio | Tasa de conversión (instalaciones / clics) |
-| `Cadena` | ID del anuncio | Instalaciones por mil (instalaciones por cada 1.000 impresiones) |
-| `CPM` | ID del anuncio | Costo por mil (costo por cada 1.000 impresiones) |
-| `Cadena` | ID del anuncio | Costo efectivo por instalación |
+| `CVR` | ID del anuncio | Tasa de conversión (instalaciones / clics) |
+| `IPM` | ID del anuncio | Instalaciones por mil (instalaciones por cada 1.000 impresiones) |
+| `Cadena` | ID del anuncio | Costo por mil (costo por cada 1.000 impresiones) |
+| `eCPI` | ID del anuncio | Costo efectivo por instalación |
 | `roas_d0` | ID del anuncio | Retorno de la inversión publicitaria en el día 0 |
 | `roas_d1` | ID del anuncio | Retorno de la inversión publicitaria en el día 1 |
 | `roas_d3` | ID del anuncio | Retorno de la inversión publicitaria en el día 3 |
@@ -472,7 +472,7 @@ Las dimensiones de IA las genera el motor de análisis de creativos con IA de Ap
 | `revenue_d14` | ID del anuncio | Ingresos totales en el día 14 |
 | `revenue_d30` | ID del anuncio | Ingresos totales en el día 30 |
 | `revenue_d60` | ID del anuncio | Ingresos totales en el día 60 |
-| `Revenue_d90` | ID del anuncio | Ingresos totales en el día 90 |
+| `Cadena` | ID del anuncio | Ingresos totales en el día 90 |
 | `ingresos_por_anuncios_d0` | ID del anuncio | Ingresos por anuncios en el día 0 |
 | `ingresos_por_anuncios_d1` | ID del anuncio | Ingresos por anuncios en el día 1 |
 | `ingresos_por_anuncios_d3` | ID del anuncio | Ingresos por anuncios en el día 3 |
@@ -507,11 +507,11 @@ Las dimensiones de IA las genera el motor de análisis de creativos con IA de Ap
 
 Los eventos in-app aparecen en el reporte como columnas de métricas con el formato `{event_name}.{sub_metric}`. Cuando seleccionas un evento, las cuatro submétricas se incluyen automáticamente. Por ejemplo, al seleccionar `af_purchase` se generan las siguientes columnas: `af_purchase.event_count`, `af_purchase.unique_users`, `af_purchase.revenue` y `af_purchase.cpa`.
 
-| Submétrica | Nota |
+| Submétrica | Descripción |
 | --- | --- |
 | `recuento_eventos` | Número total de veces que se activó el evento |
 | `usuarios_únicos` | Cantidad de usuarios únicos que activaron el evento |
-| `Cadena` | Ingresos totales atribuidos al evento |
+| `ingresos` | Ingresos totales atribuidos al evento |
 | `Cadena` | Costo por acción (costo/recuento de eventos) |
 
 Límites:
@@ -523,7 +523,7 @@ Límites:
 
 #### Limitaciones
 
-| Limitación | Nota |
+| Limitación | Detalles |
 | --- | --- |
 | Reportes por cuenta | Máximo de 5 reportes activos por cuenta |
 | https://files.readme.io/bd1528ac5419f1bbf033a4a96c028f5a1bf7ff798c452371ac906ea650255d31-19276693230353.jpg | Máximo de 30 eventos por reporte |
@@ -587,11 +587,11 @@ Si un reporte se vuelve a ejecutar (normalmente durante un backfill), cada ejecu
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/creative-optimization-guide">Guía de Optimización Creativa</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/creative-optimization-guide">Guía de optimización creativa</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-locker-advertiser-reports">Reportes de anunciantes de Data Locker</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-locker-cloud-service-setup">Configuración de Data Locker</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/set-up-and-use-roi360-cost-etl-reports">Configurar y utilizar reportes de Cost ETL de ROI360</Anchor>
 
-<div data-zendesk-anchors="about-creative-optimization-etl-reporting=acerca-del-etl-de-optimizaci%C3%B3n-creativa h_01KW7A0CWMCFQA7K6YE909BVW4=acerca-del-etl-de-optimizaci%C3%B3n-creativa h_01KW7A0CWMH2SCPQ917TKASCC7=standard-creative-etl h_01KW7A0CWMJDR014M6JSA2HBHY=cadena get-started=comienza h_01KW7A0CWM2SPE4RYFJKZBDKJG=comienza edit-data-locker-configuration=edici%C3%B3n-de-la-configuraci%C3%B3n-de-data-locker h_01KW7A0CWMAR0E52M7T6PXMCKT=edici%C3%B3n-de-la-configuraci%C3%B3n-de-data-locker data-freshness=actualizaci%C3%B3n-de-los-datos h_01KW7A0CWM9K9J7X64S14TX2AE=actualizaci%C3%B3n-de-los-datos available-data=datos-disponibles h_01KW7A0CWM1JYVQXKBDH06X1BA=datos-disponibles h_01KW7A0CWMT7Q8BFTB8WAT7M0W=cadena-1 h_01KW7A0CWNZMPD7RSX41VNGSCF=custom-creative-etl before-you-begin=antes-de-comenzar h_01KW7A0CWNK0R6XAB37E5ZP7KG=antes-de-comenzar set-up-custom-creative-etl=configurar-custom-creative-etl h_01KW7A0CWN2DZFZP3YK23ZW9EH=configurar-custom-creative-etl h_01KW7A0CWNQJT83A9KAE8E7XHD=paso-1---destino h_01KW7A0CWNH69H47EF7FAV1FRF=paso-2---detalles h_01KW7A0CWN0M4ZFRPQ7BN9TRTC=cadena-2 h_01KW7A0CWNG5PVQNC8ED1RXV28=paso-3---esquema h_01KW7A0CWNER5KD46VJHE1X0VH=qu%C3%A9-es-un-esquema h_01KW7A0CWNJYPD5TXZ301PMF7S=cadena-3 h_01KW7A0CWN4NWNP10TAYD26GCQ=nota h_01KW7A0CWNFWY5BYGVPPXTYQ1X=dos-puntos- edit-an-existing-report=editar-un-reporte-existente h_01KW7A0CWNVJJTVW1MP0V25ZC5=editar-un-reporte-existente h_01KW7A0CWNFZCW1NNBY2H0BSDS=cadena-4 h_01KW7A0CWNY50EV4EDS3BWGP6S=dos-puntos--1 report-management=gesti%C3%B3n-de-reportes h_01KW7A0CWNRKGS9TJ4Y2H7JD5S=gesti%C3%B3n-de-reportes h_01KW7A0CWNN3MN0S8Z563BYQ97=cadena-5 data-delivery=datos h_01KW7A0CWNS62EYWZ8V41E7RRY=datos schema-reference=referencia-del-esquema h_01KW7A0CWNWM3JTMEFF8B3SPXG=referencia-del-esquema h_01KW7A0CWNP32RKD6YW1GNPNEE=campos-obligatorios h_01KW7A0CWNJRT87NYJQ19YHSSG=dimensiones h_01KW7A0CWNTSGC4BPEBME4WWNC=dimensiones-de-ia h_01KW7A0CWNNA03BG2BAQ4MGGMX=cadena-6 h_01KW7A0CWN6H39Q9D7SX2TFXAF=comenzar h_01KW7A0CWP4JQSDP8E2BQESE2A=eventos-in-app limitations=limitaciones h_01KW7A0CWPJ8W3ZE2JZ9YTZFQF=limitaciones faq=preguntas-frecuentes h_01KW9K4YXMJ14TX6FMGYY4811K=preguntas-frecuentes h_01KW9K4YXM8E6ZF226DTTVZHK8=whats-the-difference-between-standard-creative-etl-and-custom-creative-etl h_01KW9K4YXMNDT73BPAV1CC5JZ5=can-i-run-both-standard-creative-etl-and-custom-creative-etl-at-the-same-time h_01KW9K4YXM3F3W45MTNDHS9DM9=can-i-have-multiple-custom-creative-etl-reports-with-different-report-types h_01KW9K4YXMVH2NSM46S63EVX01=how-do-i-add-new-inapp-events-to-an-existing-custom-creative-etl-report h_01KW9K4YXMDQZHF5TZGQE1NR0P=what-happens-if-a-report-runs-more-than-once-on-the-same-day h_01KW7A0CWP90HES8D1S2A1PF6X=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-creative-optimization-etl-reporting=acerca-del-etl-de-optimizaci%C3%B3n-creativa h_01KW7A0CWMCFQA7K6YE909BVW4=acerca-del-etl-de-optimizaci%C3%B3n-creativa h_01KW7A0CWMH2SCPQ917TKASCC7=standard-creative-etl h_01KW7A0CWMJDR014M6JSA2HBHY=advertencia get-started=comienza h_01KW7A0CWM2SPE4RYFJKZBDKJG=comienza edit-data-locker-configuration=edici%C3%B3n-de-la-configuraci%C3%B3n-de-data-locker h_01KW7A0CWMAR0E52M7T6PXMCKT=edici%C3%B3n-de-la-configuraci%C3%B3n-de-data-locker data-freshness=actualizaci%C3%B3n-de-los-datos h_01KW7A0CWM9K9J7X64S14TX2AE=actualizaci%C3%B3n-de-los-datos available-data=datos-disponibles h_01KW7A0CWM1JYVQXKBDH06X1BA=datos-disponibles h_01KW7A0CWMT7Q8BFTB8WAT7M0W=advertencia-1 h_01KW7A0CWNZMPD7RSX41VNGSCF=custom-creative-etl before-you-begin=antes-de-comenzar h_01KW7A0CWNK0R6XAB37E5ZP7KG=antes-de-comenzar set-up-custom-creative-etl=configurar-custom-creative-etl h_01KW7A0CWN2DZFZP3YK23ZW9EH=configurar-custom-creative-etl h_01KW7A0CWNQJT83A9KAE8E7XHD=paso-1---destino h_01KW7A0CWNH69H47EF7FAV1FRF=paso-2---detalles h_01KW7A0CWN0M4ZFRPQ7BN9TRTC=advertencia-2 h_01KW7A0CWNG5PVQNC8ED1RXV28=paso-3---esquema h_01KW7A0CWNER5KD46VJHE1X0VH=qu%C3%A9-es-un-esquema h_01KW7A0CWNJYPD5TXZ301PMF7S=advertencia-3 h_01KW7A0CWN4NWNP10TAYD26GCQ=advertencia-4 h_01KW7A0CWNFWY5BYGVPPXTYQ1X=dos-puntos- edit-an-existing-report=editar-un-reporte-existente h_01KW7A0CWNVJJTVW1MP0V25ZC5=editar-un-reporte-existente h_01KW7A0CWNFZCW1NNBY2H0BSDS=advertencia-5 h_01KW7A0CWNY50EV4EDS3BWGP6S=dos-puntos--1 report-management=gesti%C3%B3n-de-reportes h_01KW7A0CWNRKGS9TJ4Y2H7JD5S=gesti%C3%B3n-de-reportes h_01KW7A0CWNN3MN0S8Z563BYQ97=advertencia-6 data-delivery=datos h_01KW7A0CWNS62EYWZ8V41E7RRY=datos schema-reference=referencia-del-esquema h_01KW7A0CWNWM3JTMEFF8B3SPXG=referencia-del-esquema h_01KW7A0CWNP32RKD6YW1GNPNEE=campos-obligatorios h_01KW7A0CWNJRT87NYJQ19YHSSG=dimensiones h_01KW7A0CWNTSGC4BPEBME4WWNC=dimensiones-de-ia h_01KW7A0CWNNA03BG2BAQ4MGGMX=advertencia-7 h_01KW7A0CWN6H39Q9D7SX2TFXAF=m%C3%A9tricas h_01KW7A0CWP4JQSDP8E2BQESE2A=eventos-in-app limitations=limitaciones h_01KW7A0CWPJ8W3ZE2JZ9YTZFQF=limitaciones faq=preguntas-frecuentes h_01KW9K4YXMJ14TX6FMGYY4811K=preguntas-frecuentes h_01KW9K4YXM8E6ZF226DTTVZHK8=whats-the-difference-between-standard-creative-etl-and-custom-creative-etl h_01KW9K4YXMNDT73BPAV1CC5JZ5=can-i-run-both-standard-creative-etl-and-custom-creative-etl-at-the-same-time h_01KW9K4YXM3F3W45MTNDHS9DM9=can-i-have-multiple-custom-creative-etl-reports-with-different-report-types h_01KW9K4YXMVH2NSM46S63EVX01=how-do-i-add-new-inapp-events-to-an-existing-custom-creative-etl-report h_01KW9K4YXMDQZHF5TZGQE1NR0P=what-happens-if-a-report-runs-more-than-once-on-the-same-day h_01KW7A0CWP90HES8D1S2A1PF6X=ver-tambi%C3%A9n" />

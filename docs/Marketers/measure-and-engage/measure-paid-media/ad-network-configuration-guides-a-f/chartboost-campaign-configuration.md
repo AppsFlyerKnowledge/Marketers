@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-03-28T08:01:01Z'
-  edited_at: '2026-09-11T00:23:17Z'
+  edited_at: '2026-12-10T14:16:49Z'
   id: 209731553
   locale: es
   section: Ad network configuration guides (A-F)
@@ -33,17 +33,17 @@ x-zendesk:
 
 ## Configuración de Chartboost
 
-**Requisito previo:** una cuenta con el Partners. Si no tienes una cuenta, contacta con el Partners para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el selector **Activate partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el Partners**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -55,7 +55,7 @@ La pestaña ***Integración*** está dividida en diferentes secciones, tal como 
 
 ### Activar los partners
 
-Para habilitar la configuración, en la primera visita debes <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activar el partner</Anchor> mediante el conmutador ***Activar partner***.
+Para habilitar la configuración, debes <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation#activar-la-integración-de-un-partner">activar el partner</Anchor> en la primera visita mediante el conmutador ***Activar partner***.
 
 <div id="general-settings" />
 
@@ -78,7 +78,7 @@ Envía postbacks automáticos a Chartboost después de las instalaciones y las i
 Selecciona ***Solo este partner*** para instalaciones provenientes únicamente de usuarios atribuidos a Chartboost.  
 Selecciona ***Todas las fuentes, incluidas las orgáni*cas** para que toda tu base de usuarios esté disponible para ser reportada a Chartboost.
 
-Las instalaciones rechazadas se pueden enviar a **Este partner solo**.
+Las instalaciones rechazadas se pueden enviar a **Solo este partner**.
 
 <div id="launch-postbacks" />
 
@@ -103,13 +103,13 @@ En esta sección, puedes configurar los postbacks de eventos in-app que se enví
    * Nota: Si eliges reportar todos los eventos, el evento *af\_app\_opened* no se reporta.
 3. Si eliges seleccionar eventos manualmente, haz clic en ***Agregar evento*** para añadir un evento del SDK a la lista.
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre del evento del SDK** *(obligatorio solo para la selección manual)* | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK o desde eventos de servidor a servidor.  <br />**Consejo**: si no ves el evento que quieres en la lista, actívalo en un dispositivo con una instalación no orgánica y vuelve a comprobarlo. |
 | **Opción de envío** | Selecciona la opción de envío del evento:  <br />**Solo este partner** para eventos que provienen **solo** de usuarios atribuidos a Chartboost.  <br />**Todas las fuentes, incluidas las orgánicas** para que toda tu base de usuarios esté disponible para ser reportada al partner |
 | **Enviar datos de eventos** | <ul><li>**Sin valores ni ingresos:** envía solo el evento en sí sin el valor del evento.</li><li>**Con valores y sin ingresos:** envía todos los parámetros, excepto el valor de ingresos.</li><li>**Con valores e ingresos**: envía todos los parámetros del evento, incluido el valor de ingresos (si existe en el evento).</li></ul> |
 
-4. Haz clic en ***Guardar***.
+4. Haz clic en ***Save*** (Guardar).
 
 </Accordion>
 
@@ -123,7 +123,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -135,22 +135,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define nombres de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos, dentro de campañas específicas de Chartboost.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio** - configura el parámetro de ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, recomendamos limitar la cantidad de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de raw data, lo que los hace muy útiles para agregar o filtrar datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
-Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
+Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo del clic a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Chartboost.
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Chartboost.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -219,7 +219,7 @@ Esta sección es pertinente si actúas como publisher y muestras anuncios del pa
 
 En esta pestaña, puedes seleccionar los permisos que quieres otorgar a Chartboost, tanto si el partner actúa como ad network, agencia o ambas cosas. Ten en cuenta que, aunque la atribución esté deshabilitada para Chartboost, la pestaña de permisos está activa y puedes conceder el control a Chartboost.
 
-Usa estos selectores para otorgar permisos a la ad network para gestionar su propia configuración de tu App: Permisos de la ad network
+Usa estos selectores para otorgar permisos a la ad network para que gestione su propia configuración para tu App: Permisos de la ad network
 
 * ***Permitir la configuración de la integración***: permite que el partner configure la pestaña de integración (excepto postbacks de eventos in-app).
 * ***Permitir la configuración de postbacks de eventos in-app***: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña de integración.
@@ -252,4 +252,4 @@ Los anunciantes deben tener en cuenta las siguientes razones:
 >
 > Si bien Chartboost muestra todas las instalaciones de una campaña de retargeting en el mismo lugar, en el dashboard de AppsFlyer las instalaciones se dividen entre la página Overview (nuevas instalaciones) y la página Retargeting (reatribución y re-engagement).
 
-<div data-zendesk-anchors="h_01HFRFDP5V8Q9F0KTEX8X917ZX=nota setting-up-chartboost=configuraci%C3%B3n-de-chartboost h_01HFRFDP5V0CTXQ0B0JXYD0TKS=configuraci%C3%B3n-de-chartboost h_01HFRFDP5V7BEPGG4226CYWCS7=integration-tab activate-partners=activar-los-partners h_01HFRFDP5V26M3RV5986P768A7=activar-los-partners general-settings=configuraci%C3%B3n-general h_01HFRFDP5VPBY1W81DRVVWJ54D=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HFRFDP5V2GAJQ81NYKDGF16K=postbacks-predeterminados launch-postbacks=postbacks-de-lanzamiento h_01HFRFDP5VGFJ8K0J9GA0EX3K1=postbacks-de-lanzamiento inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HFRFDP5V3Z41EEASQD7ZPJRD=configuraci%C3%B3n-de-eventos-in-app h_01HFRFDP5VKTGQFHMMXTD6KQTY=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HFRFDP5VA3DQSH3TRYJC47JZ=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HFRFDP5VQFQHH6ZZ6DWXSJ9C=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HFRFDP5WAJ5Y0K27DY21NZ91=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HFRFDP5WTKE6WJ3CVS16PDF9=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HFRFDP5WSM97SFDS8YC64X31=enlace-de-atribuci%C3%B3n-de-impresiones h_01HFRFDP5W0K5A3E229PS25N9P=cost-tab h_01HFRFDP5WAB1F5YBA9BW3QYPM=ad-revenue-tab h_01HFRFDP5WMREFM3Q0DXJYTHCD=importante h_01HFRFDP5WHAKN44VT9Y90P6BJ=permissions-tab discrepancies-between-chartboost-and-appsflyer=discrepancias-entre-chartboost-y-appsflyer h_01HFRFDP5WHWZARGXQ5ZTRC8BD=discrepancias-entre-chartboost-y-appsflyer h_01HFRFDP5WN483XJN4PDV2KCR0=nota-1" />
+<div data-zendesk-anchors="h_01HFRFDP5V8Q9F0KTEX8X917ZX=nota setting-up-chartboost=configuraci%C3%B3n-de-chartboost h_01HFRFDP5V0CTXQ0B0JXYD0TKS=configuraci%C3%B3n-de-chartboost h_01HFRFDP5V7BEPGG4226CYWCS7=integration-tab activate-partners=activar-los-partners h_01HFRFDP5V26M3RV5986P768A7=activar-los-partners general-settings=configuraci%C3%B3n-general h_01HFRFDP5VPBY1W81DRVVWJ54D=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HFRFDP5V2GAJQ81NYKDGF16K=postbacks-predeterminados launch-postbacks=postbacks-de-lanzamiento h_01HFRFDP5VGFJ8K0J9GA0EX3K1=postbacks-de-lanzamiento inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HFRFDP5V3Z41EEASQD7ZPJRD=configuraci%C3%B3n-de-eventos-in-app h_01HFRFDP5VKTGQFHMMXTD6KQTY=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HFRFDP5VA3DQSH3TRYJC47JZ=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HFRFDP5VQFQHH6ZZ6DWXSJ9C=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HFRFDP5WAJ5Y0K27DY21NZ91=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HFRFDP5WTKE6WJ3CVS16PDF9=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HFRFDP5WSM97SFDS8YC64X31=enlace-de-atribuci%C3%B3n-de-impresiones h_01HFRFDP5W0K5A3E229PS25N9P=cost-tab h_01HFRFDP5WAB1F5YBA9BW3QYPM=ad-revenue-tab h_01HFRFDP5WMREFM3Q0DXJYTHCD=importante h_01HFRFDP5WHAKN44VT9Y90P6BJ=permissions-tab discrepancies-between-chartboost-and-appsflyer=discrepancias-entre-chartboost-y-appsflyer h_01HFRFDP5WHWZARGXQ5ZTRC8BD=discrepancias-entre-chartboost-y-appsflyer h_01HFRFDP5WN483XJN4PDV2KCR0=nota-1" />

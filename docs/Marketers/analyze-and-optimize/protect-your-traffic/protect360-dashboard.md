@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2020-08-11T09:58:07Z'
-  edited_at: '2026-08-12T11:55:19Z'
+  edited_at: '2026-12-10T14:00:15Z'
   id: 360011793077
   locale: es
   section: Protect your traffic
@@ -58,16 +58,16 @@ Para ver el panel de control de Protect360, en AppsFlyer, ve a **Optimizar** > *
 Las siguientes opciones de filtrado y agrupación están disponibles:
 
 * Filtros básicos:
-  * Nombre de aplicación
+  * Nombre de la aplicación
   * Tipo de fuente: No orgánico y/o orgánico
   * Fuente de medios
-  * Geolocalización
+  * Geografía
   * Rango de fechas (<Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#protect360-dashboard">ver soporte de zona horaria</Anchor>)
   * Tipo de atribución Instalaciones, reatribuciones y re-engagements.
   * [Eventos de pago](/docs/protect360-dashboard#payable-events) (disponibles en el panel de control de eventos de in-app)
 * Filtros ampliados: haz clic en la flecha azul, a la derecha del selector de fecha:
   * Agencias
-  * Campañas
+  * campañas
   * Canales
 * Opciones de agrupación: elige entre diferentes dimensiones para agrupar los datos sobre fraude y obtener los insights específicos que necesitas:
   * **Aplicación:** Compara la cantidad total de fraude en cada una de tus aplicaciones.
@@ -102,7 +102,7 @@ Las métricas principales te permiten ver:
 * **Instalaciones comprometidas identificadas** - Número de instalaciones detectadas con engagement no auténtico
 * **Engagement promedio por instalación** - Número promedio de  engagement asociado con la instalación
 
-Para cada KPI, hay un valor porcentual. Este valor muestra cómo se encuentra el KPI presentado en relación con el intervalo de fechas paralelo anterior. Por ejemplo, esta semana comparada con la anterior, o cualquier día seleccionado en el rango de fechas comparado con la misma cantidad de días que vinieron antes: si muestra un aumento del X% en el ahorro estimado, significa que el rango de fechas paralelo anterior tuvo un X% menos de instalaciones, reatribuciones y re-engagements.
+Para cada KPI, hay un valor porcentual. Este valor muestra la relación del KPI presentado con el rango de fechas paralelo anterior. Por ejemplo, esta semana comparada con la anterior, o cualquier día seleccionado en el rango de fechas comparado con la misma cantidad de días que vinieron antes: si muestra un aumento del X% en el ahorro estimado, significa que el rango de fechas paralelo anterior tuvo un X% menos de instalaciones, reatribuciones y re-engagements.
 
 **Atribuciones fraudulentas identificadas**
 
@@ -147,7 +147,7 @@ Instalaciones en las que la lógica de atribución de AppsFlyer detectó que el 
 
 <div id="installs-charts" />
 
-<Accordion title="Instalaciones : gráficos">
+<Accordion title="Instalaciones: gráficos">
 
 <div id="identified-fraud-trend-chart" />
 
@@ -175,7 +175,7 @@ Podrás hacer lo siguiente:
 * Configura a qué fuentes válidas se corrige la atribución o desde qué fuentes secuestradas se corrigió la atribución.
 * Cambia la vista de gráfico a un formato de tabla y descarga los datos como un archivo CSV.
 
-**Nota:**
+**Note:**
 
 * Solo los anunciantes pueden acceder a este gráfico. Las agencias y redes de publicidad no tienen acceso.
 * Cuando los secuestros se bloquean en tiempo real, las atribuciones correctas se muestran en los paneles de control y reportes de AppsFlyer (no solo en Protect360). Cuando se identifican secuestros después de la atribución, las atribuciones correctas se muestran solo en el raw data de Protect360.
@@ -194,8 +194,8 @@ El gráfico de fraude identificado muestra los tipos de fraude que experimentas,
 * Submotivo de la etiqueta
 * Fuente de medios
 * Campaña
-* Geolocalización
-* Aplicación
+* Geografía
+* App
 
 <div id="affiliate-attribution-model" />
 
@@ -249,7 +249,7 @@ Estructura dinámica de la tabla:
 | Columna de tabla | Descripción |
 | --- | --- |
 | Agrupaciones | <ul><li>[Predeterminado] La tabla y el panel de control están agrupados por fuente de medios.</li><li>Al seleccionar una fuente de medios específica, la agrupación se realiza automáticamente por ID del sitio y fuente de medios.</li><li>Los grupos opcionales incluyen Campaña, Geolocalización, Canal, Agencia, Agencia + Fuentes de medios, y combinaciones de estos grupos.</li><li>Si seleccionas una agrupación con dimensiones que solo se aplican al tráfico no orgánico, la tabla muestra N/A para la fuente de medios orgánica.</li></ul> |
-| **Atribuciones** | **Desglose principal de instalaciones fraudulentas bloqueadas y posteriores a la atribución.** |
+| **Recuento** | **Desglose principal de instalaciones fraudulentas bloqueadas y posteriores a la atribución.** |
 | Total (A) | <ul><li>Instalaciones totales = instalaciones regulares (no fraudulentas) + instalaciones bloqueadas</li><li>Las instalaciones regulares están disponibles por fuente de medios (no orgánicas) en el Panel de control de información general.</li></ul> |
 | Bloqueos (B) | <ul><li>Cantidad total de instalaciones bloqueadas.</li><li>[Predeterminado] La tabla está ordenada por este KPI en forma descendente.</li></ul> |
 | % bloqueado (B/A) | Instalaciones bloqueadas/total de instalaciones |
@@ -259,7 +259,7 @@ Estructura dinámica de la tabla:
 | % de instalaciones fraudulentas (D/A) | Instalaciones fraudulentas/número total de instalaciones |
 | **Desglose del tipo de atribución de fraude** | **Los tipos de atribución de las instalaciones fraudulentas, desglosados por instalaciones, reatribuciones y re-engagements.** |
 | Instalaciones | Fraude originado en una campaña UA. |
-| Reatribuciones | El fraude se originó en una campaña de retargeting que llevó a una instalación. |
+| Re-atribuciones | El fraude se originó en una campaña de retargeting que llevó a una instalación. |
 | Reenganches | El fraude se originó en una campaña de retargeting que llevó a un re-engagement. |
 | **Falsos** | **Instalaciones o reatribuciones fraudulentas que simulan la actividad real del usuario, divididas en bloqueos en tiempo real y posterior a la atribución.** |
 | Bloqueo en tiempo real | Instalaciones falsas bloqueadas en tiempo real. |
@@ -318,7 +318,7 @@ Estructura dinámica de la tabla:
 | Columna de tabla | Descripción |
 | --- | --- |
 | Contador de eventos (total) | Cantidad de bloqueos del evento específico |
-| Usuarios únicos | Cantidad de usuarios únicos con el evento específico bloqueado |
+| Usuarios Únicos | Cantidad de usuarios únicos con el evento específico bloqueado |
 
 Ten en cuenta que las tasas poco comunes de cualquiera de estos KPIs no indican fraude necesariamente, ya que muchos eventos se bloquean debido a instalaciones fraudulentas posteriores a la atribución.
 
@@ -330,13 +330,13 @@ Los datos de eventos in-app en el panel de control de costo por instalación (CP
 
 ## Panel de control de eventos in-app
 
-El panel de control de eventos in-app muestra los datos basados en actividades, es decir, los datos relacionados con los eventos in-app que ocurrieron durante el intervalo de fechas seleccionado, incluyendo los eventos de instalaciones que ocurrieron antes del intervalo de fechas.
+El dashboard de eventos in-app muestra los datos basados en actividades, es decir, los datos relacionados con los eventos in-app que ocurrieron durante el intervalo de fechas seleccionado, incluyendo los eventos de instalaciones que ocurrieron antes del intervalo de fechas.
 
 Las funciones del panel de control se describen en las siguientes secciones.
 
 <div id="inapp-events-headline-metrics" />
 
-<Accordion title="Eventos in-app : métricas principales">
+<Accordion title="Eventos in-app: métricas principales">
 
 <Image align="center" alt="" src="https://files.readme.io/ea33b3ddafc4265eb74b2e1070a77a6afbad429a1aeb20cd1579127f7e8ee605-360012501757.jpg" />
 
@@ -379,7 +379,7 @@ La lista de los principales eventos in-app fraudulentos por fuente de medios inc
 
 <div id="inapp-events-table" />
 
-<Accordion title="Eventos in-app : tabla">
+<Accordion title="Eventos in-app: tabla">
 
 La tabla de **desglose de eventos in-app fraudulentos** muestra los siguientes datos:
 
@@ -464,22 +464,22 @@ Para configurar los eventos de pago:
    * Apps
    * Eventos in-app
    * Fuentes de medios
-   * Campañas
+   * campañas
 4. Ingresa el costo por acción (CPA) del IAE.
-5. Haz clic en **Save** (Guardar).
+5. Haz clic en **Guardar**.
 6. Haz clic en **Cerrar.**
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
-| Redireccionamiento | <ul><li>El panel de control de instalaciones (CPI) puede mostrar el desglose del tipo de toque atribuido entre instalaciones, reatribuciones y re-engagements.</li><li>El panel de control de evento in-app (CPA) muestra eventos fraudulentos de instalaciones de UA, pero no de retargeting. **Nota**: Los eventos fraudulentos procedentes de reatribuciones que se identifican en tiempo real pueden visualizarse en los reportes de raw data.</li></ul> |
+| Reorientación | <ul><li>El panel de control de instalaciones (CPI) puede mostrar el desglose del tipo de toque atribuido entre instalaciones, reatribuciones y re-engagements.</li><li>El dashboard de eventos in-app (CPA) muestra eventos fraudulentos de instalaciones de UA, pero no de retargeting. **Nota**: Los eventos fraudulentos procedentes de reatribuciones que se identifican en tiempo real pueden visualizarse en los reportes de raw data.</li></ul> |
 | Datos históricos | Los datos están disponibles desde el inicio de la suscripción a Protect360 |
-| Actualización de datos | Actualizado diariamente.<ul><li>Instalaciones (CPI) a las 16:00 UTC</li><li>Eventos in-app (CPA) a las 21:00 UTC</li></ul> |
+| Actualización de los datos | Actualizado diariamente.<ul><li>Instalaciones (CPI) a las 16:00 UTC</li><li>Eventos in-app (CPA) a las 21:00 UTC</li></ul> |
 | Impresiones bloqueadas debido a la limitación de impresiones | Si una fuente de medios no está disponible en el filtro, puede deberse a que todo su tráfico esté bloqueado.<br /><br />Para filtrar según la fuente de medios, puedes usar su enlace en la tabla de desglose de fraude identificado |
 
 </Accordion>
@@ -489,6 +489,6 @@ Para configurar los eventos de pago:
 > 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">Resumen general de Protect360</Anchor>
-> * <Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports">Reportes de raw data</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports">SKAN general</Anchor>
 
 <div data-zendesk-anchors="about-protect360-dashboard=acerca-del-panel-de-control-de-protect360 01H8H9GQ17C4PBHCAMXE879BX7=acerca-del-panel-de-control-de-protect360 01H8H9GQ173SQ8P29C4DETJRTD=filters-and-groupings installs-dashboard=panel-de-control-de-instalaciones 01H8H9GQ173H3QH1Y5KZ26XMCW=panel-de-control-de-instalaciones installs%E2%80%94headline-metrics=installs-headline-metrics 01H8H9GQ17FJKWE3M2YSZFTQCS=installs-headline-metrics installs%E2%80%94charts=installs-charts 01H8H9GQ18VHMK7FFV3RY409VB=installs-charts identified-fraud-trend-chart=gr%C3%A1fico-de-tendencias-del-fraude-identificado 01H8H9GQ18JDSZ2H8BKZVWGBPV=gr%C3%A1fico-de-tendencias-del-fraude-identificado hijacked-installs-attribution-correction-chart=gr%C3%A1fico-de-correcci%C3%B3n-de-atribuci%C3%B3n-de-instalaciones-secuestradas 01H8H9GQ18VXBPQRN55WHM3GG0=gr%C3%A1fico-de-correcci%C3%B3n-de-atribuci%C3%B3n-de-instalaciones-secuestradas identified-fraud-chart=gr%C3%A1fico-de-fraude-identificado 01H8H9GQ18FW87TXQZCYERHNDE=gr%C3%A1fico-de-fraude-identificado affiliate-attribution-model=modelo-de-atribuci%C3%B3n-de-afiliados h_01KQY7ARA2Z1WJ1V84X5GH832C=modelo-de-atribuci%C3%B3n-de-afiliados installs%E2%80%94table=installs-table 01H8H9GQ18FYXJA7TXQ4RNQGX2=installs-table identified-fraud-breakdown=desglose-de-casos-de-fraude-identificados 01H8H9GQ18540JJ8X833E6WF44=desglose-de-casos-de-fraude-identificados content-of-the-identified-fraud-breakdown-table=contenido-de-la-tabla-de-desglose-de-casos-de-fraude-identificados 01H8H9GQ18DMPD7YTPTN2XJMSH=contenido-de-la-tabla-de-desglose-de-casos-de-fraude-identificados additional-table-options=opciones-adicionales-de-la-tabla 01H8H9GQ18PZ8ABG3D51M7J91R=opciones-adicionales-de-la-tabla inapp-events-dashboard=panel-de-control-de-eventos-in-app 01H8H9GQ19CQZV00XA62MGVJ86=panel-de-control-de-eventos-in-app inapp-events%E2%80%94headline-metrics=inapp-events-headline-metrics 01H8H9GQ19B95MDK2WEHVNEFS5=inapp-events-headline-metrics inapp-events%E2%80%94charts=inapp-events-charts 01H8H9GQ19XEJ0HNY2Y8BMX7A5=inapp-events-charts fraud-trend-over-time-chart=gr%C3%A1fico-de-tendencia-del-fraude-en-el-tiempo 01H8H9GQ1969AB4KK4ENP8AVQJ=gr%C3%A1fico-de-tendencia-del-fraude-en-el-tiempo top-iae-fraud-by-media-source-chart=gr%C3%A1fico-de-los-principales-eventos-in-app-fraudulentos-por-fuente-de-medios 01H8H9GQ19Z078PK1HR7VEZHXG=gr%C3%A1fico-de-los-principales-eventos-in-app-fraudulentos-por-fuente-de-medios inapp-events%E2%80%94table=inapp-events-table 01H8H9GQ19PTNWGJV6YDWR7SH6=inapp-events-table content-of-the-inapp-event-fraud-breakdown-table=contenido-de-la-tabla-de-desglose-de-eventos-in-app-fraudulentos 01H8H9GQ19773CS8TGS2QXBRG5=contenido-de-la-tabla-de-desglose-de-eventos-in-app-fraudulentos additional-table-options::44e54bfa=opciones-adicionales-de-la-tabla-1 01H8H9GQ192WA6XFNW7CKGBQ03=opciones-adicionales-de-la-tabla-1 01H8H9GQ1AVAVQ31ZZA1K024RF=payable-events 01H8H9GQ1BJX0K01NX8VCC0690=traits-and-limitations h_01HE7S2JKX3VMRCF6913S4MCAR=ver-tambi%C3%A9n" />

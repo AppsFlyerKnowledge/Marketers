@@ -17,7 +17,7 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2021-03-15T11:32:31Z'
-  edited_at: '2026-08-12T12:23:31Z'
+  edited_at: '2026-12-10T14:25:22Z'
   id: 360018515798
   locale: es
   section: Preserve user privacy
@@ -46,14 +46,15 @@ Si la AAP está activada, los datos proporcionados por el raw data se ven afecta
 
 * Casillero de datos
 * Pull API de raw data
-* API Push
-* Página de exportación del dashboard
+* API push
+* Página de exportación del panel de control
 * Postbacks a redes
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#legacy-use-only-gcd-api-for-deep-linking">API para obtener datos de conversión (GCD)</Anchor> en el contexto de la API de datos del lado del cliente a nivel de usuario
 
 La disponibilidad de datos se ve afectada cuando la AAP está activada de la siguiente manera:
 
-* Activa o desactiva la **Privacidad avanzada agregada** según sea necesario.
+* Activa o desactiva la **Privacidad avanzada agregada** según sea necesario.  
+   .
 * **Clic, impresión y datos de clics bloqueados (fraude):** <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#identifier-restriction">Los identificadores relacionados con el usuario y el dispositivo</Anchor> no están disponibles.
 * **Deferred deep linking**: Si implementas el Deferred Deep Linking en medios pagados, usa la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unifieddeeplink">API de dep links unificados (UDL).</Anchor> La antigua API, que utiliza GCD, no se puede usar en el contexto de usuarios que no consienten. En el caso de los medios propios, el deferred deep linking es compatible a través de GCD y la API de deferred deep linking más reciente.
 
@@ -66,7 +67,7 @@ Cuando la AAP se aplica a los datos de un usuario determinado, la disponibilidad
 **Definiciones:**
 
 * **Datos de atribución a nivel usuario:** Registros de datos que contienen identificadores a nivel de dispositivo vinculados a la atribución a nivel de usuario
-* Datos de atribución limitados para anunciantes:
+* **Datos de atribución limitados para anunciantes:**
   * Disponible: Identificadores a nivel de dispositivo. (El IDFA está disponible si se da el consentimiento del usuario).
   * No disponible: parámetros de atribución recibidos a través del enlace de atribución del publisher (por ejemplo, `pid` y `c`). <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions">Lista de campos restringidos y no disponibles para anunciantes</Anchor> AKA fuente de medios restringida.
 * **Datos de atribución limitados para partners:**
@@ -85,7 +86,7 @@ La privacidad avanzada se comporta de manera diferente cuando se sirve en la web
 
 <div id="paid-media" />
 
-<Accordion title="Medios pagados">
+<Accordion title="Medios de pago">
 
 Los medios pagados incluyen ad networks móviles con integraciones en la plataforma de AppsFlyer con las que los anunciantes ejecutan campañas.
 
@@ -93,7 +94,7 @@ Los medios pagados incluyen ad networks móviles con integraciones en la platafo
 
 #### Disponibilidad de datos de medios pagados por estado de la ATT
 
-<table><thead><tr><th rowspan="2">Tipo de medio</th><th colspan="2">Estado de la ATT</th><th colspan="2">Datos disponibles para:</th></tr><tr><th>Aplicación del publisher</th><th>Aplicación del anunciante</th><th>Anunciante</th><th>Red publicitaria</th></tr></thead><tbody><tr><td rowspan="4">Aplicación</td><td>Autorizado</td><td>Autorizado</td><td>Datos de atribución a nivel usuario</td><td>Datos de atribución a nivel usuario</td></tr><tr><td>No autorizado</td><td>Autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td>Autorizado</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td>No autorizado</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td> </td><td colspan="4"> </td></tr><tr><td rowspan="2"><p>Web</p></td><td>N/D</td><td>Autorizado</td><td>Datos de atribución a nivel usuario</td><td>Datos de atribución a nivel usuario</td></tr><tr><td>N/D</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Media Type</th><th colspan="2">Estado de ATT</th><th colspan="2">Datos disponibles para:</th></tr><tr><th>Aplicación del publisher</th><th>Aplicación del anunciante</th><th>Anunciante</th><th>Red publicitaria</th></tr></thead><tbody><tr><td rowspan="4">App</td><td>Autorizado</td><td>Autorizado</td><td>Datos de atribución a nivel usuario</td><td>Datos de atribución a nivel usuario</td></tr><tr><td>No autorizado</td><td>Autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td>Autorizado</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td>No autorizado</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr><tr><td> </td><td colspan="4"> </td></tr><tr><td rowspan="2"><p>Web</p></td><td>N/D</td><td>Autorizado</td><td>Datos de atribución a nivel usuario</td><td>Datos de atribución a nivel usuario</td></tr><tr><td>N/D</td><td>No autorizado</td><td>Datos de atribución limitados para anunciantes </td><td>Datos de atribución limitados para partners</td></tr></tbody></table>
 
 </Accordion>
 
@@ -148,7 +149,7 @@ La AAP es un selector de nivel de aplicación que controla la configuración de 
 
 <Accordion title="Privacidad Avanzada (AP): alternar a nivel de partner">
 
-Si la AAP está deshabilitada, los anunciantes pueden establecer la configuración de Privacidad Avanzada para cada ad network individualmente.
+Si la AAP está deshabilitada, los anunciantes pueden establecer la configuración de Privacidad avanzada para cada red de publicidad individualmente.
 
 <Image align="center" alt="APControl.png" src="https://files.readme.io/8e5a005cbadb5665cf255d39d6fa425298510f719b166c2013a2dfe57d4e982b-35847865312657.png" />
 
@@ -156,7 +157,7 @@ Si la AAP está deshabilitada, los anunciantes pueden establecer la configuraci�
 
 1. Verifica que el selector central de la AAP esté desactivado, en la página **Configuración de la aplicación**.
 2. En el menú lateral, selecciona **Colaborar** > **Integraciones activas**.
-3. Selecciona la ad network.
+3. Selecciona una red publicitaria.
 4. En la pestaña **Integración**, desactiva la **Privacidad avanzada.**
 
 **Cambiar la configuración de la AAP e impacto en la configuración de Privacidad avanzada del partner**
@@ -238,7 +239,7 @@ Los diversos escenarios de consentimiento del usuario y el tipo de postback util
 
 <Image align="center" alt="AAP - Analytics partner.png" src="https://files.readme.io/4bb77720f9e0be093e325f989987f5b5ba2dba5aa26e2f32df5f1bd5b99161eb-35847865320593.png" />
 
-La privacidad avanzada se comporta de manera diferente cuando se sirve en la web y se debe utilizar el parámetro af\_media\_type=web o af\_media\_type=app. Consulta <Anchor target="_blank" href="/partners/es/docs/advanced-privacy-guide-postback-macros-for-ad-networks#campañas-web">aquí</Anchor> para obtener más información.
+La privacidad avanzada se comporta de manera diferente cuando se sirve en la web y se debe utilizar el parámetro af\_media\_type=web o af\_media\_type=app. Consulta <Anchor target="_blank" href="/partners/es/docs/advanced-privacy-guide-postback-macros-for-ad-networks#campañas-web">aquí</Anchor> para más información.
 
 </Accordion>
 
@@ -268,8 +269,8 @@ La privacidad avanzada se comporta de manera diferente cuando se sirve en la web
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/partners/es/docs/advanced-privacy-guide-postback-macros-for-ad-networks">Guía de privacidad avanzada y framework de postback para ad networks</Anchor>
 
-<div data-zendesk-anchors="aggregated-advanced-privacy-framework=framework-de-privacidad-avanzada-agregada-aap h_01HDPDE0H3SYFWBHK59HBV2P6N=framework-de-privacidad-avanzada-agregada-aap aapimpacted-features=funciones-afectadas-por-la-aap h_01HDPDE0H339BPACN235V70MWW=funciones-afectadas-por-la-aap data-availability-principles-in-aggregated-advanced-privacy=principios-de-disponibilidad-de-datos-en-la-privacidad-avanzada-agregada h_01HDPDE0H3QBE60DVBZ1MWNB9N=principios-de-disponibilidad-de-datos-en-la-privacidad-avanzada-agregada paid-and-owned-media-data-availability=disponibilidad-de-datos-de-medios-pagados-y-propios h_01HDPDE0H326EXNCQHPVJWXK3H=disponibilidad-de-datos-de-medios-pagados-y-propios h_01HDPDE0H3TBDSXCNW5Q3E1Q7P=paid-media paid-media-data-availability-by-att-status=disponibilidad-de-datos-de-medios-pagados-por-estado-de-la-att h_01HDPDE0H3SACYAV19WQD9TCQ3=disponibilidad-de-datos-de-medios-pagados-por-estado-de-la-att h_01HDPDE0H4M4XPE1C54K284BGW=owned-media controlling-aap=controlando-la-privacidad-agregada-avanzada h_01HDPDE0H4VQC2DWAV68Q9VDVQ=controlando-la-privacidad-agregada-avanzada h_01HDPDE0H4BHG114REGTWCDBP9=aap-central-switch aap-enabled=aap-habilitada h_01HDPDE0H4SC810EBK7ZGQ02K0=aap-habilitada aap-disabled=aap-deshabilitada h_01HKHPGQ1R6HZEXSRTX7ATVWE9=aap-deshabilitada h_01HDPDE0H4FRDXWRCYAWTPZZWE=partner-advanced-privacy-switch 01HKHPEBBFGQ5ZX4J6G50GEN64=implicaciones-de-la-privacidad-avanzadas-agregada-para-tus-partners h_01HDPDE0H4PDJ4TC02TED0DB8P=ad-networks postbacks-to-ad-network-partners=postbacks-a-partners-de-ad-networks h_01HDPDE0H47ENYTWRVFPX0VTZC=postbacks-a-partners-de-ad-networks postbacks-for-attributed-ad-networks=postbacks-para-ad-networks-atribuidas h_01HDPDE0H4B01YG577QZCG7TA7=postbacks-para-ad-networks-atribuidas postbacks-for-unattributed-partners=postbacks-para-partners-no-atribuidos h_01HDPDE0H63ZMV255SN7EKDRMV=postbacks-para-partners-no-atribuidos h_01HDPDE0H67T1XFTEB2N0NN6YN=analytics-partners h_01HDPDE0H6AM91W49W2G2Z94DM=agencies h_01HDPDMX05ZZCAMW4TTWF4M4YN=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="aggregated-advanced-privacy-framework=framework-de-privacidad-avanzada-agregada-aap h_01HDPDE0H3SYFWBHK59HBV2P6N=framework-de-privacidad-avanzada-agregada-aap aapimpacted-features=funciones-afectadas-por-la-aap h_01HDPDE0H339BPACN235V70MWW=funciones-afectadas-por-la-aap data-availability-principles-in-aggregated-advanced-privacy=principios-de-disponibilidad-de-datos-en-la-privacidad-avanzada-agregada h_01HDPDE0H3QBE60DVBZ1MWNB9N=principios-de-disponibilidad-de-datos-en-la-privacidad-avanzada-agregada paid-and-owned-media-data-availability=disponibilidad-de-datos-de-medios-pagados-y-propios h_01HDPDE0H326EXNCQHPVJWXK3H=disponibilidad-de-datos-de-medios-pagados-y-propios h_01HDPDE0H3TBDSXCNW5Q3E1Q7P=paid-media paid-media-data-availability-by-att-status=disponibilidad-de-datos-de-medios-pagados-por-estado-de-la-att h_01HDPDE0H3SACYAV19WQD9TCQ3=disponibilidad-de-datos-de-medios-pagados-por-estado-de-la-att h_01HDPDE0H4M4XPE1C54K284BGW=owned-media controlling-aap=controlando-la-privacidad-agregada-avanzada h_01HDPDE0H4VQC2DWAV68Q9VDVQ=controlando-la-privacidad-agregada-avanzada h_01HDPDE0H4BHG114REGTWCDBP9=aap-central-switch aap-enabled=aap-habilitada h_01HDPDE0H4SC810EBK7ZGQ02K0=aap-habilitada aap-disabled=aap-deshabilitada h_01HKHPGQ1R6HZEXSRTX7ATVWE9=aap-deshabilitada h_01HDPDE0H4FRDXWRCYAWTPZZWE=partner-advanced-privacy-switch 01HKHPEBBFGQ5ZX4J6G50GEN64=implicaciones-de-la-privacidad-avanzadas-agregada-para-tus-partners h_01HDPDE0H4PDJ4TC02TED0DB8P=ad-networks postbacks-to-ad-network-partners=postbacks-a-partners-de-ad-networks h_01HDPDE0H47ENYTWRVFPX0VTZC=postbacks-a-partners-de-ad-networks postbacks-for-attributed-ad-networks=postbacks-para-ad-networks-atribuidas h_01HDPDE0H4B01YG577QZCG7TA7=postbacks-para-ad-networks-atribuidas postbacks-for-unattributed-partners=postbacks-para-partners-no-atribuidos h_01HDPDE0H63ZMV255SN7EKDRMV=postbacks-para-partners-no-atribuidos h_01HDPDE0H67T1XFTEB2N0NN6YN=analytics-partners h_01HDPDE0H6AM91W49W2G2Z94DM=agencies h_01HDPDMX05ZZCAMW4TTWF4M4YN=ver-tambi%C3%A9n" />

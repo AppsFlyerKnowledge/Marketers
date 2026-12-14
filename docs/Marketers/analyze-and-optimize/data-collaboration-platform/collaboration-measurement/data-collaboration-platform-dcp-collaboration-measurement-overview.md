@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Retail Media Measurement
   created_at: '2025-01-27T08:21:27Z'
-  edited_at: '2026-10-20T03:37:17Z'
+  edited_at: '2026-12-10T13:58:44Z'
   id: 32143318560017
   locale: es
   section: Collaboration measurement
@@ -292,9 +292,9 @@ Cada conversión se envía a un solo partner. Los colaboradores deben configurar
 
 Google y Meta devuelven datos de atribución enriquecidos a través de sus API de Insights, incluidos:
 
-* Cadena
+* ID de campaña
 * ID de conjunto de anuncios
-* Retargeting: Primer inicio después del re-engagement o la reatribución.
+* ID de anuncio
 * Creative ID
 
 AppsFlyer realiza la atribución en función de los registros enriquecidos.
@@ -305,8 +305,8 @@ AppsFlyer realiza la atribución en función de los registros enriquecidos.
 
 El resultado final incluye:
 
-* Registros de conversión a nivel de SKU depurados y validados
-* DCP une cada evento de conversión que se asignó a una campaña a un evento de engagement con el mismo ID de usuario e ID de campaña, creando un registro de conversión atribuido que contiene detalles de campaña y conversión.
+* Registros de conversiones a nivel de SKU depurados y validados
+* DCP agrega las conversiones atribuidas para generar insights, incluidas las conversiones totales.
 * Los registros de conversión están listos para dashboards de analítica y exportaciones
 
 </Accordion>
@@ -328,7 +328,7 @@ El flujo de atribución off-site y on-site de DCP deduplica, atribuye, enriquece
 
 ### 1. Se realiza el procesamiento de registros on-site y off-site
 
-Los registros de conversión se estandarizan según la configuración de la colaboración:
+Los registros de conversiones se estandarizan en función de la configuración de la colaboración:
 
 * Procesamiento on-site hasta e incluido el paso 6 en la atribución on-site.
 * Procesamiento off-site hasta e incluido el paso 4 en la atribución off-site.
@@ -347,12 +347,12 @@ La atribución se asigna en función del punto de contacto más reciente:
 
 ### 3. Compartir con Google y Meta
 
-Las conversiones aptas se comparten de forma segura a través de las API de partners:
+Las conversiones aptas se comparten de forma segura mediante las API de Partners:
 
-* **Meta:** API de conversiones (CAPI)
-* **Google:** API de conversiones offline (OCI)
+* **Meta:** Conversions API (CAPI)
+* **Google:** Offline Conversion API (OCI)
 
-Cada conversión se envía solo a un partner. Los anunciantes deben configurar la cuenta de destino (ID del conjunto de datos de Meta o ID de la acción de conversión de Google).
+Cada conversión se envía a un solo partner. Los anunciantes deben configurar la cuenta de destino (ID del conjunto de datos de Meta o ID de la acción de conversión de Google).
 
 <div id="4-off-site-response-enrichment" />
 
@@ -360,9 +360,9 @@ Cada conversión se envía solo a un partner. Los anunciantes deben configurar l
 
 Google y Meta devuelven datos de atribución enriquecidos a través de sus API de Insights, incluidos:
 
-* Cadena
+* ID de campaña
 * ID de conjunto de anuncios
-* Retargeting: Primer inicio después del re-engagement o la reatribución.
+* ID de anuncio
 * Creative ID
 
 <div id="5-on-site-and-off-site-conversion-merge" />
@@ -384,8 +384,8 @@ DCP combina estas conversiones off-site con las conversiones on-site en un conju
 El proceso de configuración de la medición puede describirse en seis pasos, cada uno de los cuales tiene un artículo dedicado:
 
 1. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-determine-your-collaboration-measurement-use-cas">Determina tu caso de uso de medición de la colaboración</Anchor>
-2. [Preparar las fuentes de datos que alimentan el proceso de atribución](https://www.notion.so/Prepare-measurement-data-sources-175b7b13af5f8073918df666dc8c0aa9?pvs=21).
-3. [Configurar DCP para](https://www.notion.so/Configure-collaboration-measurement-176b7b13af5f805a904acccbbb371a45?pvs=21) acceder a las fuentes de datos y realizar la atribución.
+2. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement">Preparar las fuentes de datos que alimentan el proceso de atribución</Anchor>
+3. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-configure-collaboration-measurement">Configurar DCP para acceder a las fuentes de datos y realizar la atribución</Anchor>
 4. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-view-measurement-dashboard">Consumir los datos de medición atribuidos en dashboards y reportes</Anchor>
 5. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-view-measurement-reports">El proceso de atribución aplica la siguiente lógica:</Anchor>
 6. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-run-a-dynamic-query-in-dcp">Ejecuta una consulta dinámica</Anchor>

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2020-10-08T09:45:03Z'
-  edited_at: '2026-08-12T12:21:23Z'
+  edited_at: '2026-12-10T14:23:19Z'
   id: 360014104157
   locale: es
   section: SKAN solution
@@ -35,9 +35,9 @@ La API devuelve métricas de atribución informadas por el SKAdNetwork de Apple 
 
 **Para utilizar la API del reporte de rendimiento agregado de SKAN**:
 
-1. Obtén el token de API. Un administrador necesita recuperar el token.
-2. Entrega a tu desarrollador el token API que se utilizará en el encabezado de autenticación.
-3. Proporciona a tus desarrolladores los parámetros que deben ingresar cuando realicen la llamada a la API, como se describe en la sección siguiente. Los parámetros determinan en qué se enfoca el reporte, cómo se organiza y proporcionan un marco de tiempo para la presentación de reportes.
+1. Obtén el token de API. Un administrador debe recuperar el token.
+2. Proporciona a tu desarrollador el token API que se usará en el encabezado de autenticación.
+3. Proporciona a tus desarrolladores los parámetros que deben ingresar cuando realicen la llamada a la API, como se describe en la sección siguiente. Los parámetros determinan en qué se centra el reporte, cómo se organiza y proporcionan un marco temporal para el reporte.
 4. Dile a tu desarrollador que siga su <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/skan-agg-performance-report-api-get">API de reporte de rendimiento agregado de SKAN</Anchor> en el centro de desarrolladores.
 
 <div id="parameters" />
@@ -71,39 +71,39 @@ La API devuelve un archivo CSV.
 
 | Nombre de campo | Dimensión o métrica | Disponible con token API V1 | Disponible con token API V2 | Disponible con token API V2 (para SKAN 4) | Disponible con filtro solo de datos modelados |
 | --- | --- | --- | --- | --- | --- |
-| Fecha<br /><br />Los datos son según el data\_type seleccionado. | Dimensión | N/A | Sí | Sí | Sí |
-| Fuente de medios (pid) | Dimensión | Sí | Sí | Sí | Sí |
-| Campaña (c) | Dimensión | Sí | Sí | Sí | Sí |
-| ID de campaña | Dimensión | Sí | Sí | Sí | Sí |
-| ID de sitio | Dimensión | Sí | Sí | Sí | N/A |
-| Conjunto de anuncios | Dimensión | N/A | Sí | Sí | Sí |
-| ID de conjunto de anuncios | Dimensión | N/A | Sí | Sí | Sí |
-| Anuncio | Dimensión | N/A | Sí | Sí | N/A |
-| ID de anuncio | Dimensión | N/A | Sí | Sí | N/A |
-| País | Dimensión | Sí | Sí | Sí | N/A |
-| Bandera de atribución de AF<br /><br />Consulta: <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">guía SSOT</Anchor> | Dimensión | N/A | Sí | Sí | Sí |
-| Índice de secuencia de postback | Dimensión | N/A | N/A | Sí | Sí |
-| Creatividad | Dimensión | N/A | N/A | Sí | N/A |
-| Canal | Dimensión | N/A | N/A | Sí | N/A |
-| Impresiones | Métrica | Sí | Sí | Sí | Sí |
-| Clics | Métrica | Sí | Sí | Sí | Sí |
-| CTR | Métrica | Sí | Sí | Sí | Sí |
-| Instalaciones | Métrica | Sí | Sí | Sí | Sí |
-| Click Through Installs (fidelity\_type = 1) | Métrica | Sí | Sí | Sí | Sí |
-| View Through Installs<br /><br />(fidelity\_type = 0) | Métrica | Sí | Sí | Sí | Sí |
-| Tasa de valor de conversión nulo<br /><br />[Disponible a partir del 23 de enero de 2022] | Métrica | N/A | Sí | Sí | Sí |
-| Tasa de Conversión | Métrica | Sí | Sí | Sí | Sí |
-| Usuarios convertidos | Métrica | Sí | Sí | Sí | Sí |
-| Usuarios convertidos/instalaciones | Métrica | Sí | Sí | Sí | Sí |
-| Ingresos totales | Métrica de ingresos | Sí | Sí | Sí | Sí |
-| Costo total | Métrica | Sí | Sí | Sí | Sí |
-| ROI (Retorno de la Inversión) | Métrica de ingresos | Sí | Sí | Sí | Sí |
-| OPCIONAL | Métrica de ingresos | Sí | Sí | Sí | Sí |
-| eCPI promedio | Métrica | Sí | Sí | Sí | Sí |
-| `{af_skad_revenue}` (usuarios únicos) | Métrica de ingresos | Sí | Sí | Sí | Sí |
-| `{af_skad_revenue}` (Contador de eventos) | Métrica de ingresos | Sí | Sí | Sí | Sí |
-| `{nombre de tu evento in-app}` (usuarios únicos) | Métrica | Sí | Sí | Sí | Sí |
-| `{el nombre de tu evento in-app}` (contador de eventos) | Métrica | Sí | Sí | Sí | Sí |
+| Fecha<br /><br />Los datos son según el data\_type seleccionado. | Dimensión | N/A | SÍ | SÍ | SÍ |
+| Fuente de medios (pid) | Dimensión | SÍ | SÍ | SÍ | SÍ |
+| Campaña (c) | Dimensión | SÍ | SÍ | SÍ | SÍ |
+| ID de campaña | Dimensión | SÍ | SÍ | SÍ | SÍ |
+| ID de sitio | Dimensión | SÍ | SÍ | SÍ | N/A |
+| Conjunto de anuncios | Dimensión | N/A | SÍ | SÍ | SÍ |
+| ID de conjunto de anuncios | Dimensión | N/A | SÍ | SÍ | SÍ |
+| Versión | Dimensión | N/A | SÍ | SÍ | N/A |
+| ID de anuncio | Dimensión | N/A | SÍ | SÍ | N/A |
+| País | Dimensión | SÍ | SÍ | SÍ | N/A |
+| Bandera de atribución de AF<br /><br />Consulta: <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">guía SSOT</Anchor> | Dimensión | N/A | SÍ | SÍ | SÍ |
+| Evento | Dimensión | N/A | N/A | SÍ | SÍ |
+| Creativo | Dimensión | N/A | N/A | SÍ | N/A |
+| Ejemplo | Dimensión | N/A | N/A | SÍ | N/A |
+| Impresiones | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Clics | Métrica | SÍ | SÍ | SÍ | SÍ |
+| CTR | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Instalaciones | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Click Through Installs (fidelity\_type = 1) | Métrica | SÍ | SÍ | SÍ | SÍ |
+| View Through Installs<br /><br />(fidelity\_type = 0) | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Tasa de valor de conversión nulo<br /><br />[Disponible a partir del 23 de enero de 2022] | Métrica | N/A | SÍ | SÍ | SÍ |
+| tasa de conversión | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Usuarios convertidos | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Usuarios convertidos/instalaciones | Métrica | SÍ | SÍ | SÍ | SÍ |
+| Ingresos totales | Métrica de ingresos | SÍ | SÍ | SÍ | SÍ |
+| Costo total | Métrica | SÍ | SÍ | SÍ | SÍ |
+| ROI | Métrica de ingresos | SÍ | SÍ | SÍ | SÍ |
+| OPCIONAL | Métrica de ingresos | SÍ | SÍ | SÍ | SÍ |
+| eCPI promedio | Métrica | SÍ | SÍ | SÍ | SÍ |
+| `{af_skad_revenue}` (usuarios únicos) | Métrica de ingresos | SÍ | SÍ | SÍ | SÍ |
+| `{af_skad_revenue}` (Contador de eventos) | Métrica de ingresos | SÍ | SÍ | SÍ | SÍ |
+| `{nombre de tu evento in-app}` (usuarios únicos) | Métrica | SÍ | SÍ | SÍ | SÍ |
+| `{el nombre de tu evento in-app}` (contador de eventos) | Métrica | SÍ | SÍ | SÍ | SÍ |
 
 </Accordion>
 
@@ -111,19 +111,19 @@ La API devuelve un archivo CSV.
 
 <Accordion title="Especificaciones y limitaciones">
 
-| Espec | Observaciones |
+| Especificaciones | Observaciones |
 | --- | --- |
-| Actualización de datos | La disponibilidad de datos depende de la tasa de actualización de datos <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#skan">SKAN</Anchor>. |
+| Actualización de los datos | La disponibilidad de datos depende de la tasa de actualización de datos <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#skan">SKAN</Anchor>. |
 | Rango de fechas | <ul><li>Al configurar el rango de fechas, la fecha más reciente debe ser la fecha actual, zona horaria UTC menos 3 días. Es decir, el 31 de marzo, utiliza el 28 de marzo.</li><li>Fecha más temprana admitida: 1 de noviembre de 2020</li><li>Rango máximo de consulta: 90 días</li></ul> |
 | Límites de tasas | <ul><li>Las queries devuelven hasta 250.000 filas</li><li>10 llamadas por minuto</li></ul> |
 | SRN | <ul><li>Meta ads: los datos están disponibles.</li><li>Google Ads: Las instalaciones se pueden registrar hasta 45 días después de la instalación debido a la metodología de tiempo de clic de Google. Siconsultas los datos de Google de los últimos 45 días todos los días, esto proporciona la cobertura necesaria para los datos de Google SKAN.</li></ul> |
-| Acceso a la red publicitaria | Si es un partner de análisis, solicita permiso al anunciante. |
+| Acceso a la red de publicidad | Si es un partner de análisis, solicita permiso al anunciante. |
 | Acceso de agencias | No disponible |
 | Zona horaria específica de la aplicación | Solo UTC |
-| Divisa específica de la aplicación | Siempre USD |
+| Moneda específica de la aplicación | Siempre USD |
 | Datos orgánicos | Calculado como la diferencia entre todos los datos reportados por el SDK directamente a AppsFlyer menos los datos no orgánicos reportados por los postbacks de SKAN. |
 | Datos no orgánicos | Calculado utilizando los postbacks SKAN recibidos por AppsFlyer |
-| Historial de datos | Datos de conversión más antiguos (instalación o retarget) admitidos: 1 de noviembre de 2020 |
+| Datos históricos | Datos de conversión más antiguos (instalación o retarget) admitidos: 1 de noviembre de 2020 |
 | Acceso de usuario a la cuenta | El token de autorización está disponible para un usuario administrador en el dashboard. |
 | Costo total | Es posible que la API de SKAN no incluya la métrica de costo total si la atribución regular (descripción general regular) contiene campañas de SKAN que en el nivel de granularidad más bajo (por ejemplo: anuncio, país o ID de sitio) tienen más de 50.000 filas. |
 

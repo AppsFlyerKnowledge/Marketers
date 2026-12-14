@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-08-15T13:44:35Z'
-  edited_at: '2026-08-17T11:49:54Z'
+  edited_at: '2026-12-10T14:01:44Z'
   id: 17798709514001
   locale: es
   section: Attribution concepts
@@ -83,9 +83,9 @@ El registro del dispositivo de prueba también puede hacerse con IDFA. Sin embar
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/cross-promotion-attribution-for-marketers">Atribución de promociones cruzadas para marketers</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/registering-test-devices#cómo-registrar-tu-dispositivo-con-idfv">Cómo registrar tu dispositivo de prueba con IDFV</Anchor>
 
-<div data-zendesk-anchors="idfv-in-crosspromotion-attribution=idfv-en-la-atribuci%C3%B3n-de-promoci%C3%B3n-cruzada h_01H9041HQ7H18541W83A72B85B=idfv-en-la-atribuci%C3%B3n-de-promoci%C3%B3n-cruzada h_01H9041HQ7JE11FTWTD0XYQWRS=how-does-crosspromotion-attribution-using-idfv-work a-few-examples-of-idfv-attribution%E2%80%A6=a-few-examples-of-idfv-attribution h_01H9041HQ7YDCTJQYBYDVJZPW0=a-few-examples-of-idfv-attribution idfv-for-test-device-registration=idfv-para-el-registro-de-dispositivos-de-prueba h_01H9041HQ8ZC679PX7HWRMG1YC=idfv-para-el-registro-de-dispositivos-de-prueba h_01H9041HQ8K76JD72VR4EXCEZB=why-identify-devices-as-test-devices h_01H9041HQ8WS1GEAY6RGV10PF5=why-use-idfv-as-an-identifier-in-test-device-registration h_01HG809S72YC5W61GGN0CE6TP1=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="idfv-in-crosspromotion-attribution=idfv-en-la-atribuci%C3%B3n-de-promoci%C3%B3n-cruzada h_01H9041HQ7H18541W83A72B85B=idfv-en-la-atribuci%C3%B3n-de-promoci%C3%B3n-cruzada h_01H9041HQ7JE11FTWTD0XYQWRS=how-does-crosspromotion-attribution-using-idfv-work a-few-examples-of-idfv-attribution%E2%80%A6=a-few-examples-of-idfv-attribution h_01H9041HQ7YDCTJQYBYDVJZPW0=a-few-examples-of-idfv-attribution idfv-for-test-device-registration=idfv-para-el-registro-de-dispositivos-de-prueba h_01H9041HQ8ZC679PX7HWRMG1YC=idfv-para-el-registro-de-dispositivos-de-prueba h_01H9041HQ8K76JD72VR4EXCEZB=why-identify-devices-as-test-devices h_01H9041HQ8WS1GEAY6RGV10PF5=why-use-idfv-as-an-identifier-in-test-device-registration h_01HG809S72YC5W61GGN0CE6TP1=ver-tambi%C3%A9n" />
