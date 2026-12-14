@@ -37,8 +37,6 @@ x-zendesk:
 >
 > * <Anchor target="_blank" href="/marketers/ko/docs/web-performance-measurement-overview">앱스플라이어 웹 어트리뷰션 - 개요</Anchor>
 
-<div id="note" />
-
 > 📘 **참고**
 >
 > 현재 Meta Web 연동은 CAPI로 리인게이지먼트 포스트백을 전송하는 기능을 지원하지 않습니다.
@@ -80,7 +78,7 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
 3. **연동 설정**을 클릭하세요. 활성 **연동** 설정 페이지로 이동합니다.
 4. **연동** 탭에서 **파트너 활성화**를 켭니다.
 
-   <div id="note-1" />
+   <div id="note" />
 
    > 📘 **참고**
    >
@@ -89,7 +87,7 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
 5. **'Pixel ID'** 필드를 입력하세요. Meta Ads Manager에서 픽셀 ID를 확인하려면:
    1. <span class="af-ol-a"></span><Anchor target="_blank" href="https://www.facebook.com/ads/manager">광고 관리자</Anchor> 사이드 메뉴에서 **모든 도구** > **이벤트 관리자**로 이동합니다.
 
-      <div id="note-2" />
+      <div id="note-1" />
 
       > 📘 **참고**
       >
@@ -100,9 +98,9 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
 6. **'액세스 토큰'** 필드를 입력하세요. 액세스 토큰을 검색하려면 다음 지침을 따르십시오.
 7. **Meta 광고의 사용자 개인 정보 사용 제한(CCPA)** 을 켜면 <Anchor target="_blank" href="/marketers/ko/docs/send-opendsr-api-requests">데이터 보호법</Anchor> 준수할 수 있습니다.
 
-   <div id="note-4" />
-
    <div id="note-3" />
+
+   <div id="note-2" />
 
    > 📘 **참고**
    >
@@ -129,9 +127,9 @@ Meta 웹 광고 통합을 활성화하려면 다음 단계를 따르세요.
    * **오가닉을 포함한 모든 미디어 소스** 파트너 매체와 오가닉 이벤트를 구분하지 않고, 성과가 발생한 모든 이벤트에 대해 포스트백 보내기.
 7. **포함** 열에서 이벤트가 수익 값과 함께 전송될지 여부를 선택합니다. <Anchor target="_blank" href="/marketers/ko/docs/in-app-event-postback-configuration#포스트백에-포함할-데이터">포스트백에 포함할 데이터</Anchor> 참조
 
-   <div id="note-6" />
-
    <div id="note-5" />
+
+   <div id="note-4" />
 
    <div id="important" />
 
@@ -163,7 +161,7 @@ Meta Ads Manager에서 다음 단계를 완료하세요.
    1. Meta 광고에서 캠페인 목표로 설정하려는 맞춤 이벤트를 선택하고 Meta 광고에서 전환 행동으로 표시합니다.
    2. 앱스플라이어 **Meta 웹 연동** 페이지 **인앱 이벤트 포스트백**탭에서 앱스플라이어 이벤트를 사용자 지정 파트너 이벤트에 매핑하고(**파트너 이벤트에 매핑** 열), Meta 광고의 전환 액션과 동일한 이름으로 지정합니다.
 
-   <div id="note-7" />
+   <div id="note-6" />
 
    > 📘 **참고**
    >
@@ -211,7 +209,7 @@ Meta Ads Manager에서 다음 단계를 완료하세요.
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
 > 📘 **참고**
 >

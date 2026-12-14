@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/15323084579345
 ---
+- [Cross-platform in My Dashboards](/docs/cross-platform-in-my-dashboards)
 - [CTV, PC 및 콘솔 플랫폼 어트리뷰션 개념](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [다중 장치 캠페인을 위한 크로스 플랫폼 링크 설정](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [CTV, PC 및 콘솔 플랫폼 다이렉트 어트리뷰션 링크](/docs/ctv-pc-and-console-platform-direct-attribution-links)

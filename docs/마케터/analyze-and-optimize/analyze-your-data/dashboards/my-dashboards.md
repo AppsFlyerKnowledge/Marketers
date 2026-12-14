@@ -364,13 +364,9 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 
 <Accordion title="크로스 플랫폼 대시보드">
 
-<div id="intro" />
-
 #### 소개
 
 전통적으로 어트리뷰션은 기기 중심이었으며, 이벤트와 전환을 개별 기기와 연결했습니다. 새로운 크로스 플랫폼 모델을 사용하면, 이를 사용자 중심 어트리뷰션으로 전환할 수 있습니다. 다양한 기기와 플랫폼에 걸친 사용자 상호작용은 단일 식별자인 고객 사용자 ID(CUID)를 통해 통합됩니다. 전체 사용자 여정에 대한 명확한 인사이트, 향상된 어트리뷰션 정확도, 그리고 더 나은 정보를 바탕으로 한 마케팅 의사결정을 제공합니다.
-
-<div id="prerequisites" />
 
 #### 필수 조건
 
@@ -379,8 +375,6 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 * 앱스플라이어에서 앱을 제품 라인에 할당하고, 크로스 플랫폼 어트리뷰션 및 리엔게이지먼트 크로스 플랫폼 어트리뷰션 수신을 동의한 후, 비활성화 복원 기간을 지정합니다. 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/product-line-group-apps-for-cross-platform-attribution#how-to-set-up-a-product-line">제품 라인 설정</Anchor> 및 <Anchor target="_blank" href="/marketers/ko/docs/beta-user-based-cross-platform-re-engagement-attribution">크로스 플랫폼 재인게이지먼트 어트리뷰션</Anchor>을 참조하세요.
 * 앱 내에서 앱스플라이어 SDK가 CUID와 함께 이벤트를 전송하도록 설정하세요. 개발자 안내 사항은 [Customer User ID](https://dev.appsflyer.com/hc/docs/set-customer-user-id) 설정을 참조하세요.  
   서버 간(S2S) 통합을 통해 CUID를 전송할 수도 있습니다.
-
-<div id="dashboard-overview" />
 
 #### 대시보드 개요
 
@@ -395,8 +389,6 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 현재 보기 유형은 **통합** 및 **사용자 획득**입니다.
 
 <Image align="center" alt="" src="https://files.readme.io/84478f6f3b8a92436a4297bcd71effb890a1c1fb4c38a1b79c8845d7e91c17b2-42050399326737.png" width="624px" />
-
-<div id="widgets" />
 
 #### 위젯
 
@@ -415,13 +407,9 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 * **리인게이지먼트** - 리인게이지먼트는 선택한 기간 동안, 여러 플랫폼에 걸쳐 기존 사용자를 다시 유입시킨 미디어 소스에 어트리뷰트된 전환 조건 충족 크로스 플랫폼 재인게이지먼트 총수입니다.  
   **참고:** 크로스 플랫폼 리인게이지먼트 어트리뷰션이 활성화되면 선택한 지표, 위젯 및 어트리뷰션 컨텍스트에 따라 대시보드 결과에 최초 신규 획득 소스와 크로스 플랫폼 리인게이지먼트로 인정된 미디어 소스가 모두 반영될 수 있습니다.
 
-<div id="metrics-and-dimensions" />
-
 #### 지표 및 디멘션
 
 [My Dashboards](/docs/my-dashboards#metrics)에서 제공되는 모든 지표를 크로스 플랫폼 어트리뷰션 분석용으로 사용하실 수 있습니다. 크로스 플랫폼 어트리뷰션에서만 전용으로 사용되는 몇 가지 고유한 지표와 디멘션이 있습니다.
-
-<div id="note" />
 
 > 📘 **참고**
 >
@@ -435,8 +423,6 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 * **플랫폼 그룹** - 모든 플랫폼을 그룹으로 집계한 것입니다. 예를 들어 모바일 플랫폼 그룹은 Android 및 iOS로 구성될 수 있습니다. CTV 플랫폼 그룹은 Roku, Samsung, LG 등으로 구성됩니다. <Anchor target="_blank" href="/marketers/ko/docs/ctv-pc-and-console-platform-attribution-concepts#지원되는-플랫폼">전체 목록은 여기에서 확인하세요</Anchor>.
 * 제품 라인 - 단일 브랜드에 속한 플랫폼별 앱입니다. 자세한 내용은 <Anchor target="_blank" href="/marketers/ko/docs/product-line-group-apps-for-cross-platform-attribution">여기</Anchor>를 참조하세요.
 
-<div id="web-attribution-in-the-cross-platform-dashboard" />
-
 #### 크로스 플랫폼 대시보드의 웹 어트리뷰션
 
 웹 앱이 크로스 플랫폼 어트리뷰션이 활성화된 제품 라인에 포함되면(위의 전제 조건 참조) 웹 세션 및 이벤트가 크로스 플랫폼 대시보드에 포함됩니다. CUID를 사용해 웹 활동이 모바일, CTV, PC 및 콘솔 활동과 연결되므로, 독립된 웹 방문이 아닌 전체 사용자 여정을 파악할 수 있습니다.
@@ -447,8 +433,6 @@ My Dashboards 사용자 인터페이스는 대화형 대시보드 구축을 위�
 * **코호트에서 제외되는 맞춤 사용자 획득 이벤트 이전의 이벤트** - 기본 설정인 첫 방문 대신 커스텀 사용자 획득 이벤트를 지정한 경우, 코호트는 획득 날짜를 기준으로 집계되므로 해당 이벤트 발생 이전에 수집된 웹 이벤트는 `PRE_USER_ACQUISITION`(으)로 분류되어 코호트 지표에서 제외됩니다.
 * **독립 웹 어트리뷰션 보고서와 다를 수 있는 결과** - 웹 활동이 전체 크로스 플랫폼 상황에 통합되면 <Anchor target="_blank" href="/marketers/ko/docs/export-web-performance-measurement-report-data-from-data-locker">웹 어트리뷰션 보고서</Anchor>와 비교하여 기여도가 변경될 수 있습니다.
 * **각 지표 어트리뷰션 방식 확인** - Classic으로 라벨링된 지표는 크로스 플랫폼(CUID 기반) 뷰가 아닌 디바이스 또는 플랫폼 수준의 어트리뷰션을 반영합니다. 통합된 사용자 여정에 합성된 웹 데이터를 확인하려면 크로스 플랫폼을 선택하십시오.
-
-<div id="limitations-1" />
 
 #### **제한 사항**
 

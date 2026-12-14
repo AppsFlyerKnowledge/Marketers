@@ -90,7 +90,7 @@ ROI360은 앱 및 계정 단위 모두에서 비용 측정을 제공하여 이�
 
 </Accordion>
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+<div id="select-ad-accounts-for-google-meta-and-tiktok---beta-phase" />
 
 > 📘 **Note**
 >
@@ -120,21 +120,13 @@ ROI360은 앱 및 계정 단위 모두에서 비용 측정을 제공하여 이�
 1. 연동 파트너 **비용** 탭에서 **사이트 ID 매핑**으로 이동하고 드롭다운 메뉴에서 설정을 선택합니다.
 2. **비용 저장**을 클릭합니다. 변경 사항은 다음 날(UTC)부터 적용됩니다.
 
-<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
-
-<div id="view-status-in-cost-tab" />
-
-<div id="view-status-in-cost-settings" />
-
-<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
-
-<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
-
 <div id="h_01M43Y9WQ804YMN8TZ7HGYSQH7" />
 
-<div id="cost-integration-and-agencies" />
+<div id="notes" />
 
-<div id="view-cost-api-status" />
+<div id="ad-account-with-removed-status" />
+
+<div id="edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok" />
 
 <div id="edit-and-delete-an-integration" />
 
@@ -289,6 +281,22 @@ ROI360 고객은 **비용 설정** 및 **비용** 탭에서 계정 레벨로 비
 | TUNE | `hasoffers_int` |
 | Unity Ads | `unityads_int` |
 | X (Twitter) | `twitter` |
+
+<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
+
+<div id="view-status-in-cost-tab" />
+
+<div id="view-status-in-cost-settings" />
+
+<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
+
+<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
+
+<div id="cost-integration-and-agencies" />
+
+<div id="view-cost-api-status" />
+
+<div id="note-4" />
 
 > 📘 **Note**
 >

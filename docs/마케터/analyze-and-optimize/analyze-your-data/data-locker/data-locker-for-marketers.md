@@ -586,7 +586,7 @@ x-zendesk:
 | 앱별 시간대 | 해당 사항 없음. 데이터 락커 폴더는 UTC를 기준으로 시간별로 구분됩니다. 실제 이벤트에는 UTC 시간이 포함됩니다. 필요에 따라 시간을 다른 표준시로 변환합니다. 앱의 시간대와 무관하게 이벤트 발생 시점부터 데이터 락커에 기록될 때까지의 지연 시간은 동일하게 유지됩니다. |
 | 앱별 통화 | 지원되지 않음 |
 | 사이즈 제한 | 적용 불가 |
-| 데이터 최신성 | <Anchor target="_blank" href="/marketers/ko/docs/data-locker-advertiser-reports#로데이터raw-data-보고서">이 아티클</Anchor>에 나와있듯이 데이터는 특정 리포트 데이터 최신성에 따라 업데이트됩니다. |
+| 데이터 최신성 | <Anchor target="_blank" href="/marketers/ko/docs/data-locker-advertiser-reports#로우-데이터-리포트">이 아티클</Anchor>에 나와있듯이 데이터는 특정 리포트 데이터 최신성에 따라 업데이트됩니다. |
 | 과거 데이터 | 지원되지 않음. 과거 데이터가 필요한 경우, 일부 보고서(전부는 아님)는 Pull API를 통해 이용 가능합니다. |
 | 제한된 데이터 | 일부 리포트의 필드는 개인 정보 보호로 인해 제한됩니다. <Anchor target="_blank" href="/marketers/ko/docs/about-raw-data-identifier-restrictions">더 알아보기</Anchor> |
 | 유저 액세스 | <Anchor target="_blank" href="/marketers/ko/docs/user-management">필수 권한을 가진 계정 사용자</Anchor>만 데이터 락커를 설정할 수 있습니다. |
