@@ -12,8 +12,7 @@ x-zendesk:
   locale: en-us
   parent_section_id: 6550753145745
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/en-us/sections/6550866490129-Marketer-onboarding
+  url: https://support.appsflyer.com/hc/en-us/sections/6550866490129-Marketer-onboarding
 ---
 - [Welcome to AppsFlyer <span class="af-star">★</span>](/docs/welcome-to-appsflyer)
 - [Getting started—Onboarding for marketers <span class="af-star">★</span>](/docs/getting-started-onboarding-for-marketers)
@@ -23,4 +22,3 @@ x-zendesk:
 - [Migration to AppsFlyer from other vendors](/docs/migration-to-appsflyer-from-other-vendors)
 - [Measuring attribution with multiple MMPs](/docs/measuring-attribution-with-multiple-mmps)
 - [Migrate from Firebase Dynamic Links to AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
-- [Test new page 2](/docs/test-new-page)
