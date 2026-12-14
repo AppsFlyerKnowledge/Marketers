@@ -37,8 +37,6 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 >
 > * <Anchor target="_blank" href="/marketers/zh/docs/web-performance-measurement-overview">AppsFlyer 网络归因分析 - 概述</Anchor>
 
-<div id="note" />
-
 > 📘 **注意**
 >
 > 当前 Meta Web 集成不支持向 CAPI 发送重新互动回传。
@@ -80,7 +78,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 3. 点击**设置对接**，然后界面会跳转到活跃对接设置页面。
 4. 在**渠道对接**选项卡中，打开**启用该渠道**开关。
 
-   <div id="note-1" />
+   <div id="note" />
 
    > 📘 **注意**
    >
@@ -89,7 +87,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 5. 填写**像素 ID**字段。要从 Meta Ads Manager 中检索您的像素 ​​ID：
    1. <span class="af-ol-a"></span>在<Anchor target="_blank" href="https://www.facebook.com/ads/manager">Ads manager</Anchor>侧边栏菜单中，向下滚动到**All tools**> **Events Manager**。
 
-      <div id="note-2" />
+      <div id="note-1" />
 
       > 📘 **注意**
       >
@@ -100,9 +98,9 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 6. 填写**访问令牌**字段。您可以按照这里的说明来获取该token信息。
 7. 打开<strong>限制Meta Ads对用户个人信息的使用（CCPA）</strong>开关，以确保数据的使用方式符合相关的<Anchor target="_blank" href="/marketers/zh/docs/send-opendsr-api-requests">数据保护法</Anchor>规定。
 
-   <div id="note-4" />
-
    <div id="note-3" />
+
+   <div id="note-2" />
 
    > 📘 **注意**
    >
@@ -129,9 +127,9 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
    * **所有媒体渠道，包括自然流量**：回传所有带量渠道以及自然量的事件。
 7. 在**包括**列中，选择是否将事件与其收入值一起发送。请见<Anchor target="_blank" href="/marketers/zh/docs/in-app-event-postback-configuration#回传内容">回传中包含的数据</Anchor>。
 
-   <div id="note-6" />
-
    <div id="note-5" />
+
+   <div id="note-4" />
 
    <div id="important" />
 
@@ -163,7 +161,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
    1. 在Meta Ads中选择一个要作为投放目标的自定义事件，并将其标记为转化行为（conversion action）。
    2. 进入AppsFlyer面板，在**Meta Web**对接页面中的**应用内事件**部分选择一个AppsFlyer事件，将其映射到渠道侧的自定义事件（在**渠道映射事件**一列中选择CUSTOM），并使用Meta Ads中的转化行为名称（conversion action）为其命名。
 
-   <div id="note-7" />
+   <div id="note-6" />
 
    > 📘 **注意**
    >
@@ -211,7 +209,7 @@ AppsFlyer支持专用于网页广告的Meta Ads对接（`metaweb_int`），通�
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
 > 📘 **注意**
 >

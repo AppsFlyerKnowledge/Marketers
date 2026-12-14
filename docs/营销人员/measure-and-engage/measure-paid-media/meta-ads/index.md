@@ -21,4 +21,4 @@ x-zendesk:
 - [Meta ads数据差异](/docs/meta-ads-discrepancies)
 - [适用于iOS的Aggregate Event Measurement（AEM）](/docs/meta-ads-aggregate-event-measurement-aem-for-ios)
 - [Attributing app installs to non-mobile ads from Meta ads](/docs/attributing-app-installs-to-non-mobile-ads-from-meta-ads)
-- [Instagram mobile app install ads configuration](/docs/instagram-mobile-app-install-ads-configuration)
+- [Instagram 移动应用激活广告配置](/docs/instagram-mobile-app-install-ads-configuration)
