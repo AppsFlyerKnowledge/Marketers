@@ -13,6 +13,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/vi/sections/15323084579345-T%E1%BB%95ng-quan
 ---
+- [Cross-platform in My Dashboards](/docs/cross-platform-in-my-dashboards)
 - [Các khái niệm phân bổ nền tảng CTV, PC và bảng điều khiển](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [Set up cross-platform links for multi-device campaigns](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [CTV, PC, and console platform direct attribution links](/docs/ctv-pc-and-console-platform-direct-attribution-links)
