@@ -29,8 +29,6 @@ A AppsFlyer é compatível com a integração com anúncios do Snapchat (`snapwe
 
 Veja como funciona: um usuário clica em um anúncio do Snapchat e acessa seu site. Quando o usuário conclui um evento no site (por exemplo, uma compra ou um cadastro), a AppsFlyer envia o sinal de conversão ao Snapchat por meio da API de Conversões. O Snapchat usa esses dados para otimizar a segmentação de anúncios e mensurar a performance de campanhas.
 
-<div id="important" />
-
 > 🚧 **Importante!**
 >
 > Atualmente, a integração não oferece suporte para o envio de postbacks de reengajamento pela Conversions API.
@@ -97,6 +95,8 @@ Para configurar postbacks de eventos in-app:
 7. Na coluna **Incluindo**, selecione se você quer enviar eventos com os respectivos valores de receita. Veja <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#dados-a-incluir-nos-postbacks">Dados a incluir nos postbacks</Anchor>.
 8. [Opcional] Clique no ícone **Adicionar condição** para <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#postbacks-condicionais-de-eventos-in-app">definir condições</Anchor> para um evento.
 
+   <div id="note-2" />
+
    <div id="note-1" />
 
    > 📘 **Atenção**
@@ -105,8 +105,6 @@ Para configurar postbacks de eventos in-app:
    > * Atualmente, você pode configurar apenas o evento de compra para incluir receita.
 
 9. Clique em **Salvar integração**.
-
-<div id="note-2" />
 
 > 📘 **Note**
 >

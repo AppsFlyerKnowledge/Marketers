@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550990672401
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/12192554266385-TikTok-for-Business
+    https://support.appsflyer.com/hc/pt/sections/12192554266385-TikTok-para-Empresas
 ---
 - [TikTok for Business—configuração da integração de Advanced SRN](/docs/tiktok-for-business-advanced-srn-integration-setup)
 - [TikTok for Business — Crie campanhas na web para aplicativos de sites](/docs/tiktok-for-business-create-web-campaigns-for-website-apps)

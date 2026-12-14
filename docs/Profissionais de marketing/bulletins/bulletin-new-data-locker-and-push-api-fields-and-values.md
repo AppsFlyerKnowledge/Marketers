@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2022-12-04T20:34:01Z'
-  edited_at: '2026-10-20T03:56:22Z'
+  edited_at: '2026-12-09T14:49:46Z'
   id: 11135475316113
   locale: pt
   section: Bulletins

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2026-07-07T14:08:17Z'
-  edited_at: '2026-10-20T03:54:09Z'
+  edited_at: '2026-12-09T14:47:29Z'
   id: 48515925079313
   locale: pt
   section: Bulletins

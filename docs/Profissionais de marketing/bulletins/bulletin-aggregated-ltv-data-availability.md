@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2026-01-26T07:35:14Z'
-  edited_at: '2026-10-20T03:54:22Z'
+  edited_at: '2026-12-09T14:47:42Z'
   id: 43193300429201
   locale: pt
   section: Bulletins

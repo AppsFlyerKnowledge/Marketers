@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2023-11-15T10:46:08Z'
-  edited_at: '2026-10-20T03:56:02Z'
+  edited_at: '2026-12-09T14:49:26Z'
   id: 20161752179601
   locale: pt
   section: Bulletins

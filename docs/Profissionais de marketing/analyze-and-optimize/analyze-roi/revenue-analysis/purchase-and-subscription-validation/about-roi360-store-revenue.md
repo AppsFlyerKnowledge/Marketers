@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T16:34:39Z'
-  edited_at: '2026-10-06T00:02:22Z'
+  edited_at: '2026-12-12T01:35:07Z'
   id: 42138855425297
   locale: pt
   section: Purchase and subscription validation
@@ -857,7 +857,7 @@ Registrado quando o conector do SDK é notificado sobre um assinante no meio de 
 * ativado
 * customer\_user\_  
   id
-* país
+* country
 * af\_currency
 * af\_expires\_date\_ms
 * af\_subscription\_ownership\_type
@@ -970,7 +970,7 @@ Os parâmetros que possuem suas próprias colunas são:
 * ativado
 * customer\_user\_  
   id
-* código\_país
+* country\_code
 * af\_currency
 * event\_revenue\_usd
 * af\_revenue

@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2023-12-18T11:43:04Z'
-  edited_at: '2026-10-20T03:55:52Z'
+  edited_at: '2026-12-09T14:49:16Z'
   id: 21035061438737
   locale: pt
   section: Bulletins

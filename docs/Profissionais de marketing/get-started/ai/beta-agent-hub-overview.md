@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Agent Hub
   created_at: '2025-11-16T10:18:23Z'
-  edited_at: '2026-11-20T01:06:58Z'
+  edited_at: '2026-12-08T01:09:15Z'
   id: 40967933109649
   locale: pt
   section: AI
@@ -404,7 +404,7 @@ Agentes prontos para uso já estão prontos para implementação: escolha um, co
 
 <div id="h_01M3PDTFQE2WB2SNWBCS81C2DE" />
 
-<Accordion title="Resumos executivos personalizados">
+<Accordion title="Crie snapshots de performance">
 
 **Tarefa.** Envia uma atualização de performance que, sem o agente, você faria manualmente para enviar para gerentes e stakeholders. O agente lê seus analytics agregados, identifica tendências, destaques e mudanças relevantes ao longo do período analisado e transforma tudo em um resumo com recomendações específicas, pronto para ser encaminhado.
 

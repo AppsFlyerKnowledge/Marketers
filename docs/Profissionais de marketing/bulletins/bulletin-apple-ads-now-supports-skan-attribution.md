@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2025-04-15T08:21:59Z'
-  edited_at: '2026-10-20T03:54:44Z'
+  edited_at: '2026-12-09T14:48:05Z'
   id: 34395758837137
   locale: pt
   section: Bulletins

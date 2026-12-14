@@ -10,8 +10,7 @@ x-zendesk:
   id: 6551006275729
   locale: pt
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/pt/sections/6551006275729-Mensura%C3%A7%C3%A3o-e-engajamento
+  url: https://support.appsflyer.com/hc/pt/sections/6551006275729-Mensure-e-engaje
 ---
 - [Mensurar mídia paga](/docs/measure-paid-media)
 - [Redirecione e atribua usuários](/docs/redirect-attribute-users)

@@ -13,7 +13,7 @@ x-zendesk:
   parent_section_id: 6550990672401
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/6551067072785-Configurar-fontes-de-m%C3%ADdia
+    https://support.appsflyer.com/hc/pt/sections/6551067072785-Configura%C3%A7%C3%B5es-de-fonte-de-m%C3%ADdia
 ---
 - [Configure um parceiro integrado <span class="af-star">★</span>](/docs/set-up-an-integrated-partner)
 - [Identificação e solução de problemas de postback para anunciantes](/docs/postback-troubleshooting-for-advertisers)

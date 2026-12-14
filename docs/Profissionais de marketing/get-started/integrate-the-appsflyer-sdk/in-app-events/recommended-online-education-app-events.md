@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-28T12:35:57Z'
-  edited_at: '2026-08-18T00:14:30Z'
+  edited_at: '2026-12-09T14:20:40Z'
   id: 360019794378
   locale: pt
   section: In-app events
@@ -131,7 +131,7 @@ O registro de compras in-app feitas pelos usuários pode ajudar a:
 * Descobrir quais ofertas são mais populares entre os seus usuários
 * Fazer referência cruzada de campanhas com itens comprados para otimizar o direcionamento de campanhas
 
-To record and validate this event, see <Anchor target="_blank" href="/marketers/pt/docs/purchase-and-subscription-validation-overview">Purchase and subscription validation</Anchor>.
+Para registrar e validar este evento, consulte <Anchor target="_blank" href="/marketers/pt/docs/purchase-and-subscription-validation-overview">Validação de compra e assinatura</Anchor>.
 
 **Gatilho**
 

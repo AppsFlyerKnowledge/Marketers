@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550753145745
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/6550866490129-Onboarding-para-profissionais-de-marketing
+    https://support.appsflyer.com/hc/pt/sections/6550866490129-Integra%C3%A7%C3%A3o-para-profissionais-de-marketing
 ---
 - [Bem-vindo(a) à AppsFlyer <span class="af-star">★</span>](/docs/welcome-to-appsflyer)
 - [Primeiros passos — Onboarding para profissionais de marketing <span class="af-star">★</span>](/docs/getting-started-onboarding-for-marketers)
@@ -21,3 +21,4 @@ x-zendesk:
 - [Migração de outros fornecedores para a AppsFlyer](/docs/migration-to-appsflyer-from-other-vendors)
 - [Mensuração de atribuição com mais de uma MMP](/docs/measuring-attribution-with-multiple-mmps)
 - [Migrar do Firebase Dynamic Links para a AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

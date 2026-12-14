@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-05-05T07:23:13Z'
-  edited_at: '2026-10-20T03:57:00Z'
+  edited_at: '2026-12-09T14:50:26Z'
   id: 360019957558
   locale: pt
   section: Bulletins

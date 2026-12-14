@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-07-16T09:39:30Z'
-  edited_at: '2026-10-20T03:57:32Z'
+  edited_at: '2026-12-09T14:50:58Z'
   id: 37207216165905
   locale: pt
   section: Bulletins

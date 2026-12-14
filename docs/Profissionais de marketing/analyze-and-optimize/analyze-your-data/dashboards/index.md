@@ -12,7 +12,7 @@ x-zendesk:
   locale: pt
   parent_section_id: 6550901627921
   type: section
-  url: https://support.appsflyer.com/hc/pt/sections/6550925337873-Dashboards
+  url: https://support.appsflyer.com/hc/pt/sections/6550925337873-Pain%C3%A9is
 ---
 - [Introdução aos painéis da AppsFlyer <span class="af-star">★</span>](/docs/getting-started-with-appsflyer-dashboards)
 - [Meus dashboards](/docs/my-dashboards)
