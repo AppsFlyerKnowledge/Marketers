@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T09:02:24Z'
-  edited_at: '2026-11-23T08:53:28Z'
+  edited_at: '2026-12-13T08:27:08Z'
   id: 46196482479249
   locale: en-us
   section: Snap (Snapchat)
@@ -27,10 +27,6 @@ x-zendesk:
 AppsFlyer supports integration with Snapchat Ads (`snapweb_int`) for website app campaigns, letting you report attribution and conversion data directly through Snapchat's Conversions API. Snapchat can then use this data to optimize ad targeting, measure performance, and build custom audiences.
 
 Here is how it works: a user clicks a Snapchat ad and lands on your website. When the user completes a website event (for example, a purchase or sign-up), AppsFlyer sends the conversion signal to Snapchat via the Conversions API. Snapchat uses this data to optimize ad targeting and measure campaign performance.
-
-> 🚧 **Important!**
->
-> At present, the integration does not support sending re-engagement postbacks via the Conversions API.
 
 ### Prerequisites
 
@@ -182,11 +178,10 @@ You can get a complete performance view of web attribution data and web cost dat
 | Trait | Remarks |
 | --- | --- |
 | Clicks and impressions | Clicks and impressions for web campaigns require an <Anchor target="_blank" href="/marketers/fr/docs/roi360-onboarding-guide">ROI360 subscription</Anchor>. |
-| Re-engagement | Re-engagement postbacks via the Conversions API are not currently supported. |
 | Postback timing | AppsFlyer sends postbacks to Snapchat Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes. |
 
 > 📄 **See also**
 >
 > * <Anchor target="_blank" href="/marketers/fr/docs/web-performance-measurement-overview">Web Performance Measurement - Overview</Anchor>
 
-<div data-zendesk-anchors="h_01KQC7RA5R1PS69N3015WY4QRY=overview h_01KQC7RA5RAY6R70GNHCYWAMRC=important h_01KQC7RA5R02QV60T81NX055DM=prerequisites h_01KQC7RA5RPWP0X927ENN6KJ9V=how-to-set-up-snapchat-ads-for-your-website-app h_01KQC7RA5RY1HF9VHC332FVBFR=part-1-set-up-snapchat-ads-integration-in-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RPOSTBKDELAY1=note h_01KQC7RA5RZVTM2X3N6WXRTAT8=note-1 h_01M520TA4E64EARM6R1EV9QPSR=note-3 h_01KQC7RA5REPX0WDDHT7YWDHMC=part-2-set-up-appsflyer-integration-in-snapchat-ads h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=note-4 h_01KQC7RA5SKRWGGCKV71MV8J56=view-web-attribution-data h_01KQC7XYSWPTHVDY5R3EG8H4K2=measure-web-attribution-data-with-web-cost h_01KQC7RA5SSZB8M8G00NTXG71K=traits-and-limitations h_01KQC80MBB1KCVVNDSFSJHG5ZT=see-also" />
+<div data-zendesk-anchors="h_01KQC7RA5R1PS69N3015WY4QRY=overview h_01KQC7RA5R02QV60T81NX055DM=prerequisites h_01KQC7RA5RPWP0X927ENN6KJ9V=how-to-set-up-snapchat-ads-for-your-website-app h_01KQC7RA5RY1HF9VHC332FVBFR=part-1-set-up-snapchat-ads-integration-in-appsflyer h_01KQC7RA5RJXR5N13SYW3QMMDQ=1-activate-the-snapchat-ads-integration h_01KQC7RA5R3TZZ8PPHHC8EXPG1=2-set-inapp-event-postbacks h_01KQC7RA5RPOSTBKDELAY1=note h_01KQC7RA5RZVTM2X3N6WXRTAT8=note-1 h_01M520TA4E64EARM6R1EV9QPSR=note-3 h_01KQC7RA5REPX0WDDHT7YWDHMC=part-2-set-up-appsflyer-integration-in-snapchat-ads h_01KQC7RA5R8MDFAF9R5YH1TFPX=1-set-the-campaign-type-objective-and-goals h_01KQC7RA5SB11HRSQR493PM121=2-set-the-destination-url h_01KQC7RA5S422C22YQX1VQ4R7A=note-4 h_01KQC7RA5SKRWGGCKV71MV8J56=view-web-attribution-data h_01KQC7XYSWPTHVDY5R3EG8H4K2=measure-web-attribution-data-with-web-cost h_01KQC7RA5SSZB8M8G00NTXG71K=traits-and-limitations h_01KQC80MBB1KCVVNDSFSJHG5ZT=see-also" />

@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/fr/sections/15323084579345-Vue-d-ensemble
 ---
+- [Cross-platform in My Dashboards](/docs/cross-platform-in-my-dashboards)
 - [Concepts d'attribution des plates-formes CTV, PC et consoles](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [Liens d’attribution multiplateforme](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [Liens d'attribution directe pour les plateformes CTV, PC et consoles](/docs/ctv-pc-and-console-platform-direct-attribution-links)
