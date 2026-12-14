@@ -90,7 +90,7 @@ ROI360は、アプリ単位とアカウント単位の両方で広告費を計�
 
 </Accordion>
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+<div id="select-ad-accounts-for-google-meta-and-tiktok---beta-phase" />
 
 > 📘 **Note**
 >
@@ -120,21 +120,13 @@ ROI360は、アプリ単位とアカウント単位の両方で広告費を計�
 1. 連携済みパートナーの<strong>［広告費］</strong>タブで<strong>［サイトIDマッピング］</strong>に移動し、ドロップダウンから設定を選択します。
 2. <strong>［広告費設定を保存］</strong>をクリックします。変更はUTCの翌日から有効になります。
 
-<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
-
-<div id="view-status-in-cost-tab" />
-
-<div id="view-status-in-cost-settings" />
-
-<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
-
-<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
-
 <div id="h_01M43Y9WQ804YMN8TZ7HGYSQH7" />
 
-<div id="cost-integration-and-agencies" />
+<div id="notes" />
 
-<div id="view-cost-api-status" />
+<div id="ad-account-with-removed-status" />
+
+<div id="edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok" />
 
 <div id="edit-and-delete-an-integration" />
 
@@ -289,6 +281,22 @@ ROI360をご利用のお客様は、<strong>［広告費設定］</strong>と<st
 | TUNE | `hasoffers_int` |
 | Unity Ads | `unityads_int` |
 | X (Twitter) | `twitter` |
+
+<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
+
+<div id="view-status-in-cost-tab" />
+
+<div id="view-status-in-cost-settings" />
+
+<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
+
+<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
+
+<div id="cost-integration-and-agencies" />
+
+<div id="view-cost-api-status" />
+
+<div id="note-4" />
 
 > 📘 **Note**
 >

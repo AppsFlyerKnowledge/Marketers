@@ -20,3 +20,4 @@ x-zendesk:
 - [他社の計測サービスからAppsFlyerへの移行](/docs/migration-to-appsflyer-from-other-vendors)
 - [複数のMMPによるアトリビューション測定](/docs/measuring-attribution-with-multiple-mmps)
 - [Firebase Dynamic LinksからAppsFlyerへの移行](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

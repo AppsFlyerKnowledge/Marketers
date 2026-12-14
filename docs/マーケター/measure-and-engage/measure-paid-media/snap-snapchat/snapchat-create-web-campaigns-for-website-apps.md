@@ -35,8 +35,6 @@ AppsFlyerはSnapchat Web Adsとの連携をサポートしています(`snapweb_
 >
 > * <Anchor target="_blank" href="/marketers/ja/docs/web-performance-measurement-overview">AppsFlyer Web Attribution - Overview</Anchor>
 
-<div id="important" />
-
 > 🚧 **【重要】**
 >
 > 現時点では、この統合はConversionAPI経由で再関与ポストバックを送信する機能がありません。

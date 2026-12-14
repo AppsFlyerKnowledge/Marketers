@@ -78,8 +78,6 @@ Meta広告連携を有効にするには、以下の手順に従ってくださ�
 3. <strong>［連携を設定］</strong>をクリックします。<strong>［連携済みパートナー］</strong>の設定ページが表示されます。
 4. <strong>［連携］</strong>タブで、<strong>［パートナーを有効にする］</strong>をオンにします。
 
-   <div id="note-1" />
-
    > 📘 **注意**
    >
    > このパートナーとの連携を継続する間は、トグルをオン（<Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation">有効</Anchor>）のままにしてください。
@@ -87,7 +85,7 @@ Meta広告連携を有効にするには、以下の手順に従ってくださ�
 5. <strong>［ピクセルID］</strong>欄に入力します。 Meta広告マネージャでピクセルIDを取得するには、以下の手順に従ってください。
    1. <span class="af-ol-a"></span><Anchor target="_blank" href="https://www.facebook.com/ads/manager">広告マネージャ</Anchor>のサイドメニューから、**［すべてのツール］**><strong>［イベントマネージャ］</strong>に移動します。
 
-      <div id="note-2" />
+      <div id="note-1" />
 
       > 📘 **注意**
       >
@@ -98,9 +96,9 @@ Meta広告連携を有効にするには、以下の手順に従ってくださ�
 6. <strong>［アクセストークン］</strong>欄に入力します。アクセストークンの取得方法は、<Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token">こちらの手順</Anchor>を参照してください。
 7. <Anchor target="_blank" href="/marketers/ja/docs/send-opendsr-api-requests">データ保護法</Anchor>に対応するには、<strong>［Meta広告によるユーザーの個人情報の利用を制限（CCPA）］</strong>をオンにします。
 
-   <div id="note-4" />
-
    <div id="note-3" />
+
+   <div id="note-2" />
 
    > 📘 **注意**
    >
@@ -127,9 +125,9 @@ AppsFlyerのイベントをMeta広告のイベントにマッピングするこ�
    * **オーガニックを含むすべてのメディアソース**：いずれかのパートナーにアトリビューションされたイベントと、オーガニックのイベントについてポストバックを送信します。
 7. <strong>［送信データ］</strong>列で、イベントに収益値を含めて送信するかどうかを選択します。<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#ポストバックに含めるデータ">ポストバックに含めるデータ</Anchor>を参照してください。
 
-   <div id="note-6" />
-
    <div id="note-5" />
+
+   <div id="note-4" />
 
    <div id="important" />
 
@@ -174,7 +172,7 @@ AppsFlyerのイベントをMeta広告のイベントにマッピングするこ�
    1. Meta広告で、キャンペーンの目的に設定するカスタムイベントを選択し、コンバージョンアクションとして指定します。
    2. AppsFlyerの**Meta Web連携**ページで、<strong>［アプリ内イベントポストバック］</strong>の<strong>［マッピング先のパートナーイベント］</strong>列から、AppsFlyerのイベントをカスタムパートナーイベントにマッピングし、Meta広告のコンバージョンアクションと同じ名前を付けます。
 
-   <div id="note-7" />
+   <div id="note-6" />
 
    > 📘 **注意**
    >
@@ -222,7 +220,7 @@ AppsFlyerのイベントをMeta広告のイベントにマッピングするこ�
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
 > 📘 **注意**
 >
