@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-12-24T12:52:53Z'
-  edited_at: '2026-08-12T11:57:14Z'
+  edited_at: '2026-12-10T14:01:55Z'
   id: 207040726
   locale: es
   section: Attribution concepts
@@ -44,7 +44,7 @@ Debido a las diferencias en los modelos de atribución, en algunos casos, la tie
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Las discrepancias no afectan la precisión del recuento de instalaciones **no orgánicas** porque el modelo de atribución de AppsFlyer acredita una instalación por cada clic en el anuncio. Esto es cierto incluso para un usuario específico con más de un dispositivo registrado en la tienda de aplicaciones.
 

@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-09T10:04:49Z'
-  edited_at: '2026-11-12T04:11:47Z'
+  edited_at: '2026-12-10T14:22:09Z'
   id: 4410472805649
   locale: es
   section: Meta ads
@@ -90,12 +90,12 @@ La Referencia de la instalación de Meta proporciona metadatos de campaña adici
 
 * ID de anuncio
 * Nota
-* ID del adset
-* Nota
-* Cadena
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+* ID de conjunto de anuncios
+* web: El enlace está disponible dentro de un sitio web móvil.
+* ID de campaña
+* Nombre de la campaña
 * ID de cuenta
-* Canal
+* Ejemplo
 
 <div id="sdk-and-setup-notes" />
 
@@ -186,16 +186,16 @@ En algunas APIs de AppsFlyer, los parámetros de Meta tienen nombres diferentes 
 
 | Datos de conversión | Raw data de AppsFlyer | Meta |
 | --- | --- | --- |
-| campaña | campaña | campaign\_group\_name |
+| campaña única | campaña única | campaign\_group\_name |
 | id\_campaña | ID de campaña | campaign\_group\_id |
-| adgroup | Anuncio | adgroup\_name |
-| adgroup\_id | Retargeting: Primer inicio después del re-engagement o la reatribución. | adgroup\_id |
+| adgroup | Versión | adgroup\_name |
+| adgroup\_id | ID de anuncio | adgroup\_id |
 | conjunto de anuncios | Conjunto de anuncios | campaign\_name |
-| id\_anuncio | ID de adset | id\_campaña |
+| id\_anuncio | ID de conjunto de anuncios | id\_campaña |
 | agencia | Fuente de medios | N/D |
 | is\_fb | Fuente de medios | is\_fb |
 | af\_canal | Ejemplo | publisher\_platform |
-| af\_siteid | Parámetros de seguimiento adicionales utilizados para la atribución. | publisher\_platform cuando el valor de `publisher_platform` no es igual a `facebook`; de lo contrario, `null`. |
+| af\_siteid | ID de sitio | publisher\_platform cuando el valor de `publisher_platform` no es igual a `facebook`; de lo contrario, `null`. |
 
 </Accordion>
 

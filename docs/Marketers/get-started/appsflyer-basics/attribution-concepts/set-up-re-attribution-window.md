@@ -20,7 +20,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-05-23T08:55:35Z'
-  edited_at: '2026-08-12T11:57:21Z'
+  edited_at: '2026-12-10T14:02:04Z'
   id: 115002587066
   locale: es
   section: Attribution concepts
@@ -80,7 +80,7 @@ Sucede lo siguiente:
 
 <div id="reinstall" />
 
-<Accordion title="Reinstalar">
+<Accordion title="Reinstalación">
 
 Después de la primera instalación de la aplicación, el usuario la desinstala y vuelve a instalar durante la ventana de reatribución.
 

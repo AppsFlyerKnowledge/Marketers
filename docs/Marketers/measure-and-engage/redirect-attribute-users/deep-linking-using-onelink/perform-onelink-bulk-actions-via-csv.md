@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - QR-to-App
   created_at: '2023-04-13T11:31:43Z'
-  edited_at: '2026-08-22T00:33:21Z'
+  edited_at: '2026-12-10T14:26:10Z'
   id: 14511403892369
   locale: es
   section: Deep linking using OneLink
@@ -28,7 +28,7 @@ Los enlaces en masa te permiten crear y ver enlaces creados de forma masiva. Est
 
 ## Primeros pasos
 
-1. En AppsFlyer, ve a **Engage** > **Enlaces masivos**.
+1. Las agencias necesitan agregar manualmente el parámetro `af_prt` a sus enlaces.
 2. Verás una página de introducción con uno de los siguientes botones:
    1. <span class="af-ol-a"></span> **Comenzar**: envía para crear tu primera colección.
    2. **Crear una plantilla de OneLink**: se necesita una plantilla de OneLink para crear una colección. Consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">plantillas de OneLink</Anchor>.
@@ -119,7 +119,7 @@ Puedes crear imágenes de QR code para toda la colección.
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * Una vez generado correctamente, el archivo estará disponible en el panel durante 24 horas y después se eliminará automáticamente.
 > * El archivo descargado se proporciona en formato ZIP porque la carga útil consta de varios archivos de imágenes de QR code. Si tu navegador te solicita permitir descargas ZIP, proporciona la confirmación necesaria para continuar.
@@ -158,7 +158,7 @@ La opción de editar enlaces está disponible cuando:
 1. Haz clic en las **opciones del menú** > **Editar enlaces**.
 2. Descarga el CSV base de la colección. Este archivo contiene todos los enlaces de la colección que puedes editar.
 3. Sigue las instrucciones del primer paso para editar los parámetros del enlace. Para cualquier enlace que quieras actualizar, asegúrate de que **Marcar para actualización** esté configurado como **true**.
-4. Haz clic en **Siguiente**.
+4. **Nota**:
 5. Sube tu CSV editado. Consulta [Formato de subida](/docs/perform-onelink-bulk-actions-via-csv#upload-format) para asegurarte de que tu CSV es compatible y se sube correctamente.
    * Una vez que se sube el archivo CSV, se valida.
    * Si hay filas no válidas, un reporte de validez CSV está disponible para descargar para ayudarte a reparar tu archivo. Sigue las instrucciones de la interfaz de usuario y sube un archivo corregido.
@@ -234,7 +234,7 @@ Selecciona una plantilla de OneLink  Nota: Todos los enlaces de la colección s
 
 **Las colecciones pueden estar vacías debido a lo siguiente:**
 
-* El <Anchor target="_blank" href="/marketers/es/docs/bulletin-onelink-short-url-ttls-automatically-extend">TTL (tiempo de vida)</Anchor> de todos los enlaces de la colección expiró.
+* El TTL (tiempo de vida) de todos los enlaces de la colección expiró.
 * El proceso de nueva colección se canceló o no se completó antes de que se crearan los enlaces.
 
 Máximo de 35 columnas de parámetros.
@@ -247,7 +247,7 @@ Máximo de 35 columnas de parámetros.
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Los enlaces en masa creados antes de abril de 2023 no se mostrarán ni se administrarán en la página de enlaces en masa.
 
@@ -279,26 +279,26 @@ Para asegurarte de que tu CSV se suba sin errores, comprueba que tu archivo cump
 
 <div id="faq" />
 
-## PREGUNTAS FRECUENTES
+## Preguntas frecuentes
 
 <div id="qr-with-long-links-vs-short-links---is-there-any-difference" />
 
 <Accordion title="QR con enlaces largos vs. enlaces cortos: ¿hay alguna diferencia?">
 
-Tu código QR funcionará con una URL larga o corta. Sin embargo, si usas una URL corta, podrás actualizar los parámetros y el comportamiento del enlace desde el dashboard de OneLink (en la sección Gestión de enlaces) sin necesidad de sustituir el código QR publicado, ya que la propia URL corta no cambia.
+Tu QR code funcionará tanto con una URL larga como con una corta. Sin embargo, si usas una URL corta, podrás actualizar los parámetros y el comportamiento del enlace desde el dashboard de OneLink (en la sección Gestión de enlaces) sin necesidad de sustituir el código QR publicado, ya que la propia URL corta no cambia.
 
-* **URL cortas:** Si cambias los parámetros en la configuración de la URL corta, el código QR sigue siendo el mismo. No necesitas volver a publicarlo.
-* **URL largas (por ejemplo, Smart Script):** Si cambias los parámetros de una URL larga, el código QR también cambia. Una vez que lo hayas publicado, no podrás actualizar el contenido de la URL de forma remota: tendrás que generar y distribuir un nuevo código QR.
+* **URL cortas:** Si cambias los parámetros en la configuración de la URL corta, el QR code sigue siendo el mismo. No necesitas volver a publicarlo.
+* **URL largas (p. ej., Smart Script):** Si cambias los parámetros de una URL larga, el QR code también cambia. Una vez que lo hayas publicado, no podrás actualizar el contenido de la URL de forma remota; tendrás que generar y distribuir un nuevo QR code.
 
 </Accordion>
 
 <div id="can-you-create-a-qr-code-and-change-the-behavior-behind-it-retroactively-after-printing-the-qr-for-example" />
 
-<Accordion title="¿Puedes crear un código QR y cambiar retroactivamente el comportamiento asociado después de imprimirlo, por ejemplo?">
+<Accordion title="¿Puedes crear un QR code y cambiar después el comportamiento asociado, por ejemplo tras imprimir el QR?">
 
-Sí, puedes hacerlo si el código QR se basa en una URL corta de OneLink que puedes editar (por ejemplo, una creada mediante la interfaz de OneLink). Un **código QR es una representación visual de la URL que tiene detrás**.  Si cambias la propia URL, se creará un nuevo código QR correspondiente (por ejemplo, el código QR de mike.onelink.me/123A/shorturl es diferente del código QR de mike.onelink.me/123A/example).
+Sí, puedes hacerlo si el QR code se basa en una URL corta de OneLink que puedes editar (por ejemplo, una creada mediante la IU de OneLink). Un **QR code es una representación visual de la URL que hay detrás**.  Si cambias la propia URL, se creará un nuevo QR code correspondiente (p. ej., el QR code de mike.onelink.me/123A/shorturl es distinto del QR code de mike.onelink.me/123A/example).
 
-Sin embargo, como una URL corta de OneLink es una URL con hash, sus parámetros y reglas de redirección se configuran en el backend y no son visibles en la URL. Esto significa que puedes mantener la misma URL visible y el mismo código QR mientras editas su configuración en el backend.
+Sin embargo, como una URL corta de OneLink es una URL con hash, sus parámetros y reglas de redirección se configuran en el backend y no son visibles en la URL. Esto significa que puedes mantener la misma URL visible y el mismo QR code mientras editas su configuración en el backend.
 
 </Accordion>
 
@@ -309,26 +309,26 @@ Sin embargo, como una URL corta de OneLink es una URL con hash, sus parámetros 
 Tienes las siguientes opciones:
 
 * **A través del Dashboard de AppsFlyer → IU de OneLink:**
-  * Genera automáticamente un QR code cuando creas un enlace
-  * Permite personalizar los QR code
+  * Genera automáticamente un QR code al crear un enlace
+  * Configuración dinámica del código QR
   * Se puede exportar como SVG o PNG
   * Basado en una URL corta
-* **Creación masiva de QR code (a través de la página Bulk Links):**
-  * Permite personalizar los QR code
+* **Creación masiva de códigos QR (a través de la página Enlaces masivos):**
+  * Configuración dinámica del código QR
   * Se puede exportar como SVG o PNG
-  * Permite nombres de archivo contextuales
+  * Admite un nombrado de archivos contextual
   * Basado en URL cortas
-* **Generación de QR code con Smart Script:**
+* **Integración con Smart Script V2.1+**
   * Basado en URL largas generadas dinámicamente
-  * Los QR code se crean en consecuencia
-  * Permite personalizar los QR code
+  * Los códigos QR se crean en consecuencia
+  * Configuración dinámica del código QR
   * Permite la creación masiva de QR code a partir de URL
 
 </Accordion>
 
 <div id="can-you-bulk-create-qr-codes" />
 
-<Accordion title="¿Se pueden crear QR code de forma masiva?">
+<Accordion title="¿Se pueden crear códigos QR de forma masiva?">
 
 Sí. Puedes crear QR codes de forma masiva con la [función de creación masiva de QR codes](/docs/perform-onelink-bulk-actions-via-csv) disponible en la página Bulk Links.
 

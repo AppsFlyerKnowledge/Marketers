@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-11-29T08:11:41Z'
-  edited_at: '2026-08-22T00:11:46Z'
+  edited_at: '2026-12-10T14:04:07Z'
   id: 360015926437
   locale: es
   section: 3rd-party platforms
@@ -28,7 +28,7 @@ OneSignal envía 8 billion mensajes cada día en todo el mundo. Impulsado por un
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -131,14 +131,13 @@ Al usar Android, la integración con OneSignal requiere que el OneSignal Player 
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
-1. **Para activar:** En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
-   **Para editar:** En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Integraciones Activas**.
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca al partner (`rokuads_int`) y selecciónalo.
-4. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
-   **Nota:** El selector debe estar encendido<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner. **Nota:** El selector debe estar <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor> mientras trabajes con el partner. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con Medialyzer. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación:
 
 <div id="integration-tab" />
@@ -174,7 +173,7 @@ El ID de la aplicación de OneSignal está disponible en la plataforma de OneSig
 <Image align="center" alt="onesignal-default-postbacks_es-es.png" src="https://files.readme.io/07e40365685543a318be8a16c9ea83638634d4a60333338eca0f76d140f84bef-360014377697.png" />
 
 AppsFlyer puede enviar postbacks automáticos a OneSignal tras las instalaciones de los usuarios. Utiliza esta sección para definir la fuente de los usuarios a los cuales se envían los postbacks de cada evento.  
-Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks por defecto</Anchor>.
+Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks predeterminados</Anchor>.
 
 **Para enviar postbacks de cualquier usuario que descargue la aplicación a OneSignal**, selecciona **Todas las fuentes de medios, incluidas las orgánicas**.
 
@@ -184,10 +183,10 @@ Aunque AppsFlyer envía todos los eventos, OneSignal no cuenta las instalaciones
 
 Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes datos a OneSignal para cada instalación orgánica y no orgánica:
 
-* Nombre de la app
-* Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
-* ID de dispositivos
-* Retargeting: Primer inicio después del re-engagement o la reatribución.
+* Fuente de medios
+* Nombre de la campaña
+* Identificador de dispositivo
+* ID de anuncio
 
 </Accordion>
 
@@ -203,7 +202,7 @@ Los enlaces de atribución no están disponibles para este partner.
 
 <Accordion title="Pestaña de costos">
 
-Los datos de costo no son aplicables en la integración con este partner.
+Los datos de costos no son aplicables en la integración con este partner.
 
 </Accordion>
 
@@ -211,7 +210,7 @@ Los datos de costo no son aplicables en la integración con este partner.
 
 <Accordion title="Pestaña de Ingresos publicitarios">
 
-Los ingresos por publicidad no son aplicables en la integración con este partner.
+Los ingresos por anuncios no son aplicables en la integración con este partner.
 
 </Accordion>
 

@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-12-24T10:15:54Z'
-  edited_at: '2026-08-12T11:56:25Z'
+  edited_at: '2026-12-10T14:01:05Z'
   id: 207447003
   locale: es
   section: Attribution concepts

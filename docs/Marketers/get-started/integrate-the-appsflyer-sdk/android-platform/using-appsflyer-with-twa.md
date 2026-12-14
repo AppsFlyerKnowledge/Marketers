@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-08-26T05:08:01Z'
-  edited_at: '2026-08-12T12:00:34Z'
+  edited_at: '2026-12-10T14:05:11Z'
   id: 360002330178
   locale: es
   section: Android platform
@@ -248,7 +248,7 @@ console.log(appsflyer_id);
 
 Para enviar eventos in-app, debes enviar los datos del evento a tu servidor y hacer que tu servidor envíe el evento a AppsFlyer. Existen algunos otros requisitos previos para enviar eventos in-app:
 
-* <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">Clave de desarrollador del SDK</Anchor> - **¡Importante! <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">Clave de desarrollador del SDK</Anchor>:** ¡Importante! La clave de desarrollador del SDK es un valor confidencial y no debería estar presente en la TWA. Si vas a utilizar TWA y a enviar eventos in-app de servidor a servidor, almacena siempre la clave de desarrollador del SDK de forma segura en el lado del servidor.
+* <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">Clave de desarrollador del SDK</Anchor> - **¡Importante! La clave de desarrollador del SDK es un valor confidencial y no debería estar presente en la TWA. Si vas a utilizar TWA y a enviar eventos in-app de servidor a servidor, almacena siempre la clave de desarrollador del SDK de forma segura en el lado del servidor.**
 * ID de aplicación: el ID de la aplicación tal como aparece en Android Manifest.xml.
 
 Una vez que tengas estos tres parámetros (ID de AppsFlyer, clave de desarrollador del SDK, ID de la aplicación), podrá enviar el evento in-app. Siempre que tenga lugar un evento en la actividad web, debes enviar una solicitud a tu servidor web para manejar este evento. El servidor web obtiene los datos relacionados con el evento, lo compone y lo envía a AppsFlyer.

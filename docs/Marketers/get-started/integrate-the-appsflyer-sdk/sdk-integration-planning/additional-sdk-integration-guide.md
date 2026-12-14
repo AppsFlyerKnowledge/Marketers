@@ -21,7 +21,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2021-10-10T11:54:14Z'
-  edited_at: '2026-08-22T00:14:57Z'
+  edited_at: '2026-12-10T14:07:07Z'
   id: 4408735106193
   locale: es
   section: SDK integration planning
@@ -44,7 +44,7 @@ Atribuye <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-pla
 
 </Accordion>
 
-<Accordion title="Mide desinstalaciones">
+<Accordion title="Medición de desinstalaciones">
 
 Mide la tasa de desinstalaciones de usuarios provenientes de distintas fuentes. La medición de desinstalaciones puede ayudarte a analizar y optimizar tus campañas según este importante KPI.
 
@@ -229,13 +229,13 @@ El SDK ofrece dos métodos alternativos para recopilar datos de consentimiento:
 Para implementar la recopilación de datos de consentimiento de los usuarios para el cumplimiento de la DMA, consulta nuestras guías del centro de desarrollo:
 
 <Tabs>
-<Tab title="Android nativo">
+<Tab title="Android Native">
 
 <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-send-consent-for-dma-compliance">Enviar consentimiento para el cumplimiento de la DMA</Anchor>
 
 </Tab>
 
-<Tab title="iOS nativo">
+<Tab title="iOS Native">
 
 [Enviar consentimiento para el cumplimiento de la DMA](https://dev.appsflyer.com/hc/docs/ios-send-consent-for-dma-compliance)
 
@@ -244,7 +244,7 @@ Para implementar la recopilación de datos de consentimiento de los usuarios par
 
 </Accordion>
 
-**Solo para iOS**
+**Sólo iOS**
 
 <Accordion title="SDK de modo estricto">
 

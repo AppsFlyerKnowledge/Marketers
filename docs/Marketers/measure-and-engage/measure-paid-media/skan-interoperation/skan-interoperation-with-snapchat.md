@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-02-10T20:20:51Z'
-  edited_at: '2026-08-12T12:21:03Z'
+  edited_at: '2026-12-10T14:23:00Z'
   id: 360017604077
   locale: es
   section: SKAN interoperation
@@ -91,15 +91,15 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
       <td>
         Configura y activa la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Solución SKAN</Anchor> de AppsFlyer
 
-        **Para ver la configuración de SKAN**:
+        **Para ver los ajustes de SKAN**:
 
-        1. En AppsFlyer, ve a **Ajustes** > **SKAN Conversion Studio**.
+        1. En AppsFlyer, ve a **Settings** > **SKAN Conversion Studio**.
         2. Haz clic en las opciones (⋮), y verifica que la **medición de SKAN** esté activada.  
 
            ![skan-settings.png](https://files.readme.io/e4c36e8f5b10a7a4593a8dc776c4c8c43df88577dae8a812303b2d7b3ee37797-4406452401425.png)
         3. Selecciona el modo de medición que prefieras.  
-           Aprender más sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
-        4. Toma nota del conjunto exacto de nombres de eventos. Los necesitas en el siguiente paso.
+           Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.
+        4. Toma nota de los nombres exactos de los eventos configurados. Los necesitarás en el siguiente paso.
       </td>
     </tr>
     <tr>
@@ -107,12 +107,12 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
         3
       </td>
       <td>
-        Asignación de eventos in-app
+        Mapeo de eventos in-app
       </td>
       <td>
         Revisa y, si es necesario, realiza cambios en las asignaciones de eventos en la aplicación de Snapchat.
 
-        **Para ver y establecer las asignaciones de eventos in-app**:
+        **Para ver y configurar asignaciones de eventos in-app**:
 
         1. En AppsFlyer, ve a **Configuración** > **Integraciones activas**.
         2. Busca y selecciona **Snapchat**.
@@ -134,7 +134,7 @@ La interoperabilidad se logra a través de configuraciones en los paneles de con
         | Tipo de medición | Requisito de mapeo |
         | --- | --- |
         | Personalizado | Asigna los eventos in-app que configuras en Personalizado a los eventos Snap correspondientes.<br /><br />Para reportar los ingresos por postback, debes establecer Enviar ingresos a **Valores e ingresos**.<br /><br />![SendValueandRevenue.png](https://files.readme.io/412c60db2b09d80a989b7546a6819aa1b030732e0ce004b323dc09db1015c238-11331054047377.png)<br /><br />*af\_skad\_revenue* se utiliza para los ingresos generales y se asigna al evento de ingresos de Snap.<br /><br />[Práctica recomendada]: Está bien asignar más de un evento a el evento de ingresos de Snap. |
-        | Ingresos totales | Asigna af\_skad\_revenue a COMPRA |
+        | Ingresos | Asigna af\_skad\_revenue a COMPRA |
         | Conversión | Asigna los eventos de conversión del 1 al 6 a los eventos de Snapchat correspondientes. |
         | Participación | Asigna el evento de participación que configuraste al evento de Snapchat correspondiente. |
 

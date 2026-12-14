@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2023-08-30T14:12:24Z'
-  edited_at: '2026-08-12T11:51:32Z'
+  edited_at: '2026-12-10T13:57:03Z'
   id: 18170499230609
   locale: es
   section: Data Locker
@@ -46,8 +46,8 @@ Reportes multiplataforma
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Data Locker para anunciantes</Anchor>
 
-<div data-zendesk-anchors="reports-available-via-data-locker-for-advertisers=reportes-multiplataforma 01H7WFZN6P1S49NYX8Q0W55P0B=reportes-multiplataforma report-types-and-availability=tipos-de-reportes-y-disponibilidad h_01H95A1GA2YZ4C4ZPS870WEMAJ=tipos-de-reportes-y-disponibilidad h_01HE0T79YSNWGB3W4S7WEBW1B5=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="reports-available-via-data-locker-for-advertisers=reportes-multiplataforma 01H7WFZN6P1S49NYX8Q0W55P0B=reportes-multiplataforma report-types-and-availability=tipos-de-reportes-y-disponibilidad h_01H95A1GA2YZ4C4ZPS870WEMAJ=tipos-de-reportes-y-disponibilidad h_01HE0T79YSNWGB3W4S7WEBW1B5=ver-tambi%C3%A9n" />

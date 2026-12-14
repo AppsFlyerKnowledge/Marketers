@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-04-21T15:51:20Z'
-  edited_at: '2026-08-12T11:59:12Z'
+  edited_at: '2026-12-10T14:03:53Z'
   id: 360019465017
   locale: es
   section: 3rd-party platforms
@@ -44,8 +44,7 @@ x-zendesk:
    **Nota:** El selector debe estar encendido <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner.
 2. Selecciona la aplicación correspondiente.
 3. Busca Luna Labs y selecciona **Integrar**.
-4. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
-   **Nota:** El selector debe estar encendido<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner. Mantenlo activado mientras trabajes con Luna Labs.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. Mantenlo activado mientras trabajes con Luna Labs.
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
 **Editar integración existente:**

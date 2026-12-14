@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-25T13:09:48Z'
-  edited_at: '2026-09-11T00:25:29Z'
+  edited_at: '2026-12-10T14:19:03Z'
   id: 212067546
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -30,17 +30,17 @@ x-zendesk:
 
 ## Configuración de Yahoo
 
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="tip" />
 
@@ -74,13 +74,13 @@ Sigue estos pasos para la configuración general de Yahoo.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo del clic a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Yahoo.
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Yahoo.
 
 Puedes personalizar este valor para que sea de 1-23 horas o de 1-30 días. Te recomendamos configurar la ventana de lookback por clics en 7 días para que coincida con Yahoo.
 
-Más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback por clic aquí</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 **Habilitar la atribución por impresiones**
 
@@ -124,7 +124,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a Yahoo mediante postb
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos server-to-server.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Yahoo.  <br />Obtén el ID de evento correspondiente de Yahoo e introdúcelo en el campo de texto. |
@@ -160,8 +160,8 @@ Esta pestaña no aplica a Yahoo.
 
 La integración de costos proporciona los siguientes datos agregados:
 
-* Datos de costos para tus campañas, conjuntos de anuncios, anuncios y geos/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de ad network</Anchor> para obtener todos los detalles sobre las dimensiones, métricas y funciones compatibles.  
-  **Nota:** Los datos de costos requieren una <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">suscripción a ROI360</Anchor> .
+* Datos de costos para tus campañas, conjuntos de anuncios, anuncios y geos/países. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas.  
+  **Nota:** Los datos de costos requieren una suscripción a <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>.
 * Datos sobre clics, impresiones y datos enriquecidos (palabras clave, nombres de campañas y conjunto de anuncios).
 
 **Para habilitar la API de costos**:
@@ -222,13 +222,13 @@ AppsFlyer recibe los siguientes parámetros de Yahoo y los asigna a los siguient
 
 | Parámetros de Yahoo | Parámetros del reporte raw de AppsFlyer |
 | --- | --- |
-| Creative ID | Retargeting: Primer inicio después del re-engagement o la reatribución. |
-| Nombre de la creatividad | El valor puede tener hasta 4 dígitos. |
-| ID de grupo de anuncios | ID del adset |
+| Creative ID | ID de anuncio |
+| Nombre de la creatividad | Versión |
+| ID de grupo de anuncios | ID de conjunto de anuncios |
 | Nombre de grupo de anuncios | Conjunto de anuncios |
-| Cadena | Cadena |
-| Nombre de la campaña | Apps asociadas que pertenecen a una plantilla OneLink relacionada para atribución multiplataforma |
-| Parámetros de seguimiento adicionales utilizados para la atribución. | Parámetros de seguimiento adicionales utilizados para la atribución. |
+| ID de campaña | ID de campaña |
+| Nombre de la campaña | Campaña |
+| ID de sitio | ID de sitio |
 
 <div id="limitations" />
 
@@ -242,4 +242,4 @@ AppsFlyer recibe los siguientes parámetros de Yahoo y los asigna a los siguient
 
 La interoperabilidad de SKAdNetwork con Yahoo está disponible.
 
-<div data-zendesk-anchors="setting-up-yahoo=configuraci%C3%B3n-de-yahoo h_01HJR1D3NZJPKDK3DJ7DT3VZ44=configuraci%C3%B3n-de-yahoo h_01HJR1D3P0RS08SJZJYF2487MM=consejo h_01HJR1D3P0TMSSJBKDG130RV2E=integration-tab advertiser-configuration=configuraci%C3%B3n-del-anunciante h_01HJR1D3P05WQGP8SFZ5H5AD6A=configuraci%C3%B3n-del-anunciante activate-partner=activar-socio h_01HJR1D3P0WC1W6H8MKHKR9MX9=activar-socio general-settings=configuraci%C3%B3n-general h_01HJR1D3P0C5TNMHRGWG8JR2TQ=configuraci%C3%B3n-general clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJR1D3P0V155S0QFVP2RDPP8=atribuci%C3%B3n-por-clic agency-configuration=configuraci%C3%B3n-de-agencia h_01HJR1D3P02HSHKFR45HRQWGCE=configuraci%C3%B3n-de-agencia inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJR1D3P0PAT8B60P5313GMQQ=configuraci%C3%B3n-de-eventos-in-app h_01HJR1D3P0G9P4FQ5QZWXD9PW8=attribution-link-tab h_01HJR1D3P03WM14AYT4TKXVX0X=nota h_01HJR1D3P0YHSB6QDQJ77WFR45=cost-tab enabling-and-testing-yahoo-cost-integration=habilitar-y-probar-la-integraci%C3%B3n-de-costos-de-yahoo h_01HJR1D3P10YRNVR68AAJNMY6K=habilitar-y-probar-la-integraci%C3%B3n-de-costos-de-yahoo h_01HJR1D3P10EF6X40X3YPKRTF0=advertencia h_01HJR1D3P18KB4AXKN31ZKCHRC=ad-revenue-tab h_01HJR1D3P10GR6AZ7MNS0Q7NWZ=permissions-tab marking-events-as-conversions-in-yahoo=marcar-eventos-como-conversiones-en-yahoo h_01HJR1D3P1D817ABQ7D92KJ1QK=marcar-eventos-como-conversiones-en-yahoo yahoo-raw-report=reporte-raw-yahoo h_01HJR1D3P19SM0JFZ7Q2XND911=reporte-raw-yahoo limitations=limitaciones h_01HJR1D3P1YAJJMCC6TX2NSCTG=limitaciones skadnetwork-support=soporte-skadnetwork h_01HJR1D3P1HBBBCVMRGZ96DC1E=soporte-skadnetwork" />
+<div data-zendesk-anchors="setting-up-yahoo=configuraci%C3%B3n-de-yahoo h_01HJR1D3NZJPKDK3DJ7DT3VZ44=configuraci%C3%B3n-de-yahoo h_01HJR1D3P0RS08SJZJYF2487MM=consejo h_01HJR1D3P0TMSSJBKDG130RV2E=integration-tab advertiser-configuration=configuraci%C3%B3n-del-anunciante h_01HJR1D3P05WQGP8SFZ5H5AD6A=configuraci%C3%B3n-del-anunciante activate-partner=activar-socio h_01HJR1D3P0WC1W6H8MKHKR9MX9=activar-socio general-settings=configuraci%C3%B3n-general h_01HJR1D3P0C5TNMHRGWG8JR2TQ=configuraci%C3%B3n-general clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJR1D3P0V155S0QFVP2RDPP8=atribuci%C3%B3n-click-through agency-configuration=configuraci%C3%B3n-de-agencia h_01HJR1D3P02HSHKFR45HRQWGCE=configuraci%C3%B3n-de-agencia inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJR1D3P0PAT8B60P5313GMQQ=configuraci%C3%B3n-de-eventos-in-app h_01HJR1D3P0G9P4FQ5QZWXD9PW8=attribution-link-tab h_01HJR1D3P03WM14AYT4TKXVX0X=nota h_01HJR1D3P0YHSB6QDQJ77WFR45=cost-tab enabling-and-testing-yahoo-cost-integration=habilitar-y-probar-la-integraci%C3%B3n-de-costos-de-yahoo h_01HJR1D3P10YRNVR68AAJNMY6K=habilitar-y-probar-la-integraci%C3%B3n-de-costos-de-yahoo h_01HJR1D3P10EF6X40X3YPKRTF0=advertencia h_01HJR1D3P18KB4AXKN31ZKCHRC=ad-revenue-tab h_01HJR1D3P10GR6AZ7MNS0Q7NWZ=permissions-tab marking-events-as-conversions-in-yahoo=marcar-eventos-como-conversiones-en-yahoo h_01HJR1D3P1D817ABQ7D92KJ1QK=marcar-eventos-como-conversiones-en-yahoo yahoo-raw-report=reporte-raw-yahoo h_01HJR1D3P19SM0JFZ7Q2XND911=reporte-raw-yahoo limitations=limitaciones h_01HJR1D3P1YAJJMCC6TX2NSCTG=limitaciones skadnetwork-support=soporte-skadnetwork h_01HJR1D3P1HBBBCVMRGZ96DC1E=soporte-skadnetwork" />

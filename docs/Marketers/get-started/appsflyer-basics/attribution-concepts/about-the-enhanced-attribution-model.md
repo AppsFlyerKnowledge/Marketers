@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-11-30T11:53:35Z'
-  edited_at: '2026-08-12T11:56:44Z'
+  edited_at: '2026-12-10T14:01:24Z'
   id: 41442782045073
   locale: es
   section: Attribution concepts
@@ -64,7 +64,7 @@ Puedes ver los datos de atribución mejorada en los siguientes canales:
 
 <div id="raw-data-reports" />
 
-### Reportes de raw data
+### SKAN general
 
 **Total candidates for attribution** es una métrica que se muestra en los Reportes de raw data. Indica el número de engagements que habrían entrado en la competencia de atribución antes de que se apliquen la lógica de atribución mejorada y la lógica de detección de fraude de Protect360. Dado que la elaboración de informes de contribuyentes refleja los resultados posteriores al filtrado, el número total de candidatos puede ser significativamente mayor que el número de contribuyentes.
 
@@ -85,4 +85,4 @@ Esta métrica puede indicar un posible "engagement flooding" y ayuda a los anunc
 
 **Nota:** Los datos comprometidos empiezan a aparecer en el dashboard de Protect360 solo después de que se añada una aplicación a la atribución mejorada. Sin embargo, los datos comprometidos y no comprometidos pueden seguir mostrándose para periodos históricos anteriores a que la aplicación se añadiera a la función.
 
-<div data-zendesk-anchors="what-is-the-enhanced-attribution-model=qu%C3%A9-es-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M5EPDA22XZ6XSQRZFQ=qu%C3%A9-es-el-modelo-de-atribuci%C3%B3n-mejorada how-the-enhanced-attribution-model-helps=c%C3%B3mo-ayuda-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M5NZ5F134TPRPN8K15=c%C3%B3mo-ayuda-el-modelo-de-atribuci%C3%B3n-mejorada how-the-enhanced-attribution-model-works=c%C3%B3mo-funciona-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M59QCG1E5C74ERASYE=c%C3%B3mo-funciona-el-modelo-de-atribuci%C3%B3n-mejorada where-enhanced-attribution-data-appears-in-appsflyer-reports=d%C3%B3nde-aparecen-los-datos-de-atribuci%C3%B3n-de-atribuci%C3%B3n-mejorada-en-los-reportes-de-appsflyer h_01KEC2P5M52MG4EWD63PE761G9=d%C3%B3nde-aparecen-los-datos-de-atribuci%C3%B3n-de-atribuci%C3%B3n-mejorada-en-los-reportes-de-appsflyer raw-data-reports=reportes-de-raw-data h_01KEC2P5M5VTJ5YF4NJ13ZY0NF=reportes-de-raw-data h_01KEC2P5M5T43VGNWF9HW9K76Z=nota protect360-dashboards-and-reports=dashboards-y-reportes-de-protect360 h_01KEC2P5M5TAHRRC3YCSB5EQE5=dashboards-y-reportes-de-protect360" />
+<div data-zendesk-anchors="what-is-the-enhanced-attribution-model=qu%C3%A9-es-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M5EPDA22XZ6XSQRZFQ=qu%C3%A9-es-el-modelo-de-atribuci%C3%B3n-mejorada how-the-enhanced-attribution-model-helps=c%C3%B3mo-ayuda-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M5NZ5F134TPRPN8K15=c%C3%B3mo-ayuda-el-modelo-de-atribuci%C3%B3n-mejorada how-the-enhanced-attribution-model-works=c%C3%B3mo-funciona-el-modelo-de-atribuci%C3%B3n-mejorada h_01KEC2P5M59QCG1E5C74ERASYE=c%C3%B3mo-funciona-el-modelo-de-atribuci%C3%B3n-mejorada where-enhanced-attribution-data-appears-in-appsflyer-reports=d%C3%B3nde-aparecen-los-datos-de-atribuci%C3%B3n-de-atribuci%C3%B3n-mejorada-en-los-reportes-de-appsflyer h_01KEC2P5M52MG4EWD63PE761G9=d%C3%B3nde-aparecen-los-datos-de-atribuci%C3%B3n-de-atribuci%C3%B3n-mejorada-en-los-reportes-de-appsflyer raw-data-reports=skan-general h_01KEC2P5M5VTJ5YF4NJ13ZY0NF=skan-general h_01KEC2P5M5T43VGNWF9HW9K76Z=nota protect360-dashboards-and-reports=dashboards-y-reportes-de-protect360 h_01KEC2P5M5TAHRRC3YCSB5EQE5=dashboards-y-reportes-de-protect360" />

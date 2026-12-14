@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-06-28T19:34:39Z'
-  edited_at: '2026-11-13T16:48:50Z'
+  edited_at: '2026-12-10T14:22:51Z'
   id: 4403215779857
   locale: es
   section: SKAN interoperation
@@ -26,7 +26,7 @@ x-zendesk:
 
 ## Obtener datos de postbacks de SKAN de Google Ads
 
-Si trabajas con varios partners de redes de publicidad, es mejor configurarlo en AppsFlyer. Al hacerlo, las métricas de rendimiento de SKAN para todos tus partners de redes de publicidad, enriquecidas con otras métricas como el costo, están disponibles a través de la plataforma AppsFlyer.
+Si trabajas con varios partners de ad networks, es mejor configurarlo en AppsFlyer. Al hacerlo, las métricas de rendimiento de SKAN para todos tus partners de redes de publicidad, enriquecidas con otras métricas como el costo, están disponibles a través de la plataforma AppsFlyer.
 
 **Alcance de los reportes de SKAN con Google Ads**
 
@@ -55,7 +55,7 @@ Para configurar la interoperación con Google Ads, completa los pasos en las sig
 
 | Paso | Acción | Detalles |
 | --- | --- | --- |
-| 1 | Revisión de la configuración de SKAN | Verifica que la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">solución SKAN</Anchor> de AppsFlyer esté configurada y activada. Al hacerlo, el SDK de AppsFlyer puede llamar a las API de SKAN y establecer el valor de conversión.<br /><br />**Para revisar la configuración de SKAN**:<ol><li>En AppsFlyer, ve a **Ajustes** > **SKAN Conversion Studio**.</li><li>Haz clic en opciones (⋮), y verifica que **la medición de SKAN** esté activada.<br />![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)</li><li>Selecciona el modo de medición que prefieras.<br />Obtén más información sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.</li><li>Toma nota de los nombres exactos de los eventos configurados. Los necesitarás en el siguiente paso. **¡Nota**! Los nombres distinguen entre mayúsculas y minúsculas.</li></ol> |
+| 1 | Revisión de la configuración de SKAN | Verifica que la <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">solución SKAN</Anchor> de AppsFlyer esté configurada y activada. Al hacerlo, el SDK de AppsFlyer puede llamar a las API de SKAN y establecer el valor de conversión.<br /><br />**Para revisar la configuración de SKAN**:<ol><li>En AppsFlyer, ve a **Configuración** > **SKAN Conversion Studio**.</li><li>Haz clic en opciones (⋮), y verifica que **la medición de SKAN** esté activada.<br />![skan-settings.png](https://files.readme.io/5a5b9b8b8a809336055340a14e49dacc16c5c0e95cda62c6dfb2ca9a11618d71-27548444964497.png)</li><li>Selecciona el modo de medición que prefieras.<br />Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>.</li><li>Toma nota de los nombres exactos de los eventos configurados. Los necesitarás en el siguiente paso.<br />[Práctica recomendada]: Los nombres distinguen entre mayúsculas y minúsculas.</li></ol> |
 | 2 | Asignación de eventos in-app en AppsFlyer | **Para ver y configurar la asignación de eventos in-app**:<ol><li>En AppsFlyer, ve a **Colaborar** > **Integraciones de partners** > **Integraciones activas**.</li><li>Selecciona **Google Ads**.</li><li>En la pestaña **Integración**, verifica que **Activar partner** esté activado. Si no, primero debes completar la <Anchor target="_blank" href="/marketers/es/docs/google-ads-adwords-integration-setup-for-advertisers">integración con Google Ads</Anchor>.</li><li>En la sección **Postbacks de eventos in-app**:<ol><li>Si no está activo, activa **Postbacks de eventos in-app**.</li><li>La práctica recomendada es asignar los eventos relacionados con el tipo de medición seleccionado actualmente. ¡Atención! En el caso de la medición de ingresos, asigna af\_skad\_revenue al evento de ingresos de Google correspondiente.</li></ol></li><li>Desplázate hasta el final de la página.</li><li>Haz clic en **Guardar integración**.</li></ol> |
 
 </Accordion>
@@ -80,7 +80,8 @@ Para poder ver las instalaciones de SKAN atribuidas a Google Ads en el panel de 
 9. Comprueba que aparece el estado de la cuenta **en espera de sincronización** .  
    Este mensaje persiste hasta que obtengamos datos de Google Ads (máximo 24 horas).
 10. Espera hasta después de las 02:00 UTC del día siguiente y verifica que el estado cambie a **activo.**  
-    Los datos del dashboard SKAN se actualizan diariamente a las 08:00 UTC. **Nota**! Como se describe en el apartado de consideraciones, Google puede actualizar los datos retroactivamente durante 45 días.
+    Los datos del dashboard SKAN se actualizan diariamente a las 08:00 UTC.   
+    [Práctica recomendada]: Como se describe en el apartado de consideraciones, Google puede actualizar los datos retroactivamente durante 45 días.
 11. Lee sobre las [diferencias de medición](/docs/get-skan-postback-data-from-google-ads#measurement-and-timing-differences-between-appsflyer-and-google-ads).
 
 </Accordion>
@@ -125,11 +126,11 @@ Al desactivar la integración de Google Ads, no basta con desactivar el selector
 
 <Accordion title="Especificaciones y limitaciones">
 
-| Espec | Descripción |
+| Especificaciones | Descripción |
 | --- | --- |
 | Vistas involucradas | Las vistas involucradas se cuentan como clics y los postbacks se envían para ellas como para cualquier atribución de clics. |
 | Actualización de los datos | <ul><li>Recopilamos datos de SKAN de Google Ads diariamente a partir de la 01:00 UTC.</li><li>Los paneles de control y los datos agregados se actualizan 7 horas después.</li><li>Los datos de un día determinado suelen estar disponibles dos días después.</li><li>Google experimenta ocasionalmente retrasos en su pipeline de SKAN, por lo que los datos pueden llegar más tarde de lo habitual y los datos de Single Source of Truth (SSOT) también pueden verse afectados.<ul><li>Una vez que Google entrega los datos retrasados, se actualizan de forma retroactiva.</li></ul></li></ul> |
-| Reportes disponibles | Los datos de Google Ads están disponibles en el panel de control de SKAN, los informes de estadísticas agregadas y los reportes de raw data. Consulta las <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#reporting-options">opciones de reporting de SKAN</Anchor>. |
+| Reportes disponibles | Los datos de Google Ads están disponibles en el panel de control de SKAN, los informes de estadísticas agregadas y los reportes de raw data. Consulta las <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide#reporting-options">opciones de reporting de SKAN</Anchor>.. |
 | Agencias | Si la agencia tiene un rol de usuario Administrador en la cuenta de Google Ads del anunciante, puede realizar el procedimiento indicado en este artículo para habilitar la interoperación de SKAN de Google en nombre del anunciante. Los anunciantes tampoco necesitan iniciar sesión en sus Google Ads. El inicio de sesión de la agencia se indica en la cuenta del anunciante. |
 
 </Accordion>
@@ -138,7 +139,7 @@ Al desactivar la integración de Google Ads, no basta con desactivar el selector
 
 Usa esta lista de verificación para confirmar que la configuración es correcta y que los datos pueden llegar al dashboard de SKAN de AppsFlyer.
 
-**Checklist rápida de solución**
+**Lista de verificación de solución rápida**
 
 1. Comprueba el estado de la integración.
    * Confirma que la integración de Google Ads está activa en AppsFlyer.
@@ -175,8 +176,8 @@ Si has completado los pasos anteriores y las instalaciones siguen sin mostrarse,
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Guía de soluciones SKAN de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="get-skan-postback-data-from-google-ads=obtener-datos-de-postbacks-de-skan-de-google-ads h_01HCHYGCVJA3C8WJS8JH7BG0CD=obtener-datos-de-postbacks-de-skan-de-google-ads set-up-interoperation=configurar-la-interoperaci%C3%B3n h_01HCHYGCVJY5KT4J6RQS0BJ90G=configurar-la-interoperaci%C3%B3n additional-information=informaci%C3%B3n-adicional h_01HCHYGCVJTS53PCGK21BEZB2T=informaci%C3%B3n-adicional h_01HE7RMSECNDW9VD9XY6H01H55=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="get-skan-postback-data-from-google-ads=obtener-datos-de-postbacks-de-skan-de-google-ads h_01HCHYGCVJA3C8WJS8JH7BG0CD=obtener-datos-de-postbacks-de-skan-de-google-ads set-up-interoperation=configurar-la-interoperaci%C3%B3n h_01HCHYGCVJY5KT4J6RQS0BJ90G=configurar-la-interoperaci%C3%B3n additional-information=informaci%C3%B3n-adicional h_01HCHYGCVJTS53PCGK21BEZB2T=informaci%C3%B3n-adicional h_01HE7RMSECNDW9VD9XY6H01H55=ver-tambi%C3%A9n" />

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-11-10T13:52:03Z'
-  edited_at: '2026-11-20T01:03:46Z'
+  edited_at: '2026-12-10T13:53:55Z'
   id: 10515748254609
   locale: es
   section: Overview
@@ -31,7 +31,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## General
+## Visión general
 
 ROI360 es un conjunto exclusivo de herramientas de reporte de costos e ingresos que te ofrece los datos más precisos lo antes posible.
 
@@ -61,4 +61,4 @@ Las herramientas de ingresos de ROI360 agregan y reportan los datos de ingresos 
 * <Anchor target="_blank" href="/marketers/es/docs/purchase-and-subscription-validation-overview">Medición de los ingresos por suscripciones</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/roi360-revenue-attribution-overview">Registro de ingresos mediante eventos in-app personalizados</Anchor>
 
-<div data-zendesk-anchors="overview=general h_01HKHGX9JJQQCKF9SDZRSCM1XJ=general cost-tools=herramientas-de-costos h_01HKHGX9JJRWDP9PMYP9CFA7MQ=herramientas-de-costos revenue-tools=herramientas-de-ingresos h_01HKHGX9JJFQ9ZM6J3B2D5G6C5=herramientas-de-ingresos" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HKHGX9JJQQCKF9SDZRSCM1XJ=visi%C3%B3n-general cost-tools=herramientas-de-costos h_01HKHGX9JJRWDP9PMYP9CFA7MQ=herramientas-de-costos revenue-tools=herramientas-de-ingresos h_01HKHGX9JJFQ9ZM6J3B2D5G6C5=herramientas-de-ingresos" />

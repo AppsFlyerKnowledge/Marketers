@@ -15,7 +15,7 @@ x-zendesk:
     - Platform essentials
     - Ad Networks
   created_at: '2021-12-26T12:49:02Z'
-  edited_at: '2026-10-02T00:08:53Z'
+  edited_at: '2026-12-10T14:08:47Z'
   id: 4414816418065
   locale: es
   section: Account security
@@ -44,6 +44,6 @@ El **Centro de Seguridad** le proporciona una visión general inmediata del esta
 
 **Para acceder al Centro de Seguridad:**
 
-* Desde la barra superior, abra el menú de la cuenta (desplegable de dirección de correo electrónico) > **Centro de Seguridad.**
+* En la barra superior, abre el menú de la cuenta (dropdown del correo electrónico) > **Centro de seguridad**.
 
 <div data-zendesk-anchors="what-can-i-do-from-the-security-center=qu%C3%A9-puedo-hacer-desde-el-centro-de-seguridad h_01HHVZ557KE2BC3RGKST2WP68Q=qu%C3%A9-puedo-hacer-desde-el-centro-de-seguridad" />

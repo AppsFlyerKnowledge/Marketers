@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-06-30T10:55:10Z'
-  edited_at: '2026-09-09T00:25:15Z'
+  edited_at: '2026-12-10T14:18:28Z'
   id: 210042746
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -29,21 +29,21 @@ Para configurar tus campañas con StartApp, sigue los pasos a continuación.
 
 ## Configuración de StartApp
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de StartApp incluye 4 pestañas activas: Integración, enlace de atribución, Costo y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
-Para ver una descripción detallada del encabezado de la ventana de configuración del partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="tip" />
 
@@ -62,7 +62,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás activar el selector **Activar partner** para habilitar la configuración de los parámetros de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás activar el selector **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="note" />
@@ -101,7 +101,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a StartApp mediante po
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos server-to-server.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define StartApp.  <br />Obtén el ID de evento correspondiente de StartApp e introdúcelo en el campo de texto. |
@@ -119,7 +119,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -131,9 +131,9 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define nombres de anuncios para comparar distintos creativos dentro de conjuntos de anuncios específicos de campañas específicas de StartApp.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio** - configura el parámetro ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te sugerimos que limites la cantidad de IDs de sitio usados y utilices el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor** - utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros de los enlaces de atribución de AppsFlyer**</Anchor>.
@@ -142,7 +142,7 @@ Agrega cualquier otro parámetro al enlace de atribución simplemente escribién
 
 ### Configuraciones de retargeting
 
-Cuando está habilitado, AppsFlyer reconoce un enlace como un enlace de atribución de <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">retargeting</Anchor>, en lugar de un enlace de adquisición de usuarios, al añadir `&is_retargeting=true` al enlace de registro de clics. Ten en cuenta que actualmente el retargeting solo es compatible con la atribución por clics y no con la atribución por impresiones.  
+Cuando esta opción está habilitada, AppsFlyer reconoce un enlace como un enlace de atribución de <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">retargeting</Anchor>, en lugar de un enlace de adquisición de usuarios, al añadir `&is_retargeting=true` al enlace de registro de clics. Ten en cuenta que actualmente el retargeting solo es compatible con la atribución por clic y no con la atribución view-through.  
 **Parámetro del enlace de atribución:** is\_retargeting.
 
 Cuando la opción de retargeting está habilitada, se muestra la siguiente configuración.
@@ -152,20 +152,20 @@ Cuando la opción de retargeting está habilitada, se muestra la siguiente confi
 Selecciona la opción ***enlace de atribución estándar*** si:
 
 * No necesitas un enlace profundo con la URL o
-* Planea utilizar solo <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">esquemas de URI</Anchor> para Deep Linking
+* Planeas utilizar solo <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">esquemas de URI</Anchor> para deep linking
 
 selecciona ***Usar OneLink*** para:
 
 * Utilizar un solo enlace para aplicaciones de Android y iOS, o
 * Establecer enlaces profundos empleando enlaces universales o de aplicaciones.
 
-Ten en cuenta que, si seleccionas OneLink, el enlace de registro de clics cambia de una URL específica de la aplicación a una <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">URL de OneLink</Anchor>.
+Ten en cuenta que, si seleccionas OneLink, el enlace de registro de clics cambia de un enlace específico de la aplicación a una <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">URL de OneLink</Anchor>.
 
 2. URL de deep link
 
-Utiliza este campo si el enlace está pensado para dirigir mediante Deep Linking a los usuarios a cualquier actividad específica dentro de tu aplicación.  
+Utiliza este campo si el enlace está pensado para dirigir a los usuarios mediante deep linking a cualquier actividad específica dentro de tu aplicación.  
 **Parámetro del enlace de atribución:** af\_dp  
-Puedes encontrar más información sobre la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">solución de Deep Linking de AppsFlyer en esta guía.</Anchor>
+Puedes encontrar más información sobre la solución de AppsFlyer para Deep Linking <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">en esta guía.</Anchor>
 
 3. Ventana de recaptación
 
@@ -175,13 +175,13 @@ Defina el plazo posterior al re-engagement, durante el cual los eventos in-app d
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a StartApp.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí puedes encontrar más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -193,13 +193,13 @@ Este es el enlace de atribución que contiene toda la información de configurac
 
 ### Ventana de lookback de atribución view-through
 
-Este control deslizante te permite establecer el **tiempo máximo desde la impresión hasta la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de esta ventana de lookback, tras la impresión de un anuncio, se atribuyen a StartApp, siempre que no haya habido ningún otro clic relevante en el anuncio.
+Este control deslizante te permite establecer el **tiempo máximo de la impresión a la instalación**. Solo las instalaciones (primeras aperturas) que tengan lugar dentro de esta ventana de lookback, tras la impresión de un anuncio, se atribuyen a StartApp, siempre que no haya habido ningún otro clic relevante en el anuncio.
 
 Puedes personalizar este valor para que sea de 1-23 horas o de 1-7 días.
 
 **Parámetro del enlace de atribución:** af\_viewthrough\_lookback
 
-Aquí puedes encontrar más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">atribución por impresiones</Anchor>.
+Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">atribución por impresiones</Anchor>.
 
 <div id="impressions-attribution-link" />
 
@@ -242,11 +242,11 @@ Usa estos selectores para otorgarle permisos a una ad network para que maneje su
 * ***Permitir el acceso a tu reporte de retención***: solo para los propios datos de retención del partner.
 * ***Permitir acceso a tus datos agregados de usuarios fieles***: solo a los datos de usuarios fieles propios del partner.
 * ***Permitir acceso a tus datos agregados de eventos in-app**:* solo a los datos de eventos in-app propios del partner.
-* ***Permitir acceso a tus datos agregados de ingresos*a** - solo a los datos de ingresos atribuidos al partner
+* ***Permitir acceso a tus datos agregados de ingresos***: solo a los datos de ingresos atribuidos al partner.
 * ***Permitir el acceso a tu panel de control Protect360***: solo a los datos de Protect360 propios del partner, y siempre que la característica esté habilitada para el anunciante.
 
 Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">permisos a la red de publicidad</Anchor>.
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-startapp=configuraci%C3%B3n-de-startapp h_01HJS066SXX0W7DC81VDREFN1T=configuraci%C3%B3n-de-startapp h_01HJS066SXGFZ2FWKQ4F6VR081=consejo h_01HJS066SX3R7N34PTFWCP1W5Y=integration-tab activate-partner=activar-socio h_01HJS066SXE913QSB0CYQMSY04=activar-socio h_01HJS066SX19P84WN0BT4KYC12=nota general-settings=configuraci%C3%B3n-general h_01HJS066SX9D6FMANAK0GZ303P=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJS066SYHCHF56ZYD51JXYSK=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS066SY0SC8R4098V4V19HA=configuraci%C3%B3n-de-eventos-in-app h_01HJS066SYSBHM3C3HH8WD2DYE=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJS066SYVDYD2Q8K13CQ8HHR=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HJS066SY7ZB2ZP98JN7N4M6J=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJS066SYT59WAV9RGYBZXAY9=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS066SYF3TAZBFNPMAV40TP=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HJS066SYMRX14D36G4MB6CWW=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HJS066SYECNKHCRW4SE7FPQF=enlace-de-atribuci%C3%B3n-de-impresiones h_01HJS066SYNY9NFSV2YQRJJ08R=cost-tab h_01HJS066SYVQ9C5G21VARRJ7FR=ad-revenue-tab h_01HJS066SYVSNZDT3Z89G0HRWS=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJS066SYH20AG9XFNDWFBM0W=permisos-de-ad-network" />
+<div data-zendesk-anchors="setting-up-startapp=configuraci%C3%B3n-de-startapp h_01HJS066SXX0W7DC81VDREFN1T=configuraci%C3%B3n-de-startapp h_01HJS066SXGFZ2FWKQ4F6VR081=consejo h_01HJS066SX3R7N34PTFWCP1W5Y=integration-tab activate-partner=activar-socio h_01HJS066SXE913QSB0CYQMSY04=activar-socio h_01HJS066SX19P84WN0BT4KYC12=nota general-settings=configuraci%C3%B3n-general h_01HJS066SX9D6FMANAK0GZ303P=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HJS066SYHCHF56ZYD51JXYSK=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS066SY0SC8R4098V4V19HA=configuraci%C3%B3n-de-eventos-in-app h_01HJS066SYSBHM3C3HH8WD2DYE=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJS066SYVDYD2Q8K13CQ8HHR=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HJS066SY7ZB2ZP98JN7N4M6J=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJS066SYT59WAV9RGYBZXAY9=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS066SYF3TAZBFNPMAV40TP=haz-clic-en-el-enlace-de-atribuci%C3%B3n viewthrough-attribution-lookback-window=ventana-de-lookback-de-atribuci%C3%B3n-view-through h_01HJS066SYMRX14D36G4MB6CWW=ventana-de-lookback-de-atribuci%C3%B3n-view-through impressions-attribution-link=enlace-de-atribuci%C3%B3n-de-impresiones h_01HJS066SYECNKHCRW4SE7FPQF=enlace-de-atribuci%C3%B3n-de-impresiones h_01HJS066SYNY9NFSV2YQRJJ08R=cost-tab h_01HJS066SYVQ9C5G21VARRJ7FR=ad-revenue-tab h_01HJS066SYVSNZDT3Z89G0HRWS=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJS066SYH20AG9XFNDWFBM0W=permisos-de-ad-network" />

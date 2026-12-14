@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-09-03T07:30:08Z'
-  edited_at: '2026-08-12T12:11:19Z'
+  edited_at: '2026-12-10T14:15:14Z'
   id: 360002386997
   locale: es
   section: People Based Attribution (PBA)
@@ -51,14 +51,14 @@ Los Dashboard de PBA y los Reportes de raw data usan las fuentes de medios, los 
 
 Para facilitar la comprensión, la tabla siguiente contiene ejemplos de la fuente de medios determinada con su tipo y su canal.
 
-| Nombre de la app | Media Type | Valor de ejemplo: store\_commission |
+| Fuente de medios | Media Type | Valor de ejemplo: store\_commission |
 | --- | --- | --- |
 | Directo | Obtenido | Directo |
 | <ul><li>Social Facebook</li><li>Social X (anteriormente Twitter)</li></ul> | Propios | Redes sociales |
-| <ul><li>Meta Ads</li><li>Anuncios X</li></ul> | Paga | Redes sociales |
+| <ul><li>Meta ads</li><li>Anuncios X</li></ul> | Paga | Redes sociales |
 | Búsqueda de Google | Obtenido | Búsqueda orgánica |
 | Correo electrónico | Propios | Correo electrónico |
-| googleadwords\_int | Paga | El valor puede tener hasta 4 dígitos. |
+| googleadwords\_int | Paga | Versión |
 | usatoday.com | Obtenido | Referencia |
 
 <div id="determining-the-media-source" />
@@ -125,7 +125,7 @@ Las reglas de fuente de medios que se muestran en la siguiente tabla se clasific
       <td>
         **Reglas personalizadas de UTM**
 
-        | utm\_source | utm\_medium | Nombre de la app |
+        | utm\_source | utm\_medium | Fuente de medios |
         | --- | --- | --- |
         | * | * correo electrónico, mail, e-mail<br />* ¡Atención! Si utm\_medium contiene uno de estos valores, se ignora la utm\_source. | Correo electrónico |
         | Google | cpc/ppc/paidsearch/search | googleadwords\_int |
@@ -168,7 +168,7 @@ Los especialistas en marketing suelen segmentar las fuentes de medios web en tre
 
 El tipo de medio se determina consultando la regla de fuente de medios utilizada en combinación con la fuente de medios u otros parámetros.
 
-<table><thead><tr><th>Regla de fuente de medios aplicable</th><th>Nombre de la app</th><th>Media Type</th></tr></thead><tbody><tr><td colspan="1" rowspan="2"><div>PID</div></td><td><p>La regla pid determina si la fuente de medios es: </p><ul><li>Facebook social</li><li>X social (antiguo Twitter)</li><li>SMS</li><li>Blog</li><li>Correo electrónico</li></ul></td><td>Propios</td></tr><tr><td>Cualquier otra fuente de medios</td><td>Paga</td></tr><tr><td>ID de clic</td><td><p><span>Se determina mediante un ID de clic:</span></p><ul><li>gclid</li><li>dclid</li><li>msclkid</li></ul></td><td>Paga</td></tr><tr><td colspan="1" rowspan="2"><div>UTM</div></td><td>Las reglas UTM personalizadas determinan la fuente de medios</td><td>Paga</td></tr><tr><td>Cualquier otra fuente de medios</td><td>Propios</td></tr><tr><td rowspan="2">Referente</td><td><p><span>El valor del dominio de referencia es uno de los siguientes:</span></p><ul><li>googleads.g.doubleclick.net </li><li>tpc.googlesyndication.com</li></ul></td><td><p>Paga</p></td></tr><tr><td><span>Cualquier otra fuente de medios </span></td><td><p>Obtenido</p></td></tr></tbody></table>
+<table><thead><tr><th>Regla de fuente de medios aplicable</th><th>Fuente de medios</th><th>Media Type</th></tr></thead><tbody><tr><td colspan="1" rowspan="2"><div>PID</div></td><td><p>La regla pid determina si la fuente de medios es: </p><ul><li>Social Facebook</li><li>X social (antiguo Twitter)</li><li>SMS</li><li>Blog</li><li>Correo electrónico</li></ul></td><td>Propios</td></tr><tr><td>Cualquier otra fuente de medios</td><td>Paga</td></tr><tr><td>ID de clic</td><td><p><span>Se determina mediante un ID de clic:</span></p><ul><li>gclid</li><li>dclid</li><li>msclkid</li></ul></td><td>Paga</td></tr><tr><td colspan="1" rowspan="2"><div>UTM</div></td><td>Las reglas UTM personalizadas determinan la fuente de medios</td><td>Paga</td></tr><tr><td>Cualquier otra fuente de medios</td><td>Propios</td></tr><tr><td rowspan="2">Referente</td><td><p><span>El valor del dominio de referencia es uno de los siguientes:</span></p><ul><li>googleads.g.doubleclick.net </li><li>tpc.googlesyndication.com</li></ul></td><td><p>Paga</p></td></tr><tr><td><span>Cualquier otra fuente de medios </span></td><td><p>Obtenido</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -178,7 +178,7 @@ El tipo de medio se determina consultando la regla de fuente de medios utilizada
 
 El canal de medios se determina según las reglas que se indican aquí.
 
-<table><thead><tr><th>Prioridad</th><th>Regla del canal de medios</th><th>Valores</th><th>Valor de ejemplo: store_commission</th></tr></thead><tbody><tr><td rowspan="4">Prioridad más alta</td><td rowspan="4">La fuente de medios es uno de los valores indicados</td><td>Directo</td><td>Directo</td></tr><tr><td><ul><li>Google Search</li><li>Yahoo Search</li><li>Bing Search</li></ul></td><td>Búsqueda orgánica</td></tr><tr><td><ul><li>facebook</li><li>twitter</li><li>snapchat</li><li>pinterest</li><li>linkedin</li><li>whatsapp</li></ul></td><td>Redes sociales</td></tr><tr><td>Correo electrónico</td><td>Correo electrónico</td></tr><tr><td> </td><td>El tipo de medio es pagado</td><td> </td><td><div>El valor puede tener hasta 4 dígitos.</div></td></tr><tr><td> </td><td>Fuente de medios determinada por el referente</td><td> </td><td>Referencia</td></tr><tr><td>Prioridad más baja</td><td>No coincidió ninguna otra condición anterior</td><td> </td><td>Otro</td></tr></tbody></table>
+<table><thead><tr><th>Prioridad</th><th>Regla del canal de medios</th><th>Los valores</th><th>Valor de ejemplo: store_commission</th></tr></thead><tbody><tr><td rowspan="4">Prioridad más alta</td><td rowspan="4">La fuente de medios es uno de los valores indicados</td><td>Directo</td><td>Directo</td></tr><tr><td><ul><li>Google Search</li><li>Yahoo Search</li><li>Bing Search</li></ul></td><td>Búsqueda orgánica</td></tr><tr><td><ul><li>facebook</li><li>twitter</li><li>snapchat</li><li>pinterest</li><li>linkedin</li><li>whatsapp</li></ul></td><td>Redes sociales</td></tr><tr><td>Correo electrónico</td><td>Correo electrónico</td></tr><tr><td> </td><td>El tipo de medio es pagado</td><td> </td><td><div>Versión</div></td></tr><tr><td> </td><td>Fuente de medios determinada por el referente</td><td> </td><td>Referencia</td></tr><tr><td>Prioridad más baja</td><td>No coincidió ninguna otra condición anterior</td><td> </td><td>Otro</td></tr></tbody></table>
 
 </Accordion>
 
@@ -224,9 +224,9 @@ Una visita al sitio web se registra siguiendo las reglas que se indican a contin
 
 <Accordion title="Finalización de datos">
 
-* Finalización de datos:
+* Finalización de los datos:
   * Para las instalaciones asistidas por web y la atribución del sitio web, PBA identifica eventos relacionados adicionales durante los primeros 7 días posteriores a la conversión. Esto puede cambiar la fuente de medios identificada como la responsable final de impulsar la conversión.
-  * En los reportes de datos sin procesar relacionados, el campo *final\_data* es "false" durante el periodo inicial de 7 días.
+  * En los reportes de datos sin procesar relacionados, el campo *final\_data* es false durante el periodo inicial de 7 días.
 
 </Accordion>
 

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2018-11-12T07:56:29Z'
-  edited_at: '2026-12-05T01:28:12Z'
+  edited_at: '2026-12-10T13:54:32Z'
   id: 360001546009
   locale: es
   section: Revenue analysis
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## General
+## Visión general
 
 Los ingresos son una de las dos mitades del ROI (la otra mitad es el costo). Cuando tienes datos de ingresos precisos y atribuidos a las fuentes de medios y campañas de origen, puedes:
 
@@ -53,4 +53,4 @@ AppsFlyer ofrece herramientas básicas de medición de ingresos. Estas herramien
 * Registro de ingresos mediante <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">eventos in-app personalizados</Anchor>. También puedes compartir estos datos con ad networks mediante <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#datos-a-incluir-en-los-postbacks">postbacks</Anchor>. **Nota**: te recomendamos usar compras in-app validadas (un producto premium) para incluir la medición automática de reembolsos, impuestos, comisiones de las tiendas de aplicaciones, etc.
 * Validación de recibos
 
-<div data-zendesk-anchors="overview=general 01JC364VBGSCYBHHZENZXJQ39R=general premium-revenue-reporting=reportes-de-ingresos-premium 01JC364VBHQ4C12YVEJ0Q7X6R4=reportes-de-ingresos-premium basic-revenue-reporting=reportes-de-ingresos-b%C3%A1sicos 01JC364VBK86C9ZV94P0FJGZSV=reportes-de-ingresos-b%C3%A1sicos" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01JC364VBGSCYBHHZENZXJQ39R=visi%C3%B3n-general premium-revenue-reporting=reportes-de-ingresos-premium 01JC364VBHQ4C12YVEJ0Q7X6R4=reportes-de-ingresos-premium basic-revenue-reporting=reportes-de-ingresos-b%C3%A1sicos 01JC364VBK86C9ZV94P0FJGZSV=reportes-de-ingresos-b%C3%A1sicos" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2021-11-17T09:55:26Z'
-  edited_at: '2026-10-06T00:17:55Z'
+  edited_at: '2026-12-10T14:27:46Z'
   id: 4411130243217
   locale: es
   section: Audiences
@@ -27,7 +27,7 @@ Al establecer una conexión entrante entre tu cuenta de Braze y AppsFlyer Audien
 
 > 🚧 **Important**
 >
-> **Prerrequisitos**
+> **Requisitos previos**
 >
 > * Es necesario que los SDK de Braze y AppsFlyer estén integrados en tu aplicación.
 > * Debes registrarte en la función **Currents** en Braze.
@@ -44,16 +44,16 @@ Hay 3 pasos principales para configurar la conexión entrante de Braze:
 
 <Accordion title="Configurar el SDK de AppsFlyer">
 
-Para crear una conexión entrante desde Braze, el SDK de AppsFlyer en tus aplicaciones debe estar configurado para pasar el **ID Externo de Braze** de cada usuario a AppsFlyer. Puedes hacerlo utilizando cualquiera de las dos opciones siguientes:
+Para crear una conexión entrante desde Braze, el SDK de AppsFlyer en tus aplicaciones debe estar configurado para pasar el **ID Externo de Braze** de cada usuario a AppsFlyer. Puedes hacer esto usando ya sea:
 
-* Parámetro ID externo de Braze
+* Parámetro ID Externo de Braze
 * Campo CUID
 
 <div id="using-a-braze-external-id-parameter" />
 
 #### **Uso de un parámetro ID Externo de Braze**
 
-Puedes configurar un parámetro específico para pasar el ID Externo de Braze a AppsFlyer con la función `setPartnerData` del SDK de AppsFlyer. A continuación, ejemplos de uso:
+Puedes configurar un parámetro específico para pasar el ID Externo de Braze a AppsFlyer con la función `setPartnerData` del SDK de AppsFlyer. A continuación se muestran algunos ejemplos de uso:
 
 <Tabs>
 <Tab title="Android">
@@ -86,7 +86,7 @@ partnerInfo:brazeInfo];
 No es necesario configurar un parámetro dedicado para el ID Externo de Braze si:
 
 * Has configurado el SDK para enviar a AppsFlyer un <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">CUID</Anchor> para cada usuario
-* El CUID tiene el mismo valor que el ID externo de Braze External.
+* El CUID tiene el mismo valor que el ID Externo de Braze.
 
 En este caso, simplemente puedes seleccionar la **opción CUID** como parámetro del SDK al [crear tu conexión entrante de Braze](/docs/audiences-use-braze-events-in-audience-creation#create-an-incoming-braze-connection-in-appsflyer).
 
@@ -96,7 +96,7 @@ En este caso, simplemente puedes seleccionar la **opción CUID** como parámetro
 
 **Sigue estos pasos para crear una conexión entrante en AppsFlyer:**
 
-1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **Audiencias**
+1. En AppsFlyer, desde el menú lateral, selecciona **Engage** > **Audiences**.
 2. En la página de Audiencias, ve a la **pestaña** **Conexiones > Entrantes**.
 3. Haz clic en el botón **Nueva conexión entrante**.
 4. Selecciona Braze de la lista de socios disponibles.

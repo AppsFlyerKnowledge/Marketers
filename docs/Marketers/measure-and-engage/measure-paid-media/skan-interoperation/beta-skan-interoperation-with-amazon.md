@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2024-08-15T09:36:46Z'
-  edited_at: '2026-09-10T00:29:39Z'
+  edited_at: '2026-12-10T14:22:48Z'
   id: 27548444974353
   locale: es
   section: SKAN interoperation
@@ -48,7 +48,7 @@ La interoperabilidad permite que AppsFlyer y Amazon compartan el mapeo del valor
 
 El programa iOS Alpha de Amazon DSP permite a los usuarios de AppsFlyer ejecutar campañas de descarga de apps para iOS, aprovechando la plataforma de Amazon y SKAdNetwork de Apple para una medición del rendimiento centrada en la privacidad. Este programa está diseñado para anunciantes que buscan adquirir y fidelizar eficazmente a los usuarios de apps iOS. Para configurarlo:
 
-**Prerrequisitos**
+**Requisitos previos**
 
 * Asegúrate de que el SDK de AppsFlyer <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">esté actualizado.</Anchor>
 * Configura SKAdNetwork en AppsFlyer
@@ -104,8 +104,8 @@ La interoperabilidad se logra a través de la configuración en los dashboards d
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Guía de la solución SKAN de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="01JEBXBFKGN066TY78WKH0VEXC=advertencia skan-interoperability-appsflyer-tiktok=interoperabilidad-de-skan-appsflyer---amazon h_01HDNYZ0CT1MGCRSSP3MXTJK5V=interoperabilidad-de-skan-appsflyer---amazon scope-of-skan-interoperability-with-tiktok=alcance-de-la-interoperabilidad-de-skan-con-amazon h_01HDNYZ0CT5NZHDHDBDSCFG911=alcance-de-la-interoperabilidad-de-skan-con-amazon tiktok-for-business-guidance=gu%C3%ADa-de-anuncios-de-instalaci%C3%B3n-de-la-aplicaci%C3%B3n-en-amazon-dsp 01HR1TPFCSXRGYC610AR7KMTS5=gu%C3%ADa-de-anuncios-de-instalaci%C3%B3n-de-la-aplicaci%C3%B3n-en-amazon-dsp enabling-interoperation=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNYZ0CTJGY3GPC9F907NEPT=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNZ1BW5EBP0JCX84MTYPQ6K=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="01JEBXBFKGN066TY78WKH0VEXC=advertencia skan-interoperability-appsflyer-tiktok=interoperabilidad-de-skan-appsflyer---amazon h_01HDNYZ0CT1MGCRSSP3MXTJK5V=interoperabilidad-de-skan-appsflyer---amazon scope-of-skan-interoperability-with-tiktok=alcance-de-la-interoperabilidad-de-skan-con-amazon h_01HDNYZ0CT5NZHDHDBDSCFG911=alcance-de-la-interoperabilidad-de-skan-con-amazon tiktok-for-business-guidance=gu%C3%ADa-de-anuncios-de-instalaci%C3%B3n-de-la-aplicaci%C3%B3n-en-amazon-dsp 01HR1TPFCSXRGYC610AR7KMTS5=gu%C3%ADa-de-anuncios-de-instalaci%C3%B3n-de-la-aplicaci%C3%B3n-en-amazon-dsp enabling-interoperation=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNYZ0CTJGY3GPC9F907NEPT=habilitaci%C3%B3n-de-la-interoperabilidad h_01HDNZ1BW5EBP0JCX84MTYPQ6K=ver-tambi%C3%A9n" />

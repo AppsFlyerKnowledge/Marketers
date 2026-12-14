@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-09-20T09:54:52Z'
-  edited_at: '2026-11-17T13:46:30Z'
+  edited_at: '2026-12-10T14:22:26Z'
   id: 18704273772689
   locale: es
   section: Meta ads
@@ -23,13 +23,13 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Esta integración solo está disponible para aplicaciones de PC y consola, como Steam, Epic o Native PC. Para las aplicaciones móviles, consulta la página <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">Configuración de la integración de Meta Ads</Anchor>.
 
 <div id="overview" />
 
-## General
+## Visión general
 
 Este artículo contiene información e instrucciones sobre cómo configurar y usar Meta Web para aplicaciones de PC y consola con AppsFlyer. Esto incluye:
 
@@ -39,7 +39,7 @@ Este artículo contiene información e instrucciones sobre cómo configurar y us
 
 <div id="prerequisite" />
 
-### Requisito previo
+### Requisitos previos
 
 Antes de activar la integración de Meta Web, asegúrate de tener una [cuenta comercial en Meta Business Manager](https://www.facebook.com/business/help/1710077379203657?id=180505742745347).
 
@@ -53,8 +53,8 @@ Antes de activar la integración de Meta Web, asegúrate de tener una [cuenta co
 2. Busca **Meta Web**.
 3. Haz clic en **Integrate**. Se te redirige a la página de configuración.
 4. En la pestaña **Integración**, selecciona **Activar partner**.  
-   **Nota: <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">El interruptor debe permanecer ON (</Anchor><Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.**
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación.
+   **Nota: <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">El conmutador debe permanecer activado (</Anchor><Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.**
+5. Completa la configuración usando las pestañas relevantes, como se describe en la siguiente sección.
 
 <div id="setting-up-meta-web-in-appsflyer" />
 
@@ -66,15 +66,15 @@ La integración con Meta Web solo admite el envío de postbacks para instalacion
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña **Integración** incluye una serie de secciones, como se describe a continuación.
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
-Para configurar la integración, primero debes activar el interruptor **Activar partner**.
+Para configurar la integración, primero debes activar el selector **Activar partner**.
 
 <div id="general-settings" />
 
@@ -101,9 +101,9 @@ Cuando un usuario hace clic en un anuncio de Meta Web y llega a una landing page
 **Habilitar la atribución view-through:**
 
 1. En AppsFlyer, desde la barra lateral, abre **Integraciones activas** > **Meta Web Ads**.
-2. En la pestaña **Integración**, desplázate a la sección **Atribución de instalaciones**.
-3. Activa **Atribución de instalaciones por view-through**.
-4. **[opcional]** Activa la opción **prioridad de atribución equitativa entre plataformas** y configura la ventana de lookback. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#step-3-enable-equal-priority-for-crossplatform-impressions">Habilitar igual prioridad para impresiones multiplataforma</Anchor>.
+2. En la pestaña **Integración**, desplázate a la sección **Atribución de instalación**.
+3. Activa **Atribución de instalaciones por impresiones**.
+4. **[opcional]** Activa la opción **prioridad de atribución equitativa entre plataformas** y establece su ventana de lookback. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#step-3-enable-equal-priority-for-crossplatform-impressions">Habilitar prioridad equitativa para impresiones entre plataformas</Anchor>.
 5. Abre la pestaña **Enlace de atribución**.
 6. Desplázate a la sección **Atribución view-through** y configura la **ventana de lookback por view-through** (hasta 24 horas).
 7. Haz clic en **Guardar integración** para aplicar tu configuración.
@@ -123,21 +123,21 @@ Los postbacks de las instalaciones se envían automáticamente a Meta Web. En el
 
 Configura la asignación de postbacks de eventos in-app enviados a Meta Web. Estos eventos se pueden ver en el <Anchor target="_blank" href="https://www.facebook.com/business/help/1541268312717919?id=818859032317965">administrador de eventos de Meta</Anchor>:
 
-1. Activa **Postbacks de eventos in-app**.
+1. Activa los **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista. La siguiente tabla describe los campos que debes completar:
 
 | Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<ul><li>Haz clic en **Agregar elemento**, ingresa el nombre del evento y haz clic en ![check.png](https://files.readme.io/66d595d0ac8a01489ce810bbd3865fca2556342086dc6b20f26fa3d7b7e3afc2-19124971382289.png).</li></ul> |
-| **Asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner.<ul><li>Selecciona en el cuadro desplegable el evento predefinido para partners que más te convenga o selecciona PERSONALIZADO.</li></ul> |
-| **Para usuarios de** | <ul><li>Los postbacks de las instalaciones se envían automáticamente solo a Meta Web.</li><li>**Todas las fuentes de medios, incluidas las orgánicas,** sirven para garantizar que los postbacks de eventos in-app se envíen para eventos realizados por usuarios que proceden de este partner, de otros partners o de fuentes orgánicas.</li></ul> |
-| **incluye** | **Valores e ingresos:** Todos los parámetros del evento, incluyendo el valor de los ingresos (si existe en el evento), se envían en el postback. |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<ul><li>Haz clic en **Agregar elemento**, ingresa el nombre del evento y haz clic en ![check.png](https://files.readme.io/66d595d0ac8a01489ce810bbd3865fca2556342086dc6b20f26fa3d7b7e3afc2-19124971382289.png).</li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner.<ul><li>Selecciona en el cuadro desplegable el evento predefinido para partners que más te convenga o selecciona PERSONALIZADO.</li></ul> |
+| **para usuarios de** | <ul><li>**Sólo este partner:** Los postbacks de eventos in-app se envían solo para eventos atribuidos a este partner, es decir, el usuario que los realizó proviene de este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas,** sirven para garantizar que los postbacks de eventos in-app se envíen para eventos realizados por usuarios que proceden de este partner, de otros partners o de fuentes orgánicas.</li></ul> |
+| **Incluyendo** | **Valores e ingresos:** Todos los parámetros del evento, incluyendo el valor de los ingresos (si existe en el evento), se envían en el postback. |
 
 3. [Opcional] Haz clic en el ícono **Agregar condiciónaltconditional-iae-postbacks-icon.pngalt para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.**
-4. Establece la **ventana de postbacks de eventos in-app**, si es necesario (lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">configuración de la ventana de postbacks de eventos in-app</Anchor>).
+4. Establece la **ventana de postback de eventos in-app**, si es necesario (lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">configuración de la ventana de postback de eventos in-app</Anchor>).
 5. Haz clic en **Guardar integración**.
 6. [Opcional] Después de guardar la integración, desde la página de configuración, puedes integrar más de tus aplicaciones con el partner:
-   1. En la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
    2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos de integración para la aplicación seleccionada.
 
@@ -145,14 +145,14 @@ Configura la asignación de postbacks de eventos in-app enviados a Meta Web. Est
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
-La generación de un enlace de atribución en la interfaz de usuario de AppsFlyer no está disponible actualmente. Sin embargo, puedes usar una página de aterrizaje multiplataforma con SmartScript o crear un enlace de atribución directa para tu aplicación (consulta la tabla a continuación).
+La generación de un enlace de atribución en la interfaz de usuario de AppsFlyer no está disponible actualmente. Sin embargo, puedes usar una landing page multiplataforma con SmartScript o crear un enlace de atribución directa para tu aplicación (consulta la tabla a continuación).
 
 | Opción | Acciones | ¿Quiénes están involucrados? |
 | --- | --- | --- |
-| Landing page multiplataforma | **Recomendado**: Para cuando tu campaña promociona una aplicación que también está disponible en múltiples plataformas, como Epic y Steam.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Más información sobre las landing pages multiplataforma</Anchor><br /><br /><Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Más información sobre cómo configurar una landing page multiplataforma</Anchor><ul><li>Asegúrate de que todos los parámetros de URL relevantes (que luego son capturados por Smart Script) se anexen a la URL del anuncio.</li><li>Asegúrate de que el script tome FBCLID de la URL entrante y lo agregue al enlace generado. Es decir, asignar el parámetro de URL saliente de FBCLID `fbclid` al parámetro de URL entrante `fbclid`.<br />[Práctica recomendada]: Para que aparezca en los reportes de raw data de AppsFlyer, el parámetro de entrada `fbclid` también debe asignarse a uno de los parámetros de salida  `af_sub[1-5]`.</li><li>Opcional: Utiliza las macros de URL dinámicas de Meta en lugar de codificar manualmente los valores. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Saber más</Anchor></li></ul> | Marketer (puede requerir la asistencia del desarrollador) |
-| Enlace de atribución directa | Si no utilizas una landing page multiplataforma porque solo tienes 1 aplicación en 1 plataforma, puedes crear enlaces de atribución directa para colocarlos detrás de los anuncios.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor><ul><li>Asegúrate de que los parámetros obligatorios estén incluidos en tu enlace:<ul><li>media\_source</li><li>af\_campaign\_id</li><li>af\_r</li></ul></li></ul>Plantilla a utilizar para el enlace del anuncio de Meta Web:<br /><br />`https://engagements.appsflyer.com/v1.0/c2s/click/app/{platform}/{app_id}?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r={encoded landing page and URL params}`<br /><br />Enlace de muestra de un enlace de anuncio de Meta Web que conduce a Steam: `https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/123456?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F440%2FTest_app2%2F%3Futm_term%3Dhello`<br /><br />**Nota**: La plantilla incluye algunos parámetros de URL dinámicos admitidos por Meta. Si lo prefieres, puedes reemplazarlos por valores reales manualmente. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Aprender más sobre los parámetros de URL dinámicos de Meta</Anchor> | Comercializador |
+| Landing page multiplataforma | **Recomendado**: Para cuando tu campaña promociona una aplicación que también está disponible en múltiples plataformas, como Epic y Steam.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Obtén más información sobre las landing page multiplataforma</Anchor><br /><br /><Anchor target="_blank" href="/marketers/es/docs/cross-platform-landing-pages-with-smart-script">Aprende a configurar una landing page</Anchor><ul><li>Asegúrate de que todos los parámetros de URL relevantes (que luego son capturados por Smart Script) se anexen a la URL del anuncio.</li><li>Asegúrate de que el script tome FBCLID de la URL entrante y lo agregue al enlace generado. Es decir, asignar el parámetro de URL saliente de FBCLID `fbclid` al parámetro de URL entrante `fbclid`.<br />[Práctica recomendada]: Para que aparezca en los reportes de raw data de AppsFlyer, el parámetro de entrada `fbclid` también debe asignarse a uno de los parámetros de salida  `af_sub[1-5]`.</li><li>Opcional: Utiliza las macros de URL dinámicas de Meta en lugar de codificar manualmente los valores. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Saber más</Anchor></li></ul> | Marketer (puede requerir ayuda del desarrollador) |
+| Enlace de atribución directa | Si no utilizas una landing page multiplataforma porque solo tienes 1 aplicación en 1 plataforma, puedes crear enlaces de atribución directa para colocarlos detrás de los anuncios.<br /><br /><Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor><ul><li>Asegúrate de que los parámetros obligatorios estén incluidos en tu enlace:<ul><li>media\_source</li><li>af\_campaign\_id</li><li>af\_r</li></ul></li></ul>Plantilla a utilizar para el enlace del anuncio de Meta Web:<br /><br />`https://engagements.appsflyer.com/v1.0/c2s/click/app/{platform}/{app_id}?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r={encoded landing page and URL params}`<br /><br />Enlace de muestra de un enlace de anuncio de Meta Web que conduce a Steam: `https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/123456?af_media_source=metaweb_int&af_campaign_id={{campaign.id}}&af_campaign={{campaign.name}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F440%2FTest_app2%2F%3Futm_term%3Dhello`<br /><br />**Nota**: La plantilla incluye algunos parámetros de URL dinámicos admitidos por Meta. Si lo prefieres, puedes reemplazarlos por valores reales manualmente. <Anchor target="_blank" href="https://www.facebook.com/business/help/2360940870872492">Aprender más sobre los parámetros de URL dinámicos de Meta</Anchor> | Marketer |
 
 </Accordion>
 
@@ -168,7 +168,7 @@ La generación de un enlace de atribución en la interfaz de usuario de AppsFlye
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no están disponibles para Meta Web.
 
@@ -221,10 +221,10 @@ Todas las atribuciones web-to-app de Meta aparecen en `Facebook Ads` en los dash
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Característica | Comentarios |
+| Caducado | Observaciones |
 | --- | --- |
-| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor del LTV previsto en el objeto `event_value` o `custom_data` del evento. |
+| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor de LTV previsto en el objeto `event_value` o `custom_data` del evento. |
 
-<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=importante overview=general h_01HK4QHRJG6WTN9P6ZG83XQ6AY=general prerequisite=requisito-previo h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisito-previo activate-partner=activaci%C3%B3n-del-partner-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activaci%C3%B3n-del-partner-en-appsflyer setting-up-metaweb-in-appsflyer=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-partner h_01HFXV8HPH6X92YETNAGZ910AV=activar-partner transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB1ZYKK4DP38QY1RMEY6M=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="h_01HE2XD0FSY0QMJSKVC0FHHK5P=importante overview=visi%C3%B3n-general h_01HK4QHRJG6WTN9P6ZG83XQ6AY=visi%C3%B3n-general prerequisite=requisitos-previos h_01HFXV8HPGCRGYPEW0NPJ0NR0S=requisitos-previos activate-partner=activaci%C3%B3n-del-partner-en-appsflyer h_01HFXV8HPH3N4DBKKTQE6DK7FK=activaci%C3%B3n-del-partner-en-appsflyer setting-up-metaweb-in-appsflyer=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VENKYVRQY5RXN63P=configuraci%C3%B3n-de-meta-web-en-appsflyer 01H88VAJH3VZ4GPVE7XXMKTZ2P=integration-tab activate-partner::1ca30957=activar-socio h_01HFXV8HPH6X92YETNAGZ910AV=activar-socio transaction-id=configuraci%C3%B3n-general h_01HARQDVEDA206D0BBXBC6WEHH=configuraci%C3%B3n-general enable-viewthrough-attribution=habilitar-la-atribuci%C3%B3n-view-through h_01ZXVWB1ZYKK4DP38QY1RMEY6M=habilitar-la-atribuci%C3%B3n-view-through default-postbacks=postbacks-predeterminados 01H88VAJH3WE9Z0971WMBRBJRS=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app 01H88VAJH3AS37MVF75GANWX4B=postbacks-de-eventos-in-app 01H88VAJH31GZ4KAY280ZRB8MA=attribution-link-tab 01H88VAJH3RM95V449B6DF8B4D=cost-tab 01H88VAJH3A2Q0CZXQQZMW6YRC=ad-revenue-tab 01H88VAJH30TCC574W2DH7R2A2=permissions-tab setting-up-campaigns-in-meta-web-for-pc-and-console-apps=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola h_01HK4S03KVAN99YKXTHAKCT420=configuraci%C3%B3n-de-campa%C3%B1as-en-meta-web-para-aplicaciones-de-pc-y-consola meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=rasgos-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=rasgos-y-limitaciones" />

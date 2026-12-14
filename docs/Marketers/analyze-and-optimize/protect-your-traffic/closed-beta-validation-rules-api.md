@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2026-07-02T09:03:27Z'
-  edited_at: '2026-12-07T01:28:30Z'
+  edited_at: '2026-12-10T13:59:53Z'
   id: 48341412127249
   locale: es
   section: Protect your traffic
@@ -57,7 +57,7 @@ Si gestionas un número reducido de reglas que rara vez cambian, la interfaz de 
 
 <Accordion title="Acceso y elegibilidad">
 
-La API de Reglas de validación está disponible para los clientes de Protect360. Actualmente está en beta cerrada y el acceso se habilita por cuenta.
+La API de reglas de validación está disponible para los clientes de Protect360. Actualmente está en beta cerrada y el acceso se habilita por cuenta.
 
 * Requiere una suscripción a Protect360.
 * Controlado mediante un indicador de funcionalidad. Contacta con tu gerente de Éxito del Cliente (CSM) para solicitar acceso y activación.
@@ -87,7 +87,7 @@ La API utiliza la autenticación con token Bearer (JWT).
 
 <Accordion title="Qué puedes hacer">
 
-| Acción | Nota |
+| Acción | Descripción |
 | --- | --- |
 | Listar reglas | Recupera todas las reglas activas (habilitadas y deshabilitadas) de tu cuenta. |
 | Crear una regla | Crea una regla nueva de forma programática. |
@@ -141,7 +141,7 @@ Si superas cualquier límite, se devuelve un error que identifica qué límite s
 
 El tráfico bloqueado por reglas gestionadas por API se reporta de forma idéntica al tráfico bloqueado por reglas creadas en la IU.
 
-| Informe | Ubicación |
+| Reporte | Ubicación |
 | --- | --- |
 | Exportación de raw data | Protect360 & Reglas de validación > Instalaciones |
 | Casillero de datos | Reportes de Protect360 > reporte de blocked\_installs |
@@ -155,11 +155,11 @@ Para consultar todos los detalles técnicos, incluidas las referencias de endpoi
 
 </Accordion>
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Descripción |
 | --- | --- |
-| Soporte de eventos | Solo eventos de instalación. Los eventos in-app no son compatibles en esta versión. |
+| Soporte de eventos | Solo eventos de instalación. Los eventos in-app no son compatibles con esta versión. |
 | Lógica | Solo se admite la lógica AND entre dimensiones. OR no es compatible. |
 | Interacción con la IU | Las reglas creadas mediante la API aparecen como de solo lectura en la IU. Edítalas mediante la API. |
 | Tamaño de la llamada | 2 MB por llamada a la API (aproximadamente 50.000 valores). Las actualizaciones más grandes deben dividirse en varias llamadas. |
@@ -214,20 +214,20 @@ Hasta 100 reglas estándar por cuenta y hasta 5 reglas grandes por cuenta. Tanto
 
 <Accordion title="¿Se admite la lógica 'OR'?">
 
-N.º Solo se admite la lógica "AND" entre dimensiones.
+N.º Solo se admite la lógica AND entre dimensiones.
 
 </Accordion>
 
 <Accordion title="¿Qué tipos de eventos tienen soporte?">
 
-Solo eventos de instalación. Los eventos in-app no tienen soporte en esta versión.
+Solo eventos de instalación. Los eventos in-app no son compatibles con esta versión.
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/implement-validation-rules-to-prevent-fraud">Implementa reglas de validación para evitar el fraude</Anchor>
 
-<div data-zendesk-anchors="h_01KWH1NW583T8SPZFF5REMQC6V=advertencia about-the-validation-rules-api=acerca-de-la-api-de-reglas-de-validaci%C3%B3n h_01KWH1NW58A3YK7FKR1C4WBRF3=acerca-de-la-api-de-reglas-de-validaci%C3%B3n how-it-works=c%C3%B3mo-funciona h_01KWH1NW58P5AB47847E99YG6G=c%C3%B3mo-funciona h_01KWH1NW594YT5S9FT8VWX77SG=advertencia-1 scope-and-supported-configurations=alcance-y-configuraciones-compatibles h_01KWH1NW594XM03VQKNJPY37B7=alcance-y-configuraciones-compatibles faq=preguntas-frecuentes h_01KWH1NW59J9QHP37KMMK18JBG=preguntas-frecuentes h_01KWH1NW59G3WG3KHVRGY9TMV4=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01KWH1NW583T8SPZFF5REMQC6V=advertencia about-the-validation-rules-api=acerca-de-la-api-de-reglas-de-validaci%C3%B3n h_01KWH1NW58A3YK7FKR1C4WBRF3=acerca-de-la-api-de-reglas-de-validaci%C3%B3n how-it-works=c%C3%B3mo-funciona h_01KWH1NW58P5AB47847E99YG6G=c%C3%B3mo-funciona h_01KWH1NW594YT5S9FT8VWX77SG=advertencia-1 scope-and-supported-configurations=alcance-y-configuraciones-compatibles h_01KWH1NW594XM03VQKNJPY37B7=alcance-y-configuraciones-compatibles faq=preguntas-frecuentes h_01KWH1NW59J9QHP37KMMK18JBG=preguntas-frecuentes h_01KWH1NW59G3WG3KHVRGY9TMV4=ver-tambi%C3%A9n" />

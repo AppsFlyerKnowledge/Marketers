@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2019-02-03T12:20:08Z'
-  edited_at: '2026-08-12T11:51:39Z'
+  edited_at: '2026-12-10T13:57:10Z'
   id: 360000877538
   locale: es
   section: Data Locker
@@ -28,7 +28,7 @@ x-zendesk:
 
 > **En resumen:** Data Locker envía los datos de tus reportes al almacenamiento en la nube para cargarlos en tus sistemas de BI. Puedes seleccionar entre diferentes destinos de almacenamiento: Un bucket de AppsFlyer en AWS, o almacenamiento de tu propiedad en AWS, GCS, Yandex, BigQuery y Snowflake. Data Locker admite [varios destinos](/docs/data-locker-for-marketers#multipleconnections-principles-more-than-one-destination). Esto significa que puedes enviar todos los datos a varios destinos, separar los datos por destino o una combinación de ambos.
 
-## Descripción general
+## Visión general
 
 <Image align="center" alt="6133DataLockerForAdvertisers.png" src="https://files.readme.io/820fee89515ccdcdfac2043bcb9fde722ddc8ec852a140ec250378c581d9c375-32966274469649.png" />
 
@@ -38,7 +38,7 @@ En Data Locker, selecciona tus aplicaciones, fuentes de medios, eventos y report
 
 <Accordion title="Data Locker: funciones">
 
-| Característica | Descripción |
+| Función | Descripción |
 | --- | --- |
 | [Opciones de almacenamiento (cloud)](/docs/data-locker-for-marketers#storage-options) | Data Locker puede enviar tus datos a cualquiera de los siguientes proveedores de servicios en la nube:<ul><li>Almacenamiento propiedad de AppsFlyer en AWS</li><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-cloud-service-setup">Almacenamiento propio</Anchor> en:<ul><li>AWS</li><li>GCS</li><li>[Beta] Azure Blob</li><li>[Beta] Yandex</li><li>BigQuery</li><li>Snowflake</li></ul></li></ul>Puedes establecer más de un destino en Data Locker. Esto significa que puedes enviar todos o algunos de tus datos a [múltiples destinos](/docs/data-locker-for-marketers#multipleconnections-principles-more-than-one-destination).<br /><br />**Ejemplos**<ul><li>Separa los datos por tipo de reporte. Envía el raw data a GCS y los datos agregados a Snowflake.</li><li>Separa los datos por aplicación y envía los datos por grupo de aplicaciones a diferentes buckets.</li></ul> |
 | Aplicaciones múltiples | Envía datos de 1, más o todas las aplicaciones de tu cuenta. Cuando agregas aplicaciones a la cuenta, se pueden incluir automáticamente. |
@@ -88,7 +88,7 @@ Después de configurar tu cuenta de servicio en la nube para trabajar con Data L
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Por defecto, cada cuenta puede abrir hasta **2 conexiones de Data Locker**. Si necesitas conexiones adicionales, contacta con tu Customer Success Manager (CSM).
 
@@ -196,7 +196,7 @@ Para crear una conexión para tu proveedor de nube, realiza los siguientes pasos
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Puedes [usar el registro de auditoría](#track-connection-changes-in-the-audit-log) para confirmar si se creó, actualizó o eliminó una conexión, y quién hizo el cambio.
 
@@ -219,7 +219,7 @@ Después de configurar la conexión con el servicio en la nube, puedes continuar
 
    <div id="note-2" />
 
-   > 📘 **Nota**
+   > 📘 **Nota:**
    >
    > Bajo **Ruta esperada**, visualiza los patrones de ruta para tus reportes. Nota: La ruta real puede ser diferente a la que se muestra.
 
@@ -345,7 +345,7 @@ Los campos heredados son aquellos que se incluyeron anteriormente en el esquema 
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si deseas incluir campos antiguos en el reporte pero no puedes porque la lista de campos antiguos está atenuada y bloqueada, contacta a tu Customer Success Manager.
 
@@ -370,7 +370,7 @@ Haz clic en **Guardar,** y la primera descarga de datos se escribirá en tu serv
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Todos los cambios en la configuración de Data Locker tardan hasta 3 horas en surtir efecto.
 
@@ -417,7 +417,7 @@ Después de transferir la propiedad, revisa los filtros y confirma que la conexi
 
 <div id="note-4" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > En las conexiones de AF AWS, no hay opción de **Gestionar propiedad** incluso para Administradores, ya que solo los Administradores pueden editar, eliminar o crear nuevas conexiones de AF AWS. Esta precaución se toma para evitar la exposición de las credenciales del bucket.
 
@@ -429,7 +429,7 @@ Después de transferir la propiedad, revisa los filtros y confirma que la conexi
 
 <div id="overview" />
 
-<Accordion title="Descripción general">
+<Accordion title="Visión general">
 
 La estructura de tus datos en el almacenamiento depende de si los datos se envían al almacenamiento en la nube o a un almacén de datos. La estructura de carpetas descrita aquí se aplica al almacenamiento (buckets). En el caso del almacenamiento en almacén de datos, ten en cuenta que la referencia a las carpetas se aplica a las vistas.
 
@@ -463,7 +463,7 @@ Los datos de un reporte determinado están incluidos en las carpetas de horas (h
 
 <div id="app-segregation" />
 
-<Accordion title="Segregación de apps">
+<Accordion title="Segregación de aplicaciones">
 
 Para el almacenamiento en un bucket en la nube, los datos se proporcionan en archivos de datos unificados que contienen los datos de todas las aplicaciones seleccionadas o segregadas en carpetas por aplicación. La segregación está dentro de la carpeta h como se describe en la siguiente tabla.
 
@@ -509,7 +509,7 @@ Los archivos de datos dependen del tipo de segregación.
 |  | Almacenamiento propio de AppsFlyer (AWS) | Almacenamiento propio del marketer (GCS, AWS, Azure, Yandex, BigQuery, Snowflake) |
 | --- | --- | --- |
 | Nombre del bucket | Configurado por AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-cloud-service-setup#gcs-storage">GCS</Anchor>: Sin restricción</li><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-cloud-service-setup#aws-storage">AWS</Anchor>: configurado por ti. Debe tener el prefijo af-.</li></ul>Ejemplo: `af-datalocker-your-bucket-name` |
-| Almacenamiento propio | AppsFlyer | Comercializador |
+| Almacenamiento propio | AppsFlyer | Marketer |
 | Plataforma del almacenamiento | AWS | AWS, GCS, Azure, Yandex, BigQuery, Snowflake |
 | Credenciales para que accedas a los datos | Disponible en la interfaz de usuario de Data Locker para los administradores de tu cuenta de AppsFlyer | AppsFlyer no las conoce. Usa las credenciales proporcionadas por el proveedor de la nube. |
 | Retención de datos | Los datos se eliminan después de 14 días | Responsabilidad del marketer |
@@ -522,7 +522,7 @@ Los archivos de datos dependen del tipo de segregación.
 
 #### **Aviso a los agentes de seguridad en el caso de almacenamiento controlado por el cliente**
 
-Ten en cuenta lo siguiente:
+Ten en cuenta:
 
 * El bucket o destino es para uso exclusivo de AppsFlyer. No debe haber ninguna otra entidad que escriba a un destino determinado.
 * Puedes eliminar datos en el destino 25 horas después de que escribamos los datos.
@@ -571,7 +571,7 @@ Se rastrean los siguientes eventos del ciclo de vida de la conexión:
 3. En la sección **Audit log**, haz clic en **Ver audit log.**
 4. Filtrar por servicio: **Datalocker** para ver entradas relacionadas.
 
-Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/audit-log">Audit log.</Anchor>
+Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/audit-log">Audit log.</Anchor> .
 
 </Accordion>
 
@@ -584,10 +584,10 @@ Para más información, consulta: <Anchor target="_blank" href="/marketers/es/do
 | Redes publicitarias | No apto para el uso por parte de ad networks |
 | Agencias | No apto para el uso por parte de agencias. |
 | Zona horaria específica de la aplicación | No corresponde. Las carpetas de Data Locker se dividen en horas usando UTC. Los eventos reales contienen horarios en UTC. Convierte los horarios a cualquier otra zona horaria según sea necesario. Independientemente de la zona horaria de tu aplicación, el lapso desde que ocurre el evento hasta que se registra en Data Locker sigue siendo el mismo. |
-| Moneda específica de la aplicación | No compatible |
-| Limitaciones de tamaño | No corresponde |
-| Actualización de los datos | Los datos se actualizan de acuerdo con la actualización específica de los datos del reporte que se detalla en <Anchor target="_blank" href="/marketers/es/docs/data-locker-advertiser-reports#reportes-de-raw-data">este artículo</Anchor>. |
-| Datos históricos | No se admiten. Si necesitas datos históricos, algunos reportes, pero no todos, están disponibles a través de Pull API. |
+| Moneda específica de la aplicación | No es compatible |
+| Limitaciones de tamaño | No aplicable |
+| Actualización de los datos | Los datos se actualizan de acuerdo con la actualización específica de los datos del reporte que se detalla en <Anchor target="_blank" href="/marketers/es/docs/data-locker-advertiser-reports#skan-general">este artículo</Anchor>. |
+| Datos históricos | No es compatible. Si necesitas datos históricos, algunos reportes, pero no todos, están disponibles a través de Pull API. |
 | Datos restringidos | Los campos en algunos reportes están restringidos debido a limitaciones de privacidad. <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions">Saber más</Anchor> |
 | Acceso de usuario | Solo los <Anchor target="_blank" href="/marketers/es/docs/user-management">usuarios de la cuenta con los permisos necesarios</Anchor> pueden configurar Data Locker. |
 | Aplicación única/múltiples aplicaciones | Admite múltiples aplicaciones. Data Locker está a nivel de cuenta |
@@ -737,9 +737,9 @@ Antes de comenzar:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/data-locker-advertiser-reports">Reportes disponibles en Data Locker</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">Cómo seleccionar la herramienta de entrega de raw data correcta</Anchor>
 
-<div data-zendesk-anchors="data-locker=descripci%C3%B3n-general h_01HE2S6FANNTNB580CMHNX34YA=descripci%C3%B3n-general data-locker%E2%80%94features=data-locker-features h_01HE2S6FANQH2GZ11S8S87H0YH=data-locker-features h_01HE2S6FAN6BFPJSZJBEE9P5VK=reports-available-via-data-locker set-data-locker-report-settings=configurar-la-configuraci%C3%B3n-del-reporte-de-data-locker h_01JS45N2DNWZBHP5PH8ZG6FBTF=configurar-la-configuraci%C3%B3n-del-reporte-de-data-locker h_01JS45N2DNEZZJRF2RKG1RM9NK=1-set-up-your-cloud-service h_01JS45N2DNVA0SHBA49G42GNFE=2-add-a-connection-to-your-cloud-service h_01K22P5FWJ96CPFJPW0XDCHNNJ=nota h_01JS4ASE6J6X1DD33PEGQAPXPA=aws-cloud-bucket-connection h_01JS4ASE6J587JPHAMCSBA2Z92=gcs-cloud-bucket-connection h_01JS4ASE6J4NC7M0TRFDT7F2X7=azure-cloud-bucket-connection h_01JS4ASE6JKFTM3FYAEKFHRW2M=yandex-cloud-bucket-connection h_01JS4ASE6JKV8WJG68RMHKVCE5=bigquery-data-warehouse-connection h_01JS4ASE6JBNE5BK04QDRM7CW4=snowflake-data-warehouse-connection h_01JTFRHNRRJB76JBXXT1TBNRBY=nota-1 h_01JS45N2DN8JTMQCK76PDBBWA4=3-set-the-report-output-settings h_01JSBTCZ5569RCV6W6QWT400R7=nota-2 h_01JS45N2DNMQAGFVHDDD5JGF2M=select-global-level-filters h_01JS45N2DN388YVP29DDBBBFBP=5-select-the-report h_01JVPJ9CG45JREBKP3ZQXKZWRZ=customize-or-duplicate h_01JS45N2DP4FK9EZYNTY2GX2GK=6-select-the-report-fields h_01JS45N2DPN7B73X0TRC82JW87=7-select-the-reportlevel-filters h_01JS45N2DPYYABS9NXFXP23ARA=8-remove-legacy-fields h_01JS45N2DPYNBG9VPCZJ481DFE=nota-3 nonempty-legacy-fields=campos-antiguos-no-vac%C3%ADos h_01JSCC6KZNKJAVYSFCDDSE80YW=campos-antiguos-no-vac%C3%ADos h_01JS45N2DPH1QAREYGN5H20T8R=9-save-the-connection h_01JS45N2DPNPXAEZ74J0ETP7BS=importante set-user-permissions=permisos-de-usuario h_01KH8D60TDTNS4EWNXJ4JPGXZ2=permisos-de-usuario manage-data-locker-access-and-ownership-admins=administradores h_01KH8D60TEFX2MCW00JT94F9AQ=administradores give-data-locker-access=importante-si-no-tienes-una-suscripci%C3%B3n-a-data-locker-y-accedes-al-an%C3%A1lisis-de-cohortes-o-a-los-datos-de-skan-debes-completar-igualmente-un-procedimiento-de-servicio-de-almacenamiento-en-la-nube-propio-del-marketer h_01KH8D60TE541XMXWCVK0HZTJA=importante-si-no-tienes-una-suscripci%C3%B3n-a-data-locker-y-accedes-al-an%C3%A1lisis-de-cohortes-o-a-los-datos-de-skan-debes-completar-igualmente-un-procedimiento-de-servicio-de-almacenamiento-en-la-nube-propio-del-marketer manage-ownership-and-editors=gestionar-la-propiedad-y-los-editores h_01KH8D60TF69FN7KMBPMZHBW27=gestionar-la-propiedad-y-los-editores review-filters-after-changing-ownership=revisar-los-filtros-despu%C3%A9s-de-cambiar-la-propiedad h_01KH8D60TFYMEY8FEPR4YKJRYJ=revisar-los-filtros-despu%C3%A9s-de-cambiar-la-propiedad h_01KH8D60TGVN75TMS9QES0G6CQ=nota-4 architecture=arquitectura-de-almacenamiento-de-datos data-storage-architecture=arquitectura-de-almacenamiento-de-datos h_01HE2S6FAN4H9DQ5HBTKSNJ72B=arquitectura-de-almacenamiento-de-datos h_01HE2S6FANY1FWEY6Y34T85GHM=overview h_01HE2S6FANDJ65MZ2H2FBAZYJR=folder-structure h_01HE2S6FAN7PBZ8M86FQVSN5KQ=hourly-folders h_01HE2S6FAN366V8HNCY4PFNTFG=version-folders h_01HE2S6FANHFZMCY3WZBZB9QMP=app-segregation h_01HE2S6FANVDFH9S9JN8E9J7ES=data-files h_01HE2S6FAN8ZDF5N4ECKKN1D1H=storage-options h_01HE2S6FAN2HY7V3G9NS9XCVE1=importante-1 notice-to-security-officers-in-the-case-of-customercontrolled-storage=aviso-a-los-agentes-de-seguridad-en-el-caso-de-almacenamiento-controlado-por-el-cliente h_01HE2S6FANRVGYPRWWFA50JAQ4=aviso-a-los-agentes-de-seguridad-en-el-caso-de-almacenamiento-controlado-por-el-cliente h_01HE2S6FANBRXA0NS4E8SP3618=multipleconnections-principles-more-than-one-destination additional-information=informaci%C3%B3n-adicional h_01HE2S6FAP4SA77B0SX7R8JMTY=informaci%C3%B3n-adicional h_01JTFQMKN0046SNBB4YSRJMQG9=track-connection-changes-in-the-audit-log h_01HE2S6FAP6FKAJCW92JVWD828=traits-and-limitations h_01HE2S6FAPJC20G7YZSRWP5E34=troubleshooting aws-data-retrieval=recuperaci%C3%B3n-de-datos-de-aws h_01HE2S6FAPJMKX567HSAR16TCN=recuperaci%C3%B3n-de-datos-de-aws h_01HE2S6FAPB5MW09Y4HKFV3RM8=aws-cli listing-files-and-folders=enumeraci%C3%B3n-de-archivos-y-carpetas h_01HE2S6FAP31H9NK6V870FGXZF=enumeraci%C3%B3n-de-archivos-y-carpetas h_01HE2S6FAP2E2TW4F5PJ4226Q0=cyberduck h_01HE2S6FAP74NG5VNEWKWXXJX2=amazon-s3-browser h_01HE7RB5N99WJ3XP69Z69H81AD=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="data-locker=visi%C3%B3n-general h_01HE2S6FANNTNB580CMHNX34YA=visi%C3%B3n-general data-locker%E2%80%94features=data-locker-features h_01HE2S6FANQH2GZ11S8S87H0YH=data-locker-features h_01HE2S6FAN6BFPJSZJBEE9P5VK=reports-available-via-data-locker set-data-locker-report-settings=configurar-la-configuraci%C3%B3n-del-reporte-de-data-locker h_01JS45N2DNWZBHP5PH8ZG6FBTF=configurar-la-configuraci%C3%B3n-del-reporte-de-data-locker h_01JS45N2DNEZZJRF2RKG1RM9NK=1-set-up-your-cloud-service h_01JS45N2DNVA0SHBA49G42GNFE=2-add-a-connection-to-your-cloud-service h_01K22P5FWJ96CPFJPW0XDCHNNJ=nota h_01JS4ASE6J6X1DD33PEGQAPXPA=aws-cloud-bucket-connection h_01JS4ASE6J587JPHAMCSBA2Z92=gcs-cloud-bucket-connection h_01JS4ASE6J4NC7M0TRFDT7F2X7=azure-cloud-bucket-connection h_01JS4ASE6JKFTM3FYAEKFHRW2M=yandex-cloud-bucket-connection h_01JS4ASE6JKV8WJG68RMHKVCE5=bigquery-data-warehouse-connection h_01JS4ASE6JBNE5BK04QDRM7CW4=snowflake-data-warehouse-connection h_01JTFRHNRRJB76JBXXT1TBNRBY=nota-1 h_01JS45N2DN8JTMQCK76PDBBWA4=3-set-the-report-output-settings h_01JSBTCZ5569RCV6W6QWT400R7=nota-2 h_01JS45N2DNMQAGFVHDDD5JGF2M=select-global-level-filters h_01JS45N2DN388YVP29DDBBBFBP=5-select-the-report h_01JVPJ9CG45JREBKP3ZQXKZWRZ=customize-or-duplicate h_01JS45N2DP4FK9EZYNTY2GX2GK=6-select-the-report-fields h_01JS45N2DPN7B73X0TRC82JW87=7-select-the-reportlevel-filters h_01JS45N2DPYYABS9NXFXP23ARA=8-remove-legacy-fields h_01JS45N2DPYNBG9VPCZJ481DFE=nota-3 nonempty-legacy-fields=campos-antiguos-no-vac%C3%ADos h_01JSCC6KZNKJAVYSFCDDSE80YW=campos-antiguos-no-vac%C3%ADos h_01JS45N2DPH1QAREYGN5H20T8R=9-save-the-connection h_01JS45N2DPNPXAEZ74J0ETP7BS=dos-puntos- set-user-permissions=permisos-de-usuario h_01KH8D60TDTNS4EWNXJ4JPGXZ2=permisos-de-usuario manage-data-locker-access-and-ownership-admins=administradores h_01KH8D60TEFX2MCW00JT94F9AQ=administradores give-data-locker-access=importante-si-no-tienes-una-suscripci%C3%B3n-a-data-locker-y-accedes-al-an%C3%A1lisis-de-cohortes-o-a-los-datos-de-skan-debes-completar-igualmente-un-procedimiento-de-servicio-de-almacenamiento-en-la-nube-propio-del-marketer h_01KH8D60TE541XMXWCVK0HZTJA=importante-si-no-tienes-una-suscripci%C3%B3n-a-data-locker-y-accedes-al-an%C3%A1lisis-de-cohortes-o-a-los-datos-de-skan-debes-completar-igualmente-un-procedimiento-de-servicio-de-almacenamiento-en-la-nube-propio-del-marketer manage-ownership-and-editors=gestionar-la-propiedad-y-los-editores h_01KH8D60TF69FN7KMBPMZHBW27=gestionar-la-propiedad-y-los-editores review-filters-after-changing-ownership=revisar-los-filtros-despu%C3%A9s-de-cambiar-la-propiedad h_01KH8D60TFYMEY8FEPR4YKJRYJ=revisar-los-filtros-despu%C3%A9s-de-cambiar-la-propiedad h_01KH8D60TGVN75TMS9QES0G6CQ=nota-4 architecture=arquitectura-de-almacenamiento-de-datos data-storage-architecture=arquitectura-de-almacenamiento-de-datos h_01HE2S6FAN4H9DQ5HBTKSNJ72B=arquitectura-de-almacenamiento-de-datos h_01HE2S6FANY1FWEY6Y34T85GHM=overview h_01HE2S6FANDJ65MZ2H2FBAZYJR=folder-structure h_01HE2S6FAN7PBZ8M86FQVSN5KQ=hourly-folders h_01HE2S6FAN366V8HNCY4PFNTFG=version-folders h_01HE2S6FANHFZMCY3WZBZB9QMP=app-segregation h_01HE2S6FANVDFH9S9JN8E9J7ES=data-files h_01HE2S6FAN8ZDF5N4ECKKN1D1H=storage-options h_01HE2S6FAN2HY7V3G9NS9XCVE1=importante notice-to-security-officers-in-the-case-of-customercontrolled-storage=aviso-a-los-agentes-de-seguridad-en-el-caso-de-almacenamiento-controlado-por-el-cliente h_01HE2S6FANRVGYPRWWFA50JAQ4=aviso-a-los-agentes-de-seguridad-en-el-caso-de-almacenamiento-controlado-por-el-cliente h_01HE2S6FANBRXA0NS4E8SP3618=multipleconnections-principles-more-than-one-destination additional-information=informaci%C3%B3n-adicional h_01HE2S6FAP4SA77B0SX7R8JMTY=informaci%C3%B3n-adicional h_01JTFQMKN0046SNBB4YSRJMQG9=track-connection-changes-in-the-audit-log h_01HE2S6FAP6FKAJCW92JVWD828=traits-and-limitations h_01HE2S6FAPJC20G7YZSRWP5E34=troubleshooting aws-data-retrieval=recuperaci%C3%B3n-de-datos-de-aws h_01HE2S6FAPJMKX567HSAR16TCN=recuperaci%C3%B3n-de-datos-de-aws h_01HE2S6FAPB5MW09Y4HKFV3RM8=aws-cli listing-files-and-folders=enumeraci%C3%B3n-de-archivos-y-carpetas h_01HE2S6FAP31H9NK6V870FGXZF=enumeraci%C3%B3n-de-archivos-y-carpetas h_01HE2S6FAP2E2TW4F5PJ4226Q0=cyberduck h_01HE2S6FAP74NG5VNEWKWXXJX2=amazon-s3-browser h_01HE7RB5N99WJ3XP69Z69H81AD=ver-tambi%C3%A9n" />

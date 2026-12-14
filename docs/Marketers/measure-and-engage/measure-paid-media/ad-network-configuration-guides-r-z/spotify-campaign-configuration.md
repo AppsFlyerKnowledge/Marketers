@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-11-05T07:36:01Z'
-  edited_at: '2026-08-12T12:16:04Z'
+  edited_at: '2026-12-10T14:18:25Z'
   id: 360015074677
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -102,7 +102,7 @@ Los permisos solo se pueden otorgar a empleados de Spotify que tengan una cuenta
 
 1. Haz clic en **Añadir miembro del equipo.**
 2. Ingresa el correo electrónico del miembro del equipo de la ad network.
-3. Haz clic en **Añadir**.
+3. Haz clic en **Agregar**.
 
 <div id="important-1" />
 

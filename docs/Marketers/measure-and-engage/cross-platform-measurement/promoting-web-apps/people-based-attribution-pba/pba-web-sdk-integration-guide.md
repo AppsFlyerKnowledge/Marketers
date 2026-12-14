@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-05-17T09:05:30Z'
-  edited_at: '2026-08-22T00:22:54Z'
+  edited_at: '2026-12-10T14:15:21Z'
   id: 360001610038
   locale: es
   section: People Based Attribution (PBA)
@@ -40,14 +40,14 @@ x-zendesk:
 
 ## Selección de un fragmento de código
 
-Elige el fragmento que mejor se adapte a tu tipo de integración y a los requisitos de seguridad. Las siguientes opciones están disponibles:
+Elige el snippet que coincida con tu tipo de integración y requisitos de seguridad. Hay dos opciones disponibles:
 
 * [Standard Web SDK](#standard-web-sdk): La integración estándar.
-* [Advanced SDK Verification](#advanced-sdk-verification): Una integración mejorada que agrega protección a la cadena de suministro para el SDK web. Usa esto para agregar una capa adicional de seguridad contra el compromiso de CDN, el DNS hijacking y los ataques de intermediarios.
+* [Advanced SDK Verification](#advanced-sdk-verification): Una integración avanzada que agrega protección de la cadena de suministro para Web SDK. Usa esto para agregar una capa adicional de seguridad contra el compromiso de CDN, el DNS hijacking y los ataques de intermediarios.
 
 > 🚧 **Important**
 >
-> **¡Importante!**
+> **Dos puntos (:)**
 >
 > Si estás haciendo la transición del Standard Web SDK al Advanced SDK Verification, reemplaza tu fragmento existente con el nuevo. No agregues el fragmento nuevo además del existente.
 
@@ -233,7 +233,7 @@ Si tu sitio web aplica una Política de Seguridad de Contenido (CSP) mediante un
 
 **Haz lo siguiente:**
 
-* Obtén la clave de desarrollador web del SDK web. **¡Nota!** Esta no es la misma clave que utilizan las aplicaciones móviles.
+* Obtén la clave de desarrollador web del SDK web. **¡Atención!** Esta no es la misma clave que utilizan las aplicaciones móviles.
   * **Para obtener la clave de desarrollador web:**
     1. En AppsFlyer, en el menú superior, selecciona la pestaña **Mis aplicaciones**.
     2. Haz clic en **Ver paquetes de marca**.
@@ -284,7 +284,7 @@ Integra el SDK web utilizando uno de los siguientes métodos.
    <Image align="center" alt="Crea una nueva etiqueta para el SDK web de AppsFlyer en Google Tag Manager" src="https://files.readme.io/bd695bcbaf3983aac809cb7e1d63af0b89a08cea1751bbd8c2fc39863182fe7a-360002745245.png" />
 3. Selecciona **HTML personalizado** el tipo de etiqueta.
 4. Asigna un nombre descriptivo a la etiqueta.
-5. Realice una de las siguientes acciones:
+5. Realiza una de las siguientes acciones:
    * Si vas a integrar el SDK web **sin** Smart Banners:
      1. Pega el fragmento de código [que seleccionaste arriba](#selección-de-un-fragmento-de-código) en la ventana **Configuración de etiquetas**.
      2. En el fragmento de código, sustituye `WEB_DEV_KEY` por la clave mencionada en los requisitos previos.
@@ -292,7 +292,7 @@ Integra el SDK web utilizando uno de los siguientes métodos.
      1. Pega el fragmento de código [que seleccionaste arriba](#selección-de-un-fragmento-de-código) en la ventana **Configuración de etiquetas**.
      2. En el fragmento de código, sustituye el `WEB_DEV_KEY` y `YOUR_BANNER_KEY` usando las claves mencionadas en los requisitos previos.
 6. Haz clic en **Guardar**.
-7. Realice una de las siguientes acciones:
+7. Realiza una de las siguientes acciones:
    * **Para agregar el activador a todas las páginas:**
      1. Haz clic en **Agregar activador**.
 
@@ -436,7 +436,7 @@ Una vez instalado, comprueba que el navegador del visitante llame al SDK web de 
    2. Haz clic en la **Clave de desarrollador web**; al hacerlo, se copia la clave.
    3. Pega la clave en cualquier ubicación (nueva pestaña del navegador, bloc de notas) para mostrar la clave.
    4. Verifica que el site\_id y `WEB_DEV_KEY` coincidan.
-9. Asegúrate de que el SDK se cargue solo una vez. La carga múltiple del SDK puede hacer que el SDK deje de funcionar.
+9. Asegúrate de que el SDK se cargue solo una vez. La carga múltiple del SDK puede provocar que deje de funcionar.
 
 </Accordion>
 
@@ -448,7 +448,7 @@ Una vez instalado, comprueba que el navegador del visitante llame al SDK web de 
 
 El SDK web envía datos de los eventos de los visitantes a AppsFlyer. Puedes controlar, detener o iniciar el envío de eventos como se describe en esta sección.
 
-Consideración:
+Ten en cuenta:
 
 * **Configuración del estado inicial del SDK**: Determina si el SDK envía eventos al cargar inicialmente la página web o si el SDK debe esperar hasta que des un comando explícito para comenzar a enviar eventos. La configuración está incluida en el fragmento web.
 * **Control explícito:** úsalo para detener o iniciar el envío de eventos. Por ejemplo, si implementas banners de aceptación/exclusión voluntaria de datos (también conocidos como banners de consentimiento de cookies), integra los comandos explícitos en los controles de tu banner para iniciar y detener el envío de eventos. El control explícito tiene prioridad sobre la configuración del estado inicial del SDK y utiliza cookies propias persistentes que tienen las siguientes características:
@@ -646,8 +646,7 @@ Activa el SDK web para registrar eventos cuando se cumplan ciertas condiciones, 
 * Utiliza el mismo valor CUID que utilizas en el entorno móvil. Hacerlo te permitirá tener una visión holística de la actividad de los usuarios en múltiples plataformas. La función en el SDK móvil es setCustomerUserId (<Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid#configuración-del-cuid">iOS</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid#configuración-del-cuid">Android, Unity</Anchor>).
 * Para establecer el CUID en el SDK web:
   * Establece el CUID tan pronto como tengas acceso a él. La mayoría de las veces, esto significa que debes esperar a que el usuario se identifique iniciando sesión o registrándose.
-  * Activa la llamada de JavaScript a setCustomerUserId() como se muestra en el siguiente ejemplo. tiene un tamaño de 40-60 Kb.   
-    Nota: Envía el CUID como una cadena incluso si es un número. Para ello, ponlo entre comillas.
+  * Activa la llamada de JavaScript a setCustomerUserId() como se muestra en el siguiente ejemplo. tiene un tamaño de 40-60 Kb. Envía el CUID como una cadena incluso si es un número. Para ello, ponlo entre comillas.
 * Si implementas S2S web, ten en cuenta que es posible que debas notificar a la PBA cuando <Anchor target="_blank" href="/marketers/es/docs/web-server-to-server-events-api-for-pba-web-s2s#setcuid-method">asocies</Anchor> un CUID con un ID de visitante web en tu backend.
 * Los CUID no deben contener <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid#cuid-y-privacidad">información personal directamente identificable,como</Anchor> un número de teléfono o una dirección de correo electrónico.
 
@@ -666,13 +665,13 @@ AF('pba', 'setCustomerUserId' , '663274')
 
 | Nombre de parámetro | Obligatorio | Descripción |
 | --- | --- | --- |
-| eventType | Sí | Tipo de evento<br /><br />Formato: String<br /><br />Completa siempre este parámetro con EVENT.<br /><br />Ejemplo: eventType: "EVENT" |
-| eventName | Sí | Nombre del evento<br /><br />Formato: String<br /><br />Ejemplo: Compra, suscripción |
+| eventType | Sí | Valores: app\_clip, full\_app<br /><br />Formato: Cadena<br /><br />Completa siempre este parámetro con EVENT.<br /><br />Ejemplo: eventType: "EVENT" |
+| eventName | Sí | Nombre del evento<br /><br />Formato: Cadena<br /><br />Ejemplo: Compra, suscripción |
 | ~~eventCategory~~ | No | Este parámetro está obsoleto y se eliminará del sistema en una fecha que se anunciará. En su lugar, utiliza el parámetro eventValue. |
 | ~~eventLabel~~ | No | Este parámetro está obsoleto y se eliminará del sistema en una fecha que se anunciará. En su lugar, utiliza el parámetro eventValue. |
 | eventRevenue | No | Ingresos asignados a un evento de conversión<br /><br />Formato: Float |
-| eventRevenueCurrency | No | Moneda de ingresos<ul><li>Código de divisa <Anchor target="_blank" href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</Anchor> de 3 caracteres.</li><li>Valor predeterminado: USD</li></ul>Formato: String |
-| valor del evento | No | Mapa de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos in-app enriquecidos, como el SKU del producto y el precio del artículo.<br /><br />Formato: JSON<br /><br />**Ejemplo:** Para enviar SKU ABC123, de color azul y un precio unitario de $3,99<br /><br />`{"sku": "ABC123", "color": "blue", "unit_price":3.99,"currency": "USD"}`<br /><br />**Limitación:** 1000 caracteres. si excedes el límite, se truncará. |
+| eventRevenueCurrency | No | Moneda de ingresos<ul><li>Código de divisa <Anchor target="_blank" href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</Anchor> de 3 caracteres.</li><li>Predeterminado: USD</li></ul>Formato: Cadena |
+| valor del evento | No | Mapa de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos in-app enriquecidos, como el SKU del producto y el precio del artículo.<br /><br />Formato: JSON<br /><br />**Ejemplo:** Para enviar SKU ABC123, de color azul y un precio unitario de $3,99<br /><br />`{"sku": "ABC123", “color": "blue", "unit_price":3.99,"currency": "USD"}`<br /><br />**Limitación:** 1000 caracteres. si excedes el límite, se truncará. |
 
 </Accordion>
 
@@ -1114,7 +1113,7 @@ En la tabla se utilizan las siguientes abreviaturas:
 * CDN: Red de entrega de contenido
 * 3PC: Cookies de terceros
 
-| Nombre de cookie | Dominio | Vida útil | Cuando se utiliza | Detalles |
+| Nombre de la cookie | Dominio | Vida útil | Cuando se utiliza | Detalles |
 | --- | --- | --- | --- | --- |
 | afUserid | El dominio de tu sitio web | 395 días | Sin AMP | Identificar a un usuario en el contexto de los eventos de carga web y navegación |
 | AF\_SYNC | El dominio de tu sitio web | 1 semana | Sin AMP | <ul><li>Indicador que muestra que se ha establecido un identificador de usuario final</li><li>Esto se utiliza para reducir los tiempos de carga del sitio</li></ul> |

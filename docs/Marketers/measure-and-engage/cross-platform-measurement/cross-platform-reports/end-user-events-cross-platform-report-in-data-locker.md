@@ -1,5 +1,5 @@
 ---
-title: Reporte de eventos de usuarios finales multiplataforma en Data Locker
+title: Reporte multiplataforma de eventos del usuario final en Data Locker
 metadata:
   keywords:
     - Marketers
@@ -12,14 +12,14 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2025-10-07T10:37:56Z'
-  edited_at: '2026-10-20T03:54:55Z'
+  edited_at: '2026-12-10T13:56:58Z'
   id: 39748676204817
   locale: es
   section: Cross platform reports
   section_id: 50467263168657
   url: https://support.appsflyer.com/hc/es/articles/39748676204817
 ---
-> **Resumen:** El reporte de eventos de usuarios finales multiplataforma mide los recorridos completos de los usuarios, las conversiones y el LTV en todas las plataformas y dispositivos
+> **De un vistazo:** El reporte de eventos del usuario final multiplataforma mide recorridos completos de los usuarios, conversiones y LTV en todas las plataformas y dispositivos
 
 El reporte de eventos de usuario final multiplataforma es un reporte de raw data que proporciona registros de sesiones y eventos in-app a nivel de evento para cada usuario, vinculados entre plataformas mediante tu Customer User ID (CUID). Cada evento incluye el resultado de la atribución multiplataforma, lo que te permite analizar viajes completos de los usuarios.
 
@@ -31,7 +31,7 @@ Para obtener más información sobre el flujo y la configuración de atribución
 
 Para saber qué campos contiene el reporte, [descarga una muestra del reporte](https://docs.google.com/spreadsheets/d/e/2PACX-1vRhOl-tyaJvgPd9rxGkGMNrgzHPpr7ZsMMnONOHkzdObor158gJPt7XwCBkreM4ka4OkGIyDmqCp_hh/pub?output=csv).
 
-El reporte de ejemplo incluye todos los campos del reporte y sus valores. Para las definiciones de los campos, consulta el <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary">diccionario de campos</Anchor>.
+El reporte de ejemplo incluye todos los campos del reporte y sus valores. Para las definiciones de los campos, consulta <Anchor target="_blank" href="/marketers/es/docs/raw-data-field-dictionary">el diccionario de campos</Anchor>.
 
 <div id="report-data-freshness" />
 
@@ -39,14 +39,14 @@ El reporte de ejemplo incluye todos los campos del reporte y sus valores. Para l
 
 * El reporte ejecuta un proceso por lotes cada 4 horas.
 * Cada ejecución del proceso por lotes procesa los eventos que ingresaron en la base de datos durante las 4 horas anteriores.
-  * Ejemplo: La ejecución del proceso por lotes de las 8:00 procesa los eventos que ingresaron en la base de datos entre las 3:00 y las 7:00.
+  * Ejemplo: La ejecución por lotes de las 8:00 a. m. procesa los eventos que se introdujeron en la base de datos entre las 3:00 a. m. y las 7:00 a. m.
 
 * Los eventos se asignan al intervalo horario correspondiente.
-  * Ejemplo: Los eventos que ingresaron en la base de datos entre las 3:00 y las 4:00 aparecerán en el bucket de las 3:00 a. m.
+  * Ejemplo: Los eventos que se introdujeron en la base de datos entre las 3:00 y las 4:00 a. m. aparecerán en el bucket de las 3:00 a. m.
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Normalmente hay un breve retraso entre el momento real de un evento y su entrada en la base de datos. El reporte utiliza la hora de entrada en la base de datos para garantizar una agrupación por horas precisa y coherente.
 
@@ -68,9 +68,9 @@ Notas sobre el ejemplo anterior:
 
 <div id="how-to-subscribe-to-the-report" />
 
-## ¿Cómo me suscribo al reporte?
+## ¿Cómo suscribirse al reporte?
 
-1. En AppsFlyer, desde el menú lateral, selecciona **Exportar** > **Data Locker**.
+1. En AppsFlyer, desde el menú lateral, selecciona **Export** > **Data Locker**.
 2. En el **panel de contenido de Data Locker** , desplázate hacia abajo hasta la **sección de reportes avanzados**.
 3. Selecciona **Eventos de usuarios finales multiplataforma.**
 
@@ -78,7 +78,7 @@ Notas sobre el ejemplo anterior:
 
 ## ¿Cómo accedo a los datos del reporte en tu bucket de la nube?
 
-La ruta del reporte consta de la siguiente jerarquía de carpetas:
+La ruta al reporte consta de la siguiente jerarquía de carpetas:
 
 ```
 <bucket-name>/<DataLocker connection name>/t=end_user_events_user_level_cross_platform/dt=<dt=yyyy-mm-dd>/h=<hour>/
@@ -103,7 +103,7 @@ La ruta del reporte consta de la siguiente jerarquía de carpetas:
 
 ### Ejemplos de consultas
 
-A continuación se muestran algunos ejemplos de aplicaciones prácticas y habituales de los datos que los desarrolladores de BI pueden extraer mediante Data Locker. Cada ejemplo se ilustra mediante una instrucción SQL.
+Los siguientes son ejemplos de algunas aplicaciones prácticas y populares de los datos que los desarrolladores de BI pueden extraer a través de Data Locker. Cada ejemplo se ilustra mediante una instrucción SQL.
 
 <div id="calculating-total-user-acquisitions" />
 
@@ -208,4 +208,4 @@ GROUP BY install_date
 
 </Accordion>
 
-<div data-zendesk-anchors="the-report-fields=campos-de-reporte h_01K6Z40KG9H1AC81H77XXEGK1B=campos-de-reporte report-data-freshness=actualizaci%C3%B3n-de-los-datos-del-reporte h_01K6Z40KG9PTRAFGXB3XJH5TJ7=actualizaci%C3%B3n-de-los-datos-del-reporte h_01K6Z40KG9QPSMXT13N50TE7KE=importante example-of-the-800-am-batch-run=ejemplo-de-la-ejecuci%C3%B3n-del-proceso-por-lotes-de-las-800 h_01K6Z40KG9JTHGJG7YJNH9TTDT=ejemplo-de-la-ejecuci%C3%B3n-del-proceso-por-lotes-de-las-800 how-to-subscribe-to-the-report=c%C3%B3mo-me-suscribo-al-reporte h_01K6Z40KG9J1XWV99Z9M7AG0BY=c%C3%B3mo-me-suscribo-al-reporte how-to-access-the-report-in-your-bucket=c%C3%B3mo-accedo-a-los-datos-del-reporte-en-tu-bucket-de-la-nube h_01K6Z40KG9CDQ43ASM5T80AK65=c%C3%B3mo-accedo-a-los-datos-del-reporte-en-tu-bucket-de-la-nube dl-report-folder-hierarchy=jerarqu%C3%ADa-de-carpetas-del-reporte-de-data-locker h_01K6Z40KG9NSVWTRSHR71Q7PM6=jerarqu%C3%ADa-de-carpetas-del-reporte-de-data-locker bi-developer-considerations=consideraciones-para-desarrolladores-de-bi h_01K6Z7QHDT4Q2D4JFGC28W8MND=consideraciones-para-desarrolladores-de-bi query-examples=ejemplos-de-consultas h_01K6Z40KG9E2F30Q9P5GFA9TWT=ejemplos-de-consultas h_01K6Z40KG9Y4MWKY6HX8A5NPXA=calculating-total-user-acquisitions h_01K6Z40KG9J9VKC3JH6XNNDA52=calculating-total-platform-activations h_01K6Z40KG9SE8068HG75H59E8Q=calculating-total-revenue" />
+<div data-zendesk-anchors="the-report-fields=campos-de-reporte h_01K6Z40KG9H1AC81H77XXEGK1B=campos-de-reporte report-data-freshness=actualizaci%C3%B3n-de-los-datos-del-reporte h_01K6Z40KG9PTRAFGXB3XJH5TJ7=actualizaci%C3%B3n-de-los-datos-del-reporte h_01K6Z40KG9QPSMXT13N50TE7KE=importante example-of-the-800-am-batch-run=ejemplo-de-la-ejecuci%C3%B3n-del-proceso-por-lotes-de-las-800 h_01K6Z40KG9JTHGJG7YJNH9TTDT=ejemplo-de-la-ejecuci%C3%B3n-del-proceso-por-lotes-de-las-800 how-to-subscribe-to-the-report=c%C3%B3mo-suscribirse-al-reporte h_01K6Z40KG9J1XWV99Z9M7AG0BY=c%C3%B3mo-suscribirse-al-reporte how-to-access-the-report-in-your-bucket=c%C3%B3mo-accedo-a-los-datos-del-reporte-en-tu-bucket-de-la-nube h_01K6Z40KG9CDQ43ASM5T80AK65=c%C3%B3mo-accedo-a-los-datos-del-reporte-en-tu-bucket-de-la-nube dl-report-folder-hierarchy=jerarqu%C3%ADa-de-carpetas-del-reporte-de-data-locker h_01K6Z40KG9NSVWTRSHR71Q7PM6=jerarqu%C3%ADa-de-carpetas-del-reporte-de-data-locker bi-developer-considerations=consideraciones-para-desarrolladores-de-bi h_01K6Z7QHDT4Q2D4JFGC28W8MND=consideraciones-para-desarrolladores-de-bi query-examples=ejemplos-de-consultas h_01K6Z40KG9E2F30Q9P5GFA9TWT=ejemplos-de-consultas h_01K6Z40KG9Y4MWKY6HX8A5NPXA=calculating-total-user-acquisitions h_01K6Z40KG9J9VKC3JH6XNNDA52=calculating-total-platform-activations h_01K6Z40KG9SE8068HG75H59E8Q=calculating-total-revenue" />

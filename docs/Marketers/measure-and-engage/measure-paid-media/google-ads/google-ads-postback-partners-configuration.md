@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2021-11-16T09:36:56Z'
-  edited_at: '2026-08-12T12:19:13Z'
+  edited_at: '2026-12-10T14:21:17Z'
   id: 4411047077905
   locale: es
   section: Google Ads
@@ -33,7 +33,7 @@ Estos partners de postback de Google Ads (GAPP) también pueden recopilar postba
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Los partners de postback de Google Ads **NO** se atribuyen con instalaciones ni eventos en AppsFlyer.
 
@@ -156,7 +156,7 @@ Hay dos fuentes para los parámetros de postback de GAPP:
    * ID de cliente externo (CID)
    * Tipo de red
    * Subtipo de red
-   * Cadena
+   * Marca de tiempo
    * ID del video
    * ID del grupo de anuncios
    * Creative ID
@@ -170,7 +170,7 @@ Hay dos fuentes para los parámetros de postback de GAPP:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > La información disponible se basa únicamente en la información enviada por Google a AppsFlyer. Si, por alguna razón, Google no envía la información de una instalación, AppsFlyer no puede pasarla al GAPP.
 

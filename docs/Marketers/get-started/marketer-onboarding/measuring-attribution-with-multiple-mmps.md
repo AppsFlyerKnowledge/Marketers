@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2023-07-27T08:29:19Z'
-  edited_at: '2026-08-12T12:05:24Z'
+  edited_at: '2026-12-10T14:09:32Z'
   id: 17316973509393
   locale: es
   section: Marketer onboarding
@@ -47,10 +47,10 @@ A continuación se muestran los detalles y las limitaciones de la medición de f
 | Anuncios en la búsqueda de Apple | ASA soporta múltiples mediciones de MMPs sin limitación. Cuando hay una solicitud de llamada a la API de múltiples MMPs, los datos se envían a los MMPs correspondientes. | ✓ |
 | DV360 (GMP) | Son posibles múltiples MMPs, pero la configuración de la campaña debe tener elementos de línea separados para cada seguimiento de foco (Link ID). | ✓ |
 | Anuncios de Google | Google Ads admite múltiples mediciones de MMP:<ul><li>Los anunciantes pueden vincular varios Link IDs de MMP a una sola cuenta de Google Ads y recibir postbacks de cada MMP</li><li>Google Ads puede recibir postbacks de múltiples MMPs</li><li>Se pueden medir rendimientos de múltiples MMP</li></ul>**Nota:** Una vez que los datos fluyen en el nuevo MMP, Google Ads recomienda detener la integración existente. | ✓ |
-| Anuncios de Meta | Los Meta Ads reciben solicitudes de datos de múltiples MMPs. Sin embargo, recomiendan **no** tener más de un MMP por las siguientes razones:<ul><li>Los Meta Ads solo pueden manejar la deduplicación en instalaciones, no para eventos. Por lo tanto, los eventos deben enviarse solo desde un MMP</li><li>Al insertar varios SDKs desde MMPs, existe una probabilidad muy alta de problemas y errores secundarios durante el proceso de deduplicación.</li><li>Cuando se envía una gran cantidad de datos a los Meta Ads, se pueden introducir datos duplicados en sus sistemas de optimización y medición.</li></ul>Por lo tanto, la atribución múltiple de MMP puede ser soportada sólo por un corto plazo. | Con limitación |
+| Meta ads | Los Meta Ads reciben solicitudes de datos de múltiples MMPs. Sin embargo, recomiendan **no** tener más de un MMP por las siguientes razones:<ul><li>Los Meta Ads solo pueden manejar la deduplicación en instalaciones, no para eventos. Por lo tanto, los eventos deben enviarse solo desde un MMP</li><li>Al insertar varios SDKs desde MMPs, existe una probabilidad muy alta de problemas y errores secundarios durante el proceso de deduplicación.</li><li>Cuando se envía una gran cantidad de datos a los Meta Ads, se pueden introducir datos duplicados en sus sistemas de optimización y medición.</li></ul>Por lo tanto, la atribución múltiple de MMP puede ser soportada sólo por un corto plazo. | Con limitación |
 | Snapchat | Es posible transferir datos entre Snapchat y múltiples MMPs. Sin embargo, se recomienda minimizar el período de migración superpuesto. Al recibir múltiples datos de MMP, no hay opción para optimizar seleccionando un MMP específico. Esto significa que la optimización se realiza para ambos MMPs y que es muy probable que los datos se dupliquen. | Con limitación |
-| TikTok para empresas | El envío de postbacks a TikTok for Business solo es compatible con un MMP. Al migrar desde otro MMP, para permitir que AppsFlyer atribuya conversiones a TikTok for Business, primero tendrás que desactivar los postbacks del otro MMP y luego configurar AppsFlyer. | X |
-| Anuncios X | X Ads no admite la integración múltiple de MMP | X |
+| TikTok for Business | El envío de postbacks a TikTok for Business solo es compatible con un MMP. Al migrar desde otro MMP, para permitir que AppsFlyer atribuya conversiones a TikTok for Business, primero tendrás que desactivar los postbacks del otro MMP y luego configurar AppsFlyer. | . |
+| Anuncios X | X Ads no admite la integración múltiple de MMP | . |
 
 <div id="skan" />
 
@@ -66,7 +66,7 @@ Los enlaces de atribución MMP registran las contrataciones de los usuarios en r
 
 | Requerimiento de red de anuncios | Detalles |
 | --- | --- |
-| Los datos para una única contratación deben enviarse a ambos MMPs | <ul><li>**Clics:** Como los enlaces de atribución redirigen a los usuarios a la tienda de aplicaciones, solo se puede usar un enlace de atribución. Recomendamos continuar usando el enlace de atribución del MMP existente mientras <Anchor target="_blank" href="/partners/es/docs/redirecting-users-to-the-app-store#descripción-general">envía datos de atribución de clics a AppsFlyer</Anchor>.</li><li>**Impresiones:** Como las impresiones no redireccionan a los usuarios a la tienda de aplicaciones, la red de anuncios debe enviar datos de impresión a ambos MMPs.</li></ul> |
+| Los datos para una única contratación deben enviarse a ambos MMPs | <ul><li>**Clics:** Como los enlaces de atribución redirigen a los usuarios a la tienda de aplicaciones, solo se puede usar un enlace de atribución. Recomendamos continuar usando el enlace de atribución del MMP existente mientras <Anchor target="_blank" href="/partners/es/docs/redirecting-users-to-the-app-store#visión-general">envía datos de atribución de clics a AppsFlyer</Anchor>.</li><li>**Impresiones:** Como las impresiones no redireccionan a los usuarios a la tienda de aplicaciones, la red de anuncios debe enviar datos de impresión a ambos MMPs.</li></ul> |
 | Los postbacks de instalación recibidos deben ser deduplicados | Las redes publicitarias reciben postbacks de instalación de ambos MMPs. Para evitar cargos dobles, la red de anuncios debe deduplicar uno de estos postbacks. |
 | Los postbacks de eventos in-app recibidos deben deduplirse | Cuando cada uno de los MMPs está configurado para enviar postbacks de eventos in-app, las redes publicitarias reciben postbacks de eventos in-app de ambos MMPs. Para evitar una doble atribución que resulte en cargos dobles, la red de anuncios debe deduplicar uno de estos postbacks. Si la red de anuncios no puede deduplicar las postbacks dobles de eventos in-app, asegúrate de que los postbacks de eventos in-app estén configurados en un solo MMP. |
 

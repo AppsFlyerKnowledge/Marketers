@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Raw Reports
   created_at: '2020-05-11T22:27:16Z'
-  edited_at: '2026-08-12T11:51:13Z'
+  edited_at: '2026-12-10T13:56:43Z'
   id: 360008614078
   locale: es
   section: Data delivery tools
@@ -52,8 +52,8 @@ Los reportes de <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview">Descripción general de reportes agregados y analíticos</Anchor>
 
-<div data-zendesk-anchors="aggregate-data-reports=reportes-de-datos-agregados 01EEA0AHKGE7ECAF5BQ95KXEE3=reportes-de-datos-agregados download-aggregate-data-reports=descargar-reportes-de-datos-agregados 01EEA0AHKGS0JECXWWR65JX58N=descargar-reportes-de-datos-agregados h_01HDNYZ54NY3Z291FNKA7N5J71=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="aggregate-data-reports=reportes-de-datos-agregados 01EEA0AHKGE7ECAF5BQ95KXEE3=reportes-de-datos-agregados download-aggregate-data-reports=descargar-reportes-de-datos-agregados 01EEA0AHKGS0JECXWWR65JX58N=descargar-reportes-de-datos-agregados h_01HDNYZ54NY3Z291FNKA7N5J71=ver-tambi%C3%A9n" />

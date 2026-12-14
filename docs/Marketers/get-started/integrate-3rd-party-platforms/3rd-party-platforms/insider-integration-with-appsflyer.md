@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-01-03T11:23:45Z'
-  edited_at: '2026-08-12T11:58:56Z'
+  edited_at: '2026-12-10T14:03:38Z'
   id: 360016827838
   locale: es
   section: 3rd-party platforms
@@ -82,7 +82,7 @@ AppsFlyer puede enviar postbacks automáticos a Insider tras las instalaciones d
 
 <Image align="center" alt="insider-partner-field.png" src="https://files.readme.io/ad4b4a5e9d688be93b20ccf645c779c361390cc95e2a2acbab7299408b7478bf-4403354160785.png" />
 
-En esta sección, asignas los eventos de AppsFlyer al partner mediante postbacks. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">postbacks de eventos in-app</Anchor>
+En esta sección, asignas los eventos de AppsFlyer al partner mediante postbacks. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">postbacks de eventos in-app.</Anchor>
 
 **Para configurar postbacks de eventos in-app:**
 
@@ -90,7 +90,7 @@ En esta sección, asignas los eventos de AppsFlyer al partner mediante postbacks
 
    <Image align="center" alt="insider-partner-ID_en-us.png" src="https://files.readme.io/5755dcc63db5714eb651c74b89e24bee769f792190d9aad0bfc0a742d321eb47-360015601658.png" />
 2. En AppsFlyer, habilita **postback de evento in-app.**
-3. Haz clic en **Add Event** para añadir un evento de SDK a la lista.
+3. Haz clic **Agregar evento** para añadir un evento del SDK a la lista.
 4. Selecciona el **nombre del evento de SDK** en el menú desplegable.
 5. Introduce el **identificador de evento de partner**.
 6. Selecciona la **opción de envío**.

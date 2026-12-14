@@ -1,5 +1,5 @@
 ---
-title: Aplica la configuración a varias aplicaciones a la vez
+title: Aplicar la configuración a varias apps a la vez
 deprecated: false
 hidden: false
 metadata:
@@ -19,7 +19,7 @@ x-zendesk:
     - Agencies
     - pm-guy-riesenberg
   created_at: '2026-09-09T09:10:13Z'
-  edited_at: '2026-11-27T02:20:19Z'
+  edited_at: '2026-12-10T14:33:05Z'
   id: 50696362899089
   locale: es
   section: Manage your apps
@@ -42,7 +42,7 @@ Para acceder a Configuración de la aplicación, en el menú lateral, selecciona
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Una aplicación puede incluirse en un cambio masivo si la configuración se aplica a la plataforma de esa aplicación, si todavía no tiene el valor que estás aplicando, si ya se cumple cualquier requisito previo necesario y si tienes acceso de gestión a su configuración de la aplicación. Consulta **Características y limitaciones** más abajo para ver los criterios completos de cada configuración.
 
@@ -71,7 +71,7 @@ Para acceder a Configuración de la aplicación, en el menú lateral, selecciona
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > En Aggregated Advanced Privacy, siempre verás un paso de confirmación antes de que el cambio se aplique. En la atribución de re-engagement, verás este paso de confirmación solo cuando apliques el cambio de forma masiva.
 
@@ -87,20 +87,20 @@ Para acceder a Configuración de la aplicación, en el menú lateral, selecciona
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Rasgo | Description |
+| Caducado | Descripción |
 | --- | --- |
 | <span id="supported-settings-ships-first"></span>Configuraciones compatibles (ya disponibles) | <ul><li>Privacidad Avanzada Agregada (solo iOS)</li><li>Atribución de re-engagement (iOS, Android)</li><li>Tiempo mínimo entre conversiones de re-engagement (iOS, Android)</li><li>Atribución SEO (iOS y Android para activar; cualquier plataforma para desactivar)</li><li>Ocultar direcciones IP (todas las plataformas excepto Web)</li><li>Evento de usuario fiel (iOS, Android)</li><li>Tiempo mínimo entre sesiones (iOS, Android)</li></ul> |
-| <span id="supported-settings-coming-soon"></span>Configuraciones compatibles (Próximamente) | Estas configuraciones todavía no admiten cambios masivos. En breve:<ul><li>Ventana de reatribución (móvil, en días; sitio web, en segundos — no se combinan en una sola acción)</li><li>Modelado probabilístico</li><li>Zona horaria (todas las plataformas)</li><li>Moneda (todas las plataformas)</li><li>Medición de desinstalaciones (iOS requiere que ya se haya subido un certificado P12; Android requiere que Firebase ya esté configurado)</li><li>Detección de reinstalaciones (iOS, Android)</li></ul> |
+| <span id="supported-settings-coming-soon"></span>Configuraciones compatibles (Próximamente) | Estas configuraciones todavía no admiten cambios masivos. En breve:<ul><li>Ventana de reatribución (móvil, en días; sitio web, en segundos — no se combinan en una sola acción)</li><li>El modelado probabilístico click-through siempre está activado.</li><li>Zona horaria (todas las plataformas)</li><li>Moneda (todas las plataformas)</li><li>Medición de desinstalaciones (iOS requiere que ya se haya subido un certificado P12; Android requiere que Firebase ya esté configurado)</li><li>Detección de reinstalaciones (iOS, Android)</li></ul> |
 | <span id="not-supported"></span>No es compatible | Autenticación del SDK (clave de desarrollador), país de la tienda de aplicaciones, cambio del nombre de la aplicación, carga del certificado de desinstalación de iOS, ID del proyecto de Firebase y configuración de puestos de agencia y partner. |
 | <span id="why-an-app-might-be-grayed-out"></span>Por qué una aplicación puede aparecer atenuada | Una aplicación atenuada no cumple los requisitos para este cambio en este intento concreto. Se mostrará uno de los siguientes motivos:<ul><li>**Incompatibilidad de plataforma:** la configuración no existe en la plataforma de esa aplicación.</li><li>**Ya configurado:** la aplicación ya tiene el valor que estás aplicando.</li><li>**Falta un requisito previo.**</li><li>**Periodo de espera:** la zona horaria no se puede volver a cambiar en los dos días posteriores a un cambio anterior. La descripción emergente muestra la fecha en la que vuelve a estar disponible.</li><li>**Sin permisos:** no tienes acceso de gestión a la configuración de la app.</li></ul> |
 | <span id="limits"></span>Límites | No hay ningún límite práctico en el número de aplicaciones que puedes incluir en un cambio masivo. |
 
 <div id="see-also" />
 
-> 📄 **Consulte también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/app-settings">Configuración del app</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/app-settings">Configuración de la aplicación</Anchor>
 
-<div data-zendesk-anchors="about-bulk-app-settings=acerca-de-la-configuraci%C3%B3n-masiva-de-aplicaciones h_01N1A2B3C4D5E6F7G8H9J0K1L2=acerca-de-la-configuraci%C3%B3n-masiva-de-aplicaciones apply-a-setting-to-multiple-apps=aplicar-una-configuraci%C3%B3n-a-varias-aplicaciones h_02N1A2B3C4D5E6F7G8H9J0K1L2=aplicar-una-configuraci%C3%B3n-a-varias-aplicaciones h_01M25MDHN4Q2TDAZHPGSXQFQKR=nota h_01M22PVGBQT0V9BSE1Y37V0KB8=nota-1 h_01M22PVGBQQAFHMR7XDYB2BMXN=importante traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_03N1A2B3C4D5E6F7G8H9J0K1L2=caracter%C3%ADsticas-y-limitaciones h_01M22PVGBQ8BZN09TZ2S4A70SW=consulte-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-bulk-app-settings=acerca-de-la-configuraci%C3%B3n-masiva-de-aplicaciones h_01N1A2B3C4D5E6F7G8H9J0K1L2=acerca-de-la-configuraci%C3%B3n-masiva-de-aplicaciones apply-a-setting-to-multiple-apps=aplicar-una-configuraci%C3%B3n-a-varias-aplicaciones h_02N1A2B3C4D5E6F7G8H9J0K1L2=aplicar-una-configuraci%C3%B3n-a-varias-aplicaciones h_01M25MDHN4Q2TDAZHPGSXQFQKR=advertencia h_01M22PVGBQT0V9BSE1Y37V0KB8=advertencia-1 h_01M22PVGBQQAFHMR7XDYB2BMXN=importante traits-and-limitations=rasgos-y-limitaciones h_03N1A2B3C4D5E6F7G8H9J0K1L2=rasgos-y-limitaciones h_01M22PVGBQ8BZN09TZ2S4A70SW=ver-tambi%C3%A9n" />

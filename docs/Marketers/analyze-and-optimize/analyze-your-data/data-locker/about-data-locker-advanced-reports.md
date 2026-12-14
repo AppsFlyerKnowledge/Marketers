@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2026-04-04T10:49:27Z'
-  edited_at: '2026-09-05T00:04:05Z'
+  edited_at: '2026-12-10T13:57:00Z'
   id: 45424430660497
   locale: es
   section: Data Locker
@@ -137,7 +137,7 @@ Una vez guardado, un reporte basado en plantilla es totalmente independiente. Lo
 
 Están disponibles las siguientes plantillas predefinidas:
 
-| Nombre de la plantilla | Versión del reporte | Nota |
+| Nombre de la plantilla | Reporte | Descripción |
 | --- | --- | --- |
 | **Conversiones web** | Conversiones | Puntos de atribución para web, incluidas las primeras visitas, las revisitas y los eventos de adquisición de usuarios. Todos los eventos de usuario posteriores heredan los detalles de la campaña de estas conversiones. |
 | **Eventos web** | Eventos de usuario final | Todos los eventos web y las sesiones. Úsalo como tu reporte principal para el análisis a nivel de visita y de evento. |
@@ -150,7 +150,7 @@ Los filtros a nivel de reporte te permiten limitar un reporte a un subconjunto e
 
 El conjunto de filtros disponibles depende del producto de datos. La tabla siguiente muestra qué filtros tienen soporte en cada reporte. Con el tiempo se añadirán más filtros.
 
-| Campos del reporte | Filtros disponibles |
+| Reporte | Filtros disponibles |
 | --- | --- |
 | **Conversiones** | Tipo de conversión, país, grupo de plataformas, plataforma, fuente de medios y app |
 | **Engagements** | Tipo de campaña, tipo de engagement, país, fuente de medios y app |

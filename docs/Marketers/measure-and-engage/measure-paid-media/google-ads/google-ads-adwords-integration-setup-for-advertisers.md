@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-05-17T19:16:15Z'
-  edited_at: '2026-12-01T01:45:00Z'
+  edited_at: '2026-12-10T14:21:08Z'
   id: 115002504686
   locale: es
   section: Google Ads
@@ -112,7 +112,7 @@ Para crear un ID de enlace se necesita **acceso administrativo de Google** a la 
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Dos puntos (:)**
    >
    > Los datos de conversión de reinstalación se **muestran como un inicio de sesión** en el dashboard de Google Ads. En AppsFlyer, se considera y se atribuye como una reatribución.
 
@@ -123,7 +123,7 @@ Para crear un ID de enlace se necesita **acceso administrativo de Google** a la 
     4. Activa la **atribución view-through por reengagement**.  
        **Nota:** Google no envía datos de reclamación para impresiones en aplicaciones iOS. El interruptor de atribución view-through de instalación y el control deslizante de la ventana de lookback ya no son relevantes para aplicaciones iOS.
     5. Define la **ventana de lookback view-through por reengagement**, que es el período desde una impresión de anuncio, durante el cual la app debe ser iniciada para que la impresión se registre como un reengagement. Selecciona una ventana de lookback en horas o días y ajusta el control deslizante al valor que desees.
-    6. Define la **ventana de reengagement**. Este es el período en el que los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting, ya sea tras un clic o una impresión. Puedes establecer el valor en días (1-90), horas (hasta 23) o incluso para siempre. El valor por defecto es de 30 días.
+    6. Define la **ventana de reengagement**. Este es el período en el que los eventos in-app del usuario se atribuyen a la fuente de medios de retargeting, ya sea tras un clic o una impresión. Puede establecer el valor en días (1-90), horas (hasta 23) o incluso durante toda la vida. El valor por defecto es de 30 días.
 
        <Image align="center" alt="" src="https://files.readme.io/221a5489e91a15f1d9e4db9ab8f7cbff9e47dc1b50b0f7b43323096b26008870-30759261966225.png" />
 11. Si tienes un <Anchor target="_blank" href="https://support.google.com/google-ads/answer/2402582?hl=en">activo de aplicación de Google Ads para iOS</Anchor> (anteriormente conocido como extensión de aplicación):  
@@ -148,7 +148,7 @@ Para crear un ID de enlace se necesita **acceso administrativo de Google** a la 
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Para que Google Ads registre tus nuevas conversiones, debes **iniciar tu aplicación y realizar los eventos mapeados in-app** al menos una vez. Para probar aplicaciones de iOS, debes recopilar IDFA para visualizar el evento. Puede tardar hasta 6 horas en que las conversiones de eventos se agreguen a la fila. Una vez añadidas, las conversiones nuevas cambian de estado, de «No recent conversion» a «recording conversion».
 
@@ -169,7 +169,7 @@ Cuando AppsFlyer envía datos de conversión de cualquier evento que aún no est
 2. Haz clic en **Estado** y selecciona **Todos** para ver todos los eventos, incluidos los deshabilitados y eliminados.
 3. Si el evento sigue sin aparecer, impórtalo siguiendo los pasos descritos en la <Anchor target="_blank" href="https://support.google.com/google-ads/answer/7382633?sjid=11699141105296914680-EU">documentación de ayuda de Google Ads</Anchor>.
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si el identificador del evento del partner en Google Ads ha cambiado o está etiquetado como PERSONALIZADO, y el nombre del evento correspondiente ha sido modificado en AppsFlyer, será necesario volver a importar los datos.
 
@@ -189,7 +189,7 @@ Asegúrate de que tu configuración de "incluir en conversiones" esté alineada 
 
    <div id="note-1" />
 
-   > 📘 **Nota:**
+   > 📘 **Advertencia**
    >
    > Cuando habilites la asignación de eventos en la aplicación de Google Ads por primera vez :
    >
@@ -200,16 +200,16 @@ Asegúrate de que tu configuración de "incluir en conversiones" esté alineada 
 3. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer** y, a continuación, haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
-| **Asignado al evento asociado** | El nombre o ID único de cada evento, tal como se define en Google Ads. Seleccione el evento predefinido más adecuado de AppsFlyer en el menú desplegable. |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **Evento de AppsFlyer** y, a continuación, haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| **asignado al evento de partner** | El nombre o ID único de cada evento, tal como se define en Google Ads. Seleccione el evento predefinido más adecuado de AppsFlyer en el menú desplegable. |
 | **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: Envía postbacks únicamente cuando este evento se atribuye a Google Ads.</li><li>**Todas las fuentes de medios, incluidas las orgánicas** Envía postbacks para eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
-| **incluyendo** | <ul><li>**Sin datos (predeterminado)**: Envía solo el evento sin el valor del mismo.</li><li>**Valores e ingresos**: Envía todos los parámetros del evento, **incluido** el valor de ingresos (si está presente en el evento).</li><li>**Valores sin ingresos**: Envía todos los parámetros **excepto** el valor de los ingresos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: Envía solo el evento sin el valor del mismo.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 5. Haz clic en **Guardar integración**.
 6. Después de guardar la integración, mientras sigues en la página de configuración, puedes integrar más aplicaciones con el partner.
-   1. Desde la esquina superior izquierda, bajo el nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
    2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos de integración para la aplicación seleccionada.
 
@@ -305,18 +305,18 @@ Los <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9
 
 La siguiente tabla describe la asignación de parámetros entre Google Ads y AppsFlyer. Ten en cuenta que los anunciantes no pueden agregar parámetros personalizados a ninguna campaña de Google Ads.
 
-| **Tipo de red** | **Búsqueda** | **Visualización** | **YouTube** |
+| **Tipo de red** | **Buscar** | **Visualización** | **YouTube** |
 | --- | --- | --- | --- |
 | Canal (`af_channel`) | Consulta la tabla a continuación, [Cómo completar el parámetro `Canal`](/docs/google-ads-adwords-integration-setup-for-advertisers#rellenar-el-parámetro-channel). |  |  |
 | Campaña (`c`) | Sí | Sí | Sí |
 | ID de campaña (`af_c_id`) | Sí | Sí | Sí |
 | Adset (`af_adset`)  <br />Se completa mediante el parámetro `ad_group_name`.  <br />Si este parámetro es null, AF completa `af_adset` con `ad_group_id`. | Sí | Sí | Sí |
 | ID del adset (`af_adset_id`) completado por el parámetro `ad_group_id` de Google. En las campañas Performance Max, donde `ad_group_id` no está disponible, AppsFlyer asigna `asset_group_id` al campo ID del adset. | Sí | Sí | Sí |
-| Anuncio (`af_ad`). | No aplica | No aplica | N/D |
+| Anuncio (`af_ad`). | N/D | N/D | N/D |
 | ID del anuncio (`af_ad_id`)  <br />Completado por el parámetro `creative_id` de Google. | Sí | Sí | Sí |
 | Tipo de anuncio (`af_ad_type`) | Sí* | Sí* | Sí* |
 | ID de sitio (`af_siteid`) | GoogleSearch/  <br />SearchPartners | N/D | YouTubeVideos/  <br />VideoPartners |
-| Palabras clave | No aplica | No aplica | N/D |
+| Palabras clave | N/D | N/D | N/D |
 
 <div id="populate-the-channel-parameter" />
 
@@ -330,7 +330,7 @@ Para más información sobre los tipos de anuncios disponibles en la respuesta d
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Cuando Google atribuye una instalación mediante atribución probabilística (ICM), Google no comparte `network_type` con AppsFlyer. Como resultado, falta el tipo de red y el valor del canal es `ACI_` (sin sufijo).
 
@@ -359,9 +359,9 @@ Las vistas comprometidas se cuentan si ocurren dentro de la ventana de lookback 
 
 <div id="important-2" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
-> * Google es un SRN (Self Reporting Network). Para más información sobre el flujo de atribución para estas redes, haz clic <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">aquí</Anchor>.
+> * Google es una SRN (Self Reporting Network). Para más información sobre el flujo de atribución para estas redes, haz clic <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">aquí</Anchor>.
 > * AppsFlyer puede presentar cualquier información de campaña proporcionada por Google. El tipo de campaña (Búsqueda, Video, Display) y la información asociada es determinada por Google. Para más información, haz clic <Anchor target="_blank" href="https://developers.google.com/app-conversion-tracking/api/request-response-specs">aquí</Anchor>.
 
 <div id="send-complex-in-app-events-to-google-ads" />
@@ -376,9 +376,9 @@ Para enviar eventos in-app complejos —eventos con varios elementos— a Google
 
 A partir de iOS14.5+ y Android 12+, Google Ads introdujo varios identificadores. Estos identificadores se utilizan para la atribución determinista de conversiones sin ID de dispositivo:
 
-| Identificador | Disponible desde | Fuente | Sistema operativo | Utilizado para | Granularidad de los datos |
+| Identificador | Disponible desde | Comentario | Sistema operativo | Usado para | Granularidad de datos |
 | --- | --- | --- | --- | --- | --- |
-| gclid | Diciembre de 2021 | Referencia de Google Play | Android | Instalaciones / reinstalaciones | Nivel de usuario |
+| gclid | Diciembre de 2021 | Valor del evento | Android | Instalaciones / reinstalaciones | Nivel de usuario |
 | gclid | Diciembre de 2021 | URL de deep link | Android + iOS | Reenganches | Nivel de usuario |
 | gbraid | Marzo de 2021 | URL de deep link | apps de iOS, | Reenganches | Agregados |
 | odm\_info | Noviembre de 2025 | AppsFlyer SDK / S2S | apps de iOS, | Instalaciones / reinstalaciones | Agregados |
@@ -420,12 +420,12 @@ Cuando realizas campañas en Google Ads sin tener implementado el SDK de Firebas
 | Campo de canal | No se ha proporcionado ningún tipo ni subtipo de red; el campo **Channel** contendrá un valor parcial: `ACI_`  <br />Para obtener más información sobre “Channel” logic, see [How to populate the `Channel` parameter](/docs/google-ads-adwords-integration-setup-for-advertisers#rellenar-el-parámetro-channel). |
 | Soporte regional de iOS ODM | **No compatible** en la UE, el Reino Unido y Suiza |
 | Aggregated Advance Privacy (AAP) | Cuando el interruptor <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">AAP</Anchor> (Privacidad Avanzada Agregada) está **activado** en la configuración de la aplicación de iOS, los datos atribuidos a Google en los reportes de raw data se muestran como restringidos. Para ver los datos no consentidos de Google, asegúrate de que el interruptor AAP esté **Desactivado**. |
-| Tiempo del toque atribuido | La marca de tiempo de las reclamaciones probabilísticas de Google se redondea a intervalos de 15 minutos (00:00, 00:15, 00:30, etc.) |
+| Si es falso, se reconoce que la campaña contribuyó a la instalación, pero no se incluye en ningún dashboard ni reporte de SKAN. | La marca de tiempo de las reclamaciones probabilísticas de Google se redondea a intervalos de 15 minutos (00:00, 00:15, 00:30, etc.) |
 | Enmascaramiento de IP | El uso del enmascaramiento de IP puede afectar al rendimiento de ICM. Google recomienda desactivar el enmascaramiento de IP, ya que puede afectar a la medición y al rendimiento de Google Ads. Consulta <Anchor target="_blank" href="/marketers/es/docs/apply-ip-masking-to-user-data#enmascaramiento-de-ip">Aplicar el enmascaramiento de IP a los datos de usuario</Anchor>. |
 | IDFV | Google requiere enviar <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary#idfv">IDFV</Anchor> (cuando esté disponible) con las instalaciones, las aperturas de la aplicación y los eventos in-app para maximizar el rendimiento de ICM. |
 
 <span id="h_01HDP0SBEE75MAT4A4S9E7Y7FF"></span>**Consulta también:**
 
-* Para más información sobre consideraciones relacionadas con iOS 14, consulta <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">Interoperabilidad de Google Ads SKAdNetwork con AppsFlyer</Anchor>.
+* Para conocer las consideraciones relacionadas con iOS 14, consulta <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">Interoperabilidad de SKAdNetwork de Google Ads con AppsFlyer</Anchor>.
 
-<div data-zendesk-anchors="google-icm-attribution-flow-with-advanced-data-sharing=flujo-de-atribuci%C3%B3n-de-google-ads-con-intercambio-avanzado-de-datos h_01K0VKGRK7XXC4GNF6B9X76M4T=flujo-de-atribuci%C3%B3n-de-google-ads-con-intercambio-avanzado-de-datos configuring-google-ads-attribution-for-advertisers=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-anunciantes h_01HACTC1H5MANBCRWYQPNW5CC2=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-anunciantes h_01HACTC1H5R995RXYRFQBFHRF1=importante h_01HACTC1H5EFJKV6AXNSTNFZA4=alto h_01HSX7TJC7PQ0ATM1J86Z4HMYJ=importante-1 h_01KA6S8V6CKRATXHZQZ4YN7V9R=nota h_01HACTC1H58WHJDBN2DRQAZKGB=nota-1 h_01HACTC1H5Z3XXS1MGBS4WYJBV=consejo granting-permissions-to-google-ads-team-members=concesi%C3%B3n-de-permisos-a-los-miembros-del-equipo-de-google-ads h_01HACTC1H5PAY95M4H1A6WTSEF=concesi%C3%B3n-de-permisos-a-los-miembros-del-equipo-de-google-ads enabling-google-ads-attribution-for-agencies=activaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HACTC1H5QE93EAYYVVDQV2WC=activaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-agencias running-with-multiple-google-ads-accounts=operar-con-m%C3%BAltiples-cuentas-de-google-ads h_01HACTC1H5Z8B15RHQ75HVV2RP=operar-con-m%C3%BAltiples-cuentas-de-google-ads ios-app-campaigns=campa%C3%B1as-de-aplicaciones-para-ios h_01HACTC1H5X567H6A8M3FWCTAN=campa%C3%B1as-de-aplicaciones-para-ios using-deferred-deep-linking-in-app-campaigns=utilizar-deferred-deep-linking-en-campa%C3%B1as-de-aplicaciones h_01HACTC1H57HJZNAGDKSQD6MVC=utilizar-deferred-deep-linking-en-campa%C3%B1as-de-aplicaciones google-ads-parameter-mapping=asignaci%C3%B3n-de-par%C3%A1metros-de-google-ads h_01HACTC1H6P1A2E160Z6GAGZZS=asignaci%C3%B3n-de-par%C3%A1metros-de-google-ads how-to-populate-the-channel-parameter=rellenar-el-par%C3%A1metro-channel h_01HACTC1H6TPTDDFSMPQ9YVMDY=rellenar-el-par%C3%A1metro-channel h_01KEYE1W4VJYXYHY4FP1KN3SP9=nota-2 campaign-type-app-campaigns=tipo-de-campa%C3%B1a-campa%C3%B1as-de-aplicaciones h_01HACTC1H6CEGD2E3HXHWFWBRB=tipo-de-campa%C3%B1a-campa%C3%B1as-de-aplicaciones changes-to-campaign-names-by-google-ads=cambios-en-los-nombres-de-las-campa%C3%B1as-por-google-ads h_01HACTC1H6A028HKVXJ66MCF6M=cambios-en-los-nombres-de-las-campa%C3%B1as-por-google-ads engaged-view-parameter-in-raw-data-reports=par%C3%A1metro-de-vista-comprometida-en-reportes-de-raw-data h_01HACTC1H6Q6WCTK4Z9RGV6PA4=par%C3%A1metro-de-vista-comprometida-en-reportes-de-raw-data h_01HACTC1H62HC36C08ZBFZ05XS=importante-2 h_01M20SN9DCHRQP8TD5Q2Z00CWQ=env%C3%ADa-eventos-in-app-complejos-a-los-anuncios-de-google optimize-google-ads-campaigns-for-conversions-without-device-id=optimiza-las-campa%C3%B1as-de-google-ads-para-conversiones-sin-usar-el-id-de-dispositivo h_01HACTC1H6EFDVN9N89Y17HDFR=optimiza-las-campa%C3%B1as-de-google-ads-para-conversiones-sin-usar-el-id-de-dispositivo data-visibility-by-operating-system=visibilidad-de-datos-por-sistema-operativo h_01HACTC1H6WZNMVJK479M5KJYF=visibilidad-de-datos-por-sistema-operativo h_01_advertising-without-firebase-sdk=publicidad-sin-el-sdk-de-firebase advertising-without-the-firebase-sdk=publicidad-sin-el-sdk-de-firebase google-icm-traits-and-limitations=rasgos-y-limitaciones-de-la-atribuci%C3%B3n-probabil%C3%ADstica-de-google-icm h_01K0XMCXSS5MKY90DZWJTNVBBS=rasgos-y-limitaciones-de-la-atribuci%C3%B3n-probabil%C3%ADstica-de-google-icm" />
+<div data-zendesk-anchors="google-icm-attribution-flow-with-advanced-data-sharing=flujo-de-atribuci%C3%B3n-de-google-ads-con-intercambio-avanzado-de-datos h_01K0VKGRK7XXC4GNF6B9X76M4T=flujo-de-atribuci%C3%B3n-de-google-ads-con-intercambio-avanzado-de-datos configuring-google-ads-attribution-for-advertisers=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-anunciantes h_01HACTC1H5MANBCRWYQPNW5CC2=configuraci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-anunciantes h_01HACTC1H5R995RXYRFQBFHRF1=dos-puntos- h_01HACTC1H5EFJKV6AXNSTNFZA4=alto h_01HSX7TJC7PQ0ATM1J86Z4HMYJ=dos-puntos--1 h_01KA6S8V6CKRATXHZQZ4YN7V9R=advertencia h_01HACTC1H58WHJDBN2DRQAZKGB=advertencia-1 h_01HACTC1H5Z3XXS1MGBS4WYJBV=consejo granting-permissions-to-google-ads-team-members=concesi%C3%B3n-de-permisos-a-los-miembros-del-equipo-de-google-ads h_01HACTC1H5PAY95M4H1A6WTSEF=concesi%C3%B3n-de-permisos-a-los-miembros-del-equipo-de-google-ads enabling-google-ads-attribution-for-agencies=activaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HACTC1H5QE93EAYYVVDQV2WC=activaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-para-agencias running-with-multiple-google-ads-accounts=operar-con-m%C3%BAltiples-cuentas-de-google-ads h_01HACTC1H5Z8B15RHQ75HVV2RP=operar-con-m%C3%BAltiples-cuentas-de-google-ads ios-app-campaigns=campa%C3%B1as-de-aplicaciones-para-ios h_01HACTC1H5X567H6A8M3FWCTAN=campa%C3%B1as-de-aplicaciones-para-ios using-deferred-deep-linking-in-app-campaigns=utilizar-deferred-deep-linking-en-campa%C3%B1as-de-aplicaciones h_01HACTC1H57HJZNAGDKSQD6MVC=utilizar-deferred-deep-linking-en-campa%C3%B1as-de-aplicaciones google-ads-parameter-mapping=asignaci%C3%B3n-de-par%C3%A1metros-de-google-ads h_01HACTC1H6P1A2E160Z6GAGZZS=asignaci%C3%B3n-de-par%C3%A1metros-de-google-ads how-to-populate-the-channel-parameter=rellenar-el-par%C3%A1metro-channel h_01HACTC1H6TPTDDFSMPQ9YVMDY=rellenar-el-par%C3%A1metro-channel h_01KEYE1W4VJYXYHY4FP1KN3SP9=advertencia-2 campaign-type-app-campaigns=tipo-de-campa%C3%B1a-campa%C3%B1as-de-aplicaciones h_01HACTC1H6CEGD2E3HXHWFWBRB=tipo-de-campa%C3%B1a-campa%C3%B1as-de-aplicaciones changes-to-campaign-names-by-google-ads=cambios-en-los-nombres-de-las-campa%C3%B1as-por-google-ads h_01HACTC1H6A028HKVXJ66MCF6M=cambios-en-los-nombres-de-las-campa%C3%B1as-por-google-ads engaged-view-parameter-in-raw-data-reports=par%C3%A1metro-de-vista-comprometida-en-reportes-de-raw-data h_01HACTC1H6Q6WCTK4Z9RGV6PA4=par%C3%A1metro-de-vista-comprometida-en-reportes-de-raw-data h_01HACTC1H62HC36C08ZBFZ05XS=dos-puntos--2 h_01M20SN9DCHRQP8TD5Q2Z00CWQ=env%C3%ADa-eventos-in-app-complejos-a-los-anuncios-de-google optimize-google-ads-campaigns-for-conversions-without-device-id=optimiza-las-campa%C3%B1as-de-google-ads-para-conversiones-sin-usar-el-id-de-dispositivo h_01HACTC1H6EFDVN9N89Y17HDFR=optimiza-las-campa%C3%B1as-de-google-ads-para-conversiones-sin-usar-el-id-de-dispositivo data-visibility-by-operating-system=visibilidad-de-datos-por-sistema-operativo h_01HACTC1H6WZNMVJK479M5KJYF=visibilidad-de-datos-por-sistema-operativo h_01_advertising-without-firebase-sdk=publicidad-sin-el-sdk-de-firebase advertising-without-the-firebase-sdk=publicidad-sin-el-sdk-de-firebase google-icm-traits-and-limitations=rasgos-y-limitaciones-de-la-atribuci%C3%B3n-probabil%C3%ADstica-de-google-icm h_01K0XMCXSS5MKY90DZWJTNVBBS=rasgos-y-limitaciones-de-la-atribuci%C3%B3n-probabil%C3%ADstica-de-google-icm" />

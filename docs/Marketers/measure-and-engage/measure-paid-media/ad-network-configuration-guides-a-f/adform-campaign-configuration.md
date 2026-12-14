@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-05-01T07:23:12Z'
-  edited_at: '2026-08-12T12:12:38Z'
+  edited_at: '2026-12-10T14:16:18Z'
   id: 208641516
   locale: es
   section: Ad network configuration guides (A-F)
@@ -37,9 +37,9 @@ x-zendesk:
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
-La ventana de configuración de Adform incluye 2 pestañas activas: **Integración** y **Enlace de atribución**. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
+La ventana de configuración de Adform incluye 2 pestañas activas: **Integración** y **Enlace de atribución**. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de la pestaña.
 
 <div id="tip" />
 
@@ -58,7 +58,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar socio
 
-En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="note" />
@@ -104,7 +104,7 @@ En esta sección puedes asignar tus eventos de AppsFlyer a Adform mediante postb
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Adform.  <br />Obtén el ID de evento correspondiente de Adform e introdúcelo en el campo de texto. |

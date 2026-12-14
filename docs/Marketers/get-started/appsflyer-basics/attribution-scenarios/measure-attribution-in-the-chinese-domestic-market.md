@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-07-17T12:33:29Z'
-  edited_at: '2026-08-12T11:57:32Z'
+  edited_at: '2026-12-10T14:02:16Z'
   id: 360002049858
   locale: es
   section: Attribution scenarios
@@ -361,7 +361,7 @@ Selecciona cómo se muestran los datos de atribución en AppsFlyer entre estas o
 Los métodos descritos establecen el parámetro AF\_STORE, que a su vez establece el campo install\_app\_store en los datos de atribución. Este campo está disponible en:
 
 * análisis de cohortes
-* <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Reportes de raw data</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">SKAN general</Anchor>
 
 </Accordion>
 

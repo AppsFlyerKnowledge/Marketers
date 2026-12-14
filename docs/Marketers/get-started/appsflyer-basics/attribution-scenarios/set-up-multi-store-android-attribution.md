@@ -22,7 +22,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-12-24T10:48:17Z'
-  edited_at: '2026-08-12T11:57:51Z'
+  edited_at: '2026-12-10T14:02:34Z'
   id: 207447023
   locale: es
   section: Attribution scenarios
@@ -39,7 +39,7 @@ AppsFlyer atribuye las aplicaciones independientemente de la tienda de aplicacio
 
 <div id="note" />
 
-> 📘 **Nota: Los parámetros distinguen entre mayúsculas y minúsculas.**
+> 📘 **Nota**
 >
 > * La atribución de Android de AppsFlyer es compatible con todos los tipos de identificadores de dispositivos, incluidos el ID de publicidad de Google (GAID) y el <Anchor target="_blank" href="/marketers/es/docs/android-oaid-implementation-in-the-sdk">OAID</Anchor>.
 > * Para las aplicaciones comercializadas en China, consulta <Anchor target="_blank" href="/marketers/es/docs/measure-attribution-in-the-chinese-domestic-market">Atribución de aplicaciones Android en el mercado nacional chino</Anchor>.
@@ -53,7 +53,7 @@ AppsFlyer atribuye las aplicaciones independientemente de la tienda de aplicacio
 * **Panel de control único:** un panel de control que combina los datos de todas las tiendas, incluida Google Play Store.
 * **Panel de control por tienda:** varios paneles de control; cada tienda tiene el suyo propio. Eso significa que tienes tantos paneles de control como tiendas que proporcionen la aplicación.
 
-<table><thead><tr><th> </th><th>Panel de control único<br/> [Práctica recomendada]</th><th> Panel de control por tienda</th></tr></thead><tbody><tr><td><span id="android-package-name"></span>Nombre del paquete de Android</td><td colspan="2">Usa el mismo nombre de paquete (idéntico) independientemente de la opción seleccionada. </td></tr><tr><td><span id="channel-name"></span>Nombre del canal</td><td>No hay que configurar nada</td><td><ul><li><span>Al agregar la aplicación en el panel de control de AppsFlyer mediante la opción de <strong>APK fuera de la tienda de Android</strong>, debes configurar el canal.</span></li><li><span>El canal identifica la tienda.</span></li><li>La combinación del nombre del paquete de Android y el canal identifica de manera exclusiva cada panel de control de AppsFlyer.</li><li>Ejemplo: El nombre del paquete de Android es com.abc.def y el canal es xyz_device_store. El identificador exclusivo del panel de control es com.abc.def-xyz_device_store.</li><li>Si el APK tiene una configuración de canal pero no hay ninguna aplicación con esta configuración, el tráfico se atribuye a la aplicación predeterminada, siendo esta la aplicación con una configuración de canal en blanco en Google Play Store. </li></ul></td></tr><tr><td><span id="populating-the-install_app_store-field"></span>Rellenar el campo install_app_store</td><td><ul><li>Identifica de manera exclusiva la tienda que proporciona la aplicación por cada descarga.</li><li>En el caso de Google Play Store, esto está en blanco.</li><li>El nombre de la tienda se establece en el <a href="./set-up-multi-store-android-attribution#single-dashboard-apk-preparation">manifiesto/APK.</a> </li></ul></td><td>N/D</td></tr><tr><td><span id="onelink-template"></span><a href="./create-a-onelink-template#crear-una-plantilla-de-onelink" target="_blank">Plantilla de OneLink</a></td><td>Cuando se trabaja con OneLink, se recomienda este método. </td><td>N/D </td></tr><tr><td><span id="measurementattribution-links"></span>Enlaces de medición/atribución </td><td><ul><li>Los enlaces son los mismos independientemente de la tienda.</li><li>Para redirigir a la tienda correcta, usa <a href="./set-up-multi-store-android-attribution#single-dashboard-attribution-links">af_r</a> para establecer la URL de redirección.</li></ul></td><td><ul><li>Se requiere un enlace exclusivo para cada tienda.</li><li>Créalos desde la página <strong>Integraciones activas</strong>.</li><li>El ID de aplicación es el nombre del canal agregado al nombre del paquete de Android. P. ej.: com.abc.def-def_store.<br/>Por lo tanto, los enlaces de atribución serán diferentes.</li></ul></td></tr><tr><td><span id="reporting-options-available-having-install_app_store-field"></span>Opciones de reportes disponibles con el campo install_app_store</td><td>Los reportes de información general, cohortes y raw data incluyen el campo. Ponte en contacto con tu CSM pidiéndole que agregue la marca de función SFDC necesaria. </td><td>N/D </td></tr><tr><td><span id="considerations"></span>consideraciones</td><td><ul><li>Precisión de la atribución: las reinstalaciones desde diferentes tiendas no resultan en números de instalación inflados.</li><li><span>Las instalaciones orgánicas reflejarán las instalaciones orgánicas del APK de todas las tiendas bajo un solo panel de control.</span></li><li><span>Las opciones de reportes, desglosadas por tienda, se limitan actualmente a información general, cohortes y raw data.</span></li></ul></td><td><ul><li>Precisión de la atribución: se cuentan las reinstalaciones, lo que resulta en una atribución menos precisa.</li><li><span><span>Las instalaciones </span><span>orgánicas</span><span> y </span><span>no orgánicas</span><span> y los datos de eventos in-app se visualizan por tienda (canal) en paneles de control de aplicaciones separados en AppsFlyer.</span></span></li><li><span>Usa la Cohorte para mostrar reportes combinados de todas las tiendas juntas.</span></li><li><p>Asegúrate de que los partners con los que estás trabajando estén <strong>activos</strong> (<a href="./partner-activation-deactivation" target="_blank">Activar partner</a> está activado) en <strong>todos</strong> los paneles de control. Esto es <span>para evitar discrepancias (más comunes al comparar datos con SRN</span>).<br/> </p></li></ul></td></tr></tbody></table>
+<table><thead><tr><th> </th><th>Panel de control único<br/> [Práctica recomendada]</th><th> Panel de control por tienda</th></tr></thead><tbody><tr><td><span id="android-package-name"></span>Nombre del paquete de Android</td><td colspan="2">Usa el mismo nombre de paquete (idéntico) independientemente de la opción seleccionada. </td></tr><tr><td><span id="channel-name"></span>Nombre del canal</td><td>No hay que configurar nada</td><td><ul><li><span>Al agregar la aplicación en el panel de control de AppsFlyer mediante la opción de <strong>APK fuera de la tienda de Android</strong>, debes configurar el canal.</span></li><li><span>El canal identifica la tienda.</span></li><li>La combinación del nombre del paquete de Android y el canal identifica de manera exclusiva cada panel de control de AppsFlyer.</li><li>Ejemplo: El nombre del paquete de Android es com.abc.def y el canal es xyz_device_store. El identificador exclusivo del panel de control es com.abc.def-xyz_device_store.</li><li>Si el APK tiene una configuración de canal pero no hay ninguna aplicación con esta configuración, el tráfico se atribuye a la aplicación predeterminada, siendo esta la aplicación con una configuración de canal en blanco en Google Play Store. </li></ul></td></tr><tr><td><span id="populating-the-install_app_store-field"></span>Rellenar el campo install_app_store</td><td><ul><li>Identifica de manera exclusiva la tienda que proporciona la aplicación por cada descarga.</li><li>En el caso de Google Play Store, esto está en blanco.</li><li>El nombre de la tienda se establece en el <a href="./set-up-multi-store-android-attribution#single-dashboard-apk-preparation">manifiesto/APK.</a> </li></ul></td><td>N/D</td></tr><tr><td><span id="onelink-template"></span><a href="./create-a-onelink-template#crea-una-plantilla-de-onelink" target="_blank">Plantilla de OneLink</a></td><td>Cuando se trabaja con OneLink, se recomienda este método. </td><td>N/D </td></tr><tr><td><span id="measurementattribution-links"></span>Enlaces de medición/atribución </td><td><ul><li>Los enlaces son los mismos independientemente de la tienda.</li><li>Para redirigir a la tienda correcta, usa <a href="./set-up-multi-store-android-attribution#single-dashboard-attribution-links">af_r</a> para establecer la URL de redirección.</li></ul></td><td><ul><li>Se requiere un enlace exclusivo para cada tienda.</li><li>Créalos desde la página <strong>Integraciones activas</strong>.</li><li>El ID de aplicación es el nombre del canal agregado al nombre del paquete de Android. P. ej.: com.abc.def-def_store.<br/>Por lo tanto, los enlaces de atribución serán diferentes.</li></ul></td></tr><tr><td><span id="reporting-options-available-having-install_app_store-field"></span>Opciones de reportes disponibles con el campo install_app_store</td><td>Los reportes de información general, cohortes y raw data incluyen el campo. Ponte en contacto con tu CSM pidiéndole que agregue la marca de función SFDC necesaria. </td><td>N/D </td></tr><tr><td><span id="considerations"></span>consideraciones</td><td><ul><li>Precisión de la atribución: las reinstalaciones desde diferentes tiendas no resultan en números de instalación inflados.</li><li><span>Las instalaciones orgánicas reflejarán las instalaciones orgánicas del APK de todas las tiendas bajo un solo panel de control.</span></li><li><span>Las opciones de reportes, desglosadas por tienda, se limitan actualmente a información general, cohortes y raw data.</span></li></ul></td><td><ul><li>Precisión de la atribución: se cuentan las reinstalaciones, lo que resulta en una atribución menos precisa.</li><li><span>Las instalaciones orgánicas y no orgánicas y los datos de eventos in-app se visualizan por tienda (canal) en paneles de control de aplicaciones separados en AppsFlyer.</span></li><li><span>Usa la Cohorte para mostrar reportes combinados de todas las tiendas juntas.</span></li><li><p>Asegúrate de que los partners con los que estás trabajando estén <strong>activos</strong> (<a href="./partner-activation-deactivation" target="_blank">Activar partner</a> está activado) en <strong>todos</strong> los paneles de control. Esto es <span>para evitar discrepancias (más comunes al comparar datos con SRN</span>).<br/> </p></li></ul></td></tr></tbody></table>
 
 <div id="set-up-tasks" />
 
@@ -80,8 +80,8 @@ Para la opción de Panel de control por tienda, repite las tareas para cada tien
 | Paso | Responsabilidad | Panel de control único | Panel de control por tienda |
 | --- | --- | --- | --- |
 | 1 | desarrollador | [Preparación del APK](/docs/set-up-multi-store-android-attribution#single-dashboard-apk-preparation) | [Preparación del APK](/docs/set-up-multi-store-android-attribution#dashboard-per-store-apk-preparation) |
-| 2 | Comercializador | No se requiere ninguna acción. Se supone que la aplicación ya está activa en AppsFlyer. | [Agrega la aplicación](/docs/set-up-multi-store-android-attribution#dashboard-per-store-adding-the-app) en AppsFlyer. |
-| 3 | Comercializador | [Prepara los enlaces de atribución.](/docs/set-up-multi-store-android-attribution#single-dashboard-attribution-links) | Prepara los enlaces de atribución con el ID de aplicación combinado con el nombre del canal. |
+| 2 | Marketer | No se requiere ninguna acción. Se supone que la aplicación ya está activa en AppsFlyer. | [Agrega la aplicación](/docs/set-up-multi-store-android-attribution#dashboard-per-store-adding-the-app) en AppsFlyer. |
+| 3 | Marketer | [Prepara los enlaces de atribución.](/docs/set-up-multi-store-android-attribution#single-dashboard-attribution-links) | Prepara los enlaces de atribución con el ID de aplicación combinado con el nombre del canal. |
 | 4 | Desarrollador y marketer | [Pruebas](/docs/set-up-multi-store-android-attribution#testing-both-dashboard-options) | [Pruebas](/docs/set-up-multi-store-android-attribution#testing-both-dashboard-options) |
 
 <div id="procedures" />
@@ -119,8 +119,8 @@ La identificación de la tienda de descarga se realiza mediante el conjunto de p
 
 El valor establecido aquí aparece en el campo install\_app\_store del raw data de AppsFlyer. Este campo está disponible en:
 
-* Panel de vista general
-* Panel de control de la cohorte
+* Dashboard general
+* Dashboard de cohorte
 * <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">Reportes de raw data</Anchor> (los reportes de raw data son una característica premium de AppsFlyer)
 
 </Accordion>
@@ -135,7 +135,7 @@ Tanto si creas tu enlace de atribución <Anchor target="_blank" href="/marketers
 
    <div id="note-1" />
 
-   > 📘 **Nota**
+   > 📘 **Nota:**
    >
    > Por ejemplo, `&af_r=http://www.destinationurl.com` La URL predeterminada se establece en la página <Anchor target="_blank" href="/marketers/es/docs/app-settings">Configuración de la aplicación</Anchor>. Si esto ya está configurado, no hace falta actualizar el enlace de atribución, porque los enlaces de atribución creados para la aplicación se rellenarán automáticamente con esta URL. <Anchor target="_blank" href="/marketers/es/docs/app-settings#outofstore-app-url">Más información</Anchor>
 
@@ -185,11 +185,12 @@ Agrega un panel de control (aplicación) identificado por la combinación del no
 2. Selecciona **Android > En tiendas de terceros.**
 3. Rellena lo siguiente:
    * **Nombre del paquete de Android:** el nombre del paquete es exactamente como se muestra en el paquete de la aplicación.
-   * **Nombre del canal:** identificador único (nombre de la tienda) para diferenciar los paneles de control que tienen el mismo nombre de paquete. Verifica que usas el mismo valor en el APK preparado para la tienda. **Nota:** Para el nombre del canal debes usar letras en minúsculas o mayúsculas solamente (a-z o A-Z). No se permiten otros caracteres, como guion (-) o guion bajo (\_).
+   * **Nombre del canal:** identificador único (nombre de la tienda) para diferenciar los paneles de control que tienen el mismo nombre de paquete. Verifica que usas el mismo valor en el APK preparado para la tienda.  
+     Nota: Para el nombre del canal debes usar letras en minúsculas o mayúsculas solamente (a-z o A-Z). No se permiten otros caracteres, como guion (-) o guion bajo (\_).
    * **URL de la aplicación:**
      * Contiene la dirección de descarga de URL predeterminada que rellena la macro af\_r en los enlaces de atribución. Introduce la URL donde se aloja el APK o la URL de su página de aterrizaje.
      * Puedes cambiar esto por cada enlace de atribución cuando los crees.
-4. Haz clic en **Siguiente**.
+4. **Nota**:
 5. Sigue las instrucciones de la interfaz para completar la adición de la aplicación.
 
 </Accordion>
@@ -200,7 +201,7 @@ Agrega un panel de control (aplicación) identificado por la combinación del no
 
 <div id="non-organic-installs" />
 
-#### **instalaciones no orgánicas**
+#### **Instalaciones no orgánicas**
 
 **Para probar instalaciones no orgánicas:**
 
@@ -241,7 +242,7 @@ Agrega un panel de control (aplicación) identificado por la combinación del no
 
 <div id="additional-features" />
 
-## Características adicionales
+## Funcionalidades adicionales
 
 <div id="driving-users-to-the-amazon-app-store-from-facebook" />
 
@@ -307,7 +308,7 @@ La atribución de referencia por parte de una tienda de terceros se refleja en l
 
 <div id="troubleshooting" />
 
-## Resolución de Problemas
+## Resolución de problemas
 
 <div id="installs-attributed-to-the-default-app" />
 
@@ -319,11 +320,11 @@ Si creas un APK de aplicación con una configuración de canal, pero no creas un
 
 ## Rasgos y limitaciones
 
-| Característica | Observaciones |
+| Caducado | Observaciones |
 | --- | --- |
-| Redirección de OneLink a varias tiendas de aplicaciones | Se pueden establecer varias tiendas de aplicaciones en la <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> si el nombre del paquete de aplicaciones es el mismo para todas las tiendas de aplicaciones e implementas la opción de panel de control único. |
+| Redirección de OneLink a varias tiendas de aplicaciones | Se pueden establecer varias tiendas de aplicaciones en la <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> si el nombre del paquete de aplicaciones es el mismo para todas las tiendas de aplicaciones e implementas la opción de panel de control único. |
 | Tienda de aplicaciones de la instalación | Este parámetro no está disponible para agencias o redes de publicidad. |
 | Migración del panel de control por tienda a un panel de control único | Si tu aplicación Android está disponible exclusivamente a través de una tienda de terceros, [debes establecer su estado de Google Play como Published out of store al añadir la aplicación](/docs/set-up-multi-store-android-attribution#dashboard-per-store-adding-the-app). Si eliges cualquier otro estado, se impedirá la redirección a la tienda de terceros y se mostrará un mensaje de error. |
-| Cadena | Los valores de `af_ad_revenue` no se pueden agrupar por los valores de `install_app_store` . |
+| Ingresos publicitarios | Los valores de `af_ad_revenue` no se pueden agrupar por los valores de `install_app_store` . |
 
-<div data-zendesk-anchors="multistore-android-attribution=atribuci%C3%B3n-de-m%C3%BAltiples-tiendas-de-android h_01HJ369QB8PDKG7QQRV840KRAY=atribuci%C3%B3n-de-m%C3%BAltiples-tiendas-de-android h_01HJ369QB876GZKQCGJZQDXDRF=nota-los-par%C3%A1metros-distinguen-entre-may%C3%BAsculas-y-min%C3%BAsculas single-dashboard-vs-dashboard-per-store=un-solo-panel-de-control-vs-un-panel-de-control-por-tienda h_01HJ369QB8SRN61ABBZ51TKFX2=un-solo-panel-de-control-vs-un-panel-de-control-por-tienda reporting-options-available-having%C2%A0install_app_store-field=reporting-options-available-having-install_app_store-field setup-tasks=configuraci%C3%B3n-de-tareas h_01HJ369QB8NPE8FAHR42D2YN0K=configuraci%C3%B3n-de-tareas before-you-begin=antes-de-comenzar h_01JD2DEXW74MFE44FM3S0JCK5Q=antes-de-comenzar tasks=tareas h_01JD2DFF2K0APZ98JV1X09ZB33=tareas procedures=procedimientos h_01HJ369QB990HH38TRQESQVFWN=procedimientos single-dashboard%E2%80%94apk-preparation=single-dashboard-apk-preparation h_01HJ369QB9V3W9R3EB6SJSNBED=single-dashboard-apk-preparation single-dashboard%E2%80%94attribution-links=single-dashboard-attribution-links h_01HJ369QB9H3J6E892X4V15AYJ=single-dashboard-attribution-links h_01K5EJP59771926PMZBRC0C2AB=nota dashboard-per-store%E2%80%94apk-preparation=dashboard-per-store-apk-preparation h_01HJ369QB9SP4DHZM5JB0RKEWG=dashboard-per-store-apk-preparation dashboard-per-store%E2%80%94adding-the-app=dashboard-per-store-adding-the-app h_01HJ369QB9X58DVBTWVWD0GCAV=dashboard-per-store-adding-the-app testing%E2%80%94both-dashboard-options=testing-both-dashboard-options h_01HJ369QB97FN9BJKD9WRW99YG=testing-both-dashboard-options nonorganic-installs=instalaciones-no-org%C3%A1nicas h_01HJ369QB93A3ZZFAF0JAEXFRR=instalaciones-no-org%C3%A1nicas organic-installs=instalaciones-org%C3%A1nicas h_01HJ369QB9SA05Y8VES8DD1FY4=instalaciones-org%C3%A1nicas expected-results=resultados-esperados h_01HJ369QBAJADS4SMSDPKK9RHW=resultados-esperados additional-features=caracter%C3%ADsticas-adicionales h_01HJ369QBAQ49ACSG3VEGSH7D4=caracter%C3%ADsticas-adicionales h_01HJ369QBA1XVMZD4G019T2S9W=driving-users-to-the-amazon-app-store-from-facebook h_01HJ369QBA2WDAZNNPRRWA3MRT=getting-the-data-appsflyer-reports referrer-implementation%E2%80%94thirdparty-android-app-stores=referrer-implementation-thirdparty-android-app-stores h_01HJ369QBA4D0SG9MQE6MXB0DH=referrer-implementation-thirdparty-android-app-stores 01JBKT1E0YA06EKW27VR1DH861=3rd-party-raw-data troubleshooting=resoluci%C3%B3n-de-problemas 01JBKV47A5YJXKYHWA7H8NQAAF=resoluci%C3%B3n-de-problemas installs-attributed-to-the-default-app=instalaciones-atribuidas-a-la-aplicaci%C3%B3n-predeterminada h_01HJ369QBANRCTCFKTGK8BTQEC=instalaciones-atribuidas-a-la-aplicaci%C3%B3n-predeterminada traits-and-limitations=rasgos-y-limitaciones h_01HJ369QBAJA87QJNTYNWYX82N=rasgos-y-limitaciones" />
+<div data-zendesk-anchors="multistore-android-attribution=atribuci%C3%B3n-de-m%C3%BAltiples-tiendas-de-android h_01HJ369QB8PDKG7QQRV840KRAY=atribuci%C3%B3n-de-m%C3%BAltiples-tiendas-de-android h_01HJ369QB876GZKQCGJZQDXDRF=nota single-dashboard-vs-dashboard-per-store=un-solo-panel-de-control-vs-un-panel-de-control-por-tienda h_01HJ369QB8SRN61ABBZ51TKFX2=un-solo-panel-de-control-vs-un-panel-de-control-por-tienda reporting-options-available-having%C2%A0install_app_store-field=reporting-options-available-having-install_app_store-field setup-tasks=configuraci%C3%B3n-de-tareas h_01HJ369QB8NPE8FAHR42D2YN0K=configuraci%C3%B3n-de-tareas before-you-begin=antes-de-comenzar h_01JD2DEXW74MFE44FM3S0JCK5Q=antes-de-comenzar tasks=tareas h_01JD2DFF2K0APZ98JV1X09ZB33=tareas procedures=procedimientos h_01HJ369QB990HH38TRQESQVFWN=procedimientos single-dashboard%E2%80%94apk-preparation=single-dashboard-apk-preparation h_01HJ369QB9V3W9R3EB6SJSNBED=single-dashboard-apk-preparation single-dashboard%E2%80%94attribution-links=single-dashboard-attribution-links h_01HJ369QB9H3J6E892X4V15AYJ=single-dashboard-attribution-links h_01K5EJP59771926PMZBRC0C2AB=nota-1 dashboard-per-store%E2%80%94apk-preparation=dashboard-per-store-apk-preparation h_01HJ369QB9SP4DHZM5JB0RKEWG=dashboard-per-store-apk-preparation dashboard-per-store%E2%80%94adding-the-app=dashboard-per-store-adding-the-app h_01HJ369QB9X58DVBTWVWD0GCAV=dashboard-per-store-adding-the-app testing%E2%80%94both-dashboard-options=testing-both-dashboard-options h_01HJ369QB97FN9BJKD9WRW99YG=testing-both-dashboard-options nonorganic-installs=instalaciones-no-org%C3%A1nicas h_01HJ369QB93A3ZZFAF0JAEXFRR=instalaciones-no-org%C3%A1nicas organic-installs=instalaciones-org%C3%A1nicas h_01HJ369QB9SA05Y8VES8DD1FY4=instalaciones-org%C3%A1nicas expected-results=resultados-esperados h_01HJ369QBAJADS4SMSDPKK9RHW=resultados-esperados additional-features=funcionalidades-adicionales h_01HJ369QBAQ49ACSG3VEGSH7D4=funcionalidades-adicionales h_01HJ369QBA1XVMZD4G019T2S9W=driving-users-to-the-amazon-app-store-from-facebook h_01HJ369QBA2WDAZNNPRRWA3MRT=getting-the-data-appsflyer-reports referrer-implementation%E2%80%94thirdparty-android-app-stores=referrer-implementation-thirdparty-android-app-stores h_01HJ369QBA4D0SG9MQE6MXB0DH=referrer-implementation-thirdparty-android-app-stores 01JBKT1E0YA06EKW27VR1DH861=3rd-party-raw-data troubleshooting=resoluci%C3%B3n-de-problemas 01JBKV47A5YJXKYHWA7H8NQAAF=resoluci%C3%B3n-de-problemas installs-attributed-to-the-default-app=instalaciones-atribuidas-a-la-aplicaci%C3%B3n-predeterminada h_01HJ369QBANRCTCFKTGK8BTQEC=instalaciones-atribuidas-a-la-aplicaci%C3%B3n-predeterminada traits-and-limitations=rasgos-y-limitaciones h_01HJ369QBAJA87QJNTYNWYX82N=rasgos-y-limitaciones" />

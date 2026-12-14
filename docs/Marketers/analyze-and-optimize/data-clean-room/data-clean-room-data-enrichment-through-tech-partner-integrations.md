@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2023-03-26T08:07:17Z'
-  edited_at: '2026-08-12T11:52:38Z'
+  edited_at: '2026-12-10T13:58:09Z'
   id: 14035927509137
   locale: es
   section: Data Clean Room
@@ -121,7 +121,7 @@ Una vez que hayas hecho las gestiones necesarias por parte de Braze, no habrá c
 
 **Para activar la integración con Techsalerator, solo tienes que decírnoslo.**
 
-* Para usar los datos de Techsalerator en tus reportes, primero debes contratar una suscripción directamente con Techsalerator. Ponte en contacto con tu CSM o con [hello@appsflyer.com](mailto:hello@appsflyer.com), y te ayudarán a hacerlo realidad.
+* Para usar los datos de Techsalerator en tus reportes, primero debes contratar una suscripción directamente con Techsalerator. Ponte en contacto con tu CSM o con [hello@appsflyer.com](mailto:hello@appsflyer.com), y te ayudarán a hacerlo posible.
   * No hay ningún periodo de prueba disponible para acceder a los datos de Techsalerator.
 * Ten en cuenta que activar los datos de Techsalerator en el DCR puede llevar algo de tiempo, así que asegúrate de ponerte en contacto con nosotros al menos una semana antes de la fecha de inicio prevista.
 
@@ -137,7 +137,7 @@ Una vez que hayas hecho las gestiones necesarias por parte de Braze, no habrá c
 
 **Para activar la integración con Evorra, solo tienes que decírnoslo.**
 
-* Para usar los datos de Evorra en tus reportes, primero debes contratar una suscripción directamente con Evorra. Ponte en contacto con tu CSM o con [hello@appsflyer.com](mailto:hello@appsflyer.com), y te ayudarán a hacerlo realidad.
+* Para usar los datos de Evorra en tus reportes, primero debes contratar una suscripción directamente con Evorra. Ponte en contacto con tu CSM o con [hello@appsflyer.com](mailto:hello@appsflyer.com), y te ayudarán a hacerlo posible.
   * No hay ningún periodo de prueba disponible para acceder a los datos de Evorra.
 * Ten en cuenta que activar los datos de Evorra en el DCR puede llevar algo de tiempo, así que asegúrate de ponerte en contacto con nosotros al menos una semana antes de la fecha de inicio prevista.
 

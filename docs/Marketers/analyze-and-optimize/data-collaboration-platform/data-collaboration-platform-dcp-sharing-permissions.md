@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2025-12-17T10:36:33Z'
-  edited_at: '2026-08-12T11:54:08Z'
+  edited_at: '2026-12-10T13:59:36Z'
   id: 42009477902353
   locale: es
   section: Data Collaboration Platform
@@ -38,7 +38,7 @@ Los permisos de datos que selecciones definen cómo tu colaborador puede usar tu
 
 ### Los permisos de datos incluyen:
 
-| Permiso | Nota |
+| Permiso | Descripción |
 | --- | --- |
 | **Hacer visible al colaborador** | Permite al colaborador ver y usar las fuentes que asocies con la colaboración, de acuerdo con los demás permisos que le concedas. Si se desactiva, tus fuentes solo serán visibles para ti. |
 | **Consultar datos** | Permite al colaborador consultar los datos y crear reportes agregados. Puedes especificar si el colaborador:<ul><li>**Solo puede consultar datos coincidentes** (conjunto de datos superpuestos): hace referencia a los usuarios comunes de ambas party.<br />**Nota:** Si se selecciona esta opción, el tamaño de la fuente no está disponible.</li><li>**Puede consultar todos los datos** (conjunto de datos Universal): hace referencia a todos los datos que asocies con la colaboración.</li></ul> |
@@ -56,13 +56,13 @@ Los permisos de acceso definen los recursos a los que puede acceder tu colaborad
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
 Esta sección describe algunas características y limitaciones clave de los permisos de DCP.
 
-| Característica o limitación | Nota |
+| Característica o limitación | Detalles |
 | --- | --- |
 | **Comportamiento de la audiencia** | <ul><li>Si una audiencia se crea a partir de una sola fuente → los permisos de partner de la fuente determinan qué partners de activación están disponibles.</li><li>Si una audiencia se crea a partir de varias fuentes con permisos de partner distintos →<br />se aplica el mínimo común denominador.<br />**Ejemplo:** La fuente A permite todos los partners; la fuente B permite solo Meta → solo Meta estará disponible para la activación.</li></ul> |
 | **Cambios en los permisos** | **Eliminar por completo los permisos de activación:**<ul><li>Cualquier audiencia existente que use la fuente afectada caducará.</li><li>Las nuevas audiencias que usen la fuente se comportarán como hoy (requerirán nuevos permisos de activación).</li></ul>**Eliminar un partner específico:**<ul><li>Si una audiencia existente está conectada solo a ese partner eliminado → la audiencia caducará.</li><li>Si la audiencia está conectada a varios Partners →<br />la audiencia seguirá activa, pero la activación con el Partner eliminado dejará de estar disponible.</li></ul> |
 
-<div data-zendesk-anchors="data-permissions=permisos-de-datos h_01KCKFQH3AVZY9V2KGZE06K3VT=permisos-de-datos data-permissions-include=los-permisos-de-datos-incluyen h_01KCKJHVQ9EGTGAJ9NP021P42Q=los-permisos-de-datos-incluyen access-permissions=permisos-de-acceso h_01KCKFQH3AFBDA50FJ0ZW9Q8J1=permisos-de-acceso traits-and-limitations=especificaciones-y-limitaciones h_01KCKFQH3AEM9WR95S2ZZ6NNNC=especificaciones-y-limitaciones" />
+<div data-zendesk-anchors="data-permissions=permisos-de-datos h_01KCKFQH3AVZY9V2KGZE06K3VT=permisos-de-datos data-permissions-include=los-permisos-de-datos-incluyen h_01KCKJHVQ9EGTGAJ9NP021P42Q=los-permisos-de-datos-incluyen access-permissions=permisos-de-acceso h_01KCKFQH3AFBDA50FJ0ZW9Q8J1=permisos-de-acceso traits-and-limitations=rasgos-y-limitaciones h_01KCKFQH3AEM9WR95S2ZZ6NNNC=rasgos-y-limitaciones" />

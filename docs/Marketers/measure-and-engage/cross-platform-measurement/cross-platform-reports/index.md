@@ -13,4 +13,4 @@ x-zendesk:
     https://support.appsflyer.com/hc/es/sections/50467263168657-Reportes-entre-plataformas
 ---
 - [Reporte multiplataforma de conversiones cruzadas](/docs/conversions-cross-paltform-report)
-- [Reporte de eventos de usuarios finales multiplataforma en Data Locker](/docs/end-user-events-cross-platform-report-in-data-locker)
+- [Reporte multiplataforma de eventos del usuario final en Data Locker](/docs/end-user-events-cross-platform-report-in-data-locker)

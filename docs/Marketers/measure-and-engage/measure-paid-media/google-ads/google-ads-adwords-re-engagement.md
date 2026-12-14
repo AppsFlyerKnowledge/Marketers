@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-01-20T09:55:51Z'
-  edited_at: '2026-11-25T01:21:51Z'
+  edited_at: '2026-12-10T14:21:14Z'
   id: 4417296925073
   locale: es
   section: Google Ads
@@ -76,7 +76,7 @@ Para más información sobre cómo importar conversiones en Google Ads, consulta
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > A diferencia de los demás eventos, session\_start puede ser reclamado por la API de Google Ads, aunque no importes session\_start desde AppsFlyer a Google Ads.
 > Sin embargo, en ese caso, estas conversiones seguirán atribuyéndose en AppsFlyer. Esto **genera una diferencia significativa entre tus datos en AppsFlyer y en Google Ads**. Además, esto **impide que Google Ads optimice** la segmentación de usuarios de tu campaña.
@@ -113,8 +113,8 @@ El único caso en el que Google no se atribuirá instalaciones de campañas que 
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * Para consultar las consideraciones relacionadas con iOS 14, consulta <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">la interoperabilidad de Google Ads SKAdNetwork con AppsFlyer</Anchor>.
+> * Para conocer las consideraciones relacionadas con iOS 14, consulta <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">Interoperabilidad de SKAdNetwork de Google Ads con AppsFlyer</Anchor>.
 
-<div data-zendesk-anchors="google-ads-retargeting-campaigns=campa%C3%B1as-de-retargeting-de-google-ads h_01HDP34BWZFG09ABN5NQB6EY32=campa%C3%B1as-de-retargeting-de-google-ads setting-up-google-ads-app-campaigns-for-engagement=configuraci%C3%B3n-de-las-campa%C3%B1as-de-aplicaciones-para-engagement-de-google-ads h_01HDP34BWZXXNZDE0SR4MXBC9V=configuraci%C3%B3n-de-las-campa%C3%B1as-de-aplicaciones-para-engagement-de-google-ads h_01HDP34BWZNHY08NDX6YSE9CXR=enabling-retargeting-in-app-settings h_01HDP34BWZNNNT4HRMXJB2X3S2=enable-google-ads-retargeting-in-appsflyer h_01HDP34BWZ8MGJKEZFC77VYWNG=importing-session-start-conversions-in-google-ads h_01HDP34BWZHWVKKNB7CEHY73R0=nota h_01HDP34BWZ64XG2G0PTH6XCCMG=setting-up-deep-linking-for-app-campaigns-for-engagement dynamic-remarketing-and-shopping-campaigns=campa%C3%B1as-de-remarketing-din%C3%A1mico-y-compras h_01HDP34BWZ990SD3B1C5DZRESK=campa%C3%B1as-de-remarketing-din%C3%A1mico-y-compras h_google-non-app-campaign-support=soporte-para-campa%C3%B1as-que-no-son-de-aplicaciones support-for-nonapp-campaigns-demand-gen-and-sem=soporte-para-campa%C3%B1as-que-no-son-de-aplicaciones h_01HDP2XBSEJVQ5G0MD0V5R05CM=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="google-ads-retargeting-campaigns=campa%C3%B1as-de-retargeting-de-google-ads h_01HDP34BWZFG09ABN5NQB6EY32=campa%C3%B1as-de-retargeting-de-google-ads setting-up-google-ads-app-campaigns-for-engagement=configuraci%C3%B3n-de-las-campa%C3%B1as-de-aplicaciones-para-engagement-de-google-ads h_01HDP34BWZXXNZDE0SR4MXBC9V=configuraci%C3%B3n-de-las-campa%C3%B1as-de-aplicaciones-para-engagement-de-google-ads h_01HDP34BWZNHY08NDX6YSE9CXR=enabling-retargeting-in-app-settings h_01HDP34BWZNNNT4HRMXJB2X3S2=enable-google-ads-retargeting-in-appsflyer h_01HDP34BWZ8MGJKEZFC77VYWNG=importing-session-start-conversions-in-google-ads h_01HDP34BWZHWVKKNB7CEHY73R0=advertencia h_01HDP34BWZ64XG2G0PTH6XCCMG=setting-up-deep-linking-for-app-campaigns-for-engagement dynamic-remarketing-and-shopping-campaigns=campa%C3%B1as-de-remarketing-din%C3%A1mico-y-compras h_01HDP34BWZ990SD3B1C5DZRESK=campa%C3%B1as-de-remarketing-din%C3%A1mico-y-compras h_google-non-app-campaign-support=soporte-para-campa%C3%B1as-que-no-son-de-aplicaciones support-for-nonapp-campaigns-demand-gen-and-sem=soporte-para-campa%C3%B1as-que-no-son-de-aplicaciones h_01HDP2XBSEJVQ5G0MD0V5R05CM=ver-tambi%C3%A9n" />

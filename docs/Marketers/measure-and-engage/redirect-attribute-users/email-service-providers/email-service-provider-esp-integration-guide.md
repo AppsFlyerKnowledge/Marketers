@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-12-31T10:43:24Z'
-  edited_at: '2026-09-28T00:16:00Z'
+  edited_at: '2026-12-10T14:26:21Z'
   id: 360004556077
   locale: es
   section: Email service providers
@@ -86,12 +86,12 @@ Las campañas de correo electrónico ESP para usuarios de aplicaciones móviles 
 
 Aquí tienes una lista de otros ESPs que, aunque no cuentan con el soporte de la integración ESP de AppsFlyer, tienen sus propios métodos para gestionar los problemas de atribución y Deep Linking comentados anteriormente. Para implementar sus métodos, busca tu ESP en la sección siguiente y sigue sus instrucciones de integración en los enlaces proporcionados.
 
-| 53798 KB ORACLE (1).png | https://files.readme.io/e893909294e6397226b10dbad55f06644cf7a9e6db0a3020280495a9d17fc53c-32378022194833.png |
+| 53798 KB ORACLE (1).png | Soporta la integración beta de AppsFlyer |
 | --- | --- |
 | Bloomreach | N.º Utiliza su propio método de redirección Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/bloomreach-integration-with-appsflyer">integrar Bloomreach.</Anchor> |
 | 53798 KB EmailLabs (1).png | N.º Utiliza su propio método de redirección Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/emaillabs-integration-with-appsflyer">integrar EmailLabs</Anchor>. |
 | Iterable | N.º Utiliza su propio método de redirección Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/iterable-integration-with-appsflyer">integrar Iterable.</Anchor> |
-| Oracle | N.º Utiliza su propio método de redirección. Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/oracle-responsys-integration-with-appsflyer">integrar con Oracle</Anchor>. |
+| Oracle | N.º Utiliza su propio método de redirección Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/oracle-responsys-integration-with-appsflyer">integrar con Oracle</Anchor>. . |
 | salesforce.png | N.º Utiliza su propio método de redirección Descubre cómo <Anchor target="_blank" href="/marketers/es/docs/salesforce-marketing-cloud-sfmc-integration-with-appsflyer">integrar Salesforce</Anchor>. |
 
 <div data-zendesk-anchors="overview=acerca-de-la-integraci%C3%B3n-esp h_01J3JHJCCASM6E5QYJB5VHQ8HK=acerca-de-la-integraci%C3%B3n-esp supported-email-service-providers=esps-compatibles h_01H92VH355BQ13SP72VNJEKW1E=esps-compatibles h_01K06J2Z9QRW4VPVBP6QT81W8Y=otros-esps" />

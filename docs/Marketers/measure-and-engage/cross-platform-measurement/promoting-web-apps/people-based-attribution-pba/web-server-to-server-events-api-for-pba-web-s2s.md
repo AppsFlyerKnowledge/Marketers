@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2020-03-23T23:59:00Z'
-  edited_at: '2026-08-12T12:11:54Z'
+  edited_at: '2026-12-10T14:15:37Z'
   id: 360006997298
   locale: es
   section: People Based Attribution (PBA)
@@ -76,7 +76,7 @@ La implementación de la API requiere las siguientes credenciales disponibles en
 | Método HTTP | `POST` |
 | Tipo de contenido aceptado | `application/json` |
 | Limitación de la carga útil de JSON | Tamaño de la carga útil de JSON: máximo 1 KB |
-| Limitación de la tasa | Volumen de limitación POST: 60 000 POST por minuto. Para aumentar el límite, contacta a tu CSM. |
+| Limitación de tasa | Volumen de limitación POST: 60 000 POST por minuto. Para aumentar el límite, contacta a tu CSM. |
 | TLS | <ul><li>TLS 1.2 o posterior</li><li><Anchor target="_blank" href="/marketers/es/docs/appsflyer-https-ssl-encryption-policy-support#mensajes-salientes-appsflyer-como-cliente">cifrados compatibles</Anchor></li></ul> |
 
 </Accordion>
@@ -109,7 +109,7 @@ curl --location --request POST 'https://webs2s.appsflyer.com/v1/bundleId/setcuid
 
 <div id="event-method" />
 
-<Accordion title="Método del evento">
+<Accordion title="Método de evento">
 
 | Nombre del método | event |
 | --- | --- |
@@ -138,7 +138,7 @@ Los parámetros de carga útil se dividen en identificadores de usuario y parám
 
 | Parámetro de ID de usuario | Descripción |
 | --- | --- |
-| <span id="customeruserid"></span>customerUserId | El <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario del cliente (CUID)</Anchor> es un identificador único establecido por ti.<ul><li>Usa el mismo identificador para los eventos reportados por cualquier medio a AppsFlyer. Esto significa que se utiliza el mismo identificador en el SDK web, el SDK móvil y las API S2S.</li><li><Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">ID de usuario del cliente del SDK web</Anchor></li><li>Formato: cadena</li><li>Ejemplo: `"customerUserId" : "663274"`</li><li>Rellena el campo de raw data: `customer_user_id`</li></ul> |
+| <span id="customeruserid"></span>customerUserId | El <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario del cliente (CUID)</Anchor> es un identificador único establecido por ti.<ul><li>Usa el mismo identificador para los eventos reportados por cualquier medio a AppsFlyer. Esto significa que se utiliza el mismo identificador en el SDK web, el SDK móvil y las API S2S.</li><li><Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">ID de usuario del cliente del SDK web</Anchor></li><li>Formato: Cadena</li><li>Ejemplo: `"customerUserId" : "663274"`</li><li>Rellena el campo de raw data: `customer_user_id`</li></ul> |
 | <span id="afuserid"></span>afUserId | El ID de usuario único asignado por el SDK web a cada usuario que visita tu sitio web. Deberás transmitir el valor de la cookie a tus servidores de backend.<ul><li>Detalles de la cookie:<ul><li>Nombre: afUserId</li><li>Valor: establece *afUserId* a este valor</li><li>Dominio: website-domain</li></ul></li><li>Ejemplo: `"afUserId" : "unique_cookie_uuid"`</li><li>Rellena el campo de raw data: `af_web_id`</li></ul> |
 
 <div id="event-parameters" />
@@ -149,16 +149,16 @@ Los parámetros de carga útil se dividen en identificadores de usuario y parám
 | --- | --- | --- |
 | <span id="webdevkey"></span>webDevKey | Sí | Rellénalo utilizando la [clave de desarrollador web](/docs/web-server-to-server-events-api-for-pba-web-s2s#getting-the-web-dev-key) disponible en el panel de control.<ul><li>Ejemplo:`"webDevKey" : "ffffffff-ffff-ffff-ffff-ffffffffffff"`</li></ul> |
 | <span id="eventtype"></span>eventType | Sí | Identificador de atributo de evento para uso interno de AppsFlyer. Siempre ajustado en *EVENT.*<ul><li>Ejemplo: `"eventType" : "EVENT"`</li></ul> |
-| <span id="eventname"></span>eventName | Sí | <ul><li>Utilizamos este parámetro para diferenciar los eventos de conversión de los que no lo son utilizando la <Anchor target="_blank" href="/marketers/es/docs/pba-brand-bundles-and-settings#web-event-settings">lista de conversión de eventos</Anchor> establecida por el marketer en los ajustes de PBA.</li><li>Asegúrate de rellenarlo con valores coherentes con la lógica de conversión del marketer.</li><li>Formato: cadena</li><li>Ejemplo: `"eventName" : "web_purchase"`</li><li>Rellena el campo de raw data: `event_name`</li></ul> |
+| <span id="eventname"></span>eventName | Sí | <ul><li>Utilizamos este parámetro para diferenciar los eventos de conversión de los que no lo son utilizando la <Anchor target="_blank" href="/marketers/es/docs/pba-brand-bundles-and-settings#web-event-settings">lista de conversión de eventos</Anchor> establecida por el marketer en los ajustes de PBA.</li><li>Asegúrate de rellenarlo con valores coherentes con la lógica de conversión del marketer.</li><li>Formato: Cadena</li><li>Ejemplo: `"eventName" : "web_purchase"`</li><li>Rellena el campo de raw data: `event_name`</li></ul> |
 | <span id="timestamp"></span>timestamp | No | Hora en que se produjo el evento en milisegundos. Se envía como una <Anchor target="_blank" href="https://www.unixtimestamp.com/">marca de tiempo Unix</Anchor> de 13 dígitos.<ul><li>Si no se envía ninguna marca de tiempo, la hora se establece utilizando la hora del servidor.</li><li>**Los eventos que llegan con retraso se registran con la hora actual del servidor.** Por "retraso" se entiende la llegada después de la medianoche UTC del día siguiente al evento. Por ejemplo, un evento que se produzca el lunes **debe** procesarse antes de la medianoche UTC del martes.</li><li>Los eventos que tienen una marca de tiempo en el futuro (relativa a la hora actual del servidor) se marcan con la hora del servidor.</li><li>Formato: Int</li><li>Ejemplo: `"timestamp" : 1584835200123`</li><li>Rellena el campo de raw data: `event_time`</li></ul> |
-| <span id="eventvalue"></span>valor del evento | No | Asignación de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos in-app enriquecidos, como el SKU del producto y el precio del artículo.<ul><li>**¡Nota sobre los ingresos!** **Nota sobre los ingresos:** Puedes rellenar este parámetro con los detalles de los ingresos. Además, debes rellenar *eventRevenue* y *eventRevenueCurrency.*</li></ul><ul><li>Formato: JSON</li><li>Ejemplo: Para enviar el SKU ABC123, de color azul y con un precio unitario de $3,99, configura eventValue como:<br />`{"Purchase": {"sku" : "ABC123", "color": "blue", "unit_price":3.99,"currency": "USD"}}`</li><li>Limitación: 1000 caracteres. Si excedes el límite, se truncará.</li><li>Rellena el campo de raw data: `event_value`</li></ul> |
-| <span id="eventrevenuecurrency"></span>eventRevenueCurrency | No | Código de moneda de un evento de ingresos, como código de moneda <Anchor target="_blank" href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</Anchor> de tres caracteres.<ul><li>Valor predeterminado: USD</li><li>Formato: cadena</li><li>Ejemplo:  `"eventRevenueCurrency" : "EUR"`</li><li>Rellena el campo de raw data: `event_revenue_currency`</li></ul> |
-| <span id="eventrevenue"></span>eventRevenue | No | Ingresos (valor monetario) asignados a un evento.<br /><br />**¡Atención!** Nota: **Si los ingresos se reportan en *eventValue,* indícalo también en *eventRevenue* y rellena eventRevenueCurrency.**<ul><li>Se admiten valores negativos. Por ejemplo, un reembolso.</li><li>Formato: flotante</li><li>Valores de ejemplo: `1` `1.2` `1234.20` `-1234.20`</li><li>Rellena el campo de raw data: `event_revenue`</li></ul> |
+| <span id="eventvalue"></span>valor del evento | No | Mapa de parámetros del evento que describen el evento. Utiliza este parámetro para enviar eventos in-app enriquecidos, como el SKU del producto y el precio del artículo.<ul><li>**¡Nota sobre los ingresos!** **Nota sobre los ingresos:** Puedes rellenar este parámetro con los detalles de los ingresos. Además, debes rellenar *eventRevenue* y *eventRevenueCurrency.*</li></ul><ul><li>Formato: JSON</li><li>Ejemplo: Para enviar el SKU ABC123, de color azul y con un precio unitario de $3,99, configura eventValue como:<br />`{"Purchase": {"sku" : "ABC123", "color": "blue", "unit_price":3.99,"currency": "USD"}}`</li><li>Limitación: 1000 caracteres. Si excedes el límite, se truncará.</li><li>Rellena el campo de raw data: `event_value`</li></ul> |
+| <span id="eventrevenuecurrency"></span>eventRevenueCurrency | No | Código de moneda de un evento de ingresos, como código de moneda <Anchor target="_blank" href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</Anchor> de tres caracteres.<ul><li>Predeterminado: USD</li><li>Formato: Cadena</li><li>Ejemplo:  `"eventRevenueCurrency" : "EUR"`</li><li>Rellena el campo de raw data: `event_revenue_currency`</li></ul> |
+| <span id="eventrevenue"></span>eventRevenue | No | Ingresos (valor monetario) asignados a un evento.<br /><br />**¡Atención!** Nota: **Si los ingresos se reportan en *eventValue,* indícalo también en *eventRevenue* y rellena eventRevenueCurrency.**<ul><li>Se admiten valores negativos. Por ejemplo, un reembolso.</li><li>Formato: Float</li><li>Valores de ejemplo: `1` `1.2` `1234.20` `-1234.20`</li><li>Rellena el campo de raw data: `event_revenue`</li></ul> |
 | <span id="eventcategory"></span>~~eventCategory~~ | No | Este parámetro está obsoleto y se eliminará del sistema en el futuro. Utiliza eventValue en su lugar. |
 | <span id="eventlabel"></span>~~eventLabel~~ | No | Este parámetro está obsoleto y se eliminará del sistema en el futuro. Utiliza eventValue en su lugar. |
-| <span id="referrer"></span>referrer | No | Referente HTTP<ul><li>Formato: cadena</li><li>Ejemplo:`"referrer" : "https://www.google.com/"`</li><li>Rellena el campo de raw data: `http_referrer`</li></ul> |
-| <span id="useragent"></span>userAgent | No | <Anchor target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent">Solicitud de agente de usuario</Anchor> enviada por el navegador al servidor.<ul><li>Siempre que sea posible, envía este valor, ya que ayuda a determinar el tipo de dispositivo.</li><li>Formato: cadena</li><li>Ejemplo: `"userAgent" : "Chrome/80.0.3987"`</li><li>Rellena el campo de raw data: `user_agent`</li></ul> |
-| <span id="ip"></span>ip | No | Dirección IP del usuario<ul><li>Cuando sea posible, envía el valor de este campo. Ayuda a determinar la <Anchor target="_blank" href="/marketers/es/docs/determine-user-location">geolocalización</Anchor> del usuario.</li></ul><ul><li>Formato: cadena</li><li>Ejemplo: `"ip": "192.0.2.1"`</li><li>Rellena el campo de raw data: `ip`</li></ul> |
+| <span id="referrer"></span>referrer | No | Modelo de costos<ul><li>Formato: Cadena</li><li>Ejemplo:`"referrer" : "https://www.google.com/"`</li><li>Rellena el campo de raw data: `http_referrer`</li></ul> |
+| <span id="useragent"></span>userAgent | No | <Anchor target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent">Solicitud de agente de usuario</Anchor> enviada por el navegador al servidor.<ul><li>Siempre que sea posible, envía este valor, ya que ayuda a determinar el tipo de dispositivo.</li><li>Formato: Cadena</li><li>Ejemplo: `"userAgent" : "Chrome/80.0.3987"`</li><li>Rellena el campo de raw data: `user_agent`</li></ul> |
+| <span id="ip"></span>ip | No | Dirección IP del usuario<ul><li>Cuando sea posible, envía el valor de este campo. Ayuda a determinar la <Anchor target="_blank" href="/marketers/es/docs/determine-user-location">geolocalización</Anchor> del usuario.</li></ul><ul><li>Formato: Cadena</li><li>Ejemplo: `"ip": "192.0.2.1"`</li><li>Rellena el campo de raw data: `ip`</li></ul> |
 
 </Accordion>
 
@@ -309,7 +309,7 @@ A modo de prueba, envía varios eventos como se indica a continuación:
 | Código de respuesta | Mensaje | Cómo manejarlo |
 | --- | --- | --- |
 | 200 | Correcto |  |
-| 404 | No se encuentra | <ul><li>Comprueba el punto de conexión</li><li>Comprueba que el ID del paquete es correcto</li></ul> |
+| 404 | No encontrado | <ul><li>Comprueba el punto de conexión</li><li>Comprueba que el ID del paquete es correcto</li></ul> |
 | 400 | Solicitud incorrecta | <ul><li>Hay un error en el JSON. Consulta el mensaje de error para obtener más información.</li></ul> |
 
 </Accordion>
@@ -325,7 +325,7 @@ A modo de prueba, envía varios eventos como se indica a continuación:
 
 <div id="release-notes" />
 
-<Accordion title="Notas de la versión">
+<Accordion title="Notas de lanzamiento">
 
 <table><caption>Notas de la versión del SDK web</caption><thead><tr><th>Fecha </th><th>Versión del punto de conexión\*</th><th>Notas</th></tr></thead><tbody><tr><td>12-05-2020</td><td>1</td><td> Lanzamiento inicial</td></tr><tr><td>24-05-2020</td><td>1</td><td> </td></tr></tbody><tfoot><tr><td colspan="3">\* El número de versión se refiere al número de versión del punto de conexión. <code>https://webs2s.appsflyer.com/v1/<var>method</var></code> </td></tr></tfoot></table>
 

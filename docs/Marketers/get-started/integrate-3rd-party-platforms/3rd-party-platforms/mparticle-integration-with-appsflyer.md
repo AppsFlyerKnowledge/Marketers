@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-04-03T05:31:23Z'
-  edited_at: '2026-08-22T00:11:43Z'
+  edited_at: '2026-12-10T14:04:05Z'
   id: 209787323
   locale: es
   section: 3rd-party platforms
@@ -27,7 +27,7 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -105,10 +105,10 @@ Puedes encontrar información general sobre la integración de AppsFlyer en [htt
 
 3. Haz clic en el mosaico de AppsFlyer para mostrar los detalles de la integración, que proporcionan información sobre la integración.
 
-<Image align="center" alt="Mosaico de AppsFlyer en el Directory de mParticle" src="https://files.readme.io/53ea474eeb94c551677dd7a4ce190d6ed5972d65eafacd773b61d4ebd954fe2c-115015667883.png" />
+<Image align="center" alt="Mosaico de AppsFlyer en el directorio de mParticle" src="https://files.readme.io/53ea474eeb94c551677dd7a4ce190d6ed5972d65eafacd773b61d4ebd954fe2c-115015667883.png" />
 <Image align="center" alt="Detalles de la integración de AppsFlyer en mParticle" src="https://files.readme.io/afa886e48f2cddde39007275a72ce03c4a6c4182408bb2ad4c8c183b1591b47d-115015666683.png" />
 
-4. Haz clic en **Añadir AppsFlyer a Setup**.
+4. Haz clic en **Add AppsFlyer to Setup**.
 
 5. Selecciona el tipo de integración del feed de entrada y haz clic en **Añadir a Setup**.
 
@@ -156,7 +156,7 @@ af_dp → $deeplink_path
 <Tabs>
 <Tab title="Android">
 
-Para Android: hazlo con Shared Preferences: <Anchor target="_blank" href="https://developer.android.com/reference/android/content/SharedPreferences.html">aquí.</Anchor>
+Para Android: hazlo con Shared Preferences: <Anchor target="_blank" href="https://developer.android.com/reference/android/content/SharedPreferences.html">aquí.</Anchor>.
 
 ```java
 AttributionListener myListener = new AttributionListener() {
@@ -214,7 +214,7 @@ Para iOS: haz esto en UserDefaults: <Anchor target="_blank" href="https://develo
 
 ### Casos de uso de AppsFlyer/mparticle
 
-| Caso de uso | Destino de engagement | Método del SDK de AppsFlyer | Método del Kit mParticle-AF |
+| Caso de uso | Plataforma | Método del SDK de AppsFlyer | Método del Kit mParticle-AF |
 | --- | --- | --- | --- |
 | Deferred Deep Linking | apps de iOS, | onConversionDataSuccess | checkForDeferredDeepLinkWithCompletionHandler |
 | enlaces universales | apps de iOS, | continueUserActivity | continueUserActivity |

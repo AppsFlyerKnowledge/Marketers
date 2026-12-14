@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-11-20T09:26:13Z'
-  edited_at: '2026-08-22T00:33:41Z'
+  edited_at: '2026-12-10T14:26:31Z'
   id: 360003798297
   locale: es
   section: Email service providers
@@ -85,20 +85,20 @@ Cuando configuras OneLink con enlaces universales, ya tienes un AASA asociado co
 
 1. Ve a la configuración de OneLink y busca un OneLink que esté configurado con enlaces universales.
 2. Agrega **/.well-known/apple-app-site-association** al final de la URL de OneLink.
-3. Pega el OneLink en la barra de direcciones del navegador y presiona enter. Por ejemplo: **`<OneLinkSubdomain>`.onelink.me/.well-known/apple-app-site-association**. Cuando lo haces, el archivo AASA se descarga en tu computadora. Puedes abrirlo usando cualquier editor de texto simple.
+3. Pega el OneLink en la barra de direcciones del navegador y presiona Enter. Por ejemplo: **`<OneLinkSubdomain>`.onelink.me/.well-known/apple-app-site-association**. Cuando lo hagas, el archivo AASA se descargará en tu computadora. Puedes abrirlo usando cualquier editor de texto simple.
 4. Envía este archivo AASA a Responsys. Para obtener más información y conocer más sobre el contenido de este archivo, consulta la página 11 de la <Anchor target="_blank" href="https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCFB/pdf/ios-universal-links-dev-guide.pdf">guía de Oracle</Anchor>.
 
 </Accordion>
 
 <div id="asset-links-for-android" />
 
-<Accordion title="Asset Links para Android">
+<Accordion title="Enlaces de recursos para Android">
 
-Cuando configuras OneLink con enlaces de aplicaciones, ya tienes un archivo Asset Links asociado con OneLink. Para obtener el archivo Asset Links. Para obtener el archivo Asset Links:
+Cuando configuras OneLink con enlaces de aplicaciones, ya tienes un archivo de enlaces de recursos asociado con OneLink. Para obtener el archivo Asset Links. Para obtener el archivo de enlaces de recursos:
 
 1. Ve a la configuración de OneLink y busca un OneLink que esté configurado con enlaces de aplicaciones.
 2. Agrega **/.well-known/assetlinks.json** al final de la URL de OneLink.
-3. Pega el OneLink en la barra de direcciones del navegador y presiona enter. Por ejemplo:**`<OneLinkSubdomain>`.onelink.me/.well-known/assetlinks.json**. Cuando lo haces, el archivo Asset Links se descarga en tu computadora. Puedes abrirlo usando cualquier editor de texto simple.
+3. Pega el OneLink en la barra de direcciones del navegador y presiona Enter. Por ejemplo:**`<OneLinkSubdomain>`.onelink.me/.well-known/assetlinks.json**. Cuando lo hagas, el archivo de enlaces de recursos se descargará en tu computadora. Puedes abrirlo usando cualquier editor de texto simple.
 4. Envía este archivo Asset Links a Responsys. Para obtener más información y saber más sobre el contenido de este archivo, consulta <Anchor target="_blank" href="https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCFB/android/app-links/">esta guía</Anchor>.
 
 </Accordion>
@@ -109,7 +109,7 @@ Cuando configuras OneLink con enlaces de aplicaciones, ya tienes un archivo Asse
 
 <div id="step-1-for-android-setting-up-your-app-to-support-app-links" />
 
-<Accordion title="Paso 1 para Android: Configuración de tu aplicación para que sea compatible con App Links">
+<Accordion title="Paso 1 para Android: Configurar la aplicación para que admita enlaces de aplicaciones">
 
 <div id="adding-the-click-domain-to-the-activity-in-the-android-manifest" />
 
@@ -155,9 +155,9 @@ Para resolver dominios de clic:
 
 <div id="step-1-for-ios-setting-up-your-app-to-support-universal-links" />
 
-<Accordion title="Paso 1 para iOS: Configurar tu aplicación para que sea compatible con enlaces universales">
+<Accordion title="Paso 1 para iOS: Configurar la aplicación para que admita enlaces universales">
 
-En esta sección se explica cómo configurar tu aplicación para que sea compatible con enlaces universales.
+En esta sección se explica cómo configurar tu aplicación para que admita enlaces universales.
 
 <div id="associating-click-domains-in-xcode" />
 
@@ -246,9 +246,9 @@ Para resolver dominios de clic:
 ## Envío de tu primer correo electrónico
 
 1. Crea una URL de OneLink en la página de Gestión de enlaces (o manualmente).
-2. Al crear la URL de OneLink, asegúrate de codificar por URL todos los valores de los parámetros.
+2. Al crear la URL de OneLink, asegúrate de codificar en la URL todos los valores de los parámetros.
 3. Los siguientes parámetros son muy recomendables para usar:
-   * pid (media source): utiliza una fuente de medios que signifique este uso, por ejemplo Email.
+   * pid (fuente de medios): utiliza una fuente de medios que signifique este uso, por ejemplo, correo electrónico.
    * c (campaña): el nombre de la campaña que se quiere medir.
    * af\_dp: el esquema de URI de enlace profundo al que deseas enlazar profundamente a tus usuarios.
    * af\_web\_dp: dónde redirigir a los usuarios haciendo clic en el enlace en un dispositivo de escritorio.
@@ -266,7 +266,7 @@ Para resolver dominios de clic:
 >
 > **Ejemplo**
 >
-> Los parámetros de URL no están codificados por URL en este ejemplo, para que sean legibles.
+> Los parámetros de la URL no están codificados en la URL en este ejemplo, para que sean legibles:
 >
 > ```http
 > https://greatapp.onelink.me/abcd?pid=Email&c=Spring_Newsletter&is_retargeting=true&

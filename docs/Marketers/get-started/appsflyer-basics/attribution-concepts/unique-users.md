@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-08-11T09:52:33Z'
-  edited_at: '2026-08-12T11:57:27Z'
+  edited_at: '2026-12-10T14:02:10Z'
   id: 27435981457553
   locale: es
   section: Attribution concepts
@@ -98,7 +98,7 @@ Cuando un evento in-app no está atribuido, es decir que ocurre después de una 
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Detalles |
 | --- | --- |

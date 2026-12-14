@@ -16,7 +16,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2019-12-02T14:01:53Z'
-  edited_at: '2026-08-12T11:58:11Z'
+  edited_at: '2026-12-10T14:02:53Z'
   id: 360004013198
   locale: es
   section: Working with agencies
@@ -33,7 +33,7 @@ Mira el vídeo a continuación para aprender:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Al trabajar con agencias, desactivar un partner integrado no desactiva automáticamente ciertas capacidades de atribución para las agencias vinculadas a ese partner:
 >
@@ -48,4 +48,4 @@ Mira el vídeo a continuación para aprender:
 
 <Embed title="Colaboración con agencias y configuración inicial" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/3oc17c9r89" providerUrl="https://fast.wistia.com" />
 
-<div data-zendesk-anchors="h_01KC9MDDRPTB05PV6NCGZVFRMJ=importante" />
+<div data-zendesk-anchors="h_01KC9MDDRPTB05PV6NCGZVFRMJ=dos-puntos-" />

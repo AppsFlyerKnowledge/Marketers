@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-12-06T14:20:35Z'
-  edited_at: '2026-08-12T12:19:44Z'
+  edited_at: '2026-12-10T14:21:46Z'
   id: 11189057923601
   locale: es
   section: Media source configuration
@@ -59,7 +59,7 @@ Consulta <Anchor target="_blank" href="/marketers/es/docs/partner-integrations?q
 
 <div id="troubleshooting" />
 
-## Resolución de Problemas
+## Resolución de problemas
 
 <div id="if-i-see-an-interesting-partner-without-any-contact-details-what-should-i-do" />
 

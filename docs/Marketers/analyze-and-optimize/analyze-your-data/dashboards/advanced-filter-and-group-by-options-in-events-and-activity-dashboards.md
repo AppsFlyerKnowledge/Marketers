@@ -19,7 +19,7 @@ x-zendesk:
     - Marketing Analytics
     - Agencies
   created_at: '2016-08-08T14:04:48Z'
-  edited_at: '2023-04-01T23:21:33Z'
+  edited_at: '2026-12-10T13:55:58Z'
   id: 211490886
   locale: es
   section: Dashboards
@@ -80,11 +80,11 @@ Las opciones de agrupación te permiten clasificar aún más los resultados de t
 
 * Basado en el parámetro de AppsFlyer **af\_siteid** que representa al publisher que impulsó la instalación. Puedes ver qué publisher te trae usuarios de la más alta calidad. Luego podrás identificar fácilmente qué ID de sitio tienen una tasa de conversión baja. Esto indica la calidad y legitimidad del tráfico.
 
-* **Geolocalización**
+* **Geografía**
 
 * Te permite ver el mejor tráfico por país. Esto tiene un impacto directo en cuánto estás dispuesto a invertir por país.
 
-* **Canal**
+* **Ejemplo**
 
 * Te permite ver los datos por canal. Por ejemplo, puedes ver canales de Meta (Anuncios de Meta, Instagram, Audience Network o Messenger) y canales de Google (Búsqueda, UAC, mGDN, etc...).
 
@@ -99,7 +99,7 @@ Si seleccionas **ID de sitio**, los datos que se muestran se basan en tus selecc
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Los datos de Site\_id están disponibles a partir del 16 de mayo de 2016.
 
@@ -125,7 +125,7 @@ Las opciones de filtrado se amplían:
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si seleccionas una Campaña/Canal, pero no una Fuente de medios, se mostrará una notificación de advertencia indicando que debes seleccionar primero una fuente de medios.
 

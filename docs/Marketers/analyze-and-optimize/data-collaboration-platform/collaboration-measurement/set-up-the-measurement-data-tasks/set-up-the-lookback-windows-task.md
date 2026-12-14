@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T11:38:51Z'
-  edited_at: '2026-08-12T11:53:08Z'
+  edited_at: '2026-12-10T13:58:38Z'
   id: 38191154658193
   locale: es
   section: Set up the measurement data tasks
@@ -29,7 +29,7 @@ Las ventanas de lookback definen el tiempo máximo entre un engagement del usuar
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de que un colaborador que no sea el propietario de la colaboración pueda configurar la tarea de ventanas de lookback, el propietario primero debe asignársela. Para obtener más información, consulta Asignar tareas de configuración.
 
@@ -44,7 +44,7 @@ Para abrir la tarea de ventanas de lookback, sigue estos pasos:
 1. En AppsFlyer, en el menú lateral, ve a **Colaborar** > **Data Clean Room**.
 2. En la página **Data Collaboration Platform**, selecciona la colaboración que deseas configurar.
 3. En la parte inferior de la página de colaboración, haz clic en **Configurar medición.**
-   * Si el enlace aparece en gris, configura las <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">fuentes de datos</Anchor> y las <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">audiencias</Anchor> de la colaboración.
+   * Si el enlace aparece atenuado, configura las <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">fuentes de datos</Anchor> y las <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">audiencias</Anchor> de la colaboración.
 4. En la página **Measurement Setting**, haz clic en el panel de tareas **Lookback windows** para abrir el cuadro de diálogo **Lookback windows**.
 
    <div id="note" />
@@ -86,4 +86,4 @@ Si tienes una campaña off-site en funcionamiento con Google Ads, la tarea Venta
 2. Haz clic en el **icono de flecha** para abrir la página de configuración de la acción de conversión correspondiente en la plataforma de Google Ads.
 3. Actualiza la configuración de la ventana de lookback según sea necesario en Google Ads.
 
-<div data-zendesk-anchors="set-lookback-windows=configurar-ventanas-de-lookback h_01K3G9Q0G79BDATM6T80T6F6TX=configurar-ventanas-de-lookback prerequisites=prerrequisitos h_01K3G9Q0G7XSM1VS4VF9VCTWD0=prerrequisitos open-the-lookback-windows-task=abrir-la-tarea-de-ventanas-de-lookback h_01K3G9Q0G7FM4MMR6CVWM4ATRA=abrir-la-tarea-de-ventanas-de-lookback h_01K3G9Q0G7DQRCX9FH9Q3N17N3=nota set-the-collaboration-lookback-window=configurar-la-ventana-de-lookback-de-la-colaboraci%C3%B3n h_01K3G9Q0G7X7FY6C0H4DQYSP3F=configurar-la-ventana-de-lookback-de-la-colaboraci%C3%B3n set-the-meta-ads-lookback-window=configurar-la-ventana-de-lookback-de-meta-ads h_01K3G9Q0G71ADFQ9QHBXJBTEAA=configurar-la-ventana-de-lookback-de-meta-ads google-ads-lookback-window=ventana-de-lookback-de-google-ads h_01K3G9Q0G7HEFS65XA6YD0V6YD=ventana-de-lookback-de-google-ads" />
+<div data-zendesk-anchors="set-lookback-windows=configurar-ventanas-de-lookback h_01K3G9Q0G79BDATM6T80T6F6TX=configurar-ventanas-de-lookback prerequisites=requisitos-previos h_01K3G9Q0G7XSM1VS4VF9VCTWD0=requisitos-previos open-the-lookback-windows-task=abrir-la-tarea-de-ventanas-de-lookback h_01K3G9Q0G7FM4MMR6CVWM4ATRA=abrir-la-tarea-de-ventanas-de-lookback h_01K3G9Q0G7DQRCX9FH9Q3N17N3=nota set-the-collaboration-lookback-window=configurar-la-ventana-de-lookback-de-la-colaboraci%C3%B3n h_01K3G9Q0G7X7FY6C0H4DQYSP3F=configurar-la-ventana-de-lookback-de-la-colaboraci%C3%B3n set-the-meta-ads-lookback-window=configurar-la-ventana-de-lookback-de-meta-ads h_01K3G9Q0G71ADFQ9QHBXJBTEAA=configurar-la-ventana-de-lookback-de-meta-ads google-ads-lookback-window=ventana-de-lookback-de-google-ads h_01K3G9Q0G7HEFS65XA6YD0V6YD=ventana-de-lookback-de-google-ads" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2024-07-24T14:10:54Z'
-  edited_at: '2026-08-12T12:24:48Z'
+  edited_at: '2026-12-10T14:26:37Z'
   id: 26967438815377
   locale: es
   section: Email service providers
@@ -36,7 +36,7 @@ AppsFlyer aborda este problema con una solución de integración de ESP, que per
 
 Configura una integración de ESP con AppsFlyer para experiencias de deep linking seguras en tus campañas de correo electrónico, para un engagement óptimo de usuarios móviles y tasas de conversión.
 
-La solución de integración ESP de AppsFlyer es una funcionalidad premium. Si quieres saber más o empezar, ponte en contacto con nosotros en [hello@appsflyer.com](mailto:hello@appsflyer.com).
+La solución de integración ESP de AppsFlyer es una función premium. Si quieres saber más o empezar, ponte en contacto con nosotros en [hello@appsflyer.com](mailto:hello@appsflyer.com).
 
 <div id="set-up-the-integration" />
 
@@ -79,9 +79,9 @@ Consiste en un subdominio y tu dominio principal, como mail.yourbrand.com. Difer
 
 <div id="h_01JMYD02VRGT8353RDBARRPJ2M" />
 
-<Accordion title="Paso 2. Usa una plantilla de OneLink para tu campaña de correo electrónico">
+<Accordion title="2. Usa una plantilla de OneLink para tu campaña de correo electrónico">
 
-Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> y configura Universal Links/App Links bajo "**Cuando la aplicación está instalada**". Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
+Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> y configura Universal Links/App Links bajo "**Cuando la aplicación está instalada**". Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
 
 *Si ya tienes una plantilla de OneLink existente configurada que habilita Universal Links/App Links, puedes usarla.
 
@@ -89,7 +89,7 @@ Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-templ
 
 <div id="step-3-set-your-esp-integration-in-appsflyer" />
 
-<Accordion title="Paso 3. Configura tu integración ESP en AppsFlyer">
+<Accordion title="3. Configura tu integración ESP en AppsFlyer">
 
 Ahora es el momento de configurar tu integración ESP en AppsFlyer. Ten en cuenta que este paso y el siguiente ("[Paso 4. Configura tu aplicación](#step-2-configure-your-app-developer-task)") se pueden configurar al mismo tiempo.
 
@@ -114,7 +114,7 @@ Necesitarás lo siguiente de tu ESP:
 * El dominio de seguimiento de clics que creaste en el paso 1.
 * Endpoint de ESP
 
-Haz clic en **Siguiente**.
+**Nota**:
 
 5. Ingresa tu dominio de seguimiento de clics y el endpoint de ESP, luego haz clic en **Validar conexión**. Esto valida que el dominio de seguimiento de clics apunte al endpoint que has registrado.
 
@@ -143,7 +143,7 @@ Tu integración ESP ha sido creada.
 
 <div id="step-2-configure-your-app-developer-task" />
 
-<Accordion title="Paso 4. Configura tu aplicación (tarea del desarrollador)">
+<Accordion title="4. Configura tu aplicación (tarea del desarrollador)">
 
 Haz que tu desarrollador realice las siguientes configuraciones en tu aplicación:
 

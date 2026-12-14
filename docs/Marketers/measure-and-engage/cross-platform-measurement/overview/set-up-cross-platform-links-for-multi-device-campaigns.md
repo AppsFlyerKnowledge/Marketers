@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2022-06-19T07:02:43Z'
-  edited_at: '2026-12-02T01:30:26Z'
+  edited_at: '2026-12-10T14:13:56Z'
   id: 6966260647185
   locale: es
   section: Overview
@@ -26,7 +26,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 Con los enlaces multiplataforma de OneLink de AppsFlyer (URLs de impresión), puedes atribuir las aplicaciones de una plataforma a las vistas de anuncios que se muestran en otra plataforma. Varias instalaciones dentro del mismo hogar se pueden atribuir a la misma impresión de anuncios multiplataforma.
 
@@ -60,7 +60,7 @@ Para configurar la atribución multiplataforma utilizando URLs de impresión mul
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Asegúrate de habilitar la integración de partners realizando los pasos a continuación para todas las aplicaciones objetivo que seleccionaste en la plantilla de OneLink (ver la [sección anterior](#crea-o-edita-una-plantilla-de-onelink-para-la-atribución-multiplataforma)). Si la integración está deshabilitada para una de las aplicaciones objetivo, la atribución multiplataforma no ocurrirá.
 
@@ -106,7 +106,7 @@ Para crear un <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integra
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Para medios propios y partners no integrados, añade parámetros según sea necesario.  <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más</Anchor> sobre los parámetros que puedes agregar para obtener datos y métricas adicionales.
 
@@ -125,7 +125,7 @@ Opcionalmente, puedes asignar la **misma prioridad** a los clics e impresiones e
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Habilitar la prioridad igual puede hacer que AppsFlyer priorice su propia atribución sobre otras fuentes. Utiliza esta configuración con precaución y solo si se alinea con tu estrategia general de atribución.
 
@@ -133,7 +133,7 @@ Opcionalmente, puedes asignar la **misma prioridad** a los clics e impresiones e
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Observaciones |
 | --- | --- |
@@ -144,7 +144,7 @@ Opcionalmente, puedes asignar la **misma prioridad** a los clics e impresiones e
 | <span id="reporting"></span>Reportes | <ul><li>Las instalaciones multiplataforma están disponibles en los dashboards y reportes regulares de AppsFlyer:<ul><li>Datos agregados, <Anchor target="_blank" href="/marketers/es/docs/getting-started-with-appsflyer-dashboards">dashboards</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview">reportes</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Reportes</Anchor> de raw data</li></ul></li><li>Las impresiones multiplataforma no se muestran en los dashboards a nivel de aplicación. Sin embargo, están disponibles en el <Anchor target="_blank" href="/marketers/es/docs/data-locker-advertiser-reports#user-journey">reporte de engagements multiplataforma</Anchor> a través de Data Locker.</li><li>Asegúrate de usar convenciones de nomenclatura de parámetros que identifiquen fácilmente tu campaña multiplataforma.</li></ul> |
 | <span id="ip-masking"></span>Enmascaramiento de IP | No se admite el enmascaramiento de IP para engagements multiplataforma, ya que es una característica a nivel de aplicación. Si `ip_masking` está configurado, la instalación no se atribuirá al engagement multiplataforma. |
 | <span id="ctvto-mobile"></span>CTV-to-mobile | Los flujos de atribución de CTV-to-mobile están disponibles solo para [partners integrados](/docs/set-up-cross-platform-links-for-multi-device-campaigns#list-of-ad-networks) que tienen la autorización para realizar campañas multiplataforma. |
-| <span id="cross-platform-attribution-links-in-mobile-devices"></span>Enlaces de atribución multiplataforma en dispositivos móviles | Cuando se visualiza un enlace de atribución multiplataforma en un dispositivo móvil, la atribución se determina por la lógica estándar de modelado probabilístico móvil, no por el flujo de atribución multiplataforma diseñado para <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC y consolas. En consecuencia, las impresiones móviles no serán elegibles para la [misma prioridad](#step-3-enable-equal-priority-for-crossplatform-impressions), [ventana de lookback extendida](#attribution-window) o [atribución por hogar](#household-attribution) que está disponible para impresiones genuinas multiplataforma. |
+| <span id="cross-platform-attribution-links-in-mobile-devices"></span>Enlaces de atribución multiplataforma en dispositivos móviles | Cuando se visualiza un enlace de atribución multiplataforma en un dispositivo móvil, la atribución se determina por la lógica estándar de modelado probabilístico móvil, no por el flujo de atribución multiplataforma diseñado para <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#tv-screens">CTV</Anchor>, PC y consolas. En consecuencia, las impresiones móviles no podrán optar a la [misma prioridad](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#step-3-enable-equal-priority-for-crossplatform-impressions), la [ventana de lookback extendida](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#attribution-window) ni la [atribución por hogar](/docs/set-up-cross-platform-links-for-multi-device-campaigns?utm_campaign=onelink&utm_medium=ui&utm_source=hq1#household-attribution) disponibles para las impresiones multiplataforma genuinas. La atribución de re-engagement no es compatible con los enlaces de atribución multiplataforma. Esto se aplica a todos los flujos, incluidos los de móvil a móvil. |
 | <span id="agency-permissions"></span>Permisos de la agencia | Las agencias no pueden activar ni desactivar la "Misma prioridad de atribución multiplataforma" desde su lado. Esta configuración se copia directamente de la configuración del anunciante para la ad network específica. |
 | Aplicaciones de la plantilla | Las aplicaciones móviles asociadas a la plantilla deben estar entre las aplicaciones seleccionadas en la sección de atribución multiplataforma. |
 
@@ -157,7 +157,7 @@ AppsFlyer y tvScientific difieren en sus modelos de atribución. Esto puede hace
 | Causa | tvScientific | AppsFlyer |
 | --- | --- | --- |
 | Modelo de referencia | Modelo de atribución de crédito compartido | Modelo de atribución de último toque |
-| Ventana de lookback | Hasta 30 días | Hasta 72 horas |
+| Ventana retrospectiva | Hasta 30 días | Hasta 72 horas |
 | Reorientación | Atribución tanto de nuevos usuarios (instalaciones) como de usuarios que regresan (re-engagements) | Atribución solo de nuevos usuarios (instalaciones) |
 | Asignación de costos | El costo se asigna a la impresión independientemente del sistema operativo | El costo se asigna a la impresión en sistemas separados para iOS y Android |
 
@@ -181,4 +181,4 @@ Las impresiones multiplataforma no se muestran en los dashboards a nivel de apli
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general 01H8V0RV7X8JEVEJ36TJB1X43D=descripci%C3%B3n-general app-group-vs-individual-app-%E2%80%93-attribution-logic=c%C3%B3mo-funciona-la-l%C3%B3gica-de-atribuci%C3%B3n h_01KANVNVCY6JFTJ1SVK3DGM54C=c%C3%B3mo-funciona-la-l%C3%B3gica-de-atribuci%C3%B3n step-1-create-or-edit-a%C2%A0onelink-template%C2%A0for-crossplatform-attribution=crea-o-edita-una-plantilla-de-onelink-para-la-atribuci%C3%B3n-multiplataforma h_01HVECG1TZ8B5GH28CZM2186BF=crea-o-edita-una-plantilla-de-onelink-para-la-atribuci%C3%B3n-multiplataforma set-up-crossplatform-attribution=configura-la-integraci%C3%B3n-de-partners-multiplataforma h_01HVECG1TZSDTP0WBG7XYM509G=configura-la-integraci%C3%B3n-de-partners-multiplataforma 01JEKG3V0C75G782RC7CE9DAV2=importante h_01HVECG1TZKNG17STSN5XJAF9C=step-2-enable-viewthrough-attribution step-4-create-an%C2%A0attribution-link%C2%A0crossplatform-impression-url=step-4-create-an-attribution-link-crossplatform-impression-url h_01HVECG1TZ6WP257R9D8A105FR=step-4-create-an-attribution-link-crossplatform-impression-url h_01HVECG1TZ3K1EFA22716K2B9X=importante-1 h_01K2HBZKX0EJHSVCXJJ97NMVXZ=equal-priority-advanced-setting equal-priority-impact-note=nota h_01K2HBZKX0ECJPTQMPPXC3JBVC=nota traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01HVED5DJPFR5XCWYDSYCHMCR6=caracter%C3%ADsticas-y-limitaciones discrepancies=discrepancias h_01HVED5DJPMP3AQDTN3GM77T2F=discrepancias faq=preguntas-frecuentes h_01HVED5DJPBPDSZ0AAY1RG8NEZ=preguntas-frecuentes h_01K4AC2J63B4MBTDGZHH7ACRCG=does-enable-viewthrough-attribution-via-probabilistic-modeling-need-to-be-turned-on why-don%E2%80%99t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard=why-don-t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard h_01K4AC2J63KBF8X20DMNPW1GTK=why-don-t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8V0RV7X8JEVEJ36TJB1X43D=visi%C3%B3n-general app-group-vs-individual-app-%E2%80%93-attribution-logic=c%C3%B3mo-funciona-la-l%C3%B3gica-de-atribuci%C3%B3n h_01KANVNVCY6JFTJ1SVK3DGM54C=c%C3%B3mo-funciona-la-l%C3%B3gica-de-atribuci%C3%B3n step-1-create-or-edit-a%C2%A0onelink-template%C2%A0for-crossplatform-attribution=crea-o-edita-una-plantilla-de-onelink-para-la-atribuci%C3%B3n-multiplataforma h_01HVECG1TZ8B5GH28CZM2186BF=crea-o-edita-una-plantilla-de-onelink-para-la-atribuci%C3%B3n-multiplataforma set-up-crossplatform-attribution=configura-la-integraci%C3%B3n-de-partners-multiplataforma h_01HVECG1TZSDTP0WBG7XYM509G=configura-la-integraci%C3%B3n-de-partners-multiplataforma 01JEKG3V0C75G782RC7CE9DAV2=importante h_01HVECG1TZKNG17STSN5XJAF9C=step-2-enable-viewthrough-attribution step-4-create-an%C2%A0attribution-link%C2%A0crossplatform-impression-url=step-4-create-an-attribution-link-crossplatform-impression-url h_01HVECG1TZ6WP257R9D8A105FR=step-4-create-an-attribution-link-crossplatform-impression-url h_01HVECG1TZ3K1EFA22716K2B9X=importante-1 h_01K2HBZKX0EJHSVCXJJ97NMVXZ=equal-priority-advanced-setting equal-priority-impact-note=advertencia h_01K2HBZKX0ECJPTQMPPXC3JBVC=advertencia traits-and-limitations=rasgos-y-limitaciones h_01HVED5DJPFR5XCWYDSYCHMCR6=rasgos-y-limitaciones discrepancies=discrepancias h_01HVED5DJPMP3AQDTN3GM77T2F=discrepancias faq=preguntas-frecuentes h_01HVED5DJPBPDSZ0AAY1RG8NEZ=preguntas-frecuentes h_01K4AC2J63B4MBTDGZHH7ACRCG=does-enable-viewthrough-attribution-via-probabilistic-modeling-need-to-be-turned-on why-don%E2%80%99t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard=why-don-t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard h_01K4AC2J63KBF8X20DMNPW1GTK=why-don-t-i-see-impressions-for-my-crossplatform-campaigns-in-the-dashboard" />

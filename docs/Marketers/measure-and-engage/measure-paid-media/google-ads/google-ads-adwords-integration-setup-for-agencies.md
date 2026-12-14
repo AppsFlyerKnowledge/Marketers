@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2017-07-23T11:26:20Z'
-  edited_at: '2026-09-17T00:27:16Z'
+  edited_at: '2026-12-10T14:21:11Z'
   id: 115003669983
   locale: es
   section: Google Ads
@@ -38,7 +38,7 @@ Antes de que la agencia pueda comenzar el proceso, el anunciante primero debe co
 
 ## Habilitación de la atribución de Google Ads a las agencias
 
-AppsFlyer admite las configuraciones de agencias con Google Ads. Es esencial que el anunciante y la agencia tengan cuentas separadas de Google Ads para permitir que AppsFlyer atribuya los datos correctamente.
+AppsFlyer admite configuraciones de agencias con Google Ads. Es fundamental que el anunciante y la agencia tengan cuentas de Google Ads separadas para que AppsFlyer pueda atribuir correctamente los datos.
 
 <div id="setting-up-google-ads-attribution-for-agencies" />
 
@@ -115,7 +115,7 @@ La agencia puede ver que el estado del enlace ahora está activo.
 
 Una agencia puede configurar varios ID de cliente de Google Ads, si es necesario.
 
-1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners**.
+1. En AppsFlyer, desde el menú lateral, selecciona **Colaboración** > **Partner Integrations**.
 2. Busca y selecciona **Google Ads**.
 
    <Image align="center" alt="gads-search.png" src="https://files.readme.io/97f9abe0e6bf4e07b81341f1c0a9978f6387747b412c53f7755c53a76ba0eaeb-50897694596881.png" />
@@ -159,11 +159,11 @@ Una agencia puede configurar varios ID de cliente de Google Ads, si es necesario
 
 <Image align="center" alt="" src="https://files.readme.io/036b4f1cef8fa9b537b3aeaaab3f4072a099f94b3a8bbc539838d7898185a1ad-50897694610065.png" />
 
-4. Haz clic en ***Guardar***.
+4. Haz clic en ***Save*** (Guardar).
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Importa las acciones de primera apertura e in-app a Google Ads para comenzar a contar las conversiones tanto en Google Ads como en tu panel de control de AppsFlyer.
 >
@@ -171,7 +171,7 @@ Una agencia puede configurar varios ID de cliente de Google Ads, si es necesario
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * Puede tardar hasta 6 horas en cambiar el estado de las nuevas conversiones de sin conversión reciente a registrando conversión.
 > * Si una agencia trabaja con una cuenta de MCC y la aplicación se promociona a través de varias subcuentas de MCC, todas las subcuentas deben configurarse en el campo de **ID de cliente de Google Ads** (como se ve en la captura de pantalla anterior).
@@ -187,9 +187,9 @@ Una agencia puede configurar varios ID de cliente de Google Ads, si es necesario
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
-> Para que Google Ads registre tus conversiones nuevas, **debes iniciar tu aplicación y ejecutar tus eventos in-app asignados** por lo menos una vez. Para probar aplicaciones de iOS, debes recopilar el identificador de anunciante (IDFA) para ver el evento. Las conversiones de eventos pueden tardar hasta 6 horas en agregarse a la cola. Una vez agregadas, puedes importarlas, y las conversiones nuevas cambian de estado y pasan de “No recent conversion” (Ninguna conversión reciente) a “recording conversion" (registro de conversión en curso).
+> Para que Google Ads registre tus nuevas conversiones, debes **iniciar tu aplicación y realizar los eventos mapeados in-app** al menos una vez. Para probar aplicaciones de iOS, debes recopilar IDFA para visualizar el evento. Puede tardar hasta 6 horas en que las conversiones de eventos se agreguen a la fila. Una vez agregadas, puedes importarlas, y las conversiones nuevas cambian de estado y pasan de “No recent conversion” (Ninguna conversión reciente) a “recording conversion" (registro de conversión en curso).
 
 1. Vuelve a la página **Overview** (Información general) de tu cuenta de Google Ads y ve a **TOOLS AND SETTINGS** (Herramientas y configuración) > **Measurement** (Medición) > **Conversions** (Conversiones).  
    <Image align="center" alt="conversions_overview_en-us__1_.png" src="https://files.readme.io/8e4217e0fc2d9696b9aaee3e247ce38fbd5bafd70f05101b31b4ab8de524b3cb-50897694610833.png" />
@@ -201,22 +201,22 @@ Una agencia puede configurar varios ID de cliente de Google Ads, si es necesario
 
    <div id="note-1" />
 
-   > 📘 **Nota**
+   > 📘 **Nota:**
    >
    > Debes volver a importar si se cambia el **identificador de evento de partner** en Google Ads, o si es PERSONALIZADO y el nombre del evento correspondiente ha cambiado en AppsFlyer.
 
 
    Haz clic en **Import and Continue** (Importar y continuar) y, a continuación, haz clic en **Done** (Listo).   
    <Image align="center" alt="select_events_to_import_en-us__4_.png" src="https://files.readme.io/efe5458d26e6085aa0c228b98f63d37ef932e672e83ebc9050437b3b1259eea1-50897658853905.png" />
-5. Ahora puedes ver tus eventos de conversión de terceros en la página **Conversions** (Conversiones) > **Summary** (Resumen). Si un evento no aparece en la lista o se ha eliminado de la lista de conversiones de Google Ads, haz clic en **Ver todas las acciones de conversión**. Aparecerá el filtro **Status** (Estado).   
+5. Ahora puedes ver tus eventos de conversión de terceros en la página **Conversions** (Conversiones) > **Summary** (Resumen). Si un evento no aparece en la lista o se ha eliminado de la lista de conversiones de Google Ads, haz clic en **Ver todas las acciones de conversión**. Aparecerá el filtro de **Estado**.   
    <Image align="center" alt="conversions_summary_en-us__5_.png" src="https://files.readme.io/406121cc793f06d778192f8c8b191d7db0f11f91614cc4cf411a940ea176cd95-50897694614801.png" />
 6. Haz clic en **Estado** y selecciona **Todos** para ver todos los eventos, incluidos los deshabilitados y eliminados.  
    <Image align="center" alt="conversion_action_status__6_.png" src="https://files.readme.io/f1294f57798cb4222775678a496be20b57238316b03a11e9a390b5362d1878c8-50897694615313.png" />
-7. ¡Felicitaciones! ¡Felicitaciones! Ya estás midiendo campañas móviles de Google Ads con AppsFlyer.
+7. ¡Felicitaciones! ¡Enhorabuena! ¡Ya estás midiendo las campañas móviles de Google Ads con AppsFlyer!
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Asegúrese de que su configuración de "include in conversions" (incluir en conversiones) esté alineada con los objetivos de su campaña de Google Ads. Para más información, consulta con tu representante de Google o consulta la documentación de Google <Anchor target="_blank" href="https://support.google.com/google-ads/answer/4677036?hl=en&co=ADWORDS.IsAWNCustomer=false">aquí</Anchor>.
 
@@ -238,4 +238,4 @@ Los datos de costos se muestran tanto en los paneles de control de la agencia co
 
 Si la agencia es transparente, en el panel de control del anunciante, los datos de costos se muestran en las campañas de Google Ads. Si no es así, los datos se muestran en las campañas de la agencia.
 
-<div data-zendesk-anchors="enabling-agency-attribution-of-google-ads=habilitaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-a-las-agencias h_01HKA1J5ES5T65NT5QMY5ZGXP6=habilitaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-a-las-agencias setting-up-google-ads-attribution-for-agencies=configurar-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HKA1J5ESJYS902S9Z3YY5FV9=configurar-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HKA1J5ESF3ZK9E9PKM9AN8C8=advertiser-prestep-enabling-the-agency-access-to-google-ads h_01HKA1J5ETKV3H3KYBEYQZMSXA=agency-step-1-accepting-the-link-id h_01HKA1J5ET2BV8GHXZS5T8KCGZ=agency-step-2-setting-up-google-ads-on-appsflyer h_01HKA1J5ETH4TTVDSP0HNK6F0Q=agency-step-3-mapping-your-inapp-events h_01HKA1J5ETK5PXYFPXPBVH0HJQ=importante h_01HKA1J5ETNQ1FCBMVTQED74HG=nota h_01HKA1J5ETKH9GKAX3HZMA7W57=step-4-measure-your-app-conversions-mandatory h_01HKA1J5ET210B40MPFQ79PPSN=importante-1 h_01HKA1J5ETNTFKKDF6NC635H3W=nota-1 h_01HKA1J5ETEWJN8MH9NPWTWX0F=nota-2 agencies-collecting-cost-clicks-and-impression-data=agencias-recopilaci%C3%B3n-de-datos-de-costos-clics-e-impresiones h_01HKA1J5ETPYE7B2NFPFHA05YT=agencias-recopilaci%C3%B3n-de-datos-de-costos-clics-e-impresiones" />
+<div data-zendesk-anchors="enabling-agency-attribution-of-google-ads=habilitaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-a-las-agencias h_01HKA1J5ES5T65NT5QMY5ZGXP6=habilitaci%C3%B3n-de-la-atribuci%C3%B3n-de-google-ads-a-las-agencias setting-up-google-ads-attribution-for-agencies=configurar-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HKA1J5ESJYS902S9Z3YY5FV9=configurar-la-atribuci%C3%B3n-de-google-ads-para-agencias h_01HKA1J5ESF3ZK9E9PKM9AN8C8=advertiser-prestep-enabling-the-agency-access-to-google-ads h_01HKA1J5ETKV3H3KYBEYQZMSXA=agency-step-1-accepting-the-link-id h_01HKA1J5ET2BV8GHXZS5T8KCGZ=agency-step-2-setting-up-google-ads-on-appsflyer h_01HKA1J5ETH4TTVDSP0HNK6F0Q=agency-step-3-mapping-your-inapp-events h_01HKA1J5ETK5PXYFPXPBVH0HJQ=importante h_01HKA1J5ETNQ1FCBMVTQED74HG=nota h_01HKA1J5ETKH9GKAX3HZMA7W57=step-4-measure-your-app-conversions-mandatory h_01HKA1J5ET210B40MPFQ79PPSN=dos-puntos- h_01HKA1J5ETNTFKKDF6NC635H3W=nota-1 h_01HKA1J5ETEWJN8MH9NPWTWX0F=advertencia agencies-collecting-cost-clicks-and-impression-data=agencias-recopilaci%C3%B3n-de-datos-de-costos-clics-e-impresiones h_01HKA1J5ETPYE7B2NFPFHA05YT=agencias-recopilaci%C3%B3n-de-datos-de-costos-clics-e-impresiones" />

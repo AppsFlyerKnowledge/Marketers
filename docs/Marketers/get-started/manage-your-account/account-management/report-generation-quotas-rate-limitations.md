@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2014-05-01T12:55:30Z'
-  edited_at: '2026-10-20T03:41:35Z'
+  edited_at: '2026-12-10T14:08:02Z'
   id: 207034366
   locale: es
   section: Account management
@@ -69,14 +69,14 @@ Para ver ejemplos, consulta las Preguntas frecuentes a continuación.
 
 Los reportes de raw data de Pull API tienen las siguientes cuotas diarias:
 
-| Tipo de reporte | Cuota diaria a nivel de aplicación (reportes) | Cuota diaria a nivel de cuenta (reportes) |
+| En esta sección se describe cómo editar la configuración existente de Data Locker para agregar los reportes de Optimización creativa. | Cuota diaria a nivel de aplicación (reportes) | Cuota diaria a nivel de cuenta (reportes) |
 | --- | --- | --- |
 | Instalaciones | 24 | 120 |
 | Eventos in-app | 12 | 60 |
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Las cuotas se aplican por tipo de reporte, por lo que cada tipo de reporte tiene una cuota independiente.
 
@@ -89,7 +89,7 @@ Las ad networks pueden extraer los siguientes tipos de reportes de postback:
 | Grupo de postback | Tipo de reporte  <br />(cada tipo de reporte tiene una cuota independiente) | Cuota diaria a nivel de aplicación | Cuota diaria a nivel de cuenta |
 | --- | --- | --- | --- |
 | Postbacks para atribución | <ul><li>Instalaciones</li><li>Conversiones de retargeting</li></ul> | 24 | 120 |
-| Postbacks para eventos in-app | <ul><li>Eventos dentro de la app</li><li>Retargeting de eventos in-app</li></ul> | 12 | 60 |
+| Postbacks para eventos in-app | <ul><li>Eventos in-app</li><li>Retargeting de eventos in-app</li></ul> | 12 | 60 |
 
 <div id="faq" />
 
@@ -106,8 +106,8 @@ Las ad networks pueden extraer los siguientes tipos de reportes de postback:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/data-availability-windows">Ventanas de disponibilidad de datos</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/data-availability-windows">Períodos de disponibilidad de los datos</Anchor>
 
-<div data-zendesk-anchors="rate-limits-for-reports=l%C3%ADmites-de-frecuencia-para-reportes h_01H9JNZFPSVXPKMEVR1ZR6PSYG=l%C3%ADmites-de-frecuencia-para-reportes aggregated-and-analytics-reports=reportes-agregados-y-an%C3%A1lisis h_01H9JNZFPS62A5CFWSXVPN8XM5=reportes-agregados-y-an%C3%A1lisis raw-data=datos-sin-procesar h_01H9JNZFPSPYWBB2MCZV2R2KX1=datos-sin-procesar h_01M4WW4PAZ64FXVR1QPKE53DS7=cuota-diaria-de-raw-data-de-pull-api h_01M4WW4PAZFMX9X0DFX1E6F9M0=nota ad-network-postback-reports-daily-quota=el-postback-de-la-ad-network-reporta-la-cuota-diaria h_01H9JNZFPSYXZNW81BZTRDS576=el-postback-de-la-ad-network-reporta-la-cuota-diaria h_01H9JNZFPT76RAV8JBTY2K75V4=preguntas-frecuentes h_01HE7SW3VWRNVY1WFB4YCSAVY6=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="rate-limits-for-reports=l%C3%ADmites-de-frecuencia-para-reportes h_01H9JNZFPSVXPKMEVR1ZR6PSYG=l%C3%ADmites-de-frecuencia-para-reportes aggregated-and-analytics-reports=reportes-agregados-y-an%C3%A1lisis h_01H9JNZFPS62A5CFWSXVPN8XM5=reportes-agregados-y-an%C3%A1lisis raw-data=datos-sin-procesar h_01H9JNZFPSPYWBB2MCZV2R2KX1=datos-sin-procesar h_01M4WW4PAZ64FXVR1QPKE53DS7=cuota-diaria-de-raw-data-de-pull-api h_01M4WW4PAZFMX9X0DFX1E6F9M0=advertencia ad-network-postback-reports-daily-quota=el-postback-de-la-ad-network-reporta-la-cuota-diaria h_01H9JNZFPSYXZNW81BZTRDS576=el-postback-de-la-ad-network-reporta-la-cuota-diaria h_01H9JNZFPT76RAV8JBTY2K75V4=preguntas-frecuentes h_01HE7SW3VWRNVY1WFB4YCSAVY6=ver-tambi%C3%A9n" />

@@ -9,7 +9,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-08-23T16:04:12Z'
-  edited_at: '2026-08-26T00:40:33Z'
+  edited_at: '2026-12-10T14:32:48Z'
   id: 50118956978577
   locale: es
   section: AppsFlyer Web Attribution
@@ -20,7 +20,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Vista general
+## Visión general
 
 La página de prueba del SDK web abre tu sitio web en una nueva pestaña del navegador con una sesión de prueba específica. Toda la actividad del SDK web en esa pestaña, incluidas las cargas de página, los eventos y las llamadas de identidad, se transmite en directo a la página de prueba, donde puedes inspeccionar cada evento y sus propiedades. Esto te permite verificar tu implementación en cuestión de minutos, sin esperar a que los datos aparezcan en los reportes.
 
@@ -34,7 +34,7 @@ Ejecuta una prueba cada vez que integres el SDK por primera vez o cambies la con
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de ejecutar una prueba, asegúrate de que tienes:
 
@@ -65,7 +65,7 @@ Una vez que se cumplan los requisitos previos, ejecuta una prueba de la siguient
 
 Cada fila de la tabla **Live events** muestra la marca de tiempo del evento, el tipo, el nombre y el estado de validación.
 
-| Tipo de evento | Qué significa |
+| Valores: app\_clip, full\_app | Qué significa |
 | --- | --- |
 | `pageLoad` | El Web SDK se cargó y registró una visita en una página. |
 | `setCustomerUserId` | El SDK establece el ID de usuario del cliente (CUID). |
@@ -97,4 +97,4 @@ Puedes ejecutar una prueba después de cada cambio en la configuración de tu We
 * **Añadir o cambiar un evento:** Activa el evento en tu sitio web; por ejemplo, completa una compra. Después, verifica que aparece una fila de EVENT con el nombre del evento, los ingresos y las propiedades correctas en los detalles del evento.
 * **Implementar el ID de usuario del cliente:** Regístrate o inicia sesión en tu sitio web y verifica que aparece un evento `setCustomerUserId`. Configurar el CUID mejora la precisión de la atribución y unifica los recorridos de usuario entre plataformas.
 
-<div data-zendesk-anchors="h_01WSDKTP0000000000OVRVW=vista-general overview=vista-general h_01WSDKTP0000000000PREQ1=prerrequisitos prerequisites=prerrequisitos h_01WSDKTP0000000000RUNT1=ejecutar-una-prueba run-a-test=ejecutar-una-prueba h_01WSDKTP0000000000REVW1=ver-la-tabla-de-eventos-en-directo view-the-live-events-table=ver-la-tabla-de-eventos-en-directo h_01WSDKTP0000000000RSTR1=reiniciar-o-borrar-una-prueba restart-or-clear-a-test=reiniciar-o-borrar-una-prueba h_01WSDKTP0000000000WHEN1=escenarios-de-prueba-habituales common-testing-scenarios=escenarios-de-prueba-habituales" />
+<div data-zendesk-anchors="h_01WSDKTP0000000000OVRVW=visi%C3%B3n-general overview=visi%C3%B3n-general h_01WSDKTP0000000000PREQ1=requisitos-previos prerequisites=requisitos-previos h_01WSDKTP0000000000RUNT1=ejecutar-una-prueba run-a-test=ejecutar-una-prueba h_01WSDKTP0000000000REVW1=ver-la-tabla-de-eventos-en-directo view-the-live-events-table=ver-la-tabla-de-eventos-en-directo h_01WSDKTP0000000000RSTR1=reiniciar-o-borrar-una-prueba restart-or-clear-a-test=reiniciar-o-borrar-una-prueba h_01WSDKTP0000000000WHEN1=escenarios-de-prueba-habituales common-testing-scenarios=escenarios-de-prueba-habituales" />

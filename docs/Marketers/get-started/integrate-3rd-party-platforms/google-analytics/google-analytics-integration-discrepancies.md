@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-07T13:38:17Z'
-  edited_at: '2026-08-12T12:00:09Z'
+  edited_at: '2026-12-10T14:04:51Z'
   id: 4413026674833
   locale: es
   section: Google Analytics
@@ -39,7 +39,7 @@ Cuando <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advance
 
 <div id="customer-user-id" />
 
-<Accordion title="ID de usuario del cliente">
+<Accordion title="Customer user ID">
 
 Google Analytics asocia los eventos por ID de usuario del cliente. El ID de usuario del cliente que AppsFlyer envía de forma predeterminada es el GAID o el IDFA.
 

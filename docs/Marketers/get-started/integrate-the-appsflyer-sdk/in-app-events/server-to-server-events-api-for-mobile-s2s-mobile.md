@@ -20,7 +20,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2014-05-21T17:47:21Z'
-  edited_at: '2026-08-22T00:14:04Z'
+  edited_at: '2026-12-10T14:06:18Z'
   id: 207034486
   locale: es
   section: In-app events
@@ -152,7 +152,7 @@ Al llegar, los eventos se marcan con el siguiente criterio de tiempo:
 
 * Se envía un evento con `eventTime` = lunes 21:00.
 
-| Llegada a AppsFlyer | Marca de tiempo de AppsFlyer | Nota |
+| Llegada a AppsFlyer | Marca de tiempo de AppsFlyer | Observación |
 | --- | --- | --- |
 | Martes 01:00 | Lunes 21:00 | Llegó antes del cierre de operaciones. El tiempo se ajusta al valor `eventTime`. |
 | Miércoles 09:00 | Miércoles 09:00 | Llegó después del cierre de operaciones. La hora se ajusta a la hora de llegada. |
@@ -181,7 +181,7 @@ AppsFlyer incluye `ua` y `ip` automáticamente para los eventos notificados a tr
 
 > 📘 **Note**
 >
-> **Nota**
+> **Advertencia**
 >
 > Para ser medido en <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview">Incrementality</Anchor>, los eventos S2S deben incluir el ID de publicidad en su payload (IDFA para iOS, GAID para Android).
 
@@ -202,7 +202,7 @@ Con el uso de un escalado gradual, AppsFlyer puede gestionar un alto volumen de 
 
 <div id="troubleshooting" />
 
-## Solución de problemas
+## Resolución de problemas
 
 <div id="events-arent-displaying-in-the-dashboard" />
 
@@ -265,4 +265,4 @@ Recomendamos introducir un breve retraso antes de enviar los eventos S2S dentro 
 
 </Accordion>
 
-<div data-zendesk-anchors="servertoserver-events-api-for-mobile=api-de-eventos-de-servidor-a-servidor-para-m%C3%B3viles h_01H9Q8KBYGXAA8H4AKKXP8T8DY=api-de-eventos-de-servidor-a-servidor-para-m%C3%B3viles populating-parameters=completando-par%C3%A1metros h_01H9Q8KBYGHY1SDSMSFZRT2JXZ=completando-par%C3%A1metros h_01H9Q8KBYG6W4TERWHARZZZASZ=difference-between-organic-and-nonorganic h_01H9Q8KBYG6EBKPS5Y2KC1QT7G=mapping-appsflyer-id-with-customer-user-id-cuid h_01H9Q8KBYGR26VMQR9Y0CK85F6=fetching-the-appsflyer-id h_01H9Q8KBYG8ASB1WB9X4XM3CYZ=time-stamping-s2s-events h_01H9Q8KBYG63SZWNM4GWSJG605=sending-negative-revenue including-user-agent-and-ip-address-in-s2s-events=h_01_including-user-agent-and-ip-address-in-s2s-events increasing-the-volume-of-data-transactions=aumentar-el-volumen-de-transacciones-de-datos h_01HX77GDZ1CCWN48CN616P860D=aumentar-el-volumen-de-transacciones-de-datos troubleshooting=soluci%C3%B3n-de-problemas h_01H9Q8KBYGYR9Y7DPCNWSB4QY0=soluci%C3%B3n-de-problemas h_01H9Q8KBYGYHCWAPPNMG9WB8QN=events-arent-displaying-in-the-dashboard h_01H9Q8KBYGDC68637RH4DE2FZX=events-dont-contain-revenue h_01H9Q8KBYGDQKZF90EJAXRTMF3=not-all-fields-are-populated-in-s2s-events h_01JWV0CS5BFBXDT333794BHFER=S2S_in-app_events_are_wrongly_attributed_as_organic" />
+<div data-zendesk-anchors="servertoserver-events-api-for-mobile=api-de-eventos-de-servidor-a-servidor-para-m%C3%B3viles h_01H9Q8KBYGXAA8H4AKKXP8T8DY=api-de-eventos-de-servidor-a-servidor-para-m%C3%B3viles populating-parameters=completando-par%C3%A1metros h_01H9Q8KBYGHY1SDSMSFZRT2JXZ=completando-par%C3%A1metros h_01H9Q8KBYG6W4TERWHARZZZASZ=difference-between-organic-and-nonorganic h_01H9Q8KBYG6EBKPS5Y2KC1QT7G=mapping-appsflyer-id-with-customer-user-id-cuid h_01H9Q8KBYGR26VMQR9Y0CK85F6=fetching-the-appsflyer-id h_01H9Q8KBYG8ASB1WB9X4XM3CYZ=time-stamping-s2s-events h_01H9Q8KBYG63SZWNM4GWSJG605=sending-negative-revenue including-user-agent-and-ip-address-in-s2s-events=h_01_including-user-agent-and-ip-address-in-s2s-events increasing-the-volume-of-data-transactions=aumentar-el-volumen-de-transacciones-de-datos h_01HX77GDZ1CCWN48CN616P860D=aumentar-el-volumen-de-transacciones-de-datos troubleshooting=resoluci%C3%B3n-de-problemas h_01H9Q8KBYGYR9Y7DPCNWSB4QY0=resoluci%C3%B3n-de-problemas h_01H9Q8KBYGYHCWAPPNMG9WB8QN=events-arent-displaying-in-the-dashboard h_01H9Q8KBYGDC68637RH4DE2FZX=events-dont-contain-revenue h_01H9Q8KBYGDQKZF90EJAXRTMF3=not-all-fields-are-populated-in-s2s-events h_01JWV0CS5BFBXDT333794BHFER=S2S_in-app_events_are_wrongly_attributed_as_organic" />

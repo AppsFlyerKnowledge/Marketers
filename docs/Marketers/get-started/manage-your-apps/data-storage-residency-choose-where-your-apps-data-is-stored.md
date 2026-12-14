@@ -11,7 +11,7 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-11-01T07:40:41Z'
-  edited_at: '2026-11-05T04:18:56Z'
+  edited_at: '2026-12-10T14:37:03Z'
   id: 52543591961745
   locale: es
   section: Manage your apps
@@ -34,7 +34,7 @@ La residencia del almacenamiento de datos no es de autoservicio. El campo **Data
 
 ## Selecciona una región de almacenamiento de datos para una aplicación
 
-**Prerrequisitos**
+**Requisitos previos**
 
 * Tu cuenta tiene residencia del almacenamiento de datos.
 * Eres administrador.
@@ -75,9 +75,9 @@ También eres responsable de asegurarte de que la región que selecciones cumpla
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Característica | Description |
+| Caducado | Descripción |
 | --- | --- |
 | Derecho | Se aplica a nivel de cuenta. El campo Data storage residency aparece solo en las cuentas que lo han adquirido. |
 | Selección | Se aplica a cada aplicación por separado. No se puede hacer un cambio masivo entre aplicaciones. |
@@ -91,7 +91,7 @@ También eres responsable de asegurarte de que la región que selecciones cumpla
 
 <div id="faq" />
 
-## PREGUNTAS FRECUENTES
+## Preguntas frecuentes
 
 <Accordion title="¿Puedo cambiar la región más adelante?">
 
@@ -113,8 +113,8 @@ Los datos históricos se conservan.
 
 <Accordion title="¿Con quién debo contactar si tengo preguntas?">
 
-Si quieres preguntar sobre el acceso a la residencia del almacenamiento de datos, contacta con tu CSM o con tu contacto de ventas. Para cambiar o revertir una región, contacta con Soporte. Para cuestiones legales, habla con tu propio equipo jurídico y con tu CSM.
+Si quieres preguntar sobre el acceso a la residencia del almacenamiento de datos, contacta con tu CSM o con tu contacto de ventas. Para cambiar o revertir una región, contacta con Soporte. Si tienes preguntas legales, habla con tu propio equipo jurídico y con tu CSM.
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01M6B0YXZKJQWN6GG8B5FW4WRV=informaci%C3%B3n-sobre-la-residencia-del-almacenamiento-de-datos h_01M6B0YXZKFKK0YRQV3W5Z0YE6=selecciona-una-regi%C3%B3n-de-almacenamiento-de-datos-para-una-aplicaci%C3%B3n h_01M6B0YXZKMH9FN31692MAR3Z2=qu%C3%A9-pasa-despu%C3%A9s-de-guardar h_01M6B0YXZKP6X079T5D5BRD20V=tus-responsabilidades h_01M6B0YXZKZM0272GEQ7BQW6ST=caracter%C3%ADsticas-y-limitaciones h_01M6B0YXZKXPDR7A74DP414WPX=preguntas-frecuentes" />
+<div data-zendesk-anchors="h_01M6B0YXZKJQWN6GG8B5FW4WRV=informaci%C3%B3n-sobre-la-residencia-del-almacenamiento-de-datos h_01M6B0YXZKFKK0YRQV3W5Z0YE6=selecciona-una-regi%C3%B3n-de-almacenamiento-de-datos-para-una-aplicaci%C3%B3n h_01M6B0YXZKMH9FN31692MAR3Z2=qu%C3%A9-pasa-despu%C3%A9s-de-guardar h_01M6B0YXZKP6X079T5D5BRD20V=tus-responsabilidades h_01M6B0YXZKZM0272GEQ7BQW6ST=rasgos-y-limitaciones h_01M6B0YXZKXPDR7A74DP414WPX=preguntas-frecuentes" />

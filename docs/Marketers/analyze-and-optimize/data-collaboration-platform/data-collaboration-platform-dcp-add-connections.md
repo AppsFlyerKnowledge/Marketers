@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-04-28T13:26:59Z'
-  edited_at: '2026-08-12T11:53:36Z'
+  edited_at: '2026-12-10T13:59:05Z'
   id: 24603890457617
   locale: es
   section: Data Collaboration Platform
@@ -62,7 +62,7 @@ También puedes crear una conexión de la fuente directamente al configurar una 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Al crear una conexión de fuentes de entrada para Amazon S3 o GCS, también se crea automáticamente la conexión de salida correspondiente de almacenamiento en la nube (y viceversa). Al eliminar una conexión de Amazon S3 o GCS, también se elimina automáticamente la otra. Como en realidad se trata de una única conexión, al eliminarla desde cualquiera de las pestañas se elimina de todos los lugares donde se utiliza.
 
@@ -80,7 +80,7 @@ Las conexiones de fuentes sirven para conectar de forma segura tus fuentes de da
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Busca el ID con la etiqueta **Locator**. Este **no** es el mismo ID que se utiliza para crear conexiones de salida de Snowflake.
 
@@ -157,7 +157,7 @@ s3://af-dcr-example-bucket/dcp-output/audiences/8f3a1c02-44b1-4e9a-9c7d-2b6e1a0f
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Esta estructura de carpetas se crea y gestiona automáticamente. Cualquier proceso automatizado que lea estos archivos debe seguir este patrón de ruta y esperar a que aparezca \_SUCCESS antes de procesar los archivos parciales para evitar leer una entrega incompleta.
 
@@ -214,7 +214,7 @@ Las conexiones de datos e identidad unifican datos fragmentados de usuarios para
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">DCP: configurar tus servicios en la nube</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">DCP: crear y activar audiencias</Anchor>
@@ -224,4 +224,4 @@ Las conexiones de datos e identidad unifican datos fragmentados de usuarios para
 
 </Accordion>
 
-<div data-zendesk-anchors="about-dcp-connections=sobre-las-conexiones-dcp h_01KXX80P91T92MH8KEGHVG3QP1=sobre-las-conexiones-dcp h_01KXX80P913HRREW60M6S316PP=create-source-connections h_01KY4HCGBBCD5FZD9RYNNVDYRC=nota source-cloud-service-connections=conexiones-de-servicios-en-la-nube-para-datos-de-la-fuente cloud-service-connections-for-source-data=conexiones-de-servicios-en-la-nube-para-datos-de-la-fuente h_01KXX80P914VFMH1T6FQF9KC31=importante local-file-connection=conexi%C3%B3n-de-archivo-local h_01KXX80P91EFCGH3MYV729TGTH=conexi%C3%B3n-de-archivo-local h_01KXX80P91HG17YTWE15ZWTBZ8=set-up-a-local-file-connection h_01KXX80P91F8TG9FR1XQ7QVNCY=create-cloud-storage-connections h_01KYEP2MX3KQ3BAP7VRSGYTFBB=understand-export-path h_01KYEP2MX3SHFCECTSTHV9RMS4=nota-1 h_01KXX80P91BMB45ETZQSKWJWZB=create-media-partner-connections h_01KXX80P91PS35EG5P5YJB9EHC=create-data-identity-connections h_01KXX80P92BXD3B7ZVT1FC5HCF=id5 h_01KXX80P92WMPPRGD7321TBS7Y=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-dcp-connections=sobre-las-conexiones-dcp h_01KXX80P91T92MH8KEGHVG3QP1=sobre-las-conexiones-dcp h_01KXX80P913HRREW60M6S316PP=create-source-connections h_01KY4HCGBBCD5FZD9RYNNVDYRC=advertencia source-cloud-service-connections=conexiones-de-servicios-en-la-nube-para-datos-de-la-fuente cloud-service-connections-for-source-data=conexiones-de-servicios-en-la-nube-para-datos-de-la-fuente h_01KXX80P914VFMH1T6FQF9KC31=dos-puntos- local-file-connection=conexi%C3%B3n-de-archivo-local h_01KXX80P91EFCGH3MYV729TGTH=conexi%C3%B3n-de-archivo-local h_01KXX80P91HG17YTWE15ZWTBZ8=set-up-a-local-file-connection h_01KXX80P91F8TG9FR1XQ7QVNCY=create-cloud-storage-connections h_01KYEP2MX3KQ3BAP7VRSGYTFBB=understand-export-path h_01KYEP2MX3SHFCECTSTHV9RMS4=advertencia-1 h_01KXX80P91BMB45ETZQSKWJWZB=create-media-partner-connections h_01KXX80P91PS35EG5P5YJB9EHC=create-data-identity-connections h_01KXX80P92BXD3B7ZVT1FC5HCF=id5 h_01KXX80P92WMPPRGD7321TBS7Y=ver-tambi%C3%A9n" />

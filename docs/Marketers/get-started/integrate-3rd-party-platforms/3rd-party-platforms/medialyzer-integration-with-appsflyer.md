@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-05-01T11:43:34Z'
-  edited_at: '2026-08-12T11:59:15Z'
+  edited_at: '2026-12-10T14:03:56Z'
   id: 14963611180689
   locale: es
   section: 3rd-party platforms
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > <Anchor target="_blank" href="/marketers/es/docs/about-raw-data-identifier-restrictions#restricciones-de-fuente-de-medios">Algunas fuentes de medios</Anchor> restringen el intercambio de datos con terceros. Por lo tanto, los postbacks para eventos restringidos no se enviarán a este partner, independientemente de la selección configurada para enviar postbacks.
 
@@ -33,24 +33,24 @@ x-zendesk:
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para activar la integración:**
+**Para activar o editar la integración:**
 
-1. En la pestaña **Integración**, selecciona la aplicación para la integración y activa **Activar partner**.  
-   **Nota:** El selector debe permanecer <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor> mientras trabajes con el partner.
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
 3. Haz clic en **Configurar integración**.
-4. En la primera visita, tendrás que activar el selector **Activar partner** para configurar la integración. El selector debe estar activado mientras trabajes con Medialyzer. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners</Anchor>.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con Medialyzer. Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners</Anchor>.
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
-Para ver una descripción detallada del Encabezado de la Ventana de Configuración de Partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 <div id="activate-partner" />
 
-#### Activar el partner
+#### Activar socio
 
 La configuración se realiza desde la página **Integraciones activas**, pero para encontrar al partner primero debes ir al <Anchor target="_blank" href="/marketers/es/docs/partner-integrations">marketplace</Anchor>. El selector debe estar activado mientras trabajes con Medialyzer. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación del partner</Anchor>.
 
@@ -79,7 +79,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con tus partners a tra
 
 <Image align="center" alt="app_event_postbacks.JPG" src="https://files.readme.io/a6a4aaa89c3eb5ba759a32312663b4c9855738eaea56366070ca9a8da3840a69-14963640866833.png" />
 
-1. Activa **Postbacks de eventos in-app.**
+1. Activa los **postbacks de eventos in-app**.
 2. Haz clic en **Agregar evento** para agregar un evento de SDK o de servidor a servidor a la lista.
 3. Completa los siguientes parámetros:
 
@@ -104,7 +104,7 @@ Los enlaces de atribución no están disponibles para Medialyzer.
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña Costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no se admiten en la integración con Medialyzer.
 
@@ -112,7 +112,7 @@ Los datos de costos no se admiten en la integración con Medialyzer.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña Ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los datos de ingresos por publicidad no se admiten en la integración con Medialyzer.
 
@@ -126,4 +126,4 @@ Los permisos no están disponibles para Medialyzer.
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01H9FKEAV2225HM5CQAGWS2K99=importante setting-up-spoteffects=configuraci%C3%B3n-de-medialyzer h_01H9FKEAV37AT3VTZ5WV1YMWC2=configuraci%C3%B3n-de-medialyzer h_01H9FKEAV3YQY124TSZ5Q7VHAY=integration-tab activate-partner=activar-el-partner h_01H9FKEAV3DW2A6RQ1NS44FT5F=activar-el-partner advanced-privacy=privacidad-avanzada h_01H9FKEAV3T3YCPBYW70QVF540=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01H9FKEAV3Z1Y09P6E18J8AVX2=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01H9FKEAV3ZEF1AHRTQGEGYFSJ=attribution-link-tab h_01H9FKEAV3ERXQ98BJGKBQRGP2=cost-tab h_01H9FKEAV32MB7M2Q1ASDAE6RM=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab" />
+<div data-zendesk-anchors="h_01H9FKEAV2225HM5CQAGWS2K99=importante setting-up-spoteffects=configuraci%C3%B3n-de-medialyzer h_01H9FKEAV37AT3VTZ5WV1YMWC2=configuraci%C3%B3n-de-medialyzer h_01H9FKEAV3YQY124TSZ5Q7VHAY=integration-tab activate-partner=activar-socio h_01H9FKEAV3DW2A6RQ1NS44FT5F=activar-socio advanced-privacy=privacidad-avanzada h_01H9FKEAV3T3YCPBYW70QVF540=privacidad-avanzada default-postbacks=postbacks-predeterminados h_01H9FKEAV3Z1Y09P6E18J8AVX2=postbacks-predeterminados inapp-event-postbacks=postbacks-de-eventos-in-app h_01H9FKEAV3GG6X17X3NCCSWJAS=postbacks-de-eventos-in-app h_01H9FKEAV3ZEF1AHRTQGEGYFSJ=attribution-link-tab h_01H9FKEAV3ERXQ98BJGKBQRGP2=cost-tab h_01H9FKEAV32MB7M2Q1ASDAE6RM=ad-revenue-tab h_01H9FKEAV3ZNKMZSG76B61H2AS=permissions-tab" />

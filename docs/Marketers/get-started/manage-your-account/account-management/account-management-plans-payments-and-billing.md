@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-12-26T07:52:27Z'
-  edited_at: '2026-08-12T12:03:39Z'
+  edited_at: '2026-12-10T14:07:54Z'
   id: 115000136303
   locale: es
   section: Account management
@@ -91,7 +91,7 @@ Cualquier [complemento](/docs/account-management-plans-payments-and-billing#unid
 * <Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">Protect360</Anchor> (protección contra fraudes móviles)
 * <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview">ROI360</Anchor> (datos de costes)
 * <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor>
-* <Anchor target="_blank" href="/marketers/es/docs/pivot-table-user-metrics">Tabla dinámica</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/pivot-table-user-metrics">Tabla pivot</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Casillero de datos</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/email-service-provider-esp-integration-guide">Integración ESP</Anchor>
 
@@ -103,14 +103,14 @@ Para saber más sobre estos complementos y los beneficios potenciales para tu ne
 
 Las diferentes unidades en las que se puede basar un plan:
 
-| Unidad | Descripción | Más información |
+| Unidad | Descripción | Saber más |
 | --- | --- | --- |
-| Instalaciones no orgánicas (NOI) | Nuevas instalaciones de aplicaciones atribuidas a una fuente de medios | <ul><li>Panel de descripción general</li><li>[Facturación para aplicaciones iOS](/docs/account-management-plans-payments-and-billing#opciones-de-medición-de-conversión-para-la-facturación-de-apps-ios)</li></ul> |
-| Reenganches | Usuarios existentes que participan en una campaña de retargeting, lo que lleva al lanzamiento de aplicaciones. | Panel de descripción general |
-| Reatribuciones | Antiguos usuarios que participan en una campaña de retargeting, lo que genera nuevas instalaciones y lanzamientos de aplicaciones. | Panel de descripción general |
+| Instalaciones no orgánicas (NOI) | Nuevas instalaciones de aplicaciones atribuidas a una fuente de medios | <ul><li>Dashboard general</li><li>[Facturación para aplicaciones iOS](/docs/account-management-plans-payments-and-billing#opciones-de-medición-de-conversión-para-la-facturación-de-apps-ios)</li></ul> |
+| Reenganches | Usuarios existentes que participan en una campaña de retargeting, lo que lleva al lanzamiento de aplicaciones. | Dashboard general |
+| Re-atribuciones | Antiguos usuarios que participan en una campaña de retargeting, lo que genera nuevas instalaciones y lanzamientos de aplicaciones. | Dashboard general |
 | Usuarios activos mensuales (MAU) | El número de usuarios únicos que abrieron la aplicación durante el mes de facturación | <Anchor target="_blank" href="/marketers/es/docs/activity-dashboard#metric-definitions">Métricas del panel de actividad</Anchor> |
-| Eventos dentro de la aplicación | Cualquier acción realizada por un usuario en tu aplicación tras la instalación. Por ejemplo, inicio de sesión, completar un tutorial, realizar una compra o alcanzar un nivel en el juego. | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">Guía completa de eventos en la aplicación</Anchor> |
-| Conversiones web no directas  <br />(para paquetes PBA) | Cualquier acción del usuario en tu sitio web que:<ul><li>Haya sido definida como conversión</li><li>Se atribuyó como visita referida (procedente de una campaña web)</li></ul> | <Anchor target="_blank" href="/marketers/es/docs/people-based-attribution-pba-overview">Atribución basada en personas (PBA)</Anchor> |
+| Eventos in-app | Cualquier acción realizada por un usuario en tu aplicación tras la instalación. Por ejemplo, inicio de sesión, completar un tutorial, realizar una compra o alcanzar un nivel en el juego. | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">Guía completa de eventos en la aplicación</Anchor> |
+| Conversiones web no directas  <br />(para paquetes PBA) | Cualquier acción del usuario en tu sitio web que:<ul><li>Haya sido definida como conversión</li><li>Se atribuyó como visita referida (procedente de una campaña web)</li></ul> | <Anchor target="_blank" href="/marketers/es/docs/people-based-attribution-pba-overview">Atribución people-based (PBA)</Anchor> |
 
 <div id="premium-add-on-units" />
 
@@ -118,7 +118,7 @@ Las diferentes unidades en las que se puede basar un plan:
 
 Las unidades en las que se pueden basar los complementos medidos adicionales:
 
-| Unidad | Descripción | Más información |
+| Unidad | Descripción | Saber más |
 | --- | --- | --- |
 | Unidades ROI360 en dólares | Unidades en dólares registradas de tu coste publicitario, ingresos por anuncios en la aplicación e ingresos por compras dentro de la aplicación (incluidas suscripciones), medidos por el complemento ROI360. Cada unidad representa 1 $ de la medición registrada por ROI360. | <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-cost-and-revenue-data">ROI360: datos de costes e ingresos</Anchor> |
 
@@ -200,12 +200,12 @@ Desde la pestaña **Mi plan**, puedes ver los detalles de tu plan actual, revisa
 
 <div id="my-plan-table" />
 
-| Sección. | Descripción |
+| Sección | Descripción |
 | --- | --- |
 | <span id="details"></span>**Detalles del plan** | Incluye detalles que varían según el plan, tales como los siguientes:<ul><li>Fecha de inicio y fin del plan.</li><li>Unidades restantes: [La cantidad de](/docs/account-management-plans-payments-and-billing#unidades-del-plan) [unidades](/docs/account-management-plans-payments-and-billing#unidades-del-plan) restantes disponibles en tu plan.</li><li>**Costo adicional por unidad:** Costo por unidad una vez agotadas las unidades regulares.</li><li>**Clics:** La cantidad de clics incluidas en tu plan.</li><li>**Impresiones:** La cantidad de impresiones incluidas en tu plan.</li><li>**Instalaciones orgánicas:** La cantidad de instalaciones orgánicas incluidas en tu plan.</li><li>**Usuarios:** La cantidad de usuarios incluidos en tu plan.</li></ul> |
 | <span id="features"></span>**Funciones incluidas** | Una lista de las características incluidas en tu plan. |
 | <span id="usage"></span>**Uso del plan** | Muestra el uso de [unidad](/docs/account-management-plans-payments-and-billing#unidades-del-plan) en tu plan desde la última actualización (UTC). Puedes ver y [descargar reportes de uso](/docs/account-management-plans-payments-and-billing#descargar-un-informe-de-uso) para obtener datos agrupados sobre el uso de unidades.  <br />**Nota:** El [pago de su factura](/docs/account-management-plans-payments-and-billing#payments-and-invoices) depende de la cantidad de unidades utilizadas y de los complementos incluidos según [su plan](/docs/account-management-plans-payments-and-billing#appsflyer-plans). |
-| <span id="addons"></span>**Complementos** | Complementos incluidos en su plan y sus fechas de inicio y fin. Estas son funciones premium, por ejemplo:<ul><li><Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">Protect360</Anchor>: Protección contra el fraude móvil</li><li><Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview">ROI360</Anchor>: Datos de costos</li><li><Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/pivot-table-user-metrics">Tabla dinámica</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Casillero de datos</Anchor></li></ul>Para saber más sobre estas funciones y sus posibles beneficios para su negocio, consulte con su CSM o contacte con [hello@appsflyer.com](mailto:hello@appsflyer.com). |
+| <span id="addons"></span>**Complementos** | Complementos incluidos en su plan y sus fechas de inicio y fin. Estas son funciones premium, por ejemplo:<ul><li><Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">Protect360</Anchor>: Protección contra el fraude móvil</li><li><Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview">ROI360</Anchor>: Datos de costos</li><li><Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/pivot-table-user-metrics">Tabla pivot</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers">Casillero de datos</Anchor></li></ul>Para saber más sobre estas funciones y sus posibles beneficios para su negocio, consulte con su CSM o contacte con [hello@appsflyer.com](mailto:hello@appsflyer.com). |
 | <span id="future"></span>**Plan futuro** | Esta sección solo aparece cuando ha adquirido un plan futuro. En ese caso, verá aquí los detalles de su próximo plan. |
 
 <div id="usage-report" />
@@ -278,7 +278,7 @@ Vea a continuación las especificaciones de los campos para conversiones de medi
 | <span id="appbundle-id"></span>**Aplicación/Paquete** | ID de la aplicación en la tienda de aplicaciones correspondiente -***o-*** ID del paquete de <Anchor target="_blank" href="/marketers/es/docs/people-based-attribution-pba-overview">AppsFlyer People-Based Attribution</Anchor> |
 | <span id="media-source"></span>**Fuente de medios** | La fuente de medios a la que se atribuyeron las conversiones.  <br />**Nota:** Cuando una fuente de medios utiliza una agencia, se muestra el nombre de la agencia y no la fuente de medios, independientemente del estado del interruptor **Permitir transparencia**. |
 | <span id="conversion-source"></span>**Conversión** | Fuente de los datos de atribución agregados. Los valores posibles incluyen:<ul><li>**Atribución en tiempo real (RTA):** AppsFlyer es la fuente de los datos de atribución agregados.</li><li>**Red SKAd:** SKAdNetwork es la fuente de los datos de atribución agregados.</li><li>**Protect360 - atribución posterior:** Ajustes de atribuciones previas y eventos dentro de la aplicación identificados como fraude por <Anchor target="_blank" href="/marketers/es/docs/protect360-anti-fraud-guide">AppsFlyer Protect360</Anchor>.</li><li>**Atribución basada en personas (PBA):** Conversiones web atribuibles como visitas referidas por AppsFlyer PBA.</li></ul> |
-| <span id="conversion-type"></span>**Tipo de conversión** | Tipo de conversiones atribuidas. Los valores posibles para [unidad](/docs/account-management-plans-payments-and-billing#unidades-del-plan) incluyen:<ul><li>Instalaciones no orgánicas (NOI)</li><li>Reenganches</li><li>Reatribuciones</li><li>Instalaciones orgánicas</li><li>Aperturas de la aplicación</li><li>Aperturas orgánicas de la aplicación</li><li>Eventos dentro de la aplicación</li><li>Eventos orgánicos dentro de la aplicación</li><li>Usuarios activos mensuales (MAU)</li><li>Eventos de conversión web directa</li><li>Eventos de conversión web no directos</li><li>Eventos estándar web directos</li><li>Eventos estándar web no directos</li></ul>El campo **Tipo de conversión** **no** se completa para las conversiones de **Protect360 - atribución posterior**. |
+| <span id="conversion-type"></span>**Tipo de conversión** | Tipo de conversiones atribuidas. Los valores posibles para [unidad](/docs/account-management-plans-payments-and-billing#unidades-del-plan) incluyen:<ul><li>Instalaciones no orgánicas (NOI)</li><li>Reenganches</li><li>Re-atribuciones</li><li>Instalaciones orgánicas</li><li>Aperturas de la aplicación</li><li>Aperturas orgánicas de la aplicación</li><li>Eventos in-app</li><li>Eventos orgánicos en la aplicación</li><li>Usuarios activos mensuales (MAU)</li><li>Eventos de conversión web directa</li><li>Eventos de conversión web no directos</li><li>Eventos estándar web directos</li><li>Eventos estándar web no directos</li></ul>El campo **Tipo de conversión** **no** se completa para las conversiones de **Protect360 - atribución posterior**. |
 | <span id="total-conversions"></span>**Conversiones facturables** | La cantidad de conversiones por las que se factura a su cuenta.<ul><li>El número de conversiones varía según los filtros seleccionados.</li><li>Los datos facturables no incluyen conversiones que no tienen costo, como las instalaciones orgánicas y las obligaciones contractuales no cuantificables (por ejemplo, instalaciones fraudulentas, pruebas gratuitas, o aplicaciones transferidas o eliminadas). Esto puede resultar en un menor número de conversiones en comparación con el total de conversiones en los paneles.</li><li>Las conversiones de **Protect360 - post atribución** siempre son **negativas** ya que revierten las conversiones cobradas identificadas como fraude.</li><li>A partir del 1 de febrero de 2026, las instalaciones no orgánicas de aplicaciones de plataforma extendida (por ejemplo, CTV, PC y consola) se incluyen en las conversiones facturables, según tus términos comerciales existentes basados en conversiones.</li><li>Para más detalles sobre cómo se calculan las conversiones de aplicaciones iOS, consulte [Facturación para aplicaciones iOS](/docs/account-management-plans-payments-and-billing#opciones-de-medición-de-conversión-para-la-facturación-de-apps-ios) (a continuación).</li></ul> |
 
 </Accordion>
@@ -293,8 +293,8 @@ Vea a continuación las especificaciones de los campos para conversiones de medi
 | **Cuenta** | Nombre de la cuenta o subcuenta de AppsFlyer |
 | **Aplicación/Paquete** | ID de la aplicación en la tienda de aplicaciones correspondiente -***o-*** ID del paquete de <Anchor target="_blank" href="/marketers/es/docs/people-based-attribution-pba-overview">AppsFlyer People-Based Attribution</Anchor> |
 | **Fuente de medios** | La fuente de medios a la que se atribuyó el tipo de evento.  <br />**Nota:** Cuando una fuente de medios utiliza una agencia, se muestra el nombre de la agencia y no la fuente de medios, independientemente del estado del interruptor **Permitir transparencia**. |
-| **Fuente** | La fuente de datos de atribución agregada, que refleja el valor de **ROI360**. |
-| **Tipo de evento** | Tipos de eventos de ROI360, incluyendo los siguientes (en USD):<ul><li>Ingresos por compras</li><li>Costo</li><li>Ingresos por publicidad</li></ul> |
+| **Comentario** | La fuente de datos de atribución agregada, que refleja el valor de **ROI360**. |
+| **Valores: app\_clip, full\_app** | Tipos de eventos de ROI360, incluyendo los siguientes (en USD):<ul><li>Ingresos por compras</li><li>Costo</li><li>Ingresos publicitarios</li></ul> |
 | **Eventos facturables** | El número de eventos facturables de ROI360. Cada fila representa el total diario de eventos de ingresos por compras, costo o ingresos por publicidad, por aplicación y fuente de medios. |
 
 </Accordion>
@@ -366,7 +366,7 @@ Mira el siguiente vídeo para ver una guía rápida sobre cómo funciona ACH y p
 
 <Embed title="Gestión de cuentas: planes, pagos y facturación" typeOfEmbed="youtube" url="https://www.youtube.com/embed/vfPp97vNFVM?si=R2AEEFyM2N989zhD?badge=0" providerUrl="https://www.youtube.com" />
 
-| Por qué elegir ACH | **Nota** |
+| Por qué elegir ACH | **Detalles** |
 | --- | --- |
 | Máxima fiabilidad | Sin vencimientos de tarjetas, cero rechazos y menos fallos de pago |
 | Rentable | Menos comisiones y costos de procesamiento más bajos. |
@@ -389,7 +389,7 @@ Actualizar el método de pago para los planes **Growth** y los planes **Enterpri
 
 <div id="note-6" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Los cargos automáticos no se procesarán si tienes un plan de prepago, un saldo a favor, si la factura se pagó mediante transferencia bancaria o si hay un problema de facturación.
 
@@ -445,14 +445,14 @@ Este proceso seguro y automatizado se realiza directamente en el portal de AppsF
 
 <Accordion title="Tarjeta de crédito">
 
-Este proceso seguro y automatizado se lleva a cabo directamente en el portal de AppsFlyer.
+Este proceso seguro y automatizado se realiza directamente en el portal de AppsFlyer.
 
-1. En la barra de menú superior, haz clic en tu dirección de correo electrónico y, a continuación, selecciona **Plan, Payment & Billing** en el menú desplegable.
-2. Consulte su confirmación de pago.
-   1. Para actualizar su método de pago:  
+1. En la barra del menú superior, haz clic en tu dirección de correo electrónico y luego selecciona **Plan, Payment & Billing** en el menú desplegable.
+2. Existe un problema abierto de facturación
+   1. Haga clic en **Actualizar pago**.  
 
       <Image align="center" alt="2025-12-04_10-47-01.png" src="https://files.readme.io/92d203282afe48ae6123bd130f154d11f5a28140200a23d1f84bbc451356f1ca-41707949007505.png" width="75%" />
-   2. De la lista de facturas en la sección No pagadas, seleccione una o más facturas no pagadas.  
+   2. En el cuadro de diálogo de detalles de pago que se abre:  
 
       <Image align="center" alt="2025-12-04_10-49-59.png" src="https://files.readme.io/9b08bc4578e17258cf548234d5ff1c26f66f965a2ed8660147228fd4504e0140-41707974841361.png" width="75%" />
 3. Haga clic en **Pagar con tarjeta de crédito**.
@@ -466,7 +466,7 @@ Este proceso seguro y automatizado se lleva a cabo directamente en el portal de 
 
 <Accordion title="Método de pago">
 
-| Emitido | Disponibilidad & notas |
+| Método | Disponibilidad & notas |
 | --- | --- |
 | AliPay | Disponible solo para **PayNow** en USD con dirección de facturación en China, Hong Kong y Singapur.<br /><br />Ten en cuenta que el procesamiento puede tardar hasta 10 días en actualizar el estado de la factura. |
 | Transferencia bancaria | **Transferencia bancaria:** Debe iniciar el pago manualmente cada mes. <br /><br />**Los clientes de EE. UU. deben usar ACH en su lugar** para un procesamiento más rápido y menos pasos manuales. |
@@ -528,7 +528,7 @@ Al elegir un plan **Growth** o un plan **Enterprise** personalizado, debe propor
 
 <div id="note-7" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Si cambia el nombre o la dirección de la empresa, se mostrarán los términos legales de AppsFlyer, que deben ser aceptados. Si surge algún problema, por favor contacte con [accounting@appsflyer.com](mailto:accounting@appsflyer.com).
 > * Si hay información faltante o incorrecta, los datos de facturación no se guardarán. Por ejemplo:
@@ -589,4 +589,4 @@ Desde la introducción de iOS 14.5, AppsFlyer ofrece dos métodos para determina
 
 </Accordion>
 
-<div data-zendesk-anchors="appsflyer-plans-and-usage=planes-y-uso-de-appsflyer h_01H91AJDKJ13D5AM5B1E5KTNQY=planes-y-uso-de-appsflyer h_01H91AJDKJ09N1X0FSP04ER18S=appsflyer-plans h_01H91AJDKJC26MT1HS9C3CVQRS=plan-usage-and-units plan-usage=uso-del-plan h_01H91AJDKJ5P8A97T70DAJNGNH=uso-del-plan h_01H91AJDKJBR19V0CPP7CAKDH1=nota h_01H91AJDKJ48EYW5MVHHMTH960=funciones-premium plan-units=unidades-del-plan h_01H91AJDKJ4M05VCZH6YF82J50=unidades-del-plan premium-addon-units=unidades-complementarias-premium h_01H91AJDKJQACEZCW1B2WX5GCG=unidades-complementarias-premium roi360-dollar-units=unidades-roi360-en-d%C3%B3lares h_01H91AJDKJV6R14R10JCD3FX4J=unidades-roi360-en-d%C3%B3lares h_01KENXT2745Y7N7D6NZZ4VMRFK=understand-billing-for-extended-platform-apps what-is-billed=qu%C3%A9-se-factura h_01KENXV9V42XJK2CKKJ6YBR1WX=qu%C3%A9-se-factura what-isn%E2%80%99t-billed=qu%C3%A9-no-se-factura h_01KENXV9V63ZX16MWQXC9GSTPB=qu%C3%A9-no-se-factura account-management-page=p%C3%A1gina-de-gesti%C3%B3n-de-cuentas h_01H91AJDKJNPHVY18T4PCDCH91=p%C3%A1gina-de-gesti%C3%B3n-de-cuentas h_01H91AJDKJ9R0Q9HHR0WTFGZX8=nota-1 h_01H91AJDKJFR0PGVT5ZBM0RADT=my-plan usage-report=informe-de-uso h_01H91AJDKKCHS3BHGEQSHKBC2K=informe-de-uso access-the-usage-report=acceso-a-la-p%C3%A1gina-de-informe-de-uso h_01HGAYH3YK9XBW6QA90NKK7MC8=acceso-a-la-p%C3%A1gina-de-informe-de-uso h_01HKQBRQSBNB3GRX73PFXHCKKV=nota-2 data-included-in-the-usage-report=datos-incluidos-en-el-informe-de-uso h_01HGAX61GWK51EEPJ5JNXWE93W=datos-incluidos-en-el-informe-de-uso h_01HGAZSYCJCQQE5EG55RS0JBZB=nota-3 usage-report-fields=campos-del-informe-de-uso h_01HGAXAJRKJZF8695VJJQCQHTM=campos-del-informe-de-uso h_01J17Q7H1PPDXRRV70H9D89C67=measurement h_01J17Q7H1P1X5FJCAP0Z7H9HSS=roi360 downloading-usage-reports=descargar-un-informe-de-uso h_01H91AJDKKZJA70YXWCM112ZWH=descargar-un-informe-de-uso h_01HGAZKWRAFGM1QTYCZQ1558T0=nota-4 account-status=estado-de-la-cuenta h_01H91AJDKK3611H2ZBJWVV0X92=estado-de-la-cuenta upgrade-downgrade-or-delete-an-account=actualizar-reducir-o-eliminar-una-cuenta h_01H91AJDKKD1M3QXC45JQDXXC1=actualizar-reducir-o-eliminar-una-cuenta h_01H91AJDKKBASMK6BYXJBAHNZJ=payments-and-invoices h_01H91AJDKK27MQF3YZ6T31J40M=nota-5 payment-method=m%C3%A9todos-de-pago-facturaci%C3%B3n-f%C3%A1cil--segura h_01H91AJDKK1K5KR1D9R9SG1JRD=m%C3%A9todos-de-pago-facturaci%C3%B3n-f%C3%A1cil--segura recommended-for-us-customers-ach-automated-clearing-house=recomendado-para-clientes-de-ee-uu-ach-automated-clearing-house h_01KBHZ39NSGRT33PM89KENM2KD=recomendado-para-clientes-de-ee-uu-ach-automated-clearing-house payment-types=opciones-de-pago h_01KBJ0G4QA8VP9K23T2T7ZBN41=opciones-de-pago h_01KBJ0HFPF2TMQT04Y9GS6AQTZ=pagos-recurrentes-autom%C3%A1ticos h_01KBM86A4HW6DCVAX9PNH14DBR=nota-6 h_01KBJ0N4EQY065B7XMR9ZVZ8CR=paynow-pago-manual-de-facturas set-up=configurar h_01KBJ0N4EQJ18S65WPGSAHYE69=configurar h_01KBJ0TY2XZZY9ZDYRWMT7AEKJ=ach-for-us-customers-recurring-or-paynow h_01KBM9FV4K6JWPM0R09QWC278K=credit-card h_01KBMAAFCFK18XBMMHCTZZSRXG=other-payment-methods managing-payment-methods=el-pago-fue-realizado-mediante-transferencia-bancaria h_01KBYP20A0CH7Z7KG5CZHEBQ3P=el-pago-fue-realizado-mediante-transferencia-bancaria invoices=facturas h_01H91AJDKKE71QR6YA7H4VK5ST=facturas pay-overdue-invoices=pagar-facturas-vencidas h_01H91AJDKKAN2SYSFYD86CYVH4=pagar-facturas-vencidas h_01H91AJDKK9KGQ9M0EXVMR6VBE=billing-details company-billing-details=detalles-de-facturaci%C3%B3n-de-la-empresa h_01H91AJDKKJSPZ932MAXNDYACP=detalles-de-facturaci%C3%B3n-de-la-empresa h_01H91AJDKKFCFHN19MGMR6Y1YY=nota-7 billing-contacts=contactos-de-facturaci%C3%B3n h_01H91AJDKKDD5PHZ45QNW7D2A1=contactos-de-facturaci%C3%B3n h_01H91AJDKKPZ8KAYD91HZSZPSB=nota-8 billing-details::638793ce=detalles-de-facturaci%C3%B3n h_01H91AJDKKSTJJTSAM136JQPKG=detalles-de-facturaci%C3%B3n company-tax-number=n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa h_01H91AJDKK7SPVKX31CS42RB5R=n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa countries-requiring-company-tax-number=pa%C3%ADses-que-requieren-n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa h_01H91AJDKK8JSZ1V91TQQ6YA1H=pa%C3%ADses-que-requieren-n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa conversion-measurement-options-for-ios-app-billing=opciones-de-medici%C3%B3n-de-conversi%C3%B3n-para-la-facturaci%C3%B3n-de-apps-ios h_01H91AJDKMJDZP1GZAS8BZG9S4=opciones-de-medici%C3%B3n-de-conversi%C3%B3n-para-la-facturaci%C3%B3n-de-apps-ios" />
+<div data-zendesk-anchors="appsflyer-plans-and-usage=planes-y-uso-de-appsflyer h_01H91AJDKJ13D5AM5B1E5KTNQY=planes-y-uso-de-appsflyer h_01H91AJDKJ09N1X0FSP04ER18S=appsflyer-plans h_01H91AJDKJC26MT1HS9C3CVQRS=plan-usage-and-units plan-usage=uso-del-plan h_01H91AJDKJ5P8A97T70DAJNGNH=uso-del-plan h_01H91AJDKJBR19V0CPP7CAKDH1=nota h_01H91AJDKJ48EYW5MVHHMTH960=funciones-premium plan-units=unidades-del-plan h_01H91AJDKJ4M05VCZH6YF82J50=unidades-del-plan premium-addon-units=unidades-complementarias-premium h_01H91AJDKJQACEZCW1B2WX5GCG=unidades-complementarias-premium roi360-dollar-units=unidades-roi360-en-d%C3%B3lares h_01H91AJDKJV6R14R10JCD3FX4J=unidades-roi360-en-d%C3%B3lares h_01KENXT2745Y7N7D6NZZ4VMRFK=understand-billing-for-extended-platform-apps what-is-billed=qu%C3%A9-se-factura h_01KENXV9V42XJK2CKKJ6YBR1WX=qu%C3%A9-se-factura what-isn%E2%80%99t-billed=qu%C3%A9-no-se-factura h_01KENXV9V63ZX16MWQXC9GSTPB=qu%C3%A9-no-se-factura account-management-page=p%C3%A1gina-de-gesti%C3%B3n-de-cuentas h_01H91AJDKJNPHVY18T4PCDCH91=p%C3%A1gina-de-gesti%C3%B3n-de-cuentas h_01H91AJDKJ9R0Q9HHR0WTFGZX8=nota-1 h_01H91AJDKJFR0PGVT5ZBM0RADT=my-plan usage-report=informe-de-uso h_01H91AJDKKCHS3BHGEQSHKBC2K=informe-de-uso access-the-usage-report=acceso-a-la-p%C3%A1gina-de-informe-de-uso h_01HGAYH3YK9XBW6QA90NKK7MC8=acceso-a-la-p%C3%A1gina-de-informe-de-uso h_01HKQBRQSBNB3GRX73PFXHCKKV=nota-2 data-included-in-the-usage-report=datos-incluidos-en-el-informe-de-uso h_01HGAX61GWK51EEPJ5JNXWE93W=datos-incluidos-en-el-informe-de-uso h_01HGAZSYCJCQQE5EG55RS0JBZB=nota-3 usage-report-fields=campos-del-informe-de-uso h_01HGAXAJRKJZF8695VJJQCQHTM=campos-del-informe-de-uso h_01J17Q7H1PPDXRRV70H9D89C67=measurement h_01J17Q7H1P1X5FJCAP0Z7H9HSS=roi360 downloading-usage-reports=descargar-un-informe-de-uso h_01H91AJDKKZJA70YXWCM112ZWH=descargar-un-informe-de-uso h_01HGAZKWRAFGM1QTYCZQ1558T0=nota-4 account-status=estado-de-la-cuenta h_01H91AJDKK3611H2ZBJWVV0X92=estado-de-la-cuenta upgrade-downgrade-or-delete-an-account=actualizar-reducir-o-eliminar-una-cuenta h_01H91AJDKKD1M3QXC45JQDXXC1=actualizar-reducir-o-eliminar-una-cuenta h_01H91AJDKKBASMK6BYXJBAHNZJ=payments-and-invoices h_01H91AJDKK27MQF3YZ6T31J40M=nota-5 payment-method=m%C3%A9todos-de-pago-facturaci%C3%B3n-f%C3%A1cil--segura h_01H91AJDKK1K5KR1D9R9SG1JRD=m%C3%A9todos-de-pago-facturaci%C3%B3n-f%C3%A1cil--segura recommended-for-us-customers-ach-automated-clearing-house=recomendado-para-clientes-de-ee-uu-ach-automated-clearing-house h_01KBHZ39NSGRT33PM89KENM2KD=recomendado-para-clientes-de-ee-uu-ach-automated-clearing-house payment-types=opciones-de-pago h_01KBJ0G4QA8VP9K23T2T7ZBN41=opciones-de-pago h_01KBJ0HFPF2TMQT04Y9GS6AQTZ=pagos-recurrentes-autom%C3%A1ticos h_01KBM86A4HW6DCVAX9PNH14DBR=advertencia h_01KBJ0N4EQY065B7XMR9ZVZ8CR=paynow-pago-manual-de-facturas set-up=configurar h_01KBJ0N4EQJ18S65WPGSAHYE69=configurar h_01KBJ0TY2XZZY9ZDYRWMT7AEKJ=ach-for-us-customers-recurring-or-paynow h_01KBM9FV4K6JWPM0R09QWC278K=credit-card h_01KBMAAFCFK18XBMMHCTZZSRXG=other-payment-methods managing-payment-methods=el-pago-fue-realizado-mediante-transferencia-bancaria h_01KBYP20A0CH7Z7KG5CZHEBQ3P=el-pago-fue-realizado-mediante-transferencia-bancaria invoices=facturas h_01H91AJDKKE71QR6YA7H4VK5ST=facturas pay-overdue-invoices=pagar-facturas-vencidas h_01H91AJDKKAN2SYSFYD86CYVH4=pagar-facturas-vencidas h_01H91AJDKK9KGQ9M0EXVMR6VBE=billing-details company-billing-details=detalles-de-facturaci%C3%B3n-de-la-empresa h_01H91AJDKKJSPZ932MAXNDYACP=detalles-de-facturaci%C3%B3n-de-la-empresa h_01H91AJDKKFCFHN19MGMR6Y1YY=advertencia-1 billing-contacts=contactos-de-facturaci%C3%B3n h_01H91AJDKKDD5PHZ45QNW7D2A1=contactos-de-facturaci%C3%B3n h_01H91AJDKKPZ8KAYD91HZSZPSB=nota-6 billing-details::638793ce=detalles-de-facturaci%C3%B3n h_01H91AJDKKSTJJTSAM136JQPKG=detalles-de-facturaci%C3%B3n company-tax-number=n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa h_01H91AJDKK7SPVKX31CS42RB5R=n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa countries-requiring-company-tax-number=pa%C3%ADses-que-requieren-n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa h_01H91AJDKK8JSZ1V91TQQ6YA1H=pa%C3%ADses-que-requieren-n%C3%BAmero-de-identificaci%C3%B3n-fiscal-de-la-empresa conversion-measurement-options-for-ios-app-billing=opciones-de-medici%C3%B3n-de-conversi%C3%B3n-para-la-facturaci%C3%B3n-de-apps-ios h_01H91AJDKMJDZP1GZAS8BZG9S4=opciones-de-medici%C3%B3n-de-conversi%C3%B3n-para-la-facturaci%C3%B3n-de-apps-ios" />

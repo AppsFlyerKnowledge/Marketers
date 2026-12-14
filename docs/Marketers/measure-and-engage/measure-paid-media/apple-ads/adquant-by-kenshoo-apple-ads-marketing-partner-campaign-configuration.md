@@ -20,7 +20,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2018-09-20T07:53:06Z'
-  edited_at: '2026-09-17T00:25:41Z'
+  edited_at: '2026-12-10T14:19:32Z'
   id: 360001491269
   locale: es
   section: Apple Ads
@@ -67,7 +67,7 @@ Tanto los anunciantes como las agencias pueden habilitar la atribución para App
    5. Introduce el **Apple Ads Campaign ID** de Adquant que recuperaste en el paso anterior. Ingresa solo los dígitos (números).
    6. En **action\_identifier**, introduce el dominio utilizado para la entrega de postbacks.
    7. [Opcional] **No permitas compartir la geolocalización del usuario:** Para dejar de compartir la geolocalización del usuario, en **Disable\_Country\_Sending** escribe `1`.
-   8. Haga clic en **Guardar**.
+   8. Haz clic en **Guardar**.
 
 <div id="default-postbacks" />
 
@@ -88,12 +88,12 @@ Los postbacks mostrados se envían automáticamente cuando se activa el partner.
 
    
 
-| Nombre del parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| <span id="appsflyer-event"></span>**Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos server-to-server.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
-| <span id="mapped-to-partner-event"></span>**Asignado al evento asociado** | El nombre o ID único de cada evento, tal como lo define el partner. Existen <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#métodos-de-mapeo">varias configuraciones de asignación</Anchor>:<ul><li>**Campo de texto:** Obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de partner predefinido más adecuado.</li><li>**Tal cual**: Envía los eventos tal como son, sin mapear el nombre del evento.</li></ul> |
-| <span id="for-users-from"></span>**Para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando el evento se atribuya a este partner, es decir, el usuario que lo realizó provino de este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner y de eventos orgánicos, es decir, el usuario que los realizó provino de cualquier fuente de medios.</li></ul> |
-| <span id="including"></span>**Incluye** | Selecciona <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#datos-a-incluir-en-los-postbacks">qué datos del evento</Anchor> compartir con el partner en el postback:<ul><li>**Sin valores y sin ingresos**: Envía solo el evento en sí, sin ningún parámetro (valores o ingresos).</li><li>**Valores y sin ingresos**: envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: Envía todos los parámetros del evento, **incluyendo** el valor de los ingresos (si existe en el evento).</li></ul> |
+| <span id="appsflyer-event"></span>**Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**. Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados.</Anchor></li></ul> |
+| <span id="mapped-to-partner-event"></span>**asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#métodos-de-mapeo">varias configuraciones de asignación</Anchor>:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de partner predefinido más adecuado.</li><li>**Tal cual**: Envía los eventos tal como son, sin mapear el nombre del evento.</li></ul> |
+| <span id="for-users-from"></span>**para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando el evento se atribuya a este partner, es decir, el usuario que lo realizó provino de este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner y de eventos orgánicos, es decir, el usuario que los realizó provino de cualquier fuente de medios.</li></ul> |
+| <span id="including"></span>**Incluyendo** | Selecciona <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#datos-a-incluir-en-los-postbacks">qué datos del evento</Anchor> compartir con el partner en el postback:<ul><li>**Sin valores y sin ingresos**: envía solo el evento en sí sin parámetros (valores o ingresos).</li><li>**Valores y sin ingresos**: envía todos los parámetros **excluyendo** el valor de los ingresos.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li></ul> |
 
 5. Haz clic en **Guardar integración**.
 

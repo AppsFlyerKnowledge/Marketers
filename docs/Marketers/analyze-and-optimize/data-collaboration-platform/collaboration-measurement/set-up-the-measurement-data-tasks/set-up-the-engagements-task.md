@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T10:19:20Z'
-  edited_at: '2026-08-12T11:53:06Z'
+  edited_at: '2026-12-10T13:58:36Z'
   id: 38188042548113
   locale: es
   section: Set up the measurement data tasks
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de poder configurar la tarea de Engagements, el propietario de la colaboración debe asignársela al colaborador propietario de la plataforma donde se generan los eventos de engagement. Para obtener más información, consulta Asignar tareas de configuración
 
@@ -82,7 +82,7 @@ Los datos de engagement se proporcionan a DCP mediante eventos in-app, una fuent
 Para configurar el método de suministro de datos de engagement en DCP, sigue estos pasos:
 
 1. En el cuadro de diálogo **Engagements**, selecciona el tipo de suministro de engagement: eventos in-app, archivo de fuente personalizado o ambos.
-2. Según el método de suministro, introduce los siguientes datos:
+2. Según el método de aprovisionamiento, introduce los siguientes datos:
    * **Eventos in-app:**
      1. Selecciona la aplicación que envía los eventos in-app que contienen los datos de engagement.
      2. En la lista **Select ad engagement event**, selecciona cuál de los Eventos in-app enviados por el SDK de AppsFlyer es el evento de engagement.
@@ -90,7 +90,7 @@ Para configurar el método de suministro de datos de engagement en DCP, sigue es
    * **Fuentes personalizadas:**
      1. Haz clic en + **Nueva fuente de engagement**.
      2. En el cuadro de diálogo **Nueva fuente de engagement**, introduce el nombre de la fuente de engagement en el campo **Nombre de la fuente** de acuerdo con los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#requisitos-y-directrices">requisitos y directrices</Anchor>.
-3. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+3. **Nota**:
 
 </Accordion>
 
@@ -109,7 +109,7 @@ Si se usa una fuente personalizada para proporcionar eventos de engagement a DCP
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube">Amazon S3 y GCS</Anchor>
    * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#ubicación-de-la-fuente-como-archivos-locales">Sistema de archivos local</Anchor>
 3. Selecciona cómo deben gestionarse los datos nuevos. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Establecer el método de sincronización de la fuente</Anchor>.
-4. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+4. **Nota**:
 
 </Accordion>
 
@@ -123,7 +123,7 @@ Si se usa una fuente personalizada para proporcionar eventos de engagement a DCP
 
 > 📘 **Nota:**
 >
-> La **base de datos de eventos de conversión de DCP** almacena todos los eventos de conversión de la colaboración actual en un esquema unificado, incluidos los eventos de conversión procedentes de **Eventos in-app** o de **campañas off-site** (si estás ejecutando una campaña combinada on-site y off-site).
+> La **base de datos de eventos de conversión de DCP** almacena todos los eventos de conversión de la colaboración actual en un esquema unificado, incluidos los eventos de conversión procedentes de **eventos in-app** o de **campañas off-site** (si estás ejecutando una campaña combinada on-site y off-site).
 
 **Cargar campos de la fuente de engagement**
 
@@ -131,12 +131,12 @@ Si los campos de la fuente de engagement aún no se han cargado, puede que tenga
 
 Para cargar los campos de la fuente de engagement, sigue estos pasos:
 
-1. En el paso **Map source fields**, haz clic en **Load fields from source**.
+1. En el paso **Asignar campos de la fuente**, haz clic **Cargar campos desde la fuente**.
 2. Para obtener información sobre cómo cargar campos manualmente, consulta: <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources#1-carga-tus-campos-de-la-fuente">Cargar tus campos de fuente</Anchor>.
 
 **Asignación automática de campos de engagement**
 
-Cuando se cargan los campos de la fuente de engagement, DCP los asigna automáticamente a sus campos de DCP correspondientes. La asignación automática puede tardar hasta 10 segundos. Se muestra un banner con el resultado de la asignación, que indica cuántos campos se han asignado y enumera las columnas de la fuente que no se han podido hacer coincidir.
+Cuando se cargan los campos de la fuente de engagement, DCP los asigna automáticamente a sus campos de DCP correspondientes. La asignación automática puede tardar hasta 10 segundos. Se muestra un banner con el resultado de la asignación, que indica cuántos campos se han asignado y enumera las columnas de fuente para las que no se ha encontrado ninguna coincidencia.
 
 Para volver a activar la asignación automática, haz clic en **Actualizar asignación**.
 
@@ -147,10 +147,10 @@ Si los campos de la fuente de engagement están cargados, puedes asignarlos a lo
 Para asignar los campos de fuente personalizados de engagement, sigue estos pasos
 
 1. Si estás configurando una campaña combinada **On-site and Off-site campaign**, en el paso **Map source fields**, expande **Data for on-site attribution;** de lo contrario, pasa al paso siguiente.
-2. Asigna todos los campos obligatorios en **Required**.
-3. (Opcional) Expande **Datos de enriquecimiento opcionales** para asignar campos adicionales.
-4. Haz clic en **Guardar**. Aparece el mensaje **fuente `{source name}` creada** .<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
+2. Mapea todos los campos obligatorios bajo **Obligatorios**.
+3. (Opcional) Despliega **Datos de enriquecimiento opcionales** para mapear campos adicionales.
+4. Haz clic en **Guardar**. Se muestra el **`{source name}` source created** mensaje.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 
-<div data-zendesk-anchors="prerequisites=prerrequisitos h_01K3EFVGA56P7FB605JY1BQ34M=prerrequisitos set-up-engagements-for-onsite-or-combined-campaigns=configurar-engagements-para-campa%C3%B1as-on-site-o-combinadas h_01K3EFVGA6GT10BXJYE9SFM9TE=configurar-engagements-para-campa%C3%B1as-on-site-o-combinadas h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=nota h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=nota-1" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01K3EFVGA56P7FB605JY1BQ34M=requisitos-previos set-up-engagements-for-onsite-or-combined-campaigns=configurar-engagements-para-campa%C3%B1as-on-site-o-combinadas h_01K3EFVGA6GT10BXJYE9SFM9TE=configurar-engagements-para-campa%C3%B1as-on-site-o-combinadas h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=nota h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=nota-1" />

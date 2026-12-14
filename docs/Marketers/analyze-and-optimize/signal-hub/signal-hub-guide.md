@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Signal Hub
   created_at: '2025-09-16T10:56:07Z'
-  edited_at: '2026-11-24T01:38:51Z'
+  edited_at: '2026-12-10T14:00:26Z'
   id: 39096485642001
   locale: es
   section: Signal Hub
@@ -61,7 +61,7 @@ Después de registrarte en Signal Hub, AppsFlyer organizará una breve reunión 
 
 </Accordion>
 
-<Accordion title="Paso 2. Agrega tus datos de first-party a la colaboración (Opcional)">
+<Accordion title="2. Agrega tus datos de first-party a la colaboración (Opcional)">
 
 Si quieres crear audiencias con tus datos de first-party, puedes <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration#associate-or-manage-sources">asociar tus datos existentes de AppsFlyer</Anchor> (tus datos de SDK) con la colaboración a la que te invitaron.
 
@@ -69,13 +69,13 @@ Además, puedes [conectar fuentes de datos externas](/docs/signal-hub-guide#add-
 
 </Accordion>
 
-<Accordion title="Paso 3. Construye audiencias de alta intención y actívalas">
+<Accordion title="3. Construye audiencias de alta intención y actívalas">
 
 Una vez que tengas todas las fuentes de datos relevantes asociadas con tu colaboración, puedes empezar a <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">crear una audiencia enriquecida</Anchor> utilizando la fuente de datos de señales de compra. Cuando termines, podrás enviarlas para su activación.
 
 </Accordion>
 
-<Accordion title="Paso 4. Mide los resultados de la campaña">
+<Accordion title="4. Mide los resultados de la campaña">
 
 Después de ejecutar tus campañas, consulta los resultados en tus dashboards de AppsFlyer, como el <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#dashboard-templates">dashboard de análisis de performance</Anchor>.
 
@@ -87,7 +87,7 @@ Después de ejecutar tus campañas, consulta los resultados en tus dashboards de
 
 Los casos de uso para Signal Hub son casi infinitos. Aquí hay algunos ejemplos específicos de la industria.
 
-<Accordion title="Juegos">
+<Accordion title="Gaming">
 
 Un editor de juegos móviles quiere adquirir jugadores que probablemente gastarán poco después de instalar. Al combinar atributos demográficos (por ejemplo, hombres de 18 a 34 años) con el historial de compras in-app, pueden crear segmentos de alto valor y activarlos en ad networks. Esto conduce a un ROAS más fuerte en el Día 1 y a una reducción de los CPIs.
 
@@ -142,7 +142,7 @@ El porcentaje de enriquecimiento que aparece junto a «Datos del cliente» (en l
 
 <Accordion title="Data Clean Room (DCR) y Signal Hub">
 
-El Signal Hub funciona como el punto central para la colaboración de datos, incluyendo la creación y activación de audiencias. Se basa en la tecnología avanzada de <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-overview">Data Clean Room (DCR)</Anchor> para garantizar la privacidad y la seguridad de los datos en todos los procesos de colaboración y gestión de audiencias.
+El Signal Hub funciona como el punto central para la colaboración de datos, incluyendo la creación y activación de audiencias. Se basa en la tecnología avanzada de <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-overview">Data Clean Room (DCR)</Anchor> para garantizar la privacidad y seguridad de los datos en todos los procesos de colaboración y gestión de audiencias.
 
 </Accordion>
 
@@ -150,7 +150,7 @@ El Signal Hub funciona como el punto central para la colaboración de datos, inc
 
 Puedes agregar tus propios datos de first-party personalizados al Signal Hub como fuentes de datos externas para construir audiencias precisas basadas en lo que sabes sobre tus clientes. Para ello,**sigue estos pasos:**
 
-1. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">Configura tu servicio en la nube</Anchor>.
+1. /docs/data-collaboration-platform-dcp-set-up-your-cloud-services
 2. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">Crea tus fuentes de datos</Anchor>.
 3. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections">Conecta tus servicios en la nube a AppsFlyer</Anchor>.
 

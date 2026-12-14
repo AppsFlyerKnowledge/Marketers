@@ -18,7 +18,7 @@ x-zendesk:
     - Platform essentials
     - Ad Networks
   created_at: '2015-12-24T11:30:11Z'
-  edited_at: '2026-08-12T12:04:14Z'
+  edited_at: '2026-12-10T14:08:28Z'
   id: 207447093
   locale: es
   section: Account security
@@ -38,7 +38,7 @@ Las API de AppsFlyer brindan servicios de atribución y reportes a anunciantes y
 * Envío de postbacks
 * Envío de mensajes de Push API
 
-Si usas dispositivos de perímetro de red, como firewalls y servidores proxy, debes pedirle a tu equipo de seguridad que te permita agregar las direcciones IP de AppsFlyer como se indica en esta <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzJqwOhIkSV0Mbnu4DZOx2eWKAd8OPRUNCu2REjz9z9qonI5ZDlHl6kGd1KAXopaDbf1MzuNXjeVj-/pub?gid=0&single=true&output=csv">lista de IP permitidas.</Anchor>
+Si usas dispositivos de perímetro de red, como firewalls y servidores proxy, debes pedirle a tu equipo de seguridad que te permita agregar las direcciones IP de AppsFlyer como se indica en esta <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzJqwOhIkSV0Mbnu4DZOx2eWKAd8OPRUNCu2REjz9z9qonI5ZDlHl6kGd1KAXopaDbf1MzuNXjeVj-/pub?gid=0&single=true&output=csv">lista de IP permitidas.</Anchor> .
 
 El 16 de febrero de 2022, descartamos las direcciones IP heredadas y las eliminamos de la lista de permitidos.
 

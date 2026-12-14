@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2023-03-19T06:54:23Z'
-  edited_at: '2026-08-12T12:12:24Z'
+  edited_at: '2026-12-10T14:16:06Z'
   id: 13856826626321
   locale: es
   section: Adobe
@@ -58,17 +58,17 @@ La integración de Data Locker con AEP te permite usar los datos de AppsFlyer de
       * Formato de datos: delimitado.
       * Delimitador: ",".
       * Tipo de compresión: Gzip.
-   3. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+   3. **Nota**:
    4. En **Dataflow details**, completa los detalles del conjunto de datos y del flujo de datos.
-   5. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+   5. **Nota**:
    6. En **Scheduling**, establece la frecuencia en 60 minutos.
    7. Repite el proceso para cada reporte de Data Locker que desees.
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/adobe-launch-sdk-extension?query=adobe">Extensión del SDK de Adobe Launch</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/adobe-air-plugin?query=adobe">Plugin de Adobe Air</Anchor>
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HDNYXDFCQQBNBB6ZQQTJS189=visi%C3%B3n-general setting-up-the-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n h_01HDNYXDFCEVVDS5RANQMP6K3G=configuraci%C3%B3n-de-la-integraci%C3%B3n h_01HDNZ1AS5YTK6N26PD7S7C0XF=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HDNYXDFCQQBNBB6ZQQTJS189=visi%C3%B3n-general setting-up-the-integration=configuraci%C3%B3n-de-la-integraci%C3%B3n h_01HDNYXDFCEVVDS5RANQMP6K3G=configuraci%C3%B3n-de-la-integraci%C3%B3n h_01HDNZ1AS5YTK6N26PD7S7C0XF=ver-tambi%C3%A9n" />

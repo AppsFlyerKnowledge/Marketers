@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para el cuidado de la salud
+title: Eventos recomendados para apps de salud
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-05-01T10:41:05Z'
-  edited_at: '2026-08-12T12:01:29Z'
+  edited_at: '2026-12-10T14:05:59Z'
   id: 360019888518
   locale: es
   section: In-app events
@@ -31,7 +31,7 @@ Las aplicaciones para el cuidado de la salud permiten a los usuarios realizar ta
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * **Una nota de nuestros abogados**: los datos sanitarios se consideran "Datos restringidos" y se consideran una categoría especial de datos en muchas jurisdicciones. Como tales, a los clientes se les prohíbe enviar a AppsFlyer dichos datos.
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
@@ -53,7 +53,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -71,7 +71,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -89,9 +89,9 @@ Cuando el usuario completa el proceso de registro.
 
 <div id="add-to-cart-af_add_to_cart" />
 
-<Accordion title="Agregar al carrito (af_add_to_cart)">
+<Accordion title="Añadir al carrito (af_add_to_cart)">
 
-**Finalidad**
+**Objetivo**
 
 Registra cuando un usuario agrega un producto a su carrito. Este evento puede ayudarte a determinar:
 
@@ -116,7 +116,7 @@ Cuando el usuario agrega un producto al carrito.
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar las compras in-app realizadas por los usuarios. Este evento puede ayudarte a:
 
@@ -134,7 +134,7 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ingresos de la compra | 50.55 |
 | af\_currency | Código de moneda | USD (Dólar estadounidense) |
-| af\_order\_id | ID del pedido | 9277 |
+| af\_order\_id | ID de pedido | 9277 |
 | payment\_method\_type | Método de pago utilizado | tarjeta de crédito, local |
 
 </Accordion>
@@ -149,7 +149,7 @@ La siguiente sección proporciona la estructura del evento, incluidos el nombre 
 
 <Accordion title="Recarga exitosa (top_up_success)">
 
-**Finalidad**
+**Objetivo**
 
 Los fondos de recarga se pueden usar para comprar cualquier paquete o servicio que se ofrezca dentro de la aplicación. Puedes registrar este evento y compararlo con otros datos para aprender más acerca de tus usuarios. Por ejemplo, puedes saber qué cantidades están dispuestas a depositar en sus cuentas y usar los montos de recarga para dirigirte a los usuarios con campañas personalizadas dentro de sus presupuestos de recarga.
 

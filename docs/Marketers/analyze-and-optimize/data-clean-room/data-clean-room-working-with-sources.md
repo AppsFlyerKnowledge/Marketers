@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-03-27T10:58:23Z'
-  edited_at: '2026-08-22T00:06:02Z'
+  edited_at: '2026-12-10T13:58:25Z'
   id: 5041487011601
   locale: es
   section: Data Clean Room
@@ -42,7 +42,7 @@ Muchos reportes de DCR están diseñados para emparejar tus **datos de atribuci�
 
 > 🚧 **Important**
 >
-> **Antes de comenzar**
+> **Antes de comenzar:**
 >
 > Antes de crear fuentes personalizadas, primero debes hacer lo siguiente:
 >
@@ -90,7 +90,7 @@ Además de los datos compartidos para su procesamiento, las tablas de fuentes en
   * **Encabezado de columna:** `v`
   * **Tipo de columna:** cadena
   * **Formato de los datos:** número (por ejemplo, `1`, `2`, `3`, `10`)
-  * **Nota:** **Importante:** Una nueva versión de un reporte se activa cada vez que DCR detecta un nuevo valor en esta columna. Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
+  * **Nota:** Una nueva versión de un reporte se activa cada vez que DCR detecta un nuevo valor en esta columna. Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
 
 </Accordion>
 
@@ -126,9 +126,9 @@ El proceso de creación de una fuente consiste en **todos los pasos descritos a 
    Se abre la página **Nueva fuente**.
 3. Introduce el nombre de la fuente en la esquina superior izquierda.
    * Este puede ser cualquier nombre único que te ayude a identificar la fuente en la plataforma DCR. No es necesario que coincida con el nombre del archivo.
-   * **¡Importante!** Asegúrate de que el nombre de la fuente sea diferente en todas las demás fuentes de tu cuenta o no podrás [guardar la fuente](/docs/data-clean-room-working-with-sources#4-save-the-source).
+   * **Nota:** Asegúrate de que el nombre de la fuente sea diferente en todas las demás fuentes de tu cuenta o no podrás [guardar la fuente](/docs/data-clean-room-working-with-sources#4-save-the-source).
    * Requisitos del nombre de la fuente:
-     * Longitud: 2-80 caracteres
+     * Longitud: de 2 a 80 caracteres
      * Caracteres válidos:
        * letras `(A-Z, a-z)`
        * números `(0-9)`, *no pueden ser el primer carácter de un nombre;*
@@ -201,7 +201,7 @@ Si AppsFlyer genera las carpetas, la única información adicional requerida es 
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Si creaste manualmente la ruta de la carpeta, asegúrate de que la conexión y la ruta que introduzcas en la sección **Ubicación de la fuente** coincidan con la ruta que creaste manualmente.
 
@@ -233,7 +233,7 @@ Para cargar campos de una fuente ubicada en un almacén de datos (BigQuery o Sno
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Si la tabla de la fuente seleccionada no incluye las [columnas de fecha y versión](/docs/data-clean-room-working-with-sources#table-columns) requeridas, recibirás un error.
 
@@ -309,7 +309,7 @@ Después de cargar los campos, AppsFlyer analiza el archivo y se muestra una lis
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Si decides utilizar campos adicionales de esta fuente después de guardarla, puedes hacerlo [editando la estructura de la fuente](/docs/data-clean-room-working-with-sources#editing-the-source-structure).
 
@@ -367,7 +367,7 @@ En la mayoría de los casos, usarías llamadas a la API u otros medios programá
 
 Una vez completada la carga de un archivo de fuente de datos en la carpeta de datos, se debe cargar un archivo vacío denominado `_SUCCESS` en la carpeta de **versiones**. Esto alerta a AppsFlyer de que hay un nuevo archivo disponible para procesar. En la mayoría de los casos, usarías un script de API para generar y cargar automáticamente este archivo.
 
-**¡Importante!** El archivo `_SUCCESS` se carga en la carpeta de **versión**, fuera de la carpeta de datos.
+**Nota:** El archivo `_SUCCESS` se carga en la carpeta de **versión**, fuera de la carpeta de datos.
 
 El nombre del archivo \_SUCCESS:
 
@@ -438,7 +438,7 @@ Para editar la estructura de la fuente:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > No olvides realizar los cambios correspondientes que reflejen la nueva estructura de la fuente en cualquier reporte para el que se utilice esta fuente:
 >

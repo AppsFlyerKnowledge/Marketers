@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-05-13T19:42:23Z'
-  edited_at: '2026-08-12T11:59:57Z'
+  edited_at: '2026-12-10T14:04:40Z'
   id: 210353513
   locale: es
   section: Firebase and Google Tag Manager
@@ -45,10 +45,10 @@ Sigue los pasos y las instrucciones de esta guía para enviar eventos. 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * Actualmente, la integración de Google Tag Manager no admite el envío de los siguientes parámetros a AppsFlyer:
->   * <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">ID de usuario del cliente</Anchor>
+>   * <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">Customer user ID</Anchor>
 >   * `att`
 >   * `os`Ten en cuenta que:
 >   * Cuando se envían postbacks de eventos in-app a SRN, se requiere el parámetro `att`.
@@ -68,8 +68,8 @@ Una vez que lo tengas todo listo, continúa a la <Anchor target="_blank" href="/
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/migrate-from-firebase-dynamic-links-to-appsflyer">Migrar de Firebase Dynamic Links a AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="considerations=consideraciones h_01HE7SKSCBH47YYFTKBWY3JVSV=consideraciones h_01HE7SKSCBBTTWATRZ87BYRW6G=nota prerequisites=requisitos-previos h_01HE7SKSCB9QHA4WEERVSWMF0P=requisitos-previos h_01HE7SQQG2VJW9179Q77PTZFPH=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="considerations=consideraciones h_01HE7SKSCBH47YYFTKBWY3JVSV=consideraciones h_01HE7SKSCBBTTWATRZ87BYRW6G=nota prerequisites=requisitos-previos h_01HE7SKSCB9QHA4WEERVSWMF0P=requisitos-previos h_01HE7SQQG2VJW9179Q77PTZFPH=ver-tambi%C3%A9n" />

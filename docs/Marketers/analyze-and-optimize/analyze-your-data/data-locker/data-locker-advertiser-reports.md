@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2021-11-11T09:48:51Z'
-  edited_at: '2026-10-20T03:36:29Z'
+  edited_at: '2026-12-10T13:57:06Z'
   id: 4410643856657
   locale: es
   section: Data Locker
@@ -45,7 +45,7 @@ La disponibilidad de reportes en Data Locker varía según el tipo de reporte. S
 
 <div id="raw-data-reports" />
 
-## Reportes de raw data
+## SKAN general
 
 <div id="user-journey" />
 
@@ -62,8 +62,8 @@ Para obtener una descripción de los tipos de reportes, consulta los <Anchor tar
 | Adquisición de usuarios | Instalaciones | 1-3 horas | Ambos |  |
 | Adquisición de usuarios | Eventos in-app | 1-3 horas | Ambos |  |
 | Adquisición de usuarios | Ingresos por publicidad atribuida | Diario+1 | No orgánico |  |
-| Adquisición de usuarios | Ingresos por publicidad orgánica | Diario+1 | Orgánico |  |
-| Reorientación | Ingresos por publicidad de retargeting | Diario+1 | No orgánico |  |
+| Adquisición de usuarios | Ingresos por publicidad orgánicos | Diario+1 | Orgánico |  |
+| Reorientación | Ingresos por publicidad por retargeting | Diario+1 | No orgánico |  |
 | Reorientación | Conversiones | 1-3 horas | No orgánico |  |
 | Reorientación | Eventos in-app | 1-3 horas | No orgánico |  |
 | Reorientación | Sesiones | 1-3 horas | Ambos | ✓ |
@@ -99,7 +99,7 @@ Ver <Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports
 
 Disponible todos los días 10-12 horas después del final del día anterior UTC. Por ejemplo, los datos recibidos un lunes se procesan después del final del día y están disponibles en la carpeta del lunes h=23. Los datos están disponibles a las 12:00 UTC del martes.
 
-**Consideraciones**
+**consideraciones**
 
 * Los datos de todos los grupos de marcas de PBA en la cuenta siempre se proporcionan sin tener en cuenta el filtro de aplicación.
 * La segregación de datos por aplicación no está disponible.
@@ -192,7 +192,7 @@ El reporte de conversiones ofrece una vista completa de todas las instalaciones 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Las reinstalaciones no están incluidas en este reporte.
 > * Para apps de plataformas extendidas, incluidas CTV, PC y consolas, los eventos de conversión de retargeting no están incluidos.
@@ -211,7 +211,7 @@ El Reporte de eventos de usuario final captura datos detallados de eventos in-ap
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para apps de plataformas extendidas, incluidas CTV, PC y consolas, los eventos de usuario final de retargeting no están incluidos.
 
@@ -253,4 +253,4 @@ Los reportes ETL de Optimización creativa brindan a tus analistas de datos toda
 
 </Accordion>
 
-<div data-zendesk-anchors="reports-available-via-data-locker-for-advertisers=reportes-disponibles-a-trav%C3%A9s-de-data-locker-para-anunciantes 01H7WFZN6P1S49NYX8Q0W55P0B=reportes-disponibles-a-trav%C3%A9s-de-data-locker-para-anunciantes 01H7WFZN6PQWASTMXM9V72QZER=data-freshness-explanations raw-data-reports=reportes-de-raw-data 01H7WFZN6P94YW1V79NT3HV5G4=reportes-de-raw-data 01H7WFZN6PD75S557PDB5PSFFR=user-journey 01H7WFZN6QY2GV69N464EE196M=protect360 01H7WFZN6QW72FDBTMW2ZD7NZQ=peoplebased-attribution 01H7WFZN6QZ1B7BS6E59RVAF30=incrementality 01H7WFZN6Q0P99DCFA7MZQTVSX=skan 01H7WFZN6Q717F9Z1HG38JVBG3=ad-revenue 01H7WFZN6QMJGSAJR00MHYJB6Z=ctv Unified%20raw-data-reports=reportes-avanzados-de-raw-data-beta h_01JX9T0PGE93JNJ3S4NDP0C2YW=reportes-avanzados-de-raw-data-beta h_01K85EE8DA4E8D4SVHYV2PE42E=conversion-report h_01K85EE8DAWY52B7RJQ33MJ59B=nota cross-platform-end-user-events-report=h_01K9CROSSPLATFORMREPORT h_01KMD3WY9MQABBWFCTJYVWG66S=nota-1 aggregated-reports=reportes-agregados 01H7WFZN6Q90AT8N0VY5PKQ407=reportes-agregados 01H7WFZN6QNKXTRM7G6VFANSZ7=cohort-analytics h_01J0K1MEKEEAQBXF1YRZTG8V0X=advanced-aggregated-reports h_01J0TQ88VNSFZJ27T3E2P3MVE6=creative-optimization-etl" />
+<div data-zendesk-anchors="reports-available-via-data-locker-for-advertisers=reportes-disponibles-a-trav%C3%A9s-de-data-locker-para-anunciantes 01H7WFZN6P1S49NYX8Q0W55P0B=reportes-disponibles-a-trav%C3%A9s-de-data-locker-para-anunciantes 01H7WFZN6PQWASTMXM9V72QZER=data-freshness-explanations raw-data-reports=skan-general 01H7WFZN6P94YW1V79NT3HV5G4=skan-general 01H7WFZN6PD75S557PDB5PSFFR=user-journey 01H7WFZN6QY2GV69N464EE196M=protect360 01H7WFZN6QW72FDBTMW2ZD7NZQ=peoplebased-attribution 01H7WFZN6QZ1B7BS6E59RVAF30=incrementality 01H7WFZN6Q0P99DCFA7MZQTVSX=skan 01H7WFZN6Q717F9Z1HG38JVBG3=ad-revenue 01H7WFZN6QMJGSAJR00MHYJB6Z=ctv Unified%20raw-data-reports=reportes-avanzados-de-raw-data-beta h_01JX9T0PGE93JNJ3S4NDP0C2YW=reportes-avanzados-de-raw-data-beta h_01K85EE8DA4E8D4SVHYV2PE42E=conversion-report h_01K85EE8DAWY52B7RJQ33MJ59B=advertencia cross-platform-end-user-events-report=h_01K9CROSSPLATFORMREPORT h_01KMD3WY9MQABBWFCTJYVWG66S=advertencia-1 aggregated-reports=reportes-agregados 01H7WFZN6Q90AT8N0VY5PKQ407=reportes-agregados 01H7WFZN6QNKXTRM7G6VFANSZ7=cohort-analytics h_01J0K1MEKEEAQBXF1YRZTG8V0X=advanced-aggregated-reports h_01J0TQ88VNSFZJ27T3E2P3MVE6=creative-optimization-etl" />

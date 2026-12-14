@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-03-09T19:49:54Z'
-  edited_at: '2026-11-02T01:07:17Z'
+  edited_at: '2026-12-10T14:06:24Z'
   id: 115001224823
   locale: es
   section: iOS platform
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > Para garantizar una transición fluida, se anima a los desarrolladores de aplicaciones a actualizar a la última versión del SDK antes de la fecha de finalización del soporte.
 
@@ -51,8 +51,8 @@ La siguiente tabla proporciona notas de lanzamiento para las versiones compatibl
 | --- | --- | --- |
 | 7.0.4 | 2026-10-27 | <ul><li>Mejor gestión de las direcciones de correo electrónico de Gmail en la API `setUserEmail`.</li></ul> |
 | 7.0.3 | 10-12-2026 | <ul><li>El SDK ahora es compatible con googleAdManager y cloudX como partners de mediación de ingresos por anuncios.</li><li>Se ha añadido un campo de ingresos netos que los desarrolladores pueden asociar a eventos in-app para reportar los ingresos con mayor precisión.</li><li>Se ha reducido la huella de memoria del SDK.</li></ul> |
-| 7.0.1 | 15-10-2025 | <ul><li>Ahora, las aplicaciones pueden proporcionar al SDK un correo electrónico, un número de teléfono, un nombre y un ID de inicio de sesión de Facebook del cliente con hash para compartirlos con partners de ad network. El SDK no recopila esta información por sí mismo. La aplicación la proporciona y solo se envían valores con hash; nunca texto sin formato.</li><li>Se han eliminado los métodos `setUserEmails` y `setPhoneNumber`. Los desarrolladores que los usen deben cambiar a `setUserEmail` y `setUserPhone`</li></ul> |
-| 6.18.1 | 21-09-2025 | <ul><li>Se ha corregido un problema por el que las solicitudes de validación de compras del Purchase Connector que fallaban debido a un error de red se perdían de forma permanente después de reiniciar la aplicación.</li></ul> |
+| 7.0.1 | 26-11-2025 | <ul><li>Las aplicaciones ahora pueden proporcionar al SDK un correo electrónico, un número de teléfono, un nombre y un ID de login de Facebook del cliente con hashing para compartirlos con partners de ad network. El SDK no recopila esta información por sí mismo. La aplicación la proporciona y solo se envían valores con hash, nunca texto sin formato.</li><li>Se han eliminado los métodos `setUserEmails` y `setPhoneNumber`. Los desarrolladores que los utilicen deben cambiar a `setUserEmail` y `setUserPhone`</li></ul> |
+| 6.18.1 | 15-10-2025 | <ul><li>Se ha corregido un problema por el que las solicitudes de validación de compras del Purchase Connector que fallaban debido a un error de red se perdían de forma permanente después de reiniciar la aplicación.</li></ul> |
 | 6.18.0 | 03-09-2025 | <ul><li>Se ha añadido soporte para recuperar AppTransaction, una representación de la descarga de una aplicación, firmada criptográficamente por la tienda de aplicaciones.</li><li>Corrección de errores y mejoras</li></ul> |
 | 6.17.9 | 06-08-2024 | <ul><li>Se ha corregido un problema por el que el SDK podía quedarse bloqueado al intentar recuperar datos de ODM, lo que impedía que las solicitudes se enviaran al servidor.</li><li>Se ha corregido un problema por el que el ID de usuario del cliente establecido por la aplicación no se enviaba en el evento de instalación.</li></ul> |
 | 6.17.8 | 21-08-2025 | <ul><li>https://dev.appsflyer.com/hc/docs/unified-deep-linking-udl</li></ul> |
@@ -68,19 +68,19 @@ La siguiente tabla proporciona notas de lanzamiento para las versiones compatibl
 | 6.16.1 | 18-02-2025 | <ul><li>Se actualizó la API para enviar manualmente los datos de consentimiento de la DMA a AppsFlyer.</li></ul> |
 | 6.16.0 | 24-07-2024 | <ul><li>Se agregó soporte para las APIs StoreKit 2 de Apple para reportes de suscripciones y compras in-app a través del conector de compras. Esta función se encuentra actualmente en beta cerrada.</li></ul> |
 | 6.15.3 | 03-07-2024 | Mantenimiento del SDK |
-| 6.15.2 | 10-06-2024 | <ul><li>Se ha corregido un problema con la transmisión de eventos en el conector de compra. Esta corrección no afecta a ninguna versión de producción del conector de compra y está relacionada con su actualización a la versión 6.15.x.</li></ul> |
+| 6.15.2 | 18-04-2024 | <ul><li>Se ha corregido un problema con la transmisión de eventos en el conector de compra. Esta corrección no afecta a ninguna versión de producción del conector de compra y está relacionada con su actualización a la versión 6.15.x.</li></ul> |
 | 6.15.1 | 26-04-2024 | <ul><li>Se ha corregido un problema con la detección de reinstalación que se producía cuando se instalaban dos o más aplicaciones del mismo proveedor en el dispositivo.</li></ul> |
 | 6.15.0 | 19-04-2024 | <ul><li>Se agregó el método de API `logAdRevenue` para enviar datos de ingresos publicitarios a AppsFlyer. **Nota:** A partir de esta versión, ya no se debe utilizar el conector AdRevenue; debe ser reemplazado por el método `logAdRevenue`. Para más información, consulta [aquí](https://dev.appsflyer.com/hc/docs/ad-revenue-2).</li><li>Se han realizado actualizaciones internas relacionadas con el conector de compras. Las aplicaciones que usan el conector de compra y se actualizan a esta versión del SDK también deben actualizar su conector de compra a la versión 6.15.0.</li></ul> |
 | 6.14.6  <br />Fin del soporte técnico:  <br />2027-03-08 | 18-04-2024 | <ul><li>Se ha corregido un problema por el que el SDK realizaba llamadas redundantes a la función de API `getConversionData` (GCD) al iniciar una nueva sesión; Esto no afecta a la medición.</li></ul> |
 | 6.14.5  <br />Fin del soporte técnico:  <br />2027-03-08 | 07-04-2024 | <ul><li>Se ha corregido un problema por el que el SDK enviaba los datos de consentimiento manual establecidos por la aplicación, incluso si se había eliminado el código para enviar el consentimiento manual.</li></ul> |
-| 6.14.4  <br />Fin del soporte técnico:  <br />2027-03-08 | 26-03-2024 | <ul><li>Privacy Manifest actualizado para el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">SDK de modo estricto</Anchor>.</li></ul> |
+| 6.14.4  <br />Fin del soporte técnico:  <br />2027-03-08 | 08-02-2024 | <ul><li>Privacy Manifest actualizado para el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">SDK de modo estricto</Anchor>.</li></ul> |
 | 6.14.3  <br />Fin del soporte técnico:  <br />2027-03-08 | 05-03-2024 | <ul><li>Se corrigió la fusión automática del manifiesto de privacidad para las aplicaciones que utilizan Cocoapods.</li></ul> |
-| 6.14.2  <br />Fin del soporte técnico:  <br />2027-03-08 | 19-04-2024 | Mantenimiento del SDK |
-| 6.14.1  <br />Fin del soporte técnico:  <br />2027-03-08 | 04-01-2024 | <ul><li>Se ha agregado compatibilidad con el flujo de validación de compras actualizado. Esta función se encuentra actualmente en beta cerrada. Saber más</li></ul> |
-| 6.14.0  <br />Fin del soporte técnico:  <br />2027-03-08 | 24-08-2023 | <ul><li>Se ha añadido compatibilidad con el manifiesto de privacidad. <Anchor target="_blank" href="/marketers/es/docs/implement-privacy-manifest-in-your-app">Saber más sobre el Manifiesto de Privacidad en AppsFlyer</Anchor>.</li><li>Se agregó una firma XCFramework al SDK, lo que permite a los desarrolladores que usan Xcode 15 validar el origen y la autenticidad del SDK.</li></ul> |
+| 6.14.2  <br />Fin del soporte:  <br />2027-03-08 | 19-04-2024 | Mantenimiento del SDK |
+| 6.14.1  <br />Fin del soporte:  <br />2027-03-08 | 18-12-2023 | <ul><li>Se ha agregado compatibilidad con el flujo de validación de compras actualizado. Esta función se encuentra actualmente en beta cerrada. Saber más</li></ul> |
+| 6.14.0  <br />Fin del soporte:  <br />2027-03-08 | 24-08-2023 | <ul><li>Se ha añadido compatibilidad con el manifiesto de privacidad. <Anchor target="_blank" href="/marketers/es/docs/implement-privacy-manifest-in-your-app">Saber más sobre el Manifiesto de Privacidad en AppsFlyer</Anchor>.</li><li>Se agregó una firma XCFramework al SDK, lo que permite a los desarrolladores que usan Xcode 15 validar el origen y la autenticidad del SDK.</li></ul> |
 | 6.13.2  <br />Fin del soporte técnico:  <br />2027-03-08 | 20-07-2023 | <ul><li>Se ha corregido un problema que provocaba un error en el lanzamiento de aplicaciones que usaban SPM en Xcode 15.3. Mira las <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes#version-6132">Notas de la versión para desarrolladores</Anchor> para obtener más información.</li></ul> |
-| 6.13.1  <br />Fin del soporte técnico:  <br />2027-03-08 | 10-03-2025 | <ul><li>Se solucionó un problema con el envío de datos de consentimiento para usuarios que no pertenecen al GDPR en un flujo de consentimiento de CMP (DMA).</li></ul> |
-| 6.13.0   <br />Fin del soporte técnico:  <br />2027-03-08 | 13-06-2023 | <ul><li>Se agregó soporte para la nueva política de consentimiento de la UE de Google.</li></ul> |
+| 6.13.1  <br />Fin del soporte:  <br />2027-03-08 | 10-03-2025 | <ul><li>Se solucionó un problema con el envío de datos de consentimiento para usuarios que no pertenecen al GDPR en un flujo de consentimiento de CMP (DMA).</li></ul> |
+| 6.13.0   <br />Fin del soporte técnico:  <br />2027-03-08 | 31-08-2023 | <ul><li>Se agregó soporte para la nueva política de consentimiento de la UE de Google.</li></ul> |
 
 <div id="unsupported-sdk-versions" />
 
@@ -93,14 +93,14 @@ Las siguientes versiones del SDK han alcanzado el estado de **finalización del 
 | 6.12.3 | 24-05-2023 | <ul><li>Se ha agregado un nuevo parámetro `original_link` al callback de Deep Linking dentro del flujo de resolución del Proveedor de Servicios de Correo electrónico (ESP).</li><li>Se han eliminado todas las referencias a iAd Framework.</li></ul> |
 | 6.12.2 | 25-04-2023 | Mantenimiento del SDK |
 | 6.12.1 | 02-04-2023 | <ul><li>Se corrigió un problema en SKAdNetwork 4.0 que provocaba que el valor de conversión aproximado se reportara como "None"</li><li>Se corrigió un bloqueo en la implementación de tvOS</li></ul> |
-| 6.12.0 | 15-02-2023 | Se eliminó el soporte de código de bits del SDK |
+| 6.12.0 | 25-04-2023 | Se eliminó el soporte de código de bits del SDK |
 | 6.11.2 | 19-08-2024 | `validateAndLogInAppPurchase`Se solucionó un problema introducido en v6.11.0, al realizar la llamada (la antigua API para validación y registro de compras) no registra el evento de compra.   <br />  <br />**Importante:** Si estas usando `v6.11.0` o `v6.11.1`, y la API `validateAndLogInAppPurchase`, actualiza a esta versión. |
 | 6.11.1 | 28-08-2024 | Mantenimiento del SDK |
-| 6.11.0 | 28-06-2023 | <ul><li>Un nuevo nombre de dominio de AppsFlyer en la URL utilizada por el SDK para enviar solicitudes a los servidores de AppsFlyer.</li><li>Se modificó el comportamiento de la API setHost cuando se envían valores vacíos o nulos. [Aprender más](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#sethost)</li></ul> |
+| 6.11.0 | 24-04-2025 | <ul><li>Un nuevo nombre de dominio de AppsFlyer en la URL utilizada por el SDK para enviar solicitudes a los servidores de AppsFlyer.</li><li>Se modificó el comportamiento de la API setHost cuando se envían valores vacíos o nulos. [Aprender más](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#sethost)</li></ul> |
 | 6.10.1 | 02-04-2023 | Se agregó el parámetro `link` para el payload UDL de escenarios de Direct Deep Linkinig |
 | 6.10.0 | 08-02-2024 | Soporte de SKAdNetwork 4.0. <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Saber más sobre la solución SKAdNetwork de AppsFlyer</Anchor> |
-| 6.9.2  <br />Fin del soporte:  <br />2025-09-08 | 31-01-2023 | Se actualizó la estructura interna de las solicitudes para Get Conversion Data (GCD). **Nota**: Los datos de respuesta siguen siendo los mismos. |
-| 6.9.1  <br />Fin del soporte:  <br />2025-09-08 | 28-11-2022 | Se actualizó la estructura interna de las solicitudes para Get Conversion Data (GCD). **Nota**: Los datos de respuesta siguen siendo los mismos. |
+| 6.9.2  <br />Fin del soporte:  <br />2025-09-08 | 31-01-2023 | Se actualizó la estructura interna de las solicitudes para Get Conversion Data (GCD). **Nota**: Los datos de la respuesta siguen siendo los mismos. |
+| 6.9.1  <br />Fin del soporte:  <br />2025-09-08 | 28-11-2022 | Se actualizó la estructura interna de las solicitudes para Get Conversion Data (GCD). **Nota**: Los datos de la respuesta siguen siendo los mismos. |
 | 6.9.0  <br />Fin del soporte:  <br />2025-09-08 | 06-11-2022 | Se actualizó la API interna para la generación de reportes de ingresos por publicidad. A partir de esta versión, solo se admite el [Conector genérico para AdRevenue](https://dev.appsflyer.com/hc/docs/ad-revenue-2).<br /><br />Esta versión del SDK es compatible con AdRevenue Connector `V6.9.0`. |
 | 6.8.1  <br />Fin del soporte:  <br />2025-09-08 | 09-08-2022 | **Detección de reinstalaciones**: se mejoró la capacidad de detectar y reportar reinstalaciones de la app mediante el almacenamiento en el dispositivo. Esta capacidad se puede controlar en el dashboard de AppsFlyer desde la <Anchor target="_blank" href="/marketers/es/docs/app-settings">página Configuración de la app</Anchor>. |
 | 6.8.0  <br />Fin del soporte:  <br />2025-03-03 | 19-07-2022 | Para la detección de reinstalaciones, utiliza el SDK V6.8.1+ |
@@ -150,4 +150,4 @@ Las siguientes versiones del SDK han alcanzado el estado de **finalización del 
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/about-att-and-skan">Guía de inicio rápido de iOS 14, ATT y SKAdNetwork</Anchor>
 
-<div data-zendesk-anchors="h_01JVHFG6PN34YFWNZKX2CYHJV8=importante end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto ios-sdk-v6=notas-de-la-versi%C3%B3n-del-sdk-de-ios 01H8W3DDM1BYRSPMFTA3TCY8EQ=notas-de-la-versi%C3%B3n-del-sdk-de-ios unsupported-sdk-versions=versiones-del-sdk-no-compatibles h_01JVHGN5NVRMGN9SJ5DWEAJYN3=versiones-del-sdk-no-compatibles h_01HE7RE2EPQX872DKNDBJ2G2QE=ver-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01JVHFG6PN34YFWNZKX2CYHJV8=dos-puntos- end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto ios-sdk-v6=notas-de-la-versi%C3%B3n-del-sdk-de-ios 01H8W3DDM1BYRSPMFTA3TCY8EQ=notas-de-la-versi%C3%B3n-del-sdk-de-ios unsupported-sdk-versions=versiones-del-sdk-no-compatibles h_01JVHGN5NVRMGN9SJ5DWEAJYN3=versiones-del-sdk-no-compatibles h_01HE7RE2EPQX872DKNDBJ2G2QE=ver-tambi%C3%A9n" />

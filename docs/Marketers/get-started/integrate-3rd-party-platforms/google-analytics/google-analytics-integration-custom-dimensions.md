@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-12-07T13:34:54Z'
-  edited_at: '2026-08-22T00:12:24Z'
+  edited_at: '2026-12-10T14:04:48Z'
   id: 4413033740817
   locale: es
   section: Google Analytics
@@ -31,7 +31,7 @@ Hay otro método para enviar los datos de atribución de AppsFlyer a Google Anal
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > El método de dimensiones personalizadas **NO SE RECOMIENDA** por lo siguiente:
 >
@@ -44,7 +44,7 @@ Los anunciantes que usan la nueva <Anchor target="_blank" href="/marketers/es/do
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Este método requiere que integres el SDK de GA en tu App.
 >

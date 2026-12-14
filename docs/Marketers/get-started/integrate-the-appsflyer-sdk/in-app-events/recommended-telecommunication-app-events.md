@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para las telecomunicaciones
+title: Eventos recomendados para apps de telecomunicaciones
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-05-02T11:59:16Z'
-  edited_at: '2026-08-12T12:01:49Z'
+  edited_at: '2026-12-10T14:06:15Z'
   id: 360019896558
   locale: es
   section: In-app events
@@ -37,7 +37,7 @@ Registrar estos eventos puede ayudarte a determinar:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=telecommunication">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
@@ -58,7 +58,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -76,7 +76,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -96,7 +96,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Vista de contenido (af_content_view)">
 
-**Finalidad**
+**Objetivo**
 
 Determinar la tasa de visualizaciones de productos específicos y:
 
@@ -113,7 +113,7 @@ Cuando el usuario ve la página de detalles de un producto específico.
 | Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | af\_price | Precio del producto | 200 |
-| af\_content\_id | ID del producto | 102 |
+| af\_content\_id | Un grupo de anuncios dentro de una campaña proveniente de la primera atribución asistida | 102 |
 | af\_content\_type | Categoría de producto | Paquetes de Internet |
 | af\_currency | La moneda que figura en la página de detalles del producto | THB, USD |
 
@@ -123,7 +123,7 @@ Cuando el usuario ve la página de detalles de un producto específico.
 
 <Accordion title="Vista de lista (af_list_view)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar qué listas (por ejemplo, productos recién agregados, productos relacionados o productos recomendados) ven más los compradores.
 
@@ -144,7 +144,7 @@ Cuando el usuario ve una lista específica.
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Muchas aplicaciones de telecomunicaciones permiten a los usuarios comprar artículos, como datos adicionales. La atribución de este evento puede ayudarte a:
 
@@ -163,7 +163,7 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Los ingresos estimados de la compra | 2050.50 |
 | af\_currency | Código de moneda | THB |
 | af\_content\_type | Nombre del paquete comprado | 5G |
-| af\_order\_id | ID del pedido | 9277 |
+| af\_order\_id | ID de pedido | 9277 |
 | payment\_method\_type | Tipo de método de pago | credit card, local payment |
 
 </Accordion>
@@ -178,7 +178,7 @@ La siguiente sección proporciona una estructura de evento que incluye un nombre
 
 <Accordion title="Seleccionar paquete (select_package)">
 
-**Finalidad**
+**Objetivo**
 
 Registra cuándo un usuario decide comprar un paquete pero aún no ha realizado el pago. Puedes utilizar estos datos, por ejemplo, para reorientar a los usuarios y enviarles ofertas sobre otros servicios.
 
@@ -199,9 +199,9 @@ Cuando el usuario selecciona un paquete pero no ha completado el pago.
 
 <Accordion title="Recarga exitosa (top_up_success)">
 
-**Finalidad**
+**Objetivo**
 
-Los fondos de recarga se pueden usar para comprar cualquier paquete o cualquier otro servicio que se ofrezca dentro de la aplicación. Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber qué cantidades están dispuestas a depositar en sus cuentas y usar los montos de recarga para dirigirte a los usuarios con campañas personalizadas dentro de sus presupuestos de recarga.
+La recarga de fondos se puede usar para comprar cualquier paquete o cualquier otro servicio que se ofrezca dentro de la aplicación. Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber qué cantidades están dispuestas a depositar en sus cuentas y usar los montos de recarga para dirigirte a los usuarios con campañas personalizadas dentro de sus presupuestos de recarga.
 
 **Disparador**
 
@@ -221,7 +221,7 @@ Cuando el usuario completa la recarga.
 
 <Accordion title="Recarga fallida (top_up_unsuccessful)">
 
-**Finalidad**
+**Objetivo**
 
 Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios intentan recargar pero fallan.
 
@@ -241,7 +241,7 @@ Cuando el usuario intenta recargar pero la acción falla.
 
 <Accordion title="Suscripción completa (subscription_complete)">
 
-**Finalidad**
+**Objetivo**
 
 La atribución de este evento puede ayudarte a:
 

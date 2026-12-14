@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2021-10-17T11:54:49Z'
-  edited_at: '2026-12-04T13:36:35Z'
+  edited_at: '2026-12-10T14:08:05Z'
   id: 4409128270481
   locale: es
   section: Account management
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 Las cuentas de AppsFlyer permiten múltiples usuarios, cada uno con permisos administrados de manera individual. Tu plan de suscripción determina el número máximo de usuarios por cuenta.
 
@@ -117,7 +117,7 @@ La página para crear o editar un usuario incluye varias secciones. Asegúrate d
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > La dirección de correo electrónico de un usuario es la que los identifica en la plataforma de AppsFlyer, lo que significa:
    >
@@ -230,7 +230,7 @@ Los usuarios pueden iniciar sesión en múltiples cuentas utilizando todos los m
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Al cambiar de cuenta (no durante el login inicial), los usuarios también deben introducir un código de verificación de 6 dígitos enviado a su correo electrónico, independientemente del método de login que hayan usado para iniciar sesión. <Anchor target="_blank" href="/marketers/es/docs/welcome-to-appsflyer#cambiar-entre-tus-cuentas">Consulta este artículo para obtener más información sobre cómo cambiar de cuenta</Anchor>.
 
@@ -245,7 +245,7 @@ Las siguientes cuentas admiten tener el mismo usuario en múltiples cuentas: Las
 #### Limitaciones para añadir usuarios a múltiples cuentas
 
 * Esta función está disponible solo para cuentas de anunciantes y solo para usuarios con permisos de gestión de usuarios apropiados.
-* Un usuario puede tener el rol de [propietario de una cuenta](#propietario-de-la-cuenta) para una sola cuenta. En otras cuentas, pueden desempeñar cualquier otro rol.
+* Un usuario puede tener el rol de [propietario de una cuenta](#propietario-de-cuenta) para una sola cuenta. En otras cuentas, pueden desempeñar cualquier otro rol.
 * Los usuarios que aún no hayan [activado su cuenta](#activación-del-usuario) no podrán ser agregados a otra cuenta.
 
 <div id="add-users-to-multiple-accounts" />
@@ -296,7 +296,7 @@ La edición multiusuario es una forma eficiente de cambiar los permisos de cuent
 
 1. En la pestaña **Usuarios**, selecciona las casillas de verificación del usuario o de los usuarios que deseas editar.
    * Selecciona la casilla de verificación en el encabezado de la columna para seleccionar todos los usuarios visibles.
-   * El número de usuarios seleccionados actualmente se muestra en el lado derecho del cuadro de búsqueda. Ten en cuenta que el [propietario de la cuenta](#propietario-de-la-cuenta) no se puede seleccionar y no se incluye en la cantidad de usuarios seleccionados.
+   * El número de usuarios seleccionados actualmente se muestra en el lado derecho del cuadro de búsqueda. Ten en cuenta que el [propietario de la cuenta](#propietario-de-cuenta) no se puede seleccionar y no se incluye en la cantidad de usuarios seleccionados.
 2. En la parte superior derecha de la tabla se muestra una serie de botones: **Rol, aplicaciones, fuentes de medios** y **ubicaciones geográficas.**
    * Si uno o más de los usuarios seleccionados tienen acceso a aplicaciones futuras, el botón **Aplicaciones** no estará disponible. (Consulta [Limitaciones del rol temporal](/docs/user-management#limitaciones-de-los-roles-temporales) a continuación).
 3. Haz clic en el botón de los permisos que deseas cambiar.
@@ -340,7 +340,7 @@ Se pueden eliminar varios usuarios de la cuenta de forma masiva.
 
 > 📘 **Nota:**
 >
-> * El [propietario de la cuenta](/docs/user-management#propietario-de-la-cuenta) no se puede eliminar
+> * El [propietario de la cuenta](/docs/user-management#propietario-de-cuenta) no se puede eliminar
 > * La eliminación de usuarios es irreversible
 
 <span id="to-delete-users"></span>**Para eliminar usuarios:**
@@ -391,7 +391,7 @@ AppsFlyer está configurado con muchos roles predefinidos:
 
 > 📘 **Nota:**
 >
-> Para cada uno de estos roles predefinidos, las capacidades funcionales son fijas: no se permite "mezclar y combinar". Sin embargo, puedes cambiar las capacidades funcionales de un usuario en cualquier momento asignándole un rol predefinido o personalizado diferente (excepto el de [propietario de la cuenta](#propietario-de-la-cuenta), como se describe a continuación).
+> Para cada uno de estos roles predefinidos, las capacidades funcionales son fijas: no se permite "mezclar y combinar". Sin embargo, puedes cambiar las capacidades funcionales de un usuario en cualquier momento asignándole un rol predefinido o personalizado diferente (excepto el de [propietario de la cuenta](#propietario-de-cuenta), como se describe a continuación).
 
 <div id="example-1" />
 
@@ -437,11 +437,11 @@ El rol de administrador **no se puede duplicar** al crear [roles personalizados]
 
 #### Invita a nuevos partners a AppsFlyer
 
-Un usuario con un rol de administrador puede <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#invitar-nuevos-partners-a-appsflyer">enviar un enlace de invitación</Anchor> a través del Partner Marketplace para invitar a un partner que no está integrado con AppsFlyer.
+Un usuario con un rol de administrador puede <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#invita-a-nuevos-partners-a-appsflyer">enviar un enlace de invitación</Anchor> a través del Partner Marketplace para invitar a un partner que no está integrado con AppsFlyer.
 
 <div id="account-owner" />
 
-### Propietario de la cuenta
+### Propietario de cuenta
 
 El usuario creado en el momento en que se abrió la cuenta (el **"propietario de la cuenta"**) tiene **asignado el rol de Administrador de forma predeterminada**. El propietario de la cuenta es inicialmente responsable de crear los usuarios adicionales, hasta que se creen usuarios adicionales con capacidades de gestión de usuarios.
 
@@ -477,7 +477,7 @@ A través de la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/refer
 
 <Accordion title="Crear roles personalizados">
 
-* **Requisito previo:** Solo los [propietarios de cuentas](#propietario-de-la-cuenta) o usuarios con [acceso al rol de administrador](#administrador) pueden crear un rol personalizado.
+* **Requisito previo:** Solo los [propietarios de cuentas](#propietario-de-cuenta) o usuarios con [acceso al rol de administrador](#administrador) pueden crear un rol personalizado.
 
 **Para crear un rol personalizado:**
 
@@ -508,7 +508,7 @@ A través de la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/refer
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Cualquier cambio que realices en un rol personalizado se aplica automáticamente a **todos los usuarios existentes** en ese rol.
 
@@ -586,7 +586,7 @@ Además, las siguientes funciones de AppsFlyer **no están disponibles** para es
 * Audiences (no disponible para usuarios restringidos de fuentes de medios; disponible para usuarios con geolocalización restringida).
 * Información del SDK
 * Procesamiento del gasto publicitario
-* ETL de costos
+* Cost ETL
 
 </Accordion>
 
@@ -612,7 +612,7 @@ Como todos los administradores tienen básicamente los mismos permisos que el pr
 
 <div id="important-2" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > El cambio del propietario de la cuenta debe completarse manualmente de acuerdo con los pasos a continuación. No se puede hacer desde la página de **Administración de usuarios**.
 
@@ -697,8 +697,8 @@ Si tu cuenta usa 2FA, puede haber ocasiones en las que necesites restablecer la 
 1. En la pestaña **Usuarios**, haz clic en el botón **Acciones** <Image alt="actions_icon.png" src="https://files.readme.io/24ad987d1e77d9dfa8559a370733a7b62a6d86954ec1d552eac9c406445ed927-16162502616593.png" width="25px" /> en el extremo derecho de la fila del usuario.
 2. Selecciona **Restablecer 2FA** en el menú.
 
-**Nota:** Un administrador puede restablecer el 2FA de cualquier otro administrador que no sea la suya o la del [propietario de la cuenta](#propietario-de-la-cuenta). Para restablecer la autenticación de dos factores del propietario de la cuenta, contacta con el equipo de soporte de AppsFlyer.
+**Nota:** Un administrador puede restablecer el 2FA de cualquier otro administrador que no sea la suya o la del [propietario de la cuenta](#propietario-de-cuenta). Para restablecer la autenticación de dos factores del propietario de la cuenta, contacta con el equipo de soporte de AppsFlyer.
 
 </Accordion>
 
-<div data-zendesk-anchors="background=descripci%C3%B3n-general h_01H9Q9007QP8YMPDVZ57N4M1HD=descripci%C3%B3n-general user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01H9Q9007QW1RD3MTTV01Q8QRE=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01J6W88SQ45MA3AZ29K3WMW9PV=users-tab h_01J6W88SQ5B16Q897YMJ7ZNMQX=roles-tab managing-users=administrar-usuarios h_01H9Q9007QYSJZYZMP0C8NA98G=administrar-usuarios h_01H9Q9007QH3ME2P8PHC9DJBZV=creating-users user-details=detalles-del-usuario h_01HMP4EYM562HFSP80MQQ82B47=detalles-del-usuario h_01H9Q9007Q6SK4391P8C3A147N=importante role=rol h_01HMP4Q56XP10343YFW17VX00W=rol app-access=acceso-a-la-aplicaci%C3%B3n h_01HMP4RDXVRM3Z0WDCJD3P2W8S=acceso-a-la-aplicaci%C3%B3n data-access=acceso-a-datos h_01HMP4SW7RMESGDFNP1KFN7641=acceso-a-datos h_01HR6VBJHTZM48493B29FCWQT8=nota media-sources=fuentes-de-medios h_01HRPRS4BHX2AMR9W4FNGE0N1P=fuentes-de-medios 01HRPRSF0F8ENJ9ZAE1ZDTMAMB=nota-1 geos=geolocalizaciones h_01HRPRVXYFX4P2ZG0H5HPNF2AG=geolocalizaciones user-activation=activaci%C3%B3n-del-usuario h_01HFRCWNR8T5J990TV68K6B45T=activaci%C3%B3n-del-usuario h_01HFRFRQXD1RD66EBRQH0T7Q78=nota-2 01HFRF6SENRY51A4ZAQJTMTDA3=multiple-accounts log-in-to-multiple-accounts=inicia-sesi%C3%B3n-en-varias-cuentas h_01J2GN6ZA29SFC12HR4ZVBDFDT=inicia-sesi%C3%B3n-en-varias-cuentas h_01M2ZBMHB9P3FEAFDA637ZH4MC=nota-3 supported-accounts-and-users=cuentas-y-usuarios-compatibles h_01H9Z7XXE0CKRSE191ZN017MGE=cuentas-y-usuarios-compatibles limitations-on-adding-users-to-multiple-accounts=limitaciones-para-a%C3%B1adir-usuarios-a-m%C3%BAltiples-cuentas 01J2GMV7ZYV5G0Q6C18RRY1TY0=limitaciones-para-a%C3%B1adir-usuarios-a-m%C3%BAltiples-cuentas add-users-to-multiple-accounts=agregar-usuarios-a-varias-cuentas h_01H9G1MP3Z7VCQQ8ZSQDGSWPC3=agregar-usuarios-a-varias-cuentas h_01H9Q9007RTMXVRMR4RM6J80CW=editing-users individual-editing=edici%C3%B3n-individual h_01H9Q9007R3QW4AYRJBTF0X7B9=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01H9Q9007R4JQPKQS2HVB251GH=edici%C3%B3n-multiusuario h_01H9Q9007R9M9YDMJ2YYNZDW3D=nota-4 h_01H9Q9007RAFXB899YK6CADD9R=ejemplo h_01H9Q9007RF8QKS7YBZ1GRXVCF=deleting-users h_01HGTR4NEBYJZTW4BA5V9JJX5X=nota-5 h_01HGTK2664A0R2RBJM37EYWNZG=to-delete-users manage-users-in-bulk-via-api=crea-usuarios-de-forma-masiva-a-trav%C3%A9s-de-la-api h_01HYASD07FG0HGX22FTHEQ9APP=crea-usuarios-de-forma-masiva-a-trav%C3%A9s-de-la-api more-about-roles=gestionar-roles h_01H9Q9007Q8CMR2RD6E4KN26YE=gestionar-roles predefined-roles=roles-predefinidos h_01H9Q9007Q28D43B6JRP71NDQM=roles-predefinidos h_01J6VZ7ANV3JHJZ5EVBF1BY585=nota-6 h_01H9Q9007QXSGG375PR2SCS7QS=ejemplo-1 admin%E2%80%94a-special-role=administrador h_01H9Q9007Q4A6KETAAGAWEPQQ9=administrador access=acceso h_01HF8N2Z8ZP3HV06XJPMQ19DTK=acceso manage-tokens=gestionar-tokens h_01HV1F5S0FE083B73P8MEYX4FM=gestionar-tokens role-duplication=duplicaci%C3%B3n-de-roles h_01HF8N6DKWYKMBE35QKKB55KEM=duplicaci%C3%B3n-de-roles invite-new-partners-to-appsflyer=invita-a-nuevos-partners-a-appsflyer h_01HVK8EB3SMC09VD8TJND9YWCD=invita-a-nuevos-partners-a-appsflyer account-owner=propietario-de-la-cuenta h_01HF8N69VYE3ZJVFW1ENC0XA62=propietario-de-la-cuenta custom-roles=roles-personalizados h_01H9Q9007QZ7F2TX8B9D1TNYPN=roles-personalizados temp-roles=roles-temporales h_01H9Q9007QE8YT1DNRPNTFQWYH=roles-temporales get-roles-data-via-api=obtener-datos-de-roles-a-trav%C3%A9s-de-la-api h_01J6VZ2XP6HM6NJ2TB5DJXD6SA=obtener-datos-de-roles-a-trav%C3%A9s-de-la-api managing-custom-roles=gestionar-roles-personalizados h_01H9Q9007RQHHNHZ3M38E88YPW=gestionar-roles-personalizados h_01H9Q9007RYZD19CFNSM60EARZ=creating-custom-roles h_01H9Q9007R6E6JGD8BC2WY8G3G=editing-custom-roles h_01H9Q9007RANMZP4T6S8R6WA1B=importante-1 h_01H9Q9007R16190B6RB884FY61=deleting-custom-roles special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01H9Q9007RSWFVAZQ5DNVNN7T2=situaciones-especiales-y-procedimientos-adicionales h_01H9Q9007RNZ28128XDB76ZVZC=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01H9Q9007RJ0CQRGEYNEQJ2QR5=limitaciones-de-los-roles-temporales h_01H9Q9007RHBYD2B6PHQRD7TWV=ejemplo-2 h_01H9Q9007RRY6QERXQ0C4FSYCN=dashboard-and-feature-availability-for-users-with-limited-media-sourcegeo-access h_01K7B3N5G8R2M4X9Y1D6W0T3PQ=combined-media-source-and-agency-access h_01K7B3N7H9S3N5Y0Z2E7X1U4RT=ejemplo-3 h_01H9Q9007R221KXA7DFTXJY0PE=changing-the-account-owner h_01H9Q9007RR4M8V599A19B2M0F=importante-2 1%E2%80%93send-an-email-request=1asigna-a-un-miembro-del-equipo-el-rol-de-admin h_01H9Q9007RSA5406WXCB1E4JRK=1asigna-a-un-miembro-del-equipo-el-rol-de-admin h_01K5P1G80QACK6YMKX4AGJA5ZK=1--env%C3%ADa-una-solicitud-por-correo-electr%C3%B3nico 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01H9Q9007RZ2X9RAY8067SZETF=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01H9Q9007RR4VYEPGT90MEHV3T=troubleshooting-can-t-create-this-user h_01H9Q9007R11BQWQZC66X5FV0N=resending-a-user-invitation h_01H9Q9007R72FAH89XW58MWCXT=resetting-twofactor-authentication-2fa" />
+<div data-zendesk-anchors="background=visi%C3%B3n-general h_01H9Q9007QP8YMPDVZ57N4M1HD=visi%C3%B3n-general user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01H9Q9007QW1RD3MTTV01Q8QRE=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01J6W88SQ45MA3AZ29K3WMW9PV=users-tab h_01J6W88SQ5B16Q897YMJ7ZNMQX=roles-tab managing-users=administrar-usuarios h_01H9Q9007QYSJZYZMP0C8NA98G=administrar-usuarios h_01H9Q9007QH3ME2P8PHC9DJBZV=creating-users user-details=detalles-del-usuario h_01HMP4EYM562HFSP80MQQ82B47=detalles-del-usuario h_01H9Q9007Q6SK4391P8C3A147N=importante role=rol h_01HMP4Q56XP10343YFW17VX00W=rol app-access=acceso-a-la-aplicaci%C3%B3n h_01HMP4RDXVRM3Z0WDCJD3P2W8S=acceso-a-la-aplicaci%C3%B3n data-access=acceso-a-datos h_01HMP4SW7RMESGDFNP1KFN7641=acceso-a-datos h_01HR6VBJHTZM48493B29FCWQT8=nota media-sources=fuentes-de-medios h_01HRPRS4BHX2AMR9W4FNGE0N1P=fuentes-de-medios 01HRPRSF0F8ENJ9ZAE1ZDTMAMB=nota-1 geos=geolocalizaciones h_01HRPRVXYFX4P2ZG0H5HPNF2AG=geolocalizaciones user-activation=activaci%C3%B3n-del-usuario h_01HFRCWNR8T5J990TV68K6B45T=activaci%C3%B3n-del-usuario h_01HFRFRQXD1RD66EBRQH0T7Q78=nota-2 01HFRF6SENRY51A4ZAQJTMTDA3=multiple-accounts log-in-to-multiple-accounts=inicia-sesi%C3%B3n-en-varias-cuentas h_01J2GN6ZA29SFC12HR4ZVBDFDT=inicia-sesi%C3%B3n-en-varias-cuentas h_01M2ZBMHB9P3FEAFDA637ZH4MC=advertencia supported-accounts-and-users=cuentas-y-usuarios-compatibles h_01H9Z7XXE0CKRSE191ZN017MGE=cuentas-y-usuarios-compatibles limitations-on-adding-users-to-multiple-accounts=limitaciones-para-a%C3%B1adir-usuarios-a-m%C3%BAltiples-cuentas 01J2GMV7ZYV5G0Q6C18RRY1TY0=limitaciones-para-a%C3%B1adir-usuarios-a-m%C3%BAltiples-cuentas add-users-to-multiple-accounts=agregar-usuarios-a-varias-cuentas h_01H9G1MP3Z7VCQQ8ZSQDGSWPC3=agregar-usuarios-a-varias-cuentas h_01H9Q9007RTMXVRMR4RM6J80CW=editing-users individual-editing=edici%C3%B3n-individual h_01H9Q9007R3QW4AYRJBTF0X7B9=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01H9Q9007R4JQPKQS2HVB251GH=edici%C3%B3n-multiusuario h_01H9Q9007R9M9YDMJ2YYNZDW3D=nota-3 h_01H9Q9007RAFXB899YK6CADD9R=ejemplo h_01H9Q9007RF8QKS7YBZ1GRXVCF=deleting-users h_01HGTR4NEBYJZTW4BA5V9JJX5X=nota-4 h_01HGTK2664A0R2RBJM37EYWNZG=to-delete-users manage-users-in-bulk-via-api=crea-usuarios-de-forma-masiva-a-trav%C3%A9s-de-la-api h_01HYASD07FG0HGX22FTHEQ9APP=crea-usuarios-de-forma-masiva-a-trav%C3%A9s-de-la-api more-about-roles=gestionar-roles h_01H9Q9007Q8CMR2RD6E4KN26YE=gestionar-roles predefined-roles=roles-predefinidos h_01H9Q9007Q28D43B6JRP71NDQM=roles-predefinidos h_01J6VZ7ANV3JHJZ5EVBF1BY585=nota-5 h_01H9Q9007QXSGG375PR2SCS7QS=ejemplo-1 admin%E2%80%94a-special-role=administrador h_01H9Q9007Q4A6KETAAGAWEPQQ9=administrador access=acceso h_01HF8N2Z8ZP3HV06XJPMQ19DTK=acceso manage-tokens=gestionar-tokens h_01HV1F5S0FE083B73P8MEYX4FM=gestionar-tokens role-duplication=duplicaci%C3%B3n-de-roles h_01HF8N6DKWYKMBE35QKKB55KEM=duplicaci%C3%B3n-de-roles invite-new-partners-to-appsflyer=invita-a-nuevos-partners-a-appsflyer h_01HVK8EB3SMC09VD8TJND9YWCD=invita-a-nuevos-partners-a-appsflyer account-owner=propietario-de-cuenta h_01HF8N69VYE3ZJVFW1ENC0XA62=propietario-de-cuenta custom-roles=roles-personalizados h_01H9Q9007QZ7F2TX8B9D1TNYPN=roles-personalizados temp-roles=roles-temporales h_01H9Q9007QE8YT1DNRPNTFQWYH=roles-temporales get-roles-data-via-api=obtener-datos-de-roles-a-trav%C3%A9s-de-la-api h_01J6VZ2XP6HM6NJ2TB5DJXD6SA=obtener-datos-de-roles-a-trav%C3%A9s-de-la-api managing-custom-roles=gestionar-roles-personalizados h_01H9Q9007RQHHNHZ3M38E88YPW=gestionar-roles-personalizados h_01H9Q9007RYZD19CFNSM60EARZ=creating-custom-roles h_01H9Q9007R6E6JGD8BC2WY8G3G=editing-custom-roles h_01H9Q9007RANMZP4T6S8R6WA1B=importante-1 h_01H9Q9007R16190B6RB884FY61=deleting-custom-roles special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01H9Q9007RSWFVAZQ5DNVNN7T2=situaciones-especiales-y-procedimientos-adicionales h_01H9Q9007RNZ28128XDB76ZVZC=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01H9Q9007RJ0CQRGEYNEQJ2QR5=limitaciones-de-los-roles-temporales h_01H9Q9007RHBYD2B6PHQRD7TWV=ejemplo-2 h_01H9Q9007RRY6QERXQ0C4FSYCN=dashboard-and-feature-availability-for-users-with-limited-media-sourcegeo-access h_01K7B3N5G8R2M4X9Y1D6W0T3PQ=combined-media-source-and-agency-access h_01K7B3N7H9S3N5Y0Z2E7X1U4RT=ejemplo-3 h_01H9Q9007R221KXA7DFTXJY0PE=changing-the-account-owner h_01H9Q9007RR4M8V599A19B2M0F=importante-2 1%E2%80%93send-an-email-request=1asigna-a-un-miembro-del-equipo-el-rol-de-admin h_01H9Q9007RSA5406WXCB1E4JRK=1asigna-a-un-miembro-del-equipo-el-rol-de-admin h_01K5P1G80QACK6YMKX4AGJA5ZK=1--env%C3%ADa-una-solicitud-por-correo-electr%C3%B3nico 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01H9Q9007RZ2X9RAY8067SZETF=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01H9Q9007RR4VYEPGT90MEHV3T=troubleshooting-can-t-create-this-user h_01H9Q9007R11BQWQZC66X5FV0N=resending-a-user-invitation h_01H9Q9007R72FAH89XW58MWCXT=resetting-twofactor-authentication-2fa" />

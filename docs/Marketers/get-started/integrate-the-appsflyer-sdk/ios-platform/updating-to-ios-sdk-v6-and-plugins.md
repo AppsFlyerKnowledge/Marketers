@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-07-30T14:07:32Z'
-  edited_at: '2026-08-22T00:14:23Z'
+  edited_at: '2026-12-10T14:06:31Z'
   id: 360011571778
   locale: es
   section: iOS platform
@@ -316,7 +316,7 @@ El SDK V6 de AppsFlyer para iOS tiene algunos cambios en el nombre de la API. Co
 | trackLocation | logLocation |
 | trackAppLaunch | comenzar |
 | trackEvent | logEvent |
-| disableAppleAdSupportTracking | Si llamas a `anonymizeUser` antes del `start` de la llamada, no se producirá ninguna atribución. |
+| disableAppleAdSupportTracking | disableAdvertisingIdentifier |
 | validateAndTrackInAppPurchase | validateAndLogInAppPurchase |
 | isStopTracking | isStopped |
 | deviceTrackingDisabled/deviceLoggingDisabled | anonymizeUser |

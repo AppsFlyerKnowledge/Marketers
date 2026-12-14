@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2025-09-15T15:49:21Z'
-  edited_at: '2026-08-12T11:49:34Z'
+  edited_at: '2026-12-10T13:55:04Z'
   id: 39071744864657
   locale: es
   section: Analytics and aggregate reporting/APIs

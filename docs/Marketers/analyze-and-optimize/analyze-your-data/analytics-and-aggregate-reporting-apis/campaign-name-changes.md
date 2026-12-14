@@ -1,5 +1,5 @@
 ---
-title: Cambios de nombres de campañas
+title: Multiplataforma
 metadata:
   keywords:
     - Aggregated Data
@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-03-26T10:56:19Z'
-  edited_at: '2026-08-12T11:49:36Z'
+  edited_at: '2026-12-10T13:55:06Z'
   id: 14038324952465
   locale: es
   section: Analytics and aggregate reporting/APIs
@@ -28,7 +28,7 @@ x-zendesk:
 
 <div id="campaign-name-changes" />
 
-## Cambios de nombres de campañas
+## Multiplataforma
 
 Cambiar los nombres de las campañas afecta la visualización de los **datos agregados** en los paneles de control y reportes. AppsFlyer muestra las campañas usando el ID de campaña como clave. Si hay más de un nombre asociado con el mismo ID de campaña, se utiliza el nombre reportado más recientemente para mostrar los datos.
 
@@ -41,17 +41,17 @@ La siguiente tabla muestra qué paneles de control y reportes admiten cambios de
 
 | Panel de control/reporte | Admite cambios de nombres de campañas |
 | --- | --- |
-| Panel de vista general | Sí, excepto la vista CTV |
-| Panel de control de actividades | Sí |
-| Panel de control de cohorte | Sí |
+| Dashboard general | Sí, excepto la vista CTV |
+| Dashboard de actividad | Sí |
+| Dashboard de cohorte | Sí |
 | API de cohorte | Sí |
 | API Pull | No se admite con API Pull V5 y versiones anteriores |
-| Panel de control de Pivot | No |
-| Panel de control personalizado | No |
+| Dashboard pivot | No |
+| Dashboard personalizado | No |
 | Panel de control de retención | No |
 | Panel de control de eventos | No |
 | Panel de control de Protect360 | No |
-| ETL de costos | Sí |
+| Cost ETL | Sí |
 | Panel de control general de SKAN | No |
 
 <div id="example" />
@@ -86,4 +86,4 @@ La siguiente tabla muestra qué paneles de control y reportes admiten cambios de
 * No uses el mismo nombre de campaña con diferentes ID de campaña.
 * No uses el mismo nombre de anuncio con diferentes ID de anuncio.
 
-<div data-zendesk-anchors="rollout-details=cambios-de-nombres-de-campa%C3%B1as h_01HW896QQ2T4J0N5PDY6YFTJ49=cambios-de-nombres-de-campa%C3%B1as h_01HW896QQ34YVGF6P212ZHAQHG=ejemplo example-campaign-data=ejemplo-de-datos-de-campa%C3%B1a h_01HW896QQ3G07XM06HR2CRXA3G=ejemplo-de-datos-de-campa%C3%B1a overview-dashboard-display-before-the-behavior-change=visualizaci%C3%B3n-del-panel-de-control-general h_01HW896QQ3J9NE9GZRKKAPX46B=visualizaci%C3%B3n-del-panel-de-control-general best-practice=pr%C3%A1ctica-recomendada h_01HW896QQ4RAQ51GPD17YYZBJF=pr%C3%A1ctica-recomendada" />
+<div data-zendesk-anchors="rollout-details=multiplataforma h_01HW896QQ2T4J0N5PDY6YFTJ49=multiplataforma h_01HW896QQ34YVGF6P212ZHAQHG=ejemplo example-campaign-data=ejemplo-de-datos-de-campa%C3%B1a h_01HW896QQ3G07XM06HR2CRXA3G=ejemplo-de-datos-de-campa%C3%B1a overview-dashboard-display-before-the-behavior-change=visualizaci%C3%B3n-del-panel-de-control-general h_01HW896QQ3J9NE9GZRKKAPX46B=visualizaci%C3%B3n-del-panel-de-control-general best-practice=pr%C3%A1ctica-recomendada h_01HW896QQ4RAQ51GPD17YYZBJF=pr%C3%A1ctica-recomendada" />

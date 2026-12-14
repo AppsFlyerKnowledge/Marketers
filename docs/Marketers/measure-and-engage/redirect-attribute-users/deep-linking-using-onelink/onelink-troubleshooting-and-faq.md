@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2020-10-27T11:26:30Z'
-  edited_at: '2026-11-10T02:11:58Z'
+  edited_at: '2026-12-10T14:26:07Z'
   id: 360014821438
   locale: es
   section: Deep linking using OneLink
@@ -63,7 +63,7 @@ Los Universal Links, App Links y los esquemas URI son métodos seguros para **ab
 
 | Sistema Operativo | ¿Funcionan los esquemas URI para abrir la aplicación? |
 | --- | --- |
-| apps de iOS, | **Sí.** Se usan como opción alternativa cuando los Universal Links fallan.<br /><br />**Notas importantes:**<ul><li>El uso de esquemas URI como opción alternativa está sujeto a limitaciones basadas en iOS.</li><li>Para muchos navegadores, incluido Safari, debes agregar el parámetro `af_force_deeplink=true` a la URL para usar los esquemas URI como opción alternativa. <Anchor target="_blank" href="/marketers/es/docs/uri-scheme-fallback-for-ios">Saber más</Anchor>.</li><li>Si aparece un mensaje de error que dice: "Something went wrong. «The application couldn’t be opened.» Por lo general, esto significa que la aplicación no está instalada o que se ha utilizado un esquema de URI incorrecto.</li></ul> |
+| apps de iOS, | **Sí.** Se usan como opción alternativa cuando los Universal Links fallan.<br /><br />**Notas importantes:**<ul><li>El uso de esquemas URI como opción alternativa está sujeto a limitaciones basadas en iOS.</li><li>Para muchos navegadores, incluido Safari, debes agregar el atributo `af_force_deeplink=true` a la dirección URL para usar esquemas URI como reserva. <Anchor target="_blank" href="/marketers/es/docs/uri-scheme-fallback-for-ios">Saber más</Anchor>.</li><li>Si aparece un mensaje de error que dice: "Something went wrong. «The application couldn’t be opened.» Por lo general, esto significa que la aplicación no está instalada o que se ha utilizado un esquema de URI incorrecto.</li></ul> |
 | Android | **Sí.** Se utilizan para dispositivos Samsung, versiones de Android anteriores a la 6.0 y como opción alternativa para cuando los App Links fallan en versiones posteriores de Android. |
 | Amazon | **No** |
 | Windows Mobile | **No** |
@@ -121,7 +121,7 @@ En las plantillas que usan enlaces universales de iOS y enlaces de aplicaciones 
 
 <Accordion title="¿Puedo eliminar una plantilla de OneLink?">
 
-Sí.
+Sí. Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
 **Para eliminar una plantilla:**
 
@@ -235,7 +235,7 @@ Sin embargo, la ausencia del SDK significa que:
 
 La siguiente tabla compara los diferentes métodos disponibles para crear enlaces personalizados de OneLink.
 
-| Método de creación de enlaces | Usos | URL cortas y largas | Característica Premium | ¿Visible en la interfaz de usuario? | TTL de atribución (tiempo de vida) máximo y predeterminado |
+| Método de creación de enlaces | Usos | URL cortas y largas | Función premium | ¿Visible en la interfaz de usuario? | TTL de atribución (tiempo de vida) máximo y predeterminado |
 | --- | --- | --- | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">UI de AppsFlyer</Anchor> | Crea enlaces personalizados y una plantilla de OneLink | Ambos | -- | ✓ | Sin TTL |
 | <Anchor target="_blank" href="/marketers/es/docs/use-onelink-api-to-create-links-in-large-scale-campaigns">API de OneLink</Anchor> | Crea miles de OneLinks rápidamente | Corto | ✓ | -- | 31 días |
@@ -388,7 +388,8 @@ Para activar los Universal Links o App Links, el sistema operativo necesita reco
 
 **Para encapsular o acortar un enlace de forma que permita que la redirección funcione correctamente:**
 
-* Utiliza las URL cortas generadas por AppsFlyer cuando crees enlaces personalizados de OneLink (en lugar de acortadores externos como bit.ly).**¡Consejo!** **Consejo**: Haz la URL aún más corta creando un dominio de marca corto en tu enlace. Y si estás creando el enlaces en la interfaz de usuario de AppsFlyer, puedes editar el ID de la URL para que sea lo más corto posible. Ejemplo: https://brand.com/a1b2/a (donde **brand.com** es tu dominio de marca, **a1b2** es el ID de plantilla que siempre tiene 4 caracteres, y **a** es el ID de URL, que se puede editar a 1 carácter.   
+* Usa las URL cortas generadas por AppsFlyer cuando crees enlaces personalizados de OneLink (en lugar de acortadores externos como bit.ly).  
+  **¡Consejo!** Haz que la URL sea aún más corta creando un dominio corto de marca en tu enlace. Y si estás creando el enlaces en la interfaz de usuario de AppsFlyer, puedes editar el ID de la URL para que sea lo más corto posible. Ejemplo: https://brand.com/a1b2/a (donde **brand.com** es tu dominio de marca, **a1b2** es el ID de plantilla que siempre tiene 4 caracteres, y **a** es el ID de URL, que se puede editar a 1 carácter.   
    Beneficios:
   * Este método funciona porque utiliza el subdominio de OneLink configurado en la plantilla OneLink.
   * Te permite cambiar parámetros sobre la marcha, incluyendo cualquier configuración de deep linking, incluso después de distribuir el enlaces de atribución a tus prospectos.
@@ -408,7 +409,7 @@ Para evitarlo, usa una de las siguientes soluciones opcionales:
 * Deshabilita el registro de clics en la configuración de tu ESP.  
   **(Consejo: Esta suele ser la solución más fácil).**
 * Forzar la apertura de la aplicación con el esquema URI especificado en el parámetro `af_dp` añadiendo la bandera `af_esp=true` en el enlace de atribución. Esta solución funciona bien para los usuarios que tienen la aplicación instalada.
-* Utiliza ESPs que soporten la solución de AppsFlyer para la apertura de aplicaciones y deep linking con Universal Links. <Anchor target="_blank" href="/marketers/es/docs/email-service-provider-esp-integration-guide">Saber más</Anchor>.
+* Usa proveedores de servicios de correo electrónico (ESP) que admitan la solución AppsFlyer para la apertura de la aplicación y deep linking con Universal Links. <Anchor target="_blank" href="/marketers/es/docs/email-service-provider-esp-integration-guide">Saber más</Anchor>.
 
 </Accordion>
 
@@ -476,7 +477,7 @@ Solo el parámetro de la fuente de medios (**pid**) es obligatorio.
 
 **Sí,** se puede agregar cualquier parámetro a la URL corta.
 
-**¡Importante!** Los parámetros incorporados a la URL corta no invalidan los parámetros dentro del enlace.
+**Nota:** Los parámetros incorporados a la URL corta no invalidan los parámetros dentro del enlace.
 
 > 👍 **Tip**
 >
@@ -507,9 +508,9 @@ Aquí puedes agregar varios parámetros de atribución que te permitan realizar 
 | --- | --- | --- |
 | **Campaña** | Configura nombres de campaña para comparar distintas campañas que se estén realizando con la fuente de medios propios. | C |
 | **Conjunto de anuncios** | Configura nombres de grupos de anuncios para comparar distintos grupos de anuncios dentro de campañas específicas de la fuente de medios propia. | af\_conjunto de anuncios |
-| **Nombre de anuncio** | Define nombres de anuncios para comparar distintos recursos creativos dentro de grupos de anuncios específicos/campañas específicos de la fuente de medios propios. | af\_anuncio |
-| **Canal** | Configura nombres de los canales si deseas comparar más de un canal de distribución para tus medios propios.<br /><br />Ejemplo: Si divides los mensajes SMS entre dos proveedores de servicios SMS, especifica el proveedor mediante el parámetro de canal. Más adelante, podrás comparar las tasas de conversión de los dos proveedores. | af\_canal |
-| **Parámetros de suscriptor** | Utiliza cualquiera de los 5 parámetros de suscriptor disponibles para insertar valores que sean útiles para tu análisis.<br /><br />**Nota:** Estos parámetros se analizan y aparecen en los reportes de raw data, por lo que son muy prácticos para agregar o filtrar datos. | af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5 |
+| **Nombre del anuncio** | Define nombres de anuncios para comparar distintos recursos creativos dentro de grupos de anuncios específicos/campañas específicos de la fuente de medios propios. | af\_anuncio |
+| **Ejemplo** | Configura nombres de los canales si deseas comparar más de un canal de distribución para tus medios propios.<br /><br />Ejemplo: Si divides los mensajes SMS entre dos proveedores de servicios SMS, especifica el proveedor mediante el parámetro de canal. Más adelante, podrás comparar las tasas de conversión de los dos proveedores. | af\_canal |
+| **Parámetros del suscriptor** | Utiliza cualquiera de los 5 parámetros de suscriptor disponibles para insertar valores que sean útiles para tu análisis.<br /><br />**Nota:** Estos parámetros se analizan y aparecen en los reportes de raw data, por lo que son muy prácticos para agregar o filtrar datos. | af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5 |
 | **Parámetros personalizados** | De manera similar a los parámetros de suscriptor, puedes especificar campos con cualquier nombre de parámetro, valor y nombre. y nombre.<br /><br />A diferencia de los parámetros de suscriptor, los parámetros personalizados no se analizan en raw data; aparecen en los reportes de raw data solo en la columna **URL original**. | Personalizado  <br />(como especifiques) |
 
 Obtén más información sobre los <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">parámetros y la estructura de los enlaces de atribución de AppsFlyer</Anchor>.

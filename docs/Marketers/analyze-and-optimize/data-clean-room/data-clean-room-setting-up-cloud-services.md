@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-03-06T08:23:55Z'
-  edited_at: '2026-08-12T11:52:46Z'
+  edited_at: '2026-12-10T13:58:17Z'
   id: 4591167507217
   locale: es
   section: Data Clean Room
@@ -40,7 +40,7 @@ Crear una conexión entrante o saliente es un proceso de 2 pasos:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Consulta <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-working-with-sources#requisitos-de-los-datos-de-las-fuentes">Data Clean Room: trabajar con fuentes</Anchor> para obtener información detallada sobre los requisitos de los datos de origen:
 >
@@ -61,7 +61,7 @@ Puedes usar uno o cualquier combinación de estos servicios para conexiones entr
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Si vas a utilizar varias fuentes personalizadas para un solo reporte, deben ubicarse en buckets de almacenamiento en la nube.
 > * Es muy común usar el mismo bucket de almacenamiento en la nube en Amazon S3 o GCS tanto para conexiones entrantes como salientes. Asegúrate de seguir las [instrucciones específicas para esa configuración](/docs/data-clean-room-setting-up-cloud-services#configuración-del-mismo-bucket-de-almacenamiento-en-la-nube-para-conexiones-entrantes-y-salientes).
@@ -234,7 +234,7 @@ Puedes utilizar uno o más buckets para cargar datos en DCR (en Amazon S3, GCS o
    1. Haz clic en **Create bucket** (Crear bucket).
    2. Introduce la información de tu bucket en la página **Create a bucket** (Crear un bucket). Incluye el nombre del bucket, que debe comenzar con `af-dcr-` o `af-datalocker-`, y seguido de tu texto (de acuerdo con los [requisitos de nomenclatura de DCR](/docs/data-clean-room-setting-up-cloud-services#dcr-naming-requirements) anteriores).
    3. Haz clic en **Continue** (Continuar).
-   4. Haz clic en **Create** (Crear).
+   4. Haga clic en **Crear**.
 4. Otorga permisos de bucket a AppsFlyer:
    1. Selecciona el bucket que creaste.
    2. Ve a la pestaña **Permisos**.

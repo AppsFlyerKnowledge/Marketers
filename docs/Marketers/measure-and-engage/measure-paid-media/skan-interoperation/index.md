@@ -15,7 +15,7 @@ x-zendesk:
 ---
 - [\[Beta\] Interoperabilidad de SKAN con Amazon](/docs/beta-skan-interoperation-with-amazon)
 - [Obtener datos de postbacks de SKAN de Google Ads](/docs/get-skan-postback-data-from-google-ads)
-- [Lista de partners integrados con SKAN](/docs/skan-integrated-partners-list)
+- [Lista de partners integrados de SKAN](/docs/skan-integrated-partners-list)
 - [Interoperabilidad de SKAdNetwork (SKAN) con Meta ads](/docs/skadnetwork-skan-interoperation-with-meta-ads)
 - [Interoperabilidad de SKAN con Snapchat](/docs/skan-interoperation-with-snapchat)
 - [Interoperabilidad de SKAN con TikTok for Business](/docs/skan-interoperation-with-tiktok-for-business)

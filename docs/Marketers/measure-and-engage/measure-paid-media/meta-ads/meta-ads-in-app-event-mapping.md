@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:57:19Z'
-  edited_at: '2026-09-12T00:28:07Z'
+  edited_at: '2026-12-10T14:22:11Z'
   id: 4410480904081
   locale: es
   section: Meta ads
@@ -63,7 +63,7 @@ A continuación se muestra la lista de otros eventos predefinidos de Meta que no
 
 Meta ads pueden optimizar tus campañas en función de tus datos de ingresos por anuncios. Esto se hace asignando el evento af\_ad\_revenue al siguiente evento de Meta ads:
 
-<table><colgroup><col/><col/><col/><col/></colgroup><thead><tr><th><strong>Nombre del evento en AppsFlyer</strong></th><th><strong>Destino de engagement</strong> </th><th><strong>Asignado a un evento de partner</strong></th><th><strong>Optimización de Meta ads basada en:</strong></th></tr></thead><tbody><tr><td rowspan="2"> <br/>af_ad_revenue</td><td>Android</td><td>Adimpression</td><td>Ingresos por anuncios específicos</td></tr><tr><td>apps de iOS,</td><td>fb_mobile_purchase</td><td>Compras in-app</td></tr></tbody></table>
+<table><colgroup><col/><col/><col/><col/></colgroup><thead><tr><th><strong>Nombre del evento en AppsFlyer</strong></th><th><strong>Plataforma</strong> </th><th><strong>Asignado a un evento de partner</strong></th><th><strong>Optimización de Meta ads basada en:</strong></th></tr></thead><tbody><tr><td rowspan="2"> <br/>af_ad_revenue</td><td>Android</td><td>Adimpression</td><td>Ingresos por anuncios específicos</td></tr><tr><td>apps de iOS,</td><td>fb_mobile_purchase</td><td>Compras in-app</td></tr></tbody></table>
 
 <div id="availability-limitations" />
 
@@ -95,7 +95,7 @@ A través de la integración profunda de AppsFlyer con Meta, muchos de los pará
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > La asignación automática de parámetros puede diferir entre eventos PERSONALIZADOS y predefinidos.
 >
@@ -121,7 +121,7 @@ La siguiente tabla detalla todos los parámetros de eventos de AppsFlyer, que, c
 | af\_departing\_departure\_date | fb\_departing\_departure\_date |
 | af\_description | fb\_description |
 | af\_destination\_a | fb\_origin\_airport |
-| af\_destination\_b | {"fb_destination_"}  <br />airport |
+| af\_destination\_b | fb\_destination\_airport |
 | af\_destination\_list | fb\_destination\_ids |
 | af\_hotel\_score | fb\_hotel\_score |
 | af\_level | fb\_level |
@@ -180,7 +180,7 @@ La siguiente tabla detalla esta asignación para todos los eventos predefinidos 
 
 ### Envía eventos in-app complejos a Meta ads
 
-A partir de septiembre de 2026, te recomendamos usar el nuevo objeto `af_order_info` para enviar eventos in-app complejos, es decir, eventos con varios artículos, a Meta Ads. Este objeto permite a los anunciantes compartir eventos in-app complejos con varias redes compatibles. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/item-level-order-data-for-ad-networks-af-order-info">Datos de pedidos a nivel de artículo para redes publicitarias (af\_order\_info)</Anchor>.
+A partir de septiembre de 2026, te recomendamos usar el nuevo objeto `af_order_info` para enviar eventos in-app complejos, es decir, eventos con varios artículos, a Meta Ads. Este objeto permite a los anunciantes compartir eventos in-app complejos con varias redes compatibles. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/item-level-order-data-for-ad-networks-af-order-info">Datos de pedidos a nivel de artículo para ad network (af\_order\_info)</Anchor>.
 
 Cuando usas `af_order_info`, AppsFlyer envía la información de los artículos a Meta en el campo de evento `fb_contents`, que admite SKU, cantidad e ingresos por artículo.
 
@@ -215,7 +215,7 @@ Este formato funciona tanto para Meta como para TikTok. TikTok también lee los 
 
 > 🚧 **Dos puntos (:)**
 >
-> Si el parámetro `af_content` supera los 1.000 caracteres, AppsFlyer puede enviar el evento a Meta sin el parámetro `fb_content`. Si `af_content_list` tampoco está presente en ese caso, Meta no recibe datos de identificación del producto. Mantén `af_content` por debajo de los 1.000 caracteres en los eventos que incluyan muchos artículos.
+> Si el parámetro `af_content` supera los 1.000 caracteres, AppsFlyer puede enviar el evento a Meta sin el parámetro `fb_content`. Si `af_content_list` tampoco está presente en ese caso, Meta no recibe datos de identificación del producto. Mantén `af_content` por debajo de 1.000 caracteres en los eventos que incluyan muchos elementos.
 
 Para obtener más información sobre cómo estructurar eventos in-app complejos, consulta el artículo <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#what-are-complex-inapp-events-and-how-do-i-set-them-up">Eventos in-app: descripción general</Anchor>.
 
@@ -244,8 +244,8 @@ Consideraciones sobre la nomenclatura de eventos in-app:
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > A excepción de los parámetros anteriores, AppsFlyer envía los datos de eventos PERSONALIZADOS **tal como están** a Meta. Es responsabilidad del propietario de la aplicación verificar que los datos del evento cumplan con los requisitos de Meta, utilizando parámetros válidos de Meta (ver la tabla anterior). De lo contrario, estos parámetros no se envían a Meta.
 
-<div data-zendesk-anchors="facebook-iae-mapping=asignaci%C3%B3n-de-eventos-in-app-de-meta h_01J1WCP44CHN0Q73P6DN7H8FKG=asignaci%C3%B3n-de-eventos-in-app-de-meta predefined-event-mapping=asignaci%C3%B3n-de-eventos-predefinidos h_01J1WCP44D18WMXCMHJ0FNF6Y0=asignaci%C3%B3n-de-eventos-predefinidos mapping-ad-revenue-data-for-campaign-optimization=mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimizaci%C3%B3n-de-campa%C3%B1as 01JAPZ6M11HSCE9QNN5NSD61FK=mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimizaci%C3%B3n-de-campa%C3%B1as availability-limitations=limitaciones-de-disponibilidad 01JAQ1ECZVR8SZ81KE6CDD08A2=limitaciones-de-disponibilidad custom-inapp-events-mapping=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01J1WCP44DK14AC5ZG4KTFFFSC=asignaci%C3%B3n-de-eventos-in-app-personalizados automatic-parameter-mapping-with-the-custom-event=asignaci%C3%B3n-autom%C3%A1tica-de-par%C3%A1metros-con-evento-personalizado h_01J1WCP44D645TS6JFGM2BDGM9=asignaci%C3%B3n-autom%C3%A1tica-de-par%C3%A1metros-con-evento-personalizado h_01J1WCP44DSZ7G3603W5EBWZEW=nota value-to-sum=mapeo-autom%C3%A1tico-de-eventos-predefinidos-al-par%C3%A1metro-_valuetosum 01JATBG1SZRRZ0PCANKQ6S8CX4=mapeo-autom%C3%A1tico-de-eventos-predefinidos-al-par%C3%A1metro-_valuetosum send-complex-in-app-events-to-meta-ads=env%C3%ADa-eventos-in-app-complejos-a-meta-ads h_01K1QR0NWMT1WCFWXF2GK9YZYF=env%C3%ADa-eventos-in-app-complejos-a-meta-ads h_01KSMX6DZHA1HNQ2WGECZPEQGJ=advertencia h_01KSMX6DZHF0P97RTJHS065KB1=ejemplo-de-formato-unificado-compatible-con-meta-y-tiktok h_01KSMX6DZHWXYRJP5QK5BB730P=dos-puntos- event-and-parameter-limitations=limitaciones-de-eventos-y-par%C3%A1metros h_01J1WCP44DF2QMV10VXF8NQZ7W=limitaciones-de-eventos-y-par%C3%A1metros h_01J1WCP44D9SNEYZG59KNM822K=importante" />
+<div data-zendesk-anchors="facebook-iae-mapping=asignaci%C3%B3n-de-eventos-in-app-de-meta h_01J1WCP44CHN0Q73P6DN7H8FKG=asignaci%C3%B3n-de-eventos-in-app-de-meta predefined-event-mapping=asignaci%C3%B3n-de-eventos-predefinidos h_01J1WCP44D18WMXCMHJ0FNF6Y0=asignaci%C3%B3n-de-eventos-predefinidos mapping-ad-revenue-data-for-campaign-optimization=mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimizaci%C3%B3n-de-campa%C3%B1as 01JAPZ6M11HSCE9QNN5NSD61FK=mapeo-de-datos-de-ingresos-por-anuncios-para-la-optimizaci%C3%B3n-de-campa%C3%B1as availability-limitations=limitaciones-de-disponibilidad 01JAQ1ECZVR8SZ81KE6CDD08A2=limitaciones-de-disponibilidad custom-inapp-events-mapping=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01J1WCP44DK14AC5ZG4KTFFFSC=asignaci%C3%B3n-de-eventos-in-app-personalizados automatic-parameter-mapping-with-the-custom-event=asignaci%C3%B3n-autom%C3%A1tica-de-par%C3%A1metros-con-evento-personalizado h_01J1WCP44D645TS6JFGM2BDGM9=asignaci%C3%B3n-autom%C3%A1tica-de-par%C3%A1metros-con-evento-personalizado h_01J1WCP44DSZ7G3603W5EBWZEW=nota value-to-sum=mapeo-autom%C3%A1tico-de-eventos-predefinidos-al-par%C3%A1metro-_valuetosum 01JATBG1SZRRZ0PCANKQ6S8CX4=mapeo-autom%C3%A1tico-de-eventos-predefinidos-al-par%C3%A1metro-_valuetosum send-complex-in-app-events-to-meta-ads=env%C3%ADa-eventos-in-app-complejos-a-meta-ads h_01K1QR0NWMT1WCFWXF2GK9YZYF=env%C3%ADa-eventos-in-app-complejos-a-meta-ads h_01KSMX6DZHA1HNQ2WGECZPEQGJ=advertencia h_01KSMX6DZHF0P97RTJHS065KB1=ejemplo-de-formato-unificado-compatible-con-meta-y-tiktok h_01KSMX6DZHWXYRJP5QK5BB730P=dos-puntos- event-and-parameter-limitations=limitaciones-de-eventos-y-par%C3%A1metros h_01J1WCP44DF2QMV10VXF8NQZ7W=limitaciones-de-eventos-y-par%C3%A1metros h_01J1WCP44D9SNEYZG59KNM822K=dos-puntos--1" />

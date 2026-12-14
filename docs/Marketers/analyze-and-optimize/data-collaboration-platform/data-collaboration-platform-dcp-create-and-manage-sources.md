@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-05-02T13:56:27Z'
-  edited_at: '2026-11-26T01:12:03Z'
+  edited_at: '2026-12-10T13:59:15Z'
   id: 24740010687249
   locale: es
   section: Data Collaboration Platform
@@ -48,14 +48,14 @@ Los datos dentro de las fuentes deben cumplir estos requisitos:
 * **Números:** máximo 2 dígitos después del punto decimal
 * **Longitud de la cadena:** máximo 256 caracteres
 * **Limitaciones de caracteres:**
-  * **Para los nombres de campo (encabezados de columna):** sin espacios ni caracteres especiales
+  * **Para los nombres de campo (encabezado de columna):** sin espacios ni caracteres especiales
   * **Todos los demás datos:** sin limitaciones (todos los caracteres son válidos)
 
 </Accordion>
 
 <Accordion title="Columnas de la tabla (relevantes solo para las fuentes en data warehouses)">
 
-Además de los datos compartidos para su procesamiento, las tablas fuente en BigQuery o Snowflake deben incluir 2 columnas adicionales: una para la **fecha** y otra para la **versión**:
+Además de los datos compartidos para su procesamiento, las tablas de fuentes en BigQuery o Snowflake deben incluir 2 columnas adicionales, una para la **fecha** y otra para la **versión:**
 
 * **Fecha:**
   * **Encabezado de columna:** `dt`
@@ -64,9 +64,9 @@ Además de los datos compartidos para su procesamiento, las tablas fuente en Big
   * **Adicional:** las tablas de BigQuery deben estar <Anchor target="_blank" href="https://cloud.google.com/bigquery/docs/partitioned-tables">particionadas</Anchor> por esta columna
 * **Versión:**
   * **Encabezado de columna:** `v`
-  * **Tipo de columna:** string
+  * **Tipo de columna:** cadena
   * **Formato de los datos:** número (por ejemplo, `1`, `2`, `3`, `10`)
-  * **¡Importante!** Una nueva versión de un reporte se activa cada vez que DCR detecta un nuevo valor en esta columna. Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
+  * **Nota:** Una nueva versión de un reporte se activa cada vez que DCR detecta un nuevo valor en esta columna. Para garantizar la integridad de tu reporte, asegúrate de rellenar la tabla de la fuente con un conjunto completo de datos cada vez que se cambie el valor de la columna.
 
 </Accordion>
 
@@ -78,8 +78,8 @@ Los archivos de fuentes almacenados en Amazon S3 o GCS deben cumplir los siguien
 * Formato CSV o GZIP
   * El archivo que se encuentra bajo la compresión GZIP debe ser un archivo CSV.
 * Número de archivos de fuentes de datos por <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections#snowflake-outbound">carpeta de datos</Anchor>:
-  * **CSV:** Máximo: 1
-  * **GZIP:** Máximo de 1 archivo de una sola parte. Los archivos GZIP de varias partes son compatibles cuando se nombran de la siguiente manera: `filename_part01.csv.gz`, `filename_part02.csv.gz`, etc.
+  * **CSV:** máximo 1
+  * **GZIP:** máximo 1 archivo de una sola parte. Los archivos GZIP de varias partes son compatibles cuando se nombran de la siguiente manera: `filename_part01.csv.gz`, `filename_part02.csv.gz`, etc.
 
 </Accordion>
 
@@ -112,9 +112,9 @@ Introduce el nombre de la fuente. Puede ser cualquier nombre único que te ayude
 #### Requisitos y directrices
 
 * Asegúrate de que el **nombre de la fuente** sea único entre todas las demás fuentes de tu cuenta. De lo contrario, no podrás guardar la fuente.
-* Para las integraciones en la nube, no es necesario que el nombre coincida con el nombre del archivo.
+* No es necesario que coincida con el nombre del archivo.
 * Requisitos del nombre de la fuente:
-  * Longitud: 2-80 caracteres
+  * Longitud: de 2 a 80 caracteres
   * Caracteres válidos:
     * letras `(A-Z, a-z)`
     * números `(0-9)`, *no pueden ser el primer carácter de un nombre;*
@@ -130,7 +130,7 @@ Introduce el nombre de la fuente. Puede ser cualquier nombre único que te ayude
 **Para especificar la ubicación de la fuente:**
 
 1. Selecciona la <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services#overview">conexión</Anchor> en la que se creará (o se ha creado) la fuente.
-   * Si no hay conexiones definidas en tu cuenta, se abrirá el cuadro de diálogo **Nueva conexión**, para que crees una. Sigue <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections">estas instrucciones</Anchor> to create it.
+   * Si no hay conexiones definidas en tu cuenta, se abrirá el cuadro de diálogo **Nueva conexión**, pidiéndote que crees una. Sigue <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections">estas instrucciones</Anchor> to create it.
    * Si tienes conexiones existentes pero quieres usar una nueva, haz clic en **+ Nueva conexión** y sigue <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-working-with-connections">estas instrucciones</Anchor> para crearla.
 2. Continúa con las instrucciones relevantes a continuación, en función de dónde se encuentren los datos de tu fuente.
 
@@ -167,17 +167,17 @@ Las ubicaciones de fuente en Amazon S3 o GCS consisten en el bucket de almacenam
 
 Una vez especificada la conexión, AppsFlyer puede generar automáticamente la ruta de la carpeta subyacente requerida como parte del proceso de creación de la fuente.
 
-* Si dejas que AppsFlyer genere las carpetas, el proceso será más sencillo. Sin embargo, si lo prefieres, puedes crearlas manualmente siguiendo las instrucciones <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">detalladas aquí</Anchor>.
+* Permitir que AppsFlyer genere las carpetas facilita el proceso. Sin embargo, si lo prefieres, puedes crearlas manualmente siguiendo las instrucciones <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">detalladas aquí</Anchor>.
 
-Si AppsFlyer genera las carpetas, la única información adicional que necesitas es el nombre que quieres dar a la **carpeta fuente.** (Esta es la carpeta de nivel superior en la que actualizas la fuente cada vez que quieres usarla para ejecutar una nueva versión del reporte.) También puedes indicar si quieres que la carpeta fuente se cree dentro de una carpeta principal – que a menudo se llama **de entrada.**
+Si AppsFlyer genera las carpetas, la única información adicional requerida es el nombre que deseas dar a la **carpeta fuente.** (Esta es la carpeta de nivel superior en la que se actualiza la fuente cada vez que desees utilizarla para ejecutar una nueva versión del reporte). También puedes indicar si deseas que la carpeta fuente se cree debajo de una carpeta principal, a menudo denominada **input.**
 
 **Para terminar de especificar la ubicación de la fuente en un bucket de almacenamiento de datos, introduce el nombre de la carpeta de la fuente.**
 
 * Por defecto, el nombre de la carpeta fuente mostrada:
   * Se basa en el [nombre que le diste a la fuente](#h_01K1ZHNZEQWRP7ZBK7XJP5F9HA). Puedes cambiar el nombre de la carpeta para adaptarlo a tus necesidades, siempre que cumpla los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services#dcr-naming-requirements">requisitos de nomenclatura de DCR</Anchor>.
-  * Indica que se generará dentro de una carpeta principal llamada **input.** Esta carpeta sirve como carpeta principal para todas las fuentes que cargues en DCR.
+  * Indica que se generará dentro de una carpeta principal denominada **input.** Esta carpeta sirve como carpeta principal para todas las fuentes que cargues en DCR.
     * La carpeta **de entrada** no es obligatoria, y puedes eliminarla o ponerle otro nombre, siempre que cumpla con los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-set-up-your-cloud-services#dcr-naming-requirements">requisitos de nomenclatura de DCR</Anchor>.
-    * Aunque esta carpeta no es obligatoria, se considera una buena práctica tener una carpeta **de entrada** (o una carpeta equivalente con otro nombre). Se recomienda aún más cuando se utiliza el mismo bucket de almacenamiento en la nube, tanto para subir archivos de datos (entrada) como para recibir reportes (salida).
+    * Aunque esta carpeta no es obligatoria, se considera una buena práctica disponer de una carpeta **input** (o una carpeta equivalente con un nombre diferente). Se recomienda aún más cuando se utiliza el mismo bucket de almacenamiento en la nube, tanto para subir archivos de datos (entrada) como para recibir reportes (salida).
 
 <div id="important" />
 
@@ -200,7 +200,7 @@ Al seleccionar la ubicación de la fuente, haz clic en **Sistema de archivos loc
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > * Tipos de archivo compatibles: archivos .CSV y .GZ (tamaño máximo: 5 GB).
 > * Los datos subidos desde un archivo local se guardarán durante 180 días.
@@ -208,7 +208,7 @@ Al seleccionar la ubicación de la fuente, haz clic en **Sistema de archivos loc
 
 </Accordion>
 
-<Accordion title="Paso 4. Configurar el método de actualización de la fuente">
+<Accordion title="4. Configurar el método de actualización de la fuente">
 
 Al configurar una fuente en la Plataforma de colaboración de datos (DCP), debes elegir cómo quieres que se gestionen las actualizaciones de esa fuente. DCP admite dos métodos de sincronización: **Snapshot** y **Append**. Cada método se adapta a distintos casos de uso y flujos de datos:
 
@@ -275,7 +275,7 @@ Usa este método para subir un archivo completo y autónomo que sustituya por co
 s3://af-dcr-xyz/abcd9876/input/source_name1/dt=2025-mm-dd/v=1/data/\n└ bucket ┘ └ tenant ┘ └ingestion┘ └source┘└snapshot date┘└ver┘└files┘
 ```
 
-| Segmento | Description | Objetivo |
+| Segmento | Descripción | Objetivo |
 | --- | --- | --- |
 | `af-dcr-xyz` | Bucket de S3 / GCS | Contenedor de nivel superior para todos los datos de DCP |
 | `abcd9876/` | ID del tenant / espacio de trabajo | Mantiene aislados los datos de cada cliente |
@@ -325,15 +325,15 @@ Usa este método para subir solo los datos que cambiaron o se añadieron desde l
 
 <span id="h_01K2A7MAWT8E6AX95VG86APXBB"></span>1. **Configuración de la carpeta fuente**
 
-| Paso | Description |
+| Paso | Descripción |
 | --- | --- |
 | **Crear/asignar bucket** | Usa un bucket de S3/GCS existente o deja que AppsFlyer aprovisione uno para ti |
 | **Definir la ruta raíz** | Se configura como directorio de entrada una ruta con alcance de tenant (por ejemplo, `s3://af‑dcr‑xyz/abcd1234/`) |
-| **de la nube** | Concede al usuario del servicio permiso de escritura solo en esta ruta |
+| **Seguridad** | Concede al usuario del servicio permiso de escritura solo en esta ruta |
 
 <span id="h_01K2A7MAWT86J2S65D99BC66PQ"></span>2. **Cargando archivos append (delta)**
 
-| Directriz | Por qué es importante: | Cómo cumplir |
+| Directriz | Por qué es importante: | Cómo cumplirlo |
 | --- | --- | --- |
 | **Frecuencia de carga** | Mantiene bajos el costo de transferencia & la sobrecarga operativa | Carga a diario o agrupa carpetas de 7 días y cárgalas semanalmente |
 | **Una carpeta por día** | Permite filtrar por fecha & evita analizar grandes lotes | Coloca el delta de cada día en `dt=YYYY‑MM‑DD/` |
@@ -383,7 +383,7 @@ source_name/
 Asigna los campos de la fuente a los campos de DCP, pruébalo y guarda los datos configurados:
 
 1. [Cargar los campos de la fuente](#1-carga-tus-campos-de-la-fuente)
-2. [Configurar los campos de la fuente](#2-configura-los-campos-de-la-fuente)
+2. [Configura los campos de la fuente](#2-configura-los-campos-de-la-fuente)
 3. [Verificar la inclusión de usuarios de la UE](#3-verificar-la-inclusión-de-usuarios-de-la-ue)
 4. [Probar los datos de la fuente](#4-probar-los-datos-de-la-fuente)
 5. [Guardar la fuente](#5-guardar-la-fuente)
@@ -400,7 +400,7 @@ Para cargar campos desde una fuente ubicada en un data warehouse (BigQuery o Sno
 
 <div id="important-3" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > Si la tabla de la fuente seleccionada no incluye las [columnas de fecha y versión](#h_01HPKB2ERPJ5PVQ2QM5XCYZE0D) requeridas, recibirás un error.
 
@@ -437,7 +437,7 @@ Para asignar los campos de la fuente a los campos de DCP:
 
 1. En la sección **Asignar campos de la fuente**, haz clic en **Cargar campos desde la fuente**.
 2. En la ventana que se abre, selecciona **Cargar desde cloud bucket.**
-3. Haz clic en el enlace **Generar carpetas** .
+3. Haz clic en el enlace **Generar carpetas**.
    * AppsFlyer genera automáticamente la estructura de carpetas necesaria y la carpeta fuente en la nube (en la conexión que has indicado, con el nombre de carpeta fuente que has indicado).
 4. Una vez creada la estructura de carpetas fuente, se muestra un mensaje de confirmación que incluye un enlace a la carpeta fuente. Haz clic en el enlace proporcionado para cargar tu archivo de prototipo en la carpeta fuente.
 5. Cuando termine de cargarse el archivo, haz clic en **Aceptar.**
@@ -464,7 +464,7 @@ Después de cargar los campos de la fuente, cada campo de la fuente (columna) se
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > * Cuando ambas party comparten los datos de sus fuentes, **al menos un campo debe configurarse como identificador** para que los datos a nivel de usuario coincidan entre las fuentes correspondientes. Un identificador es un campo que identifica de forma única a un usuario de la aplicación (por ejemplo, un CUID, un AppsFlyer ID o un correo electrónico hashed).
 > * Aunque no es obligatorio configurar todos los campos (columnas) de la fuente cargada, hacerlo es importante para categorizar e interpretar correctamente los datos, facilitar la creación de audiencias, sugerir insights y facilitar las validaciones.
@@ -495,9 +495,9 @@ Cada campo queda en uno de estos estados:
 
 <div id="important-4" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
-> Al igual que con los campos añadidos manualmente, si una asignación sugerida por IA utiliza un [tipo Lista de...](#importante-2), el archivo fuente debe cargarse o conectarse en formato Parquet. Los archivos CSV y GZIP no son compatibles con columnas de tipo array.
+> Al igual que con los campos añadidos manualmente, si una asignación sugerida por IA utiliza un [tipo Lista de...](#dos-puntos--5), el archivo fuente debe cargarse o conectarse en formato Parquet. Los archivos CSV y GZIP no son compatibles con columnas de tipo array.
 
 **Para eliminar un campo:**
 
@@ -515,8 +515,8 @@ Esta opción te permite incluir en la audiencia un campo que actualmente no est�
 **Los tipos de campo incluyen:**
 
 * [**Identificador**](#identificador-frente-a-lista-de-identificadores)
-  * Canal de medios atribuido a la visita al sitio web
-  * Identificación de AppsFlyer
+  * ID de aplicación
+  * ID de aplicación
   * CUID
   * Correo electrónico
   * Correo electrónico hashed
@@ -556,13 +556,13 @@ Esta opción te permite incluir en la audiencia un campo que actualmente no est�
   * Representa el número total de engagements (clics, impresiones y otros tipos de engagement) evaluados para un dispositivo determinado en el momento de la conversión.
   * Una agrupación a nivel de negocio que reúne múltiples valores de Platform en categorías más amplias que reflejan la categoría de plataforma en la que ocurrió el evento.
   * Se aplica la DMA de la UE
-* Número
+* Cantidad
   * Double
   * Lista de números
   * Largo
-  * Número
-* Característica
-  * Característica
+  * Cantidad
+* Texto
+  * Texto
   * ID de aplicación
   * Lista de texto
 
@@ -574,7 +574,7 @@ Los tipos de identificador contienen un único valor por fila (por ejemplo, un c
 
 <div id="important-5" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > Si una fuente incluye algún campo asignado a **Lista de...** tipo (Lista de identificadores, Lista de números o Lista de texto), el archivo de la fuente debe cargarse o conectarse en formato Parquet. Los archivos CSV y GZ no son compatibles con columnas de tipo array, por lo que es posible que los campos de lista no se ingieran correctamente desde esos formatos.
 
@@ -586,7 +586,7 @@ Si la configuración de uno de tus archivos de datos ha cambiado, puedes actuali
 
 <div id="note-2" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Al volver a cargar la fuente, los nombres de sus columnas se restablecen para que coincidan con los nombres de archivo actualizados. Esto sobrescribirá los nombres de los campos de la lista y su tipo.
 
@@ -622,7 +622,7 @@ Después de confirmar, la nueva fuente se añade en la pestaña **Sources** .
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Si has cargado la fuente desde un archivo local, al guardar la fuente se activa la creación automática de la estructura de carpetas, y el mensaje de confirmación que aparece incluye un enlace a la carpeta de la fuente.
 
@@ -639,7 +639,7 @@ Las fuentes que has creado se muestran en la pestaña **Sources**. Desde aquí, 
 1. Ve a la pestaña **Fuentes** de **Data Clean Room**.
 2. En la lista de fuentes, coloca el cursor sobre la fuente que quieres editar y haz clic en el icono de edición ![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png) al final de la fila.
 3. En la página **Editar fuente**, edita los campos correspondientes, como se detalla a continuación.
-4. Haga clic en **Guardar**.
+4. Haz clic en **Guardar**.
 
 <div id="edit-the-source-name" />
 
@@ -654,18 +654,18 @@ Al editar el nombre de la fuente, asegúrate de [seguir estos requisitos de nome
 1. En la página **Editar fuente** > **Ubicación de la fuente**, selecciona una conexión de datos diferente.
 2. Selecciona los detalles de ubicación correspondientes.
 3. [Opcional] [Probar la fuente](#4-probar-los-datos-de-la-fuente).
-4. Haga clic en **Guardar**.
+4. Haz clic en **Guardar**.
 
 <div id="edit-the-field-mapping" />
 
 #### Editar la asignación de campos
 
 1. Ve a la asignación de campos y realiza los cambios necesarios: cambia el campo o actualiza el campo de DCP asignado.
-2. Haga clic en **Guardar**.
+2. Haz clic en **Guardar**.
 
 <div id="important-6" />
 
-> 🚧 **Importante:**
+> 🚧 **Dos puntos (:)**
 >
 > No olvides realizar los cambios correspondientes que reflejen la nueva estructura de la fuente en cualquier reporte para el que se utilice esta fuente:
 >
@@ -689,7 +689,7 @@ Puedes eliminar cualquier fuente, excepto cuando se esté usando en una audienci
 
 ## Permisos de uso compartido
 
-La concesión de permisos a tus colaboradores para ver y usar los datos de tu fuente se realiza al <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration">crear colaboraciones</Anchor>. <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-sharing-permissions">Saber más</Anchor> sobre los permisos de uso compartido.
+La concesión de permisos a tus colaboradores para ver y usar los datos de tu fuente se realiza al <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-a-collaboration">crear colaboraciones</Anchor>. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-sharing-permissions">permisos para compartir</Anchor>.
 
 <div id="additional-information" />
 
@@ -764,7 +764,7 @@ Como parte de la aplicación de la Ley de Mercados Digitales (DMA) por parte de 
 
 <div id="note-4" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > * La aplicación de la Ley de Mercados Digitales (DMA) por parte de Google se aplica a todas las plataformas.
 > * Leer más sobre esto:
@@ -779,7 +779,7 @@ Al configurar una fuente destinada a la activación de audiencias en Google y co
 
 **Campos de consentimiento adicionales y sus valores de respuesta:**
 
-<table><thead><tr><th>AppsFlyer</th><th>Valor de respuesta</th><th>Campo explicado</th></tr></thead><tbody><tr><td><span id="eea"></span><code>eea</code></td><td>verdadero/falso</td><td>¿El usuario está ubicado en el EEE (Espacio Económico Europeo), donde se aplica la DMA?</td></tr><tr><td><span id="ad_personalization"></span><code>personalización de anuncios</code></td><td>\*true/false</td><td>¿El usuario dio su consentimiento a Google para usar sus datos en publicidad personalizada?</td></tr><tr><td><span id="ad_user_data"></span><code>datos_de_usuario_de_anuncios</code></td><td>\*true/false</td><td>¿El usuario dio su consentimiento para enviar sus datos a Google? </td></tr><tr><td colspan="3"><span id="when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them"></span>\* Cuando es «<strong>true</strong>», AppsFlyer incluye los identificadores de usuario que has enviado para los usuarios que dieron su consentimiento.<br/>   Cuando es «<strong>false</strong>»: AppsFlyer no los incluye, ya que no se enviaron a AppsFlyer.</td></tr></tbody></table>
+<table><thead><tr><th>Nombre de campo</th><th>Valor de respuesta</th><th>Campo explicado</th></tr></thead><tbody><tr><td><span id="eea"></span><code>eea</code></td><td>verdadero/falso</td><td>¿El usuario está ubicado en el EEE (Espacio Económico Europeo), donde se aplica la DMA?</td></tr><tr><td><span id="ad_personalization"></span><code>personalización de anuncios</code></td><td>\*true/false</td><td>¿El usuario dio su consentimiento a Google para usar sus datos en publicidad personalizada?</td></tr><tr><td><span id="ad_user_data"></span><code>datos_de_usuario_de_anuncios</code></td><td>\*true/false</td><td>¿El usuario dio su consentimiento para enviar sus datos a Google? </td></tr><tr><td colspan="3"><span id="when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them"></span>\* Cuando es «<strong>true</strong>», AppsFlyer incluye los identificadores de usuario que has enviado para los usuarios que dieron su consentimiento.<br/>   Cuando es «<strong>false</strong>»: AppsFlyer no los incluye, ya que no se enviaron a AppsFlyer.</td></tr></tbody></table>
 
 <div id="potential-impact-on-the-audience-size" />
 
@@ -789,4 +789,4 @@ El tamaño real y estimado de la audiencia enviada a Google puede variar en func
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=sobre-las-fuentes-de-dcp h_01HPKB2ERNRQG73AFA0X7XEDEF=sobre-las-fuentes-de-dcp source-format=requisitos-de-los-datos-de-las-fuentes h_01HPKB2ERPANE0CAXFP9RG5YEH=requisitos-de-los-datos-de-las-fuentes creating-a-source=crear-una-fuente h_01HPKB2ERPX2T413N3T93YBBZB=crear-una-fuente requirements-and-guidelines=requisitos-y-directrices h_01K1ZHNZEQ3NSN3V7NQ34G8VC8=requisitos-y-directrices source-locations-in-bigquery=fuentes-ubicadas-en-bigquery 01HX49VY7D8KG5DCB82BP69BXV=fuentes-ubicadas-en-bigquery source-locations-in-snowflake=fuentes-ubicadas-en-snowflake 01HX49VY7DXH5YN8FF0NFAJBC2=fuentes-ubicadas-en-snowflake source-locations-in-cloud-storage-buckets=fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube 01HX49VY7D3CSF4SQ79Q7CZKWX=fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube 01HX49VY7D307DT5VTMGHPF3WA=dos-puntos- local-file-system=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01HX4SKEGE9NVCA6VYSR77S2DK=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01K1FW3AW2AW4TPDS0ZGPQCMX3=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01HX4T0H6SFQJEWFETKFD1CY6S=nota h_01K29ETW94GQM9YYF5A4Y6DKB6=dos-puntos--1 overwrite-method-specifications=requisitos-para-cargar-snapshot snapshot-upload-requirements=requisitos-para-cargar-snapshot h_01K1G33RX95KP9TJ4002DDJBCE=requisitos-para-cargar-snapshot h_01K2A7MAWS5KR16QV0Y8AE39GW=requisitos-para-cargar-snapshot h_01K2CC62XGAVTD5JH5DYXP0947=dos-puntos--2 data-title=requisitos-de-carga-de-append append-delta-upload-requirements=requisitos-de-carga-de-append h_01K2A7MAWT7CRHY1TV5J41MM0D=requisitos-de-carga-de-append h_01K2C6QNJSAH9D3M48T02JHQ3R=requisitos-de-carga-de-append load-the-source-fields=1-carga-tus-campos-de-la-fuente h_01HPKB2ERQTJPGG68FSEBHVVJA=1-carga-tus-campos-de-la-fuente h_01HPKB2ERRZNPYVVD8GHD7PBPE=importante configure-the-source-fields=2-configura-los-campos-de-la-fuente h_01HX64YHGHMK352E3RXHBFV0B5=2-configura-los-campos-de-la-fuente 01HX6HVZ6DK2WH71JVB0J9WPBF=nota-1 h_01K5AI0D3TFIELDTYPEDETECT=detecci%C3%B3n-del-tipo-de-campo-asistida-por-ia ai-assisted-field-type-detection=detecci%C3%B3n-del-tipo-de-campo-asistida-por-ia h_01K5AI0D3TLIMITATIONS=limitaciones limitations=limitaciones h_01K5AI0D3TIMPORTANT=importante-1 identifier-vs-list-of-identifiers=identificador-frente-a-lista-de-identificadores h_01KYSMJKRA2E13PH2QS671BSKG=identificador-frente-a-lista-de-identificadores h_01KYSJNEWS5QY5Q13Z11TNJHX1=importante-2 reload-source-fields=recargar-campos-de-la-fuente h_01HX6TDNEMJFQM5FA95Y3C1QHD=recargar-campos-de-la-fuente h_01HX6WF7YC014Z7ZX359RB5ZRZ=nota-2 verify-eu-user-inclusion=3-verificar-la-inclusi%C3%B3n-de-usuarios-de-la-ue 01HZKZ2T33TYCQ8J59YGDYN7DK=3-verificar-la-inclusi%C3%B3n-de-usuarios-de-la-ue test-the-source-data=4-probar-los-datos-de-la-fuente h_01HX6WGD421PCWEWTN5YJ7V42H=4-probar-los-datos-de-la-fuente save-the-source=5-guardar-la-fuente h_01HYX92EXSJNM5B2PDXEAEBNFS=5-guardar-la-fuente h_01HYXC06K3ZWQE867NKBT95RFH=nota-3 working-with-existing-sources=gestiona-tus-fuentes h_01HPKB2ERS5PK2P2XTC4ZMPCMC=gestiona-tus-fuentes edit-the-source-name=editar-el-nombre-de-la-fuente 01J1SMACQHFEVAR8ZC6W8T0BAV=editar-el-nombre-de-la-fuente edit-the-source-location=editar-la-ubicaci%C3%B3n-de-la-fuente h_01J1SM789AFJBSD0NG826P98Q4=editar-la-ubicaci%C3%B3n-de-la-fuente edit-the-source-structure=editar-la-asignaci%C3%B3n-de-campos h_01J1SNB66WQMBV1GQE4PDQ0NW4=editar-la-asignaci%C3%B3n-de-campos h_01HPKB2ERTYP6BFAESN3MHZSQG=importante-3 permissions=permisos-de-uso-compartido h_01HZHBDPZ8FFQCB9DZ2Q8XSC2R=permisos-de-uso-compartido reference=informaci%C3%B3n-adicional h_01HPKB2ERV1KK3J8YX918GCF3M=informaci%C3%B3n-adicional creating-a-dcr-key-folder=crear-una-carpeta-de-claves-de-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=crear-una-carpeta-de-claves-de-dcr toplevel-input-folder=carpeta-de-entrada-de-nivel-superior h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=carpeta-de-entrada-de-nivel-superior secondlevel-folder-for-each-data-source=carpeta-de-segundo-nivel-para-cada-fuente-de-datos h_01HPKB2ERVVFMP81RE8ATZ6SZ8=carpeta-de-segundo-nivel-para-cada-fuente-de-datos privacy-regulations-eu-digital-markets-act=regulaciones-de-privacidad h_01HZHBF0NZDTXAA3MY1A0BPE5E=regulaciones-de-privacidad h_01HZM4EFRJD483NARKDPPPPXCY=nota-4 adding-consent-fields=a%C3%B1adir-campos-de-consentimiento h_01HZHBF0NZSDGDYG2ZWNW4KQYD=a%C3%B1adir-campos-de-consentimiento -when-%E2%80%9Ctrue%E2%80%9D-appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google%C2%A0-when-%E2%80%9Cfalse%E2%80%9D-appsflyer-abstains-from-sending-them=when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them potential-impact-on-the-audience-size=posible-impacto-en-el-tama%C3%B1o-de-la-audiencia h_01HZHBF0NZJBSXNBDFZH4YKNSH=posible-impacto-en-el-tama%C3%B1o-de-la-audiencia" />
+<div data-zendesk-anchors="introduction=sobre-las-fuentes-de-dcp h_01HPKB2ERNRQG73AFA0X7XEDEF=sobre-las-fuentes-de-dcp source-format=requisitos-de-los-datos-de-las-fuentes h_01HPKB2ERPANE0CAXFP9RG5YEH=requisitos-de-los-datos-de-las-fuentes creating-a-source=crear-una-fuente h_01HPKB2ERPX2T413N3T93YBBZB=crear-una-fuente requirements-and-guidelines=requisitos-y-directrices h_01K1ZHNZEQ3NSN3V7NQ34G8VC8=requisitos-y-directrices source-locations-in-bigquery=fuentes-ubicadas-en-bigquery 01HX49VY7D8KG5DCB82BP69BXV=fuentes-ubicadas-en-bigquery source-locations-in-snowflake=fuentes-ubicadas-en-snowflake 01HX49VY7DXH5YN8FF0NFAJBC2=fuentes-ubicadas-en-snowflake source-locations-in-cloud-storage-buckets=fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube 01HX49VY7D3CSF4SQ79Q7CZKWX=fuentes-ubicadas-en-buckets-de-almacenamiento-en-la-nube 01HX49VY7D307DT5VTMGHPF3WA=dos-puntos- local-file-system=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01HX4SKEGE9NVCA6VYSR77S2DK=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01K1FW3AW2AW4TPDS0ZGPQCMX3=ubicaci%C3%B3n-de-la-fuente-como-archivos-locales h_01HX4T0H6SFQJEWFETKFD1CY6S=advertencia h_01K29ETW94GQM9YYF5A4Y6DKB6=dos-puntos--1 overwrite-method-specifications=requisitos-para-cargar-snapshot snapshot-upload-requirements=requisitos-para-cargar-snapshot h_01K1G33RX95KP9TJ4002DDJBCE=requisitos-para-cargar-snapshot h_01K2A7MAWS5KR16QV0Y8AE39GW=requisitos-para-cargar-snapshot h_01K2CC62XGAVTD5JH5DYXP0947=dos-puntos--2 data-title=requisitos-de-carga-de-append append-delta-upload-requirements=requisitos-de-carga-de-append h_01K2A7MAWT7CRHY1TV5J41MM0D=requisitos-de-carga-de-append h_01K2C6QNJSAH9D3M48T02JHQ3R=requisitos-de-carga-de-append load-the-source-fields=1-carga-tus-campos-de-la-fuente h_01HPKB2ERQTJPGG68FSEBHVVJA=1-carga-tus-campos-de-la-fuente h_01HPKB2ERRZNPYVVD8GHD7PBPE=dos-puntos--3 configure-the-source-fields=2-configura-los-campos-de-la-fuente h_01HX64YHGHMK352E3RXHBFV0B5=2-configura-los-campos-de-la-fuente 01HX6HVZ6DK2WH71JVB0J9WPBF=advertencia-1 h_01K5AI0D3TFIELDTYPEDETECT=detecci%C3%B3n-del-tipo-de-campo-asistida-por-ia ai-assisted-field-type-detection=detecci%C3%B3n-del-tipo-de-campo-asistida-por-ia h_01K5AI0D3TLIMITATIONS=limitaciones limitations=limitaciones h_01K5AI0D3TIMPORTANT=dos-puntos--4 identifier-vs-list-of-identifiers=identificador-frente-a-lista-de-identificadores h_01KYSMJKRA2E13PH2QS671BSKG=identificador-frente-a-lista-de-identificadores h_01KYSJNEWS5QY5Q13Z11TNJHX1=dos-puntos--5 reload-source-fields=recargar-campos-de-la-fuente h_01HX6TDNEMJFQM5FA95Y3C1QHD=recargar-campos-de-la-fuente h_01HX6WF7YC014Z7ZX359RB5ZRZ=advertencia-2 verify-eu-user-inclusion=3-verificar-la-inclusi%C3%B3n-de-usuarios-de-la-ue 01HZKZ2T33TYCQ8J59YGDYN7DK=3-verificar-la-inclusi%C3%B3n-de-usuarios-de-la-ue test-the-source-data=4-probar-los-datos-de-la-fuente h_01HX6WGD421PCWEWTN5YJ7V42H=4-probar-los-datos-de-la-fuente save-the-source=5-guardar-la-fuente h_01HYX92EXSJNM5B2PDXEAEBNFS=5-guardar-la-fuente h_01HYXC06K3ZWQE867NKBT95RFH=advertencia-3 working-with-existing-sources=gestiona-tus-fuentes h_01HPKB2ERS5PK2P2XTC4ZMPCMC=gestiona-tus-fuentes edit-the-source-name=editar-el-nombre-de-la-fuente 01J1SMACQHFEVAR8ZC6W8T0BAV=editar-el-nombre-de-la-fuente edit-the-source-location=editar-la-ubicaci%C3%B3n-de-la-fuente h_01J1SM789AFJBSD0NG826P98Q4=editar-la-ubicaci%C3%B3n-de-la-fuente edit-the-source-structure=editar-la-asignaci%C3%B3n-de-campos h_01J1SNB66WQMBV1GQE4PDQ0NW4=editar-la-asignaci%C3%B3n-de-campos h_01HPKB2ERTYP6BFAESN3MHZSQG=dos-puntos--6 permissions=permisos-de-uso-compartido h_01HZHBDPZ8FFQCB9DZ2Q8XSC2R=permisos-de-uso-compartido reference=informaci%C3%B3n-adicional h_01HPKB2ERV1KK3J8YX918GCF3M=informaci%C3%B3n-adicional creating-a-dcr-key-folder=crear-una-carpeta-de-claves-de-dcr h_01HPKB2ERV7MQJ9CK44T92GK2G=crear-una-carpeta-de-claves-de-dcr toplevel-input-folder=carpeta-de-entrada-de-nivel-superior h_01HPKB2ERVPG4R9FHWZPQ8TCZQ=carpeta-de-entrada-de-nivel-superior secondlevel-folder-for-each-data-source=carpeta-de-segundo-nivel-para-cada-fuente-de-datos h_01HPKB2ERVVFMP81RE8ATZ6SZ8=carpeta-de-segundo-nivel-para-cada-fuente-de-datos privacy-regulations-eu-digital-markets-act=regulaciones-de-privacidad h_01HZHBF0NZDTXAA3MY1A0BPE5E=regulaciones-de-privacidad h_01HZM4EFRJD483NARKDPPPPXCY=advertencia-4 adding-consent-fields=a%C3%B1adir-campos-de-consentimiento h_01HZHBF0NZSDGDYG2ZWNW4KQYD=a%C3%B1adir-campos-de-consentimiento -when-%E2%80%9Ctrue%E2%80%9D-appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google%C2%A0-when-%E2%80%9Cfalse%E2%80%9D-appsflyer-abstains-from-sending-them=when--true--appsflyer-sends-user-identifiers-for-users-who-have-granted-consent-to-google--when--false--appsflyer-abstains-from-sending-them potential-impact-on-the-audience-size=posible-impacto-en-el-tama%C3%B1o-de-la-audiencia h_01HZHBF0NZJBSXNBDFZH4YKNSH=posible-impacto-en-el-tama%C3%B1o-de-la-audiencia" />

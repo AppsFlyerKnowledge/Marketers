@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-02-12T13:10:51Z'
-  edited_at: '2026-08-12T12:03:56Z'
+  edited_at: '2026-12-10T14:08:10Z'
   id: 12934808889745
   locale: es
   section: SSO authentication
@@ -41,7 +41,7 @@ El primer paso para configurar el proceso de SSO de AppsFlyer se realiza en la p
 4. En **(1) General Settings**, en el campo **App name**, introduce el nombre que quieres que se muestre en la lista de apps del complemento de Okta.  
    <Image align="center" alt="Okta_app_name_and_icon__1_.png" src="https://files.readme.io/6998e7737b0aa5c4d70ad97ab41e17e471ddaf060e78c44fa2de41be1df17574-13572380565521.png" width="639px" />
 5. [Opcional] **App logo**: añade un logotipo para que aparezca junto al nombre de la aplicación.
-6. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+6. **Nota**:
 7. En **(2) Configure SAML Integration**, define la integración según los siguientes campos: ![okta-create-saml-integration.png](https://files.readme.io/6c276dd54afd30e828b989fc6796de5eca46282ade015e7a34e0bd1cc95d7fb8-16870970396177.png)
    * **Single sign-on URL:** Introduce el endpoint al que Okta envía la verificación del usuario. Usa el enlace según la <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#single-signon-url-configuration">configuración de la URL de devolución de llamada descrita aquí</Anchor>
    * **Audience URI (SP Entity ID):** Introduce este enlace: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com</Anchor>
@@ -80,7 +80,7 @@ Ahora que se ha creado la aplicación SAML de Okta, vamos a añadir usuarios.
    * En **Tipo de usuario**, selecciona **Usuario**.
    * Introduce todos los campos obligatorios: **Nombre**, **Apellidos**, **Nombre de usuario** (debe ser un correo electrónico) y **Correo electrónico principal**.
    * En **Password**, puedes elegir si la establece el usuario o el administrador.
-4. Para seguir añadiendo usuarios, haz clic en **Save and Add Another** y, a continuación, repite los pasos 1-4. Cuando termines de añadir todos los usuarios, haz clic en **Save**.
+4. Para seguir añadiendo usuarios, haz clic en **Save and Add Another** y, a continuación, repite los pasos 1-4. Cuando termines de añadir todos los usuarios, haz clic en **Guardar**.
 
 </Accordion>
 
@@ -101,7 +101,7 @@ Ahora que se ha creado la aplicación SAML de Okta, vamos a añadir usuarios.
 
 <div id="get-idp-sso-metadata" />
 
-<Accordion title="Obtener metadatos de SSO del IdP">
+<Accordion title="Obtén los metadatos de SSO del IdP">
 
 1. En la consola de administración, vuelve a **Applications** > **Applications**.
 2. En **Browse App Catalog**, selecciona tu aplicación.
@@ -121,8 +121,8 @@ Ahora que ya has configurado la parte del IdP, vuelve a AppsFlyer para <Anchor t
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://developer.okta.com/docs/guides/build-sso-integration/openidconnect/main/">Documentación de SSO de Okta</Anchor>
 
-<div data-zendesk-anchors="h_01HDNZYDQGGBMB9MJ97RF4BADM=create-the-appsflyer-app-in-okta h_01HDNZYDQGGFCA2KB9PDQY1ZTG=create-okta-users h_01HDNZYDQGC9MRQH92MM8W4FVE=assign-users-to-your-app h_01HDNZYDQGWRE9K6XG5EPYTYYX=get-idp-sso-metadata h_01HDNZYDQG6GNEP3TQMXVT5FTG=complete-the-process-in-appsflyer h_01HDP00WTAVP0X8FT51JC1JKKC=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HDNZYDQGGBMB9MJ97RF4BADM=create-the-appsflyer-app-in-okta h_01HDNZYDQGGFCA2KB9PDQY1ZTG=create-okta-users h_01HDNZYDQGC9MRQH92MM8W4FVE=assign-users-to-your-app h_01HDNZYDQGWRE9K6XG5EPYTYYX=get-idp-sso-metadata h_01HDNZYDQG6GNEP3TQMXVT5FTG=complete-the-process-in-appsflyer h_01HDP00WTAVP0X8FT51JC1JKKC=ver-tambi%C3%A9n" />

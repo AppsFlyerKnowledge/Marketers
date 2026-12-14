@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-03-03T09:04:23Z'
-  edited_at: '2026-08-12T12:03:36Z'
+  edited_at: '2026-12-10T14:07:50Z'
   id: 33114514624273
   locale: es
   section: Account management
@@ -41,7 +41,7 @@ Para iniciar sesión en AppsFlyer:
 1. Abre el correo electrónico de activación de AppsFlyer
 2. **Para el primer usuario de una cuenta**:
    1. Haz clic en el enlace de activación del cuerpo del correo electrónico  
-      **Nota**: El usuario que se crea al abrir la cuenta es el «propietario de la cuenta» y se le asigna de forma predeterminada el <Anchor target="_blank" href="/marketers/es/docs/user-management#propietario-de-la-cuenta">rol de administrador.</Anchor>
+      **Nota**: El usuario que se crea al abrir la cuenta es el «propietario de la cuenta» y se le asigna de forma predeterminada el <Anchor target="_blank" href="/marketers/es/docs/user-management#propietario-de-cuenta">rol de administrador.</Anchor>
 3. **Para los usuarios que usan una invitación**:
    1. Copia el código de verificación del cuerpo del correo electrónico
    2. Haz clic en el botón **página de login de AppsFlyer** del cuerpo del correo electrónico
@@ -92,7 +92,7 @@ Para restablecer tu contraseña:
 1. En la <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/login">página principal de login</Anchor> de AppsFlyer, haz clic en **¿Has olvidado la contraseña?**
 2. Se enviará un código de verificación de un solo uso a tu correo electrónico
 3. Copia el código de verificación del cuerpo del correo electrónico
-4. Haz clic en el botón **AppsFlyer login page** del cuerpo del correo electrónico
+4. Haz clic en el botón **página de login de AppsFlyer** del cuerpo del correo electrónico
 5. Introduce tu código  
    **Nota:**  Los códigos de verificación son válidos durante 15 minutos  
    Si el código de verificación caduca, haz clic en **Resend Code** para recibir uno nuevo
@@ -108,9 +108,9 @@ Al registrarte en AppsFlyer, se te envió una invitación por correo electrónic
 
 1. Abre el correo electrónico
 2. Haz clic en el botón de activación **AppsFlyer sign up page** del cuerpo del correo electrónico  
-   **Nota**: El usuario creado cuando se abrió la cuenta, el «propietario de la cuenta», tiene asignado de forma predeterminada el <Anchor target="_blank" href="/marketers/es/docs/user-management#propietario-de-la-cuenta">rol de administrador.</Anchor>
+   **Nota**: El usuario creado cuando se abrió la cuenta, el «propietario de la cuenta», tiene asignado de forma predeterminada el <Anchor target="_blank" href="/marketers/es/docs/user-management#propietario-de-cuenta">rol de administrador.</Anchor>
    1. Si el enlace ha caducado, completa el registro  desde el principio
-3. Crea una contraseña
+3. Crear contraseña
 
 </Accordion>
 

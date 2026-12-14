@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2018-12-09T11:42:52Z'
-  edited_at: '2026-08-12T12:11:16Z'
+  edited_at: '2026-12-10T14:15:11Z'
   id: 360000646498
   locale: es
   section: People Based Attribution (PBA)
@@ -130,7 +130,7 @@ Hay dos tipos de eventos web: **estándar** y de **conversión**. Para enfocar y
 
 <Accordion title="Configuración de eventos in-app">
 
-[Predeterminado] Los eventos in-app que tienen ingresos se marcan como eventos de conversión. **¡Nota!** Si cambias los eventos predeterminados, debes marcar explícitamente los eventos in-app de ingresos tú mismo.
+[Predeterminado] Los eventos in-app que tienen ingresos se marcan como eventos de conversión. **¡Atención!** Si cambias los eventos predeterminados, debes marcar explícitamente los eventos in-app de ingresos tú mismo.
 
 **Para marcar eventos in-app como eventos de conversión:**
 
@@ -189,7 +189,7 @@ Se implementa un mecanismo de exclusión de dominios, que forma parte de las <An
 
 **No.** Una vez que se ha creado un paquete, las aplicaciones incluidas en él no se pueden cambiar.
 
-**¿Por qué?** ¿Por qué? **Debido a que cada aplicación tiene sus propios datos y AppsFlyer utiliza estos datos para analizar la trayectoria del usuario en todas las plataformas (web y aplicación). Si una aplicación cambia, esto implicaría un conjunto de datos diferente que no es compatible con los datos anteriores.**
+**¿Por qué?** Debido a que cada aplicación tiene sus propios datos y AppsFlyer utiliza estos datos para analizar la trayectoria del usuario en todas las plataformas (web y aplicación). Si una aplicación cambia, esto implicaría un conjunto de datos diferente que no es compatible con los datos anteriores.
 
 </Accordion>
 
@@ -237,9 +237,9 @@ Probablemente no te suscrito a PBA. Contacta con tu CSM o con [hello@appsflyer.c
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/onboarding-guide-to-people-based-attribution">Guía de onboarding de PBA</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/people-based-attribution-pba-overview">Introducción a PBA</Anchor>
 
-<div data-zendesk-anchors="about-brand-bundles=sobre-los-paquetes-de-marca h_01HE0Y2A3A5W86YY44RWCTKM1Y=sobre-los-paquetes-de-marca h_01HE0Y2A3AYAFFSPRSH2BQ00Z3=qu%C3%A9-es-una-aplicaci%C3%B3n-web accessing-brand-bundles=acceso-a-paquetes-de-marca h_01HE0Y2A3A7265NYM7GVBZVXEN=acceso-a-paquetes-de-marca managing-brand-bundles=gesti%C3%B3n-de-paquetes-de-marca h_01HE0Y2A3A272QJ4ZQH7VXJWCC=gesti%C3%B3n-de-paquetes-de-marca h_01HE0Y2A3ATX4ZDYZSRQGSJ4G7=add-brand-bundle h_01HE0Y2A3AQC5MMNQA0AV34MZ3=importante h_01HE0Y2A3ATN6DEQ2KHCGT6VPQ=web-event-settings h_01HE0Y2A3A76VBZ17W4P1D0K2A=inapp-event-settings h_01HE0Y2A3A7F2YEW2SK0PSXXE4=domain-exclusion faq=preguntas-frecuentes h_01HE0Y2A3AB24NCNPAYFC0J4YH=preguntas-frecuentes h_01HE0Y2A3A5E816CYG2TMZ37DA=can-i-include-the-same-app-in-more-than-one-bundle h_01HE0Y2A3BENKY1AM51VM76TVS=can-i-add-or-remove-apps-after-creating-a-bundle h_01HE0Y2A3BK4JKMTND0JFCB179=how-do-i-add-or-remove-delete-apps-from-a-bundle h_01HE0Y2A3BKJTQZJXV49X32N1E=what-happens-if-i-delete-a-bundle faqs-what-happens-if-i-delete-a-bundle=preguntas-frecuentes-qu%C3%A9-sucede-si-elimino-un-paquete h_01HE0Y2A3B276FV92EYBCZRA6C=preguntas-frecuentes-qu%C3%A9-sucede-si-elimino-un-paquete h_01HE0Y2A3BEB2JG8CPSX3DA1V9=why-are-certain-apps-not-available-for-me-to-add-to-a-bundle h_01JTQF9DZZZ5JFN43Y5KJJV943=page-404 h_01HE0Y2KTXS06WHN57MQ91AD09=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-brand-bundles=sobre-los-paquetes-de-marca h_01HE0Y2A3A5W86YY44RWCTKM1Y=sobre-los-paquetes-de-marca h_01HE0Y2A3AYAFFSPRSH2BQ00Z3=qu%C3%A9-es-una-aplicaci%C3%B3n-web accessing-brand-bundles=acceso-a-paquetes-de-marca h_01HE0Y2A3A7265NYM7GVBZVXEN=acceso-a-paquetes-de-marca managing-brand-bundles=gesti%C3%B3n-de-paquetes-de-marca h_01HE0Y2A3A272QJ4ZQH7VXJWCC=gesti%C3%B3n-de-paquetes-de-marca h_01HE0Y2A3ATX4ZDYZSRQGSJ4G7=add-brand-bundle h_01HE0Y2A3AQC5MMNQA0AV34MZ3=importante h_01HE0Y2A3ATN6DEQ2KHCGT6VPQ=web-event-settings h_01HE0Y2A3A76VBZ17W4P1D0K2A=inapp-event-settings h_01HE0Y2A3A7F2YEW2SK0PSXXE4=domain-exclusion faq=preguntas-frecuentes h_01HE0Y2A3AB24NCNPAYFC0J4YH=preguntas-frecuentes h_01HE0Y2A3A5E816CYG2TMZ37DA=can-i-include-the-same-app-in-more-than-one-bundle h_01HE0Y2A3BENKY1AM51VM76TVS=can-i-add-or-remove-apps-after-creating-a-bundle h_01HE0Y2A3BK4JKMTND0JFCB179=how-do-i-add-or-remove-delete-apps-from-a-bundle h_01HE0Y2A3BKJTQZJXV49X32N1E=what-happens-if-i-delete-a-bundle faqs-what-happens-if-i-delete-a-bundle=preguntas-frecuentes-qu%C3%A9-sucede-si-elimino-un-paquete h_01HE0Y2A3B276FV92EYBCZRA6C=preguntas-frecuentes-qu%C3%A9-sucede-si-elimino-un-paquete h_01HE0Y2A3BEB2JG8CPSX3DA1V9=why-are-certain-apps-not-available-for-me-to-add-to-a-bundle h_01JTQF9DZZZ5JFN43Y5KJJV943=page-404 h_01HE0Y2KTXS06WHN57MQ91AD09=ver-tambi%C3%A9n" />

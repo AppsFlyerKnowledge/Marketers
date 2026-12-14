@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2026-06-15T08:16:54Z'
-  edited_at: '2026-08-12T11:51:44Z'
+  edited_at: '2026-12-10T13:57:15Z'
   id: 47741416390161
   locale: es
   section: Data Locker
@@ -43,8 +43,8 @@ En el Reporte avanzado Engagements, configura el filtro **Tipo de campaña** par
 
 | Reporte clásico | Filtro de tipo de campaña | Filtro de tipo de engagement |
 | --- | --- | --- |
-| Adquisición de usuarios – Clics | La adquisición de usuarios | `clic` + `clic con engagement` |
-| Adquisición de usuarios – Impresiones | La adquisición de usuarios | `View` + `Engaged view` |
+| Adquisición de usuarios – Clics | Adquisición de usuarios | `clic` + `clic con engagement` |
+| Adquisición de usuarios – Impresiones | Adquisición de usuarios | `View` + `Engaged view` |
 | Retargeting – Clics | Reorientación | `clic` + `clic con engagement` |
 | Retargeting – Impresiones | Reorientación | `View` + `Engaged view` |
 
@@ -56,9 +56,9 @@ En el Reporte avanzado Conversions, configura el filtro **Tipo de conversión** 
 
 | Reporte clásico | Filtro de tipo de conversión | Filtro de grupo de plataformas | Comentarios |
 | --- | --- | --- | --- |
-| Adquisición de usuarios – Instalaciones | La adquisición de usuarios | Móvil | <ul><li>El valor del campo `conversion_name` es `INSTALL`.</li><li>Incluye instalaciones orgánicas y no orgánicas.</li></ul> |
+| Adquisición de usuarios – Instalaciones | Adquisición de usuarios | Móvil | <ul><li>El valor del campo `conversion_name` es `INSTALL`.</li><li>Incluye instalaciones orgánicas y no orgánicas.</li></ul> |
 | Retargeting – Conversiones | Reorientación | Móvil | <ul><li>El valor del campo `conversion_name` es `RE-ENGAGEMENT` o `RE-ATTRIBUTION`.</li><li>Incluye solo tráfico no orgánico.</li></ul> |
-| CTV – Instalaciones | La adquisición de usuarios | CTV | <ul><li>El valor del campo `conversion_name` es `INSTALL`.</li><li>Incluye instalaciones orgánicas y no orgánicas.</li></ul> |
+| CTV – Instalaciones | Adquisición de usuarios | CTV | <ul><li>El valor del campo `conversion_name` es `INSTALL`.</li><li>Incluye instalaciones orgánicas y no orgánicas.</li></ul> |
 
 <div id="recreate-classic-reports-in-the-end-user-events-advanced-report" />
 
@@ -68,25 +68,25 @@ En el reporte avanzado de eventos del usuario final, configura el filtro **Tipo 
 
 | Reporte clásico | Filtro de tipo de evento del usuario final | Filtro de tipo de conversión | Filtro de grupo de plataformas | Comentarios |
 | --- | --- | --- | --- | --- |
-| Adquisición de usuarios – Eventos in-app | `Dentro de la aplicación` | La adquisición de usuarios | Móvil | <ul><li>Incluye eventos in-app orgánicos y no orgánicos.</li></ul> |
-| Retargeting – Eventos in-app | `Dentro de la aplicación` | Reorientación | Móvil | <ul><li>Incluye solo no orgánico.</li><li>Configura **Is primary attribution** en `True` para eliminar duplicados de eventos de retargeting publicados más de una vez.</li></ul> |
-| Adquisición de usuarios – Sesiones | `Sesión` | La adquisición de usuarios | Móvil | <ul><li>Incluye sesiones orgánicas y no orgánicas.</li></ul> |
-| Retargeting – Sesiones de retargeting | `Sesión` | Reorientación | Móvil | <ul><li>Solo incluye tráfico no orgánico.</li></ul> |
+| Adquisición de usuarios – Eventos in-app | `Dentro de la aplicación` | Adquisición de usuarios | Móvil | <ul><li>Incluye eventos in-app orgánicos y no orgánicos.</li></ul> |
+| Retargeting – Eventos in-app | `Dentro de la aplicación` | Reorientación | Móvil | <ul><li>Incluye solo tráfico no orgánico.</li><li>Configura **Is primary attribution** en `True` para eliminar duplicados de eventos de retargeting publicados más de una vez.</li></ul> |
+| Adquisición de usuarios – Sesiones | `Sesión` | Adquisición de usuarios | Móvil | <ul><li>Incluye sesiones orgánicas y no orgánicas.</li></ul> |
+| Retargeting – Sesiones de retargeting | `Sesión` | Reorientación | Móvil | <ul><li>Incluye solo tráfico no orgánico.</li></ul> |
 | CTV – Eventos in-app | `Dentro de la aplicación` | cualquier valor | CTV |  |
 | CTV – Sesiones | `Sesión` | cualquier valor | CTV |  |
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Reportes no reproducibles | Los engagements multiplataforma, las reinstalaciones y las reinstalaciones orgánicas no se pueden reproducir con Advanced Reports. |
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">Acerca de Advanced Reports de Data Locker</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">Acerca de los reportes avanzados de Data Locker</Anchor>
 
-<div data-zendesk-anchors="about-recreating-classic-reports=visi%C3%B3n-general h_01KV55PGFSSE3GWZ9ZW0TXSVNB=visi%C3%B3n-general reproduce-classic-reports-in-the-engagements-advanced-report=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-engagements h_01KV55PGFSBHV59ZA7KFVQVM1S=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-engagements reproduce-classic-reports-in-the-conversions-advanced-report=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-conversions h_01KV55PGFSK35M9XC7EHVDX53X=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-conversions reproduce-classic-reports-in-the-end-user-events-advanced-report=recrea-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-de-eventos-del-usuario-final h_01KV55PGFSCD4AQQWRBY0MHJGK=recrea-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-de-eventos-del-usuario-final traits-and-limitations=especificaciones-y-limitaciones h_01KV55PGFSF8QVSBAWA3XN7A8W=especificaciones-y-limitaciones h_01KV8SEHV9KVY6R5HQA6K2M2JZ=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-recreating-classic-reports=visi%C3%B3n-general h_01KV55PGFSSE3GWZ9ZW0TXSVNB=visi%C3%B3n-general reproduce-classic-reports-in-the-engagements-advanced-report=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-engagements h_01KV55PGFSBHV59ZA7KFVQVM1S=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-engagements reproduce-classic-reports-in-the-conversions-advanced-report=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-conversions h_01KV55PGFSK35M9XC7EHVDX53X=recrear-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-conversions reproduce-classic-reports-in-the-end-user-events-advanced-report=recrea-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-de-eventos-del-usuario-final h_01KV55PGFSCD4AQQWRBY0MHJGK=recrea-reportes-cl%C3%A1sicos-en-el-reporte-avanzado-de-eventos-del-usuario-final traits-and-limitations=rasgos-y-limitaciones h_01KV55PGFSF8QVSBAWA3XN7A8W=rasgos-y-limitaciones h_01KV8SEHV9KVY6R5HQA6K2M2JZ=ver-tambi%C3%A9n" />

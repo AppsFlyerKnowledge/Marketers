@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2020-11-23T14:55:00Z'
-  edited_at: '2026-08-12T11:59:28Z'
+  edited_at: '2026-12-10T14:04:10Z'
   id: 360015760757
   locale: es
   section: 3rd-party platforms
@@ -87,7 +87,7 @@ En esta sección, asignas los eventos de AppsFlyer al partner mediante postbacks
 
 1. Introduce el **ID de cuenta de Rockerbox**.
 2. Habilita los **postbacks de eventos in-app.**
-3. Haz clic **Agregar evento** para agregar un evento del SDK a la lista.
+3. Haz clic **Agregar evento** para añadir un evento del SDK a la lista.
 4. Selecciona el **nombre del evento de SDK** en el menú desplegable.
 5. Selecciona la opción requerida en el menú desplegable Enviar ingresos:
    * **Sin valores ni ingresos:** envía solo el evento en sí sin el valor del evento.
@@ -109,7 +109,7 @@ Los enlaces de atribución no están disponibles para este partner.
 
 <Accordion title="Pestaña de costos">
 
-Los datos de costos no se aplican a la integración con este partner.
+Los datos de costos no son aplicables en la integración con este partner.
 
 </Accordion>
 
@@ -117,7 +117,7 @@ Los datos de costos no se aplican a la integración con este partner.
 
 <Accordion title="Pestaña de Ingresos publicitarios">
 
-Los ingresos por anuncios no se aplican a la integración con este partner.
+Los ingresos por anuncios no son aplicables en la integración con este partner.
 
 </Accordion>
 

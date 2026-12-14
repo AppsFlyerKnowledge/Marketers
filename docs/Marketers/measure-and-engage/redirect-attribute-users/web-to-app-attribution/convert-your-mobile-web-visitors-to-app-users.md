@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2019-03-19T08:54:10Z'
-  edited_at: '2026-09-09T00:33:43Z'
+  edited_at: '2026-12-10T14:27:08Z'
   id: 360001237818
   locale: es
   section: Web-to-app attribution
@@ -75,7 +75,7 @@ En la siguiente tabla se comparan las dos soluciones para que puedas elegir e im
 | --- | --- | --- |
 | Fuentes de medios compatibles | Todas las fuentes de medios compatibles:<ul><li>Enlaces entrantes con parámetros pid o UTM (incluidas las SRN)</li><li>Visitantes orgánicos</li></ul> | Todas las fuentes de medios compatibles:<ul><li>Enlaces entrantes (incluidas las SRN)</li><li>Visitantes orgánicos</li></ul> |
 | Cambiar parámetros de enlace de atribución | Cambio rápido en el acceso al panel de control/asistente de AppsFlyer. | Requiere la implementación del desarrollador en el script, pero es totalmente flexible. |
-| Usuarios de escritorio | No se admite | Compatible |
+| Usuarios de escritorio | No es compatible | Compatible |
 | Configuración de marketers | Utiliza el asistente para configurar Smart Banners. | Decide los parámetros y valores que se van a establecer en las URL entrantes y salientes (se suministran los valores predeterminados). |
 | Configuración del desarrollador | <ul><li>Integra el SDK web.</li><li>Alternativamente, puede ser <Anchor target="_blank" href="/marketers/es/docs/smart-banners-website-code-implementation-for-marketers">implementado por el marketer</Anchor>.</li></ul> | <ul><li><Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/onelink-smart-script-v2web-to-app-url-generator">Implementa el script</Anchor> que crea la URL saliente.</li><li>Alternativamente, puede ser implementado por el marketer a través de un <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors#configuración-de-smart-script-de-onelink">administrador de etiquetas</Anchor>.</li></ul> |
 | Configuración de campaña en curso | Para redes de publicidad de clic, configura el enlace de la campaña web a la aplicación. | Sigue las instrucciones por tipo de fuente de medios. |
@@ -95,15 +95,15 @@ Las instalaciones asistidas por web ocurren cuando los usuarios descargan tu app
 
 | Característica | Soluciones móviles de la web a la aplicación | Instalaciones asistidas por web (PBA) |
 | --- | --- | --- |
-| Finalidad | Te brinda herramientas para ejecutar campañas diseñadas para convertir directamente a los visitantes de la web en usuarios de la aplicación, a la vez que atribuye la fuente de medios responsable de la visita web. | Consulta un desglose de las instalaciones precedidas de visitas a la web. |
+| Objetivo | Te brinda herramientas para ejecutar campañas diseñadas para convertir directamente a los visitantes de la web en usuarios de la aplicación, a la vez que atribuye la fuente de medios responsable de la visita web. | Consulta un desglose de las instalaciones precedidas de visitas a la web. |
 | Flujos | Flujo directo de la web a la descarga de la aplicación. | Flujos directos, diferidos o desarticulados. Las instalaciones pueden estar precedidas por una visita a la web (hasta 30 días). |
 | Dispositivos de usuario | Mismo dispositivo | Mismo o multidispositivo |
 
 | Caducado | Observaciones |
 | --- | --- |
 | Versión del SDK |  |
-| Tipo de coincidencia | `preload_rfr` |
-| Panel de vista general | Los engagements cuentan como clics en los reportes agregados y dashboards. Se agregan a nivel de partner de precarga (fuente de medios) y campaña. |
-| Reportes de raw data | <ul><li>Los engagements están disponibles en los reportes de clics solo a través de Data Locker.</li><li>En los reportes de instalación, los eventos de precarga NO se encuentran en la URL original debido a las restricciones de privacidad de Samsung.</li><li>Pueden identificarse en el parámetro `af_engagement_type` como `preload`.</li></ul> |
+| Suscripción IAP | `preload_rfr` |
+| Dashboard general | Los engagements cuentan como clics en los reportes agregados y dashboards. Se agregan a nivel de partner de precarga (fuente de medios) y campaña. |
+| SKAN general | <ul><li>Los engagements están disponibles en los reportes de clics solo a través de Data Locker.</li><li>En los reportes de instalación, los eventos de precarga NO se encuentran en la URL original debido a las restricciones de privacidad de Samsung.</li><li>Pueden identificarse en el parámetro `af_engagement_type` como `preload`.</li></ul> |
 
 <div data-zendesk-anchors="mobile-webtoapp-attribution-solutions=soluciones-m%C3%B3viles-de-atribuci%C3%B3n-de-la-web-a-la-aplicaci%C3%B3n h_01KFAFC9DFAES0JGPVCQQV3GAR=soluciones-m%C3%B3viles-de-atribuci%C3%B3n-de-la-web-a-la-aplicaci%C3%B3n benefits-of-webtoapp-campaigns=beneficios-de-las-campa%C3%B1as-de-la-web-a-la-aplicaci%C3%B3n h_01KFAFC9DFJ7QWJ6JN60NKVPZ3=beneficios-de-las-campa%C3%B1as-de-la-web-a-la-aplicaci%C3%B3n attribution-solutions=soluciones-de-atribuci%C3%B3n h_01KFAFC9DFH4JH6DE4KZE424Q3=soluciones-de-atribuci%C3%B3n h_01KFAFC9DFGCYRS1C5SVX1ZSCC=smart-banner-vs-onelink-smart-script webassisted-installs=instalaciones-asistidas-por-web h_01KFAFC9DG4MCVQ5YRGVRQ6K5P=instalaciones-asistidas-por-web webtoapp-solutions-vs-webassisted-installs=soluciones-m%C3%B3viles-de-atribuci%C3%B3n-de-la-web-a-la-aplicaci%C3%B3n-1 h_01KFAFC9DG4YJ55BYQH9TQ2YPQ=soluciones-m%C3%B3viles-de-atribuci%C3%B3n-de-la-web-a-la-aplicaci%C3%B3n-1" />

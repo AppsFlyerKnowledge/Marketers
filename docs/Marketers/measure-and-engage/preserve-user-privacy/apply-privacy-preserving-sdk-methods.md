@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-20T11:14:36Z'
-  edited_at: '2026-08-22T00:32:41Z'
+  edited_at: '2026-12-10T14:25:28Z'
   id: 360001422989
   locale: es
   section: Preserve user privacy
@@ -29,7 +29,7 @@ x-zendesk:
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > La información presentada en este artículo está destinada únicamente a proporcionar insights sobre los métodos disponibles para los desarrolladores de aplicaciones para controlar el intercambio de datos relacionados con el usuario con propietarios de aplicaciones, redes publicitarias y redes sociales. **Este artículo no incluye ni constituye una guía sobre el cumplimiento de normativas de privacidad como la COPPA o el RGPD, ni de ninguna normativa específica de preservación de la privacidad.**
 
@@ -101,7 +101,7 @@ Cuando utilizas este método, AppsFlyer deshabilitará el intercambio de datos d
 
   > 📘 **Note**
   >
-  > **Nota:**
+  > **Advertencia**
   >
   > AppsFlyer no puede atribuir datos de engagement a ningún SRN excluido de la obtención de tus datos.
 
@@ -162,7 +162,7 @@ Como resultado, estos eventos in-app se contabilizan como **orgánicos** o se **
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Se admiten <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#atribución">SRN</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#probabilistic-modeling">PMOD (probabilístico)</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#install-referrer-android-only">Atribución basada en el referrer</Anchor> en modo anonimizado. Esto incluye <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide#referencia-de-instalación-de-google-play">Google Play Install Referrer</Anchor>, otros referrers de tiendas (como <Anchor target="_blank" href="/marketers/es/docs/set-up-multi-store-android-attribution#referrer-implementation-thirdparty-android-app-stores">Xiaomi, Huawei,</Anchor> <Anchor target="_blank" href="/marketers/es/docs/set-up-appsflyer-preload-referrer-attribution#referencia-de-precarga-de-samsung">y Samsung</Anchor>) y <Anchor target="_blank" href="/marketers/es/docs/set-up-appsflyer-preload-referrer-attribution?utm_source=chatgpt.com">AppsFlyer preload referrer</Anchor>
 
@@ -175,7 +175,7 @@ Para referencia del desarrollador y documentación sobre cómo anonimizar la inf
 <Tabs>
 <Tab title="Android">
 
-[Anonimizar información del usuario](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#anonymize-user-information)
+[Anonimiza la información del usuario](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#anonymize-user-information)
 
 </Tab>
 
@@ -209,7 +209,7 @@ La API del SDK incluye los siguientes métodos para deshabilitar identificadores
 
 | Método | Identificador deshabilitado |
 | --- | --- |
-| [`Si llamas a anonymizeUser antes del start de la llamada, no se producirá ninguna atribución.`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableadvertisingidentifier) | IDFA (iOS 13 y anteriores) |
+| [`disableAdvertisingIdentifier`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableadvertisingidentifier) | IDFA (iOS 13 y anteriores) |
 | [`disableIDFVCollection`](https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableidfvcollection) | IDFV |
 
 <div id="developer-reference-3" />

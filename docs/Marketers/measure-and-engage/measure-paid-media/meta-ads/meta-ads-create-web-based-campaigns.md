@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-04T16:08:28Z'
-  edited_at: '2026-11-17T13:46:22Z'
+  edited_at: '2026-12-10T14:22:14Z'
   id: 25646834966033
   locale: es
   section: Meta ads
@@ -52,7 +52,7 @@ El proceso de configuración incluye los siguientes pasos obligatorios:
 Y los siguientes pasos opcionales:
 
 * [Crear una landing page con Smart Script de OneLink](#crear-una-landing-page-con-smart-script-de-onelink) (Opcional)
-* [Crear una landing page con Smart Banners de OneLink](#crea-una-landing-page-con-los-smart-banners-de-onelink) (Opcional)
+* [Crear una landing page con Smart Banners de OneLink](#crea-una-landing-page-con-smart-banners-de-onelink) (Opcional)
 
 <div id="set-up-meta-web-ads-integration-in-appsflyer" />
 
@@ -94,9 +94,9 @@ Cuando un usuario hace clic en un anuncio de Meta Web y llega a una landing page
 **Para habilitar la atribución view-through de Meta Web:**
 
 1. En AppsFlyer, en el menú lateral, abre **Colaborar** > **Integraciones de partners > Integraciones activas** > **anuncios web de Meta**.
-2. En la pestaña **Integración**, desplázate a la sección **Atribución de instalaciones**.
-3. Activa la **Atribución de instalaciones por view-through**.
-4. **[opcional]** Activa la opción **prioridad de atribución equitativa entre plataformas** y configura la ventana de lookback. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#step-3-enable-equal-priority-for-crossplatform-impressions">Habilitar igual prioridad para impresiones multiplataforma</Anchor>.
+2. En la pestaña **Integración**, desplázate a la sección **Atribución de instalación**.
+3. Activa **Atribución de instalaciones por impresiones**.
+4. **[opcional]** Activa la opción **prioridad de atribución equitativa entre plataformas** y establece su ventana de lookback. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#step-3-enable-equal-priority-for-crossplatform-impressions">Habilitar prioridad equitativa para impresiones entre plataformas</Anchor>.
 5. Abre la pestaña **Enlace de atribución**.
 6. Desplázate a la sección **Atribución view-through** y configura la **ventana de lookback por view-through** (hasta 24 horas).
 7. Haz clic en **Guardar integración** para aplicar tu configuración.
@@ -135,7 +135,7 @@ Para configurar postbacks de eventos in-app, realiza lo siguiente:
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si envías eventos S2S a `metaweb_int`, la carga útil S2S debe incluir los parámetros `ua` (User Agent) y `ip` (dirección IP). Estos valores son necesarios para la optimización de campañas de Meta CAPI. AppsFlyer los incluye automáticamente para los eventos enviados mediante SDK. Para los eventos S2S, los anunciantes deben enviarlos explícitamente. Consulta <Anchor target="_blank" href="/marketers/es/docs/server-to-server-events-api-for-mobile-s2s-mobile">Server-to-server events API for mobile</Anchor>.
 
@@ -167,7 +167,7 @@ Realiza los siguientes pasos en el administrador de anuncios de Meta.
 
 4. En **Ubicación de conversión** selecciona **Sitio web**. ![](https://files.readme.io/32e4dcb4ced7e2011728ed709069b78cffffc4090f09a33c729a2b2e7e882e8b-25646834954257.png)
 5. En **Píxel** ingresa el mismo ID de píxel que ingresaste para `metaweb_int` en el Partner Marketplace de AppsFlyer. Para obtener más información sobre el Meta Pixel, consulta la sección [Documentación de Meta](https://www.facebook.com/business/help/742478679120153) (se requiere un inicio de sesión).
-6. Haz clic en **Siguiente**.
+6. **Nota**:
 
 </Accordion>
 
@@ -185,7 +185,7 @@ Realiza los siguientes pasos en el administrador de anuncios de Meta.
      * Quieres utilizar la landing page para brindar más información sobre el producto anunciado.
      * Deseas utilizar la landing page para recopilar más datos.
 
-     Para todos estos casos de uso, crea una [landing page con un Smart Script](#crear-una-landing-page-con-smart-script-de-onelink) o [Smart Banner](#crea-una-landing-page-con-los-smart-banners-de-onelink).
+     Para todos estos casos de uso, crea una [landing page con un Smart Script](#crear-una-landing-page-con-smart-script-de-onelink) o [Smart Banner](#crea-una-landing-page-con-smart-banners-de-onelink).
    * **Enlaces de atribución de AF:** Se recomienda el uso de enlaces de atribución de AF (OneLink, plataforma única o multiplataforma) cuando se desea que el usuario sea redireccionado directamente a la tienda para descargar la aplicación sin visitar primero una landing page.
 
      <div id="important" />
@@ -254,12 +254,12 @@ Realiza los siguientes pasos en el administrador de anuncios de Meta.
 
    > 👍 **Consejo**
    >
-   > Para simplificar el análisis de la campaña, incluye el tipo de campaña, web o móvil, como prefijo o sufijo en el nombre de la campaña (p.
+   > Para simplificar el análisis de campañas, incluye el tipo de campaña, web o móvil, como prefijo o sufijo en el nombre de la campaña (por ejemplo, campaign-name\_web)
 
 
 <div id="note-5" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para obtener una guía completa sobre los parámetros del enlace AF, consulta <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#parámetros-del-enlace-de-atribución">Parámetros del enlace de atribución</Anchor>.
 
@@ -314,7 +314,7 @@ Utiliza la sección de seguimiento para seleccionar los eventos de conversión p
 
 Para configurar tu Smart Script, las campañas de Anuncios de Meta realizan lo siguiente:
 
-1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
+1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
 2. Crea un Smart Script. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors#how-to-create-a-onelink-smart-script">Cómo crear un Smart Script de OneLink</Anchor>.
 
    <div id="note-9" />
@@ -350,7 +350,7 @@ Para configurar tu Smart Script, las campañas de Anuncios de Meta realizan lo s
 
 Para configurar tus campañas de Anuncios de Meta con Smart Script para landing pages multiplataforma, haz lo siguiente:
 
-1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
+1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
    * Consulta <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#crea-o-edita-una-plantilla-de-onelink-para-la-atribución-multiplataforma">aquí</Anchor>.
 2. Asegúrate de que todos los parámetros de URL relevantes estén anexados a la URL entrante. Para revisar los parámetros anexados a la URL entrante, abre el administrador de anuncios de Meta y examina los parámetros de URL que estableciste cuando creaste la URL de destino. Para obtener más información, consulta [Establecer la URL de destino](#b-set-destination-url).
 3. Decide para cada parámetro entrante el parámetro de salida al que se asignará. Por ejemplo `af_site_id` en la URL entrante se asignará a `af_site_id` en la URL de salida.
@@ -368,28 +368,28 @@ Para configurar tus campañas de Anuncios de Meta con Smart Script para landing 
 
      > 📘 **Nota:**
      >
-     > Para mostrar en los reportes de raw data de AppsFlyer, los datos entrantes `fbclid` también se debe asignar (además del parámetro saliente `fbclid`) a uno de los parámetros salientes `af_sub[1-5]`.
+     > Para mostrar en los reportes de raw data de AppsFlyer, los datos entrantes `fbclid` también se deben asignar (además del parámetro de salida `fbclid`) a uno de los parámetros de salida `af_sub[1-5]`.
 
 
 </Accordion>
 
 <div id="create-a-landing-page-with-onelink-smart-banners" />
 
-## Crea una landing page con los Smart Banners de OneLink
+## Crea una landing page con Smart Banners de OneLink
 
 **Viaje del usuario:** El usuario hace clic en un anuncio de Meta y es dirigido a tu sitio web móvil. Aterriza en una página y se muestra un Smart Banner con un CTA para descargar la aplicación de la tienda de aplicaciones.
 
 <div id="end-to-end-data-flow::4f887e1c" />
 
-<Accordion title="Flujo de datos de extremo a extremo">
+<Accordion title="Flujo de datos end-to-end">
 
 1. La URL del anuncio de Meta incluye el parámetro `pid=metaweb_int`. La URL del anuncio de Meta incluye el atributo parámetro `pid=metaweb_int` Cuando el usuario hace clic en el anuncio, un parámetro `fbclid` se anexa automáticamente a la URL en la que se ha hecho clic.
 2. El usuario es redirigido al destino de la URL: una landing page que contiene un Smart Banner.
 3. Cuando se carga la landing page, el Smart Banner envía una <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">impresión</Anchor> a AppsFlyer, que incluye los parámetros de URL entrantes. Esta impresión permite la atribución view-through de la landing page. Para más información sobre las impresiones y la atribución por impresiones, consulta <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-a-custom-impression-url">aquí</Anchor>.
 4. El Smart Script genera la URL de salida para el botón CTA en el banner. La URL de salida se basa en los parámetros de la URL entrante, incluido el parámetro `fbclid`. El Smart Script solo puede generar enlaces basados en OneLink.
 5. Cuando el usuario hace clic en el botón CTA del Smart Script, el clic se activa y se registra en AppsFlyer.
-6. El usuario es redirigido a la tienda y descarga la aplicación.
-7. Cuando el usuario abre la app, el evento de instalación se registra en AppsFlyer.
+6. El usuario es redirigido a la tienda y descarga la app.
+7. Cuando el usuario abre la aplicación, el evento de instalación se registra en AppsFlyer.
 8. AppsFlyer atribuye la instalación en función de un modelo probabilístico o de forma determinista si el referente de instalación está disponible.
 9. Un postback que contiene el parámetro `fbclid` y otros parámetros de eventos se generan y envían a Meta a través de la API de CAPI. Meta utiliza el método `fbclid` para identificar el clic específico, mientras que los demás parámetros ayudan a optimizar la campaña.
 
@@ -401,7 +401,7 @@ Para configurar tus campañas de Anuncios de Meta con Smart Script para landing 
 
 Para configurar tus Smart Banners, las campañas de Anuncios de Meta realizan lo siguiente:
 
-1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
+1. Configura la plantilla para los enlaces de atribución OneLink de la campaña. Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Cómo crear plantillas de OneLink</Anchor>.
 2. Crea un Smart Banner.
 
    > 📘 **Nota:**
@@ -425,7 +425,7 @@ Esta vista de reportes unificada te permite analizar el rendimiento de las campa
 
 ### Ver en el dashboard
 
-Todas las atribuciones web-to-app de Meta aparecen en `Facebook Ads` en los dashboards General y Actividad. Esto proporciona una vista única y consolidada de los resultados de la campaña en todas las plataformas. Utiliza filtros y desgloses estándar para comparar el tráfico web y de aplicaciones dentro de tus datos de Meta Ads.
+Todas las atribuciones web-to-app de Meta aparecen en `Facebook Ads` en los dashboards General y Actividad. Esto proporciona una vista única y consolidada de los resultados de campañas en todas las plataformas. Utiliza filtros y desgloses estándar para comparar el tráfico web y de aplicaciones dentro de tus datos de Meta Ads.
 
 <div id="view-in-raw-data-and-api-reports" />
 
@@ -440,7 +440,7 @@ Todas las atribuciones web-to-app de Meta aparecen en `Facebook Ads` en los dash
 
 | Caducado | Observaciones |
 | --- | --- |
-| Datos de impresiones, clics y costos | Los datos de costos, clics e impresiones de Meta Ads Web (`metaweb_int`) son compatibles a través de la integración de Meta Ads (`Facebook Ads`).<ul><li>Para obtener los datos, asegúrate de conectar la cuenta de la ad network al PID principal (`Facebook Ads`):<ul><li>Suscriptores del ROI360: en la página **Configuración de costos**,</li><li>No suscriptores del ROI360: en la página **Integración activa** (pestaña **Costo**).</li></ul></li><li>Para ver los datos de costos, clics e impresiones de las campañas de Meta Ads Web, asegúrate de que el ID de campaña (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#af_c_id">af\_c\_id</Anchor>) esté incluido en el enlace de atribución.</li><li>El enlace de atribución debe incluir la jerarquía completa de la campaña para ver los datos de costos, clics e impresiones vinculados a la atribución al nivel más granular.</li></ul> |
-| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye en el objeto `event_value` o `custom_data` del evento un campo llamado `af_predicted_ltv` que contenga el valor del LTV previsto. |
+| Datos de impresiones, clics y costos | Los datos de costos, clics e impresiones de Meta Ads Web (`metaweb_int`) son compatibles a través de la integración de Meta Ads (`Facebook Ads`).<ul><li>Para obtener los datos, asegúrate de conectar la cuenta de la ad network al PID principal (`Facebook Ads`):<ul><li>Suscriptores del ROI360: en la página **Configuración de costos**,</li><li>ROI360 no suscriptores: en la página **Integración activa** (pestaña **Costo**).</li></ul></li><li>Para ver los datos de costos, clics e impresiones de las campañas de Meta Ads Web, asegúrate de que el ID de campaña (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#af_c_id">af\_c\_id</Anchor>) esté incluido en el enlace de atribución.</li><li>El enlace de atribución debe incluir la jerarquía completa de la campaña para ver los datos de costos, clics e impresiones vinculados a la atribución al nivel más granular.</li></ul> |
+| LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor de LTV previsto en el objeto `event_value` o `custom_data` del evento. |
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HZKNS17JYFQ3F5TKNE5Q5TJ4=visi%C3%B3n-general h_01J8CYG29BETYPZ03A1X54M3ZF=nota prerequisite=requisitos-previos h_01HZKNS17JTCXE4JMZ64NEVPS6=requisitos-previos how-to-create-a-meta-ads-campaign=c%C3%B3mo-crear-una-campa%C3%B1a-para-meta-web-ads h_01HZKNS17JERCAKZHK43ZQWARJ=c%C3%B3mo-crear-una-campa%C3%B1a-para-meta-web-ads set-up-meta-ads-integration-in-appsflyer=configurar-la-integraci%C3%B3n-de-meta-web-ads-en-appsflyer h_01HZKNS17J284R2MAN42WV7F0S=configurar-la-integraci%C3%B3n-de-meta-web-ads-en-appsflyer h_01HZKNS17JGQBENY2X8S5PHFVH=a-activate-the-meta-ads-integration h_01ZXVWB1ZYKK4DP38QY1RMEY6M=d-enable-view-through-attribution-for-meta-web h_01HZKNS17JH2ZJKATV1AP6JDWP=b-set-inapp-event-postbacks 01JJ4MGS84WXEVG4FWQ0YQ7GN6=nota-1 h_01_s2s_metaweb_ua_ip=nota-2 set-up-appsflyer-integration-in-meta-ads=configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01HZKNS17JJWX7N9W6BN05B57C=configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01HZKNS17JTVX8N5CKTKVGH0QB=a-set-the-campaign-type-objective-and-goals h_01HZKNS17JHHS7GYPBT441ND7A=nota-3 h_01HZKNS17KT8TRD2TGDBRGKBZ3=b-set-destination-url h_01HZKNS17KCNKS4YY4JHMQRM1Z=importante h_01J2V9WF300WDY0PWV68TDR9TT=nota-4 h_01K88MSNRX9QFQ49FN2MXPMADX=consejo 01J2V903C36X5K6VRPGQQGWFMW=nota-5 h_01HZKNS17K07CENP8GG7MQRKHK=c-select-tracked-events h_01HZKNS17KARAENYPMVJSM1ARQ=importante-1 create-landing-page-with-onelink-smart-script=crear-una-landing-page-con-smart-script-de-onelink h_01HZKNS17KPJMP74HQKWY022T2=crear-una-landing-page-con-smart-script-de-onelink h_01HZKNS17K5PRRXSD2JMJ54NTN=end-to-end-data-flow h_01HZKNS17KA8VAK5TDFG1NV9YN=set-up-smart-script-landing-page h_01HZKNS17K6DPA6E9CTM5F3X1A=nota-6 h_01HZKNS17K2W4XJB0BH87RZYTJ=nota-8 h_01HZKNS17K5RRAFFTNA6QT7AKJ=set-up-smart-script-crossplatform-landing-page h_01HZKNS17K03S4B3ZRQ62TRFRE=nota-8 create-landing-page-with-onelink-smart-banners=crea-una-landing-page-con-los-smart-banners-de-onelink h_01HZKNS17KH8NQ68RPZGMEAQTV=crea-una-landing-page-con-los-smart-banners-de-onelink h_01HZKNS17K4Y7WSM14EEJ2G5NC=end-to-end-data-flow::4f887e1c h_01HZKNS17KZ3YKS5R52SRKR9P2=set-up-smart-banners-landing-page h_01HZKNS17K3W3GPV6TM5RQS1WP=nota-9 meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=caracter%C3%ADsticas-y-limitaciones 01JEZXJNF1C932KGAEFS4P5D51=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HZKNS17JYFQ3F5TKNE5Q5TJ4=visi%C3%B3n-general h_01J8CYG29BETYPZ03A1X54M3ZF=nota prerequisite=requisitos-previos h_01HZKNS17JTCXE4JMZ64NEVPS6=requisitos-previos how-to-create-a-meta-ads-campaign=c%C3%B3mo-crear-una-campa%C3%B1a-para-meta-web-ads h_01HZKNS17JERCAKZHK43ZQWARJ=c%C3%B3mo-crear-una-campa%C3%B1a-para-meta-web-ads set-up-meta-ads-integration-in-appsflyer=configurar-la-integraci%C3%B3n-de-meta-web-ads-en-appsflyer h_01HZKNS17J284R2MAN42WV7F0S=configurar-la-integraci%C3%B3n-de-meta-web-ads-en-appsflyer h_01HZKNS17JGQBENY2X8S5PHFVH=a-activate-the-meta-ads-integration h_01ZXVWB1ZYKK4DP38QY1RMEY6M=d-enable-view-through-attribution-for-meta-web h_01HZKNS17JH2ZJKATV1AP6JDWP=b-set-inapp-event-postbacks 01JJ4MGS84WXEVG4FWQ0YQ7GN6=nota-1 h_01_s2s_metaweb_ua_ip=advertencia set-up-appsflyer-integration-in-meta-ads=configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01HZKNS17JJWX7N9W6BN05B57C=configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01HZKNS17JTVX8N5CKTKVGH0QB=a-set-the-campaign-type-objective-and-goals h_01HZKNS17JHHS7GYPBT441ND7A=nota-2 h_01HZKNS17KT8TRD2TGDBRGKBZ3=b-set-destination-url h_01HZKNS17KCNKS4YY4JHMQRM1Z=importante h_01J2V9WF300WDY0PWV68TDR9TT=nota-3 h_01K88MSNRX9QFQ49FN2MXPMADX=consejo 01J2V903C36X5K6VRPGQQGWFMW=advertencia-1 h_01HZKNS17K07CENP8GG7MQRKHK=c-select-tracked-events h_01HZKNS17KARAENYPMVJSM1ARQ=importante-1 create-landing-page-with-onelink-smart-script=crear-una-landing-page-con-smart-script-de-onelink h_01HZKNS17KPJMP74HQKWY022T2=crear-una-landing-page-con-smart-script-de-onelink h_01HZKNS17K5PRRXSD2JMJ54NTN=end-to-end-data-flow h_01HZKNS17KA8VAK5TDFG1NV9YN=set-up-smart-script-landing-page h_01HZKNS17K6DPA6E9CTM5F3X1A=nota-4 h_01HZKNS17K2W4XJB0BH87RZYTJ=nota-6 h_01HZKNS17K5RRAFFTNA6QT7AKJ=set-up-smart-script-crossplatform-landing-page h_01HZKNS17K03S4B3ZRQ62TRFRE=nota-6 create-landing-page-with-onelink-smart-banners=crea-una-landing-page-con-smart-banners-de-onelink h_01HZKNS17KH8NQ68RPZGMEAQTV=crea-una-landing-page-con-smart-banners-de-onelink h_01HZKNS17K4Y7WSM14EEJ2G5NC=end-to-end-data-flow::4f887e1c h_01HZKNS17KZ3YKS5R52SRKR9P2=set-up-smart-banners-landing-page h_01HZKNS17K3W3GPV6TM5RQS1WP=nota-7 meta%20view=ver-datos-de-atribuci%C3%B3n-web-to-app view-webtoapp-attribution-data-from-november-2-2025=ver-datos-de-atribuci%C3%B3n-web-to-app h_01K88J8JFNEYBZNR18133NMRP9=ver-datos-de-atribuci%C3%B3n-web-to-app view-in-the-dashboard=ver-en-el-dashboard h_01K88J8JFNMHCVZ0C34E3D7AST=ver-en-el-dashboard view-in-raw-data-and-api-reports=ver-en-reportes-raw-data-y-api h_01K88J8JFN8W2572N92466YFZQ=ver-en-reportes-raw-data-y-api traits-and-limitations=caracter%C3%ADsticas-y-limitaciones 01JEZXJNF1C932KGAEFS4P5D51=caracter%C3%ADsticas-y-limitaciones" />

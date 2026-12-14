@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2022-12-08T10:02:09Z'
-  edited_at: '2026-10-07T00:11:36Z'
+  edited_at: '2026-12-10T14:14:36Z'
   id: 11241130508433
   locale: es
   section: Promoting Desktop apps
@@ -28,7 +28,7 @@ x-zendesk:
 
 Steam funciona en dispositivos Windows y Mac, Steam Deck y otros dispositivos Steam OS.
 
-Las aplicaciones que se ejecutan en Steam pueden integrarse con AppsFlyer a través de la API o el SDK de S2S para recibir datos de atribución y mediciones de rendimiento sobre qué fuentes y campañas generan eventos de apertura de aplicaciones y eventos in-app. Los marketers se basan en estos insights para medir y optimizar las actividades de marketing.
+Las aplicaciones que se ejecutan en Steam pueden integrarse con AppsFlyer a través de la API o el SDK de S2S para recibir datos de atribución y mediciones de rendimiento sobre qué fuentes y campañas generan eventos de apertura de aplicaciones y eventos in-app. Los marketers confían en estos insights para medir y optimizar las actividades de marketing.
 
 <div id="example-attribution-flow" />
 
@@ -43,7 +43,7 @@ El siguiente es un flujo de ejemplo que destaca los pasos más importantes del v
    La landing page también es útil porque proporciona enlaces a las distintas plataformas compatibles con el juego. Por ejemplo, puedes incluir enlaces de Xbox, Microsoft Store y Steam.  
    <Image align="center" alt="awesome_game.png" src="https://files.readme.io/37cabff10a2e0a721b4d2901e7df47f53a7dedff25bdac80b97003b60eaef430-51473918248465.png" />
 3. <span id="marketing-touchpoint"></span>Página de la aplicación Steam: Esta es la página principal de tu tienda de Steam que aloja tu aplicación Steam para que los clientes la descarguen.
-4. Instalación del juego: el usuario instala el juego, lo que activa la atribución y el registro de eventos in-app y sesiones.
+4. Instalación del juego: El usuario instala el juego, lo que activa la atribución y la grabación de eventos y sesiones en la aplicación.
 
 <div id="integration-procedures" />
 
@@ -72,12 +72,12 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
         Configuración de la aplicación
       </td>
       <td>
-        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crea una cuenta de AppsFlyer.</Anchor>
-        * <Anchor target="_blank" href="/marketers/es/docs/user-management">Añadir usuarios de cuenta con los permisos adecuados</Anchor>
+        * <Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crear una cuenta AppsFlyer</Anchor>
+        * <Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor>
         * <Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Añade tu aplicación de Steam a AppsFlyer</Anchor>
       </td>
       <td>
-        marketer
+        Marketer
       </td>
     </tr>
     <tr>
@@ -89,8 +89,8 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
 
         Para el método S2S, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/pc-console-ctv-api-overview">integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.
 
-        * Primero abre
-        * Eventos dentro de la app
+        * Primeras aperturas
+        * Eventos in-app
         * Sesiones
 
         **Nota**:
@@ -99,8 +99,8 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
         * Para el parámetro `platform`, selecciona `steam`.
         * Para el parámetro `device_ids`, selecciona el tipo `custom` o `steamid`.
           * El `custom` o `steamid` for <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_first-open-app-platform-app-id">primeras aperturas</Anchor> debe coincidir con el ID de tus <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_inapp-app-platform-app-id">eventos in-app</Anchor>, y con el ID de tus <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_session-app-platform-app-id">sesiones</Anchor> ID.
-        * Envía eventos usando la API. Dile a tu desarollador qué eventos enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.
-        * Para reportar engagements de medios propios, integra la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API de engagement de impresiones.</Anchor>
+        * Envía eventos usando la API. Dile a tu desarrollador qué eventos debe enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.
+        * Para informar sobre las interacciones con los medios de comunicación propias, integra la API de <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">interacción con las impresiones</Anchor>.
 
         Para el método SDK, hay tres versiones: <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/steam-vanilla">C++</Anchor> nativo, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unreal-steam">Unreal</Anchor>, y <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/unity-steam">Unity</Anchor>.
 
@@ -114,10 +114,10 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
     </tr>
     <tr>
       <td>
-        Configuración de la landing page multiplataforma
+        Configuración de la página de destino multiplataforma
       </td>
       <td>
-        **Recomendado**: Una landing page multiplataforma que ejecuta AppsFlyer Smart Script te permite realizar atribución web-to-app. Es más recomendable cuando tu campaña promociona una aplicación que también está disponible en otras plataformas, como Epic y Native PC.
+        **Recomendado**: La landing page multiplataforma que ejecuta AppsFlyer Smart Script te permite realizar atribución web-to-app. Es más recomendable cuando tu campaña promociona una aplicación que también está disponible en otras plataformas, como Epic y Native PC.
 
         <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#landing-page">Obtén más información sobre las landing page multiplataforma</Anchor>
 
@@ -130,7 +130,7 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
         * **plataforma**: steam
         * **steam\_app\_id**: El ID de la página de la aplicación.
 
-          Puedes encontrar tu ID de aplicación único copiándolo de la barra de URL o yendo a <Anchor target="_blank" href="https://steamdb.info/">https://steamdb.info/</Anchor> y buscando tu juego. Por ejemplo,
+          Puedes encontrar tu ID de aplicación único copiándolo de la barra de URL o yendo a <Anchor target="_blank" href="https://steamdb.info/">https://steamdb.info/</Anchor> y buscando tu juego. Por ejemplo:
 
           ```http
           https://store.steampowered.com/app/12345678/
@@ -147,28 +147,28 @@ En la siguiente tabla se enumeran las tareas necesarias para integrar tu aplicac
         * **storefront\_redirect\_url**: la URL completa de la tienda de Steam de tu aplicación, incluido tu **steam\_app\_id**. Por ejemplo, `https://store.steampowered.com/app/12345678/`
       </td>
       <td>
-        Marketer (puede requerir la asistencia del desarrollador)
+        Marketer (puede requerir ayuda del desarrollador)
       </td>
     </tr>
     <tr>
       <td>
-        Configuración de enlaces
+        Configuración del enlace
       </td>
       <td>
-        Si no utilizas una página de destino multiplataforma, puedes crear enlaces de atribución directa para colocarlos detrás de los anuncios.
+        Si no utilizas una landing page multiplataforma, puedes crear enlaces de atribución directos para colocarlos detrás de los anuncios.
 
-        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Saber más sobre cómo crear direct attribution links</Anchor>
+        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor>
       </td>
       <td>
-        marketer
+        Marketer
       </td>
     </tr>
     <tr>
       <td>
-        Configuración de reportes/ver datos
+        Configuración/visualización de datos de reportes
       </td>
       <td>
-        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más insights sobre la disponibilidad de datos en dashboards y reportes</Anchor>
+        <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más información sobre la disponibilidad de datos en dashboard y reportes</Anchor>
       </td>
       <td>
         Marketer/Ingeniero de datos
@@ -185,17 +185,17 @@ Para eliminar todos los datos del SDK de AppsFlyer al desinstalar la aplicación
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Rasgo | Comentarios |
+| Caducado | Observaciones |
 | --- | --- |
 | Reorientación | Actualmente no es compatible |
-| Datos de costos | Importa datos de costo a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Importación de costos</Anchor> utilizando el método de carga de archivos **por correo electrónico**. También puedes extraer datos **a través de la API** para Google, Meta o TikTok. |
+| Datos de costos | Importa datos de costo a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Importación de costos</Anchor> usando el método de carga de archivos **por correo electrónico**. También puedes extraer datos **mediante API** para Google, Meta o TikTok. |
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Atribución de plataformas CTV, PC y consolas</Anchor>
 
-<div data-zendesk-anchors="about-steam-attribution=acerca-de-la-atribuci%C3%B3n-en-steam 01H7Z1DJRW1KPJQ4CZ6T85ASRK=acerca-de-la-atribuci%C3%B3n-en-steam flow=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z1DJRWHB8TQC15WW4FVSHG=ejemplo-de-flujo-de-atribuci%C3%B3n integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1DJRWX54DN2SNS21GPGXB=procedimientos-de-integraci%C3%B3n removing-appsflyer-data-when-uninstalling-the-app=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app h_01J3349MAA4J231B6FJ74V3PTB=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01HDEHMH0HF201TH4XDW691STH=caracter%C3%ADsticas-y-limitaciones h_01HDP1K6FDDEED5P2WNESST7GE=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-steam-attribution=acerca-de-la-atribuci%C3%B3n-en-steam 01H7Z1DJRW1KPJQ4CZ6T85ASRK=acerca-de-la-atribuci%C3%B3n-en-steam flow=ejemplo-de-flujo-de-atribuci%C3%B3n 01H7Z1DJRWHB8TQC15WW4FVSHG=ejemplo-de-flujo-de-atribuci%C3%B3n integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z1DJRWX54DN2SNS21GPGXB=procedimientos-de-integraci%C3%B3n removing-appsflyer-data-when-uninstalling-the-app=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app h_01J3349MAA4J231B6FJ74V3PTB=eliminar-los-datos-de-appsflyer-al-desinstalar-la-app traits-and-limitations=rasgos-y-limitaciones h_01HDEHMH0HF201TH4XDW691STH=rasgos-y-limitaciones h_01HDP1K6FDDEED5P2WNESST7GE=ver-tambi%C3%A9n" />

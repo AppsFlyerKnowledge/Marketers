@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2015-12-24T10:45:16Z'
-  edited_at: '2026-10-07T00:01:34Z'
+  edited_at: '2026-12-10T13:53:41Z'
   id: 207040526
   locale: es
   section: Cost aggregation
@@ -59,7 +59,7 @@ AppsFlyer obtiene datos de costo de las fuentes de medios mediante uno o más m�
 
 Después de que AppsFlyer procesa los datos, se muestran en la zona horaria UTC (por defecto) o según la configuración de tu <Anchor target="_blank" href="/marketers/es/docs/changing-app-time-zone-settings">zona horaria específica de la aplicación</Anchor>.
 
-<table><thead><tr><th>Método de agregación de costos</th><th>Modelos de costos compatibles</th><th>Granularidad de datos</th><th>Actualización de datos</th><th>Observaciones</th></tr></thead><tbody><tr><td> <a href="./set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api" target="_blank">API</a>\*</td><td>Todas</td><td>El nivel depende de la integración</td><td><a href="./about-data-freshness-and-timezone-support#intraday-during-the-day" target="_blank">Intradía</a></td><td>Los datos pueden cambiar después del evento de costo porque AppsFlyer intenta recuperar datos de hasta 7 días atrás (dependiendo de la fuente de medios). Esto permite a AppsFlyer tener en cuenta los cambios retroactivos realizados por la fuente de medios.</td></tr><tr><td><a href="./import-cost-data" target="_blank">Importación de costos (subida de archivos)</a></td><td>Todas</td><td>El nivel depende del archivo subido</td><td>Hasta 4 horas después de la importación</td><td>Puedes revertir el costo reportado y enviar datos corregidos durante un máximo de 90 días.</td></tr><tr><td><a href="./view-aggregated-cost-data-for-attribution-links" target="_blank">Costo en el enlace de atribución</a></td><td>CPI</td><td>Nivel de usuario</td><td><p>Mínimo: tiempo real</p><p>Máximo: Hasta 4 horas después de que se haga clic en el enlace</p></td><td>No es posible realizar cambios</td></tr><tr><td colspan="5">\* Las integraciones de API entre fuentes de medios y AppsFlyer se realizan a través de Cost API o InCost API (nunca ambas). La API utilizada y la granularidad de los datos proporcionados dependen de la fuente de medios.</td></tr></tbody></table>
+<table><thead><tr><th>Método de agregación de costos</th><th>Modelos de costos compatibles</th><th>Granularidad de datos</th><th>Actualización de los datos</th><th>Observaciones</th></tr></thead><tbody><tr><td> <a href="./set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api" target="_blank">API</a>\*</td><td>Todas</td><td>El nivel depende de la integración</td><td><a href="./about-data-freshness-and-timezone-support#intraday-during-the-day" target="_blank">Intradía</a></td><td>Los datos pueden cambiar después del evento de costo porque AppsFlyer intenta recuperar datos de hasta 7 días atrás (dependiendo de la fuente de medios). Esto permite a AppsFlyer tener en cuenta los cambios retroactivos realizados por la fuente de medios.</td></tr><tr><td><a href="./import-cost-data" target="_blank">Importación de costos (subida de archivos)</a></td><td>Todas</td><td>El nivel depende del archivo subido</td><td>Hasta 4 horas después de la importación</td><td>Puedes revertir el costo reportado y enviar datos corregidos durante un máximo de 90 días.</td></tr><tr><td><a href="./view-aggregated-cost-data-for-attribution-links" target="_blank">Costo en el enlace de atribución</a></td><td>CPI</td><td>Nivel de usuario</td><td><p>Mínimo: tiempo real</p><p>Máximo: Hasta 4 horas después de que se haga clic en el enlace</p></td><td>No es posible realizar cambios</td></tr><tr><td colspan="5">\* Las integraciones de API entre fuentes de medios y AppsFlyer se realizan a través de Cost API o InCost API (nunca ambas). La API utilizada y la granularidad de los datos proporcionados dependen de la fuente de medios.</td></tr></tbody></table>
 
 </Accordion>
 
@@ -84,7 +84,7 @@ AppsFlyer clasifica los datos de costo de la campaña como adquisición de usuar
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Esto se aplica a ambas filas. AppsFlyer basa las correspondencias en la fuente de medios, el ID de campaña y la agencia.
 
@@ -118,7 +118,7 @@ Los siguientes ejemplos muestran cómo la ventana de ±10 días afecta a dónde 
 | Dashboard pivot | Ucrania | No |  |
 | API maestra | Ucrania | No |  |
 | Dashboard personalizado | Ucrania | No |  |
-| ETL de costos | Unificado | Sí | Se muestran todos los datos de costos disponibles. |
+| Cost ETL | Unificado | Sí | Se muestran todos los datos de costos disponibles. |
 | Pull API agregada | Ucrania | No |  |
 | API push | Datos de clics originales (no agregados) | No es relevante |  |
 | Pull API de raw data | Datos de clics originales (no agregados) | No es relevante |  |
@@ -126,7 +126,7 @@ Los siguientes ejemplos muestran cómo la ventana de ±10 días afecta a dónde 
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Los siguientes puntos se aplican a la tabla:
 >
@@ -311,7 +311,7 @@ Si la moneda del costo de la campaña proporcionada por la fuente de medios difi
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Descripción |
 | --- | --- |
@@ -331,4 +331,4 @@ Si la moneda del costo de la campaña proporcionada por la fuente de medios difi
 
 </Accordion>
 
-<div data-zendesk-anchors="cost-aggregation=agregaci%C3%B3n-de-costos h_01HC7K2Y627P56F5JH9QT47GB2=agregaci%C3%B3n-de-costos principles-of-cost-data-aggregation=principios-de-agregaci%C3%B3n-de-datos-de-costos h_01HC7K2Y62ZC932EDX00YP7DAW=principios-de-agregaci%C3%B3n-de-datos-de-costos h_01HC7K2Y62K78M02ZN034N99T0=cost-aggregation-methods h_01HC7K2Y62YPM3A6Z0HBY58J00=cost-data-availability-and-reports cost-in-the-ua-view=costos-en-la-vista-ua h_01KGS7NM964HW175AW2CF59P5K=costos-en-la-vista-ua h_01M3VZAVTP7F3TF607B49TGZQ4=nota cost-in-unified-view=costos-en-la-vista-unificada h_01KGS7QG5GNKG1YVACWQKCQFZ4=costos-en-la-vista-unificada example=ejemplo h_01KGS7R5SJ3NSVJAHG3BM922VS=ejemplo cost-data-availability-and-reports::865c5bcd=disponibilidad-de-datos-de-costos-y-reportes h_01HC7K2Y62ZY6HWG5TJDEPHZKH=disponibilidad-de-datos-de-costos-y-reportes h_01M3VZAVTPK4Q2X817ER2CW62D=nota-1 h_01HC7K2Y62112X308A0Y7DDDRM=cost-prioritization-mechanism h_01HC7K2Y62SZKXD4W0EJGYF6RS=ejemplo-1 %5Bclosed-beta%5D-cost-split=closed-beta--cost-split h_01KHR3PQTNF5XP7J4HZEYVRK95=closed-beta--cost-split proportional-split-by-conversions=distribuci%C3%B3n-proporcional-por-conversiones h_01KHR3PQTNMDX8AGM1C73N7SMK=distribuci%C3%B3n-proporcional-por-conversiones h_01KZ8TMT06KNYFZ7VBX1GY07JB=advertencia equal-split-no-conversions=divisi%C3%B3n-equitativa-sin-conversiones h_01KHR3PQTPG8GTHV64MFCM628H=divisi%C3%B3n-equitativa-sin-conversiones limitations=limitaciones h_01KHR3PQTPPJYKXRYKNHM4W95A=limitaciones list-of-ad-networks=informaci%C3%B3n-adicional h_01HC7K2Y63T9GK0WW95YM39B5C=informaci%C3%B3n-adicional h_01HC7K2Y63MG10M4Z66VHY5WYW=ad-networks-supporting-cost-api h_01HE0T3TGPZFB2ZBHFGGWXY6AP=changing-campaign-names h_01HE0T3TGQGK6135KM7AYJ7S1G=costs-without-installs h_01HE0T3TGQMK285N8RV48KG8N9=ejemplo-2 h_01HE0T3TGQ7MSSB09GFNPYFKR1=cost-currency-conversion h_01HJ10FMTJKH48CEXM0G40Y9J1=traits-and-limitations" />
+<div data-zendesk-anchors="cost-aggregation=agregaci%C3%B3n-de-costos h_01HC7K2Y627P56F5JH9QT47GB2=agregaci%C3%B3n-de-costos principles-of-cost-data-aggregation=principios-de-agregaci%C3%B3n-de-datos-de-costos h_01HC7K2Y62ZC932EDX00YP7DAW=principios-de-agregaci%C3%B3n-de-datos-de-costos h_01HC7K2Y62K78M02ZN034N99T0=cost-aggregation-methods h_01HC7K2Y62YPM3A6Z0HBY58J00=cost-data-availability-and-reports cost-in-the-ua-view=costos-en-la-vista-ua h_01KGS7NM964HW175AW2CF59P5K=costos-en-la-vista-ua h_01M3VZAVTP7F3TF607B49TGZQ4=advertencia cost-in-unified-view=costos-en-la-vista-unificada h_01KGS7QG5GNKG1YVACWQKCQFZ4=costos-en-la-vista-unificada example=ejemplo h_01KGS7R5SJ3NSVJAHG3BM922VS=ejemplo cost-data-availability-and-reports::865c5bcd=disponibilidad-de-datos-de-costos-y-reportes h_01HC7K2Y62ZY6HWG5TJDEPHZKH=disponibilidad-de-datos-de-costos-y-reportes h_01M3VZAVTPK4Q2X817ER2CW62D=advertencia-1 h_01HC7K2Y62112X308A0Y7DDDRM=cost-prioritization-mechanism h_01HC7K2Y62SZKXD4W0EJGYF6RS=ejemplo-1 %5Bclosed-beta%5D-cost-split=closed-beta--cost-split h_01KHR3PQTNF5XP7J4HZEYVRK95=closed-beta--cost-split proportional-split-by-conversions=distribuci%C3%B3n-proporcional-por-conversiones h_01KHR3PQTNMDX8AGM1C73N7SMK=distribuci%C3%B3n-proporcional-por-conversiones h_01KZ8TMT06KNYFZ7VBX1GY07JB=advertencia-2 equal-split-no-conversions=divisi%C3%B3n-equitativa-sin-conversiones h_01KHR3PQTPG8GTHV64MFCM628H=divisi%C3%B3n-equitativa-sin-conversiones limitations=limitaciones h_01KHR3PQTPPJYKXRYKNHM4W95A=limitaciones list-of-ad-networks=informaci%C3%B3n-adicional h_01HC7K2Y63T9GK0WW95YM39B5C=informaci%C3%B3n-adicional h_01HC7K2Y63MG10M4Z66VHY5WYW=ad-networks-supporting-cost-api h_01HE0T3TGPZFB2ZBHFGGWXY6AP=changing-campaign-names h_01HE0T3TGQGK6135KM7AYJ7S1G=costs-without-installs h_01HE0T3TGQMK285N8RV48KG8N9=ejemplo-2 h_01HE0T3TGQ7MSSB09GFNPYFKR1=cost-currency-conversion h_01HJ10FMTJKH48CEXM0G40Y9J1=traits-and-limitations" />

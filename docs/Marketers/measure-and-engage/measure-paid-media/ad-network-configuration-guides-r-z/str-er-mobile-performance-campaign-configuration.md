@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-12-19T09:26:27Z'
-  edited_at: '2026-08-12T12:16:09Z'
+  edited_at: '2026-12-10T14:18:30Z'
   id: 115000068903
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -39,7 +39,7 @@ Para configurar tus campañas con Ströer Mobile Performance, sigue los pasos a 
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Ströer Mobile Performance incluye 3 pestañas activas: Integración, enlace de atribución y permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -60,7 +60,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Activar los partners
 
-En la **primera visita** aquí, deberás activar el selector **Activar partner** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás activar el selector **Activar partner** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 Configuración general
@@ -90,7 +90,7 @@ En esta sección puedes mapear tus eventos de AppsFlyer con Ströer Mobile Perfo
 3. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 4. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre único o el ID de cada evento, tal como se define del lado de Ströer Mobile Performance.  <br />Obtén el ID de evento correspondiente de Ströer Mobile Performance e introdúcelo en el campo de texto. |
@@ -108,7 +108,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -120,7 +120,7 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre de anuncio**: define nombres de anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos, dentro de campañas específicas de Ströer Mobile Performance.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te sugerimos que limites la cantidad de IDs de sitio usados y utilices el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, recomendamos limitar la cantidad de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
 * **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
@@ -129,13 +129,13 @@ Agrega cualquier otro parámetro al enlace de atribución simplemente escribién
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse al partner.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Más detalles sobre la ventana de lookback de clic <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">aquí</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -187,4 +187,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-str%C3%B6er-mobile-performance=configuraci%C3%B3n-de-str%C3%B6er-mobile-performance h_01HJS1HC2Q3DAFRS8VJ9F3N5DP=configuraci%C3%B3n-de-str%C3%B6er-mobile-performance h_01HJS1HC2QQKDQR5EF5DBJMYRQ=consejo h_01HJS1HC2Q5YXB8Q8XNNMGG44S=integration-tab activate-partners=activar-los-partners h_01HJS1HC2QYD5B3ZM06SVE42SK=activar-los-partners default-postbacks=postbacks-predeterminados h_01HJS1HC2QK20MTWR68JNP49QV=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS1HC2R1WET88A5HX3F20W7=configuraci%C3%B3n-de-eventos-in-app h_01HJS1HC2RVNDZD3AC967A38KN=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HJS1HC2RBBX2BMHVPSPW3VD5=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HJS1HC2RQADFCQ2MHD0E60NC=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS1HC2RMPPRFZR2X02KGDD0=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS1HC2R1PVYA6N2QSHHFWVZ=cost-tab h_01HJS1HC2R34B2SQDBW4D3JEC5=ad-revenue-tab h_01HJS1HC2RZX1WPTF60M0ARKTV=permissions-tab ad-network-permissions=permisos-para-redes-de-publicidad h_01HJS1HC2RW0SPDXWBA7H6SRGP=permisos-para-redes-de-publicidad" />
+<div data-zendesk-anchors="setting-up-str%C3%B6er-mobile-performance=configuraci%C3%B3n-de-str%C3%B6er-mobile-performance h_01HJS1HC2Q3DAFRS8VJ9F3N5DP=configuraci%C3%B3n-de-str%C3%B6er-mobile-performance h_01HJS1HC2QQKDQR5EF5DBJMYRQ=consejo h_01HJS1HC2Q5YXB8Q8XNNMGG44S=integration-tab activate-partners=activar-los-partners h_01HJS1HC2QYD5B3ZM06SVE42SK=activar-los-partners default-postbacks=postbacks-predeterminados h_01HJS1HC2QK20MTWR68JNP49QV=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HJS1HC2R1WET88A5HX3F20W7=configuraci%C3%B3n-de-eventos-in-app h_01HJS1HC2RVNDZD3AC967A38KN=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HJS1HC2RBBX2BMHVPSPW3VD5=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HJS1HC2RQADFCQ2MHD0E60NC=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS1HC2RMPPRFZR2X02KGDD0=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HJS1HC2R1PVYA6N2QSHHFWVZ=cost-tab h_01HJS1HC2R34B2SQDBW4D3JEC5=ad-revenue-tab h_01HJS1HC2RZX1WPTF60M0ARKTV=permissions-tab ad-network-permissions=permisos-para-redes-de-publicidad h_01HJS1HC2RW0SPDXWBA7H6SRGP=permisos-para-redes-de-publicidad" />

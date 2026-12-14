@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2017-08-30T13:26:03Z'
-  edited_at: '2026-08-12T12:24:56Z'
+  edited_at: '2026-12-10T14:26:44Z'
   id: 115004481946
   locale: es
   section: Owned media attribution
@@ -75,15 +75,15 @@ El identificador de dispositivo utilizado para la coincidencia depende de lo sig
 
 El proceso de configurar la atribución de promociones cruzadas requiere que el marketer y el desarrollador trabajen juntos para implementar código adicional en el SDK de AppsFlyer.
 
-El flujo para el marketer y el desarrollador es el siguiente:
+El flujo para el especialista en marketing y el desarrollador es el siguiente:
 
 | Paso | Rol | Tarea | Detalles |
 | --- | --- | --- | --- |
-| 1 | Comercializador | Decide las aplicaciones existentes en las que quieres ejecutar la campaña de promoción cruzada. | La aplicación nativa a la que se atribuye la instalación aparecerá como **ID del sitio** en el dashboard de la aplicación promocionada. |
-| 2 | Comercializador | Determina si quieres añadir <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">parámetros adicionales</Anchor>, como la ventana de lookback, el nombre del conjunto de anuncios y los parámetros de suscriptor. Envía estos nombres y valores de parámetros adicionales al desarrollador. |  |
+| 1 | Marketer | Decide las aplicaciones existentes en las que quieres ejecutar la campaña de promoción cruzada. | La aplicación nativa a la que se atribuye la instalación aparecerá como **ID del sitio** en el dashboard de la aplicación promocionada. |
+| 2 | Marketer | Determina si quieres añadir <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">parámetros adicionales</Anchor>, como la ventana de lookback, el nombre del conjunto de anuncios y los parámetros de suscriptor. Envía estos nombres y valores de parámetros adicionales al desarrollador. |  |
 | 3 | desarrollador | Implementa el código en el SDK. | La documentación para desarrolladores se encuentra <Anchor target="_blank" href="/marketers/es/docs/cross-promotion-attribution-for-developers">aquí</Anchor>. |
-| 4 | Comercializador | En el [dashboard de la aplicación promocionada](/docs/cross-promotion-attribution-for-marketers#dashboard-de-aplicaciones-promocionadas), consulta el tráfico que proviene de la campaña de promoción cruzada y optimiza tus campañas en consecuencia. |  |
-| 5 [Opcional] | Comercializador | Crea un [dashboard personalizado](/docs/cross-promotion-attribution-for-marketers#dashboard-personalizado) para comparar el tráfico de promociones cruzadas y compartir datos con los usuarios de la cuenta. |  |
+| 4 | Marketer | En el [dashboard de la aplicación promocionada](/docs/cross-promotion-attribution-for-marketers#dashboard-de-aplicaciones-promocionadas), consulta el tráfico que proviene de la campaña de promoción cruzada y optimiza tus campañas en consecuencia. |  |
+| 5 [Opcional] | Marketer | Crea un [dashboard personalizado](/docs/cross-promotion-attribution-for-marketers#dashboard-personalizado) para comparar el tráfico de promociones cruzadas y compartir datos con los usuarios de la cuenta. |  |
 
 <div id="viewing-cross-promotion-data" />
 
@@ -111,7 +111,7 @@ Al ver los datos sobre las instalaciones, los clics, las impresiones y la tasa d
 
 > 📄 **Ejemplo**
 >
-> Eres un marketer de aplicaciones de gaming para PlayIt Gaming International. Tienes varias aplicaciones exitosas, como Bowling (com.playit.bowling) y Golfing (com.playit.golfing). Acabas de lanzar una nueva aplicación llamada Billiards. Decides realizar pruebas de promoción cruzada para ver cuántos usuarios hacen clic realmente en el anuncio de Billiards en una de las aplicaciones existentes. La campaña funciona bien en Bowling, con una tasa de conversión del 7,92%, por lo que decides anunciarte también en Golfing.
+> Eres un responsable de marketing de aplicaciones de juegos para PlayIt Gaming International. Tienes varias aplicaciones exitosas, como Bowling (com.playit.bowling) y Golfing (com.playit.golfing). Acabas de lanzar una nueva aplicación llamada Billiards. Decides realizar pruebas de promoción cruzada para ver cuántos usuarios hacen clic realmente en el anuncio de Billiards en una de las aplicaciones existentes. La campaña funciona bien en Bowling, con una tasa de conversión del 7,92%, por lo que decides anunciarte también en Golfing.
 >
 > Cuando consultas el dashboard, ves que la tasa de conversión para Golfing, 18,22%, es mucho más alta que la tasa de Bowling, lo que te permite determinar que existe una mayor afinidad entre Golfing y la aplicación promocionada, Billiards.
 >

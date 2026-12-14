@@ -18,14 +18,14 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-03-10T08:19:35Z'
-  edited_at: '2026-11-07T14:02:30Z'
+  edited_at: '2026-12-10T14:07:16Z'
   id: 207031996
   locale: es
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/es/articles/207031996
 ---
-> **At a glance:** Cuando realices pruebas de atribución, registra tu dispositivo de prueba para asegurarte de que cada instalación se anote como nueva. Un dispositivo de prueba registrado impide que las instalaciones se atribuyan como reinstalaciones.
+> **At a glance:** Cuando realices pruebas de atribución, registra tu dispositivo de prueba para asegurarte de que cada instalación se anote como nueva. Un dispositivo de prueba registrado evita que las instalaciones se registren como reinstalaciones.
 
 <div id="why-register-a-test-device" />
 
@@ -50,7 +50,7 @@ Puedes utilizar uno de los siguientes métodos para registrarte:
 
 * [Agrega manualmente el dispositivo de prueba:](#gestión-del-registro-de-dispositivos-de-prueba) Cualquier usuario de la cuenta puede registrar directamente un dispositivo de prueba añadiendo el identificador del dispositivo en la página **Dispositivos de prueba**.
 
-Ten en cuenta lo siguiente:
+Considere lo siguiente:
 
 * Los dispositivos de prueba registrados están disponibles para todas las aplicaciones que pertenecen a la cuenta.
 * Las ad networks deben pedir al anunciante que añada dispositivos; las agencias pueden añadir sus propios dispositivos.
@@ -175,12 +175,12 @@ Los usuarios de la cuenta pueden registrar un dispositivo manualmente:
      | Identificador | Método de recuperación | Google Play | Otro |
      | --- | --- | --- | --- |
      | AID (GAID u OAID) | Usa la aplicación [AppsFlyer Device ID](https://play.google.com/store/apps/details?id=com.appsflyer.android.deviceid) | Obligatorio |  |
-     | IMEI | *#06#* | No correponde | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectimei">setCollectImei</Anchor> para recopilar el ID. |
-     | ID de Android | *#*#8255#*#* (puede que no funcione en dispositivos más recientes) | No correponde | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectandroidid">setCollectAndroidID</Anchor> para recopilar el ID. |
+     | IMEI | *#06#* | No aplicable | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectimei">setCollectImei</Anchor> para recopilar el ID. |
+     | ID de aplicación | *#*#8255#*#* (puede que no funcione en dispositivos más recientes) | No aplicable | Asegúrate de que el desarrollador haya utilizado <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectandroidid">setCollectAndroidID</Anchor> para recopilar el ID. |
 
      </Accordion>
 
-5. Haz clic en **Guardar**. El dispositivo aparece en la lista de dispositivos registrados. **Nota**: Aunque el dispositivo se muestra en la lista de dispositivos registrados de inmediato, es posible que tarde unos minutos en registrarse en el sistema y funcionar según lo previsto.
+5. Haz clic en **Guardar**. El dispositivo aparece en la lista de dispositivos registrados. **Nota**: Aunque el dispositivo se muestra en la lista de dispositivos registrados de inmediato, es posible que tarde unos minutos en registrarse en el sistema y funcionar según lo previsto.
 
 > 📘 **Note**
 >
@@ -192,7 +192,7 @@ Los usuarios de la cuenta pueden registrar un dispositivo manualmente:
 >
 > 1. Haz clic en **Agregar dispositivo**.
 > 2. Utiliza el mismo nombre para el dispositivo de prueba y agrega el segundo identificador.
-> 3. Haz clic en **Guardar**.
+> 3. Haz clic en **Guardar**.
 
 </Accordion>
 

@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-09-14T11:26:59Z'
-  edited_at: '2026-08-12T11:59:02Z'
+  edited_at: '2026-12-10T14:03:43Z'
   id: 212561966
   locale: es
   section: 3rd-party platforms
@@ -35,8 +35,8 @@ Siga las instrucciones a continuación para configurar la integración con Kahun
 
 1. Requisitos mínimos - SDK de AppsFlyer:
 
-* Android – versión 2.3.1.18 y posteriores
-* iOS – versión 3.3.3 y posteriores
+* Android – versión 2.3.1.18 y superior
+* iOS – versión 3.3.3 y superior
 
 2. La integración con Kahuna requiere que el <Anchor target="_blank" href="https://www.appsflyer.com/mobile-fraud-glossary/deviceid/">ID de dispositivo</Anchor> de Kahuna (identificador de usuario único de Kahuna) se complete en el SDK de AppsFlyer. Este parámetro se envía con cada postback y permite la identificación de cada usuario. Para realizar esto debes insertar las siguientes cadenas en el código de tu aplicación:
 
@@ -74,7 +74,7 @@ NSString *kahunaDeviceID = [Kahuna getKahunaDeviceId];
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Configurar la integración de ASA**
+**Para activar o editar la integración:**
 
 1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
@@ -82,7 +82,7 @@ NSString *kahunaDeviceID = [Kahuna getKahunaDeviceId];
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Kahuna solo utiliza la pestaña ***Integration***.
 
@@ -139,7 +139,7 @@ AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de
 
 Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks a Kahuna de cualquier usuario que descargue la aplicación.
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes datos a Kahuna para cada instalación orgánica y no orgánica:
 

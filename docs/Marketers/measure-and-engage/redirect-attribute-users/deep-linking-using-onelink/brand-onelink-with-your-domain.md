@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-08-26T09:00:09Z'
-  edited_at: '2026-08-22T00:32:56Z'
+  edited_at: '2026-12-10T14:25:45Z'
   id: 360002329137
   locale: es
   section: Deep linking using OneLink
@@ -57,12 +57,12 @@ Se pueden asociar varios dominios completos con un solo subdominio de OneLink. E
 
 Completa la lista de acciones para configurar un dominio de marca.
 
-|  | Responsabilidad | Acción | Comentarios |
+|  | Responsabilidad | Acción | Observaciones |
 | --- | --- | --- | --- |
 | 1 | Marketer asistido por el administrador de DNS | [Configurar un enlace de marca en AppsFlyer](/docs/brand-onelink-with-your-domain#set-up-a-branded-domain-in-appsflyer) | El administrador de DNS, generalmente un miembro de tu equipo de TI o de tu proveedor de alojamiento de DNS, necesita definir el dominio completo (el host) y establecer un registro CNAME como se describe en el procedimiento. |
 | 2 | desarrollador | [Configurar dominios de marca en la aplicación](/docs/brand-onelink-with-your-domain#set-up-branded-domains-in-the-app) | Realiza cambios menores en el código de la aplicación. |
-| 3 | marketer | [Uso y prueba de dominios de marca](/docs/brand-onelink-with-your-domain#using-and-testing-branded-domains) |  |
-| Según sea necesario | marketer | [Editar y eliminar dominios de marca](/docs/brand-onelink-with-your-domain#editing-and-deleting-branded-domains) |  |
+| 3 | Marketer | [Uso y prueba de dominios de marca](/docs/brand-onelink-with-your-domain#using-and-testing-branded-domains) |  |
+| Según sea necesario | Marketer | [Editar y eliminar dominios de marca](/docs/brand-onelink-with-your-domain#editing-and-deleting-branded-domains) |  |
 
 <div id="procedures" />
 
@@ -78,7 +78,7 @@ Configurar un Dominio de Marca consiste en asociar un dominio completo en su DNS
 
 <Image align="center" alt="Diagrama de dominio de marca que apunta a los servidores de AppsFlyer" src="https://files.readme.io/43bcdbe50ec58af434f404f0216f90ad345b7b1e034cb7d7c80e3c3c4307c1d2-30192946333713.png" />
 
-**Antes de empezar:**
+**Antes de comenzar:**
 
 * Elige un nombre de dominio completo, por ejemplo, app.abcdef.com, donde  
   abcdef.com es tu marca. El subdominio, por ejemplo, app, también se puede personalizar.
@@ -95,7 +95,7 @@ Configurar un Dominio de Marca consiste en asociar un dominio completo en su DNS
 4. Selecciona el subdominio de OneLink de la lista que se muestra. Si no aparece ninguna lista,  
    debes crear una plantilla de OneLink, que proporcionará un  
    subdominio predeterminado.
-5. Haz clic en **Siguiente.**
+5. Haz clic en **Siguiente**.
 6. Establece un registro CNAME:
    * Si tu dominio apunta correctamente al destino CNAME de AppsFlyer,  
      aparece "AppsFlyer CNAME was found".
@@ -103,7 +103,7 @@ Configurar un Dominio de Marca consiste en asociar un dominio completo en su DNS
 
      > 📘 **Note**
      >
-     > **Nota:**
+     > **Advertencia**
      >
      > El registro CNAME debe asignarse en un plazo de 7 días, a partir de la fecha de creación del dominio de marca y hasta la fecha especificada en el cuadro de diálogo de confirmación.  
      > Si el registro CNAME no está asignado en la fecha especificada, debes  
@@ -113,7 +113,7 @@ Configurar un Dominio de Marca consiste en asociar un dominio completo en su DNS
 
    > 📘 **Note**
    >
-   > **Nota:**
+   > **Advertencia**
    >
    > * Si ya creaste enlaces basados en tu plantilla de OneLink sin el dominio de marca, seguirán funcionando.
    > * Un nuevo dominio de marca puede tardar hasta 24 horas en empezar a funcionar.
@@ -127,7 +127,7 @@ El nuevo dominio de marca no funciona si el registro CNAME de tu dominio complet
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Si el registro se asignó después de que expirara el periodo de 7 días, deberás renovar el periodo de 7 días para que el nuevo dominio de marca funcione.
 
@@ -139,7 +139,7 @@ El nuevo dominio de marca no funciona si el registro CNAME de tu dominio complet
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Puedes eliminar el dominio de marca haciendo clic en el icono Eliminar (<Image alt="delete-subdomain.png" src="https://files.readme.io/0029cc63db331d998182d46a63f9da9856de9b2351abd5b2d87fb2b47ae853c2-30192959748241.png" width="16px" />) si decides no renovar el periodo de 7 días. Solo se pueden eliminar los dominios de marca que aún no están asignados a AppsFlyer.
 
@@ -166,7 +166,7 @@ El SSL gestionado por AppsFlyer es la opción predeterminada y recomendada para 
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Los certificados SSL caducan. Eres responsable de renovarlo y subir el certificado actualizado a AppsFlyer antes de que caduque el actual.
 
@@ -347,7 +347,7 @@ Después de cambiar el subdominio OneLink mapeado a tu dominio de marca verifica
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Si la verificación falla porque el registro CNAME aún no se ha asignado, dispones de un plazo de hasta 7 días para hacerlo, que finalizará en la fecha especificada en el cuadro de diálogo de error de verificación.
 > Si el registro CNAME no está asignado en la fecha especificada, deberás renovar el periodo de 7 días.
@@ -389,24 +389,24 @@ Para eliminar un dominio de marca, ponte en contacto con tu CSM de AppsFlyer o h
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Sí ✓ / No **x** | Observaciones |
 | --- | --- | --- |
 | Acceso de usuario a la cuenta | ✓ |  |
-| Acceso a ad network | **x** |  |
-| Acceso a la agencia | . | Las agencias no pueden crear dominios de marca (o enlaces OneLink). |
-| Transparencia de la agencia | . |  |
-| Moneda específica de la aplicación | No aplica |  |
-| Zona horaria específica de la aplicación | No aplica |  |
+| Acceso a la red de publicidad | . |  |
+| Acceso de agencias | . | Las agencias no pueden crear dominios de marca (o enlaces OneLink). |
+| Transparencia de agencia | . |  |
+| Moneda específica de la aplicación | N/D |  |
+| Zona horaria específica de la aplicación | N/D |  |
 | Disponibilidad de dominios de marca | N/D | Los dominios de marca solo están disponibles con planes de pago elegibles. Si tu plan de suscripción caduca o se cancela, se elimina el acceso a los dominios de marca y los enlaces existentes que utilizan tus dominios de marca dejarán de funcionar. |
 | Limitación de caracteres | N/D | Cuando introduzcas tu dominio de marca, el último carácter no puede ser un punto ("."). |
-| Actualización de datos | N/D |  |
+| Actualización de los datos | N/D |  |
 | Datos históricos | ✓ |  |
 | HTTP | . | El protocolo HTTP no es compatible con los enlaces de marca. Se debe utilizar HTTPS. |
 | Datos no orgánicos | ✓ |  |
 | Datos orgánicos | ✓ |  |
-| Limitación de la tasa | ✓ | AppsFlyer organiza los certificados SSL/HTTP de dominios de marca mediante <Anchor target="_blank" href="https://letsencrypt.org/">Let's Encrypt</Anchor>, con un límite de frecuencia de 50 nuevos certificados por semana por dominio. |
+| Limitación de tasa | ✓ | AppsFlyer organiza los certificados SSL/HTTP de dominios de marca mediante <Anchor target="_blank" href="https://letsencrypt.org/">Let's Encrypt</Anchor>, con un límite de frecuencia de 50 nuevos certificados por semana por dominio. |
 | Limitaciones de tamaño | N/D |  |
 | Renovación de certificados SSL/HTTP | ✓ | Tus certificados SSL/HTTP de dominio de marca gestionados por AppsFlyer se renuevan automáticamente sin que se requiera ninguna acción de tu parte. |
 

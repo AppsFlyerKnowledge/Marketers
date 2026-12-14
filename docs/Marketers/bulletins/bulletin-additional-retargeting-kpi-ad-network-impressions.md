@@ -19,28 +19,28 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2020-01-06T11:46:25Z'
-  edited_at: '2026-10-20T03:57:11Z'
+  edited_at: '2026-12-10T14:10:10Z'
   id: 360004587258
   locale: es
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/es/articles/360004587258
 ---
-* **Qué está cambiando**: KPI adicional: retargeting de ad network **impresiones** (no SRNs.)
-* **Dónde está cambiando**: Dashboard de retargeting  (incluidos los dashboards de ad network y de agencia)
-* **Fecha de publicación**: 15 de enero de 2020
+* **Qué cambia**: KPI adicional - retargeting de ad network **impresiones** (no SRN.)
+* **Dónde cambia**: Dashboard de Retargeting (incluidos los dashboards de ad network y de agencia)
+* **Fecha de publicación**: 15/01/2020
 
 <div id="before-the-change" />
 
 #### Antes del cambio
 
-No aplica
+N/D
 
 <div id="after-the-change" />
 
 #### Después del cambio
 
-* Hay un KPI adicional disponible en el Dashboard de Retargeting: **Impresiones** de ad networks (no SRNs.)
+* Hay disponible un KPI adicional en el dashboard de Retargeting: **Impresiones** de ad networks (no SRN.)
 * Los KPI restantes no cambian.
 
 Resumen de los KPI disponibles en el dashboard de Retargeting después del cambio:

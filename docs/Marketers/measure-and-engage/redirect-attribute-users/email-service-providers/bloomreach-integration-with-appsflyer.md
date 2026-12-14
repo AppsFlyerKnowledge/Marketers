@@ -51,7 +51,7 @@ Define el comportamiento de redirección para los usuarios que ya tienen tu app 
 
 **Para definir el comportamiento de redireccionamiento:**
 
-1. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor> y configura Universal Links/App Links. Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
+1. <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Crea una plantilla de OneLink</Anchor> y configura Universal Links/App Links. Esta plantilla se utilizará más tarde para crear enlaces de OneLink para tus campañas de correo electrónico.
 2. Si ya tienes una plantilla de OneLink existente configurada que habilita Universal Links/App Links, puedes usarla.
 
 <div id="hosting-and-ssl" />

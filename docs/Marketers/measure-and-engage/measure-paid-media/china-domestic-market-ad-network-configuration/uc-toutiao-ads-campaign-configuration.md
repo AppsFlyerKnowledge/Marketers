@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-09-25T05:41:49Z'
-  edited_at: '2026-09-17T00:26:26Z'
+  edited_at: '2026-12-10T14:20:19Z'
   id: 115004843026
   locale: es
   section: China domestic market ad network configuration
@@ -27,17 +27,17 @@ x-zendesk:
 
 ## Configuración de UC Toutiao
 
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de partner > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de partner > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas pertinentes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partner</Anchor>.
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de UC Toutiao incluye 2 pestañas activas: integración y enlace de atribución.
 
@@ -49,7 +49,7 @@ La ventana de configuración de UC Toutiao incluye 2 pestañas activas: integrac
 
 ### Activar los partners
 
-En la **primera visita** aquí, tendrás que activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="default-postbacks" />
@@ -80,7 +80,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer a UC Toutiao mediante 
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define UC Toutiao.  <br />Obtén el ID de evento correspondiente de UC Toutiao y configúralo en el campo de texto. |
-| **Enviar ingresos** | **Si esta opción no está marcada** - AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada** - AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
+| **Enviar ingresos** | **Si esta opción no está marcada**: AppsFlyer envía al partner todos los parámetros del evento in-app enriquecido, excepto el parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Si está marcada**: AppsFlyer envía todos los parámetros, incluido el valor de ingresos (si existe en el evento). |
 
 </Accordion>
 
@@ -96,7 +96,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -108,9 +108,9 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define los nombres de los anuncios para comparar diferentes creatividades dentro de conjuntos de anuncios específicos, en campañas específicas de UC Toutiao.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio** - configura el parámetro ID de sitio para atribuir las instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 <Image align="center" alt="attribution-link-params.png" src="https://files.readme.io/9cc0845f4492c981fd1db843cb82caf48aecc446fac7800829ee43f858f67e64-360002880417.png" />
@@ -119,13 +119,13 @@ Agrega cualquier otro parámetro al enlace de atribución simplemente escribién
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a UC Toutiao.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics aquí</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <Image align="center" alt="uc-toutiao-click-through.png" src="https://files.readme.io/8128e80c365aa223105260a25aa99a61bd9eeccdf19d311804ed3e66b744ef39-360002074929.png" />
 
@@ -187,4 +187,4 @@ Crea tu anuncio yendo a: **Nivel del anuncio** >> **Sección de configuración d
 
 <Image align="center" alt="Toutiao_7.png" src="https://files.readme.io/f2c49499432c3c358d737544ea02cb5b1e634244313606a62102707dd8a3c31e-115015832146.png" />
 
-<div data-zendesk-anchors="setting-up-uc-toutiao=configuraci%C3%B3n-de-uc-toutiao h_01HKW6Y1PVGS22BXK54VW8C488=configuraci%C3%B3n-de-uc-toutiao h_01HKW6Y1PWJEJHCCY5WM8AYNGE=integration-tab activate-partners=activar-los-partners h_01HKW6Y1PWX3TMM41S78MJ21C1=activar-los-partners default-postbacks=postbacks-predeterminados h_01HKW6Y1PWRZNRX6061KFECTDN=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Y1PWRMK1H7QCW1GQWAA7=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Y1PW95EWPGP09CCJF97M=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKW6Y1PWVTGGNX96AWVZJ9PP=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKW6Y1PWEW2FWN8K5S8DKQJJ=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Y1PWKPJ09G70XMQG8H1S=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Y1PWFS5X835MYJG0CVJ0=cost-tab h_01HKW6Y1PWJW4EW33MYRDN2FJB=ad-revenue-tab h_01HKW6Y1PWDWN4KWMA1KX5FYDT=permissions-tab create-conversion-at-uc-toutiao-ads=crear-conversi%C3%B3n-en-uc-toutiao-ads h_01HKW6Y1PWVMM70F6MJVCJYKT3=crear-conversi%C3%B3n-en-uc-toutiao-ads" />
+<div data-zendesk-anchors="setting-up-uc-toutiao=configuraci%C3%B3n-de-uc-toutiao h_01HKW6Y1PVGS22BXK54VW8C488=configuraci%C3%B3n-de-uc-toutiao h_01HKW6Y1PWJEJHCCY5WM8AYNGE=integration-tab activate-partners=activar-los-partners h_01HKW6Y1PWX3TMM41S78MJ21C1=activar-los-partners default-postbacks=postbacks-predeterminados h_01HKW6Y1PWRZNRX6061KFECTDN=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Y1PWRMK1H7QCW1GQWAA7=configuraci%C3%B3n-de-eventos-in-app h_01HKW6Y1PW95EWPGP09CCJF97M=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKW6Y1PWVTGGNX96AWVZJ9PP=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKW6Y1PWEW2FWN8K5S8DKQJJ=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Y1PWKPJ09G70XMQG8H1S=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6Y1PWFS5X835MYJG0CVJ0=cost-tab h_01HKW6Y1PWJW4EW33MYRDN2FJB=ad-revenue-tab h_01HKW6Y1PWDWN4KWMA1KX5FYDT=permissions-tab create-conversion-at-uc-toutiao-ads=crear-conversi%C3%B3n-en-uc-toutiao-ads h_01HKW6Y1PWVMM70F6MJVCJYKT3=crear-conversi%C3%B3n-en-uc-toutiao-ads" />

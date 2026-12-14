@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2026-04-07T12:46:10Z'
-  edited_at: '2026-11-20T01:16:08Z'
+  edited_at: '2026-12-10T14:20:59Z'
   id: 45498975339537
   locale: es
   section: Google Ads
@@ -26,7 +26,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 AppsFlyer admite la integración con Google Ads (`googleads_int`) para campañas de aplicaciones en sitios web y reporta datos de conversión mediante la API de Conversiones Offline de Google (OCI).
 
@@ -71,7 +71,7 @@ Para empezar, activa la integración de Google Ads para campañas web y configur
 
    <div id="note" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > El interruptor debe permanecer (activado) mientras trabajes con el partner.
 
@@ -87,9 +87,9 @@ Para empezar, activa la integración de Google Ads para campañas web y configur
 
    <div id="note-1" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
-   > El mensaje de error **Missing token** dejará de aparecer una vez que inicies sesión con Google y permitas que AppsFlyer obtenga el token. Si el error persiste después de iniciar sesión, *verifica que tu token tenga los permisos requeridos*.
+   > El mensaje de error **Missing token** dejará de aparecer una vez que inicies sesión con Google y permitas que AppsFlyer obtenga el token. Si el error persiste después de iniciar sesión, verifica que tu token tenga los permisos requeridos.
 
 
 </Accordion>
@@ -102,24 +102,24 @@ Asocia los eventos de tu sitio web con las acciones de conversión de Google Ads
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En las aplicaciones web, todos los eventos son eventos web. No hay eventos de instalación. Cada evento para el que quieras que Google optimice debe asociarse a un ID de acción de conversión correspondiente de Google Ads.
 
 <div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > AppsFlyer envía los postbacks de eventos in-app a Google Ads una vez finalizada la atribución. La atribución tarda, de media, entre 1 hora y 40 minutos y 2 horas y 40 minutos.
 
-1. Activa **Postbacks de eventos in-app**.
+1. Activa los **postbacks de eventos in-app**.
 2. Configura la **Ventana de postback de eventos in-app**, si es necesario. La ventana se abre cuando se produce el primer evento de conversión del usuario en el sitio web (el equivalente web de la fecha de instalación en dispositivos móviles).
 3. Haz clic en **Agregar evento**.
 4. En la columna **Evento de AppsFlyer**, selecciona el evento del sitio web que quieres enviar (por ejemplo, `purchase`, `sign_up`).
 
    <div id="note-4" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > Los eventos de visita están excluidos. En este menú desplegable solo están disponibles los eventos web personalizados.
 
@@ -133,9 +133,9 @@ Asocia los eventos de tu sitio web con las acciones de conversión de Google Ads
 
 <div id="note-5" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
-> Si envías eventos S2S y quieres que AppsFlyer envíe postbacks de esos eventos a Google Ads, asegúrate de que cada evento tenga al menos un Google click ID: `gclid`, `gbraid` o `wbraid`. Si un evento no tiene ninguno, AppsFlyer no envía el postback. Para consultar todos los campos de evento compatibles, consulta <Anchor target="_blank" href="/marketers/es/docs/server-to-server-s2s-api-for-web-performance-measurement#medir-un-evento">Server-to-Server (S2S) API for Web Performance Measurement</Anchor>.
+> Si envías eventos S2S y quieres que AppsFlyer envíe postbacks de esos eventos a Google Ads, asegúrate de que cada evento tenga al menos un Google click ID: `gclid`, `gbraid` o `wbraid`. Si un evento no tiene ninguno, AppsFlyer no envía el postback. Para ver todos los campos de evento compatibles, consulta <Anchor target="_blank" href="/marketers/es/docs/server-to-server-s2s-api-for-web-performance-measurement#medir-un-evento">Server-to-Server (S2S) API for Medición del performance web</Anchor>.
 
 </Accordion>
 
@@ -175,14 +175,14 @@ Para cada evento del sitio web que hayas asociado en AppsFlyer, crea la acción 
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Dos puntos (:)**
    >
    > Para usar la API de Conversiones Offline con GBRAID/WBRAID (además de GCLID), asegúrate de que el campo **Count** en la acción de conversión esté configurado en **Every** (predeterminado) y no en **One**.
 
 
    <div id="note-6" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > Si quieres que tus campañas se optimicen únicamente para una acción, incluye solo esa acción en esta categoría. Por ejemplo, si quieres que tu campaña se optimice para una acción de conversión de compra, asegúrate de que sea la única dentro de su categoría. Después podrás seleccionar esta categoría como objetivo de conversión para optimizar el rendimiento al crear la campaña.
 
@@ -204,7 +204,7 @@ Google <Anchor target="_blank" href="https://support.google.com/google-ads/answe
 
    <div id="important-1" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Dos puntos (:)**
    >
    > La URL final no puede ser una URL de AppsFlyer (OneLink o una URL de atribución de una sola plataforma), ya que esto podría provocar que tu campaña fuera rechazada. Utiliza únicamente una dirección web directa, sin redirecciones.
    >
@@ -219,7 +219,7 @@ Google <Anchor target="_blank" href="https://support.google.com/google-ads/answe
 
 <div id="note-7" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Las campañas de Google Web Ads pueden utilizar dos URL por engagement: la URL final y la URL de la plantilla de seguimiento. Sin embargo, la URL de la plantilla de seguimiento no es necesaria para las campañas de aplicaciones web cuyo destino del anuncio es un sitio web. Puede que solo necesites una URL de plantilla de tracking cuando el objetivo de la campaña sea web-to-mobile. Para más información, consulta el <Anchor target="_blank" href="/marketers/es/docs/google-ads-adwords-create-web-based-campaigns">artículo sobre campañas web-to-app de Google Ads</Anchor>.
 
@@ -237,7 +237,7 @@ Los datos de atribución web de las campañas de Google Ads están disponibles e
 
 <div id="note-8" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Esta vista unificada de reportes te permite analizar el rendimiento de las campañas web y de apps en un solo lugar, incluidos los reportes completos de costos web y móviles.
 
@@ -288,7 +288,7 @@ Asegúrate de que los postbacks de eventos in-app estén asociados al ID de acci
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Observaciones |
 | --- | --- |
@@ -299,6 +299,6 @@ Asegúrate de que los postbacks de eventos in-app estén asociados al ID de acci
 
 > 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/web-performance-measurement-overview">Medición del rendimiento web: descripción general</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/web-performance-measurement-overview">Medición del rendimiento web: información general</Anchor>
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01KNM00RR7V9BAA2BSPDECHC9F=descripci%C3%B3n-general prerequisites=requisitos-previos h_01KNM00RR7H7A9CE06APEZSXKR=requisitos-previos how-to-set-up-a-google-ads-web-campaign=c%C3%B3mo-configurar-una-campa%C3%B1a-web-de-google-ads h_01KNM00RR77P8VD2YJ2R7DZBVX=c%C3%B3mo-configurar-una-campa%C3%B1a-web-de-google-ads set-up-the-google-ads-integration-in-appsflyer=configura-la-integraci%C3%B3n-de-google-ads-en-appsflyer h_01KNM00RR7E8MFSTGYKFEJDS1C=configura-la-integraci%C3%B3n-de-google-ads-en-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=nota h_01KNM00RR86C5VKBVTA9X6QRAS=nota-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=nota-2 h_01KNM00RR8POSTBKDELAY01=nota-3 h_01KNM00RR89XJ0BZKFDXVC4860=nota-4 h_01M520ZTQ1QT2F03TMY9TZBPSY=nota-5 set-up-a-web-conversion-campaign-in-google-ads=configura-una-campa%C3%B1a-de-conversi%C3%B3n-web-en-google-ads h_01KNM00RR8SAS3TM1NG5DC58TF=configura-una-campa%C3%B1a-de-conversi%C3%B3n-web-en-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=importante h_01KNM00RR8N96SNP1YK0CTN6YZ=nota-6 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=importante-1 h_01KNM00RR8A704MKGVVC6MQ2KN=nota-7 view-web-attribution-data=ver-datos-de-medici%C3%B3n-del-performance-web h_01KNM00RR8EYJAX2KRGCM65E9M=ver-datos-de-medici%C3%B3n-del-performance-web h_01KNM00RR86Q2GTHVNC505KCXZ=nota-8 measure-web-attribution-data-with-web-cost=mide-los-datos-de-rendimiento-web-con-el-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=mide-los-datos-de-rendimiento-web-con-el-costo-web troubleshooting-in-app-event-postbacks=soluci%C3%B3n-de-problemas-de-postbacks-de-eventos-in-app h_01KNM00RR9Z0BM5EE62M17EE0F=soluci%C3%B3n-de-problemas-de-postbacks-de-eventos-in-app h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones h_01KQC2B644Y44631ZQKC1HPEF4=ver-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01KNM00RR7V9BAA2BSPDECHC9F=visi%C3%B3n-general prerequisites=requisitos-previos h_01KNM00RR7H7A9CE06APEZSXKR=requisitos-previos how-to-set-up-a-google-ads-web-campaign=c%C3%B3mo-configurar-una-campa%C3%B1a-web-de-google-ads h_01KNM00RR77P8VD2YJ2R7DZBVX=c%C3%B3mo-configurar-una-campa%C3%B1a-web-de-google-ads set-up-the-google-ads-integration-in-appsflyer=configura-la-integraci%C3%B3n-de-google-ads-en-appsflyer h_01KNM00RR7E8MFSTGYKFEJDS1C=configura-la-integraci%C3%B3n-de-google-ads-en-appsflyer h_01KNM00RR71ZXB72H8X1YXWKED=step-1-activate-the-integration h_01KNM00RR84CCGBR3T5WG7C5VW=advertencia h_01KNM00RR86C5VKBVTA9X6QRAS=advertencia-1 h_01KNM00RR8BCJTMPZ29C841BY1=step-2-set-inapp-event-postbacks h_01KNM00RR8PSJ7FEAP7MMEJ1XG=advertencia-2 h_01KNM00RR8POSTBKDELAY01=advertencia-3 h_01KNM00RR89XJ0BZKFDXVC4860=advertencia-4 h_01M520ZTQ1QT2F03TMY9TZBPSY=advertencia-5 set-up-a-web-conversion-campaign-in-google-ads=configura-una-campa%C3%B1a-de-conversi%C3%B3n-web-en-google-ads h_01KNM00RR8SAS3TM1NG5DC58TF=configura-una-campa%C3%B1a-de-conversi%C3%B3n-web-en-google-ads h_01KNM00RR8S24AG7FMN6067PZ2=step-1-set-the-campaign-type-objective-and-goals h_01KNM00RR8H1ZFSHFT0DVB11GN=step-2-create-conversion-actions h_01KNM00RR8EV8XY02YJFV5XSX8=dos-puntos- h_01KNM00RR8N96SNP1YK0CTN6YZ=advertencia-6 h_01KNM00RR82NZSKB7K06HCP1VE=step-3-set-the-campaigns-final-url h_01KNM00RR8EP6J43G29Q8VVA5B=dos-puntos--1 h_01KNM00RR8A704MKGVVC6MQ2KN=advertencia-7 view-web-attribution-data=ver-datos-de-medici%C3%B3n-del-performance-web h_01KNM00RR8EYJAX2KRGCM65E9M=ver-datos-de-medici%C3%B3n-del-performance-web h_01KNM00RR86Q2GTHVNC505KCXZ=advertencia-8 measure-web-attribution-data-with-web-cost=mide-los-datos-de-rendimiento-web-con-el-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=mide-los-datos-de-rendimiento-web-con-el-costo-web troubleshooting-in-app-event-postbacks=soluci%C3%B3n-de-problemas-de-postbacks-de-eventos-in-app h_01KNM00RR9Z0BM5EE62M17EE0F=soluci%C3%B3n-de-problemas-de-postbacks-de-eventos-in-app h_01KNM00RR9CJJQAP4GAXZ9KK8N=set-token-permissions h_01KNM00RR9215H3KB024BBFZX2=mcc-customer-id h_01KNM00RR9DBR5979GA0FVD5AK=conversion-action-id traits-and-limitations=rasgos-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=rasgos-y-limitaciones h_01KQC2B644Y44631ZQKC1HPEF4=ver-tambi%C3%A9n" />

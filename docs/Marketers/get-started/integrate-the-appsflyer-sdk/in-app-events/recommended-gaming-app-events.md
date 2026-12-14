@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para gaming
+title: Eventos recomendados para aplicaciones de juegos
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2021-04-06T14:46:54Z'
-  edited_at: '2026-08-12T12:01:26Z'
+  edited_at: '2026-12-10T14:05:56Z'
   id: 360018941117
   locale: es
   section: In-app events
@@ -44,12 +44,12 @@ Estos eventos también son relevantes para aplicaciones de gaming compatibles co
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
 > * Para cada evento recomendado incluido en este artículo, hay <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming&view=code">ejemplos de código</Anchor> para desarrolladores de iOS, Android y Unity.
-> * Puedes encontrar instrucciones detalladas para tu desarrollador en el **<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">centro para desarrolladores de AppsFlyer</Anchor>.**
+> * Encontrarás instrucciones detalladas para tu desarrollador en el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**centro para desarrolladores de AppsFlyer**</Anchor>.
 >
 > Para más información sobre cómo registrar eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía Eventos in-app enriquecidos</Anchor>.
 
@@ -59,13 +59,13 @@ Estos eventos también son relevantes para aplicaciones de gaming compatibles co
 
 ## Estructuras recomendadas para eventos predefinidos
 
-La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de gaming. Cada estructura incluye un nombre de evento predefinido y los parámetros del evento sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
+La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de gaming. Cada estructura incluye un tipo de evento predefinido y los parámetros del evento predefinidos sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
 
 <div id="login-af_login" />
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -83,7 +83,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -103,7 +103,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Muchas aplicaciones de gaming permiten a los usuarios comprar artículos, por ejemplo, monedas, gemas o armas. Registrar estas compras puede ayudarte a:
 
@@ -125,16 +125,16 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 | af\_currency | Código de moneda | THB, USD |
 | af\_quantity | Cantidad de artículos comprados | 2 |
 | af\_content\_id | ID del artículo | 001, 092 |
-| af\_order\_id | ID del pedido | 9277 |
+| af\_order\_id | ID de pedido | 9277 |
 | af\_receipt\_id | ID del recibo | 9277 |
 
 </Accordion>
 
 <div id="level-achieved-af_level_achieved" />
 
-<Accordion title="Nivel alcanzado (af_level_achived)">
+<Accordion title="Nivel alcanzado (af_level_achieved)">
 
-**Finalidad**
+**Objetivo**
 
 Una de las principales metas de los usuarios es subir de nivel en los juegos. Con frecuencia, cuando se sube de nivel, se obtiene acceso a características y fases nuevas del juego, y esto alienta a los usuarios a seguir jugando. Registrar el nivel de logro puede ayudarte a:
 
@@ -159,7 +159,7 @@ Cuando el usuario llega a la página de finalización de nivel.
 
 <Accordion title="Finalización del tutorial (af_tutorial_completion)">
 
-**Finalidad**
+**Objetivo**
 
 Los tutoriales brindan a tus usuarios orientación sobre cómo usar la aplicación. Registrar este evento puede ayudarte a determinar:
 
@@ -185,9 +185,9 @@ Los tutoriales brindan a tus usuarios orientación sobre cómo usar la aplicaci�
 
 <Accordion title="Compartir (af_share)">
 
-**Finalidad**
+**Objetivo**
 
-A los usuarios les gusta compartir sus logros en juegos a través de los sitios de redes sociales. Compartir este contenido genera conocimiento de marca y puede impulsar a que más usuarios descarguen e instalen tu aplicación. Registrar este evento te ayuda a saber cuándo es más probable que los usuarios compartan la aplicación con sus amigos. Aprender más sobre <Anchor target="_blank" href="/marketers/es/docs/user-invite-attribution">cómo registrar el contenido compartido y las invitaciones</Anchor>.
+A los usuarios les gusta compartir sus logros en juegos en los sitios de redes sociales. Compartir este contenido genera conocimiento de marca y puede impulsar a que más usuarios descarguen e instalen tu aplicación. Registrar este evento te ayuda a saber cuándo es más probable que los usuarios compartan la aplicación con sus amigos. Aprender más sobre <Anchor target="_blank" href="/marketers/es/docs/user-invite-attribution">cómo registrar el contenido compartido y las invitaciones</Anchor>.
 
 **Disparador**
 
@@ -206,7 +206,7 @@ Cuando un usuario publica satisfactoriamente contenido compartido en las redes s
 
 <Accordion title="Invitar (af_invite)">
 
-**Finalidad**
+**Objetivo**
 
 Descubre en qué sitios de redes sociales envían invitaciones los usuarios y cuántos usuarios invitaron a sus amigos a descargar e instalar la aplicación.
 
@@ -232,7 +232,7 @@ La siguiente sección proporciona una estructura de evento que incluye un nombre
 
 <Accordion title="Bonificación reclamada (bonus_claimed)">
 
-**Finalidad**
+**Objetivo**
 
 Mira cuántos usuarios reclamaron las bonificaciones que se les ofrecen y asocia las bonificaciones reclamadas con la actividad y el engagement del usuario.
 

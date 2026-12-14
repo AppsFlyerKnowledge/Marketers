@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2025-11-18T06:58:45Z'
-  edited_at: '2026-12-04T01:31:49Z'
+  edited_at: '2026-12-10T13:59:42Z'
   id: 41021758795025
   locale: es
   section: Incrementality for UA
@@ -96,7 +96,7 @@ En el núcleo de nuestra experimentación basada en geolocalización se encuentr
 
 <div id="use-cases" />
 
-<Accordion title="CASOS DE USO">
+<Accordion title="Casos de uso">
 
 La incrementalidad para UA te ayuda a resolver retos clave de crecimiento al revelar el verdadero impacto empresarial de tus campañas. A continuación se muestran algunos casos de uso habituales en los que las pruebas de incrementalidad basadas en geolocalización aportan un valor fundamental.
 
@@ -209,7 +209,7 @@ Cuando se utilizan juntos, los dos modelos ofrecen una visión holística del re
 
 Para empezar con Incrementality for UA, sigue estos pasos:
 
-<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Prerrequisitos**
+<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Requisitos previos**
 
 * Una <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">cuenta</Anchor> de AppsFlyer con una suscripción a **Incrementality for UA** (pide a tu CSM que la habilite).
 * El <Anchor target="_blank" href="/marketers/es/docs/basic-sdk-integration-guide">SDK de AppsFlyer</Anchor> instalado en tus aplicaciones móviles.
@@ -217,7 +217,7 @@ Para empezar con Incrementality for UA, sigue estos pasos:
 
 <div id="create-the-experiment-" />
 
-<Accordion title="1. Crea el experimento">
+<Accordion title="Paso 1. Crea el experimento">
 
 El primer paso es crear el experimento.
 
@@ -255,7 +255,7 @@ El primer paso es crear el experimento.
 
 
       * **Seleccionar app** - Selecciona la app pertinente para el experimento.
-      * **Seleccionar país** - A continuación, selecciona el país en el que quieres ejecutar el experimento. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+      * **Seleccionar país** - A continuación, selecciona el país en el que quieres ejecutar el experimento. **Nota**:
       * Selecciona la **métrica principal** que quieres medir. Pueden ser instalaciones o un evento in-app.
    3. **Ver detalles de la campaña:**
       * Para cada celda del experimento, selecciona la fuente de medios en la que se ejecuta la campaña:
@@ -291,7 +291,7 @@ El primer paso es crear el experimento.
         >
         > Elige una campaña que alcance o supere habitualmente este mínimo para obtener resultados fiables y estadísticamente válidos.
 
-      * Puedes añadir celdas de experimento adicionales si quieres. Para añadirlas: haz clic en **+ Experiment cell** y selecciona la conexión y la campaña pertinentes. Una celda consta de un par de grupos expuesto y de control, estructurados para ser similares entre sí y al conjunto del país. Puedes usar varias celdas en un mismo experimento para comparar directamente campañas de distintas fuentes de medios.
+      * Puedes añadir celdas de experimento adicionales si quieres. Para añadirlas: haz clic en **+ Experiment cell** y selecciona la conexión y la campaña pertinentes. Una celda consta de un par de grupos expuesto y de control estructurados para ser similares entre sí y al conjunto del país. Puedes usar varias celdas en un mismo experimento para comparar directamente campañas de distintas fuentes de medios.
       * Después de configurar las celdas, haz clic en **Siguiente**.
 
 <div id="measure-other-partners-with-a-manual-holdout" />
@@ -322,7 +322,7 @@ Si una celda del experimento mide un partner distinto de Meta, Google Ads o TikT
 
 > 📘 **Advertencia**
 >
-> No se recomienda usar Apple Ads (Apple Search Ads) en experimentos con exclusión manual. Consulta [rasgos y limitaciones clave](#key-traits-and-limitations).
+> No se recomienda usar Apple Ads (Apple Search Ads) en experimentos con exclusión manual. Consulta [Características principales y limitaciones](#key-traits-and-limitations).
 
 <div id="tip-1" />
 
@@ -335,7 +335,7 @@ Si una celda del experimento mide un partner distinto de Meta, Google Ads o TikT
 
    <div id="note-4" />
 
-   > 📘 **Nota:**
+   > 📘 **Advertencia**
    >
    > Cuando termina el experimento, las campañas de Meta, Google Ads y TikTok recuperan automáticamente su configuración anterior de targeting geográfico. Así, las campañas mantienen su continuidad y coherencia, y puedes reanudar las actividades de UA sin volver a configurar el targeting. En las celdas de exclusión manual, restablece el targeting original en la plataforma del partner. AppsFlyer te recuerda cuándo termina el experimento.
    >
@@ -391,7 +391,7 @@ En la parte inferior del dashboard se encuentra el gráfico **Instalaciones incr
 **Nota:** si se selecciona la medición de **nivel de canal** (varias campañas dentro de una celda):
 
 * Todas las campañas seleccionadas compartirán las mismas regiones de control.
-* Los insights de incrementalidad se presentarán a nivel de celda, y no a nivel de campaña individual.
+* Los insights de incrementalidad se presentarán a nivel de celda, no a nivel de campaña individual.
 
 <Image align="center" alt="Dashboard de experimentos a nivel de canal recortado más estrecho.png" src="https://files.readme.io/4bcf80c6427e58d13b7ab0380033cb7e34852bd402150b2c05c075e5db3604a3-small-46014061198353.png" width="2862px" />
 
@@ -456,7 +456,7 @@ Hay tres tipos de reglas disponibles:
    2. Selecciona las **regiones** (estados o regiones subestatales, según el país). Puedes buscar por nombre o código.
 5. Para añadir otro tipo de regla para la misma aplicación y el mismo país, haz clic en **+ Add rule**.
 6. Revisa el panel **Summary** de la derecha, que se actualiza en tiempo real a medida que haces selecciones.
-7. Haga clic en **Guardar**.
+7. Haz clic en **Guardar**.
 
 La regla ya está activa y se aplicará a todos los diseños de geolocalización calculados para la aplicación y el país seleccionados a partir de ahora.
 
@@ -472,7 +472,7 @@ La regla ya está activa y se aplicará a todos los diseños de geolocalización
 
 <div id="note-5" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Eliminar una regla no afecta a los experimentos activos. Si había reglas anteriores (o no había ninguna regla), eso es lo que seguirá aplicándose a cualquier experimento que ya esté en funcionamiento. Eliminar una regla solo la quita de futuros diseños o experimentos de geolocalización.
 
@@ -482,19 +482,19 @@ La regla ya está activa y se aplicará a todos los diseños de geolocalización
 
 Una vez aprobado un diseño de geolocalización y mientras configuras el experimento, verás una sección de desglose por regiones (marcada como **Rules apply**) que muestra lo siguiente:
 
-* **Holdout regions** - Las regiones excluidas de la exposición a tus campañas durante el experimento
-* **Exposed regions** - Las regiones expuestas a tus campañas, utilizadas como línea base de medición
+* **Regiones de control** - Las regiones excluidas de la exposición a tus campañas durante el experimento
+* **Regiones expuestas** - Las regiones expuestas a tus campañas, utilizadas como referencia de medición
 * **Reglas de exclusión** - Las reglas activas (No incluir en holdout, No aplicar targeting, Excluir del análisis) y las regiones específicas que abarcan
 
 En el reporte del experimento, puedes ver el desglose geo completo seleccionando **Desglose del diseño geo** en el menú de acciones. Muestra el mismo desglose que aparece arriba e indica qué reglas estaban activas cuando se creó el experimento. Para gestionar tus reglas, haz clic en **Gestionar la política de diseño geo** al final del panel.
 
 <div id="traits-and-limitations" />
 
-#### Especificaciones y limitaciones
+#### Rasgos y limitaciones
 
 Ten en cuenta lo siguiente al trabajar con reglas de diseño geo:
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Alcance | Las reglas se aplican por combinación de aplicación y país. |
 | Granularidad de geolocalización | Las regiones se definen a nivel de estado o subestado, según el país. |
@@ -520,7 +520,7 @@ Para cada experimento, puedes ver lo siguiente:
 * **Nombre del experimento**
 * **App** - ordenable
 * **País** - ordenable
-* **Nombre de la app**
+* **Fuente de medios**
 * **Fechas** - El intervalo de fechas del experimento
 * [**Estado**](#columna-estado) - Puedes ver cuántos días quedan del experimento o cuándo se ha completado.
 * **Elevación**
@@ -576,7 +576,7 @@ En el experimento, haz clic en el icono de acciones ⠇ (arriba a la derecha) y 
 
 <div id="traits-and-limitations-1" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
 Esta sección describe algunas características clave y limitaciones de Incrementality for UA.
 
@@ -584,7 +584,7 @@ Esta sección describe algunas características clave y limitaciones de Incremen
 
 <Accordion title="Características clave y limitaciones">
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Países compatibles | Actualmente, la incrementalidad para UA admite experimentos en Estados Unidos, India, México, Brasil, Japón, Alemania, Indonesia, Tailandia, Turquía, España, Corea del Sur y Francia. Se añadirán más países a medida que estén disponibles. |
 | Geolocalización compatible de las campañas | Incrementality for UA admite campañas dirigidas a un único país completo. No se admiten campañas dirigidas a varios países ni a regiones concretas dentro de un país (por ejemplo, estados o ciudades). |
@@ -599,18 +599,18 @@ Esta sección describe algunas características clave y limitaciones de Incremen
 | País | Granularidad regional | Ejemplo de región |
 | --- | --- | --- |
 | Estados Unidos | DMA | Tri-Cities, TN-VA (531) |
-| Brasil | State | São Paulo (SP) |
-| Alemania | State | Baviera (BY) |
+| Brasil | Estado | São Paulo (SP) |
+| Alemania | Estado | Baviera (BY) |
 | España | Comunidad autónoma | Cataluña (CT) |
 | Francia | Región | Île-de-France (IDF) |
 | Indonesia | Provincia | Yakarta (JK) |
-| India | State | Maharashtra (MH) |
-| Japón | Prefectura | Tokio (13) |
+| India | Estado | Maharashtra (MH) |
+| Japan | Prefectura | Tokio (13) |
 | Corea del Sur | Región | Seúl (11) |
-| México | State | Jalisco (JAL) |
+| México | Estado | Jalisco (JAL) |
 | Tailandia | Provincia | Bangkok (10) |
 | Turquía | Provincia | Estambul (34) |
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=informaci%C3%B3n-sobre-incrementalidad-para-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=informaci%C3%B3n-sobre-incrementalidad-para-ua get-started=dise%C3%B1o-de-experimentos-e-insights h_01JZQ4N4PEKTP1TZTDQ191ZDM3=dise%C3%B1o-de-experimentos-e-insights h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=comienza h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=advertencia h_01KVA5SPC58YXP67G86Z2CHGDF=advertencia-1 h_01M8RDPNAQJAHC4WNP3YBQST86=advertencia-2 h_01M8RDPNAQP17ADNQBFXZC1BS0=consejo h_01M8PA1V0AWY2RYMFZX2M25R80=mide-otros-partners-con-una-exclusi%C3%B3n-manual h_01M8RDPNAQERNT5S5T03BAD0RE=advertencia-3 h_01M8RDPNAQXQNSCS795V1WP6A5=consejo-1 h_01K2F1FQ0NN5YPWK5026Y7935D=nota 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results h_01JZJ70C1C0ZRD8WMCKZBHKCEP=accede-al-dashboard-del-experimento a-tour-of-the-dashboard=un-tour-por-el-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=un-tour-por-el-dashboard manage=gestionar h_01JZ88Y5TQJCYQ2057RASHCP9D=gestionar h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy geo-design-rule-types=tipos-de-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5PCR7BAK971PGHMCW=tipos-de-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n set-up-a-geo-design-rule=configurar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5X3VRK60AJ74TJFCS=configurar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n delete-a-geo-design-rule=eliminar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC54N4ECEMHJW2PV9K7=eliminar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5GY7SVPT8BAFF1BPT=nota-1 view-geo-design-rules-in-an-experiment=ver-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n-en-un-experimento h_01KVA5SPC5K7M0AEYVGVCAMY4W=ver-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n-en-un-experimento geo-design-policy-traits-and-limitations=especificaciones-y-limitaciones h_01KVA5SPC61N9H7PEKYRX01M9Y=especificaciones-y-limitaciones h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments status-column=columna-estado h_01K9VPG89HGV9BK8W94WC7WH8Q=columna-estado h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=especificaciones-y-limitaciones-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=especificaciones-y-limitaciones-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />
+<div data-zendesk-anchors="overview=informaci%C3%B3n-sobre-incrementalidad-para-ua h_01HBB6EJ8SQ3776WCVQZA4MJ6M=informaci%C3%B3n-sobre-incrementalidad-para-ua get-started=dise%C3%B1o-de-experimentos-e-insights h_01JZQ4N4PEKTP1TZTDQ191ZDM3=dise%C3%B1o-de-experimentos-e-insights h_01JZQ4Q1C035S9EXVJX8YR3PEA=understanding-geo-experimentation-explainer h_01K049CDW93B3C7VZSNFQ1AD0N=use-cases h_01JZQ4Q1C0BZAH7E0J2T1SCPD0=selecting-campaigns h_01JZQ4Q1C0Z3M002TWYKB8SS3M=understanding-experiment-results h_01JZQ4Q1C0NWWVD8ENVJB50RMD=pausing-or-extending-experiments h_01HBB6EJ8S2T9JHKVWH1JK1FPD=comienza h_01HBB6EJ8SVV71R5W9Z96D7WCG=create-the-experiment- h_01K2F27SEQF8N38FMCW8PSFB36=advertencia h_01KVA5SPC58YXP67G86Z2CHGDF=advertencia-1 h_01M8RDPNAQJAHC4WNP3YBQST86=advertencia-2 h_01M8RDPNAQP17ADNQBFXZC1BS0=consejo h_01M8PA1V0AWY2RYMFZX2M25R80=mide-otros-partners-con-una-exclusi%C3%B3n-manual h_01M8RDPNAQERNT5S5T03BAD0RE=advertencia-3 h_01M8RDPNAQXQNSCS795V1WP6A5=consejo-1 h_01K2F1FQ0NN5YPWK5026Y7935D=advertencia-4 01JV7F4ECQAY0PJNV2A94E5GA9=analyze-the-results h_01JZJ70C1C0ZRD8WMCKZBHKCEP=accede-al-dashboard-del-experimento a-tour-of-the-dashboard=un-tour-por-el-dashboard h_01JZJ70K0QTGZ2V3T1TJ1VG08H=un-tour-por-el-dashboard manage=gestionar h_01JZ88Y5TQJCYQ2057RASHCP9D=gestionar h_01HBB6EJ8T4RRKJY632180KZWM=Connections geo-design-policy=h_01_geo-design-policy geo-design-rule-types=tipos-de-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5PCR7BAK971PGHMCW=tipos-de-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n set-up-a-geo-design-rule=configurar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5X3VRK60AJ74TJFCS=configurar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n delete-a-geo-design-rule=eliminar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC54N4ECEMHJW2PV9K7=eliminar-una-regla-de-dise%C3%B1o-de-geolocalizaci%C3%B3n h_01KVA5SPC5GY7SVPT8BAFF1BPT=advertencia-5 view-geo-design-rules-in-an-experiment=ver-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n-en-un-experimento h_01KVA5SPC5K7M0AEYVGVCAMY4W=ver-reglas-de-dise%C3%B1o-de-geolocalizaci%C3%B3n-en-un-experimento geo-design-policy-traits-and-limitations=rasgos-y-limitaciones h_01KVA5SPC61N9H7PEKYRX01M9Y=rasgos-y-limitaciones h_01K2HQ7M74PGY2BC2X1KJ1F0Z4=Experiments status-column=columna-estado h_01K9VPG89HGV9BK8W94WC7WH8Q=columna-estado h_01K2HMD3QVJX9KYPQ7GS91KQ6Y=extend-experiment h_01JZ894VWK49JW8M97GMTC5JPX=stop-experiment traits-and-limitations=rasgos-y-limitaciones-1 h_01KAZQSWB0H9SM7W9PADRJ9B3N=rasgos-y-limitaciones-1 h_01KAZQQMBP5AHE8KQ5V71TCVAY=key-traits-and-limitations" />

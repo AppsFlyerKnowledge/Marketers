@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-09-18T04:28:03Z'
-  edited_at: '2026-08-29T00:26:55Z'
+  edited_at: '2026-12-10T14:19:21Z'
   id: 28461159218449
   locale: es
   section: Amazon Ads
@@ -29,11 +29,11 @@ Como líderes en el ecosistema de adquisición de usuarios móviles, Amazon Ads 
 
 <div id="differences-in-attribution-models" />
 
-## Diferencias en los Modelos de Atribución
+## Diferencias en los modelos de atribución
 
 La siguiente tabla describe las posibles razones de las discrepancias entre los paneles de Amazon Ads y AppsFlyer:
 
-| Causa | Gestor de Anuncios de Amazon | fuentes de medios |
+| Causa | Gestor de Anuncios de Amazon | AppsFlyer |
 | --- | --- | --- |
 | <span id="multichannel-source-attribution"></span>Atribución de Fuentes Multicanal | Amazon Ads se atribuye las instalaciones sin considerar otras fuentes de medios. | AppsFlyer utiliza atribución de último clic.  <br />Saber más sobre el <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">modelo de atribución de AppsFlyer</Anchor>. |
 | <span id="different-timezones"></span>Diferentes Zonas Horarias | La zona horaria de Amazon Ads (mostrada junto al rango de fechas) no se puede modificar. Se configuró al crear la cuenta publicitaria. | La zona horaria predeterminada de la app de AppsFlyer es UTC+0. Para coincidir con la zona horaria de Amazon Ads, ajústala en la <Anchor target="_blank" href="/marketers/es/docs/app-settings#localization-time-zone">página de configuración de la app</Anchor>. |

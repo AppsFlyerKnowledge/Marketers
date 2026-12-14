@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-06-18T14:23:54Z'
-  edited_at: '2026-10-20T03:38:32Z'
+  edited_at: '2026-12-10T14:01:27Z'
   id: 47876839961489
   locale: es
   section: Attribution concepts
@@ -48,7 +48,7 @@ Advanced-Matching Data Sharing está disponible para las siguientes redes:
 | Moloco | moloco\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
 | Anuncios de ChatGPT | openai\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
 | Pinterest | pinterest\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
-| Snapchat | snapchat\_int | Correo electrónico hashed, número de teléfono hashed |
+| Snapchat | "snapchat\_int" | Correo electrónico hashed, número de teléfono hashed |
 | Snapchat | snapweb\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
 | TikTok | tiktokglobal\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
 | TikTok | tiktokweb\_int | Correo electrónico hashed, número de teléfono hashed, nombre hashed, apellido hashed |
@@ -115,7 +115,7 @@ Para conocer los detalles de implementación, consulta los <Anchor target="_blan
 
 Al enviar eventos mediante la API S2S de eventos in-app, los identificadores deben normalizarse y aplicarse con hash en el servidor antes del envío. La API acepta los siguientes campos:
 
-| Campo | Description |
+| Campo | Descripción |
 | --- | --- |
 | `email_hashed` | Dirección de correo electrónico con hash |
 | `phone_number_hashed` | Número de teléfono con hash, solo dígitos |
@@ -155,7 +155,7 @@ Normaliza y aplica hash a la dirección de correo electrónico de la siguiente m
 2. Convierte a minúsculas.
 3. Aplica hashing con SHA-256.
 
-**Fecha y hora del toque del contributor[n]**
+**Ejemplo:**
 
 `User@Example.COM` → `user@example.com` → hash SHA-256
 
@@ -169,7 +169,7 @@ Use esto para Meta, Reddit, Pinterest y Snapchat. Normaliza y aplica hash al nú
 
 1. Añade delante el código de país.
 2. Elimina todos los símbolos, letras y ceros iniciales.
-3. Aplica hash con SHA-256.
+3. Aplica hashing con SHA-256.
 
 **Ejemplo:**
 
@@ -188,7 +188,7 @@ Use esto para Google, TikTok y Roku. Normaliza y aplica hash al número de telé
 3. Añade el signo `+` al principio.
 4. Aplica hashing con SHA-256.
 
-**Fecha y hora del toque del contributor[n]**
+**Ejemplo:**
 
 `+1 (650) 123-4567` → `+16501234567` → Hashing SHA-256
 

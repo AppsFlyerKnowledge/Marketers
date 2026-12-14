@@ -10,7 +10,7 @@ x-zendesk:
   locale: es
   parent_section_id: 6550990672401
   type: section
-  url: https://support.appsflyer.com/hc/es/sections/6551109855761-Meta-Ads
+  url: https://support.appsflyer.com/hc/es/sections/6551109855761-Meta-ads
 ---
 - [Configuración de integración de Meta Ads](/docs/meta-ads-integration-setup)
 - [Meta Ads: crea campañas web para aplicaciones web](/docs/meta-ads-create-web-campaigns-for-website-apps)

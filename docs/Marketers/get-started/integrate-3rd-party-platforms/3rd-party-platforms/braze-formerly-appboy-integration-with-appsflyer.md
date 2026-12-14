@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-03-30T08:39:03Z'
-  edited_at: '2026-12-03T01:47:08Z'
+  edited_at: '2026-12-10T14:03:20Z'
   id: 115001603343
   locale: es
   section: 3rd-party platforms
@@ -126,27 +126,27 @@ AppsFlyer.setAdditionalData(customData);
 
 ## Configuración de Braze
 
-**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
 **Para activar o editar la integración:**
 
 1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace**.  
    (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations**.)
 2. Selecciona la aplicación correspondiente.
-3. En la pestaña **Integración**, selecciona la aplicación para la integración y activa **Activar partner**.
-4. En la pestaña **Integración**, activa el selector **Activate partner**.  
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>.
+3. Haz clic en **Configurar integración**.
+4. En la pestaña **Integración**, activa el selector **Activar partner**.  
+   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>.
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
-La pestaña Integración está dividida en diferentes secciones, tal como se describe a continuación.
+La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
 
 <div id="activate-partner" />
 
-### Activar partner
+### Activar socio
 
-En tu **primera visita** aquí, debes ***Activar el partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El interruptor DEBE estar ENCENDIDO mientras trabajes con el partner.  
+En tu **primera visita** aquí, debes ***Activar el partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -171,10 +171,10 @@ Braze se conecta con AppsFlyer a través de una clave API única y un punto fina
 Una vez que haya guardado la configuración, AppsFlyer envía los siguientes datos a Braze para cada instalación orgánica y no orgánica:
 
 * Identificación de desarrollador de Braze
-* Media Source
+* Fuente de medios
 * Nombre de la campaña
 * Nombre adgroup
-* Nombre de anuncio
+* Nota
 
 <div id="default-postbacks" />
 
@@ -186,11 +186,11 @@ AppsFlyer puede enviar postbacks automáticos a las instalaciones de usuarios de
 
 Selecciona **Eventos atribuidos a cualquier partner u orgánico** para enviar postbacks a Braze por cada usuario que descargue la aplicación.
 
-Haz clic en **Guardar.**
+Haz clic en **Guardar**.
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Aunque todos los eventos son enviados por AppsFlyer, Braze no cuenta las instalaciones orgánicas y, por lo tanto, la API de Braze las ignora.
 
@@ -202,13 +202,13 @@ Los enlaces de atribución no están disponibles para Braze.
 
 </Accordion>
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no son compatibles con la integración con este partner.
 
 </Accordion>
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no se admiten en la integración con este partner.
 
@@ -232,4 +232,4 @@ Además, los datos de atribución de un usuario en particular están disponibles
 
 <Image align="center" alt="Datos de atribución en un perfil de usuario de Braze" src="https://files.readme.io/d9ee5206a8bf3c092c5297c361cf38b2c77717fbb9638b282032e4fc4c31091e-360001907289.png" />
 
-<div data-zendesk-anchors="integration-overview=resumen-general-de-la-integraci%C3%B3n h_01H9FK453A9W5DCPR4X8PR06MZ=resumen-general-de-la-integraci%C3%B3n setting-up-braze=configuraci%C3%B3n-de-braze h_01H9FK453AWXF006KEVKD797QF=configuraci%C3%B3n-de-braze activate-partner=activar-partner h_01H9FK453AVK4YKF41FEP0YRJN=activar-partner general-settings=configuraci%C3%B3n-general h_01H9FK453AG6AXA7J43X6NGZT1=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01H9FK453ASAKVHT7GV8BG56YS=postbacks-predeterminados viewing-user-attribution-data-in-braze=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze h_01H9FK453AQXG7NNT2841686MJ=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze" />
+<div data-zendesk-anchors="integration-overview=resumen-general-de-la-integraci%C3%B3n h_01H9FK453A9W5DCPR4X8PR06MZ=resumen-general-de-la-integraci%C3%B3n setting-up-braze=configuraci%C3%B3n-de-braze h_01H9FK453AWXF006KEVKD797QF=configuraci%C3%B3n-de-braze activate-partner=activar-socio h_01H9FK453AVK4YKF41FEP0YRJN=activar-socio general-settings=configuraci%C3%B3n-general h_01H9FK453AG6AXA7J43X6NGZT1=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01H9FK453ASAKVHT7GV8BG56YS=postbacks-predeterminados viewing-user-attribution-data-in-braze=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze h_01H9FK453AQXG7NNT2841686MJ=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-de-usuarios-en-braze" />

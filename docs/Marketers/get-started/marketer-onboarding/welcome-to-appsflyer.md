@@ -17,7 +17,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2016-08-23T11:55:41Z'
-  edited_at: '2026-09-22T00:16:22Z'
+  edited_at: '2026-12-10T14:09:46Z'
   id: 212017846
   locale: es
   section: Marketer onboarding
@@ -56,7 +56,7 @@ Hay varias formas de iniciar sesión en tu cuenta de AppsFlyer:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si tu administrador configuró una autenticación de dos factores (<Anchor target="_blank" href="/marketers/es/docs/implementing-and-using-2fa-login">2FA</Anchor>) para tu cuenta, se te pedirá que verifiques el inicio de sesión mediante otro método de autenticación.
 
@@ -68,7 +68,7 @@ Los usuarios pueden existir en varias cuentas con diferentes roles y permisos. P
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > * Cambiar entre cuentas y cambiar la cuenta principal es compatible con todos los métodos de login: nombre de usuario y contraseña, 2FA e inicio de sesión único (SSO). Para cambiar de cuenta también se necesita un código de verificación de 6 dígitos enviado al correo electrónico del usuario, independientemente del método de login utilizado.
 > * En esta etapa, el cambio entre cuentas está restringido únicamente a las cuentas de anunciante.
@@ -102,7 +102,7 @@ La cuenta principal es la cuenta inicial que se creó y actúa como cuenta de in
 
 <div id="note-2" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > El código de verificación es válido durante 15 minutos y solo se puede usar una vez.
 
@@ -122,11 +122,11 @@ Lectura relacionada: <Anchor target="_blank" href="/marketers/es/docs/convert-y
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">Modelo de atribución de AppsFlyer</Anchor>
-> * <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">Descripción general de la integración del SDK</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">Vista general de la integración del SDK</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Atribución de CTV, PC y consolas</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/convert-your-mobile-web-visitors-to-app-users">Atribución de web a aplicación móvil</Anchor>
 
-<div data-zendesk-anchors="what-is-app-attribution=qu%C3%A9-es-la-atribuci%C3%B3n-de-aplicaciones h_01HE7TBV2N5YT6N7QGAPFVJZ47=qu%C3%A9-es-la-atribuci%C3%B3n-de-aplicaciones what-can-you-do-with-appsflyer=qu%C3%A9-puedes-hacer-con-appsflyer h_01HE7TBV2N3WK44CMMD7NEMG6C=qu%C3%A9-puedes-hacer-con-appsflyer first-login=primer-inicio-de-sesi%C3%B3n h_01HBX4Q7CZQWJ89Q94DVC9BWKQ=primer-inicio-de-sesi%C3%B3n h_01HC7PNKHT08BPQ2Z4T5CSSF9R=nota using-multiple-accounts=multiple-accountspng h_01HSBF86NAKJR2EHHJKK87EXD5=multiple-accountspng h_01M2ZBFZ1Y1NXQDNG66Y5T24AE=nota-1 primary-account=cuenta-principal h_01HSBH0KSV5ASCP17H0BWK5NNT=cuenta-principal switching-between-your-accounts=cambiar-entre-tus-cuentas h_01H9G1MP3ZYYQCCE6J8Q8GCAWG=cambiar-entre-tus-cuentas h_01M2YVVWHB1TVPWHFSGDA8K3RR=nota-2 get-started=comienza h_01HE7TBV2N3AG1EPTYX0HSTH1T=comienza h_01HE7TBV2NAXNHJ6461BNCN78A=consejo h_01HE7TQV7VDSEX3E7RTKAHBMNN=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="what-is-app-attribution=qu%C3%A9-es-la-atribuci%C3%B3n-de-aplicaciones h_01HE7TBV2N5YT6N7QGAPFVJZ47=qu%C3%A9-es-la-atribuci%C3%B3n-de-aplicaciones what-can-you-do-with-appsflyer=qu%C3%A9-puedes-hacer-con-appsflyer h_01HE7TBV2N3WK44CMMD7NEMG6C=qu%C3%A9-puedes-hacer-con-appsflyer first-login=primer-inicio-de-sesi%C3%B3n h_01HBX4Q7CZQWJ89Q94DVC9BWKQ=primer-inicio-de-sesi%C3%B3n h_01HC7PNKHT08BPQ2Z4T5CSSF9R=nota using-multiple-accounts=multiple-accountspng h_01HSBF86NAKJR2EHHJKK87EXD5=multiple-accountspng h_01M2ZBFZ1Y1NXQDNG66Y5T24AE=advertencia primary-account=cuenta-principal h_01HSBH0KSV5ASCP17H0BWK5NNT=cuenta-principal switching-between-your-accounts=cambiar-entre-tus-cuentas h_01H9G1MP3ZYYQCCE6J8Q8GCAWG=cambiar-entre-tus-cuentas h_01M2YVVWHB1TVPWHFSGDA8K3RR=advertencia-1 get-started=comienza h_01HE7TBV2N3AG1EPTYX0HSTH1T=comienza h_01HE7TBV2NAXNHJ6461BNCN78A=consejo h_01HE7TQV7VDSEX3E7RTKAHBMNN=ver-tambi%C3%A9n" />

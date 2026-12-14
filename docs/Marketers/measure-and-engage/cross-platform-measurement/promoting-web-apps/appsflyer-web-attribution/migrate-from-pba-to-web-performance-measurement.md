@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-07-26T11:53:06Z'
-  edited_at: '2026-11-30T01:34:10Z'
+  edited_at: '2026-12-10T14:14:40Z'
   id: 49156441281425
   locale: es
   section: AppsFlyer Web Attribution
@@ -52,7 +52,7 @@ En esta sección se comparan PBA y Web Performance Measurement de dos formas: la
 
 La tabla de abajo compara las capacidades de PBA y Web Performance Measurement en datos, reportes y atribución.
 
-<table><tbody><tr><td>Capacidad</td><td>Description</td><td>PBA</td><td>Medición del rendimiento web</td></tr><tr><td colspan="4"><strong>Tus datos</strong></td></tr><tr><td>Datos actualizados</td><td>¿Con qué rapidez están disponibles los datos para reportar</td><td> <span>✗</span> A diario</td><td> <span>✓</span> Reportes por hora, aproximadamente 2 horas de frescura de los datos</td></tr><tr><td>Modelo de datos</td><td>Alineación del esquema con los datos de atribución móvil</td><td> <span>✗</span> Diferente de Móvil</td><td> <span>✓</span> Alineado con Móvil, fácil de unir y analizar</td></tr><tr><td colspan="4"><strong>Reportes</strong></td></tr><tr><td>Panel de actividades</td><td>Dashboard basado en el tiempo del evento</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Panel de control de la cohorte</td><td>Analiza el rendimiento por cohorte de adquisición a lo largo del tiempo</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Raw data de Data Locker</td><td>Acceso a los Datos de atribución sin procesar mediante la exportación de Data Locker</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Granularidad a nivel de anuncio</td><td>Desglose del reporte desde la campaña hasta el nivel de Anuncio</td><td> <span>✗</span> Solo en el dashboard, no en raw data</td><td> <span>✓</span> Granularidad completa de campaña tanto en el dashboard como en raw data</td></tr><tr><td>LTV cross-platform</td><td>Unifica los viajes del Usuario web y Móvil en un solo LTV</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Costo y señales</strong></td></tr><tr><td>Costo web</td><td>Recopila y crea reportes sobre el gasto en anuncios de campañas web</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Postbacks de optimización</td><td>Envía señales de optimización de vuelta a las ad networks</td><td> <span>✗</span> No compatible</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Implementación</strong></td></tr><tr><td>SDK web</td><td>SDK del lado del cliente para medir visitas web y eventos</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> El mismo SDK, sin cambios de código necesarios</td></tr><tr><td>Soporte de S2S</td><td>Medición completa del lado del servidor para visitas y eventos</td><td> <span>✗</span> Solo eventos</td><td> <span>✓</span> Eventos y visitas. Con soporte para una implementación completa del lado del servidor.</td></tr><tr><td colspan="4"><strong>Motor de atribución</strong></td></tr><tr><td>Ventanas de atribución</td><td>Ventanas configurables de lookback, atribución, re-engagement e inactividad</td><td> <span>✗</span> Solo ventana de lookback de clics</td><td> <span>✓</span> 5 ventanas configurables (control total)</td></tr><tr><td>Evento de UA personalizado</td><td>Define qué evento cuenta como un evento de adquisición de usuarios (UA) más allá de la primera visita</td><td> <span>✗</span> Solo la primera visita</td><td> <span>✓</span> Cualquier evento personalizado (por ejemplo, registro, compra)</td></tr><tr><td>UA vs. retargeting</td><td>Crédito independiente para la nueva adquisición vs. re-engagement</td><td> <span>✗</span> No existe el concepto de UA; los eventos se atribuyen al último Toque</td><td> <span>✓</span> Vistas específicas de UA y retargeting con crédito de atribución dual</td></tr></tbody></table>
+<table><tbody><tr><td>Capacidad</td><td>Descripción</td><td>PBA</td><td>Medición del rendimiento web</td></tr><tr><td colspan="4"><strong>Tus datos</strong></td></tr><tr><td>Actualización de los datos</td><td>¿Con qué rapidez están disponibles los datos para reportar</td><td> <span>✗</span> A diario</td><td> <span>✓</span> Reportes por hora, aproximadamente 2 horas de frescura de los datos</td></tr><tr><td>Modelo de datos</td><td>Alineación del esquema con los datos de atribución móvil</td><td> <span>✗</span> Diferente de Móvil</td><td> <span>✓</span> Alineado con Móvil, fácil de unir y analizar</td></tr><tr><td colspan="4"><strong>Reportes</strong></td></tr><tr><td>Dashboard de actividad</td><td>Dashboard basado en el tiempo del evento</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Dashboard de cohorte</td><td>Analiza el rendimiento por cohorte de adquisición a lo largo del tiempo</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Raw data de Data Locker</td><td>Acceso a los Datos de atribución sin procesar mediante la exportación de Data Locker</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Granularidad a nivel de anuncio</td><td>Desglose del reporte desde la campaña hasta el nivel de Anuncio</td><td> <span>✗</span> Solo en el dashboard, no en raw data</td><td> <span>✓</span> Granularidad completa de campaña tanto en el dashboard como en raw data</td></tr><tr><td>LTV cross-platform</td><td>Unifica los viajes del Usuario web y Móvil en un solo LTV</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Costo y señales</strong></td></tr><tr><td>Costo web</td><td>Recopila y crea reportes sobre el gasto en anuncios de campañas web</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td>Postbacks de optimización</td><td>Envía señales de optimización de vuelta a las ad networks</td><td> <span>✗</span> Sin soporte</td><td> <span>✓</span> Con soporte</td></tr><tr><td colspan="4"><strong>Implementación</strong></td></tr><tr><td>SDK web</td><td>SDK del lado del cliente para medir visitas web y eventos</td><td> <span>✓</span> Con soporte</td><td> <span>✓</span> El mismo SDK, sin cambios de código necesarios</td></tr><tr><td>Soporte de S2S</td><td>Medición completa del lado del servidor para visitas y eventos</td><td> <span>✗</span> Solo eventos</td><td> <span>✓</span> Eventos y visitas. Con soporte para una implementación completa del lado del servidor.</td></tr><tr><td colspan="4"><strong>Motor de atribución</strong></td></tr><tr><td>Ventanas de atribución</td><td>Ventanas configurables de lookback, atribución, re-engagement e inactividad</td><td> <span>✗</span> Solo ventana de lookback de clics</td><td> <span>✓</span> 5 ventanas configurables (control total)</td></tr><tr><td>Evento de UA personalizado</td><td>Define qué evento cuenta como un evento de adquisición de usuarios (UA) más allá de la primera visita</td><td> <span>✗</span> Solo la primera visita</td><td> <span>✓</span> Cualquier evento personalizado (por ejemplo, registro, compra)</td></tr><tr><td>UA vs. retargeting</td><td>Crédito independiente para la nueva adquisición vs. re-engagement</td><td> <span>✗</span> No existe el concepto de UA; los eventos se atribuyen al último Toque</td><td> <span>✓</span> Vistas específicas de UA y retargeting con crédito de atribución dual</td></tr></tbody></table>
 
 <div id="traffic-source-resolution-pba-vs-web-performance-measurement" />
 
@@ -120,7 +120,7 @@ La migración tiene un paso obligatorio para todos. Después, realiza los pasos 
 
 <div id="step-2-if-you-send-events-through-the-s2s-api" />
 
-### Paso 2. Si envías eventos a través de la API S2S
+### 2. Si envías eventos a través de la API S2S
 
 Migra a la nueva API S2S:
 
@@ -130,7 +130,7 @@ Migra a la nueva API S2S:
 
 <div id="step-3-if-you-consume-pbas-raw-data-reports" />
 
-### Paso 3. Si utilizas los Reportes de raw data de PBA
+### 3. Si utilizas los Reportes de raw data de PBA
 
 Pásate a los nuevos reportes de Data Locker. El reporte End User Events sustituye a los <Anchor target="_blank" href="/marketers/es/docs/pba-raw-data-reports">reportes Website visits y Website events de PBA</Anchor>.
 
@@ -141,7 +141,7 @@ Pásate a los nuevos reportes de Data Locker. El reporte End User Events sustitu
 
 <div id="step-4-if-you-use-the-pba-brand-bundle-for-cross-platform-reporting" />
 
-### Paso 4. Si usas el PBA Brand Bundle para reportar en multiplataforma
+### 4. Si usas el PBA Brand Bundle para reportar en multiplataforma
 
 1. <Anchor target="_blank" href="/marketers/es/docs/product-line-group-apps-for-cross-platform-attribution">Crear una línea de producto</Anchor>.
 2. Agrupa tu app web con tus otras apps en esa línea de producto para habilitar el <Anchor target="_blank" href="/marketers/es/docs/beta-user-based-cross-platform-attribution">reporte de LTV de usuario en multiplataforma</Anchor>.
@@ -150,9 +150,9 @@ Pásate a los nuevos reportes de Data Locker. El reporte End User Events sustitu
 
 ## Capacidades que se dejarán de ofrecer
 
-| Capacidad | Qué ha cambiado | Nota |
+| Capacidad | Qué ha cambiado | Detalles |
 | --- | --- | --- |
-| Ruta de conversión | Ya está obsoleto. | No aplica |
+| Ruta de conversión | Ya está obsoleto. | N/D |
 | Instalaciones asistidas por web (crédito a una campaña web que ayudó a impulsar una instalación móvil posterior) | No hay una vista específica de "instalaciones asistidas por web". | Los recorridos web-to-app se miden con Smart Script y Smart Banner. El reporte entre plataformas ofrece un análisis similar, aunque no idéntico. Al igual que PBA, se basa en el Customer User Identifier (CUID):<ul><li>Las campañas web que asistieron una instalación que antes se reportaba como orgánica ahora aparecen como adquisición de usuarios no orgánica. No son asistencias; la campaña web es la fuente de adquisición.</li><li>Campañas web que contribuyeron a una instalación no orgánica: la campaña web actúa como adquisición de usuarios y la instalación móvil como retargeting entre plataformas.</li></ul> |
 | Recálculo retrospectivo | No hay recálculo retrospectivo más allá del retraso predeterminado de 30 minutos. | La atribución se finaliza después de un retraso de 30 minutos, lo que da tiempo a los usuarios a identificarse durante esa ventana. |
 | Campos de raw data | Los campos relacionados con móvil están obsoletos para la web. Se cambia el nombre de algunos campos y cambian algunos valores. | Consulta [Asignación de campos de raw data](#asignación-de-campos-de-raw-data) para ver la asignación completa de campos. |
@@ -173,51 +173,51 @@ Si ya consumes los reportes de raw data de visitas al sitio web y eventos del si
 * **Redefinido**, mismo nombre o uno similar, pero cambian los datos o el formato del valor (requiere atención antes de reutilizarlo).
 * **Obsoleto**, sin equivalente en el nuevo reporte.
 
-| AppsFlyer | Nota | Estado | Nuevo campo/nota |
+| Nombre de campo | Descripción | Estado | Nuevo campo/nota |
 | --- | --- | --- | --- |
 | `advertising_id` | ID de publicidad (GAID) | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de publicidad de móvil/dispositivo, unificado entre plataformas en PBA. Los reportes multiplataforma de LTV y del viaje del usuario se basan en CUID y no usan este campo. |
 | `af_web_id` | ID de cookie enviado desde el SDK web | Cambio de nombre | `appsflyer_id_value`, la misma cookie web. |
 | `amazon_aid` | ID de publicidad de Amazon Fire TV | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
 | `android_id` | ID de dispositivo de Android | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
-| `id_aplicación` | El ID de la aplicación instalada más recientemente | Obsoleto | Campo multiplataforma móvil. El identificador de la aplicación web en el nuevo reporte es `unified_app_id` («website-`{domain}`»), un concepto diferente. |
+| `id_aplicación` | El ID de la aplicación instalada más recientemente | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Campo multiplataforma móvil. El identificador de la aplicación web en el nuevo reporte es `unified_app_id` («website-`{domain}`»), un concepto diferente. |
 | `nombre_aplicación` | Nombre de la aplicación más reciente | Sin cambios | `app_name`. |
 | `version_app` | La versión más reciente de la aplicación | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Campo multiplataforma móvil, no relevante para web. |
 | `appsflyer_id` | ID de AppsFlyer (instalación) | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de instalación móvil. El nuevo `appsflyer_id_value` es la cookie web (`af_web_id`), un identificador distinto. |
-| `Se establece como TRUE o FALSE.` | Marca temporal de la visita web (atribuida) | Renombrado | `event_time__attribution`, la hora del toque (engagement) atribuido. |
+| `Se establece como TRUE o FALSE.` | Marca temporal de la visita web (atribuida) | Cambio de nombre | `event_time__attribution`, la hora del toque (engagement) atribuido. |
 | `tipo_táctil_atribuido` | Tipo de punto de contacto, siempre «visita web» | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Valor constante en PBA. La distinción entre visita y evento ahora está en `end_user_event_type` (SESSION / IN\_APP). |
-| `id_paquete` | ID de paquete de PBA | Obsoleto | Sustituido por la agrupación de línea de producto (web + aplicaciones móviles) en el reporte multiplataforma. |
-| `campaña única` | Atribuido a la visita al sitio web | Renombrado | `campaign_name`. |
+| `id_paquete` | ID de paquete de PBA | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Sustituido por la agrupación de línea de producto (web + aplicaciones móviles) en el reporte multiplataforma. |
+| `campaña única` | Atribuido a la visita al sitio web | Cambio de nombre | `campaign_name`. |
 | `id_campaña` | Atribuido a la visita al sitio web | Sin cambios | `campaign_id`. |
 | `Ingresos por eventos en USD` | Resuelto utilizando la dirección IP | Sin cambios | `city`. |
 | `código_de_país` | Resuelto utilizando la dirección IP | Sin cambios | `country_code`. |
 | `id_usuario_cliente` | Identificador de usuario del cliente (CUID) | Sin cambios | `customer_user_id`. |
-| `tipo_de_dispositivo` | El tipo de dispositivo | Cambió de nombre | `device_category`, los valores difieren («Desktop» frente a «MOBILE\_PHONE» / «TV»). |
-| `dma` | Resuelto utilizando la dirección IP | Sin modificar | `dma`. |
+| `tipo_de_dispositivo` | El tipo de dispositivo | Cambio de nombre | `device_category`, los valores difieren («Desktop» frente a «MOBILE\_PHONE» / «TV»). |
+| `dma` | Resuelto utilizando la dirección IP | Sin cambios | `dma`. |
 | `nombre_del_evento` | Visitas: siempre «website visit». Eventos: se envía el nombre del evento | Redefinido | Vacío en las visitas (PBA escribió «website visit»). Sin cambios para los eventos. |
-| `ingresos_evento` | Importe de ingresos en la divisa del evento | Cambió de nombre | `revenue_value_original`. |
-| `moneda_ingresos_evento` | Código de moneda de 3 dígitos de `event_revenue` | Renombrado | `revenue_currency_original`. |
-| `ingresos_evento_usd` | `event_revenue` convertido a USD | Renombrado | `revenue_usd`. |
+| `ingresos_evento` | Importe de ingresos en la divisa del evento | Cambio de nombre | `revenue_value_original`. |
+| `moneda_ingresos_evento` | Código de moneda de 3 dígitos de `event_revenue` | Cambio de nombre | `revenue_currency_original`. |
+| `ingresos_evento_usd` | `event_revenue` convertido a USD | Cambio de nombre | `revenue_usd`. |
 | `fuente_del_evento` | O bien el SDK web o servidor a servidor | Sin cambios | `event_source`. |
-| `event_time` | Visitas: hora de la visita. Eventos: hora del evento | Sin modificar | `event_time`. |
+| `event_time` | Visitas: hora de la visita. Eventos: hora del evento | Sin cambios | `event_time`. |
 | `tipo_de_evento` | Evento estándar/evento de conversión/visita al sitio web | Redefinido | La marcación de evento de conversión ya no existe. La distinción entre visita y evento está en `end_user_event_type` (SESSION / IN\_APP). |
 | `event_url` | URL de la página web donde se produjo el evento (equivale a la URL original en las visitas) | Sin cambios | `event_url`, ahora también es el lugar principal para leer los parámetros de consulta de la URL (UTM, etc.). |
-| `event_value` | Eventos: detalles del evento como JSON. Visitas: null | Sin modificar | `event_value`. |
-| `idfa` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
-| `idfv` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
-| `imei` | Identificador de dispositivo | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
-| `hora_de_instalación` | Hora de instalación de la app más reciente | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Campo móvil multiplataforma. La hora de adquisición de usuarios web (conversión) es `event_time__conversion` un concepto independiente. |
-| `ip` | Dirección IP del visitante | Se ha cambiado el nombre | `ip_address_value`, mismo valor, además de `ip_address_type` para el método de hashing. |
+| `event_value` | Eventos: detalles del evento como JSON. Visitas: null | Sin cambios | `event_value`. |
+| `idfa` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
+| `idfv` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
+| `imei` | Identificador de dispositivo | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
+| `hora_de_instalación` | Hora de instalación de la app más reciente | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Campo multiplataforma móvil. La hora de adquisición de usuarios web (conversión) es `event_time__conversion` un concepto independiente. |
+| `ip` | Dirección IP del visitante | Cambio de nombre | `ip_address_value`, mismo valor, además de `ip_address_type` para el método de hashing. |
 | `Indicador de atribución AF` | Notificado por el agente de usuario (por ejemplo, «English») | Redefinido | `language`, el formato del valor cambia a ISO 639-1 y código de país. |
-| `media_channel` | Atribuido a la visita al sitio web («Anuncio») | Se ha cambiado el nombre | `channel`, los valores difieren. |
+| `media_channel` | Atribuido a la visita al sitio web («Anuncio») | Cambio de nombre | `channel`, los valores difieren. |
 | `fuente_de_medios` | Atribuido a la visita al sitio web | Sin cambios | `media_source`. |
 | `media_type` | Atribuido a la visita al sitio web («Pagado») | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | Vacío para la web. La distinción entre orgánico y pagado ahora procede del valor booleano `is_organic`. |
-| `oaid` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de dispositivo móvil, no relevante para la web. |
-| `original_url` | URL que redirigió al usuario en la visita atribuida | Renombrado | Consolidado en `event_url` (en las visitas, `event_url` equivale a la URL original). La columna independiente ha desaparecido. |
+| `oaid` | Identificador de publicidad | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | ID de móvil/dispositivo, no relevante para web. |
+| `original_url` | URL que redirigió al usuario en la visita atribuida | Cambio de nombre | Consolidado en `event_url` (en las visitas, `event_url` equivale a la URL original). La columna independiente ha desaparecido. |
 | `Identificador de origen` | La plataforma («macOS», «Windows») | Redefinido | La plataforma siempre es «WEBSITE». El SO se ha trasladado a `os_version` / `user_agent`. |
 | `postal_code` | Resuelto utilizando la dirección IP | Sin cambios | `postal_code`. |
-| `query_params` | Parámetros de consulta en la URL de redireccionamiento, en formato JSON | Obsoleto | La cadena de consulta sin procesar está en `event_url`. La columna de JSON analizado ya no existe. |
-| `referrer` | Referente HTTP de la visita al sitio web atribuida | Renombrado | `http_referrer`. |
-| `Información del dispositivo` | Resuelto mediante la dirección IP («NA») | Renombrado | `continent`, código de continente, por ejemplo, «NA». |
+| `query_params` | Parámetros de consulta en la URL de redireccionamiento, en formato JSON | Número con hasta 4 decimales que representa el porcentaje de impuesto recaudado. | La cadena de consulta sin procesar está en `event_url`. La columna de JSON analizado ya no existe. |
+| `referrer` | Referente HTTP de la visita al sitio web atribuida | Cambio de nombre | `http_referrer`. |
+| `Información del dispositivo` | Resuelto mediante la dirección IP («NA») | Cambio de nombre | `continent`, código de continente, por ejemplo, «NA». |
 | `state` | Resuelto utilizando la dirección IP | Sin cambios | `state`. |
 
 <Accordion title="Prompt listo para usar para la migración de ETL de Data Locker con un agente de programación">
@@ -347,8 +347,8 @@ Si reportas eventos a PBA mediante la <Anchor target="_blank" href="/marketers/e
 | --- | --- | --- |
 | `customerUserId` | `user_id.customer_user_id` | Ahora está anidado en el objeto `user_id`. |
 | `afUserId` | `user_id.appsflyer_id` | Ahora está anidado en el objeto `user_id`. Envía al menos uno de `customer_user_id` o `appsflyer_id`; envía ambos siempre que se identifique al usuario. |
-| `webDevKey` | No aplica | Se ha eliminado del cuerpo. La autenticación se ha trasladado al encabezado Authorization; la app se identifica mediante `appId` en la ruta. |
-| `eventType` (siempre EVENT) | No aplica | Eliminado. El endpoint (/inapps vs. /visits) determina el tipo. |
+| `webDevKey` | N/D | Se ha eliminado del cuerpo. La autenticación se ha trasladado al encabezado Authorization; la app se identifica mediante `appId` en la ruta. |
+| `eventType` (siempre EVENT) | N/D | Eliminado. El endpoint (/inapps vs. /visits) determina el tipo. |
 | `eventName` | `nombre_del_evento` | 1-64 caracteres; no puede contener `@ = + -`. |
 | `timestamp` (ms de Unix, 13 dígitos) | `timestamp` (ms de Unix) | El formato es el mismo. Se recomienda en cada llamada; si se omite, AppsFlyer utiliza la hora de recepción. |
 | `valor del evento` | `event_value` | Formato libre; admite un subobjeto `custom_parameters`. |
@@ -357,9 +357,9 @@ Si reportas eventos a PBA mediante la <Anchor target="_blank" href="/marketers/e
 | `referrer` | `http_referrer` | Se ha renombrado. |
 | `userAgent` | `agente_usuario` | Se ha renombrado. |
 | `ip` | `ip` | Sin cambios. |
-| No aplica | `event_url` | Nuevo. Obligatorio en las visitas; opcional en los eventos. |
-| No aplica | `customer_dedup_id` | Nuevo. Elimina duplicados del mismo evento que llega desde otra fuente (por ejemplo, el SDK web). |
-| No aplica | `email_hashed`, `phone_number_hashed`, `phone_number_e164_hashed`, `first_name_hashed`, `last_name_hashed` | Nuevo. SHA256 (hexadecimal en minúsculas de 64 caracteres) de valores normalizados, para el enriquecimiento de identidad. |
+| N/D | `event_url` | Nuevo. Obligatorio en las visitas; opcional en los eventos. |
+| N/D | `customer_dedup_id` | Nuevo. Elimina duplicados del mismo evento que llega desde otra fuente (por ejemplo, el SDK web). |
+| N/D | `email_hashed`, `phone_number_hashed`, `phone_number_e164_hashed`, `first_name_hashed`, `last_name_hashed` | Nuevo. SHA256 (hexadecimal en minúsculas de 64 caracteres) de valores normalizados, para el enriquecimiento de identidad. |
 
 </Accordion>
 
@@ -376,12 +376,12 @@ Si reportas eventos a PBA mediante la <Anchor target="_blank" href="/marketers/e
 Si reportas eventos a través de la API de servidor a servidor de PBA, hemos preparado un prompt listo para usar para tu agente de programación con IA (Claude Code, Cursor o similar). Da al agente acceso al servicio que envía eventos a AppsFlyer y pega el prompt a continuación; contiene el endpoint completo y la asignación del payload. Guiará al agente para que aprenda tu implementación actual y cree la actualizada.
 
 ```
-Estás migrando una integración del lado del servidor desde la API heredada de eventos PBA Web S2S de AppsFlyer (webs2s.appsflyer.com) a la nueva API S2S de AppsFlyer para la medición del rendimiento web (events.appsflyer.com). Todo lo que necesitas está en este prompt: endpoints, autenticación, el mapeo completo de la carga útil y los cambios de comportamiento. No des nada por supuesto más allá de lo que está escrito aquí; si algo es ambiguo, pregúntame.
+Estás migrando una integración del lado del servidor desde la API heredada de eventos PBA Web S2S de AppsFlyer (webs2s.appsflyer.com) a la nueva API S2S de AppsFlyer para la medición del rendimiento web (events.appsflyer.com). Todo lo que necesitas está en este prompt: endpoints, autenticación, el mapeo completo de la carga útil y los cambios de comportamiento. No supongas nada que no esté escrito aquí; si algo es ambiguo, pregúntamelo.
 
 ## Paso 0: Hazme estas preguntas antes de modificar el código
 
 1. ¿Debemos modificar el servicio actual directamente o crear un nuevo servicio/módulo en paralelo (para permitir una ejecución en paralelo y una transición limpia)? Recomienda un módulo nuevo en paralelo.
-2. ¿Conozco el Unified App ID de nuestra nueva aplicación web? Formato: «website-{domain}» (por ejemplo, website-www.example.com). Sustituye al bundle ID de PBA en la ruta de la URL. Si no lo sé, lo obtendré del dashboard de AppsFlyer antes de continuar.
+2. ¿Conozco el Unified App ID de nuestra nueva aplicación web? Formato: "website-{domain}" (por ejemplo, website-www.example.com). Sustituye al bundle ID de PBA en la ruta de la URL. Si no lo sé, lo obtendré del Dashboard de AppsFlyer antes de continuar.
 3. ¿Tengo la nueva clave de la API S2S? La autenticación pasó de la webDevKey en el cuerpo de la solicitud a una cabecera Authorization que incluye esta clave. Si no la tengo, la recuperaré del dashboard de AppsFlyer.
 4. ¿Queremos enviar solo eventos (como PBA) o adoptar también el nuevo endpoint de visitas? La nueva API admite visitas del lado del servidor, por lo que el sitio web puede funcionar completamente del lado del servidor; PBA solo aceptaba eventos.
 5. ¿El SDK web de AppsFlyer sigue en funcionamiento en nuestro sitio? (Esto determina si las visitas proceden del SDK y si necesitamos deduplicación de eventos entre el SDK y S2S.)
@@ -456,4 +456,4 @@ Preséntame este inventario y espera mi confirmación antes de continuar.
 
 </Accordion>
 
-<div data-zendesk-anchors="why-were-upgrading-your-web-measurement=por-qu%C3%A9-estamos-mejorando-tu-medici%C3%B3n-web h_01KYM7JM37WVTV7XHEHVTPKWM9=por-qu%C3%A9-estamos-mejorando-tu-medici%C3%B3n-web comparing-pba-and-web-performance-measurement=comparaci%C3%B3n-entre-pba-y-web-performance-measurement h_01KYM7JM3711FXC132MSC3B4A9=comparaci%C3%B3n-entre-pba-y-web-performance-measurement web-performance-measurement-vs-pba=web-performance-measurement-frente-a-pba h_01KYM7JM3711FXC132MSC3B4A8=web-performance-measurement-frente-a-pba traffic-source-resolution-pba-vs-web-performance-measurement=resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico-pba-vs-medici%C3%B3n-del-rendimiento-web h_01KYM7JM387R5YEYJK9CD0AQJ0=resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico-pba-vs-medici%C3%B3n-del-rendimiento-web migrate-to-web-performance-measurement=migra-a-medici%C3%B3n-del-rendimiento-web h_01KYM7JM37HG8YAX02XMSKBTPP=migra-a-medici%C3%B3n-del-rendimiento-web h_01KYM7JM37HG8YAX02XMSKBTPP01=paso-1-crea-una-aplicaci%C3%B3n-web-obligatorio-para-todos create-a-web-app=paso-1-crea-una-aplicaci%C3%B3n-web-obligatorio-para-todos h_01KYM7JM37HG8YAX02XMSKBTPP02=paso-2-si-env%C3%ADas-eventos-a-trav%C3%A9s-de-la-api-s2s if-you-send-events-through-the-s2s-api=paso-2-si-env%C3%ADas-eventos-a-trav%C3%A9s-de-la-api-s2s h_01KYM7JM37HG8YAX02XMSKBTPP03=paso-3-si-utilizas-los-reportes-de-raw-data-de-pba if-you-consume-pbas-raw-data-reports=paso-3-si-utilizas-los-reportes-de-raw-data-de-pba h_01KYM7JM37HG8YAX02XMSKBTPP04=paso-4-si-usas-el-pba-brand-bundle-para-reportar-en-multiplataforma if-you-use-pba-brand-bundle-for-cross-platform-reporting=paso-4-si-usas-el-pba-brand-bundle-para-reportar-en-multiplataforma capabilities-being-discontinued=capacidades-que-se-dejar%C3%A1n-de-ofrecer h_01KYM7JM37JJ25D3RFE2V7BM4D=capacidades-que-se-dejar%C3%A1n-de-ofrecer raw-data-field-mapping=asignaci%C3%B3n-de-campos-de-raw-data h_01KYM7JM37Z7Z21FJ2G83T2WPG=asignaci%C3%B3n-de-campos-de-raw-data pba-web-s2s-to-new-s2s-api-migration=migraci%C3%B3n-de-pba-web-s2s-a-la-nueva-api-s2s h_01KYM7JM38K9C01XDZY99KZVTX=migraci%C3%B3n-de-pba-web-s2s-a-la-nueva-api-s2s" />
+<div data-zendesk-anchors="why-were-upgrading-your-web-measurement=por-qu%C3%A9-estamos-mejorando-tu-medici%C3%B3n-web h_01KYM7JM37WVTV7XHEHVTPKWM9=por-qu%C3%A9-estamos-mejorando-tu-medici%C3%B3n-web comparing-pba-and-web-performance-measurement=comparaci%C3%B3n-entre-pba-y-web-performance-measurement h_01KYM7JM3711FXC132MSC3B4A9=comparaci%C3%B3n-entre-pba-y-web-performance-measurement web-performance-measurement-vs-pba=web-performance-measurement-frente-a-pba h_01KYM7JM3711FXC132MSC3B4A8=web-performance-measurement-frente-a-pba traffic-source-resolution-pba-vs-web-performance-measurement=resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico-pba-vs-medici%C3%B3n-del-rendimiento-web h_01KYM7JM387R5YEYJK9CD0AQJ0=resoluci%C3%B3n-de-la-fuente-de-tr%C3%A1fico-pba-vs-medici%C3%B3n-del-rendimiento-web migrate-to-web-performance-measurement=migra-a-medici%C3%B3n-del-rendimiento-web h_01KYM7JM37HG8YAX02XMSKBTPP=migra-a-medici%C3%B3n-del-rendimiento-web h_01KYM7JM37HG8YAX02XMSKBTPP01=paso-1-crea-una-aplicaci%C3%B3n-web-obligatorio-para-todos create-a-web-app=paso-1-crea-una-aplicaci%C3%B3n-web-obligatorio-para-todos h_01KYM7JM37HG8YAX02XMSKBTPP02=2-si-env%C3%ADas-eventos-a-trav%C3%A9s-de-la-api-s2s if-you-send-events-through-the-s2s-api=2-si-env%C3%ADas-eventos-a-trav%C3%A9s-de-la-api-s2s h_01KYM7JM37HG8YAX02XMSKBTPP03=3-si-utilizas-los-reportes-de-raw-data-de-pba if-you-consume-pbas-raw-data-reports=3-si-utilizas-los-reportes-de-raw-data-de-pba h_01KYM7JM37HG8YAX02XMSKBTPP04=4-si-usas-el-pba-brand-bundle-para-reportar-en-multiplataforma if-you-use-pba-brand-bundle-for-cross-platform-reporting=4-si-usas-el-pba-brand-bundle-para-reportar-en-multiplataforma capabilities-being-discontinued=capacidades-que-se-dejar%C3%A1n-de-ofrecer h_01KYM7JM37JJ25D3RFE2V7BM4D=capacidades-que-se-dejar%C3%A1n-de-ofrecer raw-data-field-mapping=asignaci%C3%B3n-de-campos-de-raw-data h_01KYM7JM37Z7Z21FJ2G83T2WPG=asignaci%C3%B3n-de-campos-de-raw-data pba-web-s2s-to-new-s2s-api-migration=migraci%C3%B3n-de-pba-web-s2s-a-la-nueva-api-s2s h_01KYM7JM38K9C01XDZY99KZVTX=migraci%C3%B3n-de-pba-web-s2s-a-la-nueva-api-s2s" />

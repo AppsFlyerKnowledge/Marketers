@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-11-22T06:25:19Z'
-  edited_at: '2024-02-02T18:36:33Z'
+  edited_at: '2026-12-10T14:06:54Z'
   id: 217108646
   locale: es
   section: Other platforms
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * El plugin es de código abierto y está disponible en <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin">GitHub</Anchor>.
 > * Ve a nuestro [Dev Hub](https://dev.appsflyer.com/hc/docs/react-native-plugin) para aprender a instalar e integrar el plugin React Native en tu aplicación.

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-05-15T11:31:00Z'
-  edited_at: '2026-08-12T12:04:40Z'
+  edited_at: '2026-12-10T14:08:52Z'
   id: 25068636064529
   locale: es
   section: Account security
@@ -57,7 +57,7 @@ Se abre la página de la **lista de redireccionamiento permitidos**.
 * El dominio debe empezar y terminar con una letra o un número y puede tener hasta 253 caracteres.
 * No añadas prefijos, como https://.
 
-Consulta también las [características y limitaciones](/docs/set-up-your-domain-redirect-allowlist#características-y-limitaciones) de la lista de permitidos.
+Consulta también las [características y limitaciones](/docs/set-up-your-domain-redirect-allowlist#rasgos-y-limitaciones) de la lista de permitidos.
 
 Los dominios añadidos se mostrarán en la lista de la derecha.
 
@@ -89,7 +89,7 @@ Se abre la página de la **lista de redireccionamiento permitidos**.
 
 * Una vez cargado el archivo, se analizará y se validarán los valores.
 * Los valores válidos se añadirán automáticamente y se mostrarán en la lista de la derecha.
-* No se añadirán valores no válidos. La información sobre los valores no válidos se mostrará en la sección **Estado de carga** para que puedas realizar las siguientes acciones: revisar o corregir los valores y volver a subirlos. Consulta las [características y limitaciones](/docs/set-up-your-domain-redirect-allowlist#características-y-limitaciones) de la lista de permitidos para más información.
+* No se añadirán valores no válidos. La información sobre los valores no válidos se mostrará en la sección **Estado de carga** para que puedas realizar las siguientes acciones: revisar o corregir los valores y volver a subirlos. Consulta las [características y limitaciones](/docs/set-up-your-domain-redirect-allowlist#rasgos-y-limitaciones) de la lista de permitidos para más información.
 
 5. Haz clic en **Guardar lista**.
 
@@ -115,13 +115,13 @@ Puedes agregar o eliminar dominios de la lista de permitidos en cualquier moment
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Comentarios |
+| Caducado | Observaciones |
 | --- | --- |
 | Configuración | <ul><li>Los roles de «Administrador» y «Seguridad» pueden acceder a la lista de redireccionamientos permitidos y administrarla.</li><li>La lista de redireccionamientos permitidos está a nivel de cuenta y se aplica a todas las aplicaciones de la cuenta y a todos los enlaces de AppsFlyer.</li><li>La lista de redireccionamientos permitidos no está disponible para los miembros del equipo asociados a varias cuentas si una cuenta carece de un método de pago.</li><li>Notifica a tus compañeros de trabajo y partes interesadas que gestionan la creación de enlaces de AppsFlyer sobre la aplicación de las listas de redireccionamiento permitidas y los dominios de redireccionamiento permitidos.</li></ul> |
 | Aplicabilidad | <ul><li>La lista de permitidos afecta a **todos los enlaces creados a través de AppsFlyer**, ya sea con <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>, los enlaces de atribución para una sola plataforma mediante la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">integración de partners</Anchor> o los <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">enlaces de atribución directa</Anchor> para plataformas de CTV, PC y consolas, independientemente de que se hayan creado antes o después de que se activara la lista de permitidos.</li><li>Incluye en la lista de permitidos los dominios de cualquier URL establecida como valor en la configuración de redireccionamiento de enlaces especificada aquí, ya sea un sitio web o una landing page personalizada, Google Play/App Store u otro sitio web de la tienda de aplicaciones. La lista de permitidos admite y protege las redirecciones para lo siguiente:<ul><li>Parámetros de enlace:<ul><li>`af_r`</li><li>`af_web_dp`</li><li>`af_ios_url`</li><li>`af_android_url`</li></ul></li><li>Configuración de redireccionamiento de plantillas de OneLink para iOS, Android y ordenador.</li><li>`af_dp` con un valor de URL web, sin embargo, este no es un tipo de valor recomendado. El objetivo de este parámetro es rellenar un <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#af_dp">esquema URI</Anchor> para abrir la aplicación.</li></ul></li><li>**Las vistas previas de enlaces pueden mostrar contenido alternativo:** Cuando AppsFlyer genera una vista previa social para un enlace, valida los parámetros de redirección del enlace con tu lista de permitidos de redirección. Si no es así, AppsFlyer no obtendrá una vista previa de esa página y mostrará en su lugar una vista previa alternativa.</li></ul> |
 | Dominios | <ul><li>La lista de permitidos debe incluir al menos un dominio.</li><li>Solo se permiten dominios o subdominios raíz, no rutas específicas. No incluyas los protocolos `https://` o `http://` en el valor.</li><li>Al agregar un dominio raíz, se aplicará a todos los subdominios del dominio raíz.<br />Por ejemplo, si se agrega el dominio raíz «website.com», también incluirá «abc.website.com» y «xyz.website.com».</li><li>El redireccionamiento solo es compatible con dominios de acceso público.</li><li>No incluyas dominios de AppsFlyer (por ejemplo, onelink.me, app.appsflyer.com) ni otros dominios que tengan su propio mecanismo de redireccionamiento (por ejemplo, bit.ly) para reforzar la previsibilidad del redireccionamiento de tus enlaces.</li><li>Se pueden agregar hasta 100 dominios o subdominios a la lista de permitidos. Para ver la cantidad de dominios ya agregados, dirígete a la lista de redireccionamientos permitidos, donde se indica la cantidad de dominios.</li></ul> |
 | Redireccionamiento | Si no estás seguro de si un dominio al que envía tu enlace está permitido:<br /><br />Revisa la lista de permitidos para asegurarte de que está incluida.<br /><br />O<br /><br />Utiliza la herramienta de <Anchor target="_blank" href="/marketers/es/docs/discover-your-campaign-link-parameters-and-behavior">detección de enlaces</Anchor>. Cuando se introduce un enlace, aparecerá una alerta en la columna **Parámetros** (en **Redirección**) si un dominio no está en la lista de permitidos. |
 
-<div data-zendesk-anchors="overview=sobre-la-lista-de-redireccionamientos-permitidos h_01HYTJSH4YMAJ3CV88KZ9JD9XR=sobre-la-lista-de-redireccionamientos-permitidos set-up-your-redirect-allowlist=configura-tu-lista-de-redireccionamientos-permitidos h_01HY0BNRBEN91348744YME42SW=configura-tu-lista-de-redireccionamientos-permitidos h_01HY04JEK8J3664HE8J9783S61=manual-setup h_01HY04JEK8Y51EG3H6WFKHYYH4=setup-via-csv-file h_01HY04JEK840Q4DZ2SRMTB7HRE=edit-the-redirect-allowlist traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="overview=sobre-la-lista-de-redireccionamientos-permitidos h_01HYTJSH4YMAJ3CV88KZ9JD9XR=sobre-la-lista-de-redireccionamientos-permitidos set-up-your-redirect-allowlist=configura-tu-lista-de-redireccionamientos-permitidos h_01HY0BNRBEN91348744YME42SW=configura-tu-lista-de-redireccionamientos-permitidos h_01HY04JEK8J3664HE8J9783S61=manual-setup h_01HY04JEK8Y51EG3H6WFKHYYH4=setup-via-csv-file h_01HY04JEK840Q4DZ2SRMTB7HRE=edit-the-redirect-allowlist traits-and-limitations=rasgos-y-limitaciones h_01J6S6HS0H0M6GQ81WGZ3XT0P9=rasgos-y-limitaciones" />

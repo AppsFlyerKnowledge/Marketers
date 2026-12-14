@@ -15,7 +15,7 @@ x-zendesk:
     - Agencies
     - OneLink
   created_at: '2021-08-26T07:25:53Z'
-  edited_at: '2026-08-12T12:25:07Z'
+  edited_at: '2026-12-10T14:26:54Z'
   id: 4406217556625
   locale: es
   section: Owned media attribution
@@ -26,7 +26,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Información general
+## Visión general
 
 Las listas personalizadas de la tienda de Google Play y las páginas de productos personalizadas de Apple App Store (denominadas colectivamente en este artículo como páginas de productos personalizadas de la tienda) permiten a los propietarios de aplicaciones crear versiones adicionales de sus páginas de Google Play y App Store que muestran diferentes características o contenido dentro de su aplicación. Las páginas de productos personalizadas de la tienda pueden tener texto promocional, capturas de pantalla y vistas previas que son diferentes a las de la página predeterminada de la tienda.
 
@@ -48,14 +48,13 @@ Los datos agregados para las páginas de productos personalizadas del App Store 
 
 **Para ver los datos**:
 
-* En el panel de control general, agrega la dimensión de agrupación de **páginas de productos de la tienda.**  
-  La página de productos personalizada de la tienda se muestra en los gráficos y tablas del panel de control.
+* En el panel de control general, agrega la dimensión de agrupación de **páginas de productos de la tienda.** La página de productos personalizada de la tienda se muestra en los gráficos y tablas del panel de control.
 
 </Accordion>
 
 <div id="raw-data" />
 
-<Accordion title="Raw Data">
+<Accordion title="Datos sin procesar">
 
 El raw data está disponible a través de las <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview#reporting-tools-characteristics-and-features">herramientas de reportes de AppsFlyer</Anchor>.
 
@@ -65,7 +64,7 @@ En los reportes, el campo `store_product_page` indica a qué página personaliza
 
 <div id="setup" />
 
-## instalación
+## Configuración
 
 <div id="google-play" />
 
@@ -85,8 +84,9 @@ Para configurar redireccionamientos a una lista personalizada de la tienda en Go
 Requisitos previos:
 
 * Lista personalizada de la tienda creada en Google Console.  
+
   **Nota**: En Google Console, la lista personalizada debe configurarse para que sea a través de un parámetro de URL único.
-* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Plantilla de OneLink</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Plantilla de OneLink</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">Enlaces personalizados de OneLink</Anchor>
 
 **Para agregar un redireccionamiento a una lista personalizada de la tienda a un enlace personalizado de OneLink**:
@@ -117,7 +117,7 @@ Para configurar redireccionamientos a una página de producto personalizada en l
 Requisitos previos:
 
 * Página de producto personalizada creada en App Store Connect
-* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">Plantilla de OneLink</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">Plantilla de OneLink</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#crear-un-enlace-de-onelink">Enlaces personalizados de OneLink</Anchor>
 
 **Para agregar un redireccionamiento a una página de producto personalizada a un enlace personalizado de OneLink**:
@@ -141,4 +141,4 @@ Requisitos previos:
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=informaci%C3%B3n-general h_01J851YT6WHWEA6RTBFP1S9FT8=informaci%C3%B3n-general data-availability=disponibilidad-de-datos h_01J851YT6XG2A6VETQ3XSNZWVX=disponibilidad-de-datos h_01J851YT6XXTZVMPQFK4YDMACC=dashboard h_01J851YT6XHR6Y3KB30AMMGZXS=raw-data setup=instalaci%C3%B3n h_01J851YT6XWVEMRG9R5DYKJ70N=instalaci%C3%B3n h_01J851YT6X21X787WNDFGAW5EZ=google-play use-the-onelink-ui%E2%80%94google-play=use-the-onelink-ui-google-play h_01J851YT6XSVG70DX841NKVGDY=usar-la-interfaz-de-usuario-de-onelink-google-play h_01J851YT6XYQG2FGWBEPAJ686X=app-store use-the-onelink-ui%E2%80%94app-store=usar-la-interfaz-de-usuario-de-onelink-app-store h_01J851YT6XJ9NBK5KKHV1Y07M4=usar-la-interfaz-de-usuario-de-onelink-app-store h_01J851YT6XE6P2FDE9KEMH9SYN=traits-and-limitations" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01J851YT6WHWEA6RTBFP1S9FT8=visi%C3%B3n-general data-availability=disponibilidad-de-datos h_01J851YT6XG2A6VETQ3XSNZWVX=disponibilidad-de-datos h_01J851YT6XXTZVMPQFK4YDMACC=dashboard h_01J851YT6XHR6Y3KB30AMMGZXS=raw-data setup=configuraci%C3%B3n h_01J851YT6XWVEMRG9R5DYKJ70N=configuraci%C3%B3n h_01J851YT6X21X787WNDFGAW5EZ=google-play use-the-onelink-ui%E2%80%94google-play=use-the-onelink-ui-google-play h_01J851YT6XSVG70DX841NKVGDY=usar-la-interfaz-de-usuario-de-onelink-google-play h_01J851YT6XYQG2FGWBEPAJ686X=app-store use-the-onelink-ui%E2%80%94app-store=usar-la-interfaz-de-usuario-de-onelink-app-store h_01J851YT6XJ9NBK5KKHV1Y07M4=usar-la-interfaz-de-usuario-de-onelink-app-store h_01J851YT6XE6P2FDE9KEMH9SYN=traits-and-limitations" />

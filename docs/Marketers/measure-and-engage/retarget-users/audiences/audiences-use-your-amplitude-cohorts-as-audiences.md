@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2022-02-23T14:27:13Z'
-  edited_at: '2026-08-12T12:26:04Z'
+  edited_at: '2026-12-10T14:27:49Z'
   id: 4470658876817
   locale: es
   section: Audiences
@@ -49,7 +49,7 @@ Configura la integración de Audiencias-Amplitude desde la plataforma Amplitude.
 2. En **Destinos de cohortes**, selecciona **AppsFlyer.**
 3. Introduce la siguiente información en el cuadro de diálogo **Conectar con AppsFlyer**.
 
-   **¡Importante!** Si ya tienes destinos de datos de AppsFlyer creados en tu cuenta de Amplitude, el cuadro de diálogo mostrará una lista desplazable con todos los destinos existentes. Para crear un nuevo destino, desplázate hasta el final de la lista y haz clic en **Agregar otro destino.**
+   **Nota:** Si ya tienes destinos de datos de AppsFlyer creados en tu cuenta de Amplitude, el cuadro de diálogo mostrará una lista desplazable con todos los destinos existentes. Para crear un nuevo destino, desplázate hasta el final de la lista y haz clic en **Agregar otro destino.**
 
    <Image align="center" alt="" src="https://files.readme.io/ba47fc9a411bd55d84ad34ccd5c1d74fecb1648f8f7aed3ae713965bef616ae8-33375708375441.png" />
 

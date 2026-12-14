@@ -22,7 +22,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-11-02T08:12:51Z'
-  edited_at: '2026-10-09T00:06:26Z'
+  edited_at: '2026-12-10T14:05:41Z'
   id: 115005544169
   locale: es
   section: In-app events
@@ -57,7 +57,7 @@ Un evento in-app comprende un nombre de evento y puede incluir parámetros de ev
 
 ### Eventos predefinidos y personalizados
 
-Para enviar eventos in-app, es necesario que el desarrollador implemente el código correspondiente en la aplicación. Los nombres de eventos y parámetros de eventos se clasifican de la siguiente manera:
+Los eventos in-app que desees enviar requieren que tu desarrollador implemente el código correspondiente en tu aplicación. Los nombres de eventos y parámetros de eventos se clasifican de la siguiente manera:
 
 * **Predefinido**: Estos son nombres y parámetros de eventos que se utilizan comúnmente entre diversas aplicaciones. Recomendamos encarecidamente utilizar <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#nombres-de-eventos-predefinidos">nombres de eventos predefinidos</Anchor> y <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#parámetros-de-evento-predefinidos">parámetros de eventos</Anchor> siempre que sea posible por los siguientes motivos:
   * La nomenclatura predefinida permite una asignación fluida de eventos a partners.
@@ -70,7 +70,7 @@ Para enviar eventos in-app, es necesario que el desarrollador implemente el cód
 
 La información en las siguientes secciones explica cómo puedes enviar eventos de ingresos a AppsFlyer y mapear los parámetros que incluyen los eventos. Sin embargo, es importante señalar que con una suscripción a ROI360, obtienes los datos de costos e ingresos más precisos y actualizados disponibles (incluidos los datos de ingresos de compras in-app, suscripciones y anuncios). <Anchor target="_blank" href="/marketers/es/docs/roi360-guide-cost-and-revenue-data">Saber más sobre ROI360</Anchor>
 
-<Accordion title="Ingresos por evento">
+<Accordion title="Ingresos del evento">
 
 `af_revenue` es el parámetro predeterminado para reportar ingresos. Los ingresos enviados en `af_revenue` alimentan todas las métricas de ingresos en los productos de AppsFlyer (dashboards, LTV, cohorte, ROAS, ROI) y se incluyen en postbacks a partners. Utilízalo siempre con eventos in-app que representen la generación de ingresos reales en tu lógica comercial.
 
@@ -91,13 +91,13 @@ El valor de ingresos debe contener solo números (y un punto decimal si es neces
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > AppsFlyer muestra los ingresos exactos tal como se envían desde el SDK. No se incluye ningún cálculo de IVA ni comisiones de la tienda de aplicaciones, etc., a menos que estos hayan sido añadidos por el desarrollador en el SDK antes de enviarlo a AppsFlyer. Si quieres reportar los ingresos después de esas deducciones, envíalos además en `af_net_revenue` (consulta [Ingresos netos](#net-revenue)).
 
 `af_currency` representa la divisa utilizada en `af_revenue` (o en `af_price`). Si falta `af_currency` en los parámetros del evento, AppsFlyer lo envía con el valor predeterminado "USD".
 
-Puedes usar `af_price` como un parámetro monetario que no se cuenta como ingresos (por ejemplo, en un evento de «Agregar al carrito»). Este parámetro se refiere al precio de un artículo individual. El monto total de todas las compras aparece en el parámetro `af_revenue`.
+Puedes usar `af_price` como un parámetro monetario que no se cuenta como ingresos (por ejemplo, en un evento de «Agregar al carrito»). Este parámetro se refiere al precio del artículo individual. El monto total de todas las compras aparece en el parámetro `af_revenue`.
 
 </Accordion>
 
@@ -113,7 +113,7 @@ El parámetro `af_net_revenue` ofrece una forma opcional y adicional de reportar
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Si usas <Anchor target="_blank" href="/marketers/es/docs/about-roi360-store-revenue">ROI360 store revenue</Anchor>, `af_net_revenue` se completa automáticamente para los eventos de compras in-app y suscripciones, por lo que no necesitas enviar `af_net_revenue` para esos eventos. Los ingresos netos equivalen a los ingresos brutos menos las comisiones de la tienda de aplicaciones y los impuestos.
 
@@ -196,7 +196,7 @@ Si configuras la moneda en **GBP** en la aplicación pero envías eventos in-app
 
 El reporte de raw data de eventos in-app muestra el evento y los ingresos de la siguiente manera:
 
-| Evento | Ingresos del evento | Moneda de ingresos del evento | Ingresos del evento en GBP |
+| Evento | Ingresos del evento | Divisa de ingresos del evento | Ingresos del evento en GBP |
 | --- | --- | --- | --- |
 | A | 234 | GBP | 234 |
 | B | 171 | EUR | 149,4 - convertido de EUR a USD y luego a GBP. |
@@ -223,10 +223,10 @@ El proceso para configurar eventos in-app requiere que el marketer y el desarrol
 
 | Paso | Rol | Tarea | Detalles |
 | --- | --- | --- | --- |
-| 1 | Comercializador | Determina los eventos in-app que quieres medir. [Define](/docs/in-app-events-overview#defining-an-inapp-event) y comunica los <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#nombres-de-eventos-predefinidos">nombres de eventos</Anchor> y los <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#parámetros-de-evento-predefinidos">parámetros de eventos</Anchor> a tu desarrollador. | Se recomienda comenzar con 3-5 eventos que puedas usar como KPI para medir la calidad de tus usuarios (por ejemplo, compras, registro y compartir). Los parámetros del evento son opcionales y puedes utilizar cualquier parámetro de evento con cualquier nombre de evento.<br /><br />Consulta [Eventos recomendados por sector empresarial](/docs/in-app-events-overview#recommended-events-by-business-vertical) para ver eventos in-app típicos. |
+| 1 | Marketer | Determina los eventos in-app que quieres medir. [Define](/docs/in-app-events-overview#defining-an-inapp-event) y comunica los <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#nombres-de-eventos-predefinidos">nombres de eventos</Anchor> y los <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#parámetros-de-evento-predefinidos">parámetros de eventos</Anchor> a tu desarrollador. | Se recomienda comenzar con 3-5 eventos que puedas usar como KPI para medir la calidad de tus usuarios (por ejemplo, compras, registro y compartir). Los parámetros del evento son opcionales y puedes utilizar cualquier parámetro de evento con cualquier nombre de evento.<br /><br />Consulta [Eventos recomendados por sector empresarial](/docs/in-app-events-overview#recommended-events-by-business-vertical) para ver eventos in-app típicos. |
 | 2 | desarrollador | Implementa el código en tu aplicación donde sea aplicable. | Los documentos para desarrolladores se encuentran <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk">aquí</Anchor>. |
-| 3 [Opcional] | Comercializador | Colabora con tu desarrollador para configurar el <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">campo de ID de usuario del cliente (CUID)</Anchor>. | Este campo ayuda a enriquecer los datos de eventos in-app cruzando los datos de atribución de AppsFlyer con tus otros datos usando el CUID como clave. |
-| 4 [Opcional] | Comercializador | <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#mapeo-de-eventos">Mapea eventos</Anchor> a partners relevantes en el dashboard. | Esta es una tarea continua, dependiendo de los partners con los que te integres. |
+| 3 [Opcional] | Marketer | Colabora con tu desarrollador para configurar el <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid">campo de ID de usuario del cliente (CUID)</Anchor>. | Este campo ayuda a enriquecer los datos de eventos in-app cruzando los datos de atribución de AppsFlyer con tus otros datos usando el CUID como clave. |
+| 4 [Opcional] | Marketer | <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#mapeo-de-eventos">Mapea eventos</Anchor> a partners relevantes en el dashboard. | Esta es una tarea continua, dependiendo de los partners con los que te integres. |
 
 <Accordion title="Definición de un evento in-app">
 
@@ -259,7 +259,7 @@ La siguiente tabla proporciona enlaces a artículos con ejemplos y flujos de eve
 | <Image alt="InApp_Events_lending.png" src="https://files.readme.io/e3465ee913a65a215f1c224db20d4f1fd61fd0bf488b798073c94b4e8387d252-20659507679889.png" width="36px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-p2p-lending-app-events">Eventos recomendados para aplicaciones de préstamos P2P</Anchor> |
 | <Image alt="educación.png" src="https://files.readme.io/fb036c8f3b0cb4cc06a5284c26089bbb361273ab628bc5b740692bc49e7a2c40-20659493109393.png" width="37px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-online-education-app-events">Eventos recomendados para apps de educación online</Anchor> |
 | <Image alt="Eventos_en_la_aplicación_paseo.png" src="https://files.readme.io/3901cfcc0cc821cc9c93edbe806bc2d570698be366b76b3710cb60e9aa190d91-20659532208401.png" width="37px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-ride-hailing-app-events">Eventos recomendados para apps de transporte compartido</Anchor> |
-| <Image alt="Eventos_en_la_aplicación_vuelo.png" src="https://files.readme.io/7a09c4a641dd5e797bffc41a6e66b20efe5660721f37abac3dd12ac83688b37b-20659533911697.png" width="38px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-flight-booking-app-events">Eventos recomendados de la aplicación de reserva de vuelos</Anchor> |
+| <Image alt="Eventos_en_la_aplicación_vuelo.png" src="https://files.readme.io/7a09c4a641dd5e797bffc41a6e66b20efe5660721f37abac3dd12ac83688b37b-20659533911697.png" width="38px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-flight-booking-app-events">Eventos de aplicación recomendados para reservas de vuelos</Anchor> |
 | <Image alt="Eventos_InApp_hotel.png" src="https://files.readme.io/ffc23cc65b6b6cfe99c12e988cca3df6667058b7e3a672db3639472a17602546-20659548553745.png" width="37px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-hotel-booking-app-events">Eventos recomendados para apps de reserva de hoteles</Anchor> |
 | <Image alt="5669_Icono_de_salud_3.png" src="https://files.readme.io/bb4bb46d842d1f2d08da548724e7d69910b0a050302fcdbd1500a8ebef325516-20659200427281.png" width="37px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-healthcare-app-events">Eventos recomendados para apps de salud</Anchor> |
 | <Image alt="icono_de_telecomunicaciones.png" src="https://files.readme.io/42f1aac3b825957d9d0584d83480c441b9d53665cc6cf1a6b8cd1803bb9b6121-20659194885393.png" width="39px" /> | <Anchor target="_blank" href="/marketers/es/docs/recommended-telecommunication-app-events">Eventos recomendados para apps de telecomunicaciones</Anchor> |
@@ -275,7 +275,7 @@ Los eventos in-app se atribuyen a la fuente de medios que ha hecho posible la in
 Puedes consultar tus datos de eventos in-app en los siguientes lugares:
 
 * Página general del dashboard: Muestra el rendimiento en tiempo real de la adquisición de usuarios (UA) en base al LTV. **Nota**: Esto incluye ingresos divididos entre usuarios orgánicos y no orgánicos reportados a través de eventos in-app, e ingresos por retargeting que se <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">atribuyen dos veces.</Anchor>
-* Página de eventos: Muestra el rendimiento de eventos in-app LTV en todas las fuentes de medios
+* Página de eventos: muestra el valor de vida útil (LTV) del rendimiento de los eventos in-app en todas las fuentes de medios.
 * <Anchor target="_blank" href="/marketers/es/docs/activity-dashboard">Página de actividad</Anchor>: Muestra las actividades in-app para el rango de fechas seleccionado.
 * <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Reporte de raw data de eventos in-app</Anchor>: Muestra datos de actividad, es decir, una lista cronológica de las acciones realizadas por toda tu base de usuarios. Este reporte incluye valores de parámetros de eventos, por ejemplo:
 
@@ -454,9 +454,9 @@ Contamos con un mecanismo de deduplicación de eventos in-app. Revisa todos los 
 Dos eventos se consideran idénticos si los siguientes campos en ambos eventos son los mismos:
 
 * Nombre del evento
-* Valor del evento
-* Identificación de la aplicación
-* Identificación de AppsFlyer
+* Google Play Store
+* Entero
+* ID de aplicación
 
 <div id="note-4" />
 
@@ -495,8 +495,8 @@ Esta solución es compatible con `metaweb_int`, `tiktokweb_int`, `snapweb_int`, 
 
 <div id="see-also" />
 
-## Véase también
+## Ver también
 
-* <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration">Configuración de postbacks de datos de eventos in-app</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration">Configuración de postbacks de eventos in-app</Anchor>
 
-<div data-zendesk-anchors="why-record-inapp-events=por-qu%C3%A9-registrar-eventos-in-app h_01HDBZW9XEBTY13MG4AN93RNCD=por-qu%C3%A9-registrar-eventos-in-app about-inapp-events=sobre-los-eventos-in-app h_01HDBZW9XEBDSDA9T5X5B6KGTG=sobre-los-eventos-in-app h_01HDBZW9XE3Z40JE9576C4XSF4=consejo predefind-and-custom-events=eventos-predefinidos-y-personalizados 01J9XGXGC7R9B19MMX4CQV7DAY=eventos-predefinidos-y-personalizados revenue-in-inapp-events=ingresos-en-eventos-in-app 01J9XGXGC990R3AG0R0XT9E5Y7=ingresos-en-eventos-in-app h_01M43GXKW5NCRE5MJG45EG9AYX=nota h_NETREVENUE0002=nota-1 currency-conversion=conversi%C3%B3n-de-moneda h_01HDBZW9XEMGA5RAW0DBBPV3FQ=conversi%C3%B3n-de-moneda currency-display=visualizaci%C3%B3n-de-la-moneda h_01HDBZW9XE85YC3JHG58YYAB8F=visualizaci%C3%B3n-de-la-moneda revenue-data-in-the-dashboard=datos-de-ingresos-en-el-dashboard h_01HDBZW9XEVWB9045N0YEVWE6Z=datos-de-ingresos-en-el-dashboard revenue-data-in-raw-data-reports=datos-de-ingresos-en-reportes-de-raw-data h_01HDBZW9XEGYFD3W9FT1N3ZGQW=datos-de-ingresos-en-reportes-de-raw-data sending-events=env%C3%ADo-de-eventos h_01HDBZW9XFESG6MP9QF1XCJKE6=env%C3%ADo-de-eventos setting-up-inapp-events=configuraci%C3%B3n-de-eventos-in-app h_01HDBZW9XF13AGRCN2HJ18RHS2=configuraci%C3%B3n-de-eventos-in-app 01JEWW8YB6A91VT8Z4PM9NCV00=nota-2 faq=preguntas-frecuentes h_01HDBZW9XF5H24H2HCJKKHCRTE=preguntas-frecuentes h_01HDBZW9XFCDMKNWJ75AWHC2Y0=nota-3 h_01KSMX2ECGNMX39RD2F6ZHQEK4=dos-puntos- h_01HDBZW9XFJ68WSM3066NVRATS=notas h_01HDBZW9XFWKN7W90PSVMX73FS=nota-4 h_01HDNZ708FN0N286R5HDQGMNGZ=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="why-record-inapp-events=por-qu%C3%A9-registrar-eventos-in-app h_01HDBZW9XEBTY13MG4AN93RNCD=por-qu%C3%A9-registrar-eventos-in-app about-inapp-events=sobre-los-eventos-in-app h_01HDBZW9XEBDSDA9T5X5B6KGTG=sobre-los-eventos-in-app h_01HDBZW9XE3Z40JE9576C4XSF4=consejo predefind-and-custom-events=eventos-predefinidos-y-personalizados 01J9XGXGC7R9B19MMX4CQV7DAY=eventos-predefinidos-y-personalizados revenue-in-inapp-events=ingresos-en-eventos-in-app 01J9XGXGC990R3AG0R0XT9E5Y7=ingresos-en-eventos-in-app h_01M43GXKW5NCRE5MJG45EG9AYX=advertencia h_NETREVENUE0002=advertencia-1 currency-conversion=conversi%C3%B3n-de-moneda h_01HDBZW9XEMGA5RAW0DBBPV3FQ=conversi%C3%B3n-de-moneda currency-display=visualizaci%C3%B3n-de-la-moneda h_01HDBZW9XE85YC3JHG58YYAB8F=visualizaci%C3%B3n-de-la-moneda revenue-data-in-the-dashboard=datos-de-ingresos-en-el-dashboard h_01HDBZW9XEVWB9045N0YEVWE6Z=datos-de-ingresos-en-el-dashboard revenue-data-in-raw-data-reports=datos-de-ingresos-en-reportes-de-raw-data h_01HDBZW9XEGYFD3W9FT1N3ZGQW=datos-de-ingresos-en-reportes-de-raw-data sending-events=env%C3%ADo-de-eventos h_01HDBZW9XFESG6MP9QF1XCJKE6=env%C3%ADo-de-eventos setting-up-inapp-events=configuraci%C3%B3n-de-eventos-in-app h_01HDBZW9XF13AGRCN2HJ18RHS2=configuraci%C3%B3n-de-eventos-in-app 01JEWW8YB6A91VT8Z4PM9NCV00=nota faq=preguntas-frecuentes h_01HDBZW9XF5H24H2HCJKKHCRTE=preguntas-frecuentes h_01HDBZW9XFCDMKNWJ75AWHC2Y0=nota-1 h_01KSMX2ECGNMX39RD2F6ZHQEK4=dos-puntos- h_01HDBZW9XFJ68WSM3066NVRATS=notas h_01HDBZW9XFWKN7W90PSVMX73FS=nota-2 h_01HDNZ708FN0N286R5HDQGMNGZ=ver-tambi%C3%A9n" />

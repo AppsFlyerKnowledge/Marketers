@@ -13,6 +13,6 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6550930711057-API-Reportes-de-raw-data
 ---
-- [Resumen de los reportes de raw data](/docs/raw-data-reporting-overview)
+- [Información general de los reportes de raw data](/docs/raw-data-reporting-overview)
 - [Diccionario de campos de raw data](/docs/raw-data-field-dictionary)
 - [Períodos de disponibilidad de los datos](/docs/data-availability-windows)

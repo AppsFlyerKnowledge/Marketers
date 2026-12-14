@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-10T15:26:17Z'
-  edited_at: '2026-09-11T00:24:06Z'
+  edited_at: '2026-12-10T14:17:39Z'
   id: 213050543
   locale: es
   section: Ad network configuration guides (G-Q)
@@ -29,35 +29,35 @@ x-zendesk:
 
 ## Configurando LINE Ads platform
 
-**Requisito previo:** Una cuenta con el Partners. Si no tienes una cuenta, contacta con el Partners para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el Partners y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el interruptor **Activate partner**.   
-   **Nota:** El interruptor **debe permanecer activado (activo) mientras trabajes con el Partners**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña de integración">
+<Accordion title="Pestaña de Integración">
 
 La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Como red de TODAS las instalaciones, LINE prefiere recibir postbacks de todas las nuevas instalaciones de tu aplicación desde CUALQUIER fuente, incluida la orgánica. Para hacerlo, selecciona **Eventos atribuidos a cualquier partner** para enviar todos los postbacks de instalación a LINE. Esto sólo lo puede realizar el propietario de la cuenta.
 
 <div id="activate-partner" />
 
-### Activar partner
+### Activar socio
 
-En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El activador debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, deberás alternar a continuación. ACTIVA el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 <div id="general-settings" />
@@ -80,7 +80,7 @@ Puedes conectar varias cuentas y aplicaciones de Line Ads a AppsFlyer añadiendo
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Los parámetros que existen tanto en el enlace de atribución como en **Configuración general** provocan conflictos. Para evitarlo, consulta la **lógica de prioridad de parámetros** que se describe más abajo antes de añadir parámetros al enlace de atribución.
 
@@ -123,8 +123,8 @@ En esta sección puedes mapear tus eventos de AppsFlyer con LINE Ads Platform me
 1. Ingresa LINE\_Ad\_app\_ID y LINE\_Ad\_account\_id nuevamente.
 2. Activa los Postbacks de eventos in-app con el selector.
 3. Selecciona la opción de envío para todos los eventos definidos por el SDK.  
-   **- Solo eventos atribuidos a este partner** para eventos que provienen **únicamente** de usuarios atribuidos a este partner  
-   **- Eventos atribuidos a cualquier partner u orgánico** para tener toda tu base de usuarios disponible para ser reportada al partner
+   **- Solo eventos atribuidos a este partner** para eventos que provienen **únicamente** de usuarios atribuidos a este partner.  
+    **- Eventos atribuidos a cualquier partner u orgánicos** para tener toda tu base de usuarios disponible para ser reportada al partner.
 4. En la lista desplegable, selecciona un ***Nombre de evento del SDK***.
 5. Desde el ***Identificador de Evento de Partner*** lista desplegable, seleccione la opción correspondiente.
 6. Haz clic en ***Agregar evento*** para agregar nombres de eventos adicionales.
@@ -132,8 +132,8 @@ En esta sección puedes mapear tus eventos de AppsFlyer con LINE Ads Platform me
 
 | Nombre de parámetro | Descripción |
 | --- | --- |
-| **Nombre de evento SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK integrado con tu aplicación o desde eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
-| **Identificador de Evento de Partner** | El nombre o ID único de cada evento tal como se define en el lado de la plataforma LINE Ads.  <br />Obtén el ID de evento correspondiente de LINE Ads Platform y configúralo en el campo de texto. |
+| **Nombre de evento del SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK integrado con tu aplicación o desde eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
+| **Identificador de evento de partner** | El nombre o ID único de cada evento tal como se define en el lado de la plataforma LINE Ads.  <br />Obtén el ID de evento correspondiente de LINE Ads Platform y configúralo en el campo de texto. |
 | **Enviar ingresos** | **Si esta opción no está marcada**: se envían al partner todos los parámetros del evento in-app enriquecido, con excepción del parámetro de ingresos, que está incluido en el parámetro **af\_revenue**.  <br />**Cuando está marcada**: se envían todos los parámetros incluyendo el valor de ingresos (si existe en el evento). |
 
 <div id="custom-in-app-events-mapping" />
@@ -148,9 +148,9 @@ El nombre y el valor del evento (incluidos sus parámetros) configurados en el S
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
-Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>.  
+Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un OneLink.  
 <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
 
 **Para generar un enlace de atribución,** sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">estas instrucciones</Anchor>.
@@ -161,7 +161,7 @@ Genera y guarda enlaces de atribución y envíalos al partner para que te atribu
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de Costo">
+<Accordion title="Pestaña de costos">
 
 Este partner no admite datos de costos.
 
@@ -169,7 +169,7 @@ Este partner no admite datos de costos.
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos publicitarios">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Este partner no admite ingresos publicitarios.
 
@@ -183,4 +183,4 @@ No hay configuraciones de permisos disponibles para LINE Ads Platform.
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-line-ads-platform=configurando-line-ads-platform h_01HKW2TJ83EZSV30XH3CM0HHB7=configurando-line-ads-platform h_01HKW2TJ83RG7W6F2PZMAY7BXZ=integration-tab h_01HKW2TJ83VEK727ZH9FPH6TPJ=nota activate-partner=activar-partner h_01HKW2TJ83VPWD1GK99S4MY3ZB=activar-partner general-settings=configuraci%C3%B3n-general h_01HKW2TJ83PFS3TCPHKZ9HY5PE=configuraci%C3%B3n-general connect-multiple-accounts-and-apps=conecta-varias-cuentas-y-aplicaciones h_01JAA89AWAQ4JZS3522EVZZN8D=conecta-varias-cuentas-y-aplicaciones 01JB6YF9SFD2TWTZGR0RPVEBTC=nota-1 01JAT9SYW9C06P185S9TWKAFM0=ejemplo default-postbacks=postbacks-predeterminados h_01HKW2TJ838FFTAR7NQC9WX295=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW2TJ833VC6SGSRNJSZ53WR=configuraci%C3%B3n-de-eventos-in-app custom-inapp-events-mapping=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01HKW2TJ83GQ7SFKV6YPM49QP1=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01HKW2TJ83JPB6DSW8Z5PCY1SC=attribution-link-tab h_01HKW2TJ839R8NS3PFHCAJGXTZ=cost-tab h_01HKW2TJ835JT0WD3GN4H3XHT5=ad-revenue-tab h_01HKW2TJ83MPGHKGEMDQQYGGJ1=permissions-tab" />
+<div data-zendesk-anchors="setting-up-line-ads-platform=configurando-line-ads-platform h_01HKW2TJ83EZSV30XH3CM0HHB7=configurando-line-ads-platform h_01HKW2TJ83RG7W6F2PZMAY7BXZ=integration-tab h_01HKW2TJ83VEK727ZH9FPH6TPJ=nota activate-partner=activar-socio h_01HKW2TJ83VPWD1GK99S4MY3ZB=activar-socio general-settings=configuraci%C3%B3n-general h_01HKW2TJ83PFS3TCPHKZ9HY5PE=configuraci%C3%B3n-general connect-multiple-accounts-and-apps=conecta-varias-cuentas-y-aplicaciones h_01JAA89AWAQ4JZS3522EVZZN8D=conecta-varias-cuentas-y-aplicaciones 01JB6YF9SFD2TWTZGR0RPVEBTC=nota-1 01JAT9SYW9C06P185S9TWKAFM0=ejemplo default-postbacks=postbacks-predeterminados h_01HKW2TJ838FFTAR7NQC9WX295=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKW2TJ833VC6SGSRNJSZ53WR=configuraci%C3%B3n-de-eventos-in-app custom-inapp-events-mapping=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01HKW2TJ83GQ7SFKV6YPM49QP1=asignaci%C3%B3n-de-eventos-in-app-personalizados h_01HKW2TJ83JPB6DSW8Z5PCY1SC=attribution-link-tab h_01HKW2TJ839R8NS3PFHCAJGXTZ=cost-tab h_01HKW2TJ835JT0WD3GN4H3XHT5=ad-revenue-tab h_01HKW2TJ83MPGHKGEMDQQYGGJ1=permissions-tab" />

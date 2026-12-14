@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-04-03T14:39:29Z'
-  edited_at: '2026-10-22T03:38:46Z'
+  edited_at: '2026-12-10T13:59:01Z'
   id: 34060852331153
   locale: es
   section: Collaboration measurement
@@ -43,7 +43,7 @@ Añadir más dimensiones aumenta la granularidad de la agrupación. Por ejemplo,
 
 <div id="metrics" />
 
-### Comenzar
+### Métricas
 
 Una métrica es un dato numérico agrupado según las dimensiones seleccionadas.
 
@@ -111,7 +111,7 @@ En el paso **Filtros y fuentes de datos**:
    * Puede ser cualquier nombre que te ayude a identificar el reporte en la plataforma DCR.
    * **Nota:** Asegúrate de que el nombre del reporte sea diferente de todos los demás reportes de tu cuenta o no podrás <Anchor target="_blank" href="/marketers/es/docs/data-clean-room-creating-attribution-data-reports#set-the-report-destination-and-save-the-report">guardar el reporte</Anchor>.
    * Requisitos del nombre del reporte:
-     * Longitud: 2-80 caracteres
+     * Longitud: de 2 a 80 caracteres
      * Caracteres válidos:
        * letras **(A-Z, a-z)**
        * números **(0-9)**, *no pueden ser el primer carácter de un nombre*
@@ -121,7 +121,7 @@ En el paso **Filtros y fuentes de datos**:
        * todos los demás símbolos o caracteres especiales
 2. En el cuadro **Nombre de la colaboración**, selecciona la colaboración correspondiente.
 3. En el control deslizante **Periodo**, establece la duración del reporte en días (1-180). En el reporte solo aparecerán los eventos de conversión atribuidos que se produzcan dentro del intervalo seleccionado. El intervalo se calcula hacia atrás desde el día del reporte.
-4. Después de la implementación, regresa al **Inicio de sesión único (SSO)** , haz clic en **Confirmar implementación del certificado**y confirma que ha actualizado el último certificado de AppsFlyer.
+4. **Nota**:
 
 </Accordion>
 
@@ -160,7 +160,7 @@ Para crear o editar un campo calculado, haz lo siguiente:
    2. En la lista **Establecer función**, selecciona la función que se usa para calcular el nuevo valor.
 3. Configura la función según la tabla que se indica a continuación:
 
-| **Función** | **Description** | **Cálculo de ejemplo** | **Descripción del ejemplo** |
+| **Función** | **Descripción** | **Cálculo de ejemplo** | **Descripción del ejemplo** |
 | --- | --- | --- | --- |
 | `AGREGAR` | Suma de dos números | `Clics + Impresiones` | Interacciones totales (clics + impresiones de anuncios). |
 | `ARRAY SIZE` | Transforma el array de cadenas JSON a su tamaño | `ARRAY_SIZE(Products_Clicked)` | Número de productos en los que un usuario hizo clic en una campaña (desde JSON). |
@@ -237,12 +237,12 @@ El reporte está compuesto por las siguientes dimensiones y métricas, categoriz
 
 <Accordion title="Campos calculados">
 
-| **Campo** | **Description** |
+| **Campo** | **Descripción** |
 | --- | --- |
-| `clicks` | Número total de clics en el anuncio. |
-| `CTR` | Tasa de clics (clics divididos entre impresiones). |
-| `event_date` | Fecha en la que ocurrió el evento. |
-| `Impresiones` | Número de veces que se mostró el anuncio. |
+| `Cadena` | Número total de clics en el anuncio. |
+| `Cadena` | Tasa de clics (clics divididos entre impresiones). |
+| `Cadena` | Fecha en la que ocurrió el evento. |
+| `Validación de compra de AppsFlyer` | Número de veces que se mostró el anuncio. |
 | `ingresos_totales` | Ingresos totales generados en todos los eventos. |
 |  |  |
 
@@ -252,23 +252,23 @@ El reporte está compuesto por las siguientes dimensiones y métricas, categoriz
 
 <Accordion title="Campos de atribución">
 
-| **Campo** | **Description** |
+| **Campo** | **Descripción** |
 | --- | --- |
-| `ad_id` | Identificador único del anuncio. |
+| `id_adset` | Identificador único del anuncio. |
 | `ad_name` | Nombre del anuncio. |
 | `ad_type` | Tipo de anuncio (p. ej., banner, vídeo). |
-| `adset_id` | Identificador único del conjunto de anuncios. |
+| `id_anuncio` | Identificador único del conjunto de anuncios. |
 | `adset_name` | Nombre del conjunto de anuncios. |
 | `advertising_id` | ID de dispositivo restablecible por el usuario (p. ej., GAID). |
 | `android_id` | ID de dispositivo Android permanente. |
 | `id_aplicación` | Identificador único de la aplicación. |
-| `app_name` | Nombre de la aplicación. |
+| `nombre_aplicación` | Nombre de la aplicación. |
 | `version_app` | Versión de la aplicación. |
 | `appsflyer_id` | ID único asignado por AppsFlyer. |
-| `campaign_id` | Identificador único de la campaña. |
+| `id_campaña` | Identificador único de la campaña. |
 | `campaign_name` | Nombre de la campaña. |
 | `channel` | Canal de la fuente de medios (p. ej., YouTube). |
-| `city` | Ciudad del usuario según la ubicación de la IP. |
+| `Ingresos por eventos en USD` | Ciudad del usuario según la ubicación de la IP. |
 | `código_de_país` | Código de país ISO 3166-1 alfa-2 (p. ej., US, GB). |
 | `cuid` | Identificador único del cliente/usuario. |
 | `categoría_del_dispositivo` | Tipo de dispositivo (p. ej., teléfono, tableta). |
@@ -276,9 +276,9 @@ El reporte está compuesto por las siguientes dimensiones y métricas, categoriz
 | `ingresos_evento` | Ingresos generados por el evento. |
 | `idfa` | ID de publicidad de iOS restablecible por el usuario. |
 | `idfv` | ID del proveedor asignado por iOS. |
-| `plataforma` | La plataforma (iOS, Android, etc.). |
-| `region` | Región del usuario según la ubicación de la IP. |
-| `ingresos_sku` | Ingresos asociados con un SKU específico. |
+| `Identificador de origen` | La plataforma (iOS, Android, etc.). |
+| `Información del dispositivo` | Región del usuario según la ubicación de la IP. |
+| `sku_revenue` | Ingresos asociados con un SKU específico. |
 | `state` | Estado del usuario en función de la ubicación de la IP. |
 
 </Accordion>
@@ -287,11 +287,11 @@ El reporte está compuesto por las siguientes dimensiones y métricas, categoriz
 
 <Accordion title="Campos del esquema">
 
-| **Campo** | **Description** | **Disponibilidad en el sitio** | **Disponibilidad fuera del sitio** |
+| **Campo** | **Descripción** | **Disponibilidad en el sitio** | **Disponibilidad fuera del sitio** |
 | --- | --- | --- | --- |
 | conversiones | Número de conversiones | Verdadero | FALSO |
 | Count\_AFID | Cantidad total de usuarios únicos | Verdadero | Verdadero |
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01JQY1FA02JN6VR67HJ5118SFF=what-are-dimensions-and-metrics dimensions=dimensiones h_01JR5NBE6NQ22QCFZG9XRVGM45=dimensiones metrics=comenzar h_01JR5NC59TQ45QPWP7JG6BQKXX=comenzar what-are-basic-and-calculated-fields=qu%C3%A9-son-los-campos-b%C3%A1sicos-y-los-campos-calculados h_01JQY33FZ2H59YZVVXBN9J61RE=qu%C3%A9-son-los-campos-b%C3%A1sicos-y-los-campos-calculados create-a-predefined-report=crear-un-reporte-predefinido h_01JQY1FA03AXH588Z5C9HCJHMS=crear-un-reporte-predefinido create-a-custom-report=crear-un-informe-personalizado h_01JQY1FA038V0V1PKBF1CC0B5J=crear-un-informe-personalizado h_01JQY1FA035K7VWX4BDC796SVT=1-open-the-new-report-page h_01JQY1FA03Z0W8N8PFVGEC3HRM=2-set-the-report-type h_01JQY1FA03CWP0GSJY46CEJRJY=3-set-the-report-scope h_01JQY1FA03WA8NNB4RT1VBK0F5=4-set-the-report-dimensions-and-metrics create-calculated-field=crear-campo-calculado h_01JQY1FA03PA40NCTZXHWGQ86C=crear-campo-calculado h_01JQY1FA03TMN4N7V3F83EK4EY=5-manage-dimension-priority h_01JQY1FA03PRSGHSKNTKNV4NH3=6-set-the-report-schedule-and-destination report-scheme=esquema-del-reporte h_01JQY1FA03S41J7TR5HAF6G8PW=esquema-del-reporte h_01JQY1FA0494AK29M0R7ZRJ4DT=calculated-fields h_01JQY1FA0486WK4GHV5G3TZ77V=attribution-fields h_01JQY1FA04DTN2C6A541J25RZJ=scheme-fields" />
+<div data-zendesk-anchors="h_01JQY1FA02JN6VR67HJ5118SFF=what-are-dimensions-and-metrics dimensions=dimensiones h_01JR5NBE6NQ22QCFZG9XRVGM45=dimensiones metrics=m%C3%A9tricas h_01JR5NC59TQ45QPWP7JG6BQKXX=m%C3%A9tricas what-are-basic-and-calculated-fields=qu%C3%A9-son-los-campos-b%C3%A1sicos-y-los-campos-calculados h_01JQY33FZ2H59YZVVXBN9J61RE=qu%C3%A9-son-los-campos-b%C3%A1sicos-y-los-campos-calculados create-a-predefined-report=crear-un-reporte-predefinido h_01JQY1FA03AXH588Z5C9HCJHMS=crear-un-reporte-predefinido create-a-custom-report=crear-un-informe-personalizado h_01JQY1FA038V0V1PKBF1CC0B5J=crear-un-informe-personalizado h_01JQY1FA035K7VWX4BDC796SVT=1-open-the-new-report-page h_01JQY1FA03Z0W8N8PFVGEC3HRM=2-set-the-report-type h_01JQY1FA03CWP0GSJY46CEJRJY=3-set-the-report-scope h_01JQY1FA03WA8NNB4RT1VBK0F5=4-set-the-report-dimensions-and-metrics create-calculated-field=crear-campo-calculado h_01JQY1FA03PA40NCTZXHWGQ86C=crear-campo-calculado h_01JQY1FA03TMN4N7V3F83EK4EY=5-manage-dimension-priority h_01JQY1FA03PRSGHSKNTKNV4NH3=6-set-the-report-schedule-and-destination report-scheme=esquema-del-reporte h_01JQY1FA03S41J7TR5HAF6G8PW=esquema-del-reporte h_01JQY1FA0494AK29M0R7ZRJ4DT=calculated-fields h_01JQY1FA0486WK4GHV5G3TZ77V=attribution-fields h_01JQY1FA04DTN2C6A541J25RZJ=scheme-fields" />

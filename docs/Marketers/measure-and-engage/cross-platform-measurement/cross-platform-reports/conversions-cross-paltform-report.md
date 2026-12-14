@@ -13,7 +13,7 @@ x-zendesk:
     - Data Locker
     - Cross-Platform Measurement
   created_at: '2026-09-02T07:11:54Z'
-  edited_at: '2026-09-18T00:39:34Z'
+  edited_at: '2026-12-10T14:32:57Z'
   id: 50451304393617
   locale: es
   section: Cross platform reports
@@ -86,7 +86,7 @@ Para registrarte en el reporte:
 
 ## Accede a los datos del reporte en tu bucket de la nube
 
-La ruta del reporte consta de la siguiente jerarquía de carpetas:
+La ruta al reporte consta de la siguiente jerarquía de carpetas:
 
 ```text
 <bucket-name>/<DataLocker connection name>/t=conversions_user_level_cross_platform/dt=<yyyy-mm-dd>/h=<hour>/

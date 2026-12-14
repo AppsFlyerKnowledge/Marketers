@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2012-12-26T14:34:58Z'
-  edited_at: '2026-08-22T00:15:11Z'
+  edited_at: '2026-12-10T14:07:21Z'
   id: 207032126
   locale: es
   section: SDK integration planning
@@ -49,7 +49,7 @@ La documentación adicional incluye lo siguiente:
 <Tabs>
 <Tab title="Android nativo">
 
-* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk">Documentación de instalación de SDK para desarrolladores</Anchor>
+* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk">Documentación de instalación del SDK para desarrolladores</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-android-sdk-release-notes">Notas de lanzamiento</Anchor>
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference">Documentación de referencia del SDK para desarrolladores</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/fill-out-google-safety-section-form">Sección de seguridad de datos en Google Play</Anchor>
@@ -107,7 +107,7 @@ El SDK es compatible con <Anchor target="_blank" href="/marketers/es/docs/appsfl
 * La versión de iOS instalada en el dispositivo del usuario
 * La versión del SDK de iOS instalada en la aplicación
 
-<table><thead><tr><th>Métodos de atribución soportados</th><th>Versión de iOS</th><th>Compatibilidad del SDK de iOS</th><th>Notas</th></tr></thead><tbody><tr><td rowspan="2">Modelado probabilístico</td><td>8 – 14.4</td><td>5.0.0+</td><td> </td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>El modelado probabilístico se limita al contexto de medios propios, promoción cruzada y flujos web-a-aplicación con consentimiento.</td></tr><tr><td rowspan="2">ID matching<br/><br/> </td><td>8 - 13</td><td>5.0.0+</td><td>Los usuarios pueden elegir no participar utilizando la opción Limit Ad Tracking (LAT).</td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Se requiere App Tracking Transparency (ATT) y el consentimiento del usuario. Para obtener más información, consulta cómo <a href="./basic-sdk-integration-guide#configure-app-tracking-transparency-att-support" target="_blank">configurar el SDK de iOS para que sea compatible con la ATT</a>.</td></tr><tr><td rowspan="2"><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a></td><td>11.3 - 13</td><td rowspan="2">6.2.3<br/><br/> </td><td>La solución SKAdNetwork (SKAN) está limitada a la atribución de instalaciones de acuerdo con la <a href="https://developer.apple.com/documentation/storekit/skadnetwork" target="_blank">especificación SKAN</a>, lo que implica que no existe un valor de conversión.</td></tr><tr><td>+14</td><td><ul><li>SKAN siempre está disponible en los niveles de iOS y SDK, independientemente de la configuración de la ATT.</li><li>El marketer habilita SKAN desde el dashboard de AppsFlyer.</li></ul></td></tr></tbody></table>
+<table><thead><tr><th>Métodos de atribución soportados</th><th>Versión de iOS</th><th>Compatibilidad del SDK de iOS</th><th>Notas</th></tr></thead><tbody><tr><td rowspan="2">El modelado probabilístico click-through siempre está activado.</td><td>8 – 14.4</td><td>5.0.0+</td><td> </td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>El modelado probabilístico se limita al contexto de medios propios, promoción cruzada y flujos web-a-aplicación con consentimiento.</td></tr><tr><td rowspan="2">Emparejamiento de ID<br/><br/> </td><td>8 - 13</td><td>5.0.0+</td><td>Los usuarios pueden elegir no participar utilizando la opción Limit Ad Tracking (LAT).</td></tr><tr><td>14.5+</td><td>6.0.3+</td><td>Se requiere App Tracking Transparency (ATT) y el consentimiento del usuario. Para obtener más información, consulta cómo <a href="./basic-sdk-integration-guide#configure-app-tracking-transparency-att-support" target="_blank">configurar el SDK de iOS para que sea compatible con la ATT</a>.</td></tr><tr><td rowspan="2"><a href="./skadnetwork-skan-solution-guide" target="_blank">SKAdNetwork</a></td><td>11.3 - 13</td><td rowspan="2">6.2.3<br/><br/> </td><td>La solución SKAdNetwork (SKAN) está limitada a la atribución de instalaciones de acuerdo con la <a href="https://developer.apple.com/documentation/storekit/skadnetwork" target="_blank">especificación SKAN</a>, lo que implica que no existe un valor de conversión.</td></tr><tr><td>+14</td><td><ul><li>SKAN siempre está disponible en los niveles de iOS y SDK, independientemente de la configuración de la ATT.</li><li>El marketer habilita SKAN desde el dashboard de AppsFlyer.</li></ul></td></tr></tbody></table>
 
 Desde la versión SDK V6.0.8, está disponible la <Anchor target="_blank" href="/marketers/es/docs/apple-app-clips-integration-guide">atribución de Apple App Clips</Anchor>. También puedes leer nuestra <Anchor target="_blank" href="https://www.appsflyer.com/resources/others/apple-app-clips">entrada de blog</Anchor> sobre Apple App Clips.
 
@@ -152,7 +152,7 @@ Colabora con tus desarrolladores móviles para implementar estas APIs adicionale
 
 > 📘 **Note**
 >
-> **Consulta también**
+> **Ver también**
 >
 > * Descripción general de las plataformas CTV, PC y consolas
 

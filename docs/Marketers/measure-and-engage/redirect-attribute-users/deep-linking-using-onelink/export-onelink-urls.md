@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Link Management
   created_at: '2022-01-09T11:58:46Z'
-  edited_at: '2026-10-03T00:17:03Z'
+  edited_at: '2026-12-10T14:25:56Z'
   id: 4416027813905
   locale: es
   section: Deep linking using OneLink
@@ -45,18 +45,18 @@ El archivo CSV contiene información sobre cada enlace de la siguiente manera:
 
 **Para descargar el CSV**:
 
-1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **Gestión de OneLink**.
+1. En AppsFlyer, en el menú lateral, selecciona **Engage** > **Gestión de OneLink**.
 2. Selecciona la plantilla de OneLink para la que deseas obtener una lista de enlaces.
 3. Haz clic en **Export**.  
    Se descarga el archivo CSV.
 
 <div id="traits-and-limitations" />
 
-### Características y limitaciones
+### Rasgos y limitaciones
 
-| **Rasgo** | **Comentarios** |
+| **Caducado** | **Observaciones** |
 | --- | --- |
 | Agencias | Solo pueden obtener los enlaces que crearon en función de la plantilla de OneLink. |
 | Anunciantes | Solo pueden obtener los enlaces que crearon en función de la plantilla de OneLink. |
 
-<div data-zendesk-anchors="export-onelink-urls=exportar-direcciones-url-de-onelink h_01HKA1YMN4J2HAXWWF00252XC3=exportar-direcciones-url-de-onelink traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01HKA1YMN4P9AR949BFCSG93VY=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="export-onelink-urls=exportar-direcciones-url-de-onelink h_01HKA1YMN4J2HAXWWF00252XC3=exportar-direcciones-url-de-onelink traits-and-limitations=rasgos-y-limitaciones h_01HKA1YMN4P9AR949BFCSG93VY=rasgos-y-limitaciones" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-08-25T08:58:17Z'
-  edited_at: '2026-08-12T12:16:22Z'
+  edited_at: '2026-12-10T14:18:40Z'
   id: 4406153487505
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -33,22 +33,21 @@ La integración de AppsFlyer con TUNE ofrece atribución de clic.
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de ponerte en contacto con el partner y abrir una cuenta con ellos.
 
-**Configura la integración:**
+**Para configurar la integración:**
 
 1. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
    **Nota:** El selector debe estar encendido <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner.
 2. Selecciona la aplicación correspondiente.
 3. Busca Tune y selecciona **Integrar**.
-4. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
-   **Nota:** El selector debe estar encendido<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner. Mantenlo activado mientras trabajes con Tune.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. Mantenlo activado mientras trabajes con Tune.
 5. Configura las pestañas restantes según sea necesario a continuación.
 
-| Pestaña de configuración | Nota |
+| Pestaña de configuración | Observaciones |
 | --- | --- |
 | **Integración** | Configura la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integración</Anchor> con opciones adicionales según sea necesario.<br /><br />El campo Custom\_TUNE\_tracking\_domain se usa para crear la URL de endpoint específica. Por ejemplo, si introduces "**greatapp**", tu URL de endpoint será:  <br />https://greatapp.go2cloud.org/aff_Isr?<br /><br />Usa el mismo nombre para el dominio de tracking personalizado de los eventos in-app. |
 | **Enlace de atribución** | Genera <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">enlaces de atribución.</Anchor> |
-| **Coste** | Obtén <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#cost-tab">datos de costo</Anchor>. |
-| **Cadena** | No disponible para este partner |
+| **Costo** | Obtén <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#cost-tab">datos de costo</Anchor>. |
+| **Ingresos publicitarios** | No disponible para este partner |
 | **Permisos** | Configura los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permissions-tab">permisos</Anchor> de la ad network según sea necesario. |
 
 **Para activar o editar la integración:**
@@ -74,7 +73,7 @@ Verifica  las versiones del SDK móvil de AppsFlyer:
 
 ### Paso 1: Configura enlaces para tus campañas
 
-* Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crear-una-plantilla-de-onelink">plantilla de OneLink</Anchor> para tus campañas de correo electrónico.
+* Crea una <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template#crea-una-plantilla-de-onelink">plantilla de OneLink</Anchor> para tus campañas de correo electrónico.
 * <Anchor target="_blank" href="/marketers/es/docs/brand-onelink-with-your-domain">Crea un enlace de marca.</Anchor>  
   Cuando se te pida que añadas un CNAME a tu dominio, usa `yourdomain.esplinks.appsflyer.com` en lugar de la URL que se ofrece en la página de creación del enlace de marca.  
   **Ejemplo:**

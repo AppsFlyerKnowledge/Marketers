@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-30T10:43:19Z'
-  edited_at: '2026-08-12T12:02:42Z'
+  edited_at: '2026-12-10T14:06:59Z'
   id: 4412316953105
   locale: es
   section: Previous SDK versions
@@ -48,13 +48,13 @@ El propósito del control de versiones incluye lo siguiente:
 
 Se garantiza que una versión de la API funcionará durante 2,5 años. Cada vez que se publique una nueva versión principal o secundaria del SDK, AppsFlyer establecerá una fecha de fin del soporte para la versión secundaria anterior (incluidas todas sus versiones de parche).
 
-**Las versiones heredadas del SDK para iOS y Android dejarán de recibir soporte siguiendo un ciclo fijo de seis meses.** Este ciclo está diseñado para avisar con antelación, lo que ayuda a los equipos a planificar con tiempo y mantener la funcionalidad completa de la app sin interrupciones. Actualizar a la versión más reciente del SDK garantiza el acceso a las funciones más recientes, una mayor estabilidad y soporte continuo.
+**Las versiones antiguas del SDK para iOS y Android dejarán de ser compatibles con un ciclo fijo de seis meses.** Este ciclo está diseñado para proporcionar aviso previo, lo que ayuda a los equipos a planificar con anticipación y mantener la funcionalidad completa de la aplicación sin interrupciones. La actualización a la última versión del SDK garantiza el acceso a las funciones más recientes, una estabilidad mejorada y soporte continuo.
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
-> Para garantizar una transición sin problemas, se recomienda a los desarrolladores de apps actualizar a la versión más reciente del SDK antes de la fecha de fin del soporte.
+> Para garantizar una transición fluida, se anima a los desarrolladores de aplicaciones a actualizar a la última versión del SDK antes de la fecha de finalización del soporte.
 
 <div id="end-of-support-vs-deprecated" />
 
@@ -62,8 +62,8 @@ Se garantiza que una versión de la API funcionará durante 2,5 años. Cada vez 
 
 AppsFlyer distingue entre las versiones del SDK **Obsoletas** y **Fin del soporte** para aclarar el nivel de soporte y el impacto en la medición de datos.
 
-* **Versiones obsoletas:** Versiones del SDK que ya no se recomiendan debido a problemas conocidos, como errores críticos. Estas versiones aún pueden enviar datos a AppsFlyer, pero no se recomienda seguir utilizándolas. Se recomienda encarecidamente actualizar a una versión compatible.
-* **Versiones de fin del soporte:** Versiones del SDK cuya medición se detiene por completo en todas las plataformas. Tanto en Android como en iOS, no se medirán las instalaciones, las sesiones ni los eventos in-app. Todo el tráfico procedente de estas versiones (salvo que AppsFlyer lo excluya específicamente) recibirá un código de estado 400. Esto significa que el SDK intentará enviar llamadas a la API con normalidad, pero los servidores de AppsFlyer las rechazarán y los datos no se procesarán.
+* **Versiones obsoletas:** Versiones del SDK que ya no se recomiendan debido a problemas conocidos, como errores críticos. Estas versiones aún pueden enviar datos a AppsFlyer, pero se desaconseja su uso continuo y se recomienda encarecidamente actualizar a una versión compatible. Se recomienda encarecidamente actualizar a una versión compatible.
+* **Versiones de fin del soporte:** Versiones del SDK para las que la medición está completamente detenida en todas las plataformas. Tanto para Android como para iOS, no se medirán las instalaciones, sesiones y eventos in-app. Cualquier tráfico de estas versiones (a menos que AppsFlyer lo excluya específicamente) recibirá un código de estado 400, lo que significa que el SDK intentará enviar llamadas de API como de costumbre, pero los servidores de AppsFlyer las rechazarán y los datos no se procesarán.
 
 <div id="what-happens-when-an-sdk-version-has-reached-its-end-of-support-date" />
 
@@ -75,9 +75,9 @@ Dado que la adopción lleva tiempo, se **recomienda encarecidamente** que tu des
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-android-sdk-release-notes">Notas de la versión del SDK de AppsFlyer para Android</Anchor>
-> * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-ios-sdk-release-notes">Notas de la versión del SDK de AppsFlyer para iOS</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-android-sdk-release-notes">Notas de la versión del SDK de Android de AppsFlyer</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-ios-sdk-release-notes">Notas de la versión del SDK para iOS de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="about-versioning=sobre-el-control-de-versiones h_01HE7RHYC4YGZWF9EKK96RPMAN=sobre-el-control-de-versiones why-do-we-need-version-control=por-qu%C3%A9-necesitamos-el-control-de-versiones h_01HE7RHYC4QSVTA4ZCHTKYQSAT=por-qu%C3%A9-necesitamos-el-control-de-versiones sdk-version-lifecycles=ciclo-de-vida-de-las-versiones-del-sdk h_01HE7RHYC41QN657ZTEQ0P45GD=ciclo-de-vida-de-las-versiones-del-sdk h_01JVHFG6PN34YFWNZKX2CYHJV8=importante end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto what-happens-when-an-sdk-version-is-sunset=qu%C3%A9-ocurre-cuando-una-versi%C3%B3n-del-sdk-alcanza-su-fecha-de-fin-del-soporte h_01HE7RHYC4EVSNA2F4DQ1594DH=qu%C3%A9-ocurre-cuando-una-versi%C3%B3n-del-sdk-alcanza-su-fecha-de-fin-del-soporte h_01HE7RPQBD858TQSF27NFGGP43=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-versioning=sobre-el-control-de-versiones h_01HE7RHYC4YGZWF9EKK96RPMAN=sobre-el-control-de-versiones why-do-we-need-version-control=por-qu%C3%A9-necesitamos-el-control-de-versiones h_01HE7RHYC4QSVTA4ZCHTKYQSAT=por-qu%C3%A9-necesitamos-el-control-de-versiones sdk-version-lifecycles=ciclo-de-vida-de-las-versiones-del-sdk h_01HE7RHYC41QN657ZTEQ0P45GD=ciclo-de-vida-de-las-versiones-del-sdk h_01JVHFG6PN34YFWNZKX2CYHJV8=importante end-of-support-vs-deprecated=fin-del-soporte-vs-obsoleto h_01JVHEKR4MTFV0FDHMTQW00BCS=fin-del-soporte-vs-obsoleto what-happens-when-an-sdk-version-is-sunset=qu%C3%A9-ocurre-cuando-una-versi%C3%B3n-del-sdk-alcanza-su-fecha-de-fin-del-soporte h_01HE7RHYC4EVSNA2F4DQ1594DH=qu%C3%A9-ocurre-cuando-una-versi%C3%B3n-del-sdk-alcanza-su-fecha-de-fin-del-soporte h_01HE7RPQBD858TQSF27NFGGP43=ver-tambi%C3%A9n" />

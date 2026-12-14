@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-20T16:30:47Z'
-  edited_at: '2026-09-29T00:01:07Z'
+  edited_at: '2026-12-10T13:54:05Z'
   id: 42120228484241
   locale: es
   section: Purchase and subscription validation
@@ -47,7 +47,7 @@ Utiliza la validación de recibos para tomar decisiones informadas y optimizar c
 
 Para más información, consulta:
 
-* <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation">Sobre la validación de recibos</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/about-receipt-validation">Acerca de la validación de recibos</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/set-up-receipt-validation">Configurar la validación de recibos</Anchor>
 
 <div id="roi360-store-revenuepremium" />
@@ -94,7 +94,7 @@ Utiliza las tablas a continuación para determinar qué solución se adapta mejo
 
 <Accordion title="Compara el soporte de eventos de compra in-app">
 
-| **Event name** | **Validación de recibos** | **Ingresos de la tienda ROI360** |
+| **Nombre del evento** | **Validación de recibos** | **Ingresos de la tienda ROI360** |
 | --- | --- | --- |
 | af\_compra | ✔ | ✔ |
 | af\_purchase\_refund<sup>*</sup> | ✖ | ✔ |
@@ -110,7 +110,7 @@ Utiliza las tablas a continuación para determinar qué solución se adapta mejo
 
 <Accordion title="Compara el soporte de eventos relacionados con suscripciones">
 
-| **Event name** | **Validación de recibos** | **Ingresos de la tienda ROI360** |
+| **Nombre del evento** | **Validación de recibos** | **Ingresos de la tienda ROI360** |
 | --- | --- | --- |
 | af\_ars\_trial\_started | ✔ | ✔ |
 | af\_ars\_trial\_canceled | ✖ | ✔ |

@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-20T11:51:44Z'
-  edited_at: '2026-08-12T12:20:36Z'
+  edited_at: '2026-12-10T14:22:36Z'
   id: 360001430625
   locale: es
   section: Meta campaign management partners
@@ -34,22 +34,21 @@ x-zendesk:
 
 **Para activar o editar la integración:**
 
-1. **Para activar:** En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
-   **Para editar:** En AppsFlyer, desde el menú lateral, selecciona **Colaborar** > **Integraciones Activas**.
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca al partner (`rokuads_int`) y selecciónalo.
-4. En la pestaña de **Integración** selecciona la aplicación para la integración y haz clic en **Activar partner**  
-   **Nota:** El selector debe estar encendido<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado) mientras</Anchor> trabajes con el partner.   
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración.   
    **Nota importante:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
 5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
 <div id="in-app-events" />
 
-### Eventos dentro de la aplicación
+### Eventos in-app
 
 1. Para enviar postbacks de eventos in-app a Kenshoo, activa **Postbacks de eventos in-app**.
-2. Configura la integración según las directrices que se indican <Anchor target="_blank" href="/marketers/es/docs/meta-ads-in-app-event-mapping#asignación-de-eventos-predefinidos">aquí</Anchor>.
-3. Haga clic en **Guardar**.
+2. Configura los ajustes según las directrices indicadas <Anchor target="_blank" href="/marketers/es/docs/meta-ads-in-app-event-mapping#asignación-de-eventos-predefinidos">aquí</Anchor>.
+3. Haz clic en **Guardar**.
 
 <Image align="center" alt="meta_campaign_management_partner_settings.png" src="https://files.readme.io/776ce8b6017e1f39186df6a9e1614b6eeed7585327156369c9650d2f9645f42b-14238309599121.png" />
 
@@ -57,7 +56,7 @@ x-zendesk:
 
 Busca al partner y selecciónalo.
 
-Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>.
+Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>.
 
 <div id="configuring-on-kenshoo" />
 
@@ -65,4 +64,4 @@ Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-
 
 Cuando configures tus campañas en Kenshoo, el nombre de la campaña debe empezar por "**kenshoo\_**".
 
-<div data-zendesk-anchors="setting-up-kenshoo=configuraci%C3%B3n-de-kenshoo h_01HKA16D48JGQAXKNWPS1MM841=configuraci%C3%B3n-de-kenshoo inapp-events=eventos-dentro-de-la-aplicaci%C3%B3n h_01HKA16D48XD9E54N8N84R5W4C=eventos-dentro-de-la-aplicaci%C3%B3n configuring-on-kenshoo=configuraci%C3%B3n-en-kenshoo h_01HKA16D48F3SH874DHCPRA40M=configuraci%C3%B3n-en-kenshoo" />
+<div data-zendesk-anchors="setting-up-kenshoo=configuraci%C3%B3n-de-kenshoo h_01HKA16D48JGQAXKNWPS1MM841=configuraci%C3%B3n-de-kenshoo inapp-events=eventos-in-app h_01HKA16D48XD9E54N8N84R5W4C=eventos-in-app configuring-on-kenshoo=configuraci%C3%B3n-en-kenshoo h_01HKA16D48F3SH874DHCPRA40M=configuraci%C3%B3n-en-kenshoo" />

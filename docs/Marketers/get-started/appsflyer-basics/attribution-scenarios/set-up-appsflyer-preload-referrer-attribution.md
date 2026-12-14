@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-03-02T09:54:10Z'
-  edited_at: '2026-09-17T00:09:40Z'
+  edited_at: '2026-12-10T14:02:31Z'
   id: 4543811207313
   locale: es
   section: Attribution scenarios
@@ -82,9 +82,8 @@ La precarga/clic para descargar los datos de rendimiento de la campaña de engag
 2. Selecciona el partner de precarga.
 3. En la pestaña **Integración**, activa **Atribución de precarga**.  
    <Image align="center" alt="" src="https://files.readme.io/d2c08125ca318b4bde60b51668692f21b88e292ca1b3f4fef54b77df779815cb-15585078780433.png" width="538px" />
-4. **Establece la duración de la ventana de lookback de precarga**. Intervalo: 1-180 días
-5. [Opcional] Activa **Igual prioridad de atribución de precarga.**.  
-    Esto le da a los clics deterministas la misma prioridad de atribución que a la atribución de precarga, lo que significa que si se registra un clic determinista entre el engagement de la referencia de precarga y la instalación, el clic obtiene la atribución bajo la lógica de atribución estándar de último toque, en lugar de ser reemplazado por la referencia de precarga.
+4. **Establece la duración de la ventana retrospectiva de precarga**. Intervalo: 1-180 días
+5. [Opcional] Activa **Igual prioridad de atribución de precarga.** Esto le da a los clics deterministas la misma prioridad de atribución que a la atribución de precarga, lo que significa que si se registra un clic determinista entre el engagement del referente de precarga y la instalación, el clic obtiene la atribución bajo la lógica de atribución estándar de último toque, en lugar de ser reemplazado por el referente de precarga.
 6. Haz clic en **Guardar integración**.
 7. Informa al partner de precarga de que estás listo para atribuir sus campañas.
 
@@ -110,8 +109,8 @@ Los rasgos específicos de la referencia de precarga de Samsung son los siguient
 | --- | --- |
 | Nombre de la integración | samsung\_int |
 | Versión del SDK | v6.16.0 |
-| Tipo de coincidencia | `preload_rfr` |
+| Suscripción IAP | `preload_rfr` |
 | Dashboard general | Los engagements cuentan como clics en los reportes agregados y dashboards. Se agregan a nivel de partner de precarga (fuente de medios) y campaña. |
-| Reportes de raw data | <ul><li>Los engagements están disponibles en los reportes de clics solo a través de Data Locker.</li><li>En los reportes de instalación, los eventos de precarga NO se encuentran en la URL original debido a las restricciones de privacidad de Samsung.</li><li>Pueden identificarse en el parámetro `af_engagement_type` como `preload`.</li></ul> |
+| SKAN general | <ul><li>Los engagements están disponibles en los reportes de clics solo a través de Data Locker.</li><li>En los reportes de instalación, los eventos de precarga NO se encuentran en la URL original debido a las restricciones de privacidad de Samsung.</li><li>Pueden identificarse en el parámetro `af_engagement_type` como `preload`.</li></ul> |
 
 <div data-zendesk-anchors="appsflyer-preload-referrer-attribution=visi%C3%B3n-general h_01HEKAF7K41PH189PSCKBRF070=visi%C3%B3n-general partners-supporting-preload-referrer-campaigns=partners-que-soportan-las-campa%C3%B1as-de-referencia-de-precarga h_01HEKAF7K5CWX2P9TY8M0MTQAM=partners-que-soportan-las-campa%C3%B1as-de-referencia-de-precarga preload-referrer-options=opciones-de-referencia-de-precarga h_01HEKAF7K4H3HNAMEYM6C58Y29=opciones-de-referencia-de-precarga view-preload-attribution-data=ver-datos-de-atribuci%C3%B3n-de-precarga h_01HEKAF7K4GJDDPHCFTTC75YBS=ver-datos-de-atribuci%C3%B3n-de-precarga set-up-preload-referrer-attribution=configurar-la-atribuci%C3%B3n-de-referencias-de-precarga h_01HEKAF7K41RBRVXC6GF6PCN3Y=configurar-la-atribuci%C3%B3n-de-referencias-de-precarga samsung-preload-referrer=referencia-de-precarga-de-samsung h_01JCB6K81QRK2NM983SJBYD9M3=referencia-de-precarga-de-samsung set-up-samsung-preload-referrer-attribution=configurar-la-atribuci%C3%B3n-de-referencias-de-precarga-de-samsung h_01M2JCPMNY1ZACWQTDDGZCF2X9=configurar-la-atribuci%C3%B3n-de-referencias-de-precarga-de-samsung traits-and-limitation=rasgos-y-limitaciones h_01JDPYAV86PT14C91ZQ2D9XTZ2=rasgos-y-limitaciones" />

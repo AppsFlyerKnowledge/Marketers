@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2022-01-31T14:00:18Z'
-  edited_at: '2026-08-22T00:33:34Z'
+  edited_at: '2026-12-10T14:26:23Z'
   id: 4419148952721
   locale: es
   section: Email service providers
@@ -73,7 +73,7 @@ Sin embargo, con los ESP que admiten enlaces universales además de su dominio d
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Si aún no lo has hecho, asegúrate de que has configurado tu aplicación para que admita <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Deep Linking con OneLink</Anchor>.
 
@@ -101,7 +101,7 @@ Después de configurar tu dominio de registro de clics para que admita enlaces u
    * *af\_ios\_url*: dónde redirigir a los usuarios que no tienen la aplicación y hacen clic en el enlace desde un dispositivo iOS.
    * *af\_android\_url:* dónde redirigir a los usuarios que no tienen la aplicación y hacen clic en el enlace desde un dispositivo Android.
 3. Inserta la URL de OneLink en el correo electrónico.  
-   Fecha y hora del toque del contributor[n]
+   Ejemplo:
 
    ```html
    <a href="links.example.com data-msys-sublink="appsflyer">¡Enlace a tu aplicación!</a>

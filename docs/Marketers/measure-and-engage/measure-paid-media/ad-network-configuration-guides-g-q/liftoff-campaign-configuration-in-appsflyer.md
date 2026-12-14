@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-03-28T09:38:23Z'
-  edited_at: '2026-09-11T00:24:01Z'
+  edited_at: '2026-12-10T14:17:34Z'
   id: 209731633
   locale: es
   section: Ad network configuration guides (G-Q)
@@ -37,17 +37,17 @@ x-zendesk:
 
 ## Configuración de Liftoff
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de partners > Marketplace**.  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (active) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -92,7 +92,7 @@ Selecciona **Todas las fuentes, incluidas las orgánicas** para que toda tu base
 3. Si eliges seleccionar eventos manualmente, haz clic en **Agregar evento** para añadir un evento de SDK a la lista.
 4. Rellena los siguientes datos:
 
-| Nombre del parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre del evento de SDK** (solo obligatorio para la selección manual) | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK o desde eventos de servidor a servidor.  <br />**Consejo**: si no ves el evento que quieres en la lista, actívalo en un dispositivo con una instalación no orgánica y vuelve a comprobarlo. |
 | **Opción de envío** | Selecciona la opción de envío para el evento:  <br />**Solo este partner** para los eventos que provienen **solo** de usuarios atribuidos a Liftoff.  <br />**Todas las fuentes, incluidas las orgánicas** para que toda tu base de usuarios esté disponible para ser reportada al partner |
@@ -106,8 +106,8 @@ Selecciona **Todas las fuentes, incluidas las orgánicas** para que toda tu base
 
 <Accordion title="Pestaña de enlaces de atribución">
 
-Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes usar un enlace de plataforma única o un <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">OneLink</Anchor>.  
-<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Obtén más información sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
+Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un OneLink.  
+<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
 
 **Para generar un enlace de atribución,** sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#attribution-link-tab">estas instrucciones</Anchor>.
 
@@ -117,13 +117,13 @@ Genera y guarda enlaces de atribución y envíalos al partner para que te atribu
 
 <Accordion title="Pestaña de costos">
 
-AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costes de ad network</Anchor> para obtener todos los detalles sobre las dimensiones, métricas y funciones compatibles. **Nota**: Los datos de costos requieren una suscripción a ROI360.
+AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener detalles completos sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
 
 **Para habilitar la API de costos**:
 
 * Sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">estas instrucciones de integración</Anchor>.
 
-<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costes</Anchor> y la última vez que AppsFlyer logró extraer los datos de costes coincidentes en el dashboard de estado de la integración de costes (e ingresos por publicidad) o en el dashboard de la ad network individual.
+<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el panel de control de estado de la integración de costos (e ingresos por publicidad) o en el panel de control de la red de publicidad individual.
 
 </Accordion>
 
@@ -152,7 +152,7 @@ Usa estos selectores para otorgarle permisos a una ad network para que maneje su
 * **Permitir la configuración de la integración**: permite que el partner configure la pestaña integración (con excepción de postbacks de eventos in-app).
 * **Permitir la configuración de postbacks de eventos in-app**: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña integración.
 * **Permitir el acceso a tu reporte de retención**: solo para los datos propios de retención del partner.
-* **Permitir acceso a tus datos agregados de usuarios fieles** - solo a los datos agregados de usuarios fieles propios del partner
+* **Permitir acceso a tus datos agregados de usuarios fieles** - solo a los datos de usuarios fieles propios del partner
 * **Permitir acceso a tus datos agregados de eventos in-app** - solo a los datos de eventos in-app propios del partner
 * **Permitir acceso a tus datos agregados de ingresos**: solo para los datos de ingresos atribuidos al partner.
 * **Permitir el acceso a tu dashboard de Protect360**: solo para los datos propios de Protect360 del partner, y siempre que la característica esté habilitada para el anunciante.
@@ -196,7 +196,7 @@ Saber más sobre <Anchor target="_blank" href="/partners/es/docs/about-agency-ac
 1. <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">Para dar soporte a SKAdNetwork, actualiza tu SDK de AppsFlyer a la versión más reciente</Anchor>.
 2. En AppsFlyer Conversion Studio, <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#configuración-de-valores-de-conversión-en-skan-conversion-studio">configura los valores de conversión para medir los eventos que quieras</Anchor>.
 3. Comparte con Liftoff el objetivo de tu campaña y el evento final con el que quieres optimizar tus campañas. Se recomienda que tu evento final se correlacione con tu evento preferido y ocurra cerca del momento de la instalación.  
-   Por ejemplo,
+   Por ejemplo:
    * **Campañas de CPA:** Comparte el evento requerido y el objetivo de CPA que se usarán para la optimización de campañas de SKAdNetwork.
    * **Campañas de CPI:** Comparte el objetivo de CPI que se usará para la optimización de campañas de SKAdNetwork.
 4. Ponte en contacto con tu equipo de cuentas de Liftoff para confirmar que los postbacks de SKAdNetwork se están enviando con valores de conversión.

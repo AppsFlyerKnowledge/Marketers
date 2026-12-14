@@ -11,7 +11,7 @@ x-zendesk:
   content_tags:
     - Marketers
   created_at: '2026-11-01T17:06:19Z'
-  edited_at: '2026-11-04T04:20:49Z'
+  edited_at: '2026-12-10T14:37:05Z'
   id: 52556274395537
   locale: es
   section: Attribution concepts
@@ -74,7 +74,7 @@ Atribuye las instalaciones de la app al motor de búsqueda o al motor de respues
 1. Un usuario hace clic en un resultado de búsqueda no pagado o en un enlace de una respuesta de IA y llega a tu sitio web.
 2. La página muestra un botón de descarga que funciona con Smart Script. Como el usuario no tiene tu app instalada, el botón lo lleva a la tienda de aplicaciones.
 3. Smart Script crea un enlace de atribución de AppsFlyer. Su fuente de medios (`pid`) se basa en la referencia web, es decir, la página de la que procede el usuario. Por ejemplo, un usuario llega desde google.com y la visita no tiene ningún indicador de pago (`pid`, parámetros UTM, `gclid`, `gbraid` ni `wbraid`). En ese caso, Smart Script puede establecer `pid=google_organic_seo`.
-4. El usuario instala la app y la abre por primera vez. AppsFlyer puede atribuir la instalación a ese clic y al motor de búsqueda o motor de respuestas de IA que envió al usuario a tu sitio web.
+4. El usuario instala la aplicación y la abre por primera vez. AppsFlyer puede atribuir la instalación a ese clic y al motor de búsqueda o motor de respuestas de IA que envió al usuario a tu sitio web.
 
 <Image align="center" alt="Google Chrome 2026-11-01 19.18.06.png" src="https://files.readme.io/5032ea848a80a61233e20a1ff710f148e42f478dc9ecfaf2be45b9b5d990ea31-52588329958673.png" width="2250px" />
 
@@ -103,7 +103,7 @@ Más información sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-
 
 <div id="data-availability" />
 
-## Disponibilidad de los datos
+## Disponibilidad de datos
 
 El tráfico de SEO y AEO aparece en AppsFlyer de la siguiente forma:
 
@@ -128,33 +128,33 @@ AppsFlyer atribuye el tráfico de los siguientes motores.
 
 ### ¿La atribución de SEO y AEO tiene algún costo adicional?
 
-No. Está incluida en tu suscripción. Las conversiones orgánicas cuentan para tu paquete del mismo modo que las no orgánicas.
+N.º Está incluida en tu suscripción. Las conversiones orgánicas cuentan para tu paquete del mismo modo que las no orgánicas.
 
 <div id="can-i-customize-the-seo-or-aeo-media-source-name" />
 
 ### ¿Puedo personalizar el nombre de la fuente de medios de SEO o AEO?
 
-No. AppsFlyer establece el nombre de la fuente de medios.
+N.º AppsFlyer establece el nombre de la fuente de medios.
 
 <div id="does-appsflyer-attribute-an-install-when-the-user-taps-an-install-button-shown-in-the-search-results" />
 
 ### ¿AppsFlyer atribuye una instalación cuando el usuario toca un botón de instalación que aparece en los resultados de búsqueda?
 
-No. En ese flujo, AppsFlyer no puede recopilar la información necesaria para la atribución.
+N.º En ese flujo, AppsFlyer no puede recopilar la información necesaria para la atribución.
 
 <div id="is-keyword-search-term-or-prompt-data-available" />
 
 ### ¿Hay datos disponibles sobre palabras clave, términos de búsqueda o prompts?
 
-No. La referencia web no incluye esta información.
+N.º La referencia web no incluye esta información.
 
 <div id="see-also" />
 
-## Consulta también
+## Ver también
 
 * <Anchor target="_blank" href="/marketers/es/docs/about-traffic-source-resolution">Acerca de la resolución de la fuente de tráfico</Anchor>
-* <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors">Configurar Smart Script para convertir a los visitantes web</Anchor>
-* <Anchor target="_blank" href="/marketers/es/docs/set-up-organic-search-seo-and-organic-ai-answers-aeo-re-engagement-attribution">Configurar la atribución de re-engagement de búsqueda orgánica (SEO) y de respuestas orgánicas de IA (AEO)</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/set-up-smart-script-to-convert-web-visitors">Configura Smart Script para convertir a los visitantes de la web</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/set-up-organic-search-seo-and-organic-ai-answers-aeo-re-engagement-attribution">Configura la atribución de re-engagement de búsqueda orgánica (SEO) y respuestas orgánicas de IA (AEO)</Anchor>
 * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">Modelo de atribución de AppsFlyer</Anchor>
 
-<div data-zendesk-anchors="h_01M6C15DBDG1JVJ11WZ2ZB5A0R=acerca-de-la-atribuci%C3%B3n-de-seo-y-aeo h_01M6C15DBDFD0H52Y2V2X9J89K=recorridos-de-usuario-compatibles h_01M6C15DBDKJH8NN771ED3ZWVX=caso-de-uso-1-medici%C3%B3n-web h_01M6C15DBDY5Y4KM23NBYN12RH=caso-de-uso-2-medici%C3%B3n-de-instalaciones-de-la-app h_01M6C15DBDK3HC4SD9X9V7BGWD=caso-de-uso-3-medici%C3%B3n-del-re-engagement-de-la-app h_01M6C15DBDSSBM7JK28KT01EA9=disponibilidad-de-los-datos h_01M6C15DBDQSE84ZGBJ7EBHR99=motores-de-b%C3%BAsqueda-y-motores-de-respuestas-de-ia-compatibles h_01M6C15DBDFQ4R4CE8021ANQ8Z=preguntas-frecuentes h_01M6C15DBDP74VR7JTPMMDP91H=la-atribuci%C3%B3n-de-seo-y-aeo-tiene-alg%C3%BAn-costo-adicional h_01M6C15DBDSVC2E5HTRPJ27PM2=puedo-personalizar-el-nombre-de-la-fuente-de-medios-de-seo-o-aeo h_01M6C15DBD6Q000S8S8VZ2PEK9=appsflyer-atribuye-una-instalaci%C3%B3n-cuando-el-usuario-toca-un-bot%C3%B3n-de-instalaci%C3%B3n-que-aparece-en-los-resultados-de-b%C3%BAsqueda h_01M6C15DBDQ2JPM01NX82N110A=hay-datos-disponibles-sobre-palabras-clave-t%C3%A9rminos-de-b%C3%BAsqueda-o-prompts h_01M6C15DBD6442ATGZVZNZKGJ9=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01M6C15DBDG1JVJ11WZ2ZB5A0R=acerca-de-la-atribuci%C3%B3n-de-seo-y-aeo h_01M6C15DBDFD0H52Y2V2X9J89K=recorridos-de-usuario-compatibles h_01M6C15DBDKJH8NN771ED3ZWVX=caso-de-uso-1-medici%C3%B3n-web h_01M6C15DBDY5Y4KM23NBYN12RH=caso-de-uso-2-medici%C3%B3n-de-instalaciones-de-la-app h_01M6C15DBDK3HC4SD9X9V7BGWD=caso-de-uso-3-medici%C3%B3n-del-re-engagement-de-la-app h_01M6C15DBDSSBM7JK28KT01EA9=disponibilidad-de-datos h_01M6C15DBDQSE84ZGBJ7EBHR99=motores-de-b%C3%BAsqueda-y-motores-de-respuestas-de-ia-compatibles h_01M6C15DBDFQ4R4CE8021ANQ8Z=preguntas-frecuentes h_01M6C15DBDP74VR7JTPMMDP91H=la-atribuci%C3%B3n-de-seo-y-aeo-tiene-alg%C3%BAn-costo-adicional h_01M6C15DBDSVC2E5HTRPJ27PM2=puedo-personalizar-el-nombre-de-la-fuente-de-medios-de-seo-o-aeo h_01M6C15DBD6Q000S8S8VZ2PEK9=appsflyer-atribuye-una-instalaci%C3%B3n-cuando-el-usuario-toca-un-bot%C3%B3n-de-instalaci%C3%B3n-que-aparece-en-los-resultados-de-b%C3%BAsqueda h_01M6C15DBDQ2JPM01NX82N110A=hay-datos-disponibles-sobre-palabras-clave-t%C3%A9rminos-de-b%C3%BAsqueda-o-prompts h_01M6C15DBD6442ATGZVZNZKGJ9=ver-tambi%C3%A9n" />

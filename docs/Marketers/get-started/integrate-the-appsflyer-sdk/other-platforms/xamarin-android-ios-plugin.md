@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-07-17T08:20:33Z'
-  edited_at: '2026-08-12T12:02:39Z'
+  edited_at: '2026-12-10T14:06:57Z'
   id: 210485006
   locale: es
   section: Other platforms
@@ -31,7 +31,7 @@ x-zendesk:
 
 > 🚧 **Importante:**
 >
-> El 1 de marzo de 2020, AppsFlyer dejó de usar versiones antiguas del SDK. Para saber qué versiones se han dejado de usar, cómo te afecta y cómo actualizar a la última versión del SDK, haz clic aquí.
+> El 1 de marzo de 2020, AppsFlyer dejó de usar las versiones antiguas del SDK. Para saber qué versiones se han dejado de usar, cómo te afecta y cómo actualizar a la última versión del SDK, haz clic aquí.
 
 **Android:** Sigue estas instrucciones para el binding de AppsFlyer para Xamarin Android: <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/XamarinAndroidBinding">https://github.com/AppsFlyerSDK/XamarinAndroidBinding</Anchor>
 

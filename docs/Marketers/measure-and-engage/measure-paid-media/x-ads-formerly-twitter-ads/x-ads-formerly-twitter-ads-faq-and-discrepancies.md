@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T09:34:59Z'
-  edited_at: '2026-11-03T01:58:52Z'
+  edited_at: '2026-12-10T14:24:21Z'
   id: 4410464352017
   locale: es
   section: X Ads (formerly Twitter Ads)
@@ -92,11 +92,12 @@ Digamos que la integrante de tu equipo es Jenny y que su identificador es @jenny
 <Accordion title="¿Hay alguna instrucción especial para las agencias?">
 
 Sí.  
+
 Cuando una agencia crea una nueva campaña de Twitter, el nombre de la campaña debe comenzar con el nombre de la agencia seguido de un guion bajo (Ejemplo: "NombredeAgencia\_Campaña1").
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Para establecer la conexión entre AppsFlyer y Twitter, el anunciante DEBE configurar Twitter de modo que permita a las agencias procesar tráfico de Twitter.
 
@@ -147,8 +148,7 @@ Para conocer detalles sobre cómo configurar una Campaña de Retargeting de Twit
 
 <Accordion title="¿La función de retargeting afecta los eventos in-app que se envían a Twitter?">
 
-Sí. Si está activada la función de retargeting, AppsFlyer no enviará lo postbacks del evento af\_app\_opened a Twitter, a pedido de Twitter.  
-Ten en cuenta que si la ventana de configuración de Twitter permite esta selección, los postbacks de af\_app\_opened no se enviarán con la función de retargeting.
+Sí. Si está activada la función de retargeting, AppsFlyer no enviará lo postbacks del evento af\_app\_opened a Twitter, a pedido de Twitter.Ten en cuenta que si la ventana de configuración de X Ads permite esta selección, los postbacks de af\_app\_opened no se enviarán con la función de retargeting.
 
 </Accordion>
 
@@ -226,20 +226,20 @@ Aunque trabajamos en estrecha colaboración con X Ads, podrían aparecer discrep
 
 A continuación enumeraremos los motivos frecuentes de tales discrepancias que deben tener en cuenta los anunciantes:
 
-| Causa | Anuncios X | fuentes de medios |
+| Causa | Anuncios X | AppsFlyer |
 | --- | --- | --- |
-| **Ventana de atribuciones** | X Ads permite que sus usuarios configuren la ventana de atribución y admite atribuciones por clics y por impresiones. De manera predeterminada, 14 días para las atribuciones por clics y 1 día para las atribuciones por impresiones. | Si no configuraste la ventana retrospectiva de atribución de AppsFlyer para X Ads con los mismos valores que figuran en X Ads, pueden surgir discrepancias. |
-| **Atribución de fuentes multicanal** | La atribución en X Ads funciona tal como se especificó antes, independientemente de otras fuentes. | AppsFlyer usa la atribución de último clic (puedes encontrar más información sobre la atribución de AppsFlyer <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">aquí</Anchor>). |
+| **Ventana de atribución** | X Ads permite que sus usuarios configuren la ventana de atribución y admite atribuciones por clics y por impresiones. De manera predeterminada, 14 días para las atribuciones por clics y 1 día para las atribuciones por impresiones. | Si no configuraste la ventana retrospectiva de atribución de AppsFlyer para X Ads con los mismos valores que figuran en X Ads, pueden surgir discrepancias. |
+| **Atribución de Fuentes Multicanal** | La atribución en X Ads funciona tal como se especificó antes, independientemente de otras fuentes. | AppsFlyer usa la atribución de último clic (puedes encontrar más información sobre la atribución de AppsFlyer <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">aquí</Anchor>). |
 | **Diferencias en la zona horaria** | La zona horaria de X Ads está definida por la zona horaria configurada de la aplicación del anunciante. | La zona horaria predeterminada de AppsFlyer es UTC±00:00, pero el anunciante puede configurar cualquier zona horaria. |
 | **Diferencias en la hora de instalación** | X Ads muestra las instalaciones en función de la hora del clic (lo que se conoce como "hora de engagement"). | AppsFlyer muestra la hora en que se abrió la aplicación por primera vez. |
-| **Tipo de interacción de atribución** | La atribución de X Ads se basa en sus propios clics e impresiones. | AppsFlyer prioriza la atribución por clics por sobre la atribución por impresiones. Si X Ads cuenta una impresión y AppsFlyer detecta un clic adicional dentro de la ventana de atribución por clics, el clic de otra fuente se atribuye en el panel de control de AppsFlyer. En X Ads, se atribuye la impresión y se presenta en su panel de control. |
+| **Tipo de toque para la atribución** | La atribución de X Ads se basa en sus propios clics e impresiones. | AppsFlyer prioriza la atribución por clics por sobre la atribución por impresiones. Si X Ads cuenta una impresión y AppsFlyer detecta un clic adicional dentro de la ventana de atribución por clics, el clic de otra fuente se atribuye en el panel de control de AppsFlyer. En X Ads, se atribuye la impresión y se presenta en su panel de control. |
 | **Configuración de X Ads para compartir datos** | X Ads permite que sus usuarios NO <Anchor target="_blank" href="https://twitter.com/settings/account/personalization">compartan sus datos personales con terceros</Anchor>. Estos datos incluyen los anuncios con los que interactúan.<br /><br />Las estadísticas del panel de control de X Ads reflejan todos los engagements, incluidos los usuarios que han optado por no compartir los datos. | AppsFlyer muestra los datos agregados de estos usuarios de X Ads, pero no reporta su raw data a nivel de usuario (más <Anchor target="_blank" href="/marketers/es/docs/x-ads-formerly-twitter-ads-setup-guide-overview#privacidad-del-usuario-de-x-ads">detalles</Anchor>). |
 | **Lógica de re-engagement de X Ads** | X Ads cuenta usuarios únicos. Si un usuario se vuelve a comprometer más de una vez como resultado de la misma campaña, X Ads muestra estos engagements como una conversión. | AppsFlyer cuenta cada instancia de re-engagement y, por lo tanto, en un caso similar, muestra estos engagements como varias conversiones. |
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Como consecuencia de las <Anchor target="_blank" href="/marketers/es/docs/implement-validation-rules-to-prevent-fraud">reglas de validación de AppsFlyer</Anchor>, los resultados pueden diferir en los paneles de control ya que algunas instalaciones se muestran en Twitter, pero no se muestran en el panel de control de AppsFlyer.
 
-<div data-zendesk-anchors="twitter-ads-faq-and-discrepancies=preguntas-frecuentes-y-discrepancias-sobre-twitter-ads h_01HE7S15F9YR28FBA1TYCE3N0X=preguntas-frecuentes-y-discrepancias-sobre-twitter-ads h_01HE7S15F9NSQJSP268B0WF0JP=who-can-perform-the-twitter-setup-on-appsflyer h_01HE7S15F9PFZ8CATJC5YWC6QP=what-happens-if-no-twitter-accounts-are-selected-for-attributing-on-appsflyer h_01HE7S15F989Y94YFJ7TGK7QN5=do-the-account-owner-and-the-team-members-see-the-same-twitter-data h_01HE7S15F9GNWTK2N50GAHN52Q=how-do-i-disconnect-twitter-from-appsflyer h_01HE7S15F9CE4F29R97EVCG791=is-it-possible-to-attribute-installs-to-multiple-twitter-accounts h_01HE7S15F9G4M44CB2Q1KQMJPJ=any-special-instructions-for-agencies h_01HE7S15F9VG8XMJE7YSNN245P=nota h_01HE7S15F9A7BBAW8BNN6H4AKQ=do-you-make-twitters-raw-data-available-to-agencies h_01HE7S15F9MM26SGKMAPGDH9F8=im-clicking-save-close-but-twitters-configuration-is-not-saved-help h_01HE7S15F923NKTTCS3Z1C40B5=how-can-i-set-up-retargeting-campaigns-with-twitter h_01HE7S15F931EWS48QVCQYPBCH=does-retargeting-affect-inapp-events-sending-to-twitter h_01HE7S15F98VN1TS99751S34C5=how-can-i-stop-measuring-twitter-attributions h_01HE7S15F9MEKBKAQ3NA76TFKY=can-an-agency-measure-twitter-attributions-for-advertisers h_01HE7S15F921V3T885F39VSPCQ=can-an-agency-configure-inapp-events-for-twitter for-how-long-do-you-keep-twitter%E2%80%99s-userlevel-data=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F90RXSWJ7HV3GSJB65=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F9B39KV628NSD29P6P=why-do-i-see-duplicated-cost-data h_01HE7S15F9N3CCJEMAD2QB38F9=im-trying-to-link-my-twitter-account-with-appsflyer-but-i-get-an-error-message discrepancies-between-twitter-and-appsflyer=discrepancias-entre-x-ads-y-appsflyer h_01HE7S15F9YWCY883DP9TEGQXK=discrepancias-entre-x-ads-y-appsflyer h_01HE7S15FAPS2696J3KQG3P3ME=nota-1" />
+<div data-zendesk-anchors="twitter-ads-faq-and-discrepancies=preguntas-frecuentes-y-discrepancias-sobre-twitter-ads h_01HE7S15F9YR28FBA1TYCE3N0X=preguntas-frecuentes-y-discrepancias-sobre-twitter-ads h_01HE7S15F9NSQJSP268B0WF0JP=who-can-perform-the-twitter-setup-on-appsflyer h_01HE7S15F9PFZ8CATJC5YWC6QP=what-happens-if-no-twitter-accounts-are-selected-for-attributing-on-appsflyer h_01HE7S15F989Y94YFJ7TGK7QN5=do-the-account-owner-and-the-team-members-see-the-same-twitter-data h_01HE7S15F9GNWTK2N50GAHN52Q=how-do-i-disconnect-twitter-from-appsflyer h_01HE7S15F9CE4F29R97EVCG791=is-it-possible-to-attribute-installs-to-multiple-twitter-accounts h_01HE7S15F9G4M44CB2Q1KQMJPJ=any-special-instructions-for-agencies h_01HE7S15F9VG8XMJE7YSNN245P=advertencia h_01HE7S15F9A7BBAW8BNN6H4AKQ=do-you-make-twitters-raw-data-available-to-agencies h_01HE7S15F9MM26SGKMAPGDH9F8=im-clicking-save-close-but-twitters-configuration-is-not-saved-help h_01HE7S15F923NKTTCS3Z1C40B5=how-can-i-set-up-retargeting-campaigns-with-twitter h_01HE7S15F931EWS48QVCQYPBCH=does-retargeting-affect-inapp-events-sending-to-twitter h_01HE7S15F98VN1TS99751S34C5=how-can-i-stop-measuring-twitter-attributions h_01HE7S15F9MEKBKAQ3NA76TFKY=can-an-agency-measure-twitter-attributions-for-advertisers h_01HE7S15F921V3T885F39VSPCQ=can-an-agency-configure-inapp-events-for-twitter for-how-long-do-you-keep-twitter%E2%80%99s-userlevel-data=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F90RXSWJ7HV3GSJB65=for-how-long-do-you-keep-twitter-s-userlevel-data h_01HE7S15F9B39KV628NSD29P6P=why-do-i-see-duplicated-cost-data h_01HE7S15F9N3CCJEMAD2QB38F9=im-trying-to-link-my-twitter-account-with-appsflyer-but-i-get-an-error-message discrepancies-between-twitter-and-appsflyer=discrepancias-entre-x-ads-y-appsflyer h_01HE7S15F9YWCY883DP9TEGQXK=discrepancias-entre-x-ads-y-appsflyer h_01HE7S15FAPS2696J3KQG3P3ME=advertencia-1" />

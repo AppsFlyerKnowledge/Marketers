@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-04T15:44:00Z'
-  edited_at: '2026-08-12T12:13:26Z'
+  edited_at: '2026-12-10T14:16:55Z'
   id: 208278016
   locale: es
   section: Ad network configuration guides (A-F)
@@ -37,7 +37,7 @@ x-zendesk:
 3. Haz clic en **Configurar integración**.
 4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
     Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe en la sección a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Clickzoot incluye 3 pestañas activas: Integración, Enlace de atribución y Permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -67,7 +67,7 @@ La pestaña Integración está dividida en distintas secciones, tal como se desc
 
 ### Configuración general
 
-**Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.**
+**ID de oferta**
 
 Clickzoot se conecta con AppsFlyer a través de un ID de oferta único. Si aún no lo tienes, debes obtenerlo de Clickzoot para continuar con la integración.
 
@@ -93,7 +93,7 @@ En esta sección, puedes asignar tus eventos de AppsFlyer con Clickzoot mediante
 4. Haz clic en **Agregar evento** para agregar un evento del SDK a la lista.
 5. Completa los siguientes parámetros:
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento del SDK** | El nombre del evento tal como lo recibe AppsFlyer, ya sea del SDK integrado en tu aplicación o de eventos de servidor a servidor.  <br />**Consejo**: Si no ves el evento que buscas en la lista, asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento según lo define Clickzoot.  <br />Obtén el ID de evento correspondiente de Clickzoot e introdúcelo en el campo de texto. |
@@ -111,7 +111,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -123,22 +123,22 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio** - define nombres de conjunto de anuncios para comparar diferentes creativos dentro de conjuntos de anuncios específicos, dentro de campañas específicas de Clickzoot.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** e **ID de subsitio** - configura el parámetro de ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, recomendamos limitar la cantidad de IDs de sitio utilizados y usar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor** - utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 Agrega cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en un nuevo cuadro de parámetro. Para obtener más información sobre <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**la estructura y los parámetros del enlace de atribución de AppsFlyer**</Anchor>.
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
-Este control deslizante te permite establecer el **tiempo máximo entre el clic y la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Clickzoot.
+Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Clickzoot.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí puedes encontrar más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <div id="click-attribution-link" />
 
@@ -188,4 +188,4 @@ Aprende más acerca de cómo otorgar <Anchor target="_blank" href="/marketers/es
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-clickzoot=configuraci%C3%B3n-de-clickzoot h_01HKWB2T5BJFHZN82BHC97JWRZ=configuraci%C3%B3n-de-clickzoot h_01HKWB2T5BWSQPVDPAFYV8KD2N=consejo activate-partner=activar-socio h_01HKWB2T5BGXSXZZBT7CF84HZ4=activar-socio h_01HKWB2T5BYB92GV7KGRDDP6C1=integration-tab general-settings=configuraci%C3%B3n-general h_01HKWB2T5B7ZSRVZGQGAC10533=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HKWB2T5BKYVPJDB115FW1F8A=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKWB2T5CJ0BCA2AVVEWMEEZH=configuraci%C3%B3n-de-eventos-in-app h_01HKWB2T5CF5BS3YS8BJPM4CGQ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKWB2T5C6HFZDZ4DQ3AD2100=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKWB2T5C03VMECXQM6A9EQV8=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB2T5C42HKK8QFHWXAAV8T=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB2T5C9XYC5326RTSRTHV4=cost-tab h_01HKWB2T5CZE8508SQF05159NG=ad-revenue-tab h_01HKWB2T5CYFTGWWWH8GFNWWXK=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HKWB2T5CFSJPGNPDAZV7YY84=permisos-de-ad-network" />
+<div data-zendesk-anchors="setting-up-clickzoot=configuraci%C3%B3n-de-clickzoot h_01HKWB2T5BJFHZN82BHC97JWRZ=configuraci%C3%B3n-de-clickzoot h_01HKWB2T5BWSQPVDPAFYV8KD2N=consejo activate-partner=activar-socio h_01HKWB2T5BGXSXZZBT7CF84HZ4=activar-socio h_01HKWB2T5BYB92GV7KGRDDP6C1=integration-tab general-settings=configuraci%C3%B3n-general h_01HKWB2T5B7ZSRVZGQGAC10533=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados h_01HKWB2T5BKYVPJDB115FW1F8A=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app h_01HKWB2T5CJ0BCA2AVVEWMEEZH=configuraci%C3%B3n-de-eventos-in-app h_01HKWB2T5CF5BS3YS8BJPM4CGQ=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKWB2T5C6HFZDZ4DQ3AD2100=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKWB2T5C03VMECXQM6A9EQV8=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB2T5C42HKK8QFHWXAAV8T=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKWB2T5C9XYC5326RTSRTHV4=cost-tab h_01HKWB2T5CZE8508SQF05159NG=ad-revenue-tab h_01HKWB2T5CYFTGWWWH8GFNWWXK=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HKWB2T5CFSJPGNPDAZV7YY84=permisos-de-ad-network" />

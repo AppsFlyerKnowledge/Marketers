@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2016-12-12T10:53:27Z'
-  edited_at: '2026-11-20T01:04:09Z'
+  edited_at: '2026-12-10T13:54:36Z'
   id: 217490046
   locale: es
   section: Revenue analysis
@@ -147,7 +147,7 @@ Cuando una aplicación utiliza dos <Anchor target="_blank" href="/marketers/es/d
 
      <div id="note-1" />
 
-     > 📘 **Nota:**
+     > 📘 **Advertencia**
      >
      > Este ajuste siempre se ignora para:
      >
@@ -187,7 +187,7 @@ La granularidad agregada para los ingresos por publicidad funciona de la siguien
 
 #### Comparación de métodos de eventos in-app
 
-| Método | Ventajas | Desventajas | Consideraciones |
+| Método | Ventajas | Contras | consideraciones |
 | --- | --- | --- | --- |
 | Utiliza el mismo evento para todas las redes. Por ejemplo, ad\_watched. Esto genera automáticamente el evento ad\_watched\_monetized que contiene los detalles de monetización. | Más simple de implementar. | Sin información de calidad, como el número de clics y los ingresos por publicidad por red. | <ul><li>Es la mejor opción si el objetivo principal es encontrar fuentes/campañas que atraigan a usuarios con mayor tendencia a hacer clic en los anuncios.</li><li>No es adecuado para comparar el rendimiento de las redes de monetización.</li></ul> |
 | **(Mejores prácticas)** A cada red se le asigna un evento único para ver anuncios. Ejemplo: ad\_watch\_admob,<br /><br /> ad\_watch\_vungle. | Visibilidad completa y capacidad para comparar las redes de monetización en el panel de control, además del raw data. | Los ingresos por publicidad no se acumulan en un solo evento. El número de eventos es equivalente al número de redes. | Permite comparar redes monetizadas en el panel de control. Los ingresos por publicidad se separan por red mediante un evento in-app por red. |
@@ -203,14 +203,14 @@ El estado operativo de la integración de ingresos por publicidad está disponib
 
 Para verificar que la integración esté operativa:
 
-1. Haz clic en **Probar conexión**.
+1. Haz clic en **Guardar configuración.**
 2. Se muestra un mensaje de éxito: **Clave de API verificada** (para integraciones basadas en API) o **La autenticación se realizó correctamente** (para integraciones basadas en SDK). Si aparece cualquier otro mensaje, sigue la guía de acciones correctivas en la tabla siguiente.
 
 | Estado | Significado | Observaciones/acción requerida |
 | --- | --- | --- |
-| Clave verificada de la API | La conexión está activa y puede extraer datos. AppsFlyer recopila datos varias veces al día. Para más información, consulta [Data Freshness](#01H8V10BKK6N5XJ6GHKC201E3Y). | None |
-| La autenticación se realizó correctamente | Se recibieron del SDK eventos válidos de ingresos por anuncios. | None |
-| Credenciales no válidas | Una o varias de las credenciales proporcionadas son incorrectas. | Obtén las credenciales correctas de los partners de ingresos por publicidad |
+| Clave verificada de la API | La conexión está activa y puede extraer datos. AppsFlyer recopila datos varias veces al día. Para más información, consulta [Actualización de datos](#01H8V10BKK6N5XJ6GHKC201E3Y). | Ninguno |
+| La autenticación se realizó correctamente | Se recibieron del SDK eventos válidos de ingresos por anuncios. | Ninguno |
+| Credenciales inválidas | Una o varias de las credenciales proporcionadas son incorrectas. | Obtén las credenciales correctas de los partners de ingresos por publicidad |
 | Faltan detalles de configuración | Uno o más de los campos de credenciales están incompletos | Recupera las credenciales en el panel de control del partner de ingresos por publicidad o comunícate con el partner y solicita las credenciales. |
 | No se encontraron eventos | No se han recibido recientemente del SDK eventos válidos de ingresos por anuncios. | Confirma que la integración del SDK está completa y que se están enviando eventos de prueba. Puedes verificar la entrega de eventos en tiempo real usando el <Anchor target="_blank" href="/marketers/es/docs/testing-the-sdk-integration-for-marketers#view-live-events">visor de eventos en vivo</Anchor>. |
 
@@ -257,7 +257,7 @@ En el panel de control de información general:
 * La columna **Ingresos** incluye todos los ingresos, incluidos los ingresos por publicidad y las compras in-app.
 * Profundiza en la jerarquía publicitaria (fuente de medios, campaña, conjunto de anuncios, geolocalización) para ver los eventos **monetizados** en el reporte.
 
-**Dashboard de eventos**
+**Panel de control de eventos**
 
 <Image align="center" alt="" src="https://files.readme.io/c7c8fddb68f705a7be694afdde6faf387cf34b79abfbc68c39e53823549a385d-47792643591057.png" />
 
@@ -331,14 +331,15 @@ Los reportes de raw data de ingresos por anuncios contienen datos de redes de mo
   * Agregado a nivel de dispositivo y disponible en los reportes a nivel de dispositivo.
   * Disponible como reportes a nivel de impresión en Data Locker.
 
-<table><thead><tr><th>Reporte</th><th>Página de datos exportados</th><th>API Pull </th><th>Casillero de datos</th></tr></thead><tbody><tr><td>Ingresos por publicidad atribuidos (no orgánicos)</td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Ingresos por publicidad orgánicos</td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Ingresos por publicidad por retargeting </td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Raw data a nivel de impresiones</td><td><span>-</span></td><td><span>-</span></td><td><span>✓ </span></td></tr><tr><td colspan="4"><p>\* El reporte versionado también está disponible, actualizado varias veces al día, con datos agregados a nivel de dispositivo. Los reportes de Data Locker no versionados son diarios. Para más información, consulta <a href="#01H8V10BKK6N5XJ6GHKC201E3Y">Frescura de los datos</a>.</p><p>\*\* Esto se refiere a los reportes con impression-level en el nombre, no a la integración de ingresos por anuncios a nivel de impresión.</p></td></tr></tbody></table>
+<table><thead><tr><th>Reporte</th><th>Página de datos exportados</th><th>API Pull </th><th>Casillero de datos</th></tr></thead><tbody><tr><td>Ingresos por publicidad atribuidos (no orgánicos)</td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Ingresos por publicidad orgánicos</td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Ingresos por publicidad por retargeting </td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td>Raw data a nivel de impresiones</td><td><span>-</span></td><td><span>-</span></td><td><span>✓ </span></td></tr><tr><td colspan="4"><p>\* El reporte versionado también está disponible, actualizado varias veces al día, con datos agregados a nivel de dispositivo. Los reportes de Data Locker no versionados son diarios. Para más información, consulta <a href="#01H8V10BKK6N5XJ6GHKC201E3Y">Actualización de datos</a>.</p><p>\*\* Esto se refiere a los reportes con impression-level en el nombre, no a la integración de ingresos por anuncios a nivel de impresión.</p></td></tr></tbody></table>
 
 **Características y campos de datos**
 
 Los campos de los reportes de ingresos por publicidad se rellenan:
 
 * Por el propio evento de ingresos por anuncios, y se indica en la tabla siguiente. Estos campos se dividen en:
-  * **Específico:** campos específicos de los ingresos por publicidad. Por ejemplo, impresiones y colocación. **Requisitos previos**: **Nota**: Los campos rellenados difieren según el partner de monetización, como se muestra en la tabla Campos por red de esta sección.
+  * **Específico:** campos específicos de los ingresos por publicidad. Por ejemplo, impresiones y colocación.   
+    [Práctica recomendada]: **Nota**: Los campos rellenados difieren según el partner de monetización, como se muestra en la tabla Campos por red de esta sección.
   * **Contexto:** campos que tienen un significado similar en otros reportes de raw data. Por ejemplo, el nombre del evento, el valor del evento y la moneda.
 * Como resultado de la atribución del evento a la fuente de medios que trajo al usuario. Es decir, estos campos se copian del evento de conversión que trajo al usuario. Por ejemplo, la fuente de medios y una campaña. Estos campos no se enumeran en la siguiente tabla.
 
@@ -357,9 +358,9 @@ Los campos de los reportes de ingresos por publicidad se rellenan:
 | <span id="ad_unit"></span>ad\_unit | Para SKAN 3, el valor es nulo. | Específico | El valor de este campo es específico de la red publicitaria. Para integraciones de servidor a servidor (S2S):<ul><li>**MAX:** Usa el ID de la unidad de anuncio (por ejemplo, f53328a3c).</li><li>**IronSource:** Usa el tipo de unidad de anuncio, como banner, rewarded\_video o interstitial.</li></ul>Para otras redes, consulta la guía de integración del partner correspondiente o ponte en contacto con el representante de tu red para confirmar el formato requerido. |
 | <span id="segment"></span>segment | Segmento | Específico | Nombre de ubicación del anuncio |
 | <span id="monetization_network"></span>monetization\_network | Monetization network | Específico | Red que envía el anuncio |
-| <span id="impressions"></span>Impresiones | Impresiones | Específico | Número de veces que el usuario vio el anuncio |
+| <span id="impressions"></span>Validación de compra de AppsFlyer | Impresiones | Específico | Número de veces que el usuario vio el anuncio |
 | <span id="mediation_network"></span>mediation\_network | Mediation network | Específico | Red de mediación que informa el evento a AppsFlyer |
-| <span id="customer_user_id"></span>ID de usuario | ID de usuario | Motive | Se completa si está disponible por parte del anunciante:<ul><li>Para las integraciones a nivel de impresión (SDK): se recopila mediante `setCustomerUserId()` en el SDK de AppsFlyer.</li><li>Para las integraciones de nivel de dispositivo (API): Se recopila desde la API de mediación (ID de usuario o ID de usuario del publisher configurado mediante el SDK de mediación).</li><li>Odeeo y Appodeal no lo admiten.</li></ul> |
+| <span id="customer_user_id"></span>id\_usuario\_cliente | ID de usuario | Contexto | Se completa si está disponible por parte del anunciante:<ul><li>Para las integraciones a nivel de impresión (SDK): se recopila mediante `setCustomerUserId()` en el SDK de AppsFlyer.</li><li>Para las integraciones de nivel de dispositivo (API): Se recopila desde la API de mediación (ID de usuario o ID de usuario del publisher configurado mediante el SDK de mediación).</li><li>Odeeo y Appodeal no lo admiten.</li></ul> |
 
 <div id="fields-by-network" />
 
@@ -389,8 +390,8 @@ Para **el nivel de impresión (vía SDK) con el nivel de dispositivo (vía API S
 
 * Para los datos de nivel de impresión que llegan a través del SDK:
 
-  * Dashboards (métricas de actividad y de cohorte): actualización continua (entre 15 y 60 minutos después de que se produzca el evento)
-  * Dashboards (métricas de LTV) y reportes de raw data (a través de Data Locker): en el mejor de los casos, a partir del día X a las 5 AM UTC, se actualizan aproximadamente 6 veces al día, cada 4 horas.
+  * Dashboards (métricas de actividad y de cohorte): Continuo (15–60 minutos después de que ocurra el evento)
+  * Paneles de control y reportes (vía Data Locker) de mejor escenario, a partir del Día X desde las 5 AM UTC, actualizados aproximadamente 6 veces al día, cada 4 horas.
   * Los reportes de raw data a nivel de impresiones (a través de Data Locker) son del Día X a partir de la 1 AM UTC, actualizados cada hora.
 * Para los datos de nivel de dispositivo que llegan a través de la API S2S:
 
@@ -412,7 +413,7 @@ Para **Raw Data Export and Pull API**, independientemente del tipo de integraci�
 
 <span id="h_01KRKHJN2G5SER73D3EZB14GDS"></span>**Consulta también:**
 
-* <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">Clave de reporte</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/revenue-etl-reports">Reportes de ROI360 Revenue ETL en Data Locker</Anchor>
 
 </Accordion>
 
@@ -435,14 +436,14 @@ Recuerda lo siguiente al migrar de la granularidad agregada a la de nivel de dis
 | Caducado | Observaciones |
 | --- | --- |
 | Limitaciones | Los eventos de ingresos por publicidad no están disponibles para:<ul><li>API push</li><li>Panel de Control de Retargeting</li></ul>Limitaciones de granularidad a nivel de dispositivo:<ul><li>El evento af\_ad\_revenue no está disponible para cohortes en Pivot y Master API.</li><li>El evento está disponible en análisis de cohortes.</li><li><Anchor target="_blank" href="/marketers/es/docs/applovin-max-ad-revenue-configuration#práctica-recomendada">Pueden producirse discrepancias al implementar los ingresos por pujas **in-app** de Anuncios de Meta.</Anchor></li></ul>No se admite el recuento de usuarios únicos que activan un evento af\_ad\_revenue en los dashboards de AppsFlyer. |
-| IDs de dispositivo compatibles | Los siguientes ID de dispositivo son compatibles para la atribución de ingresos de anuncios:<ul><li>ID de aplicación</li><li>Identificador de anunciante (IDFA)</li><li>IDFV</li><li>GNA Company</li><li>ID de aplicación</li><li>ID de aplicación</li><li>IMEI</li></ul><ul><li>AppSet ID solo es compatible con las mediaciones de AppLovin MAX e ironSource LevelPlay. Consulta las instrucciones para desarrolladores para [recopilar AppSet ID](https://dev.appsflyer.com/hc/docs/install-android-sdk#collecting-appset-id).</li></ul> |
+| IDs de dispositivo compatibles | Los siguientes ID de dispositivo son compatibles para la atribución de ingresos de anuncios:<ul><li>ID de aplicación</li><li>Identificador de anunciante (IDFA)</li><li>IDFV</li><li>GNA Company</li><li>ID de aplicación</li><li>ID de aplicación</li><li>IMEI</li></ul><ul><li>AppSet ID solo es compatible con las mediaciones de AppLovin MAX e ironSource LevelPlay. Consulta las instrucciones para desarrolladores sobre [la recopilación del ID de AppSet](https://dev.appsflyer.com/hc/docs/install-android-sdk#collecting-appset-id).</li></ul> |
 | Acceso a la red de publicidad | No se puede acceder a los reportes de cohorte. |
 | Acceso de agencias | Agencias:<ul><li>No pueden acceder a las configuraciones de ingresos por publicidad.</li><li>Pueden ver todos los paneles de control y los datos relevantes para ellos.</li></ul> |
-| Transparencia de Agencias | No se admite |
+| Transparencia de agencia | No es compatible |
 | Zona horaria | Los ingresos por anuncios se muestran solo en los dashboards y reportes de AppsFlyer en la zona horaria UTC. Es decir, si los datos se reportan a las 2 PM UTC+2, en AppsFlyer se muestran como 2 PM UTC. Se procesan diariamente.<br /><br />Esto se debe a que AppsFlyer necesita normalizar los datos recopilados de múltiples fuentes y partners, la mayoría de los cuales reportan sus datos en UTC. |
 | Truemoney | En AppsFlyer:<ul><li>El panel de control muestra la divisa específica de la aplicación del anunciante.</li><li>Los reportes de raw data muestran la divisa original y también la convierten a la divisa específica de la aplicación del anunciante.</li></ul> |
 | Tipo de datos | Se admiten tanto los datos orgánicos como los no orgánicos |
-| Granularidad de datos | [Ingresos por anuncios](#01H8V10BKK6N5XJ6GHKC201E3Y) |
+| Actualización de los datos | [Ingresos publicitarios](#01H8V10BKK6N5XJ6GHKC201E3Y) |
 | Datos históricos/retroactivos | <ul><li>Los datos se extraen y están disponibles desde el día de la integración. Esto significa que los datos históricos no están disponibles antes de la fecha de integración (día 0).</li><li>Los datos de ingresos por publicidad recibidos a través de la API S2S para un día específico se actualizan los días 1, 2, 3, 7 y 14.</li><li>Los datos de ingresos por anuncios en los dashboards de Overview, Cohort y Activity, así como los datos a través de la Master API y la Cohort API, se actualizan retroactivamente; a través de la exportación de raw data y la Pull API, no. Si tienes el paquete de ingresos avanzado, los datos también se actualizan en Data Locker.</li></ul> |
 | Acceso de usuario a la cuenta | Compatible |
 | SKÁN | Compatible con conectores SDK de ingresos por publicidad a nivel de impresión. |
@@ -458,12 +459,12 @@ Recuerda lo siguiente al migrar de la granularidad agregada a la de nivel de dis
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Puedes configurar estas integraciones en la plataforma o <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-ad-revenue-partner-integrations-via-api">mediante la API</Anchor>. Las integraciones a nivel agregado mediante la API S2S para Meta ads, Google AdMob y Google Ad Manager utilizan OAuth, por lo que solo puedes configurarlas en la plataforma.
 
-<table><thead><tr><th rowspan="2">Fuente de medios</th><th colspan="4">Tipo de integración disponible</th></tr><tr><th>Nivel agregado por API S2S</th><th>Nivel de dispositivo por API S2S</th><th>Nivel de impresión por SDK</th><th>Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S)</th></tr></thead><tbody><tr><td>Admost</td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./applovin-campaign-configuration#ad-revenue-tab" target="_blank">AppLovin (red)</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./applovin-max-ad-revenue-configuration" target="_blank">Applovin Max</a></td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./appodeal-campaign-configuration" target="_blank">Appodeal</a></td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./bytedance-ads-china-campaign-configuration" target="_blank">Anuncios de Bytedance: tráfico de China</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>TikTok for Business</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./chartboost-campaign-configuration#ad-revenue-tab" target="_blank">Chartboost</a></td><td>✓</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><p>CloudX</p></td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Mediación a medida</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Google Ads</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./meta-ads-integration-setup" target="_blank">Meta Ads</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./fyber-campaign-configuration#ad-revenue-tab" target="_blank">Fyber</a></td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./google-admob-ad-revenue-attribution-configuration" target="_blank">Google Admob</a></td><td>✓</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><a href="./ironsource-campaign-configuration#ad-revenue-tab" target="_blank">IronSource (Unity LevelPlay)</a></td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Mintegral</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Odeeo</td><td>-</td><td>✓</td><td>-</td><td>-</td></tr><tr><td>Tapjoy</td><td>-</td><td>✓</td><td>-</td><td>-</td></tr><tr><td>Topon (Taku)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>TopOn</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Tradplusad</td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./unity-ads-campaign-configuration" target="_blank">Unity Anuncios (red)</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Unity Ads Mediation (versión anterior)</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Voodoo Ads</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><a href="./vungle-campaign-configuration" target="_blank">Vungle</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Yandex</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Fuente de medios</th><th colspan="4">Tipo de integración disponible</th></tr><tr><th>Nivel agregado por API S2S</th><th>Nivel de dispositivo por API S2S</th><th>Nivel de impresión (por SDK)</th><th>Nivel de impresión (por SDK) con nivel de dispositivo (por API S2S)</th></tr></thead><tbody><tr><td>Admost</td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./applovin-campaign-configuration#ad-revenue-tab" target="_blank">AppLovin (red)</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./applovin-max-ad-revenue-configuration" target="_blank">Applovin Max</a></td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./appodeal-campaign-configuration" target="_blank">Appodeal</a></td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./bytedance-ads-china-campaign-configuration" target="_blank">Anuncios de Bytedance: tráfico de China</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>TikTok for Business</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./chartboost-campaign-configuration#ad-revenue-tab" target="_blank">Chartboost</a></td><td>✓</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><p>CloudX</p></td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Mediación a medida</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Google Ads</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./meta-ads-integration-setup" target="_blank">Meta ads</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td><a href="./fyber-campaign-configuration#ad-revenue-tab" target="_blank">Fyber</a></td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./google-admob-ad-revenue-attribution-configuration" target="_blank">Google Admob</a></td><td>✓</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><a href="./ironsource-campaign-configuration#ad-revenue-tab" target="_blank">IronSource (Unity LevelPlay)</a></td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Mintegral</td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Odeeo</td><td>-</td><td>✓</td><td>-</td><td>-</td></tr><tr><td>Tapjoy</td><td>-</td><td>✓</td><td>-</td><td>-</td></tr><tr><td>Topon (Taku)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>TopOn</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Tradplusad</td><td>-</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td><a href="./unity-ads-campaign-configuration" target="_blank">Unity Anuncios (red)</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Unity Ads Mediation (versión anterior)</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td>Voodoo Ads</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr><tr><td><a href="./vungle-campaign-configuration" target="_blank">Vungle</a></td><td>✓</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Yandex</td><td>-</td><td>-</td><td>✓</td><td>-</td></tr></tbody></table>
 
 </Accordion>
 
-<div data-zendesk-anchors="ad-revenue-attribution=atribuci%C3%B3n-de-ingresos-por-publicidad 01ECF1PZ2XNCHR4QPATTBV0VMV=atribuci%C3%B3n-de-ingresos-por-publicidad implementation=implementaci%C3%B3n 01ECF1PZ2Y9ERT5C50ZD4CDJET=implementaci%C3%B3n h_01M6XXZ9V6Z83XXHBVW7HC5SBS=consejo h_01_custom_mediation_note=advertencia h_01M1TXMH5P53PNVW56GHZEXKKK=nota aggregate-ad-revenue-using-events=ingresos-por-publicidad-agregados-mediante-eventos 01H8V10BKK06Z3E823G6GNTPKH=ingresos-por-publicidad-agregados-mediante-eventos comparison-of-inapp-event-methods=comparaci%C3%B3n-de-m%C3%A9todos-de-eventos-in-app 01H8V10BKKMG2A704NZC2VFSJM=comparaci%C3%B3n-de-m%C3%A9todos-de-eventos-in-app h_01_sdk_live_events_note=advertencia-1 ad-revenue-data=datos-de-ingresos-por-publicidad 01ECF1PZ3315R242DC78HV60YC=datos-de-ingresos-por-publicidad overview-dashboard-aggregated-performance-report=panel-de-informaci%C3%B3n-general---reporte-de-estad%C3%ADsticas-agregadas-de-rendimiento 01ECF1PZ348365STFGE3136WEJ=panel-de-informaci%C3%B3n-general---reporte-de-estad%C3%ADsticas-agregadas-de-rendimiento 01ECF1PZ348P0JCBASS4QBD56W=ejemplos fields-populated-by-ad-revenue=campos-rellenados-por-ingresos-por-publicidad 01H8V10BKK7BHC31W27G22D23K=campos-rellenados-por-ingresos-por-publicidad fields-by-network=campos-por-red 01H8V10BKKW6NERRYCRD6BVZ54=campos-por-red additional-information=informaci%C3%B3n-adicional 01H8V10BKMX7H9H04ZBF3HRJVY=informaci%C3%B3n-adicional h_01M6XXZ9V8MPNZBF9RTFZHWVZ7=nota-1" />
+<div data-zendesk-anchors="ad-revenue-attribution=atribuci%C3%B3n-de-ingresos-por-publicidad 01ECF1PZ2XNCHR4QPATTBV0VMV=atribuci%C3%B3n-de-ingresos-por-publicidad implementation=implementaci%C3%B3n 01ECF1PZ2Y9ERT5C50ZD4CDJET=implementaci%C3%B3n h_01M6XXZ9V6Z83XXHBVW7HC5SBS=consejo h_01_custom_mediation_note=advertencia h_01M1TXMH5P53PNVW56GHZEXKKK=advertencia-1 aggregate-ad-revenue-using-events=ingresos-por-publicidad-agregados-mediante-eventos 01H8V10BKK06Z3E823G6GNTPKH=ingresos-por-publicidad-agregados-mediante-eventos comparison-of-inapp-event-methods=comparaci%C3%B3n-de-m%C3%A9todos-de-eventos-in-app 01H8V10BKKMG2A704NZC2VFSJM=comparaci%C3%B3n-de-m%C3%A9todos-de-eventos-in-app h_01_sdk_live_events_note=advertencia-2 ad-revenue-data=datos-de-ingresos-por-publicidad 01ECF1PZ3315R242DC78HV60YC=datos-de-ingresos-por-publicidad overview-dashboard-aggregated-performance-report=panel-de-informaci%C3%B3n-general---reporte-de-estad%C3%ADsticas-agregadas-de-rendimiento 01ECF1PZ348365STFGE3136WEJ=panel-de-informaci%C3%B3n-general---reporte-de-estad%C3%ADsticas-agregadas-de-rendimiento 01ECF1PZ348P0JCBASS4QBD56W=ejemplos fields-populated-by-ad-revenue=campos-rellenados-por-ingresos-por-publicidad 01H8V10BKK7BHC31W27G22D23K=campos-rellenados-por-ingresos-por-publicidad fields-by-network=campos-por-red 01H8V10BKKW6NERRYCRD6BVZ54=campos-por-red additional-information=informaci%C3%B3n-adicional 01H8V10BKMX7H9H04ZBF3HRJVY=informaci%C3%B3n-adicional h_01M6XXZ9V8MPNZBF9RTFZHWVZ7=advertencia-3" />

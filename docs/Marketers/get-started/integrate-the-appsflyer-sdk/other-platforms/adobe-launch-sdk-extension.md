@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-02-13T08:03:45Z'
-  edited_at: '2026-08-22T00:14:33Z'
+  edited_at: '2026-12-10T14:06:42Z'
   id: 360000939097
   locale: es
   section: Other platforms
@@ -35,7 +35,7 @@ El SDK de Adobe Launch es una parte integral de Adobe Experience Platform. Adobe
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Si utilizas la extensión de Adobe Launch, no es necesaria la <Anchor target="_blank" href="/marketers/es/docs/adobe-analytics-integration-with-appsflyer">integración estándar de Adobe Analytics</Anchor>.
 
@@ -82,7 +82,7 @@ Sigue las instrucciones que se indican aquí para configurar Adobe Launch.
 3. Haz clic en ***Go to Launch***.
 4. Haz clic en ***New Property***.
 5. Asigna un nombre a la propiedad y selecciona ***Móvil***.
-6. Haz clic en ***Save***.
+6. Haz clic en ***Save*** (Guardar).
 
 </Accordion>
 
@@ -180,7 +180,7 @@ El referente de instalación de Android mejora la precisión de la atribución, 
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Google dejó de usar [BroadcastReceiver](https://android-developers.googleblog.com/2019/11/still-using-installbroadcast-switch-to.html) en marzo de 2020.
 >
@@ -253,7 +253,7 @@ Ahora puedes empezar a utilizar la extensión del SDK de Adobe para enviar datos
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > Actualmente, la extensión del SDK de Adobe Launch solo admite la obtención de datos de conversión y el envío de eventos. Sin embargo, cuando agregas la extensión del SDK de Adobe Launch a tu aplicación, también se agrega el SDK de AppsFlyer. Por lo tanto, cualquier funcionalidad que falte actualmente en la extensión del SDK de Adobe se puede implementar utilizando el SDK de AppsFlyer.
 

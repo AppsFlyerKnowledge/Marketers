@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-28T14:18:14Z'
-  edited_at: '2026-11-24T01:49:06Z'
+  edited_at: '2026-12-10T14:22:20Z'
   id: 46172666260241
   locale: es
   section: Meta ads
@@ -25,13 +25,13 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 AppsFlyer admite la integración con Meta Ads (`metaweb_int`) para campañas de aplicaciones web. La integración te permite reportar datos de atribución y conversión directamente mediante la Conversions API (CAPI) de Meta, que Meta utiliza para optimizar la segmentación de anuncios, medir el performance y crear audiencias personalizadas.
 
 Así es como funciona: un usuario hace clic en un anuncio de Meta y llega a tu sitio web. AppsFlyer registra los eventos de conversión que complete el usuario, como una compra o un registro, y envía esa señal a Meta mediante CAPI. Meta utiliza estos datos para perfeccionar la segmentación y evaluar los resultados de las campañas.
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > La integración actual de Meta Web no admite el envío de postbacks de re-engagement a CAPI.
 
@@ -72,18 +72,16 @@ Para activar la integración de Meta Ads:
 3. Haz clic en **Configurar integración**. Se te redirigirá a la página de configuración de **Integraciones activas**.
 4. En la pestaña **Integración**, selecciona **Activar partner**.
 
-   <div id="note-1" />
-
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > El interruptor debe permanecer (<Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activado</Anchor>) mientras trabajes con el partner.
 
 5. Completa el campo **ID del píxel**. Para obtener el ID del píxel desde Meta Ads Manager:
    1. <span class="af-ol-a"></span>En el menú lateral de <Anchor target="_blank" href="https://www.facebook.com/ads/manager">Administrador de anuncios</Anchor>, ve a **Todas las herramientas** > **Administrador de eventos**.
 
-      <div id="note-2" />
+      <div id="note-1" />
 
-      > 📘 **Nota**
+      > 📘 **Advertencia**
       >
       > Asegúrate de haber seleccionado la empresa correcta en el menú desplegable de la esquina superior derecha.
 
@@ -92,9 +90,9 @@ Para activar la integración de Meta Ads:
 6. Completa el campo **Token de acceso**. Para obtener el token de acceso, sigue <Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token">estas instrucciones</Anchor>.
 7. Activa **Limitar el uso que Meta Ads hace de la información personal de los usuarios (CCPA)** para cumplir con las <Anchor target="_blank" href="/marketers/es/docs/send-opendsr-api-requests">leyes de protección de datos</Anchor>.
 
-   <div id="note-3" />
+   <div id="note-2" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > Cumplir con las regulaciones de privacidad de la CCPA limita los datos provenientes de los usuarios de Anuncios de Meta que residen en California, EE. UU.
 
@@ -107,15 +105,15 @@ Para activar la integración de Meta Ads:
 
 Puedes definir qué eventos de conversión web envía AppsFlyer a Meta Ads asociando los eventos de AppsFlyer con los eventos de Meta Ads. Estos postbacks pueden consultarse en el <Anchor target="_blank" href="https://www.facebook.com/business/help/1541268312717919?id=818859032317965">Administrador de eventos de Meta</Anchor>. Meta utiliza los eventos asociados para optimizar las campañas y generar reportes.
 
-<div id="note-4" />
+<div id="note-3" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
-> AppsFlyer envía los postbacks de eventos in-app a Meta Ads una vez finalizada la atribución. De media, la atribución tarda entre 1 h 40 min y 2 h 40 min.
+> AppsFlyer envía los postbacks de eventos in-app a Meta Ads una vez finalizada la atribución. La atribución tarda, de media, entre 1 hora y 40 minutos y 2 horas y 40 minutos.
 
 Para configurar los postbacks de eventos in-app:
 
-1. Activa **postbacks de eventos in-app**.
+1. Activa los **postbacks de eventos in-app**.
 2. Si es necesario, configura la ventana de postback de eventos in-app. Para más información, consulta <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#ventana-de-postback-de-eventos-in-app">Configuración de la ventana de postback de eventos in-app</Anchor>.
 3. Haz clic en **Agregar evento** para añadir un evento a la lista.
 4. En la columna **Evento de AppsFlyer**, selecciona el nombre del evento en el menú desplegable. AppsFlyer recibe el nombre del evento desde el SDK web integrado en tu sitio web o desde los eventos server-to-server (S2S) que envías a AppsFlyer.
@@ -125,35 +123,35 @@ Para configurar los postbacks de eventos in-app:
    * **Todas las fuentes de medios, incluidas las orgánicas**: Envía postbacks para los eventos atribuidos a cualquier partner y para los eventos orgánicos.
 7. En la columna **Incluyendo**, selecciona si los eventos se envían con sus valores de ingresos. Consulta <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#datos-a-incluir-en-los-postbacks">Datos a incluir en los postbacks</Anchor>.
 
+   <div id="note-4" />
+
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Dos puntos (:)**
    >
    > Si estás configurando un evento de compra, configura la columna **Incluyendo** en **Valores e ingresos**. Seleccionar cualquier otra opción hará que el postback falle.
 
 8. [Opcional] Haz clic en el icono **Agregar condición** para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 9. Haz clic en **Guardar integración**.
 
-<div id="note-5" />
-
 > 📘 **Note**
 >
 > Si también ejecutas el Meta Pixel en tu sitio web, envía el mismo ID de evento tanto a AppsFlyer como a Meta para que AppsFlyer pueda deduplicar los eventos:
 >
-> * Incluye `af_customer_event_id` en el payload del evento que envías a AppsFlyer. En el SDK de web, envíalo dentro de `eventValue`. En la API S2S (server-to-server), envíalo como un campo de nivel superior o dentro de `event_value`.
-> * Envía el mismo valor en el evento de Pixel correspondiente.
+> * Incluye `af_customer_event_id` en el payload del evento que envías a AppsFlyer. Para el SDK web, envíalo en `eventValue`. En la API S2S (server-to-server), envíalo como un campo de nivel superior o dentro de `event_value`.
+> * Envía el mismo valor en el evento de píxel correspondiente.
 >
 > AppsFlyer reenvía este valor a Meta como ID del evento. Meta lo utiliza después para deduplicar el evento del servidor que recibe de AppsFlyer con el evento de Pixel, de modo que AppsFlyer cuente la conversión una sola vez.
 >
 > Si no envías `af_customer_event_id`, AppsFlyer genera un ID de evento automáticamente. Este ID no coincidirá con tus eventos de Pixel.
 >
-> Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/integrate-appsflyer-web-sdk">[beta] Integrate AppsFlyer Web SDK</Anchor>.
+> Para obtener más información, consulta <Anchor target="_blank" href="/marketers/es/docs/integrate-appsflyer-web-sdk">[Beta] Integrar el SDK web de AppsFlyer</Anchor>.
 
-<div id="note-6" />
+<div id="note-5" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
-> Si envías eventos S2S y quieres que AppsFlyer envíe postbacks para Meta Ads, asegúrate de que cada evento incluya al menos uno de estos campos: `ip`, `user_agent` o `customer_user_id`. Si faltan los tres, AppsFlyer no envía el postback. Para ver todos los campos de evento compatibles, consulta <Anchor target="_blank" href="/marketers/es/docs/server-to-server-s2s-api-for-web-performance-measurement#medir-un-evento">Server-to-Server (S2S) API for Web Performance Measurement</Anchor>.
+> Si envías eventos S2S y quieres que AppsFlyer envíe postbacks para Meta Ads, asegúrate de que cada evento incluya al menos uno de estos campos: `ip`, `user_agent` o `customer_user_id`. Si faltan los tres, AppsFlyer no envía el postback. Para ver todos los campos de evento compatibles, consulta <Anchor target="_blank" href="/marketers/es/docs/server-to-server-s2s-api-for-web-performance-measurement#medir-un-evento">Server-to-Server (S2S) API for Medición del performance web</Anchor>.
 
 </Accordion>
 
@@ -165,7 +163,7 @@ Completa los siguientes pasos en Meta Ads Manager.
 
 <div id="step-1-set-the-campaign-type-objective-and-goals" />
 
-<Accordion title="Paso 1: Configurar el tipo de campaña, objetivo y metas">
+<Accordion title="Paso 1: Configura el tipo de campaña, el objetivo y las metas">
 
 1. Inicia sesión en Meta Ads y crea una campaña.
 2. En **Objetivo de la campaña**, selecciona una de las siguientes opciones:
@@ -176,15 +174,15 @@ Completa los siguientes pasos en Meta Ads Manager.
    1. En Meta Ads, selecciona el evento personalizado que quieras establecer como objetivo de la campaña y márcalo como acción de conversión.
    2. En AppsFlyer, en la página **integración de Meta Web**, en **Postback de eventos in-app**, asigna un evento de AppsFlyer a un evento de partner personalizado en la columna **Mapped to partner event**. Asígnale el mismo nombre que la acción de conversión en Meta Ads.
 
-   <div id="note-7" />
+   <div id="note-6" />
 
-   > 📘 **Nota**
+   > 📘 **Advertencia**
    >
    > Para más información sobre los objetivos de campaña de Meta, consulta la <Anchor target="_blank" href="https://www.facebook.com/business/help/175683976191028">documentación de Meta</Anchor>.
 
 4. En **Ubicación de la conversión**, selecciona **Sitio web**.
 5. En **Píxel**, introduce el mismo ID del píxel que introdujiste para `metaweb_int` en AppsFlyer Partner Marketplace. Para más información sobre Meta Pixel, consulta la <Anchor target="_blank" href="https://www.facebook.com/business/help/742478679120153">documentación de Meta</Anchor> (es necesario iniciar sesión).
-6. Haz clic en **Siguiente**.
+6. **Nota**:
 
 </Accordion>
 
@@ -199,7 +197,7 @@ Completa los siguientes pasos en Meta Ads Manager.
 
    <div id="important-1" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Dos puntos (:)**
    >
    > En algunos casos, el uso de enlaces de atribución de AF puede provocar errores. Si esto ocurre, consulta con tu representante de Meta para encontrar una solución o utiliza la URL de tu sitio web como URL de destino.
 
@@ -224,9 +222,9 @@ Ejemplo de una URL resultante:
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Meta añade automáticamente `fbclid={{fbclid}}` a la URL de destino cuando el usuario hace clic en el anuncio.
 
@@ -238,7 +236,7 @@ https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_sou
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * Para conocer las prácticas recomendadas para crear la URL de tu anuncio con todos los parámetros pertinentes, consulta <Anchor target="_blank" href="/marketers/es/docs/about-traffic-source-resolution">Información sobre la resolución de fuentes de tráfico</Anchor>.
 
@@ -252,7 +250,7 @@ Utiliza la sección **Seguimiento** para seleccionar los eventos de conversión 
 
 <div id="important-2" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > No selecciones **Eventos de la app**. Si lo haces, Meta atribuirá esas conversiones mediante la API de SRN, lo que puede provocar discrepancias en los reportes y la optimización.
 
@@ -264,7 +262,7 @@ Utiliza la sección **Seguimiento** para seleccionar los eventos de conversión 
 
 Esto es lo que puedes esperar al revisar los datos de atribución después de la configuración:
 
-* **Dashboard:** En <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#crossplatform-dashboard">el dashboard multiplataforma</Anchor>, los datos web y de la app se muestran uno al lado del otro, lo que te ofrece una vista unificada del rendimiento de las campañas en todas las plataformas.
+* **Dashboard:** En el <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#crossplatform-dashboard">dashboard multiplataforma</Anchor>, los datos web y de la app se muestran uno al lado del otro, lo que te ofrece una vista unificada del rendimiento de las campañas en todas las plataformas.
 * Las **exportaciones de raw data y las respuestas de la API** incluyen Meta Web en el campo `media_source` para la actividad web de Meta.
 
 <div id="measure-web-attribution-data-with-web-cost" />
@@ -278,19 +276,19 @@ Puedes obtener una vista completa del rendimiento de los datos de atribución we
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Observaciones |
 | --- | --- |
 | Clics e impresiones | Los clics y las impresiones de las campañas web requieren una <Anchor target="_blank" href="/marketers/es/docs/roi360-onboarding-guide">suscripción a ROI360</Anchor>. |
 | Reengagement | Actualmente no se admite el envío de postbacks de re-engagement a través de CAPI. |
 | LTV previsto | Para enviar `predicted_ltv` a la API de conversiones de Meta, incluye un campo llamado `af_predicted_ltv` que contiene el valor de LTV previsto en el objeto `event_value` o `custom_data` del evento. |
-| Envío de postbacks | AppsFlyer envía los postbacks a Meta Ads una vez finalizada la atribución. De media, la atribución tarda entre 1 h 40 min y 2 h 40 min. |
+| Envío de postbacks | AppsFlyer envía los postbacks a Meta Ads una vez finalizada la atribución. La atribución tarda, de media, entre 1 hora y 40 minutos y 2 horas y 40 minutos. |
 
 <div id="see-also-1" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/web-performance-measurement-overview">Medición del rendimiento web: descripción general</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/web-performance-measurement-overview">Medición del rendimiento web: información general</Anchor>
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01KQA78RE9FRENQAK31Q641C0N=descripci%C3%B3n-general h_01KQA78RE9F82ZBVF4YZHZTEEX=nota prerequisites=requisitos-previos h_01KQA78RE93B09A9YH2FRB3XRR=requisitos-previos set-up-meta-ads-web-campaigns=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web h_01KQA78RE9J681CJ8DQNWJC37H=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web part-1-set-up-meta-ads-integration-in-appsflyer=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE93JYCV2P0DDZC0A4B=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=nota-1 h_01KQA78REANHAQ88N4MXWM832D=nota-2 h_01KQA78REA08SNB0BKCJDJZ2R0=nota-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REAPOSTBKDELAY01=nota-4 h_01KQA78REA1EB5ZHX4HKJSW7ZD=importante h_01M520Y7YQYY70W2S24N2AXRG4=nota-5 part-2-set-up-appsflyer-integration-in-meta-ads=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REAEZQPDSKZ0GRNKEJJ=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=nota-6 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=importante-1 h_01KQA78REARWGQDCJ4KN3FM120=nota-7 h_01KQA78REA7MZSG5JZ1XX2C65P=consejo h_01KQA78REA3ZW7W9M3VFSQASB6=consulta-tambi%C3%A9n h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=importante-2 view-web-attribution-data=ver-datos-de-atribuci%C3%B3n-web h_01KQA78REBK1PWXNA1PM9118TA=ver-datos-de-atribuci%C3%B3n-web measure-web-attribution-data-with-web-cost=medir-datos-de-atribuci%C3%B3n-web-con-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=medir-datos-de-atribuci%C3%B3n-web-con-costo-web traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=caracter%C3%ADsticas-y-limitaciones h_01KQC27K5KWP3A6HMM2W7N3MVB=consulta-tambi%C3%A9n-1" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01KQA78RE9FRENQAK31Q641C0N=visi%C3%B3n-general h_01KQA78RE9F82ZBVF4YZHZTEEX=advertencia prerequisites=requisitos-previos h_01KQA78RE93B09A9YH2FRB3XRR=requisitos-previos set-up-meta-ads-web-campaigns=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web h_01KQA78RE9J681CJ8DQNWJC37H=configura-campa%C3%B1as-web-de-meta-ads-para-aplicaciones-web part-1-set-up-meta-ads-integration-in-appsflyer=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE93JYCV2P0DDZC0A4B=parte-1-configura-la-integraci%C3%B3n-de-meta-ads-en-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=advertencia-1 h_01KQA78REANHAQ88N4MXWM832D=advertencia-2 h_01KQA78REA08SNB0BKCJDJZ2R0=advertencia-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REAPOSTBKDELAY01=advertencia-4 h_01KQA78REA1EB5ZHX4HKJSW7ZD=dos-puntos- h_01M520Y7YQYY70W2S24N2AXRG4=advertencia-5 part-2-set-up-appsflyer-integration-in-meta-ads=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REAEZQPDSKZ0GRNKEJJ=parte-2-configurar-la-integraci%C3%B3n-de-appsflyer-en-anuncios-de-meta h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=advertencia-6 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=dos-puntos--1 h_01KQA78REARWGQDCJ4KN3FM120=advertencia-7 h_01KQA78REA7MZSG5JZ1XX2C65P=consejo h_01KQA78REA3ZW7W9M3VFSQASB6=ver-tambi%C3%A9n h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=dos-puntos--2 view-web-attribution-data=ver-datos-de-atribuci%C3%B3n-web h_01KQA78REBK1PWXNA1PM9118TA=ver-datos-de-atribuci%C3%B3n-web measure-web-attribution-data-with-web-cost=medir-datos-de-atribuci%C3%B3n-web-con-costo-web h_01KNM00RR9TF8JRTJXWN23MF1S=medir-datos-de-atribuci%C3%B3n-web-con-costo-web traits-and-limitations=rasgos-y-limitaciones h_01KQAE3JKMQ6ZEATDAEXBC4PT6=rasgos-y-limitaciones h_01KQC27K5KWP3A6HMM2W7N3MVB=ver-tambi%C3%A9n-1" />

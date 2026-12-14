@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-15T10:17:30Z'
-  edited_at: '2026-08-12T12:23:42Z'
+  edited_at: '2026-12-10T14:25:33Z'
   id: 21677433322641
   locale: es
   section: Preserve user privacy
@@ -42,7 +42,7 @@ Las etiquetas nutricionales proporcionan información sobre las prácticas de pr
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Además del SDK de AppsFlyer, tendrás que determinar tu propia recopilación de datos, la razón requerida, la API y el uso en tu aplicación u otros SDK, y reportar esa información en las etiquetas nutricionales.
 
@@ -64,7 +64,7 @@ Los siguientes son los tipos de datos recopilados por el SDK de AppsFlyer y que 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > A continuación se asumen las configuraciones predeterminadas del software de AppsFlyer. Los desarrolladores de aplicaciones son responsables de garantizar que adaptan su propio aviso de acuerdo con sus configuraciones y usos específicos del SDK de AppsFlyer.
 
@@ -105,7 +105,7 @@ Para aclarar el uso de las API de razón requerida, los desarrolladores de aplic
 | <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278394">API de tiempo de arranque del sistema</Anchor> | NSPrivacyAccessedAPICategorySystemBootTime | 35F9.1 | Mide el rendimiento del SDK (tiempo que tardó en ejecutarse una solicitud, etc.) |
 | <Anchor target="_blank" href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api#4278401">API predeterminadas por el usuario</Anchor> | NSPrivacyAccessedAPICategoryUserDefaults | CA 92.1 | El SDK almacena los datos necesarios para su funcionamiento. Por ejemplo, mantener el número de veces que se lanzó la aplicación. |
 
-Para tu comodidad, puedes copiar el siguiente fragmento de código, que incluye las razones requeridas anteriores, y pegarlo en tu archivo PrivacyInfo.xcPrivacy. Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
+Para tu comodidad, puedes copiar el siguiente fragmento de código, que incluye las razones requeridas anteriores, y pegarlo en tu archivo PrivacyInfo.xcPrivacy.Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 
 ```xml
 <key>NSPrivacyAccessedAPITypes</key>
@@ -165,4 +165,4 @@ Sí, además de AppsFlyer u otros SDK, tendrás que determinar tu propia recopil
 
 </Accordion>
 
-<div data-zendesk-anchors="background=antecedentes h_01HCY4D9EKHYB5B3YNWRCB53F4=antecedentes what-are-nutrition-labels=qu%C3%A9-son-las-etiquetas-nutricionales h_01HCY4ZASEAR69RT3YMHMSE4NP=qu%C3%A9-son-las-etiquetas-nutricionales what-to-consider-when-getting-your-app-ready-to-ios17=qu%C3%A9-contiene-el-aviso-de-privacidad-de-appsflyer h_01HCY4D9EKTKB50BSZD7RBMMYB=qu%C3%A9-contiene-el-aviso-de-privacidad-de-appsflyer h_01HQ5C9WGW669HBWSG4WQMJTGP=importante data-usage=uso-de-datos h_01HQ03P71BG159MCE3VQY4GTMH=uso-de-datos h_01HT9QHRQSKDQ8GR17N7X5QB8N=nota required-reason-apis=apis-de-raz%C3%B3n-requerida h_01HQ03NV880VHFTXQDE8R6ZRZH=apis-de-raz%C3%B3n-requerida h_01HSZSWW6Y91BTY1GNXMMVJCEQ=sdk-version-6140-and-above h_01HT9QVD9KZVN7RXWP03XCH8JZ=sdk-versions-6130-and-earlier required-reasons-api=dominios-de-seguimiento h_01HQ03NV88SJPYKBM66S7X6GP8=dominios-de-seguimiento faq=preguntas-frecuentes 01HQQXSN96D4QTTYHG8CBE8695=preguntas-frecuentes h_01HCY5XRA96XAYYGB4XCZ8EXXG=do-i-have-to-update-my-appsflyer-sdk h_01HDDQV25KC9XWF7CJ7QBH4XW2=do-i-have-to-report-my-own-data-collection" />
+<div data-zendesk-anchors="background=antecedentes h_01HCY4D9EKHYB5B3YNWRCB53F4=antecedentes what-are-nutrition-labels=qu%C3%A9-son-las-etiquetas-nutricionales h_01HCY4ZASEAR69RT3YMHMSE4NP=qu%C3%A9-son-las-etiquetas-nutricionales what-to-consider-when-getting-your-app-ready-to-ios17=qu%C3%A9-contiene-el-aviso-de-privacidad-de-appsflyer h_01HCY4D9EKTKB50BSZD7RBMMYB=qu%C3%A9-contiene-el-aviso-de-privacidad-de-appsflyer h_01HQ5C9WGW669HBWSG4WQMJTGP=dos-puntos- data-usage=uso-de-datos h_01HQ03P71BG159MCE3VQY4GTMH=uso-de-datos h_01HT9QHRQSKDQ8GR17N7X5QB8N=advertencia required-reason-apis=apis-de-raz%C3%B3n-requerida h_01HQ03NV880VHFTXQDE8R6ZRZH=apis-de-raz%C3%B3n-requerida h_01HSZSWW6Y91BTY1GNXMMVJCEQ=sdk-version-6140-and-above h_01HT9QVD9KZVN7RXWP03XCH8JZ=sdk-versions-6130-and-earlier required-reasons-api=dominios-de-seguimiento h_01HQ03NV88SJPYKBM66S7X6GP8=dominios-de-seguimiento faq=preguntas-frecuentes 01HQQXSN96D4QTTYHG8CBE8695=preguntas-frecuentes h_01HCY5XRA96XAYYGB4XCZ8EXXG=do-i-have-to-update-my-appsflyer-sdk h_01HDDQV25KC9XWF7CJ7QBH4XW2=do-i-have-to-report-my-own-data-collection" />

@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-06-13T12:28:59Z'
-  edited_at: '2026-11-26T01:23:34Z'
+  edited_at: '2026-12-10T14:23:53Z'
   id: 211011983
   locale: es
   section: Snap (Snapchat)
@@ -31,7 +31,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Resumen
+## Visión general
 
 Una integración avanzada de SRN significa que todo el tráfico <Anchor target="_blank" href="/marketers/es/docs/appsflyer-knowledge-base-glossary?query=glossar#dual-consent">con doble consentimiento</Anchor> se atribuye y se reporta como tráfico SRN regular. Para el tráfico sin consentimiento, AppsFlyer puede atribuir y medir la atribución en función de los clics y las impresiones procedentes de Snapchat mediante <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns#cómo-funciona-la-atribución-con-las-srns-avanzadas">otros métodos de atribución</Anchor>, de acuerdo con las restricciones de privacidad.
 
@@ -43,7 +43,7 @@ Una integración avanzada de SRN significa que todo el tráfico <Anchor target="
 
 **Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
    (**Para editar una integración existente:** ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
 2. Selecciona la aplicación correspondiente.
 3. Busca Snapchat y selecciona **Integrar**.
@@ -57,7 +57,7 @@ La integración admite la atribución de clic e impresiones, el costo y las audi
 
 <div id="activate-partner" />
 
-#### Activar partner
+#### Activar socio
 
 En la **primera visita** aquí, debes activar **Activate Partner** para habilitar la configuración.  
 Para obtener más información sobre la activación del partner, consulta <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Activación y desactivación del partner</Anchor>.
@@ -87,7 +87,7 @@ Activa **Activar partner** para permitir la atribución a Snapchat.
 
 <div id="advanced-privacy" />
 
-#### Privacidad Avanzada
+#### Privacidad avanzada
 
 El interruptor **Privacidad avanzada** (AP) controla qué eventos AppsFlyer envía a Snapchat. Esta configuración también se denomina **Conversiones avanzadas** en Snapchat.
 
@@ -101,19 +101,19 @@ El interruptor **Privacidad avanzada** (AP) controla qué eventos AppsFlyer env�
 
 <div id="advanced-matching-data-sharing" />
 
-#### Uso compartido de datos de Advanced Matching
+#### Uso compartido de datos de coincidencia avanzada
 
-Cuando la opción **Uso compartido de datos de Advanced Matching** está activada, los campos de Advanced Matching, como el correo electrónico hashed, el número de teléfono hashed, el nombre hashed y el apellido hashed, se comparten con Snapchat si estos campos se incluyen en la información del evento enviada a AppsFlyer. Para obtener más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/advanced-matching-data-sharing">Uso compartido de datos de Advanced Matching</Anchor>.
+Cuando la opción **Uso compartido de datos de Advanced Matching** está activada, los campos de Advanced Matching, como el correo electrónico hashed, el número de teléfono hashed, el nombre hashed y el apellido hashed, se comparten con Snapchat si estos campos se incluyen en la información del evento enviada a AppsFlyer. Para más información, consulta: <Anchor target="_blank" href="/marketers/es/docs/advanced-matching-data-sharing">Uso compartido de datos de Advanced Matching</Anchor>.
 
 <div id="install-attribution" />
 
-#### Atribución de instalación.
+#### Atribución de instalación
 
 Configura las diferentes ventanas de atribución para atribuir nuevas instalaciones (primeros lanzamientos) de usuarios que vieron, hicieron clic o interactuaron con tu anuncio. Tenga en cuenta que solo las instalaciones dentro de la ventana de retroceso pueden atribuirse a Snapchat.
 
 **Nota:** No se admite la atribución de reinstalaciones (cualquier instalación que no sea la configuración inicial en el dispositivo).
 
-1. Configura la **ventana de lookback de instalaciones por clic** en 1-23 horas o 1-30 días. **Nota:** Snapchat recomienda alinearte con ellos configurando la ventana de lookback de instalaciones por clic en 7 días.
+1. Establece la **ventana retrospectiva de instalaciones por clics** en 1 a 23 horas o 1 a 30 días. **Nota:** Snapchat recomienda alinearte con ellos configurando la ventana de lookback de instalaciones por clic en 7 días.
 
 > 📘 **Note**
 >
@@ -128,7 +128,7 @@ Configura las diferentes ventanas de atribución para atribuir nuevas instalacio
 
 Configura las diferentes ventanas de atribución para atribuir las nuevas interacciones de tus usuarios existentes que vieron, hicieron clic o interactuaron con tu anuncio. Ten en cuenta que solo los nuevos re-engagements de la ventana retrospectiva se pueden atribuir a Snapchat.
 
-1. Configura la **ventana de lookback de re-engagement por clic** en 1-23 horas o 1-30 días. **Nota:** Snapchat recomienda alinearte con ellos configurando la ventana de lookback de re-engagement por clic en 7 días.
+1. Establece la **ventana retrospectiva de re-engagements por clics** en de 1 a 23 horas o de 1 a 30 días. **Nota:** Snapchat recomienda alinearte con ellos configurando la ventana de lookback de re-engagement por clic en 7 días.
 
 > 📘 **Note**
 >
@@ -140,15 +140,15 @@ Configura las diferentes ventanas de atribución para atribuir las nuevas intera
 
 <div id="ignore-active-users-for-retargeting" />
 
-#### Ignorar usuarios activos para retargeting
+#### Ignorar usuarios activos para el retargeting
 
-Establece un período de ventana para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar los re-engagements y las reatribuciones</Anchor> de los usuarios que abrieron tu aplicación. Esto significa que su actividad durante el periodo de la ventana no se registra en AppsFlyer.
+Establece un período de tiempo para <Anchor target="_blank" href="/marketers/es/docs/set-retargeting-inactivity-window#periodo-de-inactividad">ignorar las re-engagements y reatribuciones</Anchor> de los usuarios que han iniciado tu aplicación. Esto significa que su actividad durante este período no se registra en AppsFlyer.
 
 > 📘 **Note**
 >
 > Las conversiones de Re-engagement y reatribución de los usuarios que estuvieron **inactivos** durante el período establecido **se registran**.
 
-1. Activa **Ignorar usuarios activos para el retargeting**.
+1. Activa **Ignorar usuarios activos para retargeting**.
 2. Configura la ventana de inactividad.
 
 <div id="in-app-event-postbacks" />
@@ -170,12 +170,12 @@ Asigna eventos de AppsFlyer con el partner a través de postbacks. Si el envío 
 7. [Opcional] Haz clic en <Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para establecer condiciones para enviar ciertos eventos in-app al partner.  
    Aprende más sobre los <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">postbacks condicionales de eventos in-app</Anchor>.
 
-| Nombre del parámetro | Description |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **evento de AppsFlyer** , y luego haz clic en **Crear personalizado**. Lee más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizada</Anchor>.</li></ul> |
-| **Asignado al evento de socio** | El nombre o ID único de cada evento, definido por el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
-| **Para usuarios de** | Seleccione la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
-| **incluye** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí, sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea del SDK integrado en tu aplicación o de los eventos de servidor a servidor.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **evento de AppsFlyer** , y luego haz clic en **Crear personalizado**. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación de eventos personalizados</Anchor>.</li></ul> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner y eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 </Accordion>
 
@@ -189,7 +189,7 @@ Los enlaces de atribución no están disponibles para Snapchat.
 
 </Accordion>
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 La integración de costos proporciona los siguientes datos agregados:
 
@@ -197,7 +197,7 @@ La integración de costos proporciona los siguientes datos agregados:
   **Nota:** Los datos de costo requieren una suscripción a <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>.
 * Datos sobre clics e impresiones.
 
-**Para habilitar la API de costo**:
+**Para habilitar la API de costos**:
 
 * Sigue <Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">estas instrucciones de integración</Anchor>.
 
@@ -205,7 +205,7 @@ La integración de costos proporciona los siguientes datos agregados:
 
 <Accordion title="Estado de sincronismo de datos de costos">
 
-<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Consulta el estado de tu API de costo</Anchor> y la última vez que AppsFlyer logró extraer datos de costo coincidentes, ya sea en el dashboard de estado de integración de costo (e ingresos por anuncios) o en el dashboard de la ad network individual.
+<Anchor target="_blank" href="/marketers/es/docs/set-up-roi360-cost-api-to-measure-cost-data#cost-api-status">Visualiza el estado de tu API de costos</Anchor> y la última vez que AppsFlyer logró extraer los datos de costos coincidentes en el panel de control de estado de la integración de costos (e ingresos por publicidad) o en el panel de control de la red de publicidad individual.
 
 </Accordion>
 
@@ -228,7 +228,7 @@ La integración de costos proporciona los siguientes datos agregados:
 
 </Accordion>
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no se admiten en la integración con este partner.
 
@@ -313,7 +313,7 @@ Las agencias que trabajan en nombre de los anunciantes pueden activar la integra
 
 1. En AppsFlyer, en **Configuración**, ve a **Partner Marketplace**.
 2. Busca **Snapchat** y selecciónalo.
-3. Introduce el **ID de cuenta de Snapchat** de tu agencia. Esto **identifica el tráfico de la agencia y lo distingue del anunciante.** Puedes ingresar hasta 50 ID de cuentas de Snapchat diferentes. Todos los datos de atribución procedentes de las cuentas que has introducido son visibles en el dashboard de la agencia.
+3. Introduce el **ID de cuenta de Snapchat** de tu agencia. Esto identifica el tráfico de la agencia y lo distingue del anunciante. Puedes ingresar hasta 50 ID de cuentas de Snapchat diferentes. Todos los datos de atribución procedentes de las cuentas que has introducido son visibles en el dashboard de la agencia.
 4. Haz clic en **Guardar integración**.
 
 <Image align="center" alt="snapchat-agency-integration.png" src="https://files.readme.io/261a0246bb7da0899e653a776eb25e17ce3ae8bff1efef33acac0ef0bf99abcf-21074932431505.png" />
@@ -329,7 +329,7 @@ Las agencias que trabajan en nombre de los anunciantes pueden activar la integra
 * Desde el 1 de marzo de 2023, las desinstalaciones de Snapchat no se incluyen en los reportes de raw data.
 * A partir del 12 de septiembre de 2023, Snapchat proporciona a los anunciantes datos de atribución por impresiones limitados a nivel de dispositivo. Para fuentes a nivel de usuario, como reportes de raw data, mensajes de Push API, reportes de Pull API, la página Datos exportados y Data Locker, se completan los siguientes campos:
   * Fuente de medios (snapchat\_int)
-  * Canal
+  * Ejemplo
   * Tipo de toque atribuido (impresión)
   * Hora de toque atribuida (reportada solo como fecha - "dd/mm/aaaa")
   * Nombre e ID de la campaña (a partir del 15 de diciembre de 2025)
@@ -352,4 +352,4 @@ Los datos agregados anteriores permanecen iguales.
 > * Las visualizaciones comprometidas y los clics comprometidos tienen la misma prioridad que un clic y utilizan la ventana de lookback de los clics
 > * Saber más <Anchor target="_blank" href="/marketers/es/docs/about-enriched-engagement-types">AQUÍ</Anchor>
 
-<div data-zendesk-anchors="overview=resumen 01H8F1RWVPTHBDGF3830DY7G7M=resumen setting-up-snapchat-integration=configura-la-integraci%C3%B3n-de-snapchat 01H7WQ47ECTZHPKMG5Z5ZPAND5=configura-la-integraci%C3%B3n-de-snapchat activate-partner=activar-partner 01H7WQ47ECZB5GNCQ0XH68N1DK=activar-partner general-settings=configuraci%C3%B3n-general 01H7WQ47ECQSQPP63H398NTQ6M=configuraci%C3%B3n-general h_01_advanced-privacy=privacidad-avanzada advanced-privacy=privacidad-avanzada h_01_advanced-matching-data-sharing=uso-compartido-de-datos-de-advanced-matching advanced-matching-data-sharing=uso-compartido-de-datos-de-advanced-matching install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-retargeting inapp-event-postback-settings=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app 01H7WQ47ED1HYEBHFJDHTB6HJH=cost-data-sync-status 01H7WQ47ED3P53B269W93Z341E=stop-snapchat-cost-sync web-to-app-measuring-app-activity-for-nonapp-campaigns=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones h_01JJMAS0W9WMEPJCQWD9BXAEZ2=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones deep-linking-with-snapchat=enlaces-profundos-con-snapchat 01H7WQ47EDC973V7CPE38QAQE7=enlaces-profundos-con-snapchat how-to-set-up-deep-links-on-snap-platform=configura-enlaces-profundos-en-la-plataforma-snap 01H7WQ47EDJAX2DW7A2JJ4XVJN=configura-enlaces-profundos-en-la-plataforma-snap deferred-deep-linking-with-snapchat=enlaces-profundos-diferidos-con-snapchat 01H7WQ47EDS3MYRN9A9ZPHXG9Z=enlaces-profundos-diferidos-con-snapchat setting-up-snapchat-for-agencies=configuraci%C3%B3n-de-snapchat-para-agencias 01H7WQ47EDARK9SSP47V5MGX18=configuraci%C3%B3n-de-snapchat-para-agencias agency-limitations=limitaciones-para-agencias h_01HHVGS94CB9XC0T63VFDZ18JS=limitaciones-para-agencias raw-data-restrictions=restricciones-de-raw-data h_01HA3XZPWSKVRX7VTRXT1WQ1EZ=restricciones-de-raw-data keeping-snapchat-data=retenci%C3%B3n-de-datos-de-snapchat 01H7WQ47ED9STKS1CVW5EXYX0Z=retenci%C3%B3n-de-datos-de-snapchat" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general 01H8F1RWVPTHBDGF3830DY7G7M=visi%C3%B3n-general setting-up-snapchat-integration=configura-la-integraci%C3%B3n-de-snapchat 01H7WQ47ECTZHPKMG5Z5ZPAND5=configura-la-integraci%C3%B3n-de-snapchat activate-partner=activar-socio 01H7WQ47ECZB5GNCQ0XH68N1DK=activar-socio general-settings=configuraci%C3%B3n-general 01H7WQ47ECQSQPP63H398NTQ6M=configuraci%C3%B3n-general h_01_advanced-privacy=privacidad-avanzada advanced-privacy=privacidad-avanzada h_01_advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada advanced-matching-data-sharing=uso-compartido-de-datos-de-coincidencia-avanzada install-attribution=atribuci%C3%B3n-de-instalaci%C3%B3n 01H8VVCC8GK8VFPBEPAMVHCAWM=atribuci%C3%B3n-de-instalaci%C3%B3n reengagement-attribution=atribuci%C3%B3n-de-re-engagement 01H8VVCC8HHG5290PYF0BT29QA=atribuci%C3%B3n-de-re-engagement ignore-active-users-for-retargeting=ignorar-usuarios-activos-para-el-retargeting h_01HNWSTJZPFQVQ5C8M0JA1J0T5=ignorar-usuarios-activos-para-el-retargeting inapp-event-postback-settings=postbacks-de-eventos-in-app 01H8VVCC8HHZRFQ2T1X478YZMP=postbacks-de-eventos-in-app 01H7WQ47ED1HYEBHFJDHTB6HJH=cost-data-sync-status 01H7WQ47ED3P53B269W93Z341E=stop-snapchat-cost-sync web-to-app-measuring-app-activity-for-nonapp-campaigns=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones h_01JJMAS0W9WMEPJCQWD9BXAEZ2=web-a-app-medici%C3%B3n-de-la-actividad-de-la-aplicaci%C3%B3n-para-campa%C3%B1as-que-no-son-de-aplicaciones deep-linking-with-snapchat=enlaces-profundos-con-snapchat 01H7WQ47EDC973V7CPE38QAQE7=enlaces-profundos-con-snapchat how-to-set-up-deep-links-on-snap-platform=configura-enlaces-profundos-en-la-plataforma-snap 01H7WQ47EDJAX2DW7A2JJ4XVJN=configura-enlaces-profundos-en-la-plataforma-snap deferred-deep-linking-with-snapchat=enlaces-profundos-diferidos-con-snapchat 01H7WQ47EDS3MYRN9A9ZPHXG9Z=enlaces-profundos-diferidos-con-snapchat setting-up-snapchat-for-agencies=configuraci%C3%B3n-de-snapchat-para-agencias 01H7WQ47EDARK9SSP47V5MGX18=configuraci%C3%B3n-de-snapchat-para-agencias agency-limitations=limitaciones-para-agencias h_01HHVGS94CB9XC0T63VFDZ18JS=limitaciones-para-agencias raw-data-restrictions=restricciones-de-raw-data h_01HA3XZPWSKVRX7VTRXT1WQ1EZ=restricciones-de-raw-data keeping-snapchat-data=retenci%C3%B3n-de-datos-de-snapchat 01H7WQ47ED9STKS1CVW5EXYX0Z=retenci%C3%B3n-de-datos-de-snapchat" />

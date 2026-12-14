@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2021-02-10T17:35:25Z'
-  edited_at: '2026-08-12T11:51:42Z'
+  edited_at: '2026-12-10T13:57:13Z'
   id: 360017603577
   locale: es
   section: Data Locker
@@ -79,7 +79,7 @@ En este procedimiento, sustituye `data-locker-example` por el nombre del bucket 
 Antes de empezar, ten en cuenta lo siguiente:
 
 * Tu administrador de AWS debe llevar a cabo el procedimiento en esta sección.
-* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los borres antes.
+* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los elimines antes.
 
 **Información para el administrador de AWS**
 
@@ -183,7 +183,7 @@ Data Locker admite las siguientes regiones de AWS:
 Antes de empezar, ten en cuenta lo siguiente:
 
 * El procedimiento de esta sección debe ser realizado por tu administrador de Azure Cloud.
-* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los borres antes.
+* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los elimines antes.
 
 **Información para el administrador de Azure**
 
@@ -206,7 +206,7 @@ Data Locker es la solución de AppsFlyer para la transmisión de datos a tu cuen
 8. Ve a **Access keys** y copia el **Storage account name** y una de las **claves**.
 9. Ve a **Storage browser > Blob containers** y haz clic en <Image alt="predict_dashboard_plus_symbol.png" src="https://files.readme.io/b1840af83471c0604056a2045752f6d74603a83f371bf89c511e9b53f7e8f218-23044529420305.png" width="18px" />**Añadir contenedor.**
    1. Ingresa un **Nombre** para el contenedor nuevo.
-   2. Haz clic en **Crear**.
+   2. Haga clic en **Crear**.
 10. Una vez habilitado, en AppsFlyer, ve a <Anchor target="_blank" href="https://hq1.appsflyer.com/datalocker/overview">**Data Locker**</Anchor> **-> <Image alt="predict_dashboard_plus_symbol.png" src="https://files.readme.io/b1840af83471c0604056a2045752f6d74603a83f371bf89c511e9b53f7e8f218-23044529420305.png" width="18px" />Nueva conexión.**
 11. En la nueva conexión:
     1. Asigna un nombre a tu conexión.
@@ -226,7 +226,7 @@ Data Locker es la solución de AppsFlyer para la transmisión de datos a tu cuen
 Antes de empezar, ten en cuenta lo siguiente:
 
 * El procedimiento de esta sección debe realizarlo el administrador de Yandex Cloud.
-* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los borres antes.
+* Puedes eliminar archivos de Data Locker 25 o más horas después de su escritura. No los elimines antes.
 
 **Información para el administrador de Yandex Cloud**
 
@@ -326,7 +326,8 @@ Completa los procedimientos siguientes para conectar Snowflake a Data Locker.
 2. Cambia el rol a **Accountadmin**. Consulta <Anchor target="_blank" href="https://docs.snowflake.com/en/user-guide/data-share-consumers.html#creating-a-database-from-a-share.">Crear una base de datos a partir de un recurso compartido.</Anchor>
 3. Selecciona **Recursos compartidos**.
 4. Selecciona el recurso compartido de AppsFlyer. Por ejemplo, APPSFLYER\_ACC\_XXX\_DATA\_LOCKER.
-5. Haz clic en **Crear base de datos desde Secure Share** y completa los detalles requeridos. Haz clic en <strong>Siguiente. ¡</strong>Importante!** Debes cargar los datos de la base de datos compartida en tus tablas, porque los datos en la base de datos compartida solo están disponibles por un período limitado (actualmente 14 días).**
+5. Haz clic en **Crear base de datos desde Secure Share** y completa los detalles requeridos.   
+   [Práctica recomendada]: Debes cargar los datos de la base de datos compartida en tus tablas, porque los datos en la base de datos compartida solo están disponibles por un período limitado (actualmente 14 días).
 6. En tu base de datos, se muestran las tablas importadas. Los nombres y estructuras de las tablas son equivalentes a los de los buckets de Data Locker.
 
 </Accordion>
@@ -335,7 +336,7 @@ Completa los procedimientos siguientes para conectar Snowflake a Data Locker.
 
 ## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Conexión a la nube de AppsFlyer | Los reportes no se pueden almacenar sin comprimir |
 | Cambio de ubicación del conjunto de datos de BigQuery | Si cambias la ubicación del conjunto de datos en BigQuery, debes volver a guardar tu conexión en AppsFlyer. Dado que no se requiere ningún cambio de configuración real en los ajustes de conexión de AppsFlyer, el botón **Guardar** está deshabilitado. Para habilitar el botón, realiza un cambio temporal, guarda la conexión y, a continuación, revierte el cambio y guarda la conexión de nuevo. |

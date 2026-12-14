@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2020-07-09T09:50:46Z'
-  edited_at: '2026-11-08T14:05:33Z'
+  edited_at: '2026-12-10T14:18:13Z'
   id: 360011016138
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -30,21 +30,21 @@ x-zendesk:
 
 ## Configuración de Reddit
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el conmutador **Activar partner**.   
-   **Nota:** El conmutador **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
-<Accordion title="Pestaña Integración">
+<Accordion title="Pestaña de Integración">
 
 La ***Pestaña Integración*** se divide en diferentes secciones:
 
@@ -99,7 +99,7 @@ En esta sección, puedes configurar los postbacks de eventos in-app que se enví
 2. Haz clic en *Agregar evento* para agregar un evento del SDK a la lista.
 3. Rellena los siguientes datos:
 
-| Nombre del parámetro | Descripción |
+| Nombre de parámetro | Descripción |
 | --- | --- |
 | **Nombre de evento SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK o desde eventos de servidor a servidor.  <br />**Consejo**: si no ves el evento que quieres en la lista, actívalo en un dispositivo con una instalación no orgánica y vuelve a comprobarlo. |
 | **Identificador de evento de partner** | El nombre o ID único de cada evento, tal como se define en el lado de Reddit. Selecciona el evento predefinido más adecuado para tu evento SDK:<ul><li>rdt\_install</li><li>rdt\_signup</li><li>rdt\_app\_launch</li><li>rdt\_search</li><li>rdt\_view\_content</li><li>rdt\_add\_payment\_info</li><li>rdt\_add\_to\_cart</li><li>rdt\_purchase</li><li>rdt\_completed\_tutorial</li><li>rdt\_level\_achieved</li><li>rdt\_spend\_credits</li><li>rdt\_ad\_click</li><li>rdt\_ad\_view</li><li>rdt\_add\_to\_wishlist</li><li>rdt\_unlock\_achievement</li><li>rdt\_login</li><li>rdt\_rate</li><li>rdt\_checkout</li><li>rdt\_start\_trial</li><li>rdt\_subscribe</li><li>rdt\_onboard\_started</li><li>rdt\_onboard\_completed</li><li>rdt\_first\_time\_purchase</li><li>rdt\_desinstalación</li></ul> |
@@ -112,7 +112,7 @@ En esta sección, puedes configurar los postbacks de eventos in-app que se enví
 
 <div id="attribution-link-tab" />
 
-<Accordion title="Pestaña de enlace de atribución">
+<Accordion title="Pestaña de enlaces de atribución">
 
 Genera y guarda enlaces de atribución y envíalos al partner para que te atribuya campañas específicas, conjuntos de anuncios o anuncios únicos, tanto para campañas de UA como de retargeting. Puedes utilizar un enlace de plataforma única o un OneLink.  
 <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Saber más sobre la estructura y los parámetros de los enlaces de atribución</Anchor>.
@@ -123,9 +123,9 @@ Genera y guarda enlaces de atribución y envíalos al partner para que te atribu
 
 <div id="cost-tab" />
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
-AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">la tabla de integración de costos de redes de publicidad</Anchor> para obtener más información sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
+AppsFlyer obtiene los detalles de costos por API. Consulta la <Anchor target="_blank" href="/marketers/es/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">tabla de integración de costos de redes de publicidad</Anchor> para obtener detalles completos sobre las dimensiones, métricas y funciones admitidas. **Nota**: Los datos de costos requieren una suscripción a ROI360.
 
 **Para habilitar la API de costos**:
 
@@ -137,7 +137,7 @@ AppsFlyer obtiene los detalles de los costos por API. Consulta <Anchor target="_
 
 <div id="ad-revenue-tab" />
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los datos de ingresos por publicidad no son compatibles con Reddit.
 
@@ -151,11 +151,11 @@ En esta pestaña, puedes seleccionar los permisos para otorgar a Snapchat. Ten e
 
 <div id="ad-network-permissions" />
 
-#### Permisos para red de publicidad
+#### Permisos de ad network
 
 En esta pestaña, puedes seleccionar los permisos para otorgar a Snapchat. Ten en cuenta que incluso si la atribución está deshabilitada para Reddit, la pestaña de permisos está activa y puedes otorgar el control a Reddit.
 
-Utiliza estos selectores para otorgarle permisos a la red de publicidad para que gestione su propia configuración para tu aplicación:
+Usa estos selectores para otorgarle permisos a una ad network para que maneje su propia configuración de tu aplicación:
 
 * <span id="01EDKYCTJGZCQ05BQ5JXR6457Y"></span>***<span id="01EDKYCTJHNYT3SRD6Q40YJKR1"></span>Permitir la configuración de la integración***: Permite que el partner configure la pestaña Integración (con excepción de postbacks de eventos in-app).
 * <span id="01EDKYCTJHVW0E6TD5ARMFEQQC"></span>***Permitir la configuración de postbacks de eventos in-app***: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña de integración.
@@ -180,4 +180,4 @@ Los clics e impresiones de Reddit no se incluyen en los informes de datos sin pr
 
 **Recordatorio:** Los datos recibidos sobre una campaña de Reddit están sujetos a los <Anchor target="_blank" href="https://protect.checkpoint.com/v2/___https:/business.reddithelp.com/s/article/Reddit-Business-Tool-Terms___.YzJ1OnJlZGRpdDpjOmc6OGFlZGI3Y2U5MDg3ZTgxNzYxYzdjMzEzYzgwZjI3ZDI6NjowMDg5Ojg1MmViZDg4YWY2ZTg4NThjMDE2NjhkYTk2ZjZkYmZlYWI1NGY3MGEwNDk0MmE0ODQ0NTI3ZDM0ZWYwOWVlMmI6cDpUOk4#:%7E:text=These%20Reddit%20Business%20Tool%20Terms,advertising%20purposes%20or%20to%20otherwise">Términos de las herramientas para empresas de Reddit</Anchor> y, entre otras restricciones, incluyen la prohibición de usar datos de Reddit para crear perfiles de cualquier usuario.
 
-<div data-zendesk-anchors="setting-up-reddit=configuraci%C3%B3n-de-reddit 01EDKYCH117BTY81G0Z2NF181F=configuraci%C3%B3n-de-reddit 01EDKYCH11YM04HDJTAWP4XHWH=integration-tab activate-partners=activar-los-partners 01EDKYCH11E2X1VSSG2HKKP6VS=activar-los-partners advanced-privacy=privacidad-avanzada h_01HJRZF42CYME3EZ37470339CF=privacidad-avanzada transaction-id=id-de-transacci%C3%B3n h_01HJRZF42CN7VT8SKNX5E638R0=id-de-transacci%C3%B3n general-settings=configuraci%C3%B3n-general 01EDKYCH11WFJ09XBND6RQT0XA=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01EDKYCH11KZT2BN64AGETTMD6=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app 01EDKYCH11QAYSV2GMYD4R6DJJ=configuraci%C3%B3n-de-eventos-in-app h_01HJRZF42DHDDHPCE4NYA7QKV2=attribution-link-tab h_01HJRZF42DYG18DTKSV4G8NHV4=cost-tab 01EDKYCH124QTAFK6VQ3ARHCTM=ad-revenue-tab 01EDKYCH12RY4P6DY3QSWG1A18=permissions-tab ad-network-permissions=permisos-para-red-de-publicidad 01EDKYCH12FXE1WASY5YQF80CV=permisos-para-red-de-publicidad raw-data-restrictions=restricciones-de-raw-data 01JAQ0TCR54Q03RQWPNT5PJGPN=restricciones-de-raw-data" />
+<div data-zendesk-anchors="setting-up-reddit=configuraci%C3%B3n-de-reddit 01EDKYCH117BTY81G0Z2NF181F=configuraci%C3%B3n-de-reddit 01EDKYCH11YM04HDJTAWP4XHWH=integration-tab activate-partners=activar-los-partners 01EDKYCH11E2X1VSSG2HKKP6VS=activar-los-partners advanced-privacy=privacidad-avanzada h_01HJRZF42CYME3EZ37470339CF=privacidad-avanzada transaction-id=id-de-transacci%C3%B3n h_01HJRZF42CN7VT8SKNX5E638R0=id-de-transacci%C3%B3n general-settings=configuraci%C3%B3n-general 01EDKYCH11WFJ09XBND6RQT0XA=configuraci%C3%B3n-general default-postbacks=postbacks-predeterminados 01EDKYCH11KZT2BN64AGETTMD6=postbacks-predeterminados inapp-events-settings=configuraci%C3%B3n-de-eventos-in-app 01EDKYCH11QAYSV2GMYD4R6DJJ=configuraci%C3%B3n-de-eventos-in-app h_01HJRZF42DHDDHPCE4NYA7QKV2=attribution-link-tab h_01HJRZF42DYG18DTKSV4G8NHV4=cost-tab 01EDKYCH124QTAFK6VQ3ARHCTM=ad-revenue-tab 01EDKYCH12RY4P6DY3QSWG1A18=permissions-tab ad-network-permissions=permisos-de-ad-network 01EDKYCH12FXE1WASY5YQF80CV=permisos-de-ad-network raw-data-restrictions=restricciones-de-raw-data 01JAQ0TCR54Q03RQWPNT5PJGPN=restricciones-de-raw-data" />

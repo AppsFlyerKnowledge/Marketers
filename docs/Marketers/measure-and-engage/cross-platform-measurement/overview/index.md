@@ -13,6 +13,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/15323084579345-Visi%C3%B3n-general
 ---
+- [Multiplataforma en My Dashboards](/docs/cross-platform-in-my-dashboards)
 - [Conceptos de atribución de plataformas CTV, PC y consola](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [Configura enlaces multiplataforma para campañas en múltiples dispositivos](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [Enlaces de atribución directa de plataforma CTV, PC y consola](/docs/ctv-pc-and-console-platform-direct-attribution-links)

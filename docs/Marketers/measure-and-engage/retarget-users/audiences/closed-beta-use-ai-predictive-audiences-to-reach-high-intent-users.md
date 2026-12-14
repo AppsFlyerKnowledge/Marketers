@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2026-04-15T09:20:36Z'
-  edited_at: '2026-11-09T02:12:08Z'
+  edited_at: '2026-12-10T14:27:35Z'
   id: 45762246838801
   locale: es
   section: Audiences
@@ -64,14 +64,14 @@ En este paso, defines lo que quieres que Predictive Audiences prediga selecciona
 3. Ingresa un nombre para la audiencia.
 4. Selecciona un comportamiento de predicción. La lista de comportamientos incluye:
 
-| Group | Comportamiento | Descripción | Eventos objetivo disponibles |
+| Grupo | Comportamiento | Descripción | Eventos objetivo disponibles |
 | --- | --- | --- | --- |
 | Probabilidad de compra | Con probabilidades de realizar una compra | Usuarios con probabilidades de realizar una compra | Eventos generadores de ingresos |
 | Probabilidad de compra | Con probabilidades de realizar una primera compra | Usuarios con probabilidades de realizar su primera compra | Eventos generadores de ingresos |
-| Probabilidad de compra | Con probabilidades de repetir la compra | Usuarios que ya han comprado y tienen probabilidades de volver a hacerlo | Eventos generadores de ingresos |
+| Probabilidad de compra | Con probabilidades de repetir una compra | Usuarios que ya han comprado y tienen probabilidades de volver a hacerlo | Eventos generadores de ingresos |
 | Con probabilidades de convertir | Con probabilidades de realizar una conversión | Usuarios con probabilidades de realizar una conversión | Eventos que no generan ingresos |
 | Con probabilidades de convertir | Con probabilidades de realizar una primera conversión | Usuarios con probabilidades de realizar su primera conversión | Eventos que no generan ingresos |
-| Con probabilidades de convertir | Con probabilidades de volver a realizar una conversión | Usuarios que ya han realizado una conversión y tienen probabilidades de volver a hacerlo | Eventos que no generan ingresos |
+| Con probabilidades de convertir | Con probabilidades de repetir una conversión | Usuarios que ya han realizado una conversión y tienen probabilidades de volver a hacerlo | Eventos que no generan ingresos |
 | Con probabilidades de convertir | Con probabilidades de realizar una conversión única | Usuarios con probabilidades de realizar una conversión que solo se produce una vez en su recorrido | Eventos que no generan ingresos |
 
    **Nota: App** y **Evento objetivo** solo están disponibles después de seleccionar un comportamiento.
@@ -138,9 +138,9 @@ Después de su creación, tu nueva audiencia predictiva aparecerá en la tabla *
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Description |
+| Caducado | Descripción |
 | --- | --- |
 | Disponibilidad | Se habilita por cuenta. Disponible para todos los verticales. |
 | Ventana de predicción | Predice la probabilidad de que se produzca el comportamiento seleccionado en los próximos 7 días. |
@@ -150,4 +150,4 @@ Después de su creación, tu nueva audiencia predictiva aparecerá en la tabla *
 | Protección de datos | Los datos de tu audiencia pueden procesarse para respaldar las capacidades de Audiences impulsadas por IA. Los datos de tu cuenta nunca se comparten y se utilizan únicamente para mejorar los modelos internos y las predicciones. |
 | Actualización diaria | La audiencia se actualiza y se carga a los partners diariamente. |
 
-<div data-zendesk-anchors="about-predictive-audiences=sobre-predictive-audiences h_01KP871KNVB69BFATSZYVK9SMM=sobre-predictive-audiences create-a-predictive-audience=crear-una-audiencia-predictiva h_01KP871KNVC3W8WNA9XVCFYCMA=crear-una-audiencia-predictiva h_01KP8835A2Z5QRHGJKR7BH6H1W=step-1-define-the-goal h_01M5F5SC79ESQWR8FJ7FFPCJW0=advertencia h_01KP8835A2746F64JRHCF9CVF2=step-2-set-the-probability-range compare-audiences-optional=comparar-audiencias-opcional h_01KPJJH00TMZ2NQKPDN07RW1B1=comparar-audiencias-opcional h_01KP8835A203NTEVCS3VPQDB0D=step-3-connect-to-partners traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KP871KNVWVAQMXYXNT6Q0D0P=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="about-predictive-audiences=sobre-predictive-audiences h_01KP871KNVB69BFATSZYVK9SMM=sobre-predictive-audiences create-a-predictive-audience=crear-una-audiencia-predictiva h_01KP871KNVC3W8WNA9XVCFYCMA=crear-una-audiencia-predictiva h_01KP8835A2Z5QRHGJKR7BH6H1W=step-1-define-the-goal h_01M5F5SC79ESQWR8FJ7FFPCJW0=advertencia h_01KP8835A2746F64JRHCF9CVF2=step-2-set-the-probability-range compare-audiences-optional=comparar-audiencias-opcional h_01KPJJH00TMZ2NQKPDN07RW1B1=comparar-audiencias-opcional h_01KP8835A203NTEVCS3VPQDB0D=step-3-connect-to-partners traits-and-limitations=rasgos-y-limitaciones h_01KP871KNVWVAQMXYXNT6Q0D0P=rasgos-y-limitaciones" />

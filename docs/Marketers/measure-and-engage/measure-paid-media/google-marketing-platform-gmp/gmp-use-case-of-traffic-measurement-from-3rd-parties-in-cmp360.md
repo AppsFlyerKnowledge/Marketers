@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-03-03T12:42:31Z'
-  edited_at: '2026-10-08T00:14:48Z'
+  edited_at: '2026-12-10T14:21:25Z'
   id: 360018228758
   locale: es
   section: Google Marketing Platform (GMP)
@@ -34,7 +34,7 @@ En el contexto de AppsFlyer, la integración SRN estándar de DV360 (dv360\_int)
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * AppsFlyer atribuye las campañas de DV360 administradas en CM360 a través de la integración SRN estándar de DV360, sin necesidad de enlaces de atribución. Las instalaciones y los re-engagements se atribuyen a DV360 a través de reclamos SRN de DV360 mediante la integración. Si ejecutas campañas de DV360 a través de CM360, consulta la <Anchor target="_blank" href="/marketers/es/docs/google-marketing-platform-display-video-360-dv360-integration">guía de integración</Anchor>.
 > * Si la fuente de medios de terceros es una SRN, AppsFlyer recomienda no usar la integración descrita en este artículo para evitar conflictos cuando las conversiones del mismo partner se reportan a través de dos integraciones diferentes. Por ejemplo, si la <Anchor target="_blank" href="/marketers/es/docs/meta-ads-integration-setup">integración SRN de Meta Ads</Anchor> está habilitada en AppsFlyer, pero CM360 también se utiliza para reportar sobre el tráfico de Meta Ads (facebook\_int) utilizando el método descrito en este artículo, tanto Meta Ads como CM360 pueden reportar las conversiones, y CM360 captura algunas de las conversiones que habrían sido reclamadas por la integración principal de Meta Ads.
@@ -56,7 +56,7 @@ Para garantizar la atribución por parte de AppsFlyer:
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Para la atribución de agencia: AppsFlyer requiere el nombre de la agencia para la atribución de instalaciones. Inclúyelo utilizando el parámetro `af_prt` en el enlace de atribución o a través del referente en la URL.
 

@@ -16,7 +16,7 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2020-01-09T10:53:21Z'
-  edited_at: '2026-08-12T12:13:00Z'
+  edited_at: '2026-12-10T14:16:28Z'
   id: 360004707378
   locale: es
   section: Ad network configuration guides (A-F)
@@ -51,7 +51,7 @@ Actualiza el contenido de las pestañas de configuración según sea necesario: 
 
 <div id="ad-revenue" />
 
-<Accordion title="Cadena">
+<Accordion title="Ingresos publicitarios">
 
 AppLovin MAX proporciona mediación de ingresos por anuncios con datos agregados a nivel de dispositivo.
 

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2021-07-15T11:30:45Z'
-  edited_at: '2026-11-26T01:18:44Z'
+  edited_at: '2026-12-10T14:13:49Z'
   id: 4404083608849
   locale: es
   section: Overview
@@ -43,7 +43,7 @@ Cualquiera que sea su estrategia de marketing, los anunciantes se integran con A
 
 ### Plataformas compatibles
 
-<table><thead><tr><th rowspan="2">Platform</th><th colspan="2">Método de integración de AppsFlyer</th></tr><tr><th>S2S</th><th>SDK</th></tr></thead><tbody><tr><td>Android TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>tvOS (Apple TV)</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>MacOS</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Amazon Fire TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Chromecast</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Roku</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Vizio</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Samsung</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>LG</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PlayStation</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Vidaa</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Steam</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PC Nativo</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Meta Quest (Oculus)</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Epic Games</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Nintendo Switch</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Xbox</td><td><span>✓</span></td><td><span>-</span></td></tr></tbody></table>
+<table><thead><tr><th rowspan="2">Plataforma</th><th colspan="2">Método de integración de AppsFlyer</th></tr><tr><th>S2S</th><th>SDK</th></tr></thead><tbody><tr><td>Android TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>tvOS (Apple TV)</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>macOS</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Amazon Fire TV</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Chromecast</td><td><span>-</span></td><td><span>✓</span></td></tr><tr><td>Roku</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Vizio</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Samsung</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>LGUDID</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PlayStation</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Finalidad</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Steam</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>PC Nativo</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Meta Quest (Oculus)</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Epic Games</td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td>Nintendo Switch</td><td><span>✓</span></td><td><span>-</span></td></tr><tr><td>Xbox</td><td><span>✓</span></td><td><span>-</span></td></tr></tbody></table>
 
 <div id="integrate-with-ad-networks-that-support-specified-ctv-pc-and-console-platforms" />
 
@@ -120,20 +120,20 @@ En el futuro, la atribución de SRN puede estar disponible para otros tipos, lo 
 
 </Accordion>
 
-<Accordion title="Página de destino multiplataforma">
+<Accordion title="Landing page multiplataforma">
 
 Las landing pages multiplataforma están diseñadas para admitir viajes de usuario y flujos de marketing comunes entre plataformas. Son los más utilizados para aplicaciones de juegos. Ejecutan el Smart Script de AppsFlyer para realizar la atribución web-to-app. Esto significa que atribuyen las instalaciones en cualquier plataforma (como CTV, PC, consola y plataformas móviles) a los anuncios que se muestran en la web.
 
 El Smart Script de una landing page multiplataforma utiliza el enlace entrante (el enlace del anuncio web) para hacer dos cosas que garantizan que la fuente de medios original y el anuncio web se atribuyan a la instalación:
 
-* Crea un enlace de OneLink multiplataforma que envíe una impresión a AppsFlyer. Esto permite que AppsFlyer registre una impresión que luego se puede usar para atribuir las instalaciones de los usuarios. Las impresiones se envían cuando se abre la landing page. Incluso si los usuarios abandonan la landing page sin hacer clic en ningún botón y luego descargan e instalan la aplicación por cuenta propia, la impresión se sigue atribuyendo.
+* Crear un enlace OneLink multiplataforma que envía una impresión a AppsFlyer. Esto permite que AppsFlyer registre una impresión que luego se puede usar para atribuir las instalaciones de los usuarios. Las impresiones se envían cuando se abre la landing page. Incluso si los usuarios abandonan la landing page sin hacer clic en ningún botón y luego descargan e instalan la aplicación por cuenta propia, la impresión se sigue atribuyendo.
 * Crear enlaces de atribución directa para cada aplicación o plataforma. Cuando los usuarios hacen clic en estos enlaces, se les dirige a la plataforma/tienda de aplicaciones correcta. Y cuando posteriormente descargan e instalan la aplicación, la instalación se atribuye al clic.
 
 La landing page admite métodos de atribución de modelos probabilísticos y de coincidencia determinista (cuando se proporciona un ID en el enlace). Con el modelado probabilístico, es posible que varias instalaciones de varios usuarios se puedan atribuir a la misma impresión. El flujo de atribución se ilustra en el siguiente diagrama.
 
 <Image align="center" alt="Flujo de atribución de CTV - Flujo de atribución de la landing page" src="https://files.readme.io/28e4d14d14532332027e5d429ac3f95c8d4d451d94125e399cfb9ad04727b278-19374961376529.png" />
 
-Por ejemplo,
+Por ejemplo:
 
 1. Tienes una aplicación de juegos que se puede descargar y jugar en plataformas de PC, móviles, Epic o Steam.
 2. Anuncias en la web.
@@ -170,7 +170,7 @@ Los datos están disponibles de la siguiente manera:
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > En las plataformas con sistemas operativos Android e iOS, la disponibilidad de los <Anchor target="_blank" href="/marketers/es/docs/aggregated-and-analytics-reporting-overview">datos agregados</Anchor> y los <Anchor target="_blank" href="/marketers/es/docs/raw-data-reporting-overview">Reportes de raw data</Anchor> es la misma que para las aplicaciones móviles.
 
@@ -185,8 +185,8 @@ Los datos están disponibles de la siguiente manera:
 | Truemoney | USD o como se define en la configuración de la aplicación de AppsFlyer |
 | Zona horaria | UTC |
 | Datos de costos | Para las aplicaciones en estas plataformas, importa los datos de costo a través de <Anchor target="_blank" href="/marketers/es/docs/import-cost-data">Cost Import</Anchor> utilizando el método de carga por correo electrónico.<br /><br />También puedes extraer datos a través de la API para Google, Meta o TikTok en las siguientes plataformas:<ul><li>Steam</li><li>PC Nativo</li><li>Smart Cast</li><li>Windows Phone</li><li>Tizen</li><li>Quest</li></ul> |
-| Datos actualizados | En My Dashboards, las métricas de instalaciones, re-engagements y reatribuciones para las plataformas CTV, PC y consola se sirven desde nuestra canalización de datos preparada para IA (migrada entre el 21 de julio y el 10 de agosto de 2026). Esto significa que estas métricas para estas plataformas ahora aparecen con retraso en lugar de hacerlo de forma continua. Consulta <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#traits-and-limitations">las características y limitaciones de My Dashboards</Anchor> para más información. |
+| Actualización de los datos | En My Dashboards, las métricas de instalaciones, re-engagements y reatribuciones para las plataformas CTV, PC y consola se sirven desde nuestra canalización de datos preparada para IA (migrada entre el 21 de julio y el 10 de agosto de 2026). Esto significa que estas métricas para estas plataformas ahora aparecen con retraso en lugar de hacerlo de forma continua. Consulta <Anchor target="_blank" href="/marketers/es/docs/my-dashboards#traits-and-limitations">las características y limitaciones de My Dashboards</Anchor> para más información. |
 
 </Accordion>
 
-<div data-zendesk-anchors="about-ctv-attribution=la-soluci%C3%B3n-multiplataforma-de-appsflyer 01H7ZRK7PCNZG54ZQ0804HMR38=la-soluci%C3%B3n-multiplataforma-de-appsflyer list-of-supported-ctv-and-gaming-device-types=plataformas-compatibles 01H7ZRK7PCP1KWRX1A5K81F4KR=plataformas-compatibles list-of-specified-platforms=int%C3%A9grate-con-ad-networks-compatibles-con-las-plataformas-especificadas-de-ctv-pc-y-consolas h_01JMA8F9F6M2MZFNRXFQWJF8B8=int%C3%A9grate-con-ad-networks-compatibles-con-las-plataformas-especificadas-de-ctv-pc-y-consolas crossplatform-attribution=flujos-de-atribuci%C3%B3n-multiplataforma 01H8EHHJNBA8NKMX2C8RSV7P31=flujos-de-atribuci%C3%B3n-multiplataforma data-availability=disponibilidad-de-datos h_01H9G52NKMQG9QD9S3N537BM7N=disponibilidad-de-datos h_01M2MN6SN9SW7RGGK5R1MFW91B=nota" />
+<div data-zendesk-anchors="about-ctv-attribution=la-soluci%C3%B3n-multiplataforma-de-appsflyer 01H7ZRK7PCNZG54ZQ0804HMR38=la-soluci%C3%B3n-multiplataforma-de-appsflyer list-of-supported-ctv-and-gaming-device-types=plataformas-compatibles 01H7ZRK7PCP1KWRX1A5K81F4KR=plataformas-compatibles list-of-specified-platforms=int%C3%A9grate-con-ad-networks-compatibles-con-las-plataformas-especificadas-de-ctv-pc-y-consolas h_01JMA8F9F6M2MZFNRXFQWJF8B8=int%C3%A9grate-con-ad-networks-compatibles-con-las-plataformas-especificadas-de-ctv-pc-y-consolas crossplatform-attribution=flujos-de-atribuci%C3%B3n-multiplataforma 01H8EHHJNBA8NKMX2C8RSV7P31=flujos-de-atribuci%C3%B3n-multiplataforma data-availability=disponibilidad-de-datos h_01H9G52NKMQG9QD9S3N537BM7N=disponibilidad-de-datos h_01M2MN6SN9SW7RGGK5R1MFW91B=advertencia" />

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-08-19T11:53:56Z'
-  edited_at: '2026-08-12T12:11:42Z'
+  edited_at: '2026-12-10T14:15:26Z'
   id: 360002274017
   locale: es
   section: People Based Attribution (PBA)
@@ -33,7 +33,7 @@ x-zendesk:
 
 * La PBA consolida los datos de los sitios web y las aplicaciones móviles para proporcionar una visión holística del rendimiento de la campaña a través de las propiedades digitales de una marca. Los anunciantes usan la PBA para entender las trayectorias de los clientes en términos de personas, en lugar de dispositivos.
 * Los datos de la PBA, en los paneles de control de la PBA y en los reportes de raw data, se utilizan para los análisis de marketing y la optimización de las campañas.
-* Los datos consisten en las visitas a sitios web y los eventos de usuarios que se adquieren usando <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide">SDK o API</Anchor>.
+* Los datos consisten en las visitas a sitios web y los eventos de usuarios que se adquieren usando <Anchor target="_blank" href="/marketers/es/docs/pba-web-sdk-integration-guide">SDK o API</Anchor>. .
 * Para cada visita al sitio web: se determina la fuente de medios responsable de llevar la visita. Cualquier evento resultante (conversión) se <Anchor target="_blank" href="/marketers/es/docs/pba-media-source-attribution-rules">atribuye</Anchor> a la fuente de medios que causó la visita.
 
 <div id="pba-analytics-dashboards-and-raw-data" />
@@ -43,7 +43,7 @@ x-zendesk:
 * Los datos de la PBA se presentan a través de reportes y paneles de control analíticos:
   * Atribución del sitio web
   * Instalaciones asistidas por web
-  * Reportes de raw data
+  * SKAN general
 * Los datos en los paneles de control <Anchor target="_blank" href="/marketers/es/docs/using-pba-dashboards">se filtran y agrupan</Anchor> usando dimensiones como plataforma móvil, canal de medios y tipo de medios.
 
 <div id="website-attribution" />
@@ -66,7 +66,9 @@ Usa las instalaciones asistidas por web para examinar el impacto y los resultado
 * Atribuye instalaciones orgánicas impulsadas por tus esfuerzos web.
 * Examina la interacción entre los esfuerzos web y las instalaciones no orgánicas.
 
-### <Anchor target="_blank" href="/marketers/es/docs/pba-raw-data-reports">Raw Data</Anchor>
+<div id="raw-data" />
+
+### <Anchor target="_blank" href="/marketers/es/docs/pba-raw-data-reports">Datos sin procesar</Anchor>
 
 Los reportes de raw data están disponibles a través de Data Locker. El raw data ofrece insights en profundidad e incluye la fuente de medios atribuida/responsable de traer al usuario al sitio web.
 
@@ -78,8 +80,8 @@ Los reportes de raw data están disponibles a través de Data Locker. El raw dat
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/onboarding-guide-to-people-based-attribution">Guía de onboarding de PBA</Anchor>
 
-<div data-zendesk-anchors="pba-principles=los-principios-de-la-pba 01ECF26CMJ8TB4ADT6VN277EMQ=los-principios-de-la-pba pba-analytics-dashboards-and-raw-data=paneles-de-control-anal%C3%ADticos-y-raw-data-de-la-pba 01ECF26CMJDA1HBC22DGRWY2EA=paneles-de-control-anal%C3%ADticos-y-raw-data-de-la-pba website-attribution=atribuci%C3%B3n-del-sitio-web 01ECF26CMK0T5C9JKQ0SYMXQVM=atribuci%C3%B3n-del-sitio-web webassisted-installs=instalaciones-asistidas-por-web 01ECF26CMKDS16XWRBQ1SDAX2Q=instalaciones-asistidas-por-web 01ECF26CMM4KHX9W94DND4BY8C=raw-data h_01HE0Y2KTXS06WHN57MQ91AD09=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="pba-principles=los-principios-de-la-pba 01ECF26CMJ8TB4ADT6VN277EMQ=los-principios-de-la-pba pba-analytics-dashboards-and-raw-data=paneles-de-control-anal%C3%ADticos-y-raw-data-de-la-pba 01ECF26CMJDA1HBC22DGRWY2EA=paneles-de-control-anal%C3%ADticos-y-raw-data-de-la-pba website-attribution=atribuci%C3%B3n-del-sitio-web 01ECF26CMK0T5C9JKQ0SYMXQVM=atribuci%C3%B3n-del-sitio-web webassisted-installs=instalaciones-asistidas-por-web 01ECF26CMKDS16XWRBQ1SDAX2Q=instalaciones-asistidas-por-web raw-data=datos-sin-procesar 01ECF26CMM4KHX9W94DND4BY8C=datos-sin-procesar h_01HE0Y2KTXS06WHN57MQ91AD09=ver-tambi%C3%A9n" />

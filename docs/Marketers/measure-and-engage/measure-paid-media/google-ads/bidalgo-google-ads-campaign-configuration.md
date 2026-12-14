@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-07-19T11:46:44Z'
-  edited_at: '2026-08-12T12:18:47Z'
+  edited_at: '2026-12-10T14:20:51Z'
   id: 360001325405
   locale: es
   section: Google Ads
@@ -56,7 +56,7 @@ Busca al partner y selecciónalo.
 
 <div id="in-app-events" />
 
-### Eventos dentro de la aplicación
+### Eventos in-app
 
 1. Para enviar postbacks de eventos in-app a Bidalgo, cambia el interruptor de In-App Events Postback a **ON**.
 
@@ -64,13 +64,13 @@ Busca al partner y selecciónalo.
 
 3. Selecciona **Send Revenue** para enviar todos los parámetros, incluido el valor de ingresos (si existe en el evento).
 
-4. Haga clic en **Guardar**.
+4. Haz clic en **Guardar**.
 
 <div id="important-note" />
 
 > 📘 **Nota Importante**
 >
-> * Desactivar la atribución para Google Ads impide enviar postbacks a los partners de Google Ads.
+> * Desactivar la atribución para Google Ads evita enviar postbacks a Google Ads Partners.
 > * Puedes configurar varias cuentas de Google Ads (CID) para enviar postbacks (paso 5) separando cada CID con una coma.
 
-<div data-zendesk-anchors="set-up-bidalgo-integration=configurar-la-integraci%C3%B3n-de-bidalgo h_01HKA1JNXMRJ8059FAJAEQ6RK5=configurar-la-integraci%C3%B3n-de-bidalgo h_01HKA1JNXM5R15CBVQ2WHT99Z9=nota inapp-events=eventos-dentro-de-la-aplicaci%C3%B3n h_01HKA1JNXM59W74725961FZA27=eventos-dentro-de-la-aplicaci%C3%B3n h_01HKA1JNXMASTQ9X2144JCKKNQ=nota-importante" />
+<div data-zendesk-anchors="set-up-bidalgo-integration=configurar-la-integraci%C3%B3n-de-bidalgo h_01HKA1JNXMRJ8059FAJAEQ6RK5=configurar-la-integraci%C3%B3n-de-bidalgo h_01HKA1JNXM5R15CBVQ2WHT99Z9=nota inapp-events=eventos-in-app h_01HKA1JNXM59W74725961FZA27=eventos-in-app h_01HKA1JNXMASTQ9X2144JCKKNQ=nota-importante" />

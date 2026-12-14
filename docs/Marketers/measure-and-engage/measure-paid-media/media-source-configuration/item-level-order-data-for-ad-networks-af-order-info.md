@@ -1,5 +1,5 @@
 ---
-title: Datos de pedidos a nivel de artículo para ad network (af_order_info)
+title: Datos de pedidos a nivel de elemento para ad networks (af_order_info)
 metadata:
   keywords:
     - Marketers
@@ -11,51 +11,51 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-08-25T12:25:01Z'
-  edited_at: '2026-10-23T01:28:15Z'
+  edited_at: '2026-12-10T14:34:15Z'
   id: 50185623016721
   locale: es
   section: Media source configuration
   section_id: 6551067072785
   url: https://support.appsflyer.com/hc/es/articles/50185623016721
 ---
-> **At a glance:** **Resumen:** Envía datos de pedidos a nivel de artículo a AppsFlyer con el parámetro `af_order_info`. Es compatible con dos formatos coherentes para compras de uno o varios artículos. AppsFlyer lo asigna automáticamente a la estructura que requiere cada ad network.
+> **At a glance:** **En resumen:** Envía datos de pedidos a nivel de artículo a AppsFlyer con el parámetro `af_order_info`. Es compatible con dos formatos coherentes para compras de uno o varios artículos. AppsFlyer lo asigna automáticamente a la estructura que requiere cada ad network.
 
 <div id="why-item-level-data-matters" />
 
 ## Por qué son importantes los datos a nivel de artículo
 
-`af_order_info` es un parámetro de evento que informa sobre los artículos individuales de un pedido, tanto si el pedido tiene un artículo como varios. Sustituye los campos antiguos `af_content` y `af_content_list` por un único formato más completo para el mismo fin. Admite dos formatos de array coherentes tanto para pedidos de un solo artículo como de varios artículos y funciona en seis ad network (Google Ads, DV360, Meta, TikTok, Snapchat y Pinterest), en lugar de requerir una estructura independiente para cada una.
+`af_order_info` es un parámetro de evento que reporta los artículos individuales de un pedido, tanto si el pedido tiene un artículo como varios. Sustituye los campos antiguos `af_content` y `af_content_list` por un único formato más completo para el mismo fin. Admite dos formatos de array coherentes tanto para pedidos de un solo artículo como para pedidos de varios artículos, y es compatible con seis redes (Google Ads, DV360, Meta, TikTok, Snapchat y Pinterest) en lugar de requerir una estructura independiente para cada una.
 
-Enviar este nivel de detalle es importante porque estas redes ahora optimizan las campañas usando algo más que el valor total de un pedido. Meta, Google, TikTok, Snapchat y Pinterest admiten algoritmos de optimización que funcionan a nivel de producto y usan detalles como el ID del artículo, el precio, la cantidad, la categoría y la marca para mejorar el targeting y las pujas. Cuanto más completo sea el desglose de artículos que envías, más podrán usar estas redes para afinar esas campañas.
+Enviar este nivel de detalle es importante porque estas redes ahora optimizan las campañas usando algo más que el valor total de un pedido. Meta, Google, TikTok, Snapchat y Pinterest admiten algoritmos de optimización que funcionan a nivel de producto y usan datos como el ID del artículo, el precio, la cantidad, la categoría y la marca para mejorar el targeting y la oferta. Cuanto más completo sea el desglose de artículos que envías, más podrán usar estas redes para afinar esas campañas.
 
 <div id="parameter-structure" />
 
 ## Estructura de parámetros
 
-Cada artículo de un pedido se puede describir con hasta 7 campos. AppsFlyer admite dos formas de estructurar estos campos en `af_order_info`, que se describen a continuación.
+Cada artículo de un pedido puede describirse con hasta 7 campos. AppsFlyer es compatible con dos formas de estructurar estos campos en `af_order_info`, que se describen a continuación.
 
-Se envía como parte del `event_value` de tu evento (o de `custom_data`) y funciona igual tanto si el pedido tiene un artículo como varios, así que puedes estandarizarlo en lugar de mantener varios formatos de datos de pedidos.
+Se envía como parte del `event_value` de tu evento (o de `custom_data`) y funciona igual tanto si el pedido tiene un artículo como varios, así que puedes estandarizar su uso en lugar de mantener varios formatos de datos de pedidos.
 
 Estos siete campos son:
 
-| Campo | Description | Compatible con |
+| Campo | Descripción | Compatible con |
 | --- | --- | --- |
 | `sku` | ID del artículo o unidad de mantenimiento de existencias (SKU) | Google, DV360, Meta, Snapchat, Pinterest, TikTok |
-| `revenue` | Precio del artículo | Google, DV360, Meta, Snapchat, Pinterest, TikTok |
+| `ingresos` | Precio del artículo | Google, DV360, Meta, Snapchat, Pinterest, TikTok |
 | `qty` | Cantidad comprada | Google, DV360, Meta, Snapchat, Pinterest, TikTok |
 | `content_name` | Nombre del artículo o producto | TikTok |
-| `content_type` | Tipo de artículo. Los únicos valores compatibles son `product` (cuando el SKU es un SKU específico) y `product_group` (cuando el SKU es un `item_group_id`) | TikTok |
+| `content_type` | Tipo de artículo. Los únicos valores admitidos son `product` (cuando el SKU es un SKU específico) y `product_group` (cuando el SKU es un `item_group_id`) | TikTok |
 | `content_category` | Categoría del artículo | TikTok, Snapchat |
-| `brand` | Marca del artículo | TikTok, Snapchat |
+| `marca` | Marca del artículo | TikTok, Snapchat |
 
 > 📘 **Note**
 >
-> No es necesario completar los siete campos para cada artículo. Envía lo que sea relevante para tu negocio y para las redes en las que ejecutas campañas. Los campos que omitas simplemente no se incluirán en el postback a las redes que, de otro modo, los recibirían. Los campos más importantes y habituales que debes enviar son sku, ingresos y qty.
+> No hace falta completar los siete campos para cada artículo. Envía lo que sea relevante para tu negocio y para las redes en las que ejecutas campañas. Los campos que omitas simplemente se omiten del postback a las redes que, de otro modo, los recibirían. Los campos más importantes y habituales que debes enviar son sku, revenue y qty.
 
-AppsFlyer admite dos formas de estructurar `af_order_info`, ambas anidadas dentro de `event_value`:
+AppsFlyer es compatible con dos formas de estructurar `af_order_info`, ambas anidadas en `event_value`:
 
-* **Un campo para todos los artículos** (recomendado): cada campo, como `sku`, `revenue` y `qty`, se envía una sola vez, como un array que abarca todos los artículos del pedido. Así, el payload es más corto.
-* **Un objeto por artículo**: cada artículo del pedido se envía como su propio objeto, con todos los campos relevantes anidados dentro.
+* **Un campo para todos los artículos** (recomendado): cada campo, como `sku`, `revenue` y `qty`, se envía una vez, como una matriz que abarca todos los artículos del pedido. Así, la carga útil es más corta.
+* **Un objeto por artículo**: cada artículo del pedido se envía como su propio objeto, con todos los campos relevantes anidados dentro de él.
 
 El siguiente ejemplo muestra el formato recomendado, con un campo para todos los artículos:
 
@@ -73,7 +73,7 @@ El siguiente ejemplo muestra el formato recomendado, con un campo para todos los
 }
 ```
 
-El siguiente ejemplo muestra el formato alternativo, con un objeto por elemento:
+El siguiente ejemplo muestra el formato alternativo, con un objeto por artículo:
 
 ```json
 {
@@ -111,17 +111,17 @@ El siguiente ejemplo muestra el formato alternativo, con un objeto por elemento:
 
 <div id="per-network-mapping" />
 
-## Asignación por red
+## Mapeo por red
 
-AppsFlyer lee el array `af_order_info` y lo reestructura automáticamente en el formato que espera la API de cada red. La compatibilidad de los campos varía según la red, por lo que no todos los campos que envías llegan a todas las redes. La siguiente tabla muestra los campos que admite actualmente cada red:
+AppsFlyer lee la matriz `af_order_info` y la reestructura automáticamente en el formato que espera la API de cada red. La compatibilidad de los campos varía según la red, así que no todos los campos que envías llegan a todas las redes. La siguiente tabla muestra los campos que admite actualmente cada red:
 
-| Red | Campos admitidos |
+| Ecomonline | Campos admitidos |
 | --- | --- |
-| Google Ads / DV360 | `sku`, `qty`, `ingresos` |
-| Meta (Facebook) | `sku`, `qty`, `ingresos` |
-| TikTok | `sku`, `qty`, `ingresos`, `content_name`, `content_type`, `content_category`, `marca` (los siete campos) |
+| Google Ads / DV360 | `sku`, `qty`, `revenue` |
+| Meta (Facebook) | `sku`, `qty`, `revenue` |
+| TikTok | `sku`, `qty`, `revenue`, `content_name`, `content_type`, `content_category`, `brand` (los siete campos) |
 | Snapchat | Móvil: `sku`, `ingresos`, `marca`, `content_category`; la cantidad se envía como recuento total de artículos. Web: `sku`, `ingresos`, `qty`; la cantidad se envía por artículo y como recuento total de artículos. |
-| Pinterest | `sku`, `ingresos`, `qty` |
+| Pinterest | `sku`, `revenue`, `qty` |
 
 <Accordion title="Google Ads y DV360">
 
@@ -265,7 +265,7 @@ Fragmento de un objeto de evento:
 
 **Móvil**
 
-AppsFlyer asigna los campos a parámetros de consulta de URL. Snapchat no recibe la cantidad por artículo. En su lugar, `number_items` refleja la cantidad total de todos los artículos del pedido:
+AppsFlyer asigna los campos a parámetros de consulta de URL. Snapchat no recibe la cantidad por artículo. En su lugar, `number_items` refleja la cantidad total de artículos del pedido:
 
 ```http
 &item_ids=SKU-001,SKU-002,SKU-003&number_items=5&price=50.00,75.00,25.00&brands=Logitech,Sony,Anker&category=accessories,audio,cables
@@ -314,25 +314,25 @@ En los postbacks web, `contents` está anidado en `data[].custom_data`.
 
 ## Compatibilidad con versiones anteriores
 
-Los formatos existentes también siguen funcionando, incluidos los campos `af_content_id`, `af_quantity` y `af_price` basados en matrices, así como los campos `af_content` y `af_content_list`. No necesitas migrar las implementaciones existentes. A partir de ahora, `af_order_info` estará disponible en un único formato más completo. Resulta especialmente útil si quieres pasar detalles de artículos más enriquecidos, como el nombre, la categoría y la marca, que los formatos anteriores no soportan.
+Los formatos existentes también siguen funcionando, incluidos los campos basados en matrices `af_content_id`, `af_quantity` y `af_price`, así como los campos `af_content` y `af_content_list`. No necesitas migrar las implementaciones existentes. `af_order_info` estará disponible a partir de ahora en un único formato más completo. Resulta especialmente útil si quieres pasar detalles de artículos más enriquecidos, como el nombre, la categoría y la marca, que los formatos anteriores no admiten.
 
 > ❗️ **Warning**
 >
-> Importante:
+> Dos puntos (:)
 >
-> Como af\_order\_info solo es compatible con las redes que se indican en este artículo, sigue enviando esta información en los campos existentes, como af\_content\_id, af\_content\_list, af\_content\_type y af\_quantity, si ejecutas campañas con otras redes que la necesiten.
+> Como af\_order\_info solo es compatible con las redes que aparecen en este artículo, sigue enviando esta información en los campos existentes, como af\_content\_id, af\_content\_list, af\_content\_type y af\_quantity, si ejecutas campañas con otras redes que la necesiten.
 >
-> Para la integración móvil de Meta, si anteriormente enviaste esta información en el formato que Meta espera (en af\_content, que AppsFlyer asignó a fb\_contents), ahora puedes eliminar ese campo del payload. La nueva solución también soporta Meta en fb\_contents de forma nativa.
+> Para la integración móvil de Meta, si anteriormente enviaste esta información en el formato que Meta espera (en af\_content, que AppsFlyer asignó a fb\_contents), ahora puedes eliminar ese campo del payload. La nueva solución también es compatible con Meta en fb\_contents desde el primer momento.
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
-| Rasgo | Descripción |
+| Caducado | Descripción |
 | --- | --- |
-| Redes compatibles | AppsFlyer solo es compatible con `af_order_info` para las redes que se indican en este artículo. Es posible que otras redes sigan siendo compatibles con el formato anterior. |
-| Plataformas admitidas | Compatible con aplicaciones móviles y sitios web. El soporte para sitios web está disponible para Google Ads, Meta, TikTok, Snapchat y Pinterest. El soporte de DV360 se aplica a las aplicaciones móviles. |
+| Redes compatibles | AppsFlyer solo es compatible con `af_order_info` para las redes que aparecen en este artículo. Es posible que otras redes sigan siendo compatibles con el formato anterior. |
+| Plataformas compatibles | Compatible con aplicaciones móviles y sitios web. El soporte para sitios web está disponible para Google Ads, Meta, TikTok, Snapchat y Pinterest. El soporte de DV360 se aplica a las aplicaciones móviles. |
 | TikTok web | Los detalles del artículo se reenvían cuando hay ingresos del evento. Envía los ingresos totales del evento y su moneda, además de los detalles del artículo. |
 | Longitud del valor del evento | La longitud total del campo `event_value`, incluido `af_order_info`, no puede superar los 3.000 caracteres. |
 
-<div data-zendesk-anchors="h_01_why-item-level-data-matters=por-qu%C3%A9-son-importantes-los-datos-a-nivel-de-art%C3%ADculo why-item-level-data-matters=por-qu%C3%A9-son-importantes-los-datos-a-nivel-de-art%C3%ADculo h_01_parameter-structure=estructura-de-par%C3%A1metros parameter-structure=estructura-de-par%C3%A1metros h_01_per-network-mapping=asignaci%C3%B3n-por-red per-network-mapping=asignaci%C3%B3n-por-red h_01_backward-compatibility=compatibilidad-con-versiones-anteriores backward-compatibility=compatibilidad-con-versiones-anteriores h_01_traits-and-limitations=caracter%C3%ADsticas-y-limitaciones traits-and-limitations=caracter%C3%ADsticas-y-limitaciones" />
+<div data-zendesk-anchors="h_01_why-item-level-data-matters=por-qu%C3%A9-son-importantes-los-datos-a-nivel-de-art%C3%ADculo why-item-level-data-matters=por-qu%C3%A9-son-importantes-los-datos-a-nivel-de-art%C3%ADculo h_01_parameter-structure=estructura-de-par%C3%A1metros parameter-structure=estructura-de-par%C3%A1metros h_01_per-network-mapping=mapeo-por-red per-network-mapping=mapeo-por-red h_01_backward-compatibility=compatibilidad-con-versiones-anteriores backward-compatibility=compatibilidad-con-versiones-anteriores h_01_traits-and-limitations=rasgos-y-limitaciones traits-and-limitations=rasgos-y-limitaciones" />

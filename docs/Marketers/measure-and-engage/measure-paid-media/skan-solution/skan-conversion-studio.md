@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2021-07-08T09:26:58Z'
-  edited_at: '2026-08-12T12:21:33Z'
+  edited_at: '2026-12-10T14:23:30Z'
   id: 4403727223185
   locale: es
   section: SKAN solution
@@ -39,12 +39,12 @@ Para SKAN 4, llegan 3 postbacks después de que finaliza cada una de las 3 venta
 
 Estas limitaciones de CV significan que puede que necesites tomar decisiones difíciles sobre cómo utilizar esos 64 posibles valores para CV finos y 3 posibles valores para CV gruesos.
 
-Conversion Studio te ofrece la máxima flexibilidad para aprovechar al máximo cada valor y bit. Determinas con precisión qué datos de medición deben codificarse dentro del CV, incluyendo qué actividad medir y durante cuánto tiempo durante el periodo después de la instalación. Existen varios modos de medición que puedes emplear para configurar los ajustes de tu CV.
+Conversion Studio te ofrece la máxima flexibilidad para aprovechar al máximo cada valor y bit. Tú decides con precisión qué datos de medición se deben codificar dentro del CV, incluyendo qué actividad y durante cuánto tiempo medir después de la instalación. Existen varios modos de medición que puedes emplear para configurar los ajustes de tu CV.
 
-| Tipo | Modo de medición | Descripción | Ventana de actividad |
+| Cadena | Modo de medición | Descripción | Ventana de actividad |
 | --- | --- | --- | --- |
-| Flexible | [SKAN 4.0](/docs/skan-conversion-studio#skan-4)<br /><br />[Práctica recomendada]<br /><br />[Predeterminado] | Configura una combinación de mediciones de ingresos, conversiones (eventos en la aplicación) y participación durante 3 ventanas de medición ajustables.<br /><br />Las 3 ventanas miden períodos de tiempo diferentes y no superpuestos posteriores a la instalación. Por ejemplo, la ventana 2 mide del día 3 al 7 después de la instalación, y no del 0 al 7. | <ul><li>Ventana 1: 1-2 días</li><li>Ventana 2: 3-7 días</li><li>Ventana 3: 8-35 días</li></ul> |
-| Flexible | Personalizado | Configura una combinación de mediciones de ingresos, conversiones (eventos en la aplicación) y participación durante una ventana de actividad ajustable. | 12-1512h (por defecto es hasta 72 horas, aunque se puede ampliar) |
+| Flexible | [SKAN 4.0](/docs/skan-conversion-studio#skan-4)<br /><br />[Mejores prácticas]<br /><br />[Por defecto] | Configura una combinación de mediciones de ingresos, conversiones (eventos en la aplicación) y participación durante 3 ventanas de medición configurables.<br /><br />Las 3 ventanas miden períodos de tiempo diferentes y no superpuestos posteriores a la instalación. Por ejemplo, la ventana 2 mide del día 3 al 7 después de la instalación, y no del 0 al 7. | <ul><li>Ventana 1: 1-2 días</li><li>Ventana 2: 3-7 días</li><li>Ventana 3: 8-35 días</li></ul> |
+| Flexible | Personalizado | Configura una combinación de mediciones de ingresos, conversiones (eventos dentro de la app) y participación a lo largo de una ventana de actividad configurable. | 12-1512h (por defecto es hasta 72 horas, aunque se puede ampliar) |
 | Fijo* | Ingresos<br /><br />[Heredado] | Mide los ingresos utilizando uno de los siguientes intervalos:<ul><li>$1-$630 en incrementos de $10</li><li>$1-$63 en incrementos de $1</li><li>$0.01-$0.63 en incrementos de $0.01</li></ul> | 24 horas |
 | Fijo* | Conversión<br /><br />[Heredado] | Selecciona de 1 a 6 eventos en la aplicación. | 24 horas |
 | Fijo* | Participación<br /><br />[Heredado] | Número de veces que un usuario realiza un evento | 24 horas |
@@ -60,14 +60,14 @@ Conversion Studio te ofrece la máxima flexibilidad para aprovechar al máximo c
 
 **Definiciones**
 
-* **Ventana de medición SKAN**: Aplicable para SKAN 4+. Existen 3 períodos de tiempo (ventanas) en los que se mide la actividad del usuario posterior a la instalación:
+* **Ventana de medición de SKAN**: Aplicable para SKAN 4+. Existen 3 períodos de tiempo (ventanas) en los que se mide la actividad del usuario posterior a la instalación:
   * Ventana 1: 1-2 días
   * Ventana 2: 3-7 días
   * Ventana 3: 8-35 días
   * Las 3 ventanas miden períodos de tiempo diferentes y no superpuestos posteriores a la instalación. Por ejemplo, la ventana 2 mide del día 3 al 7 después de la instalación, y no del 0 al 7.
-* **Ventana de actividad:** Aplicable para SKAN 3 y anteriores. Tiene una duración establecida, con un predeterminado de 24 horas, comenzando desde la primera vez que se abre la aplicación. Si está usando SKAN 4+, pero los dispositivos de usuario o las redes publicitarias aún no admiten SKAN 4, la ventana de actividad tiene una duración de 48 horas.
-* **Valor de conversión (CV)**: Es la medida de la calidad del usuario reportada en los postbacks enviados por iOS al final de las ventanas SKAN 4 o, para SKAN 3 y anteriores, al final de la Ventana de Actividad. El SDK de AppsFlyer configura los CV automáticamente para ti. No obstante, si desea configurar el CV, utilice <Anchor target="_blank" href="/marketers/es/docs/skan-cv-decode-map-your-cv-to-events">Decode</Anchor> para cargar su archivo de mapeo de CV.
-  * Para SKAN 4+, existen tanto valores de conversión finos como gruesos.
+* **Ventana de Actividad:** Aplicable para SKAN 3 y anteriores. Tiene una duración establecida, con un predeterminado de 24 horas, comenzando desde la primera vez que se abre la aplicación. Si estás usando SKAN 4+, pero los dispositivos de los usuarios o las redes publicitarias aún no son compatibles con SKAN 4, la ventana de actividad es de 48 horas.
+* **Valor de conversión (CV)**: Es la medida de la calidad del usuario reportada en los postbacks enviados por iOS al final de las ventanas SKAN 4 o, para SKAN 3 y anteriores, al final de la Ventana de Actividad. El SDK de AppsFlyer configura los CV automáticamente. No obstante, si desea configurar el CV, utilice <Anchor target="_blank" href="/marketers/es/docs/skan-cv-decode-map-your-cv-to-events">Decode</Anchor> para cargar su archivo de mapeo de CV.
+  * Para SKAN 4+, existen valores de conversión tanto detallados como generales.
 * **Capacidad de valores de conversión:** Cantidad de CV necesarios para mapear su configuración. Cuantos más componentes y elementos de medición seleccione, mayor será la capacidad de valores de conversión requerida. Cada rango o elemento de configuración seleccionado consume capacidad de valores de conversión. (¡Y cada unidad de configuración adicional incluida en un componente único lo consume exponencialmente!) [Ejemplos de uso máximo de CV.](/docs/skan-conversion-studio#maximized-custom-cv-examples)
 * Fuente Única de la Verdad (SSOT): <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">Mecanismo para señalar</Anchor> si el usuario fue atribuido por SKAN y otro método de coincidencia de atribución. Se utiliza el indicador para eliminar datos duplicados de instalación en los datos sin procesar de SKAN y para calcular métricas reales de rendimiento.
 * **Componentes de medición**:  
@@ -158,7 +158,7 @@ Para configurar manualmente SKAN 4, prueba con diferentes opciones. A medida que
 6. Haz clic en **+ Agregar medición** para añadir diferentes [componentes de medición](/docs/skan-conversion-studio#componentes-de-medición).  
    Las siguientes secciones detallan las opciones de configuración y los componentes. Úsalas como guías mientras experimentas con las diferentes configuraciones de medición de SKAN:
    * Ingresos
-   * Evento en la aplicación
+   * Evento in-app
    * Embudo
    * Prioridad
 7. Haz clic en **Aproximado** y repite los pasos 6 y 7 para configurar el CV aproximado de la **Ventana 1 (1-2 días)**.   
@@ -174,7 +174,7 @@ Para configurar manualmente SKAN 4, prueba con diferentes opciones. A medida que
     **Nota**:
     * Solo están disponibles los componentes de medición de ingresos y eventos en la aplicación.
     * [Recomendado] Un CV bajo debería corresponder a una sesión de usuario.
-11. Haga clic en **Guardar**.
+11. Haz clic en **Guardar**.
 12. Verifique que las asignaciones de postback de eventos en la aplicación de su socio correspondan con los eventos que ha configurado.
 
 </Accordion>
@@ -203,12 +203,12 @@ Nota: De forma predeterminada, AppsFlyer muestra SKAN 4 en Conversion Studio. Pa
 6. Haz clic en **+ Agregar medición** para incorporar diferentes componentes de medición.  
    Las siguientes secciones detallan las opciones de configuración y los componentes. Úsalas como guías mientras experimentas con las diferentes configuraciones de medición de SKAN:
    * Ingresos
-   * Evento en la aplicación
+   * Evento in-app
    * Embudo
    * Prioridad
 7. Configura la duración de la ventana de actividad (12 horas-63 días) durante la cual deseas medir la actividad del usuario.  
    El **Temporizador de actividad** predeterminado te permite establecer la ventana entre 24 y 72 horas. Y la configuración predeterminada del **Intervalo** te permite fijar 12 o 24 horas. Usa **Ventana personalizada** para ampliar la ventana de actividad hasta 63 días y establecer intervalos más prolongados.
-8. Haga clic en **Guardar**.
+8. Haz clic en **Guardar**.
 9. Verifique que las asignaciones de postback de eventos en la aplicación de su socio correspondan con los eventos que ha configurado.
 
 </Accordion>
@@ -219,7 +219,7 @@ Nota: De forma predeterminada, AppsFlyer muestra SKAN 4 en Conversion Studio. Pa
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Los modos fijos no estarán disponibles para nuevas aplicaciones a partir del 23/06/2024.  Todas las funcionalidades son compatibles con los modos Custom y SKAN4.
 
@@ -247,7 +247,7 @@ Al modificar la configuración del modo, se actualiza el resumen de la **capacid
    * [Opcional] [Habilite el envío de eventos por S2S](/docs/skan-conversion-studio#report-events-by-servertoserver-api). Disponible si el modo seleccionado es ingresos, conversión o participación.
 3. Seleccione un modo de medición fijo.
 4. Siga la información y las instrucciones en la tabla siguiente para el modo de medición fijo que eligió.
-5. Haga clic en **Guardar**.
+5. Haz clic en **Guardar**.
 6. Verifique que las asignaciones de postback de eventos en la aplicación de su socio correspondan con los eventos que ha configurado.
 
 <div id="fixed-mode-measurement" />
@@ -256,7 +256,7 @@ Al modificar la configuración del modo, se actualiza el resumen de la **capacid
 
 | Modo de medición | Descripción |
 | --- | --- |
-| Ingresos totales | ![IngresosFijos.png](https://files.readme.io/ee0882a8b76e50c6fc0ce9bdb04934f3c22324bcaeb15181caf685b00c014a80-4406058625809.png)<br /><br />**Ingresos generados durante la ventana de actividad de 24 horas.**<br /><br />Seleccione una tasa de conversión a USD de una de las siguientes opciones:<ul><li>0,01 $ para medir hasta 0,63 $</li><li>1 $ para medir hasta 63 $</li><li>10 $ para medir hasta 630 $</li></ul>AppsFlyer completa automáticamente 63 rangos de medición de ingresos. Asegúrese de que el nombre del evento `af_skad_revenue` esté correctamente asignado para los socios. En el panel, <mark>los ingresos se registran como el máximo del rango.</mark> Por ejemplo, si el rango es $60-$61, el ingreso registrado es $61. ¡Atención! ¡Nota! Los ingresos personalizados utilizan un método diferente para su cálculo.<br /><br />**Métricas disponibles:**<ul><li>Ingresos<ul><li>ROI (Retorno de la Inversión)</li><li>ROAS (Retorno de la Inversión Publicitaria)</li><li>ARPU (Ingresos medios por usuario): Ingresos/usuarios que instalan la aplicación</li><li>Tasa de conversión de usuarios: Usuarios que realizan una compra/usuarios que instalan la aplicación</li><li>Costo Efectivo por Adquisición (eCPA)</li></ul></li></ul> |
+| Ingresos | ![IngresosFijos.png](https://files.readme.io/ee0882a8b76e50c6fc0ce9bdb04934f3c22324bcaeb15181caf685b00c014a80-4406058625809.png)<br /><br />**Ingresos generados durante la ventana de actividad de 24 horas.**<br /><br />Seleccione una tasa de conversión a USD de una de las siguientes opciones:<ul><li>0,01 $ para medir hasta 0,63 $</li><li>1 $ para medir hasta 63 $</li><li>10 $ para medir hasta 630 $</li></ul>AppsFlyer completa automáticamente 63 rangos de medición de ingresos. Asegúrese de que el nombre del evento `af_skad_revenue` esté correctamente asignado para los socios. En el panel, <mark>los ingresos se registran como el máximo del rango.</mark> Por ejemplo, si el rango es $60-$61, el ingreso registrado es $61. ¡Atención! ¡Nota! Los ingresos personalizados utilizan un método diferente para su cálculo.<br /><br />**Métricas disponibles:**<ul><li>Ingresos<ul><li>ROI</li><li>ROAS (Retorno de la Inversión Publicitaria)</li><li>ARPU (Ingresos medios por usuario): Ingresos/usuarios que instalan la aplicación</li><li>Tasa de conversión de usuarios: Usuarios que realizan una compra/usuarios que instalan la aplicación</li><li>Costo Efectivo por Adquisición (eCPA)</li></ul></li></ul> |
 | Conversión | ![mceclip0.png](https://files.readme.io/29535e45638cb2b1eecdf43e4fbee0fa52665c90aefe064caaaac9d0fc98472f-4406052008593.png)<br /><br />**Eventos in-app realizados una o más veces durante la ventana de actividad de 24 horas.**<br /><br />**Configuración**:<ul><li>Seleccione de 1 a 6 eventos in-app para medir de la lista desplegable. Limitación: La lista se limita a los 300 eventos más importantes ocurridos en los últimos 30 días.</li><li>En el panel de SKAdNetwork, seleccione un evento determinado como el <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-overview-dashboard-by-appsflyer#dashboard-settings">evento de conversión</Anchor>.</li></ul>**Métricas por evento in-app:**<ul><li>Cantidad de usuarios que realizan un evento<ul><li>Tasa de conversión: Usuarios que realizan el evento de conversión/usuarios que instalan la aplicación</li><li>Costo Efectivo por Adquisición (eCPA)</li><li>Sesiones (utiliza el evento *af\_app\_opened*)</li></ul></li></ul>Ejemplo de recuentos de usuarios:<ul><li>Registro completado</li><li>Realizó una compra</li><li>Alcanzó un nivel de juego</li></ul>**¡Aclaración! ¡Aclaración!** Utilice la medición de conversión para contar **si** un usuario realizó un evento. Para contar cuántas veces un usuario realiza un evento, utilice la medición de interacción. |
 | Participación | ![mceclip1.png](https://files.readme.io/51b38d6693e843f04fe7ce02706ae2959d88a047606b41cccad6ed09a46eea39-4406058637841.png)<br /><br />**Número de veces que el usuario realizó un evento específico en la aplicación durante el periodo de actividad**<br /><br />**Configuración:**<ul><li>Seleccione un evento en la aplicación del menú desplegable.</li><li>La selección dentro de la aplicación también se denomina Evento de Conversión.</li><li>Rango de valores: 0-63</li></ul>**Métricas para el evento en la aplicación**:<ul><li>Cantidad de usuarios que realizan el evento<ul><li>Número medio de eventos por usuario</li><li>Tasa de conversión</li><li>Costo Efectivo por Adquisición (eCPA)</li><li>Sesiones</li></ul></li></ul>Ejemplos:<ul><li>Medir el número de veces:<ul><li>Un usuario abrió la aplicación</li><li>El usuario vio un anuncio</li></ul></li></ul> |
 
@@ -275,7 +275,7 @@ Crea tu propio mapeo de CV a evento y configura el CV en la aplicación tú mism
    * Asegúrese de que la **medición SKAN** esté activada.   
      [Práctica recomendada]: **¡Nota**! Si está desactivado, el SDK no llamará a funciones SKAN de iOS como *registerAppForAdNetworkAttribution*, *updateConversionValue.*
    * Sube tu archivo de mapeo de Decode.
-3. Haga clic en **Guardar**.
+3. Haz clic en **Guardar**.
 4. Verifique que las asignaciones de postback de eventos en la aplicación de su socio correspondan con los eventos que ha configurado.
 
 </Accordion>
@@ -286,7 +286,7 @@ Crea tu propio mapeo de CV a evento y configura el CV en la aplicación tú mism
 
 <div id="single-source-of-truth" />
 
-<Accordion title="Fuente única de verdad">
+<Accordion title="Fuente Única de Verdad">
 
 <table><tbody><tr><td colspan="2"><p><img alt="SSOTControl.png" src="https://files.readme.io/fd99117e9278ebda3b1f0cc137afb266643e5e45325345ec51aeb58c16d4f13c-31247514683153.png"/></p><p>El mecanismo <a href="./single-source-of-truth-ssot-guide-for-ios-attribution" target="_blank">Fuente única de verdad (SSOT)</a> marca (y elimina duplicados) las instalaciones informadas por más de un método de coincidencia de atribuciones. En otras palabras, SKAN y otro método. La bandera está disponible en los informes de datos sin procesar de SKAN y se tiene en cuenta al calcular métricas en el panel de control <a href="./single-source-of-truth-ssot-guide-for-ios-attribution#panel-de-vista-general-para-la-fuente-única-de-verdad" target="_blank">vista SSOT</a>. </p></td></tr><tr><td>Obligatorio</td><td>No</td></tr><tr><td>Uso múltiple permitido</td><td>No</td></tr><tr><td>Opciones de configuración</td><td><p>Si SSOT está activado, el CV se configura de modo que pueda marcar si un usuario está atribuido por SKAN y otro método de coincidencia de atribuciones. </p><p>¿Dónde se utiliza la bandera SSOT?</p><ul><li>Vista SSOT del panel de control de AppsFlyer</li><li>Los informes de datos sin procesar de SKAN tienen el campo <em>af_attribution_flag</em>. Si es verdadero, el usuario fue atribuido tanto por SKAN como por otro método. </li><li>Informes API de atribuciones agregadas de SKAN.</li></ul></td></tr></tbody></table>
 
@@ -422,11 +422,11 @@ Crea tu propio mapeo de CV a evento y configura el CV en la aplicación tú mism
         * **Ingresos totales**
           * Los ingresos totales, que incluyen todos los ingresos de eventos en la aplicación y la publicidad (cuando sea relevante), pueden medirse con un solo evento `af_skad_revenue`. Asegúrese de que el nombre del evento `af_skad_revenue` esté correctamente asignado a los socios.
           * El componente se puede incluir una sola vez.
-        * **Evento en la aplicación**
+        * **Evento in-app**
           * Se puede medir diferentes flujos de ingresos seleccionando eventos concretos en la aplicación dentro del esquema SKAN. Tras añadir la medición de ingresos, seleccione "evento en la aplicación" en la opción de fuente de ingresos. Asegúrese de que todos los eventos estén debidamente mapeados a las redes publicitarias.  
             Nota: Al medir ingresos de eventos específicos en la aplicación, `af_skad_revenue` no debe ser mapeado.
           * El componente se puede utilizar varias veces.
-          * <mark>Si informa ingresos vía postback a redes publicitarias, verifique que el mapeo de sus postbacks de eventos en la aplicación incluya los eventos de ingresos que haya configurado.</mark>
+          * <mark>Si reportas ingresos mediante postbacks a ad networks, verifica que tus mapeos de postbacks de eventos in-app incluyan los eventos de revenue in-app configurados por ti.</mark>
       </td>
     </tr>
     <tr>
@@ -557,11 +557,10 @@ La prioridad se explica mejor en el [ejemplo detallado](/docs/skan-conversion-st
 3. Si es necesario, haz clic en **Eliminar** para borrar la configuración actual.
 4. Haz clic en **+ Añadir medición**. Selecciona **Prioridad**.   
    Se muestra prioridad 1.  
-
    <Image align="center" alt="CVmapping.png" src="https://files.readme.io/f0bc64c4fbb95462a17a1e6bb8d250d3396096b743b3d412cd0605d9b0a1079d-4756458366865.png" />
 5. Selecciona un componente de medición entre:
    * Ingresos
-   * Evento en la aplicación
+   * Evento in-app
 6. Completa los campos según la interfaz de usuario.
    * Considera que una prioridad puede consistir en ingresos, eventos en la aplicación, o ambos.
    * Los valores de los rangos de ocurrencias de eventos e ingresos pueden estar en orden ascendente (creciente) o descendente (decreciente), pero deben ser continuos. Por ejemplo, los siguientes rangos son continuos: 1-5, 5-8, 8-10, y así sucesivamente. Un rango determinado se puede utilizar más de una vez (repetitivo) si la segunda vez que se usa forma parte de una combinación única y es el mismo rango que la última prioridad con rango. Por ejemplo, 1-5, 1-5 + añadir al carrito.  
@@ -578,7 +577,7 @@ La prioridad se explica mejor en el [ejemplo detallado](/docs/skan-conversion-st
 
 7. Haz clic en **Validar**.  
    Aparece el mensaje **La prioridad es válida**. Si no es así, corrige tu prioridad antes de continuar.
-8. Realice una de las siguientes acciones:
+8. Realiza una de las siguientes acciones:
    * Para añadir una prioridad, haz clic en **+ Añadir prioridad.** La prioridad existente número 1 se desplaza hacia abajo y se convierte en la prioridad número 2. Complete la configuración de prioridades como se explicó anteriormente.
    * Para eliminar una prioridad, haga clic en … > **Eliminar.**
    * Para ajustar el nivel de prioridad, haga clic en **Opciones** (⋮) y elija **Cambiar orden** o **Establecer como prioridad más baja**.
@@ -604,9 +603,9 @@ La prioridad se explica mejor en el [ejemplo detallado](/docs/skan-conversion-st
 **Nota**:
 
 * La ventana de actividad es solo relevante para SKAN 3 y versiones anteriores (es decir, modos personalizados y fijos).
-* Si está usando SKAN 4+, pero los dispositivos de usuario o las redes publicitarias aún no admiten SKAN 4, la ventana de actividad tiene una duración de 48 horas.
+* Si estás usando SKAN 4+, pero los dispositivos de los usuarios o las redes publicitarias aún no son compatibles con SKAN 4, la ventana de actividad es de 48 horas.
 
-<table><tbody><tr><td colspan="2"><img alt="ventana_de_actividad_flexible.jpg" src="https://files.readme.io/ac51126eda5b9d319ccdd90adb936baaa512dcd844ad191cac6c20a45cd4aae8-6390396808081.jpg"/></td></tr><tr><td>Obligatorio</td><td>Sí </td></tr><tr><td>Uso múltiple permitido</td><td>No</td></tr><tr><td>Características temporales</td><td><ul><li>El temporizador tiene una duración fija, que usted determina, y funciona en paralelo con el temporizador de iOS.</li><li>Por el contrario, el temporizador de iOS tiene una duración inicial de 24 horas. Cada vez que aumenta el valor de conversión, el temporizador se restablece.</li><li>Duración predeterminada: 24 horas.</li><li>La medición se detiene cuando alguno de los temporizadores alcanza 0. </li></ul></td></tr><tr><td>Duración del temporizador</td><td><ul><li>Rango: 12-72 horas. Para más opciones, consulte <strong>Medición flexible</strong> en esta tabla.  </li><li>Cuando el temporizador termina, AppsFlyer deja de medir.</li><li>Si la duración del temporizador supera las 24 horas, el usuario debe estar activo en la aplicación al menos una vez por intervalo. De lo contrario, la medición puede finalizar antes de tiempo, porque AppsFlyer no puede impedir que el temporizador de iOS llegue a 0, lo que implica que iOS finaliza la medición. </li></ul></td></tr><tr><td>Intervalo</td><td><p>12 o 24 horas. Los intervalos afectan la precisión del rango de tiempo de última actividad y del tiempo de instalación. Para más opciones, consulte <strong>Medición flexible</strong> en esta tabla. </p><p>El rango de tiempo de última actividad está disponible en los informes de datos en bruto en las columnas <em>min_install_time</em> y <em>max_install_time</em>, y se utiliza para determinar el tiempo de instalación como se describe en esta sección.</p><p>Ejemplo:</p><ul><li>La duración del temporizador se establece en 48 horas.</li><li>El usuario estuvo activo por última vez durante la hora 40.</li><li>Dependiendo de la configuración del intervalo, el rango de tiempo de última actividad es: <br/> <ul><li>Intervalo de 12 horas: 36–48 horas</li><li>Intervalo de 24 horas: 24–48 horas</li></ul></li></ul></td></tr><tr><td>Tiempo de instalación</td><td><p>El tiempo de instalación se calcula de la siguiente manera:</p><p><code>Tiempo de instalación = Hora de llegada del postback - [Promedio del intervalo de última actividad] - [Retraso del postback de iOS]</code></p><ul><li> <code>Postback arrival time</code>:  Hora en la que se recibió por primera vez el postback de iOS directamente desde el dispositivo; generalmente, por la red publicitaria. </li><li> <code>Average last-active range</code> considera el CV y se calcula así:<ul><li>Si CV = 0, se supone que el último rango activo es 0. </li><li>Si CV &gt; 1 o CV = nulo: Usando min_install_time y max_install_time, estos se configuran basándose en el intervalo y la última vez que se detectó al usuario activo en la aplicación.  Por ejemplo, si el intervalo es 12, al ver al usuario por última vez 25 horas después de la instalación, el resultado es [24 + 36] / 2 = 30. </li></ul></li><li> <code>iOS postback delay</code>: [24 + 48] / 2 = 36. Considere que el temporizador de iOS finaliza 24 horas después del último cambio en el CV y el postback se envía entre 0 y 24 horas después. <strong>36 horas es una constante</strong>. </li></ul></td></tr><tr><td>Opciones de configuración</td><td><p>La ventana de actividad se compone de dos configuraciones: duración e intervalos. </p><ul><li>Duración: De 24 a 72 horas con intervalos de 24 horas. Máximo 3 intervalos.</li><li>Duración: De 12 a 72 horas con intervalos de 12 horas. Máximo 6 intervalos.</li></ul></td></tr><tr><td>Impacto de modificar la duración de la ventana de actividad</td><td><ul><li>El postback se envía entre 0 y 24 horas después de que el temporizador de iOS expire. </li><li>Inicialmente, el temporizador de iOS está configurado para finalizar después de 24 horas. </li><li>Si configuras la ventana de actividad en más de 24 horas, el usuario debe estar activo al menos una vez por intervalo para asegurar que el temporizador de iOS no expire.</li></ul></td></tr><tr><td><p>Consideraciones sobre las redes publicitarias</p></td><td><ul><li>La duración predeterminada del temporizador es de 24 horas.</li><li>Puedes establecer una duración distinta, pero antes, verifica con tus socios de red publicitaria si admiten un período diferente al predeterminado. </li><li><span>Al utilizar la ventana de 24 horas, puedes mejorar tus métricas dividiendo el período en 2 intervalos, cada uno de 12 horas. De este modo, sabrás si el usuario continuó usando la aplicación después de las primeras 12 horas. </span></li></ul></td></tr><tr><td>Ejemplo de requisitos de capacidad de rango</td><td>La imagen de esta sección muestra un temporizador de 60 horas con un intervalo de 12 horas. </td></tr><tr><td>Opciones de ventana de actividad flexible</td><td><p>La medición flexible te permite establecer una ventana de actividad más larga con granularidad horaria. Lo mismo ocurre con los ajustes de intervalo. Los ajustes cuentan con las siguientes características:</p><ul><li>Ventana de actividad:<ul><li>Rango: 12-1512 horas (63 días)  </li><li>Granularidad: 1 hora</li></ul></li><li>Intervalos:<ul><li>Rango: <span>Mínimo de 1 hora y cualquier otro múltiplo de la ventana de actividad</span> </li><li>Granularidad de 1 hora</li></ul></li></ul><p>Consideración: La relación entre la ventana de actividad y los intervalos debe ser un número entero.</p><p>Mejores prácticas: No establezcas el intervalo en más de 24 horas, ya que esto reduce la precisión de la estimación del tiempo de instalación.</p></td></tr></tbody></table>
+<table><tbody><tr><td colspan="2"><img alt="ventana_de_actividad_flexible.jpg" src="https://files.readme.io/ac51126eda5b9d319ccdd90adb936baaa512dcd844ad191cac6c20a45cd4aae8-6390396808081.jpg"/></td></tr><tr><td>Obligatorio</td><td>Sí </td></tr><tr><td>Uso múltiple permitido</td><td>No</td></tr><tr><td>Características temporales</td><td><ul><li>El temporizador tiene una duración fija, que usted determina, y funciona en paralelo con el temporizador de iOS.</li><li>Por el contrario, el temporizador de iOS tiene una duración inicial de 24 horas. Cada vez que aumenta el valor de conversión, el temporizador se restablece.</li><li>Duración predeterminada: 24 horas.</li><li>La medición se detiene cuando alguno de los temporizadores alcanza 0. </li></ul></td></tr><tr><td>Duración del temporizador</td><td><ul><li>Rango: 12-72 horas. Para más opciones, consulte <strong>Medición flexible</strong> en esta tabla.  </li><li>Cuando el temporizador termina, AppsFlyer deja de medir.</li><li>Si la duración del temporizador supera las 24 horas, el usuario debe estar activo en la aplicación al menos una vez por intervalo. De lo contrario, la medición puede finalizar antes de tiempo, porque AppsFlyer no puede impedir que el temporizador de iOS llegue a 0, lo que implica que iOS finaliza la medición. </li></ul></td></tr><tr><td>Validación de compra de AppsFlyer</td><td><p>12 o 24 horas. Los intervalos afectan la precisión del rango de tiempo de última actividad y del tiempo de instalación. Para más opciones, consulte <strong>Medición flexible</strong> en esta tabla. </p><p>El rango de tiempo de última actividad está disponible en los informes de datos en bruto en las columnas <em>min_install_time</em> y <em>max_install_time</em>, y se utiliza para determinar el tiempo de instalación como se describe en esta sección.</p><p>Ejemplo:</p><ul><li>La duración del temporizador se establece en 48 horas.</li><li>El usuario estuvo activo por última vez durante la hora 40.</li><li>Dependiendo de la configuración del intervalo, el rango de tiempo de última actividad es: <br/> <ul><li>Intervalo de 12 horas: 36–48 horas</li><li>Intervalo de 24 horas: 24–48 horas</li></ul></li></ul></td></tr><tr><td>Horario de instalación</td><td><p>El tiempo de instalación se calcula de la siguiente manera:</p><p><code>Tiempo de instalación = Hora de llegada del postback - [Promedio del intervalo de última actividad] - [Retraso del postback de iOS]</code></p><ul><li> <code>Postback arrival time</code>:  Hora en la que se recibió por primera vez el postback de iOS directamente desde el dispositivo; generalmente, por la red publicitaria. </li><li> <code>Average last-active range</code> considera el CV y se calcula así:<ul><li>Si CV = 0, se supone que el último rango activo es 0. </li><li>Si CV &gt; 1 o CV = nulo: Usando min_install_time y max_install_time, estos se configuran basándose en el intervalo y la última vez que se detectó al usuario activo en la aplicación.  Por ejemplo, si el intervalo es 12, al ver al usuario por última vez 25 horas después de la instalación, el resultado es [24 + 36] / 2 = 30. </li></ul></li><li> <code>iOS postback delay</code>: [24 + 48] / 2 = 36. Considere que el temporizador de iOS finaliza 24 horas después del último cambio en el CV y el postback se envía entre 0 y 24 horas después. <strong>36 horas es una constante</strong>. </li></ul></td></tr><tr><td>Opciones de configuración</td><td><p>La ventana de actividad se compone de dos configuraciones: duración e intervalos. </p><ul><li>Duración: De 24 a 72 horas con intervalos de 24 horas. Máximo 3 intervalos.</li><li>Duración: De 12 a 72 horas con intervalos de 12 horas. Máximo 6 intervalos.</li></ul></td></tr><tr><td>Impacto de modificar la duración de la ventana de actividad</td><td><ul><li>El postback se envía entre 0 y 24 horas después de que el temporizador de iOS expire. </li><li>Inicialmente, el temporizador de iOS está configurado para finalizar después de 24 horas. </li><li>Si configuras la ventana de actividad en más de 24 horas, el usuario debe estar activo al menos una vez por intervalo para asegurar que el temporizador de iOS no expire.</li></ul></td></tr><tr><td><p>Consideraciones sobre las redes publicitarias</p></td><td><ul><li>La duración predeterminada del temporizador es de 24 horas.</li><li>Puedes establecer una duración distinta, pero antes, verifica con tus socios de red publicitaria si admiten un período diferente al predeterminado. </li><li><span>Al utilizar la ventana de 24 horas, puedes mejorar tus métricas dividiendo el período en 2 intervalos, cada uno de 12 horas. De este modo, sabrás si el usuario continuó usando la aplicación después de las primeras 12 horas. </span></li></ul></td></tr><tr><td>Ejemplo de requisitos de capacidad de rango</td><td>La imagen de esta sección muestra un temporizador de 60 horas con un intervalo de 12 horas. </td></tr><tr><td>Opciones de ventana de actividad flexible</td><td><p>La medición flexible te permite establecer una ventana de actividad más larga con granularidad horaria. Lo mismo ocurre con los ajustes de intervalo. Los ajustes cuentan con las siguientes características:</p><ul><li>Ventana de actividad:<ul><li>Rango: 12-1512 horas (63 días)  </li><li>Granularidad: 1 hora</li></ul></li><li>Intervalos:<ul><li>Rango: <span>Mínimo de 1 hora y cualquier otro múltiplo de la ventana de actividad</span> </li><li>Granularidad de 1 hora</li></ul></li></ul><p>Consideración: La relación entre la ventana de actividad y los intervalos debe ser un número entero.</p><p>Mejores prácticas: No establezcas el intervalo en más de 24 horas, ya que esto reduce la precisión de la estimación del tiempo de instalación.</p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -718,10 +717,10 @@ En una aplicación de compras, el anunciante quiere enfocar la medición en:
 
 De este modo, el anunciante utiliza CVs para registrar de manera más precisa los ingresos. Estos requisitos de medición se traducen en un conjunto de prioridades como se detalla en la tabla siguiente.
 
-Considera:
+Ten en cuenta:
 
 * La máxima prioridad siempre es 1.   
-  [Práctica recomendada]: **¡Nota**! Los números de prioridad no tienen una correspondencia directa con los CVs. Las asignaciones de CV se muestran en la interfaz de usuario.
+  [Práctica recomendada]: Los números de prioridad no tienen una correspondencia directa con los CVs. Las asignaciones de CV se muestran en la interfaz de usuario.
 * El número máximo de prioridades es 63. El número real disponible depende de la ventana de actividad y de si está activada la Fuente Única de Verdad.
 * Cada prioridad consta de un rango de ingresos o un rango de ocurrencias de eventos en la aplicación, o ambos.
 * Valores del rango: El valor inferior del límite no se incluye en el rango, pero el valor del límite superior sí se incluye. Por ejemplo, el rango $5-$10 no incluye el valor 5 pero sí incluye el valor 10.
@@ -730,7 +729,7 @@ Considera:
 
 #### Ejemplo de configuración de prioridades de medición
 
-<table><thead><tr><th>Prioridad #</th><th>Rango de ingresos</th><th>Evento en la aplicación</th></tr></thead><tbody><tr><td>1 [Prioridad más alta]</td><td>$5 - $10</td><td>send_recommendation</td></tr><tr><td>2</td><td>$5 - $10</td><td>--</td></tr><tr><td>3</td><td>$0-$5</td><td>send_recommendation</td></tr><tr><td>4</td><td>$0-$5</td><td>--</td></tr><tr><td>5</td><td>--</td><td>send_recommendation<br/>añadir_al_carrito</td></tr><tr><td>6</td><td>--</td><td>send_recommendation</td></tr><tr><td>7 [Prioridad más baja]</td><td>--</td><td>añadir_al_carrito</td></tr><tr><td colspan="3">-- Sin valor establecido</td></tr></tbody></table>
+<table><thead><tr><th>Prioridad #</th><th>Rango de ingresos</th><th>Evento in-app</th></tr></thead><tbody><tr><td>1 [Prioridad más alta]</td><td>$5 - $10</td><td>send_recommendation</td></tr><tr><td>2</td><td>$5 - $10</td><td>--</td></tr><tr><td>3</td><td>$0-$5</td><td>send_recommendation</td></tr><tr><td>4</td><td>$0-$5</td><td>--</td></tr><tr><td>5</td><td>--</td><td>send_recommendation<br/>añadir_al_carrito</td></tr><tr><td>6</td><td>--</td><td>send_recommendation</td></tr><tr><td>7 [Prioridad más baja]</td><td>--</td><td>añadir_al_carrito</td></tr><tr><td colspan="3">-- Sin valor establecido</td></tr></tbody></table>
 
 La siguiente tabla contiene escenarios de recorrido del usuario. Cada escenario contiene la lista de acciones realizadas por el usuario durante su recorrido y la prioridad determinada por AppsFlyer.
 
@@ -759,7 +758,7 @@ En la tabla:
 
 <div id="note-1" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Los modos fijos no estarán disponibles para nuevas aplicaciones a partir del 23/06/2024. Todas las funcionalidades son compatibles con los modos Custom y SKAN4.
 
@@ -834,14 +833,14 @@ En la tabla:
 
         #### Métricas relacionadas con la aplicación disponibles
 
-        | Métrica | Aplicación | en la aplicación-1 | in-app -2 | in-app -3 |
+        | Métrica | App | en la aplicación-1 | in-app -2 | in-app -3 |
         | --- | --- | --- | --- | --- |
         | Instalaciones | 5 |  |  |  |
         | Conversiones | 4 |  |  |  |
         | Usuarios únicos |  | 4 | 3 | 1 |
         | Costo Efectivo por Adquisición (eCPA) | $7,5 |  |  |  |
 
-        **¡Atención!** ¡Nota! **Dado que el evento de conversión designado es in-app 1, se utiliza el valor 4 para calcular las métricas a nivel de la aplicación y para las métricas in-app-1.**
+        **¡Atención!** Dado que el evento de conversión designado es in-app 1, se utiliza el valor 4 para calcular las métricas a nivel de la aplicación y para las métricas in-app-1.
       </td>
     </tr>
     <tr>
@@ -960,7 +959,7 @@ Si tienes muchas aplicaciones para las que deseas configuraciones similares de v
 **Para utilizar la API de SKAN Conversion Studio**:
 
 1. Obtén el <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">token API</Anchor>. Un administrador debe recuperar el token.
-2. Entrega a tu desarrollador el token API para que lo use en el encabezado de autenticación.
+2. Proporciona a tu desarrollador el token API que se usará en el encabezado de autenticación.
 3. Proporciona a tus desarrolladores los ID de las aplicaciones de:
    * La aplicación para la cual está configurado el esquema SKAN en la interfaz de usuario (es decir, la aplicación de la que deseas copiar el esquema SKAN).
    * Todas las aplicaciones que deseas que tengan el mismo esquema.
@@ -1026,7 +1025,7 @@ El gráfico muestra la distribución de los usuarios de pago entre tus buckets d
 
 <div id="events-tab" />
 
-#### **Pestaña de eventos**
+#### **Pestaña Eventos**
 
 Asegúrate de que tus eventos mapeados a SKAN se produzcan con la frecuencia suficiente para aportar valor.
 
@@ -1060,7 +1059,7 @@ Asegurarte de que todos los eventos seleccionados ocurran dentro de la primera v
 
 <Accordion title="Cambiar el modo de medición de SKAN">
 
-Considera:
+Ten en cuenta:
 
 * Una vez que empieces a utilizar el modo de medición SKAN 4, no es recomendable volver a un modo anterior.
 * Al realizar cambios en la configuración, estos comienzan a tener efecto a partir de las 00:00 AM UTC y comienza un período de transición. Durante este período, decodificamos el valor de conversión utilizando las configuraciones más recientemente seleccionadas. Sin embargo, un postback que llega ahora se relaciona con una instalación que ocurrió en el pasado.
@@ -1078,7 +1077,7 @@ Para desactivar la medición de SKAdNetwork:
 2. Haz clic en ⋮.
 3. Desactiva la medición de **SKAdNetwork.**   
    Entre otras funciones, el SDK deja de llamar a funciones SKAN como *registerAppForAdNetworkAttribution*, *updateConversionValue.*
-4. Haz clic en **Guardar cambios.**
+4. Haz clic en **Guardar cambios**.
 
 </Accordion>
 
@@ -1104,7 +1103,7 @@ El flujo S2S es el siguiente:
 
 **Para implementar el envío de eventos dentro de la aplicación mediante API de servidor a servidor:**
 
-1. Realice una de las siguientes acciones:
+1. Realiza una de las siguientes acciones:
    * Si el modo seleccionado es SKAN 4 o Personalizado:
      * No es necesario realizar cambios en la configuración.
    * Si el modo seleccionado es ingresos, conversión o interacción:
@@ -1125,7 +1124,7 @@ El flujo S2S es el siguiente:
 
 <div id="note-2" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Los modos fijos no estarán disponibles para nuevas aplicaciones a partir del 23/06/2024. Todas las funcionalidades son compatibles con los modos Custom y SKAN4.
 
@@ -1133,12 +1132,12 @@ Si tiene configurado el modo de medición de Ingresos o Participación, la Fuent
 
 **Para habilitar SSOT cuando tiene configurado el modo Ingresos o Participación**:
 
-1. En AppsFlyer, vaya a **Configuración** > **SKAN Conversion Studio**.
+1. En AppsFlyer, ve a **Configuración** > **SKAN Conversion Studio**.
 2. Desplácese hacia abajo hasta su modo de medición activo.
 3. Haga clic en **+ Agregar fuente única de verdad**.
    * La opción Fuente Única de Verdad se activa automáticamente.
    * Los rangos de medición del modo fijo se modifican mínimamente para permitirle a SSOT cierto espacio para valores de conversión.
-4. Haga clic en **Guardar**.
+4. Haz clic en **Guardar**.
 
 <div id="conversion-value-decrease" />
 
@@ -1149,15 +1148,14 @@ En el modo [SKAN 4](/docs/skan-conversion-studio#skan-4), puedes aumentar o dism
 
 Para habilitar la disminución del valor de conversión:
 
-1. En AppsFlyer, vaya a **Configuración** > **SKAN Conversion Studio**.
+1. En AppsFlyer, ve a **Configuración** > **SKAN Conversion Studio**.
 2. Selecciona el modo de medición **SKAN 4.0**.
 3. Haz clic en las opciones (⋮) para mostrar el menú de opciones y:
    * Asegúrate de que la opción **Permitir disminución de conversión** esté activada.   
      ¡Nota! Esto solo estará disponible para:
-     * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión.
-     * Usuarios con acceso de edición
-     * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión.
-     * Usuarios con acceso de edición
+     * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión. Esto solo estará disponible para:
+       * Aplicaciones guardadas previamente en modo SKAN 4 en el estudio de conversión.
+       * Usuarios con acceso de edición
 
 <div id="examples" />
 
@@ -1165,7 +1163,7 @@ Para habilitar la disminución del valor de conversión:
 
 **Ejemplos con ingresos negativos**
 
-| CV | Ingresos | Evento en la aplicación |
+| CV | Ingresos | Evento in-app |
 | --- | --- | --- |
 | 3 | $20 - $30 |  |
 | 2 | $10 - $20 | af\_add\_to\_cart |
@@ -1187,7 +1185,7 @@ El usuario realizó una compra de $25: el CV aumentará a 3.
 
 **Ejemplo de un esquema dentro de la aplicación**
 
-| CV | Evento en la aplicación |
+| CV | Evento in-app |
 | --- | --- |
 | 3 | af\_compra |
 | 2 | af\_add\_to\_cart |
@@ -1210,7 +1208,7 @@ Activar la opción **Admitir usuarios anónimos** asegura que los valores de con
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > Esta función es relevante solo para aquellas aplicaciones que utilizan el <Anchor target="_blank" href="/marketers/es/docs/apply-privacy-preserving-sdk-methods#anonimiza-la-información-del-usuario">método de anonimización de usuario</Anchor> para eliminar y encriptar toda la información que identifica al usuario. Para asegurar informes precisos por parte de SKAN, estas aplicaciones deben activar la opción **Admitir usuarios anónimos**.
 
@@ -1297,4 +1295,4 @@ A: Sí. Ahora esto se considera un comportamiento válido según la lógica de v
 
 </Accordion>
 
-<div data-zendesk-anchors="skan-conversion-studio-basics=aspectos-b%C3%A1sicos-del-skan-conversion-studio 01H7Z08MFDASBCBJD18QTXYSXK=aspectos-b%C3%A1sicos-del-skan-conversion-studio 01H7Z08MFDX3VYJTSWXQ5HQ7BZ=measurement-principles-and-definitions s2s-principles=principios-s2s 01H7Z08MFDWRGVNXB62Z6CT1G7=principios-s2s setting-up-conversion-values-in-skan-conversion-studio=configuraci%C3%B3n-de-valores-de-conversi%C3%B3n-en-skan-conversion-studio 01H7Z08MFDB76C6Z5SSXHFT71P=configuraci%C3%B3n-de-valores-de-conversi%C3%B3n-en-skan-conversion-studio 01H7Z08MFDEAYHJAG9XA2TGBWV=importante 01H7Z08MFD7VY1QP85W0YPK8RC=skan-4 01H7Z08MFD3SWVZK68K45NYDP8=custom 01H7Z08MFDZ1EKDQNZWGF7DHK9=fixed-modes h_01J14HX28C9TFDP0MDRYWFV6Q3=nota fixed-mode-measurement=medici%C3%B3n-en-modo-fijo 01H7Z08MFDAYVJKJBT08R82N26=medici%C3%B3n-en-modo-fijo 01H7Z08MFDCJGZGQR2JR4WQVHR=decode measurement-components=componentes-de-medici%C3%B3n 01H7Z08MFDFE345QWHF77RGTD7=componentes-de-medici%C3%B3n 01H7Z08MFE5G01NGY5EFTAW93M=single-source-of-truth 01H7Z08MFERDJHSD8NT5KN7DKN=inapp-event-component 01H7Z08MFETMGAE67X499V4092=revenue-component 01H7Z08MFEQG2HRJBWBYFTW3ZK=funnel-component 01H7Z08MFE22J8DDBDNJ18KBEJ=priority-measurement-component 01H7Z08MFES844SS08HS17Y29R=lock-window 01H7Z08MFE61QCC0MZW5RJ910B=activity-window additional-information=informaci%C3%B3n-adicional 01H7Z08MFET64PSAVMREQ4HP4S=informaci%C3%B3n-adicional 01H7Z08MFEKP9WNGJD2GBVKB0P=view-cv-mapping csv-mapping-file-columns=columnas-del-archivo-de-mapeo-csv 01H7Z08MFETCB428W1TXTH2HJ8=columnas-del-archivo-de-mapeo-csv 01H7Z08MFE5CBQK024CF8FARJ9=conversion-value-capacity-formula 01H7Z08MFETZVQSNWX639E56SK=maximized-custom-cv-examples example-1=ejemplo-1 01H7Z08MFEXME7RV67XTZRDWJE=ejemplo-1 example-2=ejemplo-2 01H7Z08MFEHRF4656X5AR301D8=ejemplo-2 example-3=ejemplo-3 01H7Z08MFEK0725CN35TP3MPYT=ejemplo-3 example-4=ejemplo-4 01H7Z08MFES7W3EF2JJ8B75K99=ejemplo-4 01H7Z08MFF2JXA0BFNKCW3ZCZ7=priority-measurement-detailed-example measurement-priorities-setting-example=ejemplo-de-configuraci%C3%B3n-de-prioridades-de-medici%C3%B3n 01H7Z08MFFXAAC37MBV0ES6ADQ=ejemplo-de-configuraci%C3%B3n-de-prioridades-de-medici%C3%B3n user-journey-scenarios=escenarios-de-la-experiencia-del-usuario 01H7Z08MFFJ9TQMH0Q93B7N1A8=escenarios-de-la-experiencia-del-usuario 01H7Z08MFFNBXECB8A5Y0KH9C8=fixed-mode-examples h_01JJH6WZY2QMKAR1C7B5JTMMKE=nota-1 example-a-revenue-measurement=ejemplo-a-medici%C3%B3n-de-ingresos 01H7Z08MFFVKZN3Y2R1ZEVEW4D=ejemplo-a-medici%C3%B3n-de-ingresos example-b-conversion-measurement=ejemplo-b-medici%C3%B3n-de-conversiones 01H7Z08MFFNBA5786R5XZDA5FG=ejemplo-b-medici%C3%B3n-de-conversiones inapp-events-performed-by-users=eventos-dentro-de-la-aplicaci%C3%B3n-realizados-por-los-usuarios 01H7Z08MFFA7C6HWQPADZXQQNC=eventos-dentro-de-la-aplicaci%C3%B3n-realizados-por-los-usuarios inapp-related-metrics-available=m%C3%A9tricas-relacionadas-con-la-aplicaci%C3%B3n-disponibles 01H7Z08MFF1PEE91J5CJN1GC7V=m%C3%A9tricas-relacionadas-con-la-aplicaci%C3%B3n-disponibles example-c-engagement-measurement=ejemplo-c-medici%C3%B3n-del-compromiso 01H7Z08MFF8V718C23PQ2NG3C3=ejemplo-c-medici%C3%B3n-del-compromiso app-opens=aperturas-de-la-aplicaci%C3%B3n 01H7Z08MFF4PRHSR8NCJ1Q78WM=aperturas-de-la-aplicaci%C3%B3n 01H7Z08MFFVS6MYC9EB3KP0H2Y=skan-conversion-studio-api h_01K15P5NJ4CGSH4YR9JXD93PD9=skan-schema-analysis conversion-values-tab=pesta%C3%B1a-valores-de-conversi%C3%B3n h_01K15P7QQSDHNY1ZN3FC37XTHP=pesta%C3%B1a-valores-de-conversi%C3%B3n revenue-tab=pesta%C3%B1a-de-ingresos 01K15PMAQGDZ4SFKEERXVRR0C2=pesta%C3%B1a-de-ingresos events-tab=pesta%C3%B1a-de-eventos 01K15PZK56TVQ6WHGYCA54AA4Q=pesta%C3%B1a-de-eventos additional-procedures=procedimientos-adicionales 01H7Z08MFFPZ4GKM5GFMAE2HDJ=procedimientos-adicionales 01H7Z08MFFPKCX5TFQQTMYJEGW=change-skan-measurement-mode 01H7Z08MFF78F9NMWJATYE2YFE=disable-skan-measurement 01H7Z08MFFD4T3D71A6R9K83A3=report-events-by-servertoserver-api 01H7Z08MFFFAEW6NP0YAX773B3=add-ssot-to-fixed-mode-measurements h_01JJH6WZY2R2H1F9ZBGTR0FDNM=nota-2 h_01HKVT9N2KFJQGCWVMGP59YWRH=conversion-value-decrease examples=ejemplos h_01HM3C8BEG5Z7ZRY12MF3Q4W4K=ejemplos 01JCWF4HM4KKB0WC8MN00SV4XK=support-anonymized-users 01JCWFY9RZ7JSC63TVBTPRCYHH=importante-1 h_01JRFAN7GT7K18ADDAYGVQ4GGT=ssot-mapping-patterns half-and-half=mitad-y-mitad h_01JRFB0793MK8H75T7CGTNPDCK=mitad-y-mitad pairing=emparejamiento h_01JRFB1B9A44CRYVBRTK4CRQGP=emparejamiento how-to-configure-mapping-patterns=c%C3%B3mo-configurar-los-patrones-de-mapeo h_01JRFBAGEZP2GT3XZW4RT255M3=c%C3%B3mo-configurar-los-patrones-de-mapeo faq=preguntas-frecuentes h_01JRFBBYER8QMW5XMBBCWFGDP1=preguntas-frecuentes 01H7Z08MFFG9EQFVEKN3AXE9DD=specifications-and-limitations" />
+<div data-zendesk-anchors="skan-conversion-studio-basics=aspectos-b%C3%A1sicos-del-skan-conversion-studio 01H7Z08MFDASBCBJD18QTXYSXK=aspectos-b%C3%A1sicos-del-skan-conversion-studio 01H7Z08MFDX3VYJTSWXQ5HQ7BZ=measurement-principles-and-definitions s2s-principles=principios-s2s 01H7Z08MFDWRGVNXB62Z6CT1G7=principios-s2s setting-up-conversion-values-in-skan-conversion-studio=configuraci%C3%B3n-de-valores-de-conversi%C3%B3n-en-skan-conversion-studio 01H7Z08MFDB76C6Z5SSXHFT71P=configuraci%C3%B3n-de-valores-de-conversi%C3%B3n-en-skan-conversion-studio 01H7Z08MFDEAYHJAG9XA2TGBWV=importante 01H7Z08MFD7VY1QP85W0YPK8RC=skan-4 01H7Z08MFD3SWVZK68K45NYDP8=custom 01H7Z08MFDZ1EKDQNZWGF7DHK9=fixed-modes h_01J14HX28C9TFDP0MDRYWFV6Q3=advertencia fixed-mode-measurement=medici%C3%B3n-en-modo-fijo 01H7Z08MFDAYVJKJBT08R82N26=medici%C3%B3n-en-modo-fijo 01H7Z08MFDCJGZGQR2JR4WQVHR=decode measurement-components=componentes-de-medici%C3%B3n 01H7Z08MFDFE345QWHF77RGTD7=componentes-de-medici%C3%B3n 01H7Z08MFE5G01NGY5EFTAW93M=single-source-of-truth 01H7Z08MFERDJHSD8NT5KN7DKN=inapp-event-component 01H7Z08MFETMGAE67X499V4092=revenue-component 01H7Z08MFEQG2HRJBWBYFTW3ZK=funnel-component 01H7Z08MFE22J8DDBDNJ18KBEJ=priority-measurement-component 01H7Z08MFES844SS08HS17Y29R=lock-window 01H7Z08MFE61QCC0MZW5RJ910B=activity-window additional-information=informaci%C3%B3n-adicional 01H7Z08MFET64PSAVMREQ4HP4S=informaci%C3%B3n-adicional 01H7Z08MFEKP9WNGJD2GBVKB0P=view-cv-mapping csv-mapping-file-columns=columnas-del-archivo-de-mapeo-csv 01H7Z08MFETCB428W1TXTH2HJ8=columnas-del-archivo-de-mapeo-csv 01H7Z08MFE5CBQK024CF8FARJ9=conversion-value-capacity-formula 01H7Z08MFETZVQSNWX639E56SK=maximized-custom-cv-examples example-1=ejemplo-1 01H7Z08MFEXME7RV67XTZRDWJE=ejemplo-1 example-2=ejemplo-2 01H7Z08MFEHRF4656X5AR301D8=ejemplo-2 example-3=ejemplo-3 01H7Z08MFEK0725CN35TP3MPYT=ejemplo-3 example-4=ejemplo-4 01H7Z08MFES7W3EF2JJ8B75K99=ejemplo-4 01H7Z08MFF2JXA0BFNKCW3ZCZ7=priority-measurement-detailed-example measurement-priorities-setting-example=ejemplo-de-configuraci%C3%B3n-de-prioridades-de-medici%C3%B3n 01H7Z08MFFXAAC37MBV0ES6ADQ=ejemplo-de-configuraci%C3%B3n-de-prioridades-de-medici%C3%B3n user-journey-scenarios=escenarios-de-la-experiencia-del-usuario 01H7Z08MFFJ9TQMH0Q93B7N1A8=escenarios-de-la-experiencia-del-usuario 01H7Z08MFFNBXECB8A5Y0KH9C8=fixed-mode-examples h_01JJH6WZY2QMKAR1C7B5JTMMKE=advertencia-1 example-a-revenue-measurement=ejemplo-a-medici%C3%B3n-de-ingresos 01H7Z08MFFVKZN3Y2R1ZEVEW4D=ejemplo-a-medici%C3%B3n-de-ingresos example-b-conversion-measurement=ejemplo-b-medici%C3%B3n-de-conversiones 01H7Z08MFFNBA5786R5XZDA5FG=ejemplo-b-medici%C3%B3n-de-conversiones inapp-events-performed-by-users=eventos-dentro-de-la-aplicaci%C3%B3n-realizados-por-los-usuarios 01H7Z08MFFA7C6HWQPADZXQQNC=eventos-dentro-de-la-aplicaci%C3%B3n-realizados-por-los-usuarios inapp-related-metrics-available=m%C3%A9tricas-relacionadas-con-la-aplicaci%C3%B3n-disponibles 01H7Z08MFF1PEE91J5CJN1GC7V=m%C3%A9tricas-relacionadas-con-la-aplicaci%C3%B3n-disponibles example-c-engagement-measurement=ejemplo-c-medici%C3%B3n-del-compromiso 01H7Z08MFF8V718C23PQ2NG3C3=ejemplo-c-medici%C3%B3n-del-compromiso app-opens=aperturas-de-la-aplicaci%C3%B3n 01H7Z08MFF4PRHSR8NCJ1Q78WM=aperturas-de-la-aplicaci%C3%B3n 01H7Z08MFFVS6MYC9EB3KP0H2Y=skan-conversion-studio-api h_01K15P5NJ4CGSH4YR9JXD93PD9=skan-schema-analysis conversion-values-tab=pesta%C3%B1a-valores-de-conversi%C3%B3n h_01K15P7QQSDHNY1ZN3FC37XTHP=pesta%C3%B1a-valores-de-conversi%C3%B3n revenue-tab=pesta%C3%B1a-de-ingresos 01K15PMAQGDZ4SFKEERXVRR0C2=pesta%C3%B1a-de-ingresos events-tab=pesta%C3%B1a-eventos 01K15PZK56TVQ6WHGYCA54AA4Q=pesta%C3%B1a-eventos additional-procedures=procedimientos-adicionales 01H7Z08MFFPZ4GKM5GFMAE2HDJ=procedimientos-adicionales 01H7Z08MFFPKCX5TFQQTMYJEGW=change-skan-measurement-mode 01H7Z08MFF78F9NMWJATYE2YFE=disable-skan-measurement 01H7Z08MFFD4T3D71A6R9K83A3=report-events-by-servertoserver-api 01H7Z08MFFFAEW6NP0YAX773B3=add-ssot-to-fixed-mode-measurements h_01JJH6WZY2R2H1F9ZBGTR0FDNM=advertencia-2 h_01HKVT9N2KFJQGCWVMGP59YWRH=conversion-value-decrease examples=ejemplos h_01HM3C8BEG5Z7ZRY12MF3Q4W4K=ejemplos 01JCWF4HM4KKB0WC8MN00SV4XK=support-anonymized-users 01JCWFY9RZ7JSC63TVBTPRCYHH=dos-puntos- h_01JRFAN7GT7K18ADDAYGVQ4GGT=ssot-mapping-patterns half-and-half=mitad-y-mitad h_01JRFB0793MK8H75T7CGTNPDCK=mitad-y-mitad pairing=emparejamiento h_01JRFB1B9A44CRYVBRTK4CRQGP=emparejamiento how-to-configure-mapping-patterns=c%C3%B3mo-configurar-los-patrones-de-mapeo h_01JRFBAGEZP2GT3XZW4RT255M3=c%C3%B3mo-configurar-los-patrones-de-mapeo faq=preguntas-frecuentes h_01JRFBBYER8QMW5XMBBCWFGDP1=preguntas-frecuentes 01H7Z08MFFG9EQFVEKN3AXE9DD=specifications-and-limitations" />

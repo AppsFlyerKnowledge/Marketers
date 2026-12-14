@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-06-20T13:34:38Z'
-  edited_at: '2026-09-17T00:25:49Z'
+  edited_at: '2026-12-10T14:19:41Z'
   id: 4402846897041
   locale: es
   section: Apple Ads
@@ -63,14 +63,14 @@ Antes de empezar a configurar SearchAds.com en AppsFlyer, obtén tu **api\_key**
    3. En la pestaña **Integración**, selecciona **Activar partner**.
    4. Haz clic en **Guardar integración**.
 2. **En AppsFlyer, configura SearchAds.com:**
-   1. En AppsFlyer, en el menú lateral, selecciona **Collaborate** > **Partner Integrations** > **Active Integrations**.
+   1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de Partners** > **Integraciones activas.**
    2. Busca SearchAds.com (de MobileAction).  
       Aparece la lista de partners de marketing.
    3. Selecciona SearchAds.com (de MobileAction).
    4. Activa **Activar partner.**
    5. Introduce la clave API en el campo **api\_key**.
    6. Introduce el **ID de campaña de Apple Ads** de SearchAds.com. Ingresa solo los dígitos (números).
-   7. Haga clic en **Guardar**.
+   7. Haz clic en **Guardar**.
 
 <div id="configuring-in-app-event-postbacks" />
 
@@ -79,7 +79,7 @@ Antes de empezar a configurar SearchAds.com en AppsFlyer, obtén tu **api\_key**
 **Para configurar el postback que debe enviarse a SearchAds.com cuando se produzcan eventos in-app:**
 
 1. Introduce el **api\_key**.
-2. Activa el **postback de eventos in-app**.
+2. Activa **In-app events postback**.
 3. Selecciona **Enviar todos los eventos**.
 4. En **Enviar ingresos**, selecciona **Valores&Ingresos**.
 5. Haz clic en **Guardar integración**.

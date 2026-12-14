@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para finanzas y banca
+title: Eventos recomendados para apps de banco y finanzas
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-27T12:58:44Z'
-  edited_at: '2026-08-12T12:01:22Z'
+  edited_at: '2026-12-10T14:05:53Z'
   id: 360019598337
   locale: es
   section: In-app events
@@ -37,7 +37,7 @@ Registrar estos eventos puede ayudarte a determinar:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * **Una nota de nuestros abogados**: los datos sanitarios se consideran "Datos restringidos" y se consideran una categoría especial de datos en muchas jurisdicciones. Como tales, a los clientes se les prohíbe enviar a AppsFlyer dichos datos.
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
@@ -59,7 +59,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -77,7 +77,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -103,9 +103,9 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Registro verificado (registration_verified)">
 
-**Finalidad**
+**Objetivo**
 
-Puedes registrar este evento y compararlo con otros datos para aprender más acerca de tus usuarios. Por ejemplo, puedes saber cuántos usuarios se registran pero no son aceptados. 
+Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios se registran pero no son aceptados. 
 
 **Disparador**
 
@@ -123,9 +123,9 @@ Cuando se verifique el registro.
 
 <Accordion title="Enviar solicitud de cuenta (submit_account_application)">
 
-**Finalidad**
+**Objetivo**
 
-Puedes registrar este evento y compararlo con otros datos para aprender más acerca de tus usuarios. Por ejemplo, puedes saber cuántos usuarios se registran pero no solicitan abrir una cuenta.
+Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios se registran pero no solicitan abrir una cuenta.
 
 **Disparador**
 
@@ -145,9 +145,9 @@ Cuando el usuario completa el proceso de solicitud de cuenta.
 
 <Accordion title="Cuenta abierta satisfactoriamente (open_account_success)">
 
-**Finalidad**
+**Objetivo**
 
-Puedes registrar este evento y compararlo con otros datos para aprender más acerca de tus usuarios. Por ejemplo, puedes saber cuántos usuarios solicitan cuentas y son aceptados, y tratar de mejorar el embudo o volver a captar a esos usuarios más tarde.
+Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios solicitan cuentas y son aceptados, y tratar de mejorar el embudo o volver a captar a esos usuarios más tarde.
 
 **Disparador**
 
@@ -167,9 +167,9 @@ Cuando se acepta la solicitud de usuario y se abre la cuenta.
 
 <Accordion title="Cuenta abierta rechazada (open_account_rejected)">
 
-**Finalidad**
+**Objetivo**
 
-Puedes registrar este evento y compararlo con otros datos para aprender más acerca de tus usuarios. Por ejemplo, puedes saber cuántos usuarios solicitan cuentas pero no son aceptados, y tratar de mejorar el embudo o volver a captar a esos usuarios más tarde.
+Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios solicitan cuentas pero no son aceptados, y tratar de mejorar el embudo o volver a captar a esos usuarios más tarde.
 
 **Activador**
 

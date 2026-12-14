@@ -13,6 +13,6 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6551326229265-Atribuci%C3%B3n-de-retargeting
 ---
-- [Guía de atribución para retargeting <span class="af-star">★</span>](/docs/retargeting-attribution-guide)
+- [Guía de atribución de retargeting <span class="af-star">★</span>](/docs/retargeting-attribution-guide)
 - [Doble atribución de eventos de retargeting](/docs/resolve-retargeting-double-attribution)
 - [Período de inactividad de retargeting](/docs/set-retargeting-inactivity-window)

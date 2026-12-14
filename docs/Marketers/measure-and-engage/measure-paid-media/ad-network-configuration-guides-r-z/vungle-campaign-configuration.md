@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-03-03T08:53:29Z'
-  edited_at: '2026-09-09T00:25:42Z'
+  edited_at: '2026-12-10T14:18:55Z'
   id: 207990186
   locale: es
   section: Ad network configuration guides (R-Z)
@@ -29,17 +29,17 @@ x-zendesk:
 
 ## Configuración de Vungle
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
 1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
-    (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrate**.
+3. Haz clic en **Configurar integración**.
 4. En la pestaña **Integración**, activa el conmutador **Activate partner**.   
-    **Nota:** El interruptor **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas pertinentes, como se describe a continuación. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+    **Nota:** El interruptor **debe permanecer activado (activo) mientras trabajes con el partner**. Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
 
 <div id="tip" />
 
@@ -62,7 +62,7 @@ Conéctate a Vungle activando y configurando los parámetros en la pestaña de i
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Como red de todas las instalaciones, Vungle prefiere recibir postbacks de todas las nuevas instalaciones de tu aplicación desde cualquier fuente, y recomienda seleccionar **Todas las fuentes de medios, incluidas las orgánicas** para enviar todos los postbacks de instalación a Vungle.
 
@@ -71,7 +71,7 @@ Conéctate a Vungle activando y configurando los parámetros en la pestaña de i
 1. Activa ***Activar partner***. Consulta más información sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners</Anchor>.
 2. **En *Ajustes generales*, activa o desactiva *la atribución view-through*:**
    * [Predeterminado] **Habilitar**: Actívalo para atribuir instalaciones view-through a Vungle. La duración de la ventana de lookback se configura en la pestaña Enlace de atribución.
-   * **Desactivar**: no se atribuyen las instalaciones view-through del partner.
+   * **Deshabilitar**: las instalaciones view-through del partner no se atribuyen.
 3. ***Postbacks predeterminados***: envía postbacks a Vungle después de las instalaciones y los re-engagements de los usuarios. Utiliza esta sección para definir a los usuarios que son la fuente de estos postbacks. En ***Opción de envío***,
 
    * Selecciona **Solo eventos atribuidos a este partner** para los eventos atribuidos a usuarios de Vungle.
@@ -82,9 +82,9 @@ Conéctate a Vungle activando y configurando los parámetros en la pestaña de i
    * Selecciona una ***opción de envío***.
    * Haz clic en ***Agregar evento*** para añadir un evento del SDK a la lista. Completa los parámetros como se describe en la siguiente tabla.
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Nombre de evento SDK** | Nombre del evento recibido por AppsFlyer de:<ul><li>SDK integrado en la aplicación</li><li>Eventos server-to-server (servidor a servidor)</li></ul>**Consejo:** Si el evento que necesitas no está en la lista, realiza una instalación no orgánica en un dispositivo y vuelve a comprobarlo. |
+| **Nombre de evento SDK** | Nombre del evento recibido por AppsFlyer desde:<ul><li>SDK integrado en la aplicación</li><li>Eventos server-to-server (servidor a servidor)</li></ul>**Consejo:** Si el evento que necesitas no está en la lista, realiza una instalación no orgánica en un dispositivo y vuelve a comprobarlo. |
 | **Identificador de evento de partner** | Nombre o ID único del evento según lo definido por Vungle.<br /><br />Obtén de Vungle el ID del evento correspondiente a tu evento del SDK e introdúcelo en el campo de texto. |
 | **Enviar ingresos** | [Predeterminado] **No habilitado:** envía todos los parámetros in-app a Vungle, excepto el parámetro de ingresos (`af_revenue`).<br /><br />**Habilitado**: envía todos los parámetros in-app, incluido, cuando está disponible, el importe de los ingresos. |
 
@@ -177,4 +177,4 @@ Saber más sobre cómo otorgar <Anchor target="_blank" href="/marketers/es/docs/
 
 </Accordion>
 
-<div data-zendesk-anchors="setting-up-vungle=configuraci%C3%B3n-de-vungle h_01HJZVD66Q6ZBPGEASQTAQNH3G=configuraci%C3%B3n-de-vungle h_01HJZVD66QE7BTR3F5QKJZFPMD=consejo h_01HJZVD66QDTZAG9GD153SM2AG=integration-tab activate-partners=activar-los-partners h_01HJZVD66QG7FHRCEAT7WX7E1R=activar-los-partners h_01HJZVD66Q9HB72WQM5Y4S60FN=nota h_01HJZVD66Q5HGF9GWKHB87GK2Y=attribution-link-tab h_01HJZVD66R0XX4DB12R25Y3PXM=cost-tab h_01HJZVD66SNVAHYSSFN2RMWHZX=ad-revenue-tab h_01HJZVD66SJT203JAYDQQ29ZEC=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJZVD66S4680GJ0A9SFSGY4Z=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HJZVD66SC6KK9KWHR6WQYGR3=permisos-de-la-agencia" />
+<div data-zendesk-anchors="setting-up-vungle=configuraci%C3%B3n-de-vungle h_01HJZVD66Q6ZBPGEASQTAQNH3G=configuraci%C3%B3n-de-vungle h_01HJZVD66QE7BTR3F5QKJZFPMD=consejo h_01HJZVD66QDTZAG9GD153SM2AG=integration-tab activate-partners=activar-los-partners h_01HJZVD66QG7FHRCEAT7WX7E1R=activar-los-partners h_01HJZVD66Q9HB72WQM5Y4S60FN=advertencia h_01HJZVD66Q5HGF9GWKHB87GK2Y=attribution-link-tab h_01HJZVD66R0XX4DB12R25Y3PXM=cost-tab h_01HJZVD66SNVAHYSSFN2RMWHZX=ad-revenue-tab h_01HJZVD66SJT203JAYDQQ29ZEC=permissions-tab ad-network-permissions=permisos-de-ad-network h_01HJZVD66S4680GJ0A9SFSGY4Z=permisos-de-ad-network agency-permissions=permisos-de-la-agencia h_01HJZVD66SC6KK9KWHR6WQYGR3=permisos-de-la-agencia" />

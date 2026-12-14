@@ -16,7 +16,7 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2020-07-25T21:19:42Z'
-  edited_at: '2026-08-12T12:21:20Z'
+  edited_at: '2026-12-10T14:23:16Z'
   id: 360011420698
   locale: es
   section: SKAN solution
@@ -59,7 +59,7 @@ Este artículo describe las características relevantes de la infraestructura y 
 
 <Accordion title="Acerca de Apple SKAN">
 
-| Características | Descripción |
+| Característica | Descripción |
 | --- | --- |
 | Requisitos previos | Para habilitar el uso de SKAN en la aplicación:<ul><li>La aplicación anunciada (tu aplicación), es decir, la app que se publicita, implementa el SDK de AppsFlyer* para configurar el CV. Alternativamente, puedes configurar el CV usando el <Anchor target="_blank" href="/marketers/es/docs/skan-cv-decode-map-your-cv-to-events">Modo de decodificación</Anchor>.</li><li>Las aplicaciones del editor (app que muestra un anuncio) deben <Anchor target="_blank" href="https://developer.apple.com/documentation/storekit/skadnetwork/configuring_a_source_app">configurar una aplicación fuente</Anchor>.</li><li><Anchor target="_blank" href="https://developer.apple.com/documentation/storekit/skadnetwork/registering_an_ad_network">Las redes publicitarias deben registrarse con Apple</Anchor></li></ul>**\*Nota:** Asegúrate de que no tengas otro SDK que configure valores de conversión integrado en tu app. |
 | Compatible | <ul><li>La versión de SKAdNetwork compatible depende de la versión de iOS:<ul><li>iOS 11-13: V1 (sólo instalaciones sin CV)</li><li>iOS 14-14.5: V2+ (con CV)</li><li>iOS 14.6-16: V3 (con CV)</li><li>iOS 16.1+: V4+ (con CVs para 3 ventanas y valores tanto finos como gruesos)</li></ul></li><li>Atribución de app a app</li></ul> |
@@ -73,13 +73,13 @@ Este artículo describe las características relevantes de la infraestructura y 
 
 ## Solución SKAN de AppsFlyer
 
-AppsFlyer proporciona resultados de atribución agregados de iOS mediante los postbacks SKAN de iOS. Estos postbacks son enviados por iOS a las redes publicitarias, que luego los reenvían a AppsFlyer. Los postbacks incluyen registros de atribución anónimos enriquecidos con un valor de conversión (CV) establecido por el anunciante. El CV es una medida de la calidad del usuario durante una ventana inicial tras la instalación.
+AppsFlyer proporciona resultados de atribución de iOS agregados usando postbacks SKAN de iOS. Estos postbacks son enviados por iOS a redes de publicidad que luego los reenvían a AppsFlyer. Los postbacks contienen registros de atribución anonimizados enriquecidos con un valor de conversión (CV) establecido por el anunciante. El CV es una medida de la calidad del usuario durante una ventana inicial post-instalación.
 
 La solución SKAN de AppsFlyer ofrece a los anunciantes:
 
-* Datos de SKAN en dashboards y reportes derivados de la agregación de postbacks de todas las redes publicitarias, enriquecidos con otros datos como el costo.
+* Datos de SKAN en paneles de control y reportes derivados de la agregación de postbacks de todas las redes de publicidad enriquecidas con otros puntos de datos como el costo.
 * La capacidad de controlar, a través de AppsFlyer Conversion Studio, lo que mide el CV, sin necesidad de realizar cambios en el código de la aplicación. El CV se puede utilizar para medir ingresos, interacciones o eventos de conversión.  
-  **Nota:** Solo el SDK de AppsFlyer debería tener la capacidad de establecer valores de conversión. Asegúrate de que no tengas otro SDK que configure valores de conversión integrado en tu app.
+  **Nota:** Solo el SDK de AppsFlyer debería tener la capacidad de establecer valores de conversión. Asegúrate de no tener otro SDK que establezca valores de conversión integrado en tu aplicación.
 
 <div id="principles-and-flow" />
 
@@ -91,25 +91,25 @@ La solución SKAN de AppsFlyer ofrece a los anunciantes:
 
 <Image align="center" alt="SKAN_flow_-_Diagrama_de_afinidad_2.png" src="https://files.readme.io/2e29f01cf9cf3689777bbd42044e42c0b9f1d4fb719ed75413d29dd84489686d-13112278947601.png" />
 
-1. El anunciante configura los ajustes de medición de SKAN en AppsFlyer Conversion Studio.
+1. El anunciante establece los ajustes de medición de SKAN en AppsFlyer Conversion Studio.
 2. El usuario abre la aplicación por primera vez.
-3. Durante cada ventana, AppsFlyer establece el CV basándose en las acciones del usuario y en el esquema de CV definido.
-4. Una vez cerrada la ventana, iOS envía el postback a la red publicitaria y una copia del mismo a AppsFlyer. El postback llega con un cierto retraso:
-   * Para la ventana de medición 1 de SKAN 4: 24-48 horas
-   * Para las ventanas de medición 2 y 3 de SKAN 4: 24-144 horas
-   * Para SKAN 3: 24-48 horas después del último aumento en el valor del CV.
-5. Las copias de postback enviadas desde el dispositivo iOS a AppsFlyer se redirigen al punto final definido por el anunciante. Consulte <Anchor target="_blank" href="/marketers/es/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">enviar copias de postback de SKAN a AppsFlyer.</Anchor>
-6. La red publicitaria envía postbacks enriquecidos a AppsFlyer, o SRN comunica los datos de postback a través de API.
+3. Durante cada ventana, AppsFlyer establece el CV en función de las acciones del usuario y el esquema de CV definido.
+4. Después de que se cierra la ventana, iOS envía el postback a la red de publicidad y una copia del postback a AppsFlyer. El postback llega con cierto retraso:
+   * Para la ventana de medición 1 de SKAN 4: 24-48 horas
+   * Para las ventanas de medición 2-3 de SKAN 4: 24-144 horas
+   * Para SKAN 3: 24-48 horas después del incremento más reciente en el valor CV.
+5. Las copias de postback enviadas desde el dispositivo iOS a AppsFlyer se redirigen al punto final definido por el anunciante. Consulta <Anchor target="_blank" href="/marketers/es/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">Enviar copias de postbacks de SKAN a AppsFlyer.</Anchor>
+6. La red de publicidad reenvía el postback enriquecido a AppsFlyer o la SRN comunica los datos del postback por API.
 7. AppsFlyer valida y decodifica el CV. Los datos decodificados se registran y se asignan antes de estar disponibles en AppsFlyer mediante dashboards, reportes y API.
 
 Para superar las limitaciones funcionales y estructurales de la infraestructura de SKAdNetwork, la solución SKAN de AppsFlyer considera las características en la siguiente tabla.
 
-| Características | Descripción |
+| Característica | Descripción |
 | --- | --- |
 | <span id="data-collection"></span>Recopilación de datos | <ul><li>Para el anunciante, los postbacks de SKAdNetwork se recopilan de varias redes publicitarias.</li><li>Los anunciantes no necesitan integrarse individualmente con cada red publicitaria, lo cual es una tarea compleja y tediosa.</li></ul> |
 | <span id="data-validation"></span>Validación de datos | <ul><li>Asegura que los postbacks estén firmados por Apple, lo cual reduce las posibilidades de manipulación.</li><li>Utiliza el campo de ID de transacción para validar que los postbacks sean únicos.</li></ul> |
-| <span id="data-enrichment"></span>Enriquecimiento de datos | <ul><li>Enriquece los datos de postback de SKAdNetwork con otra información para proporcionar un análisis completo del ROI. Por ejemplo, el nombre de la campaña proporcionado por la red publicitaria, entre otros.</li><li>Incluyen impresiones, clics, costos y más.</li></ul> |
-| <span id="data-delivery"></span>Entrega de datos | Los datos enriquecidos de SKAdNetwork están disponibles a través de lo siguiente:<ul><li><Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">Dashboard de la solución SKAdNetwork</Anchor></li><li>[Reportes descargables](/docs/skadnetwork-skan-solution-guide#reporting-options)</li></ul> |
+| <span id="data-enrichment"></span>Enriquecimiento de datos | <ul><li>Enriquece los datos de postback de SKAdNetwork con otra información para proporcionar un análisis completo del ROI. Por ejemplo, el nombre de la campaña proporcionado por la red publicitaria, entre otros.</li><li>Los puntos de datos incluyen impresiones, clics, costos y más.</li></ul> |
+| <span id="data-delivery"></span>Datos | Los datos enriquecidos de SKAdNetwork están disponibles a través de lo siguiente:<ul><li><Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">Dashboard de la solución SKAdNetwork</Anchor></li><li>[Reportes descargables](/docs/skadnetwork-skan-solution-guide#reporting-options)</li></ul> |
 | <span id="seamless-integration"></span>Integración sin complicaciones | <ul><li>La encapsulación completa permite un esfuerzo casi nulo para el anunciante a través de la página de configuración de la aplicación.</li><li>No se requiere programación. La aplicación necesita la última versión del SDK.</li><li>Incluye soporte para los cambios anticipados por Apple en la infraestructura de SKAdNetwork.</li></ul> |
 | <span id="agility"></span>Agilidad | Los anunciantes pueden cambiar las configuraciones de medición según sea necesario desde el dashboard. |
 
@@ -121,7 +121,7 @@ Para superar las limitaciones funcionales y estructurales de la infraestructura 
 
 El <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">Conversion Studio</Anchor> de AppsFlyer es la parte central de la solución SKAN. Le ofrece la máxima flexibilidad para que cada valor de conversión cuente. Tú decides con precisión qué datos de medición se deben codificar dentro del CV, incluyendo qué actividad y durante cuánto tiempo medir después de la instalación. Existen varios modos de medición que puedes emplear para configurar los ajustes de tu CV.
 
-| Tipo | Modo de medición | Descripción | Ventana de actividad |
+| Cadena | Modo de medición | Descripción | Ventana de actividad |
 | --- | --- | --- | --- |
 | Flexible | SKAN 4.0<br /><br />[Mejores prácticas] | Configura una combinación de mediciones de ingresos, conversiones (eventos en la aplicación) y participación durante 3 ventanas de medición configurables. | <ul><li>Ventana 1: 1-2 días</li><li>Ventana 2: 3-7 días</li><li>Ventana 3: 8-35 días</li></ul> |
 | Flexible | <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#custom">Personalizado</Anchor> | Configura una combinación de mediciones de ingresos, conversiones (eventos dentro de la app) y participación a lo largo de una ventana de actividad configurable. | 12h-63 días |
@@ -142,11 +142,11 @@ El <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">Conv
 
 Los reportes de SKAdNetwork no contienen identificadores a nivel de usuario.
 
-| Nombre del reporte | Tipo | Enriquecido por AppsFlyer | Método de entrega | Función Premium |
+| Nombre del reporte | Cadena | Enriquecido por AppsFlyer | Método de entrega | Función premium |
 | --- | --- | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-performance-report-api">Reporte de rendimiento agregado de SKAN.</Anchor><br /><br />Agregados de instalaciones, eventos en la app e ingresos. Los datos son similares a los que se encuentran en el dashboard de SKAN. | Agregado usando la fecha de instalación o de llegada del postback | Sí | API | No |
 | <Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-postback-arrival-date-api">Reporte de postback agregado de SKAN</Anchor>.<br /><br />Postbacks de SKAN agregados al nivel más detallado posible. | Agregación de postbacks según la fecha de llegada del postback | No | API | No |
-| <Anchor target="_blank" href="/marketers/es/docs/skan-raw-data-reports#raw-data-report-types">Reportes de raw data (nivel de fila) de SKAN a través de Data Locker</Anchor> (con ejemplos).<br /><br />Reportes disponibles:<ul><li>Postbacks enviados por iOS con enriquecimiento de datos de socios de la red publicitaria</li><li>Instalaciones</li><li>Re-descargas</li><li>Eventos en la app</li><li>Dimensiones publicitarias de SRN</li></ul> |  | Sí | Casillero de datos | Sí. Se requiere raw data. No se necesita suscripción a Data Locker. |
+| <Anchor target="_blank" href="/marketers/es/docs/skan-raw-data-reports#raw-data-report-types">Reportes de raw data (nivel de fila) de SKAN a través de Data Locker</Anchor> (con ejemplos).<br /><br />Reportes disponibles:<ul><li>Postbacks enviados por iOS con enriquecimiento de datos de socios de la red publicitaria</li><li>Instalaciones</li><li>Re-descargas</li><li>Eventos in-app</li><li>Dimensiones publicitarias de SRN</li></ul> |  | Sí | Casillero de datos | Sí. Se requiere raw data. No se necesita suscripción a Data Locker. |
 | Datos SKAN a través de la API push |  | Sí | API push | Sí |
 
 </Accordion>
@@ -158,9 +158,9 @@ Los reportes de SKAdNetwork no contienen identificadores a nivel de usuario.
 | N.º | Acción | Descripción | Responsabilidad |
 | --- | --- | --- | --- |
 | 1 | Preparar | <ul><li>Lea la <Anchor target="_blank" href="https://www.appsflyer.com/resources/prepare-your-app-ios14/">guía de la solución SKAdNetwork</Anchor></li><li>Lectura adicional: <Anchor target="_blank" href="https://www.appsflyer.com/resources/prepare-your-app-ios14/">Prepárese para iOS 14</Anchor></li></ul> | Comercializador, Desarrollador |
-| 2 | Configurar | En AppsFlyer, configure la solución SKAdNetwork en <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>. | Comercializador |
+| 2 | Configurar | En AppsFlyer, configure la solución SKAdNetwork en <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">SKAN Conversion Studio</Anchor>. | Marketer |
 | 3 | Preparar la aplicación | Migre la aplicación a AppsFlyer <Anchor target="_blank" href="/marketers/es/docs/sdk-integration-overview">V6 SDK</Anchor><ul><li>No es necesario cambiar la lógica ni el código de la aplicación.</li><li>La solución AppsFlyer SKAN se basa en eventos dentro de la aplicación para configurar los eventos de envío de CV de manera habitual. No se requiere prueba específica para la solución SKAN.</li><li>Envíe la aplicación a la App Store</li><li>No se requiere registrarse ni realizar ningún proceso de SKAdNetwork en la App Store.</li></ul> | desarrollador |
-| 4 | Integraciones de socios | Los socios de la red publicitaria deben integrarse con AppsFlyer utilizando la integración SKAdNetwork. ¡Atención! Nota: La simulación de SKAdNetwork de AppsFlyer contiene los datos de todos sus socios independientemente de su estado de integración actual. Esto no se aplicará a los datos en vivo informados por los postbacks de SKAdNetwork.<br /><br />En relación con los socios que ejecuten sus campañas, complete lo siguiente según sea necesario:<br /><br />**No SRN**:<ol><li>Verifique que el socio tenga una insignia de capacidad <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#c-transaction-id">SKAdNetwork</Anchor> de AppsFlyer y que en la interfaz del socio, el reporte de campañas de SKAdNetwork esté habilitado.</li><li>Verifique que los [nombres de eventos en la aplicación estén vinculados](#sending-postbacks-to-integrated-partners) a los nombres de eventos en la aplicación del socio.</li></ol>**Anuncios Meta**:<ul><li><Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads">Configure la interoperabilidad de AppsFlyer SKAdNetwork con los anuncios Meta</Anchor></li></ul> | Comercializador |
+| 4 | Integraciones de socios | Los socios de la red publicitaria deben integrarse con AppsFlyer utilizando la integración SKAdNetwork. ¡Atención! Nota: La simulación de SKAdNetwork de AppsFlyer contiene los datos de todos sus socios independientemente de su estado de integración actual. Esto no se aplicará a los datos en vivo informados por los postbacks de SKAdNetwork.<br /><br />En relación con los socios que ejecuten sus campañas, complete lo siguiente según sea necesario:<br /><br />**No SRN**:<ol><li>Verifique que el socio tenga una insignia de capacidad <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#c-transaction-id">SKAdNetwork</Anchor> de AppsFlyer y que en la interfaz del socio, el reporte de campañas de SKAdNetwork esté habilitado.</li><li>Verifique que los [nombres de eventos en la aplicación estén vinculados](#sending-postbacks-to-integrated-partners) a los nombres de eventos en la aplicación del socio.</li></ol>**Anuncios Meta**:<ul><li><Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads">Configure la interoperabilidad de AppsFlyer SKAdNetwork con los anuncios Meta</Anchor></li></ul> | Marketer |
 
 </Accordion>
 
@@ -184,7 +184,7 @@ Los reportes de SKAdNetwork no contienen identificadores a nivel de usuario.
 | Clave | Nombre del elemento | Descripción | Ejemplo A | Ejemplo B | Ejemplo C | Ejemplo D | Ejemplo E |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | Ventana de medición 1 de SKAN 4 | <ul><li>Durante esta ventana, los CV son configurados por la aplicación.</li><li>0-2 días</li><li>La ventana se puede bloquear antes de los 2 días en Conversion Studio</li></ul> | - | - | 2 días | - | - |
-| B | Ventana de medición 2 de SKAN 4 | <ul><li>Durante esta ventana, el CV lo define la aplicación.</li><li>3-7 días</li><li>La ventana se puede cerrar antes de los 7 días en Conversion Studio</li></ul> | - | - | - | 7 días | - |
+| B | Ventana de medición 2 de SKAN 4 | <ul><li>Durante esta ventana, el CV lo define la aplicación.</li><li>3-7 días</li><li>La ventana se puede cerrar antes de los 7 días en Conversion Studio</li></ul> | - | - | - | 7 días | - |
 | C | Ventana de medición 3 de SKAN 4 | <ul><li>Durante esta ventana, el CV lo define la aplicación.</li><li>8-35 días</li><li>La ventana se puede cerrar antes de los 35 días en Conversion Studio</li></ul> | - | - |  | - | 35 días |
 | D | Retraso de postback en ventana de medición 1 de SKAN 4 | 24-48 horas | - | - | 24-48 h | - | - |
 | E | Retraso en ventana de medición 2-3 de SKAN 4 | 24-144 horas | - | - | - | 24-144h | 24-144h |
@@ -192,7 +192,7 @@ Los reportes de SKAdNetwork no contienen identificadores a nivel de usuario.
 | G | Temporizador de SKAdNetwork<br /><br />(No aplicable para SKAN 4) | <ul><li>Cuenta atrás: 24 horas</li><li>Cada vez que el CV aumenta, se reinicia el temporizador. Esto significa que la cuenta atrás empieza desde las 24 horas.</li></ul> | 0-24 horas | 0-24 horas | - | - | - |
 | H | Retraso aleatorio de SKAdNetwork<br /><br />(No aplicable para SKAN 4) | Tiempo de retraso al azar en devolución. La cuenta atrás empieza al finalizar el periodo definido por F+G. | 0-24 horas | 0-24 horas | - | - | - |
 | I | Procesamiento por AppsFlyer | Los postbacks recibidos en un día se procesan al término del día UTC comenzando a las 00:01 del día siguiente. Los datos están disponibles 8 horas después. Esto significa que el procesamiento tarda entre 8 y 32 horas. Retraso medio de 20 horas. Por ejemplo, un postback recibido el lunes se procesa el martes. El dashboard se actualiza a las 08:00 UTC. | 8-32 horas | 8-32 horas | 8-32 horas | 8-32 horas | 8-32 horas |
-| J | Resumen | El tiempo total que puede transcurrir | 32-104 horas | 80-152 horas | 80-128 horas | 200-344 horas | 872-1016 horas |
+| J | Característica | El tiempo total que puede transcurrir | 32-104 horas | 80-152 horas | 80-128 horas | 200-344 horas | 872-1016 horas |
 
 </Accordion>
 
@@ -203,7 +203,7 @@ Los reportes de SKAdNetwork no contienen identificadores a nivel de usuario.
 Las métricas orgánicas en el dashboard de SKAdNetwork se calculan utilizando el siguiente mecanismo:
 
 * Los **ingresos orgánicos** solo están disponibles para los ingresos en modo <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#fixed-modes">fijo</Anchor> o heredado.
-* Los eventos **orgánicos in-app** solo están disponibles para "Conversión" en modos <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#fixed-modes">fijos</Anchor> o heredados.
+* Para <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#skan-4">SKAN 4</Anchor> y los <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#custom">modos personalizados</Anchor>, los datos orgánicos están disponibles para las instalaciones, no para los eventos in-app ni los ingresos generales.
 * Para los **modos no heredados** (<Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio#skan-4">SKAN4</Anchor>, codificación personalizada y modos de decodificación), los datos orgánicos están disponibles solo para instalaciones.
 * Apple SKAdNetwork envía postbacks relacionados con los usuarios que instalan después de interactuar con una fuente de medios. Esto proporciona las métricas no orgánicas.
 * Los dashboards de atribución de AppsFlyer contienen métricas de todas las instalaciones, independientemente de la fuente.  Consulte <Anchor target="_blank" href="/marketers/es/docs/ios-metrics-in-the-overview-dashboard-skan-and-appsflyer-metrics-side-by-side">ver la atribución de AppsFlyer en paralelo con la atribución de SKAN</Anchor>.
@@ -217,18 +217,18 @@ Las métricas orgánicas en el dashboard de SKAdNetwork se calculan utilizando e
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
-| Acceso a la red publicitaria | Las redes publicitarias reciben postbacks |
-| Agencias | No está soportado. Esto significa que las agencias no deben habilitar redes publicitarias que ejecuten campañas de SKAdNetwork. ¡Agencia! Pida al anunciante que habilite la red publicitaria, no lo haga usted mismo. Las agencias pueden indicar que trajeron al usuario implementando <Anchor target="_blank" href="/partners/es/docs/getting-started-agency-onboarding#campañas-de-agencias-de-skadnetwork">reconocimiento de agencia SKAN</Anchor>. |
-| Transparencia de la agencia | N/D |
+| Acceso a la red de publicidad | Las redes publicitarias reciben postbacks |
+| Agencias | No es compatible. Esto significa que las agencias no deben habilitar redes publicitarias que ejecuten campañas de SKAdNetwork. ¡Agencia! Pida al anunciante que habilite la red publicitaria, no lo haga usted mismo. Las agencias pueden indicar que trajeron al usuario implementando <Anchor target="_blank" href="/partners/es/docs/getting-started-agency-onboarding#campañas-de-agencias-de-skadnetwork">reconocimiento de agencia SKAN</Anchor>. |
+| Transparencia de agencia | N/D |
 | Zona horaria | UTC |
 | Truemoney | USD (Dólar estadounidense) |
 | Datos orgánicos | Basado en datos de eventos del SDK. Por ejemplo, las métricas de instalación orgánica se calculan de la siguiente manera: Datos de todas las instalaciones reportadas por el SDK menos las instalaciones no orgánicas reportadas por SKAdNetworks. |
 | Datos no orgánicos | Basado en los postbacks de SKAdNetwork |
-| Actualización de datos | Diariamente |
+| Actualización de los datos | A diario |
 | Datos históricos | Fecha más temprana de disponibilidad de iOS 14 (16 de septiembre de 2020) |
 | Acceso de usuario | Los usuarios de la cuenta deben tener los <Anchor target="_blank" href="/marketers/es/docs/user-management">permisos necesarios</Anchor> |
 | App clips | Los app clips se atribuyen a lo orgánico en el dashboard de SKAdNetwork. Utiliza el dashboard general para ver las fuentes de medios de invocación. |
@@ -271,16 +271,16 @@ Toma nota de las distintas opciones y requisitos en la tabla que sigue
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/about-att-and-skan">Guía rápida y preguntas frecuentes sobre iOS 14, ATT y SKAN</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/skan-conversion-studio">Configurar la medición con SKAN Conversion Studio (ajustes de SKAdNetwork)</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-overview-dashboard-by-appsflyer">Dashboard de SKAN de AppsFlyer</Anchor>
-> * <Anchor target="_blank" href="/marketers/es/docs/skan-integrated-partners-list">Lista de socios integrados con SKAN</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/skan-integrated-partners-list">Lista de partners integrados de SKAN</Anchor>
 > * Interoperabilidad de los socios SKAN que requiere configuración en AppsFlyer:
->   * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads">Anuncios de Meta</Anchor>
+>   * <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-interoperation-with-meta-ads">Meta ads</Anchor>
 >   * <Anchor target="_blank" href="/marketers/es/docs/get-skan-postback-data-from-google-ads">Anuncios de Google</Anchor>
 >   * <Anchor target="_blank" href="/marketers/es/docs/skan-interoperation-with-tiktok-for-business">Tik Tok para empresas</Anchor>
 >   * <Anchor target="_blank" href="/marketers/es/docs/skan-interoperation-with-snapchat">Snapchat</Anchor>
 
-<div data-zendesk-anchors="skan=sk%C3%A1n 01H7Z06Z03AQY25A3E45Z47A9G=sk%C3%A1n 01H7Z06Z03CSKH1ZB9RQP6SHA8=consejo 01H7Z06Z03MRE6BCSG1AEXN947=about-apple-skan appsflyer-skan-solution=soluci%C3%B3n-skan-de-appsflyer 01H7Z06Z04G479NAKBEA33SGSZ=soluci%C3%B3n-skan-de-appsflyer 01H7Z06Z05CAVK3CR7F5FBKFC5=principles-and-flow skan-attribution-flow=flujo-de-atribuci%C3%B3n-de-skan 01H7Z06Z05EGK5QBDK6G7BJQJK=flujo-de-atribuci%C3%B3n-de-skan 01H7Z06Z053M2H3CJ6SV4VDZPZ=conversion-studio additional-skadnetwork-information=informaci%C3%B3n-adicional-de-skadnetwork 01H7Z06Z05556NQ35HMR4E2TRY=informaci%C3%B3n-adicional-de-skadnetwork 01H7Z06Z05G0YB56GDG5E196QM=reporting-options 01H7Z06Z05M3BPSBTCMJ3NHK5D=skadnetwork-solution-implementation-checklist 01H7Z06Z05YF4J0MPMJ40EG7BX=troubleshooting-guide 01H7Z06Z0502NW8KFJ7XRZFWJR=timing-from-app-install-until-dashboard-and-reports-update 01H7Z06Z068462E4QTGTSMNS7H=organic-metrics-in-the-context-of-skadnetwork 01H7Z06Z0615QHCY6JZ4MAMTJ8=traits-and-limitations skadnetwork-integrated-partners=socios-integrados-de-skan 01H7Z06Z06KGT6ESN42XTJSK2F=socios-integrados-de-skan 01H7Z06Z06NWJQ6W50MCD3P352=recording-ad-revenue 01H7Z06Z06K2ZB949GGTJV6MJP=sending-postbacks-to-integrated-partners h_01HE7TC49KRRX1RVGX1FY7C52T=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="skan=sk%C3%A1n 01H7Z06Z03AQY25A3E45Z47A9G=sk%C3%A1n 01H7Z06Z03CSKH1ZB9RQP6SHA8=consejo 01H7Z06Z03MRE6BCSG1AEXN947=about-apple-skan appsflyer-skan-solution=soluci%C3%B3n-skan-de-appsflyer 01H7Z06Z04G479NAKBEA33SGSZ=soluci%C3%B3n-skan-de-appsflyer 01H7Z06Z05CAVK3CR7F5FBKFC5=principles-and-flow skan-attribution-flow=flujo-de-atribuci%C3%B3n-de-skan 01H7Z06Z05EGK5QBDK6G7BJQJK=flujo-de-atribuci%C3%B3n-de-skan 01H7Z06Z053M2H3CJ6SV4VDZPZ=conversion-studio additional-skadnetwork-information=informaci%C3%B3n-adicional-de-skadnetwork 01H7Z06Z05556NQ35HMR4E2TRY=informaci%C3%B3n-adicional-de-skadnetwork 01H7Z06Z05G0YB56GDG5E196QM=reporting-options 01H7Z06Z05M3BPSBTCMJ3NHK5D=skadnetwork-solution-implementation-checklist 01H7Z06Z05YF4J0MPMJ40EG7BX=troubleshooting-guide 01H7Z06Z0502NW8KFJ7XRZFWJR=timing-from-app-install-until-dashboard-and-reports-update 01H7Z06Z068462E4QTGTSMNS7H=organic-metrics-in-the-context-of-skadnetwork 01H7Z06Z0615QHCY6JZ4MAMTJ8=traits-and-limitations skadnetwork-integrated-partners=socios-integrados-de-skan 01H7Z06Z06KGT6ESN42XTJSK2F=socios-integrados-de-skan 01H7Z06Z06NWJQ6W50MCD3P352=recording-ad-revenue 01H7Z06Z06K2ZB949GGTJV6MJP=sending-postbacks-to-integrated-partners h_01HE7TC49KRRX1RVGX1FY7C52T=ver-tambi%C3%A9n" />

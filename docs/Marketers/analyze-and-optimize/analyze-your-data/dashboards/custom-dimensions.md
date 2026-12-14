@@ -1,5 +1,5 @@
 ---
-title: Dimensiones personalizadas
+title: Dimensión personalizada
 metadata:
   keywords:
     - dashboard
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2023-06-06T09:28:20Z'
-  edited_at: '2026-08-12T11:50:37Z'
+  edited_at: '2026-12-10T13:56:07Z'
   id: 15920604187921
   locale: es
   section: Dashboards
@@ -22,11 +22,11 @@ x-zendesk:
 ---
 > **De un vistazo:** Define tus propias dimensiones y úsalas para agrupar y ver datos en el panel de control de resumen general.
 
-<Embed title="Dimensiones personalizadas" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/tvcdofnwjo" providerUrl="https://fast.wistia.com" />
+<Embed title="Dimensión personalizada" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/tvcdofnwjo" providerUrl="https://fast.wistia.com" />
 
 <div id="overview" />
 
-## Resumen general
+## Visión general
 
 Las dimensiones personalizadas te permiten usar las dimensiones existentes para crear tus propias dimensiones para el análisis de datos relevantes para tus propósitos comerciales. Estas dimensiones se pueden usar en todos los widgets del panel de control de resumen general para agrupar datos y ayudarte a obtener insights más profundos y tomar decisiones basadas en datos que se alineen con tus objetivos comerciales.
 
@@ -78,7 +78,7 @@ Las dimensiones personalizadas que creas están a nivel de cuenta, lo que signif
       * Ejemplo: si el nombre de la campaña incluye "brd" o "brnd", el nombre del valor será "branding". Consulta más ejemplos de casos de uso.
       * En la siguiente tabla se muestran los diferentes componentes utilizados en la definición de una dimensión.
 
-<table><thead><tr><th>Nombre del valor</th><th>Dimensión (en la que basar el valor)</th><th>Operador</th><th>Valor del operador</th></tr></thead><tbody><tr><td rowspan="3">Tú decides los posibles nombres de valor para tu dimensión personalizada.</td><td>Fuente de medios</td><td rowspan="2">Selecciona: <ul><li>Es</li><li>Contiene</li><li>Comienza con</li><li>Termina con</li></ul></td><td><ul><li>Cadena</li><li>Selección desplegable (si el operador es "es")</li></ul></td></tr><tr><td>Nombre de la campaña</td><td>Cadena</td></tr><tr><td>Geolocalización</td><td>Es </td><td>Selección desplegable</td></tr></tbody></table>
+<table><thead><tr><th>Nombre del valor</th><th>Dimensión (en la que basar el valor)</th><th>Operador</th><th>Valor del operador</th></tr></thead><tbody><tr><td rowspan="3">Tú decides los posibles nombres de valor para tu dimensión personalizada.</td><td>Fuente de medios</td><td rowspan="2">Selecciona: <ul><li>Es</li><li>Contiene</li><li>Comienza con</li><li>Termina con</li></ul></td><td><ul><li>Cadena</li><li>Selección desplegable (si el operador es "es")</li></ul></td></tr><tr><td>Nombre de la campaña</td><td>Cadena</td></tr><tr><td>Geografía</td><td>Es </td><td>Selección desplegable</td></tr></tbody></table>
 
 5. Haz clic en **Guardar**.
 
@@ -120,12 +120,12 @@ Las dimensiones personalizadas se pueden usar para agrupar y ver datos en todos 
 
 <Accordion title="Especificaciones y limitaciones">
 
-| Espec | Observaciones |
+| Especificaciones | Observaciones |
 | --- | --- |
-| Dimensiones personalizadas | Se pueden crear hasta 10 dimensiones personalizadas. |
+| Dimensión personalizada | Se pueden crear hasta 10 dimensiones personalizadas. |
 | Anunciante | No pueden ver ni editar las dimensiones personalizadas hechas por agencias. |
 | Agencias | <ul><li>Pueden crear y editar sus propias dimensiones personalizadas y verlas en su panel de control.</li><li>No pueden editar ni ver las dimensiones personalizadas hechas por el anunciante.</li></ul> |
-| Redes de publicidad | No pueden ver, crear o editar las dimensiones personalizadas. |
+| Redes publicitarias | No pueden ver, crear o editar las dimensiones personalizadas. |
 | Métricas de SKAN | Cuando SSOT está desactivado y los datos se agrupan por una dimensión personalizada, las métricas de SKAN no se muestran. |
 | Métricas orgánicas del día 7 | Cuando SSOT está activado y los datos se agrupan por una dimensión personalizada basada en la geolocalización, los datos no se muestran. |
 | Permisos | Cualquier miembro del equipo puede crear nuevas dimensiones y editar las dimensiones existentes, incluso si fueron creadas por otro miembro del equipo. |
@@ -136,4 +136,4 @@ Las dimensiones personalizadas se pueden usar para agrupar y ver datos en todos 
 
 </Accordion>
 
-<div data-zendesk-anchors="organic-search-attribution=resumen-general h_01H8XWQHPERAEDQVD275TFVC5B=resumen-general benefits=ventajas h_01H8XWQHPE85376WV1Q9SPQ2NM=ventajas example-use-cases=ejemplos-de-casos-de-uso h_01H8XWQHPETE03XG9GGV9EBA2H=ejemplos-de-casos-de-uso procedures=procedimientos h_01H8XWQHPESY4DDDJSTR0JDHNB=procedimientos h_01H8XWQHPEDYVDQQV3P8EDARAY=create-a-custom-dimension h_01H8XWQHPE22WZ46RTNCYKX96F=delete-or-edit-a-custom-dimension h_01H8XWQHPED4PFPJP2044FT1H8=view-custom-dimension-data h_01H8XWQHPF7WZ7B5Q7T9CHADRK=specifications-and-limitations" />
+<div data-zendesk-anchors="organic-search-attribution=visi%C3%B3n-general h_01H8XWQHPERAEDQVD275TFVC5B=visi%C3%B3n-general benefits=ventajas h_01H8XWQHPE85376WV1Q9SPQ2NM=ventajas example-use-cases=ejemplos-de-casos-de-uso h_01H8XWQHPETE03XG9GGV9EBA2H=ejemplos-de-casos-de-uso procedures=procedimientos h_01H8XWQHPESY4DDDJSTR0JDHNB=procedimientos h_01H8XWQHPEDYVDQQV3P8EDARAY=create-a-custom-dimension h_01H8XWQHPE22WZ46RTNCYKX96F=delete-or-edit-a-custom-dimension h_01H8XWQHPED4PFPJP2044FT1H8=view-custom-dimension-data h_01H8XWQHPF7WZ7B5Q7T9CHADRK=specifications-and-limitations" />

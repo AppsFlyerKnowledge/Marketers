@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-09-15T10:45:43Z'
-  edited_at: '2026-10-07T00:17:47Z'
+  edited_at: '2026-12-10T14:27:44Z'
   id: 360013291857
   locale: es
   section: Audiences
@@ -82,7 +82,7 @@ Al importar una audiencia, se le asigna uno de dos tipos, lo que determina cómo
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Todas las audiencias existentes a partir del 23 de noviembre de 2021 **se designan como audiencias tal como están y no se pueden cambiar a audiencias estándar.** Puede seguir actualizando estas audiencias según sea necesario utilizando la función de importación V2.0 (descrita en este artículo).
 > * Puedes tener hasta 500 audiencias importadas activas al mismo tiempo.
@@ -117,7 +117,7 @@ Prepara un archivo CSV con las siguientes especificaciones:
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > Este formato CSV sirve para importar segmentos de audiencia. Si en su lugar importas datos de atributos de usuario, consulta <Anchor target="_blank" href="/marketers/es/docs/audiences-create-better-audiences-with-user-attribute-data">Crear mejores audiencias con datos de atributos de usuario</Anchor>, que utiliza un formato CSV distinto sin fila de encabezado.
 
@@ -147,10 +147,10 @@ Prepara un archivo CSV con las siguientes especificaciones:
   * Para audiencias de iOS: **app\_id** + uno de los siguientes: **idfv** O **cuid** O **braze\_id** O **amplitude\_id**
 * De acuerdo con la aplicación del <Anchor target="_blank" href="/marketers/es/docs/audiences-user-identifier-policy#eu-digital-markets-act">Digital Markets Act (DMA)</Anchor> por Google el 6 de marzo de 2024, al importar una audiencia tal cual, será necesario agregar dos columnas adicionales de consentimiento de AppsFlyer. Estas son:
 
-| Columnas de consentimiento de AppsFlyer | Campo de Google | Valores | Campo explicado |
+| Columnas de consentimiento de AppsFlyer | Campo de Google | Los valores | Campo explicado |
 | --- | --- | --- | --- |
-| <span id="ad_personalization"></span>personalización de anuncios habilitada | personalización de anuncios | verdadero/falso | ¿El usuario ha dado su consentimiento a Google para usar sus datos con fines de personalización de anuncios? |
-| <span id="ad_user_data"></span>datos de usuario de anuncios habilitados | datos\_de\_usuario\_anuncio | verdadero/falso | ¿El usuario ha dado su consentimiento para enviar sus datos de usuario a Google? |
+| <span id="ad_personalization"></span>personalización de anuncios habilitada | personalización de anuncios | verdadero/falso | ¿El usuario dio su consentimiento a Google para usar sus datos en publicidad personalizada? |
+| <span id="ad_user_data"></span>datos de usuario de anuncios habilitados | datos\_de\_usuario\_de\_anuncios | verdadero/falso | ¿El usuario dio su consentimiento para enviar sus datos a Google? |
 
 Si los campos de consentimiento no se completan con valores, se enviarán a Google como 'No especificado', y es probable que no se incluyan en la audiencia de Google. Rellenar estos campos garantiza la máxima inclusión de usuarios del <Anchor target="_blank" href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:European_Economic_Area_(EEA)">Espacio Económico Europeo (EEE)</Anchor> en tus audiencias de Google.
 
@@ -255,7 +255,8 @@ La API de Importación de Audiencia se usa para agregar o eliminar dispositivos 
 6. **Eliminar dispositivos/usuarios de la audiencia existente:** Elimina identificadores de dispositivo/usuario de la audiencia existente.
 7. Copia la **URL de solicitud de API** de la página <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/audience-import-post">Importar una nueva API de Audiencia</Anchor> (el token de API ya está incluido). **Nota:** Al cambiar esta opción se modifica la ruta del endpoint en el código que se va a copiar. Asegúrate de usar el endpoint correcto para la acción que estás realizando (en esta y futuras solicitudes de API).
 8. Luego copia el **cuerpo de la solicitud de API.**
-9. **Se muestra la pestaña Importar.**
+9. Haz clic en **Siguiente**.  
+   **Se muestra la pestaña Conectar.**
 10. Realiza cambios en las <Anchor target="_blank" href="/marketers/es/docs/audiences-guide#connect-an-audience-to-media-partners">conexiones de socios</Anchor> para esta audiencia si es necesario.
 11. Haz clic en **Listo.**
 12. Prepara la solicitud de API, incluyendo los identificadores de usuario/dispositivo, y envíala a AppsFlyer.
@@ -297,4 +298,4 @@ La <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview
 
 </Accordion>
 
-<div data-zendesk-anchors="why-import-audiences=por-qu%C3%A9-importar-audiencias h_01HA4M61P4H5AVXQFA5ETABA67=por-qu%C3%A9-importar-audiencias 01ECF4ZD0QQ5JJNH624D0E9WRF=ejemplos audiences-import-v20=importaci%C3%B3n-de-audiencias-v20 h_01HA4M61P41RSJMKSJ2V9WJH8W=importaci%C3%B3n-de-audiencias-v20 imported-audience-types=tipos-de-audiencias-importadas h_01HA4M61P4TEBNF264RNFC57YP=tipos-de-audiencias-importadas h_01HA4M61P4NVDJ393HA4V75PQV=importante audience-import-procedures=procedimientos-de-importaci%C3%B3n-de-audiencias h_01HA4M61P4EEYGJNZ3N2D0KXS5=procedimientos-de-importaci%C3%B3n-de-audiencias 01ECF4ZD0RHJAQ31NKFCX8QEWW=import-a-csv-file identifier-hash=hash-del-identificador h_01HA4M61P4BJZKN97ZTT8TKRBK=hash-del-identificador h_01M45CYAAKF4MV0S3Z89NW6PQS=nota confirmation-messages=mensajes-de-error h_01HA4M61P57TMZRK4XX7ARK896=mensajes-de-error h_01HA4M61P5XZR7C20Y5D3XX4K9=use-the-import-audience-api response-codes=c%C3%B3digos-de-respuesta h_01HA4M61P5YGX4QP2PDSVW7D3G=c%C3%B3digos-de-respuesta h_01HA4M61P6CE4RBCVTA3KE15VN=imported-audience-management-api" />
+<div data-zendesk-anchors="why-import-audiences=por-qu%C3%A9-importar-audiencias h_01HA4M61P4H5AVXQFA5ETABA67=por-qu%C3%A9-importar-audiencias 01ECF4ZD0QQ5JJNH624D0E9WRF=ejemplos audiences-import-v20=importaci%C3%B3n-de-audiencias-v20 h_01HA4M61P41RSJMKSJ2V9WJH8W=importaci%C3%B3n-de-audiencias-v20 imported-audience-types=tipos-de-audiencias-importadas h_01HA4M61P4TEBNF264RNFC57YP=tipos-de-audiencias-importadas h_01HA4M61P4NVDJ393HA4V75PQV=importante audience-import-procedures=procedimientos-de-importaci%C3%B3n-de-audiencias h_01HA4M61P4EEYGJNZ3N2D0KXS5=procedimientos-de-importaci%C3%B3n-de-audiencias 01ECF4ZD0RHJAQ31NKFCX8QEWW=import-a-csv-file identifier-hash=hash-del-identificador h_01HA4M61P4BJZKN97ZTT8TKRBK=hash-del-identificador h_01M45CYAAKF4MV0S3Z89NW6PQS=advertencia confirmation-messages=mensajes-de-error h_01HA4M61P57TMZRK4XX7ARK896=mensajes-de-error h_01HA4M61P5XZR7C20Y5D3XX4K9=use-the-import-audience-api response-codes=c%C3%B3digos-de-respuesta h_01HA4M61P5YGX4QP2PDSVW7D3G=c%C3%B3digos-de-respuesta h_01HA4M61P6CE4RBCVTA3KE15VN=imported-audience-management-api" />

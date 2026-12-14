@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-09-11T10:42:43Z'
-  edited_at: '2026-08-12T11:52:32Z'
+  edited_at: '2026-12-10T13:58:03Z'
   id: 9035047905297
   locale: es
   section: Data Clean Room
@@ -68,8 +68,8 @@ Especifica los datos que se van a utilizar para el reporte:
 | Instalaciones | Una instalación se registra cuando un usuario descarga, instala e inicia una aplicación móvil. |
 | --- | --- |
 | Reinstalaciones | Una reinstalación se registra cuando un usuario instala una aplicación, luego la desinstala y la vuelve a instalar durante la ventana de reatribución.<ul><li>**Nota:** La duración de la ventana de reatribución se establece en Configuración > Configuración de la aplicación.</li></ul> |
-| Reengagements | Un reengagement se registra cuando un usuario inactivo de una aplicación específica interactúa con una campaña de retargeting para la aplicación y posteriormente la abre. |
-| Reatribuciones | Una reatribución se registra cuando un antiguo usuario de una aplicación específica (que la había desinstalado) participa en una campaña de retargeting para la aplicación y, posteriormente, la reinstala. |
+| Reenganches | Un reengagement se registra cuando un usuario inactivo de una aplicación específica interactúa con una campaña de retargeting para la aplicación y posteriormente la abre. |
+| Re-atribuciones | Una reatribución se registra cuando un antiguo usuario de una aplicación específica (que la había desinstalado) participa en una campaña de retargeting para la aplicación y, posteriormente, la reinstala. |
 | Instalaciones orgánicas | Las instalaciones orgánicas son aquellas que no se atribuyen a una fuente multimedia específica.<ul><li>**Nota:** Incluir las instalaciones orgánicas en tu reporte puede aumentar considerablemente el número de filas escaneadas.</li></ul> |
 
 * **Periodo de tiempo:** Selecciona el número de días de datos históricos en los que deseas que el DCR busque eventos de atribución que coincidan con tus eventos de origen personalizados (de 1 a 180 días).
@@ -137,7 +137,7 @@ Si el reporte usa más de una fuente personalizada, solo es necesario asignar un
 
 <div id="note" />
 
-> 📘 **Nota:**
+> 📘 **Nota**
 >
 > Si los tipos de atribución seleccionados para este reporte **incluyen solo instalaciones u instalaciones orgánicas, esta sección es** irrelevante. Ve a **[Seleccionar dimensiones](/docs/data-clean-room-creating-attribution-data-reports#select-dimensions).**
 
@@ -220,7 +220,7 @@ De forma predeterminada, los nombres de las dimensiones se muestran en el report
 
 En función del tamaño del conjunto de datos, el número de dimensiones que elijas y otros factores, es posible que un reporte incluya uno o varios grupos que contengan muy pocos usuarios para permitir la generación de reportes. Si los datos se reportaran de esta manera, se infringirían las restricciones contra el suministro de datos a nivel de usuario.
 
-* **Nota:** **Importante:** La cantidad mínima de usuarios requerida para permitir la presentación de reportes varía según la fuente de medios.
+* **Nota:** La cantidad mínima de usuarios requerida para permitir la presentación de reportes varía según la fuente de medios.
 
 Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, DCR utiliza un **Mecanismo de reagrupamiento** para proporcionar tantos detalles como sea posible mientras se mantiene la privacidad del usuario.
 
@@ -232,7 +232,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 >
 > * **Dimensiones de los datos de atribución:**
 >   * fuente de medios
->   * campaña
+>   * campaña única
 >   * adset\_name
 >   * id\_adset
 > * **Dimensiones de fuentes personalizadas:**
@@ -244,7 +244,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 >
 >
 >
-> | medios  <br />fuente | campaña | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
+> | medios  <br />fuente | campaña única | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > | fuente\_de\_medios | UA\_100 | verde | kjh867 | comprador | 1 | 4 | 120 | ✓ |
 > | fuente\_de\_medios | UA\_101 | verde | jkj987 | ultra | 2 | 23 | 220 | ✓ |
@@ -264,7 +264,7 @@ Sin embargo, en lugar de eliminar u ocultar los datos del reporte por completo, 
 >
 >
 >
-> | medios  <br />fuente | campaña | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
+> | medios  <br />fuente | campaña única | conjunto de anuncios  <br />conjunto de anuncios | anuncio  <br />ID | usuario  <br />tipo | rev  <br />D0 | ingresos  <br />D7 | cuenta | ¿Reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > | fuente\_de\_medios | UA\_100 | verde | kjh867 | comprador | 1 | 4 | 120 | ✓ |
 > | fuente\_de\_medios | UA\_101 | verde | jkj987 | ultra | 2 | 23 | 220 | ✓ |
@@ -404,10 +404,10 @@ Además de las dimensiones de tus fuentes personalizadas, puedes usar las siguie
 * version\_app
 * tipo\_táctil\_atribuido
 * marca
-* campaña
+* campaña única
 * id\_campaña
-* canal
-* ciudad
+* channel
+* Ingresos por eventos en USD
 * contributor\_1\_campaign¹
 * contributor\_1\_engagement\_type¹
 * contributor\_1\_match\_type¹
@@ -427,19 +427,19 @@ Además de las dimensiones de tus fuentes personalizadas, puedes usar las siguie
 * contributor\_3\_partner¹
 * contributor\_3\_touch\_type¹
 * tipo\_de\_conversión
-* país
+* País
 * id\_cliente
 * tipo\_de\_dispositivo
 * dma
 * tipo\_de\_engagement
 * geo\_region
-* palabras clave
+* Palabras clave
 * match\_type
 * fuente\_de\_medios
 * modelo
 * original\_url
 * Socio
-* plataforma
+* Identificador de origen
 * id\_sitio
 
 ¹ *En el caso de reengagements y reatribuciones, los reportes mostrarán estos campos vacíos*.

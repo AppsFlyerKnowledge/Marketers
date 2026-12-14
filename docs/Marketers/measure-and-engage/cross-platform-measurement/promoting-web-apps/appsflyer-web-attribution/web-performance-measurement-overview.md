@@ -16,7 +16,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T15:07:53Z'
-  edited_at: '2026-11-24T01:45:35Z'
+  edited_at: '2026-12-10T14:15:03Z'
   id: 43521734577809
   locale: es
   section: AppsFlyer Web Attribution
@@ -29,7 +29,7 @@ x-zendesk:
 
 <div id="about-web-performance-measurement" />
 
-## Acerca de Web Performance Measurement
+## Acerca de la medición del rendimiento web
 
 La atribución web es el proceso de identificar qué fuentes de medios y campañas impulsan a los usuarios a visitar un sitio web e influyen en sus acciones posteriores.
 
@@ -113,7 +113,7 @@ Como la mayoría de los usuarios inician sesión en los 30 minutos posteriores a
 
 <div id="5-stitching-and-identity-resolution" />
 
-<Accordion title="5. ID de usuario de cliente (CUID)">
+<Accordion title="5. ID de cliente">
 
 Una vez identificada la fuente y completado el retraso de 30 minutos, el sistema pasa a "stitching" las sesiones fragmentadas del usuario en un único viaje.
 
@@ -170,8 +170,8 @@ Tanto si el usuario llegó a través de una campaña de adquisición inicial com
 
 Esta medición se rige por la **ventana de atribución**, que está configurada como «Forever» de forma predeterminada. Esto garantiza que cada acción posterior —como compras repetidas o renovaciones de suscripciones— se atribuya a la fuente de marketing original que llevó al usuario al sitio. Al capturar estos datos a largo plazo, puedes ir más allá del simple recuento de conversiones y determinar el verdadero Return on Ad Spend (ROAS) de tus campañas.
 
-Para obtener más información sobre cómo configurar la **ventana de atribución**, consulta la <Anchor target="_blank" href="/marketers/es/docs/configure-web-performance-measurement-settings#ventana-de-atribuciones">Ventana de atribución</Anchor>.
+Para obtener más información sobre cómo configurar la **ventana de atribución**, consulta la <Anchor target="_blank" href="/marketers/es/docs/configure-web-performance-measurement-settings#ventana-de-atribución">Ventana de atribución</Anchor>.
 
 </Accordion>
 
-<div data-zendesk-anchors="about-web-attribution=acerca-de-web-performance-measurement h_01KGMK4P46QE2HQHADD25TPCQF=acerca-de-web-performance-measurement if-you-use-peoplebased-attribution-pba=si-usas-la-atribuci%C3%B3n-basada-en-personas-pba h_01KH0P7BB9KF19S8XRH49DKMZA=si-usas-la-atribuci%C3%B3n-basada-en-personas-pba the-appsflyer-web-attribution-flow=el-flujo-de-web-performance-measurement h_01KGMK4P4614EEQ28V5FV32CY5=el-flujo-de-web-performance-measurement the-appsflyer-web-attribution-process-step-by-step=el-proceso-de-web-performance-measurement-paso-a-paso h_01KGMK4P46HTB82K2PH9V0E33B=el-proceso-de-web-performance-measurement-paso-a-paso h_01KGMK4P46VJ0NF1FKFRS8V6J2=1-data-collection h_01KGMK4P46GWBP56NJM2ENARTR=2-visit-recording h_01KGMK4P46ZKS856R5C5KEQDBK=3-media-source-resolution h_01KGMK4P465777YN9MQ1JYZ7HT=4-the-30minute-identity-delay h_01KGMK4P46GFBZTMHDVW2MD3K1=5-stitching-and-identity-resolution h_01KGMK4P46MBT49ECD7RFHDY3X=6-user-acquisition-ua-event h_01KGMK4P46XYPVFV67F000EM6C=7-preacquisition-period h_01KGMK4P472B4TFGVR4VBH4REH=8-reengagement-and-reacquisition h_01KGMK4P47E9TPX0S26TTPW4CB=9-ltv-measurement" />
+<div data-zendesk-anchors="about-web-attribution=acerca-de-la-medici%C3%B3n-del-rendimiento-web h_01KGMK4P46QE2HQHADD25TPCQF=acerca-de-la-medici%C3%B3n-del-rendimiento-web if-you-use-peoplebased-attribution-pba=si-usas-la-atribuci%C3%B3n-basada-en-personas-pba h_01KH0P7BB9KF19S8XRH49DKMZA=si-usas-la-atribuci%C3%B3n-basada-en-personas-pba the-appsflyer-web-attribution-flow=el-flujo-de-web-performance-measurement h_01KGMK4P4614EEQ28V5FV32CY5=el-flujo-de-web-performance-measurement the-appsflyer-web-attribution-process-step-by-step=el-proceso-de-web-performance-measurement-paso-a-paso h_01KGMK4P46HTB82K2PH9V0E33B=el-proceso-de-web-performance-measurement-paso-a-paso h_01KGMK4P46VJ0NF1FKFRS8V6J2=1-data-collection h_01KGMK4P46GWBP56NJM2ENARTR=2-visit-recording h_01KGMK4P46ZKS856R5C5KEQDBK=3-media-source-resolution h_01KGMK4P465777YN9MQ1JYZ7HT=4-the-30minute-identity-delay h_01KGMK4P46GFBZTMHDVW2MD3K1=5-stitching-and-identity-resolution h_01KGMK4P46MBT49ECD7RFHDY3X=6-user-acquisition-ua-event h_01KGMK4P46XYPVFV67F000EM6C=7-preacquisition-period h_01KGMK4P472B4TFGVR4VBH4REH=8-reengagement-and-reacquisition h_01KGMK4P47E9TPX0S26TTPW4CB=9-ltv-measurement" />

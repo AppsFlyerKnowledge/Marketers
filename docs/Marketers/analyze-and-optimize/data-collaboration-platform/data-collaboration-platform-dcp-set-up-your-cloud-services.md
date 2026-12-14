@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Audience Activation
   created_at: '2024-04-28T14:01:34Z'
-  edited_at: '2026-08-12T11:53:59Z'
+  edited_at: '2026-12-10T13:59:28Z'
   id: 24604528827921
   locale: es
   section: Data Collaboration Platform
@@ -79,7 +79,7 @@ Sigue las instrucciones a continuación para preparar un bucket de Amazon S3 par
 **Para otorgar permisos de bucket a AppsFlyer:**
 
 1. Selecciona el bucket que creaste.
-2. Ve a la pestaña **Permissions** (Permisos).
+2. Ve a la pestaña **Permisos**.
 3. En la sección **Política del bucket**, haz clic en **Editar**. Se abre la ventana **Editar la política del bucket**.
 4. Pega el siguiente fragmento de código en la ventana:
 
@@ -111,7 +111,7 @@ Sigue las instrucciones a continuación para preparar un bucket de Amazon S3 par
    }
    ```
 5. En el fragmento, reemplaza `af-dcr-mybucket` (en las dos líneas en las que aparece) por el nombre del bucket que has creado.
-6. Desde la barra superior, abre el menú de cuenta (menú desplegable de dirección de correo electrónico) > **Centro de seguridad**.
+6. Haz clic en **Guardar cambios**.
 
 <div id="important" />
 
@@ -127,11 +127,9 @@ Sigue las instrucciones a continuación para preparar un bucket de Amazon S3 par
 
 Usa las siguientes instrucciones para preparar un bucket de GCS para su uso con DCP.
 
-<div id="note-2" />
-
 <div id="note-1" />
 
-> 📘 **Anunciante**
+> 📘 **Advertencia**
 >
 > El siguiente procedimiento debe realizarlo tu administrador de Google Cloud.
 
@@ -150,13 +148,13 @@ Usa las siguientes instrucciones para preparar un bucket de GCS para su uso con 
 **Para otorgar permisos de bucket a AppsFlyer:**
 
 1. Selecciona el bucket que creaste.
-2. Ve a la pestaña **Permissions** (Permisos).
+2. Ve a la pestaña **Permisos**.
 3. En la sección **Permissions**, haz clic en **+ Add**. Se abre la ventana **Add members**.
 4. En el cuadro **New members**, introduce las siguientes cuentas:
    * `appsflyer-dcr@dcr-report.iam.gserviceaccount.com`
    * `af-data-delivery@af-raw-data.iam.gserviceaccount.com`
 5. En la lista **Role**, selecciona **Cloud storage** > **Storage Admin**.
-6. Haz clic en Guardar.
+6. Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -166,7 +164,9 @@ Usa las siguientes instrucciones para preparar un bucket de GCS para su uso con 
 
 BigQuery solo admite conexiones de origen. Usa las siguientes instrucciones para crear un conjunto de datos y conceder permisos a AppsFlyer.
 
-> 📘 **Anunciante**
+<div id="note-2" />
+
+> 📘 **Advertencia**
 >
 > El siguiente procedimiento debe realizarlo tu administrador de Google Cloud.
 
@@ -191,7 +191,7 @@ BigQuery solo admite conexiones de origen. Usa las siguientes instrucciones para
 4. En la sección **Add principals**, introduce la siguiente cuenta en el campo **New principals**:
    * `appsflyer-dcr@dcr-report.iam.gserviceaccount.com`
 5. En la sección **Assign roles**, selecciona **BigQuery** > **BigQuery Data Viewer**.
-6. Haz clic en Guardar.
+6. Haz clic en **Guardar**.
 7. Haz clic en **Close** para cerrar el panel del lado derecho.
 
 </Accordion>
@@ -204,7 +204,7 @@ Snowflake solo admite conexiones de fuente. Sigue estas instrucciones para crear
 
 <div id="note-3" />
 
-> 📘 **Anunciante**
+> 📘 **Advertencia**
 >
 > El siguiente procedimiento debe ser realizado por un **Accountadmin** de Snowflake.
 
@@ -219,7 +219,7 @@ Snowflake solo admite conexiones de fuente. Sigue estas instrucciones para crear
 7. Cambia el **Secure Share Identifier** y añade una descripción opcional según sea necesario.
 8. En el campo **Add accounts in your region by name**, introduce la cuenta de Snowflake de AppsFlyer de tu región:
 
-| Información del dispositivo | Cuenta de AppsFlyer |
+| Región | Cuenta de AppsFlyer |
 | --- | --- |
 | EU West (eu-west-1) | QL63117 |
 | US East - N. Virginia (us-east-1) | MWB70410 |
@@ -239,7 +239,7 @@ Salesforce Cloud/CRM solo admite conexiones de fuente. Consulta <Anchor target="
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Descripción |
 | --- | --- |
@@ -250,11 +250,11 @@ Salesforce Cloud/CRM solo admite conexiones de fuente. Consulta <Anchor target="
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-add-connections">DCP - Agregar conexión</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-build-and-activate-audiences">DCP: crear y activar audiencias</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-create-and-manage-sources">DCP - Crear y gestionar fuentes</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-guide">Guía de la plataforma de colaboración de datos (DCP)</Anchor>
 
-<div data-zendesk-anchors="about-cloud-service-setup=acerca-de-la-configuraci%C3%B3n-de-servicios-en-la-nube h_01KY1VRHDTX2W1YC4QX1N093GF=acerca-de-la-configuraci%C3%B3n-de-servicios-en-la-nube set-up-your-cloud-services=configura-tu-servicio-en-la-nube h_01KY1VRHDT63WWBPNNN3QC9N49=configura-tu-servicio-en-la-nube h_01KY1VRHDT2GRP2MMYTKFNRN3P=amazon-s3 h_01KY1VRHDTYMG39CRENZC971RS=advertencia h_01KY1VRHDVV1ZHTVV5SXGXRZ59=dos-puntos- h_01KY1VRHDVS3S0F22T0EQ5MCKY=google-cloud-storage-gcs h_01KY1VRHDVX4KYCT627NN92TCT=anunciante h_01KY1VRHDVR3CZAZK0PGXDBWRC=bigquery h_01KY1VRHDV8Q3TRG7TBM5TRDYM=anunciante-1 h_01KY1VRHDVSE9WJSDFXYV7W2R3=snowflake h_01KY1VRHDVDDK9B8Y7DKA5GA75=anunciante-2 h_01KY1VRHDV9PJQMAGBY52G9RS8=salesforce-cloudcrm traits-and-limitations=especificaciones-y-limitaciones h_01KY1VRHDVT3PYP5QVKNKQ803G=especificaciones-y-limitaciones h_01KY1VRHDVEWNCDKZYCGWD1SRM=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-cloud-service-setup=acerca-de-la-configuraci%C3%B3n-de-servicios-en-la-nube h_01KY1VRHDTX2W1YC4QX1N093GF=acerca-de-la-configuraci%C3%B3n-de-servicios-en-la-nube set-up-your-cloud-services=configura-tu-servicio-en-la-nube h_01KY1VRHDT63WWBPNNN3QC9N49=configura-tu-servicio-en-la-nube h_01KY1VRHDT2GRP2MMYTKFNRN3P=amazon-s3 h_01KY1VRHDTYMG39CRENZC971RS=advertencia h_01KY1VRHDVV1ZHTVV5SXGXRZ59=dos-puntos- h_01KY1VRHDVS3S0F22T0EQ5MCKY=google-cloud-storage-gcs h_01KY1VRHDVX4KYCT627NN92TCT=advertencia-2 h_01KY1VRHDVR3CZAZK0PGXDBWRC=bigquery h_01KY1VRHDV8Q3TRG7TBM5TRDYM=advertencia-2 h_01KY1VRHDVSE9WJSDFXYV7W2R3=snowflake h_01KY1VRHDVDDK9B8Y7DKA5GA75=advertencia-3 h_01KY1VRHDV9PJQMAGBY52G9RS8=salesforce-cloudcrm traits-and-limitations=rasgos-y-limitaciones h_01KY1VRHDVT3PYP5QVKNKQ803G=rasgos-y-limitaciones h_01KY1VRHDVEWNCDKZYCGWD1SRM=ver-tambi%C3%A9n" />

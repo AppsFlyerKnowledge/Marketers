@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-08-02T05:18:03Z'
-  edited_at: '2026-09-11T00:10:25Z'
+  edited_at: '2026-12-10T14:03:10Z'
   id: 211200306
   locale: es
   section: 3rd-party platforms
@@ -42,12 +42,12 @@ Hay dos versiones de integración de Amplitude:
 
 | Versión | API utilizada | Identificadores utilizados | Cobertura de eventos |
 | --- | --- | --- | --- |
-| **V1** | API de atribución | ID de publicidad (AdID) | Se instala el |
+| **V1** | API de atribución | ID de publicidad (AdID) | Solo instalaciones |
 | **V2** | HTTP V2 API | `user_id`, `device_id` (lógica de respaldo) | Instalaciones y eventos in-app |
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > * Elige la integración Amplitude V1 o V2. **No uses ambos** simultáneamente. Usar ambas versiones al mismo tiempo puede resultar en eventos duplicados enviados a Amplitude.
 > * Algunas fuentes de medios restringen el intercambio de datos con terceros. Los postbacks de eventos restringidos no se enviarán a este partner, incluso si están configurados.
@@ -56,7 +56,7 @@ Hay dos versiones de integración de Amplitude:
 
 ## Requisitos previos
 
-**Antes de empezar:**
+**Antes de comenzar:**
 
 * Contacta a Amplitude para crear una cuenta si aún no tienes una.
 * Decide si configurarás la integración Amplitude **V1** o **V2**.
@@ -70,7 +70,7 @@ Hay dos versiones de integración de Amplitude:
 La integración V2 requiere la configuración de:
 
 * [ID de dispositivo de Amplitude](/docs/amplitude-integration-with-appsflyer#id-de-dispositivo-de-amplitude)
-* [ID de usuario del cliente](/docs/amplitude-integration-with-appsflyer#id-de-usuario-del-cliente)
+* [Customer user ID](/docs/amplitude-integration-with-appsflyer#customer-user-id)
 * [ID de sesión de Amplitude](/docs/amplitude-integration-with-appsflyer#id-de-sesión-de-amplitude)
 
 <div id="amplitude-device-id" />
@@ -86,7 +86,7 @@ Para habilitar la atribución a nivel de usuario, debes pasar el ID de dispositi
 AppsFlyerLib.getInstance().setAdditionalData("AmplitudeDeviceId", amplitude.getDeviceId())
 ```
 
-**Idioma:** Java/Kotlin
+**Lenguaje:** Java/Kotlin
 
 **Documentación:** <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk-reference#setadditionaldata">Referencia del SDK de Android</Anchor>, <Anchor target="_blank" href="https://amplitude.com/docs/sdks/analytics/android/android-kotlin-sdk#get-device-id">Amplitude</Anchor>
 
@@ -172,9 +172,7 @@ appsFlyerSdk.setAdditionalData(data);
 </Tab>
 </Tabs>
 
-<div id="customer-user-id" />
-
-#### ID de usuario del cliente
+#### Customer user ID
 
 Configura el ID de usuario de cliente (CUID). Este es un identificador único que generalmente se genera y se establece  
 por el propietario de la aplicación durante el registro del usuario. <Anchor target="_blank" href="/marketers/es/docs/customer-user-id-field-cuid?utm_source=chatgpt.com">Saber más</Anchor>
@@ -304,14 +302,14 @@ appsFlyerSdk.setAdditionalData(data);
 
 <Accordion title="Pestaña de Integración">
 
-La pestaña Integración está dividida en diferentes secciones, tal como se describe a continuación.
+La pestaña Integración está dividida en distintas secciones, tal como se describe a continuación.
 
 <div id="activate-partner" />
 
-### Activar partner
+### Activar socio
 
-En tu **primera visita**, tendrás que activar **Activate Partner** para poder configurar los parámetros de la pestaña de integración. El conmutador debe estar activado mientras trabajes con el partner.  
-Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de Partners</Anchor>.
+En tu **primera visita**, tendrás que activar **Activate Partner** para poder configurar los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
+Aprende más sobre la <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">activación de partners</Anchor>.
 
 <div id="general-settings" />
 
@@ -326,7 +324,7 @@ Para compartir información adicional de instalación con Amplitude, activa **Ad
 | Propiedad de Amplitude | Punto de datos de AppsFlyer |
 | --- | --- |
 | sub\_publisher | af\_siteid |
-| network\_name | pid |
+| network\_name | PID |
 | adgroup\_name | af\_conjunto de anuncios |
 | creative\_name | id\_del\_anuncio\_af |
 | installed\_at | install\_timestamp |
@@ -373,7 +371,7 @@ Amplitude se conecta con AppsFlyer a través de una clave de API única. Si aún
 
 ### Postbacks predeterminados
 
-AppsFlyer puede enviar postbacks automáticos a Amplitude después de las instalaciones de usuarios, incluidas tanto las instalaciones como los re-engagements (incluidas las reatribuciones). Los re-engagements se producen cuando un usuario que ya tiene la app instalada la abre después de hacer clic en una campaña. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks predeterminados</Anchor>.
+AppsFlyer puede enviar postbacks automáticos a Amplitude después de las instalaciones de usuarios, incluidas tanto las instalaciones como los re-engagements (incluidas las reatribuciones). Los re-engagements se producen cuando un usuario que ya tiene la app instalada la abre después de hacer clic en una campaña. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks por defecto</Anchor>.
 
 <Image align="center" alt="Screenshot 2025-12-03 at 1.57.03 PM.png" src="https://files.readme.io/3454ca573ee63ea076251459a9c619a747fc5640862e83582b2d10a985c2489a-41748033847953.png" width="703px" />
 
@@ -388,7 +386,7 @@ AppsFlyer puede enviar postbacks automáticos a Amplitude después de las instal
 Una vez guardada la configuración, AppsFlyer envía los siguientes datos a Amplitude:
 
 * ID de dispositivo (IDFV/ID de publicidad de Google)
-* Media Source
+* Fuente de medios
 * Nombre de la campaña
 
 El envío del IDFA para dispositivos iOS está sujeto al <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">consentimiento de ATT por parte del usuario y a la configuración de privacidad avanzada</Anchor>.
@@ -407,13 +405,13 @@ Los enlaces de atribución no están disponibles para Amplitude.
 
 </Accordion>
 
-<Accordion title="Pestaña de costo">
+<Accordion title="Pestaña de costos">
 
 Los datos de costos no son compatibles con la integración con este partner.
 
 </Accordion>
 
-<Accordion title="Pestaña de ingresos por publicidad">
+<Accordion title="Pestaña de Ingresos publicitarios">
 
 Los ingresos por publicidad no se admiten en la integración con este partner.
 
@@ -435,7 +433,7 @@ Los datos de atribución enviados desde AppsFlyer a Amplitude se muestran en tus
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > En algunos casos, Amplitude muestra los datos procedentes de AppsFlyer como "Blocked". Si no puedes ver los datos de AppsFlyer en Amplitude, verifica si están definidos como evento bloqueado.
 
@@ -445,4 +443,4 @@ Los datos de atribución enviados desde AppsFlyer a Amplitude se muestran en tus
 
 La integración también permite enviar tus eventos de Amplitude a AppsFlyer a través de una API de servidor a servidor. Consulta la <Anchor target="_blank" href="https://www.docs.developers.amplitude.com/data/destinations/appsflyer/">documentación de Amplitude</Anchor> sobre cómo hacer esto.
 
-<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n h_01JSE81SX1B1RH978Y08W1XXX8=sobre-la-integraci%C3%B3n set-up-the-integration=requisitos-previos h_01JSE958V510B9P6VEQTXC55S7=requisitos-previos additional-prerequisites-for-the-v2-integration=requisitos-adicionales-para-la-integraci%C3%B3n-amplitude-v2 h_01JSKEMMEB00PERVQWPYNF5V2E=requisitos-adicionales-para-la-integraci%C3%B3n-amplitude-v2 amplitude-device-id=id-de-dispositivo-de-amplitude h_01JSKFH7KPSE5P0CRPVJ3FJ2WN=id-de-dispositivo-de-amplitude customer-user-id=id-de-usuario-del-cliente h_01JSKFK4BFH3PP98XAZ0W8GG11=id-de-usuario-del-cliente amplitude-session-id=id-de-sesi%C3%B3n-de-amplitude h_01JSKFQXPPJVCW68C4H9B4EJ76=id-de-sesi%C3%B3n-de-amplitude set-up-the-integration::45aa5acf=configura-la-integraci%C3%B3n h_01JSKFQAZ8Q76KF1JJKZTAPVBQ=configura-la-integraci%C3%B3n activate-partner=activar-partner 01H8KPA9JKDRA680Y0WPZ172EM=activar-partner general-settings=configuraci%C3%B3n-general 01H8KPA9JKF4VCA4S22SYT40WT=configuraci%C3%B3n-general advanced-data-sharing=intercambio-avanzado-de-datos 01H8KPA9JKJ2XN1AEPV74QVJYZ=intercambio-avanzado-de-datos amplitude-data-center=centro-de-datos-de-amplitude-en-la-ue 01H8KPA9JKP0T0FDND97VA23EY=centro-de-datos-de-amplitude-en-la-ue api-key=clave-api 01H8KPA9JKDYDPDGRXZSH2BAV8=clave-api 01H8KPA9JK510YKV47816DT7E7=obtaining-the-api-key-from-amplitude default-postbacks=postbacks-predeterminados 01H8KRBGYQ973CT3H8GHZ8R0BH=postbacks-predeterminados inapp-event-settings=configuraci%C3%B3n-de-eventos-in-app 01H8KPA9JKM4S79160BEYN3B6V=configuraci%C3%B3n-de-eventos-in-app inapp-event-postbacks=postbacks-de-eventos-in-app 01H8KSQ76XE9Z191P1RMANF6EQ=postbacks-de-eventos-in-app viewing-attribution-data-in-the-amplitude-console=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-en-la-consola-de-amplitude 01H8KPA9JK75TA0H8T4P65BMSE=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-en-la-consola-de-amplitude sending-amplitude-events-to-appsflyer=enviando-eventos-de-amplitude-a-appsflyer h_01HPYFZDX1WWDWJEBZ4DK706B4=enviando-eventos-de-amplitude-a-appsflyer" />
+<div data-zendesk-anchors="about-the-integration=sobre-la-integraci%C3%B3n h_01JSE81SX1B1RH978Y08W1XXX8=sobre-la-integraci%C3%B3n set-up-the-integration=requisitos-previos h_01JSE958V510B9P6VEQTXC55S7=requisitos-previos additional-prerequisites-for-the-v2-integration=requisitos-adicionales-para-la-integraci%C3%B3n-amplitude-v2 h_01JSKEMMEB00PERVQWPYNF5V2E=requisitos-adicionales-para-la-integraci%C3%B3n-amplitude-v2 amplitude-device-id=id-de-dispositivo-de-amplitude h_01JSKFH7KPSE5P0CRPVJ3FJ2WN=id-de-dispositivo-de-amplitude h_01JSKFK4BFH3PP98XAZ0W8GG11=customer-user-id amplitude-session-id=id-de-sesi%C3%B3n-de-amplitude h_01JSKFQXPPJVCW68C4H9B4EJ76=id-de-sesi%C3%B3n-de-amplitude set-up-the-integration::45aa5acf=configura-la-integraci%C3%B3n h_01JSKFQAZ8Q76KF1JJKZTAPVBQ=configura-la-integraci%C3%B3n activate-partner=activar-socio 01H8KPA9JKDRA680Y0WPZ172EM=activar-socio general-settings=configuraci%C3%B3n-general 01H8KPA9JKF4VCA4S22SYT40WT=configuraci%C3%B3n-general advanced-data-sharing=intercambio-avanzado-de-datos 01H8KPA9JKJ2XN1AEPV74QVJYZ=intercambio-avanzado-de-datos amplitude-data-center=centro-de-datos-de-amplitude-en-la-ue 01H8KPA9JKP0T0FDND97VA23EY=centro-de-datos-de-amplitude-en-la-ue api-key=clave-api 01H8KPA9JKDYDPDGRXZSH2BAV8=clave-api 01H8KPA9JK510YKV47816DT7E7=obtaining-the-api-key-from-amplitude default-postbacks=postbacks-predeterminados 01H8KRBGYQ973CT3H8GHZ8R0BH=postbacks-predeterminados inapp-event-settings=configuraci%C3%B3n-de-eventos-in-app 01H8KPA9JKM4S79160BEYN3B6V=configuraci%C3%B3n-de-eventos-in-app inapp-event-postbacks=postbacks-de-eventos-in-app 01H8KSQ76XE9Z191P1RMANF6EQ=postbacks-de-eventos-in-app viewing-attribution-data-in-the-amplitude-console=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-en-la-consola-de-amplitude 01H8KPA9JK75TA0H8T4P65BMSE=visualizaci%C3%B3n-de-datos-de-atribuci%C3%B3n-en-la-consola-de-amplitude sending-amplitude-events-to-appsflyer=enviando-eventos-de-amplitude-a-appsflyer h_01HPYFZDX1WWDWJEBZ4DK706B4=enviando-eventos-de-amplitude-a-appsflyer" />

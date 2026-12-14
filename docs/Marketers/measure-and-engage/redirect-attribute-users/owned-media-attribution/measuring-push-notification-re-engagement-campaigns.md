@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2016-01-18T10:03:11Z'
-  edited_at: '2026-11-02T01:17:04Z'
+  edited_at: '2026-12-10T14:26:47Z'
   id: 207364076
   locale: es
   section: Owned media attribution
@@ -76,7 +76,7 @@ En primer lugar, crea una notificación push que contenga datos de atribución u
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > En la siguiente demostración, estamos usando Firebase como proveedor de push. Las instrucciones deberían ser aplicables a cualquier proveedor de push, con pequeñas diferencias (si las hubiera). Consulta la documentación del respectivo proveedor de push.
 
@@ -113,14 +113,14 @@ Este es el método recomendado para integrar AppsFlyer con notificaciones push.
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > A continuación se documenta el método basado en JSON para integrar AppsFlyer con notificaciones push, disponible por motivos de compatibilidad con versiones anteriores. Si estás configurando una nueva aplicación, utiliza la [solución recomendada basada en OneLink](/docs/measuring-push-notification-re-engagement-campaigns#usando-onelink-recomendado).
 
 En los datos personalizados de la notificación push, añade una clave personalizada llamada `af` que contenga los datos de atribución que quieres enviar a AppsFlyer en formato JSON. Se requieren los siguientes parámetros de atribución:
 
-* `pid`
-* `is_retargeting`
+* `PID`
+* `es_retargeting`
 * `C`
 
 > 📘 **Note**

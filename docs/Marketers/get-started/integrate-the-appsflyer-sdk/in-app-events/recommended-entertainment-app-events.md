@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para entretenimiento
+title: Eventos recomendados para apps de entretenimiento
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-25T10:44:33Z'
-  edited_at: '2026-08-12T12:01:15Z'
+  edited_at: '2026-12-10T14:05:47Z'
   id: 360019699898
   locale: es
   section: In-app events
@@ -43,12 +43,12 @@ Estos eventos también son relevantes para las aplicaciones de entretenimiento q
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=entertainment">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
 > * Para cada evento recomendado incluido en este artículo, hay <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=entertainment&view=code">ejemplos de código</Anchor> para desarrolladores de iOS, Android y Unity.
-> * Puedes encontrar instrucciones detalladas para tu desarrollador en el **<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">centro para desarrolladores de AppsFlyer</Anchor>.**
+> * Encontrarás instrucciones detalladas para tu desarrollador en el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**centro para desarrolladores de AppsFlyer**</Anchor>.
 >
 > Para más información sobre cómo registrar eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía Eventos in-app enriquecidos</Anchor>.
 
@@ -58,13 +58,13 @@ Estos eventos también son relevantes para las aplicaciones de entretenimiento q
 
 ## Estructuras recomendadas para eventos predefinidos
 
-La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de entretenimiento. Cada estructura incluye un nombre de evento predefinido y los parámetros del evento sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
+La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de entretenimiento. Cada estructura incluye un tipo de evento predefinido y los parámetros del evento predefinidos sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
 
 <div id="complete-registration-af_complete_registration" />
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -84,7 +84,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -100,9 +100,9 @@ Se puede enviar sin ningún parámetro adicional.
 
 <div id="start-trial-af_start_trial" />
 
-<Accordion title="Comenzar prueba (af_start_trial)">
+<Accordion title="Iniciar prueba (af_start_trial)">
 
-**Finalidad**
+**Objetivo**
 
 Muchos servicios de reproducción en línea les ofrecen a los usuarios un período de prueba para explorar las características premium. Este evento puede ayudarte a:
 
@@ -118,14 +118,14 @@ Cuando el usuario opta por activar el período de prueba.
 
 **Parámetros del evento**
 
-| Nombre | Descripción | Valor de ejemplo |
+| Nombre | Descripción | Valor de ejemplo |
 | --- | --- | --- |
 | método\_de\_prueba | Método para activar la prueba. | Gratis con un teléfono nuevo, gratis con el proveedor, promoción, código de cupón. |
 | identificador\_del\_método\_de\_prueba | Identificador del método de prueba | Nombre del proveedor, por ejemplo, **Vodafone**<br /><br />Nombre del partner, por ejemplo, **Anuncios de Meta**<br /><br />Código del cupón, por ejemplo, **TRA123** |
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Si vas a asignar este evento al evento StartTrial de Anuncios de Meta y deseas asociar los ingresos, usa el parámetro af\_price en lugar del parámetro af\_revenue.
 
@@ -135,7 +135,7 @@ Cuando el usuario opta por activar el período de prueba.
 
 <Accordion title="Suscripción (af_subscribe)">
 
-**Finalidad**
+**Objetivo**
 
 La suscripción es uno de los aspectos fundamentales de los servicios de reproducción en línea (streaming). Este evento puede ayudarte a:
 
@@ -174,7 +174,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Reproducción de medios (media_play)">
 
-**Finalidad**
+**Objetivo**
 
 Registra los eventos en los que los usuarios reproducen los medios que ofreces. Dichos medios pueden ser, por ejemplo, videos, música, programas de televisión o programas de radio.
 
@@ -204,7 +204,7 @@ Después de una cantidad predefinida, por ejemplo, 2 minutos, de contenido repr
 
 <Accordion title="Minutos de medios (media_minutes)">
 
-**Finalidad**
+**Objetivo**
 
 Los minutos de medios indican la cantidad de un elemento de contenido determinado que consume el usuario. Después de la métrica de ingresos, esta es la métrica más importante de la industria de la reproducción en línea porque te permite estimar el uso del servicio por parte de los usuarios. Además, te permite saber cuál es la tasa de uso general del servicio y cuál es el contenido más popular. Este evento puede ayudarte a:
 
@@ -235,7 +235,7 @@ Una de los siguientes:
 
 <Accordion title="Medios descargados (media_downloaded)">
 
-**Finalidad**
+**Objetivo**
 
 Destaca las preferencias del usuario registrando la reproducción de medios y la descarga de medios y comparando ambas. Puedes ver qué medios los usuarios prefieren reproducir y cuáles prefieren descargar.
 
@@ -259,7 +259,7 @@ Cuándo un usuario comienza a descargar medios.
 
 <Accordion title="Medios guardados (media_saved)">
 
-**Finalidad**
+**Objetivo**
 
 Te ayuda a destacar las preferencias de los usuarios.
 

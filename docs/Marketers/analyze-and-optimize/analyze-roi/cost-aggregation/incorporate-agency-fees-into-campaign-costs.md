@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2021-06-03T13:53:23Z'
-  edited_at: '2026-11-18T13:31:01Z'
+  edited_at: '2026-12-10T13:53:38Z'
   id: 4402103019665
   locale: es
   section: Cost aggregation
@@ -30,7 +30,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## General
+## Visión general
 
 El anunciante (con privilegios de administrador de la cuenta de AppsFlyer) define las reglas de comisiones de agencia en el generador de reglas. Para ello, usa condiciones personalizadas que añaden porcentajes de comisión al costo de las campañas de agencia para apps concretas, fuentes de medios concretas o ambas.
 
@@ -124,17 +124,17 @@ Cuando editas o eliminas una regla, se sobrescriben los datos calculados anterio
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Característica | Observaciones |
+| Caducado | Observaciones |
 | --- | --- |
 | Agencias y ad networks | Las agencias y las ad networks no pueden ver las reglas ni, en sus dashboards y reportes, los datos de costo publicitario total que resultan de las reglas de comisiones de agencia. |
-| Actualización de datos | <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#intraday-during-the-day">A lo largo del día</Anchor>. Los cálculos iniciales pueden tardar hasta 5 horas en mostrarse. |
+| Actualización de los datos | <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#intraday-during-the-day">A lo largo del día</Anchor>. Los cálculos iniciales pueden tardar hasta 5 horas en mostrarse. |
 | Datos históricos | Se pueden crear reglas que afecten a datos de hasta 90 días atrás. |
 | Frecuencia de procesamiento de las reglas | Las nuevas reglas de comisiones de agencia se procesan cada **4 horas**. Esto significa que una regla puede tardar hasta **4 horas** en aplicarse. |
 
-Características y limitaciones
+Rasgos y limitaciones
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=general h_01HFV23CD24HQVC82NNNBDKFRH=general procedures=procedimientos h_01HFV23CD38RXRT59DNGZAADV1=procedimientos h_01HFV23CD3F5ZPT4D3X8PHJS4T=view-rule-list h_01HFV23CD3MZSZDKTH8CZAY954=add-rule h_01HFV23CD3W6J9QSPHBV9NE19S=nota h_01HFV23CD3SHHR1HRK6DX4QCET=edit-duplicate-or-delete-a-rule h_01HFV23CD3QH6X0WJEAFTMXNMD=nota-1 h_01HFV23CD3E486GBA5XBSN41RA=traits-and-limitations" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HFV23CD24HQVC82NNNBDKFRH=visi%C3%B3n-general procedures=procedimientos h_01HFV23CD38RXRT59DNGZAADV1=procedimientos h_01HFV23CD3F5ZPT4D3X8PHJS4T=view-rule-list h_01HFV23CD3MZSZDKTH8CZAY954=add-rule h_01HFV23CD3W6J9QSPHBV9NE19S=nota h_01HFV23CD3SHHR1HRK6DX4QCET=edit-duplicate-or-delete-a-rule h_01HFV23CD3QH6X0WJEAFTMXNMD=nota-1 h_01HFV23CD3E486GBA5XBSN41RA=traits-and-limitations" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2025-09-17T12:01:55Z'
-  edited_at: '2026-10-09T00:01:54Z'
+  edited_at: '2026-12-10T13:55:28Z'
   id: 39137008313105
   locale: es
   section: Creative Optimization
@@ -187,7 +187,7 @@ En el caso de Google Ads, puedes subir creatividades a los grupos de anuncios de
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Antes de subir un lote grande por primera vez, te recomendamos que pruebes con una sola creatividad para confirmar que aparece correctamente en la fuente de medios seleccionada.
 
@@ -210,7 +210,7 @@ En el caso de Meta, puedes crear anuncios dentro de los conjuntos de anuncios ex
 <Image align="center" alt="Anuncios de Meta.png" src="https://files.readme.io/56c387af74f4904921770abdee23e0d27a92e8f26c40d2d4fa46a4c42a4e2bb0-48939152743441.png" width="1838px" />
 
 8. Revisa la configuración y los mensajes de validación.
-9. Haz clic en **Siguiente**.
+9. **Nota**:
 10. Configura campos a nivel de anuncio: Página de Facebook, perfil de Instagram, texto principal, título, CTA, estado de lanzamiento y si se permiten las mejoras de Meta para tus creatividades.
     * De forma predeterminada, esta configuración se aplica a todos los anuncios nuevos que se creen. Puedes editar anuncios específicos seleccionándolos en el menú desplegable **Personalizar un anuncio específico**.
 11. Haz clic en **Crear anuncios en Meta**.
@@ -238,7 +238,7 @@ En el caso de los anuncios de TikTok, puedes subir creatividades a los anuncios 
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En el caso de Unity Ads, actualmente solo puedes subir creatividades a la biblioteca creativa de Unity. La subida directa a las campañas se añadirá pronto.
 
@@ -253,7 +253,7 @@ En el caso de los anuncios de TikTok, puedes subir creatividades a los anuncios 
 
 <div id="note-2" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > En el caso de Mintegral, actualmente solo puedes subir creatividades a la biblioteca creativa de Mintegral. La subida directa a las campañas se añadirá pronto.
 
@@ -268,14 +268,14 @@ En el caso de los anuncios de TikTok, puedes subir creatividades a los anuncios 
 
 <div id="note-3" />
 
-> 📘 **Nota:**
+> 📘 **Advertencia**
 >
 > El acceso a la API de gestión de campañas de AppLovin está disponible para anunciantes seleccionados. Para solicitar acceso u obtener más información sobre la elegibilidad, ponte en contacto con tu representante de AppLovin.
 
 En AppLovin, puedes subir creativos a conjuntos de creativos existentes o crear nuevos conjuntos de creativos.
 
-1. Selecciona los creativos de la galería.
-2. Haz clic en **Subir a la fuente de medios**.
+1. Selecciona creatividades de la galería.
+2. Haz clic en **Cargar a fuente de medios**.
 3. Elige AppLovin.
 4. Elige si quieres crear nuevos conjuntos de creativos o subirlos a los existentes.
 
@@ -285,9 +285,9 @@ En AppLovin, puedes subir creativos a conjuntos de creativos existentes o crear 
 2. Selecciona las campañas en las que quieres que se cree el conjunto de creativos.
 3. Introduce un nombre para el conjunto de creativos.
 4. Selecciona el estado de lanzamiento.
-5. Haz clic en **Añadir**. Puedes crear tantos conjuntos de creativos como necesites.
+5. Haz clic en **Agregar**. Puedes crear tantos conjuntos de creativos como necesites.
 6. Selecciona los creativos en la sección **Todos los creativos** y asígnalos a los conjuntos de creativos.
-7. Si un creativo tiene varias versiones, selecciona las que quieras subir.
+7. Si una creatividad tiene varias versiones, selecciona las correspondientes que quieras subir.
 8. Revisa la configuración y los mensajes de validación.
 9. Haz clic en **Subir a AppLovin**.
 
@@ -297,9 +297,9 @@ En AppLovin, puedes subir creativos a conjuntos de creativos existentes o crear 
 2. Selecciona los conjuntos de creativos a los que quieres subirlos.
    * Puedes usar el filtro de campaña para acotar la búsqueda de conjuntos de creativos específicos.
 3. Selecciona los creativos en la sección **Todos los creativos** y asígnalos a los conjuntos de creativos.
-4. Si un creativo tiene varias versiones, selecciona las que quieras subir.
+4. Si una creatividad tiene varias versiones, selecciona las correspondientes que quieras subir.
 5. Revisa la configuración y los mensajes de validación.
-6. Haz clic en **Cargar en AppLovin**.
+6. Haz clic en **Subir a AppLovin**.
 
 </Accordion>
 
@@ -348,7 +348,7 @@ Utiliza la información de estado para responder a preguntas como:
 
 <div id="traits-and-limitations" />
 
-## Características y limitaciones
+## Rasgos y limitaciones
 
 | Caducado | Descripción |
 | --- | --- |
@@ -361,8 +361,8 @@ Utiliza la información de estado para responder a preguntas como:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/creative-optimization-guide">Guía de optimización creativa</Anchor>
 
-<div data-zendesk-anchors="about-creative-management=sobre-la-gesti%C3%B3n-de-creatividades get-started=comienza h_01KXDN2V1R9SRPFSRGZZ4ZA62S=sync-creatives-from-the-creative-storage connect-google-drive=conectar-google-drive h_01KXDN2V1RGCDYJ074FV4KJY8T=conectar-google-drive connect-dropbox=conectar-dropbox h_01KXDN2V1R75971RE5ECTDM8TM=conectar-dropbox h_01KXDN2V1RAA882M55HK9152D6=browse-and-select-creatives filter-creatives=filtrar-creatividades h_01KXDN2V1RHJJZC67ZM84TNT0Y=filtrar-creatividades h_01KXDN2V1R8CXZ4XGTX656XRWF=upload-creatives-to-media-sources google-ads=anuncios-de-google h_01KXDN2V1RE8748NWSCJP824PD=anuncios-de-google h_01KXDN2V1R31MABH1A3G0T9B84=nota meta-ads=anuncios-de-meta h_01KXDN2V1RG25RR7BXYAFVEAT7=anuncios-de-meta tiktok-ads=anuncios-tik-tok h_01KXDN2V1RBANB482286YP1QSY=anuncios-tik-tok h_01KXDN2V1R52Y91AZNVGPPWW44=unity-ads h_01KXDN2V1RF9TZ25DFYQ91RVRC=nota-1 h_01KXDN2V1REED32CRW83W7MMC9=mintegral h_01KXDN2V1SVWASV4KGJJ2VC162=nota-2 h_01KXDN2V1RSFB2GHDPN95S90EJ=applovin h_01M1H2RMVW2CYMV7KBBSHJ9686=nota-3 h_01KXDN2V1S8NZP8F4QN51NS3XP=review-upload-results h_01KXDN2V1SC0PHRY810NJG6QY3=creative-activity-status traits-and-limitations=caracter%C3%ADsticas-y-limitaciones h_01KXDN2V1SDNR1Z5FTKEJNDZF3=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-creative-management=sobre-la-gesti%C3%B3n-de-creatividades get-started=comienza h_01KXDN2V1R9SRPFSRGZZ4ZA62S=sync-creatives-from-the-creative-storage connect-google-drive=conectar-google-drive h_01KXDN2V1RGCDYJ074FV4KJY8T=conectar-google-drive connect-dropbox=conectar-dropbox h_01KXDN2V1R75971RE5ECTDM8TM=conectar-dropbox h_01KXDN2V1RAA882M55HK9152D6=browse-and-select-creatives filter-creatives=filtrar-creatividades h_01KXDN2V1RHJJZC67ZM84TNT0Y=filtrar-creatividades h_01KXDN2V1R8CXZ4XGTX656XRWF=upload-creatives-to-media-sources google-ads=anuncios-de-google h_01KXDN2V1RE8748NWSCJP824PD=anuncios-de-google h_01KXDN2V1R31MABH1A3G0T9B84=advertencia meta-ads=anuncios-de-meta h_01KXDN2V1RG25RR7BXYAFVEAT7=anuncios-de-meta tiktok-ads=anuncios-tik-tok h_01KXDN2V1RBANB482286YP1QSY=anuncios-tik-tok h_01KXDN2V1R52Y91AZNVGPPWW44=unity-ads h_01KXDN2V1RF9TZ25DFYQ91RVRC=advertencia-1 h_01KXDN2V1REED32CRW83W7MMC9=mintegral h_01KXDN2V1SVWASV4KGJJ2VC162=advertencia-2 h_01KXDN2V1RSFB2GHDPN95S90EJ=applovin h_01M1H2RMVW2CYMV7KBBSHJ9686=advertencia-3 h_01KXDN2V1S8NZP8F4QN51NS3XP=review-upload-results h_01KXDN2V1SC0PHRY810NJG6QY3=creative-activity-status traits-and-limitations=rasgos-y-limitaciones h_01KXDN2V1SDNR1Z5FTKEJNDZF3=ver-tambi%C3%A9n" />

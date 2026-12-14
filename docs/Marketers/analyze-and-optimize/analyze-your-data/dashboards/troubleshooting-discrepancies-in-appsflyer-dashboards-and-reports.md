@@ -21,7 +21,7 @@ x-zendesk:
     - Marketing Analytics
     - Agencies
   created_at: '2017-11-07T12:42:27Z'
-  edited_at: '2026-08-12T11:51:08Z'
+  edited_at: '2026-12-10T13:56:38Z'
   id: 115005600889
   locale: es
   section: Dashboards
@@ -107,16 +107,16 @@ La siguiente tabla muestra qué dashboards y reportes son de LTV y cuáles son d
 | [Beta] My Dashboards | Característica |
 | Resumen de SKAN | Característica |
 | Instalaciones de Protect360 | Característica |
-| Eventos in-app de Protect360 | Actividad |
-| Dashboard de actividad | Actividad |
-| Dashboard de eventos | Característica |
-| Panel personalizado | Característica |
+| Eventos in-app de Protect360 | Actividad de la app durante un intervalo de fechas seleccionado |
+| Dashboard de actividad | Actividad de la app durante un intervalo de fechas seleccionado |
+| Panel de control de eventos | Característica |
+| Dashboard personalizado | Característica |
 | Retención | Característica |
-| Cohorte | Característica |
+| Reporte Cohorte | Característica |
 | Reportes de raw data | Característica |
-| SKAN general | Actividad |
+| SKAN general | Actividad de la app durante un intervalo de fechas seleccionado |
 | Reportes de retargeting | Característica |
-| Reportes de prevención de fraude de Protect360 | Actividad |
+| Reportes de prevención de fraude de Protect360 | Actividad de la app durante un intervalo de fechas seleccionado |
 | API maestra: KPIs de rendimiento de la campaña | Ambos |
 | Tabla pivot | Ambos |
 

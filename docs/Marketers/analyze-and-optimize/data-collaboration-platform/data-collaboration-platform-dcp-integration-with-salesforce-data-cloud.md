@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-02-29T14:30:51Z'
-  edited_at: '2026-08-12T11:53:54Z'
+  edited_at: '2026-12-10T13:59:23Z'
   id: 22977208909969
   locale: es
   section: Data Collaboration Platform
@@ -92,6 +92,6 @@ Accede a la pestaña **Sources** con uno de estos métodos:
      <Image align="center" alt="crear-fuente-sf-3-pasos.jpg" src="https://files.readme.io/44549ef1cd59b99610944c604c1cdfd4d598352cd106877fab3a301ce14650f8-23306070497169.jpg" />
 3. **Configura el esquema de la fuente:** Después de seleccionar una tabla o vista, los nombres y tipos de campo se rellenan automáticamente. Puedes editar los tipos de campo o eliminar los campos no deseados seleccionando el icono de la papelera al final de la fila del campo.  
    **Nota:** Asegúrate de que al menos un tipo de campo sirva como identificador. Por ejemplo, CUID, ID de plataforma, ID de AppsFlyer e ID con hash SHA256.
-4. Haga clic en **Guardar**. La nueva fuente se muestra en la lista de todas las fuentes existentes.
+4. Haz clic en **Guardar**. La nueva fuente se muestra en la lista de todas las fuentes existentes.
 
 <div data-zendesk-anchors="h_01HPKB2ERPGD2PS4JBSDGYW3MC=antes-de-comenzar set-up-the-integration=configura-la-integraci%C3%B3n 01HRW9TK3YZV32CXRM6Q2HCHS4=configura-la-integraci%C3%B3n 01HRSFKVQNJ264M16A9X9AEP53=nota create-a-salesforce-data-cloud-connection=crear-una-conexi%C3%B3n-de-salesforce-data-cloud h_01HRSDCVMHQ6C5R6R4S5XRT5KQ=crear-una-conexi%C3%B3n-de-salesforce-data-cloud create-a-salesforce-data-cloud-source=crear-una-fuente-de-salesforce-data-cloud h_01HRSG0P4Q38WHGQWBY3S3D11W=crear-una-fuente-de-salesforce-data-cloud h_01HRVPJ801B0VC879APZCGKDNE=nota-1" />

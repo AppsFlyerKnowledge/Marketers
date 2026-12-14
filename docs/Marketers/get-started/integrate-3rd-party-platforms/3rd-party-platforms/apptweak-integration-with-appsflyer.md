@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-03-27T10:56:41Z'
-  edited_at: '2026-08-12T11:58:33Z'
+  edited_at: '2026-12-10T14:03:15Z'
   id: 23661808773649
   locale: es
   section: 3rd-party platforms
@@ -37,7 +37,7 @@ Esta integración te permite conceder a AppTweak permiso para acceder a tus repo
 
 1. **Para activar:** En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners > Marketplace** pestaña.  
    **Para editar**: En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones de partners** > la pestaña **Integraciones activas**.
-2. Busca al partner y selecciónalo.
+2. Busque al socio y selecciónelo.
 3. Haz clic en **Integrate**. Se te dirigirá a la página de configuración de la integración.
 4. En la parte superior izquierda, debajo del nombre del partner, selecciona la aplicación para la integración.
 5. En la pestaña **Acceso a la API**, activa los permisos correspondientes:

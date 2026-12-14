@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2025-09-30T07:06:57Z'
-  edited_at: '2026-09-11T00:16:13Z'
+  edited_at: '2026-12-10T14:09:18Z'
   id: 39524780935185
   locale: es
   section: Manage your apps
@@ -46,7 +46,7 @@ Para obtener una visión más completa de Product Lines, consulta <Anchor target
 
 <div id="prerequisites" />
 
-### Prerrequisitos
+### Requisitos previos
 
 * El **CUID (Customer User Identifier)** debe ser un identificador coherente (como un ID de login o un correo electrónico con hash) en todas las plataformas.
 * Implementa la configuración de **CUID SDK o** [**s2s**](https://dev.appsflyer.com/hc/docs/set-customer-user-id).
@@ -113,7 +113,7 @@ Para obtener una visión más completa de Product Lines, consulta <Anchor target
 >
 > No se recomienda eliminar una línea de producto. Cuando se elimina una línea de producto, su configuración de atribución multiplataforma se restablece y los eventos futuros no podrán optar a la atribución multiplataforma hasta que se cree una nueva asignación.
 
-1. Ve a **Mis aplicaciones**.
+1. Ve a **My Apps**.
 2. En la sección **Líneas de producto**, haz clic en los tres puntos de la línea de producto que quieres eliminar.
 3. Selecciona **Eliminar línea de producto**.
 
@@ -121,9 +121,9 @@ Para obtener una visión más completa de Product Lines, consulta <Anchor target
 
 <div id="traits-and-limitations" />
 
-## Especificaciones y limitaciones
+## Rasgos y limitaciones
 
-| Caducado | Nota |
+| Caducado | Descripción |
 | --- | --- |
 | Agrupación de aplicaciones | Las aplicaciones deben pertenecer a la misma marca |
 | Número máximo de aplicaciones | Hasta 30 aplicaciones por línea de producto |
@@ -140,10 +140,10 @@ Para obtener una visión más completa de Product Lines, consulta <Anchor target
 Sí. Deja el interruptor multiplataforma **desactivado** para agrupar aplicaciones solo con fines de gestión.
 
 **¿Qué ocurre si elimino una aplicación de una línea de producto?**  
-No se recomienda eliminar una aplicación de una línea de producto. Cuando se elimina o se mueve una aplicación, su configuración de atribución multiplataforma se restablece y los eventos futuros no podrán optar a la atribución multiplataforma hasta que se cree una nueva asignación.
+No se recomienda eliminar una aplicación de una línea de producto. Cuando se elimina o se mueve una aplicación, su configuración de atribución entre plataformas se restablece y los eventos futuros no podrán optar a la atribución entre plataformas hasta que se cree una nueva asignación.
 
 **¿Tiene algún impacto la creación de una Línea de Producto en los resultados clásicos de atribución de AppsFlyer?**
 
 No, crear una Línea de Producto no afecta a los resultados clásicos de atribución de AppsFlyer a nivel de dispositivo
 
-<div data-zendesk-anchors="about-product-line=acerca-de-product-line h_01K6CQ3YXD9QGGMM08WJWNKX65=acerca-de-product-line how-to-set-up-a-product-line=c%C3%B3mo-configurar-una-product-line h_01K6CQ3YXHBXVHE2V0WATR74T5=c%C3%B3mo-configurar-una-product-line prerequisites=prerrequisitos h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=prerrequisitos how-to-create-a-product-line=c%C3%B3mo-crear-una-l%C3%ADnea-de-producto h_01K6CQ3YXKBMS7NZSH0GSJMTBM=c%C3%B3mo-crear-una-l%C3%ADnea-de-producto h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=dos-puntos- h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=dos-puntos--1 traits-and-limitations=especificaciones-y-limitaciones h_01K6CQ3YXZM5F0DVGTAQNHHN9B=especificaciones-y-limitaciones faqs=preguntas-frecuentes h_01K6CQD81T4VNMMNVH0X9SZ1TT=preguntas-frecuentes" />
+<div data-zendesk-anchors="about-product-line=acerca-de-product-line h_01K6CQ3YXD9QGGMM08WJWNKX65=acerca-de-product-line how-to-set-up-a-product-line=c%C3%B3mo-configurar-una-product-line h_01K6CQ3YXHBXVHE2V0WATR74T5=c%C3%B3mo-configurar-una-product-line prerequisites=requisitos-previos h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=requisitos-previos how-to-create-a-product-line=c%C3%B3mo-crear-una-l%C3%ADnea-de-producto h_01K6CQ3YXKBMS7NZSH0GSJMTBM=c%C3%B3mo-crear-una-l%C3%ADnea-de-producto h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=dos-puntos- h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=dos-puntos--1 traits-and-limitations=rasgos-y-limitaciones h_01K6CQ3YXZM5F0DVGTAQNHHN9B=rasgos-y-limitaciones faqs=preguntas-frecuentes h_01K6CQD81T4VNMMNVH0X9SZ1TT=preguntas-frecuentes" />

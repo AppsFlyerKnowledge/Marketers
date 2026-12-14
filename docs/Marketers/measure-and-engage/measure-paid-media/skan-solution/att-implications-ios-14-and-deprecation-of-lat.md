@@ -16,7 +16,7 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2020-10-07T17:33:35Z'
-  edited_at: '2026-08-12T12:21:11Z'
+  edited_at: '2026-12-10T14:23:08Z'
   id: 360014090597
   locale: es
   section: SKAN solution
@@ -50,16 +50,16 @@ x-zendesk:
 | not\_determined | En iOS 14-14.4: Disponible<br /><br />A partir de iOS 14.5: No disponible | Valor predeterminado de ATT |
 | restringido | No disponible | Esto lo determina Apple en función de la cuenta de iTunes y no está relacionado con el comportamiento del usuario. Por ejemplo, en función de la edad del usuario, los dispositivos son controlados por organizaciones. |
 | Denegado | No disponible | Ocurre si se cumple alguna de las siguientes situaciones:<ul><li>Se estableció después de mostrar el aviso.</li><li>El usuario desactivó *Permitir que las aplicaciones soliciten el seguimiento* (interruptor maestro a nivel de dispositivo).</li><li>Antes de instalar iOS 14 en el dispositivo, LAT estaba activado.</li></ul> |
-| autorizado | disponible | El usuario dio su consentimiento explícito. |
+| autorizado | Disponible | El usuario dio su consentimiento explícito. |
 
 <div id="additional-att-values-defined-by-appsflyer" />
 
 #### Valores ATT adicionales definidos por AppsFlyer
 
-| Estado de ATT | Nota | Disponibilidad de IDFA |
+| Estado de ATT | Observación | Disponibilidad de IDFA |
 | --- | --- | --- |
 | af\_unknown | El anunciante reportó el valor ATT pero no es un valor conocido según la especificación <Anchor target="_blank" href="https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus/">ATTrackingManager</Anchor> | Depende de la versión de iOS |
-| af\_authorized | El uso de IDFA está permitido por una de las siguientes razones:<ul><li>Versión iOS del dispositivo: anterior a iOS 14.</li><li>El evento reportado contenía IDFA pero no ATT. Por ejemplo, una aplicación que tiene SDK V5.X en un dispositivo que ejecuta una versión de iOS anterior a iOS 14.</li></ul> | disponible |
+| af\_authorized | El uso de IDFA está permitido por una de las siguientes razones:<ul><li>Versión iOS del dispositivo: anterior a iOS 14.</li><li>El evento reportado contenía IDFA pero no ATT. Por ejemplo, una aplicación que tiene SDK V5.X en un dispositivo que ejecuta una versión de iOS anterior a iOS 14.</li></ul> | Disponible |
 | af\_unavailable | <ul><li>El anunciante no reportó ATT en el evento y el IDFA no está disponible.</li><li>La versión V5.X del SDK de AppsFlyer no puede obtener ATT y no obtuvo IDFA</li></ul> | No disponible |
 
 <div id="is-lat-in-iosconsiderations-and-how-lat-translates-to-att-in-ios-14" />

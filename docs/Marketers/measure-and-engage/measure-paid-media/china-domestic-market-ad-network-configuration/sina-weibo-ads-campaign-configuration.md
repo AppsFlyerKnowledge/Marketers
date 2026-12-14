@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-08-15T08:37:03Z'
-  edited_at: '2026-09-17T00:26:19Z'
+  edited_at: '2026-12-10T14:20:12Z'
   id: 115004134086
   locale: es
   section: China domestic market ad network configuration
@@ -27,17 +27,17 @@ x-zendesk:
 
 ## Configuración de Sina Weibo Ads
 
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** el selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partner</Anchor>.
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 La ventana de configuración de Sina Weibo Ads incluye 3 pestañas activas: integración, enlace de atribución y permisos. Haz clic en los elementos que aparecen a continuación para obtener más información sobre la configuración de las pestañas.
 
@@ -51,7 +51,7 @@ Esta sección se usa para conectar al socio con AppsFlyer. Aquí también aparec
 
 ### Activar los partners
 
-En la **primera visita** aquí, tendrás que activar el botón ***Activar Partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
+En la **primera visita** aquí, debes activar el botón ***Activar partner*** para habilitar la configuración de los parámetros de la pestaña de integración. El selector debe estar activado mientras trabajes con el partner.  
 Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 
 Postbacks predeterminados
@@ -62,7 +62,7 @@ Si la atribución/integración está habilitada para el partner, AppsFlyer puede
 
 La opción "**Solo eventos atribuidos a este partner**", solo para usuarios atribuidos a este partner, está seleccionada de forma predeterminada.
 
-Haga clic en **Guardar**.
+Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -76,7 +76,7 @@ Esta pestaña se divide en distintas secciones:
 
 <div id="attribution-link-parameters" />
 
-### Parámetros de enlaces de atribución
+### Parámetros del enlace de atribución
 
 En esta sección, selecciona los parámetros que quieres agregar al enlace de atribución.
 
@@ -88,9 +88,9 @@ Agregar parámetros al enlace de atribución en esta sección te permite realiza
   **Parámetro de enlace de atribución:** af\_adset
 * **Nombre del anuncio**: define nombres de anuncios para comparar distintos creativos dentro de conjuntos de anuncios específicos, dentro de campañas específicas de Sina Weibo Ads.  
   **Parámetro de enlace de atribución:** af\_ad
-* **ID de sitio** y **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones del ID de sitio</Anchor>.  
+* **ID de sitio** e **ID de subsitio**: configura el parámetro ID de sitio para atribuir instalaciones a publishers específicos. Si existen muchos publishers, te recomendamos limitar el número de IDs de sitio usados y utilizar el parámetro de ID de subsitio para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">exceder las limitaciones de ID de sitio</Anchor>.  
   **Parámetros del enlace de atribución:** af\_siteid y af\_sub\_siteid
-* **Parámetros de suscriptor**: utiliza cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
+* **Parámetros de suscriptor** - usa cualquiera de los 5 parámetros de suscriptor para insertar valores útiles. Ten en cuenta que estos parámetros se analizan y aparecen en el Reporte de raw data, lo que los hace muy útiles para realizar la agregación o el filtrado de datos.  
   **Parámetros del enlace de atribución:** af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5
 
 <Image align="center" alt="" src="https://files.readme.io/f026eec1923611f33be47d7ad3b1a8654f697145be30f552cef5578fe895944c-360002234165.png" />
@@ -103,7 +103,7 @@ Agrega cualquier otro parámetro al enlace de atribución simplemente escribién
 
 Puedes agregar cualquier otro parámetro al enlace de atribución simplemente escribiéndolo en una casilla de parámetro nueva. Aquí puedes encontrar todos los parámetros de URL disponibles de AppsFlyer: <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">**Estructura y parámetros de los enlaces de atribución de AppsFlyer**</Anchor>
 
-Cuando está habilitada, AppsFlyer reconoce un enlace como un enlace de atribución de <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">retargeting</Anchor>, en lugar de un enlace de adquisición de usuarios, al añadir `&is_retargeting=true` al enlace de registro de clics. Tenga en cuenta que actualmente solo se admite el redireccionamiento para la atribución por clics y no por impresiones.
+Cuando esta opción está habilitada, AppsFlyer reconoce un enlace como un enlace de atribución de <Anchor target="_blank" href="/marketers/es/docs/retargeting-attribution-guide">retargeting</Anchor>, en lugar de un enlace de adquisición de usuarios, al añadir `&is_retargeting=true` al enlace de registro de clics. Tenga en cuenta que actualmente solo se admite el redireccionamiento para la atribución por clics y no por impresiones.
 
 **Parámetro del enlace de atribución**: `is_retargeting`
 
@@ -123,11 +123,11 @@ Selecciona ***Use OneLink*** para:
 * Utilizar un solo enlace para aplicaciones de Android y iOS, o
 * Establecer enlaces profundos empleando enlaces universales o de aplicaciones.
 
-Ten en cuenta que, si seleccionas OneLink, esto cambia el enlace de registro de clics de una URL específica de aplicación a una <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">URL de OneLink</Anchor>.
+Ten en cuenta que, si seleccionas OneLink, el enlace de registro de clics cambia de un enlace específico de la aplicación a una <Anchor target="_blank" href="/marketers/es/docs/onelink-guide">URL de OneLink</Anchor>.
 
 ***URL de deep link***
 
-Utiliza este campo si el enlace está pensado para dirigir mediante Deep Linking a los usuarios a cualquier actividad específica dentro de tu aplicación.  
+Utiliza este campo si el enlace está pensado para dirigir a los usuarios mediante deep linking a cualquier actividad específica dentro de tu aplicación.  
 **Parámetro del enlace de atribución**: `af_dp`  
 Puedes encontrar más información sobre la <Anchor target="_blank" href="/marketers/es/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">solución de Deep Linking de AppsFlyer en esta guía.</Anchor>
 
@@ -141,13 +141,13 @@ Consulta aquí [cómo configurar el retargeting](/docs/sina-weibo-ads-campaign-c
 
 <div id="click-through-attribution" />
 
-### Atribución por clic
+### Atribución click-through
 
 Este control deslizante te permite establecer el **tiempo máximo desde el clic hasta la instalación**. Solo las instalaciones (primeras ejecuciones) que tengan lugar dentro de la ventana de lookback pueden atribuirse a Sina Weibo Ads.
 
 **Parámetro del enlace de atribución:** af\_click\_lookback
 
-Aquí encontrarás más detalles sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clics</Anchor>.
+Más información sobre la <Anchor target="_blank" href="/marketers/es/docs/set-up-lookback-windows">ventana de lookback de clic aquí</Anchor>.
 
 <Image align="center" alt="configuración de clics de Sina Weibo" src="https://files.readme.io/2c6cba9eba0b01cba638707df6bdb94c1a78b4d2b98f65d5210538311458b763-360002715417.png" />
 
@@ -183,7 +183,7 @@ En esta pestaña, puedes seleccionar los permisos que quieres otorgarle al partn
 
 <Image align="center" alt="sina-weibo-permissions.png" src="https://files.readme.io/a22be58687921e80108fe4b2cbd2863d9277a938a751ed5c666f147d78041c05-360002799478.png" />
 
-Utiliza estos selectores para otorgarle permisos a la red de publicidad para que gestione su propia configuración para tu aplicación:
+Usa estos selectores para otorgarle permisos a una ad network para que maneje su propia configuración de tu aplicación:
 
 * ***Permitir la configuración de la integración***: permite que el partner configure la pestaña de integración (excepto postbacks de eventos in-app).
 * ***Permitir la configuración de postbacks de eventos in-app***: permite que el partner configure la asignación de postbacks de eventos in-app a sí mismo en la pestaña de integración.
@@ -329,4 +329,4 @@ En el nivel del anuncio, configura el deep link y el enlace de atribución de Ap
    >
    > Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">estructura y los parámetros del enlace de atribución de AppsFlyer</Anchor> y los [enlaces de atribución](#attribution-link-tab) de Sina Weibo.
 
-<div data-zendesk-anchors="setting-up-sina-weibo-ads=configuraci%C3%B3n-de-sina-weibo-ads h_01HKW6X6G9WGKHT7MXM3BKYX40=configuraci%C3%B3n-de-sina-weibo-ads h_01HKW6X6G9865NFC261ZCPC4AM=integration-tab activate-partners=activar-los-partners h_01HKW6X6G98F7ERDGKN7K5PDVE=activar-los-partners h_01HKW6X6GAR48FSFX7DVEWAMX8=attribution-link-tab attribution-link-parameters=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n h_01HKW6X6GA0FPN5EMR68FH2HSR=par%C3%A1metros-de-enlaces-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HKW6X6GA287ZKAWG69497WRN=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-por-clic h_01HKW6X6GABBB9ZP8GP87JYZAE=atribuci%C3%B3n-por-clic click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GAY9GP9P57RFPSFTVN=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GADFS59WJT2GHYQ317=cost-tab h_01HKW6X6GAG7TM4WFNJFHGY9QN=ad-revenue-tab h_01HKW6X6GAK8PN5PBFPZTGC0ES=permissions-tab setting-appsflyer-attribution-on-weibo-ads-dashboard=configurar-la-atribuci%C3%B3n-de-appsflyer-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GA96QHGJY220JF5DF4=configurar-la-atribuci%C3%B3n-de-appsflyer-en-el-panel-de-control-de-anuncios-de-weibo setting-the-attribution-link=configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GA6XJSV02NTNDSRZ19=configurar-el-enlace-de-atribuci%C3%B3n setup-ad-series=configurar-la-serie-de-anuncios h_01HKW6X6GAJBYM89RYH65BAVNH=configurar-la-serie-de-anuncios uploading-ad-creatives-and-set-the-attribution-link=cargar-creatividades-de-anuncios-y-configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GC2RHPJXWZAX8S758B=cargar-creatividades-de-anuncios-y-configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GCNS88DFZTMM7BXMKT=ejemplo h_01HKW6X6GCBQNG4Q2RHJPCRCKS=nota creating-retargeting-campaigns-on-weibo-ads-dashboard=crear-campa%C3%B1as-de-retargeting-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GE2RVQGSN9JM63SZYA=crear-campa%C3%B1as-de-retargeting-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GEKZWAPZ6V2EXGY9SA=ejemplo-1 h_01HKW6X6GFQQSY19CRREVR8GRY=ejemplo-2 h_01HKW6X6GF815M1XE9HF631F1W=nota-1" />
+<div data-zendesk-anchors="setting-up-sina-weibo-ads=configuraci%C3%B3n-de-sina-weibo-ads h_01HKW6X6G9WGKHT7MXM3BKYX40=configuraci%C3%B3n-de-sina-weibo-ads h_01HKW6X6G9865NFC261ZCPC4AM=integration-tab activate-partners=activar-los-partners h_01HKW6X6G98F7ERDGKN7K5PDVE=activar-los-partners h_01HKW6X6GAR48FSFX7DVEWAMX8=attribution-link-tab attribution-link-parameters=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n h_01HKW6X6GA0FPN5EMR68FH2HSR=par%C3%A1metros-del-enlace-de-atribuci%C3%B3n retargeting-settings=configuraciones-de-retargeting h_01HKW6X6GA287ZKAWG69497WRN=configuraciones-de-retargeting clickthrough-attribution=atribuci%C3%B3n-click-through h_01HKW6X6GABBB9ZP8GP87JYZAE=atribuci%C3%B3n-click-through click-attribution-link=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GAY9GP9P57RFPSFTVN=haz-clic-en-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GADFS59WJT2GHYQ317=cost-tab h_01HKW6X6GAG7TM4WFNJFHGY9QN=ad-revenue-tab h_01HKW6X6GAK8PN5PBFPZTGC0ES=permissions-tab setting-appsflyer-attribution-on-weibo-ads-dashboard=configurar-la-atribuci%C3%B3n-de-appsflyer-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GA96QHGJY220JF5DF4=configurar-la-atribuci%C3%B3n-de-appsflyer-en-el-panel-de-control-de-anuncios-de-weibo setting-the-attribution-link=configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GA6XJSV02NTNDSRZ19=configurar-el-enlace-de-atribuci%C3%B3n setup-ad-series=configurar-la-serie-de-anuncios h_01HKW6X6GAJBYM89RYH65BAVNH=configurar-la-serie-de-anuncios uploading-ad-creatives-and-set-the-attribution-link=cargar-creatividades-de-anuncios-y-configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GC2RHPJXWZAX8S758B=cargar-creatividades-de-anuncios-y-configurar-el-enlace-de-atribuci%C3%B3n h_01HKW6X6GCNS88DFZTMM7BXMKT=ejemplo h_01HKW6X6GCBQNG4Q2RHJPCRCKS=nota creating-retargeting-campaigns-on-weibo-ads-dashboard=crear-campa%C3%B1as-de-retargeting-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GE2RVQGSN9JM63SZYA=crear-campa%C3%B1as-de-retargeting-en-el-panel-de-control-de-anuncios-de-weibo h_01HKW6X6GEKZWAPZ6V2EXGY9SA=ejemplo-1 h_01HKW6X6GFQQSY19CRREVR8GRY=ejemplo-2 h_01HKW6X6GF815M1XE9HF631F1W=nota-1" />

@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para transporte privado
+title: Eventos recomendados para apps de transporte compartido
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-29T08:42:34Z'
-  edited_at: '2026-08-12T12:01:42Z'
+  edited_at: '2026-12-10T14:06:10Z'
   id: 360019651957
   locale: es
   section: In-app events
@@ -37,7 +37,7 @@ Registrar estos eventos puede ayudarte a determinar:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=ride_hailing">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
@@ -58,7 +58,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que son t�
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -83,7 +83,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -101,7 +101,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Agregar información de pago (af_add_payment_info)">
 
-**Finalidad**
+**Objetivo**
 
 Te ayuda a clasificar a los usuarios. Podrás hacer lo siguiente:
 
@@ -127,7 +127,7 @@ Cuando el usuario agrega la información de pago correctamente en su cuenta.
 
 <Accordion title="Créditos gastados (af_spent_credits)">
 
-**Finalidad**
+**Objetivo**
 
 El evento [Finalización de reserva de viaje](/docs/recommended-ride-hailing-app-events#ride-booking-completed-ride_booking_completed) incluye un parámetro llamado `credits_earned`. Este parámetro registra los créditos que un pasajero gana por cada viaje. A continuación, los pasajeros puede canjear estos créditos por vales o descuentos.
 
@@ -161,7 +161,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Reserva de viaje solicitada (ride_booking_requested)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -190,7 +190,7 @@ Cuando el pasajero creó una solicitud de reserva de viaje.
 | af\_city | La ciudad donde se reserva el viaje | Singapur |
 | af\_region | La región donde se reserva el viaje | SFA |
 | af\_country | El país donde se reserva el viaje | Singapur |
-| order\_id | ID del pedido | 135790 |
+| order\_id | ID de pedido | 135790 |
 
 </Accordion>
 
@@ -198,7 +198,7 @@ Cuando el pasajero creó una solicitud de reserva de viaje.
 
 <Accordion title="Reserva de viaje confirmada (ride_booking_confirmed)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -229,7 +229,7 @@ Cuando un conductor acepta la reserva.
 | af\_city | La ciudad donde se reserva el viaje | Singapur |
 | af\_region | La región donde se reserva el viaje | SFA |
 | af\_country | El país donde se reserva el viaje | Singapur |
-| af\_order\_id | ID del pedido | 135790 |
+| af\_order\_id | ID de pedido | 135790 |
 
 </Accordion>
 
@@ -237,7 +237,7 @@ Cuando un conductor acepta la reserva.
 
 <Accordion title="Reserva de viaje cancelada (ride_booking_canceled)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -266,7 +266,7 @@ Cuando se cancela la reserva.
 | af\_city | La ciudad donde se reserva el viaje | Singapur |
 | af\_region | La región donde se reserva el viaje | SFA |
 | af\_country | El país donde se reserva el viaje | Singapur |
-| order\_id | ID del pedido | 135790 |
+| order\_id | ID de pedido | 135790 |
 | cancelado\_por | Si al viaje lo cancela el pasajero o el conductor | Pasajero |
 
 </Accordion>
@@ -275,7 +275,7 @@ Cuando se cancela la reserva.
 
 <Accordion title="Reserva de viaje completada (ride_booking_completed)">
 
-**Finalidad**
+**Objetivo**
 
 Este evento puede ayudarte a:
 
@@ -304,7 +304,7 @@ Cuando el viaje se complete.
 | af\_city | La ciudad donde se reserva el viaje | Singapur |
 | af\_region | La región donde se reserva el viaje | SFA |
 | af\_country | El país donde se reserva el viaje | Singapur |
-| order\_id | ID del pedido | 135790 |
+| order\_id | ID de pedido | 135790 |
 | credits\_earned | Los créditos que ganó el pasajero por finalizar un viaje | 248 |
 
 </Accordion>

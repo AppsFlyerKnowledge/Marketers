@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2022-07-03T10:31:42Z'
-  edited_at: '2026-08-12T12:10:14Z'
+  edited_at: '2026-12-10T14:14:11Z'
   id: 7341725624081
   locale: es
   section: Promoting CTV apps
@@ -35,7 +35,7 @@ Las aplicaciones CTV que se transmiten en LG pueden integrarse con AppsFlyer a t
 La integración de LG API admite:
 
 * Smart TVs LG.
-* Atribución CTV-to-CTV y grabación de eventos. Significado, atribución y grabación en el dispositivo LG de un usuario.
+* Atribución CTV-to-CTV y registro de eventos. Significado, atribución y grabación en el dispositivo LG de un usuario.
 
 <div id="integration-procedures" />
 
@@ -43,13 +43,13 @@ La integración de LG API admite:
 
 La siguiente tabla enumera las tareas necesarias para integrar tu aplicación LG CTV con AppsFlyer.
 
-| Tarea | Acciones | Quién debe participar |
+| Tarea | Acciones | ¿Quiénes están involucrados? |
 | --- | --- | --- |
-| Configuración de la aplicación | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crea una cuenta de AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu aplicación LG CTV en AppsFlyer</Anchor></li></ul> | Comercializador |
-| Integración de la API con tu aplicación (a través de S2S o SDK) | Hay dos métodos de integración que puedes utilizar: S2S y SDK.<br /><br />Para el método S2S, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.<ul><li>Primeras aperturas</li><li>Eventos in-app</li><li>Sesiones</li></ul>**Nota**:<ul><li>Las instalaciones deben reportarse antes de las sesiones y eventos in-app.</li><li>Envía eventos usando la API. Dile a tu desarrollador qué eventos enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.</li></ul>Para informar sobre engagements con medios propios, integra la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API de engagement con impresiones.</Anchor><br /><br />Para conocer el método SDK, consulta el centro de desarrolladores para obtener la <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-html5-ctv-sdk">documentación de LG</Anchor>. | Desarrolladores de aplicaciones |
-| Integración de partners | Agrega LG Ads como ad network (partner integrado) en AppsFlyer.<ol><li><Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#a-activate-partner">Activar partner</Anchor></li><li>[Opcional] Activa la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#e-install-attribution">**atribución view-through**</Anchor>.</li></ol> | Comercializador |
-| Configuración del enlace | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor> | Comercializador |
-| Configuración de reportes/ver datos | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más información sobre la disponibilidad de datos en dashboards y reportes</Anchor> | Marketer/Ingeniero de datos |
+| Configuración de la aplicación | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Crear una cuenta AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/user-management">Agrega usuarios a la cuenta con los permisos adecuados</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/adding-an-app-to-appsflyer">Agrega tu aplicación LG CTV en AppsFlyer</Anchor></li></ul> | Marketer |
+| Integración de la API con tu aplicación (a través de S2S o SDK) | Hay dos métodos de integración que puedes utilizar: S2S y SDK.<br /><br />Para el método S2S, <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">integra la API de AppsFlyer</Anchor> en tu aplicación con comandos para reportar los siguientes eventos a AppsFlyer.<ul><li>Primeras aperturas</li><li>Eventos in-app</li><li>Sesiones</li></ul>**Nota**:<ul><li>Las instalaciones deben notificarse antes que las sesiones y los eventos in-app.</li><li>Envía eventos usando la API. Dile a tu desarrollador qué eventos debe enviar. Verifica que cuando configuras la API, configuras y asignas los eventos para enviar a AppsFlyer.</li></ul>Para informar sobre engagements con medios propios, integra la <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API de engagement con impresiones.</Anchor><br /><br />Para conocer el método SDK, consulta el centro de desarrolladores para obtener la <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-html5-ctv-sdk">documentación de LG</Anchor>. | Desarrolladores de aplicaciones |
+| Integración de partners | Agrega LG Ads como ad network (partner integrado) en AppsFlyer.<ol><li><Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#a-activate-partner">Activar socio</Anchor></li><li>[Opcional] Activa la <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#e-install-attribution">**atribución view-through**</Anchor>.</li></ol> | Marketer |
+| Configuración del enlace | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-direct-attribution-links">Aprende a crear enlaces de atribución directa</Anchor> | Marketer |
+| Configuración/visualización de datos de reportes | <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts#disponibilidad-de-datos">Obtén más información sobre la disponibilidad de datos en dashboard y reportes</Anchor> | Marketer/Ingeniero de datos |
 
 <div id="traits-and-limitations" />
 
@@ -67,8 +67,8 @@ La siguiente tabla enumera las tareas necesarias para integrar tu aplicación LG
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/ctv-pc-and-console-platform-attribution-concepts">Descripción general de las plataformas CTV, PC y consolas</Anchor>
 
-<div data-zendesk-anchors="about-lg-ctv-attribution=sobre-la-atribuci%C3%B3n-de-lg-ctv 01H7Z17N0YAAGTDPMGZ89F7AVB=sobre-la-atribuci%C3%B3n-de-lg-ctv integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z17N0Y8RE5PS15N2JG5NRH=procedimientos-de-integraci%C3%B3n 01H7Z17N0YCX89SYYJ1AMPM6W4=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="about-lg-ctv-attribution=sobre-la-atribuci%C3%B3n-de-lg-ctv 01H7Z17N0YAAGTDPMGZ89F7AVB=sobre-la-atribuci%C3%B3n-de-lg-ctv integration-procedures=procedimientos-de-integraci%C3%B3n 01H7Z17N0Y8RE5PS15N2JG5NRH=procedimientos-de-integraci%C3%B3n 01H7Z17N0YCX89SYYJ1AMPM6W4=traits-and-limitations h_01HE0T79YSNWGB3W4S7WEBW1B5=ver-tambi%C3%A9n" />

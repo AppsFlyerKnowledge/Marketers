@@ -17,7 +17,7 @@ x-zendesk:
     - Raw Reports
     - Ad Networks
   created_at: '2020-05-11T22:25:33Z'
-  edited_at: '2026-08-22T00:04:36Z'
+  edited_at: '2026-12-10T13:56:55Z'
   id: 360008613838
   locale: es
   section: Data delivery tools
@@ -30,7 +30,7 @@ La imagen siguiente se muestra la primera vez que accedes a la página **Exporta
 
 <Image align="center" alt="RawDataSplash.png" src="https://files.readme.io/febb6a32a3a7b86c5b396cd77ff9e7968057f57ed20fd991d6dbb4899d5eaf07-41225791757969.png" />
 
-**Mis informes**
+**Mis reportes**
 
 La página **Mis informes** lista los informes generados previamente y listos para descargar, duplicar o ambas cosas. Los informes listados se generaron en los 90 días anteriores; tienen un período de descarga de 7 días. Después de 7 días, si todavía necesitas el informe, deberás generarlo de nuevo.
 
@@ -53,7 +53,7 @@ La página de exportación de datos en bruto proporciona informes con las caract
         Función
       </th>
       <th>
-        Comentarios
+        Observaciones
       </th>
     </tr>
   </thead>
@@ -69,7 +69,7 @@ La página de exportación de datos en bruto proporciona informes con las caract
     </tr>
     <tr>
       <td><span id="date-range"></span>
-        El rango de datos sEleccionado
+        Rango de fechas
       </td>
       <td>
         Los informes de datos en bruto se filtran por fechas de actividad (ocurrencia del evento). También puedes añadir un filtro para las fechas de instalación. Consulta la lista de opciones de filtro en la tabla a seguir.
@@ -85,7 +85,7 @@ La página de exportación de datos en bruto proporciona informes con las caract
     </tr>
     <tr>
       <td><span id="rate-limitation"></span>
-        Límite de velocidad
+        Limitación de tasa
       </td>
       <td>
         Un <Anchor target="_blank" href="/marketers/es/docs/report-generation-quotas-rate-limitations">mecanismo de cuotas</Anchor> limita el número de reportes que se pueden generar al día.
@@ -126,23 +126,23 @@ La página de exportación de datos en bruto proporciona informes con las caract
       <td>
         Las columnas en los informes se ordenan conforme a la configuración del orden de los campos. La secuencia de columnas [que se muestra en una hoja de cálculo](https://docs.google.com/spreadsheets/d/e/2PACX-1vRGYcMOgC5yy_82yn3DWd3ucLE5KtuTA72eJfvu5KVB9fFH_mYwzM3KpR_inQOnat-KzgVjuuvXa6_g/pub?output=xlsx) contiene pestañas separadas para las opciones heredadas y predeterminadas.
 
-        | Configuración | Selección de campos permitida | Comentarios |
+        | Configuración | Selección de campo permitida | Observaciones |
         | --- | --- | --- |
-        | <span id="default"></span>Por defecto | Sí | * Los campos seleccionados se ordenan según una plantilla de AppsFlyer.<br />* A partir de ahora, la secuencia se mantendrá. Los campos futuros se anexarán a la derecha de los campos existentes. |
-        | <span id="alphabetical-az"></span>Alfabético (A-Z) | Sí | Los campos seleccionados se ordenan alfabéticamente (orden ascendente). |
+        | <span id="default"></span>Predeterminado | Sí | * Los campos seleccionados se ordenan conforme a una plantilla de AppsFlyer.<br />* A partir de ahora, la secuencia se mantendrá. Los futuros campos se añadirán a la derecha de los existentes. |
+        | <span id="alphabetical-az"></span>Alfabético (A-Z) | Sí | Los campos seleccionados se ordenan alfabéticamente (de la A a la Z). |
         | <span id="alphabetical-za"></span>Alfabético (Z-A) | Sí | Los campos seleccionados se ordenan en orden inverso alfabéticamente (orden descendente). |
-        | <span id="legacy"></span>Heredado | No | * Los campos se ordenan según la secuencia de las columnas en los reportes elaborados utilizando la versión anterior de la página de datos exportados.<br />* La selección de campos es fija y no se puede cambiar.<br />* La variación de los informes por campo depende del informe específico. |
+        | <span id="legacy"></span>Heredado | No | * Los campos se ordenan según la secuencia de columnas en los informes creados con la versión anterior de la página de exportación de datos.<br />* La selección de campos es fija y no se puede modificar.<br />* La variación de los informes por campo depende del informe específico. |
       </td>
     </tr>
   </tbody>
 </Table>
 
-| Filtro | Anunciante | Red publicitaria (Ad network) | Agency |
+| Filtrar | Anunciante | Red publicitaria | Agencia |
 | --- | --- | --- | --- |
 | Fuente de medios | Sí | No | Sí |
 | Intervalo de fechas de actividad | Sí | Sí | Sí |
 | Rango de fechas de instalación | Sí | Sí | Sí |
-| Agency | Sí | No | No |
+| Agencia | Sí | No | No |
 | Geolocalización (territorio/país) | Sí | Sí | Sí |
 | Eventos en la aplicación (disponibles en informes de eventos en la aplicación) | Sí | No | Sí |
 
@@ -169,7 +169,7 @@ Puede crear un informe con la configuración estándar sin personalizar sus camp
 
 **Configuración predeterminada del filtro del informe:**
 
-| Filtro | Configuración por defecto |
+| Filtrar | Configuración por defecto |
 | --- | --- |
 | Fechas de actividad | Los últimos 7 días |
 | Máximo de filas por archivo | 200.000 |
@@ -198,7 +198,7 @@ Puede crear un informe personalizado configurando sus filtros y campos.
 
      <div id="note" />
 
-     > 📘 **Nota**
+     > 📘 **Advertencia**
      >
      > Los PID web de las redes de autorreporte (SRN), como `metaweb_int`, `googleds_int` o `tiktokweb_int`, no aparecen automáticamente en la lista desplegable de fuente de medios. Para filtrar los postbacks web de SRN, haz clic en **Add item** e introduce manualmente el PID de la fuente de medios web.
 
@@ -249,21 +249,21 @@ Puede crear un informe personalizado configurando sus filtros y campos.
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |
-| Acceso a la red de anuncios | Sí |
-| Acceso a la agencia | Sí |
+| Acceso a la red de publicidad | Sí |
+| Acceso de agencias | Sí |
 | Zona horaria específica de la aplicación | Sí |
 | Moneda específica de la aplicación | Sí |
 | Limitaciones | Hasta un millón de registros por descarga |
-| Datos no orgánicos | Disponible |
 | Datos orgánicos | Disponible |
-| Actualización de datos | Dependiente del informe |
+| Datos no orgánicos | Disponible |
+| Actualización de los datos | Dependiente del informe |
 | Datos históricos | Últimos 90 días |
-| Acceso del usuario a la cuenta | Usuarios en <Anchor target="_blank" href="/marketers/es/docs/user-management">roles con los permisos requeridos</Anchor> |
-| Envio por correo electrónico | No compatible |
+| Acceso de usuario a la cuenta | Usuarios en <Anchor target="_blank" href="/marketers/es/docs/user-management">roles con los permisos requeridos</Anchor> |
+| Envio por correo electrónico | No es compatible |
 | Rango de fechas de instalación | El intervalo de fechas de instalación debe ser anterior al intervalo de fechas de actividad. |
 | Informes de devolución de datos brutos | Los postbacks enviados a socios debido a eventos atribuidos a agencias no transparentes no se incluyen en los informes de postbacks de datos brutos del anunciante. |
 
@@ -275,7 +275,7 @@ Puede crear un informe personalizado configurando sus filtros y campos.
 
 La configuración del orden de los campos del informe le permite especificar la secuencia de columnas en los informes y, en algunos casos, los propios campos.
 
-| Ajustes | Selección de campo permitida | Observaciones |
+| Configuración | Selección de campo permitida | Observaciones |
 | --- | --- | --- |
 | <span id="default::b7bb6355"></span>Predeterminado | Sí | <ul><li>Los campos seleccionados se ordenan conforme a una plantilla de AppsFlyer.</li><li>A partir de ahora, la secuencia se mantendrá. Los futuros campos se añadirán a la derecha de los existentes.</li></ul> |
 | <span id="alphabetical-az::b08af6b3"></span>Alfabético (A-Z) | Sí | Los campos seleccionados se ordenan alfabéticamente. |
@@ -291,4 +291,4 @@ Esta [hoja de cálculo](https://docs.google.com/spreadsheets/d/e/2PACX-1vRGYcMOg
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01HA28AT6QRSG68NBFYHH5SQY8=raw-data-export-page-features-and-filter-options procedures=procedimientos h_01HA28AT6Q9PV3M55C1YM3XN2E=procedimientos h_01HZY1HQ9AVH6Q9QAQB4SM1VPX=create-a-default-report h_01HZY1HQ9ACEMZ4N8WPYNHZQP7=create-a-custom-report h_01_web_srn_media_source_filter=nota h_01HA28AT6QV1XP4N952PAEGSSG=download-report h_01HA28AT6QFT88RHJ3M05MV3B3=duplicate-and-edit-report-settings additional-information=informaci%C3%B3n-adicional h_01HA28AT6Q4DXKCZ22R9XEN2RR=informaci%C3%B3n-adicional h_01HA28AT6Q6SE8CB3EEXFMAN0H=traits-and-limitations h_01HA28AT6RW8C99ZGEBTN5E44R=field-sequence-templates" />
+<div data-zendesk-anchors="h_01HA28AT6QRSG68NBFYHH5SQY8=raw-data-export-page-features-and-filter-options procedures=procedimientos h_01HA28AT6Q9PV3M55C1YM3XN2E=procedimientos h_01HZY1HQ9AVH6Q9QAQB4SM1VPX=create-a-default-report h_01HZY1HQ9ACEMZ4N8WPYNHZQP7=create-a-custom-report h_01_web_srn_media_source_filter=advertencia h_01HA28AT6QV1XP4N952PAEGSSG=download-report h_01HA28AT6QFT88RHJ3M05MV3B3=duplicate-and-edit-report-settings additional-information=informaci%C3%B3n-adicional h_01HA28AT6Q4DXKCZ22R9XEN2RR=informaci%C3%B3n-adicional h_01HA28AT6Q6SE8CB3EEXFMAN0H=traits-and-limitations h_01HA28AT6RW8C99ZGEBTN5E44R=field-sequence-templates" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2017-06-18T11:47:28Z'
-  edited_at: '2026-08-12T11:58:00Z'
+  edited_at: '2026-12-10T14:02:42Z'
   id: 115003020863
   locale: es
   section: The AppsFlyer platform
@@ -57,14 +57,14 @@ Al tocar el nombre de una aplicación, accedes a la pantalla de resumen de la ap
 
 Esta pantalla muestra una amplia gama de métricas de rendimiento y KPI. Estos incluyen:
 
-* Instalaciones asistidas
+* Instalaciones
 * Clics
-* ID de transacción de reembolso
-* Coste
-* Ingresos totales
+* Impresiones
+* Costo
+* Ingresos
 * Sesiones
 * usuarios leales
-* Desinstalar
+* Desinstalaciones
 
 De forma predeterminada, se muestran las 5 fuentes de medios principales para cada métrica.
 

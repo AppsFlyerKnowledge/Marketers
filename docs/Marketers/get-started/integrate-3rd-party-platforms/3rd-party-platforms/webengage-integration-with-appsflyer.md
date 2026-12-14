@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-07-25T13:44:42Z'
-  edited_at: '2026-08-12T11:59:46Z'
+  edited_at: '2026-12-10T14:04:30Z'
   id: 7898288493841
   locale: es
   section: 3rd-party platforms
@@ -45,7 +45,7 @@ x-zendesk:
 
 La ventana de configuración de WebEngage solo utiliza la pestaña **Integración**.
 
-Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">configurar el encabezado de la página del partner.</Anchor>
+Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">cómo configurar el encabezado de la página del partner.</Anchor>
 
 <div id="integration-tab" />
 
@@ -76,7 +76,7 @@ WebEngage se conecta con AppsFlyer mediante una clave de API y la región del ce
 
 AppsFlyer puede enviar postbacks automáticos a WebEngage después de las instalaciones y re-engagements de los usuarios.
 
-* **Desactivado**: no envíes ningún postback de instalación.
+* **Desactivado**: No envíes ningún postback de instalación.
 * **Todas las fuentes de medios, incluidas las orgánicas**: Envía postbacks para eventos atribuidos a cualquier partner y para eventos orgánicos.
 
 <Image align="center" alt="web_mo_engage_default_postbacks_en-us.png" src="https://files.readme.io/9be309d681904a015fc0295b2ee463411f5c8fbaf450145b132e8ab37bda7665-17028057319697.png" />
@@ -104,11 +104,11 @@ Asocia los eventos de AppsFlyer con WebEngage mediante postbacks. Si el envío d
 5. [Opcional] Haz clic en <Image alt="conditional-iae-postbacks-icon.png" src="https://files.readme.io/575c9ab0dd82a125319591072b17604a7f9d1b71fff6baff4124d99edc1a7fc7-16570673855121.png" width="30px" /> para establecer condiciones para enviar ciertos eventos in-app al partner.  
    Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">postbacks de eventos in-app condicionales</Anchor>.
 
-| Nombre de parámetro | Nota |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibe AppsFlyer, ya sea desde el SDK integrado en tu aplicación o desde eventos server-to-server.<br />**Consejo**: ¿No encuentras el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, luego haz clic en **Crear personalizado**. Leer más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">la asignación de eventos personalizados.</Anchor></li></ul> |
-| **Para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, incluidos los eventos orgánicos.</li></ul> |
-| **Incluye** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como lo recibe AppsFlyer, ya sea desde el SDK integrado en tu aplicación o desde eventos server-to-server.<br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrese de activar el evento en un dispositivo con una instalación no orgánica y vuelva a verificar.</li><li>Escríbelo en **Evento de AppsFlyer**, luego haz clic en **Crear personalizado**. Leer más sobre <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">la asignación de eventos personalizados.</Anchor></li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Solo este partner**: envía postbacks solo cuando este evento se atribuye a este partner.</li><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, incluidos los eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin el valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 </Accordion>
 
@@ -132,7 +132,7 @@ Los **datos de costos** no son compatibles con la integración con este partner.
 
 <Accordion title="Pestaña de Ingresos publicitarios">
 
-Los **ingresos por publicidad** no se admiten en la integración con este partner.
+Los **ingresos por anuncios** no son compatibles con la integración con este partner.
 
 </Accordion>
 
@@ -140,7 +140,7 @@ Los **ingresos por publicidad** no se admiten en la integración con este partne
 
 <Accordion title="Pestaña de permisos">
 
-Los **permisos** no son compatibles con la integración con este partner.
+No se admiten los **permisos** en la integración con este partner.
 
 </Accordion>
 

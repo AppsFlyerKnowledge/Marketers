@@ -17,7 +17,7 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2020-08-11T09:19:23Z'
-  edited_at: '2026-08-12T11:57:30Z'
+  edited_at: '2026-12-10T14:02:12Z'
   id: 360011890298
   locale: es
   section: Attribution scenarios
@@ -49,7 +49,7 @@ AppsFlyer proporciona resultados de atribución de iOS agregados usando postback
 La <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-guide">solución SKAN</Anchor> de AppsFlyer proporciona a los anunciantes:
 
 * Datos de SKAN en paneles de control y reportes derivados de la agregación de postbacks de todas las redes de publicidad enriquecidas con otros puntos de datos como el costo.
-* La capacidad de controlar, a través de AppsFlyer Conversion Studio, lo que mide el CV sin necesidad de realizar cambios en el código de la aplicación. El CV se puede utilizar para medir los ingresos, engagements o eventos de conversión.
+* La capacidad de controlar, a través de AppsFlyer Conversion Studio, lo que mide el CV, sin necesidad de realizar cambios en el código de la aplicación. El CV se puede utilizar para medir los ingresos, engagements o eventos de conversión.
 
 **Limitaciones de SKAN**
 
@@ -67,9 +67,9 @@ La <Anchor target="_blank" href="/marketers/es/docs/skadnetwork-skan-solution-gu
    * Para la ventana de medición 1 de SKAN 4: 24-48 horas
    * Para las ventanas de medición 2-3 de SKAN 4: 24-144 horas
    * Para SKAN 3: 24-48 horas después del incremento más reciente en el valor CV.
-5. Las copias de postbacks enviadas directamente desde el dispositivo iOS a AppsFlyer se reenvían al punto de conexión definido por el anunciante. Consulta <Anchor target="_blank" href="/marketers/es/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">Enviar copias de postbacks de SKAN a AppsFlyer.</Anchor>
+5. Las copias de postback enviadas desde el dispositivo iOS a AppsFlyer se redirigen al punto final definido por el anunciante. Consulta <Anchor target="_blank" href="/marketers/es/docs/send-skan-and-adattributionkit-postback-copies-directly-to-appsflyer-ios-15">Enviar copias de postbacks de SKAN a AppsFlyer.</Anchor>
 6. La red de publicidad reenvía el postback enriquecido a AppsFlyer o la SRN comunica los datos del postback por API.
-7. AppsFlyer valida y decodifica el CV. Los datos decodificados se registran y atribuyen antes de que estén disponibles en AppsFlyer a través de los paneles de control, reportes y API.
+7. AppsFlyer valida y decodifica el CV. Los datos decodificados se registran y se asignan antes de estar disponibles en AppsFlyer mediante dashboards, reportes y API.
 
 </Accordion>
 
@@ -91,7 +91,7 @@ Ten en cuenta que el uso del aviso de consentimiento para convertir a un usuario
 | --- | --- | --- |
 | Restringido | No | <ul><li>Determinado por Apple en función de la edad del usuario y otros criterios. El usuario del dispositivo no puede cambiarlo.</li><li>El aviso no se puede mostrar a estos usuarios.</li></ul> |
 | No determinado (hasta iOS 14.4) | Sí | Valor predeterminado |
-| No determinado<br /><br />(a partir de iOS 14.5) | No | Valor por defecto |
+| No determinado<br /><br />(a partir de iOS 14.5) | No | Valor predeterminado |
 | Denegado | No | Ocurre si se cumple alguna de las siguientes situaciones:<ul><li>Se estableció después de mostrar el aviso.</li><li>El usuario desactivó *Permitir que las aplicaciones soliciten el seguimiento* (interruptor maestro a nivel de dispositivo).</li><li>Antes de instalar iOS 14 en el dispositivo, LAT estaba activado.</li></ul> |
 | Autorizado | Sí | Se estableció después de mostrar el aviso. |
 
@@ -247,8 +247,8 @@ Ejemplo: En el reporte del 12 de junio, se muestran 100 instalaciones de Google 
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/getting-started-onboarding-for-marketers#paso-3-configuración-de-atribución">Introducción a AppsFlyer paso a paso</Anchor>
 
-<div data-zendesk-anchors="attribution-measurement-in-an-att-environment=medici%C3%B3n-de-la-atribuci%C3%B3n-en-un-entorno-att h_01HE0C8YXSXSX003X0671Z97KZ=medici%C3%B3n-de-la-atribuci%C3%B3n-en-un-entorno-att h_01HE0C8YXSCA8M57F1RG4CJ7HK=skan-solution-principles h_01HE0C8YXSSCTQJAPDE27FB1H8=att-principles h_01HE0C8YXS0BFA2M16D1Q2PQYW=which-dashboard-has-the-install ios-14-important-knowledge=conocimientos-importantes-de-ios-14 h_01HE0C8YXS3BH109DF1Y1KNK5P=conocimientos-importantes-de-ios-14 ios-14-and-skan-articles-and-links=art%C3%ADculos-y-enlaces-de-ios-14-y-skan h_01HE0C8YXSPZKBWXC51Z2636R0=art%C3%ADculos-y-enlaces-de-ios-14-y-skan h_01HE0C8YXSTCVA8YYR4BQVHVXS=ios-14-impact-on-attribution-and-measurement metrics=m%C3%A9tricas h_01HE0C8YXSJMYN81FKPCA8ATK7=m%C3%A9tricas deep-linking=enlaces-profundos h_01HE0C8YXS6ADG1SQCMVP0W69B=enlaces-profundos faq%E2%80%94ios-14=preguntas-frecuentes-ios-14 h_01HE0C8YXSV9VSK1NPG9RCTQW1=preguntas-frecuentes-ios-14 h_01HE0C8YXS1FFYQJ8YZXP9W9ZV=what-happens-to-an-app-using-an-sdk-version-before-v6 h_01HE0C8YXSKA0325YJSXV81ZB9=is-it-mandatory-to-display-the-att-prompt faq%E2%80%94skan=preguntas-frecuentes h_01HE0C8YXSQKH8ER1Q5VS6Z0NM=preguntas-frecuentes how-do-i-know-when-i%E2%80%99ll-receive-postbacks-and-if-they%E2%80%99ll-be-skan-3-or-skan-4=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXS44YXAN2DV2ZR03GE=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXSCWM892QH0N7YQ8HP=in-skan-am-i-limited-to-100-campaign-ids-per-ad-network h_01HE0C8YXSSWHV45M6P7SQGCRD=what-is-the-use-case-for-skan-raw-data h_01HE0C8YXS8GJKFC23S1R9TWW0=why-dont-the-conversion-values-i-receive-match-my-configuration-in-appsflyer-conversion-studio why-doesn%E2%80%99t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE0C8YXS1VW1T50ARJE0MP62=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE7SNR02VQDKG55QP06ECNAR=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="attribution-measurement-in-an-att-environment=medici%C3%B3n-de-la-atribuci%C3%B3n-en-un-entorno-att h_01HE0C8YXSXSX003X0671Z97KZ=medici%C3%B3n-de-la-atribuci%C3%B3n-en-un-entorno-att h_01HE0C8YXSCA8M57F1RG4CJ7HK=skan-solution-principles h_01HE0C8YXSSCTQJAPDE27FB1H8=att-principles h_01HE0C8YXS0BFA2M16D1Q2PQYW=which-dashboard-has-the-install ios-14-important-knowledge=conocimientos-importantes-de-ios-14 h_01HE0C8YXS3BH109DF1Y1KNK5P=conocimientos-importantes-de-ios-14 ios-14-and-skan-articles-and-links=art%C3%ADculos-y-enlaces-de-ios-14-y-skan h_01HE0C8YXSPZKBWXC51Z2636R0=art%C3%ADculos-y-enlaces-de-ios-14-y-skan h_01HE0C8YXSTCVA8YYR4BQVHVXS=ios-14-impact-on-attribution-and-measurement metrics=m%C3%A9tricas h_01HE0C8YXSJMYN81FKPCA8ATK7=m%C3%A9tricas deep-linking=enlaces-profundos h_01HE0C8YXS6ADG1SQCMVP0W69B=enlaces-profundos faq%E2%80%94ios-14=preguntas-frecuentes-ios-14 h_01HE0C8YXSV9VSK1NPG9RCTQW1=preguntas-frecuentes-ios-14 h_01HE0C8YXS1FFYQJ8YZXP9W9ZV=what-happens-to-an-app-using-an-sdk-version-before-v6 h_01HE0C8YXSKA0325YJSXV81ZB9=is-it-mandatory-to-display-the-att-prompt faq%E2%80%94skan=preguntas-frecuentes h_01HE0C8YXSQKH8ER1Q5VS6Z0NM=preguntas-frecuentes how-do-i-know-when-i%E2%80%99ll-receive-postbacks-and-if-they%E2%80%99ll-be-skan-3-or-skan-4=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXS44YXAN2DV2ZR03GE=how-do-i-know-when-i-ll-receive-postbacks-and-if-they-ll-be-skan-3-or-skan-4 h_01HE0C8YXSCWM892QH0N7YQ8HP=in-skan-am-i-limited-to-100-campaign-ids-per-ad-network h_01HE0C8YXSSWHV45M6P7SQGCRD=what-is-the-use-case-for-skan-raw-data h_01HE0C8YXS8GJKFC23S1R9TWW0=why-dont-the-conversion-values-i-receive-match-my-configuration-in-appsflyer-conversion-studio why-doesn%E2%80%99t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE0C8YXS1VW1T50ARJE0MP62=why-doesn-t-the-aggregate-data-in-my-skan-dashboard-match-the-raw-data-numbers-in-my-skan-data-locker-reports h_01HE7SNR02VQDKG55QP06ECNAR=ver-tambi%C3%A9n" />

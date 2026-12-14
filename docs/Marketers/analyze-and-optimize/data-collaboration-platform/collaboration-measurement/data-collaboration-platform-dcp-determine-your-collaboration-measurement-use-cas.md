@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2025-02-25T15:52:06Z'
-  edited_at: '2026-08-12T11:53:19Z'
+  edited_at: '2026-12-10T13:58:50Z'
   id: 32964487756561
   locale: es
   section: Collaboration measurement
@@ -72,10 +72,10 @@ Si la plataforma de la CMN es una aplicación, sigue las instrucciones que apare
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
 | Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
 | Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-engagement-inapp-events">Evento in-app de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de tareas de engagement</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -89,10 +89,10 @@ Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen a con
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
 | Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
 | Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de tareas de engagement</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -112,10 +112,10 @@ Si la plataforma del anunciante es una aplicación, sigue las instrucciones que 
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones on-site</Anchor></li></ul> |
-| Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-engagement-inapp-events">Evento in-app de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de tareas de engagements</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-engagement-inapp-events">Evento in-app de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de tareas de engagement</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -129,10 +129,10 @@ Si la plataforma del anunciante es un sitio web, sigue las instrucciones que apa
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones on-site</Anchor></li></ul> |
-| Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de la tarea de engagement</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de la tarea de ventanas de lookback</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| Engagements | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-engagement-source-scheme">Fuente de engagement</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-engagements-task">Configuración de tareas de engagement</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de tareas de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -156,19 +156,17 @@ Responde a la pregunta inicial eligiendo la respuesta correcta y sigue ampliando
 
 <div id="the-conversions-take-place-on-the-cmn-platform::e7b94fc0" />
 
-<Accordion title="Las conversiones se producen en la plataforma CMN">
+<Accordion title="Las conversiones se producen en la plataforma de la CMN">
 
-<div id="the-cmn-platform-is-an-app::76ead17" />
-
-<Accordion title="La plataforma CMN es una aplicación">
+<Accordion title="La plataforma de la CMN es una aplicación">
 
 Si la plataforma CMN es una aplicación, sigue las instrucciones que se indican a continuación para cada tarea:
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones on-site</Anchor></li></ul> |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de la tarea de campañas</Anchor></li></ul> |
-| Socios de medios | CMN | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
 | Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
@@ -183,10 +181,10 @@ Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen abajo
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones en el sitio</Anchor></li></ul> |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de la tarea de campañas</Anchor></li></ul> |
-| Socios de medios | CMN | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
+| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -196,7 +194,7 @@ Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen abajo
 
 <div id="the-conversions-take-place-on-the-advertiser-platform::aa9e89bf" />
 
-<Accordion title="Las conversiones se producen en la plataforma del anunciante">
+<Accordion title="Las conversiones tienen lugar en la plataforma del anunciante">
 
 <div id="the-advertiser-platform-is-an-app::d36436f5" />
 
@@ -206,10 +204,10 @@ Si la plataforma del anunciante es una aplicación, sigue las instrucciones que 
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones en el sitio</Anchor></li></ul> |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
-| Socios de medios | CMN | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de tareas de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de atribución retrospectiva</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -221,12 +219,12 @@ Si la plataforma del anunciante es una aplicación, sigue las instrucciones que 
 
 Si la plataforma del anunciante es un sitio web, sigue las instrucciones que aparecen a continuación para cada tarea:
 
-| Tarea | Preparado y configurado por | Cómo preparar | Cómo configurar |
+| Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
-| Socios de medios | CMN | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de tareas de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de atribución retrospectiva</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -242,20 +240,22 @@ Si la plataforma del anunciante es un sitio web, sigue las instrucciones que apa
 
 <div id="the-conversions-take-place-on-the-cmn-platform::7b0781d3" />
 
-<Accordion title="Las conversiones se producen en la plataforma CMN">
+<Accordion title="Las conversiones se producen en la plataforma de la CMN">
+
+<div id="the-cmn-platform-is-an-app::76ead17" />
 
 <div id="the-cmn-platform-is-an-app::413a6003" />
 
-<Accordion title="La plataforma CMN es una aplicación">
+<Accordion title="La plataforma de la CMN es una aplicación">
 
-Si la plataforma CMN es una aplicación, sigue las instrucciones que aparecen a continuación para cada tarea:
+Si la plataforma CMN es una aplicación, sigue las instrucciones que se indican a continuación para cada tarea:
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones en el sitio</Anchor></li></ul> |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de la tarea de campañas</Anchor></li></ul> |
-| Socios de medios | AppsFlyer | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN/Anunciante | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de las ventanas de lookback</Anchor></li></ul> |
+| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN/Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -265,14 +265,14 @@ Si la plataforma CMN es una aplicación, sigue las instrucciones que aparecen a 
 
 <Accordion title="La plataforma CMN es un sitio web">
 
-Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen a continuación para cada tarea:
+Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen abajo para cada tarea:
 
 | Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones en el sitio</Anchor></li></ul> |
-| Campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de la tarea de campañas</Anchor></li></ul> |
-| Socios de medios | AppsFlyer | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de las ventanas de lookback</Anchor></li></ul> |
+| Conversiones | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | CMN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -286,16 +286,16 @@ Si la plataforma CMN es un sitio web, sigue las instrucciones que aparecen a con
 
 <div id="h_01K3BAV1SP7RWP7K9TM7Y6MJVX" />
 
-<Accordion title="La plataforma del anunciante es una app">
+<Accordion title="La plataforma del anunciante es una aplicación">
 
-Si la plataforma del anunciante es una app, sigue las instrucciones que aparecen a continuación para cada tarea:
+Si la plataforma del anunciante es una aplicación, sigue las instrucciones que aparecen abajo para cada tarea:
 
-| Tarea | Preparado y configurado por | Aprende cómo prepararte | Aprende cómo configurar |
+| Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones on-site</Anchor></li></ul> |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de la tarea de campañas</Anchor></li></ul> |
-| Socios de medios | AppsFlyer | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de las ventanas de lookback</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#prepare-conversion-inapp-events">Evento in-app de conversión</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 
@@ -307,12 +307,12 @@ Si la plataforma del anunciante es una app, sigue las instrucciones que aparecen
 
 Si la plataforma del anunciante es un sitio web, sigue las instrucciones que aparecen a continuación para cada tarea:
 
-| Tarea | Preparado y configurado por | Aprende cómo prepararte | Aprende cómo configurar |
+| Tarea | Preparado y configurado por | Aprende a preparar | Aprende a configurar |
 | --- | --- | --- | --- |
-| Conversiones | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de la tarea de conversiones on-site</Anchor></li></ul> |
-| Campañas | AppsFlyer | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
-| Socios de medios | AppsFlyer | No relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de tareas de partners de medios</Anchor></li></ul> |
-| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de atribución retrospectiva</Anchor></li></ul> |
+| Conversiones | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#the-conversion-source-scheme">Fuente de conversión (personalizada)</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-conversions-task#configurar-las-conversiones-de-campañas-on-site">Configuración de tareas de conversiones en el sitio</Anchor></li></ul> |
+| campañas | Anunciante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/data-collaboration-platform-dcp-prepare-collaboration-measurement#preparar-la-fuente-de-mapeo-de-la-campaña">Fuente de mapeo de campaña</Anchor></li></ul> | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-campaigns-task">Configuración de tareas de campañas</Anchor></li></ul> |
+| Socios de medios | Anunciante | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-media-partners-task">Configuración de la tarea de partners de medios</Anchor></li></ul> |
+| Ventanas de lookback | CMN | No es relevante | <ul><li><Anchor target="_blank" href="/marketers/es/docs/set-up-the-lookback-windows-task">Configuración de ventanas de lookback</Anchor></li></ul> |
 
 </Accordion>
 

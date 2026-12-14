@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-06T15:26:00Z'
-  edited_at: '2026-09-29T00:05:48Z'
+  edited_at: '2026-12-10T14:04:46Z'
   id: 25707682812561
   locale: es
   section: Google Analytics
@@ -23,13 +23,13 @@ x-zendesk:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Esta integración funciona con aplicaciones de iOS y Android que ya tienen implementado el [SDK de Google Analytics para Firebase](https://firebase.google.com/docs/analytics). Para que la integración tenga éxito, el SDK de AppsFlyer debe recopilar el valor `app_instance_id` del SDK de Firebase. Consulta las instrucciones sobre [cómo recuperar el ID de instancia de la aplicación del SDK de Firebase](#5-retrieve-app-instance-id-in-appsflyer-sdk).
 
 <div id="how-does-it-work" />
 
-## ¿Cómo funciona?
+## ¿Cómo Funciona?
 
 * Cuando ocurre una nueva instalación, AppsFlyer envía los detalles del punto de contacto: fuente de medios, nombre de la campaña e ID de la campaña a GA4. También envía el `app_instance_id` del SDK de Firebase para asegurar que el punto de contacto se registre en GA4 para ese usuario.
 * Cuando ocurre un evento in-app, GA4 atribuirá el evento al último punto de contacto.
@@ -44,19 +44,19 @@ Sigue las instrucciones a continuación para configurar la integración con Goog
 
 **Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">ponerte en contacto con el partner</Anchor> y abrir una cuenta con él.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Collaborate > Partner Integrations > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Collaborate > Partner Integrations > Active integrations** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
 3. Busca Google Analytics (GA4) y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   Nota: El selector **debe permanecer activado (activo) mientras trabajes con Google Analytics (GA4)**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas pertinentes, como se describe a continuación.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración.   
+   Nota: El selector **debe permanecer activado (activo) mientras trabajes con Google Analytics (GA4)**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Más información</Anchor>
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación.
 
 La configuración de Google Analytics solo incluye la pestaña **Integración**.
 
-Para ver una descripción detallada del encabezado de la ventana de configuración del partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
+Para ver una descripción detallada del Partner Configuration Window Header, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 </Accordion>
 
@@ -68,7 +68,7 @@ Configura los siguientes ajustes:
 
    **Nota:** El selector debe estar <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">(activado)</Anchor> mientras trabajes con el partner.
 
-   Para obtener más detalles sobre la activación del partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+   Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
 2. En **ID de la aplicación de Firebase,** introduce el identificador de la aplicación de Firebase. Para saber cómo localizar el ID de la aplicación de Firebase, consulta <Anchor target="_blank" href="https://firebase.google.com/support/faq#find-app-id">la documentación de Firebase</Anchor>.
 3. En **API Secret,** introduce la API Secret que se usa para autenticar los postbacks a Google Analytics. Una API Secret se genera a través de la interfaz de usuario de Google Analytics. Para ver, editar o crear un secreto, sigue las instrucciones de la <Anchor target="_blank" href="https://support.google.com/analytics/answer/9814495?sjid=5179426966283787649-EU">documentación de Google</Anchor>. **Cuando se te indique seleccionar un flujo de datos web, elige un flujo de datos de Android o iOS en su lugar.**
 4. Activa **Customer User ID** para enviar el ID de usuario del cliente (CUID) en lugar del ID de publicidad (IDFA).
@@ -76,7 +76,7 @@ Configura los siguientes ajustes:
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > El postback de instalación incluye solo los detalles del punto de contacto (fuente de medios, nombre de campaña e ID de campaña).
 
@@ -84,7 +84,7 @@ Configura los siguientes ajustes:
 
 <Accordion title="3. Configurar postbacks predeterminados">
 
-AppsFlyer puede enviar postbacks automáticos a GA4 después de las instalaciones de usuarios, incluidas tanto las instalaciones como los re-engagements (incluidas las reatribuciones). Los re-engagements se producen cuando un usuario que ya tiene la aplicación instalada la abre después de hacer clic en un enlace de campaña. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks predeterminados</Anchor>.
+AppsFlyer puede enviar postbacks automáticos a GA4 después de las instalaciones de usuarios, incluidas tanto las instalaciones como los re-engagements (incluidas las reatribuciones). Los re-engagements se producen cuando un usuario que ya tiene la aplicación instalada la abre después de hacer clic en un enlace de campaña. Saber más sobre los <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#default-postbacks">postbacks por defecto</Anchor>.
 
 </Accordion>
 
@@ -94,20 +94,20 @@ En la pestaña **Integración**, mapea los eventos in-app de AppsFlyer a los eve
 
 > 📘 **Note**
 >
-> **Nota:**
+> **Advertencia**
 >
 > * Los postbacks para eventos in-app móviles enviados a través de S2S no son compatibles.
 > * GA4 no deduplica eventos enviados desde el SDK de Firebase y AppsFlyer. Recomendamos configurar postbacks de eventos in-app solo para eventos que no se envían ya a GA4 a través del SDK de Firebase.
 
 1. Activa los **postbacks de eventos in-app**.
-2. Haz clic en **Agregar evento** para añadir un evento del SDK a la lista. En la siguiente tabla se describen los campos que debes completar:
+2. Haz clic en **Añadir evento** para agregar un evento de SDK a la lista. La siguiente tabla describe los campos que debes completar:
 
-| Nombre del parámetro | Description |
+| Nombre de parámetro | Descripción |
 | --- | --- |
-| **Evento de AppsFlyer** | El nombre del evento, tal como se recibe desde el SDK de AppsFlyer integrado en tu app.<br /><br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a verificar.</li><li>Escríbelo en **Evento de AppsFlyer** y, a continuación, haz clic en **Crear personalizado**.</li></ul>Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación personalizada de eventos.</Anchor> |
-| **Asignado al evento de socio** | El nombre o ID único de cada evento, definido por el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** Obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
-| **Para usuarios de** | Seleccione la opción de envío para el evento:<ul><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks de eventos atribuidos a cualquier partner, así como eventos orgánicos.</li></ul> |
-| **incluye** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí, sin ningún valor del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros, **excluyendo** el valor de ingresos.</li></ul> |
+| **Evento de AppsFlyer** | El nombre del evento, tal como se recibe desde el SDK de AppsFlyer integrado en tu app.<br /><br />**Consejo**: ¿No ves el evento que estás buscando?<ul><li>Asegúrate de activar el evento en un dispositivo con una instalación no orgánica y vuelve a comprobarlo.</li><li>Escríbelo en **Evento de AppsFlyer**, y luego haz clic en **Crear personalizado**.</li></ul>Leer más sobre la <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#eventos-personalizados">asignación personalizada de eventos.</Anchor> |
+| **asignado al evento de partner** | El ID o nombre único de cada evento, tal y como lo defina el partner. Existen varias configuraciones de asignación:<ul><li>**Campo de texto:** obtén el ID del evento correspondiente del partner.</li><li>**Cuadro desplegable:** selecciona el evento de AppsFlyer predefinido más adecuado.</li><li>**Tal como está**: envía los eventos tal como están, sin asignación de nombres.</li></ul> |
+| **para usuarios de** | Selecciona la opción de envío para el evento:<ul><li>**Todas las fuentes de medios, incluidas las orgánicas**: envía postbacks para eventos atribuidos a cualquier partner, así como para eventos orgánicos.</li></ul> |
+| **Incluyendo** | <ul><li>**Sin datos (predeterminado)**: envía solo el evento en sí sin los valores del evento.</li><li>**Valores e ingresos**: envía todos los parámetros del evento, **incluido** el valor de ingresos (si existe en el evento).</li><li>**Valores sin ingresos**: envía todos los parámetros **excluyendo** el valor de ingresos.</li></ul> |
 
 3. [Opcional] Haz clic en el icono **Agregar condición** (<Image alt="condition-2.png" src="https://files.readme.io/959329be2b1286507b5c87b033785e91ab135592ae37cf3200539400832490c0-25709762755857.png" width="19px" />) para <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration#postbacks-condicionales-de-eventos-in-app">establecer condiciones</Anchor> para un evento.
 4. Haz clic en **Guardar integración**.
@@ -124,7 +124,7 @@ Después de haber configurado el mapeo de eventos in-app, envía a tu desarrolla
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > No utilices ninguno de los [eventos reservados de Google](#nombres-reservados-de-eventos-de-google) como nombres para eventos personalizados de Google Analytics.
 
@@ -132,7 +132,7 @@ Después de haber configurado el mapeo de eventos in-app, envía a tu desarrolla
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > Es obligatorio incluir todos los parámetros de evento AF predefinidos dentro de la definición del evento exactamente como se enumeran en la tabla; no hacerlo resultará en que Google Analytics rechace el postback.
 
@@ -156,7 +156,7 @@ La siguiente tabla incluye todos los eventos de Google Analytics y sus parámetr
 | af\_level\_achieved | [level\_up](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#level_up) |  |
 | af\_login | [Iniciar sesión](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#login) |  |
 |  | [post\_score](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#post_score) | af\_user\_score |
-| af\_compra | [purchase](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#purchase) | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content">af\_content</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_receipt_id">af\_receipt\_id</Anchor> |
+| af\_compra | [compra](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#purchase) | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content">af\_content</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_receipt_id">af\_receipt\_id</Anchor> |
 |  | [refund](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#refund) | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content">af\_content</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_receipt_id">af\_receipt\_id</Anchor> |
 |  | [remove\_from\_cart](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#remove_from_cart) | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_currency">af\_currency</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_revenue">af\_revenue</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_price">af\_price</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content_id">af\_content\_id</Anchor>, <Anchor target="_blank" href="/marketers/es/docs/in-app-events-event-structure#af_content">af\_content</Anchor> |
 |  | [screen\_view](https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference/events#screen_view) |  |
@@ -213,7 +213,7 @@ Los siguientes nombres de eventos están reservados y no se pueden usar como nom
 * `recepción_de_notificación`
 * `envío_de_notificación`
 * `actualización_del_sistema_operativo`
-* `inicio_de_sesión`
+* `session_start`
 * `engagement_del_usuario`
 
 </Accordion>
@@ -229,7 +229,7 @@ Deja que tu desarrollador implemente el código para:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > `setAdditionalData` (Android / Unity / React Native) y `customData` (iOS) aceptan un **mapeo de pares clave-valor**. Envía tanto `app_instance_id` como `ga_session_id` **juntos en el mismo mapeo**, para que se incluyan ambos valores. Si los envías en llamadas **independientes** a `setAdditionalData`, la última sobrescribirá la anterior.
 
@@ -325,7 +325,7 @@ Deja que tu desarrollador implemente el código para:
 
 > 🚧 **Important**
 >
-> **Importante:**
+> **Dos puntos (:)**
 >
 > `setAdditionalData` (Android / Unity / React Native) y `customData` (iOS) aceptan un **mapeo de pares clave-valor**. Si tu aplicación envía tanto `app_instance_id` como `ga_session_id` (consulta el [paso 5](#5-retrieve-app-instance-id-in-appsflyer-sdk)), **envíalos juntos en el mismo mapeo** para que se incluyan ambos valores. Si los envías en llamadas **independientes** a `setAdditionalData`, la última sobrescribirá la anterior.
 

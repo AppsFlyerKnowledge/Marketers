@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2020-10-12T19:26:09Z'
-  edited_at: '2026-08-12T12:26:26Z'
+  edited_at: '2026-12-10T14:28:10Z'
   id: 360014225577
   locale: es
   section: Incrementality for remarketing
@@ -46,9 +46,9 @@ La incrementalidad es una función premium. Después de suscribirte, sigue estos
 |  | Pasos |
 | --- | --- |
 | 1 | [**Conoce tus objetivos de prueba**](/docs/run-an-incrementality-for-remarketing-experiment#know-your-test-objectives)<br /><br />Maximiza la utilidad de los resultados de tu experimento definiendo objetivos de prueba claros y una hipótesis para el resultado. |
-| 2 | [**Crea la audiencia objetivo y divide los grupos**](/docs/run-an-incrementality-for-remarketing-experiment#create-the-target-audience-and-split-groups)<br /><br />En <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor>:<ul><li>Configura la audiencia.</li><li>Conéctala a redes publicitarias.</li><li>La audiencia se divide automáticamente en grupos de prueba y de control mediante un interruptor habilitado (para suscriptores de Incrementality, en audiencias creadas después del 11 de enero de 2023).AppsFlyer Audiences sube a los miembros del grupo de prueba a las redes publicitarias y reserva a los miembros del grupo de control.</li></ul> |
+| 2 | [**Crea la audiencia objetivo y divide los grupos**](/docs/run-an-incrementality-for-remarketing-experiment#create-the-target-audience-and-split-groups)<br /><br />En <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Audiencias</Anchor>:<ul><li>Configura la audiencia.</li><li>Conéctala a redes publicitarias.</li><li>La audiencia se divide en grupos de prueba y control automáticamente, a través de una opción habilitada (para los suscriptores de incrementalidad, en audiencias creadas después del 11 de enero de 2023).<br />AppsFlyer Audiences sube a los miembros del grupo de prueba a las redes publicitarias y reserva a los miembros del grupo de control.</li></ul> |
 | 3 | [**Lanza la campaña y el experimento**](/docs/run-an-incrementality-for-remarketing-experiment#launch-the-campaign-and-experiment)<ul><li>En las redes publicitarias, crea y lanza una campaña dirigida a los usuarios de la audiencia.</li><li>El experimento de Incrementalidad se genera automáticamente (para suscriptores de Incrementalidad).</li></ul>Los participantes del grupo de prueba están expuestos a anuncios. El grupo de control no lo está. |
-| 4 | [**Analiza los resultados**](/docs/run-an-incrementality-for-remarketing-experiment#analyze-the-results)<ul><li>El análisis de Incrementalidad se muestra en el <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#dashboard-de-incrementality">panel de Incrementalidad</Anchor>.</li><li>Los datos de usuario a nivel de fila están disponibles en los <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#reportes-de-raw-data">informes de datos sin procesar de Incrementalidad</Anchor> (a través de Data Locker).</li></ul>Los conocimientos adquiridos de experimentos de Incrementalidad bien realizados te permiten optimizar tus campañas de marketing para lograr un impacto positivo máximo. Por ejemplo, pueden ayudarte a identificar el mejor mensaje para una audiencia objetivo, el diseño más creativo o promoción, la fuente de medios más efectiva y más. |
+| 4 | [**Analiza los resultados**](/docs/run-an-incrementality-for-remarketing-experiment#analyze-the-results)<ul><li>El análisis de Incrementalidad se muestra en el <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#dashboard-de-incrementality">panel de Incrementalidad</Anchor>.</li><li>Los datos de usuario a nivel de fila están disponibles en los <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#skan-general">informes de datos sin procesar de Incrementalidad</Anchor> (a través de Data Locker).</li></ul>Los conocimientos adquiridos de experimentos de Incrementalidad bien realizados te permiten optimizar tus campañas de marketing para lograr un impacto positivo máximo. Por ejemplo, pueden ayudarte a identificar el mejor mensaje para una audiencia objetivo, el diseño más creativo o promoción, la fuente de medios más efectiva y más. |
 
 <div id="set-up-the-experiment" />
 
@@ -56,13 +56,13 @@ La incrementalidad es una función premium. Después de suscribirte, sigue estos
 
 <div id="know-your-test-objectives" />
 
-<Accordion title="Define los objetivos de tu prueba">
+<Accordion title="Conoce tus objetivos de prueba">
 
 Como en cualquier experimento, es esencial definir exactamente qué estás evaluando (variables) y cuál es el resultado que esperas obtener (la hipótesis). La siguiente tabla proporciona pautas y mejores prácticas para diseñar tu experimento:
 
 | Variables/Hipótesis | Pautas y mejores prácticas |
 | --- | --- |
-| Audiencia | Describe la audiencia que estás evaluando. Selecciona una audiencia que ya hayas configurado en Audiencias de AppsFlyer, o crea una nueva que cumpla con tus criterios de prueba. |
+| audiencia | Describe la audiencia que estás evaluando. Selecciona una audiencia que ya hayas configurado en Audiencias de AppsFlyer, o crea una nueva que cumpla con tus criterios de prueba. |
 | Tamaño de la audiencia | Selecciona una audiencia con una amplia base de usuarios y un evento con altas tasas de conversión. Un tamaño de muestra grande tiene más probabilidades de producir <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#statistical-significance">resultados estadísticamente significativos</Anchor>.<br /><br />**Mejor práctica:** Una audiencia de al menos 50.000 usuarios, divididos entre 1 y 3 redes publicitarias más el grupo de control. |
 | Campaña | Describe la campaña (mensajes, incentivos, etc.). |
 | Porcentaje del grupo de control | El grupo de control se establece automáticamente en el 15% del tamaño de la audiencia (la mejor práctica es entre el 15% y el 25%). |
@@ -79,7 +79,7 @@ Como en cualquier experimento, es esencial definir exactamente qué estás evalu
 >
 > | Variables/Hipótesis | Ejemplo |
 > | --- | --- |
-> | Audiencia | Usuarios que completaron el registro pero no realizaron una compra |
+> | audiencia | Usuarios que completaron el registro pero no realizaron una compra |
 > | Tamaño de la audiencia | 100.000 |
 > | Campaña | Una campaña que ofrece un vale de descuento a los usuarios que compran durante un periodo específico. |
 > | Porcentaje del grupo de control | 15% del tamaño de la audiencia |
@@ -97,8 +97,7 @@ Una vez que hayas definido tus objetivos, el siguiente paso es configurar la aud
 1. En Audiencias de AppsFlyer, <Anchor target="_blank" href="/marketers/es/docs/audiences-guide#crear-y-gestionar-las-audiencias">crea una audiencia</Anchor> (o puedes dividir una audiencia existente que cumpla con los requisitos de tu diseño experimental).
 2. En la pestaña **Conectar** de la audiencia seleccionada:
    * Conecta la audiencia con 1-3 socios de redes publicitarias.
-   * Asegúrate de que el conmutador que <Anchor target="_blank" href="/marketers/es/docs/audiences-guide#audience-split-and-control-groups">divide la audiencia</Anchor> esté habilitado (se activa **automáticamente para los suscriptores de Incrementality, en audiencias creadas después del 11 de enero de 2023**). Si no es así, haz clic en el conmutador para habilitarlo.  
-
+   * Asegúrate de que el conmutador que <Anchor target="_blank" href="/marketers/es/docs/audiences-guide#audience-split-and-control-groups">divide la audiencia</Anchor> esté habilitado (se activa **automáticamente para los suscriptores de Incrementality, en audiencias creadas después del 11 de enero de 2023**). Si no es así, haz clic en el botón para habilitarlo.  
      <Image align="center" alt="Medir_impacto_inc_toggle.jpg" src="https://files.readme.io/a04b3be68fcc00d62e6a92391fbbea685ca2bfcbf83bd5678660c6a1b8c58fc2-30780493858065.jpg" />
    * El grupo de control se establece automáticamente al 15% (recomendado).
    * El resto de la audiencia se divide automáticamente de forma equitativa entre los socios de red publicitaria seleccionados.
@@ -128,7 +127,7 @@ En Google Ads, se denomina “Expansión de audiencia”.
 
 <div id="launch-the-campaign-and-experiment" />
 
-<Accordion title="Lanza la campaña y experimenta">
+<Accordion title="Lanza la campaña y el experimento">
 
 **Realiza las siguientes acciones:**
 
@@ -138,7 +137,7 @@ En Google Ads, se denomina “Expansión de audiencia”.
 
 El primer paso es crear una campaña que apunte a los usuarios de tu audiencia y lanzarla en la red publicitaria correspondiente (para cada red donde se cargue la audiencia).
 
-* **¡Importante!** Para obtener resultados de prueba precisos, configura la campaña para que se dirija **únicamente** a los usuarios de la audiencia en prueba; no incluyas usuarios de otras fuentes.
+* **Nota:** Para obtener resultados de prueba precisos, configura la campaña para que se dirija **únicamente** a los usuarios de la audiencia en prueba; no incluyas usuarios de otras fuentes.
 * Si la audiencia probada es nueva, puede tardar hasta 24 horas en estar disponible en la plataforma de la red publicitaria.
 
 <div id="2-ensure-the-correct-campaign-is-linked-to-the-experiment" />
@@ -220,18 +219,18 @@ Si eres suscriptor de Incrementalidad y creaste tu audiencia después del 11 de 
 
 <div id="analyze-the-results" />
 
-<Accordion title="Analizar los resultados">
+<Accordion title="Analiza los resultados">
 
 Los resultados iniciales del experimento están disponibles en el <Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#dashboard-de-incrementality">panel de incrementabilidad</Anchor> aproximadamente 48 horas después del lanzamiento de las campañas conectadas en las redes publicitarias (actualizada <Anchor target="_blank" href="/marketers/es/docs/about-data-freshness-and-timezone-support#eod">diariamente</Anchor>). Podría ver <Anchor target="_blank" href="/marketers/es/docs/understand-incrementality-for-remarketing-experiment-alerts">alertas en la página del experimento</Anchor> que le ayuden a identificar problemas que comprometan la precisión de los resultados y sugieran acciones a tomar para resolverlos.
 
-<Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#reportes-de-raw-data">Los informes de datos sin procesar de incrementabilidad</Anchor> están disponibles a través de Data Locker.
+<Anchor target="_blank" href="/marketers/es/docs/incrementality-for-remarketing-overview#skan-general">Los informes de datos sin procesar de incrementabilidad</Anchor> están disponibles a través de Data Locker.
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
-> * <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Guía de audiencias</Anchor>
+> * <Anchor target="_blank" href="/marketers/es/docs/audiences-guide">Guía de Audiences</Anchor>
 
-<div data-zendesk-anchors="overview=sobre-el-experimento h_01HARVCSMM80QXXXKJC8TX7CKC=sobre-el-experimento get-started=comienza h_01HARVCSMMYJVN6GJ3TB46P8AC=comienza set-up-the-experiment=configura-el-experimento h_01HARVCSMMMAJ6VTYHZ2ZJ5HNS=configura-el-experimento h_01HARVCSMM9P2HN5WA9C16PA5E=know-your-test-objectives h_01HARVCSMM2THH54JH58GM1K57=ejemplo h_01HARVCSMM77RV7NM9K7D5FJM5=create-the-target-audience-and-split-groups check-for-audience-expansion-features=revisa-las-funciones-de-expansi%C3%B3n-de-audiencia h_01HARVCSMMXNE4NCWSQZ9SHK1J=revisa-las-funciones-de-expansi%C3%B3n-de-audiencia h_01HARVCSMMH11D6RKDZQZ3WVZ6=launch-the-campaign-and-experiment 1-configure-campaigns-on-ad-networks=1-configura-campa%C3%B1as-en-redes-publicitarias h_01HARVCSMMVXJWCT2BX3CVC3VT=1-configura-campa%C3%B1as-en-redes-publicitarias 2-link-campaigns-to-experiment=2-aseg%C3%BArese-de-que-la-campa%C3%B1a-correcta-est%C3%A9-vinculada-al-experimento h_01HARVCSMNAWNYEY83NC6Y5XV4=2-aseg%C3%BArese-de-que-la-campa%C3%B1a-correcta-est%C3%A9-vinculada-al-experimento manually-create-an-experiment=crear-manualmente-un-experimento h_01HARVCSMNZVWK8Z36ER1HH10W=crear-manualmente-un-experimento h_01HARVCSMN5944HRD9N7YEKT3P=notas h_01HARVCSMNS961WKFX280J3R2X=analyze-the-results h_01HE7RBMSE1RHVSJC7B7FZG8SJ=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="overview=sobre-el-experimento h_01HARVCSMM80QXXXKJC8TX7CKC=sobre-el-experimento get-started=comienza h_01HARVCSMMYJVN6GJ3TB46P8AC=comienza set-up-the-experiment=configura-el-experimento h_01HARVCSMMMAJ6VTYHZ2ZJ5HNS=configura-el-experimento h_01HARVCSMM9P2HN5WA9C16PA5E=know-your-test-objectives h_01HARVCSMM2THH54JH58GM1K57=ejemplo h_01HARVCSMM77RV7NM9K7D5FJM5=create-the-target-audience-and-split-groups check-for-audience-expansion-features=revisa-las-funciones-de-expansi%C3%B3n-de-audiencia h_01HARVCSMMXNE4NCWSQZ9SHK1J=revisa-las-funciones-de-expansi%C3%B3n-de-audiencia h_01HARVCSMMH11D6RKDZQZ3WVZ6=launch-the-campaign-and-experiment 1-configure-campaigns-on-ad-networks=1-configura-campa%C3%B1as-en-redes-publicitarias h_01HARVCSMMVXJWCT2BX3CVC3VT=1-configura-campa%C3%B1as-en-redes-publicitarias 2-link-campaigns-to-experiment=2-aseg%C3%BArese-de-que-la-campa%C3%B1a-correcta-est%C3%A9-vinculada-al-experimento h_01HARVCSMNAWNYEY83NC6Y5XV4=2-aseg%C3%BArese-de-que-la-campa%C3%B1a-correcta-est%C3%A9-vinculada-al-experimento manually-create-an-experiment=crear-manualmente-un-experimento h_01HARVCSMNZVWK8Z36ER1HH10W=crear-manualmente-un-experimento h_01HARVCSMN5944HRD9N7YEKT3P=notas h_01HARVCSMNS961WKFX280J3R2X=analyze-the-results h_01HE7RBMSE1RHVSJC7B7FZG8SJ=ver-tambi%C3%A9n" />

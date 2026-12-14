@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-06-11T09:28:10Z'
-  edited_at: '2026-11-08T14:00:52Z'
+  edited_at: '2026-12-10T14:08:15Z'
   id: 16062655361937
   locale: es
   section: SSO authentication
@@ -51,7 +51,7 @@ El primer paso para configurar el proceso de SSO de AppsFlyer se realiza en la p
      * **ACS URLs:** Introduce el siguiente enlace usando el ID de tu cuenta de AppsFlyer:   
        `https://hq1.appsflyer.com/auth/sso-callback/<Introduce aquí el ID de tu cuenta de AppsFlyer>`
      * **ID de entidad:** Introduce el siguiente enlace: <Anchor target="_blank" href="https://hq1.appsflyer.com">https://hq1.appsflyer.com</Anchor>
-4. Haga clic en **Guardar**.
+4. Haz clic en **Guardar**.
 5. En la pestaña **Configuration**:
    1. Haz clic en **Download Metadata**.
    2. En la esquina superior derecha, haz clic en el icono Editar y rellena los siguientes campos:
@@ -68,11 +68,11 @@ El primer paso para configurar el proceso de SSO de AppsFlyer se realiza en la p
         * Selecciona **Importar** y sube el <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#obtaining-the-appsflyer-certificate-from-the-metadata-url">certificado de cifrado de AppsFlyer</Anchor>. Este certificado está firmado por AppsFlyer y se utiliza tanto para cifrar como para firmar la solicitud.  
           **Nota:** Puedes subir el certificado de AppsFlyer firmado por Amazon. Contacta con tu CSM para obtener este certificado.
         * Selecciona **Enforced Signed Authn Request**.
-6. Haga clic en **Guardar**.
+6. Haz clic en **Guardar**.
 7. En la pestaña **Attribute Mappings**, haz clic en el icono de edición y selecciona **Email Address** en **PingOne Mappings**.
 
    <Image align="center" alt="ping-identity" src="https://files.readme.io/b93ac5463868c8f5f7760b60492a30f7ae59c52b766e76ef57fbe42e00f4bf2b-16292200523025.png" width="620px" />
-8. Haga clic en **Guardar**.
+8. Haz clic en **Guardar**.
 
 </Accordion>
 
@@ -101,7 +101,7 @@ Ahora que ya has creado la aplicación SAML de Ping Identity, crea grupos de usu
    1. Introduce el nombre y la dirección de correo electrónico del usuario.
    2. Selecciona **Administrator Population**.
    3. Crea una contraseña de un solo uso para el usuario o haz clic en **Generate Password** para generar una para el usuario. Cuando el usuario acceda a Ping Identity, tendrá que crear
-   4. Haga clic en **Guardar**.
+   4. Haz clic en **Guardar**.
 3. Haz clic en el botón Editar de **Groups**, marca el grupo para añadir el usuario y haz clic en **Save**.
 4. Haz clic en la pestaña **Roles** > **Grant roles**, selecciona los roles para el usuario y haz clic en **Save**.
 
@@ -136,14 +136,14 @@ Ahora que ya has creado la aplicación SAML de Ping Identity, crea grupos de usu
 
 <Accordion title="Completa el proceso en AppsFlyer">
 
-Después de configurar la parte del IdP, regresa a AppsFlyer para <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">completar la configuración</Anchor>. Después, puedes hacer <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">una prueba</Anchor> para comprobar que funciona.
+Ahora que ya has configurado la parte del IdP, vuelve a AppsFlyer para <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">completar la configuración</Anchor>. A continuación, puedes <Anchor target="_blank" href="/marketers/es/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">probarlo</Anchor> para comprobar que funciona.
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **Véase también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="https://docs.pingidentity.com/r/en-us/pingfederate-112/pf_ident_provid_sso_config">Documentación de configuración de SSO de Ping Identity</Anchor>
 
-<div data-zendesk-anchors="h_01HDP087XSDCY9W577GARNQ5GS=create-the-appsflyer-app-in-ping h_01HDP087XSRYXKE5TW7HYR3NYZ=create-ping-groups h_01HDP087XSKBVDREY0YZ27CG8T=create-ping-identity-users-and-assign-them-to-groups-and-roles h_01HDP087XSQPN3DAH8HAKMH3GS=provide-access-to-your-groups-and-activate-the-app provide-access-to-your-groups=concede-acceso-a-tus-grupos h_01HDP087XST1C28TEJXF3X8XK4=concede-acceso-a-tus-grupos activate-the-app=activa-la-aplicaci%C3%B3n h_01HDP087XSMBE3G6A4DSQ1WHBT=activa-la-aplicaci%C3%B3n h_01HDP087XS1S0XC5W74MK2AYY3=complete-the-process-in-appsflyer h_01HDP0ARX3NJZWBK0KC9Q64MG8=v%C3%A9ase-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HDP087XSDCY9W577GARNQ5GS=create-the-appsflyer-app-in-ping h_01HDP087XSRYXKE5TW7HYR3NYZ=create-ping-groups h_01HDP087XSKBVDREY0YZ27CG8T=create-ping-identity-users-and-assign-them-to-groups-and-roles h_01HDP087XSQPN3DAH8HAKMH3GS=provide-access-to-your-groups-and-activate-the-app provide-access-to-your-groups=concede-acceso-a-tus-grupos h_01HDP087XST1C28TEJXF3X8XK4=concede-acceso-a-tus-grupos activate-the-app=activa-la-aplicaci%C3%B3n h_01HDP087XSMBE3G6A4DSQ1WHBT=activa-la-aplicaci%C3%B3n h_01HDP087XS1S0XC5W74MK2AYY3=complete-the-process-in-appsflyer h_01HDP0ARX3NJZWBK0KC9Q64MG8=ver-tambi%C3%A9n" />

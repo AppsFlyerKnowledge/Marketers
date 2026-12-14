@@ -1,5 +1,5 @@
 ---
-title: Eventos de aplicación recomendados para educación en línea
+title: Eventos recomendados para apps de educación online
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-04-28T12:35:57Z'
-  edited_at: '2026-08-12T12:01:36Z'
+  edited_at: '2026-12-10T14:06:04Z'
   id: 360019794378
   locale: es
   section: In-app events
@@ -37,12 +37,12 @@ Registrar estos eventos puede ayudarte a determinar:
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > * Asegúrate de leer las <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#configuración-de-eventos-in-app">instrucciones</Anchor> para marketers sobre la implementación de eventos in-app.
 > * Para agilizar el proceso de implementación, usa nuestro <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=online_education">generador de eventos in-app</Anchor>. Esta herramienta incluye todos los eventos in-app típicos que se describen en este artículo y te permite modificar los eventos de acuerdo con tus necesidades comerciales. Una vez completado, comparte el archivo con tu desarrollador.
 > * Para cada evento recomendado incluido en este artículo, hay <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=online_education&view=code">ejemplos de código</Anchor> para desarrolladores de iOS, Android y Unity.
-> * Puedes encontrar instrucciones detalladas para tu desarrollador en el **<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">centro para desarrolladores de AppsFlyer</Anchor>.**
+> * Encontrarás instrucciones detalladas para tu desarrollador en el <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**centro para desarrolladores de AppsFlyer**</Anchor>.
 >
 > Para más información sobre cómo registrar eventos in-app, consulta la <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview">guía Eventos in-app enriquecidos</Anchor>.
 
@@ -52,13 +52,13 @@ Registrar estos eventos puede ayudarte a determinar:
 
 ## Estructuras recomendadas para eventos predefinidos
 
-La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de educación en línea. Cada estructura incluye un nombre de evento predefinido y los parámetros del evento sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
+La siguiente sección proporciona una lista de estructuras de eventos que son típicas de la vertical de educación en línea. Cada estructura incluye un tipo de evento predefinido y los parámetros del evento predefinidos sugeridos para usar. Ten en cuenta que los eventos in-app pueden incluir cualquier parámetro de evento que cumpla con las necesidades de tu negocio.
 
 <div id="login-af_login" />
 
 <Accordion title="Acceso (af_login)">
 
-**Finalidad**
+**Objetivo**
 
 Comprender la retención de tus usuarios registrados.
 
@@ -76,7 +76,7 @@ Se puede enviar sin ningún parámetro adicional.
 
 <Accordion title="Registro completo (af_complete_registration)">
 
-**Finalidad**
+**Objetivo**
 
 Descubrir cuántos usuarios instalaron la aplicación y completaron el proceso de registro, y qué métodos de registro prefieren tus usuarios.
 
@@ -96,7 +96,7 @@ Cuando el usuario completa el proceso de registro.
 
 <Accordion title="Finalización del tutorial (af_tutorial_completion)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar este evento puede ayudarte a determinar:
 
@@ -123,7 +123,7 @@ Registrar este evento puede ayudarte a determinar:
 
 <Accordion title="Compra (af_purchase)">
 
-**Finalidad**
+**Objetivo**
 
 Registrar las compras in-app realizadas por los usuarios puede ayudarte a:
 
@@ -144,7 +144,7 @@ Cuando el usuario llega a la página de agradecimiento después de una compra ex
 | <Anchor target="_blank" href="/marketers/es/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Los ingresos estimados de la compra | 250.99 |
 | af\_currency | Código de moneda | USD (Dólar estadounidense) |
 | af\_content\_id | ID del elemento | 001, 092 |
-| order\_id | ID del pedido | 9277 |
+| order\_id | ID de pedido | 9277 |
 | af\_receipt\_id | ID del recibo | 9277 |
 
 </Accordion>
@@ -159,7 +159,7 @@ La siguiente sección proporciona una lista de estructuras de eventos que incluy
 
 <Accordion title="Completar el ejercicio (complete_excercise)">
 
-**Finalidad**
+**Objetivo**
 
 Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios comienzan pero no terminan un ejercicio.
 
@@ -180,7 +180,7 @@ Cuando el usuario completa un ejercicio.
 
 <Accordion title="Curso completado (course_completed)">
 
-**Finalidad**
+**Objetivo**
 
 Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios comienzan pero no terminan un curso.
 
@@ -201,7 +201,7 @@ Cuando el usuario completa un curso.
 
 <Accordion title="Certificado emitido (certificate_issued)">
 
-**Finalidad**
+**Objetivo**
 
 Registra este evento y compáralo con otros datos para obtener más información sobre tus usuarios. Por ejemplo, puedes saber cuántos usuarios terminan un curso y luego reorientarlos para el próximo curso.
 

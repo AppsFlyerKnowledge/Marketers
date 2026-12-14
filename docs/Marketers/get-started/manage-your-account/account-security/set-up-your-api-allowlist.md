@@ -20,7 +20,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2021-08-22T13:50:14Z'
-  edited_at: '2026-08-12T12:04:37Z'
+  edited_at: '2026-12-10T14:08:49Z'
   id: 4406016140817
   locale: es
   section: Account security
@@ -33,7 +33,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Resumen
+## Visión general
 
 Protege tus datos contra el acceso no autorizado al configurar una lista de permitidos de API que especifique las direcciones IP que pueden hacer llamadas API a tu cuenta de AppsFlyer. Una vez que tu lista de permitidos esté activa, solo se permitirán las llamadas API provenientes de esas direcciones IP, mientras que se denegarán las llamadas de todas las demás direcciones IP.
 
@@ -106,4 +106,4 @@ Puedes agregar o eliminar direcciones IP de la lista de permitidos en cualquier 
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=resumen overview::6f3684c7=resumen h_01HZCCCTT52ZQB9VAF6Q7RRKES=resumen h_01HZCD0681XNKR2HSNCN4GWGA0=resumen h_01HJR00RGQX0CQEHDS9BHBGJD4=nota set-up-your-api-allowlist=configura-tu-lista-de-permitidos-de-api h_01HZCCW4XYJ72Z6KKJPCXQB947=configura-tu-lista-de-permitidos-de-api h_01HJR00RGRQ54R71HY0ZBRM1PM=set-up-the-api-allowlist h_01HJR00RGRD7PK2HR5VS1JENWQ=edit-the-api-allowlist h_01HJR00RGRESGGEW3D6NHHF7VY=api-allowlist-specifications" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general overview::6f3684c7=visi%C3%B3n-general h_01HZCCCTT52ZQB9VAF6Q7RRKES=visi%C3%B3n-general h_01HZCD0681XNKR2HSNCN4GWGA0=visi%C3%B3n-general h_01HJR00RGQX0CQEHDS9BHBGJD4=nota set-up-your-api-allowlist=configura-tu-lista-de-permitidos-de-api h_01HZCCW4XYJ72Z6KKJPCXQB947=configura-tu-lista-de-permitidos-de-api h_01HJR00RGRQ54R71HY0ZBRM1PM=set-up-the-api-allowlist h_01HJR00RGRD7PK2HR5VS1JENWQ=edit-the-api-allowlist h_01HJR00RGRESGGEW3D6NHHF7VY=api-allowlist-specifications" />

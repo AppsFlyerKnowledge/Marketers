@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-03-06T10:58:12Z'
-  edited_at: '2026-09-11T00:22:41Z'
+  edited_at: '2026-12-10T14:16:13Z'
   id: 208005106
   locale: es
   section: Ad network configuration guides (A-F)
@@ -27,17 +27,17 @@ x-zendesk:
 
 ## Configuración de AdColony
 
-**Requisito previo:** una cuenta con el partner. Si no tienes una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Antes de configurar una integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con este.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
-   (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+1. **Para activarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partner Marketplace**.  
+   **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrar**.
-4. En la pestaña **Integración**, activa el selector **Activar partner**.   
-   **Nota:** El selector **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre las <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de Partners</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la **primera visita** aquí, deberás activar **Activar partner** para habilitar la configuración de los parámetros de integración. El selector debe estar activado mientras trabajes con el partner.  
+    Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Para ver una descripción detallada del Encabezado de la ventana de configuración de partner, haz clic <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">aquí</Anchor>.
 
 <div id="integration-tab" />
 
@@ -82,7 +82,7 @@ A partir del 1 de julio de 2020, ya no enviamos postbacks de lanzamiento a AdCol
 | --- | --- | --- |
 | Enviar a AdColony **todos los lanzamientos** (de todas las fuentes de medios, incluidas las orgánicas) | Enviar a AdColony:<ul><li>**todas las instalaciones** (de todas las fuentes de medios, incluidas las orgánicas)</li><li>**todos los eventos** `af_app_opened` (de todas las fuentes de medios, incluidas las orgánicas)</li></ul> | No se requieren más acciones. Esta actualización no tiene ningún impacto real en la configuración. |
 | Enviar a AdColony **solo las primeras aperturas atribuidas** | Enviar a AdColony **instalaciones** atribuidas solo a AdColony | Si también quieres enviar eventos `af_app_open`:<ul><li>En AppsFlyer, en la página de integración de AdColony, configura el envío del evento en la sección ***Postbacks de eventos in-app***</li></ul> |
-| Enviar a AdColony **todas las aperturas** (de todas las fuentes de medios, incluidas las orgánicas)<br /><br />**PERO**<br /><br />No se ha atribuido ninguna conversión a AdColony en los 3 meses anteriores al 1/07/2020 | Enviar **todas las instalaciones**<br /><br />**Y**<br /><br />Durante los 30 días posteriores al 1/07/2020, **todas las aperturas** | Si también quieres enviar eventos `af_app_open`:<ul><li>En AppsFlyer, en la página de integración de AdColony, configura el envío del evento en la sección ***Postbacks de eventos in-app***.</li></ul>Si lo haces durante el periodo de 30 días, dejaremos de enviar todas las aperturas y empezaremos a enviar en su lugar todos los eventos `af_app_open`.<br /><br />Si lo haces después del periodo de 30 días, dejaremos de enviar aperturas y no enviaremos eventos `af_app_open` hasta que se configure de otro modo. |
+| Enviar a AdColony **todos los lanzamientos** (de todas las fuentes de medios, incluidas las orgánicas)<br /><br />**PERO**<br /><br />No se ha atribuido ninguna conversión a AdColony en los 3 meses anteriores al 1/07/2020 | Enviar **todas las instalaciones**<br /><br />**Y**<br /><br />Durante los 30 días posteriores al 1/07/2020, **todas las aperturas** | Si también quieres enviar eventos `af_app_open`:<ul><li>En AppsFlyer, en la página de integración de AdColony, configura el envío del evento en la sección ***Postbacks de eventos in-app***.</li></ul>Si lo haces durante el periodo de 30 días, dejaremos de enviar todas las aperturas y empezaremos a enviar en su lugar todos los eventos `af_app_open`.<br /><br />Si lo haces después del periodo de 30 días, dejaremos de enviar aperturas y no enviaremos eventos `af_app_open` hasta que se configure de otro modo. |
 
 <div id="in-app-events-settings" />
 
@@ -95,7 +95,7 @@ En esta sección, puedes configurar los postbacks de eventos in-app que se enví
 1. Activar ***Postbacks de eventos in-app***
 2. Haz clic en ***Agregar evento*** para agregar un evento del SDK a la lista
 3.
-   | Nombre del parámetro | Nota |
+   | Nombre de parámetro | Descripción |
    | --- | --- |
    | **Nombre de evento SDK** | El nombre del evento, tal como lo recibió AppsFlyer, ya sea desde el SDK o desde eventos de servidor a servidor.  <br />**Consejo**: si no ves el evento que quieres en la lista, actívalo en un dispositivo con una instalación no orgánica y vuelve a comprobarlo. |
    | **Identificador de evento de partner** | El nombre exclusivo o ID de cada evento definido por el socio. Selecciona el evento predefinido más adecuado para tu evento SDK. |

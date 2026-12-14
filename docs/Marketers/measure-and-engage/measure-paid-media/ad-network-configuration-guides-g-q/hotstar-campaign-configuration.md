@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-12-19T09:52:42Z'
-  edited_at: '2026-09-11T00:23:45Z'
+  edited_at: '2026-12-10T14:17:18Z'
   id: 360004428658
   locale: es
   section: Ad network configuration guides (G-Q)
@@ -32,17 +32,17 @@ x-zendesk:
 
 ## Integración de Hotstar en AppsFlyer
 
-**Requisito previo:** Una cuenta con el partner. Si no tienes\n una cuenta, contacta con el partner para abrir una antes de configurar la integración.
+**Requisito previo:** Antes de configurar la integración, asegúrate de <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#contact-details">contactar al partner</Anchor> y abrir una cuenta con él. Si no tienes una cuenta, ponte en contacto con el partner para abrir una antes de configurar la integración.
 
-**Para configurar una nueva integración:**
+**Para activar o editar la integración:**
 
-1. En AppsFlyer, ve a la pestaña\n **Colaborar > Integraciones de Partners > Marketplace** .  
-    (**Para editar una integración existente:** Ve a la pestaña **Colaborar > Integraciones de Partners > Integraciones activas** .)
+1. En AppsFlyer, ve a la pestaña **Colaborar > Integraciones de Partners > Marketplace** .  
+    **Para editarla:** en AppsFlyer, en el menú lateral, selecciona **Colaborar**> **Integraciones activas**.
 2. Selecciona la aplicación correspondiente.
-3. Busca el partner y selecciona **Integrate**.
-4. En la pestaña **Integración**, activa el\n interruptor **Activar partner**.   
-   \n **Nota:** El interruptor\n **debe permanecer activado (activo) mientras trabajes con el partner**. <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">Saber más</Anchor>
-5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber\n más sobre\n <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
+3. Haz clic en **Configurar integración**.
+4. En la pestaña **Integración**, activa el conmutador **Activate partner**.   
+    **Nota:** El interruptor **debe permanecer activado (activo) mientras trabajes con el partner**. Para obtener más detalles sobre la activación de partners, haz clic <Anchor target="_blank" href="/marketers/es/docs/partner-activation-deactivation">aquí</Anchor>.
+5. Completa la configuración utilizando las pestañas correspondientes, como se describe a continuación. Saber más sobre <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner">integraciones de partners.</Anchor>
 
 <div id="integration-tab" />
 
@@ -55,16 +55,16 @@ Conéctate a Hotstar activando y configurando los parámetros en la pestaña de 
 1. Activa **Activar partner.**
 2. **En** **Configuración general, activa o desactiva** **la atribución view-through:**
    * [Predeterminado] **Habilitar**: Actívalo para atribuir instalaciones post-impresión a Hotstar. La duración de la ventana de lookback se configura en la pestaña Enlace de atribución.
-   * **Desactivar**: las instalaciones view-through del partner no se atribuyen.
+   * **Deshabilitar**: las instalaciones view-through del partner no se atribuyen.
 3. **Postbacks predeterminados**: envía postbacks a Hotstar después de que el usuario instale la aplicación. Solo se reportan los usuarios atribuidos a Hotstar.
 4. **Configuración de eventos in-app**: para enviar postbacks, asigna los ID de tus eventos in-app a los ID in-app de Hotstar. Configura los parámetros de la siguiente manera:
    * Habilita **los postbacks de eventos in-app**.
    * Opción de envío: **Solo los eventos atribuidos a este partner** se pueden enviar a Hotstar.
    * Haz clic en **Añadir evento** para agregar un evento de SDK a la lista. Completa los parámetros como se describe en la siguiente tabla.
 
-| Nombre del ajuste | Description |
+| Nombre de la configuración | Descripción |
 | --- | --- |
-| Nombre de evento SDK | Nombre del evento que AppsFlyer recibe de:<ul><li>SDK integrado en la aplicación</li><li>Eventos server-to-server (servidor a servidor)</li></ul>**Consejo:** Si el evento que necesitas no está en la lista, realiza una instalación no orgánica en un dispositivo y vuelve a comprobarlo. |
+| Nombre de evento SDK | Nombre del evento recibido por AppsFlyer desde:<ul><li>SDK integrado en la aplicación</li><li>Eventos server-to-server (servidor a servidor)</li></ul>**Consejo:** Si el evento que necesitas no está en la lista, realiza una instalación no orgánica en un dispositivo y vuelve a comprobarlo. |
 | Identificador de evento de partner | Nombre o ID únicos del evento, tal como los define Hotstar. Obtén de Hotstar el ID del evento correspondiente a tu evento del SDK e introdúcelo en el campo de texto. |
 | Enviar ingresos | [Predeterminado] **No habilitado:** Envía todos los parámetros in-app a Hotstar, excepto el parámetro de ingresos (`af_revenue`).<br /><br />**Habilitado**: Envía todos los parámetros in-app, incluido, cuando esté disponible, el importe de ingresos. |
 
@@ -76,7 +76,7 @@ Conéctate a Hotstar activando y configurando los parámetros en la pestaña de 
 
 Genera enlaces de atribución de clic e impresión para que Hotstar los utilice. La siguiente tabla explica la diferencia entre el enlace de clic y el enlace de impresión, así como la relevancia de las ventanas de lookback.
 
-| Tipo de enlace de atribución | Activación del enlace | Lookback window |
+| Tipo de enlace de atribución | Activación del enlace | Ventana retrospectiva |
 | --- | --- | --- |
 | Clic | Un lead hace clic en un anuncio publicado por Hotstar | La **ventana de lookback de clics** es el **tiempo máximo desde el clic hasta la instalación**.<br /><br />Hotstar recibe una atribución si un lead hace clic e instala una app antes de que venza la ventana de lookback.<br /><br />**Nombre del parámetro**: `af_click_lookback`  <br />**Valor predeterminado**: 7 días  <br />**Rango:** 1-23 horas o 1-30 días |
 | Impresión | Un lead ve un anuncio (durante al menos 1 segundo) servido por Hotstar | La ventana de lookback de **view-through** es el **tiempo máximo desde la impresión hasta la instalación**.<br /><br />Hotstar recibe una atribución si un lead ve un anuncio (impresión) publicado por Hotstar y luego instala una app antes de que venza la ventana de lookback. Esto se aplica si no hay otros clics en anuncios relevantes.<br /><br />**Nombre del parámetro**: `af_viewthrough_lookback`  <br />**Valor predeterminado**: 1 día  <br />**Rango:** 1-23 horas o 1-7 días |
@@ -85,13 +85,13 @@ Saber más sobre la <Anchor target="_blank" href="/marketers/es/docs/about-link-
 
 **Parámetros típicos del enlace:**
 
-| Parámetro | Nombre del parámetro | Description |
+| Parámetro | Nombre de parámetro | Descripción |
 | --- | --- | --- |
 | Campaña | C | Nombre de la campaña |
 | Conjunto de anuncios | af\_conjunto de anuncios | Nombre del conjunto de anuncios. Se usa para diferenciar entre conjuntos de anuncios dentro de una campaña |
-| Nombre de anuncio | af\_anuncio | Nombre del anuncio específico. Se usa para diferenciar entre creativos dentro de un conjunto de anuncios |
+| Nota | af\_anuncio | Nombre del anuncio específico. Se usa para diferenciar entre creativos dentro de un conjunto de anuncios |
 | ID de sitio | af\_siteid  <br />af\_sub\_siteid | ID de publisher utilizado para atribuir instalaciones a publishers específicos.<br /><br />**¡Buena práctica!** Si hay muchos publishers,<ul><li>Limita el número de ID de sitio en uso.</li><li>Usa el parámetro de ID de subsite para evitar <Anchor target="_blank" href="/marketers/es/docs/measure-exceeded-dimensions-and-cardinality-limits#exceeded_siteid_limit">superar el límite de ID de sitio</Anchor>.</li></ul> |
-| Parámetros del suscriptor | af\_sub1 hasta af\_sub5 | Úsalo para insertar valores:<ul><li>Los parámetros se analizan y se incluyen en el reporte de raw data.</li><li>Úsalos para realizar la agregación o el filtrado de datos.</li></ul> |
+| Parámetros de suscriptor | af\_sub1 hasta af\_sub5 | Úsalo para insertar valores:<ul><li>Los parámetros se analizan y se incluyen en el Reporte de raw data.</li><li>Úsalos para realizar la agregación o el filtrado de datos.</li></ul> |
 
 **Para generar los enlaces de atribución**:
 
@@ -116,7 +116,7 @@ La atribución de costos no está disponible para este partner.
 
 <Accordion title="Pestaña de Ingresos publicitarios">
 
-La atribución de ingresos por publicidad no está disponible para este partner.
+La atribución de ingresos por anuncios no está disponible para este partner.
 
 </Accordion>
 

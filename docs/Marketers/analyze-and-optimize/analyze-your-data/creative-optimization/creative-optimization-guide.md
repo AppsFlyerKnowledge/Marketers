@@ -1,5 +1,5 @@
 ---
-title: Guía de Optimización Creativa
+title: Guía de optimización creativa
 metadata:
   keywords:
     - Premium
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2023-09-14T13:32:13Z'
-  edited_at: '2026-09-28T00:01:46Z'
+  edited_at: '2026-12-10T13:55:38Z'
   id: 18564718580625
   locale: es
   section: Creative Optimization
@@ -137,7 +137,7 @@ El primer paso para configurar tu dashboard es seleccionar tus opciones de filtr
 Para seleccionar filtros del dashboard
 
 1. Selecciona:
-   * **Aplicación**
+   * **App**
    * **Rango de fechas:** Se muestra un creativo en el dashboard cuando hay datos de conversión para el creativo durante el rango de fechas seleccionado. Los datos son LTV, lo que significa que las métricas son para conversiones que ocurrieron a partir de creativos durante el rango de fechas seleccionado.
    * [Tipo de vista](#view-type)
 2. Haz clic en el icono + para agregar cualquiera de las siguientes opciones de filtrado, incluyendo:
@@ -196,9 +196,9 @@ Las métricas/dimensiones estándar disponibles en el dashboard incluyen:
 | eCPI (costo efectivo por instalación) | El eCPI excluye las instalaciones orgánicas y calcula el costo por <Anchor target="_blank" href="/marketers/es/docs/about-organic-and-non-organic-installs">atribuciones no orgánicas</Anchor> (instalaciones, re-engagements y reatribuciones) Fórmula: Costo total disponible/todas las atribuciones no orgánicas. |
 | CPM (costo por mil) | Costo de 1000 impresiones de anuncios. Fórmula: Gasto creativo total / número de impresiones * 1.000 |
 | Plataforma | Se refiere al SO (p. ej.,. Android) |
-| Canal | Segmentación del tráfico dentro de fuentes de medios  <br />(por ejemplo, YouTube para Google, Instagram para Meta Ads, etc.) YouTube para Google, Instagram para Anuncios de Meta, etc.) |
+| Ejemplo | Segmentación del tráfico dentro de fuentes de medios  <br />(por ejemplo, YouTube para Google, Instagram para Meta Ads, etc.) YouTube para Google, Instagram para Anuncios de Meta, etc.) |
 | Geografía | País/ubicación |
-| ID | <ul><li>Creativo</li><li>Anuncio</li><li>Conjunto de anuncios</li><li>Campaña</li></ul> |
+| ID | <ul><li>Creativo</li><li>Versión</li><li>Conjunto de anuncios</li><li>Campaña</li></ul> |
 | Agencia | Muestra datos de las creatividades de agencias seleccionadas |
 | Ingresos (D0, D1, D3, D7, D14, D30, D60, D90) | Ingresos de cohortes reportados a AppsFlyer |
 | ROAS (D0, D1, D3, D7, D14, D30, D60, D90) | Retorno del gasto en publicidad de cohorte (%). Calcula los ingresos generados por unidad de gasto publicitario. Fórmula: Ingresos / Costo * 100 |
@@ -300,7 +300,7 @@ Simplemente agrega una nueva integración de partners y las métricas para los p
 
 <Accordion title="Métricas de AppLovin">
 
-**Nota:**
+**Note:**
 
 * Debido a una restricción en la API de AppLovin, solo se dispone de datos históricos de hasta 45 días. Por lo general, AppsFlyer puede mostrar hasta 90 días de datos históricos; sin embargo, debido a la restricción de AppLovin, solo 45 días de datos de AppLovin están disponibles.
 * Los datos de Creative de AppsFlyer están alineados con el reporte probabilístico de AppsFlyer (no el reporte facturable).
@@ -311,7 +311,7 @@ Simplemente agrega una nueva integración de partners y las métricas para los p
 
 <Accordion title="Métricas de Google Ads">
 
-**Nota:**
+**Note:**
 
 * Habrá diferencias en el número de instalaciones reportadas por Google Ads y AppsFlyer debido a la diferente lógica de atribución.
 * Habrá diferencias entre Google y AppsFlyer para todas las métricas. Esto se debe al hecho de que las métricas de los partners de Google se basan en el reporte de visualización de recursos de Google, mientras que los datos de AppsFlyer están alineados con la vista de grupo de Google Ads. Estos reportes no están alineados entre sí en términos de rendimiento, por ejemplo, el número total de impresiones de recursos bajo un grupo de anuncios específico no será igual al total de impresiones que informa el grupo de anuncios.
@@ -323,7 +323,7 @@ Simplemente agrega una nueva integración de partners y las métricas para los p
 
 <Accordion title="Métricas de Meta Ads">
 
-**Nota:**
+**Note:**
 
 * Habrá diferencias en el número de aplicaciones reportadas por Anuncios de Meta y AppsFlyer debido a la diferente lógica de atribución.
 * Meta no informa sobre las instalaciones en el nivel de recurso para iOS, por lo que no está disponible en Creative.
@@ -363,7 +363,7 @@ Simplemente agrega una nueva integración de partners y las métricas para los p
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Recomendamos ingresar las credenciales de métricas de partners al configurar una nueva integración de partners. Sin embargo, no es obligatorio. Puedes guardar la integración y agregar las credenciales en un momento posterior. Pero ten en cuenta que extraemos 90 días de datos de partners desde el momento en que se crea la integración del partner, por lo que no ingresar las credenciales de la métrica del partner puede resultar en la falta de datos.
 
@@ -553,7 +553,7 @@ Esto es útil para equipos creativos y de marketing cuyas creatividades se nombr
 
 <div id="h_01HA282W8WHHNDG75XZNSV2QQF" />
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
 | Caducado | Observaciones |
 | --- | --- |

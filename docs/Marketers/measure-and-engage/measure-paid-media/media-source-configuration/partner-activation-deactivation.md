@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2019-01-29T08:53:31Z'
-  edited_at: '2026-09-11T00:28:03Z'
+  edited_at: '2026-12-10T14:21:41Z'
   id: 360000844778
   locale: es
   section: Media source configuration
@@ -34,7 +34,7 @@ Las integraciones de partners pueden estar activas o inactivas. Se activa una in
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Al habilitar la integración de un partner, de forma predeterminada, compartes ciertos datos, incluida la información personal (por ejemplo, ID de publicidad, dirección IP). Asegúrate de tener la base legal y los derechos adecuados para compartir estos datos. Puedes limitar el intercambio de datos con un partner siguiendo las instrucciones proporcionadas en el <Anchor target="_blank" href="/marketers/es/docs/apply-aggregated-advanced-privacy-framework">framework de privacidad avanzada agregada</Anchor> y los métodos de <Anchor target="_blank" href="/marketers/es/docs/apply-privacy-preserving-sdk-methods">preservación de privacidad</Anchor> de los artículos del SDK.
 
@@ -78,7 +78,7 @@ La siguiente tabla presenta el impacto de las configuraciones de activación de 
 
 1. **Para activar:** En AppsFlyer, en el menú lateral, selecciona la pestaña **Colaborar > Integraciones de Partners > Marketplace**.  
    **Para editar:** En AppsFlyer, en el menú lateral, selecciona la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.
-2. Busca al partner y selecciónalo. Serás enviado a la página de configuración de integración.
+2. Busque al socio y selecciónelo. Se te dirigirá a la página de configuración de la integración.
 3. Desde la pestaña **Integración**, activa **Activar partner**.
 4. Haz clic en **Guardar integración**.
 
@@ -98,7 +98,7 @@ Las integraciones con partners pueden ser activadas por marketers y agencias seg
 
 | Activado por | nombres de SRN reservados | No SRN |
 | --- | --- | --- |
-| Comercializador | Se activa para uso propio y en nombre de las agencias. | Se activa para uso personal |
+| Marketer | Se activa para uso propio y en nombre de las agencias. | Se activa para uso personal |
 | Agencia | No se puede activar | Activa los no SRN designados por la agencia |
 
 <div id="deactivate-a-partner-integration" />
@@ -110,15 +110,15 @@ Puede desactivar la integración de un partner en tu aplicación desactivando el
 <span id="deactivating-a-partner"></span>**Para desactivar una integración de partner:**
 
 1. En AppsFlyer, en el menú lateral, selecciona la pestaña **Colaborar > Integraciones de Partners > Integraciones activas**.
-2. Busca al partner y selecciónalo. Serás enviado a la página de configuración de integración.
+2. Busque al socio y selecciónelo. Se te dirigirá a la página de configuración de la integración.
 3. Desde la pestaña **Integración**, desactiva **Activar partner**.
 4. Haz clic en **Guardar integración**.
 5. Para desactivar completamente al partner de todos los [otros tipos de integración](#id), revisa cada pestaña en la página de integración y desactívalas.  
    **Nota:** Para Google y Meta Ads, para dejar de registrar datos de SKAN, ve a la pestaña SKAN y elimina la conexión.
 6. Haz clic en **Guardar integración**.
 7. [Opcional] Después de guardar la integración, mientras todavía estés en la página de configuración, puedes **desactivar el partner de otras aplicaciones:**
-   1. Desde la esquina superior izquierda, debajo del nombre del partner, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
-   2. Selecciona una aplicación diferente de la lista desplegable.
+   1. En la esquina superior izquierda, debajo del nombre del socio, haz clic en el nombre de la aplicación para abrir la lista de aplicaciones.
+   2. Selecciona una aplicación diferente en la lista desplegable.
    3. Repite los pasos 2 a 4.
 
 <div id="partner-and-agency-access-to-dashboards" />
@@ -136,7 +136,7 @@ Los partners y las agencias tienen diferentes vistas del dashboard y opciones de
 
 | Integración configurada por | Configuración visible para el partner |
 | --- | --- |
-| Comercializador | Sí |
+| Marketer | Sí |
 | Agencia | No |
 
 <div id="agency-permissions" />
