@@ -387,13 +387,9 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 
 <Accordion title="跨平台数据面板">
 
-<div id="intro" />
-
 #### 引言
 
 传统上，归因以设备为中心，将事件和转化与单个设备关联。借助新的跨平台模型，可以转变为基于用户的归因。用户在多个设备和平台上的互动会通过单一标识符统一起来：Customer User ID（CUID）。这样可以更清晰地洞察完整的用户路径，提高归因准确性，并帮助做出更明智的营销决策。
-
-<div id="prerequisites" />
 
 #### 前期准备
 
@@ -402,8 +398,6 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 * 在 AppsFlyer 中，将您的应用分配到产品线，选择启用跨平台归因和再互动跨平台归因，并指定非活跃恢复窗口。如需了解更多信息，请参阅<Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution#如何设置产品线">设置产品线</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/beta-user-based-cross-platform-re-engagement-attribution">跨平台再互动归因。</Anchor>
 * 在您的应用中，设置 AppsFlyer SDK 以发送带有 CUID 的事件。开发者说明请参阅 [Set Customer User ID](https://dev.appsflyer.com/hc/docs/set-customer-user-id)。  
   您也可以通过服务器到服务器（S2S）对接发送 CUID。
-
-<div id="dashboard-overview" />
 
 #### 数据面板概览
 
@@ -418,8 +412,6 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 当前的视图类型有**统一**和**获客**。
 
 <Image align="center" alt="" src="https://files.readme.io/84478f6f3b8a92436a4297bcd71effb890a1c1fb4c38a1b79c8845d7e91c17b2-42050399326737.png" width="624px" />
-
-<div id="widgets" />
 
 #### 微件
 
@@ -438,13 +430,9 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 * **再互动** - 统计在所选日期范围内，归因于将现有用户重新带回的媒体渠道、且符合条件的跨平台再互动转化总数（跨平台汇总）。  
   **注意：** 启用跨平台再互动归因后，数据面板结果可能同时反映原始获客来源和获得跨平台再互动归因的媒体渠道，具体取决于所选的指标、微件和归因上下文。
 
-<div id="metrics-and-dimensions" />
-
 #### 指标和维度
 
 [My Dashboards](/docs/my-dashboards#metrics) 中的所有指标均可用于跨平台归因。另有一些指标和维度仅适用于跨平台归因。
-
-<div id="note" />
 
 > 📘 **注意**
 >
@@ -458,8 +446,6 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 * **平台组** - 将所有平台汇总分组后的集合。例如，移动平台组由 Android 和 iOS 组成。 CTV 平台组由 Roku、Samsung、LG 等组成。<Anchor target="_blank" href="/marketers/zh/docs/ctv-pc-and-console-platform-attribution-concepts#适配平台">查看完整列表</Anchor>。
 * 产品线 - 属于同一品牌的各平台专属应用。更多详情请见<Anchor target="_blank" href="/marketers/zh/docs/product-line-group-apps-for-cross-platform-attribution">此处</Anchor>
 
-<div id="web-attribution-in-the-cross-platform-dashboard" />
-
 #### 跨平台数据面板中的网页归因
 
 只要您的网页应用属于已启用跨平台归因的产品线（请参阅上文的前提条件），网页会话和事件就会包含在跨平台数据面板中。网页活动会通过 CUID 与移动、CTV、PC 和游戏主机的活动整合在一起，因此您看到的是完整的用户路径，而不是孤立的网页访问。
@@ -470,8 +456,6 @@ AppsFlyer 提供了一个预建的自定义维度 **再营销广告系列**。�
 * **自定义用户获客事件之前的事件会被排除在群组之外** - 如果您设置了自定义用户获客事件，而不是默认的首次访问，则在该事件之前发生的网页事件会被归类为 `PRE_USER_ACQUISITION`，并被排除在群组指标之外，因为群组是基于获客日期的。
 * **结果可能与独立的网页归因报告不同** - 网页活动整合到完整的跨平台视图后，归因结果可能与<Anchor target="_blank" href="/marketers/zh/docs/export-web-performance-measurement-report-data-from-data-locker">网页归因报告</Anchor>有所不同。
 * **检查每个指标的归因方法** - 标记为「经典」的指标反映的是设备级或平台级归因，而非跨平台（基于 CUID）视图。选择「跨平台」可查看整合到统一用户路径中的网页数据。
-
-<div id="limitations-1" />
 
 #### **局限性**
 

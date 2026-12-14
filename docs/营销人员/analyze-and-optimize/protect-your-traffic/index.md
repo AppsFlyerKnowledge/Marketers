@@ -24,4 +24,4 @@ x-zendesk:
 - [实施验证规则以防止作弊](/docs/implement-validation-rules-to-prevent-fraud)
 - [Implement Google License Verification Library (LVL)](/docs/implement-google-license-verification-library-lvl)
 - [Implement Apple App Store (itunes) install validation](/docs/implement-apple-app-store-itunes-install-validation)
-- [\[测试版\]高级安全防护360模块](/docs/beta-advanced-security-protect360-module)
+- [Beta - Protect360 高级安全 Protect360 模块](/docs/beta-advanced-security-protect360-module)

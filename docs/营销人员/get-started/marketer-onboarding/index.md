@@ -20,3 +20,4 @@ x-zendesk:
 - [从其他归因平台迁移到 AppsFlyer](/docs/migration-to-appsflyer-from-other-vendors)
 - [使用多个 MMP 进行归因衡量](/docs/measuring-attribution-with-multiple-mmps)
 - [从 Firebase Dynamic Links 迁移到 AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

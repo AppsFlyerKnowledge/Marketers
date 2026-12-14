@@ -35,8 +35,6 @@ AppsFlyer 支持与 Snapchat Web Ads (`snapweb_int`) 集成，用于网站应用
 >
 > * <Anchor target="_blank" href="/marketers/zh/docs/web-performance-measurement-overview">AppsFlyer Web 署名 - 概述</Anchor>
 
-<div id="important" />
-
 > 🚧 **重要提示！**
 >
 > 目前，集成尚不支持通过 Conversions API 发送再参与回传数据。

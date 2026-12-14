@@ -37,8 +37,6 @@ AppsFlyer支持与TikTok Web Ads（`tiktokweb_int`）的集成，用于网站应
 >
 > * <Anchor target="_blank" href="/marketers/zh/docs/web-performance-measurement-overview">AppsFlyer网络归因 - 概述</Anchor>
 
-<div id="important" />
-
 > 🚧 **重要提示！**
 >
 > 目前，该集成不支持通过事件API发送重新参与的回调。

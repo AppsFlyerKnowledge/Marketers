@@ -90,7 +90,7 @@ ROI360 提供应用层级和账号层级的成本衡量能力，便于相关方�
 
 </Accordion>
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+<div id="select-ad-accounts-for-google-meta-and-tiktok---beta-phase" />
 
 > 📘 **Note**
 >
@@ -120,21 +120,13 @@ ROI360 提供应用层级和账号层级的成本衡量能力，便于相关方�
 1. 在对接合作伙伴 **成本** 选项卡中，前往 **子渠道映射**，然后从下拉菜单中选择一项配置。
 2. 点击 **保存成本**。该更改将于次日（UTC）生效。
 
-<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
-
-<div id="view-status-in-cost-tab" />
-
-<div id="view-status-in-cost-settings" />
-
-<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
-
-<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
-
 <div id="h_01M43Y9WQ804YMN8TZ7HGYSQH7" />
 
-<div id="cost-integration-and-agencies" />
+<div id="notes" />
 
-<div id="view-cost-api-status" />
+<div id="ad-account-with-removed-status" />
+
+<div id="edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok" />
 
 <div id="edit-and-delete-an-integration" />
 
@@ -289,6 +281,22 @@ ROI360 客户可以在**成本设置**和**成本**选项卡中，于账户层�
 | TUNE | `hasoffers_int` |
 | Unity Ads | `unityads_int` |
 | X (Twitter) | `twitter` |
+
+<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
+
+<div id="view-status-in-cost-tab" />
+
+<div id="view-status-in-cost-settings" />
+
+<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
+
+<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
+
+<div id="cost-integration-and-agencies" />
+
+<div id="view-cost-api-status" />
+
+<div id="note-4" />
 
 > 📘 **Note**
 >
