@@ -12,6 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/id/sections/15323084579345-Ringkasan
 ---
+- [Cross-platform in My Dashboards](/docs/cross-platform-in-my-dashboards)
 - [Konsep atribusi platform CTV, PC, dan konsol](/docs/ctv-pc-and-console-platform-attribution-concepts)
 - [Set up cross-platform links for multi-device campaigns](/docs/set-up-cross-platform-links-for-multi-device-campaigns)
 - [CTV, PC, and console platform direct attribution links](/docs/ctv-pc-and-console-platform-direct-attribution-links)
