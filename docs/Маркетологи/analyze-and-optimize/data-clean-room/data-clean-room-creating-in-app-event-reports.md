@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2022-09-22T12:03:40Z'
-  edited_at: '2026-08-27T00:05:12Z'
+  edited_at: '2026-12-10T13:58:10Z'
   id: 9312610473233
   locale: ru
   section: Data Clean Room
@@ -22,7 +22,7 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> Краткий обзор: **Создавайте отчеты по внутренним событиям приложения, посвященные действиям пользователя после установки приложения. Извлекайте определенные параметры событий из необработанных данных о внутренних событиях приложения, при необходимости сопоставляйте данные с пользовательскими источниками, затем обрабатывайте и представляйте их в агрегированном виде.**
+> **Краткий обзор:** Создавайте отчеты о событиях в приложении, чтобы сосредоточиться на активности пользователей после установки приложения. Извлекайте определенные параметры событий из необработанных данных о внутренних событиях приложения, при необходимости сопоставляйте данные с пользовательскими источниками, затем обрабатывайте и представляйте их в агрегированном виде.
 
 <div id="creating-an-in-app-event-report" />
 
@@ -41,7 +41,7 @@ x-zendesk:
 3. Выберите **In-app events** (Внутренние события приложения) в качестве типа исходных данных, затем нажмите **Next** (Далее) в правом нижнем углу экрана.
 4. Введите имя отчета.
    * Это может быть любое имя, которое позволит вам идентифицировать этот отчет на платформе DCR.
-   * **Важно!** Убедитесь, что имя этого отчета отличается от имен других отчетов в вашем аккаунте, иначе вы не сможете **сохранить отчет**.
+   * **Важно!** Убедитесь, что название отчета отличается от названий всех остальных отчетов в вашем аккаунте, иначе вы не сможете [сохранить отчет](/docs/data-clean-room-creating-in-app-event-reports#configure-report-settings-and-save-the-report).
    * Требования к имени отчета:
      * Длина: 2-80 символов.
      * Допустимые символы:
@@ -72,7 +72,7 @@ x-zendesk:
 
 | Установки | Внутренние события приложения, связанные с атрибуцией установок<ul><li>Установка регистрируется после того, как пользователь загрузит, установит и запустит мобильное приложение.</li></ul> |
 | --- | --- |
-| Повторное вовлечение | Внутренние события приложения, связанные с повторным взаимодействием<ul><li>Повторное вовлечение регистрируется, когда неактивный пользователь определенного приложения взаимодействует с кампанией ретаргетинга для этого приложения и впоследствии запускает его.</li></ul> |
+| Повторные вовлечения | Внутренние события приложения, связанные с повторным взаимодействием<ul><li>Повторное вовлечение регистрируется, когда неактивный пользователь определенного приложения взаимодействует с кампанией ретаргетинга для этого приложения и впоследствии запускает его.</li></ul> |
 | Реатрибуции | Внутренние события приложения, связанные с реатрибуцией<ul><li>Реатрибуция регистрируется, когда бывший пользователь определенного приложения (который удалил его) участвует в кампании ретаргетинга для этого приложения и впоследствии переустанавливает его.</li></ul> |
 
 <div id="data-sources" />
@@ -239,9 +239,9 @@ x-zendesk:
 >
 > * **Параметры внутренних событий приложения:**
 >   * по медиа-каналу —
->   * campaign (кампания)
+>   * campaign
 >   * adset\_name
->   * ad\_id (идентификатор объявления)
+>   * ad\_id
 > * **Параметры из пользовательского источника:**
 >   * user\_type
 >
@@ -251,17 +251,17 @@ x-zendesk:
 >
 >
 >
-> | медиаисточник | campaign (кампания) | название  <br />группы объявлений | ad  <br />id | тип  <br />пользователя | доход  <br />D0 | доход  <br />D7 | количество | reportable? |
+> | медиаисточник | campaign | название  <br />группы объявлений | идентификатор  <br />объявления | тип  <br />пользователя | доход  <br />D0 | доход  <br />D7 | количество | reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-> | медиа-источник | UA\_100 | зеленый | kjh867 | buyer | 1 | 4 | 120 | ✓ |
-> | медиа-источник | UA\_101 | зеленый | jkj987 | ultra | 2 | 23 | 220 | ✓ |
-> | медиа-источник | UA\_200 | зеленый | lkh123 | beg | 6 | 7 | . | **X** |
-> | медиа-источник | UA\_200 | зеленый | ilk945 | beg | 3 | 21 | . | **X** |
-> | медиа-источник | UA\_200 | зеленый | plm654 | beg | 8 | 17 | . | **X** |
+> | media\_source | UA\_100 | зеленый | kjh867 | buyer | 1 | 4 | 120 | ✓ |
+> | media\_source | UA\_101 | зеленый | jkj987 | ultra | 2 | 23 | 220 | ✓ |
+> | media\_source | UA\_200 | зеленый | lkh123 | beg | 6 | 7 | x | **X** |
+> | media\_source | UA\_200 | зеленый | ilk945 | beg | 3 | 21 | x | **X** |
+> | media\_source | UA\_200 | зеленый | plm654 | beg | 8 | 17 | x | **X** |
 >
 >
 >
-> В текущем виде последние три строки не подлежат включению в отчет, поскольку в каждой из них слишком мало пользователей. (Для включения этого медиа-источника в отчет требуется минимум **y** пользователей. Здесь у нас есть только **x**.)
+> В текущем виде последние 3 строки не подлежат включению в отчет, поскольку в каждой из них слишком мало пользователей. (Для включения этого медиа-источника в отчет требуется минимум **y** пользователей. Здесь у нас есть только **x**.)
 >
 > Согласно логике перегруппировки, DCR сначала «исключает» последний включенный в список параметр внутреннего события приложения (в данном случае **ad\_id**). Затем система снова анализирует данные, чтобы определить, какие строки подлежат включению в отчет.
 >
@@ -271,17 +271,17 @@ x-zendesk:
 >
 >
 >
-> | медиаисточник | campaign (кампания) | название  <br />группы объявлений | ad  <br />id | тип  <br />пользователя | доход  <br />D0 | доход  <br />D7 | количество | reportable? |
+> | медиаисточник | campaign | название  <br />группы объявлений | идентификатор  <br />объявления | тип  <br />пользователя | доход  <br />D0 | доход  <br />D7 | количество | reportable? |
 > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-> | медиа-источник | UA\_100 | зеленый | kjh867 | buyer | 1 | 4 | 120 | ✓ |
-> | медиа-источник | UA\_101 | зеленый | jkj987 | ultra | 2 | 23 | 220 | ✓ |
-> | медиа-источник | UA\_200 | зеленый | RESTRICTED | beg | 17 | 45 | y (x+x+x) | ✓ |
+> | media\_source | UA\_100 | зеленый | kjh867 | buyer | 1 | 4 | 120 | ✓ |
+> | media\_source | UA\_101 | зеленый | jkj987 | ultra | 2 | 23 | 220 | ✓ |
+> | media\_source | UA\_200 | зеленый | RESTRICTED | beg | 17 | 45 | y (x+x+x) | ✓ |
 >
 >
 >
 > **Результаты:**
 >
-> * Последняя строка теперь объединяет данные, которые ранее находились в трех строках. Теперь объединенная строка содержит количество пользователей, равное **y**, и может быть включена в отчет.
+> * Последняя строка теперь объединяет данные, которые ранее находились в 3 строках. Теперь объединенная строка содержит количество пользователей, равное **y**, и может быть включена в отчет.
 > * Исключенный параметр теперь отмечен как RESTRICTED (ОГРАНИЧЕНО).
 > * Если бы все еще имелись строки, не подлежащие включению в отчет (менее **y** пользователей), система DCR продолжила бы анализировать данные с использованием итеративного метода, исключая один параметр за другим до достижения одного из следующих результатов:
 >   * в отчет можно включить все строки; или
@@ -365,7 +365,7 @@ x-zendesk:
 2. Для каждой метрики в списке **метрик для отчета** выберите, хотите ли вы, чтобы данные были представлены в отчете как:
    * сумма числовых значений; или
    * количество различных значений
-3. Чтобы удалить метрику, выберите ее из списка **метрик отчета** и используйте кнопку **Удалить** , чтобы вернуть ее в список **метрик из источников**.
+3. Чтобы удалить метрику, выберите ее в списке**Report metrics** (Метрики для отчета) и нажмите кнопку **Remove** (Удалить), чтобы вернуть ее в список **Metrics from sources** (Метрики из источников).
 4. Повторяйте этот процесс, пока не добавите все метрики, которые хотите включить в отчет.
 
 <div id="optional-customizing-metric-display-names" />
@@ -376,7 +376,7 @@ x-zendesk:
 
 **Настройка отображаемых имен метрик:**
 
-1. В списке **показателей отчета** наведите указатель мыши на название метрики, отображаемое имя которой вы хотите изменить.
+1. В списке **Metrics from sources** (Метрики для отчета) наведите курсор на имя метрики, отображаемое имя которой вы хотите изменить.
 2. Нажмите кнопку редактирования ![edit_button.png](https://files.readme.io/4c3822661beac49fad247c7f5958a535e46031238e975a5323a5550722c89c8a-10753875375377.png) справа от метрики.
 3. Измените имя на отображаемое имя метрики, которое будет использоваться в отчете (до 50 символов).
 4. Нажмите **ОК**, чтобы сохранить отображаемое имя, или **«X»**, чтобы отменить его.
@@ -431,17 +431,17 @@ x-zendesk:
 
 DCR передает отчеты в выбранные вами облачные сервисы с помощью <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">AppsFlyer Data Locker</Anchor>. Таким образом, указание места назначения отчета подразумевает выбор или создание соединения с Data Locker.
 
-* **Примечание.** Получение отчетов DCR не требует премиум-подписки на Data Locker. Если вы заинтересованы в получении других отчетов AppsFlyer через Data Locker, свяжитесь с вашим менеджером или отправьте письмо по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
+* **Примечание:** Для получения отчетов DCR не требуется премиум-подписка на Data Locker. Если вы заинтересованы в получении других отчетов AppsFlyer через Data Locker, свяжитесь с вашим менеджером или отправьте письмо по адресу [hello@appsflyer.com](mailto:hello@appsflyer.com).
 
 **Чтобы задать место назначения отчета и сохранить отчет:**
 
 1. Выберите из списка доступных подключений Data Locker в вашем аккаунте AppsFlyer.
    * Если в вашем аккаунте не определены подключения:
      * В вашем браузере откроется новая вкладка (со страницей AppsFlyer Data Locker)
-     * Откроется окно **Новое подключение**. Следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершить-подключение">этим инструкциям</Anchor> для создания подключения.
+     * Откроется окно **Новое подключение**. Следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершение-настройки-подключения-1">этим инструкциям</Anchor> для создания подключения.
    * Если у вас уже есть подключения, но вы хотите использовать новое, нажмите на кнопку ![dcr_new_connection_data_locker_button.png](https://files.readme.io/9850a4b8ea4f40f6320903c545c51add7b90207538a27c83a3b02a41197ba567-14995870859281.png):
      * В вашем браузере откроется новая вкладка (со страницей AppsFlyer Data Locker)
-     * Откроется окно **Новое подключение**. Следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершить-подключение">этим инструкциям</Anchor> для создания подключения.
+     * Откроется окно **Новое подключение**. Следуйте <Anchor target="_blank" href="/marketers/ru/docs/data-clean-room-working-with-connections#завершение-настройки-подключения-1">этим инструкциям</Anchor> для создания подключения.
    * После создания подключения вернитесь на вкладку DCR в браузере и выберите только что созданное подключение из списка подключений Data Locker.
 2. Нажмите **Save** (Сохранить), чтобы сохранить отчет.
 3. Новый отчет теперь отображается на вкладке **Reports** (Отчеты) в **Data Clean Room.**
@@ -450,7 +450,7 @@ DCR передает отчеты в выбранные вами облачны�
 
 <div id="reference" />
 
-## Справочник
+## Справочная информация
 
 <div id="default-inapp-event-dimensions" />
 
@@ -459,34 +459,34 @@ DCR передает отчеты в выбранные вами облачны�
 Помимо параметров, извлеченных из **event\_value**, и параметров из ваших пользовательских источников (если применимо), для группировки отчетов можно использовать следующие параметры внутренних событий приложения:
 
 * media\_source *([включен как параметр для отчета по умолчанию](#выбор-параметров-для-отчета))*
-* ad (объявление)
-* ad\_id (идентификатор объявления)
-* тип\_рекламы
-* adset\_id (идентификатор группы объявлений)
+* ad
+* ad\_id
+* Дата окончания текущего расчетного периода подписки.
+* adset\_id
 * adset\_name
-* app\_id (идентификатор приложения)
-* версия\_приложения
-* attributed\_touch\_type (атрибутированный тип взаимодействия)
+* app\_id
+* Двухбуквенное сокращение названия континента
+* attributed\_touch\_type
 * brand
-* campaign (кампания)
-* campaign\_id (идентификатор кампании)
-* channel (канал)
-* город
-* conversion\_type (тип конверсии)
-* Страна
-* тип\_устройства
-* дма
-* тип\_взаимодействия
-* имя\_события
+* campaign
+* campaign\_id
+* channel
+* https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png
+* conversion\_type
+* country
+* Доход от события
+* Валидация покупки AppsFlyer
+* SDK (пакет средств разработки ПО)
+* event\_name
 * event\_currency
 * geo\_region
 * is\_attributed
-* keywords (ключевые слова)
-* Местоположение устройства
-* модель
-* партнер
+* keywords
+* Валидация покупки AppsFlyer
+* model
+* partner
 * platform
-* site\_id (идентификатор сайта)
+* site\_id
 
 </Accordion>
 
@@ -501,4 +501,4 @@ DCR передает отчеты в выбранные вами облачны�
 
 </Accordion>
 
-<div data-zendesk-anchors="creating-an-inapp-event-report=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4CR9CVXY9CXENYSPF=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4B55Y2SB6ADKE06JV=perform-preliminary-steps h_01HA9W7NP4A7YK5JFYNFXFY6ZJ=select-sources inapp-event-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4G0S2TQT9W2RK1QBA=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F custom-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA9W7NP46D57Q7H8611K4KBB=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA9W7NP4K2055TXTE98HWTAW=join-sources-only-for-reports-containing-custom-sources what-is-a-key-identifier=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B9-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80 h_01HA9W7NP4WTBJ83MY73JQ2ESH=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B9-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80 h_01HA9W7NP5N8W4X8H1WRN1183Z=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE mapping-schemes-directindirect=%D1%81%D1%85%D0%B5%D0%BC%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D1%8F%D0%BC%D1%8B%D0%B5%D0%BA%D0%BE%D1%81%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5 h_01HA9W7NP51HWA36BBP1JC3HMW=%D1%81%D1%85%D0%B5%D0%BC%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D1%8F%D0%BC%D1%8B%D0%B5%D0%BA%D0%BE%D1%81%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5 h_01HA9W7NP5V1SV5PGF277G5P6T=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HA9W7NP56M09TF9CB7FCBPBR=select-dimensions extracting-dimensions-from-event_value=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B8%D0%B7-event_value h_01HA9W7NP5BV7GJXMEMS57HNJ9=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B8%D0%B7-event_value selecting-report-dimensions=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP5S6EWDE38Q6T42QEB=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 %5Boptional%5D-customizing-dimension-display-names=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP5YC8E3B05GV7J1Z5V=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 preserving-privacy-while-grouping-by-dimension-regrouping=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5-%D0%BF%D0%BE-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%BC-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0 h_01HA9W7NP5XJGK4CXNHK02NYT4=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5-%D0%BF%D0%BE-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%BC-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0 h_01HA9W7NP596RGHA1BES64GSK1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8 %5Boptional%5D-managing-dimension-priority=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82%D0%BE%D0%BC-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP5781HV31T5DAYSMMT=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82%D0%BE%D0%BC-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP6WCSRSH157P78QEQF=select-metrics extracting-metrics-from-event_value=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B8%D0%B7-event_value h_01HA9W7NP6JEXE67A935BJ93AQ=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B8%D0%B7-event_value select-report-metrics=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6EF23ZDGZHDKVTS7V=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 %5Boptional%5D-customizing-metric-display-names=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA h_01HA9W7NP6X584YAXT030A6BEY=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA %5Boptional%5D-select-identifiers-to-count=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6YETQ1ND0K8XZTZZ0=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6ZH3KRN7YNWCPFZC9=configure-report-settings-and-save-the-report schedule-only-for-reports-without-custom-sources=%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2 h_01HA9W7NP62DCR2SWD8X4M61R7=%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2 h_01HA9W7NP6XQE1MN0J08FE89V4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 report-destination=%D0%BC%D0%B5%D1%81%D1%82%D0%BE-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6BQYAF3RMZSW747HH=%D0%BC%D0%B5%D1%81%D1%82%D0%BE-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01HA9W7NP6BS0TE332GNPTW9M1=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01HA9W7NP606HF0MSPQ4S09YRS=default-inapp-event-dimensions h_01HA9W7NP6A1N25KQ947J3EJW3=default-inapp-event-metrics" />
+<div data-zendesk-anchors="creating-an-inapp-event-report=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4CR9CVXY9CXENYSPF=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4B55Y2SB6ADKE06JV=perform-preliminary-steps h_01HA9W7NP4A7YK5JFYNFXFY6ZJ=select-sources inapp-event-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HA9W7NP4G0S2TQT9W2RK1QBA=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F custom-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA9W7NP46D57Q7H8611K4KBB=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA9W7NP4K2055TXTE98HWTAW=join-sources-only-for-reports-containing-custom-sources what-is-a-key-identifier=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B9-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80 h_01HA9W7NP4WTBJ83MY73JQ2ESH=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B9-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80 h_01HA9W7NP5N8W4X8H1WRN1183Z=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE mapping-schemes-directindirect=%D1%81%D1%85%D0%B5%D0%BC%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D1%8F%D0%BC%D1%8B%D0%B5%D0%BA%D0%BE%D1%81%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5 h_01HA9W7NP51HWA36BBP1JC3HMW=%D1%81%D1%85%D0%B5%D0%BC%D1%8B-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D1%8F%D0%BC%D1%8B%D0%B5%D0%BA%D0%BE%D1%81%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5 h_01HA9W7NP5V1SV5PGF277G5P6T=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HA9W7NP56M09TF9CB7FCBPBR=select-dimensions extracting-dimensions-from-event_value=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B8%D0%B7-event_value h_01HA9W7NP5BV7GJXMEMS57HNJ9=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B8%D0%B7-event_value selecting-report-dimensions=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP5S6EWDE38Q6T42QEB=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 %5Boptional%5D-customizing-dimension-display-names=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP5YC8E3B05GV7J1Z5V=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 preserving-privacy-while-grouping-by-dimension-regrouping=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5-%D0%BF%D0%BE-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%BC-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0 h_01HA9W7NP5XJGK4CXNHK02NYT4=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5-%D0%BF%D0%BE-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%BC-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0 h_01HA9W7NP596RGHA1BES64GSK1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8 %5Boptional%5D-managing-dimension-priority=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82%D0%BE%D0%BC-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP5781HV31T5DAYSMMT=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82%D0%BE%D0%BC-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2 h_01HA9W7NP6WCSRSH157P78QEQF=select-metrics extracting-metrics-from-event_value=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B8%D0%B7-event_value h_01HA9W7NP6JEXE67A935BJ93AQ=%D0%B8%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B8%D0%B7-event_value select-report-metrics=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6EF23ZDGZHDKVTS7V=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 %5Boptional%5D-customizing-metric-display-names=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA h_01HA9W7NP6X584YAXT030A6BEY=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D0%B8%D0%BC%D0%B5%D0%BD-%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA %5Boptional%5D-select-identifiers-to-count=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6YETQ1ND0K8XZTZZ0=%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6ZH3KRN7YNWCPFZC9=configure-report-settings-and-save-the-report schedule-only-for-reports-without-custom-sources=%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2 h_01HA9W7NP62DCR2SWD8X4M61R7=%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2 h_01HA9W7NP6XQE1MN0J08FE89V4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 report-destination=%D0%BC%D0%B5%D1%81%D1%82%D0%BE-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HA9W7NP6BQYAF3RMZSW747HH=%D0%BC%D0%B5%D1%81%D1%82%D0%BE-%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HA9W7NP6BS0TE332GNPTW9M1=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HA9W7NP606HF0MSPQ4S09YRS=default-inapp-event-dimensions h_01HA9W7NP6A1N25KQ947J3EJW3=default-inapp-event-metrics" />

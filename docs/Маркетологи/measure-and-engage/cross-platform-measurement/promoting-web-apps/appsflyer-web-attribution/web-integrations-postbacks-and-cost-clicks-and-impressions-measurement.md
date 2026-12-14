@@ -13,7 +13,7 @@ x-zendesk:
     - pm-gil-or
     - Marketers
   created_at: '2026-11-23T13:31:35Z'
-  edited_at: '2026-11-25T01:29:26Z'
+  edited_at: '2026-12-10T14:37:34Z'
   id: 53311983866385
   locale: ru
   section: AppsFlyer Web Attribution
@@ -27,7 +27,7 @@ x-zendesk:
 | Интеграция | Что делает | Где это настроить |
 | --- | --- | --- |
 | Постбэки | Отправляет выбранные вами события веб-сайта из AppsFlyer в рекламную сеть. | **Совместная работа > Партнерские интеграции** |
-| Стоимость | Собирает данные о стоимости из рекламной сети для отчетности в AppsFlyer. Требуется ROI360. | **Настройки > ROI360 > Настройки расходов** или вкладка партнера **Cost** |
+| Затраты | Собирает данные о стоимости из рекламной сети для отчетности в AppsFlyer. Требуется ROI360. | **Настройки > ROI360 > Настройки расходов** или вкладка партнера **Cost** |
 | Данные о нажатиях и показах | Собирает данные о кликах и показах из рекламной сети для отчетности в AppsFlyer. ROI360 не требуется. | вкладка партнера **Cost** для клиентов без ROI360 |
 
 <div id="before-you-begin" />
@@ -50,7 +50,7 @@ x-zendesk:
 | Meta Ads | <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-create-web-campaigns-for-website-apps#часть-1-настройка-интеграции-meta-web-ads-в-appsflyer">Meta Ads — Создание веб-кампаний для веб-приложений</Anchor> |
 | TikTok для бизнеса | <Anchor target="_blank" href="/marketers/ru/docs/tiktok-for-business-create-web-campaigns-for-website-apps#часть-1-настройте-интеграцию-с-tiktok-web-ads-в-appsflyer">TikTok — создание веб-кампаний для веб-приложений</Anchor> |
 | Snapchat | <Anchor target="_blank" href="/marketers/ru/docs/snapchat-create-web-campaigns-for-website-apps#часть-1-настройте-интеграцию-snapchat-web-ads-в-appsflyer">Snapchat: создание веб-кампаний для веб-приложений</Anchor> |
-| Pinterest | <Anchor target="_blank" href="/marketers/ru/docs/pinterest-create-a-website-app-integration#настроить-интеграцию">Pinterest: создание интеграции для веб-приложения</Anchor> |
+| pinterest | <Anchor target="_blank" href="/marketers/ru/docs/pinterest-create-a-website-app-integration#настроить-интеграцию">Pinterest: создание интеграции для веб-приложения</Anchor> |
 | Реклама ChatGPT (OpenAI) | <Anchor target="_blank" href="/marketers/ru/docs/chatgpt-ads-openai-integration-setup#интегрируйте-свой-сайт">Настройка интеграции рекламы ChatGPT</Anchor> |
 | Smadex | Выберите Smadex для своего веб-приложения в разделе **Partner Integrations** и завершите настройку интеграции. |
 

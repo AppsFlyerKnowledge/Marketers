@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-07-22T13:25:32Z'
-  edited_at: '2026-12-03T14:16:26Z'
+  edited_at: '2026-12-10T14:11:55Z'
   id: 26907692192273
   locale: ru
   section: Bulletins
@@ -48,17 +48,18 @@ x-zendesk:
 
         | Отчет | Наименования полей API |
         | --- | --- |
-        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level">Выручка от рекламы [прежняя версия]</Anchor> | * тип{"_"}взаимодействия<br />* пользовательские{"_"}данные<br />* идентификатор{"_"}пользователя{"_"}клиента<br />* тип{"_"}рекламы |
-        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level">Выручка от рекламы [версионность]</Anchor> | * тип{"_"}взаимодействия<br />* пользовательские{"_"}данные<br />* идентификатор{"_"}пользователя{"_"}клиента<br />* тип{"_"}рекламы |
-        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#impression-level-report">Выручка от рекламы [SDK уровень показов]</Anchor> | * тип{"_"}взаимодействия<br />* пользовательские{"_"}данные<br />* идентификатор{"_"}пользователя{"_"}клиента<br />* тип{"_"}рекламы<br />* {"ad_revenue_custom_parameters"}<br />* версия{"_"}приложения<br />* версия{"_sdk"} |
+        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level">Выручка от рекламы [прежняя версия]</Anchor> | * SDK (пакет средств разработки ПО)<br />* Значение причины блокировки<br />* customer\_user\_id<br />* ad\_revenue\_ad\_type |
+        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#ad-revenue-single-version-report-device-level">Выручка от рекламы [версионность]</Anchor> | * SDK (пакет средств разработки ПО)<br />* Значение причины блокировки<br />* customer\_user\_id<br />* ad\_revenue\_ad\_type |
+        | <Anchor target="_blank" href="/marketers/ru/docs/revenue-etl-reports#impression-level-report">Доход от рекламы [SDK, на уровне показов]</Anchor> | * SDK (пакет средств разработки ПО)<br />* Значение причины блокировки<br />* {"customer_user_id"}<br />* {"ad_revenue_ad_type"}<br />* {"ad_revenue_custom_parameters"}<br />* Двухбуквенное сокращение названия континента<br />* Атрибуция |
       </td>
     </tr>
     <tr>
       <td>
-        **Что вам нужно сделать**
+        **Что необходимо сделать**
       </td>
       <td>
-        * В <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">настройках AppsFlyer Data Locker</Anchor> выберите новые поля для добавления в ваши отчеты.**Совет!** Если вы уже получаете поле, например customer\_user\_id, через настройки Data Locker по умолчанию, то для заполнения полей в отчетах о доходе от рекламы нужно добавить еще одно новое поле и сохранить настройки. Вы сможете отменить изменения позже.
+        * В <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers#set-up-data-locker">настройках AppsFlyer Data Locker</Anchor> выберите новые поля для добавления в отчеты.  
+          **Совет**! Если вы уже получаете такое поле, как customer\_user\_id через настройки Data Locker по умолчанию, то для заполнения полей в отчетах о доходах от рекламы нужно добавить еще одно поле и сохранить настройки. Вы сможете отменить изменения позже.
         * Настройте свои системы бизнес-аналитики для приема и использования новых полей.
       </td>
     </tr>

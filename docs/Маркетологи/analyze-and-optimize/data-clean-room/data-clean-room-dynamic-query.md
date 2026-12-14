@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2023-09-20T10:05:34Z'
-  edited_at: '2026-08-27T00:05:17Z'
+  edited_at: '2026-12-10T13:58:15Z'
   id: 18704719821329
   locale: ru
   section: Data Clean Room
@@ -26,7 +26,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 <div id="why-use-dynamic-query" />
 
@@ -85,10 +85,10 @@ Dynamic Query позволяет выполнять пользовательск
    * **Поля данных атрибуции:**
      * appsflyer\_id
      * IDFA
-     * IDFV
-     * рекламный\_идентификатор
+     * SDK (пакет средств разработки ПО)
+     * UA: Возможные ценности, значения: клик, загрузка, показ, предварительная установка
      * android\_id
-     * идентификатор\_пользователя\_клиента
+     * customer\_user\_id
      * ip
    * **Поля пользовательских источников**, которые соединены с любым из указанных выше полей данных атрибуции.
 4. Следующие функции **не разрешены** при запуске для **неагрегированных данных атрибуции.** Они **разрешены** при запуске для **агрегированных данных атрибуции** или **данных пользовательских источников:**
@@ -101,7 +101,7 @@ Dynamic Query позволяет выполнять пользовательск
    * max
    * min (Минимальный)
 
-Чтобы узнать больше о том, что можно и чего нельзя *делать* при создании запросов, см. примеры и пояснения для [корректных](#выборочные-запросы) и [некорректных](#недопустимые-запросы) запросов.
+Чтобы узнать больше о том, что *следует* и чего *не следует* делать при составлении запросов, ознакомьтесь с примерами и пояснениями к [корректным](#выборочные-запросы) и [некорректным](#недопустимые-запросы) запросам.
 
 <div id="accessing-dynamic-query" />
 
@@ -110,7 +110,9 @@ Dynamic Query позволяет выполнять пользовательск
 1. В AppsFlyer в боковом меню выберите **Сотрудничество** > **Data Clean Room**.
 2. В верхнем меню выберите вкладку **Dynamic Query**.
 
-## Reference(?)
+<div id="reference" />
+
+## Справочная информация
 
 <div id="query-reference" />
 
@@ -149,26 +151,26 @@ Dynamic Query позволяет выполнять пользовательск
 
 **Группа 1: установки приложения и события ретаргетинга**
 
-| Название таблицы | Description(Описание) | Даты доступности данных |
+| Название таблицы | Описание | Даты доступности данных |
 | --- | --- | --- |
 | installs | Пользователь загружает, устанавливает и запускает мобильное приложение | Предыдущие 180 дней  <br />(не включая текущий день) |
 | re\_installs | Пользователь устанавливает приложение, затем удаляет и повторно устанавливает его в течение окна реатрибуции | Предыдущие 180 дней  <br />(не включая текущий день) |
 | re\_engagements | Неактивный пользователь определенного приложения взаимодействует с кампанией ретаргетинга для этого приложения, а затем запускает его | Предыдущие 180 дней  <br />(не включая текущий день) |
-| re\_attribution | Бывший пользователь определенного приложения (который удалил его) взаимодействует с кампанией ретаргетинга для этого приложения, а затем повторно устанавливает его | Предыдущие 180 дней  <br />(без учета текущего дня) |
-| organic\_installs | Установка, не атрибутированная к конкретному медиаисточнику | Предыдущие 180 дней  <br />(без учета текущего дня) |
+| re\_attribution | Бывший пользователь определенного приложения (который удалил его) взаимодействует с кампанией ретаргетинга для этого приложения, а затем повторно устанавливает его | Предыдущие 180 дней  <br />(не включая текущий день) |
+| organic\_installs | Установка, не атрибутированная к конкретному медиаисточнику | Предыдущие 180 дней  <br />(не включая текущий день) |
 
 **Группа 2: События в приложении**
 
-| Название таблицы | Description(Описание) | Даты доступности данных |
+| Название таблицы | Описание | Даты доступности данных |
 | --- | --- | --- |
 | in\_app\_events | События после установки, настроенные для измерения в SDK приложения | Предыдущий день + текущий день |
 | in\_app\_organic\_installs | События в приложении после органической установки | Предыдущий день + текущий день |
 
 **Группа 3: Показы**
 
-| Название таблицы | Description(Описание) | Даты доступности данных |
+| Название таблицы | Описание | Даты доступности данных |
 | --- | --- | --- |
-| impressions (показы) | Рекламное объявление просматривается пользователем приложения или посетителем веб-сайта<ul><li>Данные доступны только для рекламных сетей, не относящихся к SRN</li></ul> | Предыдущие 5 дней + текущий день |
+| impressions | Рекламное объявление просматривается пользователем приложения или посетителем веб-сайта<ul><li>Данные доступны только для рекламных сетей, не относящихся к SRN</li></ul> | Предыдущие 5 дней + текущий день |
 
 </Accordion>
 
@@ -378,4 +380,4 @@ GROUP BY app_id
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HAS0VY179VDWWV6N5YY2578E=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 why-use-dynamic-query=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dynamic-query h_01HF9G8TXGTAJDFZFVT8WS3QJE=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dynamic-query query-language-and-syntax=%D1%8F%D0%B7%D1%8B%D0%BA-%D0%B8-%D0%B4%D0%B8%D0%B0%D0%BB%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 h_01HF3KZXC2VHNG92YX25K9HX7Q=%D1%8F%D0%B7%D1%8B%D0%BA-%D0%B8-%D0%B4%D0%B8%D0%B0%D0%BB%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 h_01HASGQZ5ATBPQ0HF28ETAGPMJ=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01HF45KMZNF95SC0K6DE7P4K1R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 preserving-privacy=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 01HF3EJEN2KSRR56F9XF0VSPQF=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 accessing-the-dynamic-query=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-dynamic-query h_01J3FBVTVW2NCNESK3SYR0G9Q8=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-dynamic-query h_01HAS0X3NDFM136YMYSAG88JD7=reference query-reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D0%BC h_01HFKFTBD7BCVP8PT0FDNGVHXS=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D0%BC h_01HFM169F3W9FDZZ3A4SG7WW58=combining-sources h_01HFM169F3WECT4M32H1CVCMKS=querying-attribution-data sample-queries=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF3TDC0A8N9ZXGJHY4MZE3Y6=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF40PRZV7DBMYQRS6YJK2RM4=obtain-crossapp-insights h_01HF40PRZVFHY7B0R1G5S5PRTG=explore-data-integrity h_01HF40PRZVB5N2B14VEYW2CB3N=calculate-custom-attribution-metrics h_01HF40PRZVDXPZBDT25B9JK2EE=enrich-your-custom-data-with-attribution-insights h_01HF40PRZVM2HGQMX9TCK8WF7Y=complex-attribution-and-firstparty-data-join invalid-queries=%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF3V03EFAVYR6M4WX0BHSVDK=%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF40PRZVZWTSK4BJ6BQ1D7S0=no-group-by-statement h_01HF40PRZVY13XM4RVETNK7E6K=grouped-by-nonpermitted-attribution-data-field h_01HF40PRZVJ9G4BAXKGW5VZMJX=grouped-by-nonpermitted-custom-data-field h_01HF42A4B20727TQGPPMP20629=restricted-function" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HAS0VY179VDWWV6N5YY2578E=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 why-use-dynamic-query=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dynamic-query h_01HF9G8TXGTAJDFZFVT8WS3QJE=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dynamic-query query-language-and-syntax=%D1%8F%D0%B7%D1%8B%D0%BA-%D0%B8-%D0%B4%D0%B8%D0%B0%D0%BB%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 h_01HF3KZXC2VHNG92YX25K9HX7Q=%D1%8F%D0%B7%D1%8B%D0%BA-%D0%B8-%D0%B4%D0%B8%D0%B0%D0%BB%D0%B5%D0%BA%D1%82-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 h_01HASGQZ5ATBPQ0HF28ETAGPMJ=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01HF45KMZNF95SC0K6DE7P4K1R=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 preserving-privacy=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 01HF3EJEN2KSRR56F9XF0VSPQF=%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 accessing-the-dynamic-query=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-dynamic-query h_01J3FBVTVW2NCNESK3SYR0G9Q8=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-dynamic-query reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HAS0X3NDFM136YMYSAG88JD7=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F query-reference=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D0%BC h_01HFKFTBD7BCVP8PT0FDNGVHXS=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D0%BC h_01HFM169F3W9FDZZ3A4SG7WW58=combining-sources h_01HFM169F3WECT4M32H1CVCMKS=querying-attribution-data sample-queries=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF3TDC0A8N9ZXGJHY4MZE3Y6=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF40PRZV7DBMYQRS6YJK2RM4=obtain-crossapp-insights h_01HF40PRZVFHY7B0R1G5S5PRTG=explore-data-integrity h_01HF40PRZVB5N2B14VEYW2CB3N=calculate-custom-attribution-metrics h_01HF40PRZVDXPZBDT25B9JK2EE=enrich-your-custom-data-with-attribution-insights h_01HF40PRZVM2HGQMX9TCK8WF7Y=complex-attribution-and-firstparty-data-join invalid-queries=%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF3V03EFAVYR6M4WX0BHSVDK=%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HF40PRZVZWTSK4BJ6BQ1D7S0=no-group-by-statement h_01HF40PRZVY13XM4RVETNK7E6K=grouped-by-nonpermitted-attribution-data-field h_01HF40PRZVJ9G4BAXKGW5VZMJX=grouped-by-nonpermitted-custom-data-field h_01HF42A4B20727TQGPPMP20629=restricted-function" />

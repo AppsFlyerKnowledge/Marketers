@@ -17,7 +17,7 @@ x-zendesk:
     - Raw Reports
     - Ad Networks
   created_at: '2020-05-11T22:25:33Z'
-  edited_at: '2026-08-27T00:04:05Z'
+  edited_at: '2026-12-10T13:56:59Z'
   id: 360008613838
   locale: ru
   section: Data delivery tools
@@ -50,10 +50,10 @@ x-zendesk:
   <thead>
     <tr>
       <th>
-        Особенность
+        Функция
       </th>
       <th>
-        Замечания
+        Примечания
       </th>
     </tr>
   </thead>
@@ -85,7 +85,7 @@ x-zendesk:
     </tr>
     <tr>
       <td><span id="rate-limitation"></span>
-        Ограничение частоты
+        Ограничение частоты запросов
       </td>
       <td>
         Механизм <Anchor target="_blank" href="/marketers/ru/docs/report-generation-quotas-rate-limitations">квот</Anchor> ограничивает количество отчетов, которые могут быть созданы в день.
@@ -103,7 +103,7 @@ x-zendesk:
     </tr>
     <tr>
       <td><span id="filter-options"></span>
-        Варианты фильтров
+        Параметры фильтрации
       </td>
       <td>
         Перечисленные фильтры доступны для использования. В некоторых случаях, в зависимости от фильтра, параметры фильтра заполняются. Например, при фильтрации по геоданным отображается список доступных стран.
@@ -126,7 +126,7 @@ x-zendesk:
       <td>
         Столбцы в отчетах расположены в соответствии с настройками порядка полей. Последовательность столбцов [, указанная в электронной таблице](https://docs.google.com/spreadsheets/d/e/2PACX-1vRGYcMOgC5yy_82yn3DWd3ucLE5KtuTA72eJfvu5KVB9fFH_mYwzM3KpR_inQOnat-KzgVjuuvXa6_g/pub?output=xlsx), включает отдельные вкладки для устаревших и стандартных параметров.
 
-        | Настройка | Выбор полей разрешен | Замечания |
+        | Параметр | Выбор полей разрешен | Примечания |
         | --- | --- | --- |
         | <span id="default"></span>По умолчанию | Да | * Выбранные поля упорядочены в соответствии с шаблоном AppsFlyer.<br />* В дальнейшем последовательность будет сохранена. Будущие поля будут добавляться справа от существующих полей. |
         | <span id="alphabetical-az"></span>По алфавиту (А-Я) | Да | Выбранные поля упорядочены в алфавитном порядке (по возрастанию). |
@@ -139,7 +139,7 @@ x-zendesk:
 
 | Фильтр | Рекламодатель | Рекламная сеть | Агентство |
 | --- | --- | --- | --- |
-| Медиа-источник | Да | Нет | Да |
+| Медиаисточник | Да | Нет | Да |
 | Диапазон дат активности | Да | Да | Да |
 | Диапазон дат установки | Да | Да | Да |
 | Агентство | Да | Нет | Нет |
@@ -173,9 +173,9 @@ x-zendesk:
 | --- | --- |
 | Даты активности | Последние 7 дней |
 | Максимальное количество строк в файле | 200,000 |
-| Медиа-источник | Все медиа-источники |
+| Медиаисточник | Все медиа-источники |
 | Агентство | Все агентства |
-| Геоданные | Все географические районы |
+| Гео/страна | Все географические районы |
 
 </Accordion>
 
@@ -245,24 +245,24 @@ x-zendesk:
 
 <div id="additional-information" />
 
-## Дополнительная информация
+## Дополнительные сведения
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Особенности и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Замечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Доступ к рекламной сети | Да |
 | Доступ агентств | Да |
-| Часовой пояс приложения | Да |
+| Часовой пояс конкретного приложения | Да |
 | Валюта приложения | Да |
 | Ограничения | До 1 млн записей на загрузку |
-| Неорганические данные | Доступно |
 | Органические данные | Доступно |
-| Агрегированные данные | Зависит от отчета |
-| Актуальность данных | Предыдущие 90 дней |
-| Доступ пользователей к аккаунту | Пользователи в <Anchor target="_blank" href="/marketers/ru/docs/user-management">ролях с необходимыми разрешениями</Anchor> |
+| Неорганические данные | Доступно |
+| Актуальность данных | Зависит от отчета |
+| Исторические данные | Предыдущие 90 дней |
+| Доступ пользователя аккаунта | Пользователи в <Anchor target="_blank" href="/marketers/ru/docs/user-management">ролях с необходимыми разрешениями</Anchor> |
 | Доставка по электронной почте | Не поддерживается |
 | Диапазон дат установки | Диапазон дат установки должен предшествовать диапазону дат активности. |
 | Отчеты о постбэках с необработанными данными | Постбэки, отправленные партнерам из-за событий, связанных с непрозрачными агентствами, не включены в отчеты рекламодателя по необработанным постбэкам. |
@@ -275,7 +275,7 @@ x-zendesk:
 
 Настройка порядка полей отчета позволяет задавать последовательность столбцов в отчетах, а в некоторых случаях и самих полей.
 
-| Настройка | Выбор полей разрешен | Замечания |
+| Параметр | Выбор полей разрешен | Примечания |
 | --- | --- | --- |
 | <span id="default::b7bb6355"></span>По умолчанию | Да | <ul><li>Выбранные поля упорядочены в соответствии с шаблоном AppsFlyer.</li><li>В дальнейшем последовательность будет сохранена. Будущие поля будут добавляться справа от существующих полей.</li></ul> |
 | <span id="alphabetical-az::b08af6b3"></span>По алфавиту (А-Я) | Да | Выбранные поля расположены в алфавитном порядке. |
@@ -291,4 +291,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01HA28AT6QRSG68NBFYHH5SQY8=raw-data-export-page-features-and-filter-options procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HA28AT6Q9PV3M55C1YM3XN2E=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HZY1HQ9AVH6Q9QAQB4SM1VPX=create-a-default-report h_01HZY1HQ9ACEMZ4N8WPYNHZQP7=create-a-custom-report h_01_web_srn_media_source_filter=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HA28AT6QV1XP4N952PAEGSSG=download-report h_01HA28AT6QFT88RHJ3M05MV3B3=duplicate-and-edit-report-settings additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HA28AT6Q4DXKCZ22R9XEN2RR=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01HA28AT6Q6SE8CB3EEXFMAN0H=traits-and-limitations h_01HA28AT6RW8C99ZGEBTN5E44R=field-sequence-templates" />
+<div data-zendesk-anchors="h_01HA28AT6QRSG68NBFYHH5SQY8=raw-data-export-page-features-and-filter-options procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HA28AT6Q9PV3M55C1YM3XN2E=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HZY1HQ9AVH6Q9QAQB4SM1VPX=create-a-default-report h_01HZY1HQ9ACEMZ4N8WPYNHZQP7=create-a-custom-report h_01_web_srn_media_source_filter=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HA28AT6QV1XP4N952PAEGSSG=download-report h_01HA28AT6QFT88RHJ3M05MV3B3=duplicate-and-edit-report-settings additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HA28AT6Q4DXKCZ22R9XEN2RR=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HA28AT6Q6SE8CB3EEXFMAN0H=traits-and-limitations h_01HA28AT6RW8C99ZGEBTN5E44R=field-sequence-templates" />

@@ -1,5 +1,5 @@
 ---
-title: Рекомендуемые события в медицинских приложениях
+title: Рекомендуемые события для приложений здравоохранения
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-05-01T10:41:05Z'
-  edited_at: '2026-08-18T00:14:39Z'
+  edited_at: '2026-12-10T14:05:57Z'
   id: 360019888518
   locale: ru
   section: In-app events
@@ -81,7 +81,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_метод\_регистрации | Тип способа регистрации | email, Facebook |
 
@@ -89,7 +89,7 @@ x-zendesk:
 
 <div id="add-to-cart-af_add_to_cart" />
 
-<Accordion title="Добавление в корзину (af_add_to_cart)">
+<Accordion title="Добавить в корзину (af_add_to_cart)">
 
 **Цель**
 
@@ -105,7 +105,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_quantity | Сумма заказа | 1 |
 | af\_price | Цена товара | 10 |
@@ -130,11 +130,11 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Доход от покупки | 50.55 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Доход от покупки | 50.55 |
 | af\_currency | Код валюты | USD (доллар США) |
-| af\_order\_id | Код заказа | 9277 |
+| af\_order\_id | Идентификатор заказа | 9277 |
 | payment\_method\_type | Способ оплаты | банковская карта, местный платеж |
 
 </Accordion>
@@ -159,9 +159,9 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Сумма пополнения | 2000.55 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Сумма пополнения | 2000.55 |
 | top\_up\_id | Идентификатор пополнения | 397 |
 | payment\_method\_type | Способ оплаты | кредитная карта, местный платеж |
 

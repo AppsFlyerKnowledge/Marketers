@@ -20,26 +20,26 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2019-01-14T12:33:07Z'
-  edited_at: '2026-08-19T00:35:04Z'
+  edited_at: '2026-12-10T14:27:25Z'
   id: 360000764837
   locale: ru
   section: Web-to-app attribution
   section_id: 6551240476177
   url: https://support.appsflyer.com/hc/ru/articles/360000764837
 ---
-> Возможность измерения количества пользователей, которые кликнули на баннер, но закрыли его, не поддерживается.
+> **Краткий обзор:** Превращайте посетителей сайта в пользователей мобильного приложения с помощью Smart Banners.
 
 <Image align="center" alt="" src="https://files.readme.io/2e76dd3d337d7cb8e34af01b34f3a466fa724566058d260f56796bf6eae4b3ff-34734678772881.jpg" />
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Веб SDK AppsFlyer для смарт-баннеров v1 устарел с 8 ноября 2023 года. Для показа смарт-баннеров на вашем сайте необходимо обновить версию до v2. <Anchor target="_blank" href="/marketers/ru/docs/bulletin-deprecation-of-appsflyer-smart-banner-web-sdk-v1">Узнать больше</Anchor>
 
 <div id="smart-banners" />
 
-## Смарт-баннеры
+## Смарт баннеры
 
 Cмарт-баннеры:
 
@@ -70,7 +70,7 @@ Cмарт-баннеры:
 **Необходимые условия**
 
 * Аккаунт AppsFlyer, в котором есть хотя бы одно приложение.
-* /docs/retargeting-attribution-guide#retargeting-settings
+* <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template">Шаблон OneLink</Anchor> с приложениями, которые будут рекламироваться с помощью Smart Banners. Он необходим, чтобы Smart Banners направляли посетителей мобильного веба на соответствующие страницы магазинов приложений в зависимости от используемых устройств.
 
 ---
 
@@ -80,7 +80,7 @@ Cмарт-баннеры:
 
 ---
 
-**Результат**
+**Десктоп**
 
 * При нажатии кнопки с призывом к действию (CTA) пользователи направляются в соответствующий магазин приложений или на веб-страницу в зависимости от типа их устройства.
 * Пользователи мобильного приложения, нажимающие кнопку CTA, могут быть перенаправлены в приложение по диплинку.
@@ -111,7 +111,7 @@ Cмарт-баннеры:
 
 <div id="setup" />
 
-## Настройки
+## Настройка
 
 Выполните следующие процедуры для настройки смарт-баннера, который:
 
@@ -182,7 +182,7 @@ Cмарт-баннеры:
 6. Выберите шаблон OneLink для группы баннеров.
 7. [необязательно] Задайте **схему URI** для группы баннеров в качестве резервного варианта для пользователей универсальных ссылок и Android App Links. Она редко оказывается нужна, так как по умолчанию значение берется из шаблона OneLink. Задавайте этот параметр для группы баннеров, только если вам нужно значение, отличное от указанного в шаблоне.
 8. <span id="attributed-sources"></span>В основном и резервном параметре **Attributed sources** (Атрибутированные источники) укажите, каким источникам будут атрибутироваться новые установки при переходе с этой группы баннеров.   
-    **Примечание по пересылке идентификатора клика:** FBCLID, GCLID, WBRAID и GBRAID автоматически пересылаются на исходящий URL, если они доступны на входящем URL. Для идентификаторов кликов Google, если параметр "ключевое слово" также найден, он помещает значение ключевого слова в исходящий URL в качестве значения af\_keywords.
+    **Примечание о передаче идентификаторов кликов:** FBCLID, GCLID, WBRAID, GBRAID, ttclid, twclid и ScCid автоматически передаются на исходящий URL-адрес, если они присутствуют во входящем URL-адресе. Для идентификаторов кликов Google, если параметр "ключевое слово" также найден, он помещает значение ключевого слова в исходящий URL в качестве значения af\_keywords.
 
    Обратитесь к следующей таблице, чтобы выбрать оптимальный вариант для настраиваемой ссылки.
 
@@ -204,18 +204,18 @@ Cмарт-баннеры:
     >
     > Чтобы ретаргетинг работал, необходимо:
     >
-    > * /docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#enable-retargeting-for-the-app
+    > * <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#включение-ретаргетинга-для-приложения">Включите ретаргетинг для приложения</Anchor>
 
 
     Имеющиеся пользователи, которые переходят с баннера по ссылкам на базе OneLink без ретаргетинга (UA), также запускают приложение и имеют такой же пользовательский интерфейс. Однако их повторные вовлечения регистрируются как регулярные сессии, что значит, что невозможно измерить успех собственной медиа-кампании.
 11. [Необязательно] Включите опцию **Игнорировать активных пользователей для ретаргетинга** и укажите окно неактивности. К ссылкам в группе смарт-баннеров добавится параметр af\_inactivity\_window=[количество дней], и все пользователи, выполнявшие действия в течение указанного периода, будут игнорироваться с точки зрения ретаргетинга.
-12. Задайте интервал повторного вовлечения, чтобы определить, в течение какого времени после повторного вовлечения внутренние события приложения пользователя будут атрибутироваться медиа-источнику ретаргетинга.
+12. Установите окно повторного вовлечения, чтобы определить период, в течение которого события в приложении пользователя будут атрибутированы медиа-источнику ретаргетинга.
     * Вы можете задать ценность, значение в днях (1-90), часах (до 23) или даже на весь период.
-    * Окно повторного вовлечения добавляется в ссылку с помощью параметра af\_reengagement\_window.
+    * Окно повторного вовлечения добавляется в ссылку в параметре af\_reengagement\_window.
 13. <span id="dismissal-behaviour"></span>[Необязательно] Задайте значение параметра **Dismissal behavior** (Поведение после закрытия), т. е. минимальный временной интервал между закрытием пользователем одного баннера в группе и возможностью повторного показа этого баннера этому пользователю. Выберите один из вариантов:
     * По времени: 1 час, 1 день или 1 неделя.
     * Следующая сессия: то есть сессия, которая происходит в другой вкладке или в другом окне после того, как пользователь закрыл баннер.
-    * Никогда: баннер больше не отображается. **Внимание**:
+    * Никогда: баннер больше не отображается. **Примечание**:
       * Если пользователь очищает кэш браузера или открывает сайт в режиме приватного просмотра, параметр Dismissal behavior (Поведение после закрытия) сбрасывается.
       * Поведение после закрытия применяется именно к тому баннеру, который пользователь закрыл. Другие баннеры в группе по-прежнему могут отображаться.
 14. [Необязательно] Задайте значение параметра **Ограничение частоты показов**.  Ограничение частоты показов определяет, сколько раз каждый баннер в группе баннеров может быть продемонстрирован уникальному пользователю. Вы можете выбрать либо **Без ограничений** (когда баннеры показываются всегда), либо **Ограничить число показов баннеров**.
@@ -337,7 +337,7 @@ Cмарт-баннеры:
 **Необходимые условия:** убедитесь, что фрагмент кода смарт-баннера интегрирован в код вашего сайта.
 
 1. На странице **Тестирование креативов** укажите ссылку на вашу страницу, в которую интегрирован SDK для смарт-баннеров (см. раздел [Смарт-баннеры для разработчиков](https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2)).
-2. Нажмите **Создать**.
+2. Нажмите **Генерировать**.
 3. Копируйте созданную ссылку и отправьте ее на тестовое устройство или сканируйте QR-код тестовым устройством. **Ссылка или QR-код должны привести вас на веб-страницу, на которой отображается баннер с креативом.**
 4. Нажмите **Edit Creative** (Редактировать креатив), чтобы вернуться к настройке креатива, или нажмите **Done** (Готово), чтобы сохранить креатив.
 
@@ -355,14 +355,14 @@ Cмарт-баннеры:
 
 * Показы
 * Закрытия баннера
-* клики;
+* Клики
 * Установки
-* Реатрибуция
 * Повторные вовлечения
+* Реатрибуции
 * Показатель конверсии (CVR). Формула: Атрибуции / клики *100
 * Показатель конверсии (CVR). Показатель кликабельности (CTR) Формула: Клики / показы *100
 
-**Внимание**:
+**Примечание**:
 
 * Данные представлены по часовому поясу UTC.
 * Обновление данных: <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#continuous-aka-realtime">непрерывно</Anchor>.
@@ -430,7 +430,7 @@ Cмарт-баннеры:
 
 <div id="faq" />
 
-## Вопросы и ответы
+## Часто задаваемые вопросы
 
 <div id="why-does-my-banner-not-display" />
 
@@ -529,14 +529,14 @@ Cмарт-баннеры:
 
 ## Поиск и устранение неполадок, особенности и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Распределение показов баннеров | AppsFlyer равномерно распределяет показы всех активных баннеров между пользователями. Вы не можете выбрать, какие именно баннеры следует показывать чаще или реже. Например, если в группе два баннера, то каждый будет показан 50% пользователей. Распределение нельзя изменить на 70%-30% |
-| Настраиваемые параметры | • В настраиваемых параметрах не допускаются следующие специальные символы: ;, *, !, @, #, ?, $, ^, :, &, ~, \`, =, +, ’, >, &lt;, / • Если при определении параметра используется один из этих специальных символов, то параметр не сохраняется. |
+| Пользовательские параметры | • В настраиваемых параметрах не допускаются следующие специальные символы: ;, *, !, @, #, ?, $, ^, :, &, ~, \`, =, +, ’, >, &lt;, / • Если при определении параметра используется один из этих специальных символов, то параметр не сохраняется. |
 | Изменение названия | Названия групп баннеров и названия баннеров можно изменить. Данные об эффективности не затрагиваются и сохраняются. |
 | Количество кликов по кнопке/закрытий | Данные актуальны по состоянию на 17 февраля 2026 года. Данные хранятся в течение 90 дней. |
 | Конкретная страница | Когда вы настраиваете группу баннеров для отображения баннеров на определенной странице, правило баннера применяется только к указанному вами хосту/пути. Если нет точного совпадения (например, если на странице вашего сайта есть дополнительные строки, не включенные в настройку правила), то правило не применяется. |
 | Планшеты | • Смарт-баннеры предназначены для мобильных устройств, и их разрешения недостаточно для оптимизации для планшетов с большими экранами. • Браузеры на планшетах могут не распознаваться как мобильные устройства. |
-| Баннер размещен рядом с пустым местом. | Если вы столкнулись с таким поведением, оцените его причину, используя следующие критерии:<ul><li>Убедитесь, что фрагмент кода SDK не был реализован на веб-странице более одного раза.</li><li>Убедитесь, что функция <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#showbanner">`showBanner`</Anchor> не была вызвана несколько раз.</li></ul> |
+| Баннер размещен рядом с пустым местом. | Если вы столкнулись с таким поведением, оцените его причину, используя следующие критерии:<ul><li>Убедитесь, что фрагмент кода SDK не был реализован на веб-странице более одного раза.</li><li>Убедитесь, что функция <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_smart_banner_v2#showbanner">`showBanner`</Anchor> не вызывалась несколько раз.</li></ul> |
 
-<div data-zendesk-anchors="h_01HB5W700P3GP7JS4PFDF65EWT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 smart-banners=%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D1%8B h_01HB5W700PWY5G45BYNWPKAC52=%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D1%8B h_01HB5W700QQMYSEFBBXVJ97M0M=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HB5W700QGWTWDXBNB2GAPQ3B=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01HB5W700QVNYJT48VAP9Y7HQS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01HB5W700Q7G5E98V0DBN9P5VZ=1-website-workplace-setup prepare-your-mobile-site-to-display-smart-banners-for-the-first-time=%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8C%D1%82%D0%B5-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8E-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BA-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%83-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HB5W700QE7MDBSN5GH4E7ABR=%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8C%D1%82%D0%B5-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8E-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BA-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%83-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 to-create-website-workplaces-after-the-first-time=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D1%80%D0%B0%D0%B7%D0%B0 h_01HB5W700Q57WXKFSWXNF22QZ1=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D1%80%D0%B0%D0%B7%D0%B0 h_01HB5W700QY1FH2SYX6DM4HDEQ=2-banner-group-setup h_01HDH1BQSXCQV9QCJGZ4VNXGPQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01HB5W700QYJ9NR5F4VT59NG2Q=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1 targeting-behavior=%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HB5W700QYC48YTJY9B8JT0XM=%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HB5W700QG54YYQFHGA2J41RY=3-banner-setup h_01HB5W700QD0WKNAP5X6T9E6DQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2 h_01HB5W700QX5J59BBK1AV7VFV6=4-testing view-banner-performance=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0 h_01HB5W700Q6WHMVFNSVM2E9JXN=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0 h_01HB5W700QEP46WV78KEYD1RT1=performance-page h_01HB5W700QZ705H5EE0PFHB1KY=performance-cards additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700Q9XD8MGEK0B3ZZJS3=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700QHW078W3RRCB81AWM=banner-group-display-logic h_01HB5W700QNYT482FR0FRHP2DC=ab-testing-banner-performance faq=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01HB5W700Q90F1KMASF94EZWEM=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01HB5W700Q1ZP3RAR94T41SXK2=why-does-my-banner-not-display h_01HB5W700QKBVFQHH9D8WD36R2=can-i-use-my-own-font-for-my-banner h_01HB5W700R2AJC2C1PRT5PTH8G=can-i-add-parameters-to-the-url-of-my-smart-banners h_01HB5W700RAVG10QZDBPXWT14G=do-smart-banners-support-deep-linking h_01HB5W700R12DSA6HF4HVWGW9P=can-smart-banners-show-different-content-based-on-whether-or-not-users-have-the-app-installed h_01HB5W700RT122T2M6NXFPSXDV=do-original-incoming-url-parameters-remain-available-for-the-smart-banner-url-when-users-navigate-away-from-and-then-return-to-the-banners-landing-page h_01HB5W700RH40FGHWVJ9J31R9F=can-i-set-my-banners-to-display-on-my-mobile-site-but-not-on-my-wrapperhybrid-app h_01HB5W700R11SHAKV5W21MXCX8=do-smart-banners-support-web-accessibility h_01JSVH17EH97S8B7EBCD4QHS1Q=if-a-smart-banner-is-deleted-from-a-banner-group-will-the-data-associated-with-that-banner-group-also-be-removed traits-and-limitations=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700RXHC22QGXDX4GG1AR=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="h_01HB5W700P3GP7JS4PFDF65EWT=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 smart-banners=%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D1%8B h_01HB5W700PWY5G45BYNWPKAC52=%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D1%8B h_01HB5W700QQMYSEFBBXVJ97M0M=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HB5W700QGWTWDXBNB2GAPQ3B=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE setup=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01HB5W700QVNYJT48VAP9Y7HQS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0 h_01HB5W700Q7G5E98V0DBN9P5VZ=1-website-workplace-setup prepare-your-mobile-site-to-display-smart-banners-for-the-first-time=%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8C%D1%82%D0%B5-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8E-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BA-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%83-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HB5W700QE7MDBSN5GH4E7ABR=%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8C%D1%82%D0%B5-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8E-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BA-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%83-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 to-create-website-workplaces-after-the-first-time=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D1%80%D0%B0%D0%B7%D0%B0 h_01HB5W700Q57WXKFSWXNF22QZ1=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D1%81%D0%B0%D0%B9%D1%82%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D1%80%D0%B0%D0%B7%D0%B0 h_01HB5W700QY1FH2SYX6DM4HDEQ=2-banner-group-setup h_01HDH1BQSXCQV9QCJGZ4VNXGPQ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01HB5W700QYJ9NR5F4VT59NG2Q=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1 targeting-behavior=%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HB5W700QYC48YTJY9B8JT0XM=%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HB5W700QG54YYQFHGA2J41RY=3-banner-setup h_01HB5W700QD0WKNAP5X6T9E6DQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2 h_01HB5W700QX5J59BBK1AV7VFV6=4-testing view-banner-performance=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0 h_01HB5W700Q6WHMVFNSVM2E9JXN=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0 h_01HB5W700QEP46WV78KEYD1RT1=performance-page h_01HB5W700QZ705H5EE0PFHB1KY=performance-cards additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700Q9XD8MGEK0B3ZZJS3=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700QHW078W3RRCB81AWM=banner-group-display-logic h_01HB5W700QNYT482FR0FRHP2DC=ab-testing-banner-performance faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HB5W700Q90F1KMASF94EZWEM=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HB5W700Q1ZP3RAR94T41SXK2=why-does-my-banner-not-display h_01HB5W700QKBVFQHH9D8WD36R2=can-i-use-my-own-font-for-my-banner h_01HB5W700R2AJC2C1PRT5PTH8G=can-i-add-parameters-to-the-url-of-my-smart-banners h_01HB5W700RAVG10QZDBPXWT14G=do-smart-banners-support-deep-linking h_01HB5W700R12DSA6HF4HVWGW9P=can-smart-banners-show-different-content-based-on-whether-or-not-users-have-the-app-installed h_01HB5W700RT122T2M6NXFPSXDV=do-original-incoming-url-parameters-remain-available-for-the-smart-banner-url-when-users-navigate-away-from-and-then-return-to-the-banners-landing-page h_01HB5W700RH40FGHWVJ9J31R9F=can-i-set-my-banners-to-display-on-my-mobile-site-but-not-on-my-wrapperhybrid-app h_01HB5W700R11SHAKV5W21MXCX8=do-smart-banners-support-web-accessibility h_01JSVH17EH97S8B7EBCD4QHS1Q=if-a-smart-banner-is-deleted-from-a-banner-group-will-the-data-associated-with-that-banner-group-also-be-removed traits-and-limitations=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HB5W700RXHC22QGXDX4GG1AR=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

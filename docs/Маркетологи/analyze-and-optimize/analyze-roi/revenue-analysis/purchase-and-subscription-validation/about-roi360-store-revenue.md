@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T16:34:39Z'
-  edited_at: '2026-11-09T14:13:36Z'
+  edited_at: '2026-12-10T13:54:03Z'
   id: 42138855425297
   locale: ru
   section: Purchase and subscription validation
@@ -160,7 +160,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -197,7 +197,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -225,7 +225,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -253,7 +253,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -295,7 +295,7 @@ x-zendesk:
 * af\_purchase\_state
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_net
@@ -323,7 +323,7 @@ x-zendesk:
 * af\_purchase\_state
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_net
@@ -369,7 +369,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -400,7 +400,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -431,7 +431,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -463,15 +463,15 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
 * af\_store
 * af\_environment
-* af\_тип\_периода
+* af\_period\_type
 * af\_discount\_id
-* тип\_скидки\_af
+* af\_discount\_type
 * event\_revenue\_usd
 * store\_commission
 * af\_revenue (включается в событие, если доход от события больше нуля)
@@ -512,7 +512,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -557,7 +557,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -587,7 +587,7 @@ x-zendesk:
 * af\_purchase\_token
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -657,13 +657,13 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
 * af\_store
 * af\_environment
-* af\_тип\_периода
+* af\_period\_type
 * af\_reason
 
 </Accordion>
@@ -696,7 +696,7 @@ x-zendesk:
 * event\_revenue (включается в событие, если доход больше нуля)
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_store
@@ -726,7 +726,7 @@ x-zendesk:
 **Параметры**
 
 * app\_id
-* идентификатор\_пользователя\_клиента
+* customer\_user\_id
 * af\_currency
 * af\_expires\_date\_ms
 * af\_subscription\_ownership\_type
@@ -736,7 +736,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -757,7 +757,7 @@ x-zendesk:
 **Параметры**
 
 * app\_id
-* идентификатор\_пользователя\_клиента
+* customer\_user\_id
 * af\_currency
 * af\_expires\_date\_ms
 * af\_subscription\_ownership\_type
@@ -767,7 +767,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -796,7 +796,7 @@ x-zendesk:
 **Параметры**
 
 * app\_id
-* идентификатор\_пользователя\_клиента
+* customer\_user\_id
 * af\_currency
 * af\_expires\_date\_ms
 * af\_subscription\_ownership\_type
@@ -806,7 +806,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -846,7 +846,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -882,7 +882,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -920,7 +920,7 @@ x-zendesk:
 * af\_transaction\_id
 * af\_product\_id
 * android\_id
-* idfa
+* IDFA
 * ip
 * appsflyer\_id
 * af\_purchase\_date\_ms
@@ -952,7 +952,7 @@ x-zendesk:
 * af\_revenue
 * android\_id
 * ip
-* idfa
+* IDFA
 * appsflyer\_id
 
 Подробнее об этих параметрах см. в <Anchor target="_blank" href="/marketers/ru/docs/raw-data-field-dictionary">справочнике полей данных</Anchor>.
@@ -1043,7 +1043,7 @@ x-zendesk:
 | `af_net_revenue_postal_code` | Налог |
 | `af_net_revenue_country` | Налог |
 | `af_net_revenue_subdivision` | Налог |
-| `af_дата_отправления_обратного` | <ul><li>Комиссия магазина</li><li>Налог</li></ul> |
+| `af_net_revenue` | <ul><li>Комиссия магазина</li><li>Налог</li></ul> |
 | `af_net_revenue_factors` | <ul><li>Комиссия магазина</li><li>Налог</li></ul> |
 
 </Accordion>
@@ -1069,12 +1069,12 @@ x-zendesk:
 | Новые подписки | Доход от подписки | Записывается только через SDK AppsFlyer для измерения доходов от покупок |
 | Изменение цен | Доход от подписки | Если доход от подписки не получает созданное SDK уведомление о новой цене продукта, он продолжает указывать в качестве дохода предыдущую цену продукта. Как только новая цена продукта поступает из SDK покупки, она записывается. |
 | Валовой доход | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Поддерживается |
-| Чистая выручка | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Поддерживается в сырых данных и в «Моих дешбордах» (как метрики нетто) |
+| Чистый доход | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Поддерживается в сырых данных и в «Моих дешбордах» (как метрики нетто) |
 | Возвраты | IAP | Возможен запрос в течение 180 дней после исходной покупки. |
 | Устранение дубликатов | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Поддерживается для транзакций, зарегистрированных в течение 180 дней после даты события. |
 | Строгий режим SDK | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Подписки ROI360 и покупки в приложении (IAP) поддерживаются в строгом режиме SDK через:<ul><li>Коннектор SDK для измерения доходов от покупок от AppsFlyer для iOS версии 6.13.0</li><li>Коннектор SDK для измерения доходов от покупок от Unity версии V2.0.1</li></ul> |
 | Валюта | <ul><li>IAP</li><li>Доход от подписки</li></ul> | Доход отражается в исходной валюте (с помощью параметра event\_revenue) и в долларах США (с помощью параметра event\_revenue\_usd). |
-| Обновление данных | <ul><li>IAP</li><li>Доход от подписки</li></ul> | <ul><li>Отчет о доходах магазина на уровне транзакций: Каждый час</li><li>Отчет о доходах магазина на уровне устройства: Каждые 8 часов</li></ul> |
+| Актуальность данных | <ul><li>IAP</li><li>Доход от подписки</li></ul> | <ul><li>Отчет о доходах магазина на уровне транзакций: Каждый час</li><li>Отчет о доходах магазина на уровне устройства: Каждые 8 часов</li></ul> |
 | StoreKit 2 | <ul><li>IAP</li><li>Доход от подписки</li></ul> | <ul><li>StoreKit 2 поддерживается начиная с версии 6.16.2 Purchase SDK Connector.</li><li>Убедитесь, что ваше приложение использует обновленные учетные данные App Store, как описано <Anchor target="_blank" href="/marketers/ru/docs/bulletin-update-app-store-credentials-for-ios-roi360-receipt-validation">здесь</Anchor>.</li></ul> |
 | Разовые покупки в Google Play | IAP | <ul><li>Поддерживаемые варианты покупок: Купить и арендовать</li><li>Предзаказ: не поддерживается</li></ul> |
 

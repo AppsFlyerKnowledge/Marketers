@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-08-20T11:14:36Z'
-  edited_at: '2026-08-18T00:34:46Z'
+  edited_at: '2026-12-10T14:25:30Z'
   id: 360001422989
   locale: ru
   section: Preserve user privacy
@@ -71,13 +71,13 @@ SDK отправляет установки и события в приложе�
 Справочная информация для разработчиков и документация по использованию методов start и stop:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Android">
 
 [Используйте start, чтобы поделиться только событием установки.](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#use-start-to-share-only-the-install-event)
 
 </Tab>
 
-<Tab title="adjusted.png">
+<Tab title="iOS">
 
 [Используйте start, чтобы поделиться только событием установки.](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#use-start-to-share-only-the-install-event)
 
@@ -113,13 +113,13 @@ SDK отправляет установки и события в приложе�
 Ссылки для разработчиков и документация о том, как предотвратить передачу данных третьим лицам:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Android">
 
 [Предотвращение передачи данных третьим лицам](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#prevent-sharing-data-with-third-parties)
 
 </Tab>
 
-<Tab title="/docs/set-up-multi-store-android-attribution">
+<Tab title="iOS">
 
 [Предотвращение передачи данных третьим лицам](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#prevent-sharing-data-with-third-parties)
 
@@ -151,7 +151,7 @@ SDK отправляет установки и события в приложе�
 * <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model#probabilistic-modeling">Вероятностное моделирование (PMOD)</Anchor>
 * <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model#install-referrer-android-only">Атрибуция на основе реферера</Anchor>
 
-Чтобы атрибутировать событие установки, вызывайте функцию `anonymizeUser` только после того, как убедитесь, что SDK отправил событие установки в AppsFlyer.
+Чтобы атрибутировать событие установки с помощью стандартных идентификаторов, вызывайте `anonymizeUser` **только после того, как SDK подтвердит, что событие установки было отправлено в AppsFlyer**.
 
 Этот процесс гарантирует, что:
 
@@ -173,13 +173,13 @@ SDK отправляет установки и события в приложе�
 Ссылки для разработчиков и документация о том, как анонимизировать информацию о пользователях:
 
 <Tabs>
-<Tab title="В">
+<Tab title="Android">
 
 [Анонимизация пользовательской информации](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#anonymize-user-information)
 
 </Tab>
 
-<Tab title="Задача">
+<Tab title="iOS">
 
 [Анонимизация пользовательской информации](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#anonymize-user-information)
 
@@ -200,7 +200,7 @@ API SDK включает следующие методы отключения и
 
 | Метод | Идентификаторы отключены |
 | --- | --- |
-| [`Установки из исключенных`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setdisableadvertisingidentifiers) | <ul><li>Рекламный идентификатор Google (GAID)</li><li>Открытый анонимный идентификатор устройства (OAID)</li><li>Рекламный идентификатор Amazon (AAID)</li></ul> |
+| [`setdisableadvertisingIdentifiers`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setdisableadvertisingidentifiers) | <ul><li>Рекламный идентификатор Google (GAID)</li><li>Открытый анонимный идентификатор устройства (OAID)</li><li>Рекламный идентификатор Amazon (AAID)</li></ul> |
 | [`setcollectoaid`](https://dev.appsflyer.com/hc/docs/android-sdk-reference-appsflyerlib#setcollectoaid) | Открытый анонимный идентификатор устройства (OAID) |
 
 <div id="ios-identifiers" />
@@ -219,13 +219,13 @@ API SDK включает следующие методы отключения и
 Ссылки для разработчика и документация по удалению определенных идентификаторов устройств:
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Android">
 
 [Отключить идентификаторы](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-android#disable-ids)
 
 </Tab>
 
-<Tab title="Задача">
+<Tab title="iOS">
 
 [Отключить идентификаторы](https://dev.appsflyer.com/hc/docs/preserve-user-privacy-ios#disable-ids)
 

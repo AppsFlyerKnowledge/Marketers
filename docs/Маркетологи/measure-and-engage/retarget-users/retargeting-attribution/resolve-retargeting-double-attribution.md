@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-12-13T07:35:18Z'
-  edited_at: '2026-08-18T00:37:37Z'
+  edited_at: '2026-12-10T14:28:19Z'
   id: 360016371077
   locale: ru
   section: Retargeting attribution
@@ -53,10 +53,10 @@ x-zendesk:
 
 #### Атрибуция относительно окна повторного вовлечения
 
-| Медиа-источник | Перед повторным вовлечением | Во время повторного вовлечения | После повторного вовлечения |
+| Медиаисточник | Перед повторным вовлечением | Во время повторного вовлечения | После повторного вовлечения |
 | --- | --- | --- | --- |
 | Привлечение пользователей | Основной<br /><br />is\_primary: True<br /><br />conversion\_type: установка<br /><br />(is\_retargeting: False) | Дополнительный<br /><br />is\_primary: False<br /><br />conversion\_type: повторное вовлечение<br /><br />(is\_retargeting: False) | Основной<br /><br />is\_primary: True<br /><br />conversion\_type: установка<br /><br />(is\_retargeting: False) |
-| Обязательный | Н/Д | Основной<br /><br />is\_primary: True<br /><br />conversion\_type: повторное вовлечение<br /><br />(is\_retargeting: True) | Н/Д |
+| Ретаргетинг | Не применимо | Основной<br /><br />is\_primary: True<br /><br />conversion\_type: повторное вовлечение<br /><br />(is\_retargeting: True) | Не применимо |
 
 <div id="support-for-dashboard-view-types" />
 
@@ -70,13 +70,13 @@ x-zendesk:
 
 #### Фильтрация данных по типу представления с помощью поля conversion\_type
 
-<table><thead><tr><th>Тип представления</th><th>conversion_type (тип конверсии)</th><th>is_primary</th><th>Атрибуция</th></tr></thead><tbody><tr><td rowspan="2">Привлечение пользователей</td><td>Установить</td><td>True или False</td><td>События UA, атрибутированные медиа-источнику UA</td></tr><tr><td>false означает, что налог включен в общую выручку.</td><td>false</td><td>События ретаргетинга, атрибутированные медиа-источнику UA.</td></tr><tr><td>Обязательный</td><td>re-engagement или re-attribution</td><td>true</td><td>События ретаргетинга, атрибутированные медиа-источнику ретаргетинга</td></tr><tr><td>Объединенный</td><td>install или re-engagement</td><td>true</td><td>Все события, атрибутированные медиа-источнику последнего взаимодействия</td></tr></tbody></table>
+<table><thead><tr><th>Тип представления</th><th>conversion_type </th><th>is_primary</th><th>Атрибуция</th></tr></thead><tbody><tr><td rowspan="2">Привлечение пользователей</td><td>Установить</td><td>True или False</td><td>События UA, атрибутированные медиа-источнику UA</td></tr><tr><td>re-engagement</td><td>ЛОЖЬ</td><td>События ретаргетинга, атрибутированные медиа-источнику UA.</td></tr><tr><td>Ретаргетинг</td><td>re-engagement или re-attribution</td><td>Истина</td><td>События ретаргетинга, атрибутированные медиа-источнику ретаргетинга</td></tr><tr><td>Объединенный</td><td>install или re-engagement</td><td>Истина</td><td>Все события, атрибутированные медиа-источнику последнего взаимодействия</td></tr></tbody></table>
 
 <div id="how-do-i-identify-double-attributed-retargeting-events-in-user-acquisition-in-app-reports" />
 
 ## Как выявить события ретаргетинга с двойной атрибуцией в отчетах о внутренних событиях в результате привлечении пользователей?
 
-Соответствующая запись в отчетах о событиях в приложении в результате ретаргетинга во время окна повторного вовлечения заполняется следующим образом:
+В **отчетах UA о событиях в приложении** события, зарегистрированные в результате двойной атрибуции, определяются следующим образом:
 
 * Поле is\_primary\_attribution определяет основные и дополнительные медиа-источники; если значение false, это означает, что атрибуция является результатом ретаргетинговой кампании, а медиа-источник UA дополнительный.
 * Поле is\_retargeting всегда равно true.

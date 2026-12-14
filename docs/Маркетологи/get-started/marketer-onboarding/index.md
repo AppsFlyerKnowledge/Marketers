@@ -21,4 +21,5 @@ x-zendesk:
 - [Использование чатбота – ассистента по работе с клиентами](/docs/using-the-customer-assistant-chatbot)
 - [Миграция на AppsFlyer с других платформ](/docs/migration-to-appsflyer-from-other-vendors)
 - [Измерение атрибуции с помощью нескольких MMP](/docs/measuring-attribution-with-multiple-mmps)
-- [Переход с динамических ссылок Firebase на AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Переход с Firebase Dynamic Links на AppsFlyer](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

@@ -1,5 +1,5 @@
 ---
-title: 'Бюллетень: новые поля в сигналах о доходе от рекламы для UA-рекламных сетей'
+title: 'Бюллетень: новые поля в сигналах о доходе от рекламы для UA рекламных сетей'
 metadata:
   keywords:
     - Marketers
@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-07-24T09:03:32Z'
-  edited_at: '2026-12-03T14:16:24Z'
+  edited_at: '2026-12-10T14:11:57Z'
   id: 26957246184209
   locale: ru
   section: Bulletins
@@ -48,12 +48,12 @@ x-zendesk:
 
         | Отчет | Наименования полей API |
         | --- | --- |
-        | <Anchor target="_blank" href="/partners/ru/docs/ad-revenue-signals-for-ua-ad-networks">Сигналы о доходе от рекламы для рекламных сетей UA</Anchor> | * Версия клиентского приложения, передаваемая SDK клиента или через AF S2S API.<br />* placement<br />* mediation\_network<br />* ad\_revenue\_ad\_type<br />* SDK (пакет средств разработки ПО) |
+        | <Anchor target="_blank" href="/partners/ru/docs/ad-revenue-signals-for-ua-ad-networks">Сигналы о доходе от рекламы для рекламных сетей UA</Anchor> | * рекламный\_блок<br />* placement<br />* mediation\_network<br />* ad\_revenue\_ad\_type<br />* SDK (пакет средств разработки ПО) |
       </td>
     </tr>
     <tr>
       <td>
-        **Что вам нужно сделать**
+        **Что необходимо сделать**
       </td>
       <td>
         Настройте свои системы бизнес-аналитики для приема и использования новых полей.

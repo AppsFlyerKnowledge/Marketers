@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2023-08-30T14:12:24Z'
-  edited_at: '2026-08-18T00:04:58Z'
+  edited_at: '2026-12-10T13:57:07Z'
   id: 18170499230609
   locale: ru
   section: Data Locker
@@ -37,12 +37,12 @@ x-zendesk:
 
 ### Типы отчётов и доступность
 
-| Отчёт | Примечания | Пример отчёта |
+| Отчет | Примечания | Пример отчёта |
 | --- | --- | --- |
 | Кроссплатформенные установки | <ul><li>В контексте платформ CTV, ПК и консоли, установкой считается первый запуск приложения.</li><li>Нужна подписка на Data Locker</li></ul> | <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS1AJNnM92i_UINMbmMakU1uPx4jcIV931ELZBKPDoLzIW5NhxfeUSQEvubXsAK2bAgKP7xDU4Z9piw/pub?gid=1985910545&single=true&output=csv">Скачать</Anchor> |
 | Кроссплатформенные внутренние события приложения | Нужна подписка на Data Locker | <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSrOchvROUOrhb4JuHTT1IqGXD94rhsu2sQ6v_i9bGoavSUXV7IU6kktxTEYHeIPXw4XujZY2aUEzRh/pub?output=csv">Скачать</Anchor> |
 | Кроссплатформенные сеансы | Нужна подписка на Data Locker |  |
-| Кроссплатформенные показы | <ul><li>Включает данные о показах из кроссплатформенных ссылок OneLink.</li><li>Не нужна подписка на Data Locker</li></ul> | <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_d8Tf0AzwOybJQG1L7d42l7LhMO5SuAcHwguRcV32mdvTZVSk6U-jTVuYFfQtTCo0rte-k7pDeOqi/pub?gid=964292901&single=true&output=csv">Загрузка</Anchor> |
+| Кроссплатформенные показы | <ul><li>Включает данные о показах из кроссплатформенных ссылок OneLink.</li><li>Не нужна подписка на Data Locker</li></ul> | <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_d8Tf0AzwOybJQG1L7d42l7LhMO5SuAcHwguRcV32mdvTZVSk6U-jTVuYFfQtTCo0rte-k7pDeOqi/pub?gid=964292901&single=true&output=csv">Скачать</Anchor> |
 
 <div id="see-also" />
 

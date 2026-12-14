@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2020-05-24T15:14:53Z'
-  edited_at: '2026-08-28T00:09:38Z'
+  edited_at: '2026-12-10T14:02:40Z'
   id: 360009122638
   locale: ru
   section: The AppsFlyer platform
@@ -46,11 +46,11 @@ x-zendesk:
 | Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/pull-api-aggregate-data">Извлечение агрегированных отчетов</Anchor> | Нет | Агрегирование отчетов в файлы CSV | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens">V2.0</Anchor> | REST API |
 | Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/pull-api-raw-data">Извлечение сырых данных</Anchor> | Да | Отчеты по сырым данным в файлах CSV | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens">V2.0</Anchor> | REST API |
 | Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/cohort-api">Аналитика по когорте</Anchor> | Да | Метрики когорты в файлах JSON или CSV | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens">V2.0</Anchor> | REST API |
-| Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">Отчет Data Locker</Anchor> | Да | Отчеты по сырым и агрегированным данным | Н/Д | Облачное хранилище |
-| Мобильная атрибуция | <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">Push</Anchor> | Да | Установки и события в приложении, отправленные на серверы рекламодателей, в реальном времени | Н/Д | REST API |
-| Стоимость кампании | <Anchor target="_blank" href="/partners/ru/docs/cost-import-for-ad-networks">Импорт данных о расходах</Anchor> | Нет | Отчет о стоимости кампании | Н/Д | Загрузка файлов |
+| Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">Data Locker</Anchor> | Да | Отчеты по сырым и агрегированным данным | Не применимо | Облачное хранилище |
+| Мобильная атрибуция | <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">Push</Anchor> | Да | Установки и события в приложении, отправленные на серверы рекламодателей, в реальном времени | Не применимо | REST API |
+| Стоимость кампании | <Anchor target="_blank" href="/partners/ru/docs/cost-import-for-ad-networks">Импорт данных о расходах</Anchor> | Нет | Отчет о стоимости кампании | Не применимо | Загрузка файлов |
 | Аккаунт | <Anchor target="_blank" href="/marketers/ru/docs/app-list-api-for-app-owners">Получение списка приложений</Anchor> | Нет | Получите список приложений в вашем аккаунте | <Anchor target="_blank" href="/marketers/ru/docs/managing-appsflyer-tokens">V2.0</Anchor> | REST API |
-| Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">Cost ETL</Anchor> | Да | Детализация затрат на кампанию по Cost ETL | Н/Д | Облачное хранилище |
+| Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports">Cost ETL</Anchor> | Да | Детализация затрат на кампанию по Cost ETL | Не применимо | Облачное хранилище |
 | Отчетность | <Anchor target="_blank" href="/marketers/ru/docs/skadnetwork-skan-solution-guide#reporting-options">Отчетность SKAN</Anchor> | Нет | Агрегированные отчеты SKAN | V2.0 | REST API |
 | Интегрированные партнеры | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_v1-copy">Копирование настроек интеграции партнеров</Anchor> | Нет | Копирование параметров интеграции из одного приложения в другое | V2.0 | REST API |
 | Интегрированные партнеры | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/post_v1-integration-params">Ключ расшифровки для реферера установки</Anchor> | Нет | Установите ключ расшифровки реферера установки, полученный от Meta ads | V2.0 | REST API |

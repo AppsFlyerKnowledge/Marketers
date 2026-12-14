@@ -13,14 +13,14 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-05-17T09:05:30Z'
-  edited_at: '2026-08-31T00:23:09Z'
+  edited_at: '2026-12-10T14:15:23Z'
   id: 360001610038
   locale: ru
   section: People Based Attribution (PBA)
   section_id: 43560588808721
   url: https://support.appsflyer.com/hc/ru/articles/360001610038
 ---
-> **At a glance:** **Краткий обзор:** Интегрируйте AppsFlyer в сайты с помощью веб-SDK для учета и измерения посещений, событий, конверсий и доходов.
+> **At a glance:** Интегрируйте AppsFlyer в сайты с помощью веб-SDK для учета и измерения посещений, событий, конверсий и выручки.
 
 <Image align="center" alt="5107_Infographic_Web_S2S_759x270_option1.jpg" src="https://files.readme.io/11ea958806271989fc6d01a1588762c0ae7313636968d5b878131a4b07d8eaf5-360007722397.jpg" />
 
@@ -31,7 +31,7 @@ x-zendesk:
 * Тег JavaScript для веб-SDK:
   * является частью решения People-Based Attribution (PBA) для анализа путей пользователей на нескольких платформах.
   * сообщает платформе AppsFlyer о посещениях и действиях пользователей на вашем сайте.
-  * является плагином для веб-сайта, который не требует программирования. Он не зависит от операционной системы и браузера посетителя веб-сайта.
+  * является плагином для веб-сайта, который не требует программирования. Он не зависит от операционной системы и браузера посетителя веб-сайта. .
   * Размер: 40-60Кб.
 * Внедрите веб-SDK вместе с мобильным SDK AppsFlyer для регистрации и отображения активности пользователей в мобильных приложениях и веб-средах.
 * События, происходящие за пределами веб-сайта, могут быть записаны с помощью <Anchor target="_blank" href="/marketers/ru/docs/web-server-to-server-events-api-for-pba-web-s2s">API server-to-server для событий в браузере</Anchor> (веб-S2S)
@@ -40,26 +40,26 @@ x-zendesk:
 
 ## Выбор фрагмента кода
 
-Выберите сниппет, который соответствует вашему типу интеграции и требованиям безопасности. Доступны две опции:
+Выберите фрагмент, который соответствует вашему типу интеграции и требованиям безопасности. Доступны следующие две опции:
 
-* [Стандартный Web SDK](#standard): Стандартная интеграция.
-* [Расширенная проверка SDK](#advanced-sdk-verification): Улучшенная интеграция, которая добавляет защиту цепочки поставок для Web SDK. Используйте это решение, чтобы добавить дополнительный слой безопасности против компрометации CDN, DNS-подмены и атак посредников.
+* [Стандартный Web SDK](#стандартный-web-sdk): Стандартная интеграция.
+* [Расширенная проверка SDK](#расширенная-проверка-sdk): Улучшенная интеграция, которая добавляет защиту цепочки поставок для Web SDK. Используйте эту опцию, чтобы добавить дополнительный уровень защиты от компрометации CDN, перехвата DNS и атак «человек-посередине».
 
 > 🚧 **Important**
 >
 > **Важно!**
 >
-> Если вы переходите от стандартного веб-SDK к расширенной проверке SDK, замените свой текущий сниппет новым. Не добавляйте новый сниппет поверх существующего.
+> Если вы переходите от стандартного Web SDK к расширенной проверке SDK, замените существующий фрагмент на новый. Не добавляйте новый фрагмент поверх существующего.
 
 <div id="standard-web-sdk" />
 
 ### Стандартный Web SDK
 
-Используйте этот сниппет для развертывания стандартной интеграции Web SDK. Вставьте его рядом с верхней частью тега  на всех страницах, где вы хотите загрузить SDK.
+Используйте этот фрагмент для развертывания стандартной интеграции Web SDK. Вставьте его в верхней части тега  на всех страницах, где вы хотите загрузить SDK.
 
 <div id="standard-without-smart-banners" />
 
-<Accordion title="Без Smart Banners">
+<Accordion title="Без смарт-баннеров">
 
 ```html
 <script>\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };\n  window.AF.plugins = {};\n\n  // Внедрение SDK\n  var o = document.createElement("script"),\n      p = document.getElementsByTagName("script")[0];\n  o.async = 1;\n  o.src = "https://websdk.appsflyersdk.com?" + "st=pba&af_id=WEB_DEV_KEY";
@@ -71,7 +71,7 @@ x-zendesk:
 
 <div id="standard-with-smart-banners" />
 
-<Accordion title="С Smart Banners">
+<Accordion title="Со смарт-баннерами">
 
 ```html
 <script>\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };\n  window.AF.plugins = {};\n\n  // Внедрение SDK\n  var o = document.createElement("script"),\n      p = document.getElementsByTagName("script")[0];\n  o.async = 1;\n  o.src = "https://websdk.appsflyersdk.com?" + "st=pba,banners&af_id=WEB_DEV_KEY";
@@ -90,16 +90,16 @@ x-zendesk:
 
 Расширенная проверка SDK:
 
-* Добавляет дополнительный уровень безопасности против компрометации CDN, захвата DNS и атак посредника.
+* Добавляет дополнительный уровень безопасности против компрометации CDN, захвата DNS и атак «человек посередине».
 * Добавляет примерно 250 мс к времени загрузки SDK.
 
-Расширенная проверка SDK является необязательной. Стандартная интеграция по-прежнему полностью поддерживается и остаётся отраслевым стандартом для сторонних аналитических пикселей. Расширенная проверка SDK предоставляет дополнительный уровень защиты помимо этого стандарта.
+Расширенная проверка SDK является необязательной. Стандартная интеграция полностью поддерживается и является рыночным стандартом для аналитических пикселей третьих сторон. Расширенная проверка SDK предоставляет дополнительный уровень защиты, выходящий за рамки этого стандарта.
 
-Если ваш сайт применяет Политику безопасности контента (CSP) с использованием nonce, смотрите [Политику безопасности контента (CSP)](#content-security-policy-csp) в разделе Управление конфиденциальностью для варианта этого сниппета с расширенным nonce.
+Если ваш сайт применяет Политику безопасности контента (CSP) с использованием nonce, смотрите [Политика безопасности контента (CSP)](#политика-безопасности-контента-csp) в разделе Управление конфиденциальностью чтобы получить расширенный вариант этого сниппета с nonce.
 
 <div id="advanced-verification-without-smart-banners" />
 
-<Accordion title="Без Smart Banners">
+<Accordion title="Без смарт-баннеров">
 
 ```html
 <script>\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };\n  window.AF.plugins = {};\n\n  // Конфигурация загрузчика манифеста\n  window.AF_LOADER_CONFIG = {\n    baseUrl: "https://websdk.appsflyersdk.com",\n    plugins: ["pba"]\n  };\n\n  // Внедрение загрузчика манифеста\n  var loaderScript = document.createElement("script");\n  loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";\n  loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";\n  loaderScript.crossOrigin = "anonymous";\n  loaderScript.async = true;\n  document.head.appendChild(loaderScript);\n</script>
@@ -109,7 +109,7 @@ x-zendesk:
 
 <div id="advanced-verification-with-smart-banners" />
 
-<Accordion title="С Smart Banners">
+<Accordion title="Со смарт-баннерами">
 
 ```html
 <script>\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };\n  window.AF.plugins = {};\n\n  // Конфигурация загрузчика манифеста\n  window.AF_LOADER_CONFIG = {\n    baseUrl: "https://websdk.appsflyersdk.com",\n    plugins: ["banners", "pba"]\n  };\n\n  // Внедрение загрузчика манифеста\n  var loaderScript = document.createElement("script");\n  loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";\n  loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";\n  loaderScript.crossOrigin = "anonymous";\n  loaderScript.async = true;\n  document.head.appendChild(loaderScript);\n</script>
@@ -132,7 +132,7 @@ x-zendesk:
 | Чек-лист по интеграции |
 | --- |
 | Чтобы обеспечить учет посещений и событий, на всех страницах сайта должен быть установлен веб-SDK. |
-| Поместите код сниппета, [который вы выбрали выше,](#step-2-select-a-code-snippet) так, чтобы он загружался как можно раньше в области страницы. Для этого разместите код в верхней части тега head. |
+| Поместите код сниппета, [который вы выбрали выше,](#выбор-фрагмента-кода) так, чтобы он загружался как можно раньше в области страницы. Для этого разместите код в верхней части тега head. |
 | Если вы интегрируете SDK с помощью Google Менеджера тегов (GTM):<ul><li>Убедитесь, что пакет SDK загружается один раз за каждую загрузку страницы.</li><li>Установите SDK на загрузку сразу после загрузки страницы, используя <Anchor target="_blank" href="https://support.google.com/tagmanager/answer/2772421?hl=en">приоритеты GTM</Anchor>.</li></ul> |
 | Вы можете реализовать веб-SDK как **со** смарт-баннерами, так и **без** них. Следуйте соответствующим инструкциям в следующих разделах. |
 | Обязательные требования к интеграции<ul><li>Запись посещений</li><li>Запись событий</li><li>Настройка [идентификатора клиента](/docs/pba-web-sdk-integration-guide#identifying-users-using-customer-user-id-cuid) <mark>(CUID)</mark>: Если у вас нет CUID, обратитесь к своему менеджеру по работе с клиентами, чтобы обсудить альтернативные варианты.</li></ul>Проверьте интеграцию с помощью <Anchor target="_blank" href="/marketers/ru/docs/test-pba-web-sdk-integration">инструмента тестирования</Anchor> |
@@ -145,7 +145,7 @@ x-zendesk:
 
 **Выполните следующие действия:**
 
-* Получите веб-ключ разработчика для веб-SDK. **Примечание!** Это не тот же ключ, который используется мобильными приложениями.
+* Получите веб-ключ разработчика для веб-SDK. **Внимание!** Это не тот же ключ, который используется мобильными приложениями.
   * **Чтобы получить веб-ключ разработчика:**
     1. В AppsFlyer в верхнем меню выберите вкладку **Мои приложения**.
     2. Нажмите **Просмотреть пакет бренда.**
@@ -174,14 +174,14 @@ x-zendesk:
 
 1. Повторите следующую процедуру на всех страницах вашего сайта.
 2. В следующем фрагменте кода замените `WEB_DEV_KEY` на ключ, указанный в необходимых условиях.
-3. Вставьте [выбранный выше](#step-2-select-a-code-snippet) сниппет кода в тег head вашего сайта. В теге head он должен располагаться ближе к началу.
+3. Вставьте [выбранный выше](#выбор-фрагмента-кода) сниппет кода в тег head вашего сайта. В теге head он должен располагаться ближе к началу.
 
 <div id="to-implement-the-web-sdk-with-smart-banners" />
 
 #### **Чтобы внедрить веб-SDK со смарт-баннерами:**
 
 1. Повторите процедуру ниже на всех страницах вашего сайта.
-2. В сниппете кода, [который вы выбрали выше,](#step-2-select-a-code-snippet) замените `WEB_DEV_KEY` и `YOUR_BANNER_KEY`, используя ключи, указанные в предварительных условиях.
+2. В сниппете кода, [который вы выбрали выше,](#выбор-фрагмента-кода) замените `WEB_DEV_KEY` и `YOUR_BANNER_KEY`, используя ключи, указанные в предварительных условиях.
 3. Вставьте этот сниппет кода в тег head сайта. В теге head он должен располагаться ближе к началу.
 
 </Tab>
@@ -195,13 +195,13 @@ x-zendesk:
 
    <Image align="center" alt="" src="https://files.readme.io/bd695bcbaf3983aac809cb7e1d63af0b89a08cea1751bbd8c2fc39863182fe7a-360002745245.png" />
 3. Выберите тип тега **Custom HTML**.
-4. Присвойте тегу понятное имя.
+4. Присвойте тегу понятное название.
 5. Выполните одно из следующих действий:
    * Если вы интегрируете веб-SDK **без** смарт-баннеров:
-     1. Вставьте сниппет кода, [который вы выбрали выше,](#step-2-select-a-code-snippet) в окно **Конфигурация тега**.
+     1. Вставьте сниппет кода, [который вы выбрали выше,](#выбор-фрагмента-кода) в окно **Конфигурация тега**.
      2. Во фрагменте кода замените `WEB_DEV_KEY` на ключ, указанный в необходимых условиях.
    * Если вы интегрируете веб-SDK **со** смарт-баннерами:
-     1. Вставьте сниппет кода, [который вы выбрали выше,](#step-2-select-a-code-snippet) в окно **Конфигурация тега**.
+     1. Вставьте сниппет кода, [который вы выбрали выше,](#выбор-фрагмента-кода) в окно **Конфигурация тега**.
      2. Во фрагменте кода замените `WEB_DEV_KEY` и `YOUR_BANNER_KEY` на ключи, указанные в необходимых условиях.
 6. Нажмите **Сохранить**.
 7. Выполните одно из следующих действий:
@@ -210,7 +210,7 @@ x-zendesk:
 
         <Image align="center" alt="gtm-af-tag-sdk-trigger.png" src="https://files.readme.io/9cae70cdc376e57d3458fab80f8b9e57aa6981a3f3029c17d32e96b5f569fc28-360007722757.png" />
      2. Выберите **Все страницы**.
-     3. Нажмите кнопку **Сохранить.**
+     3. Нажмите **Сохранить.**
      4. Введите название тега и нажмите **Сохранить**.  
         Вы завершили процедуру.
    * **Чтобы добавить триггер на определенные страницы:**
@@ -220,8 +220,8 @@ x-zendesk:
      4. Выберите тип триггера **Просмотр страницы**.  
         <Image align="center" alt="PBAselectTrigger_us-en.jpg" src="https://files.readme.io/e62926fed956da9f3fcbf04f818858c69f07cbac892fafd839451c73d72a6741-360007811677.jpg" />
      5. Выберите **Несколько просмотров страниц.**
-     6. Настройте страницу и условия триггера.
-     7. Нажмите кнопку **Сохранить.**
+     6. Настройте страницу и условия триггера по мере необходимости.
+     7. Нажмите **Сохранить.**
      8. Свяжите триггер с тегом веб-SDK AppsFlyer. Для этого:
         1. В главном окне GTM выберите Теги.
         2. Выберите тег, который вы создали ранее.
@@ -233,11 +233,11 @@ x-zendesk:
 
 </Tab>
 
-<Tab title="Native Google Tag Manager Adobe Launch Tag Manager">
+<Tab title="Adobe Launch Tag Manager">
 
 1. [Создание свойства в Adobe Experience Cloud](/docs/pba-web-sdk-integration-guide#create-a-property-in-adobe-experience-cloud)
 2. [Добавление веб-SDK в свойство Adobe Launch](/docs/pba-web-sdk-integration-guide#add-the-web-sdk-to-the-adobe-launch-property)
-3. [Добавление тега Adobe Launch на сайт](/docs/pba-web-sdk-integration-guide#add-the-adobe-launch-tag-to-the-website)
+3. [Добавьте тег Adobe Launch на сайт](/docs/pba-web-sdk-integration-guide#add-the-adobe-launch-tag-to-the-website)
 4. [Публикация среды Adobe Launch](/docs/pba-web-sdk-integration-guide#publish-the-adobe-launch-environment)
 
 <div id="create-a-property-in-adobe-experience-cloud" />
@@ -248,9 +248,9 @@ x-zendesk:
 
 1. Перейдите в раздел **Adobe Experience Cloud** >**Запустить**.
 2. В разделе **Adobe Experience Cloud Launch** (Запуск Adobe Experience Cloud) нажмите **Go to Launch** (Перейти к запуску).
-3. Нажмите **New Property** (Новое свойство).
-4. Присвойте свойству имя.
-5. В разделе **Platform** (Платформа) выберите **Web** (Веб-сайт).
+3. Нажмите **Новое свойство**.
+4. Присвойте свойству название.
+5. В разделе **Платформа** выберите **Веб**.
 6. Укажите домен своего сайта.
 7. Нажмите **Сохранить**.
 
@@ -266,18 +266,18 @@ x-zendesk:
 2. Дайте правилу название. Рекомендуется использовать **Загрузить веб-SDK.**
 3. В разделе **IF** (Если) под пунктом **EVENTS** (События) нажмите **+Add** (Добавить).
    * В разделе **Event Type** (Тип события) выберите **Core - DOM Ready** (Основное, с поддержкой DOM).
-   * Нажмите **Keep Changes** (Сохранить изменения).
+   * Нажмите **Сохранить изменения**.
 4. В разделе **THEN** (Тогда) в пункте **Actions** (Действия) нажмите **+Add** (Добавить).
    * В разделе **Action Type** (Тип действия) > **Custom Code** (Пользовательский код).
    * Выберите **JavaScript** > **Open Editor** (Открыть редактор) и вставьте фрагмент кода веб-SDK **без тегов &lt;script>**.
-   * Нажмите **Keep Changes** (Сохранить изменения), чтобы закрыть Редактор кода.
+   * Нажмите **Сохранить изменения**, чтобы закрыть редактор кода.
 5. Нажмите **Сохранить**.
 
 </Accordion>
 
 <div id="add-the-adobe-launch-tag-to-the-website" />
 
-<Accordion title="Добавление тега Adobe Launch на сайт">
+<Accordion title="Добавьте тег Adobe Launch на сайт">
 
 <Image align="center" alt="adobe_tag.png" src="https://files.readme.io/4da5418fc3f2591d15fe68ea1d0451f2b393cb177ae4309d5d431259e2d4003f-small-20260884828049.png" />
 
@@ -294,7 +294,7 @@ x-zendesk:
 
 <div id="publish-the-adobe-launch-environment" />
 
-<Accordion title="Публикация среды Adobe Launch">
+<Accordion title="Опубликуйте окружение Adobe Launch">
 
 <Image align="center" alt="adobe_publishing_env.png" src="https://files.readme.io/863b7c81a9f90d774f7f4388a22db3420dca5c5db632efc6c0dc40783702f418-small-20260884829329.png" />
 
@@ -305,11 +305,11 @@ x-zendesk:
    * Нажмите **Rules** (Правила) > **Load web SDK** (Загрузить веб-SDK) > **Latest** (Последние) > **Select & Create a New Revision** (Выбрать и создать новую редакцию).
    * Нажмите **Сохранить**.
 3. В разделе **Development** (Разработка):
-   * Рядом с только что созданной библиотекой откройте меню действий (3 точки) и выберите **Build for Development** (Создать сборку для разработки).
-   * Снова откройте меню действий и выберите опцию **Submit for Approval** (Отправить на утверждение).
+   * Рядом с только что созданной библиотекой откройте меню действий (3 точки) и выберите **Создать сборку для разработки**.
+   * Снова откройте меню действий и выберите опцию **Отправить на утверждение**.
 4. В разделе **Submitted** (Отправленные):
-   * Откройте меню действий и выберите опцию **Build for Staging** (Создать сборку для стейджинга).
-   * Снова откройте меню действий и выберите опцию **Approve for Publishing** (Утвердить для публикации).
+   * Откройте меню действий и выберите опцию **Собрать для стейджинга**.
+   * Снова откройте меню действий и выберите опцию **Утвердить для публикации**.
 5. В разделе **Approved** (Утвержденные):
    * Откройте меню действий > выберите **Build & Publish to Production**
    * Процесс завершен.
@@ -332,7 +332,7 @@ x-zendesk:
 **Чтобы убедиться, что пакет SDK загружается и работает:**
 
 1. Перейдите на сайт.
-2. Откройте инструменты разработчика браузера.
+2. Откройте инструменты разработчика в браузере.
 
    <Image align="center" alt="WebSDK_us-en.jpg" src="https://files.readme.io/5550f0ee8c1a5852a983e6482cb0489696b669ffe5fade49d2308ee32f57201b-360009548497.jpg" />
 3. Перейдите на вкладку (A) **Сеть**.
@@ -360,7 +360,7 @@ x-zendesk:
 
 Веб-SDK отправляет данные о событиях посетителей в AppsFlyer. Вы можете управлять, останавливать или запускать отправку событий, как описано в этом разделе.
 
-Обратите внимание:
+Учтите:
 
 * Настройка **начального состояния SDK**: Определяет, отправляет ли SDK события при первоначальной загрузке страницы или должен ждать, пока вы не дадите явную команду, чтобы начать отправку событий. Настройка содержится в веб-фрагменте.
 * **Явный контроль:** Используется, чтобы остановить или начать отправку событий. Например, если вы реализуете баннеры согласия/отказа предоставления данных (также известные как баннеры согласия на использование файлов cookie), интегрируйте явные команды в элементы управления баннером, чтобы запускать и останавливать отправку событий. Явный контроль имеет приоритет над настройкой начального состояния SDK и использует постоянные файлы cookie первой стороны со следующими характеристиками:
@@ -372,7 +372,7 @@ x-zendesk:
 
 #### Настройка начального состояния SDK
 
-| Настройка | Фрагмент кода обязателен |
+| Параметр | Фрагмент кода обязателен |
 | --- | --- |
 | [По умолчанию] Отправлять события | Внесите следующие изменения во фрагмент кода веб-SDK. При необходимости добавьте параметр measurementStatus:<br /><br />Установите measurementStatus=true<br /><br />`{pba: {webAppId: "********-****-****-*****************", measurementStatus:true}` |
 | Не отправлять события | Внесите следующие изменения во фрагмент кода веб-SDK. При необходимости добавьте параметр measurementStatus:<br /><br />Установите measurementStatus=false  <br />  <br />`{pba: {webAppId: "********-****-****-*****************", measurementStatus:false}` |
@@ -392,7 +392,7 @@ x-zendesk:
 
 <Accordion title="Реализация политики безопасности контента (CSP)">
 
-Если вашему сайту требуются строгие протоколы безопасности или конфиденциальности данных, используйте следующие механизмы, чтобы настроить взаимодействие Web-SDK с вашей средой и данными.
+Если ваш веб-сайт требует строгих протоколов безопасности или конфиденциальности данных, используйте следующие механизмы для настройки взаимодействия Web SDK с вашей средой и вашими данными.
 
 <div id="content-security-policy-csp" />
 
@@ -400,17 +400,17 @@ x-zendesk:
 
 Если ваш сайт требует, чтобы JavaScript был защищен CSP, Web SDK поддерживает два подхода в зависимости от вашей конфигурации CSP.
 
-* CSP с директивой **self** Добавьте `https://websdk.appsflyersdk.com` в ваш `script-src` белый список. Это работает как для Стандартного Web SDK, так и для Расширенной проверки SDK.
-* **CSP с использованием nonce**: Если ваша политика использует `script-src 'nonce-...'`, вы можете использовать [вариант расширенной проверки SDK с nonce](#advanced-sdk-verification-with-csp-nonce-snippets). Это передает nonce всем трем тегам скриптов, необходимым для процесса проверки. Замените `{{CSP_NONCE}}` на сгенерированное сервером уникальное значение nonce для каждого запроса.
+* **CSP с использованием 'self':** Добавьте `https://websdk.appsflyersdk.com` в ваш `script-src` белый список. Это работает как для Стандартного Web SDK, так и для Расширенной проверки SDK.
+* **CSP с использованием nonce**: Если ваша политика использует `script-src 'nonce-...'`, вы можете использовать [вариант расширенной проверки SDK с nonce](#расширенная-проверка-sdk-с-фрагментами-csp-nonce). Это передает nonce всем трем тегам скриптов, необходимым для процесса проверки. Замените `{{CSP_NONCE}}` на сгенерированное сервером (для каждого запроса) значение nonce.
 
 Таблица ниже показывает, какие политики CSP совместимы с вариантом с расширенным nonce.
 
-| Политика | Работы | Примечания |
+| Политика | Работает | Примечания |
 | --- | --- | --- |
-| `script-src 'self'` | Нет | Внешний источник CDN не разрешён; встроенный скрипт также блокируется. |
+| `script-src 'self'` | Нет | Внешний CDN-источник не разрешен; встроенный скрипт также заблокирован. |
 | `script-src 'self' https://websdk.appsflyersdk.com` | Частичный | Разрешает загрузчик и SDK, но встроенный скрипт настройки все еще заблокирован. |
 | `script-src 'nonce-...' https://websdk.appsflyersdk.com` | Да | Nonce охватывает встроенный скрипт и загрузчик; тег SDK получает nonce, переданный загрузчиком. |
-| `script-src 'nonce-...' 'strict-dynamic'` | Да (рекомендуется) | Nonce охватывает встроенный скрипт и загрузчик; `strict-dynamic` тем самым переносит доверие на динамически вставляемый тег SDK. CDN-источник не нужен в белом списке. |
+| `script-src 'nonce-...' 'strict-dynamic'` | Да (рекомендуется) | Nonce охватывает встроенный скрипт и загрузчик; `strict-dynamic` передает доверие динамически внедренному тегу SDK. CDN-источник не требуется в белом списке. |
 
 Совместимость политики CSP
 
@@ -420,7 +420,7 @@ x-zendesk:
 
 <div id="nonce-without-smart-banners" />
 
-<Accordion title="Без Smart Banners">
+<Accordion title="Без смарт-баннеров">
 
 ```html
 <script nonce="{{CSP_NONCE}}">\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" } };\n  window.AF.plugins = {};\n\n  // Конфигурация загрузчика манифеста — nonce передаётся во внедряемый тег <script> SDK\n  window.AF_LOADER_CONFIG = {\n    baseUrl: "https://websdk.appsflyersdk.com",\n    plugins: ["pba"],\n    nonce: "{{CSP_NONCE}}"\n  };\n\n  // Внедрение загрузчика манифеста\n  var loaderScript = document.createElement("script");\n  loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";\n  loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";\n  loaderScript.crossOrigin = "anonymous";\n  loaderScript.nonce = "{{CSP_NONCE}}";\n  loaderScript.async = true;\n  document.head.appendChild(loaderScript);\n</script>
@@ -430,7 +430,7 @@ x-zendesk:
 
 <div id="nonce-with-smart-banners" />
 
-<Accordion title="С Smart Banners">
+<Accordion title="Со смарт-баннерами">
 
 ```html
 <script nonce="{{CSP_NONCE}}">\n  // Очередь — буферизует вызовы AF() до готовности SDK\n  window.AppsFlyerSdkObject = "AF";\n  window.AF = window.AF || function() {\n    (window.AF.q = window.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));\n  };\n  window.AF.id = window.AF.id || { pba: { webAppId: "WEB_DEV_KEY" }, banners: { key: "YOUR_BANNER_KEY" } };\n  window.AF.plugins = {};\n\n  // Конфигурация загрузчика манифеста — nonce передаётся во внедряемый тег <script> SDK\n  window.AF_LOADER_CONFIG = {\n    baseUrl: "https://websdk.appsflyersdk.com",\n    plugins: ["banners", "pba"],\n    nonce: "{{CSP_NONCE}}"\n  };\n\n  // Внедрение загрузчика манифеста\n  var loaderScript = document.createElement("script");\n  loaderScript.src = "https://websdk.appsflyersdk.com/manifestLoader.v1.js";\n  loaderScript.integrity = "sha384-Uncl2YwvjFpFz0PwEfl3bL/0JsOQcDFEpwXHzcN0MBavn9vvFEx5pZxADTq8h+CV";\n  loaderScript.crossOrigin = "anonymous";\n  loaderScript.nonce = "{{CSP_NONCE}}";\n  loaderScript.async = true;\n  document.head.appendChild(loaderScript);\n</script>
@@ -506,9 +506,9 @@ x-zendesk:
 * Используйте то же значение CUID, которое вы используете в мобильной среде. Это позволяет получить целостное представление об активности пользователей на нескольких платформах. Функция в мобильном SDK – это функция setCustomerUserId (<Anchor target="_blank" href="/marketers/ru/docs/customer-user-id-field-cuid#установка-cuid">iOS</Anchor>, <Anchor target="_blank" href="/marketers/ru/docs/customer-user-id-field-cuid#установка-cuid">Android, Unity</Anchor>).
 * Чтобы задать CUID в веб-SDK:
   * Установите CUID в самой ранней точке, когда у вас есть к нему доступ. В большинстве случаев это означает, что вам нужно подождать, пока пользователь пройдет идентификацию через вход или регистрацию.
-  * Запустите вызов JavaScript для setCustomerUserId(), как показано в следующем примере.   
+  * Запустите вызов JavaScript для setCustomerUserId() как показано в следующем примере.   
     Примечание! Отправляйте CUID в виде строки, даже если это число. Сделайте это, заключив его в кавычки.
-* **Текущий метод:** Отправьте CUID с помощью функции setCustomerUserId().
+* Если вы внедряете веб-S2S, учтите, что вам может потребоваться уведомить PBA, когда вы <Anchor target="_blank" href="/marketers/ru/docs/web-server-to-server-events-api-for-pba-web-s2s#setcuid-method">связываете</Anchor> CUID с идентификатором посетителя сайта на своем бэкенде. .
 * CUID не должен содержать <Anchor target="_blank" href="/marketers/ru/docs/customer-user-id-field-cuid#cuid-и-конфиденциальность">персональную информацию, позволяющую установить личность</Anchor>, такую как номер телефона или адрес электронной почты.
 
 **Пример: задайте CUID**
@@ -524,15 +524,15 @@ AF('pba', 'setCustomerUserId' , '663274')
 
 <Accordion title="Параметры событий веб-SDK">
 
-| Имя параметра | Обязательно | Описание |
+| Название параметра | Обязательно | Описание |
 | --- | --- | --- |
-| eventType | Да | Тип события<br /><br />Формат: Строка<br /><br />Всегда заполняйте этот параметр значением EVENT.<br /><br />Пример: eventType: "EVENT" |
-| eventName | Да | Имя события<br /><br />Формат: Строка<br /><br />Пример: Покупка, подписка |
+| eventType | Да | SDK (пакет средств разработки ПО)<br /><br />Формат: Строка<br /><br />Всегда заполняйте этот параметр значением EVENT.<br /><br />Пример: eventType: "EVENT" |
+| eventName | Да | Название события<br /><br />Формат: Строка<br /><br />Пример: Покупка, подписка |
 | ~~eventCategory~~ | Нет | Этот параметр устарел и будет удален из системы в срок, который будет объявлен позднее. Вместо этого используйте параметр eventValue. |
 | ~~eventLabel~~ | Нет | Этот параметр устарел и будет удален из системы в срок, который будет объявлен позднее. Вместо этого используйте параметр eventValue. |
 | eventRevenue | Нет | Доход, присвоенный событию конверсии<br /><br />Формат: Тип: Float |
 | eventRevenueCurrency | Нет | Валюта выручки<ul><li>Код валюты по <Anchor target="_blank" href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</Anchor> из трех символов</li><li>По умолчанию: USD</li></ul>Формат: Строка |
-| Значение события | Нет | Сопоставление параметров события, описывающих событие. Используйте этот параметр для отправки расширенных внутренних событий приложения, таких как артикул товара, цена позиции.<br /><br />Формат: JSON<br /><br />**Пример:** Чтобы отправить артикул ABC123 для товара синего цвета с ценой за единицу $3,99<br /><br />`{"sku": "ABC123", “color": "blue", "unit_price":3.99,"currency": "USD"}`<br /><br />**Ограничение:** 1000 символов. Не превышайте этого значения, оно будет усечено. |
+| Значение события | Нет | Сопоставление параметров события, описывающих событие. Используйте этот параметр для отправки расширенных внутренних событий приложения, таких как артикул товара, цена позиции.<br /><br />Формат: JSON<br /><br />**Пример:** Чтобы отправить артикул ABC123 для товара синего цвета с ценой за единицу $3,99<br /><br />`{"sku": "ABC123", "color": "blue", "unit_price":3.99,"currency": "USD"}`<br /><br />**Ограничение:** 1000 символов. Не превышайте этого значения, оно будет усечено. |
 
 </Accordion>
 
@@ -683,7 +683,7 @@ AF('pba', 'event', {eventType: 'EVENT', eventName: 'purchase', eventRevenue: 12,
 
 </Tab>
 
-<Tab title="Нативная запись событий Запись событий Менеджером тегов">
+<Tab title="Запись событий в Менеджере тегов">
 
 **Запись событий при загрузке лендинга**
 
@@ -813,7 +813,7 @@ AF('pba', 'event', {eventType: 'EVENT', eventName: 'purchase', eventRevenue: 12,
 
 <Accordion title="Установка идентификатора клиента после регистрации">
 
-Код, приведенный в этих примерах, приведен только для справки. Не используйте этот код как есть. Если вы не знаете, как использовать этот код, проконсультируйтесь со своим веб-разработчиком. 
+Приведенный в этих примерах код предназначен только для ознакомления. Не используйте этот код в таком виде. Если вы не знаете, как использовать этот код, проконсультируйтесь со своим веб-разработчиком. 
 
 Предположение: Веб-SDK загружается страницей перед отправкой события; не загружайте SDK повторно.
 
@@ -977,7 +977,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    Отправка адреса на сервер осуществляется с целью получения уникального CUID.  
    Сервер отвечает уникальным CUID, который отправляется с помощью метода setCustomerUserId().  
    Продолжите эту процедуру, чтобы создать триггер и вкладку.
-3. Добавьте новый тег для атрибуции подписок после загрузки страницы благодарности.![Если вы реализуете веб-S2S, учтите, что вам может потребоваться уведомить PBA, когда вы связываете CUID с идентификатором веб-посетителя в вашем бэкенде.](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
+3. Добавьте новый тег для атрибуции подписок после загрузки страницы благодарности.![Добавьте новый тег для атрибуции подписок в Менеджере тегов Google](https://files.readme.io/c85a3cbc6c9675e4bfa762ff0a9930d58b1e02b13f147342a11b433e1d211b11-360002750309.png)
 4. Присвойте тегу отдельное имя и выберите тип тега «Пользовательский HTML» ![GoogleTag.jpg](https://files.readme.io/beab3305bc50c44c291997fa9b77bf4df7dd5dd9207a1bf766c2e1702e314d2c-360016246418.jpg)
 
    ```html
@@ -993,7 +993,7 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
    ```
 5. Разверните **Расширенные настройки**, затем **Последовательность тегов** под текстовой областью и убедитесь, что он настроен на запись конверсии после выполнения тега.
 
-   <Image align="center" alt="Фрагмент кода обязателен" src="https://files.readme.io/67ab225ab5ddfe97da782fe6a0d659b609d930d3cd5e2b4478a19c250968f676-360002902065.png" />
+   <Image align="center" alt="Срок действия" src="https://files.readme.io/67ab225ab5ddfe97da782fe6a0d659b609d930d3cd5e2b4478a19c250968f676-360002902065.png" />
 6. Установите триггер для тега конверсии, чтобы указать, когда тег конверсии должен срабатывать (в приведенном ниже примере он срабатывает при загрузке страницы благодарности).
 
    <Image align="center" alt="Триггер настроен на срабатывание при загрузке страницы «Спасибо»" src="https://files.readme.io/25fd3944971abc811cbe6192cec8c73bb31b3b3c3715a1b8918a71d7f8bf72b1-360002902185.png" />
@@ -1023,13 +1023,13 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
 * CDN: Сеть доставки контента (Content Delivery Network)
 * 3PC: Сторонние файлы cookie (Third-party Cookies)
 
-| Имя файла cookie | Домен | Срок действия | Когда применяется | Подробности |
+| Название файла cookie | Домен | Срок действия | Когда применяется | Подробности |
 | --- | --- | --- | --- | --- |
 | afUserid | Домен вашего сайта | 395 дней | не-AMP | Идентификация пользователя в контексте событий загрузки и навигации по сайту |
 | AF\_SYNC | Домен вашего сайта | 1 неделя | не-AMP | <ul><li>Флаг, указывающий на то, что установлен конечный идентификатор пользователя</li><li>Это используется для сокращения времени загрузки сайта</li></ul> |
 | af\_id | appsflyer.com | 395 дней | не-AMP, если разрешены 3PC | Идентификация пользователя в контексте событий запуска приложения и навигации |
 | af\_id | onelink.me | 395 дней | не-AMP, если разрешены 3PC | Привяжите интеракции с баннером, интеракции с onelink или и то и другое к событиям запуска приложения. |
-| amp-afUserid | CDN AMP или домен вашего сайта | 1 год | Для страниц, обслуживаемых с помощью AMP |  |
+| amp-afUserid | AMP CDN или домен вашего сайта | 1 год | Для страниц, обслуживаемых с помощью AMP |  |
 | AF\_DEFAULT\_MEASUREMENT\_STATUS | Домен вашего сайта | 395 дней | Хранит состояние согласия PBA. Предотвращает работу SDK до получения согласия пользователя. По умолчанию не установлено — используется только когда [конфигурация согласия](/docs/pba-web-sdk-integration-guide#sending-events-optinoptout) настроена. | не-AMP |
 
 </Accordion>
@@ -1060,3 +1060,5 @@ p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","pba",{pba: {web
 | 16.04.2020 | Будет объявлено позже | **Устаревший метод:** Отправка идентификатора клиента (CUID) в параметре события customUserId с параметром eventType, установленным на "IDENTIFY".<br /><br />**Текущий метод:** Отправьте CUID с помощью функции setCustomerUserId(). |
 
 </Accordion>
+
+<div data-zendesk-anchors="web-sdk-user-and-integration-guide=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D0%B8-%D0%BF%D0%BE-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk h_01HFKCMH8HAW5DN4K9H1A5Q2NJ=%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D0%B8-%D0%BF%D0%BE-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk step-2-select-a-code-snippet=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%B4%D0%B0 h_01KP11XJV8RDV378GMFF0DVZ8V=%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%BE%D0%B4%D0%B0 standard=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B9-web-sdk h_01KP11XJV8MN64YV17D1M0T5B9=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B9-web-sdk h_01KP3CJBZWK17M58W9M2EP8VC3=standard-without-smart-banners h_01KP3CJBZWKW1K9P9V1XGYM5ED=standard-with-smart-banners advanced-sdk-verification=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-sdk h_01KP11XJV8ZGF4SDXJH6FKX18E=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-sdk h_01KP3CJBZWP7HDJ0GE2DF3TTE3=advanced-verification-without-smart-banners h_01KP3CJBZWJWS9H0XVHQFF758B=advanced-verification-with-smart-banners integrating-the-web-sdk-into-the-website=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk-%D0%B2-%D1%81%D0%B0%D0%B9%D1%82 h_01HFKCMH8HCDNGFJEN32BNA9F2=%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%B5%D0%B1-sdk-%D0%B2-%D1%81%D0%B0%D0%B9%D1%82 h_01HFKCMH8HVTJX37PD22ZFV0AY=installation-and-integration considerations-and-actions-required=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F h_01HFKCMH8H0JBGD2GWY127428R=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F javascript-code-snippet=%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82-%D0%BA%D0%BE%D0%B4%D0%B0-javascript h_01HFKCMH8HC064MHGH8D66QCYK=%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82-%D0%BA%D0%BE%D0%B4%D0%B0-javascript to-install-the-web-sdk-without-smart-banners=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%B2%D0%B5%D0%B1-sdk-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HFKCMH8HST7G880G44WXXXB6=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%B2%D0%B5%D0%B1-sdk-%D0%B1%D0%B5%D0%B7-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 to-implement-the-web-sdk-with-smart-banners=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B8%D1%82%D1%8C-%D0%B2%D0%B5%D0%B1-sdk-%D1%81%D0%BE-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8 h_01HFKCMH8HX4SQP6YCBHJH4AX5=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B8%D1%82%D1%8C-%D0%B2%D0%B5%D0%B1-sdk-%D1%81%D0%BE-%D1%81%D0%BC%D0%B0%D1%80%D1%82-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8 h_01HFKCMH8JMMPMHFR4399QPRJV=create-a-property-in-adobe-experience-cloud h_01HFKCMH8J8WVHP7RZ2ENHGY9V=add-the-web-sdk-to-the-adobe-launch-property h_01HFKCMH8J2MAXJ3YVHJ2AJHWQ=add-the-adobe-launch-tag-to-the-website h_01HFKCMH8JWE1Q2749N54MAYRT=publish-the-adobe-launch-environment h_01HFKCMH8JFQQG0BEQ5CATGQ2P=ensure-that-the-sdk-is-working h_01HFKCMH8JCHH5WB5XRC8029DE=sending-events-optinoptout sdk-initial-state-setting=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F-sdk h_01HFKCMH8JSJR95Y9KNANABBKR=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F-sdk explicit-control=%D1%8F%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C h_01HFKCMH8JG2C43P8QZ0SKZCBB=%D1%8F%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C h_01HFKCMH8J9XDX87ES4F5WW4GJ=implement-a-content-security-policy-csp-policy content-security-policy-csp=%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82%D0%B0-csp h_01KGJCGCQ0QB7NK6YNZT5XJVJY=%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82%D0%B0-csp advanced-sdk-verification-with-csp-nonce-snippets=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-sdk-%D1%81-%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8-csp-nonce h_01KP11XJV88YB2NSBZJTX9K7ZQ=%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-sdk-%D1%81-%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8-csp-nonce h_01KP3CJBZXQ4D538H0T7N9FZ6Z=nonce-without-smart-banners h_01KP3CJBZX8K3WK6RHQMB029VN=nonce-with-smart-banners h_01HFKCMH8JG40DT9NHXG6TPMJ1=discard-query-params query-discard-options=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B0-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 h_01HFKCMH8JYSV81BEY5XQRZ24Y=%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B0-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2 principles-of-event-recording=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HFKCMH8JZCKH1JPTGBVJ3QP4=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HFKCMH8JEDEDC48AH5A2797D=conversion-and-standard-events conversion-events=%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 h_01HFKCMH8JYYB7HG2W8XQ7RFPD=%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8 standard-events=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F h_01HFKCMH8JQHSJF3T8SF4ZES7W=%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F recording-events=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HFKCMH8J79VD5BX96ANAYAFQ=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HFKCMH8JPJZQ81TYZX5PDF91=identifying-users-using-customer-user-id-cuid h_01HFKCMH8JYPNHJGYVRK1SZFYB=web-sdk-event-parameters h_01HFKCMH8J35YT2448PX8ZRM5P=recording-event-scenarios online-store=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD h_01HFKCMH8JQS3CTE6NTZY4G8ZR=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD h_01HFKCMH8J1EDH3XM5V4ECYCPS=ensuring-that-events-are-sent examples=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B h_01HFKCMH8J4KQSZ489TMDEN426=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B h_01HFKCMH8JAK25DZ1BZDFS4THD=recording-events::f1e16eae h_01HFKCMH8J4XNY5B9MKAS81T6Z=setting-customer-user-id-after-signup addtional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HFKCMH8KJDZ0A15RMQ8BDMDH=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01HFKCMH8KV3QD9CPBSVWM3EVE=web-sdk-cookies h_01HFKCMH8KGJTE7BMK4VSQJF33=release-notes h_01HFKCMH8KP1SHA21JZA5PTZXG=deprecations" />

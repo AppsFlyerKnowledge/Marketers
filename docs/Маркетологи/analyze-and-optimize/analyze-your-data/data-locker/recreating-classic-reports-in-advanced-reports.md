@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2026-06-15T08:16:54Z'
-  edited_at: '2026-08-27T00:04:25Z'
+  edited_at: '2026-12-10T13:57:19Z'
   id: 47741416390161
   locale: ru
   section: Data Locker
@@ -23,7 +23,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 В классическом Data Locker путь пользователя предоставлялся в виде множества отдельных отчетов по темам. В Advanced Reports все это объединено в один отчет для каждого продукта данных, который можно сузить с помощью фильтров на уровне отчета.
 
@@ -45,8 +45,8 @@ x-zendesk:
 | --- | --- | --- |
 | Привлечение пользователей — Clicks | Привлечение пользователей | `Клик` + `Вовлеченный клик` |
 | Привлечение пользователей — Impressions | Привлечение пользователей | `Просмотр` + `Вовлеченный просмотр` |
-| Ретаргетинг — Clicks | Обязательный | `Клик` + `Вовлеченный клик` |
-| Ретаргетинг — Impressions | Обязательный | `Просмотр` + `Вовлеченный просмотр` |
+| Ретаргетинг — Clicks | Ретаргетинг | `Клик` + `Вовлеченный клик` |
+| Ретаргетинг — Impressions | Ретаргетинг | `Просмотр` + `Вовлеченный просмотр` |
 
 <div id="recreate-classic-reports-in-the-conversions-advanced-report" />
 
@@ -57,7 +57,7 @@ x-zendesk:
 | Классический отчет | Фильтр типа конверсии | Фильтр группы платформ | Комментарии |
 | --- | --- | --- | --- |
 | Привлечение пользователей – Установки | Привлечение пользователей | Мобильная платформа | <ul><li>Значение поля `conversion_name` — `INSTALL`.</li><li>Охватывает органические и неорганические установки.</li></ul> |
-| Ретаргетинг – Конверсии | Обязательный | Мобильная платформа | <ul><li>Значение поля `conversion_name` — `RE-ENGAGEMENT` или `RE-ATTRIBUTION`.</li><li>Охватывает только неорганические.</li></ul> |
+| Ретаргетинг – Конверсии | Ретаргетинг | Мобильная платформа | <ul><li>Значение поля `conversion_name` — `RE-ENGAGEMENT` или `RE-ATTRIBUTION`.</li><li>Охватывает только неорганические.</li></ul> |
 | CTV – Установки | Привлечение пользователей | CTV | <ul><li>Значение поля `conversion_name` — `INSTALL`.</li><li>Охватывает органические и неорганические установки.</li></ul> |
 
 <div id="recreate-classic-reports-in-the-end-user-events-advanced-report" />
@@ -69,24 +69,24 @@ x-zendesk:
 | Классический отчет | Фильтр типа события конечного пользователя | Фильтр типа конверсии | Фильтр группы платформ | Комментарии |
 | --- | --- | --- | --- | --- |
 | Привлечение пользователей – События в приложении | `Переданный приложением` | Привлечение пользователей | Мобильная платформа | <ul><li>Охватывает органические и неорганические события в приложении.</li></ul> |
-| Ретаргетинг – События в приложении | `Переданный приложением` | Обязательный | Мобильная платформа | <ul><li>Охватывает только неорганические.</li><li>Установите **Is primary attribution** в значение `True`, чтобы удалить дубликаты событий ретаргетинга, опубликованных более одного раза.</li></ul> |
+| Ретаргетинг – События в приложении | `Переданный приложением` | Ретаргетинг | Мобильная платформа | <ul><li>Охватывает только неорганические.</li><li>Установите **Is primary attribution** в значение `True`, чтобы удалить дубликаты событий ретаргетинга, опубликованных более одного раза.</li></ul> |
 | Привлечение пользователей – Сессии | `Сессия` | Привлечение пользователей | Мобильная платформа | <ul><li>Охватывает органические и неорганические сессии.</li></ul> |
-| Ретаргетинг — сессии | `Сессия` | Обязательный | Мобильная платформа | <ul><li>Относится только к неорганическому трафику.</li></ul> |
+| Ретаргетинг — сессии | `Сессия` | Ретаргетинг | Мобильная платформа | <ul><li>Охватывает только неорганические.</li></ul> |
 | CTV — события в приложении | `Переданный приложением` | любое значение | CTV |  |
 | CTV — сессии | `Сессия` | любое значение | CTV |  |
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Description(Описание) |
+| Характеристика | Описание |
 | --- | --- |
 | Отчеты невозможно воспроизвести | Кроссплатформенные вовлеченность, переустановки и органические переустановки невозможно воспроизвести с помощью Advanced Reports. |
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
-> * <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">О расширенных отчетах Data Locker</Anchor>
+> * <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">О продвинутых отчетах Data Locker Advanced Reports</Anchor>
 
-<div data-zendesk-anchors="about-recreating-classic-reports=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01KV55PGFSSE3GWZ9ZW0TXSVNB=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 reproduce-classic-reports-in-the-engagements-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-engagements h_01KV55PGFSBHV59ZA7KFVQVM1S=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-engagements reproduce-classic-reports-in-the-conversions-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-conversions h_01KV55PGFSK35M9XC7EHVDX53X=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-conversions reproduce-classic-reports-in-the-end-user-events-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-end-user-events h_01KV55PGFSCD4AQQWRBY0MHJGK=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-end-user-events traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KV55PGFSF8QVSBAWA3XN7A8W=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KV8SEHV9KVY6R5HQA6K2M2JZ=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-recreating-classic-reports=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KV55PGFSSE3GWZ9ZW0TXSVNB=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 reproduce-classic-reports-in-the-engagements-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-engagements h_01KV55PGFSBHV59ZA7KFVQVM1S=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-engagements reproduce-classic-reports-in-the-conversions-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-conversions h_01KV55PGFSK35M9XC7EHVDX53X=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-conversions reproduce-classic-reports-in-the-end-user-events-advanced-report=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-end-user-events h_01KV55PGFSCD4AQQWRBY0MHJGK=%D0%B2%D0%BE%D1%81%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5-end-user-events traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KV55PGFSF8QVSBAWA3XN7A8W=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KV8SEHV9KVY6R5HQA6K2M2JZ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

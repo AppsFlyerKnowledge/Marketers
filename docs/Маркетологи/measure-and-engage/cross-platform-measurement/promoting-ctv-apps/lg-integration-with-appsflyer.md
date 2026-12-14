@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2022-07-03T10:31:42Z'
-  edited_at: '2026-08-19T00:22:04Z'
+  edited_at: '2026-12-10T14:14:11Z'
   id: 7341725624081
   locale: ru
   section: Promoting CTV apps
@@ -35,7 +35,7 @@ x-zendesk:
 Интеграция LG по API поддерживает:
 
 * Смарт-телевизоры LG.
-* Атрибуция с CTV на CTV и запись событий. То есть атрибуция и запись на LG-устройстве пользователя.
+* Атрибуция и регистрация событий между CTV-to-CTV. То есть атрибуция и запись на LG-устройстве пользователя.
 
 <div id="integration-procedures" />
 
@@ -43,21 +43,21 @@ x-zendesk:
 
 В следующей таблице перечислены задачи, необходимые для интеграции приложения LG CTV в AppsFlyer.
 
-| Выручка | Действия | Кто задействован |
+| Задача | Действия | Кто задействован |
 | --- | --- | --- |
 | Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте ваше приложение LG CTV в AppsFlyer</Anchor></li></ul> | Маркетолог |
-| Интеграция API с вашим приложением (через S2S или SDK) | Вы можете использовать два метода интеграции: S2S и SDK.<br /><br />Для метода S2S <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">интегрируйте AppsFlyer API</Anchor> в ваше приложение с командами для сообщения в AppsFlyer о следующих событиях.<ul><li>Первые открытия</li><li>Внутренние события приложений</li><li>Сессии</li></ul>**Примечание**:<ul><li>Об установках необходимо сообщать до событий и сессий в приложении.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправлять. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer.</li></ul>Для получения отчетов о вовлеченности в собственных СМИ подключите <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API вовлеченности по показам</Anchor>.<br /><br />Для метода SDK смотрите <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-html5-ctv-sdk">документацию LG</Anchor> в хабе разработчика. | Разработчик приложений |
+| Интеграция API с вашим приложением (через S2S или SDK) | Вы можете использовать два метода интеграции: S2S и SDK.<br /><br />Для метода S2S <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">интегрируйте AppsFlyer API</Anchor> в ваше приложение с командами для сообщения в AppsFlyer о следующих событиях.<ul><li>Первое открытие</li><li>События в приложении</li><li>Сеансы</li></ul>**Примечание**:<ul><li>Об установках необходимо сообщать до внутренних событий и сеансов.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer.</li></ul>Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor><br /><br />Для метода SDK смотрите <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-html5-ctv-sdk">документацию LG</Anchor> в хабе разработчика. | Разработчик приложений |
 | Интеграция партнера | Добавьте LG Ads в качестве рекламной сети (интегрированного партнера) в AppsFlyer:<ol><li><Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#a-activate-partner">Активация партнера</Anchor></li><li>[Необязательно] Включите <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#e-install-attribution">**атрибуцию по просмотрам**</Anchor> .</li></ol> | Маркетолог |
 | Настройка ссылки | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-direct-attribution-links">Узнайте, как создавать прямые ссылки атрибуции</Anchor> | Маркетолог |
-| Настройка отчета/просмотр данных | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts#доступность-данных">Узнайте о доступности данных на дэшбордах и в отчетах</Anchor> | Маркетолог/Инженер по обработке и анализу данных |
+| Настройка отчета / просмотр данных | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts#доступность-данных">Узнайте о доступности данных на дэшбордах и в отчетах</Anchor> | Маркетолог/Инженер по обработке и анализу данных |
 
 <div id="traits-and-limitations" />
 
 <Accordion title="Характеристики и ограничения">
 
-| Специфика | Замечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Обязательный | В настоящее время не поддерживается |
+| Ретаргетинг | В настоящее время не поддерживается |
 | Данные о затратах | Данные о затратах должны быть отправлены через<Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">импорт данных</Anchor> о затратах методом загрузки файла по электронной почте. |
 | Атрибуция | LG Ads использует вероятностное моделирование для атрибуции; сопоставление идентификаторов в настоящее время недоступно. |
 | идентификатор клиента | В качестве значения этого параметра укажите идентификатор клиента LG (`cust_id`), полученный от LG Ads. |

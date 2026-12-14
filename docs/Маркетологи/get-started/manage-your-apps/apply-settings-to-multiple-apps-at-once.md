@@ -19,7 +19,7 @@ x-zendesk:
     - Agencies
     - pm-guy-riesenberg
   created_at: '2026-09-09T09:10:13Z'
-  edited_at: '2026-09-28T00:21:07Z'
+  edited_at: '2026-12-10T14:36:25Z'
   id: 50696362899089
   locale: ru
   section: Manage your apps
@@ -42,7 +42,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Приложение подходит для массового изменения, если настройка применяется к платформе этого приложения, в нем еще не задано применяемое вами значение, все необходимые предварительные условия уже выполнены и у вас есть доступ уровня «Управление» к его настройкам приложения. Полные критерии для каждой настройки см. ниже в разделе **Характеристики и ограничения**.
 
@@ -71,7 +71,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание**
 >
 > Для Aggregated Advanced Privacy перед тем, как изменение вступит в силу, всегда отображается шаг подтверждения. Для атрибуции повторного вовлечения этот шаг подтверждения отображается только при массовом применении изменения.
 
@@ -87,9 +87,9 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Описание |
+| Характеристика | Описание |
 | --- | --- |
 | <span id="supported-settings-ships-first"></span>Поддерживаемые настройки (доступны сейчас) | <ul><li>Агрегированная расширенная конфиденциальность (только iOS)</li><li>Атрибуция повторного вовлечения (iOS, Android)</li><li>Минимальное время между конверсиями повторного вовлечения (iOS, Android)</li><li>SEO-атрибуция (iOS, Android для включения; любая платформа для отключения)</li><li>Маскировка IP-адресов (все платформы, кроме Web)</li><li>Событие лояльного пользователя (iOS, Android)</li><li>Минимальное время между сессиями (iOS, Android)</li></ul> |
 | <span id="supported-settings-coming-soon"></span>Поддерживаемые настройки (скоро) | Эти настройки пока не поддерживаются для массовых изменений. В разработке:<ul><li>Окно реатрибуции (мобильные устройства — в днях; веб-сайт — в секундах, без объединения в одно действие)</li><li>Вероятностное моделирование (все платформы; требуется, чтобы фингерпринтинг уже был включен)</li><li>Часовой пояс (все платформы)</li><li>Валюта (все платформы)</li><li>Измерение удаления приложения (для iOS требуется уже загруженный сертификат P12; для Android требуется уже настроенный Firebase)</li><li>Обнаружение переустановки (iOS, Android)</li></ul> |
@@ -99,8 +99,8 @@ x-zendesk:
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/app-settings">Настройки приложения</Anchor>
 
-<div data-zendesk-anchors="about-bulk-app-settings=%D0%BE-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D1%8B%D1%85-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 h_01N1A2B3C4D5E6F7G8H9J0K1L2=%D0%BE-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D1%8B%D1%85-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 apply-a-setting-to-multiple-apps=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC h_02N1A2B3C4D5E6F7G8H9J0K1L2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC h_01M25MDHN4Q2TDAZHPGSXQFQKR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01M22PVGBQT0V9BSE1Y37V0KB8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01M22PVGBQQAFHMR7XDYB2BMXN=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_03N1A2B3C4D5E6F7G8H9J0K1L2=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01M22PVGBQ8BZN09TZ2S4A70SW=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-bulk-app-settings=%D0%BE-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D1%8B%D1%85-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 h_01N1A2B3C4D5E6F7G8H9J0K1L2=%D0%BE-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D1%8B%D1%85-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9 apply-a-setting-to-multiple-apps=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC h_02N1A2B3C4D5E6F7G8H9J0K1L2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BA-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC h_01M25MDHN4Q2TDAZHPGSXQFQKR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01M22PVGBQT0V9BSE1Y37V0KB8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01M22PVGBQQAFHMR7XDYB2BMXN=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_03N1A2B3C4D5E6F7G8H9J0K1L2=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01M22PVGBQ8BZN09TZ2S4A70SW=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

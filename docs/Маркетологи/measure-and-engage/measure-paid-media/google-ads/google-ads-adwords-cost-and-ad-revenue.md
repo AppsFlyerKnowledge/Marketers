@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2022-01-20T10:01:42Z'
-  edited_at: '2026-09-01T00:29:29Z'
+  edited_at: '2026-12-10T14:20:58Z'
   id: 4417309205521
   locale: ru
   section: Google Ads
@@ -28,7 +28,7 @@ x-zendesk:
 
 Интеграция затрат предоставляет следующие агрегированные данные:
 
-* Данные по затратам для уровней кампаний, групп объявлений, гео/стран и каналов. Подробную информацию о поддерживаемых параметрах, метриках и функциях см. в <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">таблице интеграции затрат рекламной сети</Anchor>.  
+* Данные по затратам для уровней кампаний, групп объявлений, гео/стран и каналов. Подробную информацию о поддерживаемых параметрах, метриках и функциях см. в таблице <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">интеграции затрат рекламной сети</Anchor>.  
   **Примечание**. Для получения сведений о затратах требуется подписка <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview?query=xpend">ROI360</Anchor>.
 * Данные о кликах, показах и расширенные данные (ключевые слова, названия кампаний и группы объявлений).
 
@@ -46,7 +46,7 @@ x-zendesk:
 
 Подробнее об <Anchor target="_blank" href="https://support.google.com/google-ads/answer/6163740">ограничениях Google Ads</Anchor>.
 
-Данные должны поступить в течение нескольких часов после выполнения настроек.
+**Данные должны поступить в течение нескольких часов после настройки**.
 
 > 👍 **Tip**
 >
@@ -58,9 +58,9 @@ x-zendesk:
 
 <div id="cost-data-sync-status" />
 
-### Состояние синхронизации данных о расходах
+### Статус синхронизации данных о затратах
 
-<Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#статус-api-затрат">Просмотрите статус вашего API данных о затратах</Anchor> и время, когда AppsFlyer получил соответствующие данные о затратах в последний раз, либо на дэшборде статуса интеграции затрат (и доходов от рекламы), либо на дэшборде отдельной рекламной сети. 
+<Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#статус-api-затрат">Просмотрите статус вашего API данных о затратах</Anchor> и время, когда AppsFlyer получил соответствующие данные о затратах в последний раз, либо на дэшборде статуса интеграции затрат (и доходов от рекламы), либо на дэшборде отдельной рекламной сети. .
 
 В Google Adwords можно синхронизировать несколько учетных записей для извлечения данных о расходах. Для каждой синхронизированной учетной записи AppsFlyer показывает состояние интеграции данных о расходах и время последнего извлечения соответствующих данных о расходах.
 
@@ -76,9 +76,9 @@ x-zendesk:
 
 ## Регистрация доходов от рекламы в Google Рекламе
 
-Интеграция доходов от Google Ads (AdWords) будет прекращена с 30 октября 2020 г. Чтобы получать данные о доходах от рекламы, клиентам Google Ads (AdWords) необходимо перейти на <Anchor target="_blank" href="/marketers/ru/docs/google-admob-ad-revenue-attribution-configuration">Google AdMob</Anchor>. Чтобы получать данные о доходе от рекламы, клиентам AdWords необходимо перейти на <Anchor target="_blank" href="/marketers/ru/docs/google-admob-ad-revenue-attribution-configuration">Google AdMob</Anchor>.
+С 30 ноября 2020 года интеграция данных о выручке Google Ads (AdWords) считается устаревшей. Чтобы получать данные о доходе от рекламы, клиентам AdWords необходимо перейти на <Anchor target="_blank" href="/marketers/ru/docs/google-admob-ad-revenue-attribution-configuration">Google AdMob</Anchor>.
 
-<Accordion title="Вопросы и ответы">
+<Accordion title="Часто задаваемые вопросы">
 
 **Q.** Почему мои данные о затратах не отображаются?
 
@@ -102,11 +102,11 @@ x-zendesk:
 
 </Accordion>
 
-<Accordion title="Ограничения и особенности">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Неактивные и активные кампании | Интеграция Google поддерживает отчет о затратах для **неактивных кампаний** в следующих случаях:<ul><li>Кампании приложений для установок (тип кампании ACI)</li><li>Кампании приложений для вовлечений (тип кампании ACE)</li><li>Неактивные кампании — это кампании, для которых в AppsFlyer не было зарегистрировано ни одной установки или конверсии.</li></ul>Для этих кампаний приложений AppsFlyer разбивает данные о стоимости по каналам в соответствии с данными атрибуции. Например, ACI\_Display, ACI\_Youtube, ACI\_Search.<br /><br />Для кампаний, не являющихся ACI и ACE, AppsFlyer сообщает о затратах только для **активных кампаний**, то есть если хотя бы одна конверсия или установка зарегистрирована в AppsFlyer. Затраты указываются за 7-дневный период после конверсии/установки. |
+| Неактивные и активные кампании | Интеграция Google поддерживает отчет о затратах для **неактивных кампаний** в следующих случаях:<ul><li>Кампании приложений для установок (тип кампании ACI)</li><li>Кампании приложений для вовлечений (тип кампании ACE)</li><li>Неактивные кампании — это кампании, для которых в AppsFlyer не было зарегистрировано ни одной установки или конверсии.</li></ul>Для этих кампаний приложений AppsFlyer разбивает данные о стоимости по каналам в соответствии с данными атрибуции. Например, ACI\_Display, ACI\_Youtube, ACI\_Search.<br /><br />Для кампаний, не являющихся ACI или ACE, AppsFlyer предоставляет данные о расходах (стоимости, кликах и показах) только по **активным кампаниям** — тем, для которых в AppsFlyer зарегистрирована хотя бы одна конверсия или установка. Данные о расходах предоставляются за 7-дневный период после конверсии/установки. |
 | Кампании Performance Max | Кампании Performance Max не поддерживают разбивку данных о стоимости по странам/гео. |
 
 </Accordion>
@@ -115,4 +115,4 @@ x-zendesk:
 
 * Примечания по iOS 14 читайте в статье <Anchor target="_blank" href="/marketers/ru/docs/get-skan-postback-data-from-google-ads">SKAdNetwork — совместимость Google Рекламы с AppsFlyer</Anchor>.
 
-<div data-zendesk-anchors="cost-clicks-and-impressions=%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B h_01HDP2SMHJ26S1BCER3KKZ8H14=%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B cost-data-sync-status=%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85 h_01HDP2SMHJT8Z6DP7BHC0Y5RRN=%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85 stopping-google-cost-sync=%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D1%81-google h_01HDP2SMHJPEDKKZF9SBXW56KG=%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D1%81-google recording-ad-revenue-with-google-ads=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-google-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5 h_01HDP2SMHKC9TSZZZPFFNK8TPH=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-google-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5" />
+<div data-zendesk-anchors="cost-clicks-and-impressions=%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B h_01HDP2SMHJ26S1BCER3KKZ8H14=%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B cost-data-sync-status=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 h_01HDP2SMHJT8Z6DP7BHC0Y5RRN=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85 stopping-google-cost-sync=%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D1%81-google h_01HDP2SMHJPEDKKZF9SBXW56KG=%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%B0%D1%85-%D1%81-google recording-ad-revenue-with-google-ads=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-google-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5 h_01HDP2SMHKC9TSZZZPFFNK8TPH=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-%D0%B2-google-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5" />

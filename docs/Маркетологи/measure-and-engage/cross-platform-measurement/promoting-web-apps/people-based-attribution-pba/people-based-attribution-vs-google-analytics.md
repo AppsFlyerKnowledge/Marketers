@@ -17,7 +17,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2019-03-28T07:22:04Z'
-  edited_at: '2023-02-15T15:03:02Z'
+  edited_at: '2026-12-10T14:15:30Z'
   id: 360001305617
   locale: ru
   section: People Based Attribution (PBA)
@@ -73,7 +73,7 @@ PBA имеет следующие преимущества перед Google Ana
 
 Мы настоятельно рекомендуем размещать веб-SDK так, чтобы он загружался как можно раньше.
 
-Независимо от того, <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#integrating-the-web-sdk-into-the-website">загружаете ли вы SDK непосредственно или через Google Tag Manager,</Anchor> поздняя загрузка SDK может вызвать значительные расхождения.
+Независимо от того, <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#интеграция-веб-sdk-в-сайт">загружаете ли вы SDK непосредственно или через Google Tag Manager,</Anchor> поздняя загрузка SDK может вызвать значительные расхождения.
 
 </Accordion>
 
@@ -97,7 +97,7 @@ PBA имеет следующие преимущества перед Google Ana
 
 <div id="dashboard-settings" />
 
-### Настройки панели управления
+### Настройки дэшборда
 
 Настройки панели управления, такие, как часовой пояс или фильтр по дате, могут оказывать влияние на то, какие данные вам предоставляются.
 
@@ -206,7 +206,7 @@ Google Analytics предлагает <Anchor target="_blank" href="https://supp
 * Убедитесь, что один и тот же триггер применяется к обоим инструментам
 * Убедитесь, что вы отправили событие и в Google Analytics, и в PBA
 
-Нажмите <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#principles-of-event-recording">здесь</Anchor>, чтобы узнать, как отправлять события через веб-SDK.
+Нажмите <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#принципы-записи-событий">здесь</Anchor>, чтобы узнать, как отправлять события через веб-SDK.
 
 </Accordion>
 
@@ -260,4 +260,4 @@ Google Analytics позволяет устанавливать файлы cookie
 
 </Accordion>
 
-<div data-zendesk-anchors="pba-compared-to-google-analytics=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-pba-%D0%B8-google-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 benefits-of-pba-over-google-analytics=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-pba-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-google-analytics reasons-for-differences=%D0%BE%D1%82%D0%BA%D1%83%D0%B4%D0%B0-%D0%B1%D0%B5%D1%80%D1%83%D1%82%D1%81%D1%8F-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D1%8F sdk-implementation=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2-sdk cause=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0 solution=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5 cause::49d3e519=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-1 solution::447e7ac9=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-1 dashboard-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F cause::30244d2c=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-2 solution::f1a0e066=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-2 data-filters-%C2%A0discrepancies-in-data=data-filters--discrepancies-in-data issue=%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0 solution::df8f3921=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-3 conversions-and-events=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F cause::b346571c=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-3 solution::4bb14ac9=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-4 attribution-model%C2%A0-discrepancies-in-conversion-measurement=attribution-model--discrepancies-in-conversion-measurement cause::2296f6c1=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-4 solution::b2be4a33=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-5 issue::b412f5ba=%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0-1 solution::39b4d7d6=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-6 cookie-settings-in-google-analytics=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-cookie-%D0%B2-google-analytics setting-cookie-expiration=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%81%D1%80%D0%BE%D0%BA%D0%B0-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-cookie setting-cookie-subdomain=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cookie-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0" />
+<div data-zendesk-anchors="pba-compared-to-google-analytics=%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-pba-%D0%B8-google-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 benefits-of-pba-over-google-analytics=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-pba-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-google-analytics reasons-for-differences=%D0%BE%D1%82%D0%BA%D1%83%D0%B4%D0%B0-%D0%B1%D0%B5%D1%80%D1%83%D1%82%D1%81%D1%8F-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D1%8F sdk-implementation=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2-sdk cause=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0 solution=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5 cause::49d3e519=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-1 solution::447e7ac9=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-1 dashboard-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B0 cause::30244d2c=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-2 solution::f1a0e066=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-2 data-filters-%C2%A0discrepancies-in-data=data-filters--discrepancies-in-data issue=%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0 solution::df8f3921=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-3 conversions-and-events=%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F cause::b346571c=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-3 solution::4bb14ac9=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-4 attribution-model%C2%A0-discrepancies-in-conversion-measurement=attribution-model--discrepancies-in-conversion-measurement cause::2296f6c1=%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0-4 solution::b2be4a33=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-5 issue::b412f5ba=%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0-1 solution::39b4d7d6=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-6 cookie-settings-in-google-analytics=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-cookie-%D0%B2-google-analytics setting-cookie-expiration=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%81%D1%80%D0%BE%D0%BA%D0%B0-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-cookie setting-cookie-subdomain=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-cookie-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0" />

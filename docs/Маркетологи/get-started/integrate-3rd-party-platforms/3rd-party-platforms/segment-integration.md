@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-06-30T07:54:38Z'
-  edited_at: '2026-08-18T00:12:37Z'
+  edited_at: '2026-12-10T14:04:17Z'
   id: 210041606
   locale: ru
   section: 3rd-party platforms
@@ -95,8 +95,8 @@ Segment позволяет легко отправлять данные в AppsF
 <Accordion title="Я не вижу данных о событиях в приложении на дэшборде AppsFlyer">
 
 * Обязательно следуйте инструкциям по реализации метода отслеживания в обертке Segment SDK:
-  * <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/AppsFlyer-Segment-Integration#adding_events">Android;</Anchor>
-  * <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/segment-appsflyer-ios/blob/master/examples/SwiftPodsSample/SwiftPodsSample/ViewController.swift">https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</Anchor>
+  * <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/AppsFlyer-Segment-Integration#adding_events">Android</Anchor>
+  * <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/segment-appsflyer-ios/blob/master/examples/SwiftPodsSample/SwiftPodsSample/ViewController.swift">iOS</Anchor>
 * Убедитесь, что <Anchor target="_blank" href="https://segment.com/docs/destinations/appsflyer/#getting-started">вы указали свой ключ разработчика</Anchor> при интеграции AppsFlyer на дэшборде Segment.
 
 </Accordion>

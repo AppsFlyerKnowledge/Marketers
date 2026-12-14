@@ -18,14 +18,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-11-12T14:15:08Z'
-  edited_at: '2026-08-18T00:16:17Z'
+  edited_at: '2026-12-10T14:07:24Z'
   id: 360001559405
   locale: ru
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/ru/articles/360001559405
 ---
-> **At a glance:** **Краткий обзор:** Проверьте интеграцию вашего приложения для Android или iOS с AppsFlyer.
+> **At a glance:** Проверьте интеграцию вашего приложения для Android или iOS с AppsFlyer.
 
 <div id="overview" />
 
@@ -53,7 +53,7 @@ x-zendesk:
 >
 > Страница «Тестирование интеграции SDK» работает только в тех приложениях, где SDK фиксирует идентификатор устройства.
 >
-> * **iOS:** Убедитесь, что пользователь предоставил разрешения App Tracking Transparency (ATT), чтобы IDFA мог фиксироваться. Вы можете протестировать приложения, не реализующие АТТ, используя [эту процедуру](https://dev.appsflyer.com/hc/docs/testing-ios#apps-that-dont-implement-att).
+> * **iOS:** Убедитесь, что пользователь предоставил разрешения App Tracking Transparency (ATT), чтобы IDFA мог фиксироваться. Приложения, не использующие ATT, можно протестировать по описанной здесь процедуре.
 > * **Android:** Хотя идентификатор устройства (GAID) обычно фиксируется автоматически, мы рекомендуем проверить, собирает ли его SDK.
 
 <div id="prepare-a-test-device" />
@@ -123,7 +123,7 @@ Live Event Viewer (просмотр событий в режиме реальн�
 
 </Accordion>
 
-<Accordion title="Тестировать диплинки (ретаргетинг)">
+<Accordion title="Тестирование диплинков (ретаргетинг)">
 
 **Прежде чем начать:**
 
@@ -166,7 +166,7 @@ Live Event Viewer (просмотр событий в режиме реальн�
    5. Вместо GAID, IDFA или IDFV укажите идентификатор своего устройства.
 
    <Tabs>
-   <Tab title="Android;">
+   <Tab title="Android">
 
    ```
    https://app.appsflyer.com/<app_id>?pid=Test&c=Test&advertising_id=<GAID>
@@ -174,7 +174,7 @@ Live Event Viewer (просмотр событий в режиме реальн�
 
    </Tab>
 
-   <Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+   <Tab title="iOS">
 
    IDFA
 
@@ -194,7 +194,7 @@ Live Event Viewer (просмотр событий в режиме реальн�
    Далее приведены примеры ссылок атрибуции со значениями:
 
    <Tabs>
-   <Tab title="Android;">
+   <Tab title="Android">
 
    ```
 
@@ -206,7 +206,7 @@ Live Event Viewer (просмотр событий в режиме реальн�
 
    </Tab>
 
-   <Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+   <Tab title="iOS">
 
    ```
 
@@ -221,9 +221,9 @@ Live Event Viewer (просмотр событий в режиме реальн�
 
 > 📘 **Note**
 >
-> Если вы тестируете приложение для iOS, не <Anchor target="_blank" href="/marketers/ru/docs/registering-test-devices">зарегистрировав тестовое устройство</Anchor>, ваш тестовый клик может быть отмечен Protect 360 как мошеннический.
+> Если вы тестируете приложение для iOS, не зарегистрировав тестовое устройство, ваш тестовый клик может быть отмечен Protect 360 как фрод.
 >
-> Чтобы данное событие не было распознано как фрод, добавьте в ссылку следующий параметр запроса: `pid=ios_testing`
+> Чтобы это событие не было распознано как фрод, добавьте в ссылку следующий параметр запроса: pid=ios\_testing
 
 1. Скопируйте обновленную ссылку, отправьте ее на тестовое устройство и затем перейдите по ней.
 
@@ -246,10 +246,10 @@ Live Event Viewer (просмотр событий в режиме реальн�
 >
 > Альтернативные способы проверки результатов теста:
 >
-> * Если у вас есть доступ к отчетам с сырыми данными, скачайте отчет <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">Installs</Anchor> (Установки). Скачивание отчета занимает несколько минут. **Чтобы скачать отчет:**
+> * Если у вас есть доступ к отчетам с сырыми данными, скачайте отчет Installs raw data. Скачивание отчета занимает несколько минут. **Чтобы скачать отчет:**
 >   1. В AppsFlyer в боковом меню выберите **Отчеты** > **Экспорт сырых данных**.
 >   2. Из списка **User acquisition (non-organic)** (Привлечение пользователей (неорганические)) выберите **Installs** (Установки) и скачайте отчет.
-> * Если у вас есть доступ к журналам отладки, вы можете получить результаты атрибуции по конкретной установке через <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/gcd-get-data">API для получения данных о конверсиях</Anchor>.
+> * Если у вас есть доступ к журналам отладки, вы можете получить результаты атрибуции по конкретной установке через API для получения данных о конверсиях.
 
 </Accordion>
 
@@ -320,7 +320,7 @@ OneLink позволяет настроить единую ссылку атри
      ```
      https://app.appsflyer.com/<app_id>?pid=Test&c=Test&is_retargeting=true&advertising_id=<GAID>
      ```
-   * Получите <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#создание-ссылки-onelink">настраиваемый длинный URL-адрес</Anchor> из <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблона OneLink</Anchor>. Обязательно активируйте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">Retargeting campaign</Anchor> (Ретаргетинговая кампания). На следующем изображении показан пример пользовательского длинного URL-адреса: ![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
+   * Получите <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#создание-ссылки-onelink">настраиваемый длинный URL-адрес</Anchor> из <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблона OneLink</Anchor>. Обязательно активируйте <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings">Retargeting campaign</Anchor> (Ретаргетинговая кампания). На следующем изображении показан пример пользовательского длинного URL-адреса: ![Testing_LongLink_en-us.png](https://files.readme.io/19c706b0cc11b83a5cb08d51b3418654c6fa1e597ee7ff9e631db21c33c00b82-31828933632401.png)
 
 Теперь можно переходить к тестированию реатрибуции и повторного вовлечения.
 
@@ -358,10 +358,10 @@ OneLink позволяет настроить единую ссылку атри
 >
 > Альтернативные способы проверки результатов теста:
 >
-> * Если у вас есть доступ к отчетам с сырыми данными, скачайте отчет <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">Conversions</Anchor> (Конверсии). Скачивание отчета занимает несколько минут. **Чтобы скачать отчет:**
+> * Если у вас есть доступ к отчетам с сырыми данными, скачайте отчет Conversions raw-data. Скачивание отчета занимает несколько минут. **Чтобы скачать отчет:**
 >   1. В AppsFlyer в боковом меню выберите **Отчеты** > **Экспорт сырых данных**.
 >   2. В списке **Ретаргетинг** нажмите **Конверсии (повторное вовлечение и реатрибуция)**, а затем загрузите отчет.
-> * Если у вас есть доступ к журналам отладки, вы можете получить результаты атрибуции по конкретной установке через <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_app-id-2">API для тестирования интеграции SDK</Anchor>.
+> * Если у вас есть доступ к журналам отладки, вы можете получить результаты атрибуции по конкретной установке через API для тестирования интеграции SDK.
 
 </Accordion>
 
@@ -430,13 +430,13 @@ OneLink позволяет настроить единую ссылку атри
 >
 > См. также
 >
-> * Тестирование интеграции рекламных сетей <Anchor target="_blank" href="/partners/ru/docs/getting-started-onboarding-guide-for-ad-networks">Тестирование интеграции рекламных сетей</Anchor>
+> * Тестирование интеграции рекламных сетей Тестирование интеграции рекламных сетей
 
 <div id="traits-and-limitations" />
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Тестирование ссылок | При использовании зарегистрированного тестового устройства удалите параметр `af_inactivity_window` из тестовой ссылки. В противном случае установка может быть ошибочно атрибутирована как *органическая*, вместо атрибуции к тестовой ссылке. |
 

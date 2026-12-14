@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - CTV Attribution
   created_at: '2022-11-06T08:13:09Z'
-  edited_at: '2026-08-31T00:22:11Z'
+  edited_at: '2026-12-10T14:14:22Z'
   id: 10400222972433
   locale: ru
   section: Promoting CTV apps
@@ -28,7 +28,7 @@ x-zendesk:
 
 ОС Vidaa для потоковой передачи данных работает на всех телевизорах Vidaa.
 
-Приложения CTV, транслирующие контент на Vidaa, могут интегрироваться с AppsFlyer через API, чтобы получать данные атрибуции и показатели эффективности о том, какие источники (органические) и кампании приводят к открытию приложения и событиям в приложении. Маркетологи полагаются на эти данные для измерения и оптимизации маркетинговой деятельности.
+Приложения CTV, транслирующие контент на Vidaa, могут интегрироваться с AppsFlyer через API, чтобы получать данные атрибуции и измерения эффективности о том, какие источники (органические) и кампании приводят к открытию приложения и событиям в приложении. Маркетологи полагаются на эти данные для измерения и оптимизации маркетинговой деятельности.
 
 Интеграция Vidaa по API поддерживает:
 
@@ -41,22 +41,22 @@ x-zendesk:
 
 В следующей таблице перечислены задачи, необходимые для интеграции вашего приложения Vidaa CTV с AppsFlyer. Чтобы отслеживать прогресс, скачайте эту <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSFsuk9liZ_z34w3kHMyOFzASh5PBDtdn_HxgMqxAYY0wEt5RxCdrXeyLvteC5Cp-x-6ESwO5YbJ0n-/pub?output=xlsx">таблицу</Anchor>.
 
-| Выручка | Действия | Кто участвует |
+| Задача | Действия | Кто задействован |
 | --- | --- | --- |
-| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свое приложение Vidaa CTV в AppsFlyer</Anchor></li></ul> | Маркетолог |
-| Интеграция API с вашим приложением (через S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Интегрируйте AppsFlyer API для CTV</Anchor> в свое приложение CTV с помощью команд, чтобы сообщать AppsFlyer о следующих событиях.<ul><li>Первое открытие</li><li>События в приложении</li><li>Sessions (Сеансы)</li></ul>**Внимание**:<ul><li>Об установках необходимо сообщать до внутренних событий и сеансов.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы настроили и сопоставили события, которые нужно отправлять в AppsFlyer.</li><li>Для параметра `device_ids` выберите тип `vidaaid`.</li></ul>Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor> | Разработчик приложения |
+| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте свое приложение Vidaa CTV в AppsFlyer</Anchor></li></ul> | Маркетолог |
+| Интеграция API с вашим приложением (через S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Интегрируйте AppsFlyer API для CTV</Anchor> в свое приложение CTV с помощью команд, чтобы сообщать AppsFlyer о следующих событиях.<ul><li>Первое открытие</li><li>События в приложении</li><li>Сеансы</li></ul>**Примечание**:<ul><li>Об установках необходимо сообщать до внутренних событий и сеансов.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer. .</li><li>Для параметра `device_ids` выберите тип `vidaaid`.</li></ul>Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor> | Разработчик приложений |
 | Настройка ссылки | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-direct-attribution-links">Узнайте, как создавать прямые ссылки атрибуции</Anchor> | Маркетолог |
 | Настройка отчета / просмотр данных | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts#доступность-данных">Узнайте о доступности данных на дэшбордах и в отчетах</Anchor> | Маркетолог/инженер по обработке и анализу данных |
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Специфика |
+| Характеристика | Примечания |
 | --- | --- |
-| Неорганические источники | В разработке |
-| Обязательный | В настоящее время не поддерживается |
-| Данные о затратах | Данные о затратах должны быть отправлены через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">Cost Import</Anchor> с использованием метода загрузки файла по электронной почте. |
+| Неорганические источники | Скоро |
+| Ретаргетинг | В настоящее время не поддерживается |
+| Данные о затратах | Данные о затратах должны быть отправлены через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">импорт данных о затратах</Anchor> методом загрузки файла по электронной почте. |
 
 </Accordion>
 

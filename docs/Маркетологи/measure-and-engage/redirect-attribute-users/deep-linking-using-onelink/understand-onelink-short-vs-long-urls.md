@@ -13,14 +13,14 @@ x-zendesk:
     - Marketers
     - QR-to-App
   created_at: '2021-01-26T09:39:19Z'
-  edited_at: '2026-08-19T00:33:56Z'
+  edited_at: '2026-12-10T14:26:15Z'
   id: 360017132597
   locale: ru
   section: Deep linking using OneLink
   section_id: 6551203111057
   url: https://support.appsflyer.com/hc/ru/articles/360017132597
 ---
-> Срок действия не истекает, то есть нет ограничения по времени жизни (TTL).
+> **Краткий обзор:** Узнайте, чем отличаются короткие и длинные URL-адреса OneLink и как создавать длинные URL-адреса вне AppsFlyer.
 
 <div id="about-onelink-links" />
 
@@ -35,7 +35,8 @@ x-zendesk:
   * Длинные URL-адреса:
     * могут быть созданы в пользовательском интерфейсе AppsFlyer или вне AppsFlyer.
     * Содержат любые параметры, которые вам нужны.
-    * Можно использовать для генерации большого количества пользовательских ссылок OneLink , применяя собственные простые формулы в электронной таблице. **Примечание**: Ссылки, созданные в электронной таблице , не видны (и не могут быть отредактированы) в любом пользовательском интерфейсе AppsFlyer.
+    * Можно использовать для создания большого количества пользовательских ссылок OneLink с помощью собственных простых формул в электронной таблице.   
+      **Примечание**:
       * Ссылки, созданные в электронной таблице , не видны (и не могут быть отредактированы) в любом пользовательском интерфейсе AppsFlyer.
       * Этот метод работы с электронной таблицей отличается от <Anchor target="_blank" href="/marketers/ru/docs/perform-onelink-bulk-actions-via-csv">выполнения массовых действий OneLink через CSV</Anchor>, при котором создаются короткие URL-адреса оптом.
     * Срок действия не истекает, то есть нет ограничения по времени жизни (TTL).  
@@ -52,13 +53,13 @@ x-zendesk:
 
 <div id="procedures" />
 
-## Процедура
+## Процедуры
 
 **Чтобы создать длинный URL-адрес OneLink вне пользовательского интерфейса AppsFlyer:**
 
-1. Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">шаблон OneLink</Anchor>.
+1. Создайте <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">шаблон OneLink</Anchor>.
 2. Запишите базовый URL-адрес OneLink, то есть домен шаблона OneLink + идентификатор шаблона.  
-   Пример: 
+   Пример:
    * Домен шаблона OneLink: `yourbrand.onelink.me`
    * Идентификатор шаблона: `1a6f`
    * Базовый URL-адрес OneLink: `yourbrand.onelink.me/1a6f`
@@ -76,4 +77,4 @@ x-zendesk:
 2. Перейдите к ссылке, для которой вам нужен длинный URL-адрес, и в столбце **Действия** нажмите **Получить URL**.  
    Отображается длинный URL-адрес.
 
-<div data-zendesk-anchors="onelink-long-urls=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-onelink 01JBXQENR6QHQ1HXQQQ5NBBMKN=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-onelink advantages-of-a-short-onelink-url-compared-to-a-long-url=%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0-onelink h_01JGXTFWS509NW0ESM1CZZ1KZM=%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0-onelink procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0 h_01JBXQTQ3DXPTP9BY06QKXN3NP=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0" />
+<div data-zendesk-anchors="onelink-long-urls=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-onelink 01JBXQENR6QHQ1HXQQQ5NBBMKN=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-onelink advantages-of-a-short-onelink-url-compared-to-a-long-url=%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0-onelink h_01JGXTFWS509NW0ESM1CZZ1KZM=%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5-url-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0-onelink procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01JBXQTQ3DXPTP9BY06QKXN3NP=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B" />

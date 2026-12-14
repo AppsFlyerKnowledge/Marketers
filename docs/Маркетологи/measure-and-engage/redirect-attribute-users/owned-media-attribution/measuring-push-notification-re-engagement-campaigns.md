@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2016-01-18T10:03:11Z'
-  edited_at: '2026-08-18T00:36:05Z'
+  edited_at: '2026-12-10T14:26:48Z'
   id: 207364076
   locale: ru
   section: Owned media attribution
@@ -85,7 +85,7 @@ AppsFlyer поддерживает измерение кампаний push-ув
 > В следующем примере мы используем Firebase в качестве push-провайдера. Инструкции должны быть применимы к любому push-провайдеру, с небольшими отличиями (если таковые имеются). Обратитесь к документации соответствующего push-провайдера.
 
 <Tabs>
-<Tab title="Использование OneLink (рекомендуется) Использование JSON (устарело)">
+<Tab title="Использование OneLink (рекомендуется)">
 
 <div id="using-onelink-recommended" />
 
@@ -107,7 +107,7 @@ AppsFlyer поддерживает измерение кампаний push-ув
 
 </Tab>
 
-<Tab title="https://files.readme.io/138aa2abb70cdb0b8a2c1a4b4ce0a8b83b2faae58e29f3223d5653a4d575012b-49839256716049.png">
+<Tab title="Использование JSON (устарело)">
 
 <div id="using-json-legacy" />
 

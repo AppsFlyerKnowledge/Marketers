@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-11-28T13:57:14Z'
-  edited_at: '2026-11-17T13:34:05Z'
+  edited_at: '2026-12-10T13:54:45Z'
   id: 30468586765841
   locale: ru
   section: Revenue analysis
@@ -38,7 +38,7 @@ Net Revenue API реализован с помощью двух REST API, кот
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Чистая выручка отображается в отчетах с необработанными данными и в разделе «Мои дэшборды» в виде показателей чистой выручки (Net revenue, Net ROI, Net ROAS, Net ARPU, Net profit).
 
@@ -65,7 +65,7 @@ Net Revenue API реализован с помощью двух REST API, кот
 
    <Accordion title="Android">
 
-   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#step-1-android-настройка-ключа-сервисного-аккаунта-и-разрешений">Шаг 1. Настройка разрешений и сервисного ключа учетной записи</Anchor>
+   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#step-1-android-настройка-ключа-сервисного-аккаунта-и-разрешений">Шаг 1. Настройка ключа сервисного аккаунта и разрешений</Anchor>
    * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#шаг-2-android-настройка-уведомлений-сервера-google-play">Шаг 2. Настройка уведомлений сервера Google Play</Anchor>
 
    </Accordion>
@@ -82,8 +82,8 @@ Net Revenue API реализован с помощью двух REST API, кот
 | Параметр | Обязательно | Примечания |
 | --- | --- | --- |
 | `tax_name` | Да | <ul><li>Название, указанное в счете-фактуре клиента, описывающее конкретный тип налога.</li><li>Пример: Налог с продаж, НДС, федеральный налог на товары и услуги</li></ul> |
-| `tax_rate` | Да | <ul><li>Значение должно быть больше 0.</li><li>Число с количеством десятичных знаков до 4, отображающее в процентах налог, который нужно собрать.</li><li>Пример: 7,25</li></ul> |
-| `tax_exclusive` | Нет | <ul><li>Логический параметр, принимающий значение true или false.</li><li>False означает, что налог включен в общую выручку.</li><li>True означает, что налог взимается дополнительно к общей заявленной выручке. Например, в США или Канаде цена указана без учета налога с продаж.</li><li>По умолчанию установлено значение false.</li></ul> |
+| `tax_rate` | Да | <ul><li>Значение должно быть больше 0.</li><li>Число с количеством десятичных знаков до 4, отображающее в процентах налог, который нужно собрать.</li><li>Пример: 7.25</li></ul> |
+| `tax_exclusive` | Нет | <ul><li>Логический параметр: true или false.</li><li>False означает, что налог включен в общую выручку.</li><li>True означает, что налог взимается дополнительно к общей заявленной выручке. Например, в США или Канаде цена указана без учета налога с продаж.</li><li>По умолчанию установлено значение false.</li></ul> |
 | `country` | Нет | <ul><li>[Двухбуквенный код страны по стандарту ISO](https://www.nationsonline.org/oneworld/country_code_list.htm), в которой применяется налог.</li><li>Пример: CA</li><li>**Примечание:** Для Великобритании используется код «UK», а не «GB».</li></ul> |
 | `subdivision` | Нет | <ul><li>В некоторых странах может быть дополнительно указан штат/муниципальное образование.</li><li>Обрабатывается в соответствии с [кодами ISO 3166-2 для административных подразделений](https://service.unece.org/trade/locode/2022-2%20SubdivisionCodes.htm).</li><li>Должен включать код страны и код муниципального образования.</li><li>Пример: US-CA</li></ul> |
 | `postal_code` | Нет | <ul><li>Строка из букв и/или цифр</li><li>Пример: L4J8E3</li></ul> |
@@ -116,13 +116,13 @@ Net Revenue API реализован с помощью двух REST API, кот
 
 Перед использованием API:
 
-1. Выполните следующие действия в настройках дохода магазина ROI360:
+1. Выполните следующие действия в настройках выручки магазина ROI360:
 
    <div id="ios::f410adfc" />
 
    <Accordion title="iOS">
 
-   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#шаг-1-ios-настройка-ключей-app-store-connect">Шаг 1. Настройка ключей App Store Connect</Anchor>
+   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#шаг-1-ios-настройка-ключей-app-store-connect">Шаг 1. Настройте ключи App Store Connect</Anchor>
    * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#шаг-2-ios-настройка-уведомлений-сервера-app-store">Шаг 2. Настройка уведомлений сервера App Store</Anchor>
 
    </Accordion>
@@ -131,7 +131,7 @@ Net Revenue API реализован с помощью двух REST API, кот
 
    <Accordion title="Android">
 
-   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#step-1-android-настройка-ключа-сервисного-аккаунта-и-разрешений">Шаг 1. Настройка разрешений и ключа учетной записи службы</Anchor>
+   * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#step-1-android-настройка-ключа-сервисного-аккаунта-и-разрешений">Шаг 1. Настройка ключа сервисного аккаунта и разрешений</Anchor>
    * <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-store-revenue#шаг-2-android-настройка-уведомлений-сервера-google-play">Шаг 2. Настройка уведомлений сервера Google Play</Anchor>
 
    </Accordion>

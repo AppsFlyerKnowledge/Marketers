@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2023-04-04T07:09:26Z'
-  edited_at: '2026-09-23T00:14:30Z'
+  edited_at: '2026-12-09T14:36:21Z'
   id: 14272573202833
   locale: ru
   section: Media source configuration
@@ -35,7 +35,7 @@ x-zendesk:
 
 <Accordion title="Активация партнера выключена">
 
-Когда переключатель <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">**Активировать партнера**</Anchor> выключен, конверсии не атрибутируются, а постбэки не отправляются партнерам.
+Если переключатель <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">**Активировать партнера**</Anchor> выключен, конверсии не атрибутируются, а постбэки не отправляются партнерам.
 
 <Image align="center" alt="integration_turned_off.png" src="https://files.readme.io/d43b4f465749e343d9523e90e87e43b77a85cdd920f0c0770a94bcb7a585d920-14979273403793.png" />
 
@@ -57,7 +57,7 @@ x-zendesk:
 
 <Accordion title="Постбэки по внутренним событиям приложения выключены">
 
-Переключатель **<Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration">Постбэки по внутренним событиям приложения</Anchor>** выключен, или он мог быть выключен во время события. Это означает, что постбэки не отправляются.
+Переключатель <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration">**Постбэки по событиям в приложении**</Anchor> выключен или был выключен на момент события. Это означает, что постбэки не отправляются.
 
 **Чтобы включить постбэки по внутренним событиям приложения:**
 
@@ -93,7 +93,7 @@ x-zendesk:
 
 <Accordion title="Событие настроено неправильно">
 
-Проверьте правильность <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#сопоставление-событий">сопоставления событий</Anchor>. Постбэки для событий после этого периода не отправляются партнеру, хотя события по-прежнему регистрируются в AppsFlyer.
+Проверьте правильность <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#сопоставление-событий">сопоставления событий</Anchor>. Убедитесь, что **событие AppsFlyer** (название события, полученное AppsFlyer из вашего мобильного приложения или через S2S) совпадает с **названием, сопоставленным с партнером** (точным названием события, которое использует партнер).
 
 <Image align="center" alt="in_app_event_postback_mapping_2.png" src="https://files.readme.io/b0b4935f2b40e1c81961fbbecd159ca054816be2c58248624eed177ec17f9c20-14979366291857.png" />
 
@@ -127,7 +127,7 @@ x-zendesk:
 
 <Image align="center" alt="in_app_event_postback_window.png" src="https://files.readme.io/21cae7825d557c1ee89c890ec64c922cb36e31be882850a26bfdc4e5595773f0-14661845664401.png" />
 
-Обратите внимание, что для <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns">SRN</Anchor> постбэки по внутренним событиям приложения отправляются в течение всего периода <Anchor target="_blank" href="/marketers/ru/docs/user-level-data-retention#установленные-партнерами-сроки-хранения-данных">хранения данных партнером</Anchor>.
+Обратите внимание: для <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns">SRN</Anchor> постбэки по событиям в приложении отправляются в течение <Anchor target="_blank" href="/marketers/ru/docs/user-level-data-retention#установленные-партнерами-сроки-хранения-данных">периода хранения данных партнера</Anchor>.
 
 </Accordion>
 
@@ -151,7 +151,7 @@ x-zendesk:
 
 <Accordion title="Ограничения медиа-источников на сторонних платформах">
 
-<Anchor target="_blank" href="/marketers/ru/docs/discrepancies-between-appsflyer-and-third-party-platforms#ограничения-постбэков-на-сторонних-платформах">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. AppsFlyer не может включить передачу сторонним платформам и сервисам данных на уровне пользователя, полученных через эти медиа-источники. Поэтому все установки из таких медиа-источников отправляются как органические. Обратите внимание, что Meta Ads не передает никаких данных сторонним платформам.
+<Anchor target="_blank" href="/marketers/ru/docs/discrepancies-between-appsflyer-and-third-party-platforms#ограничения-постбэков-на-сторонних-платформах">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. AppsFlyer не может включить передачу сторонним платформам и сервисам данных на уровне пользователя, полученных через эти медиа-источники. Поэтому все установки из таких медиа-источников отправляются как органические. Обратите внимание, что Meta Ads не передает никакие данные сторонним платформам.
 
 </Accordion>
 
@@ -200,10 +200,10 @@ x-zendesk:
 
 **Чтобы создать отчет по сырым данным:**
 
-1. В AppsFlyer в разделе **Отчеты** перейдите в **Экспорт сырых данных**.
+1. В AppsFlyer в боковом меню выберите **Отчеты** > **Экспорт сырых данных**.
 2. Нажмите **Создать отчет**.
 3. Выберите соответствующий отчет.
-4. Выберите диапазон дат и любые необходимые поля и нажмите **Создать**.
+4. Выберите диапазон дат и необходимые поля, затем нажмите **Создать**.
 5. Скачайте отчет и поищите событие там.
 
 </Accordion>
@@ -216,7 +216,7 @@ x-zendesk:
 
 **Чтобы увидеть часовой пояс приложения в AppsFlyer:**
 
-1. В AppsFlyer в разделе **Настройки** перейдите в **Настройки приложения**.
+1. В AppsFlyer в боковом меню выберите **Настройки** > **Настройки приложения**.
 2. Посмотреть часовой пояс приложения можно в разделе **Локализация**.
 
 </Accordion>
@@ -225,7 +225,7 @@ x-zendesk:
 
 <Accordion title="В SRN отсутствуют рекламные идентификаторы (IDFA/GAID)">
 
-Есть ряд <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid">специфических случаев для SRN</Anchor>, в которых AppsFlyer не отправляет постбэки для установок, открытий приложений или внутренних событий.
+Существует ряд <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#does-appsflyer-send-postbacks-for-missing-advertising-ids-idfagaid">специальных случаев для SRN</Anchor>, в которых AppsFlyer не отправляет постбэки для установок, открытий приложения или событий в приложении.
 
 </Accordion>
 

@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-06-11T09:28:10Z'
-  edited_at: '2026-10-19T14:12:55Z'
+  edited_at: '2026-12-10T14:08:15Z'
   id: 16062655361937
   locale: ru
   section: SSO authentication
@@ -51,7 +51,7 @@ x-zendesk:
      * **URL-адреса ACS:** Введите следующую ссылку, используя идентификатор вашей учетной записи AppsFlyer:   
        `https://hq1.appsflyer.com/auth/sso-callback/<Введите здесь идентификатор вашей учетной записи AppsFlyer>`
      * **Entity ID:** Введите следующую ссылку: <Anchor target="_blank" href="https://hq1.appsflyer.com/">https://hq1.appsflyer.com/</Anchor>
-4. Нажмите **Save** (Сохранить).
+4. Нажмите **Сохранить**.
 5. На вкладке **Configuration**:
    1. Кликните **Download Metadata**.
    2. В правом верхнем углу нажмите значок редактирования и заполните поля ниже:  
@@ -68,11 +68,11 @@ x-zendesk:
         * Выберите **Import** и загрузите <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#obtaining-the-appsflyer-certificate-from-the-metadata-url">сертификат шифрования AppsFlyer</Anchor>. Этот сертификат подписан AppsFlyer и используется как для шифрования, так и для подписи запроса.  
           **Примечание:** Вы можете загрузить сертификат AppsFlyer, подписанный Amazon. Обратитесь к своему CSM, чтобы получить этот сертификат.
         * Выберите **Enforced Signed Authn Request**.
-6. Нажмите **Save** (Сохранить).
+6. Нажмите **Сохранить**.
 7. На вкладке **Attribute Mappings** нажмите значок редактирования и выберите **Email Address** в разделе **PingOne Mappings**.  
 
    <Image align="center" alt="ping-identity" src="https://files.readme.io/b93ac5463868c8f5f7760b60492a30f7ae59c52b766e76ef57fbe42e00f4bf2b-16292200523025.png" width="620px" />
-8. Нажмите **Save** (Сохранить).
+8. Нажмите **Сохранить**.
 
 </Accordion>
 
@@ -101,7 +101,7 @@ x-zendesk:
    1. Введите имя пользователя и адрес электронной почты.
    2. Выберите **Administrator Population**.
    3. Создайте одноразовый пароль для пользователя или нажмите **Generate Password**, чтобы сгенерировать пароль автоматически. Когда пользователь войдёт в Ping Identity, ему потребуется создать
-   4. Нажмите **Save** (Сохранить).
+   4. Нажмите **Сохранить**.
 3. Нажмите кнопку Edit для **Groups**, установите флажок рядом с группой, в которую нужно добавить пользователя, и нажмите **Save**.
 4. Перейдите на вкладку **Roles** > **Grant roles**, выберите роли для пользователя и нажмите **Save**.
 
@@ -136,14 +136,14 @@ x-zendesk:
 
 <Accordion title="Завершите процесс в AppsFlyer">
 
-Теперь, когда вы настроили часть IdP, вернитесь в AppsFlyer, чтобы <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">завершить настройку</Anchor>. Затем вы можете <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">провести тест</Anchor> , чтобы убедиться, что всё работает.
+Теперь, когда вы настроили часть IdP, вернитесь в AppsFlyer, чтобы <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-2-complete-the-configuration-at-appsflyer">завершить настройку</Anchor>. Затем вы можете <Anchor target="_blank" href="/marketers/ru/docs/set-up-sso-authentication-with-your-identity-provider-idp#step-3-test-the-sso-process">проверить</Anchor> — чтобы убедиться, что все работает.
 
 </Accordion>
 
 <div id="see-also" />
 
-> 📄 **Смотрите также**
+> 📄 **См. также**
 >
 > * <Anchor target="_blank" href="https://docs.pingidentity.com/r/en-us/pingfederate-112/pf_ident_provid_sso_config">Документация по настройке SSO в Ping Identity</Anchor>
 
-<div data-zendesk-anchors="h_01HDP087XSDCY9W577GARNQ5GS=create-the-appsflyer-app-in-ping h_01HDP087XSRYXKE5TW7HYR3NYZ=create-ping-groups h_01HDP087XSKBVDREY0YZ27CG8T=create-ping-identity-users-and-assign-them-to-groups-and-roles h_01HDP087XSQPN3DAH8HAKMH3GS=provide-access-to-your-groups-and-activate-the-app provide-access-to-your-groups=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D0%BC h_01HDP087XST1C28TEJXF3X8XK4=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D0%BC activate-the-app=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HDP087XSMBE3G6A4DSQ1WHBT=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HDP087XS1S0XC5W74MK2AYY3=complete-the-process-in-appsflyer h_01HDP0ARX3NJZWBK0KC9Q64MG8=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="h_01HDP087XSDCY9W577GARNQ5GS=create-the-appsflyer-app-in-ping h_01HDP087XSRYXKE5TW7HYR3NYZ=create-ping-groups h_01HDP087XSKBVDREY0YZ27CG8T=create-ping-identity-users-and-assign-them-to-groups-and-roles h_01HDP087XSQPN3DAH8HAKMH3GS=provide-access-to-your-groups-and-activate-the-app provide-access-to-your-groups=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D0%BC h_01HDP087XST1C28TEJXF3X8XK4=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D1%81%D0%B2%D0%BE%D0%B8%D0%BC-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D0%BC activate-the-app=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HDP087XSMBE3G6A4DSQ1WHBT=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HDP087XS1S0XC5W74MK2AYY3=complete-the-process-in-appsflyer h_01HDP0ARX3NJZWBK0KC9Q64MG8=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

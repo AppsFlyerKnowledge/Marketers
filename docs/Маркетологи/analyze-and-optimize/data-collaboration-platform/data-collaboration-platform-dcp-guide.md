@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-06-25T07:41:51Z'
-  edited_at: '2026-08-28T00:06:38Z'
+  edited_at: '2026-12-10T13:59:37Z'
   id: 26183285566353
   locale: ru
   section: Data Collaboration Platform
@@ -46,7 +46,7 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="use-cases" />
 
-## Использование когорты
+## Примеры использования
 
 Ознакомьтесь с примерами кейсов совместной работы.
 
@@ -78,13 +78,13 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="example-non-endemic-advertising-1" />
 
-> 📄 **Пример: реклама не из категории**
+> 📄 **Пример: неэндемичная реклама**
 >
 > Бренд сотрудничает с розничным продавцом, чтобы продвигать кроссовки для бега. Бренд хочет вовлечь покупателей, которые искали кроссовки для бега в поиске ретейлера в приложении за последние 7 дней, но не совершили покупку.
 
 <div id="example-non-endemic-advertising-2" />
 
-> 📄 **Пример: реклама не из категории**
+> 📄 **Пример: неэндемичная реклама**
 >
 > Бренд одежды сотрудничает с гостиничной сетью CMN, чтобы продвигать свою летнюю коллекцию среди путешественников, посещающих тропические направления.
 
@@ -96,13 +96,13 @@ DCP обрабатывает общие данные, включая данны�
 
 **Чтобы начать использовать DCP, выполните следующие шаги:**
 
-<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Необходимое условие**
+<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Предварительные условия**
 
-* Учетная запись AppsFlyer <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">account</Anchor> с доступом к DCP.
+* <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">Аккаунт</Anchor> AppsFlyer с доступом к DCP.
 
 <div id="step-1-planning" />
 
-<Accordion title="1. Планирование">
+<Accordion title="Шаг 1. Планирование">
 
 Возможности того, чего можно достичь благодаря совместной работе с данными, практически безграничны. При планировании выполните следующие действия:
 
@@ -113,7 +113,7 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="step-2-create-your-cloud-storage-infrastructure" />
 
-<Accordion title="2. Настройте инфраструктуру облачного хранилища">
+<Accordion title="Шаг 2. Настройте инфраструктуру облачного хранилища">
 
 В облачном хранилище будут размещаться ваши источники данных и аудитории, которые станут частью ваших совместных проектов. Настройка облачного хранилища включает установку входящих и исходящих подключений между вашими облачными сервисами и DCP.
 
@@ -129,7 +129,7 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="step-3-create-your-data-sources" />
 
-<Accordion title="3. Создайте свои источники">
+<Accordion title="Шаг 3. Создайте свои источники">
 
 Источники — это ваши собственные данные, загруженные в платформу Data Collaboration Platform (DCP). Позже вы сможете безопасно делиться своими источниками с конкретными партнерами по совместной работе. Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources">создать свои источники</Anchor>.
 
@@ -137,7 +137,7 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="step-4-create-a-collaboration" />
 
-<Accordion title="Шаг 6. Создать совместную работу">
+<Accordion title="Шаг 4. Создать совместную работу">
 
 Именно в совместной работе происходит всё самое важное. Она включает приглашение соавтора, настройку <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-sharing-permissions">разрешений</Anchor>, определяющих, что соавтор может делать с общими данными, и, наконец, предоставление доступа к вашим данным. Узнайте, как <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-a-collaboration">создать совместную работу</Anchor>.
 
@@ -161,7 +161,7 @@ DCP обрабатывает общие данные, включая данны�
 
 <div id="additional-information" />
 
-## Информация
+## Дополнительные сведения
 
 См. дополнительную информацию о платформе Data Collaboration Platform.
 
@@ -190,4 +190,4 @@ DCP обрабатывает общие данные, включая данны�
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%D0%BE-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-dcp h_01J174QBCMPNBXTVVPZ9WD1C1R=%D0%BE-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-dcp use-cases=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01JHDBF48CTRKJR1R2YAPP9XWG=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01J33KXXC6X89TN05H79DHAAK7=personalized-marketing-to-consumers h_01J32PY189N0K2PCFND6V261GS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BD%D0%B5%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01J3D16C8F3RME6WN9ZGT7GPZC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01J33KXXC78BCB2P0BS7RQ88QS=audience-segmentation-and-targeting 01J3D16M70KGAB8WVC5NE4YRMQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-%D0%BD%D0%B5-%D0%B8%D0%B7-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8 01J3D16RNT2D313G6VGNND86P2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-%D0%BD%D0%B5-%D0%B8%D0%B7-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-1 get-started-using-dcp=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dcp h_01JF5ECVHPW0FS8E4KVK4WDDNE=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dcp 01JH5GQ7QEZNVWS1F3Y3AD4VHE=step-1-planning 01JH5GQ7QFBDRW6TGHK66Z077M=step-2-create-your-cloud-storage-infrastructure 01JH5GQ7QG2W6SER068XPMWEW7=step-3-create-your-data-sources 01JH5GQ7QGB8K1V5B8B5BMSP3C=step-4-create-a-collaboration 01JH5GQ7QH0YB0MX1J1P6MFCTW=step-5-run-campaigns-and-measure-the-results additional-information=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01JFW684HVGJWKXHN0W2JVQ21D=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F 01JH5F1ZTFJC4WKD588T112P0D=data-clean-room-dcr-and-dcp 01JH5F1ZTGJRJV8631WVJ2DDZ8=commonly-used-terms::8d835d5a" />
+<div data-zendesk-anchors="introduction=%D0%BE-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-dcp h_01J174QBCMPNBXTVVPZ9WD1C1R=%D0%BE-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-dcp use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JHDBF48CTRKJR1R2YAPP9XWG=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01J33KXXC6X89TN05H79DHAAK7=personalized-marketing-to-consumers h_01J32PY189N0K2PCFND6V261GS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BD%D0%B5%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 01J3D16C8F3RME6WN9ZGT7GPZC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0 h_01J33KXXC78BCB2P0BS7RQ88QS=audience-segmentation-and-targeting 01J3D16M70KGAB8WVC5NE4YRMQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BD%D0%B5%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-1 01J3D16RNT2D313G6VGNND86P2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BD%D0%B5%D1%8D%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0-2 get-started-using-dcp=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dcp h_01JF5ECVHPW0FS8E4KVK4WDDNE=%D0%BD%D0%B0%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-dcp 01JH5GQ7QEZNVWS1F3Y3AD4VHE=step-1-planning 01JH5GQ7QFBDRW6TGHK66Z077M=step-2-create-your-cloud-storage-infrastructure 01JH5GQ7QG2W6SER068XPMWEW7=step-3-create-your-data-sources 01JH5GQ7QGB8K1V5B8B5BMSP3C=step-4-create-a-collaboration 01JH5GQ7QH0YB0MX1J1P6MFCTW=step-5-run-campaigns-and-measure-the-results additional-information=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F h_01JFW684HVGJWKXHN0W2JVQ21D=%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F 01JH5F1ZTFJC4WKD588T112P0D=data-clean-room-dcr-and-dcp 01JH5F1ZTGJRJV8631WVJ2DDZ8=commonly-used-terms::8d835d5a" />

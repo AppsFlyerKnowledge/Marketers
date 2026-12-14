@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-03-30T08:39:03Z'
-  edited_at: '2026-08-28T00:10:22Z'
+  edited_at: '2026-12-10T14:03:24Z'
   id: 115001603343
   locale: ru
   section: 3rd-party platforms
@@ -31,7 +31,7 @@ x-zendesk:
 >
 > **Вкладка «Затраты»**
 >
-> * <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> * <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнёру, независимо от настроек отправки постбэков.
 > * Постбэки не будут отправляться, если источник — органический.
 
 <div id="integration-overview" />
@@ -43,7 +43,7 @@ x-zendesk:
 Минимальные требования — AppsFlyer SDK:
 
 * <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">Android</Anchor> (Android SDK – версия 2.3.1.18 и выше)
-* <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">iOS</Anchor>
 
 На Android для интеграции с Braze необходимо, чтобы <Anchor target="_blank" href="https://www.braze.com/docs/partners/advertising_technologies/attribution/appsflyer/#integration">идентификатор устройства</Anchor> Braze (уникальный идентификатор пользователя Braze) был указан в SDK AppsFlyer для Android. Этот параметр отправляется с каждым постбэком и позволяет идентифицировать каждого пользователя. Для этого необходимо вставить в код приложения следующие строки:
 
@@ -54,7 +54,7 @@ x-zendesk:
 > Убедитесь, что строки кода вставлены в правильное место — после запуска Braze SDK и перед кодом инициализации AppsFlyer SDK (см. раздел «Инициализация SDK» в нашем Руководстве по интеграции Android SDK).
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```java
 HashMap<String, Object> customData = new HashMap<String,Object>();
@@ -65,7 +65,7 @@ AppsFlyerLib.getInstance().setAdditionalData(customData);
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 **Swift**
 
@@ -129,17 +129,17 @@ AppsFlyer.setAdditionalData(customData);
 
 ## Настройка Braze
 
-**Необходимые условия:** Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт. Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт.
+**Необходимые условия.** Если у вас нет аккаунта, перед настройкой интеграции обратитесь к партнеру и откройте у него аккаунт.
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите**Сотрудничество** > **Маркетплейс партнеров**.  
-   **Чтобы изменить**: В AppsFlyer в боковом меню выберите **Сотрудничество** > **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс**.  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции**.)
 2. Выберите соответствующее приложение.
-3. На вкладке **Интеграция** выберите приложение для интеграции и нажмите **Активировать партнера**.
-4. При **первом посещении** вам необходимо ***активировать партнера***, чтобы включить настройку параметров вкладки интеграции.Кнопка ДОЛЖНА оставаться в положении «Включено», пока вы работаете с этим партнером.  
-    Дополнительная информация по активации партнеров доступна <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">здесь</Anchor>.
-5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">партнерских интеграциях</Anchor>.
+3. Нажмите **Настроить интеграцию**.
+4. На вкладке **Интеграция** включите переключатель **Активировать партнера**.  
+   **Примечание:** Переключатель **должен оставаться включенным (активным), пока вы работаете с партнером**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
+5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">интеграциях с партнёрами</Anchor>.
 
 <Accordion title="Вкладка «Интеграция»">
 
@@ -160,20 +160,20 @@ Braze подключается к AppsFlyer через уникальный кл
 
 **Чтобы получить ключ API Braze и конечную точку REST:**
 
-1. В своем аккаунте Braze в разделе **Технологические** **партнеры** перейдите в раздел **Атрибуция**.
+1. В своем аккаунте Braze в разделе **Технологические партнеры** перейдите в раздел **Атрибуция**.
 2. Выберите **AppsFlyer**.  ![Выберите AppsFlyer в качестве технологического партнера в Braze](https://files.readme.io/db96e8b5e2363f5250c6c1146a1f7a15e1ed6457fe4543dbe649f8818bb5db78-360017328637.png)
 3. В разделе **Импорт данных для атрибуции установок** нажмите «Сгенерировать ключ API».
 4. braze-af-API-key.png
-5. В AppsFlyer вставьте ключ API Braze и конечную точку REST.  ![Подробное описание заголовка окна настройки параметров партнера см. здесь.](https://files.readme.io/b13aba84c394c0b4603e0aad2edd723525dadf204250349620b571bc47b0ba9d-360001907229.png)
+5. В AppsFlyer вставьте ключ API Braze и конечную точку REST.  ![Введите ключ API Braze и адрес конечной точки REST в AppsFlyer](https://files.readme.io/b13aba84c394c0b4603e0aad2edd723525dadf204250349620b571bc47b0ba9d-360001907229.png)
 6. Нажмите **Сохранить и закрыть**.
 
 После сохранения конфигурации AppsFlyer отправляет в Braze следующие данные для каждой органической и неорганической установки:
 
 * Braze Dev\_ID
-* Медиа-источник
+* Медиаисточник
 * Название кампании
 * Название группы объявлений
-* Название объявления
+* Название рекламного объявления
 
 <div id="default-postbacks" />
 
@@ -185,7 +185,7 @@ AppsFlyer может отправлять автоматические пост�
 
 Выберите **События, атрибутированные любому партнеру или органически**, чтобы отправлять постбэки в Braze для любого пользователя, который загружает приложение.
 
-Нажмите кнопку **Сохранить.**
+Нажмите **Сохранить.**
 
 > 📘 **Note**
 >
@@ -230,3 +230,5 @@ AppsFlyer может отправлять автоматические пост�
 Кроме того, данные об атрибуции конкретного пользователя доступны в профиле каждого пользователя на панели инструментов Braze.
 
  <Image align="center" alt="Braze_msc_new_2.png" src="https://files.readme.io/d9ee5206a8bf3c092c5297c361cf38b2c77717fbb9638b282032e4fc4c31091e-360001907289.png" />
+
+<div data-zendesk-anchors="integration-overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01H9FK453A9W5DCPR4X8PR06MZ=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 setting-up-braze=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-braze h_01H9FK453AWXF006KEVKD797QF=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-braze activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01H9FK453AVK4YKF41FEP0YRJN=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01H9FK453AG6AXA7J43X6NGZT1=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01H9FK453ASAKVHT7GV8BG56YS=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E viewing-user-attribution-data-in-braze=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-braze h_01H9FK453AQXG7NNT2841686MJ=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D0%B2-braze" />

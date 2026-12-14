@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2018-11-21T16:07:58Z'
-  edited_at: '2026-08-18T00:16:54Z'
+  edited_at: '2026-12-10T14:07:58Z'
   id: 360000603117
   locale: ru
   section: Account management
@@ -68,7 +68,7 @@ AppsFlyer собирает информацию об установках и с�
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Удаление приложения выполняется индивидуально. Тем не менее вы можете <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#управляйте-своими-приложениями-массово-через-api">удалить несколько приложений через API</Anchor>.
 

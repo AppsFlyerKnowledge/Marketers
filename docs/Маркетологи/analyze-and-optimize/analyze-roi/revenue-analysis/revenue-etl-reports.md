@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2023-06-25T16:57:02Z'
-  edited_at: '2026-11-11T14:16:31Z'
+  edited_at: '2026-12-10T13:54:31Z'
   id: 16464765619985
   locale: ru
   section: Revenue analysis
@@ -173,11 +173,11 @@ bucket
 
 В зависимости от типа интеграции вашего партнера данные отчета могут быть получены из следующих источников:
 
-* **SDK**: Данные на уровне отдельных показов, передаваемые через SDK-коннектор ROI360 для отслеживания выручки от рекламы.
-* **S2S:** Отчеты на уровне устройств, получаемые по API-запросу от партнеров (сетей посредничества или монетизации).
+* **SDK**: Полезные данные уровня показов, отправляемые коннектором SDK для дохода о рекламы ROI360.
+* **S2S:** Отчеты на уровне устройств, получаемые от партнеров (платформ медиации или рекламных сетей монетизации) посредством API-запроса.
 * **S2S + SDK:** Полезные нагрузки, исходящие как от SDK, так и от S2S.
 
-Чтобы узнать, как установить тип интеграции, см. Подключение к интегрированным партнерам, поддерживающим передачу данных о доходе от рекламы.
+Чтобы узнать, как настроить тип интеграции, см. раздел Подключение интегрированных партнеров для отслеживания выручки от рекламы.
 
 <div id="data-flow-1" />
 
@@ -187,11 +187,11 @@ bucket
 2. **Обработка данных:** AppsFlyer ROI360 выполняет следующие действия:
 
    1. <span class="af-ol-a"></span>Нормализация данных,
-   2. Атрибуция к источнику установки и обогащение данных,
+   2. Атрибуция к источнику установки и обогащение данных.
    3. Генерирование событий дохода от рекламы,
    4. События агрегируются до уровня устройства.
 
-   **Примечание:** Отчет может содержать несколько агрегированных записей на уровне одного и того же устройства. Это может произойти, поскольку агрегирование на уровне устройства основано на параметрах, связанных с монетизацией, таких как сеть монетизации, место размещения и тип рекламы. Например, если приложение показывает рекламу в двух разных местах размещения, события выручки от рекламы для каждого места размещения агрегируются отдельно на уровне устройства.
+   **Примечание:** Отчет может содержать несколько агрегированных записей на уровне одного и того же устройства. Это связано с тем, что агрегация на уровне устройств выполняется по параметрам монетизации, таким как сеть монетизации, место размещения рекламы и тип рекламы. Например, если приложение показывает рекламу в двух разных местах размещения, события выручки от рекламы для каждого места размещения агрегируются отдельно на уровне устройства.
 3. **Доставка данных**: Данные на уровне устройства записываются в несколько версий отчетов в соответствии с заранее определенным графиком (указанным ниже).
 
 <div id="when-are-the-report-versions-available" />
@@ -202,7 +202,7 @@ bucket
 
 **Примечание.** Некоторые версии, созданные с помощью S2S, могут быть не созданы. Если данные от партнера(ов) не изменились с момента последнего извлечения, новая версия НЕ будет создана.
 
-| Тип интеграции | Дата версии (X = день возникновения события дохода) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
+| Тип интеграции | День версии (X = день возникновения события выручки) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
 | --- | --- | --- | --- |
 | SDK | День X | 03:00 – 04:00 | 00:00 – 24:00 |
 | SDK | День X | 07:00 – 08:00 | 00:00 – 07:00 |
@@ -230,17 +230,13 @@ bucket
 
 **Примечание.** Вы также можете выбрать один и тот же отчёт для ретаргетинга и органического показа (Ретаргетинг/Органический доход от рекламы [одна версия]).
 
-<div id="how-to-access-the-report-in-your-bucket-2" />
-
 <div id="how-to-access-the-report-in-your-bucket-1" />
 
-#### Как получить доступ к отчету в вашем облачном бакете?
+#### Как получить доступ к отчету в вашей корзине?
 
 Путь к отчету состоит из следующей иерархии папок:
 
 `<bucket-name>/t=attributed_ad_revenue_v2/dt=<dt=yyyy-mm-dd>/version =<9999999>/`
-
-<div id="report-folder-hierarchy-2" />
 
 <div id="report-folder-hierarchy-1" />
 
@@ -283,7 +279,7 @@ bucket
   * **version:** Название версии представляет собой временную метку Unix, соответствующую дате и времени создания версии, например **version=1685588879**.
 * Происхождение версии (S2S или SDK) можно узнать по времени создания версии. Первые версии SDK происходят из SDK. Остальные – S2S.
 
-| Тип интеграции | Дата версии (X = день возникновения события дохода) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
+| Тип интеграции | День версии (X = день возникновения события выручки) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
 | --- | --- | --- | --- |
 | SDK | День X | 03:00 – 04:00 | 00:00 – 24:00 |
 | SDK | День X | 07:00 – 08:00 | 00:00 – 07:00 |
@@ -316,7 +312,7 @@ bucket
 
 Данные отчета берутся из данных на уровне показов, отправляемых коннектором SDK для дохода от рекламы ROI360, и требуют интеграции типа SDK.
 
-Чтобы узнать, как установить тип интеграции, см. Подключение к интегрированным партнерам, поддерживающим передачу данных о доходе от рекламы.
+Чтобы узнать, как настроить тип интеграции, см. раздел Подключение интегрированных партнеров для отслеживания выручки от рекламы.
 
 <div id="data-flow-2" />
 
@@ -325,7 +321,7 @@ bucket
 1. **Импорт данных:** Данные отчета берутся из данных на уровне показов, отправляемых коннектором SDK для дохода от рекламы ROI360, и требуют интеграции типа SDK.
 2. **Обработка данных**: AppsFlyer ROI360 выполняет следующие действия:
    1. <span class="af-ol-a"></span>Нормализация данных,
-   2. Атрибуция к источнику установки и обогащение данных,
+   2. Атрибуция к источнику установки и обогащение данных.
    3. Генерация события дохода от рекламы на уровне показов.
 3. **Доставка данных**: События показов записываются в файлы, разделенные по папкам в соответствии с часом возникновения. Каждая папка содержит только показы, произошедшие в течение этого часа.
 
@@ -333,7 +329,7 @@ bucket
 
 #### Когда будут доступны данные отчета?
 
-| Тип интеграции | Дата версии (X = день возникновения события дохода) | Версия доступна в |
+| Тип интеграции | День версии (X = день возникновения события выручки) | Версия доступна в |
 | --- | --- | --- |
 | SDK | День X | В конце каждого отчетного часа |
 
@@ -345,15 +341,19 @@ bucket
 
 <div id="how-to-access-the-report-in-your-bucket-3" />
 
-#### Как получить доступ к отчету в вашем бакете?
+<div id="how-to-access-the-report-in-your-bucket-2" />
+
+#### Как получить доступ к отчету в вашей корзине?
 
 Путь к отчету состоит из следующей иерархии папок:
 
 `<bucket-name>/t=attributed_adrevenue_sdk_impression_level/dt=<dt=yyyy-mm-dd>/h=<hh>`
 
+<div id="report-folder-hierarchy-2" />
+
 #### Иерархия папок с отчетами
 
-Пример дерева отчетов в корзине рекламодателя:
+Пример дерева отчетов в бакете рекламодателя:
 
 ```
 bucket
@@ -396,7 +396,7 @@ bucket
 
 <div id="transactionlevel-stores-revenue-report" />
 
-<Accordion title="Доходы магазина на уровне транзакций">
+<Accordion title="Выручка магазина на уровне транзакций">
 
 В этом отчете представлены сырые данные за день на уровне транзакций, разделенные на почасовые папки, содержащие только транзакции, актуальные для этого часа.
 
@@ -422,7 +422,7 @@ bucket
 
 #### Когда будут доступны данные отчета?
 
-| Дата версии (X = день возникновения события дохода) | Версия доступна в |
+| День версии (X = день возникновения события выручки) | Версия доступна в |
 | --- | --- |
 | День X | В конце каждого отчетного часа |
 
@@ -431,12 +431,12 @@ bucket
 #### Как подписаться на отчет?
 
 1. В AppsFlyer в боковом меню выберите **Отчет** > **Data Locker**.
-2. На панели **содержимого Data Locker** прокрутите вниз до плитки **ROI360 RevenueETL**.
+2. На панели **Содержимое Data Locker** прокрутите вниз до плитки **ROI360 RevenueETL**.
 3. Выберите **Отчет о доходах магазинов на уровне транзакций.**
 
 <div id="how-to-access-the-report-in-your-bucket-4" />
 
-#### Как получить доступ к отчету в вашем бакете?
+#### Как получить доступ к отчету в вашей корзине?
 
 Путь к отчету состоит из следующей иерархии папок:
 
@@ -514,7 +514,7 @@ bucket
 
 #### Когда будут доступны версии отчетов?
 
-| Дата версии (X = день возникновения события дохода) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
+| День версии (X = день возникновения события выручки) | Версия доступна в | Версия включает в себя события дохода, происходящие между |
 | --- | --- | --- |
 | День X | 04:00 – 05:00 | 00:00 – 04:00 |
 | День X | 12:00 – 13:00 | 00:00 – 12:00 |
@@ -528,10 +528,10 @@ bucket
 #### Как подписаться на отчет?
 
 1. В AppsFlyer в боковом меню выберите **Отчет** > **Data Locker**.
-2. На панели **содержимого Data Locker** прокрутите вниз до плитки **ROI360 RevenueETL**.
+2. На панели **Содержимое Data Locker** прокрутите вниз до плитки **ROI360 RevenueETL**.
 3. Выберите **Отчет о доходах магазина на уровне устройств [по версиям]**
 
-#### Как получить доступ к отчету в вашем бакете?
+#### Как получить доступ к отчету в вашей корзине?
 
 Путь к отчету состоит из следующей иерархии папок:
 
@@ -541,7 +541,7 @@ bucket
 
 #### Иерархия папок с отчетами
 
-Пример дерева отчетов в корзине рекламодателя:
+Пример дерева отчетов в бакете рекламодателя:
 
 ```
 bucket
@@ -575,9 +575,9 @@ bucket
 **Условные обозначения:**
 
 * **t:** тип отчета.
-* **dt**: Дата, когда произошли события дохода, включённые в отчет.
+* **dt**: Дата, когда произошли события дохода, включенные в отчет.
 * **version**: Название версии – это временная метка Unix для даты и времени создания версии, например, **version=1685588879**.
 
 </Accordion>
 
-<div data-zendesk-anchors="revenue-etl=etl-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B8 h_01HMBTDD8TASZ2NEBXP7CZ3Q81=etl-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B8 reports=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HME0BBF2M47M2AV437RYQ070=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HETBAQVVYW14END06HBPBQSN=ad-revenue-single-version-report-device-level h_01HETBAQVVZB87JNT0JVYSP80D=download-the-report-data-sample the-report-data-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVVSKVDM4J90A0WGFJW=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 the-report-data-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVV97R7G6F67RM6K62K=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 when-is-the-report-data-available=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HETBAQVVKDAWW2S98TG6682S=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 how-to-subscribe-to-the-report=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01HETBAQVVFSDRW778VQSSE107=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82 how-to-access-the-report-in-dl=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5 h_01HETBAQVV15T92VXRHG2CP2KJ=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5 the-report-folder-hierarchy-in-aws=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVA750VTE1ABSM2M47=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVCB2SYMW9876HPE7N=ad-revenue-versioned-report-device-level data-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HMTZ9VQ5WE6D7E5NEBYH71SZ=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 data-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HMTZ9VQ5PS8G9JTQ2YXF1G7X=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 when-are-the-report-versions-available=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HETBAQVVP1M40KHB66AW545S=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 how-to-subscribe-to-the-report::cae4aa15=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-1 h_01HMTZ9VQ5BBFNNE7Z8EP084CF=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-1 how-to-access-the-report-in-your-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5 h_01HMTZ9VQ5FGBC56AP4R49P4BX=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5 report-folder-hierarchy=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-1 h_01HMTZ9VQ5HCKP7T3JQ2RHZV50=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-1 h_01HETBAQVVR90NJC522WNAG190=impression-level-report the-source-of-the-report-data=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVV3KBEW4VV4RY9VRA2=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 data-flow::c7ffb834=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 h_01HMTZ9VQ5J837PGG99S8ARAGV=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 when-is-the-report-data-available::272621c9=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 h_01HMTZ9VQ5YQKBQ779YWBWESDZ=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 how-to-subscribe-to-the-report::67646c99=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-3 h_01HMTZ9VQ5ZST1M7JYKFC3DA62=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-3 how-to-access-the-report-in-aws-the-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5 h_01HETBAQVVHE80MH3SM3GX21V1=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5 report-folder-hierarchy::26ec73c6=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HMTZ9VQ5FFSA1XF7YSATM6WH=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HETBAQVWZKYBAG5E71KVB9PM=transactionlevel-stores-revenue-report data-sources::68e71455=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 h_01HMTZ9VQ5SWTWTSNW5M9KJ1XN=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 data-flow::bde19643=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 h_01HMTZ9VQ6XVHDHBKV86F3Q9DJ=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 when-is-the-report-data-available::87d17fc2=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-2 h_01HMTZ9VQ64AJQM861M6ENHVWC=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-2 how-to-subscribe-to-the-report::6569d202=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 h_01HMTZ9VQ60HMM6TXAPYSZG5CT=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 how-to-access-the-report-in-your-bucket::b136ba80=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5-1 h_01HMTZ9VQ67ZEX3KM6CV32SNBD=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5-1 report-folder-hierarchy::805d4d8=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-3 h_01HMTZ9VQ68VRJRHXSNAE38A0E=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-3 h_01HETBAQVVWAFEMK8ENWN7DYEY=devicelevel-stores-revenue-report h_01HETBAQVV9PSDJNS76SNX522C=download-the-report-data-sample::8cbba4e3 the-report-data-sources::af31e5d1=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-3 h_01HETBAQVWE2R75D034VCYMTR1=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-3 the-report-data-processing-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 h_01HETBAQVWZRBE84NV403BCZ9F=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 when-are-the-report-versions-available::2f1bc55f=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-1 h_01HETBAQVWQFCKHMT6PJNPXX7D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-1 how-to-subscribe-to-the-report::a624afde=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 h_01HETBAQVW54MD9Q09RNC673PE=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 how-to-access-the-report-in-the-aws-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5-2 h_01HETBAQVWYDR81WS9Q9G20ZND=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B5-2 the-report-folder-hierarchy-in-aws::45c0d598=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-4 h_01HETBAQVWXHK6DXFA90GJQWPV=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-4" />
+<div data-zendesk-anchors="revenue-etl=etl-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B8 h_01HMBTDD8TASZ2NEBXP7CZ3Q81=etl-%D0%B2%D1%8B%D1%80%D1%83%D1%87%D0%BA%D0%B8 reports=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HME0BBF2M47M2AV437RYQ070=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HETBAQVVYW14END06HBPBQSN=ad-revenue-single-version-report-device-level h_01HETBAQVVZB87JNT0JVYSP80D=download-the-report-data-sample the-report-data-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVVSKVDM4J90A0WGFJW=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 the-report-data-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVV97R7G6F67RM6K62K=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 when-is-the-report-data-available=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01HETBAQVVKDAWW2S98TG6682S=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 how-to-subscribe-to-the-report=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82 h_01HETBAQVVFSDRW778VQSSE107=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82 how-to-access-the-report-in-dl=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5 h_01HETBAQVV15T92VXRHG2CP2KJ=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5 the-report-folder-hierarchy-in-aws=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVA750VTE1ABSM2M47=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8 h_01HETBAQVVCB2SYMW9876HPE7N=ad-revenue-versioned-report-device-level data-sources=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HMTZ9VQ5WE6D7E5NEBYH71SZ=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 data-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 h_01HMTZ9VQ5PS8G9JTQ2YXF1G7X=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-1 when-are-the-report-versions-available=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01HETBAQVVP1M40KHB66AW545S=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 how-to-subscribe-to-the-report::cae4aa15=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-1 h_01HMTZ9VQ5BBFNNE7Z8EP084CF=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-1 how-to-access-the-report-in-your-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-2 h_01HMTZ9VQ5FGBC56AP4R49P4BX=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-2 report-folder-hierarchy=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HMTZ9VQ5HCKP7T3JQ2RHZV50=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HETBAQVVR90NJC522WNAG190=impression-level-report the-source-of-the-report-data=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HETBAQVV3KBEW4VV4RY9VRA2=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 data-flow::c7ffb834=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 h_01HMTZ9VQ5J837PGG99S8ARAGV=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 when-is-the-report-data-available::272621c9=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 h_01HMTZ9VQ5YQKBQ779YWBWESDZ=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-1 how-to-subscribe-to-the-report::67646c99=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-3 h_01HMTZ9VQ5ZST1M7JYKFC3DA62=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-3 how-to-access-the-report-in-aws-the-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-2 h_01HETBAQVVHE80MH3SM3GX21V1=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-2 report-folder-hierarchy::26ec73c6=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HMTZ9VQ5FFSA1XF7YSATM6WH=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-2 h_01HETBAQVWZKYBAG5E71KVB9PM=transactionlevel-stores-revenue-report data-sources::68e71455=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 h_01HMTZ9VQ5SWTWTSNW5M9KJ1XN=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-2 data-flow::bde19643=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 h_01HMTZ9VQ6XVHDHBKV86F3Q9DJ=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 when-is-the-report-data-available::87d17fc2=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-2 h_01HMTZ9VQ64AJQM861M6ENHVWC=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-2 how-to-subscribe-to-the-report::6569d202=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 h_01HMTZ9VQ60HMM6TXAPYSZG5CT=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 how-to-access-the-report-in-your-bucket::b136ba80=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-3 h_01HMTZ9VQ67ZEX3KM6CV32SNBD=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-3 report-folder-hierarchy::805d4d8=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-3 h_01HMTZ9VQ68VRJRHXSNAE38A0E=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-3 h_01HETBAQVVWAFEMK8ENWN7DYEY=devicelevel-stores-revenue-report h_01HETBAQVV9PSDJNS76SNX522C=download-the-report-data-sample::8cbba4e3 the-report-data-sources::af31e5d1=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-3 h_01HETBAQVWE2R75D034VCYMTR1=%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-3 the-report-data-processing-flow=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 h_01HETBAQVWZRBE84NV403BCZ9F=%D0%BF%D0%BE%D1%82%D0%BE%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-4 when-are-the-report-versions-available::2f1bc55f=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-1 h_01HETBAQVWQFCKHMT6PJNPXX7D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B1%D1%83%D0%B4%D1%83%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-1 how-to-subscribe-to-the-report::a624afde=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 h_01HETBAQVW54MD9Q09RNC673PE=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D1%87%D0%B5%D1%82-4 how-to-access-the-report-in-the-aws-bucket=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-4 h_01HETBAQVWYDR81WS9Q9G20ZND=%D0%BA%D0%B0%D0%BA-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%83-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5%D0%B9-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D0%B5-4 the-report-folder-hierarchy-in-aws::45c0d598=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-4 h_01HETBAQVWXHK6DXFA90GJQWPV=%D0%B8%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%8F-%D0%BF%D0%B0%D0%BF%D0%BE%D0%BA-%D1%81-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-4" />

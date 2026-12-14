@@ -17,7 +17,7 @@ x-zendesk:
 - [Настройка интегрированного партнера <span class="af-star">★</span>](/docs/set-up-an-integrated-partner)
 - [Устранение неполадок с постбэками для рекламодателей](/docs/postback-troubleshooting-for-advertisers)
 - [Активация/деактивация партнера](/docs/partner-activation-deactivation)
-- [Настройка постбэков по внутренним событиям приложения](/docs/in-app-event-postback-configuration)
+- [Настройка постбэков для событий в приложении](/docs/in-app-event-postback-configuration)
 - [Item-level order data for ad networks (af\_order\_info)](/docs/item-level-order-data-for-ad-networks-af-order-info)
 - [Партнерские интеграции](/docs/partner-integrations)
 - [Интеграции с партнерами — FAQ](/docs/partner-integrations-faq)

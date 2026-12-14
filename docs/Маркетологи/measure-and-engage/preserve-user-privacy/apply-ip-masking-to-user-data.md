@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-05-23T12:59:55Z'
-  edited_at: '2026-09-01T00:34:14Z'
+  edited_at: '2026-12-10T14:25:27Z'
   id: 208879066
   locale: ru
   section: Preserve user privacy
@@ -34,14 +34,14 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Установки, выполненные до включения маскирования IP-адресов, не маскируются
 > * <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-aggregate-event-measurement-aem-for-ios#передача-данных-aem">Передача данных AEM</Anchor> для рекламы Meta не поддерживается ни для межсерверных событий, ни для событий SDK при включенном маскировании IP-адресов. Это означает, что данные не передаются в Meta ads.
 
 <div id="example" />
 
-> 📄 **Например**
+> 📄 **Пример**
 >
 > * Настройка маскирования IP-адресов может быть в следующем состоянии: выключено, включено, затем снова выключено.
 > * Три пользователя устанавливают приложение в разные даты, как показано в таблице установки приложения
@@ -51,7 +51,7 @@ x-zendesk:
 >
 >
 >
-> | Тип вовлечения контрибьютора[n] | Идентификатор пользователя | IP-адреса |
+> | Дата установки | Идентификатор пользователя | IP-адреса |
 > | --- | --- | --- |
 > | 2 января | User\_A | 192.0.2.1 |
 > | Январь 7 г. | User\_B | 192.0.2.33 |
@@ -63,7 +63,7 @@ x-zendesk:
 >
 >
 >
-> | дата; | Статус настройки маскирования IP-адресов | Отчет сырых данных |
+> | Дата | Статус настройки маскирования IP-адресов | Отчет сырых данных |
 > | --- | --- | --- |
 > | 1 января | Откл. | User A 192.0.2.1 |
 > | 2 января | Включен | User\_A 192.0.2.1 |
@@ -96,4 +96,4 @@ x-zendesk:
 
 <Image align="center" alt="ip_masking.png" src="https://files.readme.io/e52f8bd698191f0b1ac08e595e539f15bda59567ed51ddda32a0d80db3bdf23c-360001962938.png" />
 
-<div data-zendesk-anchors="ip-masking=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA91HHADCTT7QS2K79TJEY2C=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA92HF3ZYR2NBTXQ1S2AHCAA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HA91HHAD7BCXRZW6AD9NRDBN=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 enabling-ip-masking=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA91HHAEM220CE8805GFQYKR=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 ip-masking-in-raw-data-reports=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA91HHAE14D6ES1ERNK93VY9=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85" />
+<div data-zendesk-anchors="ip-masking=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA91HHADCTT7QS2K79TJEY2C=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA92HF3ZYR2NBTXQ1S2AHCAA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01HA91HHAD7BCXRZW6AD9NRDBN=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 enabling-ip-masking=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 h_01HA91HHAEM220CE8805GFQYKR=%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2 ip-masking-in-raw-data-reports=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HA91HHAE14D6ES1ERNK93VY9=%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85" />

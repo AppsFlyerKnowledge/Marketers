@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T13:46:22Z'
-  edited_at: '2026-09-16T00:21:29Z'
+  edited_at: '2026-12-10T14:14:40Z'
   id: 43518064765201
   locale: ru
   section: AppsFlyer Web Attribution
@@ -119,8 +119,8 @@ AppsFlyer придерживается приоритетного порядка
 | Параметр URL (PID) | Отображаемое название медиаисточника |
 | --- | --- |
 | `pid=iossearchads_int` | Apple Search Ads |
-| `pid=facebook_int` | Реклама в Facebook |
-| `pid=metaweb_int` | Реклама в Facebook |
+| `pid=facebook_int` | Facebook Ads |
+| `pid=metaweb_int` | Facebook Ads |
 | `pid=twitter_int` | Twitter |
 | `pid=twitterweb_int` | Twitter |
 | `pid=googleads_int` | googleadwords\_int |
@@ -146,17 +146,17 @@ AppsFlyer придерживается приоритетного порядка
 
 #### **Правила сопоставления UTM**
 
-| utm\_source | utm\_medium | Подписка IAP |
+| utm\_source | utm\_medium | Медиаисточник |
 | --- | --- | --- |
 | Google | cpc / ppc / paidsearch / paid\_search / paid-search / search / paid | googleadwords\_int |
 | Google | cpm / display / banner / video / listing | dv360\_int |
-| dfa / dbm / dcm / doubleclick | CPM | dv360\_int |
-| Facebook / FB / Meta | cpc / ppc / cpm / cpa / paidsocial / paid-social / paid\_social / paid | Реклама в Facebook |
+| dfa / dbm / dcm / doubleclick | cpm | dv360\_int |
+| Facebook / FB / Meta | cpc / ppc / cpm / cpa / paidsocial / paid-social / paid\_social / paid | Facebook Ads |
 | Bing / microsoft / ms | cpc / ppc / paidsearch / paid\_search / paid-search / search / paid | bingsearch\_int |
 | Yahoo / gemini | cpm / display / listing | yahoogemini\_int |
-| Twitter | cpc / ppc / paid / paidsocial / paid-social / paid\_social | Twitter |
+| twitter | cpc / ppc / paid / paidsocial / paid-social / paid\_social | Twitter |
 | Snapchat / snap | swipe / cpc / ppc / paidsocial / paid-social / paid\_social | snapchat\_int |
-| pinterestinterest | cpc / ppc / paid / paidsocial / paid-social / paid\_social | pinterest\_int |
+| pinterest | cpc / ppc / paid / paidsocial / paid-social / paid\_social | pinterest\_int |
 | TikTok | cpc / ppc / paid / paidsocial / paid-social / paid\_social | tiktokglobal\_int |
 
 </Accordion>
@@ -214,7 +214,7 @@ AppsFlyer использует следующее сопоставление и�
 | Если домен содержит... | Определенный медиаисточник |
 | --- | --- |
 | `mail.` Или`outlook.` | Электронная почта |
-| `t.co` | Twitter |
+| `t.co` | twitter |
 | `googleads.g.doubleclick.net` | googleadwords\_int |
 | `tpc.googlesyndication.com` | dv360\_int |
 
@@ -241,7 +241,7 @@ AppsFlyer использует следующее сопоставление и�
 | `com.google.android.googlequicksearchbox` | Поиск Google |
 | `com.google.android.gm` | Электронная почта |
 | `com.linkedin.android` | LinkedIn |
-| `com.twitter.android` | Twitter |
+| `com.twitter.android` | twitter |
 | `org.telegram.messenger` | telegram |
 
 </Accordion>
@@ -257,11 +257,11 @@ AppsFlyer извлекает информацию о кампании из сл�
 | Параметр(ы) URL-адреса | Сопоставляется с | Порядок приоритетов |
 | --- | --- | --- |
 | `c`, `af_campaign`, `utm_campaign` | Название кампании | <ol><li>`c`</li><li>`af_campaign`</li><li>`utm_campaign`</li></ol> |
-| `af_c_id`, `af_campaign_id` | ID кампании | <ol><li>`af_c_id`</li><li>`af_campaign_id`</li></ol> |
-| `af_adset` | Название блока рекламы | — |
+| `af_c_id`, `af_campaign_id` | Идентификатор кампании | <ol><li>`af_c_id`</li><li>`af_campaign_id`</li></ol> |
+| `af_adset` | Название группы объявлений | — |
 | `af_adset_id` | ID блока рекламы | — |
 | `af_ad` | Название рекламного объявления | — |
-| `af_ad_id` | ID рекламного объявления | — |
+| `af_ad_id` | идентификатор рекламы | — |
 | `af_keywords` | Ключевые слова | — |
 
 <div id="step-4-channel-classification" />

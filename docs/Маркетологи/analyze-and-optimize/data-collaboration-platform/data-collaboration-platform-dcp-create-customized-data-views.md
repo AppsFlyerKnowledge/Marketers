@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-11-22T12:57:55Z'
-  edited_at: '2026-08-27T00:06:23Z'
+  edited_at: '2026-12-10T13:59:23Z'
   id: 30296051098897
   locale: ru
   section: Data Collaboration Platform
@@ -27,7 +27,7 @@ x-zendesk:
 
 ## О представлениях данных
 
-Конструктор представления данных позволяет вам создать настраиваемую версию вашего источника данных и сделать её актуальной для вашей целевой аудитории, не изменяя оригинальный набор данных. Они позволяют выполнять операции по изменению, уточнению и агрегированию данных, чтобы вы могли делиться только релевантной информацией, сохраняя передаваемые данные ясными и целенаправленными, а все остальные данные — конфиденциальными и защищёнными. Не требуется знание SQL, специалистов или инженеров по данным, что позволяет вам выполнять функции, которые изменяют, уточняют и обобщают данные, при этом есть функция предварительного просмотра и внесения изменений по мере необходимости.
+**Представления данных** позволяют создавать настраиваемые поднаборы данных из существующих источников и делиться ими в рамках совместной работы, не меняя исходный набор данных. Они позволяют выполнять операции по изменению, уточнению и агрегированию данных, чтобы вы могли делиться только релевантной информацией, сохраняя передаваемые данные ясными и целенаправленными, а все остальные данные — конфиденциальными и защищёнными. Не требуется знание SQL, специалистов или инженеров по данным, что позволяет вам выполнять функции, которые изменяют, уточняют и обобщают данные, при этом есть функция предварительного просмотра и внесения изменений по мере необходимости.
 
 <div id="data-view-functions" />
 
@@ -53,13 +53,13 @@ x-zendesk:
 
 Чтобы начать создавать представление данных, выполните следующие шаги:
 
-**Требования**
+**Необходимые условия**
 
 <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">Аккаунт</Anchor> AppsFlyer с доступом к DCP.
 
 <div id="set-the-data-view-general-details" />
 
-<Accordion title="1. Указание общих сведений о представлении данных">
+<Accordion title="Шаг 1. Указание общих сведений о представлении данных">
 
 1. В AppsFlyer в боковом меню выберите **Сотрудничество** > **Data Clean Room**.
 
@@ -77,22 +77,22 @@ x-zendesk:
 #### Требования и рекомендации по присвоению названий
 
 * Убедитесь, что название отличается от названий других источников и суб-источников в вашем аккаунте. В противном случае вы не сможете его сохранить.
-* Для облачных интеграций название не обязательно должно совпадать с названием файла.
+* Оно не обязательно должно совпадать с именем файла.
 * Требования к названию:
-  * Длина: 2–80 символов.
+  * Длина: 2-80 символов.
   * Допустимые символы:
     * буквы (A–Z, a–z);
     * цифры (0–9), *не могут быть первым символом имени*.
   * Недопустимые символы:
     * пробелы;
     * нижнее подчёркивание;
-    * все остальные символы или специальные символы.
+    * все остальные символы или специальные символы
 
 </Accordion>
 
 <div id="h_01K4SDE8H7R9YZYXMRVXV5GZSV" />
 
-<Accordion title="2. Фильтрация данных">
+<Accordion title="Шаг 2. Фильтрация данных">
 
 Вы можете применить фильтры, чтобы сузить данные с помощью выбранных атрибутов, что поможет вам сосредоточиться на конкретной и важной для вас информации.
 
@@ -100,13 +100,13 @@ x-zendesk:
 
 1. В разделе **Фильтры** нажмите **Фильтровать данные**.
 2. Нажмите **Выбрать столбец** и выберите столбец для фильтрации.
-3. Нажмите **Оператор** > **Равно** или **Не равно**.
+3. Выберите оператор.
 4. Введите значение.
 5. [Необязательно] Нажмите **+ Условие**, чтобы добавить условие к фильтру.
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Вы можете добавить столько условий, сколько необходимо, используя операторы AND (И) и OR (ИЛИ).
 > * Если добавлено несколько условий, они обрабатываются в соответствии со стандартным логическим порядком, при этом приоритет отдаётся оператору AND (И), а не OR (ИЛИ).
@@ -116,21 +116,21 @@ x-zendesk:
 
 <div id="transform-aggregate-and-filter-data" />
 
-<Accordion title="3. Создание вычисляемых полей (необязательно)">
+<Accordion title="Шаг 3. Создание вычисляемых полей (необязательно)">
 
 Вычисляемые поля позволяют использовать функции для добавления новых полей, изменения формата данных и значений или объединения записей с помощью логики, вычислений или агрегации.
 
 **Как создать поле «Преобразование» или «Агрегация»:**
 
-1. Выберите вкладку **Преобразование** или **Агрегация** и нажмите **+ Новое поле**.
-2. Введите название для нового поля.
+1. В разделе **Вычисляемые поля** нажмите **+ Новое поле**.
+2. Введите **название нового поля**.
 3. Нажмите **Задать функцию** и выберите функцию из [списка функций](#list-of-functions-and-use-case-examples). Соответствующие поля для ввода необходимых данных добавляются автоматически.
 4. В разделе **Настроить данные** нажмите **Управление полями**.
 5. [Необязательно] Нажмите **+ Новое поле**, чтобы добавить больше полей для **Преобразования** или **Агрегации**. Вы можете добавить столько полей, сколько необходимо.
 
 <div id="group-by" />
 
-#### **Сгруппировать по**
+#### **Группировать по**
 
 Группируйте данные по значимым категориям при применении агрегации. При добавлении функции агрегации автоматически открывается раздел Group by, в котором можно выбрать поле(я), определяющие способ группировки данных. Например, можно группировать результаты по стране, идентификатору пользователя или линейке продуктов, чтобы вычислять суммы или количество для каждой группы.
 
@@ -142,9 +142,9 @@ x-zendesk:
 
 После создания новое поле:
 
-* В разделе **Преобразовать и агрегировать** нажмите **Создать поле**.
+* Входит в раздел **Вычисляемые поля**.
 * включается в список полей, доступных для применения во всех функциях и фильтрах;
-* включается в список полей в разделе [Выбрать поля](#select-fields) ;
+* Включается в список полей в разделе [Выбор полей](#select-fields).
 
 <div id="zd-list-of-functions-and-use-case-examples" />
 
@@ -194,13 +194,13 @@ x-zendesk:
 
 <div id="select-fields" />
 
-<Accordion title="Шаг 6. Выбор полей">
+<Accordion title="Шаг 4. Выбор полей">
 
 Структура представления данных включает в себя поля из оригинального источника данных и все пользовательские поля данных, созданные в Конструкторе представлений данных. Отсюда вы можете удалить поля (за исключением поля идентификатора) или изменять их порядок.
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Настройка типа поля может быть выполнена только из оригинального источника, а не из представления данных.
 > * Если вы создали новое поле с функцией агрегации, в списке выбора будут доступны только те поля, которые входят в **Group by** этой функции.
@@ -232,7 +232,7 @@ x-zendesk:
 
 <Accordion title="Восстановление временно удалённых полей">
 
-Когда поле удаляется из списка, оно помещается в раздел **Удалённые** . Пока вы не сохранили представление данных, вы можете восстановить его, нажав на кнопку **Восстановить**.
+Когда поле удаляется из списка, оно помещается в раздел **Удалённые** . Поле можно восстановить в любой момент, если оно входит в исходный источник.
 
 </Accordion>
 
@@ -265,7 +265,7 @@ x-zendesk:
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Если вы создали это представление данных для агрегации транзакционного источника с целью создания аудитории, обязательно свяжите его с соответствующей совместной работой. Агрегированное представление данных должно быть связано с совместной работой, прежде чем оно станет доступно как источник в Конструкторе аудиторий. <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-a-collaboration">Узнайте, как связать источники с сотрудничеством</Anchor>.
 
@@ -273,7 +273,7 @@ x-zendesk:
 
 <div id="use-cases" />
 
-## Использование когорты
+## Примеры использования
 
 В этом разделе описаны некоторые распространенные сценарии использования представлений данных.
 
@@ -306,7 +306,7 @@ x-zendesk:
 
 <div id="note-3" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Если вы открываете источник транзакционных данных напрямую или переходите сюда из конструктора аудиторий, отображается баннер, подтверждающий, что требуется агрегация. Агрегированное представление данных также должно быть связано с соответствующим сотрудничеством, прежде чем оно станет доступно как источник в конструкторе аудиторий.
 
@@ -357,7 +357,8 @@ x-zendesk:
 
 Представление данных также можно удалить из коллаборации.
 
-**Подробности:** название и описание представления данных.
+**Примечание:**    
+При удалении представления данных:
 
 * Участники теряют доступ к представлениям данных, которыми с ними поделились (связали) через коллаборацию.
 * Аудитории, созданные на основе представления данных, больше нельзя использовать.
@@ -385,14 +386,14 @@ x-zendesk:
    В меню с 3 точками рядом с источником представления данных нажмите **Редактировать разрешения**.  
 
    <Image align="center" alt="Редактировать разрешения new.png" src="https://files.readme.io/58c785d7fdda52aa159153676d5875e718ceae2f31f987706b79509eb8251151-43752564819985.png" width="1330px" />
-5. Выберите соответствующие <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#разрешения-на-доступ">разрешения на совместное использование</Anchor>.
+5. Настройте разрешения в соответствии со своими предпочтениями (<Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">подробнее о разрешениях</Anchor>), затем нажмите **Сохранить**.
 
 <div id="note-4" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Вы можете делиться только представлениями данных, созданными из ваших источников.
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKKDWS2EQND0SY7EADZ=%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 data-view-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKMTZ18E13E6V3KZYB3=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 the-data-view-builder=%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKNREMCMB9PNSVVQ024=%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 set-a-data-view=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKRD4V4A07WT5YG42RZ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKWQJJE9Q8EMQY8NCMD=set-the-data-view-general-details naming-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%B8%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9 01JD9Z4WKX3BGN7V9V1V1YBYWT=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%B8%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9 01JDEVRX2EV64YQN2JE901CEK8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01JD9Z4WM1EQVKS9B4EHMTHW41=transform-aggregate-and-filter-data group-by=%D1%81%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE h_01KC69N1HAVXE2NVB6DZRJG91N=%D1%81%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE 01JD9Z4WMDV8B7P8W5E13J7HNJ=list-of-functions-and-use-case-examples transformation-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JDA45VWKH2ZKVBTK87VFVKTB=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F example-transformation=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01JDA4611HFFEA17352NSNCJYX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F aggregate-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D0%B8 h_01JDA467NV99FDAXJCXYSD5PBF=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D0%B8 example-aggregation=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F h_01JDA46DWD6G3S4S5FM48KWQXA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F example-aggregation-with-a-condition=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5%D0%BC 01JDETVS9XQ9XCNEFVCSC8GAJR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5%D0%BC 01JD9Z4WMJ9XFBXPJAM6RNRP96=select-fields 01JD9Z4WMJJGXG9XXSW6Q6S5KE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 01JD9Z4WMKA2J94AYW9VXKKVKQ=adjust-field-types 01JD9Z4WMM4QQDP749R7H93Z67=remove-fields 01JD9Z4WMNHXCP4Q66C1TN67Y4=restoring-temporarily-removed-fields 01JD9Z4WMQGY8DCEWMPGX8FC2Y=save-your-data-view h_transactional_share_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 use-cases=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01JVSHYGNEFEKP713NNYSSZPS2=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D1%82%D1%8B h_01JVSHX282XSCWMN2JRZJ593KN=common-use-cases h_01KT964QX4EW74REN13T1TBKGN=transactional-data-sources h_transactional_banner_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 manage-data-views=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WMRFS0S408ZJ2YKBZF3=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WMT7GG4JV91JE5KAJ4X=edit-details 01JD9Z4WMZGV916XJ77V3NR1HK=delete-a-data-view 01JD9Z4WN3VX56JDWK937D1WXH=share-a-data-view 01JDA2A87RG8V8RZW4EB1B2K56=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4" />
+<div data-zendesk-anchors="overview=%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKKDWS2EQND0SY7EADZ=%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 data-view-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKMTZ18E13E6V3KZYB3=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 the-data-view-builder=%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKNREMCMB9PNSVVQ024=%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 set-a-data-view=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKRD4V4A07WT5YG42RZ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WKWQJJE9Q8EMQY8NCMD=set-the-data-view-general-details naming-requirements=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%B8%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9 01JD9Z4WKX3BGN7V9V1V1YBYWT=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE-%D0%BF%D1%80%D0%B8%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9 01JDEVRX2EV64YQN2JE901CEK8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 01JD9Z4WM1EQVKS9B4EHMTHW41=transform-aggregate-and-filter-data group-by=%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE h_01KC69N1HAVXE2NVB6DZRJG91N=%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE 01JD9Z4WMDV8B7P8W5E13J7HNJ=list-of-functions-and-use-case-examples transformation-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JDA45VWKH2ZKVBTK87VFVKTB=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F example-transformation=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F h_01JDA4611HFFEA17352NSNCJYX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F aggregate-functions=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D0%B8 h_01JDA467NV99FDAXJCXYSD5PBF=%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D0%B8 example-aggregation=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F h_01JDA46DWD6G3S4S5FM48KWQXA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F example-aggregation-with-a-condition=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5%D0%BC 01JDETVS9XQ9XCNEFVCSC8GAJR=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B0%D1%86%D0%B8%D1%8F-%D1%81-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5%D0%BC 01JD9Z4WMJ9XFBXPJAM6RNRP96=select-fields 01JD9Z4WMJJGXG9XXSW6Q6S5KE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 01JD9Z4WMKA2J94AYW9VXKKVKQ=adjust-field-types 01JD9Z4WMM4QQDP749R7H93Z67=remove-fields 01JD9Z4WMNHXCP4Q66C1TN67Y4=restoring-temporarily-removed-fields 01JD9Z4WMQGY8DCEWMPGX8FC2Y=save-your-data-view h_transactional_share_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JVSHYGNEFEKP713NNYSSZPS2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JVSHX282XSCWMN2JRZJ593KN=common-use-cases h_01KT964QX4EW74REN13T1TBKGN=transactional-data-sources h_transactional_banner_note=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 manage-data-views=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WMRFS0S408ZJ2YKBZF3=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 01JD9Z4WMT7GG4JV91JE5KAJ4X=edit-details 01JD9Z4WMZGV916XJ77V3NR1HK=delete-a-data-view 01JD9Z4WN3VX56JDWK937D1WXH=share-a-data-view 01JDA2A87RG8V8RZW4EB1B2K56=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4" />

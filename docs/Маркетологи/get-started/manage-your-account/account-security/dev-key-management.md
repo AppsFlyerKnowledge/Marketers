@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2025-07-14T11:20:11Z'
-  edited_at: '2026-10-09T00:07:42Z'
+  edited_at: '2026-12-10T14:08:34Z'
   id: 37139123425809
   locale: ru
   section: Account security
@@ -82,7 +82,7 @@ x-zendesk:
   * Новый Dev Key останется в состоянии *Pending*
   * Изменения не повлияют на сбор данных
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Активируйте Dev Key только после того, как обновленная версия приложения станет доступна пользователям. Если активировать слишком рано, события в приложении и сессии из старых версий приложения могут перестать записываться.
 
@@ -100,7 +100,7 @@ x-zendesk:
       2. Ваш текущий Dev Key останется активным до активации
       3. **Требуется активация** после того, как обновленная версия приложения станет доступна пользователям
 
-      > 🚧 **Двоеточие (:)**
+      > 🚧 **Важно!**
       >
       > Независимо от выбранного варианта, изменение Dev Key вступит в силу только после того, как вы вручную активируете Dev Key.
 
@@ -123,4 +123,4 @@ x-zendesk:
 3. В разделе **Безопасность** включите параметр Создать уникальный Dev key для приложения (для использования в будущем).
 4. Примечание: при включении уникальных Dev Key для будущих приложений существующие приложения не будут затронуты.
 
-<div data-zendesk-anchors="what-is-a-dev-key=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-dev-key h_01K04ARS7NRB6H9JVPAZNXE36H=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-dev-key where-to-find-your-dev-keys=%D0%B3%D0%B4%D0%B5-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-dev-key h_01K0BS18HAZ2QK2ADHEZAH5QNF=%D0%B3%D0%B4%D0%B5-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-dev-key dev-key-management=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-dev-key h_01K04ASZEQHRAE4AVS88NMTTC4=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-dev-key why-you-might-need-to-change-your-dev-key=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BF%D0%BE%D0%BD%D0%B0%D0%B4%D0%BE%D0%B1%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01K09HM57MXQY4R3MCVB4KCV1G=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BF%D0%BE%D0%BD%D0%B0%D0%B4%D0%BE%D0%B1%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key how-to-set-up-and-change-a-dev-key=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01K04AXYR6J4ETE8GF6K7B8NSY=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01KGY7X3KFAZM49FG8WE5R8VHB=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- h_01KGY84Z53QW9QVNX4DJ2SR1QC=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--1 h_01KGY12P0CJZR6FV9WEE6MNW0A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 how-to-set-a-unique-dev-key-for-future-apps=%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-dev-key-%D0%B4%D0%BB%D1%8F-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D1%81%D0%BA%D0%BE%D1%80%D0%BE--2-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB-2026-%D0%B3%D0%BE%D0%B4%D0%B0 h_01K04AY1SF0FMHS4QJJDK6VZAK=%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-dev-key-%D0%B4%D0%BB%D1%8F-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D1%81%D0%BA%D0%BE%D1%80%D0%BE--2-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB-2026-%D0%B3%D0%BE%D0%B4%D0%B0" />
+<div data-zendesk-anchors="what-is-a-dev-key=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-dev-key h_01K04ARS7NRB6H9JVPAZNXE36H=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-dev-key where-to-find-your-dev-keys=%D0%B3%D0%B4%D0%B5-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-dev-key h_01K0BS18HAZ2QK2ADHEZAH5QNF=%D0%B3%D0%B4%D0%B5-%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-dev-key dev-key-management=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-dev-key h_01K04ASZEQHRAE4AVS88NMTTC4=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-dev-key why-you-might-need-to-change-your-dev-key=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BF%D0%BE%D0%BD%D0%B0%D0%B4%D0%BE%D0%B1%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01K09HM57MXQY4R3MCVB4KCV1G=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BF%D0%BE%D0%BD%D0%B0%D0%B4%D0%BE%D0%B1%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key how-to-set-up-and-change-a-dev-key=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01K04AXYR6J4ETE8GF6K7B8NSY=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-dev-key h_01KGY7X3KFAZM49FG8WE5R8VHB=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01KGY84Z53QW9QVNX4DJ2SR1QC=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01KGY12P0CJZR6FV9WEE6MNW0A=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 how-to-set-a-unique-dev-key-for-future-apps=%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-dev-key-%D0%B4%D0%BB%D1%8F-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D1%81%D0%BA%D0%BE%D1%80%D0%BE--2-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB-2026-%D0%B3%D0%BE%D0%B4%D0%B0 h_01K04AY1SF0FMHS4QJJDK6VZAK=%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-dev-key-%D0%B4%D0%BB%D1%8F-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D1%81%D0%BA%D0%BE%D1%80%D0%BE--2-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB-2026-%D0%B3%D0%BE%D0%B4%D0%B0" />

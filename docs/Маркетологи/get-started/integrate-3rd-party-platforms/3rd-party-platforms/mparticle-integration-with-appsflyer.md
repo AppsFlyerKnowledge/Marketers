@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-04-03T05:31:23Z'
-  edited_at: '2026-08-28T00:11:05Z'
+  edited_at: '2026-12-10T14:04:07Z'
   id: 209787323
   locale: ru
   section: 3rd-party platforms
@@ -29,7 +29,7 @@ x-zendesk:
 >
 > **Важно!**
 >
-> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнёру, независимо от настроек отправки постбэков.
 
 <div id="event-integrations" />
 
@@ -105,10 +105,10 @@ AppsFlyer теперь отображается как подключенный 
 
 3. Кликните плитку AppsFlyer, чтобы просмотреть сведения об интеграции, содержащие информацию об интеграции.
 
-<Image align="center" alt="Плитка AppsFlyer в mParticle Directory" src="https://files.readme.io/53ea474eeb94c551677dd7a4ce190d6ed5972d65eafacd773b61d4ebd954fe2c-115015667883.png" />
+<Image align="center" alt="Плитка AppsFlyer в каталоге mParticle" src="https://files.readme.io/53ea474eeb94c551677dd7a4ce190d6ed5972d65eafacd773b61d4ebd954fe2c-115015667883.png" />
 <Image align="center" alt="Сведения об интеграции AppsFlyer в mParticle" src="https://files.readme.io/afa886e48f2cddde39007275a72ce03c4a6c4182408bb2ad4c8c183b1591b47d-115015666683.png" />
 
-4. Нажмите **Add AppsFlyer to Setup**.
+4. Кликните **Добавить AppsFlyer к настройке**.
 
 5. Выберите тип интеграции Input Feed Integration Type и кликните **Add to Setup**.
 
@@ -133,7 +133,7 @@ AppsFlyer предоставляет вам доступ к данным атр�
 
 Подробнее об отложенном диплинкинге см. <Anchor target="_blank" href="/marketers/ru/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">здесь</Anchor>.
 
-Данные конверсии AppsFlyer содержат параметр под названием `is_First_Launch`. The value of `is_First_Launch` равно 'true' только при первом запуске и 'false' при всех последующих запусках. Этот параметр можно использовать, чтобы при каждом запуске определять, нужно ли приложению выполнять отложенный диплинкинг для пользователя.
+Данные конверсии AppsFlyer содержат параметр `is_First_Launch`. Значение `is_First_Launch` равно 'true' только при первом запуске и 'false' при всех последующих запусках. Этот параметр можно использовать, чтобы при каждом запуске определять, нужно ли приложению выполнять отложенный диплинкинг для пользователя.
 
 ```
 af_dp → $deeplink_path
@@ -141,7 +141,7 @@ af_dp → $deeplink_path
 
 > 📘 **Note**
 >
-> **Например**
+> **Пример**
 >
 > ```
 > $deeplink_path=product/Banana-Pet-Costume/dd67268672b345e491656c871af8aa29
@@ -154,7 +154,7 @@ af_dp → $deeplink_path
 > `%20jet%3A%2F%2Fproduct%2FBanana-Pet-Costume%2Fdd67268672b345e491656c871af8aa29`
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 Для Android выполните это с помощью SharedPreferences: <Anchor target="_blank" href="https://developer.android.com/reference/android/content/SharedPreferences.html">здесь.</Anchor>
 
@@ -188,7 +188,7 @@ AttributionListener myListener = new AttributionListener() {
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 Для iOS: выполните это в UserDefaults: <Anchor target="_blank" href="https://developer.apple.com/documentation/foundation/userdefaults">здесь</Anchor>
 
@@ -214,14 +214,14 @@ AttributionListener myListener = new AttributionListener() {
 
 ### Сценарии использования AppsFlyer/mParticle
 
-| Кейс использования | Окно повторного вовлечения | Метод SDK AppsFlyer | Метод mParticle-AF Kit |
+| Кейс использования | Платформа | Метод SDK AppsFlyer | Метод mParticle-AF Kit |
 | --- | --- | --- | --- |
-| Отложенный диплинкинг | https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png | onConversionDataSuccess | checkForDeferredDeepLinkWithCompletionHandler |
-| Universal Links (универсальные ссылки) | https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png | continueUserActivity | continueUserActivity |
-| Открытие приложения | https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png | onAppOpenAttribution | checkForDeferredDeepLinkWithCompletionHandler |
-| Отложенный диплинкинг | Android; | onConversionDataSuccess | checkForDeepLink |
-| Ссылки Android-приложения | Android; |  | continueUserActivity |
-| Открытие приложения | Android; | onAppOpenAttribution | checkForDeepLink |
+| Отложенный диплинкинг | iOS | onConversionDataSuccess | checkForDeferredDeepLinkWithCompletionHandler |
+| Universal Links (универсальные ссылки) | iOS | continueUserActivity | continueUserActivity |
+| Открытие приложения | iOS | onAppOpenAttribution | checkForDeferredDeepLinkWithCompletionHandler |
+| Отложенный диплинкинг | Android | onConversionDataSuccess | checkForDeepLink |
+| Ссылки Android-приложения | Android |  | continueUserActivity |
+| Открытие приложения | Android | onAppOpenAttribution | checkForDeepLink |
 
 <div id="handling-user-flags" />
 

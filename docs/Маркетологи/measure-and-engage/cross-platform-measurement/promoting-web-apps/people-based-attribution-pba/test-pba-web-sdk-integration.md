@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2020-09-01T19:09:41Z'
-  edited_at: '2026-08-18T00:24:22Z'
+  edited_at: '2026-12-10T14:15:33Z'
   id: 360012729178
   locale: ru
   section: People Based Attribution (PBA)
@@ -62,7 +62,7 @@ x-zendesk:
         | Поле | Описание |
         | --- | --- |
         | Время (UTC) | Время события |
-        | Тип события | Типы событий следующие:<br /><br />* События, отправленные вами:<br />  * `EVENT`<br />  * `Установка Customer User ID`<br />  * `pageLoad`: Отправляется из веб-SDK каждый раз при загрузке/обновлении страницы на вашем сайте. |
+        | SDK (пакет средств разработки ПО) | Типы событий следующие:<br /><br />* События, отправленные вами:<br />  * `EVENT`<br />  * `Установка Customer User ID`<br />  * `pageLoad`: Отправляется из веб-SDK каждый раз при загрузке/обновлении страницы на вашем сайте. |
         | Содержание события | Полезная нагрузка события, зафиксированная PBA. |
         | Комментарии | * **Действительно**: Событие получено и зарегистрировано в PBA. Никаких дополнительных действий не требуется.<br />* **Недействительно**: Список ошибок, требующих исправления. Формат сообщения об ошибке:  <br />  название поля события: описание ошибки<br />* Наведите курсор на сообщения об ошибках, чтобы увидеть подробности:  <br /><br />  ![PBAWebSDKTestingErrorMessagesPopup_en-us.png](https://files.readme.io/0e050e60dbf9f1289880b5d58c4885d4be66392265986eaf4b2f76876697e429-360011317358.png) |
       </td>
@@ -79,7 +79,7 @@ x-zendesk:
 
 <div id="procedures" />
 
-## Процедура
+## Процедуры
 
 Выполните следующие процедуры.
 
@@ -143,7 +143,7 @@ x-zendesk:
 <Accordion title="Отправьте тестовые события">
 
 * В тестовом режиме отправляемые вами события отображаются на странице тестирования интеграции.
-* Внимание! Тестовые события обрабатываются и впоследствии включаются в отчеты PBA. Чтобы избежать искажения отчетов, заполните `eventRevenue` низкими (малыми) значениями. Если значение не отправлено, PBA заполняет его как 0.
+* Примечание! Тестовые события обрабатываются и впоследствии включаются в отчеты PBA. Чтобы избежать искажения отчетов, заполните `eventRevenue` низкими (малыми) значениями. Если значение не отправлено, PBA заполняет его как 0. .
 
 Отправьте примеры событий каждого из описанных типов.
 
@@ -151,7 +151,7 @@ x-zendesk:
 | --- | --- | --- |
 | 1 | Откройте новую вкладку в браузере и перейдите на любую страницу вашего сайта. | PBA зарегистрирует событие `'pageLoad'` при открытии/обновлении вашего сайта:<br /><br />![PBATestingWebSDKPageLoadEvent_en-us.png](https://files.readme.io/25ae1b2efbfea897caeb5da94d683b3465c9068245acbedb976959cb8fd3cc77-360011369638.png) |
 | 2 | Войдите/зарегистрируйтесь на своем сайте как пользователь, <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#setting-customer-user-id-after-signup">чтобы вызвать событие setCustomerUserId</Anchor>. | ![mceclip3.png](https://files.readme.io/7fb5276c5d24b1c6128aaee60684e9f2941e1686eeef4dcf4df4a91c86c9ebb6-360011199558.png) |
-| 3 | <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Начните отправлять веб-события,</Anchor> чтобы убедиться, что PBA обрабатывает их правильно.<br /><br />**Примечание.**<br /><br />Если не указано иное, `eventRevenue` и `eventRevenueCurrency` заполнены значениями по умолчанию:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters | ![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
+| 3 | <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#recording-event-scenarios">Начните отправлять веб-события,</Anchor> чтобы убедиться, что PBA обрабатывает их правильно.<br /><br />**Примечание:**<br /><br />Если не указано иное, `eventRevenue` и `eventRevenueCurrency` заполнены значениями по умолчанию:<ul><li>`eventRevenueCurrency: "USD"`</li><li>`eventRevenue: 0`</li></ul>![PBAWebSDKTestEventEVENT_en-us.png](https://files.readme.io/208c42edaa132b69279a5a99232763e2e9da1be950dd3dec3b5636d650e540c8-360011317918.png)<br /><br />Дополнительные сведения см. <Anchor target="_blank" href="/marketers/ru/docs/pba-web-sdk-integration-guide#web-sdk-event-parameters">в разделе «Параметры событий Web SDK».</Anchor> | ![mceclip5.png](https://files.readme.io/51f3c824c253bc825d22c672393adc002c365a2084d71ce6183e412b76e9d3eb-360011199578.png) |
 
 </Accordion>
 
@@ -171,4 +171,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="test-pba-web-events=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D0%B1-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-pba h_01HKW32BE04AKHFMY853211C1A=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D0%B1-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-pba web-sdk-integration-test-page=%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk h_01HKW32BE0Z2ZKTBHSCSWVT04N=%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0 h_01HKW32BE0VA0X9ZX4Z26EY6CZ=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0 h_01HKW32BE08Z9CCMBPK4Z0854C=enable-test-mode h_01HKW32BE0E4A1W221FKY97EZB=send-test-events troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA h_01HKW32BE1HFV0NM64QMASBCCT=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA h_01HKW32BE1QHV0W6ZDYHG94RQA=events-do-not-display-in-the-test-page" />
+<div data-zendesk-anchors="test-pba-web-events=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D0%B1-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-pba h_01HKW32BE04AKHFMY853211C1A=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D0%B1-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-pba web-sdk-integration-test-page=%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk h_01HKW32BE0Z2ZKTBHSCSWVT04N=%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2%D0%B5%D0%B1-sdk procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HKW32BE0VA0X9ZX4Z26EY6CZ=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HKW32BE08Z9CCMBPK4Z0854C=enable-test-mode h_01HKW32BE0E4A1W221FKY97EZB=send-test-events troubleshooting=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA h_01HKW32BE1HFV0NM64QMASBCCT=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA h_01HKW32BE1QHV0W6ZDYHG94RQA=events-do-not-display-in-the-test-page" />

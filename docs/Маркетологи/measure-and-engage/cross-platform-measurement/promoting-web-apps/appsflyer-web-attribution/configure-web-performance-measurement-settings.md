@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Web Attribution
   created_at: '2026-02-05T08:47:53Z'
-  edited_at: '2026-08-31T00:22:35Z'
+  edited_at: '2026-12-10T14:14:46Z'
   id: 43541863890961
   locale: ru
   section: AppsFlyer Web Attribution
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Настройки веб-атрибуции определяют, как AppsFlyer измеряет и атрибутирует активность пользователей на вашем сайте. Эти настройки определяют:
 
@@ -53,20 +53,20 @@ x-zendesk:
 
 ## Краткий справочник
 
-| Параметр | Значение по умолчанию | Варианты | Редактируется | Что он контролирует |
+| Параметр | По умолчанию | Варианты | Редактируется | Что он контролирует |
 | --- | --- | --- | --- | --- |
-| ID приложения | Ввод пользователя | 1–100 символов | Да | Отображаемое название в AppsFlyer |
-| Полный URL-адрес (основной домен) | Ввод пользователя | 1–500 символов | Ни один | Идентификатор приложения и основной исключённый домен |
-| ID веб-SDK. | Создаётся автоматически | 1–550 символов | Ни один | Идентификатор SDK для сбора событий |
+| Название приложения | Ввод пользователя | 1–100 символов | Да | Отображаемое название в AppsFlyer |
+| Полный URL-адрес (основной домен) | Ввод пользователя | 1–500 символов | Нет | Идентификатор приложения и основной исключённый домен |
+| ID веб-SDK. | Создаётся автоматически | 1–550 символов | Нет | Идентификатор SDK для сбора событий |
 | Валюта | Выбрано пользователем | Коды ISO | Да | Отчетность о доходах и ROI |
-| Time Zone (Часовой пояс) | Выбрано пользователем | Зоны IANA | Ограниченные возможности | Метки времени в отчетах |
-| Событие привлечения пользователей | Первое посещение | Имя события | Да | Когда пользователь считается привлеченным |
+| Часовой пояс | Выбрано пользователем | Зоны IANA | Ограниченный | Метки времени в отчетах |
+| Событие привлечения пользователей | Первое посещение | Название события | Да | Когда пользователь считается привлеченным |
 | Окно атрибуции (UA) | 30 дней. | 1 час — 90 дней | Да | Как далеко искать точку взаимодействия UA |
 | Окно повторного вовлечения | 30 дней. | 1 час — 90 дней | Да | Как долго ретаргетингу засчитывается атрибуция |
 | Окно неактивности (повторное вовлечение) | Выключено | 0–30 дней | Да | Минимальная неактивность для ретаргетинга |
 | Окно атрибуции | За все время | Предустановленные варианты | Да | Как долго события атрибутируются UA |
 | Окно неактивности (повторное привлечение) | 90 дней | 1–180 дней | Да | Когда пользователи считаются ушедшими |
-| Событие повторного привлечения | Посещение | Имя события | Да | Что возвращает пользователей, которые ушли |
+| Событие повторного привлечения | Посещение | Название события | Да | Что возвращает пользователей, которые ушли |
 | Исключенные домены | Только первичное | до 100 | Да | Домены, игнорируемые при атрибуции |
 
 **Ограничение:**  
@@ -78,11 +78,11 @@ x-zendesk:
 
 Основные настройки веб-приложения:
 
-* ID приложения
+* Название приложения
 * Полный URL-адрес
 * ID веб-SDK.
 * Валюта
-* Time Zone (Часовой пояс)
+* Часовой пояс
 
 Дополнительную информацию см. в статье <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#web">Добавление приложения в AppsFlyer</Anchor>.
 
@@ -116,11 +116,11 @@ x-zendesk:
 | Электронная коммерция | sign\_up или first\_purchase |
 | Доставка еды | first\_order |
 | SaaS/подписка | subscription\_start |
-| Игры | sign\_up ortutorial\_complete or first\_purchase |
+| Гейминг | sign\_up ortutorial\_complete or first\_purchase |
 
 <div id="how-it-works" />
 
-#### Принцип действия
+#### Как это работает
 
 Если задано значение **первый визит**:
 
@@ -159,7 +159,7 @@ x-zendesk:
 
 <div id="how-it-works-1" />
 
-#### Принцип действия
+#### Как это работает
 
 Когда пользователь выполняет событие UA (например, sign\_up), AppsFlyer ищет в пределах этого окна самую недавнюю неорганическую точку взаимодействия и атрибутирует привлечение этому маркетинговому источнику.
 
@@ -202,7 +202,7 @@ x-zendesk:
 
 <div id="how-it-works-2" />
 
-#### Принцип действия
+#### Как это работает
 
 Когда привлеченный пользователь возвращается через неорганический источник (например, ретаргетинговую рекламу) и соответствует критериям повторного вовлечения, создается **ретаргетинговая конверсия**. События в пределах этого окна получают **двойную атрибуцию**:
 
@@ -221,7 +221,7 @@ x-zendesk:
 * **Результат — двойная атрибуция:**
   * **Основная (представление ретаргетинга):** email-кампания получает кредит за покупку на $100
   * **Вторичное представление (UA):** реклама в Facebook также отслеживается как $100 в LTV пользователя
-* **Отчеты:**
+* **Отчёты:**
   * Единое представление: показывает покупку, атрибутированную электронной почте
   * Представление ретаргетинга: показывает покупку, атрибутированную электронной почте
   * Представление UA: показывает покупку, атрибутированную Facebook
@@ -242,7 +242,7 @@ x-zendesk:
 
 <div id="how-it-works-3" />
 
-#### Принцип действия
+#### Как это работает
 
 **Если отключено:**
 
@@ -261,7 +261,7 @@ x-zendesk:
 
 #### Пример (7-дневное окно неактивности):
 
-* **День 0:** пользователь привлечен через рекламу в Facebook
+* **День 0:** пользователь привлечен через рекламу Facebook
 * **День 3:** пользователь посещает сайт органически
 * **День 5:** пользователь кликает по ретаргетинговому рекламному объявлению → **конверсия ретаргетинга не создается** (неактивен только 2 дня)
 * **День 15:** пользователь кликает по ретаргетинговому рекламному объявлению → **конверсия ретаргетинга создана** (неактивен 12 дней)
@@ -288,7 +288,7 @@ x-zendesk:
 
 <div id="how-it-works-4" />
 
-#### Принцип действия
+#### Как это работает
 
 **Когда пользователь помечается как ушедший в отток:**
 
@@ -329,7 +329,7 @@ x-zendesk:
 
 <div id="how-it-works-5" />
 
-#### Принцип действия
+#### Как это работает
 
 **Если задано пользовательское событие (например,** **sign\_in**):
 
@@ -453,7 +453,7 @@ x-zendesk:
   * VK Login (вход в систему VK)
   * Daum Login (вход в систему Daum)
 * Список автоматически добавленных доменов нельзя изменить
-* **Последствия исключения:** визиты не учитываются
+* **Последствия исключения:** Визиты не учитываются
 
 </Accordion>
 
@@ -468,7 +468,7 @@ x-zendesk:
 3. Нажмите **Добавить домен**
 4. Введите имя домена (например, custom-gateway.com)
 5. Выберите тип домена: внутренний или внешний
-6. Нажмите **Сохранить**.
+6. Нажмите **Сохранить**
 
 **Важные примечания:**
 
@@ -492,7 +492,7 @@ x-zendesk:
 
 <div id="examples" />
 
-#### Пример:
+#### Примеры:
 
 * example.com ✅
 * shop.example.com ✅ (но не требуется, если example.com — основной домен)
@@ -541,4 +541,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01KGPFHN8MKTPX5VYDEV30M9A7=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 who-should-configure-these-settings=%D0%BA%D1%82%D0%BE-%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D1%8D%D1%82%D0%B8-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B h_01KGPFK1RNA7ZTJRACJ6M97EAB=%D0%BA%D1%82%D0%BE-%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D1%8D%D1%82%D0%B8-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B accessing-web-attribution-settings=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D0%BC-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPFM0DJDMVDXZC2B6G6DVX5=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D0%BC-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 quick-reference=%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01KGPFT1W65R724WCNDPBHY3F6=%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA basic-settings=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01KGPGJG092S1TEDB1T9JNBASE=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 user-acquisition-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGPGE592EK59XXVKTTFDGX16=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGPGRTEFA0PJ3DB7MR4W85EB=user-acquisition-event why-customize=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D1%83%D1%8E-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83 h_01KGPHMJWF6Z1VV0KH301TYAS5=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D1%83%D1%8E-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83 common-alternatives-by-industry=%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D1%8B-%D0%BF%D0%BE-%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB%D1%8F%D0%BC h_01KGPHMSEDGJ2E6NSB1ZCR5CCW=%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D1%8B-%D0%BF%D0%BE-%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB%D1%8F%D0%BC how-it-works=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F h_01KGPHN5M5GBBMPBYRMYHB9F0E=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F example-scenario-ua-event-sign_up=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-ua--sign_up h_01KGPHQES3SF5AKBNYD8CY3RG8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-ua--sign_up h_01KGPGRTEFYRAZD7Z9NYDKV907=lookback-window-user-acquisition how-it-works::69b3417c=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-1 h_01KGPHX2JNAWZ8VJZ25CRWP1ER=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-1 example-1-30day-lookback=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1-30-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8%D0%BB%D1%83%D0%BA%D0%B1%D1%8D%D0%BA h_01KGPHX8JMG7FMRS1MYFYS6JRV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1-30-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8%D0%BB%D1%83%D0%BA%D0%B1%D1%8D%D0%BA example-2-window-expired=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2-%D1%81%D1%80%D0%BE%D0%BA-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8%D1%81%D1%82%D1%91%D0%BA h_01KGPHXT83JHJ6J0APVN7NRJ3E=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2-%D1%81%D1%80%D0%BE%D0%BA-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8%D1%81%D1%82%D1%91%D0%BA reengagement-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJ1ZMXXJJNCBB52CHY95Z2=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F reengagement-window%C2%A0item=reengagement-window-item h_01KGPJ58N3712E1NZ4E6JVGAY2=reengagement-window-item how-it-works::dafb60ec=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-2 h_01KGPJFG3X578XCP5X353RRVR1=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-2 example-within-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2-%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%85-%D0%BE%D0%BA%D0%BD%D0%B0 h_01KGPJG6WSYX2R0VVQYXXWZSMA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2-%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%85-%D0%BE%D0%BA%D0%BD%D0%B0 h_01KGPJ58N3QH9RKXTVZXCZ1WGW=inactivity-window-for-reengagement how-it-works::4a4cf0f=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-3 h_01KGPJK3H2JF7PV1ATQB3TE9AX=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-3 example-7day-inactivity-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BD%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01KGPJKDMY4FRAJSMHE19GGJCA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BD%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8 reacquisition-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJMJDX83SBA77A7BSRZ87V=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJPC0QXYFD6Q09XF7T3XA9=inactivity-window-reacquisition how-it-works::9c91010b=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-4 h_01KGPJV8EJR94H1P7GZXMP8HSR=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-4 example-90day-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BE%D0%BA%D0%BD%D0%BE-90-%D0%B4%D0%BD%D0%B5%D0%B9 h_01KGPJVHCNBZHD9ZXW288CGG9H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BE%D0%BA%D0%BD%D0%BE-90-%D0%B4%D0%BD%D0%B5%D0%B9 h_01KGPJPC0QY2726Z583AQ7G5W2=reacquisition-event how-it-works::587eebec=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-5 h_01KGPJY5PA9907PXBRC2QHNJ6T=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-5 example-reacquisition-event-sign_in=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F--sign_in h_01KGPJYWG31QJ1G5A09QC00AMY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F--sign_in attribution-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPK8H7P5AT59S0GQ9ZK0F01=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPK1CSV5XGKHX3XVS37QFKS=time-period excluded-domains=%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01KGPKA56KQRJKRS54HBR50NJN=%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01KGPKCY1EBCMYDDYS6SZEK1ZR=domain-types primary-required-automatic=primary-%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5 h_01KGPKJQ7M82KW5VE9ESYNNFEQ=primary-%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5 internal-optional=%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KGPKJV9B2BHDR64JD24VHH1X=%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE external-optional=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KGPKJZQYZESHHH3D0NA2WC9F=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE external-listed-by-you=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-%D0%B2%D0%B0%D0%BC%D0%B8 h_01KGPKK4THXQ88AXT58GZ2MHHE=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-%D0%B2%D0%B0%D0%BC%D0%B8 external-listed-by-appsflyer=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-appsflyer h_01KGPKK96ZAZSKVPBX60FC888X=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-appsflyer h_01KGPKCY1ETKF1NQ2BP6Z3JH4T=adding-excluded-domains h_01KGPKCY1EE01631ZEYGC6FEJH=requirements-and-validation domain-format=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 h_01KGPKKXRA59A4RDY4QE1M0Q66=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 examples=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KGPKM213203KA8CEBHZ9KJP3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 limits=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPKM8AMQ5BA88ZCSTRJ2JV7=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F migrating-from-peoplebased-attribution-pba=%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9-pba h_01KGPKPGSF3VSBTQJR6JN80BF4=%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9-pba h_01KGPKQPWC1GYYGYYD6PCDWX29=key-differences h_01KGPKQPWD00B08Z76ZYGRP4AT=migration-steps" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KGPFHN8MKTPX5VYDEV30M9A7=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 who-should-configure-these-settings=%D0%BA%D1%82%D0%BE-%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D1%8D%D1%82%D0%B8-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B h_01KGPFK1RNA7ZTJRACJ6M97EAB=%D0%BA%D1%82%D0%BE-%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D1%8D%D1%82%D0%B8-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B accessing-web-attribution-settings=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D0%BC-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPFM0DJDMVDXZC2B6G6DVX5=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%D0%BC-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 quick-reference=%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA h_01KGPFT1W65R724WCNDPBHY3F6=%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA basic-settings=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01KGPGJG092S1TEDB1T9JNBASE=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 user-acquisition-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGPGE592EK59XXVKTTFDGX16=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGPGRTEFA0PJ3DB7MR4W85EB=user-acquisition-event why-customize=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D1%83%D1%8E-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83 h_01KGPHMJWF6Z1VV0KH301TYAS5=%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D1%83%D1%8E-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D1%83 common-alternatives-by-industry=%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D1%8B-%D0%BF%D0%BE-%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB%D1%8F%D0%BC h_01KGPHMSEDGJ2E6NSB1ZCR5CCW=%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D1%8B-%D0%BF%D0%BE-%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB%D1%8F%D0%BC how-it-works=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82 h_01KGPHN5M5GBBMPBYRMYHB9F0E=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82 example-scenario-ua-event-sign_up=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-ua--sign_up h_01KGPHQES3SF5AKBNYD8CY3RG8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D1%8F-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-ua--sign_up h_01KGPGRTEFYRAZD7Z9NYDKV907=lookback-window-user-acquisition how-it-works::69b3417c=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-1 h_01KGPHX2JNAWZ8VJZ25CRWP1ER=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-1 example-1-30day-lookback=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1-30-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8%D0%BB%D1%83%D0%BA%D0%B1%D1%8D%D0%BA h_01KGPHX8JMG7FMRS1MYFYS6JRV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1-30-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8%D0%BB%D1%83%D0%BA%D0%B1%D1%8D%D0%BA example-2-window-expired=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2-%D1%81%D1%80%D0%BE%D0%BA-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8%D1%81%D1%82%D1%91%D0%BA h_01KGPHXT83JHJ6J0APVN7NRJ3E=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-2-%D1%81%D1%80%D0%BE%D0%BA-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8%D1%81%D1%82%D1%91%D0%BA reengagement-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJ1ZMXXJJNCBB52CHY95Z2=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F reengagement-window%C2%A0item=reengagement-window-item h_01KGPJ58N3712E1NZ4E6JVGAY2=reengagement-window-item how-it-works::dafb60ec=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-2 h_01KGPJFG3X578XCP5X353RRVR1=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-2 example-within-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2-%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%85-%D0%BE%D0%BA%D0%BD%D0%B0 h_01KGPJG6WSYX2R0VVQYXXWZSMA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2-%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%85-%D0%BE%D0%BA%D0%BD%D0%B0 h_01KGPJ58N3QH9RKXTVZXCZ1WGW=inactivity-window-for-reengagement how-it-works::4a4cf0f=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-3 h_01KGPJK3H2JF7PV1ATQB3TE9AX=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-3 example-7day-inactivity-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BD%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01KGPJKDMY4FRAJSMHE19GGJCA=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%BD%D0%B5%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8 reacquisition-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJMJDX83SBA77A7BSRZ87V=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPJPC0QXYFD6Q09XF7T3XA9=inactivity-window-reacquisition how-it-works::9c91010b=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-4 h_01KGPJV8EJR94H1P7GZXMP8HSR=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-4 example-90day-window=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BE%D0%BA%D0%BD%D0%BE-90-%D0%B4%D0%BD%D0%B5%D0%B9 h_01KGPJVHCNBZHD9ZXW288CGG9H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BE%D0%BA%D0%BD%D0%BE-90-%D0%B4%D0%BD%D0%B5%D0%B9 h_01KGPJPC0QY2726Z583AQ7G5W2=reacquisition-event how-it-works::587eebec=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-5 h_01KGPJY5PA9907PXBRC2QHNJ6T=%D0%BA%D0%B0%D0%BA-%D1%8D%D1%82%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-5 example-reacquisition-event-sign_in=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F--sign_in h_01KGPJYWG31QJ1G5A09QC00AMY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F--sign_in attribution-window=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPK8H7P5AT59S0GQ9ZK0F01=%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KGPK1CSV5XGKHX3XVS37QFKS=time-period excluded-domains=%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01KGPKA56KQRJKRS54HBR50NJN=%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01KGPKCY1EBCMYDDYS6SZEK1ZR=domain-types primary-required-automatic=primary-%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5 h_01KGPKJQ7M82KW5VE9ESYNNFEQ=primary-%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5 internal-optional=%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KGPKJV9B2BHDR64JD24VHH1X=%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE external-optional=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KGPKJZQYZESHHH3D0NA2WC9F=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B5-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE external-listed-by-you=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-%D0%B2%D0%B0%D0%BC%D0%B8 h_01KGPKK4THXQ88AXT58GZ2MHHE=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-%D0%B2%D0%B0%D0%BC%D0%B8 external-listed-by-appsflyer=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-appsflyer h_01KGPKK96ZAZSKVPBX60FC888X=%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%8B-appsflyer h_01KGPKCY1ETKF1NQ2BP6Z3JH4T=adding-excluded-domains h_01KGPKCY1EE01631ZEYGC6FEJH=requirements-and-validation domain-format=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 h_01KGPKKXRA59A4RDY4QE1M0Q66=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 examples=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B h_01KGPKM213203KA8CEBHZ9KJP3=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B limits=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGPKM8AMQ5BA88ZCSTRJ2JV7=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F migrating-from-peoplebased-attribution-pba=%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9-pba h_01KGPKPGSF3VSBTQJR6JN80BF4=%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4-%D1%81-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5-%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9-pba h_01KGPKQPWC1GYYGYYD6PCDWX29=key-differences h_01KGPKQPWD00B08Z76ZYGRP4AT=migration-steps" />

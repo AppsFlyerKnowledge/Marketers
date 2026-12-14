@@ -20,14 +20,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2013-08-22T16:09:08Z'
-  edited_at: '2026-08-19T00:15:07Z'
+  edited_at: '2026-12-10T14:07:10Z'
   id: 207032066
   locale: ru
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/ru/articles/207032066
 ---
-> **At a glance:** **Краткий обзор:** Работайте вместе с разработчиком вашего мобильного или CTV-приложения, чтобы интегрировать и установить SDK (пакет средств разработки ПО) в приложения для Android или iOS. После завершения основных задач интеграции ваше приложение будет готово к атрибуции установок и измерению внутренних событий приложения.
+> **At a glance:** Совместно с разработчиком мобильного или CTV-приложения интегрируйте и установите SDK в приложения для Android или iOS. После завершения основных задач интеграции ваше приложение будет готово к атрибуции установок и измерению внутренних событий приложения.
 
 <div id="implementing-the-dev-key-in-your-app" />
 
@@ -41,7 +41,7 @@ AppsFlyer использует ключ разработчика для уник
 
 Перед тем как разработчик сможет установить и интегрировать SDK (пакет средств разработки ПО), вам необходимо получить ключ разработчика.
 
-1. В AppsFlyer в боковом меню выберите **Настройки** > **Настройки приложения**.
+1. В AppsFlyer в боковом меню выберите **Настройки** > **Настройки приложения**> **Управление ключом разработчика**.
 2. Скопируйте свой ключ разработчика и отправьте его вашему мобильному разработчику.
 
    <Image align="center" alt="" src="https://files.readme.io/5078fdabbcce4d3977f3d32351b61bacbc8af406a68911f2c6b4cdca458712a5-30603573703057.png" />
@@ -66,7 +66,7 @@ AppsFlyer использует ключ разработчика для уник
 Однако для соблюдения правил защиты данных, таких как GDPR и CCPA, часто требуется отсрочить отправку данных в AppsFlyer до получения согласия пользователя на передачу своей информации.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 <div id="starting-the-sdk-in-android-native" />
 
@@ -78,8 +78,8 @@ AppsFlyer использует ключ разработчика для уник
 
 Выберите, запускать ли SDK (пакет средств разработки ПО) в глобальном классе `Application` или в классе `Activity`:
 
-* **Запустите SDK (пакет средств разработки ПО) в глобальном классе** **: Обычно инициализация SDK (пакет средств разработки ПО) в глобальном классе или подклассе `Application` считается хорошей практикой, так как класс `Application` загружается и инициализируется до отображения UI Приложения. Это гарантирует, что SDK (пакет средств разработки ПО) может быть запущен в любых условиях, включая диплинкинг.**
-* <strong>Запустите SDK (пакет средств разработки ПО) в классе</strong> (отложенный запуск)<strong> , чтобы пользователи могли дать согласие на обмен данными. Это связано с тем, что для получения согласия пользователя требуется UI, который отображается в классе `Activity`.</strong>
+* **Запустите SDK в глобальном** `Application` **классе:** Обычно SDK рекомендуется инициализировать в глобальном классе или подклассе `Application` , поскольку класс `Application` загружается и инициализируется до отображения интерфейса приложения. Это обеспечит запуск SDK в любом сценарии, в том числе при диплинкинге.
+* **Запустите SDK в классе** `Activity` **(отложенный запуск),** чтобы пользователи могли дать согласие на передачу данных. Это связано с тем, что для получения согласия пользователя требуется пользовательский интерфейс (UI), отображаемый в `Activity` классе.
 
 <div id="android-developer-instructions" />
 
@@ -93,7 +93,7 @@ AppsFlyer использует ключ разработчика для уник
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 <div id="starting-the-sdk-in-ios" />
 
@@ -120,8 +120,8 @@ SDK (пакет средств разработки ПО) предоставля
 * Сколько секунд должно пройти до отправки данных в AppsFlyer?
 * Ссылки для разработчиков:
   * [Запуск iOS SDK (пакет средств разработки ПО)](https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#starting-the-ios-sdk) для руководства разработчика и справочной информации о запуске SDK.
-  * [Настройка поддержки App Tracking Transparency (ATT)](/docs/basic-sdk-integration-guide#configure-app-tracking-transparency-att-support) для получения информации о том, как поток данных метода [взаимодействует с фреймворком iOS ATT](/docs/basic-sdk-integration-guide#configure-app-tracking-transparency-att-support)
-  * [Включение поддержки App Tracking Transparency (ATT)](https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#enabling-app-tracking-transparency-att-support) для руководства разработчика и справочной информации по
+  * [Настройка поддержки App Tracking Transparency (ATT)](/docs/basic-sdk-integration-guide#configure-app-tracking-transparency-att-support) — информация о потоке данных метода `waitForATTUserAuthorization` и о том, как он взаимодействует с фреймворком ATT в iOS
+  * [Включение поддержки App Tracking Transparency (ATT)](https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#enabling-app-tracking-transparency-att-support) — руководство для разработчиков и справочная информация о методе `waitForATTUserAuthorization`
 
 </Tab>
 
@@ -137,7 +137,7 @@ SDK (пакет средств разработки ПО) предоставля
 
 </Tab>
 
-<Tab title="iOS native UnityReact Native">
+<Tab title="React Native">
 
 <div id="starting-the-sdk-in-react" />
 
@@ -200,11 +200,9 @@ API [Google Play Install Referrer](https://developer.android.com/google/play/ins
 
 Рекомендуется предоставить разработчику [указания по добавлению API Google Play Install Referrer](https://developer.android.com/google/play/installreferrer/library).
 
-<div id="gaid" />
+#### GAID
 
-#### ГАИД
-
-Начиная с версии SDK (пакет средств разработки ПО) 4.8.0, AppsFlyer автоматически собирает этот идентификатор устройства.
+Начиная с SDK 4.8.0, AppsFlyer автоматически собирает этот идентификатор устройства.
 
 </Accordion>
 
@@ -218,7 +216,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
   * Ручной сбор данных: Приложение передает IMEI или идентификатор Android в SDK (пакет средств разработки ПО) с использованием API `setImeiData` или `setAndroidIdData` (см. раздел о функции на вкладках ниже). SDK (пакет средств разработки ПО) отправляет данные на серверы AppsFlyer.
 
     <Tabs>
-    <Tab title="Android iOS">
+    <Tab title="Нативный Android">
 
     См. справочник по Android SDK:
 
@@ -240,7 +238,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
   * Дайте согласие на сбор идентификатора устройства: Принудительно осуществляет сбор IMEI или идентификатора Android с использованием setCollectIMEI и setCollectAndroidID (см. раздел о функции на вкладках ниже).
 
     <Tabs>
-    <Tab title="Android iOS">
+    <Tab title="Нативный Android">
 
     См. справочник по Android SDK:
 
@@ -258,7 +256,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 
     </Tab>
 
-    <Tab title="Android native UnityReact Native">
+    <Tab title="React Native">
 
     См. справочник по React Native:
 
@@ -284,7 +282,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 Начиная с iOS 14.5, для сбора IDFA требуется согласие пользователя. На практике это означает, что доступ к IDFA регулируется фреймворком [**App Tracking Transparency**](https://developer.apple.com/documentation/apptrackingtransparency) (ATT). На Устройствах iOS 14+ SDK (пакет средств разработки ПО) использует фреймворк ATT для получения доступа к идентификатору устройства IDFA. Для введения в ATT см. <Anchor target="_blank" href="/marketers/ru/docs/about-att-and-skan#att-principles">принципы ATT</Anchor>.
 
 <Tabs>
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 См. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#enabling-app-tracking-transparency-att-support">инструкции для разработчиков по внедрению ATT</Anchor> в хабе для разработчиков.
 
@@ -297,7 +295,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 </Tab>
 </Tabs>
 
-Когда Атрибуция осуществляется с использованием IDFA, важно, чтобы IDFA был отправлен при **первом запуске. `waitForATTUserAuthorization`По этой причине SDK (пакет средств разработки ПО) предоставляет метод `waitForATTUserAuthorization`.**
+Когда Атрибуция осуществляется с использованием IDFA, важно, чтобы IDFA был отправлен при **первом запуске.** По этой причине SDK предоставляет `waitForATTUserAuthorization` метод.
 
 <div id="waitforattuserauthorization-overview" />
 
@@ -305,13 +303,13 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 
 > 🚧 **Important**
 >
-> Не вызывайте `waitForATTUserAuthorization`, если вы не собираетесь использовать запрос ATT.
+> Не вызывайте waitForATTUserAuthorization , если не планируете показывать запрос ATT.
 
 `waitForATTUserAuthorization` позволяет вам настроить, как долго SDK (пакет средств разработки ПО) должен ожидать статус ATT перед передачей данных на серверы AppsFlyer.
 
 <Image align="center" alt="" src="https://files.readme.io/a41e66c5aa23d2c673aba5b06589dcc24d34175e90900a8232343272ecca427c-30603573710993.png" />
 
-Когда пользователь запускает Приложение, статус ATT — **не определен.** В течение [тайм-аута SDK (пакет средств разработки ПО) временно сохраняет событие запуска и последующие события в Приложении в памяти, аналогично тому, как записываются](https://dev.appsflyer.com/hc/docs/in-app-events-sdk#offline-in-app-events) [офлайн-события](https://dev.appsflyer.com/hc/docs/in-app-events-sdk#offline-in-app-events):
+Когда пользователь запускает Приложение, статус ATT — **не определен.** В течение тайм-аута `waitForATTUserAuthorization` SDK сохраняет в памяти событие запуска и последующие события в приложении — аналогично тому, как [регистрируются офлайн-события](https://dev.appsflyer.com/hc/docs/in-app-events-sdk#offline-in-app-events):
 
 * Если пользователь **дает согласие** на запрос ATT (сбор IDFA):
   * SDK добавляет IDFA к закэшированным событиям.
@@ -319,9 +317,9 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 * Если пользователь **отклоняет** запрос ATT: SDK запускается и отправляет события без IDFA без ожидания окончания тайм-аута.
 * Если тайм-аут заканчивается, а статус ATT остается **не определен:** SDK запускается и отправляет закэшированные события без IDFA.
 
-**Соображения**
+**Учитывайте следующее**
 
-* Вызов  без предварительной настройки [приведет к отправке запусков и событий без IDFA для Устройств на iOS 14 и выше.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/3547037-requesttrackingauthorization)
+* Если вызвать [`requestTrackingAuthorization`](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/3547037-requesttrackingauthorization) без настройки `waitForATTUserAuthorization` , данные о запусках и событиях на устройствах с iOS 14 и выше будут отправлены без IDFA.
 * Если пользователь переводит Приложение в фоновый режим в течение тайм-аута:
   * Таймер приостанавливается, пока Приложение не вернется на передний план.
   * События временно сохраняются в памяти.
@@ -343,7 +341,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 После подготовки вашего сообщения предоставьте его разработчику вместе с инструкциями по его внедрению.
 
 <Tabs>
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 См. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/integrate-ios-sdk#customizing-the-att-consent-dialog">инструкции для разработчиков по настройке окна согласия на ATT</Anchor> в хабе для разработчиков.
 
@@ -364,7 +362,7 @@ AppsFlyer поддерживает атрибуцию в контексте ст
 >
 > Для полной поддержки атрибуции SKAN обновите iOS SDK (пакет средств разработки ПО) до версии V6.2.3+.
 
-SKAN — это класс, используемый iOS для проверки установок приложений, инициированных рекламодателями. Процесс проверки установки приложения включает в себя приложение-источник и рекламируемое приложение.
+SKAN — это класс, используемый iOS для проверки установок приложений, инициированных рекламодателями. В процессе валидации установки приложения участвуют приложение-источник и продвигаемое приложение.
 
 Приложение-источник — это приложение, участвующее в рекламных кампаниях и показывающее рекламу из рекламной сети. Настройка вашего приложения для показа рекламы не входит в задачи SDK AppsFlyer. Для настройки следуйте [инструкциям Apple](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_a_source_app).
 
@@ -375,12 +373,12 @@ SKAN — это класс, используемый iOS для проверки
 * Маркетолог должен настроить измерение SKAN в AppsFlyer. Разработчику не нужно предпринимать никаких действий.
 * SDK AppsFlyer автоматически вызывает необходимые API SKAN.
 * Обязательно отключите вызовы SKAN в других SDK, если вы полагаетесь на AppsFlyer для атрибуции SKAN.
-* Никаких дополнительных действий или процесса регистрации в магазине приложений ни от разработчика, ни от маркетолога не требуется.
+* В магазине приложений не требуется каких-либо действий или регистраций со стороны разработчика или маркетолога.
 
 Чтобы отключить атрибуцию SKAN, попросите разработчика выключить её в SDK.
 
 <Tabs>
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 Чтобы отключить атрибуцию SKAN, используйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk-reference-appsflyerlib#disableskadnetwork">`disableSKAdNetwork`</Anchor>
 
@@ -392,7 +390,7 @@ SKAN — это класс, используемый iOS для проверки
 
 </Tab>
 
-<Tab title="Примечание">
+<Tab title="React Native">
 
 Чтобы отключить атрибуцию SKAN, используйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/rn_api#disableskad">`disableSKAd`</Anchor>
 
@@ -421,13 +419,13 @@ SKAN — это класс, используемый iOS для проверки
 Вы можете отправлять доход с любым внутренним событием. Обязательно используйте параметр **af\_revenue** для включения выручки. Это единственный параметр события, который AppsFlyer считает реальной выручкой на дэшборде и в отчетах о необработанных данных. <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">Подробнее</Anchor>.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 Инструкции для разработчиков по определению событий дохода см. [здесь](https://dev.appsflyer.com/hc/docs/in-app-events-android#logging-revenue).
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 Инструкции для разработчиков по определению событий дохода см. [здесь](https://dev.appsflyer.com/hc/docs/in-app-events-ios#logging-revenue).
 
@@ -511,11 +509,11 @@ OneLink — это решение AppsFlyer для многоплатформе�
 
 | Метод | Кто участвует? | Возврат результатов | Метод извлечения | Данные атрибуции | Данные глубинных ссылок | Доступность |
 | --- | --- | --- | --- | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">**push**</Anchor> | • Маркетолог • Бэкенд-разработчик | Обычно в течение нескольких минут | Обработка на стороне сервера | Д | Н | Категория "Премиум" |
+| <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">**Push API**</Anchor> | • Маркетолог • Бэкенд-разработчик | Обычно в течение нескольких минут | Обработка на стороне сервера | Д | N | Категория "Премиум" |
 | <Anchor target="_blank" href="/marketers/ru/docs/pull-api-raw-data">**Pull API**</Anchor> | • Маркетолог • Бэкенд-разработчик | • Периодически (не в режиме реального времени). • Вы можете запланировать загрузку отчетов с необработанными данными. | Обработка на стороне сервера | Д | Д | Категория "Премиум" для отчетов по необработанным данным |
-| <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">**Отчет Data Locker**</Anchor> | • Маркетолог • Бэкенд-разработчик | Почасовые отчеты доступны в течение 1–3 часов. | Облачное хранилище через один из следующих вариантов: • Владельческое хранилище AppsFlyer на AWS • Хранилище, принадлежащее вам (AWS или GCS) | Д | Д | Категория "Премиум" |
-| <Anchor target="_blank" href="/marketers/ru/docs/conversion-data-payloads-and-scenarios#обзор">**Получение данных о конверсиях (GCD)**</Anchor> | • Маркетолог • Мобильный разработчик <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#legacy-use-only-gcd-api-for-deep-linking">См. документацию разработчика</Anchor> | До 5 секунд | SDK (пакет средств разработки ПО) | Д | Д | Все аккаунты |
-| <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template">**Унифицированный диплинкинг (UDL)**</Anchor> | • Маркетолог • Мобильный разработчик <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">См. документацию разработчика</Anchor> | До 1 секунды | SDK (пакет средств разработки ПО) | Н | Д | Все аккаунты |
+| <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">**Data Locker**</Anchor> | • Маркетолог • Бэкенд-разработчик | Почасовые отчеты доступны в течение 1–3 часов. | Облачное хранилище через один из следующих вариантов: • Владельческое хранилище AppsFlyer на AWS • Хранилище, принадлежащее вам (AWS или GCS) | Д | Д | Категория "Премиум" |
+| <Anchor target="_blank" href="/marketers/ru/docs/conversion-data-payloads-and-scenarios#обзор">**Получение данных о конверсиях (GCD)**</Anchor> | • Маркетолог • Мобильный разработчик <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#legacy-use-only-gcd-api-for-deep-linking">См. документацию разработчика</Anchor> | До 5 секунд | SDK | Д | Д | Все аккаунты |
+| <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template">**Унифицированный диплинкинг (UDL)**</Anchor> | • Маркетолог • Мобильный разработчик <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">См. документацию разработчика</Anchor> | До 1 секунды | SDK | N | Д | Все аккаунты |
 
 Обратите внимание на следующее для пользователей iOS 14.5+, не давших согласия:
 
@@ -545,4 +543,4 @@ OneLink — это решение AppsFlyer для многоплатформе�
 >
 > * Обзор платформ CTV, ПК и консолей
 
-<div data-zendesk-anchors="retrieving-the-dev-key=%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HAWCK9K4QBRE74JAS8Q7MEXW=%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 retrieve-the-dev-key=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0 h_01HHHKTARNPQTBXQ6CQGEHMJRG=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0 embed-the-dev-key=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D1%83 h_01HHHKXMBGV6EM0CCW842RQQZ6=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D1%83 where-to-start-the-sdk=%D1%81-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sdk h_01HAWCK9K4MBS0F0HE6QE1W1AN=%D1%81-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sdk starting-the-sdk-in-android=%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2-%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9-%D1%81%D1%80%D0%B5%D0%B4%D0%B5-android h_01HAWCK9K45HCJEDRW761WHKES=%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2-%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9-%D1%81%D1%80%D0%B5%D0%B4%D0%B5-android select-in-what-class-to-start-the-sdk=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%B2-%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%BC-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D0%B7%D0%B0%D0%BF%D1%83%D1%89%D0%B5%D0%BD-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE h_01HAWCK9K428SDFBFCCSZ15X9J=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%B2-%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%BC-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D0%B7%D0%B0%D0%BF%D1%83%D1%89%D0%B5%D0%BD-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE android-developer-instructions=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-android h_01HAWCK9K4XR1HZHP7Y15Q2Q4N=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-android h_01HAWCK9K4693729EX1WYFR6XT=starting-the-sdk-in-ios h_01HAWCK9K4QSBP874RX2ZRA7EB=delay-the-sdk-start-in-ios h_01HAWCK9K4VHDFB9CYHC144BZN=ios-developer-instructions h_01JQ73M8DWMVQ98V1DQMPT0316=starting-the-sdk-in-Unity h_01JQ73M8DW350GBH9P52W4516V=starting-the-sdk-in-react select-the-optoutin-scenario::ae4c6e25=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8E-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HAWCK9K4EXBA2F0BPVBXFAMG=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8E-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F h_01HAWCK9K41T5GGWDB3ABYGRHW=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F google-play-install-referrer=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2-google-play h_01HAWCK9K4V91MPQHXDZBD0HKR=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2-google-play gaid=%D0%B3%D0%B0%D0%B8%D0%B4 h_01HAWCK9K4YD8CYQDB2YRA8W1F=%D0%B3%D0%B0%D0%B8%D0%B4 waitforattuserauthorization-overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-waitforattuserauthorization h_01HAWCK9K5JHDWS8KTBTTGSS9G=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-waitforattuserauthorization recording-inapp-events=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HAWCK9K5ZZYQR8KPCWANZEA5=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F deep-linking-with-onelink=%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink h_01HAWCK9K5PK9RE7WZQVCY97KC=%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink accessing-attribution-and-deep-linking-data=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 h_01HAWCK9K5ACPZ2WKBTVR3VVTD=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 testing-your-sdk-integration=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk h_01HAWCK9K6JQ33T32RYKYH20P1=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk" />
+<div data-zendesk-anchors="retrieving-the-dev-key=%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HAWCK9K4QBRE74JAS8Q7MEXW=%D0%B2%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 retrieve-the-dev-key=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0 h_01HHHKTARNPQTBXQ6CQGEHMJRG=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0 embed-the-dev-key=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D1%83 h_01HHHKXMBGV6EM0CCW842RQQZ6=%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-%D0%BA%D0%BB%D1%8E%D1%87-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D1%83 where-to-start-the-sdk=%D1%81-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sdk h_01HAWCK9K4MBS0F0HE6QE1W1AN=%D1%81-%D1%87%D0%B5%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sdk starting-the-sdk-in-android=%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2-%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9-%D1%81%D1%80%D0%B5%D0%B4%D0%B5-android h_01HAWCK9K45HCJEDRW761WHKES=%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2-%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9-%D1%81%D1%80%D0%B5%D0%B4%D0%B5-android select-in-what-class-to-start-the-sdk=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%B2-%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%BC-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D0%B7%D0%B0%D0%BF%D1%83%D1%89%D0%B5%D0%BD-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE h_01HAWCK9K428SDFBFCCSZ15X9J=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%B2-%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%BC-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D0%B7%D0%B0%D0%BF%D1%83%D1%89%D0%B5%D0%BD-sdk-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D0%BF%D0%BE android-developer-instructions=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-android h_01HAWCK9K4XR1HZHP7Y15Q2Q4N=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-android h_01HAWCK9K4693729EX1WYFR6XT=starting-the-sdk-in-ios h_01HAWCK9K4QSBP874RX2ZRA7EB=delay-the-sdk-start-in-ios h_01HAWCK9K4VHDFB9CYHC144BZN=ios-developer-instructions h_01JQ73M8DWMVQ98V1DQMPT0316=starting-the-sdk-in-Unity h_01JQ73M8DW350GBH9P52W4516V=starting-the-sdk-in-react select-the-optoutin-scenario::ae4c6e25=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8E-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 h_01HAWCK9K4EXBA2F0BPVBXFAMG=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8E-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8 attribution=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F h_01HAWCK9K41T5GGWDB3ABYGRHW=%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8F google-play-install-referrer=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2-google-play h_01HAWCK9K4V91MPQHXDZBD0HKR=%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D0%BB-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2-google-play h_01HAWCK9K4YD8CYQDB2YRA8W1F=gaid waitforattuserauthorization-overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-waitforattuserauthorization h_01HAWCK9K5JHDWS8KTBTTGSS9G=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-waitforattuserauthorization recording-inapp-events=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HAWCK9K5ZZYQR8KPCWANZEA5=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F deep-linking-with-onelink=%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink h_01HAWCK9K5PK9RE7WZQVCY97KC=%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-onelink accessing-attribution-and-deep-linking-data=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 h_01HAWCK9K5ACPZ2WKBTVR3VVTD=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF-%D0%BA-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B4%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0 testing-your-sdk-integration=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk h_01HAWCK9K6JQ33T32RYKYH20P1=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-sdk" />

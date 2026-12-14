@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2023-04-13T08:28:00Z'
-  edited_at: '2026-10-19T14:18:37Z'
+  edited_at: '2026-12-10T14:14:06Z'
   id: 14504812967057
   locale: ru
   section: Promoting Console apps
@@ -40,19 +40,19 @@ x-zendesk:
 
 В следующей таблице перечислены задачи, необходимые для интеграции приложения Xbox с AppsFlyer.
 
-| Выручка | Действия | Кто участвует |
+| Задача | Действия | Кто задействован |
 | --- | --- | --- |
-| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создание аккаунта</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте приложение Xbox в AppsFlyer</Anchor></li></ul> | Маркетолог |
-| Интеграция API с вашим приложением (через S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Интегрируйте API AppsFlyer</Anchor> в свое приложение с помощью команд, чтобы передавать в AppsFlyer отчеты о следующих событиях.<ul><li>Первое открытие</li><li>События в приложении</li><li>Sessions (Сеансы)</li></ul>**Внимание**:<ul><li>О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.</li><li>Для параметра `device_ids` выберите тип `custom`.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer.</li></ul>Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor> | Разработчик приложения |
+| Настройка приложения | <ul><li><Anchor target="_blank" href="https://www.appsflyer.com/get-started/">Создайте аккаунт AppsFlyer</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/user-management">Добавьте пользователей аккаунта с соответствующими разрешениями</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer">Добавьте приложение Xbox в AppsFlyer</Anchor></li></ul> | Маркетолог |
+| Интеграция API с вашим приложением (через S2S) | <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-4">Интегрируйте API AppsFlyer</Anchor> в свое приложение с помощью команд, чтобы передавать в AppsFlyer отчеты о следующих событиях.<ul><li>Первое открытие</li><li>События в приложении</li><li>Сеансы</li></ul>**Примечание**:<ul><li>О первых открытиях приложения необходимо сообщать перед внутренними событиями и сеансами приложения.</li><li>Для параметра `device_ids` выберите тип `custom`.</li><li>Отправляйте события с помощью API. Сообщите разработчику, какие события нужно отправить. Убедитесь, что при настройке API вы задали и сопоставили события для отправки в AppsFlyer. .</li></ul>Чтобы сообщать о взаимодействиях с собственными каналами, интегрируйте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_impression-app-platform-app-id">API взаимодействия по показам.</Anchor> | Разработчик приложений |
 | Настройка отчетов | <Anchor target="_blank" href="/marketers/ru/docs/ctv-pc-and-console-platform-attribution-concepts#доступность-данных">Узнайте о доступности данных на дэшбордах и в отчетах</Anchor> | Маркетолог/инженер по обработке и анализу данных |
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| Специфика | Специфика |
+| Характеристика | Примечания |
 | --- | --- |
-| Обязательный | В настоящее время не поддерживается |
+| Ретаргетинг | В настоящее время не поддерживается |
 | Данные о затратах | Данные о затратах должны быть отправлены через <Anchor target="_blank" href="/marketers/ru/docs/import-cost-data">импорт данных о затратах</Anchor> методом загрузки файла по электронной почте. |
 
 </Accordion>

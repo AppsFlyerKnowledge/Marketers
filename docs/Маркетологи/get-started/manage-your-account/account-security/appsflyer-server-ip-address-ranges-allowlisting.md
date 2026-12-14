@@ -20,7 +20,7 @@ x-zendesk:
     - Platform essentials
     - Ad Networks
   created_at: '2015-12-24T11:30:11Z'
-  edited_at: '2026-08-19T00:16:32Z'
+  edited_at: '2026-12-09T14:23:13Z'
   id: 207447093
   locale: ru
   section: Account security
@@ -40,7 +40,7 @@ x-zendesk:
 * Отправка постбэков
 * Отправка сообщений Push API
 
-Если вы используете устройства защиты периметра сети, такие как межсетевые экраны и прокси-серверы, попросите службу безопасности внести IP-адреса из <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzJqwOhIkSV0Mbnu4DZOx2eWKAd8OPRUNCu2REjz9z9qonI5ZDlHl6kGd1KAXopaDbf1MzuNXjeVj-/pub?gid=0&single=true&output=csv">этого файла</Anchor> в список разрешенных.
+Если вы используете устройства защиты периметра сети, такие как межсетевые экраны и прокси-серверы, попросите службу безопасности внести IP-адреса AppsFlyer, указанные в <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzJqwOhIkSV0Mbnu4DZOx2eWKAd8OPRUNCu2REjz9z9qonI5ZDlHl6kGd1KAXopaDbf1MzuNXjeVj-/pub?gid=0&single=true&output=csv">этом списке разрешенных IP-адресов.</Anchor>
 
 16 февраля 2022 года мы отключили старые IP-адреса и удалили их из списка разрешенных адресов.
 

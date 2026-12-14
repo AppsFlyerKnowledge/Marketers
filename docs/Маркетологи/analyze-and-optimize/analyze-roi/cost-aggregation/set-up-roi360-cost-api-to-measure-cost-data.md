@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2020-05-19T12:50:13Z'
-  edited_at: '2026-10-28T13:47:28Z'
+  edited_at: '2026-12-10T13:53:48Z'
   id: 360008850257
   locale: ru
   section: Cost aggregation
@@ -90,7 +90,7 @@ ROI360 позволяет измерять расходы как на уровн
 
 </Accordion>
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+<div id="select-ad-accounts-for-google-meta-and-tiktok---beta-phase" />
 
 > 📘 **Note**
 >
@@ -120,21 +120,13 @@ ROI360 позволяет измерять расходы как на уровн
 1. На вкладке **Затраты** интегрированного партнера перейдите в раздел **Сопоставление идентификаторов сайтов** и выберите конфигурацию из выпадающего меню.
 2. Нажмите **Сохранить затраты**. Изменения вступают в силу со следующего дня по UTC.
 
-<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
-
-<div id="view-status-in-cost-tab" />
-
-<div id="view-status-in-cost-settings" />
-
-<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
-
-<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
-
 <div id="h_01M43Y9WQ804YMN8TZ7HGYSQH7" />
 
-<div id="cost-integration-and-agencies" />
+<div id="notes" />
 
-<div id="view-cost-api-status" />
+<div id="ad-account-with-removed-status" />
+
+<div id="edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok" />
 
 <div id="edit-and-delete-an-integration" />
 
@@ -229,7 +221,7 @@ ROI360 позволяет измерять расходы как на уровн
 | Активный | Интеграция активирована и успешно подключена к медиаисточнику. |
 | API не возвращает соответствующие данные о затратах | Это может произойти потому, что:  <br />• Идентификатор кампании не был предоставлен, поэтому затраты не могут быть соотнесены с кампаниями.  <br />  <br />• Вы интегрировали другой рекламный аккаунт партнера при входе в систему партнера через AppsFlyer (например, другой аккаунт Meta Ads). Проверьте, что вы подключили нужный рекламный аккаунт партнера.  <br />  <br />• Одно из полей с учетными данными в интеграции затрат партнера является некорректным. Например, идентификатор пакета. Просмотрите и исправьте учетные данные интеграции.  <br />  <br />• Ваши кампании приостановлены, и данные отсутствуют. |
 | API партнера не отвечает | • Сервер интегрированного партнера не отвечает на запросы AppsFlyer.  <br />• Подождите 6 часов. Если сообщение о статусе не изменится, обратитесь в службу поддержки AppsFlyer. |
-| Недействительные учетные данные. | • AppsFlyer не может получить данные через API, так как учетные данные недействительны.  <br />• Повторно подключитесь, используя правильные учетные данные. |
+| Недействительные учётные данные. | • AppsFlyer не может получить данные через API, так как учетные данные недействительны.  <br />• Повторно подключитесь, используя правильные учетные данные. |
 | Свяжитесь со своим менеджером в рекламной сети, чтобы получить доступ к API отчетности. | Совместно с менеджером партнера включите интеграцию затрат в системе партнера. |
 | API партнера не возвращает данные. Проверьте интеграцию. | Это происходит, потому что:  <br />• Ваши кампании приостановлены, и данные отсутствуют. |
 | Ваш аккаунт не активирован в системе партнера для получения данных о затратах. | Свяжитесь с партнером. |
@@ -243,13 +235,13 @@ ROI360 позволяет измерять расходы как на уровн
 
 <Accordion title="Поддерживаемые медиаисточники">
 
-| Отображаемое имя | ID интеграции |
+| Отображаемое название | ID интеграции |
 | --- | --- |
 | AdAction3 | `adaction5_int` |
 | Adbloom | `adbloom_int` |
 | AdColony | `adcolony_int` |
 | AdGate Media | `adgatemedia_int` |
-| adjoe GmbH | `adjoe_int` |
+| adjoe GmbH | `adjoe` |
 | Adikteev Retargeting | `trademob_int` |
 | Apple Search Ads | `iossearchads_int` |
 | AppLift | `applift_int` |
@@ -265,7 +257,7 @@ ROI360 позволяет измерять расходы как на уровн
 | Domob | `domobc_int` |
 | DV360 | `dv360_int` |
 | GlobalWide Media | `globalwide_int` |
-| Google реклама | `googleadwords_int` |
+| Google Ads | `googleadwords_int` |
 | InMobi | `inmobi_int` |
 | InMobi DSP | `inmobidsp_int` |
 | Liftoff Influence | `jetfuelit_int` |
@@ -288,7 +280,23 @@ ROI360 позволяет измерять расходы как на уровн
 | TikTok | `tiktokglobal_int` |
 | TUNE | `hasoffers_int` |
 | Unity Ads | `unityads_int` |
-| X (Twitter) | `Twitter` |
+| X (Twitter) | `twitter` |
+
+<div id="h_01M43Y9WQ8H8ANPDEGYCH0T0MF" />
+
+<div id="view-status-in-cost-tab" />
+
+<div id="view-status-in-cost-settings" />
+
+<div id="h_01M43Y9WQ8ANZY2KNHKMV67YNY" />
+
+<div id="h_01M43Y9WQ89XKB2CN2EY4TG2AD" />
+
+<div id="cost-integration-and-agencies" />
+
+<div id="view-cost-api-status" />
+
+<div id="note-4" />
 
 > 📘 **Note**
 >

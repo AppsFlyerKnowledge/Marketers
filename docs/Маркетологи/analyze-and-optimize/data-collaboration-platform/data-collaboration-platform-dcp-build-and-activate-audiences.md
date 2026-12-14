@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-04-25T12:55:13Z'
-  edited_at: '2026-08-27T00:06:14Z'
+  edited_at: '2026-12-10T13:59:14Z'
   id: 24522739719057
   locale: ru
   section: Data Collaboration Platform
@@ -36,8 +36,8 @@ x-zendesk:
 
 Для создания аудиторий вам доступны следующие инструменты:
 
-* **Визуальный инструмент построения аудиторий:** визуальный инструмент построения аудиторий – это удобный инструмент, который позволяет пользователям без технических навыков создавать сегменты аудитории без навыков работы с SQL. Он позволяет выполнять развёрнутую сегментацию аудиторий в графическом интерфейсе.
-* **SQL-мастер создания аудиторий:** SQL-запрос, позволяющий выполнять запросы данных без ограничений. Требуется знание SQL.
+* [Визуальный конструктор аудиторий](/docs/data-collaboration-platform-dcp-build-and-activate-audiences#visual-audience-builder) — удобный инструмент, с помощью которого пользователи без технической подготовки создают сегменты аудитории, не зная SQL. Он позволяет выполнять развёрнутую сегментацию аудиторий в графическом интерфейсе.
+* [SQL-конструктор аудиторий](#sql-audience-builder) (требуются знания SQL) — SQL-запрос, который позволяет выполнять запросы к данным без ограничений. Требуется знание SQL.
 
 <div id="ai-audience-builder" />
 
@@ -69,7 +69,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **#connect-audience-to-media-partners**
+> 📘 **Примечание.**
 >
 > Убедитесь, что у вас есть разрешение на <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">Создание аудитории</Anchor>.
 
@@ -102,7 +102,7 @@ x-zendesk:
 
      > 📘 **Примечание**
      >
-     > * **Примечание:** Когда в обоих источниках есть пересекающиеся пользователи, на правой панели отображается краткая информация о пересечении источников, и показывается оценка количества пользователей, присутствующих в обоих источниках.
+     > * Если в обоих источниках есть одни и те же пользователи, на панели справа отображается сводка по пересечению источников с приблизительным количеством общих пользователей.
      > * Источники транзакционных данных будут недоступны в раскрывающемся списке источников. См. раздел [Работа с источниками транзакционных данных](#работа-с-источниками-транзакционных-данных) ниже.
 
 3. **Метод комбинирования данных:** Выберите, на основе каких данных вы хотите создавать аудитории:
@@ -177,7 +177,8 @@ DCP оценивает размер аудитории как диапазон �
 **Всего пользователей**  
 Показывает максимальное число уникальных пользователей, доступных во всех выбранных источниках до учета пересечений.
 
-Если у вас нет разрешения на активацию аудитории, аудитория отправляется вашему соавтору для активации с его стороны.
+**Вклад источников**  
+Показывает количество уникальных пользователей, которое дает каждый источник, и где эти источники пересекаются с другими.
 
 **Оценочный пул данных**  
 Показывает примерное число уникальных пользователей, общих для разных источников, и выражается как:
@@ -223,11 +224,11 @@ DCP оценивает размер аудитории как диапазон �
 
 <Accordion title="SQL-мастер создания аудиторий">
 
-Следуйте инструкции ниже, чтобы создать свои аудитории с помощью SQL-мастера создания аудиторий.
+**Чтобы создать аудиторию с помощью SQL-конструктора аудиторий, выполните следующие действия:**
 
 <div id="note-5" />
 
-> 📘 **Инструменты для создания аудиторий**
+> 📘 **Примечание.**
 >
 > Убедитесь, что у вас есть разрешение на <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">Создание аудитории</Anchor>.
 
@@ -271,7 +272,7 @@ DCP оценивает размер аудитории как диапазон �
 
 Используйте SQL-мастер для анализа данных и создания аудитории. Следующая таблица описывает разделы в SQL-мастере:
 
-| Раздел | Задайте детали |
+| Раздел | Описание |
 | --- | --- |
 | <span id="left-pane"></span>Левая панель | Показывает все доступные источники для создания вашей аудитории. Это могут быть ваши источники и те, которыми с вами поделились. Вы сможете просматривать только те источники, для которых у вас есть <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#grant-permissions-for-your-source">**Разрешение на создание аудитории**</Anchor>.<br /><br />Когда вы выбираете источник, он раскрывается и отображаются соответствующие столбцы. |
 | <span id="topmiddle-section-text-editor"></span>Средняя верхняя секция (редактор запросов) | Редактор запросов для написания ваших SQL-заявлений. |
@@ -286,7 +287,7 @@ DCP оценивает размер аудитории как диапазон �
 
 **Поддерживаемые шаблоны запросов**
 
-| Шаблон | Обзор |
+| Шаблон | Описание |
 | --- | --- |
 | <span id="single-transactional-source-with-aggregation"></span>Один транзакционный источник с агрегацией | Запрос, который агрегирует транзакционный источник в одну строку для каждого пользователя. Например, агрегирование записей о покупках, чтобы получить общее количество покупок для каждого пользователя. |
 | <span id="transactional-source-joined-to-a-profileuserlevel-source"></span>Транзакционный источник, объединенный с источником уровня профиля/пользователя | Допустимо, если транзакционная часть агрегируется до объединения. Например, агрегирование истории покупок по пользователю, а затем объединение результата с набором данных профиля клиента. |
@@ -308,11 +309,11 @@ DCP оценивает размер аудитории как диапазон �
 После создания аудитории активируйте ее там, где она может приносить результат. Выберите назначение, например медиапартнеров для таргетинга кампании или бакет облачного хранилища для последующего использования, и DCP будет ежедневно обновлять и доставлять аудиторию на основе последних данных источника и <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#разрешения-на-доступ">разрешений</Anchor>.
 
 * [**Подключить аудиторию к медиапартнёрам**](#h_01J8HNKQ08EVKXA75C9MZB7AW9) – платформы медиапартнёров включают в себя Meta Ads, Google Реклама и многие другие. Подключите свою аудиторию к медиапартнёрам, когда хотите запустить платные кампании, ремаркетинг или расширение по похожим аудиториям.
-* Подключите свою аудиторию к облачным сервисам, когда вам нужен файл в BI моделях, CDP или внутренних каналах обогащения.
+* [**Экспорт аудитории в облачное хранилище**](#export-to-cloud-storage) — подключите аудиторию к облачному хранилищу, если файл нужен в моделях BI, CDP или внутренних конвейерах обогащения данных.
 
 <div id="note-7" />
 
-> 📘 **О DCP**
+> 📘 **Примечание.**
 >
 > * Данные, отправляемые для активации, представляют собой список идентификаторов пользователей. Этот список постоянно обновляется и ежедневно отправляется в выбранные места назначения.
 > * С каждым обновлением исходных данных аудитория автоматически перенаправляется в выбранные назначения.
@@ -325,7 +326,7 @@ DCP оценивает размер аудитории как диапазон �
 
 <div id="note-8" />
 
-> 📘 **SQL инструмент для построения аудитории (требуется знание SQL)**
+> 📘 **Примечание.**
 >
 > * Если вы создаете аудиторию с использованием данных источника вашего соавтора, доступные вам варианты активации зависят от <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-sharing-permissions">разрешений</Anchor>, предоставленных вашим соавтором. Во время активации вам будут доступны только те партнеры активации, которых они разрешили для этого источника.
 > * Если ваш соавтор не предоставил вам разрешения на публикацию или экспорт аудиторий, вы все равно можете отправить запрос на активацию. В этом случае ваш запрос на активацию отправляется вашему соавтору для активации на его стороне.
@@ -343,7 +344,7 @@ DCP оценивает размер аудитории как диапазон �
    4. Нажмите **Войти с [название партнёра]**. Вы будете перенаправлены на страницу входа партнёра. Выберите аккаунт для получения аудитории. Затем вы будете перенаправлены обратно в диалоговое окно.
    5. Нажмите **Выбрать идентификатор аккаунта** и выберите соответствующий идентификатор аккаунта.
    6. Нажмите **Сохранить**.
-4. #export-audience-to-cloud-services
+4. Нажмите **Сохранить & отправить**.
 
 <Image align="center" alt="image (21).png" src="https://files.readme.io/bb7785936d3e79e18adffe31ca8121b5c0a65392508ef0aea76c7dc75e9ce9eb-43432561109777.png" />
 
@@ -359,14 +360,14 @@ DCP оценивает размер аудитории как диапазон �
 
 > 📘 **Примечание**
 >
-> Перед экспортом убедитесь, что ваш бакет облачного хранилища настроен и подключен к DCP. Отправляйте аудитории в свои облачные сервисы. Аудитория экспортируется в выбранный облачный сервис с помощью ваших подключений <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">Data Locker от AppsFlyer</Anchor>.
+> Перед экспортом убедитесь, что ваш бакет облачного хранилища настроен и подключен к DCP. Инструкции см. в статьях <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">Настройка облачных сервисов</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-add-connections">Добавление подключений</Anchor>.
 
 **Export audience to cloud.png**
 
 1. В конструкторе аудитории включите **Экспортировать аудитории в облако**.
 2. В раскрывающемся списке **Подключения к облачному хранилищу** выберите существующее подключение.
    * Если у вас еще нет подключения, нажмите **+ New cloud connection**. Диалоговое окно подключения открывается прямо на этой странице, без выхода из DCP. Нажмите **Сохранить и отправить**. Новое подключение выбирается автоматически.
-3. Нажмите **Сохранить и отправить**.
+3. Нажмите **Сохранить & отправить**.
 
 </Accordion>
 
@@ -382,8 +383,8 @@ DCP оценивает размер аудитории как диапазон �
 
 **Чтобы просматривать аудитории, связанные с совместной работой, и управлять ими:**
 
-1. /docs/data-collaboration-platform-dcp-build-and-activate-audiences#visual-audience-builder
-2. [**Скачать CSV-файл**](#export-audience-to-cloud-services): скачайте аудиторию в виде CSV-файла.  
+1. В DCP перейдите на вкладку **Collaborations** и выберите нужную совместную работу.
+2. Откройте раздел **Аудитории**.  
    <Image align="center" alt="Audiences section.png" src="https://files.readme.io/8f8170d6848da0158c7db76938bdb4fa64cb3a9702218fe549e6b6e859d64140-small-43777994824977.png" width="2836px" />
 
 **Что вы можете сделать на этой странице:**
@@ -397,7 +398,7 @@ DCP оценивает размер аудитории как диапазон �
     * Источники и метод объединения данных новой аудитории переносятся в заблокированном виде (их нельзя изменить); фильтры и места назначения активации переносятся как предварительно заполненные, но их можно полностью редактировать.
     * Дублирование недоступно для аудиторий, созданных в SQL-конструкторе аудиторий, а также для аудиторий со статусом "Invalid".
   * **Просмотр истории аудитории:** см. все случаи активации аудитории с такими деталями, как статус подключения и активации.
-  * [Удаление](#delete-an-audience): удаляет аудиторию.
+  * [**Удалить:**](#delete-an-audience) Удалить аудиторию.
   * **Пауза:** предотвращает обновление и повторную активацию аудитории при изменении источника данных.
 
 </Accordion>
@@ -413,10 +414,10 @@ DCP оценивает размер аудитории как диапазон �
 1. На вкладке **Совместные работы** нажмите на соответствующую работу.
 2. Нажмите на раздел **Аудитории** и найдите соответствующую аудиторию.
 3. Нажмите на значок меню с тремя точками, который появляется при наведении на аудиторию > **Редактировать**.
-4. В разделе Подключить и экспортировать (внизу страницы аудитории) включите соответствующий переключатель:
+4. В разделе **Подключить и экспортировать** (внизу страницы аудитории) включите соответствующий переключатель:
 
    * [Подключиться к медиапартнёрам](#connect-an-audience-to-media-partners)
-   * [Экспорт аудитории в облачные сервисы](#export-to-cloud-storage)
+   * [Экспорт в облачные сервисы](#export-to-cloud-storage)
 
 </Accordion>
 
@@ -454,7 +455,7 @@ DCP оценивает размер аудитории как диапазон �
 
 Вы также можете просмотреть статус **Истории загрузки** по аудитории.
 
-Как просмотреть историю загрузки:
+**Чтобы просмотреть историю загрузок:**
 
 Нажмите на ниспадающее меню рядом с конкретной аудиторией и выберите **Просмотреть историю**.
 
@@ -470,4 +471,4 @@ DCP оценивает размер аудитории как диапазон �
 
 </Accordion>
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D1%85-dcp h_01HWG1P909NHBXC5VF23BDVVPH=%D0%BE%D0%B1-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D1%85-dcp key-features=%D0%B2%D1%8B%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D1%8E-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E h_01HWG5B2MEJH7M8E9BWA3FQFQ2=%D0%B2%D1%8B%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D1%8E-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E 01KFDX0R4BYSTE1V5G7ATQ6FZS=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=connect-audience-to-media-partners step-1-join-sources=%D1%88%D0%B0%D0%B3-1-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8-%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01HWFRRGP99KKGBSQ6QB10RD26=%D1%88%D0%B0%D0%B3-1-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8-%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01KT94AC4N81MBE0DAT7TX2QA7=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 step-2-build-audiences=2-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HWFRRPFTCFGEHY1AW8G4VMY4=2-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01JSEPSRF3FFJJ4S20GJJPJVWF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 summary-rightside-preview-pane=%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0 h_01KBMPR7BHCTTVE8DR1TCRYAHJ=%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0 h_01KBMPK2HXMZ6YNQMJTST9BD8Y=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_transactional-data-visual-builder=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 working-with-transactional-data-sources=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 step-1-set-details=%D0%B7%D0%B0%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 h_01HWG9VX0QB3GFZDARAT5QKHV0=%D0%B7%D0%B0%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 step-2-build-query=%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81 h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81 h_01KT6SCS53699DZXE4EF92WC44=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 the-sql-audience-builder=sql-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HZM9P2GNCPGJDEA51HCV1Y99=sql-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_transactional-data-sql-patterns=%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-sql-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D1%85 transactional-data-in-sql-queries=%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-sql-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D1%85 send-audience-for-activation=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8 h_01HZMCHKMVXRWK7RXZ7NN65JQX=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8 h_01HZMCRJBBXFEV6JXEHGFXZDZW=%D0%BE-dcp h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=sql-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-%D1%82%D1%80%D0%B5%D0%B1%D1%83%D0%B5%D1%82%D1%81%D1%8F-%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5-sql h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 manage-audiences=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D0%BC%D0%B8 h_01HZPWTG23YQ5Y1GAPXT65DK07=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D0%BC%D0%B8 h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D1%85-dcp h_01HWG1P909NHBXC5VF23BDVVPH=%D0%BE%D0%B1-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D1%85-dcp key-features=%D0%B2%D1%8B%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D1%8E-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E h_01HWG5B2MEJH7M8E9BWA3FQFQ2=%D0%B2%D1%8B%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%B2%D0%BE%D1%8E-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E 01KFDX0R4BYSTE1V5G7ATQ6FZS=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 h_01HWG62BA9X4VRRDXAEKA07FTJ=visual-audience-builder h_01HZMBFKV40PHFN1B8PVVCMWQQ=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 step-1-join-sources=%D1%88%D0%B0%D0%B3-1-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8-%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01HWFRRGP99KKGBSQ6QB10RD26=%D1%88%D0%B0%D0%B3-1-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8-%D0%B8-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8 h_01KT94AC4N81MBE0DAT7TX2QA7=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 step-2-build-audiences=2-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HWFRRPFTCFGEHY1AW8G4VMY4=2-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01JSEPSRF3FFJJ4S20GJJPJVWF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 summary-rightside-preview-pane=%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0 h_01KBMPR7BHCTTVE8DR1TCRYAHJ=%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B0 h_01KBMPK2HXMZ6YNQMJTST9BD8Y=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_transactional-data-visual-builder=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 working-with-transactional-data-sources=%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01HWG62BAAD46MTK385756T4AQ=sql-audience-builder h_01HZM8X9RZ1A9CKWYNM61QW515=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 step-1-set-details=%D0%B7%D0%B0%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 h_01HWG9VX0QB3GFZDARAT5QKHV0=%D0%B7%D0%B0%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8 step-2-build-query=%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81 h_01HWG9Y6B9X3T1FFM9ZR8TVBVC=%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D1%83%D0%B9%D1%82%D0%B5-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81 h_01KT6SCS53699DZXE4EF92WC44=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 the-sql-audience-builder=sql-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_01HZM9P2GNCPGJDEA51HCV1Y99=sql-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9 h_transactional-data-sql-patterns=%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-sql-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D1%85 transactional-data-in-sql-queries=%D1%82%D1%80%D0%B0%D0%BD%D0%B7%D0%B0%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-sql-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B0%D1%85 send-audience-for-activation=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8 h_01HZMCHKMVXRWK7RXZ7NN65JQX=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8E-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8 h_01HZMCRJBBXFEV6JXEHGFXZDZW=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 h_01KFG12R13ADFBY4XBDRGE956V=connect-an-audience-to-media-partners h_01HZMDXEEABQRQE8XMZNE86SRF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-7 h_01KFG12R13R9B6ATHTBTKAVAMX=export-to-cloud-storage h_01KY2FJV90NYBVTQBN6K63K9DS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-8 manage-audiences=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D0%BC%D0%B8 h_01HZPWTG23YQ5Y1GAPXT65DK07=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D0%BC%D0%B8 h_01KFBA379S9ZZAKN7FC7X2S297=access-audience-management h_01KFB4HVDZZ0MA4Q69DXKH4YY7=edit-the-audience-activation-destination h_01KFB4HVDZJ08STDXGA7ZP8MM3=delete-an-audience h_01KFB4HVDZFCJNYG6VVWTWVAQ8=view-audience-statuses" />

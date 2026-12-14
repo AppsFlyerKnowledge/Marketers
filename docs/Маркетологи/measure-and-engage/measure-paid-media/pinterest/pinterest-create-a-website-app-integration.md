@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-06-14T13:07:07Z'
-  edited_at: '2026-09-01T00:31:26Z'
+  edited_at: '2026-12-10T14:22:48Z'
   id: 47721580892433
   locale: ru
   section: Pinterest
@@ -31,13 +31,14 @@ x-zendesk:
 * Веб-приложение, настроенное в AppsFlyer. <Anchor target="_blank" href="/marketers/ru/docs/adding-an-app-to-appsflyer#web">Узнать больше</Anchor>
 * <Anchor target="_blank" href="/marketers/ru/docs/integrate-appsflyer-web-sdk">Web SDK</Anchor> AppsFlyer или <Anchor target="_blank" href="/marketers/ru/docs/server-to-server-s2s-api-for-web-performance-measurement">Server-to-Server (S2S) API</Anchor> для веб-атрибуции
 
-**Чтобы активировать или изменить интеграцию:**
+**Для активации или редактирования интеграции:**
 
 1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите **Сотрудничество** > **Партнерские интеграции** > **Marketplace** .  
    **Чтобы отредактировать:** В AppsFlyer в боковом меню выберите **Сотрудничество** > **Партнерские интеграции** > **Активные интеграции** .
 2. Выберите приложение вашего сайта в раскрывающемся меню выше.
 3. Найдите Pinterest и кликните **Integrate**.
-4. При **первом посещении** вам необходимо ***Активировать партнера***, чтобы включить настройку параметров вкладки интеграции.**Примечание:** переключатель должен оставаться <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(activated)</Anchor> включенным все время, пока вы работаете с Pinterest.
+4. На вкладке **Интеграция** включите переключатель **Активировать партнера**.  
+   **Примечание:** переключатель должен оставаться включенным <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">(активированным)</Anchor> все время, пока вы работаете с Pinterest.
 5. Завершите настройку на вкладке **интеграция**, как описано ниже.
 
 <div id="integration-tab" />
@@ -70,16 +71,16 @@ x-zendesk:
 
 <div id="in-app-event-postbacks" />
 
-### https://files.readme.io/8d5c3b6d1dd7542860d58b2cff8581a8eb72880764b730a4c87b8161eb04edab-360001712765.png
+### **Постбэки по внутренним событиям приложения**
 
 В этом разделе вы сопоставляете веб-события AppsFlyer с событиями Pinterest через постбэки.
 
 1. В настройках интеграции Pinterest прокрутите страницу до раздела **Постбэки событий в приложении**.
 2. Включите **постбэки событий в приложении**.
 3. https://files.readme.io/8d5c3b6d1dd7542860d58b2cff8581a8eb72880764b730a4c87b8161eb04edab-360001712765.png
-4. Выберите настройки постбэков и сопоставления для событий.
+4. Выберите настройки постбэков и маппинг событий.
 
-| **Название параметра** | **Description(Описание)** |
+| **Название параметра** | **Описание** |
 | --- | --- |
 | **Имя события в SDK** | Название веб-события, полученное AppsFlyer либо из Web SDK, интегрированного на вашем сайте, либо из событий server-to-server.<br /><br />**Примечание:** если в списке нет нужного события, убедитесь, что оно активировано, и проверьте снова. |
 | **Идентификатор события партнера** | Событие Pinterest для сопоставления, выбранное из предопределенного списка событий Pinterest. Названия событий Pinterest см. в <Anchor target="_blank" href="https://developers.pinterest.com/docs/api-features/track-conversion-events/#understand-conversion-events">документации Pinterest</Anchor>. |
@@ -101,4 +102,4 @@ x-zendesk:
 
 5. Нажмите **Добавить событие**, чтобы добавить событие в список.
 
-<div data-zendesk-anchors="set-up-pinterest=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E h_01KV339A5ZGK96JNCNR78PDMNH=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E integration-tab=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F h_01KV339A67N4436STPW1VJR585=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01KV339A67H0DSSJ3P84PXGQ2F=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 inapp-event-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KV339A68YZBZZ73T8XTBE6BR=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F inapp-event-postbacks=httpssupportappsflyercomhcarticle_attachments360001712765 h_01KV339A6BN0CWYX7GCJ19RN0J=httpssupportappsflyercomhcarticle_attachments360001712765" />
+<div data-zendesk-anchors="set-up-pinterest=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E h_01KV339A5ZGK96JNCNR78PDMNH=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E integration-tab=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F h_01KV339A67N4436STPW1VJR585=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01KV339A67H0DSSJ3P84PXGQ2F=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 inapp-event-settings=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KV339A68YZBZZ73T8XTBE6BR=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KV339A6BN0CWYX7GCJ19RN0J=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F" />

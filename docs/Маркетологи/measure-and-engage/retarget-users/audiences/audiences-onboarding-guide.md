@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2024-08-05T11:44:00Z'
-  edited_at: '2026-08-18T00:37:15Z'
+  edited_at: '2026-12-10T14:27:57Z'
   id: 27276077637649
   locale: ru
   section: Audiences
@@ -22,7 +22,7 @@ x-zendesk:
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **Вкратце**: использовать AppsFlyer Audiences для создания и подключения индивидуальных сегментов аудитории к вашим партнерским сетям для наиболее эффективных кампаний по привлечению пользователей и ремаркетингу.
+> **Краткий обзор**: используйте AppsFlyer Audiences, чтобы создавать собственные сегменты аудитории и подключать их к партнерским сетям для наиболее эффективных кампаний по привлечению пользователей и ремаркетингу.
 
 <Image align="center" alt="53010_Аудитории.jpg" src="https://files.readme.io/37aa78c4e885438f7912110a424a9ddbb9ddb7842fcb7239c7e2bc893eb36a50-30778512024081.jpg" />
 
@@ -42,7 +42,7 @@ x-zendesk:
 
 **Чтобы начать использовать Аудитории, выполните следующие шаги:**
 
-| Выручка | Цель | Необходимые действия | Кто участвует |
+| Задача | Цель | Необходимые действия | Кто задействован |
 | --- | --- | --- | --- |
 | 1. Подписаться на Аудитории |  | Подписаться, связавшись с вашим представителем по продажам, или напишите на [hello@appsflyer.com](mailto:hello@appsflyer.com)* | Маркетолог |
 | 2. Установите политику конфиденциальности на уровне аккаунта | Это устанавливает политику на уровне вашего аккаунта для обмена идентификаторами пользователей с партнёрами. | Установите свою <Anchor target="_blank" href="/marketers/ru/docs/audiences-user-identifier-policy">Политику конфиденциальности</Anchor>. | Маркетолог |

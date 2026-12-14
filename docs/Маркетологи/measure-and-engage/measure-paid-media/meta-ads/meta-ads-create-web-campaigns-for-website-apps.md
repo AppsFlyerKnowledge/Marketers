@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-28T14:18:14Z'
-  edited_at: '2026-09-01T00:30:57Z'
+  edited_at: '2026-12-10T14:22:23Z'
   id: 46172666260241
   locale: ru
   section: Meta ads
@@ -35,7 +35,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 
 > 📄 **См. также**
 >
-> * <Anchor target="_blank" href="/marketers/ru/docs/web-performance-measurement-overview">Измерение производительности веб-сайта — обзор</Anchor>
+> * <Anchor target="_blank" href="/marketers/ru/docs/web-performance-measurement-overview">Web Performance Measurement — обзор</Anchor>
 
 > 📘 **Примечание**
 >
@@ -58,8 +58,8 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 
 Настройка включает определение интеграции между Meta Ads и AppsFlyer и настройку конфигурации кампании на обеих платформах. Выполните обе части по порядку.
 
-* [Часть 1:](#set-up-meta-ads-integration-in-appsflyer) [Настройте интеграцию Meta Web Ads в AppsFlyer](#set-up-meta-ads-integration-in-appsflyer) (обязательно)
-* [Часть 2:](#часть-2-настройка-интеграции-с-appsflyer-в-meta-ads) [Настройте интеграцию AppsFlyer в Meta Ads](#часть-2-настройка-интеграции-с-appsflyer-в-meta-ads) (обязательно)
+* [Часть 1: Настройте интеграцию Meta Ads в AppsFlyer](#set-up-meta-ads-integration-in-appsflyer) (обязательно)
+* [Часть 2: Настройте интеграцию AppsFlyer в Meta Ads](#часть-2-настройка-интеграции-с-appsflyer-в-meta-ads) (обязательно)
 
 <div id="part-1-set-up-meta-ads-integration-in-appsflyer" />
 
@@ -78,8 +78,6 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настроек **Активные интеграции**.
 4. На вкладке **Интеграция** включите переключатель **Активировать партнера**.
 
-   <div id="note-1" />
-
    > 📘 **Примечание**
    >
    > Переключатель должен оставаться в положении <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активирован</Anchor> всё время, пока вы работаете с партнером.
@@ -87,7 +85,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 5. Заполните поле **«Идентификатор Pixel**». Чтобы узнать свой идентификатор пикселя в Meta Ads Manager:
    1. <span class="af-ol-a"></span>В боковом меню <Anchor target="_blank" href="https://www.facebook.com/ads/manager">Ads Manager</Anchor> перейдите в раздел **Все инструменты** > **Events Manager**.
 
-      <div id="note-2" />
+      <div id="note-1" />
 
       > 📘 **Примечание**
       >
@@ -98,9 +96,9 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 6. Заполните поле **«Токен доступа»**. Чтобы получить токен доступа, следуйте<Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token">этим инструкциям.</Anchor>
 7. Включите опцию **Ограничить использование Meta Ads личной информации пользователей (CCPA)**, чтобы обеспечить соблюдение <Anchor target="_blank" href="/marketers/ru/docs/send-opendsr-api-requests">законодательных положений по защите данных</Anchor>.
 
-   <div id="note-4" />
-
    <div id="note-3" />
+
+   <div id="note-2" />
 
    > 📘 **Примечание**
    >
@@ -117,7 +115,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 
 Настройка постбэков по внутренним событиям приложений
 
-1. Активируйте **Постбэки событий внутри приложения**.
+1. Включите **постбэки событий в приложении**.
 2. При необходимости настройте окно постбэка событий в приложении. Дополнительные сведения см. в разделе\n \n <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#окно-постбэков-по-внутренним-событиям">Настройка окна постбэка событий в приложении</Anchor>.
 3. Нажмите**Добавить событие**, чтобы добавить событие в список.
 4. В столбце **Событие AppsFlyer** выберите название события из выпадающего списка. AppsFlyer получает имя события из Web SDK, интегрированного на вашем сайте, или из событий server-to-server (S2S), которые вы отправляете в AppsFlyer.
@@ -127,9 +125,9 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
    * **Все медиаисточники, включая органические**:\n отправляйте постбэки для событий, атрибутированных любому партнеру, а также\n для органических событий.
 7. В столбце **«Включая»** выберите, будут ли события отправляться со значениями дохода. См. <Anchor target="_blank" href="/marketers/ru/docs/in-app-event-postback-configuration#данные-для-включения-в-постбэки">«Данные для включения в постбэки»</Anchor>.
 
-   <div id="note-6" />
-
    <div id="note-5" />
+
+   <div id="note-4" />
 
    <div id="important" />
 
@@ -174,7 +172,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
    1. В Meta Ads выберите пользовательское событие, которое вы хотите установить в качестве цели кампании, и отметьте его как действие конверсии.
    2. В AppsFlyer на странице **Интеграция Meta Web** в разделе **Постбэки по событиям в приложении** сопоставьте событие AppsFlyer с пользовательским партнерским событием в столбце, **Сопоставлено с партнерским событием** и назовите его тем же именем, что и действие конверсии в Meta Ads.
 
-   <div id="note-7" />
+   <div id="note-6" />
 
    > 📘 **Примечание**
    >
@@ -222,7 +220,7 @@ AppsFlyer поддерживает интеграцию с Meta Ads (`metaweb_in
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
 > 📘 **Примечание**
 >
@@ -238,7 +236,7 @@ https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_sou
 
 > 📄 **См. также**
 >
-> * Практические рекомендации по формированию URL рекламного объявления с указанием всех необходимых параметров см. в <Anchor target="_blank" href="/marketers/ru/docs/about-traffic-source-resolution">разде</Anchor>ле <Anchor target="_blank" href="/marketers/ru/docs/about-traffic-source-resolution">«Об определении источника трафика</Anchor>».
+> * Рекомендации по формированию URL-адреса рекламы со всеми необходимыми параметрами см. в разделе <Anchor target="_blank" href="/marketers/ru/docs/about-traffic-source-resolution">«Об определении источника трафика»</Anchor>.
 
 </Accordion>
 
@@ -276,14 +274,14 @@ https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_sou
 Чтобы получить полную картину эффективности данных по веб-атрибуции и данных о веб-затратах из Meta Ads на дэшборде и в <Anchor target="_blank" href="/marketers/ru/docs/set-up-and-use-roi360-cost-etl-reports#set-up-cost-etl">отчетах стоимости ETL</Anchor>, убедитесь, что у вас установлен <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide#о-roi360">пакет ROI360</Anchor>, и выполните следующие настройки:
 
 1. Подключите стоимость к приложению вашего сайта через `facebook_int` (а не через `metaweb_int`) на вкладке **«Стоимость»** или на странице **«Настройки стоимости**». Дополнительные сведения о подключении к данным о стоимости см. в статье <Anchor target="_blank" href="/marketers/ru/docs/set-up-roi360-cost-api-to-measure-cost-data#включение-api-затрат">«Настройка API ROI360 для измерения данных о стоимости</Anchor>».
-2. Включите идентификатор кампании (`af_c_id`) в URL-адрес целевой страницы. Убедитесь, что URL содержит полную иерархию кампании, чтобы отображались данные о затратах, кликах и показах, сопоставленные с веб-атрибуцией на максимально детализированном уровне.
+2. Включите идентификатор кампании (`af_c_id`) в URL-адрес целевой страницы. Убедитесь, что URL-адрес содержит полную иерархию кампании, чтобы просматривать данные о стоимости, кликах и показах, соотнесённые с веб-атрибуцией на самом гранулярном уровне.
 
 <div id="traits-and-limitations" />
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
-| Клики и показы | Для просмотра данных о кликах и показах в рамках веб-кампаний требуется <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide">подписка на ROI360</Anchor>. |
+| Клики и показы | Для просмотра данных о кликах и показах в рамках веб-кампаний требуется <Anchor target="_blank" href="/marketers/ru/docs/roi360-onboarding-guide">подписка ROI360</Anchor>/ |
 
 <div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQA78RE9FRENQAK31Q641C0N=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01KQC27K5KWP3A6HMM2W7N3MVB=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 h_01KQA78RE9F82ZBVF4YZHZTEEX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01KQA78RE93B09A9YH2FRB3XRR=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F set-up-meta-ads-web-campaigns=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-meta-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B2%D0%B5%D0%B1-%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2 h_01KQA78RE9J681CJ8DQNWJC37H=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-meta-ads-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B2%D0%B5%D0%B1-%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2 part-1-set-up-meta-ads-integration-in-appsflyer=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-meta-web-ads-%D0%B2-appsflyer h_01KQA78RE93JYCV2P0DDZC0A4B=%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-meta-web-ads-%D0%B2-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 h_01KQA78REANHAQ88N4MXWM832D=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 h_01KQA78REA08SNB0BKCJDJZ2R0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REA1EB5ZHX4HKJSW7ZD=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE part-2-set-up-appsflyer-integration-in-meta-ads=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-appsflyer-%D0%B2-meta-ads h_01KQA78REAEZQPDSKZ0GRNKEJJ=%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D1%81-appsflyer-%D0%B2-meta-ads h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-4 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 h_01KQA78REARWGQDCJ4KN3FM120=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-5 h_01KQA78REA7MZSG5JZ1XX2C65P=%D1%81%D0%BE%D0%B2%D0%B5%D1%82 h_01KQA78REA3ZW7W9M3VFSQASB6=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5-1 h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-2 view-web-attribution-data=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQA78REBK1PWXNA1PM9118TA=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 h_01KQA78REBAW2SM5DRD68DP8W1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-6 measure-web-attribution-data-with-web-cost=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 h_01KNM00RR9TF8JRTJXWN23MF1S=%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D1%8F%D0%B9%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%B5%D0%B1-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8-%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D1%85-%D0%BD%D0%B0-%D0%B2%D0%B5%D0%B1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KQAE3JKMQ6ZEATDAEXBC4PT6=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

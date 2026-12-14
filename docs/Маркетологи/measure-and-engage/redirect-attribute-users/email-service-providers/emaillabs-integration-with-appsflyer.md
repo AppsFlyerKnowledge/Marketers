@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2022-01-31T14:00:18Z'
-  edited_at: '2026-09-01T00:35:14Z'
+  edited_at: '2026-12-10T14:26:25Z'
   id: 4419148952721
   locale: ru
   section: Email service providers
@@ -39,13 +39,13 @@ ESP (поставщики услуг электронной почты) могу
 ## Требования к версии SDK
 
 <Tabs>
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 * AppsFlyer iOS SDK версии 6.0.4
 
 </Tab>
 
-<Tab title="Android;">
+<Tab title="Android">
 
 * SDK AppsFlyer для Android версии 6.0.0
 
@@ -112,7 +112,7 @@ ESP (поставщики услуг электронной почты) могу
 
 > 📘 **Note**
 >
-> **Например**
+> **Пример**
 >
 > Параметры URL-адреса в следующем примере не закодированы для удобства чтения.
 >

@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-12-08T16:05:33Z'
-  edited_at: '2026-08-18T00:31:54Z'
+  edited_at: '2026-12-10T14:22:43Z'
   id: 217408966
   locale: ru
   section: Pinterest
@@ -31,11 +31,11 @@ x-zendesk:
 
 > 📘 **Note**
 >
-> **Например**
+> **Пример**
 >
 >
 > <Tabs>
-> <Tab title="Android;">
+> <Tab title="Android">
 >
 > ```http
 > http://app.appsflyer.com/com.king.candycrushsaga?pid=pinterest_int&clickid={click_id}
@@ -47,7 +47,7 @@ x-zendesk:
 >
 > </Tab>
 >
-> <Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+> <Tab title="iOS">
 >
 > ```http
 > http://app.appsflyer.com/id340954503?pid=pinterest_int&clickid={click_id}

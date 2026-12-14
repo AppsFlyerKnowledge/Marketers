@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-11-09T10:17:47Z'
-  edited_at: '2026-09-28T00:06:12Z'
+  edited_at: '2026-12-10T14:05:19Z'
   id: 4410481260817
   locale: ru
   section: Conversion data
@@ -121,7 +121,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
 #### Данные о конверсиях для отложенного диплинкинга с Meta Ads
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```json
 {
@@ -155,7 +155,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```json
   {
@@ -165,7 +165,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
      "adgroup":null,
      "campaign_id":"6**********",
      "retargeting_conversion_type": "none",
-     "af_status":"неорганический",
+     "af_status":"Non-organic",
      "agency":null,
      "af_sub3":null,
      "af_siteid":null,
@@ -251,7 +251,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
       "af_sub1": null,
       "af_sub3": null,
       "af_sub2": null,
-      "af_status": "неорганический",
+      "af_status": "Non-organic",
       "scheme": "superapp",
       "host": "deeplink_activity"
   }
@@ -291,7 +291,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
       "click_time": "2019-01-08 16:24:14.322",
       "af_click_lookback": "7d",
       "orig_cost": "0.0",
-      "af_status": "неорганический",
+      "af_status": "Non-organic",
       "iscache": "true",
       "shortlink": "71ba577e",
       "media_source": "media_source_name",
@@ -378,7 +378,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
 ## Альтернативные источники данных о конверсиях
 
 * Push API предлагает подробную информацию о конверсиях, которая указывает на реатрибуцию или повторное вовлечение. Полезная нагрузка Push API включает поле под названием `re_targeting_conversion_type`. В этом поле указывается тип конверсии — реатрибуция или повторное вовлечение. Подробнее см. в нашем руководстве по <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">Push API</Anchor>.
-* Отчеты по сырым данным также содержат указатели на типа конверсии. В отчете по сырым данным для конверсий ретаргетинга есть колонка ***Название события***. Значение в этой колонке – либо ***повторное вовлечение***, либо ***повторная атрибуция*** в зависимости от типа конверсии.
+* Отчеты по сырым данным также содержат указатели на типа конверсии. В отчете по сырым данным для конверсий ретаргетинга есть колонка ***Название события***. Значение в этой колонке — либо ***повторное вовлечение***, либо ***реатрибуция*** в зависимости от типа конверсии.
 
 <div id="examples-of-mixed-user-acquisition-and-re-attribution" />
 

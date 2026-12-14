@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2019-07-17T12:33:29Z'
-  edited_at: '2026-08-28T00:09:17Z'
+  edited_at: '2026-12-10T14:02:18Z'
   id: 360002049858
   locale: ru
   section: Attribution scenarios
@@ -228,7 +228,7 @@ AppsFlyerLib.getInstance().setCollectAndroidID(true);
 
 </Accordion>
 
-Существует два метода сбора IMEI:
+Есть два метода сбора IMEI:
 
 * setImeiData
 * setCollectIMEI(true)
@@ -285,7 +285,7 @@ AppsFlyerLib.getInstance().setCollectAndroidID(true);
 
 * (лучшие практики) **Одно приложение:** данные атрибуции из всех сторонних магазинов приложений Android (внутренний рынок Китая) отображаются в одном приложении, но отдельно. Это означает, что в AppsFlyer вы видите данные атрибуции из всех китайских магазинов внутреннего рынка в одном приложении. Чтобы использовать этот метод, перейдите к разделу [Добавление приложения в AppsFlyer](/docs/measure-attribution-in-the-chinese-domestic-market#добавление-приложения-в-appsflyer), который приведен ниже.
 * **Одно приложение, объединенное с магазином Google Play:** атрибуция как из сторонних магазинов приложений, так и из магазина Google Play отображается как единая сущность. Для этого варианта требуется, чтобы имя пакета в магазине Google Play и в сторонних магазинах было одинаковым. При использовании этого варианта предполагается, что приложение уже определено в AppsFlyer. Чтобы использовать этот метод, перейдите к разделу [Подготовка APK/manifest](/docs/measure-attribution-in-the-chinese-domestic-market#подготовка-apkманифеста), который приведен ниже.
-* **Несколько приложений** означает, что данные атрибуции для каждого магазина отображаются в отдельном приложении. Например, отдельно отображаются Google Play Store, сторонний магазин A, сторонний магазин B и т. д. Чтобы использовать этот метод, см. статью <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">multiple apps</Anchor>. Чтобы использовать этот метод, см. <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">множество приложений</Anchor>.
+* **Несколько приложений** означает, что данные атрибуции для каждого магазина отображаются в отдельном приложении. Например, каждый из следующих элементов отображается отдельно: Google Play Store, сторонний магазин A, сторонний магазин B и т. д. Чтобы использовать этот метод, см. <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution">множество приложений</Anchor>.
 
 <div id="adding-the-app-in-appsflyer" />
 
@@ -334,7 +334,7 @@ AppsFlyerLib.getInstance().setCollectAndroidID(true);
 Описанные методы задают параметр AF\_STORE, который, в свою очередь, задает поле install\_app\_store в данных атрибуции. Это поле доступно:
 
 * когортный анализ
-* <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">Отчеты по необработанным данным</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview">Отчеты по сырым данным</Anchor>
 
 </Accordion>
 

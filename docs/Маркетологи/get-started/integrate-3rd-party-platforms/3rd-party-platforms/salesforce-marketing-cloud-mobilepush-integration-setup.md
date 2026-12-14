@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-11-14T06:37:05Z'
-  edited_at: '2026-08-18T00:12:34Z'
+  edited_at: '2026-12-10T14:04:14Z'
   id: 10590769196817
   locale: ru
   section: 3rd-party platforms
@@ -36,7 +36,7 @@ Salesforce Marketing Cloud MobilePush позволяет создавать и �
 
 > 🚧 **Важно!**
 >
-> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам.  Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиаисточники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от выбранных настроек отправки постбэков.
 
 <div id="setting-up-salesforce-marketing-cloud-mobilepush" />
 
@@ -70,7 +70,7 @@ Salesforce Marketing Cloud MobilePush позволяет создавать и �
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > При создании push-уведомления в Salesforce Marketing Cloud необходимо добавить <Anchor target="_blank" href="https://help.salesforce.com/s/articleView?id=sf.mc_mp_custom_keys.htm&type=5">пользовательский ключ</Anchor>, чтобы AppsFlyer мог правильно атрибутировать PID и атрибуты кампании. В качестве пользовательского ключа используйте `AF_xxxxxxxxx`.
 
@@ -82,7 +82,7 @@ Salesforce Marketing Cloud MobilePush позволяет создавать и �
 
 <div id="note-1" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Убедитесь, что пользовательский ключ `AF_xxxxxxxxx`, который вы ввели в [шаг 4](/docs/salesforce-marketing-cloud-mobilepush-integration-setup#шаг-4-настройте-push-уведомлений-приложения) , имеет то же значение, что и в функции `addPushNotificationDeepLinkPath`.
 

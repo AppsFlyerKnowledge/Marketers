@@ -28,5 +28,5 @@ x-zendesk:
 - [Настраиваемые дэшборды](/docs/custom-dashboards)
 - [Использование дэшбордов PBA](/docs/using-pba-dashboards)
 - [Дэшборд PBA "Атрибуция веб-сайтов"](/docs/pba-website-attribution-dashboard)
-- [Дэшборд PBA Web-Assisted Installs](/docs/pba-web-assisted-installs)
-- [Дэшборд информации об SDK (версия и согласие)](/docs/sdk-information-version-consent-dashboard)
+- [Веб-ассистированные установки PBA](/docs/pba-web-assisted-installs)
+- [Дэшборд информации о SDK (версия и согласие пользователя)](/docs/sdk-information-version-consent-dashboard)

@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2023-06-06T09:28:20Z'
-  edited_at: '2026-12-03T13:39:30Z'
+  edited_at: '2026-12-10T13:56:11Z'
   id: 15920604187921
   locale: ru
   section: Dashboards
@@ -55,7 +55,7 @@ x-zendesk:
 
 <div id="procedures" />
 
-## Алгоритм действий
+## Процедуры
 
 <div id="create-a-custom-dimension" />
 
@@ -75,10 +75,10 @@ x-zendesk:
       * Пример: Для настраиваемого параметра «намерение кампании» значениями могут быть «branding» (брендинг) и «ua» (привлечение пользователей). Подробнее о вариантах использования.
    2. Определите правила, в каких случаях следует использовать название значения. В каждом значении может быть до 10 правил.
       * Каждое правило включает в себя существующий параметр, на котором основано значение, операторы и значения операторов.
-      * Пример: Если название кампании включает «brd» или «brnd», то название значения будет «branding». Посмотрите другие примеры использования.
+      * Пример: Если название кампании включает «brd» или «brnd», то название значения будет «branding». Подробнее о вариантах использования.
       * В следующей таблице показаны различные компоненты, используемые при определении параметра.
 
-<table><thead><tr><th>Название значения</th><th>Параметр (для определения значения)</th><th>Оператор</th><th>Значение оператора</th></tr></thead><tbody><tr><td rowspan="3">Вы сами определяете возможные названия значений для вашего настраиваемого параметра.</td><td>Медиаисточник</td><td rowspan="2">Выберите: <ul><li>Является</li><li>Содержит</li><li>Начинается с</li><li>Заканчивается на</li></ul></td><td><ul><li>Строка</li><li>Выпадающий список (если оператор "является")</li></ul></td></tr><tr><td>Название кампании</td><td>Строка</td></tr><tr><td>Гео</td><td>Является </td><td>Выпадающий список</td></tr></tbody></table>
+<table><thead><tr><th>Название значения</th><th>Параметр (для определения значения)</th><th>Оператор</th><th>Значение оператора</th></tr></thead><tbody><tr><td rowspan="3">Вы сами определяете возможные названия значений для вашего настраиваемого параметра.</td><td>Медиаисточник</td><td rowspan="2">Выберите: <ul><li>Является</li><li>Содержит</li><li>Начинается с</li><li>Заканчивается на</li></ul></td><td><ul><li>Cтрока</li><li>Выпадающий список (если оператор "является")</li></ul></td></tr><tr><td>Название кампании</td><td>Cтрока</td></tr><tr><td>Гео/страна</td><td>Является </td><td>Выпадающий список</td></tr></tbody></table>
 
 5. Нажмите **Сохранить**.
 
@@ -118,9 +118,9 @@ x-zendesk:
 
 <div id="specifications-and-limitations" />
 
-<Accordion title="Характеристики и ограничения">
+<Accordion title="Технические характеристики и ограничения">
 
-| Спецификация | Примечания |
+| Специфика | Примечания |
 | --- | --- |
 | Настраиваемые параметры | Можно создать до 10 настраиваемых параметров. |
 | Рекламодатель | Не может просматривать или редактировать настраиваемые параметры, созданные агентствами. |
@@ -136,4 +136,4 @@ x-zendesk:
 
 </Accordion>
 
-<div data-zendesk-anchors="organic-search-attribution=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01H8XWQHPERAEDQVD275TFVC5B=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 benefits=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 h_01H8XWQHPE85376WV1Q9SPQ2NM=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 example-use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01H8XWQHPETE03XG9GGV9EBA2H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F procedures=%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9 h_01H8XWQHPESY4DDDJSTR0JDHNB=%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9 h_01H8XWQHPEDYVDQQV3P8EDARAY=create-a-custom-dimension h_01H8XWQHPE22WZ46RTNCYKX96F=delete-or-edit-a-custom-dimension h_01H8XWQHPED4PFPJP2044FT1H8=view-custom-dimension-data h_01H8XWQHPF7WZ7B5Q7T9CHADRK=specifications-and-limitations" />
+<div data-zendesk-anchors="organic-search-attribution=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01H8XWQHPERAEDQVD275TFVC5B=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 benefits=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 h_01H8XWQHPE85376WV1Q9SPQ2NM=%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 example-use-cases=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01H8XWQHPETE03XG9GGV9EBA2H=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01H8XWQHPESY4DDDJSTR0JDHNB=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01H8XWQHPEDYVDQQV3P8EDARAY=create-a-custom-dimension h_01H8XWQHPE22WZ46RTNCYKX96F=delete-or-edit-a-custom-dimension h_01H8XWQHPED4PFPJP2044FT1H8=view-custom-dimension-data h_01H8XWQHPF7WZ7B5Q7T9CHADRK=specifications-and-limitations" />

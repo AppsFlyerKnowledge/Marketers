@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2024-02-29T14:30:51Z'
-  edited_at: '2026-10-19T14:04:13Z'
+  edited_at: '2026-12-10T13:59:28Z'
   id: 22977208909969
   locale: ru
   section: Data Collaboration Platform
@@ -46,7 +46,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Если вы уже настроили подключение к Salesforce Data Cloud, создать еще одно не получится.
 
@@ -78,7 +78,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > При создании источника убедитесь, что в AppsFlyer не отправляются данные с ограниченным доступом.
 
@@ -92,6 +92,6 @@ x-zendesk:
      <Image align="center" alt="create-source-sf-3-steps.jpg" src="https://files.readme.io/44549ef1cd59b99610944c604c1cdfd4d598352cd106877fab3a301ce14650f8-23306070497169.jpg" />
 3. **Настройте схему источника:** После выбора таблицы или представления названия и типы полей заполняются автоматически. Вы можете изменить типы полей или удалить ненужные поля, выбрав значок корзины в конце строки поля.  
    **Примечание:** Убедитесь, что хотя бы один тип поля используется как идентификатор. Например, CUID, идентификатор платформы, идентификатор AppsFlyer ID и идентификатор ID с хешем SHA256.
-4. Нажмите **Save** (Сохранить). Новый источник отображается в списке всех существующих источников.
+4. Нажмите **Сохранить**. Новый источник отображается в списке всех существующих источников.
 
 <div data-zendesk-anchors="h_01HPKB2ERPGD2PS4JBSDGYW3MC=%D0%BF%D1%80%D0%B5%D0%B6%D0%B4%D0%B5-%D1%87%D0%B5%D0%BC-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C set-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01HRW9TK3YZV32CXRM6Q2HCHS4=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01HRSFKVQNJ264M16A9X9AEP53=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 create-a-salesforce-data-cloud-connection=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA-salesforce-data-cloud h_01HRSDCVMHQ6C5R6R4S5XRT5KQ=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA-salesforce-data-cloud create-a-salesforce-data-cloud-source=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-salesforce-data-cloud h_01HRSG0P4Q38WHGQWBY3S3D11W=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0-salesforce-data-cloud h_01HRVPJ801B0VC879APZCGKDNE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1" />

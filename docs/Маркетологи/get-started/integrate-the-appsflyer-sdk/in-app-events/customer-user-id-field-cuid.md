@@ -19,7 +19,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-11-18T11:55:22Z'
-  edited_at: '2026-09-23T00:06:16Z'
+  edited_at: '2026-12-10T14:05:27Z'
   id: 207032016
   locale: ru
   section: In-app events
@@ -36,7 +36,7 @@ x-zendesk:
 
 <div id="example" />
 
-> 📘 **Например**
+> 📘 **Пример**
 >
 > У пользователя с двумя или более устройствами один и тот же CUID во всех приложениях. Каждый раз, когда пользователь выполняет событие на мобильном или настольном устройстве, SDK фиксирует событие вместе с CUID. Это позволяет рекламодателю объединить данные устройств в целостное представление о пользователе.
 >
@@ -52,7 +52,7 @@ x-zendesk:
 Рекомендуется задавать CUID как можно раньше в процессе инициализации SDK, чтобы с CUID можно было связать как можно больше событий.
 
 <Tabs>
-<Tab title="Android iOS">
+<Tab title="Нативный Android">
 
 Как только CUID станет доступен, можно установить его, вызвав `setCustomerUserID`. Вы можете связать CUID только с событиями в приложении, которые происходят после его установки. Поэтому событие установки не будет содержать CUID, если вы вызываете `start` до `setCustomerUserID`.
 
@@ -92,7 +92,7 @@ x-zendesk:
 
 </Tab>
 
-<Tab title="Android native iOS native Unity React Native">
+<Tab title="iOS native">
 
 Используйте метод `customerUserId` для установки CUID. Расположение `customerUserId` по отношению к `start` определяет, какие события можно связать с CUID.
 
@@ -117,7 +117,7 @@ x-zendesk:
 
 </Tab>
 
-<Tab title="iOS native UnityReact Native">
+<Tab title="React Native">
 
 <div id="developer-instructions-3" />
 
@@ -148,7 +148,7 @@ AppsFlyer ценит и уважает конфиденциальность ва
 
 > 📘 **См. также**
 >
-> * <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview#отчёты-о-пути-пользователя">Отчёты о пути пользователя</Anchor> (подробнее о CUID в отчетах о необработанных данных)
+> * <Anchor target="_blank" href="/marketers/ru/docs/raw-data-reporting-overview#отчеты-о-пути-пользователя">Отчёты о пути пользователя</Anchor> (подробнее о CUID в отчетах о необработанных данных)
 > * <Anchor target="_blank" href="https://support.google.com/analytics/answer/6366371?hl=en">Рекомендации Google, чтобы избежать отправки PII</Anchor>
 
-<div data-zendesk-anchors="what-is-cuid=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-cuid h_01HAJ00DVHRSDBS4FFKM16JFER=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-cuid h_01HAJ00DVHZ8V8MRAXN2W3T8DS=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 setting-the-cuid=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-cuid h_01HAJ00DVHDGM133A72HD5JXER=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-cuid associate-the-cuid-with-the-install-event=%D1%81%D0%B2%D1%8F%D0%B7%D1%8C-cuid-%D1%81-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 h_01HAJ00DVHDE9V2MT6JQF8SAH3=%D1%81%D0%B2%D1%8F%D0%B7%D1%8C-cuid-%D1%81-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 if-the-sdk-starts-in-the-application-class=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-application h_01HAJ00DVH746B6YJVF70PMZJ8=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-application if-the-sdk-starts-in-an-activity-class=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-activity h_01HAJ00DVHYZBER40RJH0GM8KF=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-activity developer-instructions-android=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HAJ00DVHZBZCRA1VGYJY44VY=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions::31dbab4b=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HAJ00DVH2RV902D6G224A4QY=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions-unity=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HCT1MKQWSJZ9MQTA9B1GJFWQ=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions-react=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01M25Y3EFC7BJAYE9YEJYA4S5A=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 cuid-and-privacy=cuid-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C h_01HAJ00DVH4987JGZZVDA1NB29=cuid-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C h_01HE7RXTEPQAWV03276TDEPG0V=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="what-is-cuid=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-cuid h_01HAJ00DVHRSDBS4FFKM16JFER=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-cuid h_01HAJ00DVHZ8V8MRAXN2W3T8DS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 setting-the-cuid=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-cuid h_01HAJ00DVHDGM133A72HD5JXER=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-cuid associate-the-cuid-with-the-install-event=%D1%81%D0%B2%D1%8F%D0%B7%D1%8C-cuid-%D1%81-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 h_01HAJ00DVHDE9V2MT6JQF8SAH3=%D1%81%D0%B2%D1%8F%D0%B7%D1%8C-cuid-%D1%81-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8 if-the-sdk-starts-in-the-application-class=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-application h_01HAJ00DVH746B6YJVF70PMZJ8=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-application if-the-sdk-starts-in-an-activity-class=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-activity h_01HAJ00DVHYZBER40RJH0GM8KF=%D0%B5%D1%81%D0%BB%D0%B8-sdk-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B2-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5-activity developer-instructions-android=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HAJ00DVHZBZCRA1VGYJY44VY=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions::31dbab4b=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HAJ00DVH2RV902D6G224A4QY=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions-unity=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01HCT1MKQWSJZ9MQTA9B1GJFWQ=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 developer-instructions-react=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 h_01M25Y3EFC7BJAYE9YEJYA4S5A=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2 cuid-and-privacy=cuid-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C h_01HAJ00DVH4987JGZZVDA1NB29=cuid-%D0%B8-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C h_01HE7RXTEPQAWV03276TDEPG0V=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

@@ -12,14 +12,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-10-16T08:59:17Z'
-  edited_at: '2026-08-18T00:13:26Z'
+  edited_at: '2026-12-10T14:04:52Z'
   id: 19384888063249
   locale: ru
   section: Integrate 3rd-party platforms
   section_id: 6551084534545
   url: https://support.appsflyer.com/hc/ru/articles/19384888063249
 ---
-> **At a glance:** **Краткий обзор:** Узнайте о причинах расхождений в атрибуции между AppsFlyer и сторонними платформами.
+> **At a glance:** Узнайте о причинах расхождений в атрибуции между AppsFlyer и сторонними платформами.
 
 <div id="overview" />
 
@@ -58,12 +58,12 @@ x-zendesk:
 Для событий, кроме событий с ограниченными сырыми данными, перечисленные ниже рекламные сети требуют, чтобы рекламодатели скрывали источник медиа при передаче постбэков сторонним платформам. Для этого AppsFlyer **заменяет оригинальный медиаисточник на органическую атрибуцию**. Это означает, что постбэки по таким событиям, отправленные на сторонние платформы, не включают атрибуцию к медиаисточнику, что приводит к снижению атрибуции на их платформе по сравнению с AppsFlyer:
 
 * Amazon
-* Meta реклама
+* Meta Ads
 * pinterest
 * Snapchat (<Anchor target="_blank" href="https://businesshelp.snapchat.com/en-US/article/attribution-terms">Условия использования</Anchor>)
 * Twitter
 * Bing
-* Yahoo (Oath: Рекламные платформы / Yahoo Gemini)
+* Yahoo (Oath: Рекламные платформы \/ Yahoo Gemini)
 
 > 📘 **Note**
 >
@@ -84,7 +84,7 @@ x-zendesk:
 
 </Accordion>
 
-<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><thead><tr><th colspan="6">Ограничения на постбэки распространяются на все сторонние платформы, интегрированные с AppsFlyer, включая следующие:</th></tr></thead><tbody><tr><td><span id="airship"></span>Airship</td><td>Amplitude</td><td>Batch</td><td>Braze</td><td>CleverTap</td><td>Облачная</td></tr><tr><td><span id="convertro"></span>Convertro</td><td>deltaDNA</td><td>Eulerian</td><td>GameAnalytics</td><td>IBM UBX</td><td>Insider</td></tr><tr><td><span id="itunes"></span>iTunes</td><td>Kahuna</td><td>Leanplum</td><td>Liquid</td><td>Localytics</td><td>Luna labs</td></tr><tr><td><span id="Medialyzer"></span>Medialyzer</td><td>Mixpanel</td><td>MoEngage</td><td>mParticle</td><td>OneSignal</td><td>Rocketbox</td></tr><tr><td><span id="salesforce"></span>salesforce.png</td><td>Маркетинг</td><td>MobilePush</td><td>Подписка IAP</td><td>Spoteffects</td><td>Swrve</td></tr><tr><td><span id="tapcart"></span>Tapcart</td><td>Tealium</td><td>WebEngage</td><td>Winclap Analytics</td><td>Google Analytics</td><td> </td></tr></tbody></table>
+<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><thead><tr><th colspan="6">Ограничения на постбэки распространяются на все сторонние платформы, интегрированные с AppsFlyer, включая следующие:</th></tr></thead><tbody><tr><td><span id="airship"></span>Airship</td><td>Amplitude</td><td>Batch</td><td>Braze</td><td>CleverTap</td><td>Облачная</td></tr><tr><td><span id="convertro"></span>Convertro</td><td>deltaDNA</td><td>Eulerian</td><td>GameAnalytics</td><td>IBM UBX</td><td>Insider</td></tr><tr><td><span id="itunes"></span>iTunes</td><td>Kahuna</td><td>Leanplum</td><td>Liquid</td><td>Localytics</td><td>Luna labs</td></tr><tr><td><span id="Medialyzer"></span>Medialyzer</td><td>Mixpanel</td><td>MoEngage</td><td>mParticle</td><td>OneSignal</td><td>Rocketbox</td></tr><tr><td><span id="salesforce"></span>salesforce.png</td><td>Маркетинг</td><td>MobilePush</td><td>Сегмент</td><td>Spoteffects</td><td>Swrve</td></tr><tr><td><span id="tapcart"></span>Tapcart</td><td>Tealium</td><td>WebEngage</td><td>Winclap Analytics</td><td>Google Analytics</td><td> </td></tr></tbody></table>
 
 <div id="examples-of-discrepancies" />
 

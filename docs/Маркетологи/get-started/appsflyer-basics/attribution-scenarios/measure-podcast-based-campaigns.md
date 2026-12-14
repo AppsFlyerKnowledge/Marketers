@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2019-12-22T15:49:12Z'
-  edited_at: '2026-08-19T00:09:50Z'
+  edited_at: '2026-12-10T14:02:21Z'
   id: 360004494318
   locale: ru
   section: Attribution scenarios
@@ -82,6 +82,6 @@ x-zendesk:
 
 #### Кто получает атрибуцию?
 
-В AppsFlyer медиаисточник "podcast" считается пользовательским медиаисточником, а не интегрированным партнером. Однако, интегрировавшись с AppsFlyer, владельцы приложения Podcast могут получать постбэки по установкам, атрибутированным им. Владельцы приложений Podcast могут <Anchor target="_blank" href="https://www.appsflyer.com/get-started/partners">связаться</Anchor> с группой по развитию партнерской сети AppsFlyer. Владельцы приложений Podcast могут <Anchor target="_blank" href="https://www.appsflyer.com/get-started/partners">связаться</Anchor> с группой по развитию партнерской сети AppsFlyer.
+В AppsFlyer медиаисточник "podcast" считается пользовательским медиаисточником, а не интегрированным партнером. Однако после интеграции с AppsFlyer владельцы приложения Podcast могут получать постбэки по установкам, атрибутированным им. Владельцы приложений Podcast могут <Anchor target="_blank" href="https://www.appsflyer.com/get-started/partners">связаться</Anchor> с группой по развитию партнерской сети AppsFlyer.
 
 <div data-zendesk-anchors="podcast-attribution-methods=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%B2 01JB9NB6DY4ZTS1VAK9S0QSM2R=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%B2 dedicated-landing-page=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0 01JB9NB6E5BHETTEY7Q0WD8JXE=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%86%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0 01JB9NB6E9DZXTJTGDPT6HA3FS=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 firing-onelink-click-from-a-podcast-app=%D1%81%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0-onelink-%D0%B8%D0%B7-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%B2 01JB9NB6EANCCA0FG7ZQY48VSB=%D1%81%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0-onelink-%D0%B8%D0%B7-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D0%BE%D0%B2 01JB9NB6EDW22XGAM2HCA3CY9Q=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-1 who-gets-the-attribution=%D0%BA%D1%82%D0%BE-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B0%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8E 01JB9NB6EDFJ3YNP1JYKDGPHEX=%D0%BA%D1%82%D0%BE-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B0%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D1%8E" />

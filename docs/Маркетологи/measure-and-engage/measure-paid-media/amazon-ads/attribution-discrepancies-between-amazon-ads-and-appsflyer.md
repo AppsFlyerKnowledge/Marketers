@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-09-18T04:28:03Z'
-  edited_at: '2026-08-28T00:26:29Z'
+  edited_at: '2026-12-10T14:19:22Z'
   id: 28461159218449
   locale: ru
   section: Amazon Ads
@@ -33,7 +33,7 @@ Amazon Ads и AppsFlyer — это два ключевых игрока в эк�
 
 В таблица ниже описаны возможные причины расхождений между панелями Amazon реклама и AppsFlyer:
 
-| Причина | Менеджер Amazon реклама | в AppsFlyer: |
+| Причина | Менеджер Amazon реклама | AppsFlyer |
 | --- | --- | --- |
 | <span id="multichannel-source-attribution"></span>Атрибуция многоканальных источников | Amazon Ads самостоятельно атрибутирует установки, независимо от других медиа-источников. | AppsFlyer использует атрибуцию по последнему клику.  <br />Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model">модели Атрибуции AppsFlyer</Anchor>. |
 | <span id="different-timezones"></span>Разные часовые пояса | Часовой пояс Amazon Ads (отображается рядом с диапазоном дат) нельзя изменить. Он был установлен при создании рекламного аккаунта. | Часовой пояс приложения AppsFlyer по умолчанию — UTC+0. Чтобы соответствовать часовому поясу, указанному в Amazon Ads, измените часовой пояс приложения на <Anchor target="_blank" href="/marketers/ru/docs/app-settings#localization-time-zone">странице настроек приложения</Anchor>. |

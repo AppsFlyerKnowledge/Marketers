@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2020-10-12T19:26:09Z'
-  edited_at: '2026-08-19T00:35:52Z'
+  edited_at: '2026-12-10T14:28:14Z'
   id: 360014225577
   locale: ru
   section: Incrementality for remarketing
@@ -39,14 +39,14 @@ AppsFlyer облегчает тестирование инкрементальн
 
 <div id="get-started" />
 
-## Начало
+## Начало работы
 
 Инкрементальность – это премиум-функция. После подписки выполните следующие действия, чтобы начать. Подробности каждого шага вы найдете в разделе ниже: [Настройка эксперимента](/docs/run-an-incrementality-for-remarketing-experiment#настройте-эксперимент).
 
 |  | Шаги |
 | --- | --- |
 | 1 | [**Определите цели вашего теста**](/docs/run-an-incrementality-for-remarketing-experiment#know-your-test-objectives)<br /><br />Максимально увеличьте полезность результатов вашего эксперимента, четко определив цели теста и гипотезу относительно ожидаемого результата. |
-| 2 | [**Создайте целевую аудиторию и разделите группы**](/docs/run-an-incrementality-for-remarketing-experiment#create-the-target-audience-and-split-groups)<br /><br />В разделе <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide">Аудитории</Anchor>:<ul><li>Настройте параметры аудитории.</li><li>Подключите её к рекламным сетям.</li><li>Аудитория автоматически делится на тестовые и контрольные группы с помощью включенного переключателя (для подписчиков инкрементальности, в аудиториях, созданных после 11 января 2023 года).Аудитории AppsFlyer загружает участников тестовой группы в рекламные сети и удерживает участников контрольной группы.Аудитории AppsFlyer загружает участников тестовой группы в рекламные сети и удерживает участников контрольной группы.</li></ul> |
+| 2 | [**Создайте целевую аудиторию и разделите группы**](/docs/run-an-incrementality-for-remarketing-experiment#create-the-target-audience-and-split-groups)<br /><br />В разделе <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide">Аудитории</Anchor>:<ul><li>Настройте параметры аудитории.</li><li>Подключите её к рекламным сетям.</li><li>Аудитория автоматически делится на тестовую и контрольную группы с помощью включенного переключателя (для подписчиков инкрементальности в аудиториях, созданных после 11 января 2023 года).<br />Аудитории AppsFlyer загружает участников тестовой группы в рекламные сети и удерживает участников контрольной группы.</li></ul> |
 | 3 | [**Запустите кампанию и эксперимент**](/docs/run-an-incrementality-for-remarketing-experiment#launch-the-campaign-and-experiment)<ul><li>В рекламных сетях создайте и запустите кампанию, нацеленную на пользователей из аудитории.</li><li>Эксперимент Incrementality создается автоматически (для подписчиков Incrementality).</li></ul>Члены тестовой группы видят рекламу. Контрольная группа не видит. |
 | 4 | [**Проанализируйте результаты**](/docs/run-an-incrementality-for-remarketing-experiment#analyze-the-results)<ul><li>Анализ инкрементальности отображается на <Anchor target="_blank" href="/marketers/ru/docs/incrementality-for-remarketing-overview#дэшборд-инкрементальности">дэшборде инкрементальности</Anchor>.</li><li>Данные пользователей на уровне строк доступны в <Anchor target="_blank" href="/marketers/ru/docs/incrementality-for-remarketing-overview#отчеты-по-сырым-данным">отчетах о необработанных данных Incrementality</Anchor> (через Data Locker).</li></ul>Полученная информация из хорошо проведенных экспериментов инкрементальности позволяет вам оптимизировать маркетинговые кампании для достижения максимального положительного воздействия. Например, это может помогать вам найти лучшее сообщение для целевой аудитории, лучший креатив или акцию, наиболее эффективный медиа-источник и многое другое. |
 
@@ -97,8 +97,7 @@ AppsFlyer облегчает тестирование инкрементальн
 1. В AppsFlyer Audiences <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide#создание-аудиторий-и-управление-ими">создайте аудиторию</Anchor> (или разделите существующую аудиторию, соответствующую требованиям вашего экспериментального дизайна).
 2. На вкладке **Подключение** для выбранной аудитории:
    * Подключите аудиторию к 1–3 партнерам по рекламной сети.
-   * Убедитесь, что переключатель, который <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide#audience-split-and-control-groups">разделяет аудиторию</Anchor>, включён (он **автоматически включается для подписчиков Incrementality в аудиториях, созданных после 11 января 2023 года**). Если нет, нажмите на переключатель, чтобы включить его.  
-      Если нет, нажмите на переключатель, чтобы включить его.  
+   * Убедитесь, что переключатель <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide#audience-split-and-control-groups">разделения аудитории</Anchor> включён (он **автоматически включён для подписчиков инкрементальности в аудиториях, созданных после 11 января 2023 года**). Если нет, нажмите на переключатель, чтобы включить его.  
      <Image align="center" alt="Measure_inc_impact_toggle.jpg" src="https://files.readme.io/a04b3be68fcc00d62e6a92391fbbea685ca2bfcbf83bd5678660c6a1b8c58fc2-30780493858065.jpg" />
    * Контрольная группа автоматически устанавливается на уровне 15% (рекомендуется).
    * Оставшаяся аудитория автоматически делится поровну между выбранными вами партнерами по рекламной сети.
@@ -128,7 +127,7 @@ AppsFlyer облегчает тестирование инкрементальн
 
 <div id="launch-the-campaign-and-experiment" />
 
-<Accordion title="Запустите кампанию и проведите эксперимент">
+<Accordion title="Запустите кампанию и эксперимент">
 
 **Выполните следующие действия:**
 
@@ -185,9 +184,9 @@ AppsFlyer облегчает тестирование инкрементальн
 
   <div id="notes" />
 
-  > 📘 **Каждый столбец представляет собой параметр**
+  > 📘 **Примечания**
   >
-  > ШАГ 2 мастера – Настройка аудиторий
+  > – **Настройка аудиторий**
   >
   > <Image align="center" alt="" src="https://files.readme.io/e956b50df1931b190206f42b48a8f2f061937fe1f25c96801a416d287d7eb3f5-30780493888273.png" width="603px" />
   >
@@ -206,7 +205,7 @@ AppsFlyer облегчает тестирование инкрементальн
   >
   > **Примечание:** Все остальные KPI будут доступны по окончании эксперимента, даже если они не были выбраны.
   >
-  > ШАГ 4 мастера – Обзор
+  > **Шаг 4 мастера** – **Обзор**
   >
   > <Image align="center" alt="" src="https://files.readme.io/75c90dc66cff6abc772a352d81b6b57498e5915da66efaa83a754d9a5a08be70-30780522113681.png" width="583px" />
   >
@@ -234,4 +233,4 @@ AppsFlyer облегчает тестирование инкрементальн
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/audiences-guide">Руководство по аудиториям</Anchor>
 
-<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D1%8D%D1%82%D0%BE%D0%BC-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B5 h_01HARVCSMM80QXXXKJC8TX7CKC=%D0%BE%D0%B1-%D1%8D%D1%82%D0%BE%D0%BC-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B5 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE h_01HARVCSMMYJVN6GJ3TB46P8AC=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE set-up-the-experiment=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82 h_01HARVCSMMMAJ6VTYHZ2ZJ5HNS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82 h_01HARVCSMM9P2HN5WA9C16PA5E=know-your-test-objectives h_01HARVCSMM2THH54JH58GM1K57=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HARVCSMM77RV7NM9K7D5FJM5=create-the-target-audience-and-split-groups check-for-audience-expansion-features=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HARVCSMMXNE4NCWSQZ9SHK1J=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HARVCSMMH11D6RKDZQZ3WVZ6=launch-the-campaign-and-experiment 1-configure-campaigns-on-ad-networks=1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%82%D1%8F%D1%85 h_01HARVCSMMVXJWCT2BX3CVC3VT=1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%82%D1%8F%D1%85 2-link-campaigns-to-experiment=2-%D1%83%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D1%81%D1%8C-%D1%87%D1%82%D0%BE-%D1%81-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%BC-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F h_01HARVCSMNAWNYEY83NC6Y5XV4=2-%D1%83%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D1%81%D1%8C-%D1%87%D1%82%D0%BE-%D1%81-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%BC-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F manually-create-an-experiment=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82-%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E h_01HARVCSMNZVWK8Z36ER1HH10W=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82-%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E h_01HARVCSMN5944HRD9N7YEKT3P=%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB%D0%B1%D0%B5%D1%86-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D1%82-%D1%81%D0%BE%D0%B1%D0%BE%D0%B9-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80 h_01HARVCSMNS961WKFX280J3R2X=analyze-the-results h_01HE7RBMSE1RHVSJC7B7FZG8SJ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1-%D1%8D%D1%82%D0%BE%D0%BC-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B5 h_01HARVCSMM80QXXXKJC8TX7CKC=%D0%BE%D0%B1-%D1%8D%D1%82%D0%BE%D0%BC-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B5 get-started=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B h_01HARVCSMMYJVN6GJ3TB46P8AC=%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B set-up-the-experiment=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82 h_01HARVCSMMMAJ6VTYHZ2ZJ5HNS=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82 h_01HARVCSMM9P2HN5WA9C16PA5E=know-your-test-objectives h_01HARVCSMM2THH54JH58GM1K57=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HARVCSMM77RV7NM9K7D5FJM5=create-the-target-audience-and-split-groups check-for-audience-expansion-features=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HARVCSMMXNE4NCWSQZ9SHK1J=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C%D1%82%D0%B5-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8 h_01HARVCSMMH11D6RKDZQZ3WVZ6=launch-the-campaign-and-experiment 1-configure-campaigns-on-ad-networks=1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%82%D1%8F%D1%85 h_01HARVCSMMVXJWCT2BX3CVC3VT=1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B2-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%82%D1%8F%D1%85 2-link-campaigns-to-experiment=2-%D1%83%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D1%81%D1%8C-%D1%87%D1%82%D0%BE-%D1%81-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%BC-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F h_01HARVCSMNAWNYEY83NC6Y5XV4=2-%D1%83%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D1%81%D1%8C-%D1%87%D1%82%D0%BE-%D1%81-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%BC-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F manually-create-an-experiment=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82-%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E h_01HARVCSMNZVWK8Z36ER1HH10W=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82-%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E h_01HARVCSMN5944HRD9N7YEKT3P=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F h_01HARVCSMNS961WKFX280J3R2X=analyze-the-results h_01HE7RBMSE1RHVSJC7B7FZG8SJ=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

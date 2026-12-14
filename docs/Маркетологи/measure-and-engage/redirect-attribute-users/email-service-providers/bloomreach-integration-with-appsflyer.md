@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2026-03-29T13:30:32Z'
-  edited_at: '2026-10-19T14:30:55Z'
+  edited_at: '2026-12-10T14:26:20Z'
   id: 45235709425553
   locale: ru
   section: Email service providers
@@ -51,7 +51,7 @@ Bloomreach — это платформа автоматизации email-мар
 
 **Чтобы настроить поведение при перенаправлении:**
 
-1. <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">Создайте шаблон OneLink</Anchor> и настройте Universal Links/App Links. Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
+1. <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">Создайте шаблон OneLink</Anchor> и настройте Universal Links/App Links. Этот шаблон будет использоваться позже для создания ссылок OneLink для ваших email-кампаний.
 2. Если у вас уже есть существующий настроенный шаблон OneLink, который активирует ссылки Universal Links/App Links, вы можете использовать его.
 
 <div id="hosting-and-ssl" />
@@ -93,7 +93,7 @@ applinks:<your-onelink-subdomain>.onelink.me
 
 <div id="example" />
 
-> 📄 **Например**
+> 📄 **Пример**
 >
 > Ниже приведен пример необернутой универсальной ссылки с добавленными параметрами отслеживания Bloomreach:
 >
@@ -109,15 +109,13 @@ applinks:<your-onelink-subdomain>.onelink.me
 
 Наконец, реализуйте соответствующие SDK Bloomreach, чтобы измерение кликов корректно работало в мобильных приложениях и в веб-среде.
 
-<div id="ios" />
-
-#### https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png
+#### iOS
 
 Реализуйте <Anchor target="_blank" href="https://documentation.bloomreach.com/engagement/docs/mobile-sdks">мобильный SDK</Anchor> Bloomreach для iOS и убедитесь, что измерение универсальных ссылок настроено правильно. SDK Bloomreach поддерживает измерение универсальных ссылок, чтобы фиксировать взаимодействия пользователей, инициированные через email-кампании.
 
 См. дополнительную информацию и инструкции по <Anchor target="_blank" href="https://documentation.bloomreach.com/engagement/docs/ios-sdk-universal-links#track-universal-links">Universal Links</Anchor> и <Anchor target="_blank" href="https://documentation.bloomreach.com/engagement/docs/mobile-sdks">мобильным SDK.</Anchor>
 
-#### Android;
+#### Android
 
 Реализуйте <Anchor target="_blank" href="https://documentation.bloomreach.com/engagement/docs/mobile-sdks">мобильный SDK</Anchor> Bloomreach для Android и настройте App Links аналогично универсальным ссылкам iOS, чтобы обеспечить согласованность атрибуции кликов и измерения.
 
@@ -171,4 +169,4 @@ applinks:<your-onelink-subdomain>.onelink.me
 > * Universal Links и App Links должны оставаться без обёртки, а параметры Bloomreach должны добавляться автоматически.
 > * Эта интеграция обеспечивает точную атрибуцию кликов из email в приложение и из email в веб, а также измерение вовлеченности по разным каналам.
 
-<div data-zendesk-anchors="about-the-integration=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5AQRY8YRAD6ZV6H1VV=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 set-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5ACS7Q1GKP1GGGBRYK=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5ABTK766X4G0B9J92E=step-1-in-appsflyer-create-and-configure-onelink when-your-app-is-installed=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE h_01KMWVJR5AY8WRV4Y6GTWHDE5D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE hosting-and-ssl=%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-ssl h_01KMWVJR5A40099PC91YW2QR1D=%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-ssl app-domain-definition=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KMWVJR5A7JV0FHC5W1EP9502=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KMWVJR5A57Y1ZPAYBC5321DX=step-2-in-bloomreach-define-a-universal-link-domain h_01KMWVJR5BER86B8YV3H60PGF6=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KMWVJR5B6K6EG49VJM7JSEK2=step-3-in-bloomreach-implement-mobile-and-web-sdks ios=httpssupportappsflyercomhcarticle_attachments360016192917 h_01KMWVJR5B3505FSJSXRC9NQ4A=httpssupportappsflyercomhcarticle_attachments360016192917 h_01KMWVJR5BE703X877C40DZ5MX=android web=%D0%B2%D0%B5%D0%B1 h_01KMWVJR5BVTXS8W2WGTYEGP0D=%D0%B2%D0%B5%D0%B1 h_01KMWVJR5BPA0N2YTK2983DHMT=step-4-test-the-integration-by-sending-a-test-email h_01KMWVJR5B6PHSEK7NA5W8ZGNF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KN1TCDE27DNPJJ8HRHZ4FPA0=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B" />
+<div data-zendesk-anchors="about-the-integration=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5AQRY8YRAD6ZV6H1VV=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 set-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5ACS7Q1GKP1GGGBRYK=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01KMWVJR5ABTK766X4G0B9J92E=step-1-in-appsflyer-create-and-configure-onelink when-your-app-is-installed=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE h_01KMWVJR5AY8WRV4Y6GTWHDE5D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE hosting-and-ssl=%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-ssl h_01KMWVJR5A40099PC91YW2QR1D=%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3-%D0%B8-ssl app-domain-definition=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KMWVJR5A7JV0FHC5W1EP9502=%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KMWVJR5A57Y1ZPAYBC5321DX=step-2-in-bloomreach-define-a-universal-link-domain h_01KMWVJR5BER86B8YV3H60PGF6=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01KMWVJR5B6K6EG49VJM7JSEK2=step-3-in-bloomreach-implement-mobile-and-web-sdks h_01KMWVJR5B3505FSJSXRC9NQ4A=ios h_01KMWVJR5BE703X877C40DZ5MX=android web=%D0%B2%D0%B5%D0%B1 h_01KMWVJR5BVTXS8W2WGTYEGP0D=%D0%B2%D0%B5%D0%B1 h_01KMWVJR5BPA0N2YTK2983DHMT=step-4-test-the-integration-by-sending-a-test-email h_01KMWVJR5B6PHSEK7NA5W8ZGNF=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KN1TCDE27DNPJJ8HRHZ4FPA0=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D1%8B" />

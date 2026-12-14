@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2020-10-26T20:31:40Z'
-  edited_at: '2026-09-01T00:32:14Z'
+  edited_at: '2026-12-10T14:23:35Z'
   id: 360014696297
   locale: ru
   section: SKAN solution
@@ -56,7 +56,7 @@ x-zendesk:
 
 <Accordion title="Правила сопоставления для декодирования">
 
-Обратите внимание:
+Учтите:
 
 * Диапазон точных значений конверсии: 1-63
 * Диапазон приблизительных значений конверсии: Низкий, средний и высокий
@@ -102,7 +102,7 @@ x-zendesk:
 
 ### Пример A: Точное значение конверсии 1
 
-| имя\_события | Строка (JSON) | min\_revenue | макс\_выручка | event\_value |
+| event\_name | Атрибуция | min\_revenue | Название конверсии | event\_value |
 | --- | --- | --- | --- | --- |
 | Установить |  |  |  |  |
 | af\_purchase | 1.5 | 0 | 3 | `{abc}` |
@@ -111,7 +111,7 @@ x-zendesk:
 
 ### Пример B: Точное значение конверсии 2
 
-| имя\_события | Строка (JSON) | min\_revenue | макс\_выручка | event\_value |
+| event\_name | Атрибуция | min\_revenue | Название конверсии | event\_value |
 | --- | --- | --- | --- | --- |
 | Установить |  |  |  |  |
 | af\_purchase | 6.5 | 3 | 10 | `{def}` |
@@ -122,7 +122,7 @@ x-zendesk:
 
 ### Пример C: Точное значение конверсии 21
 
-| имя\_события | Строка (JSON) | min\_revenue | макс\_выручка | event\_value |
+| event\_name | Атрибуция | min\_revenue | Название конверсии | event\_value |
 | --- | --- | --- | --- | --- |
 | Установить |  |  |  |  |
 | event\_a |  |  |  |  |
@@ -140,7 +140,7 @@ x-zendesk:
 
 ### Пример D: Точное значение конверсии 62
 
-| имя\_события | Строка (JSON) | min\_revenue | макс\_выручка | event\_value |
+| event\_name | Атрибуция | min\_revenue | Название конверсии | event\_value |
 | --- | --- | --- | --- | --- |
 | Установить |  |  |  |  |
 | af\_purchase | 13.5 | 10 | 17 | `{fgh}` |
@@ -157,7 +157,7 @@ x-zendesk:
 
 <div id="overview" />
 
-#### Информация о компании
+#### Обзор
 
 Клиенты, использующие режим Decode, теперь могут получить доступ к атрибуции по модели Единого источника истины (SSOT), что дает преимущества дедупликации, ранее доступные только пользователям режима Encode. Это повышает точность измерения неорганической эффективности без необходимости внедрять режим Encode.
 
@@ -212,18 +212,18 @@ x-zendesk:
 * Формат: Файл CSV
 * Максимальное количество строк: 640 + строка заголовка; всего 641.
 * В строку заголовка  <mark>необходимо включить все названия столбцов именно так, как они отображаются здесь.</mark> Практические рекомендации: Используйте прикрепленный файл-пример в качестве шаблона. См. примеры декодирования CSV-файлов для <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSCbqgR0D0hqJni36FTOr0MEAaIJSx9h2qaUQ-vWmCUGj7j_-00Ap3J8k4LohMQPndkooLrFFpFPtnH/pub?gid=0&single=true&output=csv">SKAN 3</Anchor> и <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSCbqgR0D0hqJni36FTOr0MEAaIJSx9h2qaUQ-vWmCUGj7j_-00Ap3J8k4LohMQPndkooLrFFpFPtnH/pub?gid=1187444449&single=true&output=csv">SKAN 4</Anchor>.
-* Не используйте следующие символы в качестве первого символа в столбце: `=`, `+`, `-` и
+* Не используйте следующие символы в качестве первого символа в столбце: `=`, `+`, `-` и `@` (edited).
 
 ### Спецификация CSV-файла декодирования
 
-| Столбчатая | Обязательное значение | Контент | Подробности |
+| Столбчатая | Обязательное значение | Содержимое | Подробности |
 | --- | --- | --- | --- |
 | значение конверсии | Да, для:<ul><li>SKAN 3 и ниже</li><li>SKAN 4, где postback\_sequence\_index равно 0</li></ul> | Целое число 1–63 | Одно и то же точное значение конверсии может быть указано несколько раз. Для дальнейшего объяснения смотрите примеры. |
 | Приблизительное значение конверсии | Актуально только для SKAN 4 | String:<ul><li>Низкое</li><li>Среднее</li><li>Высокое</li></ul> | Одно и то же приблизительное значение конверсии может быть указано несколько раз. |
-| имя\_события | Да | строка | Внутреннее событие приложения: Внутреннее событие приложения: Внутреннее событие приложения: Это не обязательно должно быть событие, которое уже существует в AppsFlyer.<br /><br />Внимание! Названия событий в приложении <mark>чувствительны к регистру.</mark><br /><br />Практические рекомендации: Название события для дохода af\_skad\_revenue. |
-| event\_value | Нет | строка | Строка, заданная разработчиком, содержащая данные, которые рекламодатель должен декодировать в своих системах. Обычно это формат JSON. |
+| event\_name | Да | Cтрока | Внутреннее событие приложения: Внутреннее событие приложения: Внутреннее событие приложения: Это не обязательно должно быть событие, которое уже существует в AppsFlyer.<br /><br />Примечание! Названия событий в приложении <mark>чувствительны к регистру.</mark><br /><br />Практические рекомендации: Название события для дохода af\_skad\_revenue. |
+| event\_value | Нет | Cтрока | Строка, заданная разработчиком, содержащая данные, которые рекламодатель должен декодировать в своих системах. Обычно это формат JSON. |
 | min\_revenue | Нет | Целое или плавающее | Используйте min\_revenue и max\_revenue, чтобы задать диапазон дохода в долларах США.<ul><li>Если вы не хотите связывать доход со значением конверсии, оставьте поля min\_revenue и max\_revenue пустыми.</li><li>Значение, установленное в параметре min\_revenue, не включительно. То есть оно будет больше 0, напр. 0,0001</li><li>Значение, установленное в max\_value, включительно.</li><li>Пример: Если min\_revenue равен 0, а max\_revenue равен 4, это означает, что диапазон составляет 0,0001-4.</li><li>max\_revenue должен быть больше min\_revenue</li></ul>**Внимание!** Если вы создаете файл с помощью Excel, перед сохранением измените формат столбца на запятую, а не на денежную единицу, чтобы Excel не внедрял символ $ в CSV-файл. |
-| макс\_выручка | Нет |  | Если вы заполняете min\_revenue: max\_revenue должен иметь значение больше 0.<br /><br />Объяснение см. в min\_revenue. |
+| Название конверсии | Нет |  | Если вы заполняете min\_revenue: max\_revenue должен иметь значение больше 0.<br /><br />Объяснение см. в min\_revenue. |
 | ~~event\_revenue\_usd~~ | Нет |  | Устарело с 7 июля 2021 г. Устарело с 7 июля 2021 г. Устарело с 7 июля 2021 г. Используйте min\_revenue и max\_revenue |
 | event\_counter | Да | Целое число | <ul><li>Сколько раз событие дублируется при декодировании. Обычно отображает количество раз, когда пользователь выполнил определенное действие.</li><li>Минимальное значение 1.</li></ul>Пример: Если пользователь выполнил заданное событие 5 раз, то генерируется 5 событий.<br /><br />Факторы, которые необходимо учитывать: Если вы отправляете доход, общая сумма в долларах США умножается на значение в event\_counter. Это означает, что если min\_revenue = 0, max\_revenue = 3 и event\_counter = 4, то общий доход составит 1,5 X 4 = 6.<br /><br />Смотрите примеры. |
 | hours\_from\_install | Да | Целое число | <ul><li>Hours elapsed since the install</li><li>Минимальное значение: 1</li><li>Максимальное значение: 1512 (63 дня)</li><li>Значение для всех строк данного значения конверсии должно быть одинаковым. Это означает, что допускаются разные значения для разных значений конверсии.</li></ul>AppsFlyer использует это для определения даты установки следующим образом:<ul><li>Если постбэки — SKAN V4, формула даты установки следующая: Дата установки = время прибытия постбэка - [суммированная длина окна] - [средняя задержка постбэка].<ul><li>Постбэк 1: дата установки = время прибытия постбэка - 48ч. - 36ч.</li></ul></li><li>Если постбэки — SKAN V3, формула даты установки следующая: Дата установки = время прибытия постбэка - 36 часов - [средний диапазон последней активности].<ul><li>По умолчанию [средний диапазон последней активности] составляет 12 часов.</li><li>Если значение конверсии равно 0, средний диапазон последней активности устанавливается равным 0.</li></ul></li></ul> |
@@ -242,7 +242,7 @@ x-zendesk:
 
 **Чтобы включить измерение SKAN с помощью декодирования:**
 
-1. В AppsFlyer перейдите в раздел **Настройки**  > **SKAN Conversion Studio**.
+1. В AppsFlyer перейдите в **Настройки** > **SKAN Conversion Studio.**
 2. Нажмите значок других действий (⋮), выберите **Загрузить файл сопоставления декодирования**.
 3. Если вы еще не перешли на SKAN 4, выберите загрузку файла для SKAN 4 или предыдущей версии SKAN. После обновления до SKAN 4 выбор других версий будет недоступен.
 4. Выполните одно из следующих действий:
@@ -250,7 +250,7 @@ x-zendesk:
    * **Загрузите обновленный файл сопоставления.**
 5. Следуйте инструкциям в пользовательском интерфейсе, чтобы загрузить файл.
 6. Включите **Измерение SKAN**.
-7. Нажмите **Сохранить изменения**.   
+7. Нажмите **Save changes** (Сохранить изменения).   
    Примечание. В течение следующих 48–72 часов данные на дэшборде будут неоднозначными. Это означает, что из-за проблем с таймером iOS мы не можем быть уверены, соответствует ли сопоставление декодирования сопоставлению кодирования, которое вы используете.
 8. Убедитесь, что вы сопоставили события в приложении с событиями партнеров, чтобы они могли правильно использовать постбэки.
 
@@ -274,7 +274,7 @@ x-zendesk:
 
 При использовании таблиц Excel/Google для создания CSV-файла столбец event\_revenue\_usd должен быть правильно отформатирован перед сохранением файла в формате CSV.
 
-После сохранения CSV-файла проверьте правильность форматирования его содержимого. **Примечание:** Не используйте Excel для проверки, лучше воспользуйтесь **редактором**.
+После сохранения CSV-файла проверьте правильность форматирования его содержимого. **Примечание:** Не используйте Excel для проверки, лучше воспользуйтесь [редактором](/docs/skan-cv-decode-map-your-cv-to-events#visual-inspection-of-the-csv-file-without-excel).
 
 <div id="formatting-event_revenue_usd-cells-in-excel" />
 
@@ -286,18 +286,18 @@ x-zendesk:
 
 Это можно исправить, отформатировав ячейки в Excel.
 
-Для форматирования сумм затрат без отделителя тысяч и знака $:
+**Для форматирования сумм затрат без отделителя тысяч и знака $:**
 
 1. Выберите ячейки, которые необходимо отформатировать.
 2. Щелкните правой кнопкой мыши и выберите **Форматировать ячейки**.  
    Откроется окно форматирования ячеек.
-3. Выберите **Number** (Число).  
+3. Выберите **Число** .  
 
    <Image align="center" alt="Formatnumbers.png" src="https://files.readme.io/4c1b61d1eae9149e818d4cc9793128fbdaafed5daed9acf6cbc503571475cc0e-34255643022481.png" width="381px" />
 
-1. Очистите поле **Использовать 1000-й сепаратор (,)** .
-2. (Необязательно) Установите количество **знаков после десятичного разделителя**. По умолчанию установлено значение 2. Максимально допустимое значение — 5.
-3. Нажмите кнопку **OK**.  
+1. Очистите **Использовать разделитель тысяч (,).**
+2. (Необязательно) Укажите количество **знаков после запятой**. По умолчанию установлено значение 2. Максимально допустимое значение — 5.
+3. Нажмите **OK**.  
    Ячейки отформатированы правильно.
 
 </Accordion>
@@ -308,7 +308,7 @@ x-zendesk:
 
 Чтобы просмотреть содержимое CSV-файла, воспользуйтесь редактором.
 
-* Windows: Блокнот, Notepad++
+* Windows: Notepad, Notepad++
 * macOS: TextEdit
 
 Ниже приведен скриншот с <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSCbqgR0D0hqJni36FTOr0MEAaIJSx9h2qaUQ-vWmCUGj7j_-00Ap3J8k4LohMQPndkooLrFFpFPtnH/pub?output=csv">примером CSV-файла</Anchor>, отображаемого в редакторе.
@@ -317,9 +317,9 @@ x-zendesk:
 
 <Image align="center" alt="SKCustomeEditor.png" src="https://files.readme.io/d8677e9967a70db32e8d04c4ee835bd477b18c1cb464a9cd0e593f72ce3f3c15-34255690323217.png" />
 
-Используя редактор, просмотрите CSV-файл. Обратите особое внимание на следующее:
+Используя редактор, просмотрите CSV-файл. Обратите особое внимание на следующие элементы:
 
-* **Пробелы:** Убедитесь, что до и после запятых, разделяющих поля, нет пробелов. В Excel для удаления пробелов используйте команду @trim.
+* **Пробелы:** Убедитесь, что до и после запятых, разделяющих поля, нет пробелов. В Excel используйте функцию TRIM для удаления лишних пробелов.
 * **event\_revenue\_usd:** Убедитесь, что в столбце event\_revenue\_usd нет ни запятой, ни символа $.  
 
   <Image align="center" alt="mceclip1.png" src="https://files.readme.io/3b2aface429f87eb651e6d678760ee3a4b85234a11b0ae2da771d7af7279c1e7-34255643021073.png" />
@@ -334,9 +334,9 @@ x-zendesk:
 
 * Это происходит, когда в региональных настройках компьютера установлен язык/регион, отличный от английского.
 * Особенно часто эта проблема возникает, когда в региональных настройках выбран немецкий язык.
-* Решение зависит от операционной системы компьютера (macOS или Windows).
+* Способ решения зависит от операционной системы вашего компьютера (macOS или Windows).
 * Чтобы решить эту проблему, найдите последнее руководство от <Anchor target="_blank" href="https://support.office.com/en-us/article/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba#ID0EAAFAAA=Office_2016-2010">Microsoft</Anchor> или пообщайтесь на других форумах. Используйте следующие поисковые запросы: *Операционная система (macOS или Windows) Excel меняет разделитель для файлов CSV.*
 
 </Accordion>
 
-<div data-zendesk-anchors="decode-skan-conversion-value=%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-skan h_01HAMKKCKJEGCDPN5P8J6X0E8E=%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-skan custom-conversion-value%E2%80%94decode=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8--%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5 h_01HAMKKCKJ5K6J6NNPF394ZK61=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8--%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5 h_01HAMKKCKJT7MA03SHT4X3MH4W=decode-mapping-scenario-rules facebookspecific-rules=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-meta h_01HAMKKCKJDCEKCNZFSF0V6KH8=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-meta example-decode-mapping=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKJ5B7W8FGK01QCKN7Y=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F example-b-conversion-value-1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80a-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-1 h_01HAMKKCKJ1ZRH00A7Q4HZ4BBK=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80a-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-1 example-b-conversion-value-2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-b-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-2 h_01HAMKKCKJZBASWWM1VD0VXWBX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-b-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-2 example-c-conversion-value-21=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-c-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-21 h_01HAMKKCKJ4YHMQENKNVPMV4KC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-c-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-21 example-d-conversion-value-62=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-d-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-62 h_01HAMKKCKJP7V7D26MGM1WVDTE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-d-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-62 h_01JQX7MY9QRH71M4S6W9CKCQ5Z=ssot-support-for-decode-mode overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01JQX7NZD3KBYTBJMS2VEMK1MT=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 key-benefits=%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 h_01JQX7PPSRCZXNTH890PP5TD1Q=%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 how-to-enable-ssot-for-decode-mode=%D0%BA%D0%B0%D0%BA-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-ssot-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JQX7QKV73WT10Q8QG0DKSB4S=%D0%BA%D0%B0%D0%BA-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-ssot-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01JQX8JC023CMFSD1T6N60YHR8=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HAMKKCKKJFRTXYJNWZNGF97V=decode-csv-file-specification decode-csv-file-specification::d6a1f3f1=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKK7G7VP6SDEHBH6383=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKKN7WDP6F5E4W91HQJ=upload-conversion-value-schema-file troubleshooting-the-csv-upload-errors-file=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0 h_01HAMKKCKK0QQ8AS8FZ83MZ8FH=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0 h_01HAMKKCKK3B2T9VSTYCVE0017=upload-error-messages h_01HAMKKCKKFJAE4B88QV00HYPW=using-excel-to-format-the-event_revenue_usd-column formatting-event_revenue_usd-cells-in-excel=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%8F%D1%87%D0%B5%D0%B5%D0%BA-event_revenue_usd-%D0%B2-excel h_01HAMKKCKKKVYCWCQCAEMSBMF7=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%8F%D1%87%D0%B5%D0%B5%D0%BA-event_revenue_usd-%D0%B2-excel h_01HAMKKCKK39C9SP7K86ER3HZK=visual-inspection-of-the-csv-file-without-excel h_01HAMKKCKK9GEBC64JE4DSDAMQ=csv-files-generated-by-excel-dont-have-commas-as-delimiters" />
+<div data-zendesk-anchors="decode-skan-conversion-value=%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-skan h_01HAMKKCKJEGCDPN5P8J6X0E8E=%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-skan custom-conversion-value%E2%80%94decode=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8--%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5 h_01HAMKKCKJ5K6J6NNPF394ZK61=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8--%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5 h_01HAMKKCKJT7MA03SHT4X3MH4W=decode-mapping-scenario-rules facebookspecific-rules=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-meta h_01HAMKKCKJDCEKCNZFSF0V6KH8=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-meta example-decode-mapping=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKJ5B7W8FGK01QCKN7Y=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F example-b-conversion-value-1=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80a-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-1 h_01HAMKKCKJ1ZRH00A7Q4HZ4BBK=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80a-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-1 example-b-conversion-value-2=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-b-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-2 h_01HAMKKCKJZBASWWM1VD0VXWBX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-b-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-2 example-c-conversion-value-21=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-c-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-21 h_01HAMKKCKJ4YHMQENKNVPMV4KC=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-c-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-21 example-d-conversion-value-62=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-d-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-62 h_01HAMKKCKJP7V7D26MGM1WVDTE=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-d-%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-62 h_01JQX7MY9QRH71M4S6W9CKCQ5Z=ssot-support-for-decode-mode overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01JQX7NZD3KBYTBJMS2VEMK1MT=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 key-benefits=%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 h_01JQX7PPSRCZXNTH890PP5TD1Q=%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0 how-to-enable-ssot-for-decode-mode=%D0%BA%D0%B0%D0%BA-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-ssot-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01JQX7QKV73WT10Q8QG0DKSB4S=%D0%BA%D0%B0%D0%BA-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-ssot-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01JQX8JC023CMFSD1T6N60YHR8=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HAMKKCKKJFRTXYJNWZNGF97V=decode-csv-file-specification decode-csv-file-specification::d6a1f3f1=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKK7G7VP6SDEHBH6383=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-%D0%B4%D0%B5%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01HAMKKCKKN7WDP6F5E4W91HQJ=upload-conversion-value-schema-file troubleshooting-the-csv-upload-errors-file=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0 h_01HAMKKCKK0QQ8AS8FZ83MZ8FH=%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B5-csv-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0 h_01HAMKKCKK3B2T9VSTYCVE0017=upload-error-messages h_01HAMKKCKKFJAE4B88QV00HYPW=using-excel-to-format-the-event_revenue_usd-column formatting-event_revenue_usd-cells-in-excel=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%8F%D1%87%D0%B5%D0%B5%D0%BA-event_revenue_usd-%D0%B2-excel h_01HAMKKCKKKVYCWCQCAEMSBMF7=%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%8F%D1%87%D0%B5%D0%B5%D0%BA-event_revenue_usd-%D0%B2-excel h_01HAMKKCKK39C9SP7K86ER3HZK=visual-inspection-of-the-csv-file-without-excel h_01HAMKKCKK9GEBC64JE4DSDAMQ=csv-files-generated-by-excel-dont-have-commas-as-delimiters" />

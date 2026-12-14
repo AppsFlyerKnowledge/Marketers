@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6550930711057
 ---
-- [Обзор отчётов по сырым данным](/docs/raw-data-reporting-overview)
+- [Обзор отчетов с сырыми данными](/docs/raw-data-reporting-overview)
 - [Справочник полей сырых данных](/docs/raw-data-field-dictionary)
 - [Окна доступности данных](/docs/data-availability-windows)

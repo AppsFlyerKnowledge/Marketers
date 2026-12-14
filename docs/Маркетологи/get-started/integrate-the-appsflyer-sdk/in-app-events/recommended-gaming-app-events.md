@@ -1,5 +1,5 @@
 ---
-title: Рекомендуемые события в игровых приложениях
+title: Рекомендуемые события для приложений в сфере гейминга
 metadata:
   keywords:
     - Advertisers
@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - PC & Console Attribution
   created_at: '2021-04-06T14:46:54Z'
-  edited_at: '2026-08-28T00:13:14Z'
+  edited_at: '2026-12-10T14:05:54Z'
   id: 360018941117
   locale: ru
   section: In-app events
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="-gaming" />
 
-## <Image alt="InApp_Events_games.png" src="https://files.readme.io/ee2d46ddf11a6a6cacc95399ffd778d6613ecdd905d237cd971073e095cada5b-20659444711953.png" width="100px" /> Игры
+## <Image alt="InApp_Events_games.png" src="https://files.readme.io/ee2d46ddf11a6a6cacc95399ffd778d6613ecdd905d237cd971073e095cada5b-20659444711953.png" width="100px" /> Гейминг
 
 К игровым приложениям относятся такие виды игр, как аркады, стратегии, обучающие и азартные игры. Мы рекомендуем регистрировать такие типичные события, как покупки в приложении, посты в социальных сетях и приглашение друзей. Кроме того, можно регистрировать достижение уровней и прохождение обучения в игре (туториала).
 
@@ -51,7 +51,7 @@ x-zendesk:
 > * Обязательно прочитайте <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#настройка-событий-в-приложении">инструкции</Anchor> для маркетологов по реализации внутренних событий приложения.
 > * Чтобы оптимизировать процесс внедрения, воспользуйтесь <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming">генератором внутренних событий</Anchor>. Этот инструмент содержит все типичные внутренние события приложения, описанные в этой статье, и позволяет изменять их в соответствии с потребностями бизнеса. Когда файл будет готов, предоставьте его разработчику.
 > * По каждому рекомендуемому в этой статье событию доступны <Anchor target="_blank" href="http://evgen.appsflyer.com/?vertical=gaming&view=code">примеры кода</Anchor> для разработчиков iOS, Android и Unity.
-> * Подробные инструкции для разработчиков доступны на сайте **<Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">AppsFlyer developer hub</Anchor>.**
+> * Подробные инструкции для разработчиков доступны в <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-sdk#understanding-event-structure-definitions">**хабе AppsFlyer для разработчиков**</Anchor>.
 >
 > Дополнительные сведения о регистрации внутренних событий см. в <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview">Руководстве по насыщенным внутренним событиям</Anchor>.
 
@@ -95,7 +95,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_метод\_регистрации | Тип способа регистрации | email, Facebook |
 
@@ -113,7 +113,7 @@ x-zendesk:
 * Определить, какие предложения наиболее популярны среди пользователей
 * Настроить перекрестные ссылки между кампаниями и приобретенными товарами, чтобы оптимизировать таргетинг
 
-Чтобы зарегистрировать и валидировать это событие, см. в разделе <Anchor target="_blank" href="/marketers/ru/docs/purchase-and-subscription-validation-overview">Валидация покупки и подписки</Anchor>.
+Чтобы зафиксировать и подтвердить это событие, см. <Anchor target="_blank" href="/marketers/ru/docs/purchase-and-subscription-validation-overview">Валидация покупки и подписки</Anchor>.
 
 **Триггер**
 
@@ -121,24 +121,24 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
-| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_выручка</Anchor> | Ожидаемый доход от покупки | 199.99 |
+| <Anchor target="_blank" href="/marketers/ru/docs/in-app-events-overview#revenue-events">af\_revenue</Anchor> | Ожидаемый доход от покупки | 199.99 |
 | af\_currency | Код валюты | RUB, USD |
 | af\_quantity | Количество купленных товаров | 2 |
 | af\_content\_id | Идентификатор товара | 001, 092 |
-| af\_order\_id | Код заказа | 9277 |
+| af\_order\_id | Идентификатор заказа | 9277 |
 | af\_receipt\_id | Идентификатор чека | 9277 |
 
 </Accordion>
 
 <div id="level-achieved-af_level_achieved" />
 
-<Accordion title="Достижение уровня (af_level_achieved)">
+<Accordion title="Достигнутый уровень (af_level_achieved)">
 
 **Цель**
 
-Одна из основных целей пользователей в играх — прохождение уровней. При переходе на более высокий уровень часто открываются новые возможности и этапы игры, что стимулирует пользователей продолжать игру. Регистрация достижения уровней пользователями дает такие возможности:
+Одна из основных целей пользователей в играх — прохождение уровней. При переходе на более высокий уровень часто открываются новые возможности и этапы игры, что стимулирует пользователей продолжать игру. Регистрация достижения уровней пользователями дает такие возможности:
 
 * Определить, какие кампании привлекают больше всего активных пользователей.
 * Узнать, какие категории пользователей самые активные и вовлеченные.
@@ -150,7 +150,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_уровень | Уровень, достигнутый пользователем | 3 |
 | af\_score | Число очков, связанное с достижением пользователя | 500 |
@@ -159,7 +159,7 @@ x-zendesk:
 
 <div id="tutorial-completion-af_tutorial_completion" />
 
-<Accordion title="Прохождение туториала (af_tutorial_completion)">
+<Accordion title="Завершение обучения (af_tutorial_completion)">
 
 **Цель**
 
@@ -175,7 +175,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_success | Прошел ли пользователь туториал | true |
 | af\_tutorial\_id | Идентификатор туториала | 3 |
@@ -185,7 +185,7 @@ x-zendesk:
 
 <div id="share-af_share" />
 
-<Accordion title="Публикация поста (af_share)">
+<Accordion title="Поделиться (af_share)">
 
 **Цель**
 
@@ -197,7 +197,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_description | Повод для поста в социальной сети, например, новый рекорд, переход на следующий уровень и т. п. | Новый рекорд, переход на новый уровень, выигрыш |
 | platform | Платформа, на которой пользователь размещает посты | Facebook, WhatsApp, эл. почта |
@@ -218,7 +218,7 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | af\_description | Текст приглашения | Попробуй это приложение! |
 
@@ -244,10 +244,10 @@ x-zendesk:
 
 **Параметры события**
 
-| Имя | Описание | Пример значения |
+| Название | Описание | Пример значения |
 | --- | --- | --- |
 | bonus\_type | Тип бонуса, который принимает пользователь | Монеты |
 
 </Accordion>
 
-<div data-zendesk-anchors="gaming=-%D0%B8%D0%B3%D1%80%D1%8B h_01HGTAVT1XSEY0TS9T2R1H1KXV=-%D0%B8%D0%B3%D1%80%D1%8B h_01HGTAVT1XTXYHV1MTFR20BR6J=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE recommended-structures-for-predefined-events=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1X4QQS6GREKC0N0VK6=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1XAAPGHBTXE6DT9927=login-af_login h_01HGTAVT1X4V41YCXBEXTV0KFR=complete-registration-af_complete_registration h_01HGTAVT1X64710WYNZHTHD7R5=purchase-af_purchase h_01HGTAVT1X24N9J3BMDHV3S54M=level-achieved-af_level_achieved h_01HGTAVT1X5RN4A1MAE0BFB3B4=tutorial-completion-af_tutorial_completion h_01HGTAVT1X952BV07KGZHK68P6=share-af_share h_01HGTAVT1X7KSTYXZGAKEPCXZM=invite-af_invite recommended-structures-for-custom-events=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1YXGTF0E5YQX1C3CJN=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1YNH0YAFYX4PR7D6DH=bonus-claimed-bonus_claimed" />
+<div data-zendesk-anchors="gaming=-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B8%D0%BD%D0%B3 h_01HGTAVT1XSEY0TS9T2R1H1KXV=-%D0%B3%D0%B5%D0%B9%D0%BC%D0%B8%D0%BD%D0%B3 h_01HGTAVT1XTXYHV1MTFR20BR6J=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE recommended-structures-for-predefined-events=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1X4QQS6GREKC0N0VK6=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1XAAPGHBTXE6DT9927=login-af_login h_01HGTAVT1X4V41YCXBEXTV0KFR=complete-registration-af_complete_registration h_01HGTAVT1X64710WYNZHTHD7R5=purchase-af_purchase h_01HGTAVT1X24N9J3BMDHV3S54M=level-achieved-af_level_achieved h_01HGTAVT1X5RN4A1MAE0BFB3B4=tutorial-completion-af_tutorial_completion h_01HGTAVT1X952BV07KGZHK68P6=share-af_share h_01HGTAVT1X7KSTYXZGAKEPCXZM=invite-af_invite recommended-structures-for-custom-events=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1YXGTF0E5YQX1C3CJN=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D1%85-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9 h_01HGTAVT1YNH0YAFYX4PR7D6DH=bonus-claimed-bonus_claimed" />

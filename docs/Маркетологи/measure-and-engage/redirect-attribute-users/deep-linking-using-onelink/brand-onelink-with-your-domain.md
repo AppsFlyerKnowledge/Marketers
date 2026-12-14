@@ -13,14 +13,14 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-08-26T09:00:09Z'
-  edited_at: '2026-09-01T00:34:34Z'
+  edited_at: '2026-12-10T14:25:47Z'
   id: 360002329137
   locale: ru
   section: Deep linking using OneLink
   section_id: 6551203111057
   url: https://support.appsflyer.com/hc/ru/articles/360002329137
 ---
-> **At a glance:** **Краткий обзор:** Рекламодатели, использующие ссылки OneLink, могут указывать в них свой домен, чтобы повысить эффективность кампаний и узнаваемость бренда. чтобы повысить эффективность кампаний и узнаваемость бренда.
+> **At a glance:** Рекламодатели, использующие ссылки OneLink, могут использовать для них собственный домен. чтобы повысить эффективность кампаний и узнаваемость бренда.
 
 <Image align="center" alt="Branded_1__3_.jpg" src="https://files.readme.io/20d0a59aa3e896960c9a0faaacad51a58e314073368452e07a7507e0770ca817-30192959736465.png" />
 
@@ -57,7 +57,7 @@ x-zendesk:
 
 Чтобы настроить брендированный домен, выполните следующие действия.
 
-|  | Ответственность | Действие | Замечания |
+|  | Ответственность | Действие | Примечания |
 | --- | --- | --- | --- |
 | 1 | Маркетолог при поддержке администратора DNS | [Настройка брендированной ссылки в AppsFlyer](/docs/brand-onelink-with-your-domain#set-up-a-branded-domain-in-appsflyer) | Администратор DNS (как правило, это кто-то из вашего ИТ-отдела или специалист поставщика услуг хостинга DNS) определяет полный домен (хост) и настраивает запись CNAME, как описано в процедуре. |
 | 2 | Разработчик | [Настройка брендированных доменов в приложении](/docs/brand-onelink-with-your-domain#set-up-branded-domains-in-the-app) | Вносит незначительные изменения в код приложения. |
@@ -66,7 +66,7 @@ x-zendesk:
 
 <div id="procedures" />
 
-### Процедура
+### Процедуры
 
 <div id="set-up-a-branded-domain-in-appsflyer" />
 
@@ -188,7 +188,7 @@ SSL, управляемый AppsFlyer, является вариантом по 
 * Этот API отправляет запрос на брендированный домен, получает домен OneLink, которому он сопоставлен, после чего завершает создание ссылки OneLink.
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 Обязательно обновите в манифесте <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_android_init_setup#adding-app-link-intent-filter-to-main-activity">intent-filter</Anchor>, указав домен своего бренда в качестве значения атрибута android:host.
 
@@ -224,7 +224,7 @@ AppsFlyerLib.getInstance().setOneLinkCustomDomain("promotion.greatapp.com",
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 **Чтобы связать домены с универсальными ссылками iOS:**
 
@@ -374,7 +374,7 @@ AppsFlyerLib.shared().oneLinkCustomDomains = ["promotion.greatapp.com", "click.g
 
 <Accordion title="Устранение неполадок">
 
-| Симптом | Причина/решение |
+| Признак | Причина/решение |
 | --- | --- |
 | Брендированный домен не удается сопоставить шаблону OneLink | <ul><li>**Недопустимое доменное имя:** При сопоставлении брендированного домена шаблону OneLink AppsFlyer пытается проверить, что брендированная ссылка имеет действительное доменное имя. Допустимое доменное имя имеет формат click.abcdef.com.</li><li>**Брендированный домен уже сопоставлен**: Полный домен может быть сопоставлен только один раз.</li></ul> |
 | При использовании брендированного домена не выполняется переход в приложение в рамках диплинкинга | <ul><li>[Проверьте работоспособность брендированного домена.](#проверка-сопоставления-брендированных-доменов)</li><li>**Проверьте CNAME**: Убедитесь, что запись CNAME указывает на AppsFlyer с вашего брендированного домена.</li><li>**Проверьте настройки диплинкинга для шаблона OneLink**: Возможно, проблема в настройках диплинкинга OneLink. Убедитесь, что диплинкинг настроен с помощью OneLink.</li><li>**Изменено сопоставление OneLink**: Вы можете отредактировать брендированный домен и сопоставить его с другой ссылкой OneLink. Если у вновь сопоставленной ссылки OneLink настройки диплинкинга другие или отсутствуют, диплинкинг может не работать.</li></ul> |
@@ -391,25 +391,25 @@ AppsFlyerLib.shared().oneLinkCustomDomains = ["promotion.greatapp.com", "click.g
 
 <Accordion title="Характеристики и ограничения">
 
-| Специфика | Да ✓ / Нет **x** | Замечания |
+| Характеристика | Да ✓ / Нет **x** | Примечания |
 | --- | --- | --- |
-| Доступ пользователей аккаунта | ✓ |  |
-| Доступ рекламной сети | **X** |  |
-| Доступ агентства | **X** | Агентства не могут создавать брендированные домены (или ссылки OneLink). |
-| Прозрачность агентства | **X** |  |
-| Валюта приложения | Н/Д |  |
-| Часовой пояс конкретного приложения | Н/Д |  |
-| Доступность брендовых доменов | Н/Д | Брендовые домены доступны только в рамках соответствующих платных тарифов. Если срок действия вашего тарифного плана истекает или он отменяется, доступ к брендовым доменам удаляется, а существующие ссылки, использующие ваши брендовые домены, перестают работать. |
-| Ограничение по количеству символов | Н/Д | При вводе доменного имени точка («.») не может быть последним символом. |
-| Актуальность данных | Н/Д |  |
+| Доступ пользователя аккаунта | ✓ |  |
+| Доступ к рекламной сети | **x** |  |
+| Доступ агентств | **x** | Агентства не могут создавать брендированные домены (или ссылки OneLink). |
+| Прозрачность агентства | **x** |  |
+| Валюта приложения | Не применимо |  |
+| Часовой пояс конкретного приложения | Не применимо |  |
+| Доступность брендовых доменов | Не применимо | Брендовые домены доступны только в рамках соответствующих платных тарифов. Если срок действия вашего тарифного плана истекает или он отменяется, доступ к брендовым доменам удаляется, а существующие ссылки, использующие ваши брендовые домены, перестают работать. |
+| Ограничение по количеству символов | Не применимо | При вводе доменного имени точка («.») не может быть последним символом. |
+| Актуальность данных | Не применимо |  |
 | Исторические данные | ✓ |  |
-| HTTP | **X** | Протокол HTTP не поддерживается брендированными ссылками. Необходимо использовать протокол HTTPS. |
+| HTTP | **x** | Протокол HTTP не поддерживается брендированными ссылками. Необходимо использовать протокол HTTPS. |
 | Неорганические данные | ✓ |  |
 | Органические данные | ✓ |  |
-| Ограничение предоставления данных | ✓ | Сертификаты SSL/HTTP для брендированных доменов создаются в AppsFlyer с помощью <Anchor target="_blank" href="https://letsencrypt.org/">Let's Encrypt</Anchor> с ограничением до 50 новых сертификатов в неделю на домен. |
-| Ограничения на размер | Н/Д |  |
+| Ограничение частоты запросов | ✓ | Сертификаты SSL/HTTP для брендированных доменов создаются в AppsFlyer с помощью <Anchor target="_blank" href="https://letsencrypt.org/">Let's Encrypt</Anchor> с ограничением до 50 новых сертификатов в неделю на домен. |
+| Ограничения по размеру | Не применимо |  |
 | Продление действия сертификата SSL/HTTP | ✓ | Ваши брендированные сертификаты домена SSL/HTTP, управляемые AppsFlyer, автоматически продлеваются без каких-либо действий с вашей стороны. |
 
 </Accordion>
 
-<div data-zendesk-anchors="branded-domains=%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01HFM51V4PE53FQAED68V8Q834=%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B principles-of-implementation=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8 h_01HFM51V4PPJXMCSV5ZVDPT49M=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8 setting-up-branded-domains=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HFM51V4PH58ZA4ZXHP5J6K2W=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0 h_01HFM51V4PWWX7TBCHFMPR3QVB=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%B0 h_01HQ5CWGQNRBXQ6QQDADV7XCQP=set-up-a-branded-domain-in-appsflyer renew-the-day=%D0%BF%D1%80%D0%BE%D0%B4%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-cname h_01HQ5CWGQNQJJ1CXDKTGZ8N9ZE=%D0%BF%D1%80%D0%BE%D0%B4%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-cname custom-ssl-certificate=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-ssl-%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KM0E8VHARA2JRAR2H37QM91Y=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-ssl-%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01HFM51V4PP0NQHVHTKB86250R=set-up-branded-domains-in-the-app h_01HFM51V4PN0FPEDNAF0Q1QS8P=using-and-testing-branded-domains h_01HQ5CWGQPZ6MEFA6MDTHYHCSA=editing-verifying-and-deleting-branded-domains edit-a-branded-domain-mapping=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HQ5FJZD6QMNFA45Z2C7CA3ST=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 verify-a-branded-domain-mapping=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HQ5FK5XJNZ1EABJA66RMYBCN=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 domain-cname-record-no-longer-pointing-to-appsflyer=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-cname-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5-%D0%BD%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D0%BD%D0%B0-appsflyer h_01JSHFECXS00M6BXH8168ZWJE5=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-cname-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5-%D0%BD%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D0%BD%D0%B0-appsflyer delete-a-branded-domain-mapping=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 h_01JSHF5RMXXFJTXC246KKAQBSS=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 troubleshooting-traits-and-limitations=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HFM51V4PH4YM13DVXENRWF2E=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HFM51V4PJNHZTD97X75WPN98=troubleshooting h_01HFM51V4QQ2TZQMJ2ATNDG91F=traits-and-limitations" />
+<div data-zendesk-anchors="branded-domains=%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B h_01HFM51V4PE53FQAED68V8Q834=%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B principles-of-implementation=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8 h_01HFM51V4PPJXMCSV5ZVDPT49M=%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8 setting-up-branded-domains=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HFM51V4PH58ZA4ZXHP5J6K2W=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HFM51V4PWWX7TBCHFMPR3QVB=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HQ5CWGQNRBXQ6QQDADV7XCQP=set-up-a-branded-domain-in-appsflyer renew-the-day=%D0%BF%D1%80%D0%BE%D0%B4%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-cname h_01HQ5CWGQNQJJ1CXDKTGZ8N9ZE=%D0%BF%D1%80%D0%BE%D0%B4%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-7-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8-cname custom-ssl-certificate=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-ssl-%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01KM0E8VHARA2JRAR2H37QM91Y=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-ssl-%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82-%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE h_01HFM51V4PP0NQHVHTKB86250R=set-up-branded-domains-in-the-app h_01HFM51V4PN0FPEDNAF0Q1QS8P=using-and-testing-branded-domains h_01HQ5CWGQPZ6MEFA6MDTHYHCSA=editing-verifying-and-deleting-branded-domains edit-a-branded-domain-mapping=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HQ5FJZD6QMNFA45Z2C7CA3ST=%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 verify-a-branded-domain-mapping=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 h_01HQ5FK5XJNZ1EABJA66RMYBCN=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2 domain-cname-record-no-longer-pointing-to-appsflyer=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-cname-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5-%D0%BD%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D0%BD%D0%B0-appsflyer h_01JSHFECXS00M6BXH8168ZWJE5=%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-cname-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5-%D0%BD%D0%B5-%D1%83%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D0%BD%D0%B0-appsflyer delete-a-branded-domain-mapping=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 h_01JSHF5RMXXFJTXC246KKAQBSS=%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0 troubleshooting-traits-and-limitations=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HFM51V4PH4YM13DVXENRWF2E=%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BE%D0%BA-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HFM51V4PJNHZTD97X75WPN98=troubleshooting h_01HFM51V4QQ2TZQMJ2ATNDG91F=traits-and-limitations" />

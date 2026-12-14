@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2020-05-03T10:11:31Z'
-  edited_at: '2026-08-18T00:30:44Z'
+  edited_at: '2026-12-09T14:36:07Z'
   id: 360007949158
   locale: ru
   section: Media source configuration
@@ -38,7 +38,7 @@ x-zendesk:
 * **Искаженные показатели конверсии** — UA-кампании кажутся менее успешными. Установок становится меньше, так как показы тратятся на имеющихся пользователей.
 * **Потеря альтернативных пользователей** — будущие пользователи могли бы увидеть рекламу и стать вашими мобильными пользователями.
 
-<Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#what-is-srn-mistargeting">Неправильный таргетинг SRN</Anchor> такая же распространенная проблема эффективности кампании. Она может возникнуть, если и UA-кампании, и ретаргетинговые кампании проводятся в рамках одной SRN-сети. <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#является-ли-неправильное-направление-таргетинга-проблемой">Узнать подробнее</Anchor>
+<Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#what-is-srn-mistargeting">Неправильный таргетинг SRN</Anchor> такая же распространенная проблема эффективности кампании. Эта значительная проблема может возникнуть, если и ваши UA-кампании, и ретаргетинговые кампании проводятся в рамках одной SRN-сети. <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns#является-ли-неправильное-направление-таргетинга-проблемой">Узнать больше</Anchor> 
 
 <div id="solutions" />
 

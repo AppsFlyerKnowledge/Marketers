@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-01-21T13:45:23Z'
-  edited_at: '2026-08-18T00:09:19Z'
+  edited_at: '2026-12-10T14:01:19Z'
   id: 21837486015889
   locale: ru
   section: Attribution concepts
@@ -39,15 +39,15 @@ x-zendesk:
 
 Ниже приведен список обогащенных типов взаимодействия:
 
-| тип\_вовлечения | Описание |
+| SDK (пакет средств разработки ПО) | Описание |
 | --- | --- |
 | <span id="preload"></span>preload (предварительная загрузка) | Приложение предварительно загружено производителем на заводе или поставщиком при первой активации устройства. В качестве альтернативы мастер загрузки предлагает пользователям загрузить приложение при первой активации устройства. |
 | <span id="click_to_download"></span>click\_to\_download (по клику к скачиванию) | Когда пользователь взаимодействует с рекламой, приложение автоматически загружается и устанавливается на устройство без перенаправления в магазин приложений. |
-| <span id="click_to_app"></span>click\_to\_app (по клику в приложение) | Клик по рекламе, сканирование QR-кода, диплинк или любой другой клик, который перенаправляет пользователя в приложение или в соответствующий магазин приложений для скачивания приложения. |
-| <span id="engaged_click"></span>engaged\_click (вовлеченный клик) | Клик, при котором пользователь остается в том же контексте, взаимодействуя с рекламой, и НЕ направляется в магазин приложений или для запуска приложения. |
-| <span id="engaged_view"></span>engaged\_view (вовлеченный просмотр) | Вовлеченный просмотр - это осмысленный просмотр видео с возможностью пропуска рекламы, видео с вознаграждением или объявлений с рендерингом StoreKit. Например, когда пользователь смотрит видеорекламу с возможностью пропуска в течение как минимум 5 секунд после появления кнопки «Пропустить». |
-| <span id="view"></span>view (просмотр) | Просмотр объявления — это когда объявление отображается, и происходит показ. |
-| <span id="listening"></span>listening (прослушивание) | Прослушивание — это когда пользователь слушает аудиорекламу, например рекламу в подкасте. |
+| <span id="click_to_app"></span>click\_to\_app | Клик по рекламе, сканирование QR-кода, диплинк или любой другой клик, который перенаправляет пользователя в приложение или в соответствующий магазин приложений для скачивания приложения. |
+| <span id="engaged_click"></span>engaged\_click | Клик, при котором пользователь остается в том же контексте, взаимодействуя с рекламой, и НЕ направляется в магазин приложений или для запуска приложения. |
+| <span id="engaged_view"></span>engaged\_view | Вовлеченный просмотр - это осмысленный просмотр видео с возможностью пропуска рекламы, видео с вознаграждением или объявлений с рендерингом StoreKit. Например, когда пользователь смотрит видеорекламу с возможностью пропуска в течение как минимум 5 секунд после появления кнопки «Пропустить». |
+| <span id="view"></span>view | Просмотр объявления — это когда объявление отображается, и происходит показ. |
+| <span id="listening"></span>listening | Прослушивание — это когда пользователь слушает аудиорекламу, например рекламу в подкасте. |
 
 <div id="eet-attribution-priority-and-lookback-window" />
 
@@ -57,7 +57,7 @@ x-zendesk:
 
 В приведённой ниже таблице указаны <Anchor target="_blank" href="/marketers/ru/docs/appsflyer-attribution-model#приоритеты-методов-атрибуции-водопад-атрибуции">приоритет атрибуции</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/set-up-lookback-windows#окна-атрибуции">окно ретроспективы</Anchor> для каждого типа взаимодействия:
 
-<table><thead><tr><th>Вовлеченность</th><th>Тип вовлечения</th><th>Приоритет атрибуции</th><th>Окно ретроспективы\*\*</th></tr></thead><tbody><tr><td rowspan="2">Загрузка</td><td>preload (предварительная загрузка)</td><td>1</td><td>1ч.-180дн. | стандарт: 90 дней</td></tr><tr><td>click_to_download (по клику к скачиванию)</td><td>2</td><td>1ч.-30дн. | стандарт: 7 дней</td></tr><tr><td rowspan="2">Клик</td><td>click_to_app (по клику в приложение)</td><td>2</td><td>1ч.-30дн. | стандарт: 7 дней</td></tr><tr><td>engaged_click (вовлеченный клик)</td><td>2</td><td>1ч.-7дн. | стандарт: 2 дня </td></tr><tr><td rowspan="3">Показ</td><td>engaged_view (вовлеченный просмотр)</td><td>2</td><td>1ч.-7дн. | стандарт: 2 дня</td></tr><tr><td>view (просмотр)</td><td>3</td><td>1-24ч. | стандарт: 24 часа</td></tr><tr><td>listening (прослушивание)</td><td>3</td><td>1-24ч. | стандарт: 24 часа</td></tr></tbody></table>
+<table><thead><tr><th>Вовлеченность</th><th>Тип взаимодействия</th><th>Приоритет атрибуции</th><th>Окно ретроспективы\*\*</th></tr></thead><tbody><tr><td rowspan="2">Скачать</td><td>preload (предварительная загрузка)</td><td>1</td><td>1ч.-180дн. | стандарт: 90 дней</td></tr><tr><td>click_to_download (по клику к скачиванию)</td><td>2</td><td>1ч.-30дн. | стандарт: 7 дней</td></tr><tr><td rowspan="2">Клик</td><td>click_to_app </td><td>2</td><td>1ч.-30дн. | стандарт: 7 дней</td></tr><tr><td>engaged_click </td><td>2</td><td>1ч.-7дн. | стандарт: 2 дня </td></tr><tr><td rowspan="3">Показ</td><td>engaged_view </td><td>2</td><td>1ч.-7дн. | стандарт: 2 дня</td></tr><tr><td>view </td><td>3</td><td>1-24ч. | стандарт: 24 часа</td></tr><tr><td>listening </td><td>3</td><td>1-24ч. | стандарт: 24 часа</td></tr></tbody></table>
 
 Если тип взаимодействия не указан, устанавливается приоритет по умолчанию (2 для кликов, 3 для показов).
 
@@ -108,9 +108,9 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
-> Не все перечисленные подходящие сети на самом деле поддерживают вовлеченные клики и вовлеченные просмотры. Чтобы узнать, поддерживает ли конкретная соответствующая критериям сеть `engaged_clicks` и `engaged_views` на практике. Чтобы узнать, поддерживает ли конкретная подходящая сеть на практике `engaged_clicks` и `engaged_views`, обратитесь к отчету о необработанных данных, содержащий взаимодействия, переданные этой сетью, и проверьте, заполнен ли параметр указанными выше значениями.
+> Чтобы узнать, поддерживает ли конкретная соответствующая критериям сеть `engaged_clicks` и `engaged_views` на практике. обратитесь к отчету о сырых данных, содержащему сведения о вовлеченности, переданные сетью, и проверьте, заполнен ли параметр `engagement_type` указанными выше значениями.
 
 <div id="set-lookback-windows-for-engaged-clicks-and-engaged-views" />
 
@@ -124,9 +124,9 @@ x-zendesk:
 
    <div id="note-1" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
-   > Окна ретроспективы для вовлеченных кликов и вовлеченных просмотров всегда устанавливаются на вкладке интеграции партнера, в отличие от окон ретроспективы для просмотров и кликов, которые могут быть установлены в ссылках атрибуции.
+   > Окна ретроспективы для вовлеченных кликов и вовлеченных просмотров всегда настраиваются на вкладке **Интеграция** партнера. В отличие от них окна ретроспективы для просмотров и кликов можно настроить в ссылках атрибуции.
    >
    > Для SRN-сетей настройка окна атрибуции по кликам также определяет окна ретроспективы для вовлеченных просмотров и вовлеченных кликов.
 
@@ -138,19 +138,19 @@ x-zendesk:
 
 <div id="raw-data-reports" />
 
-### Отчеты по необработанным данным
+### Отчеты по сырым данным
 
 Параметр `engagement_type` будет отражен в отчетах по необработанными данным каждый раз, когда рекламная сеть передаёт эти данные. Он также будет доступен для данных партнера.
 
 <div id="note-2" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Вовлеченные просмотры всегда включаются в отчеты о необработанных данных, даже когда атрибуция по просмотрам отключена.
 
-Если клики не зафиксированы, например, в случае предварительной загрузки или использования диплинков, AppsFlyer установит соответствующее значение (preload или `click_to_app` для диплинков) в новом поле отчетов по необработанным данным.
+Если клики не зафиксированы, например при предварительной загрузке или использовании диплинков, AppsFlyer указывает соответствующее значение (preload или `click_to_app` для диплинков) в поле `engagement_type` отчетов о сырых данных.
 
-Приведенные ниже сценарии приводят к тому, что поле в отчетах необработанных данных получит значения `click_unspecified` и `impression_unspecified`.
+В приведенных ниже сценариях поле `engagement_type` в отчетах о сырых данных получает значения `click_unspecified` и `impression_unspecified`.
 
 * Если есть несоответствие между вовлечением (клик/показ) и типом вовлечения.
 * Когда `af_engagement_type` не отправляется или отправляется с пустым значением.
@@ -167,7 +167,7 @@ x-zendesk:
 
 <div id="note-3" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Просмотры с вовлечением всегда видны в дэшбордах, даже когда атрибуция через просмотры отключена.
 
@@ -209,7 +209,7 @@ Meta сообщает engagement\_type=engaged\_view только в своем 
 
 <Accordion title="Почему я все еще вижу установки и повторные вовлечения с attributed_touch_type = impression , даже после отключения переключателей просмотра?">
 
-Вовлеченные просмотры измеряются и вносятся в отчет, даже если переключатели **просмотра** отключены. Чтобы определить эти показы как вовлеченные просмотры, используйте **метрику в дэшбордах и отчетах по необработанным данным, вместо того чтобы полагаться исключительно на `engagement_type = engaged_views`.**
+Вовлеченные просмотры измеряются и вносятся в отчет, даже если переключатели **просмотра** отключены. Чтобы определить эти показы как вовлеченные просмотры, используйте метрику `engagement_type = engaged_views` в дэшбордах и отчетах о сырых данных, а не полагайтесь только на `attributed_touch_type`.
 
 </Accordion>
 
@@ -217,9 +217,9 @@ Meta сообщает engagement\_type=engaged\_view только в своем 
 
 ## Характеристики и ограничения
 
-| Специфика | Примечания |
+| Характеристика | Примечания |
 | --- | --- |
 | <span id="cross-platform-engaged-view-support"></span>Кроссплатформенная поддержка вовлеченного просмотра | Улучшенные типы взаимодействия пока не поддерживаются в кросс-платформенных сценариях. Даже когда `engaged_view` отправляется в URL-адресе впечатления, партнеры и рекламодатели увидят `view` в данных атрибуции. |
 | <span id="owned-media-support"></span>Поддержка собственных медиа | На данный момент собственные медиа не поддерживаются. Ссылки, используемые в собственных медиа, не должны содержать параметр `af_engagement_type`. |
 
-<div data-zendesk-anchors="introduction=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HNCNA03SZ0MJFQ9XHDFXNTA1=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 enriched-engagement-types=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B-%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F h_01HNCNBR7KMT1KQBG5CPZY8YQY=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B-%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F eet-attribution-priority-and-lookback-window=%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-eet-%D0%B8-%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B h_01HNCVYDH17NGA8SH5XNWR4P9X=%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-eet-%D0%B8-%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B allowed-networks=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D0%BE%D1%82%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D1%85-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85 h_01J00XFV136HPEHVQNPD934409=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D0%BE%D1%82%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D1%85-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85 01JENXRAMPFXTMF7SKDN2Y0E5M=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 set%C2%A0engaged-enrichment-attribution=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2 h_01J5B6EVM9P3M1SVR3K7WWK02J=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2 h_01J5B97RCQQG6GN4PCKTQWVF54=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 reporting=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-eet h_01J00XFV13YN8QNFZJTGM78EG2=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-eet raw-data=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%BF%D0%BE-%D0%BD%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01J00XFV132M8TM6EGFZ7A7C3A=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%BF%D0%BE-%D0%BD%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC 01JFCPX6WKCWY9RM470H23EDQ0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 dashboards=%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01J00XFV13W0SD4MD7H4BT1RC9=%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F 01JFCPX6WNCFC0R0N90G4HFYZX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 how-to-calculate-installs-per-mille-ipm=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%82%D1%8B%D1%81%D1%8F%D1%87%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2-ipm h_01JHG3EQN6FNJAHX1S91JE3MPT=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%82%D1%8B%D1%81%D1%8F%D1%87%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2-ipm faqs=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B 01JFCKK7FK0B5Z7QCZNSX14WF2=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01HNFTS74KF3YFA0SWRGEQAGYQ=what-kinds-of-campaigns-are-relevant-for-enriched-engagement-types h_01HNYY1S6YQ6YNR6RSY7B8H4EM=are-engaged_clicks-and-engaged_views-included-in-the-aggregate-numbers-of-clicks-and-impressions-on-the-overview-dashboard h_01HQG5Y4JVNCB60AXR9K2GGD0H=why-cant-i-see-the-engagement-type-in-metas-gp_referrer-conversions h_01JJP3TT2QMH5Y94C4Q7V6HFP1=why-cant-i-see-the-engagement-type-i2 cross-platform-traits-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="introduction=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HNCNA03SZ0MJFQ9XHDFXNTA1=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 enriched-engagement-types=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B-%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F h_01HNCNBR7KMT1KQBG5CPZY8YQY=%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D0%B3%D0%B0%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B-%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F eet-attribution-priority-and-lookback-window=%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-eet-%D0%B8-%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B h_01HNCVYDH17NGA8SH5XNWR4P9X=%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D1%82-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-eet-%D0%B8-%D0%BE%D0%BA%D0%BD%D0%BE-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B allowed-networks=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D0%BE%D1%82%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D1%85-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85 h_01J00XFV136HPEHVQNPD934409=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BC%D0%BE%D0%B3%D1%83%D1%82-%D0%BE%D1%82%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BE-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0%D1%85-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%85 01JENXRAMPFXTMF7SKDN2Y0E5M=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 set%C2%A0engaged-enrichment-attribution=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2 h_01J5B6EVM9P3M1SVR3K7WWK02J=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%80%D0%B5%D1%82%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B8-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2 h_01J5B97RCQQG6GN4PCKTQWVF54=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1 reporting=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-eet h_01J00XFV13YN8QNFZJTGM78EG2=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-eet raw-data=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01J00XFV132M8TM6EGFZ7A7C3A=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC 01JFCPX6WKCWY9RM470H23EDQ0=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-2 dashboards=%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F h_01J00XFV13W0SD4MD7H4BT1RC9=%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F 01JFCPX6WNCFC0R0N90G4HFYZX=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-3 how-to-calculate-installs-per-mille-ipm=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%82%D1%8B%D1%81%D1%8F%D1%87%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2-ipm h_01JHG3EQN6FNJAHX1S91JE3MPT=%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%82%D1%8B%D1%81%D1%8F%D1%87%D1%83-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2-ipm faqs=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B 01JFCKK7FK0B5Z7QCZNSX14WF2=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01HNFTS74KF3YFA0SWRGEQAGYQ=what-kinds-of-campaigns-are-relevant-for-enriched-engagement-types h_01HNYY1S6YQ6YNR6RSY7B8H4EM=are-engaged_clicks-and-engaged_views-included-in-the-aggregate-numbers-of-clicks-and-impressions-on-the-overview-dashboard h_01HQG5Y4JVNCB60AXR9K2GGD0H=why-cant-i-see-the-engagement-type-in-metas-gp_referrer-conversions h_01JJP3TT2QMH5Y94C4Q7V6HFP1=why-cant-i-see-the-engagement-type-i2 cross-platform-traits-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

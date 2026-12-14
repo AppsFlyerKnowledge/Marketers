@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2024-08-15T09:36:46Z'
-  edited_at: '2026-09-10T00:31:10Z'
+  edited_at: '2026-12-10T14:22:51Z'
   id: 27548444974353
   locale: ru
   section: SKAN interoperation
@@ -48,7 +48,7 @@ x-zendesk:
 
 Программа Amazon DSP iOS Alpha позволяет пользователям AppsFlyer запускать кампании по загрузке приложений iOS, используя платформу Amazon и Apple SKAdNetwork для измерения эффективности с соблюдением конфиденциальности. Эта программа предназначена для рекламодателей, которые хотят эффективно привлекать и вовлекать пользователей приложений iOS. Для настройки:
 
-**Требования**
+**Необходимые условия**
 
 * Убедитесь, что <Anchor target="_blank" href="/marketers/ru/docs/sdk-integration-overview">SDK AppsFlyer</Anchor> обновлен.
 * Настройте SKAdNetwork в AppsFlyer

@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Data Clean Room
   created_at: '2025-08-18T10:19:20Z'
-  edited_at: '2026-08-27T00:05:41Z'
+  edited_at: '2026-12-10T13:58:40Z'
   id: 38188042548113
   locale: ru
   section: Set up the measurement data tasks
@@ -25,9 +25,9 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## Требования
+## Необходимые условия
 
-Прежде чем можно будет настроить задачу Engagements, владелец совместной работы должен назначить ее участнику совместной работы, которому принадлежит платформа, где создаются события вовлеченности. Для получения дополнительной информации смотрите Назначение задач настройки
+Прежде чем можно будет настроить задачу Engagements, владелец совместной работы должен назначить ее участнику совместной работы, которому принадлежит платформа, где создаются события вовлеченности. Более подробную информацию см. в статье Назначение задач конфигурации
 
 <div id="set-up-engagements-for-on-site-or-combined-campaigns" />
 
@@ -54,7 +54,7 @@ x-zendesk:
 
 Чтобы открыть страницу **Настройки измерения**, выполните следующие действия:
 
-1. В AppsFlyer в боковом меню выберите **Сотрудничество** > **Data Clean Room**.
+1. В AppsFlyer в боковом меню выберите **Collaborate** > **Data Clean Room**.
 2. На странице **Платформа совместной работы с данными** выберите сотрудничество, которое вы хотите настроить.
 3. В нижней части страницы совместной работы нажмите **Настроить измерение.**
    * Если ссылка неактивна, настройте <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources">источники данных</Anchor> и <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-build-and-activate-audiences">аудитории</Anchor> для совместной работы.
@@ -62,9 +62,9 @@ x-zendesk:
 
    <div id="note" />
 
-   > 📘 **Примечание:**
+   > 📘 **Примечание.**
    >
-   > * Если диалоговое окно **Engagements** заблокировано, это означает, что задача Engagements назначена вашему участнику совместной работы и вы не можете просматривать ее содержимое. Если вы владелец совместной работы, вы можете разблокировать ее, переназначив задачу себе. Однако все предыдущие настройки будут удалены, а задача будет сброшена.
+   > * Если диалоговое окно **Engagements** заблокировано, это означает, что задача Engagements назначена вашему участнику совместной работы и вы не можете просматривать ее содержимое. Если вы владелец совместной работы, вы можете разблокировать ее, переназначив задачу себе. Однако все предыдущие настройки будут удалены, и задача будет сброшена.
    > * Если панель **Engagements** неактивна, попросите владельца совместной работы назначить вам задачу Engagements.
 
 
@@ -72,7 +72,7 @@ x-zendesk:
 
 <div id="3-set-data-provision-method" />
 
-<Accordion title="3. Настройка метода предоставления данных">
+<Accordion title="3. Настроить способ предоставления данных">
 
 Данные о вовлеченности передаются в DCP через события в приложении, пользовательский источник или оба варианта:
 
@@ -82,7 +82,7 @@ x-zendesk:
 Чтобы настроить метод предоставления данных о вовлеченности в DCP, выполните следующие действия:
 
 1. В диалоговом окне **Engagements** выберите тип предоставления данных о вовлеченности: события в приложении, файл пользовательского источника или оба варианта.
-2. В зависимости от метода предоставления данных введите следующие сведения:
+2. В зависимости от выбранного метода предоставления введите следующие данные:
    * **События в приложении:**
      1. Выберите приложение, которое отправляет внутренние события приложения, содержащие данные о вовлечённости.
      2. В списке **Select ad engagement event** выберите, какое из событий в приложении, отправляемых SDK AppsFlyer, является событием вовлечения.
@@ -90,7 +90,7 @@ x-zendesk:
    * **Пользовательский источник:**
      1. Нажмите **+ New engagement source**.
      2. В диалоговом окне **New engagement source** введите название источника вовлеченности в поле **Source name** в соответствии с <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#требования-и-рекомендации">требованиями и рекомендациями</Anchor>.
-3. Создайте информативное название для эксперимента, затем нажмите **Далее**.
+3. Нажмите **Далее**.
 
 </Accordion>
 
@@ -109,7 +109,7 @@ x-zendesk:
    * <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#расположение-источника-в-облачных-корзинах">Amazon S3 и GCS</Anchor>
    * <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#расположение-источника-локальные-файлы">Локальная файловая система</Anchor>
 3. Выберите, как следует обрабатывать новые данные. Подробнее см. раздел: <Anchor target="_blank" href="/marketers/ru/docs/data-collaboration-platform-dcp-create-and-manage-sources#step-3-set-source-update-method">Set source sync method</Anchor>.
-4. Создайте информативное название для эксперимента, затем нажмите **Далее**.
+4. Нажмите **Далее**.
 
 </Accordion>
 
@@ -121,9 +121,9 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
-> **База данных событий конверсии DCP** хранит все события конверсии в рамках текущей совместной работы по единой схеме, включая события конверсии из **событий в приложении** или **кампаний за пределами сайта** (если вы проводите комбинированную кампанию на сайте и за его пределами).
+> **База данных событий конверсии DCP** хранит все события конверсии текущего сотрудничества по единой схеме, включая события конверсии, поступающие из **событий в приложении** или **внесайтовых кампаний** (если у вас запущена комбинированная on-site/off-site кампания).
 
 **Загрузка полей источника вовлечения**
 
@@ -136,7 +136,7 @@ x-zendesk:
 
 **Автосопоставление полей вовлечённости**
 
-Когда поля источника вовлеченности загружены, DCP автоматически сопоставляет их с соответствующими полями DCP. Автосопоставление может занять до 10 секунд. На баннере отображается результат сопоставления: сколько полей сопоставлено и какие столбцы источника не удалось сопоставить.
+Когда поля источника вовлеченности загружены, DCP автоматически сопоставляет их с соответствующими полями DCP. Автосопоставление может занять до 10 секунд. Отображается баннер с результатом сопоставления: в нем показано, сколько полей было сопоставлено, и перечислены все столбцы источника, для которых не удалось найти соответствия.
 
 Чтобы повторно запустить автосопоставление, нажмите **Update mapping**.
 
@@ -147,10 +147,10 @@ x-zendesk:
 Чтобы сопоставить пользовательские поля источника вовлеченности, выполните следующие действия
 
 1. Если вы настраиваете комбинированную **On-site and Off-site campaign**, на шаге **Map source fields** разверните **Data for on-site attribution;** else, пропустите шаг ниже.
-2. Сопоставьте все обязательные поля в разделе **Required**.
-3. (Необязательно) Разверните **Optional enrichment data** чтобы сопоставить дополнительные поля.
-4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created** .<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
+2. Сопоставьте все обязательные поля в разделе **Required**.
+3. (Необязательно) Разверните **Optional enrichment data** , чтобы сопоставить дополнительные поля.
+4. Нажмите **Сохранить**. Отображается сообщение **`{source name}` source created**.<Image alt="" src="https://files.readme.io/7741040e43860b110ad1ffa63a55dc08c51cf595717c2fde28f8e7501a1fddfc-38345272613265.png" width="40.62%" />
 
 </Accordion>
 
-<div data-zendesk-anchors="prerequisites=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01K3EFVGA56P7FB605JY1BQ34M=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F set-up-engagements-for-onsite-or-combined-campaigns=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01K3EFVGA6GT10BXJYE9SFM9TE=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1" />
+<div data-zendesk-anchors="prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01K3EFVGA56P7FB605JY1BQ34M=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F set-up-engagements-for-onsite-or-combined-campaigns=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01K3EFVGA6GT10BXJYE9SFM9TE=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%82%D0%B5-%D0%B2%D0%BE%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8%D0%BB%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9 h_01K3EFVGA6NM4YKZ8MEEYXX58B=1-prepare-engagement-data h_01K3EFVGA65CFME4H3ZC89X471=2-open-engagement-settings h_01K3EFVGA618KT7PGSVQXF6JSV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01K3EFVGA6BKGAS5GZR3GW2N2M=3-set-data-provision-method h_01K3EFVGA64CQTKZ8C227042PY=4-set-source-location h_01K3EFVGA6J7PX1QE8TRA42QEY=5-map-engagement-source-fields h_01K3EFVGA6E3WH7FEYCW09P74V=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5-1" />

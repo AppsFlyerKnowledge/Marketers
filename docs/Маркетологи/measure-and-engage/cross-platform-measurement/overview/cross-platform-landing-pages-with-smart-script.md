@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2023-09-10T07:17:21Z'
-  edited_at: '2026-08-18T00:22:38Z'
+  edited_at: '2026-12-10T14:13:47Z'
   id: 18440789126289
   locale: ru
   section: Overview
@@ -43,9 +43,9 @@ x-zendesk:
 
 #### ОБЪЕМ РАБОТ
 
-| **Кто участвует**<ul><li>**Рекламодатель**:<ul><li>Определяет, что должны содержать исходящие [кроссплатформенные показы](#create-crossplatform-impression-link) и [прямые ссылки атрибуция](#create-direct-attribution-links) на основе <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#arguments">аргументов</Anchor> в скрипте. Это определяет данные атрибуция, которые добавляются к исходящему URL-адресу либо за счет манипуляции входящим URL-адресом, либо за счет задания определенных ценности, значения.</li><li>Обеспечивает, чтобывсе кампания, ведущие на веб-сайт, имели входящие URL-адреса с параметрами, которые скрипт может обработать.</li><li><Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-onelink-smart-script/examples/test_page.html">Тестирует работа Smart Script</Anchor>.</li></ul></li><li>**Веб-разработчик**:<ul><li>Добавляет аргументы в скрипт и внедряет Smart Script на целевую страницу.</li><li>Тестирует Smart Script.</li></ul></li></ul> |
+| **Кто задействован**<ul><li>**Рекламодатель**:<ul><li>Определяет, что должны содержать исходящие [кроссплатформенные показы](#create-crossplatform-impression-link) и [прямые ссылки атрибуция](#create-direct-attribution-links) на основе <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#arguments">аргументов</Anchor> в скрипте. Это определяет данные атрибуция, которые добавляются к исходящему URL-адресу либо за счет манипуляции входящим URL-адресом, либо за счет задания определенных ценности, значения.</li><li>Обеспечивает, чтобывсе кампания, ведущие на веб-сайт, имели входящие URL-адреса с параметрами, которые скрипт может обработать.</li><li><Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-onelink-smart-script/examples/test_page.html">Тестирует работа Smart Script</Anchor>.</li></ul></li><li>**Веб-разработчик**:<ul><li>Добавляет аргументы в скрипт и внедряет Smart Script на целевую страницу.</li><li>Тестирует Smart Script.</li></ul></li></ul> |
 | --- |
-| **Требования**<ul><li>Аккаунт в AppsFlyer с хотя бы одним Приложение.</li><li>Для URL-адреса показа: A Шаблон <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">OneLink</Anchor> с включенной кроссплатформенной атрибуцией.</li></ul> |
+| **Необходимые условия**<ul><li>Аккаунт AppsFlyer с хотя бы одним приложением.</li><li>Для URL-адреса показа: A Шаблон <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">OneLink</Anchor> с включенной кроссплатформенной атрибуцией.</li></ul> |
 
 <div id="create-crossplatform-impression-link" />
 
@@ -65,14 +65,14 @@ x-zendesk:
 
 <Accordion title="Создайте прямые ссылки атрибуции">
 
-1. Сопоставьте параметры входящей ссылки с параметрами, которые должны содержать исходящие прямые ссылки атрибуции (медиа-источник, кампания, название рекламы и т. д.). Узнайте больше об <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#arguments">аргументах</Anchor> в скрипте, обрабатывающем входящий URL-адрес.
-2. Попросите вашего разработчика инициализировать аргументы Smart Script и запускать (программу) метод Smart Script , чтобы создать ссылку для каждой платформы/приложения. Посмотрите <Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">демо</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/create-direct-click-url">инструкции</Anchor> для разработчиков.  
+1. Сопоставьте параметры входящей ссылки с параметрами, которые должны содержать исходящие прямые ссылки атрибуции (медиа-источник, кампания, название рекламы и т. д.). Узнать больше об <Anchor target="_blank" href="/marketers/ru/docs/set-up-smart-script-to-convert-web-visitors#arguments">аргументах</Anchor> в скрипте, обрабатывающем входящий URL-адрес.
+2. Попросите разработчика инициализировать аргументы Smart Script и запустить метод Smart Script `generateDirectClickURL` чтобы создать ссылку для каждой платформы/приложения. Посмотрите <Anchor target="_blank" href="https://appsflyersdk.github.io/appsflyer-sample-app-smartscript-demo-page/">демо</Anchor> и <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/create-direct-click-url">инструкции</Anchor> для разработчиков.  
    **Примечание:** Разработчик должен добавить следующие параметры:  
 
-| Параметр/Аргумент | Специфика | Запишите свои ответы (для использования вами или вашим разработчиком) |
+| Параметр/Аргумент | Примечания | Запишите свои ответы (для использования вами или вашим разработчиком) |
 | --- | --- | --- |
-| platform | Строка описывает платформу и должна быть выбрана из этого списка:<ul><li>SmartCast</li><li>тизен</li><li>Roku</li><li>WebOS</li><li>VIDAA</li><li>PlayStation</li><li>Android</li><li>ios</li><li>Steam</li><li>Quest</li><li>battlenet</li><li>Native PC</li></ul> |  |
-| app\_id (идентификатор приложения) | <ul><li>Время события</li><li>Пример: 123456</li></ul> |  |
+| platform | Строка описывает платформу и должна быть выбрана из этого списка:<ul><li>SmartCast</li><li>тизен</li><li>Roku</li><li>WebOS</li><li>VIDAA</li><li>PlayStation</li><li>android</li><li>ios</li><li>Steam</li><li>Quest</li><li>battlenet</li><li>Native PC</li></ul> |  |
+| app\_id | <ul><li>Идентификатор приложения</li><li>Пример: 123456</li></ul> |  |
 | redirectURL | <ul><li>URL-адрес, на который следует перенаправить пользователя платформы/приложения.</li><li>Пример: `https://store.steampowered.com/app/123456/Team_Fortress_2/`</li></ul> |  |
 
 </Accordion>

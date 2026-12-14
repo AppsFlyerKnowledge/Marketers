@@ -19,14 +19,14 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-12-31T13:05:33Z'
-  edited_at: '2026-08-18T00:13:48Z'
+  edited_at: '2026-12-10T14:05:14Z'
   id: 360000726098
   locale: ru
   section: Conversion data
   section_id: 6551287787537
   url: https://support.appsflyer.com/hc/ru/articles/360000726098
 ---
-> **At a glance:** **Краткий обзор:** Используйте данные о конверсии для определения различных сценариев конверсии, настройки пользовательского опыта и многого другого.
+> **At a glance:** Используйте данные конверсии для определения различных сценариев конверсии, персонализации пользовательского опыта и многого другого.
 
 <div id="overview" />
 
@@ -35,12 +35,12 @@ x-zendesk:
 Следующее руководство содержит различные сценарии конверсии пользователей и соответствующие им полезные нагрузки в данных о конверсиях:
 
 * [Привлечение пользователей (UA)](#данные-о-конверсиях-ua-с-srn)
-* [Обязательный](#данные-о-конверсиях-ретаргетинга)
+* [Ретаргетинг](#данные-о-конверсиях-ретаргетинга)
 
 Данные о конверсиях доступны на платформе с помощью любого из следующих способов:
 
 * <Anchor target="_blank" href="/marketers/ru/docs/raw-data-export-page">Отчеты по сырым данным</Anchor>
-* <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">push</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/push-api-streaming-raw-data">Push API</Anchor>
 * <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/conversion-data">SDK AppsFlyer</Anchor>
 
 Из-за компромисса между точностью и задержкой данные о конверсиях для одних и тех же идентификаторов устройств могут отличаться в разных API.
@@ -57,20 +57,20 @@ x-zendesk:
 
 | Название поля полезной нагрузки | Название поля сырых данных | Примечания |
 | --- | --- | --- |
-| `медиа-источник` | Медиа-источник | Атрибутированный издатель. Эквивалентно параметру `pid`pidpid в ссылках атрибуции. |
-| `время_установки` | Время установки |  |
-| `click_time` | Время атрибутированного касания | Время, когда произошел клик или показ, по UTC |
-| `is_first_launch` | Н/Д | `true`, `false` |
+| `media_source` | Медиаисточник | Атрибутированный издатель. Эквивалентно параметру `pid`pidpid в ссылках атрибуции. |
+| `install_time` | Время установки |  |
+| `click_time` | Экспортная страница: выбранная валюта | Время, когда произошел клик или показ, по UTC |
+| `is_first_launch` | Не применимо | `true`, `false` |
 | `af_status` | Сырые данные разделены на отдельные отчеты: органические, неорганические | `"Неорганический"` |
 | `af_siteid` | Идентификатор сайта |  |
 | `adgroup_id` | идентификатор рекламы |  |
-| `рекламный набор` | Блок рекламы |  |
-| `adset_id (идентификатор группы объявлений)` | идентификатор адсета |  |
-| `agency (агентство)` | Партнер | `null` или название агентства (для кампаний, проводимых агентствами) |
-| `campaign (кампания)` | Кампания |  |
-| `campaign_id (идентификатор кампании)` | Идентификатор кампании |  |
+| `adset` | Набор объявлений |  |
+| `adset_id` | ID группы объявлений |  |
+| `agency` | Партнер | `null` или название агентства (для кампаний, проводимых агентствами) |
+| `campaign` | Кампания |  |
+| `campaign_id` | Идентификатор кампании |  |
 | `http_referrer` | Источник ссылки HTTP |  |
-| `тип_конверсии_ретаргетинга` | Тип конверсии ретаргетинга | "none", или retargeting\_conversion\_type |
+| `Рекламная сеть` | Тип конверсии ретаргетинга | "none", или retargeting\_conversion\_type |
 | `af_sub[n] (n=1—5)` | Подпараметр [n] (n=1–5) |  |
 
 <div id="fields-available-in-some-cases" />
@@ -79,7 +79,7 @@ x-zendesk:
 
 Поля в следующей таблице доступны в некоторых случаях, в зависимости от того, как SRN заполняет отдельное событие.
 
-<table><thead><tr><th>Название полей полезной нагрузки</th><th>Название поля сырых данных</th><th>Примечания</th><th> </th></tr></thead><tbody><tr><td><code>af_channel</code></td><td>Канал</td><td><p>SRN, заполняющие этот параметр:</p><ul><li>AppLovin</li><li>Google реклама</li><li>Meta реклама</li><li>Snapchat</li><li>TikTok для бизнеса</li><li>Twitter</li></ul><p>Пример: Facebook—Instagram, Google—YouTube </p></td><td> </td></tr><tr><td><code>orig_cost</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td><code>af_cpi</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td colspan="4"><p><strong>Примечание</strong></p><p>(1) Поля затрат заполняются значениями, предоставленными рекламной сетью. Для того чтобы рекламная сеть предоставляла затраты в AppsFlyer, необходимо включить интеграцию затрат на странице <a href="./roi360-cost-aggregation-overview#ad-networks-supporting-cost-api" target="_blank"><strong>Активные интеграции</strong></a>. Некоторые SRN поддерживают предоставление данных о затратах в массовом порядке. В этом случае поля стоимости на уровне события возвращаются со значением 0. </p></td></tr></tbody></table>
+<table><thead><tr><th>Название полей полезной нагрузки</th><th>Название поля сырых данных</th><th>Примечания</th><th> </th></tr></thead><tbody><tr><td><code>af_channel</code></td><td>Канал </td><td><p>SRN, заполняющие этот параметр:</p><ul><li>AppLovin</li><li>Google Ads</li><li>Meta Ads</li><li>Snapchat</li><li>TikTok для бизнеса</li><li>Twitter</li></ul><p>Пример: Facebook—Instagram, Google—YouTube </p></td><td> </td></tr><tr><td><code>orig_cost</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td><code>af_cpi</code></td><td> </td><td>Примечание (1)</td><td> </td></tr><tr><td colspan="4"><p><strong>Примечание</strong></p><p>(1) Поля затрат заполняются значениями, предоставленными рекламной сетью. Для того чтобы рекламная сеть предоставляла затраты в AppsFlyer, необходимо включить интеграцию затрат на странице <a href="./roi360-cost-aggregation-overview#ad-networks-supporting-cost-api" target="_blank"><strong>Активные интеграции</strong></a>. Некоторые SRN поддерживают предоставление данных о затратах в массовом порядке. В этом случае поля стоимости на уровне события возвращаются со значением 0. </p></td></tr></tbody></table>
 
 <div id="additional-fields" />
 
@@ -129,7 +129,7 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 * **Недоступно:** Необработанные данные
 
 <Tabs>
-<Tab title="Meta реклама">
+<Tab title="Meta Ads">
 
 <div id="meta-ads-conversion-data" />
 
@@ -137,39 +137,39 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 | Название поля | Примечания | Источник данных |
 | --- | --- | --- |
-| `Местоположение устройства` | `srn`, `gp_referrer` | AF |
-| `медиа-источник` | Всегда`Facebook Ads` | AF |
-| `agency (агентство)` | `null` или содержит название агентства при <Anchor target="_blank" href="/partners/ru/docs/about-agency-accounts#конфигурации-srn">запуске кампаний Meta ads</Anchor> | Meta реклама |
-| `http_referrer` | Всегда`null` | Meta реклама |
-| `тип_конверсии_ретаргетинга` |  | AF |
+| `Валидация покупки AppsFlyer` | `srn`, `gp_реферер`, `probabilistic` | AF |
+| `media_source` | Всегда`Facebook Ads` | AF |
+| `agency` | `null` или содержит название агентства при <Anchor target="_blank" href="/partners/ru/docs/about-agency-accounts#конфигурации-srn">запуске кампаний Meta ads</Anchor> | Meta Ads |
+| `http_referrer` | Всегда`null` | Meta Ads |
+| `Рекламная сеть` |  | AF |
 | `af_channel` |  | Meta Ads (publisher\_platform) |
 | `af_status` | Всегда`Non-organic` | AF |
-| `ad_id (идентификатор объявления)` | Только для внутреннего использования Meta Ads. | Meta Ads (ad\_id) |
+| `ad_id` | Только для внутреннего использования Meta Ads. | Meta Ads (ad\_id) |
 | `click_time` |  | AF |
-| `время_установки` |  | AF |
+| `install_time` |  | AF |
 | `is_first_launch` | `true`, `false` | Устройство |
-| `adset_id (идентификатор группы объявлений)` | Доступно в сырых данных: Идентификатор группы объявлений | Meta Ads (campaign\_id) |
+| `adset_id` | Доступно в сырых данных: Идентификатор группы объявлений | Meta Ads (campaign\_id) |
 | `is_fb` | Всегда`true` | AF |
-| `campaign (кампания)` | Доступно в сырых данных: Название кампании | Meta Ads (campaign\_group\_name) |
-| `campaign_id (идентификатор кампании)` | Доступно в сырых данных: Идентификатор кампании | Meta Ads (campaign\_group\_id) |
-| `is_paid` | Всегда`true` | Meta реклама |
+| `campaign` | Доступно в сырых данных: Название кампании | Meta Ads (campaign\_group\_name) |
+| `campaign_id` | Доступно в сырых данных: Идентификатор кампании | Meta Ads (campaign\_group\_id) |
+| `is_paid` | Всегда`true` | Meta Ads |
 | `adgroup` | Доступно в сырых данных: Реклама | Meta Ads (adgroup\_name) |
 | `adgroup_id` | Доступно в сырых данных: идентификатор рекламы | Meta Ads (adgroup\_id) |
-| `рекламный набор` | Доступно в сырых данных: Блок рекламы | Meta Ads (campaign\_name) |
-| `af_siteid` | **af\_siteid mapping:**  <br />  <br />***publisher\_platform***         → ***af\_siteid***  <br />Facebook                           → ""  <br />Instagram                           → Instagram  <br />AudienceNetwork              → AudienceNetwork  <br />Мессенджер                     → Мессенджер  <br />неизвестно                        → неизвестно  <br />"" + is\_instagram=true      → Instagram  <br />"" + is\_external=true         → AudienceNetwork | Meta реклама |
+| `adset` | Доступно в сырых данных: Блок рекламы | Meta Ads (campaign\_name) |
+| `af_siteid` | **af\_siteid mapping:**  <br />  <br />***publisher\_platform***         → ***af\_siteid***  <br />Facebook                           → ""  <br />Instagram                           → Instagram  <br />AudienceNetwork              → AudienceNetwork  <br />Мессенджер                     → Мессенджер  <br />неизвестно                        → неизвестно  <br />"" + is\_instagram=true      → Instagram  <br />"" + is\_external=true         → AudienceNetwork | Meta Ads |
 | `af_sub[1-5]` | Всегда`null` | Рекламодатель |
 
 **Примечание:** Поля, связанные с затратами, недоступны, поскольку Meta Ads не предоставляет данные о затратах при конверсии. Если <Anchor target="_blank" href="/marketers/ru/docs/meta-ads-integration-setup#cost-clicks-and-impressions">предоставление затрат</Anchor> включено, Meta Ads делится данными о затратах с AppsFlyer несколько раз в день.
 
 </Tab>
 
-<Tab title="Google реклама">
+<Tab title="Google Ads">
 
 <div id="google-ads-conversion-data" />
 
 ### Данные о конверсиях в Google Ads
 
-<table><thead><tr><th>Имя поля</th><th>Ретаргетинг</th></tr></thead><tbody><tr><td><code>Местоположение устройства</code></td><td> Всегда<code>srn</code> </td></tr><tr><td><code>медиа-источник</code></td><td>Всегда<code>googleadwords_int</code> </td></tr><tr><td><code>agency (агентство)</code></td><td> <code>none</code> или значение <code>af_prt</code> </td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>тип_конверсии_ретаргетинга</code></td><td> </td></tr><tr><td><code>af_channel</code></td><td>Примечание (1)</td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>время_установки</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>adgroup_name</code></td><td> </td></tr><tr><td><code>adset_id (идентификатор группы объявлений)</code></td><td>Всегда<code>null</code> </td></tr><tr><td><code>campaign (кампания)</code></td><td>Примечание (3)</td></tr><tr><td><code>campaign_id (идентификатор кампании)</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>рекламный набор</code></td><td>Примечание (3)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>ad_event_id</code></td><td> </td></tr><tr><td><code>af_ad</code></td><td>Пустая строка</td></tr><tr><td><code>af_ad_id</code></td><td>Доступно в необработанных данных, когда Google возвращает значение <code>creative_id</code>.</td></tr><tr><td><code>af_ad_type</code></td><td><span>Тип объявления AdWords</span></td></tr><tr><td><code>af_adset</code></td><td>Доступно в сырых данных:  Блок рекламы</td></tr><tr><td><code>af_adset_id</code></td><td>Доступно в сырых данных:  Идентификатор группы объявлений</td></tr><tr><td><code>af_c_id</code></td><td>Доступно в сырых данных:  Идентификатор кампании</td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (2)</td></tr><tr><td><code>af_dp</code></td><td>Актуально только для кампаний <a href="./google-ads-adwords-integration-setup-for-advertisers#использование-отложенного-диплинкинга-в-кампаниях-для-приложений" target="_blank">Google для приложений в ленте</a>.</td></tr><tr><td><code>af_keywords</code></td><td>Доступно в сырых данных:  Ключевые слова</td></tr><tr><td><code>af_prt</code></td><td> <code>none</code> или значение <code>af_prt</code> </td></tr><tr><td><code>af_reengagement _window</code></td><td>Доступно в сырых данных:  Окно повторного вовлечения </td></tr><tr><td><code>af_viewthrough_lookback</code></td><td>Доступно в сырых данных:  Окно ретроспективного обзора для атрибуции по просмотрам</td></tr><tr><td><code>click_url</code></td><td>Доступно в сырых данных:  Источник ссылки HTTP</td></tr><tr><td><code>click-timestamp</code></td><td>Источник: AppsFlyer</td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (2)</td></tr><tr><td><code>external_account_id</code></td><td>Идентификатор аккаунта AdWords</td></tr><tr><td><code>gclid</code></td><td> </td></tr><tr><td><code>lat</code></td><td> </td></tr><tr><td><code>network</code></td><td>Примечание (1)</td></tr><tr><td><code>orig_cost</code></td><td>Примечание (2)</td></tr><tr><td><code>video_id</code></td><td>Всегда<code>null</code> </td></tr><tr><td colspan="2"> <strong>Примечания</strong><br/>(1) Google использует несколько рекламных сетей. Используйте <code>af_channel</code> в сочетании с <code>network</code>, чтобы определить источник установки.<br/>(2) Эти поля возвращаются как 0. Если рекламодатель включает совместное использование затрат, Google отправляет данные о затратах AppsFlyer несколько раз в день.<br/>(3) Используйте <code>campaign</code> и <code>af_adset</code>, чтобы персонализировать контент пользователя.</td></tr></tbody></table>
+<table><thead><tr><th>Название поля</th><th>Примечания</th></tr></thead><tbody><tr><td><code>Валидация покупки AppsFlyer</code></td><td> <code>srn</code>, <code>probabilistic</code> </td></tr><tr><td><code>media_source</code></td><td>Всегда<code>googleadwords_int</code> </td></tr><tr><td><code>agency</code></td><td> <code>none</code> или значение <code>af_prt</code> </td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>Рекламная сеть</code></td><td> </td></tr><tr><td><code>af_channel</code></td><td>Примечание (1)</td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>install_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>adgroup_name</code></td><td> </td></tr><tr><td><code>adset_id</code></td><td>Всегда<code>null</code> </td></tr><tr><td><code>campaign</code></td><td>Примечание (3)</td></tr><tr><td><code>campaign_id</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>adset</code></td><td>Примечание (3)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>ad_event_id</code></td><td> </td></tr><tr><td><code>af_ad</code></td><td>Пустая строка</td></tr><tr><td><code>af_ad_id</code></td><td>Доступно в необработанных данных, когда Google возвращает значение <code>creative_id</code>.</td></tr><tr><td><code>af_ad_type</code></td><td><span>Тип объявления AdWords</span></td></tr><tr><td><code>af_adset</code></td><td>Доступно в сырых данных:  Блок рекламы</td></tr><tr><td><code>af_adset_id</code></td><td>Доступно в сырых данных:  Идентификатор группы объявлений</td></tr><tr><td><code>af_c_id</code></td><td>Доступно в сырых данных:  Идентификатор кампании</td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (2)</td></tr><tr><td><code>af_dp</code></td><td>Актуально только для кампаний <a href="./google-ads-adwords-integration-setup-for-advertisers#использование-отложенного-диплинкинга-в-кампаниях-для-приложений" target="_blank">Google для приложений в ленте</a>.</td></tr><tr><td><code>af_keywords</code></td><td>Доступно в сырых данных:  Ключевые слова</td></tr><tr><td><code>af_prt</code></td><td> <code>none</code> или значение <code>af_prt</code> </td></tr><tr><td><code>Токен покупки для транзакции</code></td><td>Доступно в сырых данных:  Окно повторного вовлечения </td></tr><tr><td><code>af_viewthrough_lookback</code></td><td>Доступно в сырых данных:  Окно ретроспективного обзора для атрибуции по просмотрам</td></tr><tr><td><code>click_url</code></td><td>Доступно в сырых данных:  Источник ссылки HTTP</td></tr><tr><td><code>click-timestamp</code></td><td>Источник: AppsFlyer</td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (2)</td></tr><tr><td><code>external_account_id</code></td><td>Идентификатор аккаунта AdWords</td></tr><tr><td><code>gclid</code></td><td> </td></tr><tr><td><code>lat</code></td><td> </td></tr><tr><td><code>network</code></td><td>Примечание (1)</td></tr><tr><td><code>orig_cost</code></td><td>Примечание (2)</td></tr><tr><td><code>video_id</code></td><td>Всегда<code>null</code> </td></tr><tr><td colspan="2"> <strong>Примечания</strong><br/>(1) Google использует несколько рекламных сетей. Используйте <code>af_channel</code> в сочетании с <code>network</code>, чтобы определить источник установки.<br/>(2) Эти поля возвращаются как 0. Если рекламодатель включает совместное использование затрат, Google отправляет данные о затратах AppsFlyer несколько раз в день.<br/>(3) Используйте <code>campaign</code> и <code>af_adset</code>, чтобы персонализировать контент пользователя.</td></tr></tbody></table>
 
 </Tab>
 
@@ -179,7 +179,7 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 ### Данные о конверсии Apple Search Ads
 
-<table><thead><tr><th>Название поля</th><th>Примечания</th></tr></thead><tbody><tr><td><code>Местоположение устройства</code></td><td>Всегда<code>srn</code> </td></tr><tr><td><code>медиа-источник</code></td><td>Всегда<code>Apple Search Ads</code> </td></tr><tr><td><del><code>adset</code></del></td><td>Примечание (2)</td></tr><tr><td><code>adset_id (идентификатор группы объявлений)</code></td><td> </td></tr><tr><td><del><code>af_adset</code></del></td><td>Примечание (2)</td></tr><tr><td><code>af_adset_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (1)</td></tr><tr><td><del><code>af_keywords</code></del></td><td>Примечание (2) — Используйте ID ключевых слов</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agency (агентство)</code></td><td> <code>null</code> или значение <code>af_prt</code> </td></tr><tr><td><del><code>campaign</code></del></td><td>Примечание (2)</td></tr><tr><td><code>campaign_id (идентификатор кампании)</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>время_установки</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Примечание (1)</td></tr><tr><td><code>тип_конверсии_ретаргетинга</code></td><td> </td></tr><tr><td colspan="3"> <strong>Примечания</strong><br/>(1) Apple Search Ads поддерживает предоставление данных о затратах в массовом порядке, а не в данных о конверсии.<br/>(2) Устарело с 15 февраля 2021 года в связи с тем, что Apple Search Ads принял API AdServices. </td></tr></tbody></table>
+<table><thead><tr><th>Название поля</th><th>Примечания</th></tr></thead><tbody><tr><td><code>Валидация покупки AppsFlyer</code></td><td>Всегда<code>srn</code> </td></tr><tr><td><code>media_source</code></td><td>Всегда<code>Apple Search Ads</code> </td></tr><tr><td><del><code>adset</code></del></td><td>Примечание (2)</td></tr><tr><td><code>adset_id</code></td><td> </td></tr><tr><td><del><code>af_adset</code></del></td><td>Примечание (2)</td></tr><tr><td><code>af_adset_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_click_lookback</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (1)</td></tr><tr><td><del><code>af_keywords</code></del></td><td>Примечание (2) — Используйте ID ключевых слов</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agency</code></td><td> <code>null</code> или значение <code>af_prt</code> </td></tr><tr><td><del><code>campaign</code></del></td><td>Примечание (2)</td></tr><tr><td><code>campaign_id</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> <code>true</code>, <code>false</code> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>install_time</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Примечание (1)</td></tr><tr><td><code>Рекламная сеть</code></td><td> </td></tr><tr><td colspan="3"> <strong>Примечания</strong><br/>(1) Apple Search Ads поддерживает предоставление данных о затратах в массовом порядке, а не в данных о конверсии.<br/>(2) Устарело с 15 февраля 2021 года в связи с тем, что Apple Search Ads принял API AdServices. </td></tr></tbody></table>
 
 </Tab>
 
@@ -189,12 +189,12 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 ### Данные о конверсиях Snapchat
 
-| Имя поля | Примечания |
+| Название поля | Примечания |
 | --- | --- |
-| `Местоположение устройства` | `srn`, `gp_referrer`, `id_matching`, `probabilistic`   <br />Как продвинутый SRN, поддерживает все типы сопоставлений. |
-| `медиа-источник` | `snapchat_int` |
-| `рекламный набор` |  |
-| `adset_id (идентификатор группы объявлений)` |  |
+| `Валидация покупки AppsFlyer` | `srn`, `gp_referrer`, `id_matching`, `probabilistic`   <br />Как продвинутый SRN, поддерживает все типы сопоставлений. |
+| `media_source` | `snapchat_int` |
+| `adset` |  |
+| `adset_id` |  |
 | `af_ad` |  |
 | `af_ad_id` |  |
 | `af_adset` |  |
@@ -206,18 +206,18 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 | `af_status` | Всегда`Non-organic` |
 | `af_sub[1-5]` |  |
 | `af_viewthrough_lookback` |  |
-| `agency (агентство)` |  |
-| `campaign (кампания)` |  |
-| `campaign_id (идентификатор кампании)` |  |
+| `agency` |  |
+| `campaign` |  |
+| `campaign_id` |  |
 | `click_time` |  |
 | `cost_cents_USD` |  |
 | `http_referrer` |  |
-| `время_установки` |  |
+| `install_time` |  |
 | `is_first_launch` |  |
 | `adgroup` |  |
 | `adgroup_id` |  |
 | `orig_cost` |  |
-| `тип_конверсии_ретаргетинга` |  |
+| `Рекламная сеть` |  |
 
 </Tab>
 
@@ -229,10 +229,10 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 ### Данные конверсий X Ads
 
-| Имя поля | Примечания |
+| Название поля | Примечания |
 | --- | --- |
-| `Местоположение устройства` | Всегда`srn` |
-| `медиа-источник` | Всегда`Twitter` |
+| `Валидация покупки AppsFlyer` | Всегда`srn` |
+| `media_source` | Всегда`Twitter` |
 | `af_ad` |  |
 | `af_ad_id` |  |
 | `af_adset` |  |
@@ -241,16 +241,16 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 | `af_siteid` |  |
 | `af_status` | Всегда`Non-organic` |
 | `af_sub[1-5]` |  |
-| `agency (агентство)` | Всегда`null` |
-| `campaign (кампания)` |  |
-| `campaign_id (идентификатор кампании)` | `null` или идентификатор кампании |
+| `agency` | Всегда`null` |
+| `campaign` |  |
+| `campaign_id` | `null` или идентификатор кампании |
 | `click_time` |  |
 | `http_referrer` |  |
-| `время_установки` |  |
+| `install_time` |  |
 | `is_first_launch` | `true`, `false` |
 | `adgroup` |  |
 | `adgroup_id` |  |
-| `тип_конверсии_ретаргетинга` | Всегда`none` |
+| `Рекламная сеть` | Всегда`none` |
 
 **Примечание:** Поля затрат не появляются в полезной нагрузке, поскольку X Ads не поддерживает предоставление данных о затратах.
 
@@ -264,10 +264,10 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 ### Данные конверсий TikTok for Business
 
-| Имя поля | Примечания |
+| Название поля | Примечания |
 | --- | --- |
-| `Местоположение устройства` | `srn`, `gp_referrer`, `id_matching`, `probabilistic`   <br />Как продвинутый SRN, поддерживает все типы сопоставлений. |
-| `медиа-источник` | `tiktokglobal_int` |
+| `Валидация покупки AppsFlyer` | `srn`, `gp_referrer`, `id_matching`, `probabilistic`   <br />Как продвинутый SRN, поддерживает все типы сопоставлений. |
+| `media_source` | `tiktokglobal_int` |
 | `af_ad` |  |
 | `af_ad_id` |  |
 | `af_adset` |  |
@@ -276,16 +276,16 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 | `af_siteid` |  |
 | `af_status` | Всегда`Non-organic` |
 | `af_sub[1-5]` |  |
-| `agency (агентство)` |  |
-| `campaign (кампания)` |  |
-| `campaign_id (идентификатор кампании)` |  |
+| `agency` |  |
+| `campaign` |  |
+| `campaign_id` |  |
 | `click_time` |  |
 | `http_referrer` |  |
-| `время_установки` |  |
+| `install_time` |  |
 | `is_first_launch` |  |
 | `adgroup` |  |
 | `adgroup_id` |  |
-| `тип_конверсии_ретаргетинга` |  |
+| `Рекламная сеть` |  |
 
 **Примечание:** Поля затрат не появляются в полезной нагрузке, поскольку TikTok не поддерживает предоставление данных о затратах.
 
@@ -297,7 +297,7 @@ SRN сообщают о конверсиях в AppsFlyer. Данные о ко�
 
 ### Данные о конверсиях Oath Ad Platforms
 
-<table><thead><tr><th>Имя поля</th><th>Примечания</th></tr></thead><tbody><tr><td><code>Местоположение устройства</code></td><td>Всегда<code>srn</code> </td></tr><tr><td><code>медиа-источник</code></td><td>Всегда<code>yahoogemini_int</code> </td></tr><tr><td><code>рекламный набор</code></td><td> </td></tr><tr><td><code>adset_id (идентификатор группы объявлений)</code></td><td> </td></tr><tr><td><code>af_ad</code></td><td> </td></tr><tr><td><code>af_ad_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (1)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agency (агентство)</code></td><td> </td></tr><tr><td><code>campaign (кампания)</code></td><td> </td></tr><tr><td><code>campaign_id (идентификатор кампании)</code></td><td> </td></tr><tr><td><code>тип_кампании</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>время_установки</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Примечание (1)</td></tr><tr><td><code>тип_конверсии_ретаргетинга</code></td><td> </td></tr><tr><td colspan="2"> <strong>Примечание</strong><br/>(1) Oath поддерживает предоставление данных о затратах, но отправляет связанные с расходами данные пакетом, а не в виде данных о конверсиях.</td></tr></tbody></table>
+<table><thead><tr><th>Название поля</th><th>Примечания</th></tr></thead><tbody><tr><td><code>Валидация покупки AppsFlyer</code></td><td>Всегда<code>srn</code> </td></tr><tr><td><code>media_source</code></td><td>Всегда<code>yahoogemini_int</code> </td></tr><tr><td><code>adset</code></td><td> </td></tr><tr><td><code>adset_id</code></td><td> </td></tr><tr><td><code>af_ad</code></td><td> </td></tr><tr><td><code>af_ad_id</code></td><td> </td></tr><tr><td><code>af_c_id</code></td><td> </td></tr><tr><td><code>af_cpi</code></td><td>Примечание (1)</td></tr><tr><td><code>af_siteid</code></td><td> </td></tr><tr><td><code>af_status</code></td><td>Всегда<code>Non-organic</code> </td></tr><tr><td><code>af_sub[1-5]</code></td><td> </td></tr><tr><td><code>agency</code></td><td> </td></tr><tr><td><code>campaign</code></td><td> </td></tr><tr><td><code>campaign_id</code></td><td> </td></tr><tr><td><code>тип_кампании</code></td><td> </td></tr><tr><td><code>click_time</code></td><td> </td></tr><tr><td><code>cost_cents_USD</code></td><td>Примечание (1)</td></tr><tr><td><code>http_referrer</code></td><td> </td></tr><tr><td><code>install_time</code></td><td> </td></tr><tr><td><code>is_first_launch</code></td><td> </td></tr><tr><td><code>adgroup</code></td><td> </td></tr><tr><td><code>adgroup_id</code></td><td> </td></tr><tr><td><code>orig_cost</code></td><td>Примечание (1)</td></tr><tr><td><code>Рекламная сеть</code></td><td> </td></tr><tr><td colspan="2"> <strong>Примечание</strong><br/>(1) Oath поддерживает предоставление данных о затратах, но отправляет связанные с расходами данные пакетом, а не в виде данных о конверсиях.</td></tr></tbody></table>
 
 </Tab>
 </Tabs>
@@ -548,7 +548,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
 #### Данные о конверсиях для отложенного диплинкинга с Meta Ads
 
 <Tabs>
-<Tab title="Android;">
+<Tab title="Android">
 
 ```json
 {
@@ -582,7 +582,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
 
 </Tab>
 
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 ```json
   {
@@ -621,7 +621,7 @@ https://app.appsflyer.com/id1234567895?pid=criteo_int&af_click_lookback=30d&
 
 > 📘 **Note**
 >
-> **Полезная нагрузка**
+> **Пример**
 >
 > Приложение представляет собой приложение для электронной коммерции, которое специализируется на спортивной одежде. Пользователь, у которого приложение не установлено, взаимодействует с рекламой и устанавливает приложение. После запуска приложения SDK возвращает данные о конверсии. Разработчик заставляет приложение открыть активность **летняя коллекция беговой обуви** (кампания) в магазине и показать категорию **беговая обувь для женщин** (группа объявлений).
 
@@ -734,7 +734,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
 
   > 🚧 **Important**
   >
-  > **Двоеточие (:)**
+  > **Важно!**
   >
   > Поле `shortlink` не появляется в полезной нагрузке при использовании длинной ссылки OneLink.
   >
@@ -743,7 +743,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
 
 > 📘 **Note**
 >
-> **Примечания**
+> **Примечание**
 >
 > Использование универсальных ссылок iOS и Android App Links возможно только с OneLink.
 
@@ -801,7 +801,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
 
 > 🚧 **Important**
 >
-> **Двоеточие (:)**
+> **Важно!**
 >
 > Мы рекомендуем использовать короткую версию OneLink. Подробнее см. <Anchor target="_blank" href="/marketers/ru/docs/understand-onelink-short-vs-long-urls">здесь</Anchor>.
 
@@ -828,7 +828,7 @@ http://app.appsflyer.com/com.appsflyer.nivisampleapp?pid=media_source_name
 
 > 📘 **Note**
 >
-> **Не применимо**
+> **Пример**
 >
 > 1. Пользователь устанавливает ваше приложение, а затем удаляет его. Акт установки помещает пользователя в окно <Anchor target="_blank" href="/marketers/ru/docs/set-up-re-attribution-window">реатрибуции</Anchor>. Вы создаете кампанию по привлечению пользователей (не ретаргетинг) в Meta Ads. Вы также настроили интеграцию AppsFlyer с Meta Ads, чтобы разрешить ретаргетинг.
 >

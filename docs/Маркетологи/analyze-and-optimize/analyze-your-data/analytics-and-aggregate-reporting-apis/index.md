@@ -21,6 +21,6 @@ x-zendesk:
 - [Доступность исторических агрегированных данных](/docs/historical-aggregate-data-availability)
 - [Изменения в названиях кампаний](/docs/campaign-name-changes)
 - [Сводная таблица — метрики пользователей](/docs/pivot-table-user-metrics)
-- [API когорт](/docs/cohort-api)
+- [API когортных данных](/docs/cohort-api)
 - [Master API — метрики привлечения пользователей через API](/docs/master-api-user-acquisition-metrics-via-api)
 - [О превышенных показателях и ограничениях количества элементов](/docs/measure-exceeded-dimensions-and-cardinality-limits)

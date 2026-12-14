@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-11-22T16:09:24Z'
-  edited_at: '2026-08-18T00:12:51Z'
+  edited_at: '2026-12-10T14:04:26Z'
   id: 10820404821393
   locale: ru
   section: 3rd-party platforms
@@ -34,7 +34,7 @@ x-zendesk:
 
 > 🚧 **Важно!**
 >
-> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиа-источники</Anchor> ограничивают передачу данных третьим лицам.  Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от настроенной отправки постбэков.
+> <Anchor target="_blank" href="/marketers/ru/docs/about-raw-data-identifier-restrictions#ограничения-медиа-источников">Некоторые медиаисточники</Anchor> ограничивают передачу данных третьим лицам. Поэтому постбэки для ограниченных событий не будут отправляться этому партнеру, независимо от выбранных настроек отправки постбэков.
 
 <div id="setting-up-tealium" />
 
@@ -59,7 +59,7 @@ x-zendesk:
 
 ### Интеграция на стороне сервера
 
-Настройте коннектор AppsFlyer App Events в аккаунте Customer Data Hub  для передачи данных между Tealium и AppsFlyer в режиме реального времени.
+Настройте коннектор AppsFlyer App Events в аккаунте Customer Data Hub  для передачи данных между Tealium и AppsFlyer в режиме реального времени. .
 
 **Чтобы интегрировать Tealium с помощью интеграции на стороне сервера:**
 

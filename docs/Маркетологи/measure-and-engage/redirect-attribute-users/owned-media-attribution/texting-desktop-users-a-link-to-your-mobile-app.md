@@ -16,7 +16,7 @@ x-zendesk:
     - Marketers
     - QR-to-App
   created_at: '2019-11-21T09:13:52Z'
-  edited_at: '2026-09-02T00:33:47Z'
+  edited_at: '2026-12-10T14:26:58Z'
   id: 360003799658
   locale: ru
   section: Owned media attribution
@@ -39,7 +39,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Мы предлагаем другое решение для <Anchor target="_blank" href="/marketers/ru/docs/qr-to-app-conversion">конверсии с десктопа в веб</Anchor>, которое требует лишь разместить на вашем десктопном сайте QR-код (сгенерированный на основе OneLink).
 

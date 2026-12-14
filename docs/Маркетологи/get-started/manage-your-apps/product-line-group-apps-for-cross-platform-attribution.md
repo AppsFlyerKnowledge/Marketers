@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Cross-Platform Measurement
   created_at: '2025-09-30T07:06:57Z'
-  edited_at: '2026-09-11T00:16:15Z'
+  edited_at: '2026-12-10T14:09:20Z'
   id: 39524780935185
   locale: ru
   section: Manage your apps
@@ -46,7 +46,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-### Требования
+### Необходимые условия
 
 * **CUID (Customer User Identifier)** должен быть единым идентификатором (например идентификатором для входа или хешированным адресом электронной почты) на всех платформах.
 * Настройте **CUID SDK или** [**s2s**](https://dev.appsflyer.com/hc/docs/set-customer-user-id) **setup.**
@@ -79,7 +79,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Не рекомендуется удалять приложение из линейки Продуктов. При удалении или перемещении приложения его настройки кроссплатформенной атрибуции сбрасываются, и будущие события не будут участвовать в кроссплатформенной атрибуции, пока не будет создано новое сопоставление.
 
@@ -109,7 +109,7 @@ x-zendesk:
 
 <div id="important-1" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > Удалять линейку продуктов не рекомендуется. При удалении линейки продуктов ее настройки кросс-платформенной атрибуции сбрасываются, а будущие события не будут учитываться для кросс-платформенной атрибуции, пока не будет создано новое сопоставление.
 
@@ -121,9 +121,9 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-| Специфика | Описание |
+| Характеристика | Описание |
 | --- | --- |
 | Группировка приложений | Приложения должны относиться к одному бренду |
 | Максимум приложений | До 30 приложений в одной линейке продуктов |
@@ -140,10 +140,10 @@ x-zendesk:
 Важно! Оставьте переключатель кроссплатформенной группировки **выключенным**, чтобы объединить приложения в группу только для управления.
 
 **Что произойдет, если удалить приложение из линейки продуктов?**  
-Удалять приложение из линейки продуктов не рекомендуется. При удалении или перемещении приложения его настройки кросс-платформенной атрибуции сбрасываются, а будущие события не будут учитываться для кросс-платформенной атрибуции, пока не будет создано новое сопоставление.
+Удалять приложение из линейки продуктов не рекомендуется. При удалении или перемещении приложения его настройки кроссплатформенной атрибуции сбрасываются, и будущие события не будут участвовать в кроссплатформенной атрибуции, пока не будет создано новое сопоставление.
 
 **Влияет ли создание линейки продуктов на результаты классической атрибуции AppsFlyer?**
 
 Нет, создание линейки продуктов не влияет на результаты классической атрибуции AppsFlyer на уровне устройства
 
-<div data-zendesk-anchors="about-product-line=%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXD9QGGMM08WJWNKX65=%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 how-to-set-up-a-product-line=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXHBXVHE2V0WATR74T5=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 prerequisites=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F how-to-create-a-product-line=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXKBMS7NZSH0GSJMTBM=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5--1 traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01K6CQ3YXZM5F0DVGTAQNHHN9B=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F faqs=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01K6CQD81T4VNMMNVH0X9SZ1TT=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B" />
+<div data-zendesk-anchors="about-product-line=%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXD9QGGMM08WJWNKX65=%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D0%B5-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 how-to-set-up-a-product-line=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXHBXVHE2V0WATR74T5=%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01K6CQ3YXHXXYXKKQ3Q7B6N9JQ=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F how-to-create-a-product-line=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ3YXKBMS7NZSH0GSJMTBM=%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2 h_01K6CQ8MJFXS6WNWE0GPV18NPT=how-to-remove-an-app-from-a-product-line h_01K6CQPY31VW8BS7DR2TSKRPZZ=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01K6CQ8MJFRD9R9SNZ84D6QQB4=how-to-add-an-app-to-a-product-line h_01K6CQ8MJF61375RE001YMMS4E=how-to-delete-a-product-line h_01K6CQPY31DB9DKQJEBX1PXDPT=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-1 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01K6CQ3YXZM5F0DVGTAQNHHN9B=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F faqs=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01K6CQD81T4VNMMNVH0X9SZ1TT=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B" />

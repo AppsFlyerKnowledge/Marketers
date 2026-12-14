@@ -19,7 +19,7 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2015-12-24T10:15:54Z'
-  edited_at: '2026-08-18T00:09:10Z'
+  edited_at: '2026-12-09T14:16:03Z'
   id: 207447003
   locale: ru
   section: Attribution concepts
@@ -39,7 +39,7 @@ x-zendesk:
 
 ## Изменение определения лояльного пользователя
 
-Для каждого приложения вы можете задать свое определение лояльного пользователя, выбрав подходящее событие.Чтобы изменить событие для лояльного пользователя, см. <Anchor target="_blank" href="/marketers/ru/docs/app-settings">Настройки приложения</Anchor>. Чтобы изменить триггер события для лояльного пользователя, см. <Anchor target="_blank" href="/marketers/ru/docs/app-settings">Настройки приложения</Anchor>.
+Для каждого приложения можно задать определение лояльного пользователя, указав событие в приложении в качестве триггера. Чтобы изменить триггер события для лояльного пользователя, см. <Anchor target="_blank" href="/marketers/ru/docs/app-settings">Настройки приложения</Anchor>.
 
 <div id="example" />
 

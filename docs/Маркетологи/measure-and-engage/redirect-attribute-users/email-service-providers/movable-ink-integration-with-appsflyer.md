@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2024-09-05T11:55:13Z'
-  edited_at: '2026-09-02T00:33:19Z'
+  edited_at: '2026-12-10T14:26:30Z'
   id: 28109258392977
   locale: ru
   section: Email service providers
@@ -33,14 +33,14 @@ Movable Ink — партнер по оптимизации динамическ�
 
 ## Настройка интеграции
 
-**Требования**
+**Необходимые условия**
 
 * Для кампаний по электронной почте необходимо настроить интеграцию с вашим поставщиком услуг электронной почты (ESP).  
   Список ESP, поддерживаемых AppsFlyer, доступен <Anchor target="_blank" href="/marketers/ru/docs/email-service-provider-esp-integration-guide">здесь.</Anchor>
 * Интеграция фрагмента кода AppsFlyer <Anchor target="_blank" href="https://github.com/AppsFlyerSDK/appsflyer-urlresolver-client">URL Resolver</Anchor> в ваши мобильные приложения (он отвечает за разрешение обернутой ссылки Movable Ink).
-* OneLink настроен и поддерживает Universal Links/App Links. <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создание-шаблонов-onelink">Узнать больше</Anchor>
+* OneLink настроен и поддерживает Universal Links/App Links. <Anchor target="_blank" href="/marketers/ru/docs/create-a-onelink-template#создайте-шаблон-onelink">Узнать больше</Anchor>
 
-**См. инструкции по настройке интеграции:**
+**Для настройки интеграции:**
 
 1. **В Movable Ink:** Войдите в свою учетную запись Movable Ink (если вам нужна помощь, обратитесь к своему представителю Movable Ink или в их команду по работе с клиентами).
 2. Создайте контент в **Студии** и завершите настройку кампании.
@@ -69,7 +69,7 @@ Movable Ink — партнер по оптимизации динамическ�
 
    
 
-| Параметр | Description(Описание) | Пример значения | Примечание | Получить из |
+| Параметр | Описание | Пример значения | Примечание | Получить из |
 | --- | --- | --- | --- | --- |
 | `{{onelink.domain}}` | Ваш домен AppsFlyer | mink.onelink.com |  | UI AppsFlyer |
 | `{{template_id}}` | ID шаблона ссылки, настроенного в AppsFlyer | 1a6f |  | UI AppsFlyer |
@@ -87,8 +87,8 @@ Movable Ink — партнер по оптимизации динамическ�
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
-См. дополнительные <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#особенности-и-ограничения">особенности и ограничения ссылки атрибуции</Anchor>.
+См. дополнительные <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#характеристики-и-ограничения">особенности и ограничения ссылки атрибуции</Anchor>.
 
-<div data-zendesk-anchors="about-the-integration=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J8HQFV2ZYYN7G1FDA1DH1GV3=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J8HX53FVT1N4MG2HPE743RTS=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 set-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J710N8QBFHSX9BS6H0NFY918=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01J9GSWGHBA01N227MCEV91YMV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J9GAS3T6STFKHD4C6Z6GYFMF=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="about-the-integration=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J8HQFV2ZYYN7G1FDA1DH1GV3=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J8HX53FVT1N4MG2HPE743RTS=%D0%BE%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 set-up-the-integration=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 h_01J710N8QBFHSX9BS6H0NFY918=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01J9GSWGHBA01N227MCEV91YMV=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01J9GAS3T6STFKHD4C6Z6GYFMF=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F" />

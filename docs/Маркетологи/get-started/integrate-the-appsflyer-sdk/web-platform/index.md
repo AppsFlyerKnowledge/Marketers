@@ -13,4 +13,4 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/50896333547281
 ---
-- [Интегрируйте Web SDK от AppsFlyer](/docs/integrate-appsflyer-web-sdk-web-platform)
+- [\[Бета\] Интеграция Web SDK от AppsFlyer](/docs/integrate-appsflyer-web-sdk-web-platform)

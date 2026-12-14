@@ -21,7 +21,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-02-26T10:30:58Z'
-  edited_at: '2026-08-18T00:13:59Z'
+  edited_at: '2026-12-10T14:05:24Z'
   id: 207032106
   locale: ru
   section: In-app events
@@ -52,16 +52,16 @@ x-zendesk:
 4. SDK вызывает сервис валидации AppsFlyer.
 5. AppsFlyer выполняет валидацию покупки, чтобы убедиться, что она не является мошеннической.
 6. В случае успешной валидации AppsFlyer на внутреннем уровне создаёт стандартное событие af\_purchase. В противном случае созданное событие помечается как мошенническое (доступно через Protect360).
-7. Сервис валидации AppsFlyer передаёт ответ SDK.
+7. Сервис валидации AppsFlyer передает ответ SDK.
 8. SDK передаёт приложению результат валидации чека (успех или ошибка).  
-   Если валидация чека не пройдена, событие отображается в отчете <Anchor target="_blank" href="/marketers/ru/docs/protect360-raw-data-reports#inapp-level-blocked-reasons">blocked in-app events raw-data</Anchor> (доступно подписчикам Protect360).
+   Если валидация чека не пройдена, событие отображается в отчете <Anchor target="_blank" href="/marketers/ru/docs/protect360-raw-data-reports#inapp-level-blocked-reasons">blocked in-app events raw-data</Anchor> (доступно подписчикам Protect360). .
 
 Для получения подробной информации о реализации валидации чеков см. нашу документацию для разработчиков SDK:
 
-* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-android#validating-purchases">Android;</Anchor>
-* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-ios#purchase-validation-using-validateandloginapppurchase">https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</Anchor>
+* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-android#validating-purchases">Android</Anchor>
+* <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/in-app-events-ios#purchase-validation-using-validateandloginapppurchase">iOS</Anchor>
 
-**ПРИМЕЧАНИЯ**
+**Примечания:**
 
 * Для песочничных приложений iOS, то есть приложений, которые ещё не опубликованы в App Store, валидация чека требует <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/validate-and-log-purchase-ios#testing-purchase-validation-in-sandbox-mode">дополнительного кода</Anchor>.
 * Покупки, сделанные в тестовой среде, регистрируются как стандартные события af\_purchase, и их доход отражается в дэшбордах и отчётах AppsFlyer.
@@ -76,7 +76,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * *T*he legacy receipt validation explained here does not support *StoreKit v2*. Текущую версию см. в статье Настройка интеграции с iOS App Store.
 > * Валидация квитанций для покупок в приложении не поддерживается для сторонних магазинов приложений на Android.

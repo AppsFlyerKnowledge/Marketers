@@ -20,7 +20,7 @@ x-zendesk:
     - CTV Attribution
     - Agencies
   created_at: '2019-01-23T14:07:37Z'
-  edited_at: '2026-10-19T14:18:50Z'
+  edited_at: '2026-12-10T14:14:19Z'
   id: 360000808118
   locale: ru
   section: Promoting CTV apps
@@ -45,7 +45,7 @@ x-zendesk:
    Используйте метод настройки для одного или нескольких приложений.  
    
 
-| Метод настройки | Description(Описание) |
+| Метод настройки | Описание |
 | --- | --- |
 | <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution#single-dashboard-apk-preparation">Одно приложение</Anchor> | Просматривайте объединенные результаты для одного приложения по внешним магазинам приложений |
 | <Anchor target="_blank" href="/marketers/ru/docs/set-up-multi-store-android-attribution#dashboard-per-store-apk-preparation">Несколько приложений</Anchor> | <ul><li>Просматривайте отдельные результаты по внешним магазинам приложений для каждого приложения</li><li>Для рекламы Amazon Fire: данные об установках из Amazon Appstore связаны с каждым приложением</li></ul> |

@@ -15,7 +15,7 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T10:49:59Z'
-  edited_at: '2026-08-26T00:22:27Z'
+  edited_at: '2026-12-10T14:14:49Z'
   id: 43510758321809
   locale: ru
   section: AppsFlyer Web Attribution
@@ -98,7 +98,7 @@ Data Locker предоставляет два отчета для Web Performanc
 
 ### Пример: что делает пакет 10:00 AM
 
-| **дата;** | **Отчет доступен в** | **Атрибутированные веб-события (время события)** | **Веб-события, обработанные для обогащения более ранних событий CUIDs** |
+| **Дата** | **Отчет доступен в** | **Атрибутированные веб-события (время события)** | **Веб-события, обработанные для обогащения более ранних событий CUIDs** |
 | --- | --- | --- | --- |
 | 01.28.2026 | 11:00 | 08:00 – 09:00 | 09:00 – 09:30 |
 | 01.28.2026 | 12:00 | 09:00 – 10:00 | 10:00 – 10:30 |
@@ -112,7 +112,7 @@ Data Locker предоставляет два отчета для Web Performanc
 
 <div id="bi-developer-considerations" />
 
-## Информация для разработчиков систем бизнес-аналитики
+## Информация для разработчика бизнес-аналитики
 
 <Accordion title="Ключевые различия: веб и мобильные">
 
@@ -123,10 +123,10 @@ Data Locker предоставляет два отчета для Web Performanc
 | Фильтр по платформе | `платформа = 'IOS'` или `платформа = 'ANDROID'` | `платформа = 'WEBSITE'` |
 | Идентификатор пользователя (значение) | `appsflyer_id` (на основе устройства) | `appsflyer_id_value` (на основе файлов cookie) |
 | Тип идентификатора | Зависит от устройства | `appsflyer_id_type` всегда имеет значение `web_id` |
-| Событие привлечения | установка | По умолчанию используется First Visit, но событие привлечения пользователей можно настроить |
-| False означает, что налог включен в общую выручку. | `ПОВТОРНОЕ ВОВЛЕЧЕНИЕ` | `REVISIT` |
+| Событие привлечения | Установка | По умолчанию используется First Visit, но событие привлечения пользователей можно настроить |
+| Повторное вовлечение | `ПОВТОРНОЕ ВОВЛЕЧЕНИЕ` | `REVISIT` |
 | Ретаргетинг | Поддерживается | Не поддерживается — для веба доступны только привлечение пользователей и повторные визиты |
-| Время события | Идентификатор приложения (например, `id123456789`) | Домен с префиксом (например, `website-www.example.com`) |
+| Идентификатор приложения | Идентификатор приложения (например, `id123456789`) | Домен с префиксом (например, `website-www.example.com`) |
 
 </Accordion>
 
@@ -233,8 +233,8 @@ WHERE platform = 'WEBSITE'
 
 | Тип трафика | Фильтр |
 | --- | --- |
-| Органика | `is_organic = true` |
-| Неорганический | `is_organic = false` |
+| Органический | `is_organic = true` |
+| Неорганические | `is_organic = false` |
 
 </Accordion>
 
@@ -242,8 +242,8 @@ WHERE platform = 'WEBSITE'
 
 | Тип данных | Пустое значение |
 | --- | --- |
-| строка | `''` (пустая строка) |
-| Доход от рекламы | `NULL` |
+| Cтрока | `''` (пустая строка) |
+| Рекламная сеть | `NULL` |
 
 </Accordion>
 
@@ -450,23 +450,23 @@ ORDER BY cohort_date, cohort_users DESC
 
 <div id="traits-and-limitations" />
 
-## Спецификации и ограничения
+## Характеристики и ограничения
 
 Следующие поля **не поддерживаются для веб-данных** и всегда будут пустыми:
 
-| Специфика | Описание |
+| Характеристика | Описание |
 | --- | --- |
-| `advertising_id_type`, `hardware_id_type` и т. д. | Оба типа |
-| `agency`, `site_id`, `ad_type` | Оба типа |
+| `advertising_id_type`, `hardware_id_type` и т. д. | Оба |
+| `agency`, `site_id`, `ad_type` | Оба |
 | `platform_group` | конверсий |
 | `app_version__conversion` | end\_user\_events |
 | Все поля `__assist_*` | конверсий |
 
 <div id="see-also" />
 
-## Смотрите также
+## См. также
 
-* <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">О расширенных отчётах Data Locker</Anchor>
+* <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">О продвинутых отчетах Data Locker Advanced Reports</Anchor>
 * <Anchor target="_blank" href="/marketers/ru/docs/data-locker-for-marketers">Data Locker для маркетологов</Anchor>
 
-<div data-zendesk-anchors="about-the-data-locker-web-attribution-reports=%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-web-performance-measurement h_01KGM4FT90X1K2V8M8GJV6EW5K=%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-web-performance-measurement h_01_select-web-performance-measurement-report=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82-web-performance-measurement select-a-web-performance-measurement-report=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82-web-performance-measurement report-fields=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01KGM4FT90WP73N1D75WWNT2TE=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 report-timing-and-data-freshness=%D1%81%D1%80%D0%BE%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KGM4FT90B6W7KBS9K1FSSETD=%D1%81%D1%80%D0%BE%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 here%E2%80%99s-how-each-batch-works=%D0%B2%D0%BE%D1%82-%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA h_01KGM4FT91MCGCBYSHE18JHQ96=%D0%B2%D0%BE%D1%82-%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA when-will-these-events-appear-in-the-report=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D1%8D%D1%82%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D1%8F%D1%82%D1%81%D1%8F-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 h_01KGM4FT91XF7HCM8E8TQ56D0D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D1%8D%D1%82%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D1%8F%D1%82%D1%81%D1%8F-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 example-what-the-1000-am-batch-does=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-1000-am h_01KGM4FT91D90DWYGSE3SES2ZY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-1000-am download-report-data-from-your-cloud-bucket=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%B8%D0%B7-%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B0 h_01KGM4FT91NECKXMDW60A4B9X5=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%B8%D0%B7-%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B0 bi-developer-considerations=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01KGM4FT91C2KP050ZAYW6K8FD=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 filter-summary-table=%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0-%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC h_01KGM4FT91MSN2SN7TKNJZ54V4=%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0-%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC example-count-distinct-users=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D1%91%D1%82-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGM4FT91VDR0FWTMAPW6GM83=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D1%91%D1%82-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 traits-and-limitations=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGM4FT91QZR30KJAQ87AG691=%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01_web-perf-see-also=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 see-also=%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="about-the-data-locker-web-attribution-reports=%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-web-performance-measurement h_01KGM4FT90X1K2V8M8GJV6EW5K=%D0%BE%D0%B1-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0%D1%85-web-performance-measurement h_01_select-web-performance-measurement-report=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82-web-performance-measurement select-a-web-performance-measurement-report=%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82-web-performance-measurement report-fields=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 h_01KGM4FT90WP73N1D75WWNT2TE=%D0%BF%D0%BE%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0 report-timing-and-data-freshness=%D1%81%D1%80%D0%BE%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 h_01KGM4FT90B6W7KBS9K1FSSETD=%D1%81%D1%80%D0%BE%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8-%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85 here%E2%80%99s-how-each-batch-works=%D0%B2%D0%BE%D1%82-%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA h_01KGM4FT91MCGCBYSHE18JHQ96=%D0%B2%D0%BE%D1%82-%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA when-will-these-events-appear-in-the-report=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D1%8D%D1%82%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D1%8F%D1%82%D1%81%D1%8F-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 h_01KGM4FT91XF7HCM8E8TQ56D0D=%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D1%8D%D1%82%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D1%8F%D1%82%D1%81%D1%8F-%D0%B2-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B5 example-what-the-1000-am-batch-does=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-1000-am h_01KGM4FT91D90DWYGSE3SES2ZY=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%87%D1%82%D0%BE-%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-1000-am download-report-data-from-your-cloud-bucket=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%B8%D0%B7-%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B0 h_01KGM4FT91NECKXMDW60A4B9X5=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%B0-%D0%B8%D0%B7-%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B1%D0%B0%D0%BA%D0%B5%D1%82%D0%B0 bi-developer-considerations=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 h_01KGM4FT91C2KP050ZAYW6K8FD=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8 filter-summary-table=%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0-%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC h_01KGM4FT91MSN2SN7TKNJZ54V4=%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0-%D1%81%D0%B2%D0%BE%D0%B4%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC example-count-distinct-users=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D1%91%D1%82-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 h_01KGM4FT91VDR0FWTMAPW6GM83=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D1%91%D1%82-%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9 traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01KGM4FT91QZR30KJAQ87AG691=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01_web-perf-see-also=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5 see-also=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />

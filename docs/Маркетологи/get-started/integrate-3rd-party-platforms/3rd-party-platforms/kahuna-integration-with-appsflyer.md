@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-09-14T11:26:59Z'
-  edited_at: '2026-08-28T00:10:45Z'
+  edited_at: '2026-12-10T14:03:46Z'
   id: 212561966
   locale: ru
   section: 3rd-party platforms
@@ -35,14 +35,14 @@ x-zendesk:
 
 1. Минимальные требования — AppsFlyer SDK:
 
-* Android – версия 2.3.1.18 и выше
-* iOS – версия 3.3.3 и выше
+* Android — версия 2.3.1.18 и выше
+* iOS — версия 3.3.3 и выше
 
 2. Для интеграции с Kahuna необходимо, чтобы <Anchor target="_blank" href="https://www.appsflyer.com/mobile-fraud-glossary/deviceid/">идентификатор устройства</Anchor> Kahuna (уникальный идентификатор пользователя Kahuna) был указан в SDK AppsFlyer. Этот параметр отправляется с каждым постбэком и позволяет идентифицировать каждого пользователя. Для этого необходимо вставить в код приложения следующие строки:
 
 <div id="important-note" />
 
-> 📘 **Важное замечание**
+> 📘 **Важное примечание**
 >
 > Убедитесь, что строки кода вставлены в правильное место — после запуска SDK Kahuna и до вызова методов appsflyer.sendtracking (Android) / trackAppLaunch (iOS).
 
@@ -72,16 +72,17 @@ NSString *kahunaDeviceID = [Kahuna getKahunaDeviceId];
 
 ## Настройка Kahuna
 
-**Необходимые условия.** Перед настройкой интеграции необходимо <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#contact-details">связаться с партнером</Anchor> и открыть у него аккаунт.
+**Необходимые условия.** Если у вас нет аккаунта, перед настройкой интеграции обратитесь к партнеру и откройте у него аккаунт.
 
 **Чтобы активировать интеграцию:**
 
-1. **Чтобы активировать:** В AppsFlyer в боковом меню выберите**Сотрудничество** > **Маркетплейс партнеров**.  
-   **Чтобы изменить**: В боковом меню AppsFlyer выберите **Сотрудничество** > **Активные интеграции**.
+1. В AppsFlyer перейдите на вкладку **Сотрудничество > Интеграции партнеров > Маркетплейс партнёров** .  
+   (**Чтобы изменить существующую интеграцию:** перейдите на вкладку **Сотрудничество > Интеграции партнеров > Активные интеграции** .)
 2. Выберите соответствующее приложение.
 3. Нажмите **Настроить интеграцию**.
-4. При **первом заходе** сюда включите **Активацию партнера**, чтобы настройка параметров на вкладке интеграции стала возможной. **Примечание. Подробнее об <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">активации/деактивации партнеров</Anchor>.**
-5. Завершите настройку, используя соответствующие вкладки, как описано в следующем разделе. Подробное описание заголовка окна настройки параметров партнера см. <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#about-the-integrated-partner-page">здесь</Anchor>.
+4. При **первом посещении** этой страницы включите **Активировать партнера**, чтобы настроить параметры вкладки интеграции.   
+   **Примечание:** Переключатель **должен оставаться включенным (активным), пока вы работаете с партнером**. <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">Узнать больше</Anchor>
+5. Завершите настройку, используя соответствующие вкладки, как описано ниже. Узнать больше о <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner">партнерских интеграциях.</Anchor>
 
 В окне настройки Kahuna используется только вкладка ***Integration***.
 
@@ -89,13 +90,13 @@ NSString *kahunaDeviceID = [Kahuna getKahunaDeviceId];
 
 <Accordion title="Вкладка «Интеграция»">
 
-Вкладка Integration («Интеграция») содержит несколько разделов, которые описаны ниже.
+На вкладке «Интеграция» есть несколько разделов, которые описаны ниже.
 
 <div id="activate-partner" />
 
 ### Активация партнера
 
-При **первом посещении** нужно переключить переключатель ниже. При **первом посещении** вам нужно будет включить переключатель ***Активировать партнера***, чтобы включить настройку параметров на вкладке интеграции. Кнопка ДОЛЖНА оставаться в положении «Включено», пока вы работаете с этим партнером.  
+При **первом посещении** вам нужно будет включить переключатель ниже. Включите переключатель ***Активировать партнера***, чтобы включить настройку параметров на вкладке интеграции. Кнопка ДОЛЖНА оставаться в положении «Включено», пока вы работаете с этим партнером.  
 Дополнительная информация по активации партнеров доступна <Anchor target="_blank" href="/marketers/ru/docs/partner-activation-deactivation">здесь</Anchor>.
 
 <div id="general-settings" />
@@ -126,7 +127,7 @@ Kahuna подключается к AppsFlyer с помощью уникальн�
 * Если вы хотите отправлять события в среду Sandbox Kahuna, введите букву S в поле Staging (см. раздел «Тестирование с использованием Kahuna Sandbox»)
 * Для рабочей среды введите букву P в поле Production
 * Если ввести обе буквы, события будут отправляться в рабочую среду
-* Нажмите **Сохранить**.
+* Нажмите **Сохранить**
 
 <div id="default-postbacks" />
 
@@ -138,13 +139,13 @@ AppsFlyer может отправлять автоматические пост�
 
 Выберите **События, атрибутированные любому партнеру или органические**, чтобы отправлять постбэки в Kahuna для любого пользователя, который скачивает приложение.
 
-Нажмите кнопку **Сохранить.**
+Нажмите **Сохранить.**
 
 После сохранения конфигурации AppsFlyer отправляет в Kahuna следующие данные для каждой органической и неорганической установки:
 
 * Kahuna Dev\_ID
-* Источник медиа
-* Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>.
+* Медиаисточник
+* Код страны
 * Версия ОС
 
 </Accordion>
@@ -161,7 +162,7 @@ AppsFlyer может отправлять автоматические пост�
 
 <Accordion title="Вкладка «Стоимость»">
 
-Данные о расходах не поддерживаются при интеграции с этим партнёром.
+Данные о расходах не поддерживаются при интеграции с этим партнером.
 
 </Accordion>
 
@@ -169,7 +170,7 @@ AppsFlyer может отправлять автоматические пост�
 
 <Accordion title="Вкладка «Доходы от рекламы»">
 
-Доход от рекламы не поддерживается при интеграции с этим партнёром.
+Доход от рекламы не поддерживается при интеграции с этим партнером.
 
 </Accordion>
 
@@ -227,4 +228,4 @@ AppsFlyer может отправлять автоматические пост�
 
 <Image align="center" alt="" src="https://files.readme.io/b365a27e7638a6a87e6a5b46a67d329956f6a678b234bd1fd802acaeeceaaeb2-207207606.png" width="629px" />
 
-<div data-zendesk-anchors="h_01H9FKAF22A3FTGC7CSE5K0CY4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01H9FKAF22W59PMYJRFW8HKBQ7=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B0%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 setting-up-kahuna=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-kahuna h_01H9FKAF222ES9240V0THQQ5X0=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-kahuna h_01H9FKAF227SZWFTCP9P1B7HEK=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01H9FKAF22EFF1F8D2QR1F38PV=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01H9FKAF221EXQYBJGS8GFRF4S=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 obtaining-the-kahuna-secret-key=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-kahuna h_01H9FKAF22XMJW7A89MBD0J276=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-kahuna default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01H9FKAF2258JVR3XS6P7TT8H3=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01H9FKAF22DMF1NNJRY3SJB5XX=attribution-link-tab h_01H9FKAF22KPY1ABFJN63XZ5CM=cost-tab h_01H9FKAF22KRDEFTVBR954JSJT=ad-revenue-tab h_01H9FKAF22HJPHZZM59TQ7RRFM=permissions-tab view-user-attribution-data-in-kahuna=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B2-kahuna h_01H9FKAF22A5910NXRFDGC1JTG=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B2-kahuna testing-with-sandbox=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-sandbox h_01H9FKAF22KW2J6H2B6F9AMDP9=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-sandbox" />
+<div data-zendesk-anchors="h_01H9FKAF22A3FTGC7CSE5K0CY4=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01H9FKAF22W59PMYJRFW8HKBQ7=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 setting-up-kahuna=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-kahuna h_01H9FKAF222ES9240V0THQQ5X0=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-kahuna h_01H9FKAF227SZWFTCP9P1B7HEK=integration-tab activate-partner=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 h_01H9FKAF22EFF1F8D2QR1F38PV=%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0 general-settings=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 h_01H9FKAF221EXQYBJGS8GFRF4S=%D0%BE%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8 obtaining-the-kahuna-secret-key=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-kahuna h_01H9FKAF22XMJW7A89MBD0J276=%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0-kahuna default-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01H9FKAF2258JVR3XS6P7TT8H3=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E h_01H9FKAF22DMF1NNJRY3SJB5XX=attribution-link-tab h_01H9FKAF22KPY1ABFJN63XZ5CM=cost-tab h_01H9FKAF22KRDEFTVBR954JSJT=ad-revenue-tab h_01H9FKAF22HJPHZZM59TQ7RRFM=permissions-tab view-user-attribution-data-in-kahuna=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B2-kahuna h_01H9FKAF22A5910NXRFDGC1JTG=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%B2-kahuna testing-with-sandbox=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-sandbox h_01H9FKAF22KW2J6H2B6F9AMDP9=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-sandbox" />

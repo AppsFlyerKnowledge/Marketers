@@ -16,4 +16,4 @@ x-zendesk:
 - [Страница экспорта необработанных данных](/docs/raw-data-export-page)
 - [Сырые данные Pull API](/docs/pull-api-raw-data)
 - [Потоковая передача сырых данных через Push API](/docs/push-api-streaming-raw-data)
-- [агрегированные данные Pull API](/docs/pull-api-aggregate-data)
+- [Агрегированные данные Pull API](/docs/pull-api-aggregate-data)

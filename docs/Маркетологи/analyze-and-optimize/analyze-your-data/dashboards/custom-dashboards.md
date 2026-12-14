@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2016-09-15T11:06:24Z'
-  edited_at: '2026-12-03T13:39:27Z'
+  edited_at: '2026-12-10T13:56:08Z'
   id: 212750286
   locale: ru
   section: Dashboards
@@ -49,7 +49,7 @@ x-zendesk:
 
 <div id="procedures" />
 
-## Алгоритм действий
+## Процедуры
 
 <div id="managing-dashboards" />
 
@@ -60,7 +60,7 @@ x-zendesk:
 | Дублировать | Создает копию текущего дэшборда |
 | Переименовать | Изменяет название дэшборда |
 | Экспорт PNG | Создает и загружает файл PNG |
-| Удаление | Удаляет дэшборд |
+| Удалить | Удаляет дэшборд |
 
 </Accordion>
 
@@ -103,7 +103,7 @@ x-zendesk:
 | Группировать по | Выберите группировать по |
 | Показать самые популярные | Введите количество значений для отображения. |
 | Pre-Covid | Если выбрана эта опция, будут отображаться данные до начала пандемии COVID-19, за период с 1 по 30 ноября 2019 г. |
-| Фильтры | Используйте фильтры, чтобы ограничить данные в виджете:<ul><li>**Countries (гео)**</li><li>**Медиаисточники**</li><li>**Кампании**</li><li>**Каналы**</li></ul>Выберите **Исключить органические**, чтобы явно исключить данные, не атрибутированные к какому-либо медиаисточнику. |
+| Параметр | Используйте фильтры, чтобы ограничить данные в виджете:<ul><li>**Countries (гео)**</li><li>**Медиаисточники**</li><li>**Кампании**</li><li>**Каналы**</li></ul>Выберите **Исключить органические**, чтобы явно исключить данные, не атрибутированные к какому-либо медиаисточнику. |
 
 </Accordion>
 
@@ -131,7 +131,7 @@ x-zendesk:
 
 <Accordion title="Характеристики и ограничения">
 
-| Характеристика | Замечания |
+| Характеристика | Примечания |
 | --- | --- |
 | Доступ рекламной сети к отчету | Нет |
 | Агентства | Не поддерживается |
@@ -143,11 +143,11 @@ x-zendesk:
 | Неорганические данные | Доступно |
 | eCPA | <ul><li>На настраиваемых дэшбордах формула eCPA имеет следующий вид: Общая сумма расходов / Количество действий = eCPA</li><li>Это отличается от других дэшбордов, включая обзорный, где используется формула: Общие расходы / **уникальные пользователи**, совершившие действие = eCPA</li></ul> |
 | Актуальность данных | <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#continuous-aka-realtime">В реальном времени</Anchor>. Эквивалентно обзорному дэшборду. |
-| Доступ пользователей аккаунта | Да |
+| Доступ пользователя аккаунта | Да |
 | Ограничения | <ul><li>Опция экспорта всей страницы в PDF недоступна.</li><li>Экспорт в PNG не поддерживается в следующих браузерах: Edge, Firefox 69 (Max).</li><li>Поиск конкретной кампании доступен в случаях, когда имеется менее 100 кампаний. При необходимости сократите период времени и повторите поиск.</li><li>Доступность KPI: Доступны KPI по LTV привлечения пользователей. KPI по ретаргетингу, удержанию клиентов, активности и Protect360 не доступны. Примечание! Не сравнивайте метрики настраиваемого дэшборда с единым представлением или с представлением ретаргетинга на обзорном дэшборде.</li><li>Изменение названия кампании не поддерживается.</li></ul> |
 | Часовые пояса | <ul><li>Если все приложения в аккаунте имеют одинаковое название часового пояса, данные будут отображаться по часовому поясу приложения. Если нет, то будет использоваться UTC.</li></ul> |
 | Исторические данные | Данные LTV доступны за период до 25 месяцев (2 года + 1 месяц). |
 
 </Accordion>
 
-<div data-zendesk-anchors="custom-dashboards=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D1%8B h_01HKW1YXVNE5R4XA2T089WP4SV=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D1%8B dashboard-personalization=%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B0 h_01HKW1YXVN36YFAQNHXBDS8Z50=%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B0 procedures=%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9 h_01HKW1YXVNK44TB98N3S1N0B8N=%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9 h_01HKW1YXVNX1J1BFHW2KMS0XEV=managing-dashboards h_01HKW1YXVNRFR7F3G3G870NPP0=add-a-custom-dashboard h_01HKW1YXVNRS55CTY4461NGEM1=managing-widgets h_01HKW1YXVN94CWPFFGWM6SYBAD=export-widget-data traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKW1YXVNSNAT7FGWH7BGBKH1=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKW1YXVNTWXPZKD79MTPH556=traits-and-limitations::6693dfa7" />
+<div data-zendesk-anchors="custom-dashboards=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D1%8B h_01HKW1YXVNE5R4XA2T089WP4SV=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D1%8B dashboard-personalization=%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B0 h_01HKW1YXVN36YFAQNHXBDS8Z50=%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B0 procedures=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HKW1YXVNK44TB98N3S1N0B8N=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%8B h_01HKW1YXVNX1J1BFHW2KMS0XEV=managing-dashboards h_01HKW1YXVNRFR7F3G3G870NPP0=add-a-custom-dashboard h_01HKW1YXVNRS55CTY4461NGEM1=managing-widgets h_01HKW1YXVN94CWPFFGWM6SYBAD=export-widget-data traits-and-limitations=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKW1YXVNSNAT7FGWH7BGBKH1=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F h_01HKW1YXVNTWXPZKD79MTPH556=traits-and-limitations::6693dfa7" />

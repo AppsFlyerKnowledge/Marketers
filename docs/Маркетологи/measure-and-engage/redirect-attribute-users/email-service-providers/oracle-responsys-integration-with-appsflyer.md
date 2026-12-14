@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2019-11-20T09:26:13Z'
-  edited_at: '2026-08-18T00:35:49Z'
+  edited_at: '2026-12-10T14:26:33Z'
   id: 360003798297
   locale: ru
   section: Email service providers
@@ -40,13 +40,13 @@ ESP (поставщики услуг электронной почты) могу
 * Проверьте версию SDK (как для Android, так и для iOS)
 
 <Tabs>
-<Tab title="https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png">
+<Tab title="iOS">
 
 * AppsFlyer SDK для iOS версии 4.9.0 (или выше)
 
 </Tab>
 
-<Tab title="Android;">
+<Tab title="Android">
 
 * AppsFlyer SDK для Android версии 4.9.0 (или выше)
 
@@ -65,7 +65,7 @@ ESP (поставщики услуг электронной почты) могу
 
 Для настройки домена кликов следуйте официальному руководству Oracle Responsys по <Anchor target="_blank" href="https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCEA/LinkTable_Main.htm?cshid=LinkTable_Main">созданию доменов кликов</Anchor>. Oracle Responsys использует таблицы ссылок для регистрации кликов для конкретной кампании.
 
-iOSAndroid
+**Примечание**: в таблицах ссылок для параметра **URL-адрес ссылки для iOS** можно указать то же значение, что и для параметра «URL-адрес ссылки»:
 
 <Image align="center" alt="Oracle-responsys-link-tracking-table.png" src="https://files.readme.io/c151c58af73cf460ba4275a9159e45c15807f311fa8d8b4b1531b0cdf7e3bc4e-49839256667665.png" />
 
@@ -134,7 +134,7 @@ iOSAndroid
 
 #### Настройка приложения для разрешения доменов кликов
 
-SDK необходимо разрешить ссылку OneLink в рамках домена кликов, чтобы получить информацию о кампании. Данные возвращаются в методе `onAppOpenAttribution`.
+SDK необходимо разрешить ссылку OneLink в рамках домена кликов, чтобы получить информацию о кампании. Сведения возвращаются в методе `onAppOpenAttribution`.
 
 Для разрешения доменов кликов:
 
@@ -164,7 +164,7 @@ SDK необходимо разрешить ссылку OneLink в рамках
 #### Ассоциирование доменов кликов в Xcode
 
 1. Нажмите на свой проект в Xcode.
-2. Нажмите ***Capabilities*** (Возможности). ![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
+2. Нажмите ***Capabilities***. ![configure-xcode-deeplinking-domain.png](https://files.readme.io/90d0dcc0eba2d7d081ab7d5d4ea697e9257b9107af463fa8c973169f8a2651db-49839256220433.png)
 3. Включите параметр ***Associated Domain*** (Связанный домен).
 4. Нажмите на знак + и добавьте свой домен. Например, applinks:click.example.com.
 
@@ -174,7 +174,7 @@ SDK необходимо разрешить ссылку OneLink в рамках
 
 ### Шаг 2: Настройка приложения для разрешения доменов кликов
 
-SDK необходимо разрешить ссылку OneLink в рамках домена кликов, чтобы получить информацию о кампании. Данные возвращаются в методе `onAppOpenAttribution`.
+SDK необходимо разрешить ссылку OneLink в рамках домена кликов, чтобы получить информацию о кампании. Сведения возвращаются в методе `onAppOpenAttribution`.
 
 Для разрешения доменов кликов:
 
@@ -230,7 +230,7 @@ SDK необходимо разрешить ссылку OneLink в рамках
    ```swift
    func allHTTPHeaderFields(forResolveDeepLinkURL URL: URL!) -> [String : String]! -> [String : String]! {
        if (URL.host == "click.example.com") {
-           /// Измените User-Agent
+           /// Изменить User-Agent
            return [:]
        } else {
            return nil;
@@ -248,8 +248,8 @@ SDK необходимо разрешить ссылку OneLink в рамках
 1. Создайте URL OneLink на странице управления ссылками (или вручную).
 2. При создании URL OneLink убедитесь, что в URL все значения параметров закодированы.
 3. Настоятельно рекомендуется использовать следующие параметры:
-   * pid (media source) — используйте медиа-источник, который означает данное использование, например, Email.
-   * c (campaign) — название кампании, которую вы хотите измерить.
+   * pid (медиа-источник) — используйте медиа-источник, который означает данное использование, например, Email.
+   * c (кампания) — название кампании, которую вы хотите измерить.
    * af\_dp — схема URI диплинка, куда вы хотите перенаправлять своих пользователей.
    * af\_web\_dp — куда перенаправлять пользователей, перешедших по ссылке на компьютере.
    * af\_ios\_url — куда перенаправлять пользователей, не имеющих приложения, перешедших по ссылке на устройстве iOS.
@@ -264,7 +264,7 @@ SDK необходимо разрешить ссылку OneLink в рамках
 
 > 📘 **Note**
 >
-> **Например**
+> **Пример**
 >
 > В этом примере параметры URL не закодированы просто для удобства чтения:
 >
@@ -282,7 +282,7 @@ SDK необходимо разрешить ссылку OneLink в рамках
 
 Чего следует ожидать?
 
-Если приложение установлено, оно должно быть вызвано. Если реализованы соответствующие API для диплинкинга AppsFlyer SDK, то вы должны перейти по диплинку на соответствующий контент.  
+Если приложение установлено, оно должно быть вызвано. Если реализованы соответствующие API для диплинкинга в AppsFlyer SDK, то вы должны перейти по диплинку на соответствующий контент.  
 Кроме того, клик должен появиться как на дэшборде AppsFlyer, атрибутированный к указанному медиа-источнику и кампании, так и в данных Responsys.
 
 <div data-zendesk-anchors="prerequisites=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F h_01HDNSK7GR33AN2M4GP956S1FD=%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F setting-up-oracle-responsys-click-domain=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-oracle-responsys h_01HDNSK7GR84QSRTS86GH556WK=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-oracle-responsys step-1-set-up-a-click-domain-in-oracle-responsys=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B2-oracle-responsys h_01HDNSK7GRHYJZSMYCMT9RVEBW=%D1%88%D0%B0%D0%B3-1-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B2-oracle-responsys step-2-give-responsys-an-aasa-ios-and-an-asset-links-file-android=%D1%88%D0%B0%D0%B3-2-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-responsys-%D1%84%D0%B0%D0%B9%D0%BB-aasa-ios-%D0%B8-%D1%84%D0%B0%D0%B9%D0%BB-asset-links-android h_01HDNSK7GRW57NNXMN1SWFTTFZ=%D1%88%D0%B0%D0%B3-2-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5-responsys-%D1%84%D0%B0%D0%B9%D0%BB-aasa-ios-%D0%B8-%D1%84%D0%B0%D0%B9%D0%BB-asset-links-android h_01HDNSK7GR77N60SFVBD57S9GQ=aasa-for-ios h_01HDNSK7GR6ADJCPG63ZVP19NJ=asset-links-for-android setting-up-your-app=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HDNSK7GRN751HAPPQ3HVRMDG=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HDNSK7GRHCK378A8XKMK7ZZF=step-1-for-android-setting-up-your-app-to-support-app-links adding-the-click-domain-to-the-activity-in-the-android-manifest=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%BA-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B5-android h_01HDNSK7GRQNQGWXAEGHSTHADH=%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%BA-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-%D0%BC%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82%D0%B5-android setting-up-the-app-to-resolve-click-domains=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2 h_01HDNSK7GRP9ND0MHC3ZHD7G8H=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2 h_01HDNSK7GRJ682QYAMPB4PSGRZ=step-1-for-ios-setting-up-your-app-to-support-universal-links associating-click-domains-in-xcode=%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B2-xcode h_01HDNSK7GSRENM232MQ25EB3J3=%D0%B0%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2-%D0%B2-xcode step-2-setting-up-the-app-to-resolve-click-domains=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2 h_01HDNSK7GSP08G2EQSNVR5G45B=%D1%88%D0%B0%D0%B3-2-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BA%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2 sending-your-first-email=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0 h_01HDNSK7GSA9VAMTRFCX8SZGSC=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0 testing-your-links=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA h_01HDNSK7GSTAJXAP6KGKE9TD8T=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA" />

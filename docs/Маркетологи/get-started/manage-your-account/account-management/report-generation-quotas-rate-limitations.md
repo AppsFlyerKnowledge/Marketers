@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2014-05-01T12:55:30Z'
-  edited_at: '2026-08-18T00:16:56Z'
+  edited_at: '2026-12-10T14:08:01Z'
   id: 207034366
   locale: ru
   section: Account management
@@ -43,8 +43,8 @@ x-zendesk:
 | --- | --- |
 | Сводные данные через Pull API | <ul><li>До 2 дней в диапазоне дат:<ul><li>Максимум один вызов в минуту для приложения в отчете</li></ul></li><li>Диапазон дат 3 и более дней, вызовы ограничены:<ul><li>Макс. 120 вызовов в день на аккаунт</li><li>24 вызовов в день на приложение</li></ul></li></ul> |
 | Страница экспорта агрегированных данных | Без ограничений |
-| Master API. | Без ограничений |
-| Когортный API | 60 вызовов в минуту на аккаунт |
+| Master API | Без ограничений |
+| API когортных данных | 60 вызовов в минуту на аккаунт |
 | Агрегированные отчеты SKAN | 10 вызовов в минуту на аккаунт |
 
 <div id="note" />
@@ -53,7 +53,7 @@ x-zendesk:
 
 <div id="raw-data" />
 
-### Сырые данные
+### Необработанные данные
 
 * Отдельная квота действует для каждого инструмента отчетности, т. е. для Pull API и страницы экспорта сырых данных.
 * Для Pull API отчеты, формируемые агентствами, учитываются в квоте рекламодателя. Отчеты, формируемые агентством, могут учитываться в квоте рекламодателя. Единственное исключение — когда агентство использует API-токен рекламодателя вместо собственного. В этом случае запросы неотличимы от запросов рекламодателя и учитываются в квоте рекламодателя. Для отчетов со страницы экспорта данных агентства и рекламодатели имеют отдельные квоты.
@@ -75,12 +75,12 @@ x-zendesk:
 
 | Группа | Тип отчета  <br />(у каждого типа отдельная квота) | Квота на уровне приложения | Ежедневная квота на уровне аккаунта |
 | --- | --- | --- | --- |
-| Постбэки для атрибуции | <ul><li>Установок</li><li>Конверсии по ретаргетингу.</li></ul> | 24 | 120 |
-| Доход от рекламы ретаргетинга | <ul><li>Внутренние события приложений</li><li>Конверсии по ретаргетингу.</li></ul> | 12 | 60 |
+| Постбэки для атрибуции | <ul><li>Установки</li><li>Конверсии по ретаргетингу</li></ul> | 24 | 120 |
+| Доход от рекламы ретаргетинга | <ul><li>События в приложении</li><li>Конверсии по ретаргетингу.</li></ul> | 12 | 60 |
 
 <div id="faq" />
 
-#### **Вопросы и ответы**
+#### **Часто задаваемые вопросы**
 
 * В: Могу ли я для определенного приложения создать 24 отчета по органическим установкам, используя Pull API, и еще 24 отчета через страницу экспорта сырых данных?  
   О: Да. По каждому инструменту отчетности отдельная квота.
@@ -97,4 +97,4 @@ x-zendesk:
 >
 > * <Anchor target="_blank" href="/marketers/ru/docs/data-availability-windows">Окна доступности данных</Anchor>
 
-<div data-zendesk-anchors="rate-limits-for-reports=%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D1%8B-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01H9JNZFPSVXPKMEVR1ZR6PSYG=%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D1%8B-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 aggregated-and-analytics-reports=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01H9JNZFPS62A5CFWSXVPN8XM5=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B raw-data=%D1%81%D1%8B%D1%80%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01H9JNZFPSPYWBB2MCZV2R2KX1=%D1%81%D1%8B%D1%80%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 ad-network-raw-data-daily-quota=%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B2%D0%BE%D1%82%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01H9JNZFPSYXZNW81BZTRDS576=%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B2%D0%BE%D1%82%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC faq=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01H9JNZFPT76RAV8JBTY2K75V4=%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B h_01HE7SW3VWRNVY1WFB4YCSAVY6=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
+<div data-zendesk-anchors="rate-limits-for-reports=%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D1%8B-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 h_01H9JNZFPSVXPKMEVR1ZR6PSYG=%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D1%8B-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BE%D0%B2 aggregated-and-analytics-reports=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01H9JNZFPS62A5CFWSXVPN8XM5=%D0%B0%D0%B3%D1%80%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B raw-data=%D0%BD%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 h_01H9JNZFPSPYWBB2MCZV2R2KX1=%D0%BD%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5 ad-network-raw-data-daily-quota=%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B2%D0%BE%D1%82%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC h_01H9JNZFPSYXZNW81BZTRDS576=%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B2%D0%BE%D1%82%D0%B0-%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE-%D1%81%D1%8B%D1%80%D1%8B%D0%BC-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC faq=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01H9JNZFPT76RAV8JBTY2K75V4=%D1%87%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B h_01HE7SW3VWRNVY1WFB4YCSAVY6=%D1%81%D0%BC-%D1%82%D0%B0%D0%BA%D0%B6%D0%B5" />
