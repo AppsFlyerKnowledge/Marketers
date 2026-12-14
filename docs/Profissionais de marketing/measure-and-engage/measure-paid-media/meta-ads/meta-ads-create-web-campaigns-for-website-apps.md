@@ -72,8 +72,6 @@ Para ativar a integração do Meta Ads:
 3. Clique em **Configurar integração**. Você será direcionado para a página de configuração **Integrações ativas**.
 4. Na aba **Integração**, selecione **Ativar parceiro**.
 
-   <div id="note-1" />
-
    > 📘 **Atenção**
    >
    > O botão deve permanecer <Anchor target="_blank" href="/marketers/pt/docs/partner-activation-deactivation">ativado</Anchor> enquanto você trabalhar com o parceiro.
@@ -81,7 +79,7 @@ Para ativar a integração do Meta Ads:
 5. Preencha o campo **Pixel ID**. Para recuperar seu Pixel ID do Gerenciador do Meta Ads:
    1. <span class="af-ol-a"></span>No menu lateral do <Anchor target="_blank" href="https://www.facebook.com/ads/manager">Gerenciador de Anúncios</Anchor>, acesse **Todas as ferramentas** > **Gerenciador de eventos**.
 
-      <div id="note-2" />
+      <div id="note-1" />
 
       > 📘 **Atenção**
       >
@@ -92,7 +90,7 @@ Para ativar a integração do Meta Ads:
 6. Preencha o campo **Token de acesso**. Para recuperar o token de acesso, siga <Anchor target="_blank" href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started#access-token">estas instruções</Anchor>.
 7. Ative a opção **Limitar o uso do Meta Ads sobre informações pessoais dos usuários (CCPA)** para garantir compliance com as <Anchor target="_blank" href="/marketers/pt/docs/send-opendsr-api-requests">leis de proteção de dados</Anchor>.
 
-   <div id="note-3" />
+   <div id="note-2" />
 
    > 📘 **Atenção**
    >
@@ -107,7 +105,7 @@ Para ativar a integração do Meta Ads:
 
 Você pode definir quais eventos de conversão na web a AppsFlyer envia para o Meta Ads ao mapear eventos da AppsFlyer para eventos do Meta Ads. Esses postbacks podem ser visualizados no <Anchor target="_blank" href="https://www.facebook.com/business/help/1541268312717919?id=818859032317965">Gerenciador de Eventos da Meta</Anchor>. A Meta usa os eventos mapeados para otimizar campanhas e relatórios.
 
-<div id="note-4" />
+<div id="note-3" />
 
 > 📘 **Atenção**
 >
@@ -125,6 +123,8 @@ Para configurar postbacks de eventos in-app:
    * **Todos os canais de mídia, incluindo orgânico**: Envie postbacks para eventos atribuídos a qualquer parceiro e eventos orgânicos.
 7. Na coluna **Incluindo**, selecione se os eventos serão enviados com os valores de receita. Veja <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#dados-a-incluir-nos-postbacks">Dados a incluir nos postbacks</Anchor>.
 
+   <div id="note-4" />
+
    <div id="important" />
 
    > 🚧 **Importante!**
@@ -133,8 +133,6 @@ Para configurar postbacks de eventos in-app:
 
 8. [Opcional] Clique no ícone **Adicionar condição** para <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#postbacks-condicionais-de-eventos-in-app">definir condições</Anchor> para um evento.
 9. Clique em **Salvar integração**.
-
-<div id="note-5" />
 
 > 📘 **Note**
 >
@@ -149,7 +147,7 @@ Para configurar postbacks de eventos in-app:
 >
 > Para mais informações, consulte <Anchor target="_blank" href="/marketers/pt/docs/integrate-appsflyer-web-sdk">[Beta] Integrar o SDK web da AppsFlyer</Anchor>.
 
-<div id="note-6" />
+<div id="note-5" />
 
 > 📘 **Atenção**
 >
@@ -176,7 +174,7 @@ Complete as etapas abaixo no Gerenciador do Meta Ads:
    1. No Meta Ads, selecione o evento personalizado que você deseja definir como objetivo da campanha e marque-o como uma ação de conversão.
    2. Na AppsFlyer, na página de **integração do Meta Web**, em **postbacks de eventos in-app**, mapeie um evento da AppsFlyer para um evento de parceiro personalizado na coluna **Mapeado para evento de parceiro**. Dê a ele o mesmo nome da ação de conversão no Meta Ads.
 
-   <div id="note-7" />
+   <div id="note-6" />
 
    > 📘 **Atenção**
    >
@@ -224,7 +222,7 @@ Exemplo de um URL resultante:
 https://www.example.com?pid=metaweb_int&c={{campaign.name}}&af_siteid={{site_source_name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}
 ```
 
-<div id="note-8" />
+<div id="note-7" />
 
 > 📘 **Importante!**
 >

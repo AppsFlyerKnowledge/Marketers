@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-01-03T11:28:55Z'
-  edited_at: '2026-10-20T03:57:05Z'
+  edited_at: '2026-12-09T14:50:31Z'
   id: 360016827858
   locale: pt
   section: Bulletins

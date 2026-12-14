@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550990672401
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/6552006535953-Guias-de-configura%C3%A7%C3%A3o-de-ad-networks-G-Q
+    https://support.appsflyer.com/hc/pt/sections/6552006535953-Guias-de-configura%C3%A7%C3%A3o-da-ad-network-G-Q
 ---
 - [Configuração de campanhas da Glispa](/docs/glispa-campaign-configuration)
 - [Configuração da campanha da Headway Digital (Mobrain)](/docs/headway-digital-mobrain-campaign-configuration)

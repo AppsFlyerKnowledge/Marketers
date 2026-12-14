@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Creative Optimization
   created_at: '2024-10-08T03:18:32Z'
-  edited_at: '2026-10-20T03:55:12Z'
+  edited_at: '2026-12-09T14:48:33Z'
   id: 29015948289937
   locale: pt
   section: Bulletins

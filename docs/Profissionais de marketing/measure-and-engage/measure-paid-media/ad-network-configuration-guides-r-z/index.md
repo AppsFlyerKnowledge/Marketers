@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550990672401
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/6552025468305-Guias-de-configura%C3%A7%C3%A3o-de-ad-networks-R-Z
+    https://support.appsflyer.com/hc/pt/sections/6552025468305-Guias-de-configura%C3%A7%C3%A3o-de-ad-network-R-Z
 ---
 - [Configuração da campanha RationalHeads](/docs/rationalheads-campaign-configuration)
 - [Configuração de campanha do Reddit](/docs/reddit-campaign-configuration)

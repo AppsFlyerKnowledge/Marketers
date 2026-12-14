@@ -37,8 +37,6 @@ Você pode definir quais eventos de conversão na web a AppsFlyer envia para o T
 >
 > * <Anchor target="_blank" href="/marketers/pt/docs/web-performance-measurement-overview">Mensuração da performance web - visão geral</Anchor>
 
-<div id="important" />
-
 > 🚧 **Importante!**
 >
 > Atualmente, a integração não oferece suporte para o envio de postbacks de reengajamento pela Events API.
@@ -111,6 +109,8 @@ Para configurar postbacks de eventos in-app:
    * **Todos os canais de mídia, incluindo orgânico**, para enviar todos os eventos independentemente da fonte de atribuição.
 7. Na coluna **Incluindo**, selecione se os eventos serão enviados com os respectivos valores de receita. Veja <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#dados-a-incluir-nos-postbacks">Dados a incluir nos postbacks</Anchor>.
 
+   <div id="note-3" />
+
    <div id="note-2" />
 
    > 📘 **Atenção**
@@ -120,8 +120,6 @@ Para configurar postbacks de eventos in-app:
 
 8. [Opcional] Clique no ícone **Adicionar condição** para <Anchor target="_blank" href="/marketers/pt/docs/in-app-event-postback-configuration#postbacks-condicionais-de-eventos-in-app">definir condições</Anchor> para um evento.
 9. Clique em **Salvar integração**.
-
-<div id="note-3" />
 
 > 📘 **Note**
 >

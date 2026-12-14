@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2024-08-28T09:24:00Z'
-  edited_at: '2026-10-20T03:54:49Z'
+  edited_at: '2026-12-09T14:48:10Z'
   id: 27880822483985
   locale: pt
   section: Bulletins

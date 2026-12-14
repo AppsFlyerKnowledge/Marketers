@@ -10,8 +10,7 @@ x-zendesk:
   id: 6550913619473
   locale: pt
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/pt/sections/6550913619473-An%C3%A1lises-e-otimiza%C3%A7%C3%A3o
+  url: https://support.appsflyer.com/hc/pt/sections/6550913619473-Analise-e-otimize
 ---
 - [Incrementalidade para UA](/docs/incrementality-for-ua)
 - [Analise seus dados](/docs/analyze-your-data)

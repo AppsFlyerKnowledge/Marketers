@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Smart Banners and Scripts
   created_at: '2023-09-21T08:37:39Z'
-  edited_at: '2026-10-20T03:56:07Z'
+  edited_at: '2026-12-09T14:49:30Z'
   id: 18730398273553
   locale: pt
   section: Bulletins

@@ -16,7 +16,7 @@ x-zendesk:
     - Raw Reports
     - Ad Networks
   created_at: '2021-05-31T19:26:41Z'
-  edited_at: '2026-10-20T03:56:58Z'
+  edited_at: '2026-12-09T14:50:23Z'
   id: 360021043718
   locale: pt
   section: Bulletins

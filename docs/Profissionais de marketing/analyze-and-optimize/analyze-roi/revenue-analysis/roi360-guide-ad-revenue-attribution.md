@@ -18,7 +18,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2016-12-12T10:53:27Z'
-  edited_at: '2026-11-20T01:04:13Z'
+  edited_at: '2026-12-12T01:35:27Z'
   id: 217490046
   locale: pt
   section: Revenue analysis
@@ -353,7 +353,7 @@ Os campos nos relatórios de receita de anúncios são preenchidos:
 | <span id="event_revenue"></span>event\_revenue | Moeda da receita do evento | Contextual | <ul><li>Valor da receita usando a moeda da receita do evento</li><li>Um valor zero indica impressões sem receita</li></ul> |
 | <span id="event_revenue_currency"></span>event\_currency | Moeda do evento | Contexto | Moeda da receita do evento |
 | <span id="event_revenue_xxx"></span>event\_revenue\_XXX | Receita do evento XXX | Contextual | <ul><li>Na página de exportação: receita convertida para a moeda específica do aplicativo</li><li>No Data Locker, sempre em USD</li><li>Na Pull API, de acordo com a moeda do Pull.</li></ul> |
-| <span id="country"></span>país | País | Contextual | País da instalação da conversão de instalação |
+| <span id="country"></span>país | Country | Contextual | País da instalação da conversão de instalação |
 | <span id="ad_unit"></span>ad\_unit | Unidade do anúncio | Específico | O valor desse campo é específico para a ad network. Para integrações de servidor para servidor (S2S):<ul><li>**MAX:** Use o ad unit ID (por exemplo, f53328a3c).</li><li>**IronSource:** Use o tipo de ad unit, como banner, rewarded\_video ou interstitial.</li></ul>Para outras redes, consulte o guia de integração de parceiros relevante ou entre em contato com o representante da rede para confirmar o formato necessário. |
 | <span id="segment"></span>segment | Segmento | Específico | Nome do posicionamento do anúncio |
 | <span id="monetization_network"></span>monetization\_network | Rede de monetização | Específico | Network está enviando o anúncio |

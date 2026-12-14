@@ -10,7 +10,8 @@ x-zendesk:
   locale: pt
   parent_section_id: 6550990672401
   type: section
-  url: https://support.appsflyer.com/hc/pt/sections/28703975923729-Amazon-Ads
+  url: >-
+    https://support.appsflyer.com/hc/pt/sections/28703975923729-An%C3%BAncios-da-Amazon
 ---
 - [Configuração de campanhas na Amazon Ads](/docs/amazon-ads-campaign-configuration)
 - [Discrepâncias de atribuição entre Amazon Ads e AppsFlyer](/docs/attribution-discrepancies-between-amazon-ads-and-appsflyer)

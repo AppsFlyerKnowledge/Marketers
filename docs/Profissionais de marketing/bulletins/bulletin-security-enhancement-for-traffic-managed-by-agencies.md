@@ -18,7 +18,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2024-06-09T14:08:35Z'
-  edited_at: '2026-10-20T03:55:33Z'
+  edited_at: '2026-12-09T14:48:56Z'
   id: 25770412740369
   locale: pt
   section: Bulletins

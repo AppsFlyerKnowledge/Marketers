@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2020-05-19T12:50:13Z'
-  edited_at: '2026-11-19T01:14:54Z'
+  edited_at: '2026-12-10T01:38:02Z'
   id: 360008850257
   locale: pt
   section: Cost aggregation
@@ -46,7 +46,7 @@ As integrações de custo também podem ser criadas e editadas na aba **Custo** 
 
 ## Criar uma nova integração da Cost API
 
-Toda integração de custos segue as mesmas duas etapas: autenticar com o canal de mídia e, em seguida, nomear a integração e selecionar os aplicativos que ela abrange. Alguns canais de mídia exigem uma etapa adicional para que a AppsFlyer possa associar seus aplicativos aos identificadores usados no sistema deles.
+Toda integração de custos segue as mesmas etapas: autenticar com o canal de mídia, selecionar as contas de anúncios para coletar custos (somente para Google Ads, Meta e TikTok), nomear a integração e selecionar os aplicativos que ela abrange. Alguns canais de mídia exigem uma etapa adicional para que a AppsFlyer possa associar seus aplicativos aos identificadores usados no sistema deles.
 
 Após a configuração inicial, os dados de custos serão exibidos no dashboard na próxima coleta de dados, programada para ocorrer a cada quatro horas, seis vezes ao dia.
 
@@ -106,13 +106,25 @@ Para substituir o padrão em um aplicativo específico, selecione um parâmetro 
 
 > 📘 **Importante!**
 >
-> O mapeamento de ID de site garante que as macros de ID de site do link de atribuição da AppsFlyer correspondam ao valor esperado pelo canal de mídia. Se o seu link de atribuição usar macros diferentes do mapeamento selecionado, os dados de ID de site não serão preenchidos corretamente.
+> O mapeamento de ID de site garante que as macros de ID de site do link de atribuição da AppsFlyer correspondam ao valor previsto pelo canal de mídia. Se o seu link de atribuição usar macros diferentes do mapeamento selecionado, os dados de ID de site não serão preenchidos corretamente.
 
-<div id="select-which-ad-account-to-pull-cost-from" />
+<div id="select-ad-accounts-for-google-meta-and-tiktok---beta-phase" />
 
-#### Selecione de qual conta de anúncio você deseja extrair o custo
+### Selecione contas de anúncios do Google, da Meta e do TikTok - fase beta
 
-Em alguns canais de mídia, como o TikTok, um login pode ter acesso a várias contas de anúncio. Depois de fazer login no canal de mídia, você precisa selecionar a conta de anúncio específica.
+Para Google Ads, Meta e TikTok, cada integração de custos tem acesso a várias contas de anúncios, conforme o usuário que fez login. Depois de fazer login no canal de mídia, selecione as contas de anúncios das quais a AppsFlyer coletará custos para esta integração. A AppsFlyer coleta e reporta custos apenas das contas de anúncios selecionadas. Esse custo é contabilizado no consumo do seu pacote ROI360.
+
+1. Na etapa da lista de contas de anúncios, selecione as contas de anúncios que você quer incluir no reporte de custos.
+2. A lista inclui todas as contas de anúncios vinculadas ao usuário conectado à ad network. Por padrão, todas as contas de anúncios estão selecionadas.
+3. A lista mostra as primeiras 100 contas de anúncios em ordem alfabética (pelo nome da conta de anúncios). Se você não encontrar uma conta de anúncios entre as primeiras 100 exibidas, use a busca.
+4. Para excluir contas específicas, escolha **Selecionar tudo**, depois desmarque a seleção apenas delas. Para incluir todas as contas, escolha **Selecionar tudo**.
+5. Clique **Aplicar**, depois **Próximo**.
+
+<div id="note-2" />
+
+> 📘 **Observações**
+>
+> Você deve selecionar pelo menos uma conta de anúncios para salvar a integração de custos. Se a network retornar 0 contas, a integração de custos não poderá ser salva.
 
 </Accordion>
 
@@ -132,6 +144,38 @@ Isso funciona da mesma forma para todas as integrações, independentemente do p
 4. Na aba **Aplicativos**, clique em **Editar** para adicionar ou remover aplicativos e, em seguida, salve as alterações.
 
 Os aplicativos adicionados a uma integração que usa uma etapa adicional precisam ser mapeados antes que você possa salvar as alterações. A aba **Detalhes da integração** mostra as configurações da conexão.
+
+<div id="edit-ad-accounts-list-relevant-only-for-google-ads-meta-and-tiktok" />
+
+#### Editar a lista de contas de anúncios (apenas para Google Ads, Meta e TikTok):
+
+Para atualizar a lista de contas de anúncios, abra a integração e, na etapa Contas de anúncios, clique em **Editar**. A lista exibida mostra as contas de anúncios atualmente vinculadas ao usuário de login na ad network, considerando a última seleção de contas de anúncios. Para atualizar esta lista, selecione ou desmarque contas de anúncios, clique **Aplicar**, depois salve a integração na página de integração.
+
+<div id="ad-account-with-removed-status" />
+
+#### Conta de anúncios com status removido:
+
+Em alguns casos, a conexão entre a conta de anúncios e o usuário de login da Meta é removida no lado da ad network. Nesse caso, a conta de anúncios removida (e selecionada) aparecerá desativada na lista, com o status Removida. Quando isso acontece, os custos dessa conta de anúncios deixam de ser coletados. Ao aplicar novamente e salvar, essa conta de anúncios também será removida automaticamente da lista de contas de anúncios.
+
+<div id="notes" />
+
+> 📘 **Atenção**
+>
+> * A AppsFlyer coleta os custos da seleção atualizada de contas de anúncios a partir da próxima coleta programada e preenche os dados históricos, para que os custos reportados em datas anteriores também reflitam a seleção atual.
+> * Na página do canal de mídia, a coluna **Contas de anúncios** mostra a seleção salva: **Todas** quando Select all está ativado ou **Unavailable** quando o status da integração é Invalid credentials.
+> * Se uma conta de anúncios aparecer na ad network, mas não na sua lista, use o botão Atualizar para sincronizar a lista da integração de custos com as contas de anúncios retornadas pela ad network.
+
+<div id="note-3" />
+
+> 📘 **Observações**
+>
+> Se você reconectar uma integração, a lista de contas de anúncios será atualizada com base no novo login. Revise a seleção antes de salvar.
+
+<div id="note-4" />
+
+> 📘 **Observações**
+>
+> Nas integrações de custos existentes do Google e da Meta, criadas antes da inclusão da etapa adicional de contas de anúncios, todas as contas de anúncios retornadas pela ad network são selecionadas por padrão. Nas integrações de custos existentes do TikTok, os IDs de anunciante que já estavam configurados (antes da inclusão da etapa de contas de anúncios) ficam selecionados por padrão. Para revisar ou alterar a seleção, consulte Como editar uma integração de custos.
 
 </Accordion>
 
@@ -236,6 +280,7 @@ Se um anunciante parar de trabalhar com uma agência, os dados de custo ainda se
 | Aplicativos futuros herdam automaticamente o recurso de configurações de custo das "Configurações de custo" no nível da conta | Atualmente indisponível. |
 | Comportamento dos dados de custo quando o anunciante e a agência se conectam à mesma ad network | Se um anunciante ou uma agência se conectarem à integração de custos para a mesma conta de ad network (exemplo: Google Ads), os dados de custo são extraídos da conta que recebe a atribuição. Exemplo: o anunciante se conecta usando credenciais de anunciante, a agência se conecta usando credenciais de agência e a atribuição é vinculada à conta da agência. Resultado: o ROI360 extrai dados de custo da conexão da agência e a conexão do anunciante aparece como "Sem dados". |
 | Desconexão automática da integração de custos do Google | As integrações de custo que apresentam o status "Sem dados" ou "Credenciais inválidas" por mais de 365 dias consecutivos são desconectadas automaticamente. Atualmente, isso se aplica apenas às integrações de custo do Google. |
-| Configuração da lista de IDs de anunciante do TikTok | Configure a lista de IDs de anunciante no nível da conta usando apenas IDs conectados ao usuário do TikTok na ad network. Os IDs de anunciante adicionados à lista que não estiverem alinhados com o usuário na ad network não retornam dados de custo. |
+| Seleção de contas de anúncios (Google Ads, Meta e TikTok) | Os custos são coletados apenas das contas de anúncios selecionadas em cada integração. As contas de anúncios que não estão mais disponíveis no canal de mídia não retornam custo. As novas contas de anúncios criadas no canal de mídia após a configuração não são adicionadas automaticamente. |
+| Ordem da lista de contas de anúncios | A lista mostra as primeiras 100 contas de anúncios, agrupadas em selecionadas anteriormente, novas na ad network e removidas. Em cada grupo, as contas de anúncios são ordenadas pelo nome, de A a Z. |
 
-<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01K9S0A1PRMX3VBGHTNQ8C5FJW=vis%C3%A3o-geral h_01M43Y9WQ83AK0KTKB9XM8FGM6=importante create-a-new-api-cost-integration=criar-uma-nova-integra%C3%A7%C3%A3o-da-cost-api h_01K9S0A1PTQW9YJM3C4LKZRHFB=criar-uma-nova-integra%C3%A7%C3%A3o-da-cost-api h_01K9S0A1PVCXZ3NQ7MWFKTJRH8=additional-steps-specific-media-sources-only h_01M43Y9WQ8HNRN4ZKWRBT9QY9G=mapeie-aplicativos-para-nomes-de-pacote-ou-ids-de-bundle site-id-mapping=mapeie-aplicativos-para-ids-de-site h_01K3DGA6SKDTTPY8Q1JBTCTY7H=mapeie-aplicativos-para-ids-de-site h_01M43Y9WQ8V94HB74M6CAKC9PB=importante-1 h_01M43Y9WQ8P3XATJS0TBB27ZPQ=selecione-de-qual-conta-de-an%C3%BAncio-voc%C3%AA-deseja-extrair-o-custo deleting-cost-integrations=editar-e-excluir-uma-integra%C3%A7%C3%A3o h_01K3DGA6SKF8ZA5M9AW6DA0V3J=editar-e-excluir-uma-integra%C3%A7%C3%A3o view-cost-api-status=ver-o-status-da-cost-api h_01K9S0A1PWRNK08ZQXCF5V3YTM=ver-o-status-da-cost-api h_01K9S0A1PXJQF2NVC9ZRMLK6HT=view-status-in-cost-settings h_01K9S0A1PYMBX4RQJZC8TNVK3F=view-status-in-cost-tab cost-integration-and-agencies=integra%C3%A7%C3%A3o-de-custos-e-ag%C3%AAncias h_01K9S0A1PZQXN4RTC7VWBLKM9H=integra%C3%A7%C3%A3o-de-custos-e-ag%C3%AAncias specification-and-limitation=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01K3DGA6SKVZ347ZDY599S0Y7Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />
+<div data-zendesk-anchors="overview=vis%C3%A3o-geral h_01K9S0A1PRMX3VBGHTNQ8C5FJW=vis%C3%A3o-geral h_01M43Y9WQ83AK0KTKB9XM8FGM6=importante create-a-new-api-cost-integration=criar-uma-nova-integra%C3%A7%C3%A3o-da-cost-api h_01K9S0A1PTQW9YJM3C4LKZRHFB=criar-uma-nova-integra%C3%A7%C3%A3o-da-cost-api h_01K9S0A1PVCXZ3NQ7MWFKTJRH8=additional-steps-specific-media-sources-only h_01M43Y9WQ8HNRN4ZKWRBT9QY9G=mapeie-aplicativos-para-nomes-de-pacote-ou-ids-de-bundle site-id-mapping=mapeie-aplicativos-para-ids-de-site h_01K3DGA6SKDTTPY8Q1JBTCTY7H=mapeie-aplicativos-para-ids-de-site h_01M43Y9WQ8V94HB74M6CAKC9PB=importante-1 h_01M43Y9WQ8P3XATJS0TBB27ZPQ=selecione-contas-de-an%C3%BAncios-do-google-da-meta-e-do-tiktok---fase-beta h_01M9AN11EPFC8SJ2A6Z2VHPZ96=observa%C3%A7%C3%B5es deleting-cost-integrations=editar-e-excluir-uma-integra%C3%A7%C3%A3o h_01K3DGA6SKF8ZA5M9AW6DA0V3J=editar-e-excluir-uma-integra%C3%A7%C3%A3o h_01M9AMKWX05AZNY8866B6DQ472=editar-a-lista-de-contas-de-an%C3%BAncios-apenas-para-google-ads-meta-e-tiktok h_01M9AMNC0B67BXN9CEJNZE59Q8=conta-de-an%C3%BAncios-com-status-removido h_01M9DBXA7QY1KCDWGZ2M5MWDEE=aten%C3%A7%C3%A3o h_01M9ARV64HRVV7TSBDW5H3Q9FA=observa%C3%A7%C3%B5es-1 h_01M9ARV64J1F0ADMQTAR6CY6WM=observa%C3%A7%C3%B5es-2 view-cost-api-status=ver-o-status-da-cost-api h_01K9S0A1PWRNK08ZQXCF5V3YTM=ver-o-status-da-cost-api h_01K9S0A1PXJQF2NVC9ZRMLK6HT=view-status-in-cost-settings h_01K9S0A1PYMBX4RQJZC8TNVK3F=view-status-in-cost-tab cost-integration-and-agencies=integra%C3%A7%C3%A3o-de-custos-e-ag%C3%AAncias h_01K9S0A1PZQXN4RTC7VWBLKM9H=integra%C3%A7%C3%A3o-de-custos-e-ag%C3%AAncias specification-and-limitation=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es h_01K3DGA6SKVZ347ZDY599S0Y7Y=caracter%C3%ADsticas-e-limita%C3%A7%C3%B5es" />

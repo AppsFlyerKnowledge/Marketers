@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - OneLink
   created_at: '2021-04-08T08:39:22Z'
-  edited_at: '2026-10-20T03:57:02Z'
+  edited_at: '2026-12-09T14:50:28Z'
   id: 360019130678
   locale: pt
   section: Bulletins

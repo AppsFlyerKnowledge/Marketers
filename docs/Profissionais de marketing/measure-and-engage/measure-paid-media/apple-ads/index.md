@@ -12,7 +12,7 @@ x-zendesk:
   locale: pt
   parent_section_id: 6550990672401
   type: section
-  url: https://support.appsflyer.com/hc/pt/sections/6551310453393-Apple-Ads
+  url: https://support.appsflyer.com/hc/pt/sections/6551310453393-Apple-Search-Ads
 ---
 - [Configuração da integração do Apple Ads (Search Ads)](/docs/apple-ads-integration-setup)
 - [Adquant by Kenshoo, parceiro de marketing do Apple Ads — configuração da campanha](/docs/adquant-by-kenshoo-apple-ads-marketing-partner-campaign-configuration)

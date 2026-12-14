@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-20T16:30:47Z'
-  edited_at: '2026-09-28T00:00:54Z'
+  edited_at: '2026-12-09T14:09:13Z'
   id: 42120228484241
   locale: pt
   section: Purchase and subscription validation

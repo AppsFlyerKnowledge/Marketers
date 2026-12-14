@@ -14,7 +14,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2025-09-09T10:46:09Z'
-  edited_at: '2026-11-12T03:26:29Z'
+  edited_at: '2026-12-08T01:07:00Z'
   id: 38874924986001
   locale: pt
   section: Dashboards
@@ -140,6 +140,7 @@ Você pode agrupar e filtrar métricas de atividade usando:
   * Acesso para
   * ID do site
   * Platform
+  * Grupo de plataformas
   * Sub param 1
   * Fonte:
   * Campanha
@@ -173,7 +174,6 @@ Você pode agrupar e filtrar métricas de atividade usando:
 | Eventos de desinstalação | Não incluído nos dados de atividade |
 | Histórico de dados | Até 3 anos (diários) |
 | Agrupamento geográfico | Com base na geolocalização no momento da instalação; limitado a 62 geos |
-| Métricas de sessão | <ul><li>Os dados de atividade passaram a ser unificados para UA e retargeting a partir de 1 de fevereiro de 2025</li></ul> |
 | Utilizadores únicos em eventos in-app e usuários ativos | As métricas de **usuários únicos em eventos in-app** e **usuários ativos** no My Dashboards se baseiam em um algoritmo de estimativa estatística que reduz duplicatas e oferece uma visão consistente da atividade do usuário. |
 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=aten%C3%A7%C3%A3o about-activity-metrics=sobre-as-m%C3%A9tricas-de-atividade h_01K4Q11V7F3KCHT69SC90J54Q6=sobre-as-m%C3%A9tricas-de-atividade dashboard-information=informa%C3%A7%C3%B5es-sobre-o-dashboard h_01K4Q11V7MV95K09VC3D0190V3=informa%C3%A7%C3%B5es-sobre-o-dashboard available-activity-metrics=m%C3%A9tricas-de-atividade-dispon%C3%ADveis h_01K4Q11V7QY8DB1FNRG3AJBDWR=m%C3%A9tricas-de-atividade-dispon%C3%ADveis available-inapp-metrics=m%C3%A9tricas-dispon%C3%ADveis-no-aplicativo h_01K4Q11V7Z4Y4TWT5E2J0354JA=m%C3%A9tricas-dispon%C3%ADveis-no-aplicativo supported-filter-and-group-by-dimensions=dimens%C3%B5es-de-filtro-e-agrupar-por-dispon%C3%ADveis h_01K4Q11V86S336QH6ZG5XS5AWG=dimens%C3%B5es-de-filtro-e-agrupar-por-dispon%C3%ADveis specifications-and-limitations=especifica%C3%A7%C3%B5es-e-limita%C3%A7%C3%B5es h_01K4Q11V8DCBT4CY5MJZ44X7SX=especifica%C3%A7%C3%B5es-e-limita%C3%A7%C3%B5es" />

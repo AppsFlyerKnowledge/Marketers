@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550990672401
   type: section
   url: >-
-    https://support.appsflyer.com/hc/pt/sections/6551990971793-Guias-de-configura%C3%A7%C3%A3o-de-ad-networks-A-F
+    https://support.appsflyer.com/hc/pt/sections/6551990971793-Guias-de-configura%C3%A7%C3%A3o-de-ad-network-A-F
 ---
 - [Adobe](/docs/adobe)
 - [Configuração da campanha da RZR (anteriormente Aarki)](/docs/rzr-formerly-aarki-campaign-configuration)

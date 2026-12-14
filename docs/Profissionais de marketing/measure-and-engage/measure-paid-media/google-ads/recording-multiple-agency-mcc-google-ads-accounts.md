@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-09-28T11:11:04Z'
-  edited_at: '2026-08-18T00:30:04Z'
+  edited_at: '2026-12-09T14:35:31Z'
   id: 115004970386
   locale: pt
   section: Google Ads
@@ -82,7 +82,7 @@ O proprietário de app pode compartilhar qualquer ID de link com qualquer outra 
 
 > 📘 **Nota**
 >
-> * No painel de controle do Google Ads, clique em (3 pontos) >> ***Contas associadas*** >> ***Detalhes da análise de apps de terceiros*** ![](https://files.readme.io/d3b59e7e4a46e8ae4c075c02a652faed58c3b48340e2f0d253a1330694bdad93-49929446651665.png)
+> * No painel de controle do Google Ads, clique em (3 pontos) >> ***Contas associadas*** >> ***Detalhes da análise de apps de terceiros*** ![](https://files.readme.io/3fa87bcaa7f1eecfdee20d6d7568e71bcc2ffe6ba20334fe473279ae484b2294-115016034186.png)
 > * A outra conta precisa aprovar o "compartilhamento".
 > * Assim, a outra conta estará autorizada a executar campanhas do Google Ads para o app.
 
@@ -98,17 +98,17 @@ As agências ou os grandes anunciantes, que gerem várias contas do Google Ads, 
 
 Durante a configuração da MCC, é possível configurar se a MCC ou as subcontas administram as conversões.
 
-<Image align="center" alt="MCC_1_new.png" src="https://files.readme.io/a4d1a0e1cdbc0bd2b1ffdc4c3d0953eba58303a00c2eb9524f5e4f639d4e9fd6-49929501047313.png" />
+<Image align="center" alt="MCC_1_new.png" src="https://files.readme.io/3320465f5def5f3da9afdb028577e49cdbf0b5b9ddf2f04ce708b8a31c5d9cc3-360001513758.png" />
 
 Essa configuração pode ser alterada posteriormente, se necessário.
 
-<Image align="center" alt="mmc-googleads-settings.png" src="https://files.readme.io/89355ae020242b00c2002153b46ee3525fa71568e581533f2822cac500d28eb7-49929446653713.png" />
+<Image align="center" alt="mmc-googleads-settings.png" src="https://files.readme.io/d0f0ffda25f88d5a37c8466818170243ed9f0040b3a3ad03e860d9a92bf59d4d-11240341292049.png" />
 
 <div id="mcc-of-mccs" />
 
 ## MCC de MCCs
 
-<Image align="center" alt="" src="https://files.readme.io/b86511bca7ae029df80cafe46d21aaeb7bb7b4b34b3f65e2368e5ec4064aa614-49929446654097.png" />
+<Image align="center" alt="" src="https://files.readme.io/21ae6517c8d933b654a7fd1b5af7987958b3982310f0ad5249d830abf47e7943-115016041206.png" />
 
 Os grandes anunciantes que trabalham com várias agências podem utilizar uma conta MCC de MCCs. Semelhante à conta MCC padrão. Recomenda-se que seja a MCC de nível mais elevado dos MCC ou do Anunciante a gerar o ID da link. A configuração correta para esta estrutura requer que as subcontas selecionem o nível correto de MCC (muito provavelmente, o nível mais elevado de MCC) como o administrador de registros. Se esta for a configuração utilizada, então o ID de link não precisa de ser compartilhado com subcontas e as conversões de importação mais gerais são suficientes.
 
