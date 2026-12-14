@@ -37,8 +37,6 @@ AppsFlyerは、Webサイトアプリのキャンペーン向けにTikTok Web Ads
 >
 > * <Anchor target="_blank" href="/marketers/ja/docs/web-performance-measurement-overview">Webパフォーマンス計測 ｜ 概要</Anchor>
 
-<div id="important" />
-
 > 🚧 **重要**
 >
 > 現在、この連携はEvents API経由のリエンゲージメントポストバックの送信には対応していません。

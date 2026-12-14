@@ -387,13 +387,9 @@ AppsFlyerには、組み込みのカスタムディメンション「**リター
 
 <Accordion title="クロスプラットフォームダッシュボード">
 
-<div id="intro" />
-
 #### 概要
 
 従来のアトリビューションでは、イベントやコンバージョンを個々のデバイスに紐付ける、デバイス単位の計測が中心でした。新しいクロスプラットフォームモデルでは、これをユーザー単位のアトリビューションに切り替えられます。カスタマーユーザーID（CUID）という単一の識別子を使用して、複数のデバイスやプラットフォームにわたるユーザーの行動を統合します。これにより、ユーザー行動の全体像をより明確に把握し、アトリビューションの精度を高め、データに基づいてマーケティング施策を判断できます。
-
-<div id="prerequisites" />
 
 #### 前提条件
 
@@ -402,8 +398,6 @@ AppsFlyerには、組み込みのカスタムディメンション「**リター
 * AppsFlyerでアプリをプロダクトラインに割り当て、クロスプラットフォームアトリビューションとクロスプラットフォームのリエンゲージメントアトリビューションを有効にし、Inactivity Restoration Windowを指定します。詳細は、<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution#プロダクトラインの設定方法">プロダクトラインの設定</Anchor>と<Anchor target="_blank" href="/marketers/ja/docs/beta-user-based-cross-platform-re-engagement-attribution">クロスプラットフォームのリエンゲージメントアトリビューション</Anchor>をご覧ください。
 * アプリでは、AppsFlyer SDKからCUIDを付けてイベントを送信するように設定します。開発者向けの手順は、[カスタマーユーザーIDの設定](https://dev.appsflyer.com/hc/docs/set-customer-user-id)をご覧ください。  
   サーバー間（S2S）連携でCUIDを送信することもできます。
-
-<div id="dashboard-overview" />
 
 #### ダッシュボードの概要
 
@@ -418,8 +412,6 @@ AppsFlyerには、組み込みのカスタムディメンション「**リター
 現在のビュータイプは、**統合**と**ユーザー獲得**です。
 
 <Image align="center" alt="" src="https://files.readme.io/84478f6f3b8a92436a4297bcd71effb890a1c1fb4c38a1b79c8845d7e91c17b2-42050399326737.png" width="624px" />
-
-<div id="widgets" />
 
 #### ウィジェット
 
@@ -438,13 +430,9 @@ AppsFlyerには、組み込みのカスタムディメンション「**リター
 * **リエンゲージメント数**：選択した日付範囲内に、既存ユーザーをプラットフォームをまたいで呼び戻したメディアソースにアトリビューションされた、対象となるクロスプラットフォームのリエンゲージメントコンバージョンの総数です。  
   **注意：** クロスプラットフォームのリエンゲージメントアトリビューションが有効な場合、選択した指標、ウィジェット、アトリビューションの条件に応じて、最初の獲得元と、クロスプラットフォームのリエンゲージメントを促したメディアソースの両方が結果に反映される場合があります。
 
-<div id="metrics-and-dimensions" />
-
 #### 指標とディメンション
 
 [マイダッシュボード](/docs/my-dashboards#metrics)で利用できるすべての指標を、クロスプラットフォームアトリビューションに使用できます。クロスプラットフォームアトリビューションでのみ使用する独自の指標やディメンションもあります。
-
-<div id="note" />
 
 > 📘 **注意**
 >
@@ -458,8 +446,6 @@ AppsFlyerには、組み込みのカスタムディメンション「**リター
 * **プラットフォームグループ**：各プラットフォームをまとめたグループです。たとえば、モバイルのプラットフォームグループにはAndroidとiOSが含まれます。 CTVのプラットフォームグループには、Roku、Samsung、LGなどが含まれます。<Anchor target="_blank" href="/marketers/ja/docs/ctv-pc-and-console-platform-attribution-concepts#対応プラットフォーム">一覧はこちら</Anchor>をご覧ください。
 * プロダクトライン：単一のブランドに属する、プラットフォームごとのアプリです。詳細は<Anchor target="_blank" href="/marketers/ja/docs/product-line-group-apps-for-cross-platform-attribution">こちら</Anchor>をご覧ください。
 
-<div id="web-attribution-in-the-cross-platform-dashboard" />
-
 #### クロスプラットフォームダッシュボードでのWebアトリビューション
 
 Webアプリを、クロスプラットフォームアトリビューションが有効なプロダクトラインに追加すると、Webのセッションとイベントがクロスプラットフォームダッシュボードに含まれます（上記の前提条件を参照）。 CUIDを使用してWebでの行動をモバイル、CTV、PC、コンソールでの行動と結び付けるため、Web訪問だけでなく、ユーザー行動の全体像を確認できます。
@@ -470,8 +456,6 @@ Webアプリを、クロスプラットフォームアトリビューション�
 * **独自のユーザー獲得イベントより前のイベントはコホートから除外**：デフォルトの初回訪問ではなく、独自のユーザー獲得イベントを設定した場合、その前に発生したWebイベントは`PRE_USER_ACQUISITION`に分類され、コホート指標から除外されます。コホートは獲得日を基準とするためです。
 * **単独のWebアトリビューションレポートと結果が異なる場合がある**：Webのアクティビティをクロスプラットフォーム全体の行動に結び付けると、<Anchor target="_blank" href="/marketers/ja/docs/export-web-performance-measurement-report-data-from-data-locker">Webアトリビューションレポート</Anchor>とはアトリビューション先が変わる場合があります。
 * **各指標のアトリビューション方法を確認**：「クラシック」の指標は、CUIDに基づくクロスプラットフォームの表示ではなく、デバイスまたはプラットフォーム単位のアトリビューションを表します。ユーザー行動全体に統合されたWebデータを確認するには、クロスプラットフォームを選択してください。
-
-<div id="limitations-1" />
 
 #### **制限事項**
 
