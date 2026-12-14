@@ -13,7 +13,7 @@ x-zendesk:
   url: https://support.appsflyer.com/hc/ko/sections/6550945728657-Data-Locker
 ---
 - [마케터용 데이터 락커](/docs/data-locker-for-marketers)
-- [데이터 락커 광고주 리포트](/docs/data-locker-advertiser-reports)
+- [Data Locker 광고주 리포트](/docs/data-locker-advertiser-reports)
 - [About Data Locker Advanced Reports](/docs/about-data-locker-advanced-reports)
 - [Recreating classic reports in advanced reports](/docs/recreating-classic-reports-in-advanced-reports)
 - [Data Locker—클라우드 서비스 설정](/docs/data-locker-cloud-service-setup)

@@ -20,3 +20,4 @@ x-zendesk:
 - [타 업체에서 앱스플라이어로 마이그레이션 하기](/docs/migration-to-appsflyer-from-other-vendors)
 - [여러 MMP를 사용한 어트리뷰션 측정](/docs/measuring-attribution-with-multiple-mmps)
 - [Firebase 동적 링크에서 앱스플라이어로 마이그레이션](/docs/migrate-from-firebase-dynamic-links-to-appsflyer)
+- [Test new page 2](/docs/test-new-page)

@@ -37,8 +37,6 @@ x-zendesk:
 >
 > * <Anchor target="_blank" href="/marketers/ko/docs/web-performance-measurement-overview">웹 성과 측정 - 개요</Anchor>
 
-<div id="important" />
-
 > 🚧 **중요 정보!**
 >
 > 현재 이 연동 기능은 Events API를 통한 리인게이지먼트 포스트백 전송을 지원하지 않습니다.
@@ -111,6 +109,8 @@ TikTok Web Ads 연동을 활성화하려면:
    * **오가닉을 포함한 모든 미디어 소스**: 어트리뷰션 소스와 관계없이 모든 이벤트를 전송합니다.
 7. **포함** 열에서 이벤트를 매출 값과 함께 전송할지 여부를 선택합니다. <Anchor target="_blank" href="/marketers/ko/docs/in-app-event-postback-configuration#포스트백에-포함할-데이터">포스트백에 포함할 데이터</Anchor>를 참조하세요.
 
+   <div id="note-3" />
+
    <div id="note-2" />
 
    > 📘 **참고 사항**
@@ -120,8 +120,6 @@ TikTok Web Ads 연동을 활성화하려면:
 
 8. [선택 사항] **조건 추가** 아이콘을 클릭하여 이벤트에 대한 <Anchor target="_blank" href="/marketers/ko/docs/in-app-event-postback-configuration#조건부-인앱-이벤트-포스트백">조건을 설정</Anchor>합니다.
 9. 연동 저장을 클릭합니다.
-
-<div id="note-3" />
 
 > 📘 **Note**
 >

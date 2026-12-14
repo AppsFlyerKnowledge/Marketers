@@ -35,8 +35,6 @@ x-zendesk:
 >
 > * <Anchor target="_blank" href="/marketers/ko/docs/web-performance-measurement-overview">앱스플라이어 웹 어트리뷰션 - 개요</Anchor>
 
-<div id="important" />
-
 > 🚧 **중요!**
 >
 > 현재로서는 전환 API 통한 리인게이지먼트 포스트백 전송은 연동 지원 하지 않습니다.
