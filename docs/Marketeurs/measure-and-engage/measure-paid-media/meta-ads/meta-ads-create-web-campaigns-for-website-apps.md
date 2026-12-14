@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-28T14:18:14Z'
-  edited_at: '2026-11-23T08:50:47Z'
+  edited_at: '2026-12-13T08:16:58Z'
   id: 46172666260241
   locale: en-us
   section: Meta ads
@@ -29,10 +29,6 @@ x-zendesk:
 AppsFlyer supports integration with Meta Ads (`metaweb_int`) for website app campaigns. The integration lets you report attribution and conversion data directly through Meta's Conversions API (CAPI), which Meta then uses to optimize ad targeting, measure performance, and build custom audiences.
 
 Here's how it works: a user clicks a Meta ad and lands on your website. AppsFlyer captures any conversion events the user completes, such as a purchase or sign-up, and sends that signal to Meta via CAPI. Meta uses this data to refine targeting and evaluate campaign results.
-
-> 📘 **Note**
->
-> The current Meta Web integration does not support sending re-engagement postbacks to CAPI.
 
 ### Prerequisites
 
@@ -242,7 +238,6 @@ You can get a complete performance view of web attribution data and web cost dat
 | Trait | Remarks |
 | --- | --- |
 | Clicks and impressions | Clicks and impressions for web campaigns require an <Anchor target="_blank" href="/marketers/fr/docs/roi360-onboarding-guide">ROI360 subscription</Anchor>. |
-| Re-engagement | Re-engagement postbacks via CAPI are not currently supported. |
 | Predicted LTV | To send `predicted_ltv` to Meta’s Conversions API, include a field named `af_predicted_ltv`, which carries the predicted LTV value, in the event’s `event_value` or `custom_data` object. |
 | Postback timing | AppsFlyer sends postbacks to Meta Ads after attribution finishes. On average, attribution takes between 1 hour 40 minutes and 2 hours 40 minutes. |
 
@@ -250,4 +245,4 @@ You can get a complete performance view of web attribution data and web cost dat
 >
 > * <Anchor target="_blank" href="/marketers/fr/docs/web-performance-measurement-overview">Web Performance Measurement - Overview</Anchor>
 
-<div data-zendesk-anchors="h_01KQA78RE9FRENQAK31Q641C0N=overview h_01KQA78RE9F82ZBVF4YZHZTEEX=note h_01KQA78RE93B09A9YH2FRB3XRR=prerequisites set-up-meta-ads-web-campaigns=set-up-meta-ads-web-campaigns-for-website-apps h_01KQA78RE9J681CJ8DQNWJC37H=set-up-meta-ads-web-campaigns-for-website-apps h_01KQA78RE93JYCV2P0DDZC0A4B=part-1-set-up-meta-ads-integration-in-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=note-1 h_01KQA78REANHAQ88N4MXWM832D=note-2 h_01KQA78REA08SNB0BKCJDJZ2R0=note-3 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REAPOSTBKDELAY01=note-4 h_01KQA78REA1EB5ZHX4HKJSW7ZD=important h_01M520Y7YQYY70W2S24N2AXRG4=note-6 h_01KQA78REAEZQPDSKZ0GRNKEJJ=part-2-set-up-appsflyer-integration-in-meta-ads h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=note-7 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=important-1 h_01KQA78REARWGQDCJ4KN3FM120=note-8 h_01KQA78REA7MZSG5JZ1XX2C65P=tip h_01KQA78REA3ZW7W9M3VFSQASB6=see-also h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=important-2 h_01KQA78REBK1PWXNA1PM9118TA=view-web-attribution-data h_01KNM00RR9TF8JRTJXWN23MF1S=measure-web-attribution-data-with-web-cost h_01KQAE3JKMQ6ZEATDAEXBC4PT6=traits-and-limitations h_01KQC27K5KWP3A6HMM2W7N3MVB=see-also-1" />
+<div data-zendesk-anchors="h_01KQA78RE9FRENQAK31Q641C0N=overview h_01KQA78RE93B09A9YH2FRB3XRR=prerequisites set-up-meta-ads-web-campaigns=set-up-meta-ads-web-campaigns-for-website-apps h_01KQA78RE9J681CJ8DQNWJC37H=set-up-meta-ads-web-campaigns-for-website-apps h_01KQA78RE93JYCV2P0DDZC0A4B=part-1-set-up-meta-ads-integration-in-appsflyer h_01KQA78RE94B1JSVJFWR1V9QE5=step-1-activate-the-meta-ads-integration h_01KQA78REA5VN1229F2J3QH794=note h_01KQA78REANHAQ88N4MXWM832D=note-1 h_01KQA78REA08SNB0BKCJDJZ2R0=note-2 h_01KQA78REACR7QTMQWJMV6VJSF=step-2-set-inapp-event-postbacks h_01KQA78REAPOSTBKDELAY01=note-3 h_01KQA78REA1EB5ZHX4HKJSW7ZD=important h_01M520Y7YQYY70W2S24N2AXRG4=note-5 h_01KQA78REAEZQPDSKZ0GRNKEJJ=part-2-set-up-appsflyer-integration-in-meta-ads h_01KQA78REASX8JX1H37075WT82=step-1-set-the-campaign-type-objective-and-goals h_01KQA78REA5JZ44C4BE77JCHG8=note-6 h_01KQA78REAKBGQRC713FZ3J02P=step-2-set-destination-url h_01KQA78REAXZ1BFGC5BR75ZB5X=important-1 h_01KQA78REARWGQDCJ4KN3FM120=note-7 h_01KQA78REA7MZSG5JZ1XX2C65P=tip h_01KQA78REA3ZW7W9M3VFSQASB6=see-also h_01KQA78REASTZH19CM58M5Z43R=step-3-select-tracked-events h_01KQA78REBHCR1AHA254BTFZC6=important-2 h_01KQA78REBK1PWXNA1PM9118TA=view-web-attribution-data h_01KNM00RR9TF8JRTJXWN23MF1S=measure-web-attribution-data-with-web-cost h_01KQAE3JKMQ6ZEATDAEXBC4PT6=traits-and-limitations h_01KQC27K5KWP3A6HMM2W7N3MVB=see-also-1" />
