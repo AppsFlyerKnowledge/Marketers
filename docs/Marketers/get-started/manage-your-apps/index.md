@@ -12,10 +12,8 @@ x-zendesk:
   locale: es
   parent_section_id: 6550753145745
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/es/sections/6551015977105-Gestiona-tus-aplicaciones
+  url: https://support.appsflyer.com/hc/es/sections/6551015977105-Gestiona-tus-aplicaciones
 ---
-- [Residencia del almacenamiento de datos: elige dónde se almacenan los datos de tu aplicación](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
 - [Aplicar la configuración a varias apps a la vez](/docs/apply-settings-to-multiple-apps-at-once)
 - [Cambiar la configuración de moneda de la aplicación](/docs/changing-app-currency-settings)
 - [Línea de producto: agrupa aplicaciones para la atribución multiplataforma](/docs/product-line-group-apps-for-cross-platform-attribution)
