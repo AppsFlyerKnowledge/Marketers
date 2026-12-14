@@ -10,10 +10,10 @@ x-zendesk:
   locale: en-us
   parent_section_id: 6550753145745
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/en-us/sections/6551015977105-Manage-your-apps
+  url: https://support.appsflyer.com/hc/en-us/sections/6551015977105-Manage-your-apps
 ---
-- [Data storage residency: choose where your app’s data is stored](/docs/data-storage-residency-choose-where-your-apps-data-is-stored)
+<br />
+
 - [Apply settings to multiple apps at once](/docs/apply-settings-to-multiple-apps-at-once)
 - [Changing app currency settings](/docs/changing-app-currency-settings)
 - [Product Line: Group apps for cross-platform attribution](/docs/product-line-group-apps-for-cross-platform-attribution)
