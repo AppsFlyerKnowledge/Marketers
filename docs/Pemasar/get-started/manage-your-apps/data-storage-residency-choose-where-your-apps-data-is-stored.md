@@ -1,7 +1,7 @@
 ---
 title: 'Data storage residency: choose where your app’s data is stored'
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   keywords:
     - Marketers
@@ -14,8 +14,7 @@ x-zendesk:
   locale: en-us
   section: Manage your apps
   section_id: 6551015977105
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/52543591961745-Data-storage-residency-choose-where-your-app-s-data-is-stored
+  url: https://support.appsflyer.com/hc/en-us/articles/52543591961745-Data-storage-residency-choose-where-your-app-s-data-is-stored
 ---
 > **At a glance:** Data storage residency lets you choose the region where an app's data is stored. Each app is set separately, and the choice is permanent after you save it.
 
