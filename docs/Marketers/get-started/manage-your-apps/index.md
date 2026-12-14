@@ -12,8 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/en-us/sections/6551015977105-Manage-your-apps
 ---
-<br />
-
 - [Apply settings to multiple apps at once](/docs/apply-settings-to-multiple-apps-at-once)
 - [Changing app currency settings](/docs/changing-app-currency-settings)
 - [Product Line: Group apps for cross-platform attribution](/docs/product-line-group-apps-for-cross-platform-attribution)
