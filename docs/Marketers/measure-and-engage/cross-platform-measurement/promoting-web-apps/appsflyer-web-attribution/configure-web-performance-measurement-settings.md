@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/43541863890961-Configure-Web-Performance-Measurement-settings
+  url: https://support.appsflyer.com/hc/en-us/articles/43541863890961-Configure-Web-Performance-Measurement-settings
 ---
 > **At a glance:** Configure your web attribution settings to control how AppsFlyer attributes website visits, conversions, and user activity to marketing campaigns. Settings include attribution windows, user acquisition events, re-engagement rules, and domain exclusions.
 
@@ -96,6 +95,8 @@ User acquisition (UA) settings determine how AppsFlyer identifies when a user is
 <div id="user-acquisition-event" />
 
 <Accordion title="User acquisition event">
+
+<Embed title="Web attribution explained: UA event, lookback & attribution window" typeOfEmbed="youtube" url="https://www.youtube.com/embed/xk1CubP-j9c" providerUrl="https://www.youtube.com" />
 
 The event that triggers user acquisition. This is an important business action that defines when you consider a user truly "acquired."
 
@@ -193,6 +194,8 @@ Re-engagement settings control how AppsFlyer attributes activity when acquired u
 
 <Accordion title="Re-engagement window">
 
+<Embed title="What is the re-engagement window in web attribution?" typeOfEmbed="youtube" url="https://www.youtube.com/embed/tRmI6UtVjvc" providerUrl="https://www.youtube.com" />
+
 How long after a re-engagement conversion AppsFlyer continues to attribute events to that marketing touchpoint.
 
 This setting determines how long retargeting campaigns get credit for user activity. It balances giving credit to retargeting efforts while still attributing long-term LTV back to the original acquisition source.
@@ -232,6 +235,8 @@ When an acquired user returns via a non-organic source (e.g., retargeting ad) an
 <div id="inactivity-window-for-reengagement" />
 
 <Accordion title="Inactivity window for re-engagement">
+
+<Embed title="Master retargeting with inactivity window settings" typeOfEmbed="youtube" url="https://www.youtube.com/embed/yup_DHLUbyI" providerUrl="https://www.youtube.com" />
 
 The minimum period of user inactivity required before a non-organic touchpoint can create a re-engagement (retargeting) conversion.
 
@@ -531,11 +536,11 @@ There are two types of external domain exclusions:
 
 1. Create new web app
    1. Go to My Apps → Add App → Select Website
-2. Choose Web SDK ID   
+2. Choose Web SDK ID   
    Reuse existing PBA dev key (recommended) to avoid code changes in your website.
-3. Configure settings   
+3. Configure settings   
    Map PBA settings to new web attribution settings
-4. Add excluded domains   
+4. Add excluded domains   
    Map PBA (Brand Bundle) excluded domains to new web attribution settings
 
 **Note:** Each PBA dev key can only be assigned to ONE new web app.
