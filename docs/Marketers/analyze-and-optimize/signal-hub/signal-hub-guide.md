@@ -18,67 +18,119 @@ x-zendesk:
   locale: en-us
   section: Signal Hub
   section_id: 41021664993425
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/39096485642001-Signal-Hub-guide
+  url: https://support.appsflyer.com/hc/en-us/articles/39096485642001-Signal-Hub-guide
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
-> **At a glance:** The AppsFlyer Signal Hub enables marketers to create privacy-safe audiences with real-world purchase signals and activate them instantly across major media platforms.
-
-<Embed title="Signal Hub guide" typeOfEmbed="youtube" url="https://www.youtube.com/embed/B71XCosnTXo" providerUrl="https://www.youtube.com" />
+> **At a glance:** AppsFlyer Signal Hub gives marketers access to real-world purchase signals. Use them to build audiences of high-value users and activate those audiences in campaigns on major media platforms.
 
 <div id="about-signal-hub" />
 
 ## About Signal Hub
 
-The AppsFlyer Signal Hub is an advanced, privacy-safe solution empowering brands to gain access to high-value first-party data of leading brands, including leading finance companies, to unlock user insights far beyond their own data. By enriching audiences with real-world purchase signals, marketers can identify high-value users earlier, personalize campaigns based on proven spending behavior, and activate audiences instantly across major media platforms, such as Meta, Google, and TikTok.
+AppsFlyer Signal Hub is a privacy-safe solution that gives you access to first-party data from leading data providers, including top-tier financial companies. This adds data beyond your own. With real-world purchase signals, you can find valuable users earlier, personalize campaigns based on proven spending behavior, and activate audiences on Meta, Google, and TikTok.
 
-Using AppsFlyer clean room infrastructure and integrations with identity partners requires no custom setup, and is fully measurable through omnichannel attribution.
+Signal Hub runs inside the AppsFlyer Data Clean Room (DCR) and integrates with identity resolution providers. Every step is privacy-safe, setup is minimal, and AppsFlyer attribution fully measures the results.
 
 **With Signal Hub, you can:**
 
 * **Reach high-value customers earlier**  
-  Identify and engage customers based on their actual spending behavior before they interact with your product.
-* **Enrich and activate instantly**  
-  Use purchase signals as standalone insights, or combine them with your AppsFlyer first-party data or external data connected to Signal Hub, to build enriched audiences and activate them across all major media platforms.
-* **Skip the heavy lifting**  
-  Gain access to purchase signals instantly. No setup, engineering effort, or legal teams working overtime required.
-* **Rely on built-in privacy**   
-  Activate securely in a clean room environment using hashed, pseudonymized identifiers. No raw data is ever moved, shared, or exported.
-* **Gain full-funnel clarity**  
-  Measure the impact of enriched segments on installs, purchases, retention, SKU-level measurement, and revenue through AppsFlyer's full-funnel, omnichannel measurement.
+  Engage customers based on their actual spending behavior, before they interact with your product.
+* **Enrich and activate**  
+  Combine purchase signals with your AppsFlyer first-party data, or with external data connected to Signal Hub. Then activate the audiences on Meta, Google, and TikTok.
+* **Set up with no engineering work**  
+  Your AppsFlyer team sets up the data provider and agrees on the terms with you.
+* **Rely on built-in privacy**  
+  Activate securely in a clean room environment, using hashed, pseudonymized identifiers.
+* **Measure what matters**  
+  Measure the impact of enriched audiences on installs, purchases, retention, and revenue with AppsFlyer measurement.
 
 <div id="get-started-using-signal-hub" />
 
 ## Get started using Signal Hub
 
-**To get started using Signal Hub, follow the steps below:**
+<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Prerequisites:**
 
-<span id="h_01J5WC8Z4J352AHSDTRCEP2W9H"></span>**Prerequisite:** An AppsFlyer <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">account</Anchor>. To access Signal Hub, contact your CSM or write to hello@appsflyer.com
+* An AppsFlyer <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">account</Anchor>.
+* Completed Signal Hub onboarding with your AppsFlyer team (see Before you start).
 
-<Accordion title="Step 1. Accept the collaboration invite">
+### Before you start
 
-After signing up for Signal Hub, AppsFlyer will arrange a brief meeting to discuss the specifics of your collaboration, including which purchase signals will be included. Afterwards, you'll receive a collaboration invite via email. Click the link in the email, log in to your account, and accept the collaboration.
+Your AppsFlyer team sets up Signal Hub with you and the data provider. You don't need any engineering work.
+
+1. **Request access.** Contact your CSM or email hello@appsflyer.com.
+2. **Join an onboarding call.** Meet your AppsFlyer team to discuss your goals and key performance indicators (KPIs), so they can build audiences that fit your goals.
+3. **Agree on markets and signals.** Together, you choose the markets, the purchase signals your audience needs, and the data provider that covers them.
+4. **Review audience size and match rates.** You receive an estimated audience size and expected match rates for your campaigns.\*
+5. **Approve the terms.** Approve the Signal Hub order and the data provider's data use terms.
+
+When you complete these steps, continue with Step 1.
+
+\*Match rate estimates are available for some data providers.
+
+<Accordion title="Step 1. Connect with your data provider">
+
+**To connect with your data provider:**
+
+1. In the AppsFlyer main menu, go to **Collaborate > Data Clean Room > Signal Hub**.
+2. Find the data provider you agreed on with your AppsFlyer team, and click **Connect**.
+3. Confirm the connection.
+
+The connection shows a **Pending** status while the data provider prepares the audience you agreed on. You get a notification when it's ready. You then find the audience in Step 3, ready to use in a new audience.
+
+<Callout icon="far fa-lightbulb" theme="okay">
+
+### Tip
+
+To reach more signals or markets, browse the other data providers in Signal Hub to see what each one offers. To add a provider, contact your AppsFlyer team.
+
+</Callout>
 
 </Accordion>
 
-<Accordion title="Step 2. Add your first-party data to the collaboration (Optional)">
+<Accordion title="Step 2. Associate your AppsFlyer user base (Recommended)">
 
-If you want to build audiences using your first-party data, you can <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-create-a-collaboration#associate-or-manage-sources">associate your existing AppsFlyer data</Anchor> (your SDK data) with the collaboration you were invited to.
+Your existing AppsFlyer users already appear in a dedicated source called **afuserprofiles**. Associate it with your connection to use it when you build audiences in Step 3, for example, to exclude users who already have your app.
 
-Additionally, you can [connect external data sources](/docs/signal-hub-guide#add-your-own-custom-data-to-signal-hub-optional), such as your CRM or other relevant systems, directly to your clean room. Data remains in place and is never moved or copied. AppsFlyer is granted read-only access only.
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+Your source data is visible only to you, never to the data provider.
+
+</Callout>
+
+**To associate afuserprofiles:**
+
+1. Go to your data provider connection.
+2. Open **Data sources**, and click **+ Associate data source**.
+3. Select **afuserprofiles**, and click **Save**.
+
+**Use more data in your audiences:**
+
+* **Filter users by more attributes.** On the **Sources** tab, find the **afusersrawdata** source and create a data view on it. Then associate the data view with your connection. Learn how to <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-create-customized-data-views">create customized data views</Anchor>.
+* **Bring your own first-party data.** To use external data, such as your customer relationship management (CRM) system, connect your cloud storage or data warehouse, and create a new source from it. Then associate the source with your connection. Learn how to <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">set up your cloud services</Anchor> and <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-create-and-manage-sources">create and manage sources</Anchor>.
 
 </Accordion>
 
 <Accordion title="Step 3. Build high-intent audiences and activate them">
 
-Once you have all the relevant data sources associated with your collaboration, you can start <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-build-and-activate-audiences">building an enriched audience</Anchor> using the purchase signals data source. When done, you're ready to send them for activation.
+When the data provider delivers your audience, it appears in the connection's **Data sources**.
+
+**To build and activate an audience:**
+
+1. Go to your data provider connection, and click **+ New audience**.
+2. Start from the data provider's audience.
+3. Add **afuserprofiles**, or any other source you associated in Step 2, to exclude your existing users or to combine with them.
+4. Send the audience for activation on Meta, Google, or TikTok.
+
+Learn more about <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-build-and-activate-audiences">building and activating audiences</Anchor>.
 
 </Accordion>
 
 <Accordion title="Step 4. Measure campaign results">
 
-After running your campaigns, check out the results in your AppsFlyer dashboards, such as the <Anchor target="_blank" href="/marketers/docs/my-dashboards#dashboard-templates">Performance Analysis dashboard</Anchor>.
+After your campaigns run, check the results in your AppsFlyer dashboards, such as the <Anchor target="_blank" href="/marketers/docs/my-dashboards#dashboard-templates">Performance Analysis dashboard</Anchor>. Judge the results against the KPIs you agreed on in your onboarding call.
 
 </Accordion>
 
@@ -86,23 +138,35 @@ After running your campaigns, check out the results in your AppsFlyer dashboards
 
 ## Use cases
 
-The use cases for Signal Hub are nearly endless. Here are a few industry-specific examples.
+The use cases for Signal Hub are nearly endless. Here are a few industry-specific examples of how advertisers use Signal Hub to reach high-value audiences:
 
 <Accordion title="Gaming">
 
-A mobile gaming publisher wants to acquire players likely to spend shortly after installing. By combining demographic attributes (e.g., males aged 18–34) with in-app purchase history, they can create high-value segments and activate them across ad networks. This leads to stronger Day 1 ROAS and reduced CPIs.
+Game publishers identify players likely to spend shortly after install, using recent spending history from app stores, and exclude existing users to target new-to-brand campaigns.
 
 </Accordion>
 
 <Accordion title="Hospitality">
 
-A hotel chain plans to drive bookings for a Valentine's Day promotion. By combining marital status, recent flight bookings, and travel-related spend, they can build a high-intent audience of couples likely to book getaways. Activating this audience across media channels boosts engagement and increases reservations.
+Hotel chains and travel brands identify customers likely to book travel (such as couples with recent flight bookings or high travel spend) to run more relevant booking campaigns.
 
 </Accordion>
 
-<Accordion title="Connected TV (CTV)">
+<Accordion title="Connected TV (CTV) and consumer electronics">
 
-A consumer electronics brand wants to promote new smart TVs. By leveraging streaming platform data (such as device ownership, subscription purchases, and engagement with entertainment apps), they can identify premium households and run highly targeted campaigns. This improves conversions for big-ticket items.
+Electronics brands identify households likely to purchase high-ticket items like smart TVs, using spend frequency, volume, and subscription data to target premium-product campaigns.
+
+</Accordion>
+
+<Accordion title="Financial services">
+
+Brands identify active credit users, borrowers, or investment participants to target with relevant financial products.
+
+</Accordion>
+
+<Accordion title="Retail and ecommerce">
+
+Retailers reach verified buyers in specific categories (for example, apparel, home improvement, sporting goods) or buyers of a specific brand or stock keeping unit (SKU), using card-level spend data.
 
 </Accordion>
 
@@ -112,49 +176,52 @@ A consumer electronics brand wants to promote new smart TVs. By leveraging strea
 
 See additional information to understand and guide your usage of Signal Hub.
 
-<Accordion title="How Signal Hub works">
-
-Signal Hub connects marketers with real-world purchase signals in a privacy-safe way. No raw data is ever moved, shared, or exported.
-
-* **Aggregated purchase data**   
-  Signal Hub partners with leading brands (e.g., Mastercard), which share aggregated purchase data at the ZIP+4 level (about 10–20 households). For example, Mastercard might show that "70% of consumers in this ZIP+4 purchased at Shoprite," offering real-world spending insights without user-level data.
-* **Identity resolution**   
-  Since ZIP+4 data can't be used directly for ad targeting, integrated AppsFlyer identity resolution partners translate it into privacy-safe hashed identifiers, such as hashed emails, that media platforms can recognize. [Learn more](/docs/signal-hub-guide#understand-identity-enrichment)
-* **Audience building and activation**   
-  Marketers can combine these purchase signals with their own first-party data inside AppsFlyer's clean room to create enriched audience segments. Once activated, the audiences are securely matched and delivered to media platforms, while AppsFlyer measures performance across channels.
-
-</Accordion>
-
 <Accordion title="Understand identity enrichment">
 
-Signal Hub provides an enrichment metric to help you understand how much of the aggregated ZIP+4 data can be resolved into identifiers usable for activation. Identity enrichment refers to this process: matching aggregated purchase signal data (at the ZIP+4 level) to privacy-safe identifiers that can be used for audience activation.
+Some data providers share signals keyed on something other than the identifiers used for activation. For example, purchase data might be aggregated by postal area (such as ZIP+4), by household, or by the provider's own ID. Before you can use that data to build and activate audiences, Signal Hub must connect it to privacy-safe identifiers, such as hashed emails or mobile advertising IDs.
 
-In the data source shared to the collaboration, the **Identity enrichment** percentage shows how much of the provider's ZIP+4 data was successfully matched to privacy-safe identifiers that can be used for activation.
+Identity enrichment is that process. Signal Hub works with an identity resolution partner to match the provider's keys to identifiers ready for activation. The enrichment percentage shows how much of the provider's data was resolved this way, which is how much of it you can use.
 
-<Image align="center" alt="Identity enrichment.png" src="https://files.readme.io/fce84b456682695e1896a99749d08ba26ff885cf3e3c16ba661b2c93ff7fa8c9-40890476677521.png" width="1090px" />
+**Where to find it**
 
-* **Data provider:** The number of ZIP+4 groups shared by the purchase signal provider (e.g., Mastercard).
-* **Identity data:** The number of those ZIP+4 groups that the identity resolution partner successfully matched to hashed identifiers (for example, hashed emails).
-* **Estimated data pool:** The estimated number of users represented by the combined and enriched ZIP+4 data. This total reflects the audience size available for activation after matching.
+In the **Shared to collaboration** table, the enrichment percentage appears next to the data source **Type**. Hover over it to see the breakdown.
 
-The enrichment percentage shown next to "Customer data" (in the image above) represents the overlap between these two data sets, indicating how much of the provider's data is ready for use in AppsFlyer audience building and activation.
+<Image align="center" alt="Shared to collaboration table with the enrichment percentage next to the data source type, and a hover box showing the identity enrichment breakdown" src="https://files.readme.io/fce84b456682695e1896a99749d08ba26ff885cf3e3c16ba661b2c93ff7fa8c9-40890476677521.png" width="1090px" />
+
+**What each value means**
+
+* **Data provider:** The number of unique keys (for example, ZIP+4 groups or household IDs) in the data the provider shared.
+* **Identity data:** The number of those keys the identity resolution partner covers.
+* **Match (overlap):** The keys that appear in both data sets. Signal Hub can resolve these to identifiers ready for activation.
+* **Enrichment %:** Matched keys divided by the provider's total keys. A higher percentage means you can activate more of the provider's signal.
+* **Estimated data pool:** The estimated number of users behind the matched keys. This is the maximum audience size available for activation. Your actual audiences are smaller after you apply segment filters.
+
+**Key identifiers** shows which identifier type Signal Hub activates the enriched data on (for example, Mobile Ad ID).
 
 </Accordion>
 
 <Accordion title="Data Clean Room (DCR) and Signal Hub">
 
-The Signal Hub functions as the central point for data collaboration, including audience creation and activation. It relies on the advanced technology of the <Anchor target="_blank" href="/marketers/docs/data-clean-room-overview">Data Clean Room (DCR)</Anchor> to guarantee data privacy and security across all collaboration and audience management processes.
+The Signal Hub functions as the central point for data collaboration, including audience creation and activation. It relies on the advanced technology of the <Anchor target="_blank" href="/marketers/docs/data-clean-room-overview">Data Clean Room (DCR)</Anchor> to guarantee data privacy and security across all connection and audience management processes.
 
 </Accordion>
 
 <Accordion title="Connect external data sources to Signal Hub (Optional)">
 
-You can add your own custom first-party data to Signal Hub as external data sources to build accurate audiences based on what you know about your customers. To do so,**follow these steps:**
+You can add your own custom first-party data to Signal Hub as external data sources to build accurate audiences based on what you know about your customers. To do so, **follow these steps:**
 
 1. <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-set-up-your-cloud-services">Set up your cloud services</Anchor>.
 2. <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-create-and-manage-sources">Create your data sources</Anchor>.
 3. <Anchor target="_blank" href="/marketers/docs/data-collaboration-platform-dcp-add-connections">Connect your cloud services to AppsFlyer</Anchor>.
 
 </Accordion>
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+Signal Hub runs inside the AppsFlyer Data Clean Room (DCR). That's why you find it under **Collaborate > Data Clean Room**, and why sources, data views, and audiences work the same way as in the DCR. Your data stays in the clean room and is never shared with the data provider.
+
+</Callout>
 
 <div data-zendesk-anchors="introduction=about-signal-hub h_01J174QBCMPNBXTVVPZ9WD1C1R=about-signal-hub get-started-using-dcp=get-started-using-signal-hub h_01JF5ECVHPW0FS8E4KVK4WDDNE=get-started-using-signal-hub h_01K59AKK88MNMA1CBJKEQ9WJ0T=use-cases h_01K59BYQ59VDW3W13G50W401E1=additional-information" />
