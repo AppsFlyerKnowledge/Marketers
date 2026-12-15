@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Deep linking using OneLink
   section_id: 6551203111057
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/208874366-Create-deep-linking-and-redirection-links-for-your-campaigns-with-OneLink
+  url: https://support.appsflyer.com/hc/en-us/articles/208874366-Create-deep-linking-and-redirection-links-for-your-campaigns-with-OneLink
 ---
 > **At a glance:** Create links that give users exactly the experience you want them to have, with OneLink. Users who click the link are redirected to the correct app store, web URL, or into the app, and attributed to the media source.
 
@@ -45,7 +44,7 @@ The steps required to set up a link are described in detail in the section that 
 
 | **Who's involved**<ul><li>Only a marketer is required to create OneLink links with an experience that redirects users to app stores, web URL, or, once the template is set up to open the app with Android App Links and iOS Universal Links, into the home page of the app.</li><li>To add deep linking and deferred deep linking functionality to links, both a marketer and Android/iOS developers are required.</li></ul> |
 | --- |
-| **Prerequisites**<ul><li>An AppsFlyer account with at least one app.</li><li>A <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template">OneLink template</Anchor> on which to base your links.</li><li>For attribution: <Anchor target="_blank" href="/marketers/docs/integrate-the-appsflyer-sdk">The AppsFlyer SDK already installed</Anchor> in each of your mobile apps.<ul><li>If the SDK is not yet installed in your apps, it is still possible to create a working redirection link, but it will not be possible to measure installs in your dashboard, deep link, or deferred deep link.</li></ul></li></ul> |
+| **Prerequisites**<ul><li>An AppsFlyer account with at least one app.</li><li>A <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template">OneLink template</Anchor> on which to base your links.</li><li>For attribution: <Anchor target="_blank" href="/marketers/docs/integrate-the-appsflyer-sdk">The AppsFlyer SDK already installed</Anchor> in each of your mobile apps.<ul><li>If the SDK is not yet installed in your apps, it is still possible to create a working redirection link, but it will not be possible to measure installs in your dashboard, deep link, or deferred deep link.</li></ul></li></ul> |
 | **Time required**<br /><br />30 minutes for most links, but approximately 3 hours for links that require deep linking or deferred deep linking functionality. |
 | **Outcome**<ul><li>A link that sends users to the correct app store, web page, or into the app based on their device, and gives them exactly the experience you want them to have.</li></ul> |
 
@@ -72,7 +71,7 @@ You can create OneLink links by describing them in plain language, in the AppsFl
 **To create a OneLink link in OneLink Management:**
 
 1. In AppsFlyer, from the side menu, select **Engage** > **OneLink management**.
-2. Select the **OneLink template** to add a custom link for.
+2. Select the **OneLink template** to add a custom link for.
 3. Click **Add link manually**.
 4. Select the [experience](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#experiences) you want to create for your users.
 5. Select a media source or enter a custom media source. This is the media source under which data displays in AppsFlyer. The media source is included in your link as the `pid` parameter value.
@@ -82,6 +81,14 @@ You can create OneLink links by describing them in plain language, in the AppsFl
    > 📘 **Note**
    >
    > AppsFlyer blocks attribution links that use reserved <Anchor target="_blank" href="/marketers/docs/self-reporting-networks-srns#srns-integrated-with-appsflyer">SRN</Anchor> names as PID values in owned media sources, such as email and SMS. This restriction does not apply to ASRNs.
+
+   <Callout icon="far fa-circle-info" theme="info">
+
+   ### Note
+
+   Short URLs can't use a media source that matches an integrated partner (a `pid` that ends in `_int`, for example `ironsource_int`). For integrated partners, use a long URL or the attribution link from the partner's Integration page.
+
+   </Callout>
 
 6. Click **Next**.
 7. Complete [General settings](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#general-settings).
@@ -99,7 +106,7 @@ You can create OneLink links by describing them in plain language, in the AppsFl
 
 10. Click **Next**.
 11. [Optional] In **Deep linking and redirection**, complete [deep linking/deferred deep linking setup](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking). Skip this section if this link isn't intended for deep linking.
-12. [Optional] In **Deep linking and redirection**, change the [redirection settings](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#redirection). Skip this section if the redirection settings from the OneLink template are correct.
+12. [Optional] In **Deep linking and redirection**, change the [redirection settings](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#redirection). Skip this section if the redirection settings from the OneLink template are correct.
 13. Click **Next**.
 14. In **Additional parameters**, [add predefined or custom parameters](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#additional-parameters) to your link for more granular analysis. <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters">Learn more about attribution parameters</Anchor>
 15. Click **Generate link**.
@@ -111,13 +118,13 @@ You can create OneLink links by describing them in plain language, in the AppsFl
 
 You can create links for the following user experiences:
 
-* **Social-to-app**: Engage your users on social media and send them from social media posts to your app.
+* **Social-to-app**: Engage your users on social media and send them from social media posts to your app.
 * **App-to-app**: Send users to your app via ads that they see in other apps.
-* <Anchor target="_blank" href="/marketers/docs/qr-to-app-conversion">**QR-to-app**</Anchor>: Use QR codes to drive app installs by having users scan a QR code at key points during their offline customer experience. You can also put QR codes on your desktop site, or on TV and CTV ads to route users to your app.
-* **Email-to-app**: Use email service providers (ESPs) to engage users via email and send them from their inbox to your app.
-* **Text-to-app**: Create links for your SMS and messaging campaigns and engage users via texts messages.
-* **Referral-to-app**: Create user invite links that allow users or influencers to invite others to your app or share specific in-app content, for example, an article.
-* **Custom link**: For user journeys that don't fit one of the experiences mentioned above, you can create a OneLink custom link. Then, no matter where your users come from, whether via desktop or mobile, online or offline, owned or paid media, you can easily send them to the right place.
+* <Anchor target="_blank" href="/marketers/docs/qr-to-app-conversion">**QR-to-app**</Anchor>: Use QR codes to drive app installs by having users scan a QR code at key points during their offline customer experience. You can also put QR codes on your desktop site, or on TV and CTV ads to route users to your app.
+* **Email-to-app**: Use email service providers (ESPs) to engage users via email and send them from their inbox to your app.
+* **Text-to-app**: Create links for your SMS and messaging campaigns and engage users via texts messages.
+* **Referral-to-app**: Create user invite links that allow users or influencers to invite others to your app or share specific in-app content, for example, an article.
+* **Custom link**: For user journeys that don't fit one of the experiences mentioned above, you can create a OneLink custom link. Then, no matter where your users come from, whether via desktop or mobile, online or offline, owned or paid media, you can easily send them to the right place.
 
 </Accordion>
 
@@ -143,7 +150,7 @@ General settings is a section of the OneLink link creation process that applies 
    >
    > For retargeting to work, you also need to enable retargeting for the app.
 
-4. [Optional] Turn on **Ignore active users for retargeting** and select the inactivity window.  
+4. [Optional] Turn on **Ignore active users for retargeting** and select the inactivity window.  
    This adds the parameter af\_inactivity\_window=[number of days] to your link, and all users active during the period are ignored for retargeting.
 5. Set the re-engagement window to determine the time period following the re-engagement, where the user's in-app events are attributed to the retargeting media source.
    * You can set the value in days (1-90), hours (up to 23), or even lifetime.
@@ -156,13 +163,13 @@ General settings is a section of the OneLink link creation process that applies 
 
 #### Enable retargeting for the app
 
-If Retargeting was never enabled for the app, you need to do it once. <Anchor target="_blank" href="/marketers/docs/app-settings#attribution-settings">Learn more</Anchor>
+If Retargeting was never enabled for the app, you need to do it once. <Anchor target="_blank" href="/marketers/docs/app-settings#attribution-settings">Learn more</Anchor>
 
 **To set Retargeting at the app level:**
 
-1. In AppsFlyer, from the side menu, select **Settings** > **App Settings**.
-2. In the **Attribution** section, enable **Re-engagement attribution**.
-3. Click **Save settings**.
+1. In AppsFlyer, from the side menu, select **Settings** > **App Settings**.
+2. In the **Attribution** section, enable **Re-engagement attribution**.
+3. Click **Save settings**.
 
 </Accordion>
 
@@ -176,8 +183,8 @@ These OG tags may automatically be taken from the web URL or app store you are r
 
 **To create your own social media preview in the OneLink UI:**
 
-1. In your OneLink custom link editor, go to the **Share on social media** section.
-2. In the **Social media preview** section, select **Default preview (from website/store)** to use OG tags from your destination URL, or **Custom preview (image and tags)** to set your own.
+1. In your OneLink custom link editor, go to the **Share on social media** section.
+2. In the **Social media preview** section, select **Default preview (from website/store)** to use OG tags from your destination URL, or **Custom preview (image and tags)** to set your own.
 3. If you selected **Custom preview (image and tags)**, enter a:
    * Title
    * Description
@@ -256,11 +263,11 @@ When the user engages with the CTA button in the landing page:
 #### **To use the social app landing page:**
 
 1. Configure the landing page as described in the following section.
-2. Record the generated OneLink **short** URL.  
+2. Record the generated OneLink **short** URL.  
    The social app landing page does not work with long OneLink URLs.
 3. Post the OneLink short URL on the social app.
 
-Attribution is determined based on your attribution settings.
+Attribution is determined based on your attribution settings.
 
 <div id="to-set-up-the-social-apps-landing-page" />
 
@@ -270,12 +277,12 @@ Attribution is determined based on your attribution settings.
 2. In the **Social app landing page** section, click **Create social app landing page**.  
    A window to choose a landing page template opens.  
    <Image align="center" alt="" src="https://files.readme.io/82a65bf446c4e6ae8803eaf048cc95ebe9c312f574fb8eda2764c123f0a50ee6-30151216576657.jpg" />
-3. To choose a landing page template, hover over the selected template and click **Create**. **Tip**: Hover over the 🛈 icon of a template to see in which cases it should be used. Clustered Poster and ShowAndTell are recommended for Instagram.
-4. Customize all the elements in the landing page creative. To do so, select elements by name or click on them on the preview image.    
+3. To choose a landing page template, hover over the selected template and click **Create**. **Tip**: Hover over the 🛈 icon of a template to see in which cases it should be used. Clustered Poster and ShowAndTell are recommended for Instagram.
+4. Customize all the elements in the landing page creative. To do so, select elements by name or click on them on the preview image.    
    **Tip**: Save your texts in case you replace the creative template.
-5. Replace all template images with your own images.  
+5. Replace all template images with your own images.  
    1. Enter image URLs including the extension, for example, `https://example.com/image.png`.
-   2. Use one of the following file types: jpeg, jpg, png.   
+   2. Use one of the following file types: jpeg, jpg, png.   
       **Note**: webp format isn't supported.
    3. The recommendations for the images are:
 
@@ -287,10 +294,10 @@ Attribution is determined based on your attribution settings.
 
    4. If one or more of the images isn't an exact URL, an error will display, and you will not be able to review the creative.  
       <Image align="center" alt="" src="https://files.readme.io/63223efc74994143111d5a5ef6b2d5fa7b84ac4f1033f8713d96cc293ba47588-30151216583697.png" />
-6. To review the landing page creative, click **Review**.  
-   If changes are needed, click **Back to editor**.  
+6. To review the landing page creative, click **Review**.  
+   If changes are needed, click **Back to editor**.  
    <Image align="center" alt="" src="https://files.readme.io/90b52321a6f7061a77624ec4486d6e2628c38c49ea0de734cf1c1fd0bc888cee-30151216593169.png" />
-7. To save your landing page, click **Done**.  
+7. To save your landing page, click **Done**.  
    **Important**: New/updated landing page creatives only apply after generating/updating the custom link.
 8. [Optional] To edit your landing page, click **Edit social app landing page**.
 
@@ -312,8 +319,8 @@ Deferred deep linking means you give new users a similar deep linking experience
 
 **To set up deep linking and deferred deep linking to direct users to a specific experience in the app:**
 
-1. Contact your iOS and Android developers to plan the **deep\_link\_value** to set on your links.
-   * The **deep\_link\_value** is the value name for the specific in-app content that users will be directed to. The developers implement the desired behavior of the **deep\_link\_value** in the code.
+1. Contact your iOS and Android developers to plan the **deep\_link\_value** to set on your links.
+   * The **deep\_link\_value** is the value name for the specific in-app content that users will be directed to. The developers implement the desired behavior of the **deep\_link\_value** in the code.
    * The developers implement the desired behavior in the code. Share the guide so they understand the technical flow and see examples:
      * For <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_work_flow#implement-unified-deep-linking-udl">deep linking AND deferred deep linking</Anchor> new or existing users, with or without your app.  
        **Considerations for UDL:**
@@ -327,7 +334,7 @@ Deferred deep linking means you give new users a similar deep linking experience
        >
        > The **deep\_link\_value** can be based on a product SKU, social media post ID, URL path, or any other value.
        >
-       > It is important to work with your developers to come up with the best long-term system for the **deep\_link\_value** and any other parameters or values. This will minimize additional app updates. Speak to your developer about the use of dynamic values, to generate many different deep links that go to different content within the app, **without needing to change the app code every time.**
+       > It is important to work with your developers to come up with the best long-term system for the **deep\_link\_value** and any other parameters or values. This will minimize additional app updates. Speak to your developer about the use of dynamic values, to generate many different deep links that go to different content within the app, **without needing to change the app code every time.**
        >
        > For example, the **deep\_link\_value** of a fruit type was chosen and the developers made the values dynamic. This means you can enter any fruit without the need for further work by your dev team.
        >
@@ -337,10 +344,10 @@ Deferred deep linking means you give new users a similar deep linking experience
        >
        > `https://onelink-sample-app.onelink.me/H5hv?pid=Email&c=fruit_of_the_month&deep_link_value=peaches...`
 
-2. After receiving confirmation from the developers that the app behaves according to the selected parameters and values, in the **Deep linking and redirection** section of the link setup page, enter the **Deep link value** according to what you decided with the developers.
-3. [Optional] If your deep linking requires more than one in-app experience (for example, you want to direct users to a product, and separately offer them a discount), you can add an **Additional deep link value** (that uses the parameter deep\_link\_sub1) to the deep linking data payload. You can add further deep link parameters  (deep\_link\_sub2-10) in the **Additional parameters** section.
+2. After receiving confirmation from the developers that the app behaves according to the selected parameters and values, in the **Deep linking and redirection** section of the link setup page, enter the **Deep link value** according to what you decided with the developers.
+3. [Optional] If your deep linking requires more than one in-app experience (for example, you want to direct users to a product, and separately offer them a discount), you can add an **Additional deep link value** (that uses the parameter deep\_link\_sub1) to the deep linking data payload. You can add further deep link parameters  (deep\_link\_sub2-10) in the **Additional parameters** section.
    1. Contact your iOS and Android developers to plan the values.
-   2. The developers implement the desired behavior in the code. Share the OneLink guides with your developers to understand the technical flow and see examples.
+   2. The developers implement the desired behavior in the code. Share the OneLink guides with your developers to understand the technical flow and see examples.
 
       <Tabs>
       <Tab title="Android">
@@ -370,11 +377,11 @@ Deferred deep linking means you give new users a similar deep linking experience
 
 <Accordion title="Redirection">
 
-**To send new users to a landing page, instead of to the app store**:
+**To send new users to a landing page, instead of to the app store**:
 
 1. In the **Deep linking and redirection** section of the link setup page, under When app isn't installed, select to send users to a different URL.  
-   The custom Android and iOS URLs redirect new users to the landing page you specify.   
-   **Note!** If your OneLink template already has a set value for a custom URL, these custom link URLs override it.
+   The custom Android and iOS URLs redirect new users to the landing page you specify.   
+   **Note!** If your OneLink template already has a set value for a custom URL, these custom link URLs override it.
 2. You can also send new users to <Anchor target="_blank" href="/marketers/docs/redirect-users-to-custom-app-store-product-pages">custom store product pages</Anchor>.
 
 </Accordion>
@@ -407,24 +414,24 @@ You can test whether your link works to redirect:
 
 #### New users without your app installed
 
-**Prerequisites**: A <Anchor target="_blank" href="/marketers/docs/registering-test-devices">registered test device</Anchor> without the app.
+**Prerequisites**: A <Anchor target="_blank" href="/marketers/docs/registering-test-devices">registered test device</Anchor> without the app.
 
 **To test your link**:
 
-1. In AppsFlyer, from the side menu, select **Engage** > **OneLink Management**.
-2. Hover over the **Actions** icon of the link you want to test and click **Get URL**.
+1. In AppsFlyer, from the side menu, select **Engage** > **OneLink Management**.
+2. Hover over the **Actions** icon of the link you want to test and click **Get URL**.
 3. Send the short or long URL to your phone. You can either:
    * Scan the QR code with your phone camera or QR scanner app.
    * Email or WhatsApp yourself the link, and open it on your phone.  
-     **Note:** Do not paste into iOS notes, or directly into a mobile browser. Often, the mobile operating system intentionally will not open the app in this context.
+     **Note:** Do not paste into iOS notes, or directly into a mobile browser. Often, the mobile operating system intentionally will not open the app in this context.
 4. Click the link on your mobile device.  
    Depending on your platform, it should take you to the app store or landing page.  
-   **Note**: A real click on a mobile device is needed. Javascript or 301/302 redirects can't trigger Universal Links and Android App Links. Even basic redirections fail with these methods on some browsers.
+   **Note**: A real click on a mobile device is needed. Javascript or 301/302 redirects can't trigger Universal Links and Android App Links. Even basic redirections fail with these methods on some browsers.
 5. Download and launch the app.
    * The app should open to its home screen.
    * If you implemented deferred deep linking, the app should open to the content you specified in the link parameters.
-6. In the AppsFlyer **Overview dashboard** look for a new install.  
-   Look for a new click and install under media source (e.g. test) and the campaign name you put in the URL.
+6. In the AppsFlyer **Overview dashboard** look for a new install.  
+   Look for a new click and install under media source (e.g. test) and the campaign name you put in the URL.
 
 Link not working as expected? Check out the <Anchor target="_blank" href="/marketers/docs/onelink-troubleshooting-and-faq">OneLink FAQ and troubleshooting guide.</Anchor>
 
@@ -432,23 +439,23 @@ Link not working as expected? Check out the <Anchor target="_blank" href="/marke
 
 #### Existing users with your app installed
 
-**Prerequisites**: An Android and/or iOS device with the app installed. Make sure it is the app source and version where the developer(s) made changes (and implemented Universal Links, App Links, and/or URI schemes).
+**Prerequisites**: An Android and/or iOS device with the app installed. Make sure it is the app source and version where the developer(s) made changes (and implemented Universal Links, App Links, and/or URI schemes).
 
 **To test your link:**
 
 1. In AppsFlyer, from the side menu, select **Engage** > **OneLink Management**.
-2. Click the selected **OneLink template**.
+2. Click the selected **OneLink template**.
 3. From the list, select the Custom link.
-4. Hover over the **Actions** icon of the link you want to test and click **Get URL**.
+4. Hover over the **Actions** icon of the link you want to test and click **Get URL**.
 5. Send the short or long URL to your phone. You can either:
    * Scan the QR code with your phone camera or QR scanner app.
    * Email or WhatsApp yourself the link, and open it on your phone.  
-     **Note:** Do not paste into iOS notes, or directly into a mobile browser. Often, the mobile operating system intentionally will not open the app in this context.
+     **Note:** Do not paste into iOS notes, or directly into a mobile browser. Often, the mobile operating system intentionally will not open the app in this context.
 6. Click the link on your mobile device.
    * The app should open to its home screen.
    * If you implemented deep linking, the app should open to the content you specified in the link parameters.
-7. Go to the AppsFlyer **Overview** dashboard (**View type: Retargeting**).  
-   Look for a new click/re-engagement (app open) under your link's media source (e.g. test) and the campaign name you put in the URL.
+7. Go to the AppsFlyer **Overview** dashboard (**View type: Retargeting**).  
+   Look for a new click/re-engagement (app open) under your link's media source (e.g. test) and the campaign name you put in the URL.
 
 Link not working as expected? Check out the <Anchor target="_blank" href="/marketers/docs/onelink-troubleshooting-and-faq">OneLink FAQ and troubleshooting guide.</Anchor>
 
@@ -464,7 +471,7 @@ Link not working as expected? Check out the <Anchor target="_blank" href="/marke
 
 Custom impression links enable you to:
 
-* Measure the <Anchor target="_blank" href="/marketers/docs/about-conversion-rates#marketing-funnel-stages-and-conversion-rates-1">impressions to clicks conversion rates</Anchor> of the ads you display.
+* Measure the <Anchor target="_blank" href="/marketers/docs/about-conversion-rates#marketing-funnel-stages-and-conversion-rates-1">impressions to clicks conversion rates</Anchor> of the ads you display.
 * Receive attribution for impressions.
 
 **Prerequisites:** A working OneLink long URL. Short URLs are not supported.
@@ -475,22 +482,22 @@ Marketer and web developer
 
 **To create impression URLs for measuring impressions only:**
 
-1. In AppsFlyer, from the side menu, select **Engage** > **OneLink Management**.
-2. Hover over the Options menu, of the link you want to test and click **Get URL**.
+1. In AppsFlyer, from the side menu, select **Engage** > **OneLink Management**.
+2. Hover over the Options menu, of the link you want to test and click **Get URL**.
 3. Copy the OneLink long URL for editing.  
-   Example: `https://subdomain.onelink.me/j7rN?pid=email&c=Spring`
-4. Replace the subdomain (or the entire Branded Domain, if you're using one) with 'impressions'.    
-   Example: If you are using a branded OneLink that looks like `https://app.alltrails.com/Waim?` change it to an impressions link `https://impressions.onelink.me/Waim?`.
+   Example: `https://subdomain.onelink.me/j7rN?pid=email&c=Spring`
+4. Replace the subdomain (or the entire Branded Domain, if you're using one) with 'impressions'.    
+   Example: If you are using a branded OneLink that looks like `https://app.alltrails.com/Waim?` change it to an impressions link `https://impressions.onelink.me/Waim?`.
 5. Copy the impression URL and send it to your developer.
-6. Instruct your web developer to implement the impression URL in the website logic.
+6. Instruct your web developer to implement the impression URL in the website logic.
 
-Now you have an impression URL, that can be used to count impressions on your website pages **but can't attribute new installs**. For view-through attribution, follow the next steps.
+Now you have an impression URL, that can be used to count impressions on your website pages **but can't attribute new installs**. For view-through attribution, follow the next steps.
 
 **To use impression URLs for attribution:**
 
 1. Prepare the impression URL as described in the earlier steps.
 2. Make sure <Anchor target="_blank" href="/marketers/docs/measure-view-through-engagements">view-through attribution is turned on</Anchor>.
-3. [Optional] If you wish to change the default 1-day view-through <Anchor target="_blank" href="/marketers/docs/set-up-lookback-windows">lookback window</Anchor> value, add the `af_viewthrough_lookback` parameter with the new value. For example, `af_viewthrough_lookback=1d`.
+3. [Optional] If you wish to change the default 1-day view-through <Anchor target="_blank" href="/marketers/docs/set-up-lookback-windows">lookback window</Anchor> value, add the `af_viewthrough_lookback` parameter with the new value. For example, `af_viewthrough_lookback=1d`.
 4. Copy the impression URL and send it to your developer.
 5. Instruct your web developer to implement the impression URL in the website logic.
 
@@ -523,7 +530,7 @@ Ask your developers to follow their instructions for deep linking users post-eve
 
 <Accordion title="Deferred deep linking with iOS Private Relay">
 
-With the launch of iOS 15, Apple provides iCloud+ users with a feature called <Anchor target="_blank" href="https://www.macworld.com/article/348965/icloud-plus-private-relay-safari-vpn-ip-address-encryption-privacy.html">Private Relay</Anchor>, which gives them the option to encrypt their web-browsing traffic and hide their exact location, IP address, and the contents of their browsing traffic. If users opt-in to Private Relay, this could interfere with attribution and deferred deep linking. Meaning, once a new user without the app goes to the App Store, and installs and launches the app, Private Relay could prevent them from being sent to a specific page in the app.
+With the launch of iOS 15, Apple provides iCloud+ users with a feature called <Anchor target="_blank" href="https://www.macworld.com/article/348965/icloud-plus-private-relay-safari-vpn-ip-address-encryption-privacy.html">Private Relay</Anchor>, which gives them the option to encrypt their web-browsing traffic and hide their exact location, IP address, and the contents of their browsing traffic. If users opt-in to Private Relay, this could interfere with attribution and deferred deep linking. Meaning, once a new user without the app goes to the App Store, and installs and launches the app, Private Relay could prevent them from being sent to a specific page in the app.
 
 To make sure that deferred deep linking (DDL) continues to work as expected, you need to implement one of the following AppsFlyer solutions:
 
@@ -534,7 +541,7 @@ To make sure that deferred deep linking (DDL) continues to work as expected, you
 
 <Accordion title="App Clip-based solution">
 
-This solution combines OneLink short URLs with the App Clips technology available on iOS, and allows you to send users to specific flows in your product without the need to install the full app. The OneLink short URL gives you user attribution data, and directs users to a customized App Clip experience similar to the one you want DDL to achieve. The app clip can also include a flow to direct users from your App Clip to your full app. **Note**: If users reinstall the full app from the App Clip-based solution, it may be reported in AppsFlyer as an organic install. 
+This solution combines OneLink short URLs with the App Clips technology available on iOS, and allows you to send users to specific flows in your product without the need to install the full app. The OneLink short URL gives you user attribution data, and directs users to a customized App Clip experience similar to the one you want DDL to achieve. The app clip can also include a flow to direct users from your App Clip to your full app. **Note**: If users reinstall the full app from the App Clip-based solution, it may be reported in AppsFlyer as an organic install. 
 
 <div id="flow" />
 
@@ -560,7 +567,7 @@ The flow of the App Clip-based DDL solution is as follows:
 **To set up the App Clip-based DDL solution**:
 
 1. Tell the developer to follow the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_private_relay#app-clip-based-solution">App Clip-based solution dev hub instructions</Anchor>. and create an App Clip that provides the desired user experience. This can also include a flow to direct users from your App Clip to your full app.
-2. Create or edit a <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template">OneLink template</Anchor> with <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_init_setup#procedures-for-ios-universal-links">Universal Links</Anchor> and [deferred deep linking](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking).
+2. Create or edit a <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template">OneLink template</Anchor> with <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_init_setup#procedures-for-ios-universal-links">Universal Links</Anchor> and [deferred deep linking](/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking).
 3. In the OneLink template, turn on **Display App Clip if user has Private Relay**. Don't turn this on unless you have an App Clip.  
    **Note**: When making changes to a OneLink template with Universal Links, such as adding (or removing) App Clip capability, it may take several hours for the AASA file to update. Therefore, the links you create based on the template may not have the updated functionality right away.
 4. Create a custom link based on the OneLink template.
@@ -598,7 +605,7 @@ The flow of the clipboard-based DDL solution is as follows:
 The copy/paste landing page DDL solution requires:
 
 * The user to be browsing the web on Safari.
-* The deferred deep link to include the `af_cp_lp=true` parameter.
+* The deferred deep link to include the `af_cp_lp=true` parameter.
 * AppsFlyer iOS SDK V6+.
 * Your iOS app developer to implement code that pastes the deferred deep link data in the URL from the clipboard. This is not part of the AppsFlyer SDK.
 * The end-user to keep the checkbox ticked (default). If it is unchecked, the URL is not copied and deferred deep linking doesn't work.
@@ -612,7 +619,7 @@ The copy/paste landing page DDL solution requires:
 1. Tell your iOS developer to:
    1. Follow the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/dl_ios_private_relay#clipboard-based-solution">dev hub instructions</Anchor> and integrate the required code in the AppsFlyer SDK.
    2. Implement code that pastes the deferred deep link data in the URL from the clipboard. This is not part of the AppsFlyer SDK.
-2. Add the `af_cp_lp=true` parameter to your links.   
+2. Add the `af_cp_lp=true` parameter to your links.   
    You can do so by adding a custom parameter in the AppsFlyer OneLink custom link UI or simply append the parameter to any of your links.
 
 </Accordion>
@@ -636,13 +643,13 @@ To solve this, Mark sends users an SMS containing a short URL powered by OneLink
 * If they don't have the app yet, it automatically directs them to the appropriate app store or landing page, where it's easy for them to install the app.
 * If they already have the app installed, the app opens for them.
 
-The new installs and re-engagements are attributed to the SMS campaign, enabling Mark to check the success of the SMS campaign in AppsFlyer. 
+The new installs and re-engagements are attributed to the SMS campaign, enabling Mark to check the success of the SMS campaign in AppsFlyer. 
 
 **Deep linking example**
 
 Mark the marketer's SMS (from the previous example) had mild success in getting users to download and open the app. However, not many users who clicked the link and opened the app converted to place an order.
 
-Mark decides to increase conversion by offering a free bag of peaches, apples, or avocados with every purchase. For this, Mark creates a smooth, deep-linking experience for existing users. He sends his user base a detailed email stressing the benefits of these 3 healthy fruits. 
+Mark decides to increase conversion by offering a free bag of peaches, apples, or avocados with every purchase. For this, Mark creates a smooth, deep-linking experience for existing users. He sends his user base a detailed email stressing the benefits of these 3 healthy fruits. 
 
 For each fruit mentioned in the email, Mark includes a link with a deep link value powered by OneLink, configured (with the help of mobile developers) to:
 
@@ -661,18 +668,19 @@ To solve this, Mark sends users an SMS containing a short URL powered by OneLink
 | --- | --- |
 | <span id="onelink-characters"></span>OneLink characters | <ul><li>Total URL length must not exceed 2000 characters</li><li>Link name and media source: must not exceed 150 characters</li><li>Short URL ID must not exceed 50 characters</li><li>See additional redirection parameter <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters#special-characters">traits and limitations</Anchor>.</li></ul> |
 | <span id="maximum-links"></span>Maximum links | The maximum number of OneLink links you can create in AppsFlyer is 120,000 per account. |
-| <span id="posting-onelink-urls-in-web-pages"></span>Posting OneLink URLs in web pages | Using `target="_blank"` in the HTML href tag does not result in redirection to Google Play or App Store. If the OneLink URL is placed inside an html **a** tag with the **target="\_blank"** attribute, it opens a blank page in Chrome on Android and iOS. This affects OneLink functionality. Make sure that the **a** tag doesn't include the target attribute. |
+| <span id="posting-onelink-urls-in-web-pages"></span>Posting OneLink URLs in web pages | Using `target="_blank"` in the HTML href tag does not result in redirection to Google Play or App Store. If the OneLink URL is placed inside an html **a** tag with the **target="\_blank"** attribute, it opens a blank page in Chrome on Android and iOS. This affects OneLink functionality. Make sure that the **a** tag doesn't include the target attribute. |
 | <span id="agencies"></span>Agencies | Agencies can't use OneLink templates or links. They're for custom/owned media sources only. |
 | <span id="ad-networks"></span>Ad networks | Ad networks can't use OneLink templates or links. They're for custom/owned media sources only. |
 | <span id="social-media-preview-image"></span>Social media preview image | <ul><li>If the image type is not supported by the social media platform, it doesn't display.</li><li>For WhatsApp, the image can't exceed 300 KB.</li></ul> |
-| <span id="desktop"></span>Desktop | When you set the OneLink URL or template to redirect desktop users to a different URL, the web URL is added to the link in the `af_web_dp` parameter. When the link contains `af_web_dp`, AppsFlyer does not register a click when it comes from a desktop. |
+| <span id="desktop"></span>Desktop | When you set the OneLink URL or template to redirect desktop users to a different URL, the web URL is added to the link in the `af_web_dp` parameter. When the link contains `af_web_dp`, AppsFlyer does not register a click when it comes from a desktop. |
 | <span id="af_enc_data"></span>af\_enc\_data | Not supported in impression URLs. |
 | <span id="android-social-apps-webview-deep-linking-redirection"></span>Android social apps WebView | Due to recent changes in various Android social apps, some deep linking and store redirection flows in the internal browser view (WebView) were broken.<br /><br />**Android App links**<br /><br />Android App links are currently not supported when clicked from within the Facebook in-app browser. Using a URI scheme on links in this flow works as before.<br /><br />**Store redirection**<br /><br />To accommodate the changes and re-enable store redirection, we had to introduce additional user interaction for the following Android social apps:<ul><li>Facebook versions above v420</li><li>Instagram</li><li>Facebook Messenger</li><li>Snapchat</li></ul>The new user flow requires users of the above apps to click on an additional landing page button to trigger the redirection to the Google Play Store and other third-party stores.<br /><br />This button is added automatically, requiring no action.<br /><br />**Notes:**<ul><li>Facebook versions 420 and below work as before, with no additional user interaction.</li><li>Facebook App Links (using URI scheme) in Facebook posts work as before with no additional user interaction.</li><li>Facebook App Links in Instagram chat work as before with no additional user interaction.</li><li>In a deep linking flow, when the app is not installed, there is a known limitation: an error pop-up message. This message does not affect the flow; the user is still redirected to the store as expected.</li></ul> |
-| <span id="onelink-link-previews-sometimes-fail-to-display-correctly-on-facebook-and-linkedin"></span>OneLink link previews | **Description**  <br />OneLink link previews sometimes fail to display correctly on Facebook and LinkedIn. The issue arises when the destination website does not recognize the `AppsFlyerBot-Previewer/1.0` user-agent string in the preview request as coming from a robot (or crawler). In such cases, the website fails to respond with the appropriate OG-tagged preview content.<br /><br />**Solution**  <br />You can configure your landing page to treat pages with the `AppsFlyerBot-Previewer/1.0` user-agent header string as coming from a robot by <Anchor target="_blank" href="https://moz.com/learn/seo/robotstxt">updating your website robot.txt file</Anchor>.<br /><br />The preview robot also checks every link's redirect parameters against your redirect allowlist. When a parameter points to a domain that isn't in the list, the robot ignores the URL, so the preview stays blank or generic. Make sure every landing-page domain you expect to preview is added to your redirect allowlist. |
+| <span id="onelink-link-previews-sometimes-fail-to-display-correctly-on-facebook-and-linkedin"></span>OneLink link previews | **Description**  <br />OneLink link previews sometimes fail to display correctly on Facebook and LinkedIn. The issue arises when the destination website does not recognize the `AppsFlyerBot-Previewer/1.0` user-agent string in the preview request as coming from a robot (or crawler). In such cases, the website fails to respond with the appropriate OG-tagged preview content.<br /><br />**Solution**  <br />You can configure your landing page to treat pages with the `AppsFlyerBot-Previewer/1.0` user-agent header string as coming from a robot by <Anchor target="_blank" href="https://moz.com/learn/seo/robotstxt">updating your website robot.txt file</Anchor>.<br /><br />The preview robot also checks every link's redirect parameters against your redirect allowlist. When a parameter points to a domain that isn't in the list, the robot ignores the URL, so the preview stays blank or generic. Make sure every landing-page domain you expect to preview is added to your redirect allowlist. |
 | <span id="deep-linking-is-not-supported-on-android-naver-blog-app"></span>Android Naver Blog app | Deep linking is not supported on Android Naver Blog app. Users will be taken to Google Play or to the web redirection as defined on the link. |
 | <span id="chrome-browser-on-ios"></span>Chrome browser on iOS | Due to a change in Chrome iOS, whenever a user clicks a OneLink link which contains a URI scheme link (af\_dp parameter) in Chrome on iOS, a pop-up is displayed, prompting users to confirm opening the app or redirecting to the App Store. |
 | <span id="telegram-webview"></span>Telegram WebView | Probabilistic modeling attribution doesn't work for user engagement in Telegram WebView (Telegram browser). The reason is because WebView doesn't include device models and OS versions in its engagement requests. |
 | <span id="xiaomi-browser"></span>Xiaomi Browser | Probabilistic modeling attribution doesn't work for user engagement in Xiaomi Browser. |
+| <span id="short-urls-and-integrated-partners"></span>Short URLs and integrated partners | Short URLs can't use a media source that matches an integrated partner (a `pid` that ends in `_int`, for example `ironsource_int`). For integrated partners, use a long URL or the attribution link from the partner's Integration page. |
 
 </Accordion>
 
