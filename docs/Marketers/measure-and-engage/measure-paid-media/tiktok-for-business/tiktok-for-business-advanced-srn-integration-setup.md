@@ -17,8 +17,7 @@ x-zendesk:
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/6722785184913-TikTok-for-Business-Advanced-SRN-integration-setup
+  url: https://support.appsflyer.com/hc/en-us/articles/6722785184913-TikTok-for-Business-Advanced-SRN-integration-setup
 ---
 > **At a glance:** TikTok for Business (tiktokglobal\_int) is an advanced Self-Reporting Network (SRN) providing app owners the ability to measure click and view-based mobile attribution with AppsFlyer. This includes app installs coming from app and non-mobile TikTok campaigns.
 
@@ -334,6 +333,84 @@ Note that even after the integration is <Anchor target="_blank" href="/marketers
 Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#permissions-tab">granting permissions</Anchor>.
 
 </Accordion>
+
+## Align AppsFlyer attribution settings with TikTok Attribution Source Optimization
+
+With Attribution Source Optimization in TikTok Ads Manager, you define your preferred attribution source and the conversions TikTok recognizes, based on your measurement strategy. If you use AppsFlyer as your source of truth (SOT), aligning your AppsFlyer attribution settings with TikTok's measurement configuration helps make sure relevant conversion signals are attributed, reported, and used for campaign optimization.
+
+These settings are optional. Which ones you turn on depends on your business objectives and how you measure across media sources.
+
+<Callout icon="far fa-circle-exclamation" theme="error">
+
+### Warning
+
+Changes to attribution settings can affect the attributed volumes in your AppsFlyer reports. Review each setting before you save.
+
+</Callout>
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+Attribution Source Optimization is set at the ad group level in TikTok Ads Manager. It's available for App promotion campaigns (App install or App retargeting) in the upgraded Smart+ experience, and might not be available to all accounts yet. [CONFIRM: This note is not in the draft. It comes from TikTok's documentation. Keep or remove?]
+
+If you use a campaign budget, the attribution source selection must be the same for all ad groups in that campaign.
+
+</Callout>
+
+### Find the settings that fit your measurement objective
+
+Use this table to see which AppsFlyer settings apply to your measurement objective. Turn on only the settings that match your strategy.
+
+| Your objective | If this applies to you | Settings to review |
+| --- | --- | --- |
+| iOS measurement and optimization | You run iOS app campaigns and want to use TikTok's iOS measurement and optimization capabilities. | [Advanced Data Sharing](#advanced-data-sharing) |
+| Conversion coverage | You count view-through, reinstall, or re-engaged users as valid conversions. | [Install view-through attribution (VTA)](#install-attribution), [Reinstall attribution](#reinstall-attribution), and [Re-engagement attribution](#re-engagement-attribution). Turn on the ones you count. |
+| Performance evaluation: overall conversions | You evaluate campaigns on total conversions, including view-through, reinstall, or re-engagement. | [Install VTA](#install-attribution), [Reinstall attribution](#reinstall-attribution), and [Re-engagement attribution](#re-engagement-attribution) |
+| Performance evaluation: business value | You evaluate campaigns on purchase value, return on ad spend (ROAS), or gross merchandise value. | [In-app event postbacks](#in-app-event-postbacks) with **Values & revenue** [CONFIRM: The draft names this setting "Purchase value and currency postback." It's renamed here because revenue and currency are sent with Values & revenue. Is that correct?] |
+| Value-based optimization | Purchase value, ROAS, or gross merchandise value is an input to your campaign optimization. | [In-app event postbacks](#in-app-event-postbacks) with **Values & revenue** |
+
+### Set AppsFlyer as your attribution source in TikTok Ads Manager
+
+If AppsFlyer reporting is your SOT, select **MMP attribution** as the attribution source in TikTok Ads Manager. This sets your mobile measurement partner (MMP) as the attribution source. Then turn on the AppsFlyer settings that match your measurement and optimization strategy. Learn more about <Anchor target="_blank" href="https://ads.tiktok.com/help/article/about-attribution-source-selection">Attribution Source Optimization</Anchor> in the TikTok documentation.
+
+**To set MMP attribution as your attribution source:**
+
+1. Go to TikTok Ads Manager and select **+ Create**.
+2. Select **App promotion** as the objective, and then select **App install** or **App retargeting**.
+3. At the ad group level, select your app and optimization goal.
+4. From the **Attribution data source** dropdown, select **MMP attribution**.
+
+### Review AppsFlyer settings for Attribution Source Optimization
+
+The following table lists each setting, when to use it, TikTok's recommended setup, and what to consider before you turn it on.
+
+| Setting | Use it when | TikTok recommended setup | Considerations |
+| --- | --- | --- | --- |
+| [Advanced Data Sharing](#advanced-data-sharing) | You run iOS app campaigns and want to use TikTok's iOS optimization models, real-time reporting, goal-based bidding, or attribution source selection. | Turn on the **Advanced Data Sharing** toggle in the TikTok for Business integration. | When on, AppsFlyer shares all installs and reinstalls with TikTok, not only those from users who opted in. Review this setting with your privacy or legal team before you turn it on. |
+| [Install view-through attribution (VTA)](#install-attribution) | You count view-through conversions in your measurement strategy. | Turn on **Install view-through attribution**. TikTok suggests considering a 7-day window instead of 1 day. [CONFIRM: The Integration tab sets the view-through lookback window between 1-24 hours and recommends 1 day. Is 7 days supported for view-through, and is it TikTok's current recommendation?] | A longer window attributes more installs to TikTok and might change attribution for other media sources. Keep your lookback windows consistent with your cross-network policy. |
+| [Reinstall attribution](#reinstall-attribution) | You count reinstalls and their in-app events as valid conversions. | Turn on the **Reinstall attribution** toggle. It's on by default for new integrations. | Increases the number of eligible conversions. Review the effect on your reported volumes. |
+| [Re-engagement attribution](#re-engagement-attribution) | You count re-engaged users and their in-app events as valid conversions, for example when overall conversions or gross merchandise value are key priorities. | Turn on the **Re-engagement attribution** toggle and review the re-engagement window. [CONFIRM: Does "re-engagement window" mean the Re-engagement window (1-23 hours, 1-90 days, or Lifetime), or the click-through lookback window?] | Applies to re-engagement activity only. Review the lookback window. |
+| [In-app event postbacks](#in-app-event-postbacks) | Purchase value is an input to measurement or value-based optimization. | Map your purchase event and select **Values & revenue** under **including**. | Make sure the event includes the revenue and currency (`af_revenue` and `af_currency`). Missing or inaccurate values affect value-based optimization and revenue reporting. |
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+If you're an agency, you can't turn on Advanced Data Sharing, and the attribution lookback windows are view-only. The advertiser manages these settings. Learn more about [agency limitations](#agency-limitations). [CONFIRM: This note is not in the draft. Are the Reinstall attribution and Re-engagement attribution toggles also advertiser-only for agencies?]
+
+</Callout>
+
+### Verify your setup
+
+**To verify your setup:**
+
+1. Make sure the attribution source selected in TikTok Ads Manager matches your SOT.
+2. Make sure the settings you need are turned on and saved in the TikTok for Business integration.
+3. Make sure postbacks include the events, purchase values, and currencies you expect.
+4. Revisit these settings if your measurement strategy or campaign objectives change.
+
+Learn more about SKAN interoperation with TikTok for Business. [LINK NEEDED: ReadMe path for "SKAN interoperation with TikTok for Business" (Zendesk article 360018499098). Look it up in the redirects sheet, then use an Anchor link with target="_blank".]
 
 <div id="deep-linking-with-tiktok-for-business" />
 
