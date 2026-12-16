@@ -49,10 +49,10 @@ OneLink features are available through <Anchor target="_blank" href="/marketers/
 
 The AppsFlyer customer experience and deep linking suite powered by OneLink allows you to create links that provide the optimal experience for your users, no matter where they come from. The customer experiences you can configure include:
 
-* **Social-to-app**: Engage your users on social media and send them from social media feeds to your app.
+* **Social-to-app**: Engage your users on social media and send them from social media feeds to your app.
 * **App-to-app**: Lead users to your app from within other apps.
 * <Anchor target="_blank" href="/marketers/docs/convert-your-mobile-web-visitors-to-app-users">**Web-to-app**</Anchor>: Convert your mobile website visitors into new mobile app users using Smart Banners and Smart Script.
-* <Anchor target="_blank" href="/marketers/docs/qr-to-app-conversion">**QR-to-app**</Anchor>: Use QR codes to drive app installs by having users scan a QR code at key points during their offline customer experience. You can also put QR codes on your desktop site, or on TV and CTV ads to route users to your app.
+* <Anchor target="_blank" href="/marketers/docs/qr-to-app-conversion">**QR-to-app**</Anchor>: Use QR codes to drive app installs by having users scan a QR code at key points during their offline customer experience. You can also put QR codes on your desktop site, or on TV and CTV ads to route users to your app.
 * **Email-to-app**: Use email service providers (ESPs) to engage users via email and send them from their inbox to your app.
 * **Text-to-app**: Create links for your SMS and messaging campaigns and engage users via text messages.
 * **Referral-to-app**: Create user invite links that allow users and influencers to invite others to your app or share specific in-app content, for example, an article.
@@ -71,7 +71,7 @@ Providing the desired customer experience from link to app install for your user
 
     * If these are not defined, users will default to the same settings as new users without your app installed (web URL or app store).
 
-    **Note**: A OneLink template is not a clickable link for your end-users; it is the foundation for generating many custom links. Based on the template, you can create many OneLink custom links for the users to click on. It is rare to need more than one or two OneLink templates in the lifetime of an app (outside of testing).
+    **Note**: A OneLink template is not a clickable link for your end-users; it is the foundation for generating many custom links. Based on the template, you can create many OneLink custom links for the users to click on. It is rare to need more than one or two OneLink templates in the lifetime of an app (outside of testing). For OneLinks that you distribute to affiliates, we recommend a dedicated template. <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">Learn more about the short link policy</Anchor>.
 * <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Creating a OneLink link</Anchor>. This is the clickable link or scannable QR code displayed in your ads. During link setup, you define the desired customer experience and add any desired parameters.
 
 The following table describes the details of the marketer and developer tasks and provides links to their resources.
@@ -90,8 +90,9 @@ After completing some or all of the setup in the UI, consider implementing the a
 * <Anchor target="_blank" href="/marketers/docs/use-onelink-api-to-create-links-in-large-scale-campaigns">OneLink API</Anchor> and <Anchor target="_blank" href="/marketers/docs/perform-onelink-bulk-actions-via-csv">bulk link creation</Anchor>: Scale and run multiple campaigns at once, and create thousands of OneLink links quickly and easily, saving you time and effort, and letting you focus on your campaign and marketing efforts instead.
 * <Anchor target="_blank" href="/marketers/docs/export-onelink-urls">Export OneLink URLs</Anchor>: Download all OneLink URLs created in the AppsFlyer user interface (OneLink URLs created via SDK, OneLink API, or bulk upload aren't included).
 * <Anchor target="_blank" href="/marketers/docs/measuring-push-notification-re-engagement-campaigns">Measure push notification re-engagement campaigns</Anchor>: Use push notifications with OneLink to measure mobile user re-engagements.
-* <Anchor target="_blank" href="/marketers/docs/cross-promotion-attribution-for-marketers">Cross-promotion attribution</Anchor>: Your existing app users are excellent candidates for installing your other new apps. Learn how to use SDK methods to easily create and measure cross-promotion campaigns.
-* <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls">Long URLs</Anchor>: Add parameters to your OneLink custom links or generate a large number of OneLink custom links by applying your own simple formulas in a spreadsheet.
+* <Anchor target="_blank" href="/marketers/docs/cross-promotion-attribution-for-marketers">Cross-promotion attribution</Anchor>: Your existing app users are excellent candidates for installing your other new apps. Learn how to use SDK methods to easily create and measure cross-promotion campaigns.
+* <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls">Long URLs</Anchor>: Add parameters to your OneLink custom links or generate a large number of OneLink custom links by applying your own simple formulas in a spreadsheet.
+* <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">Short link policy</Anchor>: Learn where and how you can use OneLink short links.
 * <Anchor target="_blank" href="/marketers/docs/redirect-app-users-to-a-website">App-to-web redirection</Anchor>: Redirect users from your app to a website or social media page.
 
 <div id="troubleshooting-and-faq" />
