@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Deep linking using OneLink
   section_id: 6551203111057
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360014821438-OneLink-troubleshooting-and-FAQ
+  url: https://support.appsflyer.com/hc/en-us/articles/360014821438-OneLink-troubleshooting-and-FAQ
 ---
 > **At a glance:** Quickly find solutions for testing and debugging OneLink custom link redirection/behavior issues.
 
@@ -77,7 +76,7 @@ Universal Links, App Links, and URI schemes are secure methods for **opening** a
 
 <Accordion title="Do I need to update the app after iOS Universal Links and Android App Links setup?">
 
-**Yes.** Whenever Universal Links or App Links are implemented to open the app for existing users, iOS Associated Domains or AndroidManifest.xml is updated. This means that you must upload a new version of the app to the relevant app store. **Tip:** To minimize the need for app updates, make all the dev-related changes required to <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users">open the app</Anchor> and <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking">deep link</Anchor> at one time.
+**Yes.** Whenever Universal Links or App Links are implemented to open the app for existing users, iOS Associated Domains or AndroidManifest.xml is updated. This means that you must upload a new version of the app to the relevant app store. **Tip:** To minimize the need for app updates, make all the dev-related changes required to <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users">open the app</Anchor> and <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#deep-linking-and-deferred-deep-linking">deep link</Anchor> at one time.
 
 </Accordion>
 
@@ -251,6 +250,8 @@ The following table compares the different methods available for creating OneLin
 | <Anchor target="_blank" href="/marketers/docs/onelink-smart-script-overview">OneLink Smart Script</Anchor> | Mobile web-to-app campaigns | Long | -- | -- | No TTL |
 | <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls">Spreadsheet</Anchor> | Create thousands of OneLink custom links by applying your own formulas | Long | -- | -- | No TTL |
 
+Make sure you use short URLs only for the permitted use cases described in the <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">short link policy</Anchor>.
+
 </Accordion>
 
 <Accordion title="What happens when I delete a OneLink URL from the OneLink management page?">
@@ -306,14 +307,14 @@ Using this setting adds `af_ios_url` and `af_android_url` as destination paramet
 >
 > Both iOS and Android users who click on this link should be deep linked into the app. However, when deep linking fails, users are redirected as follows:
 >
-> * iOS: www.yoursite.com/ios-bonus
-> * Android: www.yoursite.com/android-bonus
+> * iOS: www.yoursite.com/ios-bonus
+> * Android: www.yoursite.com/android-bonus
 
 <div id="note-1" />
 
 > 📘 **Note**
 >
-> When redirection occurs, OneLink URL parameters pass through to the destination page specified by af\_ios\_url or af\_android\_url. To prevent this behavior, add the parameter af\_param\_forwarding=false to the OneLink.
+> When redirection occurs, OneLink URL parameters pass through to the destination page specified by af\_ios\_url or af\_android\_url. To prevent this behavior, add the parameter af\_param\_forwarding=false to the OneLink.
 
 <div id="forced-deep-linking" />
 
@@ -353,7 +354,7 @@ Yes. However, on Android, when a user clicks a OneLink link on a Brave browser, 
 
 Turning on **Enable cost per install** (under **Advanced parameters**) allows you to apply a specific CPI value to each install coming from the link.
 
-Select the cost currency and then a **numeric ONLY value** (with up to 4 digits after the decimal point) representing the CPI. This adds the parameters af\_cost\_currency and af\_cost\_value to the link.
+Select the cost currency and then a **numeric ONLY value** (with up to 4 digits after the decimal point) representing the CPI. This adds the parameters af\_cost\_currency and af\_cost\_value to the link.
 
 <div id="tip-2" />
 
@@ -367,7 +368,7 @@ Learn more about <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggre
 
 <Accordion title="How can I prevent parameter forwarding on redirections?">
 
-`af_r`, `af_ios_url`, `af_android_url`, and `af_web_dp` carry over parameters from the attribution link or OneLink to the redirected page. To prevent this behavior, add `af_param_forwarding=false` to the attribution link.
+`af_r`, `af_ios_url`, `af_android_url`, and `af_web_dp` carry over parameters from the attribution link or OneLink to the redirected page. To prevent this behavior, add `af_param_forwarding=false` to the attribution link.
 
 </Accordion>
 
@@ -377,7 +378,7 @@ In some cases, you might have URLs with multiple PIDs. This happens because Apps
 
 Normally, adding `af_param_forwarding=false` to the attribution link removes all parameters.
 
-However, if the link is clicked on from a desktop, the client may want essential CRM parameters to remain. To remove only the AppsFlyer PID and C parameters and keep all the other parameters, add `af_base_params_forward=false` to the attribution link.
+However, if the link is clicked on from a desktop, the client may want essential CRM parameters to remain. To remove only the AppsFlyer PID and C parameters and keep all the other parameters, add `af_base_params_forward=false` to the attribution link.
 
 </Accordion>
 
@@ -402,14 +403,16 @@ In order to activate Universal Links or App Links, the OS needs to recognize the
 **To wrap or shorten a link in a way that allows the redirection to work properly:**
 
 * Use the short URLs generated by AppsFlyer when you create OneLink custom links (instead of external shorteners like bit.ly).  
-  **Tip**! Make the URL even shorter by creating a short branded domain on your link. And if you're creating the links in the AppsFlyer UI, you can edit the URL ID to be as short as possible. Example: https://brand.com/a1b2/a (where **brand.com** is your branded domain, **a1b2** is the template ID which is always 4 characters, and **a** is the URL ID, which can be edited down to 1 character.   
+  **Tip**! Make the URL even shorter by creating a short branded domain on your link. And if you're creating the links in the AppsFlyer UI, you can edit the URL ID to be as short as possible. Example: https://brand.com/a1b2/a (where **brand.com** is your branded domain, **a1b2** is the template ID which is always 4 characters, and **a** is the URL ID, which can be edited down to 1 character.   
   Benefits:
   * This method works because it uses the OneLink subdomain configured in the OneLink template.
   * It enables you to change parameters on the fly, including any deep linking settings, even after distributing the attribution links to your leads.
   * It counts all the clicks from mobile devices in the AppsFlyer dashboard, so you don't need to check another service.
   * The last part of the short URL can be customized to make it a <Anchor target="_blank" href="/marketers/docs/brand-onelink-with-your-domain">branded domain</Anchor>.
-* Use the <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users">URI scheme</Anchor> as a fallback to open the app when Universal Links and App Links fail, and add the following parameter to the link: `af_force_deeplink=true`.
+* Use the <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#add-redirection-logic-for-existing-app-users">URI scheme</Anchor> as a fallback to open the app when Universal Links and App Links fail, and add the following parameter to the link: `af_force_deeplink=true`.
 * See options for [working with ESPs](/docs/onelink-troubleshooting-and-faq#can-i-use-onelink-custom-links-in-emails).
+
+Make sure you use short URLs only for the permitted use cases described in the <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">short link policy</Anchor>.
 
 </Accordion>
 
@@ -421,7 +424,7 @@ To prevent this, use one of the following optional solutions:
 
 * Disable click recording in your ESP configuration.  
   **(Tip: This is generally the easiest solution.)**
-* Force the app open with the URI scheme specified in the `af_dp` parameter by adding the flag `af_esp=true` to the attribution link. This solution works well for users who have the app installed.
+* Force the app open with the URI scheme specified in the `af_dp` parameter by adding the flag `af_esp=true` to the attribution link. This solution works well for users who have the app installed.
 * Use ESPs that support the AppsFlyer solution for app opening and deep linking with Universal Links. <Anchor target="_blank" href="/marketers/docs/email-service-provider-esp-integration-guide">Learn more</Anchor>.
 
 </Accordion>
@@ -443,7 +446,7 @@ Check whether you have activated Redirect allowlists in AppsFlyer. If you have i
 The 'App you are looking for is unavailable' error may arise instead of redirection to Google Play due to:
 
 * Your app is currently in 'Pending' status on Google Play. To avoid the error message mentioned above, set the link's redirection to point to a web URL instead of Google Play. Once the app is approved, the redirection can be changed back to Google Play. These configuration changes are performed on the <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">link's template page</Anchor>.
-* If your app is available exclusively through a third-party store, the issue may arise from it being assigned the incorrect Google Play status in AppsFlyer. To resolve this, you <Anchor target="_blank" href="/marketers/docs/set-up-multi-store-android-attribution#dashboard-per-store-adding-the-app">must set its Google Play status to Published out of store</Anchor> on the Settings My Apps page.
+* If your app is available exclusively through a third-party store, the issue may arise from it being assigned the incorrect Google Play status in AppsFlyer. To resolve this, you <Anchor target="_blank" href="/marketers/docs/set-up-multi-store-android-attribution#dashboard-per-store-adding-the-app">must set its Google Play status to Published out of store</Anchor> on the Settings My Apps page.
 
 </Accordion>
 
@@ -488,19 +491,23 @@ Only the media source (**pid**) parameter is mandatory.
 
 <Accordion title="Can parameters be appended to the short URL?">
 
-**Yes,** any parameter can be appended to the short URL.
+**Yes,** you can append parameters to the short URL, except device identifier parameters and server-to-server (S2S) parameters, which aren't allowed on short URLs. See the <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">short link policy</Anchor>.
+
+If **Secure Shortlinks** is turned on for the OneLink template, a click on a short URL with an appended parameter isn't attributed. The user is still redirected. <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#create-a-onelink-template-with-redirection-logic-for-new-app-users">Learn more about Secure Shortlinks</Anchor>
 
 **Important!** Parameters appended to the short URL do not override the parameters inside the link.
+
+The following example applies when Secure Shortlinks is off:
 
 <div id="tip-3" />
 
 > 👍 **Tip**
 >
 > * You create a OneLink custom link with the following output:
->   * **Long URL:** https://onelink-sim.onelink.me/Il2C?pid=training&c=peaches
+>   * **Long URL:** https://onelink-sim.onelink.me/Il2C?pid=training&c=peaches
 >   * **Short URL:** https://onelink-sim.onelink.me/Il2C/70e6d165
 > * You append the following parameters to the short URL: https://onelink-sim.onelink.me/Il2C/70e6d165?c=bananas&af_adset=fruits
-> * The **af\_adset=fruits** parameter appended to the short URL is effective for attribution. However, the **c=bananas** parameter **is not effective** since there is already a **c** parameter in the long URL.
+> * The **af\_adset=fruits** parameter appended to the short URL is effective for attribution. However, the **c=bananas** parameter **is not effective** since there is already a **c** parameter in the long URL.
 
 </Accordion>
 
@@ -510,7 +517,7 @@ For owned media, the custom media source name (PID value) can be anything as lon
 
 If you're using OneLink for paid media:
 
-* Use the integrated partner-reserved **PID** values (those ending with **\_int**), as media source values in OneLink custom links. Don't use SRN media sources like *googleadwords* or *facebook* as custom media source names. This could affect attribution data integrity.
+* Use the integrated partner-reserved **PID** values (those ending with **\_int**), as media source values in OneLink custom links. Don't use SRN media sources like *googleadwords* or *facebook* as custom media source names. This could affect attribution data integrity.
 * Make sure the partner is integrated with AppsFlyer and active (the **Activate partner** toggle is turned on) for all apps that are set up in the OneLink template.
 
 </Accordion>
@@ -528,7 +535,7 @@ You can add numerous attribution parameters to enable you to perform a thorough 
 | **Subscriber Parameters** | Use any of the 5 available subscriber parameters to insert values that are useful for your analysis.<br /><br />**Note:** These parameters are parsed and appear in raw data reports, which makes them useful for performing data aggregation or filtering. | af\_sub1, af\_sub2, af\_sub3, af\_sub4, af\_sub5 |
 | **Custom Parameters** | Similar to subscriber parameters, you can specify fields with any parameter names and values. and any names.<br /><br />Unlike subscriber parameters, custom parameters are not parsed in raw data; they appear in raw data reports only in the **original url** column. | Custom  <br />(as you specify) |
 
-See more information about <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters">AppsFlyer attribution link structure and parameters</Anchor>.
+See more information about <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters">AppsFlyer attribution link structure and parameters</Anchor>.
 
 </Accordion>
 
@@ -558,7 +565,7 @@ Unfortunately, iOS Universal Link limitations and restrictions set by some socia
 
 The following table summarizes when OneLinks can be used in today’s popular social apps:
 
-<table><tbody><tr><td>Social app</td><td>Android users without app installed</td><td>Android deep linking</td><td>iOS users without app installed</td><td>iOS deep linking</td></tr><tr><td><strong>Facebook</strong> (including boosted posts)</td><td><span>✓\*\*†† </span></td><td><span>✓\*\*††</span></td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Facebook Messenger</strong></td><td><span>✓\*\*†† </span></td><td><span>✓\*\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Snapchat</strong></td><td><span>✓†† </span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Instagram</strong></td><td><span>✓†† </span></td><td><span>✓††</span></td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>LinkedIn</strong></td><td><span>✓</span></td><td><span>✓\*\*</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td><strong>Reddit</strong></td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td><strong>Slack</strong></td><td><span>✓</span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>X (formerly Twitter)</strong></td><td><span>✓</span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓^</span> </td></tr><tr><td><strong>WeChat</strong></td><td><span>✓† </span></td><td><span>✓† </span></td><td><span>✓\*</span></td><td><span>✓\*† </span></td></tr><tr><td><strong>WhatsApp</strong></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td colspan="5"><p>\* If <a href="./onelink-troubleshooting-and-faq#which-operating-systems-allow-uri-schemes-to-open-the-app">URI scheme</a>, or a <a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page" target="_blank">social app landing page</a> set up. <strong>Note</strong>: For Facebook and Facebook Messenger, if both URI scheme and a Social app landing page are set up, the Social app landing page doesn't display.</p><p>\*\* Must have URI scheme.</p><p>^ Must have social app landing page with Universal Links setup.</p><p><span>†</span> User may be prompted to open the link in an external browser.</p><p><span>†† Android social apps WebView deep linking redirection limitation. See details </span><a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#android-social-apps-webview-deep-linking-redirection" target="_blank"><span>here</span></a><span>.</span></p></td></tr></tbody></table>
+<table><tbody><tr><td>Social app</td><td>Android users without app installed</td><td>Android deep linking</td><td>iOS users without app installed</td><td>iOS deep linking</td></tr><tr><td><strong>Facebook</strong> (including boosted posts)</td><td><span>✓\*\*†† </span></td><td><span>✓\*\*††</span></td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Facebook Messenger</strong></td><td><span>✓\*\*†† </span></td><td><span>✓\*\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Snapchat</strong></td><td><span>✓†† </span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>Instagram</strong></td><td><span>✓†† </span></td><td><span>✓††</span></td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>LinkedIn</strong></td><td><span>✓</span></td><td><span>✓\*\*</span></td><td><span>✓</span></td><td><span>✓\*</span></td></tr><tr><td><strong>Reddit</strong></td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td><strong>Slack</strong></td><td><span>✓</span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓\*</span> </td></tr><tr><td><strong>X (formerly Twitter)</strong></td><td><span>✓</span></td><td><span>✓\*</span> </td><td><span>✓</span></td><td><span>✓^</span> </td></tr><tr><td><strong>WeChat</strong></td><td><span>✓† </span></td><td><span>✓† </span></td><td><span>✓\*</span></td><td><span>✓\*† </span></td></tr><tr><td><strong>WhatsApp</strong></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td><td><span>✓</span></td></tr><tr><td colspan="5"><p>\* If <a href="./onelink-troubleshooting-and-faq#which-operating-systems-allow-uri-schemes-to-open-the-app">URI scheme</a>, or a <a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page" target="_blank">social app landing page</a> set up. <strong>Note</strong>: For Facebook and Facebook Messenger, if both URI scheme and a Social app landing page are set up, the Social app landing page doesn't display.</p><p>\*\* Must have URI scheme.</p><p>^ Must have social app landing page with Universal Links setup.</p><p><span>†</span> User may be prompted to open the link in an external browser.</p><p><span>†† Android social apps WebView deep linking redirection limitation. See details </span><a href="./create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#android-social-apps-webview-deep-linking-redirection" target="_blank"><span>here</span></a><span>.</span></p></td></tr></tbody></table>
 
 </Accordion>
 
@@ -570,7 +577,7 @@ AppsFlyer supports Google Parallel Tracking and Meta Dynamic paid social apps.
 
 <Accordion title="Can I use OneLink with ad networks (paid)?">
 
-**Yes,** but note that OneLink is mainly used with owned media, not with ad networks. This is because ad networks usually advertise in apps (which means they know the user's platform, device ID, and so on), app and platform-specific attribution links suffice, so using OneLink isn't necessary. However, for cases in which ad networks don't know the user platform in advance (for example, when they run email or SMS campaigns themselves), OneLink can be the solution.
+**Yes,** but note that OneLink is mainly used with owned media, not with ad networks. This is because ad networks usually advertise in apps (which means they know the user's platform, device ID, and so on), app and platform-specific attribution links suffice, so using OneLink isn't necessary. However, for cases in which ad networks don't know the user platform in advance (for example, when they run email or SMS campaigns themselves), OneLink can be the solution.
 
 <div id="important" />
 
@@ -613,7 +620,7 @@ If you do not want to use Social app landing pages, you can use URI schemes as a
   * **Recommended:** Configure a <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page">Social app landing page</Anchor>. The Clustered Poster and ShowAndTell templates work best. In addition to the Social landing page, we recommend setting a URI scheme in your OneLink template.
   * Use a URI scheme and [forced deep linking](/docs/onelink-troubleshooting-and-faq#forced-deep-linking) when using OneLinks on Instagram. Be sure to keep the following considerations in mind the following when using `af_force_deeplink=true` with OneLink on Instagram:
 
-| App installed? | Click has af\_force\_deeplink=true? | Result |
+| App installed? | Click has af\_force\_deeplink=true? | Result |
 | --- | --- | --- |
 | No | Yes | Click opens the app store |
 | No | No | Click opens the app store |
@@ -677,10 +684,10 @@ If you're not fully convinced, why not test it?
 
 1. <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink">Create a OneLink link</Anchor> (called Link1) to use with social media apps. Don't set the Social app landing page for this link.
 2. Add the **af\_adset** attribution parameter.
-3. Add the **af\_ad** attribution parameter with the value "no lp".
+3. Add the **af\_ad** attribution parameter with the value "no lp".
 4. Test Link1 outside of social media apps, and verify the link works and launches your app correctly.
 5. Duplicate Link1 and call it Link2.
-6. Change the **af\_ad** attribution parameter value to "using lp".
+6. Change the **af\_ad** attribution parameter value to "using lp".
 7. <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#social-app-landing-page">Create the Social app landing page</Anchor> for Link2 only.
 8. Publish 2 different posts in the **same** social media app, using Link1 and Link2.  
    Don't worry about the different number of clicks each link produces. The important KPI is the final conversion rate of each link.
@@ -693,7 +700,7 @@ If you're not fully convinced, why not test it?
 
 <Accordion title="How can I bypass the app selection dialog?">
 
-If you see an app selection dialog when testing your OneLinks, make sure to <Anchor target="_blank" href="https://developer.android.com/studio/publish/app-signing">sign your app</Anchor>, even if it's a <Anchor target="_blank" href="https://developer.android.com/studio/publish/app-signing#debug-mode">debug app.</Anchor> The certificate you use to sign the app is the same certificate you use to <Anchor target="_blank" href="https://dev.appsflyer.com/docs/initial-setup-for-deep-linking-and-deferred-deep-linking#generating-a-sha256-fingerprint">generate the SHA256 fingerprint</Anchor> when configuring OneLink for App Links.
+If you see an app selection dialog when testing your OneLinks, make sure to <Anchor target="_blank" href="https://developer.android.com/studio/publish/app-signing">sign your app</Anchor>, even if it's a <Anchor target="_blank" href="https://developer.android.com/studio/publish/app-signing#debug-mode">debug app.</Anchor> The certificate you use to sign the app is the same certificate you use to <Anchor target="_blank" href="https://dev.appsflyer.com/docs/initial-setup-for-deep-linking-and-deferred-deep-linking#generating-a-sha256-fingerprint">generate the SHA256 fingerprint</Anchor> when configuring OneLink for App Links.
 
 </Accordion>
 
