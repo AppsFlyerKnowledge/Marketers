@@ -189,7 +189,7 @@ Aunque AppsFlyer envía todos los eventos, OneSignal no cuenta las instalaciones
 Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes datos a OneSignal para cada instalación orgánica y no orgánica:
 
 - Media source
-- Campaign name
+- Nombre de la campaña
 - ID de dispositivos
 - Nombre de la app
 
