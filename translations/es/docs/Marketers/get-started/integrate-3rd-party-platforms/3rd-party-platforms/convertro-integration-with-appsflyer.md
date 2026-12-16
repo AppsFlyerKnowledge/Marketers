@@ -135,7 +135,7 @@ Una vez guardada esta configuración, AppsFlyer empieza a enviar los siguientes 
 - Parámetros de Convertro
 - ID de dispositivo para Android y iOS
 - Fuente de medios
-- Campaign name
+- Nombre de la campaña
 - Hora del clic
 - IP del usuario
 - Agente de usuario
