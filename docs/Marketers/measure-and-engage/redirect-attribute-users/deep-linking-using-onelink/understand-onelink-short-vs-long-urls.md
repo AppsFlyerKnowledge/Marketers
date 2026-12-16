@@ -18,16 +18,15 @@ x-zendesk:
   locale: en-us
   section: Deep linking using OneLink
   section_id: 6551203111057
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360017132597-Understand-OneLink-short-vs-long-URLs
+  url: https://support.appsflyer.com/hc/en-us/articles/360017132597-Understand-OneLink-short-vs-long-URLs
 ---
-> **At a glance:** Understand the difference between OneLink short and long URLs, and how to create long URLs outside of AppsFlyer.
+> **At a glance:** Understand the difference between OneLink short and long URLs, follow the short link policy, and learn how to create long URLs outside of AppsFlyer.
 
 <div id="about-onelink-links" />
 
 ## **About OneLink links**
 
-* Work across all media marketing channels to redirect users to either: 
+* Work across all media marketing channels to redirect users to either: 
   * The correct URL/app store.
   * Open the app, and then deep link users to a specific in-app activity.
 * Can support brand customization. Meaning the URL has your <Anchor target="_blank" href="/marketers/docs/brand-onelink-with-your-domain">brand domain</Anchor>, instead of the OneLink subdomain.
@@ -36,7 +35,7 @@ x-zendesk:
   * Long URLs:
     * Can be created in the AppsFlyer UI or outside of AppsFlyer.
     * Contain any parameters you want.
-    * Can be used to generate a large number of OneLink custom links by applying your own simple formulas in a spreadsheet.   
+    * Can be used to generate a large number of OneLink custom links by applying your own simple formulas in a spreadsheet.   
       **Notes**:
       * Links created in a spreadsheet are not visible (and cannot be edited) in any AppsFlyer UI.
       * This spreadsheet method is different from <Anchor target="_blank" href="/marketers/docs/perform-onelink-bulk-actions-via-csv">Perform OneLink bulk actions via CSV</Anchor>, which creates bulk short URLs.
@@ -52,6 +51,44 @@ x-zendesk:
 * Updating parameters in the OneLink short URL within the AppsFlyer dashboard does not change the shortlink ID, so there’s no need to replace or redistribute the URL or any associated QR codes, even if already in use.
 * AppsFlyer seamlessly applies the updated parameters for attribution and reporting, ensuring the QR code remains functional and automatically reflects the changes.
 
+## Short link policy
+
+Use OneLink short links (short URLs) only for the permitted use cases below, and make sure they meet the technical specifications.
+
+### Permitted use cases
+
+Use short links for the following:
+
+* QR codes
+* Print and out-of-home (OOH) media
+* Influencer, creator, and social media posts, including paid social
+* Re-engagement through marketing automation platforms, such as email, push notifications, SMS, and in-app messages
+* User referral and invite programs
+* Calls to action (CTAs) on non-clickable audio and video units (Connected TV and podcasts)
+
+### Technical specifications
+
+Make sure your short links meet the following requirements:
+
+* Clicks must come from the end user's device only.
+* Server-side short link clicks are strictly prohibited.
+* Short links must not contain appended device identifiers.
+* A high number of short link clicks from the same end user device is treated as server-side activity.
+
+<Accordion title="How a short link resolves on click">
+
+A short link carries no parameters in the URL. When someone clicks it, the click goes to AppsFlyer. AppsFlyer looks up the parameters stored for the link, such as media source, campaign, and deep link. It records the click, and then sends the user to the store, the app, or a web page.
+
+The click triggers both the lookup and the attribution.
+
+</Accordion>
+
+<Accordion title="Affiliate marketing">
+
+We recommend that you use a dedicated <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#create-a-onelink-template">OneLink template</Anchor> when you distribute OneLinks (short and long URLs) to affiliates.
+
+</Accordion>
+
 <div id="procedures" />
 
 ## Procedures
@@ -64,7 +101,7 @@ x-zendesk:
    * OneLink template domain: `yourbrand.onelink.me`
    * Template ID: `1a6f`
    * OneLink base URL: `yourbrand.onelink.me/1a6f`
-   * Branded domain example: `yourbrand.com/1a6f`
+   * Branded domain example: `yourbrand.com/1a6f`
 3. Append a `?` to the URL, followed by any parameters you want to add.
    * See <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters">list of AppsFlyer parameters</Anchor>.
    * To add more than one parameter, use `&`.  
