@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: Deep linking using OneLink
   section_id: 6551203111057
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360001250345-Use-OneLink-API-to-create-links-in-large-scale-campaigns
+  url: https://support.appsflyer.com/hc/en-us/articles/360001250345-Use-OneLink-API-to-create-links-in-large-scale-campaigns
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -60,7 +59,7 @@ OneLink API is a premium feature that lets you turn any owned channel into a dir
 
 1. Generate the <Anchor target="_blank" href="/marketers/docs/managing-appsflyer-tokens#token-types">OneLink API token</Anchor> (Admin permissions needed).
 2. <Anchor target="_blank" href="/marketers/docs/create-a-onelink-template#create-a-onelink-template">Create a OneLink template</Anchor>.
-3. Copy the Template ID.   
+3. Copy the Template ID.   
    <Image align="center" alt="" src="https://files.readme.io/b25f9c4dfe6f4a5a39e9b0a4d1b82d68330f8c0853248284564ac46c72d4d423-360019487418.jpg" />
 4. Share the template ID and API token with the developer and have them follow these <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/onelinkapi_v2_overview">instructions</Anchor>.
 
@@ -68,9 +67,9 @@ OneLink API is a premium feature that lets you turn any owned channel into a dir
 
 ## **Dashboard**
 
-The OneLink API dashboard provides a view of your daily, monthly, and three-month API usage. This helps you monitor your consumption against the monthly quota limit. 
+The OneLink API dashboard provides a view of your daily, monthly, and three-month API usage. This helps you monitor your consumption against the monthly quota limit. 
 
-**To view the OneLink API dashboard**: 
+**To view the OneLink API dashboard**: 
 
 In AppsFlyer, from the side menu, select **Engage** > **OneLink API**.
 
@@ -130,5 +129,6 @@ This section lists some of the key OneLink API traits and limitations. See a <An
 | --- | --- |
 | API quota limit | <ul><li>The limit for using the OneLink API to create, edit, or delete OneLink links is 7.5 million requests per month (UTC timezone), per account.</li><li>POST, PUT, and DELETE requests count towards this limit. GET requests and GET QR requests do not count toward the quota.</li><li>All requests made after exceeding this quota are not served; the API call receives status code 429 with the message "Monthly quota exceeded".</li><li>You can check how much of the quota is used/remaining by either:<br />• Visiting the OneLink API page in the AppsFlyer platform to view usage history from the past 4 months, or<br />• Using the GET quota API to retrieve your current quota status.<br />You can also use the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get-onelink-v2-link-quota">GET quota API</Anchor> to trigger internal alerts when your usage nears your defined threshold.</li></ul> |
 | Link visibility | <ul><li>Links created via the API do not appear in the list of OneLink custom links in the AppsFlyer dashboard.</li></ul>**Best practice:** Save API-created links to a local table, so you can access the links for any future purpose. |
+| Short link policy | Short links that you create with the API must follow the <Anchor target="_blank" href="/marketers/docs/understand-onelink-short-vs-long-urls#short-link-policy">short link policy</Anchor>. |
 
 <div data-zendesk-anchors="onelink-api=about-onelink-api h_01HJR5MAKKNH236MVDZ03X1B1P=about-onelink-api h_01HJR5MAKKTDRPS0WQ44VN594X=example h_01KATK4KWTGSHTW5BEY8TEE5JD=get-started h_01KATKWCPHZB1MKCJ8DVDYZ1B3=dashboard h_01KAGQNZZA0NM19KV29QZ9ZDKP=use-cases h_01KBJ92FSTKCH9KXGWKJAF1DFH=crossplatform-journeys-ctv-desktop-webtoapp h_01KBJ92FST51NKDB465N76EX3M=crmpowered-channels-sms-email-whatsapp h_01KBJ92FST5H7V5S13TZ502VJV=offline-and-qrbased-engagement h_01KBJ92FST4FP4ZES5T643DD3R=referral-and-advocate-sharing h_01KAGQP00QZ2VBE9EY3SNPHGBP=traits-and-limitations" />
