@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: iOS platform
   section_id: 6551263106577
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/115001224823-AppsFlyer-iOS-SDK-release-notes
+  url: https://support.appsflyer.com/hc/en-us/articles/115001224823-AppsFlyer-iOS-SDK-release-notes
 ---
 > **At a glance:** The SDK release notes provide a quick overview of the latest changes to the iOS SDK. Developers looking for more comprehensive details should review <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes">the iOS Release Notes on the Dev Hub</Anchor>.
 
@@ -48,40 +47,488 @@ AppsFlyer distinguishes between **Deprecated** and **End-of-Support** SDK versio
 
 The table below provides release notes for supported iOS SDK versions, including release dates and key updates for developers. For developer information, see <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-sdk">iOS SDK integration guides for developers</Anchor>.
 
-| Version | Release date | Notes |
-| --- | --- | --- |
-| 7.0.4 | 2026-10-27 | <ul><li>Improved handling of Gmail email addresses in the `setUserEmail` API.</li></ul> |
-| 7.0.3 | 2026-10-12 | <ul><li>SDK now supports googleAdManager and cloudX as ad revenue mediation partners.</li><li>Added a net revenue field developers can attach to in-app events, for more precise revenue reporting.</li><li>Reduced the SDK’s memory footprint.</li></ul> |
-| 7.0.1 | 2026-07-22 | <ul><li>Apps can now provide a hashed customer email, phone number, name, and Facebook login ID to the SDK for sharing with ad network partners. The SDK doesn't collect this information itself. The app provides it, and only hashed values are sent, never plain text.</li><li>Removed the `setUserEmails` and `setPhoneNumber` methods. Developers using these must switch to `setUserEmail` and `setUserPhone`</li></ul> |
-| 6.18.1 | 2026-05-25 | <ul><li>Fixed an issue where purchase validation requests from the Purchase Connector that failed due to a network error were permanently lost after the app restarted.</li></ul> |
-| 6.18.0 | 2026-04-21 | <ul><li>Added support for fetching AppTransaction - a representation of an app's download, cryptographically signed by the app store.</li><li>Bug fixes and improvements</li></ul> |
-| 6.17.9 | 2026-03-10 | <ul><li>Fixed an issue where the SDK could get stuck while attempting to fetch ODM data, preventing requests from being sent to the server.</li><li>Fixed an issue where Customer User ID set by the app would not be sent in the install event.</li></ul> |
-| 6.17.8 | 2025-12-03 | <ul><li>New purchase validation API (validate and log purchase) is now generally available.</li></ul> |
-| 6.17.7 | 2025-10-15 | <ul><li>Fixed an issue with fetching data from Google's ICM library</li></ul> |
-| 6.17.6 | 2025-09-21 | <ul><li>Fixed an issue introduced in v6.17.3 that could cause a crash when the SDK attempts to send ICM data to AppsFlyer.</li></ul> |
-| 6.17.5  <br />Deprecated | 2025-09-03 | <ul><li>**This version is deprecated and should not be used.**</li></ul> |
-| 6.17.4  <br />Deprecated | 2025-08-27 | <ul><li>**This version is deprecated and should not be used.**</li><li>Fixed an issue where in rare cases the app would crash when the SDK is initialized.</li></ul> |
-| 6.17.3  <br />Deprecated | 2025-08-21 | <ul><li>**This version is deprecated and should not be used.**</li><li>Updated logic for fetching data from Google's ICM library to improve accuracy.</li></ul> |
-| 6.17.2 | 2025-07-15 | <ul><li>Updated the`validateAndLogInAppPurchase` API (beta)</li><li>Improved handling of Apple Search Ads (ASA) tokens for apps that collect ATT (AppTrackingTransparency) consent.</li></ul> |
-| 6.17.1 | 2025-06-24 | <ul><li>Added support for <Anchor target="_blank" href="https://support.google.com/google-ads/answer/16203286">Google Integrated Conversion</Anchor> (ICM) measurement.</li><li>Fixed an issue causing an App Store login popup to appear when running the SDK in a development environment.</li></ul> |
-| 6.17.0 | 2025-04-23 | <ul><li>Stability and performance improvements</li></ul> |
-| 6.16.2 | 2025-03-10 | <ul><li>Technical update required to release this version into plugins</li></ul> |
-| 6.16.1 | 2025-02-18 | <ul><li>Updated the API for manually sending DMA Consent data to AppsFlyer.</li></ul> |
-| 6.16.0 | 2025-01-19 | <ul><li>Added support for Apple’s StoreKit 2 APIs for Subscription and In-App Purchase reporting through the Purchase Connector. This feature is currently in closed beta.</li></ul> |
-| 6.15.3 | 2024-09-23 | SDK Maintenance |
-| 6.15.2 | 2024-08-28 | <ul><li>Fixed an issue with event transmission in the Purchase Connector. This fix does not affect any production versions of the Purchase Connector and is related to its update to version 6.15.x.</li></ul> |
-| 6.15.1 | 2024-08-19 | <ul><li>Fixed an issue with Reinstall Detection that occurred when two or more apps from the same vendor were installed on the device.</li></ul> |
-| 6.15.0 | 2024-08-06 | <ul><li>Added the `logAdRevenue` API to send ad revenue data to AppsFlyer. **Note:** Starting with this version, the AdRevenue Connector should no longer be used; it must be replaced by the `logAdRevenue`method. For more details, see [here](https://dev.appsflyer.com/hc/docs/ad-revenue-2).</li><li>Made internal updates related to the Purchase Connector. Apps that use the Purchase Connector and update to this SDK release must also update their Purchase Connector to v6.15.0.</li></ul> |
-| 6.14.6  <br />End of support:  <br />2027-03-08 | 2024-07-24 | <ul><li>Fixed an issue where the SDK was making redundant calls to the `getConversionData` API (GCD) when starting a new session; this does not impact measurement.</li></ul> |
-| 6.14.5  <br />End of support:  <br />2027-03-08 | 2024-07-03 | <ul><li>Fixed an issue where the SDK would send the manual consent data that had been set by the app, even if the code for sending the manual consent had been removed.</li></ul> |
-| 6.14.4  <br />End of support:  <br />2027-03-08 | 2024-06-10 | <ul><li>Updated Privacy Manifest for the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">Strict-Mode  SDK</Anchor>.</li></ul> |
-| 6.14.3  <br />End of support:  <br />2027-03-08 | 2024-04-26 | <ul><li>Fixed automated merging of the Privacy Manifest for apps utilizing Cocoapods.</li></ul> |
-| 6.14.2  <br />End of support:  <br />2027-03-08 | 2024-04-19 | SDK Maintenance |
-| 6.14.1  <br />End of support:  <br />2027-03-08 | 2024-04-18 | <ul><li>Added support for the updated Purchase Validation flow. This feature is currently in closed beta. Learn more.</li></ul> |
-| 6.14.0  <br />End of support:  <br />2027-03-08 | 2024-04-07 | <ul><li>Added Privacy Manifest support. <Anchor target="_blank" href="/marketers/docs/implement-privacy-manifest-in-your-app">Learn more about the Privacy Manifest in AppsFlyer</Anchor>.</li><li>Added an XCFramework signature to the SDK, allowing developers using Xcode 15 to validate the SDK’s origin and authenticity.</li></ul> |
-| 6.13.2  <br />End of support:  <br />2027-03-08 | 2024-03-26 | <ul><li>Fixed an issue that was causing the release of apps using SPM in Xcode 15.3 to fail. See the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes#version-6132">developer release notes</Anchor> for more information.</li></ul> |
-| 6.13.1  <br />End of support:  <br />2027-03-08 | 2024-03-05 | <ul><li>Fixed an issue with sending consent data for non-GDPR users in a CMP consent flow (DMA).</li></ul> |
-| 6.13.0   <br />End of support:  <br />2027-03-08 | 2024-02-08 | <ul><li>Added support for Google's new EU consent policy</li></ul> |
+<Table>
+  <thead>
+    <tr>
+      <th>
+        Version
+      </th>
+
+      <th>
+        Release date
+      </th>
+
+      <th>
+        Notes
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        7.1.0
+      </td>
+
+      <td>
+        2026-12-08
+      </td>
+
+      <td>
+        - Added Manual Deferred Deep Linking, which lets the app decide when to trigger the Deferred Deep Linking request from the SDK, instead of it being sent automatically.
+        - Added adapter APIs for plugin integrations, used by the Adobe and Segment SDK adapters released with this version.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.4
+      </td>
+
+      <td>
+        2026-10-27
+      </td>
+
+      <td>
+        <ul><li>Improved handling of Gmail email addresses in the `setUserEmail` API.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.3
+      </td>
+
+      <td>
+        2026-10-12
+      </td>
+
+      <td>
+        <ul><li>SDK now supports googleAdManager and cloudX as ad revenue mediation partners.</li><li>Added a net revenue field developers can attach to in-app events, for more precise revenue reporting.</li><li>Reduced the SDK’s memory footprint.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.1
+      </td>
+
+      <td>
+        2026-07-22
+      </td>
+
+      <td>
+        <ul><li>Apps can now provide a hashed customer email, phone number, name, and Facebook login ID to the SDK for sharing with ad network partners. The SDK doesn't collect this information itself. The app provides it, and only hashed values are sent, never plain text.</li><li>Removed the `setUserEmails` and `setPhoneNumber` methods. Developers using these must switch to `setUserEmail` and `setUserPhone`</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.18.1
+      </td>
+
+      <td>
+        2026-05-25
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue where purchase validation requests from the Purchase Connector that failed due to a network error were permanently lost after the app restarted.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.18.0
+      </td>
+
+      <td>
+        2026-04-21
+      </td>
+
+      <td>
+        <ul><li>Added support for fetching AppTransaction - a representation of an app's download, cryptographically signed by the app store.</li><li>Bug fixes and improvements</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.9
+      </td>
+
+      <td>
+        2026-03-10
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue where the SDK could get stuck while attempting to fetch ODM data, preventing requests from being sent to the server.</li><li>Fixed an issue where Customer User ID set by the app would not be sent in the install event.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.8
+      </td>
+
+      <td>
+        2025-12-03
+      </td>
+
+      <td>
+        <ul><li>New purchase validation API (validate and log purchase) is now generally available.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.7
+      </td>
+
+      <td>
+        2025-10-15
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue with fetching data from Google's ICM library</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.6
+      </td>
+
+      <td>
+        2025-09-21
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue introduced in v6.17.3 that could cause a crash when the SDK attempts to send ICM data to AppsFlyer.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.5  <br />Deprecated
+      </td>
+
+      <td>
+        2025-09-03
+      </td>
+
+      <td>
+        <ul><li>**This version is deprecated and should not be used.**</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.4  <br />Deprecated
+      </td>
+
+      <td>
+        2025-08-27
+      </td>
+
+      <td>
+        <ul><li>**This version is deprecated and should not be used.**</li><li>Fixed an issue where in rare cases the app would crash when the SDK is initialized.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.3  <br />Deprecated
+      </td>
+
+      <td>
+        2025-08-21
+      </td>
+
+      <td>
+        <ul><li>**This version is deprecated and should not be used.**</li><li>Updated logic for fetching data from Google's ICM library to improve accuracy.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.2
+      </td>
+
+      <td>
+        2025-07-15
+      </td>
+
+      <td>
+        <ul><li>Updated the`validateAndLogInAppPurchase` API (beta)</li><li>Improved handling of Apple Search Ads (ASA) tokens for apps that collect ATT (AppTrackingTransparency) consent.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.1
+      </td>
+
+      <td>
+        2025-06-24
+      </td>
+
+      <td>
+        <ul><li>Added support for <Anchor target="_blank" href="https://support.google.com/google-ads/answer/16203286">Google Integrated Conversion</Anchor> (ICM) measurement.</li><li>Fixed an issue causing an App Store login popup to appear when running the SDK in a development environment.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.0
+      </td>
+
+      <td>
+        2025-04-23
+      </td>
+
+      <td>
+        <ul><li>Stability and performance improvements</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.2
+      </td>
+
+      <td>
+        2025-03-10
+      </td>
+
+      <td>
+        <ul><li>Technical update required to release this version into plugins</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.1
+      </td>
+
+      <td>
+        2025-02-18
+      </td>
+
+      <td>
+        <ul><li>Updated the API for manually sending DMA Consent data to AppsFlyer.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.0
+      </td>
+
+      <td>
+        2025-01-19
+      </td>
+
+      <td>
+        <ul><li>Added support for Apple’s StoreKit 2 APIs for Subscription and In-App Purchase reporting through the Purchase Connector. This feature is currently in closed beta.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.3
+      </td>
+
+      <td>
+        2024-09-23
+      </td>
+
+      <td>
+        SDK Maintenance
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.2
+      </td>
+
+      <td>
+        2024-08-28
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue with event transmission in the Purchase Connector. This fix does not affect any production versions of the Purchase Connector and is related to its update to version 6.15.x.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.1
+      </td>
+
+      <td>
+        2024-08-19
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue with Reinstall Detection that occurred when two or more apps from the same vendor were installed on the device.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.0
+      </td>
+
+      <td>
+        2024-08-06
+      </td>
+
+      <td>
+        <ul><li>Added the `logAdRevenue` API to send ad revenue data to AppsFlyer. **Note:** Starting with this version, the AdRevenue Connector should no longer be used; it must be replaced by the `logAdRevenue`method. For more details, see [here](https://dev.appsflyer.com/hc/docs/ad-revenue-2).</li><li>Made internal updates related to the Purchase Connector. Apps that use the Purchase Connector and update to this SDK release must also update their Purchase Connector to v6.15.0.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.6  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-07-24
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue where the SDK was making redundant calls to the `getConversionData` API (GCD) when starting a new session; this does not impact measurement.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.5  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-07-03
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue where the SDK would send the manual consent data that had been set by the app, even if the code for sending the manual consent had been removed.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.4  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-06-10
+      </td>
+
+      <td>
+        <ul><li>Updated Privacy Manifest for the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-ios-sdk#strict-mode-sdk">Strict-Mode  SDK</Anchor>.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.3  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-26
+      </td>
+
+      <td>
+        <ul><li>Fixed automated merging of the Privacy Manifest for apps utilizing Cocoapods.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.2  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-19
+      </td>
+
+      <td>
+        SDK Maintenance
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.1  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-18
+      </td>
+
+      <td>
+        <ul><li>Added support for the updated Purchase Validation flow. This feature is currently in closed beta. Learn more.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.0  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-07
+      </td>
+
+      <td>
+        <ul><li>Added Privacy Manifest support. <Anchor target="_blank" href="/marketers/docs/implement-privacy-manifest-in-your-app">Learn more about the Privacy Manifest in AppsFlyer</Anchor>.</li><li>Added an XCFramework signature to the SDK, allowing developers using Xcode 15 to validate the SDK’s origin and authenticity.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.13.2  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-03-26
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue that was causing the release of apps using SPM in Xcode 15.3 to fail. See the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ios-release-notes#version-6132">developer release notes</Anchor> for more information.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.13.1  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-03-05
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue with sending consent data for non-GDPR users in a CMP consent flow (DMA).</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.13.0   <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-02-08
+      </td>
+
+      <td>
+        <ul><li>Added support for Google's new EU consent policy</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 <div id="unsupported-sdk-versions" />
 
