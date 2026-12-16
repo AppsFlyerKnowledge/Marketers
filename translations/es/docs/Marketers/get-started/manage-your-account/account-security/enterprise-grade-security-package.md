@@ -378,7 +378,7 @@ Acceso a pistas de auditoría completas con retención de registros de 180 días
 
 #### ¿Esto reemplaza las funciones de seguridad estándar?
 
-No. N.º El paquete de seguridad de nivel empresarial agrega capacidades avanzadas además de las funciones de seguridad estándar. Obtén controles, automatización y visibilidad mejorados al tiempo que mantienes todas las protecciones de seguridad existentes.
+N.º N.º El paquete de seguridad de nivel empresarial agrega capacidades avanzadas además de las funciones de seguridad estándar. Obtén controles, automatización y visibilidad mejorados al tiempo que mantienes todas las protecciones de seguridad existentes.
 
 <div id="how-quickly-can-i-implement-these-security-controls" />
 
