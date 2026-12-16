@@ -72,8 +72,10 @@ Make sure your short links meet the following requirements:
 
 * Clicks must come from the end user's device only.
 * Server-side short link clicks are strictly prohibited.
-* Short links must not contain appended device identifiers.
+* Short links must not contain appended device identifier parameters or server-to-server (S2S) parameters.
 * A high number of short link clicks from the same end user device is treated as server-side activity.
+
+Device identifier parameters are the <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters#android-specific-parameters">Android-specific parameters</Anchor> and <Anchor target="_blank" href="/marketers/docs/about-link-structure-and-parameters#ios-specific-parameters">iOS-specific parameters</Anchor>. S2S parameters are the parameters marked as server-to-server in the same article.
 
 <Accordion title="How a short link resolves on click">
 
