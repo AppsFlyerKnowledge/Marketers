@@ -101,7 +101,7 @@ Una vez que hayas guardado la configuración, AppsFlyer envía los siguientes da
 - ID de usuario
 - Tiempo de instalación
 - Fuente de medios
-- Campaign name
+- Nombre de la campaña
 
 <div id="note" />
 
