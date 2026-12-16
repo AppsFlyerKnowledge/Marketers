@@ -102,7 +102,7 @@ Una vez que hayas completado la configuración, AppsFlyer envía los siguientes 
 
 - ID de dispositivo (IDFA / Google Advertising ID)
 - Fuente de medios
-- Campaign name
+- Nombre de la campaña
 
 Haga clic en **Guardar**.
 
