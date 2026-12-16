@@ -74,7 +74,7 @@ No, la DCP es gratuita para las marcas que colaboran con las CMN.
 
 <Accordion title="Do I need to review or consider new Terms of Service before joining the Brands Directory?">
 
-No. N.º Una vez que te unas al Directorio de marcas, nos permitirá facilitar la conexión con CMN que puedan encajar bien contigo. Después de unirte, puedes trabajar directamente con la red como lo haces con otras redes.
+N.º N.º Una vez que te unas al Directorio de marcas, nos permitirá facilitar la conexión con CMN que puedan encajar bien contigo. Después de unirte, puedes trabajar directamente con la red como lo haces con otras redes.
 
 </Accordion>
 
