@@ -23,8 +23,7 @@ x-zendesk:
   locale: en-us
   section: SDK integration planning
   section_id: 6551182964369
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360001559405-Testing-the-SDK-integration-for-marketers
+  url: https://support.appsflyer.com/hc/en-us/articles/360001559405-Testing-the-SDK-integration-for-marketers
 ---
 > **At a glance:** Test your Android or iOS app integration with AppsFlyer.
 
@@ -32,11 +31,13 @@ x-zendesk:
 
 ## Overview
 
-After the SDK integration is complete you can verify that the SDK is communicating successfully with AppsFlyer servers. Marketers can choose between two testing methods:
+After the SDK integration is complete, you can verify that the SDK is communicating successfully with AppsFlyer servers. Marketers can choose between two testing methods:
 
 * Testing using the **SDK Integration Test** page that enables you to:
-  * <Image alt="" src="https://files.readme.io/16b90e430d7beea0eaa1530130d094d590c0a202f6c6ad298a88aac9508fee7a-31828933593745.png" width="30px" /> [View events in real-time](#view-live-events) as they occur in your tested app.
-  * [Test non-organic install](#h_01HYX9R15931HJEA06SY3K47W5)
+  * <Image src="https://files.readme.io/16b90e430d7beea0eaa1530130d094d590c0a202f6c6ad298a88aac9508fee7a-31828933593745.png" width="30px" />
+
+    [View events in real-time](#view-live-events) as they occur in your tested app.
+  * [Test non-organic install](https://support.appsflyer.com/marketers/docs/testing-the-sdk-integration-for-marketers#af-accordion-2)
   * [Test deep links (retargeting)](#h_01HYX9R159DDNJW53AWTWT4C2Z)
 * [Test using attribution links.](#testing-using-attribution-links)
 
