@@ -20,7 +20,7 @@ import re
 import subprocess
 from datetime import datetime, timezone
 
-FIELD = "updated"
+FIELD = "edited_at"
 BOT_MARKER = "date-stamp-bot"  # must match the commit message in the workflow
 FRONTMATTER = re.compile(
     r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", re.DOTALL
