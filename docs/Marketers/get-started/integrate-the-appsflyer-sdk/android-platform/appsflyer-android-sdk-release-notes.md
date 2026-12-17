@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: Android platform
   section_id: 6551190827921
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/115001256006-AppsFlyer-Android-SDK-release-notes
+  url: https://support.appsflyer.com/hc/en-us/articles/115001256006-AppsFlyer-Android-SDK-release-notes
 ---
 > **At a glance:** Check out the SDK release notes for a quick overview of the latest changes to the Android SDK. Developers looking for more comprehensive details should review <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-release-notes">the Android Release Notes on the Dev Hub</Anchor>.
 
@@ -48,31 +47,364 @@ AppsFlyer distinguishes between **Deprecated** and **End-of-Support** SDK versio
 
 The table below provides release notes for supported Android SDK versions, including release dates and key updates for developers. For developer information, see <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/android-sdk">Android SDK integration guide for developers</Anchor>.
 
-| Version | Release date | Notes |
-| --- | --- | --- |
-| 7.0.4 | 2026-10-26 | <ul><li>Improved handling of Gmail email addresses in the `setUserEmail` API</li></ul> |
-| 7.0.2 | 2026-10-19 | <ul><li>Added ad revenue reporting support for two new ad mediation partners - Google Ad Manager and CloudX.</li><li>Added a new event parameter for reporting net revenue.</li><li>Stability and performance improvements.</li></ul> |
-| 7.0.1 | 2026-07-22 | <ul><li>Apps can now provide a hashed customer email, phone number, name, and Facebook login ID to the SDK for sharing with ad network partners. The SDK doesn't collect this information itself. The app provides it, and only hashed values are sent, never plain text.</li><li>Removed the `setUserEmails` and `setPhoneNumber` methods. Developers using these must switch to `setUserEmail` and `setUserPhone`</li></ul> |
-| 6.18.1 | 2026-05-25 | <ul><li>Fixed an issue in the Purchase Connector where purchase validations that failed due to connectivity problems were cached and not retried, which could result in missing purchase data.</li></ul> |
-| 6.18.0 | 2026-03-17 | <ul><li>Stability improvements and fixes.</li></ul> |
-| 6.17.6 | 2026-03-11 | <ul><li>Fixed an issue where the value of AF\_STORE set by the app was not being sent by the SDK.</li></ul> |
-| 6.17.5 | 2025-11-26 | <ul><li>Stability improvements and fixes.</li><li>New purchase validation API (validate and log purchase) is now generally available.</li></ul> |
-| 6.17.4 | 2025-10-15 | <ul><li>Updated the integration between the SDK and the Advanced Security Module. This version is compatible with Security Module v2.0.0 and above.</li><li>If you are using the Advanced Security Module and would like to update the SDK to v6.17.4 - you must update the Security Module to v2.0.0 as well.</li></ul> |
-| 6.17.3 | 2025-08-18 | <ul><li>Technical update: Stability and performance improvements.</li></ul> |
-| 6.17.2 | 2025-08-05 | <ul><li>Technical update: Updated to targetSDKVersion 35</li></ul> |
-| 6.17.1 | 2025-07-28 | <ul><li>Updated the `validateAndLogInAppPurchase` API for in-app purchase validation API (currently in Beta)</li><li>Added integration with Google Play Integrity API  to enable device‑integrity verification through Google Play</li></ul> |
-| 6.17.0 | 2025-04-24 | <ul><li>Added support for collecting AppSet ID. See <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#collecting-appset-id">developer instructions</Anchor>.</li></ul> |
-| 6.16.2 | 2025-03-02 | <ul><li>Fixed an issue that could cause build errors when integrating the SDK.</li></ul> |
-| 6.16.1 | 2025-02-17 | <ul><li>Updated the API for manually sending DMA Consent data to AppsFlyer.</li></ul> |
-| 6.16.0 | 2024-12-17 | <ul><li>Added support for Samsung preload attribution. <Anchor target="_blank" href="/marketers/docs/set-up-appsflyer-preload-referrer-attribution#samsung-preload-referrer">Learn more</Anchor>.</li><li>Added support for revenue measurement in the Privacy Sandbox attribution API (closed beta).</li><li>Updated Dexguard to v9.8.12 to resolve stability issues and enhance security.</li></ul> |
-| 6.15.2 | 2024-10-10 | <ul><li>Stability improvements and fixes</li><li>Internal updates related to Privacy Sandbox Attribution API</li></ul> |
-| 6.15.1 | 2024-08-28 | Versions upgrade:<ul><li>targetSDKVersion: v34</li><li>Gradle: v8.7</li><li>Java: v17</li></ul> |
-| 6.15.0 | 2024-07-31 | <ul><li>Added the `logAdRevenue` method to send ad revenue data to AppsFlyer. **Note:** Starting with this version, the AdRevenue Connector should no longer be used; it must be replaced by the `logAdRevenue`method. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue-1">Learn more</Anchor></li></ul> |
-| 6.14.2  <br />End of support:  <br />2027-03-08 | 2024-06-10 | <ul><li>Fixed an issue with fetching Meta Install Referrer on apps built with Unity.</li></ul> |
-| 6.14.1  <br />End of support:  <br />2027-03-08 | 2024-05-29 | SDK maintenance |
-| 6.14.0  <br />End of support:  <br />2027-03-08 | 2024-04-18 | <ul><li>Added support for the updated Purchase Validation flow. This feature is currently in closed beta. Learn more.</li><li>Updated Huawei Referrer integration. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#huawei-install-referrer">Learn more</Anchor>.</li></ul> |
-| 6.13.1  <br />End of support:  <br />2027-03-08 | 2024-04-03 | SDK maintenance |
-| 6.13.0  <br />End of support:  <br />2027-03-08 | 2024-02-08 | <ul><li>Added support for Google's new EU consent policy (DMA)</li></ul> |
+<Table>
+  <thead>
+    <tr>
+      <th>
+        Version
+      </th>
+
+      <th>
+        Release date
+      </th>
+
+      <th>
+        Notes
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        7.1.0
+      </td>
+
+      <td>
+        2026-12-08
+      </td>
+
+      <td>
+        - Added Manual Deferred Deep Linking, which lets the app decide when to trigger the Deferred Deep Linking request from the SDK, instead of it being sent automatically.
+        - Added adapter APIs for plugin integrations, used by the Adobe and Segment SDK adapters released with this version.
+        - Updated the `setCustomerUserId` API so that passing an empty string clears the Customer User ID.
+        - Improved the SDK to retry failed requests once the network connection recovers.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.4
+      </td>
+
+      <td>
+        2026-10-26
+      </td>
+
+      <td>
+        <ul><li>Improved handling of Gmail email addresses in the `setUserEmail` API</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.2
+      </td>
+
+      <td>
+        2026-10-19
+      </td>
+
+      <td>
+        <ul><li>Added ad revenue reporting support for two new ad mediation partners - Google Ad Manager and CloudX.</li><li>Added a new event parameter for reporting net revenue.</li><li>Stability and performance improvements.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        7.0.1
+      </td>
+
+      <td>
+        2026-07-22
+      </td>
+
+      <td>
+        <ul><li>Apps can now provide a hashed customer email, phone number, name, and Facebook login ID to the SDK for sharing with ad network partners. The SDK doesn't collect this information itself. The app provides it, and only hashed values are sent, never plain text.</li><li>Removed the `setUserEmails` and `setPhoneNumber` methods. Developers using these must switch to `setUserEmail` and `setUserPhone`</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.18.1
+      </td>
+
+      <td>
+        2026-05-25
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue in the Purchase Connector where purchase validations that failed due to connectivity problems were cached and not retried, which could result in missing purchase data.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.18.0
+      </td>
+
+      <td>
+        2026-03-17
+      </td>
+
+      <td>
+        <ul><li>Stability improvements and fixes.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.6
+      </td>
+
+      <td>
+        2026-03-11
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue where the value of AF_STORE set by the app was not being sent by the SDK.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.5
+      </td>
+
+      <td>
+        2025-11-26
+      </td>
+
+      <td>
+        <ul><li>Stability improvements and fixes.</li><li>New purchase validation API (validate and log purchase) is now generally available.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.4
+      </td>
+
+      <td>
+        2025-10-15
+      </td>
+
+      <td>
+        <ul><li>Updated the integration between the SDK and the Advanced Security Module. This version is compatible with Security Module v2.0.0 and above.</li><li>If you are using the Advanced Security Module and would like to update the SDK to v6.17.4 - you must update the Security Module to v2.0.0 as well.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.3
+      </td>
+
+      <td>
+        2025-08-18
+      </td>
+
+      <td>
+        <ul><li>Technical update: Stability and performance improvements.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.2
+      </td>
+
+      <td>
+        2025-08-05
+      </td>
+
+      <td>
+        <ul><li>Technical update: Updated to targetSDKVersion 35</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.1
+      </td>
+
+      <td>
+        2025-07-28
+      </td>
+
+      <td>
+        <ul><li>Updated the `validateAndLogInAppPurchase` API for in-app purchase validation API (currently in Beta)</li><li>Added integration with Google Play Integrity API  to enable device‑integrity verification through Google Play</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.17.0
+      </td>
+
+      <td>
+        2025-04-24
+      </td>
+
+      <td>
+        <ul><li>Added support for collecting AppSet ID. See <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#collecting-appset-id">developer instructions</Anchor>.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.2
+      </td>
+
+      <td>
+        2025-03-02
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue that could cause build errors when integrating the SDK.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.1
+      </td>
+
+      <td>
+        2025-02-17
+      </td>
+
+      <td>
+        <ul><li>Updated the API for manually sending DMA Consent data to AppsFlyer.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.16.0
+      </td>
+
+      <td>
+        2024-12-17
+      </td>
+
+      <td>
+        <ul><li>Added support for Samsung preload attribution. <Anchor target="_blank" href="/marketers/docs/set-up-appsflyer-preload-referrer-attribution#samsung-preload-referrer">Learn more</Anchor>.</li><li>Added support for revenue measurement in the Privacy Sandbox attribution API (closed beta).</li><li>Updated Dexguard to v9.8.12 to resolve stability issues and enhance security.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.2
+      </td>
+
+      <td>
+        2024-10-10
+      </td>
+
+      <td>
+        <ul><li>Stability improvements and fixes</li><li>Internal updates related to Privacy Sandbox Attribution API</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.1
+      </td>
+
+      <td>
+        2024-08-28
+      </td>
+
+      <td>
+        Versions upgrade:<ul><li>targetSDKVersion: v34</li><li>Gradle: v8.7</li><li>Java: v17</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.15.0
+      </td>
+
+      <td>
+        2024-07-31
+      </td>
+
+      <td>
+        <ul><li>Added the `logAdRevenue` method to send ad revenue data to AppsFlyer. **Note:** Starting with this version, the AdRevenue Connector should no longer be used; it must be replaced by the `logAdRevenue`method. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/ad-revenue-1">Learn more</Anchor></li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.2  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-06-10
+      </td>
+
+      <td>
+        <ul><li>Fixed an issue with fetching Meta Install Referrer on apps built with Unity.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.1  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-05-29
+      </td>
+
+      <td>
+        SDK maintenance
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.14.0  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-18
+      </td>
+
+      <td>
+        <ul><li>Added support for the updated Purchase Validation flow. This feature is currently in closed beta. Learn more.</li><li>Updated Huawei Referrer integration. <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/install-android-sdk#huawei-install-referrer">Learn more</Anchor>.</li></ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.13.1  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-04-03
+      </td>
+
+      <td>
+        SDK maintenance
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        6.13.0  <br />End of support:  <br />2027-03-08
+      </td>
+
+      <td>
+        2024-02-08
+      </td>
+
+      <td>
+        <ul><li>Added support for Google's new EU consent policy (DMA)</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 <div id="unsupported-sdk-versions" />
 
