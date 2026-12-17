@@ -18,12 +18,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2018-11-12T14:15:08Z'
-  edited_at: '2026-08-13T12:49:29Z'
   id: 360001559405
   locale: en-us
   section: SDK integration planning
   section_id: 6551182964369
   url: https://support.appsflyer.com/hc/en-us/articles/360001559405-Testing-the-SDK-integration-for-marketers
+edited_at: "2026-12-17T14:40:39Z"
 ---
 > **At a glance:** Test your Android or iOS app integration with AppsFlyer.
 
