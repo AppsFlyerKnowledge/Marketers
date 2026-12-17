@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """
-Stamp an `updated:` field into the frontmatter of Markdown files, using the
+Stamp an `edited_at:` field into the frontmatter of Markdown files, using the
 time of the last real git commit that touched each file.
+
+Also removes the old Zendesk `edited_at:` line inside the `x-zendesk:` block
+of a file that is being stamped, because that old date is no longer true once
+the article has been updated. Files that are not updated keep it.
 
 Loop protection (the workflow pushes its own commits, and ReadMe's sync may
 echo commits back after it ingests them):
   1. Commits whose message contains BOT_MARKER are ignored when looking for
      the last edit, so our own stamp commits never count as edits.
   2. With --base <sha>, a file is skipped unless its content really changed
-     since that commit. "Really changed" ignores the `updated:` line, the
+     since that commit. "Really changed" ignores the `edited_at:` line, the
      order of frontmatter lines and whitespace at the edges, so a sync that
      only re-saves or re-orders a file cannot trigger a new stamp.
 
@@ -48,7 +52,7 @@ def last_real_edit(path):
 
 
 def fingerprint(text):
-    """Content of a file with the `updated:` line and cosmetic differences removed."""
+    """Content of a file with the `edited_at:` line and cosmetic differences removed."""
     text = text.replace("\r\n", "\n")
     m = FRONTMATTER.match(text)
     if not m:
@@ -71,6 +75,20 @@ def really_changed(path, base):
     return fingerprint(old.stdout) != fingerprint(new)
 
 
+def drop_zendesk_edited_at(body):
+    """Remove the old Zendesk edited_at line inside the x-zendesk block."""
+    out, in_block = [], False
+    for ln in body.split("\n"):
+        if re.match(r"""^["']?x-zendesk["']?:[ \t\r]*$""", ln):
+            in_block = True
+        elif in_block and ln.strip() and not ln[0].isspace():
+            in_block = False
+        if in_block and re.match(r"^[ \t]+edited_at:", ln):
+            continue
+        out.append(ln)
+    return "\n".join(out)
+
+
 def stamp(path, ts):
     """Add or update the field. Returns True if the file changed."""
     # newline="" keeps the file's existing line endings untouched
@@ -88,6 +106,7 @@ def stamp(path, ts):
             new_body = existing.sub(line, body, count=1)
         else:
             new_body = body + nl + line
+        new_body = drop_zendesk_edited_at(new_body)
         new_text = text[: m.start(1)] + new_body + text[m.end(1):]
     elif text.startswith("---"):
         print(f"skipped {path}: frontmatter not recognised")
