@@ -40,7 +40,7 @@ def git(*args, check=True):
 def last_real_edit(path):
     """UTC timestamp of the last commit touching `path`, ignoring bot commits."""
     out = git(
-        "log", "-1", "--format=%ct",
+        "log", "-1", "--format=%ct", "--first-parent",
         "--invert-grep", f"--grep={BOT_MARKER}",
         "--", path,
     ).stdout.strip()
