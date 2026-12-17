@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - Audience Segmentation
   created_at: '2020-10-05T06:49:59Z'
-  edited_at: '2026-12-06T09:10:14Z'
   id: 360013960577
   locale: en-us
   section: Audiences
   section_id: 6551336428945
   url: https://support.appsflyer.com/hc/en-us/articles/360013960577-Audiences-partner-connections
+edited_at: "2026-12-17T18:34:30Z"
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
