@@ -19,13 +19,13 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-05-13T19:42:23Z'
-  edited_at: '2023-11-02T10:37:24Z'
   id: 210353513
   locale: en-us
   section: Firebase and Google Tag Manager
   section_id: 6551267006225
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/210353513-Using-Firebase-and-Google-Tag-Manager-with-AppsFlyer-Overview
+edited_at: "2026-12-17T13:14:18Z"
 ---
 > **At a glance:** About sending events reported via Firebase SDK to AppsFlyer using Google Tag Manager.
 
