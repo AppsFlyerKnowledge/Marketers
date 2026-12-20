@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: Preserve user privacy
   section_id: 6551440878097
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/11332840660625-Send-OpenDSR-API-requests
+  url: https://support.appsflyer.com/hc/en-us/articles/11332840660625-Send-OpenDSR-API-requests
 ---
 > **At a glance:** This article is for the use of AppsFlyer clients, often referred to as Advertisers or App Owners, using the Platform to record app use and attribution. App Owners implement OpenDSR (Data Subject Request) API to comply with applicable data protection laws like GDPR (Europe), CCPA (California), LGPD (Brazil), PDPA (Thailand), and PIPA (Korea).
 
@@ -89,272 +88,264 @@ Use the GDPR Requests API as described in this section to implement DSR complian
 App Owners must implement UI changes to their app so that App Users can submit requests. Note that GDPR requests are per single user at one time.
 
 <Accordion title="1. GDPR request">
+  <div id="gdpr-request-flow"></div>
 
-<div id="gdpr-request-flow" />
+  #### GDPR request flow
 
-#### GDPR request flow
+  The GDPR request types, Access, Portability, Erasure, and Rectification, have the following flow:
 
-The GDPR request types, Access, Portability, Erasure, and Rectification, have the following flow:
+  1. **App User** submits a request.
+  2. **The App Owner** constructs the GDPR request (see below) and sends it to AppsFlyer.
+  3. **AppsFlyer** receives the request and responds with a "201 OK" for valid requests.
+  4. **For Access and Portability:** Requests are fulfilled within 8 days.<br />**Note:** This 8-day period begins when the App Owner submits their request. The request status changes to In Progress from pending and will be completed within an additional 6 days, totaling 8 days.<br />**For Erasure and Rectification:**
+     * During the following 48 hours, the request is queued and has a **_pending_** status. The App User may cancel the request.
+     * After 48 hours, the request status changes to **_in_progress._** AppsFlyer sends a **_status change_** postback. At this point, the request can't be canceled.
+     * Within 10 days (see note below), AppsFlyer fulfills the request, and the request status changes to **_completed_**. AppsFlyer sends a status change postback.
 
-1. **App User** submits a request.
-2. **The App Owner** constructs the GDPR request (see below) and sends it to AppsFlyer.
-3. **AppsFlyer** receives the request and responds with a "201 OK" for valid requests.
-4. **For Access and Portability:** Requests are fulfilled within 8 days.  
-   **Note:** This 8-day period begins when the App Owner submits their request. The request status changes to In Progress from pending and will be completed within an additional 6 days, totaling 8 days.  
-   **For Erasure and Rectification:**
-   * During the following 48 hours, the request is queued and has a ***pending*** status. The App User may cancel the request.
-   * After 48 hours, the request status changes to ***in\_progress.*** AppsFlyer sends a ***status change*** postback. At this point, the request can't be canceled.
-   * Within 10 days (see note below), AppsFlyer fulfills the request, and the request status changes to ***completed***. AppsFlyer sends a status change postback.
+       * In the case of _erasure_ or _rectification_, the App User's data is deleted.
+       * In the case of _portability_ or _access,_ the App User's data can be accessed in the AppsFlyer dashboard under **GDPR** or via the Request API (see below).
 
-     * In the case of *erasure* or *rectification*, the App User's data is deleted.
-     * In the case of *portability* or *access,* the App User's data can be accessed in the AppsFlyer dashboard under **GDPR** or via the Request API (see below).
+       **Note:** This 10-day period begins when the App Owner submits their request. After 48 hours, the request status changes to **In Progress** and will be completed within an additional 8 days, totaling 10 days.
 
-     **Note:** This 10-day period begins when the App Owner submits their request. After 48 hours, the request status changes to **In Progress** and will be completed within an additional 8 days, totaling 10 days.
+  <div id="gdpr-request-format"></div>
 
-<div id="gdpr-request-format" />
+  #### GDPR request format
 
-#### GDPR request format
+  A GDPR Request API can be submitted via HTTP POST to the following endpoint:
 
-A GDPR Request API can be submitted via HTTP POST to the following endpoint:
+  ```http
+  https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests
+  ```
 
-```http
-https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests
-```
+  For the API authorization, use the same V2 API token as for Pull API. An admin user can <Anchor target="_blank" href="/marketers/docs/managing-appsflyer-tokens#retrieve-tokens">retrieve the token</Anchor> from the API token page in the dashboard. Add the token into the request header as follows: `'Authorization': 'Bearer %AuthTokenV2%'`
 
-For the API authorization, use the same V2 API token as for Pull API. An admin user can <Anchor target="_blank" href="/marketers/docs/managing-appsflyer-tokens#retrieve-tokens">retrieve the token</Anchor> from the API token page in the dashboard. Add the token into the request header as follows: `'Authorization': 'Bearer %AuthTokenV2%'`
+  <div id="parameters"></div>
 
-<div id="parameters" />
+  #### Parameters
 
-#### Parameters
+  <table><thead><tr><th><strong>Property Name</strong></th><th><strong>Mandatory</strong></th><th><strong>Description</strong></th></tr></thead><tbody><tr><td><strong>subject_request_id</strong></td><td>Yes</td><td>UUID v4 string. Generated by the controller at the time of request submission to a Processor. It can then be used in order to check the status of the request, update or cancel it.</td></tr><tr><td><strong>subject_request_type</strong></td><td>Yes</td><td><p>String value representing the type of GDPR Request. Supported values:</p><ul><li>erasure</li><li>portability</li><li>access</li><li>rectification</li></ul></td></tr><tr><td><strong>subject_identities</strong></td><td>Yes</td><td><ul><li>An array of identity objects defining the requester's identity (see below).</li><li>Each request can contain only one subject identity.</li></ul></td></tr><tr><td><strong>submitted_time</strong></td><td>Yes</td><td><ul><li>RFC 3339 date string of the time of the original request by the data subject</li><li>Timestamps in UTC</li></ul></td></tr><tr><td><strong>property_id</strong></td><td>Yes</td><td><p>String representing the mobile app to which this request is scoped:</p><p><strong>Examples</strong>:</p><ul><li><strong>iOS</strong>: id123456789</li><li><strong>Android</strong>: com.example, com.publishers.name</li><li><strong>Android out-of-store</strong>: com.publisher.name-channel<br/><strong>Note</strong> In some cases, App Owners record out-of-store attribution using the Android Google Play name. In these cases use the regular app name as it displays in the Dashboard.</li></ul></td></tr><tr><td><strong>api_version</strong></td><td>No</td><td>Version string representing the desired version of the GDPR Requests API</td></tr><tr><td><strong>status_callback_urls</strong></td><td>No, but recommended</td><td><ul><li>An array of up to 3 endpoints for status callbacks to be sent to the following request status changes.</li><li>Only HTTPS endpoints are supported.</li><li>Invalid URLs are rejected.</li></ul></td></tr><tr><td rowspan="2"><strong>platform</strong><br/><br/> </td><td>No</td><td>Value is one of the supported DSR platforms:<br/><code>android</code>, <code>ios</code>, <code>web</code>, <code>windowsphone</code></td></tr><tr><td>Yes</td><td><p>For a CTV, PC, or Console platform request, include any of the following platforms:</p><p><code>nativepc</code>, <code>playstation</code>, <code>roku</code>, <code>steam</code>, <code>webos</code>, <br/><code>vidaa</code>,<code>tizen</code>, <code>smartcast</code>, <code>chatgpt</code>, <code>battlenet</code>, <br/><code>quest</code>, <code>switch</code>, <code>xbox</code>, <code>epic</code></p></td></tr></tbody></table>
 
-<table><thead><tr><th><strong>Property Name</strong></th><th><strong>Mandatory</strong></th><th><strong>Description</strong></th></tr></thead><tbody><tr><td><strong>subject_request_id</strong></td><td>Yes</td><td>UUID v4 string. Generated by the controller at the time of request submission to a Processor. It can then be used in order to check the status of the request, update or cancel it.</td></tr><tr><td><strong>subject_request_type</strong></td><td>Yes</td><td><p>String value representing the type of GDPR Request. Supported values:</p><ul><li>erasure</li><li>portability</li><li>access</li><li>rectification</li></ul></td></tr><tr><td><strong>subject_identities</strong></td><td>Yes</td><td><ul><li>An array of identity objects defining the requester's identity (see below).</li><li>Each request can contain only one subject identity.</li></ul></td></tr><tr><td><strong>submitted_time</strong></td><td>Yes</td><td><ul><li>RFC 3339 date string of the time of the original request by the data subject</li><li>Timestamps in UTC</li></ul></td></tr><tr><td><strong>property_id</strong></td><td>Yes</td><td><p>String representing the mobile app to which this request is scoped:</p><p><strong>Examples</strong>:</p><ul><li><strong>iOS</strong>: id123456789</li><li><strong>Android</strong>: com.example, com.publishers.name</li><li><strong>Android out-of-store</strong>: com.publisher.name-channel<br/><strong>Note</strong> In some cases, App Owners record out-of-store attribution using the Android Google Play name. In these cases use the regular app name as it displays in the Dashboard.</li></ul></td></tr><tr><td><strong>api_version</strong></td><td>No</td><td>Version string representing the desired version of the GDPR Requests API</td></tr><tr><td><strong>status_callback_urls</strong></td><td>No, but recommended</td><td><ul><li>An array of up to 3 endpoints for status callbacks to be sent to the following request status changes.</li><li>Only HTTPS endpoints are supported.</li><li>Invalid URLs are rejected.</li></ul></td></tr><tr><td rowspan="2"><strong>platform</strong><br/><br/> </td><td>No</td><td>Value is one of the supported DSR platforms:<br/><code>android</code>, <code>ios</code>, <code>web</code>, <code>windowsphone</code></td></tr><tr><td>Yes</td><td><p>For a CTV, PC, or Console platform request, include any of the following platforms:</p><p><code>nativepc</code>, <code>playstation</code>, <code>roku</code>, <code>steam</code>, <code>webos</code>, <br/><code>vidaa</code>,<code>tizen</code>, <code>smartcast</code>, <code>chatgpt</code>, <code>battlenet</code>, <br/><code>quest</code>, <code>switch</code>, <code>xbox</code>, <code>epic</code></p></td></tr></tbody></table>
+  <div id="subject_identities-objects"></div>
 
-<div id="subject_identities-objects" />
+  #### Subject_identities objects
 
-#### Subject\_identities objects
+  | Object type     | **Mandatory** | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+  | --------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | identity_type   | Yes           | <ul><li>The identity type in string format for `android`, `ios`, `web`, `windowsphone` platforms are any of the following:<ul><li>ios_advertising_id</li><li>android_advertising_id</li><li>fire_advertising_id</li><li>microsoft_advertising_id</li><li>appsflyer_id</li><li>customer_user_id (CUID)</li></ul></li></ul><ul><li>For `CTV`, `PC`, and `Console`platforms only the following:<ul><li>appsflyer_id</li><li>customer_user_id (CUID)</li></ul></li></ul><ul><li>Example: `android_advertising_id`</li></ul>**Important!**<br /><br />To use CUID through the OpenDSR API, you must send the CUID with `idfa` / `appsflyer_id` inside in-app events using `event_name`: `Login - Complete` or `Registration - Account created` |
+  | identity_value  | Yes           | <ul><li>Format: String</li><li>Example: "a7551968-d5d6-44b2-9831-815ac9017798"</li></ul>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+  | identity_format | Yes           | <ul><li>The method used to encode the identity_value: `raw` is the only supported:</li><li>Example: "raw"</li></ul>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-| Object type | **Mandatory** | **Description** |
-| --- | --- | --- |
-| identity\_type | Yes | <ul><li>The identity type in string format for `android`, `ios`, `web`, `windowsphone` platforms are any of the following:<ul><li>ios\_advertising\_id</li><li>android\_advertising\_id</li><li>fire\_advertising\_id</li><li>microsoft\_advertising\_id</li><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>For `CTV`, `PC`, and `Console`platforms only the following:<ul><li>appsflyer\_id</li><li>customer\_user\_id (CUID)</li></ul></li></ul><ul><li>Example: `android_advertising_id`</li></ul>**Important**<br />**Important!**<br /><br />To use CUID through the OpenDSR API, you must send the CUID with `idfa` / `appsflyer_id` inside in-app events using `event_name`: `Login - Complete` or `Registration - Account created` |
-| identity\_value | Yes | <ul><li>Format: String</li><li>Example: "a7551968-d5d6-44b2-9831-815ac9017798"</li></ul> |
-| identity\_format | Yes | <ul><li>The method used to encode the identity\_value: `raw` is the only supported:</li><li>Example: "raw"</li></ul> |
+  <div id="example-gdpr-erasure-request"></div>
 
-<div id="example-gdpr-erasure-request" />
+  #### Example: GDPR erasure request
 
-#### Example: GDPR erasure request
+  **Example of an erasure request for** `android`, `ios`, `web`, `windowsphone` **platforms:**
 
-**Example of an erasure request for** `android`, `ios`, `web`, `windowsphone` **platforms:**
+  ```bash
+  curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
+  --header 'Accept: application/json' \
+  --header 'Content-Type: application/json' \
+  --header 'Authorization: Bearer %AuthTokenv2% \
+  --data-raw '{
+   "subject_request_id":"f4e5a271-f25e-4107-b681-************",
+   "subject_request_type":"erasure",
+   "submitted_time":"2020-07-05T10:00:00Z",
+   "platform": "android",
+   "subject_identities":[
+    {
+     "identity_type":"android_advertising_id",
+     "identity_value":"55*****-****-****-************",
+     "identity_format":"raw"
+    }
+   ],
+   "api_version":"0.1",
+   "property_id":"com.*********.*******.********",
+   "status_callback_urls":[
+    "https://examplecontroller.com/opengdpr_callbacks"
+   ]
+  }'
+  ```
 
-```bash
-curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
---header 'Accept: application/json' \
---header 'Content-Type: application/json' \
---header 'Authorization: Bearer %AuthTokenv2% \
---data-raw '{
- "subject_request_id":"f4e5a271-f25e-4107-b681-************",
- "subject_request_type":"erasure",
- "submitted_time":"2020-07-05T10:00:00Z",
- "platform": "android",
- "subject_identities":[
-  {
-   "identity_type":"android_advertising_id",
-   "identity_value":"55*****-****-****-************",
-   "identity_format":"raw"
-  }
- ],
- "api_version":"0.1",
- "property_id":"com.*********.*******.********",
- "status_callback_urls":[
-  "https://examplecontroller.com/opengdpr_callbacks"
- ]
-}'
-```
+  **Example of an erasure request for**`CTV`, `PC`**, and** `Console` **platforms:**
 
-**Example of an erasure request for**`CTV`, `PC`**, and** `Console` **platforms:**
-
-```bash
-curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
---header 'Accept: application/json' \
---header 'Content-Type: application/json' \
---header 'Authorization: Bearer %AuthTokenv2% \
---data-raw '
-{"requester": "test@email.com",
-"subject_request_id":"valid-uuid4-string",
-"subject_request_type":"erasure",
-"submitted_time":"2020-07-05T10:00:00Z",
-"subject_identities":[
- {
-  "identity_type":"appsflyer_id",
-  "identity_value":"valid-appsflyer-id-string",
-  "identity_format":"raw"
- }
-],
-"api_version":"0.1",
-"property_id":"app-id",
-"platform": "roku",
-"status_callback_urls":[
- "https://examplecontroller.com/opengdpr_callbacks"
- ]
-}'
-```
-
-<div id="zd-gdpr-erasure-request-code-example" />
-
-<div id="gdpr-erasure-request-code-example" />
-
-#### GDPR erasure request code example
-
-<Tabs>
-<Tab title="Java">
-
-```java
-/*
-using the okhttp package install from maven
-https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp
- */
-
-import okhttp3.*;
-import java.io.IOException;
-
-public class GdprSendRequest {
- public static void main(String[] args){
-
-  OkHttpClient client = new OkHttpClient();
-  RequestBody body = RequestBody.create(null, "" +
-  "{\r\n\"subject_request_id\": \"\"," +
-  "\r\n\"subject_request_type\": \"erasure\"," +
-  "\r\n\"platform\": \"android\"," +
-  "\r\n\"submitted_time\": \"2018-11-02T15:00:00Z\"," +
-  "\r\n\"subject_identities\": [\r\n" +
-  "{\r\n\"identity_type\": \"android_advertising_id\"," +
-  "\r\n\"identity_value\": \"\"," +
-  "\r\n\"identity_format\": \"raw\"\r\n}" +
-   "\r\n]," +
-   "\r\n\"property_id\": \"com.example.application\"}");
-
-  Request request = new Request.Builder()
-  .url("https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests/opendsr_requests")
-  .post(body)
-  .addHeader("Content-Type", "application/json")
-  .addHeader("Accept", "application/json")
-  .addHeader("Authorization: Bearer", "")
-  .build();
-
-  try {
-   Response response = client.newCall(request).execute();
-   System.out.println(response.code());
-   System.out.println(response.body().string());
-   System.exit(0);
-  } catch (IOException e) {
-   e.printStackTrace();
-   System.exit(1);
-  }
- }
-}
-```
-
-</Tab>
-
-<Tab title="PythonNode.jsC#">
-
-```python
-""" using the requests python package,
-install using pip install requests """
-
-import requests
-import json
-headers = {
- "Content-Type": "application/json",
- "Accept": "application/json",
- "Authorization: Bearer": ""
-}
-
-body = {
- "subject_request_id": "",
- "subject_request_type": "erasure",
- "submitted_time": "2018-10-02T15:00:00Z",
- "platform": "android",
- "subject_identities": [
-  { "identity_type": "android_advertising_id",
-   "identity_value": "",
-   "identity_format": "raw" }
-  ],
- "property_id": "com.example.application"
-}
-body = json.dumps(body)
-res = requests.request("POST",
-"https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests",
-headers=headers, data=body, params=params)
-print(res.text)
-```
-
-```javascript
-/* using the request npm package,
-install using npm install request */
-
-var request = require("request");
-var options = { method: 'POST',
- url: 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests',
- headers:
- { Accept: 'application/json',
-  'Content-Type': 'application/json',
-  'Authorization: Bearer': '' },
- body:
- { subject_request_id: '',
-  subject_request_type: 'erasure',
-  submitted_time: '2018-10-02T15:00:00Z',
-  platform: 'android',
-  subject_identities:
-  [ { identity_type: 'android_advertising_id',
-   identity_value: '',
-   identity_format: 'raw' } ],
- property_id: 'com.example.application'
- },
- json: true };
-request(options, function (error, response, body) {
- if (error) throw new Error(error);
-
- console.log(body);
-});
-```
-
-```csharp
-using System;
- using RestSharp;
- namespace CS
- {
-  class Gdpr
-  {
-   static void Main(string[] args)
+  ```bash
+  curl --location --request POST 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests' \
+  --header 'Accept: application/json' \
+  --header 'Content-Type: application/json' \
+  --header 'Authorization: Bearer %AuthTokenv2% \
+  --data-raw '
+  {"requester": "test@email.com",
+  "subject_request_id":"valid-uuid4-string",
+  "subject_request_type":"erasure",
+  "submitted_time":"2020-07-05T10:00:00Z",
+  "subject_identities":[
    {
- 		var url = "https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests";
-   var client = new RestClient(url);
-   var request = new RestRequest(Method.POST);
-   request.AddHeader("Content-Type", "application/json");
-   request.AddHeader("Accept", "application/json");
-   request.AddHeader("Authorization: Bearer", "")
-   var body = "{\r\n\"subject_request_id\": \"\"," +
-    "\r\n \"subject_request_type\": \"erasure\"," +
-    "\r\n \"submitted_time\": \"2018-11-02T15:00:00Z\"," +
-    "\r\n \"platform\": \"android\"," +
-    "\r\n \"subject_identities\": [\r\n" +
-    "{ \r\n \"identity_type\": \"android_advertising_id\"," +
-    "\r\n \"identity_value\": \"\"," +
-    "\r\n \"identity_format\": \"raw\"\r\n }" +
-    "\r\n ]," +
-    "\r\n \"property_id\": \"com.example.application\"}";
-
-    request.AddParameter("undefined", body,ParameterType.RequestBody);
-    IRestResponse response = client.Execute(request);
-    // handle response by reading response.StatusCode
-    Console.WriteLine(response.Content);
+    "identity_type":"appsflyer_id",
+    "identity_value":"valid-appsflyer-id-string",
+    "identity_format":"raw"
    }
-  }
-```
+  ],
+  "api_version":"0.1",
+  "property_id":"app-id",
+  "platform": "roku",
+  "status_callback_urls":[
+   "https://examplecontroller.com/opengdpr_callbacks"
+   ]
+  }'
+  ```
 
-</Tab>
-</Tabs>
+  <div id="zd-gdpr-erasure-request-code-example"></div>
 
+  <div id="gdpr-erasure-request-code-example"></div>
+
+  #### GDPR erasure request code example
+
+  <Tabs>
+    <Tab title="Java">
+      ```java
+      /*
+      using the okhttp package install from maven
+      https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp
+       */
+
+      import okhttp3.*;
+      import java.io.IOException;
+
+      public class GdprSendRequest {
+       public static void main(String[] args){
+
+        OkHttpClient client = new OkHttpClient();
+        RequestBody body = RequestBody.create(null, "" +
+        "{\r\n\"subject_request_id\": \"\"," +
+        "\r\n\"subject_request_type\": \"erasure\"," +
+        "\r\n\"platform\": \"android\"," +
+        "\r\n\"submitted_time\": \"2018-11-02T15:00:00Z\"," +
+        "\r\n\"subject_identities\": [\r\n" +
+        "{\r\n\"identity_type\": \"android_advertising_id\"," +
+        "\r\n\"identity_value\": \"\"," +
+        "\r\n\"identity_format\": \"raw\"\r\n}" +
+         "\r\n]," +
+         "\r\n\"property_id\": \"com.example.application\"}");
+
+        Request request = new Request.Builder()
+        .url("https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests/opendsr_requests")
+        .post(body)
+        .addHeader("Content-Type", "application/json")
+        .addHeader("Accept", "application/json")
+        .addHeader("Authorization: Bearer", "")
+        .build();
+
+        try {
+         Response response = client.newCall(request).execute();
+         System.out.println(response.code());
+         System.out.println(response.body().string());
+         System.exit(0);
+        } catch (IOException e) {
+         e.printStackTrace();
+         System.exit(1);
+        }
+       }
+      }
+      ```
+    </Tab>
+
+    <Tab title="PythonNode.jsC#">
+      ```python
+      """ using the requests python package,
+      install using pip install requests """
+
+      import requests
+      import json
+      headers = {
+       "Content-Type": "application/json",
+       "Accept": "application/json",
+       "Authorization: Bearer": ""
+      }
+
+      body = {
+       "subject_request_id": "",
+       "subject_request_type": "erasure",
+       "submitted_time": "2018-10-02T15:00:00Z",
+       "platform": "android",
+       "subject_identities": [
+        { "identity_type": "android_advertising_id",
+         "identity_value": "",
+         "identity_format": "raw" }
+        ],
+       "property_id": "com.example.application"
+      }
+      body = json.dumps(body)
+      res = requests.request("POST",
+      "https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests",
+      headers=headers, data=body, params=params)
+      print(res.text)
+      ```
+
+      ```javascript
+      /* using the request npm package,
+      install using npm install request */
+
+      var request = require("request");
+      var options = { method: 'POST',
+       url: 'https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests',
+       headers:
+       { Accept: 'application/json',
+        'Content-Type': 'application/json',
+        'Authorization: Bearer': '' },
+       body:
+       { subject_request_id: '',
+        subject_request_type: 'erasure',
+        submitted_time: '2018-10-02T15:00:00Z',
+        platform: 'android',
+        subject_identities:
+        [ { identity_type: 'android_advertising_id',
+         identity_value: '',
+         identity_format: 'raw' } ],
+       property_id: 'com.example.application'
+       },
+       json: true };
+      request(options, function (error, response, body) {
+       if (error) throw new Error(error);
+
+       console.log(body);
+      });
+      ```
+
+      ```csharp
+      using System;
+       using RestSharp;
+       namespace CS
+       {
+        class Gdpr
+        {
+         static void Main(string[] args)
+         {
+       		var url = "https://hq1.appsflyer.com/api/gdpr/v1/opendsr_requests";
+         var client = new RestClient(url);
+         var request = new RestRequest(Method.POST);
+         request.AddHeader("Content-Type", "application/json");
+         request.AddHeader("Accept", "application/json");
+         request.AddHeader("Authorization: Bearer", "")
+         var body = "{\r\n\"subject_request_id\": \"\"," +
+          "\r\n \"subject_request_type\": \"erasure\"," +
+          "\r\n \"submitted_time\": \"2018-11-02T15:00:00Z\"," +
+          "\r\n \"platform\": \"android\"," +
+          "\r\n \"subject_identities\": [\r\n" +
+          "{ \r\n \"identity_type\": \"android_advertising_id\"," +
+          "\r\n \"identity_value\": \"\"," +
+          "\r\n \"identity_format\": \"raw\"\r\n }" +
+          "\r\n ]," +
+          "\r\n \"property_id\": \"com.example.application\"}";
+
+          request.AddParameter("undefined", body,ParameterType.RequestBody);
+          IRestResponse response = client.Execute(request);
+          // handle response by reading response.StatusCode
+          Console.WriteLine(response.Content);
+         }
+        }
+      ```
+    </Tab>
+  </Tabs>
 </Accordion>
 
 <Accordion title="2. Status request">
