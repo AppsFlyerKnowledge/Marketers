@@ -761,7 +761,7 @@ Attribution spoofing is measured separately from the main fraud KPIs, and the AI
 
   **Prompt**: "Add af_sub1=winter_sale to all links on HolidayPush2025 template." 
   
-  **Expected AI response: The AI finds the template and its links, summarizes the change for each link, and asks you to confirm. After you approve, it applies the change to the links.
+  **Expected AI response:** The AI finds the template and its links, summarizes the change for each link, and asks you to confirm. After you approve, it applies the change to the links.
 
 **Prompt:** "Change the media source of link spring_promo to newsletter."
 
