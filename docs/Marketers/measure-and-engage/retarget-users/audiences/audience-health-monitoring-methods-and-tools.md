@@ -1,5 +1,5 @@
 ---
-title: 'Audience health monitoring: Methods and tools'
+title: Audience health monitoring - Methods and tools
 deprecated: false
 hidden: false
 metadata:
