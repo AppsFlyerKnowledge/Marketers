@@ -26,12 +26,12 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T10:54:37Z'
-  edited_at: '2026-08-12T11:02:01Z'
   id: 207447053
   locale: en-us
   section: Attribution concepts
   section_id: 6551394235409
   url: https://support.appsflyer.com/hc/en-us/articles/207447053-AppsFlyer-attribution-model
+edited_at: "2026-12-20T14:29:22Z"
 ---
 > **At a glance:** AppsFlyer determines the media source motivating a user to install or re-engage with an app and attributes the user action to that source using the AppsFlyer attribution model.
 
