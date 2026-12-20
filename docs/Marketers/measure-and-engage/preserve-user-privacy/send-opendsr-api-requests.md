@@ -15,12 +15,12 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2022-12-12T09:14:00Z'
-  edited_at: '2026-10-01T15:42:01Z'
   id: 11332840660625
   locale: en-us
   section: Preserve user privacy
   section_id: 6551440878097
   url: https://support.appsflyer.com/hc/en-us/articles/11332840660625-Send-OpenDSR-API-requests
+edited_at: "2026-12-20T10:11:33Z"
 ---
 > **At a glance:** This article is for the use of AppsFlyer clients, often referred to as Advertisers or App Owners, using the Platform to record app use and attribution. App Owners implement OpenDSR (Data Subject Request) API to comply with applicable data protection laws like GDPR (Europe), CCPA (California), LGPD (Brazil), PDPA (Thailand), and PIPA (Korea).
 
