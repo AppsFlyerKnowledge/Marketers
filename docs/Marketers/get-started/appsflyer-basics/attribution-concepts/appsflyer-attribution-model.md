@@ -31,8 +31,7 @@ x-zendesk:
   locale: en-us
   section: Attribution concepts
   section_id: 6551394235409
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/207447053-AppsFlyer-attribution-model
+  url: https://support.appsflyer.com/hc/en-us/articles/207447053-AppsFlyer-attribution-model
 ---
 > **At a glance:** AppsFlyer determines the media source motivating a user to install or re-engage with an app and attributes the user action to that source using the AppsFlyer attribution model.
 
@@ -80,7 +79,7 @@ AppsFlyer uses a number of attribution methods, listed in the table that follows
 
 Upon a new install, if there is more than one valid engagement, **AppsFlyer prioritizes clicks over impressions, and deterministic over probabilistic methods**. The attribution methods are utilized according to the priorities shown in the chart.
 
-<Image align="center" alt="watefall.png" src="https://files.readme.io/8110571047a972a247d21d5b34d64c3afd010fd733f625ca1321cff93061e374-37555863998865.png" width="1378px" />
+<Image src="https://files.readme.io/b81bbe2a70bf525a75fa48e53fb96f292f6d84dce27b8aefadc7fa65bc87ef3a-waterfall-new1.png" alt="watefall.png" align="center" width="1378px" />
 
 Find below detailed descriptions of AppsFlyer attribution models.
 
