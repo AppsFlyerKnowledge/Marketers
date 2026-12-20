@@ -729,36 +729,43 @@ Attribution spoofing is measured separately from the main fraud KPIs, and the AI
 <div id="onelink-management" />
 
 <Accordion title="OneLink management">
+  Create and edit OneLink links, query and audit templates, and Smart Banners to support consistent routing and accurate user journeys. MCP can help you troubleshoot issues, verify link setup at scale, and create or edit links from a conversation.
 
-Create OneLink links, query and audit templates, and Smart Banners to support consistent routing and accurate user journeys. MCP can help you troubleshoot issues, verify link setup at scale, and create new links from a conversation.
+  **Prompt:** "Create a OneLink link under the HolidayPush2025 template for our email newsletter, with the campaign name black_friday and deep link value sale_page."
 
-**Prompt:** "Create a OneLink link under the HolidayPush2025 template for our email newsletter, with the campaign name black\_friday and deep link value sale\_page."
+  **Expected AI response:** The AI finds the template and its domain, summarizes the link parameters, and asks you to confirm. After you approve, it creates the link and returns the short URL.
 
-**Expected AI response:** The AI finds the template and its domain, summarizes the link parameters, and asks you to confirm. After you approve, it creates the link and returns the short URL.
+  **Prompt:** "Audit the HolidayPush2025 template and show all links with parameters."
 
-**Prompt:** "Audit the HolidayPush2025 template and show all links with parameters."
+  **Expected AI response:** The AI returns a CSV table with short links and associated parameter values.
 
-**Expected AI response:** The AI returns a CSV table with short links and associated parameter values.
+  **Prompt:** "Why does this OneLink redirect to the App Store for existing users?"
 
-**Prompt:** "Why does this OneLink redirect to the App Store for existing users?"
+  **Expected AI response:** The AI returns troubleshooting insights based on link parameters and fallback logic.
 
-**Expected AI response:** The AI returns troubleshooting insights based on link parameters and fallback logic.
+  **Prompt:** "List all QR-enabled OneLinks for app TravelBuddy."
 
-**Prompt:** "List all QR-enabled OneLinks for app TravelBuddy."
+  **Expected AI response:** The AI returns a list of generated OneLinks with QR links and associated metadata.
 
-**Expected AI response:** The AI returns a list of generated OneLinks with QR links and associated metadata.
+  **Prompt:** "What parameters, capabilities, and redirect behavior does this link have: [https://mypets.onelink.me/abc123](https://mypets.onelink.me/abc123)?"
 
-**Prompt:** "What parameters, capabilities, and redirect behavior does this link have: https://mypets.onelink.me/abc123?"
+  **Expected AI response:** The AI returns the link's parameters by category, its enabled capabilities such as deep linking and retargeting, and how it redirects users by device, platform, and install status.
 
-**Expected AI response:** The AI returns the link's parameters by category, its enabled capabilities such as deep linking and retargeting, and how it redirects users by device, platform, and install status.
+  **Prompt:** "List all active Smart Banners for my account."
 
-**Prompt:** "List all active Smart Banners for my account."
+  **Expected AI response:** The AI returns banner metadata including banner ID, name, group, website, and banner type.
 
-**Expected AI response:** The AI returns banner metadata including banner ID, name, group, website, and banner type.
+  **Prompt:** "Compare the performance of my two Smart Banner creatives over the last 30 days."
 
-**Prompt:** "Compare the performance of my two Smart Banner creatives over the last 30 days."
+  **Expected AI response:** The AI returns impressions, clicks, and installs for the selected banners side by side.
 
-**Expected AI response:** The AI returns impressions, clicks, and installs for the selected banners side by side.
+  **Prompt**: "Add af_sub1=winter_sale to all links on HolidayPush2025 template." 
+  
+  **Expected AI response: The AI finds the template and its links, summarizes the change for each link, and asks you to confirm. After you approve, it applies the change to the links.
+
+**Prompt:** "Change the media source of link spring_promo to newsletter."
+
+**Expected AI response:** The AI finds the link, shows the current and new media source, and asks you to confirm. After you approve, it changes the link.
 
 </Accordion>
 
@@ -1292,7 +1299,7 @@ AppsFlyer is ISO 27001, ISO 42001, and SOC 2 certified. ISO 42001 is the interna
 | Trait | Description |
 | --- | --- |
 | Multi-account use | AppsFlyer MCP uses data from the default account only. To switch accounts or connect several accounts at once, see [Use multiple accounts or agencies](#h_use-multiple-accounts-or-agencies). |
-| OneLink links | <ul><li>**OneLink link creation:**</li></ul><ul><li>Up to 10 links can be created per day, per account.</li><li>Links are created under an existing OneLink template.</li></ul><ul><li>The get\_onelink\_template\_links tool includes only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>Discover OneLink (discover\_onelink) has no such restriction. It supports all AppsFlyer link types, including single-platform (legacy) links, branded domains, and links created via the UI, API, SDK, or bulk creation.</li></ul> |
+| OneLink links | <ul><li>**OneLink link creation:**</li></ul><ul><li>Up to 10 links can be created per day, per account.</li><li>Links are created under an existing OneLink template.</li></ul><ul><li>The get\_onelink\_template\_links tool includes only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>Discover OneLink (discover\_onelink) has no such restriction. It supports all AppsFlyer link types, including single-platform (legacy) links, branded domains, and links created via the UI, API, SDK, or bulk creation.</li></ul><ul><li>**OneLink link editing:**</li></ul><ul><li>You can edit 1 to 100 links per request, all on one template.</li><li>Edits are all-or-nothing. If any link or value is invalid, nothing is saved.</li><li>Every edit requires your approval.</li><li>Up to 10 edit requests can be made per day, per account. This limit is separate from the limit for creating links.</li><li>You can edit only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>The tool can change existing values but can't remove them.</li></ul> |
 | Partner integrations | <ul><li>Configuration details aren't available for agency-type partner integrations through this tool.</li><li>Agency users and ad network users aren't supported.</li><li>Permissions configurations aren't available.</li></ul> |
 | Rate limits | <ul><li>Analytics: 20 requests per minute</li><li>Audiences: 350 requests per minute</li><li>SKAN: Up to 10,000 rows per query</li></ul> |
 | Row limit | Creative performance queries return a maximum of 300 rows per request. Pagination isn't currently supported. If a query matches more than 300 creatives or campaigns, narrow it by date range, media source, or another filter to stay under the limit. |
