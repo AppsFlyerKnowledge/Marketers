@@ -11,6 +11,7 @@ x-zendesk:
   parent_section_id: 6551296371217
   type: section
   url: https://support.appsflyer.com/hc/en-us/sections/6551336428945-Audiences
+edited_at: "2026-12-21T05:38:35Z"
 ---
 - [Audiences guide <span class="af-star">★</span>](/docs/audiences-guide)
 - [Audiences onboarding guide](/docs/audiences-onboarding-guide)

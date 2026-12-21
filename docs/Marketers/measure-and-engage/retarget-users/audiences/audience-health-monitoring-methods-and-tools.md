@@ -4,6 +4,7 @@ deprecated: false
 hidden: false
 metadata:
   robots: index
+edited_at: "2026-12-21T05:38:35Z"
 ---
 ---
 title: "Audience health monitoring: Methods and tools"
