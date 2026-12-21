@@ -19,8 +19,7 @@ x-zendesk:
   locale: en-us
   section: Attribution scenarios
   section_id: 6551328497041
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/4408933557137-Measure-uninstalls
+  url: https://support.appsflyer.com/hc/en-us/articles/4408933557137-Measure-uninstalls
 ---
 > **At a glance:** Measure the uninstall rate for your app and determine which sources (media sources, campaigns, ad creatives, and geo) bring quality users.
 
@@ -173,50 +172,49 @@ Android uninstall measurement is available by configuring uninstall measurement 
 <div id="http-v1" />
 
 <Accordion title="HTTP V1">
+  **To configure FCM HTTP V1 for uninstalls:**
 
-**To configure FCM HTTP V1 for uninstalls:**
+  1. **To get the Project ID**:
+     1. Go to the <Anchor target="_blank" href="https://console.firebase.google.com/">FCM console.</Anchor>
+     2. Select a project.
+     3. Go to **Project Overview** > **Project settings.**
 
-1. **To get the Project ID**:
-   1. Go to the <Anchor target="_blank" href="https://console.firebase.google.com/">FCM console.</Anchor>
-   2. Select a project.
-   3. Go to **Project Overview** > **Project settings.**
+        <Image src="https://files.readme.io/15e74e10daa2f1f1d872f0c8fea274c9819c52c4655baa903728257dd6337e80-33839423254289.png" alt="UninstallFirebase.png" align="center" />
 
-      <Image align="center" alt="UninstallFirebase.png" src="https://files.readme.io/15e74e10daa2f1f1d872f0c8fea274c9819c52c4655baa903728257dd6337e80-33839423254289.png" />
-   4. Copy the Project ID. You will need it at a later stage in the process.
-2. To enable the FCM API:
-   1. Go to the **Cloud Messaging tab**.
-   2. Make sure that **Firebase Cloud Messaging API (V1)** is set to **Enabled**
-3. **To assign AppsFlyer the uninstall role:**
-   1. Go to the **Service accounts** tab.
-   2. Click **Manage service account permissions**.   
-      A new browser tab opens in Google Cloud Platform.
-   3. In the side menu, select **Roles**.
-   4. Click **+Create role.**
-   5. Complete as follows:
-      * Title: Enter **AppsFlyer uninstalls**.
-      * ID: Enter `af_uninstalls`.
-      * Role launch stage: Select **General availability**.
-   6. Click **Add permissions.**
-   7. In <Image alt="adjusted.png" src="https://files.readme.io/c9fc0c6358ff89e1004ac1ab348a4b286d58c8a5cbe024aeb5c637136f3a67ac-33839382508049.png" width="20px" /> **Filter**, Select the **cloudmessaging.messages.create** permission.
+     4. Copy the Project ID. You will need it at a later stage in the process.
+  2. To enable the FCM API:
+     1. Go to the **Cloud Messaging tab**.
+     2. Make sure that **Firebase Cloud Messaging API (V1)** is set to **Enabled**
+  3. **To assign AppsFlyer the uninstall role:**
+     1. Go to the **Service accounts** tab.
+     2. Click **Manage service account permissions**.<br />A new browser tab opens in Google Cloud Platform.
+     3. In the side menu, select **Roles**.
+     4. Click **+Create role.**
+     5. Complete as follows:
+        * Title: Enter **AppsFlyer uninstalls**.
+        * ID: Enter `af_uninstalls`.
+        * Role launch stage: Select **General availability**.
+     6. Click **Add permissions.**
+     7. In <Image alt="adjusted.png" src="https://files.readme.io/c9fc0c6358ff89e1004ac1ab348a4b286d58c8a5cbe024aeb5c637136f3a67ac-33839382508049.png" width="20px" /> **Filter**, Select the **cloudmessaging.messages.create** permission.
 
-      <Image align="center" alt="Cloud Messaging permission filter" src="https://files.readme.io/255f5cf42ba1b07cae905ec0acbe6459303c3bd5b03f2d36e1ac3f9606fbb229-33839382512145.png" />
-   8. Click **Add** and then click **Create**.
-4. **To assign AppsFlyer the FCM uninstall role:**
-   1. In the side menu, select **IAM**.
-   2. Open the **PERMISSIONS** -> **VIEW BY PRINCIPALS** tab.
-   3. Click **Grant Access.**
-   4. In **Add Principals** -> **New principals**, enter **af-uninstalls-tracking@af-uninstalls-tracking.iam.gserviceaccount.com**
-   5. In **Assign roles** -> **Role** select the custom you created - **AppsFlyer Uninstalls**.
-   6. Click **Save**.   
-      The AppsFlyer service account has been assigned the role of AppsFlyer uninstalls.
+        <Image src="https://files.readme.io/255f5cf42ba1b07cae905ec0acbe6459303c3bd5b03f2d36e1ac3f9606fbb229-33839382512145.png" alt="Cloud Messaging permission filter" align="center" />
 
-      <div id="note-4" />
+     8. Click **Add** and then click **Create**.
+  4. **To assign AppsFlyer the FCM uninstall role:**
+     1. In the side menu, select **IAM**.
+     2. Open the **PERMISSIONS** -> **VIEW BY PRINCIPALS** tab.
+     3. Click **Grant Access.**
+     4. In **Add Principals** -> **New principals**, enter [af-uninstalls-tracking@af-uninstalls-tracking.iam.gserviceaccount.com](mailto:af-uninstalls-tracking@af-uninstalls-tracking.iam.gserviceaccount.com)
+     5. In **Assign roles** -> **Role** select the custom you created - **AppsFlyer Uninstalls**.
+     6. Click **Save**.<br />The AppsFlyer service account has been assigned the role of AppsFlyer uninstalls.
 
-      > 📘 **Note**
-      >
-      > AppsFlyer uses silent push notifications solely to measure uninstalls or identify inactive users and does not use them for any other purposes.
+        <div id="note-4"></div>
 
+        <Callout icon="📘" theme="info">
+          ### **Note**
 
+          AppsFlyer uses silent push notifications solely to measure uninstalls or identify inactive users and does not use them for any other purposes.
+        </Callout>
 </Accordion>
 
 <div id="legacy-http" />
@@ -250,7 +248,7 @@ Uninstall measurement using Firebase Messaging is supported by Android SDK V4.7.
 <Tabs>
 <Tab title="Android">
 
-**Prerequisite**: Android developer must complete their <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">integration instructions</Anchor>.
+**Prerequisite**: Android developer must complete their <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement-android-7">integration instructions</Anchor>.
 
 **To configure uninstall measurement in AppsFlyer**:
 
@@ -275,7 +273,7 @@ Uninstall measurement using Firebase Messaging is supported by Android SDK V4.7.
 
 <Tab title="iOS">
 
-**Prerequisite**: iOS developer must complete their <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement">integration instructions</Anchor>.
+**Prerequisite**: iOS developer must complete their <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/uninstall-measurement-ios-7">integration instructions</Anchor>.
 
 **To configure uninstall measurement in AppsFlyer:**
 
