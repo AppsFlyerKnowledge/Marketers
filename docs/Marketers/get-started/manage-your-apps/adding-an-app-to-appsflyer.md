@@ -17,12 +17,12 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2016-01-20T08:57:00Z'
-  edited_at: '2026-08-03T09:05:58Z'
   id: 207377436
   locale: en-us
   section: Manage your apps
   section_id: 6551015977105
   url: https://support.appsflyer.com/hc/en-us/articles/207377436-Adding-an-app-to-AppsFlyer
+edited_at: "2026-12-21T21:13:26Z"
 ---
 > **At a glance:** Learn how to add your app to AppsFlyer so you can get attribution data on installs and in-app events, and analyze the data using the different tools on AppsFlyer.
 
