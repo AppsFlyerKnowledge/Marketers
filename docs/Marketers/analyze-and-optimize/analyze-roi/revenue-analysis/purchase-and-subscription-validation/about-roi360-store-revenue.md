@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Purchase and subscription validation
   section_id: 42227328788241
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/42138855425297-About-ROI360-store-revenue
+  url: https://support.appsflyer.com/hc/en-us/articles/42138855425297-About-ROI360-store-revenue
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -998,54 +997,56 @@ The following table describes the raw data parameters available in ARS and VIAP 
 <div id="true-revenue" />
 
 <Accordion title="Net revenue">
+  Net revenue is a business logic layer built to serve the ROI360 Store revenue solution. It automatically calculates the net revenue value for each incoming transaction in real time and includes it in reports.
 
-Net revenue is a business logic layer built to serve the ROI360 Store revenue solution. It automatically calculates the net revenue value for each incoming transaction in real time and includes it in reports.
+  <div id="note-1"></div>
 
-<div id="note-1" />
+  <Callout icon="📘" theme="info">
+    ### **Note**
 
-> 📘 **Note**
->
-> Net revenue is displayed in raw data reports and can be sent in real time via in-app event postbacks. It is also available in <Anchor target="_blank" href="/marketers/docs/my-dashboards">My Dashboards</Anchor> as the Net metrics (Net revenue, Net ROI, Net ROAS, Net ARPU, Net profit).
->
-> To send net revenue in postbacks, configure the in-app event with the **Values, revenue & net revenue option**. See <Anchor target="_blank" href="/marketers/docs/in-app-event-postback-configuration#data-to-include-in-the-postbacks">In-app event postback configuration</Anchor> for details.
+    Net revenue is displayed in raw data reports and can be sent in real time via in-app event postbacks. It is also available in <Anchor target="_blank" href="/marketers/docs/my-dashboards">My Dashboards</Anchor> as the Net metrics (Net revenue, Net ROI, Net ROAS, Net ARPU, Net profit).
 
-<div id="tip" />
+    To send net revenue in postbacks, configure the in-app event with the **Values, revenue & net revenue option**. See <Anchor target="_blank" href="/marketers/docs/in-app-event-postback-configuration#data-to-include-in-the-postbacks">In-app event postback configuration</Anchor> for details.
+  </Callout>
 
-> 📘 **Tip**
->
-> You can also configure your in-app event postbacks to send net revenue instead of gross revenue for the standard revenue (monetary) parameter. To get access to this configuration, contact your Customer Success Manager (CSM).
+  <div id="tip"></div>
 
-Net revenue considers the following factors in the gross-to-net revenue calculation:
+  <Callout icon="📘" theme="info">
+    ### **Tip**
 
-* **Store commission**:
-  * It is calculated and reported automatically. No action is required on your part.
-  * For purchases (IAP), the default store commission depends on the storefront:
-    * App Store — Japan and EU countries: 26%. China mainland (CN): 25%. Rest of the world: 30%.
-    * Play Store: 30%.
-  * For subscriptions, the commission is automatically calculated per subscriber, based on the subscriber's lifetime.
-    * App Store — first 12 months: 26% in Japan and EU countries, 25% in China mainland (CN), 30% in the rest of the world. From the 13th month: 15% in Japan, 12% in China mainland (CN), 15% in the rest of the world.
-    * Play Store: 15% from day one.
-  * Related net revenue parameters are available in raw data reports.
-  * Use <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-7">the Net revenue API</Anchor> to set a different store commission rate than the default. This is useful, for example, if your app is enrolled in Apple's Small Business Program, where the commission rate is 15% (12% in China mainland (CN)).
-* **Tax**:
-  * Tax is reported by default for any transaction measured by ROI360 using the default tax rate configuration.
-  * This applies to tax-inclusive countries (where tax is included in the list price). So, for example, in the UK, AppsFlyer deducts the sum of the tax and the store commission. For tax-exclusive countries, such as the USA, where the list price does not include tax, revenue and net revenue parameters do not include tax by default.
-  * The configuration can be edited using <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-7">the Net revenue API</Anchor>. To learn which countries are supported and their default tax rates, see <Anchor target="_blank" href="https://docs.google.com/document/d/e/2PACX-1vSl3DwlK2Gt2aa5gmDzD3-K3CtnIM85oMNrqx3PCTamwCERWYU48GugNpD31BFjA2PJjZnqaXIVe2Hx/pub">this JSON file</Anchor>. The developer can edit it or use it as-is in the API.
+    You can also configure your in-app event postbacks to send net revenue instead of gross revenue for the standard revenue (monetary) parameter. To get access to this configuration, contact your Customer Success Manager (CSM).
+  </Callout>
 
-When viewing net revenue in reports, the following parameters contain the net revenue data. See the [parameter dictionary](#parameter-dictionary) for more details.
+  Net revenue considers the following factors in the gross-to-net revenue calculation:
 
-| Parameter | Net revenue factor |
-| --- | --- |
-| `store_commission` | Store commission |
-| `af_net_revenue_tax_name` | Tax |
-| `af_net_revenue_tax_rate` | Tax |
-| `af_net_revenue_tax_exclusive` | Tax |
-| `af_net_revenue_postal_code` | Tax |
-| `af_net_revenue_country` | Tax |
-| `af_net_revenue_subdivision` | Tax |
-| `af_net_revenue` | <ul><li>Store commission</li><li>Tax</li></ul> |
-| `af_net_revenue_factors` | <ul><li>Store commission</li><li>Tax</li></ul> |
+  * **Store commission**:
+    * It is calculated and reported automatically. No action is required on your part.
+    * For purchases (IAP), the default store commission depends on the storefront:
+      * App Store — Brazil, Japan, Taiwan and EU countries: 26%. China mainland (CN): 25%. Rest of the world: 30%.
+      * Play Store: 30%.
+    * For subscriptions, the commission is automatically calculated per subscriber, based on the subscriber's lifetime.
+      * App Store — first 12 months: 26% in Brazil, Japan, Taiwan and EU countries, 25% in China mainland (CN), 30% in the rest of the world. From the 13th month: 12% in China mainland (CN), 15% in the rest of the world.
+      * Play Store: 15% from day one.
+    * Related net revenue parameters are available in raw data reports.
+    * Use <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-7">the Net revenue API</Anchor> to set a different store commission rate than the default. This is useful, for example, if your app is enrolled in Apple's Small Business Program, where the commission rate is 15% (12% in China mainland (CN)).
+  * **Tax**:
+    * Tax is reported by default for any transaction measured by ROI360 using the default tax rate configuration.
+    * This applies to tax-inclusive countries (where tax is included in the list price). So, for example, in the UK, AppsFlyer deducts the sum of the tax and the store commission. For tax-exclusive countries, such as the USA, where the list price does not include tax, revenue and net revenue parameters do not include tax by default.
+    * The configuration can be edited using <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview-7">the Net revenue API</Anchor>. To learn which countries are supported and their default tax rates, see <Anchor target="_blank" href="https://docs.google.com/document/d/e/2PACX-1vSl3DwlK2Gt2aa5gmDzD3-K3CtnIM85oMNrqx3PCTamwCERWYU48GugNpD31BFjA2PJjZnqaXIVe2Hx/pub">this JSON file</Anchor>. The developer can edit it or use it as-is in the API.
 
+  When viewing net revenue in reports, the following parameters contain the net revenue data. See the [parameter dictionary](#parameter-dictionary) for more details.
+
+  | Parameter                      | Net revenue factor                             |
+  | ------------------------------ | ---------------------------------------------- |
+  | `store_commission`             | Store commission                               |
+  | `af_net_revenue_tax_name`      | Tax                                            |
+  | `af_net_revenue_tax_rate`      | Tax                                            |
+  | `af_net_revenue_tax_exclusive` | Tax                                            |
+  | `af_net_revenue_postal_code`   | Tax                                            |
+  | `af_net_revenue_country`       | Tax                                            |
+  | `af_net_revenue_subdivision`   | Tax                                            |
+  | `af_net_revenue`               | <ul><li>Store commission</li><li>Tax</li></ul> |
+  | `af_net_revenue_factors`       | <ul><li>Store commission</li><li>Tax</li></ul> |
 </Accordion>
 
 <div id="troubleshooting-and-disprepancies" />
