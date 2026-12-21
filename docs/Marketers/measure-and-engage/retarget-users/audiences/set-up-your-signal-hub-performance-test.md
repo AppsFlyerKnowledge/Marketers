@@ -288,12 +288,6 @@ When the test meets your success criteria, build on it:
 
 This guide compares a Signal Hub audience with your current targeting. To measure the incremental lift these audiences bring, see the <Anchor target="_blank" href="/marketers/docs/incrementality-for-ua-guide">Incrementally for UA guide</Anchor>.
 
-## We're here to help
-
-The AppsFlyer team can support you through the test, from setup to reading your results. Share your test campaign IDs and success criteria once the campaigns are live, and we'll help you read the outcome.
-
-We'd love to hear your feedback and results as you test Signal Hub.
-
 ## Traits and limitations
 
 | Trait | Description |
