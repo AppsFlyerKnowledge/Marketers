@@ -14,12 +14,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2026-04-29T07:09:07Z'
-  edited_at: '2026-12-13T08:46:11Z'
   id: 46191822292113
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
   url: https://support.appsflyer.com/hc/en-us/articles/46191822292113-TikTok-for-Business-Create-web-campaigns-for-website-apps
+edited_at: "2026-12-21T21:25:41Z"
 ---
 > **At a glance:** Set up a TikTok Web Ads integration for your website app to send web conversion signals to TikTok via the Events API.
 

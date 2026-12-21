@@ -12,12 +12,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-10-31T12:09:51Z'
-  edited_at: '2026-12-13T08:47:50Z'
   id: 40496161157521
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
   url: https://support.appsflyer.com/hc/en-us/articles/40496161157521-TikTok-for-Business-Create-web-based-campaigns
+edited_at: "2026-12-21T21:25:41Z"
 ---
 > **At a glance:** Use TikTok Ads Web campaigns to attribute web-to-app conversions from TikTok Ads
 
