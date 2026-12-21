@@ -14,12 +14,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2021-10-14T08:03:47Z'
-  edited_at: '2026-08-14T15:06:29Z'
   id: 4408933557137
   locale: en-us
   section: Attribution scenarios
   section_id: 6551328497041
   url: https://support.appsflyer.com/hc/en-us/articles/4408933557137-Measure-uninstalls
+edited_at: "2026-12-21T21:22:05Z"
 ---
 > **At a glance:** Measure the uninstall rate for your app and determine which sources (media sources, campaigns, ad creatives, and geo) bring quality users.
 
