@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - ROI360
   created_at: '2025-12-21T16:34:39Z'
-  edited_at: '2026-10-05T09:07:40Z'
   id: 42138855425297
   locale: en-us
   section: Purchase and subscription validation
   section_id: 42227328788241
   url: https://support.appsflyer.com/hc/en-us/articles/42138855425297-About-ROI360-store-revenue
+edited_at: "2026-12-21T21:31:48Z"
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
