@@ -27,29 +27,6 @@ Checking every audience and connection manually isn't practical when you manage 
 * Understand the cause, using the error returned for each connection.
 * Prioritize and resolve issues based on the affected connections and campaigns.
 
-## Audience health data
-
-All three monitoring methods use the same upload data. The data covers the audience and each of its partner connections.
-
-| Level | Information | What it tells you |
-| --- | --- | --- |
-| Audience | Last upload status and time | Whether the latest upload of the audience succeeded, and when it ran. |
-| Audience | Failed connections out of total connections | How much of the audience's delivery is affected. For example, two of four connections failed. |
-| Audience | Audience size and upload size | Whether the number of users uploaded matches the audience size. A large gap can indicate a partial upload. |
-| Audience | Number of connected partners and campaigns | How widely the audience is used, to help you prioritize fixes. |
-| Audience | User who last updated the audience | Who to contact when investigating. |
-| Connection | Partner and connection name | Which partner connection the upload was sent to. |
-| Connection | Last upload status and time | Whether the latest upload to this connection succeeded, and when it ran. |
-| Connection | Error message | Why the upload failed, when it did. |
-| Connection | Last successful upload in the past seven days | How long the connection has been failing. If there was no successful upload in the past seven days, the partner is using stale data. |
-| Connection | Upload size | How many users were sent. A size of 0 means no users reached the partner, even if the status is successful. |
-| Connection | Split ratio | The share of the audience sent to this connection, when the audience is split. |
-
-<Callout icon="far fa-circle-info" theme="info">
-
-### Note
-
-Audiences are calculated and uploaded daily. Checking more than once a day doesn't return new information.
 
 </Callout>
 
@@ -229,6 +206,26 @@ In the **Activity** tab, review completed runs and their results.
 For more information about setting up and managing agents, see <Anchor target="_blank" href="/marketers/docs/beta-agent-hub-overview">Agent Hub overview</Anchor>.
 
 </Accordion>
+
+### Audience health data
+
+All three monitoring methods use the same upload data. The data covers the audience and each of its partner connections.
+
+| Level | Information | What it tells you |
+| --- | --- | --- |
+| Audience | Last upload status and time | Whether the latest upload of the audience succeeded, and when it ran. |
+| Audience | Failed connections out of total connections | How much of the audience's delivery is affected. For example, two of four connections failed. |
+| Audience | Audience size and upload size | Whether the number of users uploaded matches the audience size. A large gap can indicate a partial upload. |
+| Audience | Number of connected partners and campaigns | How widely the audience is used, to help you prioritize fixes. |
+| Audience | User who last updated the audience | Who to contact when investigating. |
+| Connection | Partner and connection name | Which partner connection the upload was sent to. |
+| Connection | Last upload status and time | Whether the latest upload to this connection succeeded, and when it ran. |
+| Connection | Error message | Why the upload failed, when it did. |
+| Connection | Last successful upload in the past seven days | How long the connection has been failing. If there was no successful upload in the past seven days, the partner is using stale data. |
+| Connection | Upload size | How many users were sent. A size of 0 means no users reached the partner, even if the status is successful. |
+| Connection | Split ratio | The share of the audience sent to this connection, when the audience is split. |
+
+<Callout icon="far fa-circle-info" theme="info">
 
 ## Fix upload issues
 
