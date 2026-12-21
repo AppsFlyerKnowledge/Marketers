@@ -22,8 +22,7 @@ x-zendesk:
   locale: en-us
   section: Manage your apps
   section_id: 6551015977105
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/207377436-Adding-an-app-to-AppsFlyer
+  url: https://support.appsflyer.com/hc/en-us/articles/207377436-Adding-an-app-to-AppsFlyer
 ---
 > **At a glance:** Learn how to add your app to AppsFlyer so you can get attribution data on installs and in-app events, and analyze the data using the different tools on AppsFlyer.
 
@@ -602,7 +601,7 @@ Align the timezone you select here with the timezone you set with other attribut
 Select **Yes** or **No** to indicate whether or not your app is directed toward children or a mixed audience (both children and adults).  
 If you've selected **Yes:**
 
-1. Open and read the <Anchor target="_blank" href="https://www.appsflyer.com/gatedpdfs/KidsAppsComplianceGuide_03_22.pdf">guide</Anchor> about implementing compliance with child-directed apps.
+1. Open and read the <Anchor target="_blank" href="https://www.appsflyer.com/wp-content/uploads/2026/12/KidsAppsComplianceGuide-03_22.pdf">guide</Anchor> about implementing compliance with child-directed apps.
 2. Select the box to confirm you've read the guide and will implement the controls it specifies.
 
 <div id="note-6" />
@@ -714,3 +713,7 @@ You can add or remove apps from a Product Line. For more information on Product 
 </Accordion>
 
 <div data-zendesk-anchors="01H8Y09SSKZS2RHM35JT16ESKM=overview 01H8Y0K9EHWH05DB5K02ASJG11=entering-the-wizard-for-adding-an-app 01H8F2TENNWXADKVZFHY9SE8JC=note 01H8ECFB7V0DCNE0ZKPZ2GCVMP=adding-an-app 01H81661SR41SQFZZ0AW6K2EDM=note-1 01H815FE64VZZS9WGJSC8VY74D=enter-app-details 01H815FE64CXEHWTV40NVYQHGJ=android-androidtv-fire h_01KRB930DZ2NRYBZSERSG7WB3A=note-2 01H815FE641Q6N5JY5846QE59Y=important 01H815FE64X0SPA71TBQ9T4ZVB=ios-tvos-macos 01H815FE64ZZA2N1XQFBRXVF41=windows-xbox 01H815FE64XZKDJW1CX5R1JE1T=web-pba 01H815FE646GWA7KJ83KTGHH05=note-3 01H815FE65R1Z06TJR0DNC8PFY=important-1 h_01KGEPG8V7ZZ6V2EYYPES0QM77=web h_01KGPM33BA6AJSX32CTN808AXM=before-you-begin h_01KGPM3GTYJJ0ARD3R1XHVAQ8F=to-add-a-web-app h_01KGPM5TTNSECSWEAQY5VH7DTY=note-4 01H815FE65X37H40AN99EZJ940=roku h_01KDJP1G4QZHAKH13M5D3CD793=amazon-vega-os 01H815FE654W6D4FCANR1DET8A=vizio-smartcast 01H815FE65J6T610QQXWJS0CJS=samsung-tizen 01H815FE65CRW81AD1006KHGV4=lg-webos 01H815FE65ESQZ56C8B4HG9P8M=playstation 01H815FE65483DV8MD4STH3QTR=vidaa 01H815FE655PZS1H9YW95X1R53=steam 01H815FE655XP075WYRVVFKD4F=meta-quest 01H815FE65XJEVHNT45SHGWJS4=nintendo-switch 01H815FE6598PD87PNBE7MFEQ8=xbox 01H815FE658WJCB1ZCPGAD4GGS=epic-games 01H815FE652P3HCWY2PEDJJARM=native-pc 01H815FE65AWE8VKV9FYJ7N8MV=enter-additional-information-not-applicable-to-web-apps h_01HHCFD94K6PGQRED6Z6KXKRQF=select-currency 01H815FE65X7BCFKH1EEFA91GQ=important-2 h_01HHCFDE25S92GZ9TPGQW4PXHV=select-timezone h_01HMNSSBP2EFXCVW290MKW1EFV=note-5 h_01HHCFDRNFDERZZV3TT8BVXMB4=define-app-audience h_01H9MYF17VNBETQ0HS745EJ85H=note-6 h_01HR3Z81NXCAZKK26HWCN5VD9D=manage-your-apps-in-bulk-via-api h_01HR3ZJW7YD4B8WV0NW9MX6EVP=note-7 add-debug-or-testing-app=add-a-debug-or-testing-app h_01K2F8JX66F614HF8D5MWQ26P7=add-a-debug-or-testing-app ios-dummy-app-id-note=note-8 h_01K2F8JX662XEY0A47DZG6DHWQ=note-8 01H815FE65MYPABC3DTVEMA8E9=about-pending-apps 01H815FE655HS8EA4R00D0VCYD=troubleshooting 01H815FE65V2GYP0Q612512DE0=app-wasnt-added 01H815FE65A0HPTVVCT42QQA6M=app-not-in-the-store 01H815FE65EN3PBSH5BKRGNNXD=cant-access-marketplace 01H815FE65FR4ATDA4CVX2FW9N=something-went-wrong h_01JNK9HB2ZWQ78XK9B33QWHV49=my-ios-app h_01K7KSRWCB1Y89T21JFJR42VAJ=other-information h_01K7KSPDSSG8CRCQB5V545Y12Z=product-line" />
+
+<br />
+
+<br />
