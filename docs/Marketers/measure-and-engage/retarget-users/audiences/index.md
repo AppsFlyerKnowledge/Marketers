@@ -23,3 +23,4 @@ x-zendesk:
 - [Audiences - Create better audiences with user attribute data](/docs/audiences-create-better-audiences-with-user-attribute-data)
 - [Audiences - Use your Amplitude cohorts as audiences](/docs/audiences-use-your-amplitude-cohorts-as-audiences)
 - [Audiences - Use Braze events in audience creation](/docs/audiences-use-braze-events-in-audience-creation)
+- [Set up your Signal Hub performance test](/docs/set-up-your-signal-hub-performance-test)
