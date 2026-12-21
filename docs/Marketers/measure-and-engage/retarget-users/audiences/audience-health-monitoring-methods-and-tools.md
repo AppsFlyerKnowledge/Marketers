@@ -225,8 +225,6 @@ All three monitoring methods use the same upload data. The data covers the audie
 | Connection | Upload size | How many users were sent. A size of 0 means no users reached the partner, even if the status is successful. |
 | Connection | Split ratio | The share of the audience sent to this connection, when the audience is split. |
 
-<Callout icon="far fa-circle-info" theme="info">
-
 ## Fix upload issues
 
 The error message for a failed connection describes the cause. These are the most common causes and their fixes:
