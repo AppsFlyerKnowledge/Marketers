@@ -1,7 +1,7 @@
 ---
 title: Audiences
 excerpt: Build and connect audience segments to your partner networks
-edited_at: '2026-12-21T05:38:35Z'
+edited_at: "2026-12-21T08:48:38Z"
 table_of_contents: false
 x-zendesk:
   category: Marketers
