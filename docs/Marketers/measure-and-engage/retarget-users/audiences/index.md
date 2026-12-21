@@ -17,6 +17,7 @@ x-zendesk:
 - [Use Predictive Audiences to reach high-intent users](/docs/closed-beta-use-ai-predictive-audiences-to-reach-high-intent-users)
 - [Audiences user identifier policy](/docs/audiences-user-identifier-policy)
 - [Audiences partner connections](/docs/audiences-partner-connections)
+- [Audience health monitoring methods and tools](/docs/audiences-health-monitoring-methods-and-tools)
 - [Audiences - Import audience segments from internal systems](/docs/audiences-import-audience-segments-from-internal-systems)
 - [Audiences - Configure additional identifiers for partner audience creation](/docs/audiences-configure-additional-identifiers-for-partner-audience-creation)
 - [Upload additional identifiers to Audiences via API](/docs/upload-additional-identifiers-to-audiences-via-api)
