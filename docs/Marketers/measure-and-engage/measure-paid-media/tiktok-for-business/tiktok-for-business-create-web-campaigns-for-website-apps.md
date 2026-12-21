@@ -19,8 +19,7 @@ x-zendesk:
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/46191822292113-TikTok-for-Business-Create-web-campaigns-for-website-apps
+  url: https://support.appsflyer.com/hc/en-us/articles/46191822292113-TikTok-for-Business-Create-web-campaigns-for-website-apps
 ---
 > **At a glance:** Set up a TikTok Web Ads integration for your website app to send web conversion signals to TikTok via the Events API.
 
@@ -165,11 +164,11 @@ You can choose any pre-defined in-app event sent from AppsFlyer as your campaign
 | --- | --- |
 | `pid` | `tiktokweb_int` |
 | `c` | `__CAMPAIGN_NAME__` |
-| `af_c_id` | `__campaign_id__` |
-| `af_adset` | `__aid_name__` |
-| `af_adset_id` | `__aid__` |
-| `af_ad` | `__cid_name__` |
-| `af_ad_id` | `__cid__` |
+| `af_c_id` | `__CAMPAIGN_ID__` |
+| `af_adset` | `__AID_NAME__` |
+| `af_adset_id` | `__AID__` |
+| `af_ad` | `__CID_NAME__` |
+| `af_ad_id` | `__CID__` |
 
    <div id="note-4" />
 
@@ -183,7 +182,7 @@ You can choose any pre-defined in-app event sent from AppsFlyer as your campaign
    An example of the resulting URL:
 
    ```http
-   https://www.example.com?pid=tiktokweb_int&c=__CAMPAIGN_NAME__&af_c_id=__campaign_id__&af_adset=__aid_name__&af_adset_id=__aid__&af_ad=__cid_name__&af_ad_id=__cid__
+   https://www.example.com?pid=tiktokweb_int&c=__CAMPAIGN_NAME__&af_c_id=__CAMPAIGN_ID__&af_adset=__AID_NAME__&af_adset_id=__AID__&af_ad=__CID_NAME__&af_ad_id=__CID__
    ```
 
    <div id="note-5" />
