@@ -14,12 +14,12 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2023-10-30T07:45:29Z'
-  edited_at: '2024-05-01T00:00:56Z'
   id: 19733501619473
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
   url: https://support.appsflyer.com/hc/en-us/articles/19733501619473-Attribution-discrepancies-between-TikTok-for-Business-and-AppsFlyer
+edited_at: "2026-12-21T09:13:22Z"
 ---
 > **At a glance:** Learn about the differences in attribution models between TikTok for Business and AppsFlyer.
 
