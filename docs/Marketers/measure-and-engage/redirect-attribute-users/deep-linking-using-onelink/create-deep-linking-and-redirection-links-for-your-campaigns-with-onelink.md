@@ -18,7 +18,7 @@ x-zendesk:
   section: Deep linking using OneLink
   section_id: 6551203111057
   url: https://support.appsflyer.com/hc/en-us/articles/208874366-Create-deep-linking-and-redirection-links-for-your-campaigns-with-OneLink
-edited_at: "2026-12-15T13:35:20Z"
+edited_at: "2026-12-21T18:04:33Z"
 ---
 > **At a glance:** Create links that give users exactly the experience you want them to have, with OneLink. Users who click the link are redirected to the correct app store, web URL, or into the app, and attributed to the media source.
 

@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - MCP
   created_at: '2025-06-19T07:19:33Z'
-  edited_at: '2026-11-25T08:46:59Z'
   id: 36349070304785
   locale: en-us
   section: AI
   section_id: 36348470056081
   url: https://support.appsflyer.com/hc/en-us/articles/36349070304785--Beta-AppsFlyer-MCP
+edited_at: "2026-12-21T18:04:33Z"
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
