@@ -54,6 +54,10 @@ The steps required to set up a link are described in detail in the section that 
 
 You can create OneLink links by describing them in plain language, in the AppsFlyer AI Assistant, or in an AI tool connected to the <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp">AppsFlyer MCP</Anchor><Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp">.</Anchor> For example: "Create a link for our Black Friday email newsletter that opens the sale page in the app." The AI maps your request to the right parameters, asks follow-up questions if details are missing, shows you the link details, and creates the link only after you approve. Links are created under an existing OneLink template and appear in OneLink management like any other link. <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp#onelink-management">Learn more</Anchor>
 
+### Edit OneLink links from your AI tool
+
+You can edit existing OneLink links by describing the change in plain language, in the AppsFlyer AI Assistant, or in an AI tool connected to the <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp">AppsFlyer MCP</Anchor>. For example: "Add af_sub1=winter_sale to all links on the HolidayPush2025 template." You can edit one link or up to 100 links on the same template in one request. The AI shows you the changes and applies them only after you approve. You can make up to 10 edit requests per day, per account, each covering up to 100 links on one template. <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp#onelink-management">Learn more</Anchor>
+
 **To create a OneLink link with the AI Assistant:**
 
 1. In AppsFlyer, from the side menu, select **Engage** > **OneLink management**.
