@@ -46,7 +46,7 @@ Signal Hub finds more valuable customers, not cheaper ones. They're often more e
 
 ## Before launch: in Signal Hub
 
-### Step 1: Build and activate your Signal Hub audience
+<Accordion title="Step 1: Build and activate your Signal Hub audience">
 
 1. **Accept the collaboration invite.** You'll get it by email after your AppsFlyer onboarding call, once you've agreed on which purchase signals to include. Log in and accept it.
 2. **Build the enriched audience and suppress your existing customers.** Use your data provider's purchase signals to build an audience that matches your goal (for example, people with high spend in your category). In the same audience, exclude customers who already have your app, using your AppsFlyer data or an external source such as your CRM. This keeps the test focused on new customers, so returning payers don't inflate the results. While you build, the **Estimated data pool** shows how many people are available after identity matching. Make sure it's large enough for each version to reach the weekly event targets in Step 5.
@@ -64,15 +64,21 @@ Because Signal Hub runs on AppsFlyer, you can suppress existing customers from a
 
 For full setup details, see the <Anchor target="_blank" href="/marketers/docs/signal-hub-guide">Signal Hub guide</Anchor> in the AppsFlyer Knowledge Base.
 
-### Step 2: Check if your audience is big enough to target directly
+</Accordion>
+
+<Accordion title="Step 2: Check if your audience is big enough to target directly">
 
 Check the matched audience size in the platform. If each version can reach about 50 optimization events a week (see Step 5), target the audience directly. If not, on Meta, use it as a lookalike seed instead.
 
-### Step 3: Exclude existing customers
+</Accordion>
+
+<Accordion title="Step 3: Exclude existing customers">
 
 Because Signal Hub runs on AppsFlyer, you can suppress existing customers from any audience using the install and customer data you already have in AppsFlyer, plus any external sources you connect. Your UA budget goes to new, high-value customers, not to people who already use your app.
 
-### Step 4: Choose a deep-funnel cohort KPI as your main metric
+</Accordion>
+
+<Accordion title="Step 4: Choose a deep-funnel cohort KPI as your main metric">
 
 Decide how you'll judge the test before it starts. Setting the criteria after you see the numbers makes it easy to read the results the way you want them to look. Signal Hub exists to acquire high-value customers, not cheap installs or clicks. Your main metric should reflect value that builds over time:
 
@@ -88,11 +94,11 @@ Don't use CPI, CPC or same-day event value as your main metric. High-value custo
 * **Cohort window:** the cohort day you'll measure (for example, D7), based on when your customers usually pay.
 * **Read date:** when you'll make the final call. Leave time after the test ends for the last cohorts to reach that window.
 
-#### How confident should you be in the result?
+**How confident should you be in the result?**
 
 The event targets in Step 5 are a platform-learning threshold, not a statistical one: they tell you the algorithm has enough data to optimize, not that your result is unlikely to be noise. At the volumes most tests run, treat a gap of a few percent as inconclusive either way. A result that holds and grows across several consecutive weeks is worth far more than one strong week.
 
-#### Decide what you'll watch during the test
+**Decide what you'll watch during the test**
 
 CPM, CPI, CTR, CPC and weekly optimization events help you catch setup or creative issues early. Track them, but don't use them to decide the outcome.
 
@@ -104,9 +110,11 @@ Measure results per campaign or ad set in AppsFlyer. Meta's A/B test report runs
 
 </Callout>
 
+</Accordion>
+
 ## Before launch: in Meta, Google or TikTok
 
-### Step 1: Set up the test on Meta
+<Accordion title="Step 1: Set up the test on Meta">
 
 Use Meta's built-in **A/B test** tool. It splits people randomly between the two versions, so no one sees both.
 
@@ -128,21 +136,23 @@ You have two options:
 
 </Callout>
 
-#### Direct targeting or lookalike
+**Direct targeting or lookalike**
 
 * **Direct targeting:** the campaign targets the Signal Hub audience itself. Best when the audience is large.
 * **Lookalike:** the Signal Hub audience seeds a Meta lookalike, reaching new people who resemble it at larger scale. Use this when the audience is too small to reach the weekly event targets.
 
 Test one approach at a time. Mixing them makes the results hard to read.
 
-### Step 2: Set up the test on Google App campaigns
+</Accordion>
+
+<Accordion title="Step 2: Set up the test on Google App campaigns">
 
 Google App campaigns (formerly UAC) don't support the custom experiments available in Search, or an A/B test tool like Meta's. Their built-in experiments test creative assets only, not audiences, so you run this test as a geo split instead. Two things work differently from Meta:
 
 * **The audience is a soft signal, not strict targeting.** Google uses your list as a starting point and also reaches people who look similar. You can't build your own lookalike in App campaigns; this expansion happens automatically. Expect a softer effect than on Meta.
 * **Overlapping campaigns compete with each other.** If test and BAU can reach the same people, they enter the same auctions. BAU, with its history and stronger predicted performance, usually wins, leaving the test campaign fewer, lower-quality impressions.
 
-#### Use a geo split
+**Use a geo split**
 
 To avoid overlap, run test and control in different geos: the test campaign targets the Signal Hub audience in one set of geos, and BAU runs as usual in a matched set. No overlap, no competition.
 
@@ -156,7 +166,7 @@ A geo split only works if the two sets of geos behave alike. Choose them careful
 
 Geos can be countries, or regions within one country (for example, groups of US states). Before launch, check the last 4-8 weeks of AppsFlyer data for both sets to confirm their KPIs track each other.
 
-#### Setup
+**Setup**
 
 1. Pick two matched geo sets: one for test, one for control.
 2. Create a new App campaign targeting the test geos, and add the Signal Hub audience to it.
@@ -172,14 +182,16 @@ Two geo sets are never identical, so compare how each one changed against its ow
 
 </Callout>
 
-### Step 3: Set budget and signal volume
+</Accordion>
+
+<Accordion title="Step 3: Set budget and signal volume">
 
 Each version needs enough optimization events for the platform to learn.
 
 * **Meta:** each version needs about 50 optimization events a week to exit learning. Aim for 70 or more for a stable comparison.
 * **Google:** follow Google's minimum conversion and budget guidance for your bid strategy. Target ROAS and Target CPA both need steady daily conversion volume.
 
-#### Budget
+**Budget**
 
 Start with equal budgets for both versions. Because the test version usually runs a higher CPI, equal budgets may leave it short of the event targets above. Give it more budget if so. Hitting the minimum event volume matters more than equal spend; you compare the versions on efficiency (ROAS, CPA), not totals.
 
@@ -202,15 +214,17 @@ Based on 70 optimization events/week (Meta's stable-comparison target) at a 5% p
 * Daily budget is 10× target CPA. Check the installs-needed figure against your expected CPI to sanity-check the budget.
 * If your test-version CPI runs 30-50% above BAU (common, since Signal Hub audiences are narrower), budget it accordingly to hit the same install volume. That's normal, not a sign the test is failing.
 
-#### If you can't reach the event targets
+**If you can't reach the event targets**
 
 * Increase the test budget.
 * Optimize for an earlier event in the purchase path.
 * On Meta only, switch from direct targeting to a lookalike built from the Signal Hub audience.
 
+</Accordion>
+
 ## At launch
 
-### Let the test run
+<Accordion title="Let the test run">
 
 Run the test for at least 4 weeks. The first 1-2 weeks are a learning period for the test version, so a shorter run won't leave enough stable data to judge.
 
@@ -219,15 +233,17 @@ Run the test for at least 4 weeks. The first 1-2 weeks are a learning period for
 * Don't pause one version while the other keeps running.
 * Keep the audience as the only difference between the two.
 
+</Accordion>
+
 ## Reading the results
 
-### Read the results
+<Accordion title="Read the results">
 
 In AppsFlyer (the Performance Analysis dashboard, for example), filter to the test campaigns and test dates, and compare test and control by campaign or ad set name. Judge the outcome on the KPI and target from Step 2, using cohort data.
 
 Use CPM, CPI, CTR and CPC to explain the result, never to judge it.
 
-#### How to read common patterns
+**How to read common patterns**
 
 | Test vs. control | What it means | Read |
 | --- | --- | --- |
@@ -237,7 +253,7 @@ Use CPM, CPI, CTR and CPC to explain the result, never to judge it.
 | Higher CPI | Not good or bad on its own. Customers may cost more to reach, or the creative may not fit this audience. Check CTR and CPC: worse than control points to the creative or messaging. | Investigate |
 | Higher CPM, lower ROAS | A problem, or a test still in learning. Check the week-over-week trend before deciding (see below). | Review |
 
-#### When results look weak
+**When results look weak**
 
 Targeting an enriched audience tells the platform who to reach, which interrupts its normal learning: the audience is narrower, CPMs rise, and the test version enters its own learning period. BAU skips this, since it already optimizes on historical data, so the first 1-2 weeks can show very high CPMs and slower results.
 
@@ -245,6 +261,8 @@ Targeting an enriched audience tells the platform who to reach, which interrupts
 * **Separate the learning period.** Use the weeks after learning (for example, weeks 3-4) as your main result, and report the full period alongside it.
 * **Check signal volume.** Below the weekly event targets in Step 5, the test may be stuck in learning.
 * **Check the geo baseline (Google).** If test geos were already weaker than control geos before the test, compare each to its own pre-test baseline before drawing conclusions.
+
+</Accordion>
 
 ### If the test doesn't win
 
