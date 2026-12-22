@@ -23,8 +23,7 @@ x-zendesk:
   locale: en-us
   section: Analytics and aggregate reporting/APIs
   section_id: 6550976670225
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/213223166-Master-API-user-acquisition-metrics-via-API
+  url: https://support.appsflyer.com/hc/en-us/articles/213223166-Master-API-user-acquisition-metrics-via-API
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -347,6 +346,7 @@ To use Master API, you define the data that you want to view (similar to the imp
 | Ad networks | Master API not available |
 | Historical data | <ul><li>LTV data: 25 months (2 years + 1 month)</li><li>Cohort data (daily cohort): 2 years</li><li>Activity data: 3 years</li></ul> |
 | Retargeting | <ul><li>Not supported.</li><li>Exception: Activity KPIs for traffic from after February 1, 2025 include unified data (UA and retargeting together).</li></ul> |
+| Fine groupings | Master API call with very fine groupings (site id, keywords, ad id) can be very heavy and return 504, depending on how much data those groupings produce. If that happens, narrow the groupings or split the report. |
 
 </Accordion>
 
