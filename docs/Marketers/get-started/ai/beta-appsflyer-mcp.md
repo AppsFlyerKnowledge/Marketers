@@ -1177,7 +1177,7 @@ Gain visibility and control over your cost data with the Cost Configuration MCP.
 
 **Prompt (file upload):** "Add or remove the app IDs in the attached file to my ad network cost integration."  
 
-**Expected AI response:** The AI reads the app IDs from your file, identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result. **Note**: Each request supports up to 100 app IDs.
+**Expected AI response:** The AI reads the app IDs from your file, identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result.
 
 </Accordion>
 
@@ -1307,6 +1307,7 @@ See the table below for the complete list of tools and their category mappings.
 | Freshness | SKAN data is available with up to a 3-day delay, in UTC. |
 | Currency and time zone | SKAN data is available in USD by default. Alternative currencies are supported by using `revenue_alt = true`. Data is reported in UTC. |
 | Disabling MCP | <ul><li>MCP is enabled by default and can be disabled by an admin in **Account & Profile > AI capabilities**.</li><li>When MCP is disabled, users can't access AppsFlyer data through MCP in external AI tools.</li><li>Existing connections might continue until the current session expires.</li><li>Disabling MCP doesn't affect regular API connections or other AI capabilities in AppsFlyer.</li><li>If an MCP token is in use, delete it first in **Security Center > AppsFlyer Tokens**.</li></ul> |
+| Cost configuration integration | The request to add or remove app IDs in an existing cost integration supports up to 100 app IDs per request. |
 
 </Accordion>
 
