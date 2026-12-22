@@ -27,8 +27,7 @@ x-zendesk:
   locale: en-us
   section: Google Ads
   section_id: 6551205645457
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/115002504686-Google-Ads-AdWords-Integration-setup-for-advertisers
+  url: https://support.appsflyer.com/hc/en-us/articles/115002504686-Google-Ads-AdWords-Integration-setup-for-advertisers
 ---
 > **At a glance:** Integrate your Google Ads account with AppsFlyer to display attribution data from all of your campaigns.
 
@@ -72,7 +71,7 @@ Creating a link ID requires **Google administrative access** to the account. Fol
 
 1. Log in to your Google Ads admin account.
 2. From the top menu, click **Tools and settings**.
-3. Under the **Setup** menu, select **Data manager** and click **+ Connect Product**.
+3. Under the **Setup** menu, select **Data manager** and click **+ Connect Product**.
 4. In the **Data sources** search bar, type "Third-party app analytics", select it, and click **Continue**.
 5. Click **Create link ID**.
 6. Select **AppsFlyer** as your app analytics provider.
@@ -95,12 +94,12 @@ Creating a link ID requires **Google administrative access** to the account. Fol
 6. Decide whether or not to turn on <Anchor target="_blank" href="/marketers/docs/support-google-eu-consent-policy#do-i-have-control-over-consent-data-for-nonue-users">**Non EU users**</Anchor>.
 
    <Image align="center" alt="non eu usrs.png" src="https://files.readme.io/f77a449ffaf508b8fe27b4ead44aa511354572dd4ecf82509a2157ca2f08edfa-30759261958673.png" width="557px" />
-7. Turn **Advanced data sharing** ON or OFF. When ON Google Ads receives postbacks and events with device-level identifiers for all devices, including devices that have not made their Advertising ID  (IDFA or Google advertising ID)  available.
+7. Turn **Advanced data sharing** ON or OFF. When ON Google Ads receives postbacks and events with device-level identifiers for all devices, including devices that have not made their Advertising ID  (IDFA or Google advertising ID)  available.
 
-   Furthermore, when **Advanced Data Sharing** is ON, AppsFlyer attributes these events. When OFF, only postbacks and events from devices with an IDFA are sent and attributed.
+   Furthermore, when **Advanced Data Sharing** is ON, AppsFlyer attributes these events. When OFF, only postbacks and events from devices with an IDFA are sent and attributed.
 8. Configuring **Install attribution**:
-   1. <span class="af-ol-a"></span>Set the **Install click-through lookback window**.  
-      Select the lookback window units (hours or days) and set the slider to the desired value. We recommend setting the lookback window to 30 days to match with Google Ads.
+   1. <span class="af-ol-a"></span>Set the **Install click-through lookback window**.  
+      Select the lookback window units (hours or days) and set the slider to the desired value. We recommend setting the lookback window to 30 days to match with Google Ads.
    2. [Optional] If you run pre-registration campaigns for Android apps, set the **Pre-registration campaign lookback window** (default is 90 days). This slider determines the lookback window for attributing installs to pre-registration campaigns.
    3. Enable **Install view-through attribution.**
    4. Select the lookback window units (hours or days) and set the slider to the desired value. We recommend setting the view-through lookback window to 1 day to match with Google Ads.  
@@ -121,7 +120,7 @@ Creating a link ID requires **Google administrative access** to the account. Fol
     1. <span class="af-ol-a"></span><Anchor target="_blank" href="/marketers/docs/app-settings#reengagement-attribution">Enable retargeting in App Settings</Anchor>.
     2. Enable re-engagement attribution in Google Ads integration settings
     3. Set the **Re-engagement click-through lookback window**, which is the period of time, starting from an ad click, during which the app must be launched for the click to be recorded as a re-engagement. Select a lookback window in hours or days and set the slider to the desired value.
-    4. Enable **Re-engagement view-through attribution**.  
+    4. Enable **Re-engagement view-through attribution**.  
        **Note:** Google doesn't send claims for iOS app impressions. The re-engagement view-through attribution toggle and the lookback window slider are no longer relevant for iOS apps.
     5. Set the **Re-engagement view-through lookback window**, which is the period of time, starting from an ad impression, during which the app must be launched for the impression to be recorded as a re-engagement. Select a lookback window in hours or days and set the slider to the desired value.
     6. Set the **Re-engagement window**. This is the period when the user's in-app events are attributed to the retargeting media source, following either a click or an impression. You can set the value in days (1-90), hours (up to 23), or even lifetime. The default is 30 days.
@@ -133,8 +132,8 @@ Creating a link ID requires **Google administrative access** to the account. Fol
 
     <Image align="center" alt="" src="https://files.readme.io/6b7513829fb3abbaab75942e3612760f39f6ae6502064eac1f31b0783a63e95b-30759221884561.png" />
 12. Go to the **Cost** tab.
-13. Turn on **Get cost, clicks and impressions data**.
-14. Click the **Connect Google Ads** button, and log into your Google account to get all your Google Ads campaign costs on AppsFlyer. <Anchor target="_blank" href="/marketers/docs/google-ads-adwords-cost-and-ad-revenue">More details here</Anchor>.
+13. Turn on **Get cost, clicks and impressions data**.
+14. Click the **Connect Google Ads** button, and log into your Google account to get all your Google Ads campaign costs on AppsFlyer. <Anchor target="_blank" href="/marketers/docs/google-ads-adwords-cost-and-ad-revenue">More details here</Anchor>.
 15. Click **Save**.
 
 <div id="stop" />
@@ -292,7 +291,7 @@ When a potential user clicks on a feed, they are redirected to the app page. Aft
 
 1. Make sure to use <Anchor target="_blank" href="/marketers/docs/conversion-data-payloads-and-scenarios#re-attribution-with-deferred-deep-linking">GCD</Anchor> to receive the `af_dp` parameter in the AppsFlyer SDK.
 2. In Google, <Anchor target="_blank" href="https://support.google.com/google-ads/answer/9958973?hl=en&ref_topic=10011599">set up feeds</Anchor> or <Anchor target="_blank" href="https://support.google.com/google-ads/answer/12373847?">set ad group level deferred deep linking</Anchor>.
-3. In AppsFlyer, Go to **Configuration** > **Active Integrations**. Select **Google Ads (Adwords)**.
+3. In AppsFlyer, Go to **Configuration** > **Active Integrations**. Select **Google Ads (Adwords)**.
 4. In the **Integration** tab, turn on **Deferred deep linking with Google Ads.**
 5. Click **Save integration**.
 
@@ -325,7 +324,7 @@ The following table describes the parameter mapping between Google Ads and AppsF
 
 ### Populate the `Channel` parameter
 
-Google Ads doesn't send the `Channel(af_channel)` parameter. AppsFlyer determines how to populate this parameter for campaign types received from Google Ads, according to the following rules:
+Google Ads doesn't send the `Channel(af_channel)` parameter. AppsFlyer determines how to populate this parameter for campaign types received from Google Ads, according to the following rules:
 
 <table><thead><tr><th colspan="2">Campaign type <strong>AND</strong> Network type logic:</th><th rowspan="2"> <kbd>Channel</kbd> parameter</th><th rowspan="2">Example</th></tr><tr><th>campaign_type</th><th>network_type</th></tr></thead><tbody><tr><td> <kbd>ACI</kbd>, <kbd>ACE</kbd>, <kbd>ACPRE</kbd>, <kbd>Shopping</kbd>, or <kbd>Hotel</kbd> </td><td>All network types</td><td><kbd>campaign_type_network_type</kbd></td><td>channel = <kbd>ACI_Search</kbd> </td></tr><tr><td><p><strong>Not:</strong></p><p><kbd>ACI</kbd>, <kbd>ACE</kbd>, <kbd>ACPRE</kbd>, <kbd>Shopping</kbd>, or <kbd>Hotel</kbd></p></td><td><kbd>Display</kbd></td><td><kbd>network_subtype</kbd></td><td>channel = <kbd>mGDN</kbd> </td></tr><tr><td><p><strong>Not:</strong></p><p><kbd>ACI</kbd>, <kbd>ACE</kbd>, <kbd>ACPRE</kbd>, <kbd>Shopping</kbd>, or <kbd>Hotel</kbd></p></td><td><p><strong>Not:</strong></p><p><kbd>Display</kbd></p></td><td><kbd>network_type</kbd></td><td>channel = <kbd>Search</kbd> </td></tr></tbody></table>
 
@@ -357,7 +356,7 @@ For more information on what ad types are available in Google's response, see th
 
 ### Engaged view parameter in raw data reports
 
-An engaged view is a user impression of a video ad that lasted more than 10 seconds. It has the same attribution priority as a click.  For Android, engaged views are displayed in raw data reports as `engaged_view` under the  `Engagement Type` and `Sub Param 5` parameters.   
+An engaged view is a user impression of a video ad that lasted more than 10 seconds. It has the same attribution priority as a click.  For Android, engaged views are displayed in raw data reports as `engaged_view` under the  `Engagement Type` and `Sub Param 5` parameters.   
 Engaged views are counted if they occur within the defined click lookback window in AppsFlyer, with a maximum limit of 3 days.
 
 <div id="important-2" />
@@ -386,7 +385,7 @@ Beginning with iOS14.5+ and Android 12+, Google Ads introduced several identifie
 | gbraid | March 2021 | Deep link URL | iOS | Re-engagements | Aggregate |
 | odm\_info | November 2025 | AppsFlyer SDK / S2S | iOS | Installs / re-installs | Aggregate |
 
-In Google Ads and AppsFlyer, advertisers can receive campaign-level data for traffic without device IDs for re-engagement, installs, and re-attribution activity. However, ad-set and ad-level data are not shared by Google.  
+In Google Ads and AppsFlyer, advertisers can receive campaign and ad group (adset) data for traffic without device IDs for re-engagement, installs, and re-attribution activity. However, Google doesn't share ad-level data.  
 **No action is needed from the advertiser to enable receiving these parameters.**
 
 <div id="data-visibility-by-operating-system" />
@@ -419,10 +418,10 @@ When advertising with Google Ads without the Firebase SDK implemented, the follo
 | Limitation | Details |
 | --- | --- |
 | Attribution scope | Supported for **installs and re-attribution only**; does **not** support re-engagements. |
-| Claim data included | Google claims include(in most cases):<ul><li>**Campaign name**</li><li>**Campaign ID**</li><li>**Ad group (Adset) name**</li><li>**Ad group (Adset) ID**</li></ul>Does not include **ad information.** |
-| Channel field | No network type or subtype provided; the **Channel** field will contain a partial value: `ACI_`  <br />For more information about “Channel” logic, see [How to populate the `Channel` parameter](/docs/google-ads-adwords-integration-setup-for-advertisers#populate-the-channel-parameter). |
+| Claim data included | Google claims include(in most cases):<ul><li>**Campaign name**</li><li>**Campaign ID**</li><li>**Ad group (Adset) name**</li><li>**Ad group (Adset) ID**</li></ul>Doesn't include **ad-level** information. |
+| Channel field | No network type or subtype provided; the **Channel** field will contain a partial value: `ACI_`  <br />For more information about “Channel” logic, see [How to populate the `Channel` parameter](/docs/google-ads-adwords-integration-setup-for-advertisers#populate-the-channel-parameter). |
 | iOS ODM regional support | **Not supported** in the EU, UK, and Switzerland |
-| Aggregated Advance Privacy (AAP) | When the  <Anchor target="_blank" href="/marketers/docs/apply-aggregated-advanced-privacy-framework">AAP</Anchor> (Aggregated Advanced Privacy) toggle is turned **ON** in the iOS app settings, Google-attributed data in the raw data reports is shown as restricted. To view Google non-consented data, make sure the AAP toggle is **OFF**. |
+| Aggregated Advance Privacy (AAP) | When the  <Anchor target="_blank" href="/marketers/docs/apply-aggregated-advanced-privacy-framework">AAP</Anchor> (Aggregated Advanced Privacy) toggle is turned **ON** in the iOS app settings, Google-attributed data in the raw data reports is shown as restricted. To view Google non-consented data, make sure the AAP toggle is **OFF**. |
 | Attributed touch time | Google probabilistic claims timestamp is rounded to 15-minute intervals (00:00, 00:15, 00:30, etc.) |
 | IP masking | Using IP masking may impact ICM performance. Google recommends disabling IP masking, as it can affect Google Ads measurement and performance. See <Anchor target="_blank" href="/marketers/docs/apply-ip-masking-to-user-data#ip-masking">Apply IP masking to user data</Anchor>. |
 | IDFV | Google requires sending <Anchor target="_blank" href="/marketers/docs/appsflyer-knowledge-base-glossary#idfv">IDFV</Anchor> (when available) with installs, app opens, and in-app events, to maximize ICM performance. |
