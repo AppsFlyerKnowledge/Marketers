@@ -1,6 +1,6 @@
 ---
 title: '[Beta] AppsFlyer MCP'
-edited_at: '2026-12-21T18:04:33Z'
+edited_at: "2026-12-22T12:10:17Z"
 metadata:
   keywords:
     - Marketers
