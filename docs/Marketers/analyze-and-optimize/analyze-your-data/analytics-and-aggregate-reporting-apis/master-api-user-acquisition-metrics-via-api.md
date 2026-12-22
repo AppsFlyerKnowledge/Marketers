@@ -18,12 +18,12 @@ x-zendesk:
     - Marketers
     - Marketing Analytics
   created_at: '2016-09-27T15:10:38Z'
-  edited_at: '2026-03-18T09:00:26Z'
   id: 213223166
   locale: en-us
   section: Analytics and aggregate reporting/APIs
   section_id: 6550976670225
   url: https://support.appsflyer.com/hc/en-us/articles/213223166-Master-API-user-acquisition-metrics-via-API
+edited_at: "2026-12-22T18:40:14Z"
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
