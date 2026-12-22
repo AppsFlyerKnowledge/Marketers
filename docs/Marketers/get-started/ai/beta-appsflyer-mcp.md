@@ -1,5 +1,6 @@
 ---
 title: '[Beta] AppsFlyer MCP'
+edited_at: '2026-12-21T18:04:33Z'
 metadata:
   keywords:
     - Marketers
@@ -136,6 +137,12 @@ Use Claude chat and Claude Cowork with browser-based OAuth login. These instruct
 2. If AppsFlyer MCP was set up correctly, the AppsFlyer tools appear in the menu.
 
 <div id="note-2" />
+
+> 📘 **Note**
+>
+> By default, AppsFlyer MCP returns analytics data in UTC and USD. To get data in your app's time zone and currency, include both in your prompt. They must match the app's settings.
+**Prompt:** "Show me last week's installs and cost for Mypets.android.com in Asia/Dubai and AUD."
+**Expected AI response:** The AI returns the data in the requested time zone and currency. Every response includes a metadata block, such as "timezone": "Asia/Dubai" and "currency": "AUD", so you can confirm what was applied.
 
 > 📘 **Note**
 >
@@ -1314,7 +1321,8 @@ See the table below for the complete list of tools and their category mappings.
 | Supported dimensions | Analytics supports all dimensions available in My Dashboards. |
 | Aggregated data | Aggregated data is supported. This includes weekly and monthly granularity levels and custom metrics. |
 | Freshness | SKAN data is available with up to a 3-day delay, in UTC. |
-| Currency and time zone | SKAN data is available in USD by default. Alternative currencies are supported by using `revenue_alt = true`. Data is reported in UTC. |
+| Currency and time zone (SKAN) | SKAN data is available in USD by default. Alternative currencies are supported by using `revenue_alt = true`. Data is reported in UTC. |
+| Currency and time zone (Analytics) | <ul><li>Data is returned in UTC and USD by default. AppsFlyer MCP doesn't read your app settings, so request a time zone and currency in your prompt. They must match the app's configuration.</li><li>Use the exact time zone name, for example America/New_York. If you use an offset, such as UTC-5, your AI tool might pick a different time zone than the app's. Results then return in UTC.</li><li>Each query supports one time zone and one currency. With several apps, the currency applies only if all apps use it, otherwise results return in USD. The time zone applies only if all apps share it, otherwise results return in UTC.</li><li>The time zone applies only from the app's time zone switch date. A date range that starts on or before that date returns in UTC.</li><li>Check the metadata block in each response to confirm what was applied.</li></ul> |
 | Disabling MCP | <ul><li>MCP is enabled by default and can be disabled by an admin in **Account & Profile > AI capabilities**.</li><li>When MCP is disabled, users can't access AppsFlyer data through MCP in external AI tools.</li><li>Existing connections might continue until the current session expires.</li><li>Disabling MCP doesn't affect regular API connections or other AI capabilities in AppsFlyer.</li><li>If an MCP token is in use, delete it first in **Security Center > AppsFlyer Tokens**.</li></ul> |
 | Cost configuration integration | The request to add or remove app IDs in an existing cost integration supports up to 100 app IDs per request. |
 
@@ -1398,6 +1406,31 @@ If authentication succeeds but access still fails:
 * If you don't have access to Account & Profile settings, MCP access might be blocked.
 * Contact your AppsFlyer admin to enable access.
 * Make sure your user or token has access to the relevant apps and requested data.
+
+</Accordion>
+
+<Accordion title="Time zone and currency issues">
+
+If AppsFlyer MCP returns data in UTC and USD, or in a time zone or currency you didn't expect:
+
+**AppsFlyer MCP returns UTC and USD, but my app uses another time zone and currency**
+
+AppsFlyer MCP doesn't read your app settings, so analytics data is returned in UTC and USD by default. Request the time zone and currency in your prompt, for example "in Asia/Kolkata and INR". Check the app's settings first to make sure your request matches them.
+
+**I requested a time zone and currency, but the response shows UTC and USD**
+
+Check the metadata block in the response. It lists the timezone and currency that were applied. The usual causes are:
+
+* The query included apps with different time zones or currencies.
+* The date range starts on or before the app's time zone switch date.
+
+**Can I compare apps that use different currencies in one query?**
+
+No. A query that mixes currencies returns USD. Query each app separately to get its local currency.
+
+**Can I view data in any time zone, for example to match an ad network account set to UTC-7?**
+
+No. The time zone must match the app's configuration.
 
 </Accordion>
 
