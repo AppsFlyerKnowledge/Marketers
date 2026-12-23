@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-08-06T13:24:32Z'
-  edited_at: '2026-08-05T06:01:40Z'
   id: 37857301293457
   locale: en-us
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/en-us/articles/37857301293457-Bulletin-AppsFlyer-and-Google-attribution-solution-Open-BETA
+edited_at: "2026-12-23T11:39:18Z"
 ---
 <Embed title="YouTube video player" typeOfEmbed="youtube" url="https://www.youtube.com/embed/VilMr6T0Yd0?si=p7FezQwuKkBtwkaB" providerUrl="https://www.youtube.com" />
 
