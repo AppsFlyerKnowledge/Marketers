@@ -20,12 +20,12 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-24T11:33:01Z'
-  edited_at: '2026-06-16T11:45:26Z'
   id: 207447103
   locale: en-us
   section: 3rd-party platforms
   section_id: 6551199962257
   url: https://support.appsflyer.com/hc/en-us/articles/207447103-Mixpanel-integration-with-AppsFlyer
+edited_at: "2026-12-23T19:03:04Z"
 ---
 > **At a glance:** Learn how to automatically share data from AppsFlyer to Mixpanel, a product analytics platform.
 
