@@ -22,12 +22,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-05-17T19:16:15Z'
-  edited_at: '2026-11-30T08:09:25Z'
   id: 115002504686
   locale: en-us
   section: Google Ads
   section_id: 6551205645457
   url: https://support.appsflyer.com/hc/en-us/articles/115002504686-Google-Ads-AdWords-Integration-setup-for-advertisers
+edited_at: "2026-12-23T18:53:49Z"
 ---
 > **At a glance:** Integrate your Google Ads account with AppsFlyer to display attribution data from all of your campaigns.
 
