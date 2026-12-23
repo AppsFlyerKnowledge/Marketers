@@ -25,8 +25,7 @@ x-zendesk:
   locale: en-us
   section: 3rd-party platforms
   section_id: 6551199962257
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/207447103-Mixpanel-integration-with-AppsFlyer
+  url: https://support.appsflyer.com/hc/en-us/articles/207447103-Mixpanel-integration-with-AppsFlyer
 ---
 > **At a glance:** Learn how to automatically share data from AppsFlyer to Mixpanel, a product analytics platform.
 
@@ -59,90 +58,100 @@ The integration between AppsFlyer and Mixpanel enables you to import the Acquisi
 <div id="integration-tab" />
 
 <Accordion title="Integration tab">
+  The Integration tab is divided into different sections as described below.
 
-The Integration tab is divided into different sections as described below.
+  <div id="general-settings"></div>
 
-<div id="general-settings" />
+  ### General settings
 
-### General settings
+  <Image src="https://files.readme.io/a042b344a30ba7e439da3c2ab16ebd7138cc922c3a454b81d2397c2b8fc74373-Screenshot_2026-12-23_at_13.16.17.png" alt="mixpanel-general-settings.png" align="center" width="542px" />
 
-<Image align="center" alt="mixpanel-general-settings.png" src="https://files.readme.io/df1b95eb3926aa7e10db338f156a87b88aabda6b97a4d28db2953e9e48a114e6-360017400598.png" width="542px" />
 
-* **EU Data Residency**: AppsFlyer send data to Mixpanel's US servers as a default. To send data to Mixpanel's EU servers instead, turn this toggle on.  
-  **\*token**: Mixpanel connects with AppsFlyer via a unique Token. If you don't already have it, you must obtain it from Mixpanel to continue with the integration.
+  * **India Data Residency**: AppsFlyer sends data to Mixpanel's US servers as a default. To send data to Mixpanel's India servers instead, turn this toggle on.
 
-  **To get the Token from Mixpanel:**
+  * **EU Data Residency**: AppsFlyer send data to Mixpanel's US servers as a default. To send data to Mixpanel's EU servers instead, turn this toggle on.<br />**\*token**: Mixpanel connects with AppsFlyer via a unique Token. If you don't already have it, you must obtain it from Mixpanel to continue with the integration.
 
-  1. Login to your Mixpanel account at: https://mixpanel.com/login/
-  2. In **Mixpanel**, go to the **Analysis** dashboard and click the gear icon.
+    **To get the Token from Mixpanel:**
 
-     <Image align="center" alt="mixpanel-token-1.png" src="https://files.readme.io/f1fbc76fff621e12a7d91fed5ba49eb20f2b049de65c70b0ab32cadd997287d2-small-360014578477.png" />
-  3. Copy your token from the Access Keys section of your project and paste it in the **token** field in AppsFlyer Mixpanel integration tab.
+    1. Login to your Mixpanel account at: [https://mixpanel.com/login/](https://mixpanel.com/login/)
+    2. In **Mixpanel**, go to the **Analysis** dashboard and click the gear icon.
 
-     <Image align="center" alt="mixpanel-token-2.png" src="https://files.readme.io/e8e633ec87d963244652a53b9b21c495b0a850e234621a44d93b3034c640bff7-360014578757.png" />
-* **Send Advertiser ID**:
-  * If you are using AppsFlyer customer\_user\_id parameter then it is sent to Mixpanel with every install (Leave **Send Advertiser ID** disabled).
-  * If you are not using AppsFlyer customer\_user\_id - enable **Send Advertiser ID.** The device ID is sent to Mixpanel as the customer\_user\_id (unique\_id in Mixpanel).  
-    Learn more about the AppsFlyer SDK integration guide for <Anchor target="_blank" href="/marketers/docs/sdk-integration-overview">Android</Anchor> and <Anchor target="_blank" href="/marketers/docs/sdk-integration-overview">iOS</Anchor>.
-* **Events:** Turn on to send install data to the Mixpanel Events endpoint.
-* **People:** Turn on this to send install data to the Mixpanel People endpoint.
+       <Image src="https://files.readme.io/f1fbc76fff621e12a7d91fed5ba49eb20f2b049de65c70b0ab32cadd997287d2-small-360014578477.png" alt="mixpanel-token-1.png" align="center" />
 
-  <div id="note" />
+    3. Copy your token from the Access Keys section of your project and paste it in the **token** field in AppsFlyer Mixpanel integration tab.
 
-  > 📘 **Note**
-  >
-  > For install postbacks to be sent to Mixpanel, at least one of the two endpoints, **Events** or **People**, must be turned on.
+       <Image src="https://files.readme.io/e8e633ec87d963244652a53b9b21c495b0a850e234621a44d93b3034c640bff7-360014578757.png" alt="mixpanel-token-2.png" align="center" />
 
-* **Advanced Data Sharing:** Enable this to send additional information to Mixpanel: c (campaign), network (pid), impression\_based (is-impression).
 
-<div id="default-postbacks" />
+  * **Send Advertiser ID**:
+    * If you are using AppsFlyer customer_user_id parameter then it is sent to Mixpanel with every install (Leave **Send Advertiser ID** disabled).
+    * If you are not using AppsFlyer customer_user_id - enable **Send Advertiser ID.** The device ID is sent to Mixpanel as the customer_user_id (unique_id in Mixpanel).<br />Learn more about the AppsFlyer SDK integration guide for <Anchor target="_blank" href="/marketers/docs/sdk-integration-overview">Android</Anchor> and <Anchor target="_blank" href="/marketers/docs/sdk-integration-overview">iOS</Anchor>.
 
-### Default postbacks
+  * **Events:** Turn on to send install data to the Mixpanel Events endpoint.
 
-AppsFlyer can send automatic postbacks to Mixpanel following user installs, including installs and re-engagements. Re-engagements occur when a user that already has the app installed, opens the app after a click through a campaign. Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#default-postbacks">default postbacks</Anchor>.
+  * **People:** Turn on this to send install data to the Mixpanel People endpoint.
 
-<Image align="center" alt="" src="https://files.readme.io/6cf4f0e1b73c634c5fbe8f79e654ff3a3cd318bdca51d5e6b17933c307eb769d-36693858465809.png" />
+    <div id="note"></div>
 
-<div id="in-app-events-settings" />
+    <Callout icon="📘" theme="info">
+      ### **Note**
 
-### In-app events settings
+      For install postbacks to be sent to Mixpanel, at least one of the two endpoints, **Events** or **People**, must be turned on.
+    </Callout>
 
-<Image align="center" alt="mixpanel-in-app-events-settings.png" src="https://files.readme.io/db5e4e6d5bbe084a94b90425d49345511c214ddc39380a2b8419659ad752cdb2-360014576637.png" />
+  * **Advanced Data Sharing:** Enable this to send additional information to Mixpanel: c (campaign), network (pid), impression_based (is-impression).
 
-In this section, you map AppsFlyer events with Mixpanel via postbacks.
+  <div id="default-postbacks"></div>
 
-<div id="note-1" />
+  ### Default postbacks
 
-> 📘 **Note**
->
-> Mixpanel captures in-app events using their own SDK. The only event that can be sent to Mixpanel that is not captured by them is af\_uninstall.
+  AppsFlyer can send automatic postbacks to Mixpanel following user installs, including installs and re-engagements. Re-engagements occur when a user that already has the app installed, opens the app after a click through a campaign. Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#default-postbacks">default postbacks</Anchor>.
 
-Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">in-app event postbacks</Anchor>.
+  <Image src="https://files.readme.io/6cf4f0e1b73c634c5fbe8f79e654ff3a3cd318bdca51d5e6b17933c307eb769d-36693858465809.png" align="center" />
 
-**To configure in-app events postbacks:**
 
-1. Enter the Mixpanel token.
-2. Enable In-app event postback.
-3. **To send the Advertiser ID of the uninstall**, enable **Send Advertiser ID**.
-4. **To send additional information for the uninstall**, enable **Advanced Data Sharing**.
-5. Click **Add Event** to add an SDK Event to the list.
-6. Select **af\_uninstall** from the dropdown menu.
-7. Select the corresponding **Partner Event Identifier** from the dropdown menu.
-8. Select the required option from the Send revenue dropdown menu:
-   * **No values & no revenue:** sends only the event itself without the event value.
-   * **Values & no revenue:** sends all the parameters excluding the revenue value.
-   * **Values & revenue:** sends all the event parameters, including the revenue value (if exists in the event).
-9. To complete the integration configuration, click **Save Integration**.
+  <div id="in-app-events-settings"></div>
 
-Once you have saved the integration, AppsFlyer sends the following data to Mixpanel for every organic and non-organic install:
+  ### In-app events settings
 
-* Mixpanel token parameter
-* Customer\_user\_id or Device ID (IDFA / Google Advertising ID)
-* Media Source
-* Campaign name
+  <Image src="https://files.readme.io/db5e4e6d5bbe084a94b90425d49345511c214ddc39380a2b8419659ad752cdb2-360014576637.png" alt="mixpanel-in-app-events-settings.png" align="center" />
 
-**Note**: CUID isn't sent in uninstall postbacks.
 
+  In this section, you map AppsFlyer events with Mixpanel via postbacks.
+
+  <div id="note-1"></div>
+
+  <Callout icon="📘" theme="info">
+    ### **Note**
+
+    Mixpanel captures in-app events using their own SDK. The only event that can be sent to Mixpanel that is not captured by them is af_uninstall.
+  </Callout>
+
+  Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">in-app event postbacks</Anchor>.
+
+  **To configure in-app events postbacks:**
+
+  1. Enter the Mixpanel token.
+  2. Enable In-app event postback.
+  3. **To send the Advertiser ID of the uninstall**, enable **Send Advertiser ID**.
+  4. **To send additional information for the uninstall**, enable **Advanced Data Sharing**.
+  5. Click **Add Event** to add an SDK Event to the list.
+  6. Select **af_uninstall** from the dropdown menu.
+  7. Select the corresponding **Partner Event Identifier** from the dropdown menu.
+  8. Select the required option from the Send revenue dropdown menu:
+     * **No values & no revenue:** sends only the event itself without the event value.
+     * **Values & no revenue:** sends all the parameters excluding the revenue value.
+     * **Values & revenue:** sends all the event parameters, including the revenue value (if exists in the event).
+  9. To complete the integration configuration, click **Save Integration**.
+
+  Once you have saved the integration, AppsFlyer sends the following data to Mixpanel for every organic and non-organic install:
+
+  * Mixpanel token parameter
+  * Customer_user_id or Device ID (IDFA / Google Advertising ID)
+  * Media Source
+  * Campaign name
+
+  **Note**: CUID isn't sent in uninstall postbacks.
 </Accordion>
 
 <div id="attribution-link-tab" />
