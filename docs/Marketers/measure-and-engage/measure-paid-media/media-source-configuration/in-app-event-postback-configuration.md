@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: Media source configuration
   section_id: 6551067072785
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/208439256-In-app-event-postback-configuration
+  url: https://support.appsflyer.com/hc/en-us/articles/208439256-In-app-event-postback-configuration
 ---
 > **At a glance:** Measure app engagement and quality of your users, and optimize campaigns using in-app events data.
 
@@ -97,7 +96,7 @@ The following roles can configure postback windows:
 
 * Marketers
 * Agencies, if they're given the **Allow to configure in-app event postbacks** <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#agency-permissions">permissions</Anchor>.  
-  **Note:** A marketer and an agency working with the same ad network can configure postback windows separately, based on their contracts with the network.
+  **Note:** A marketer and an agency working with the same ad network can configure postback windows separately, based on their contracts with the network. Postbacks for traffic attributed through the agency follow the agency's window. All other traffic follows the marketer's window.
 * Partners, if they're given the **Allow to configure in-app event postbacks** <Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner#permissions-tab">permissions</Anchor>.
 
 <div id="event-mapping" />
