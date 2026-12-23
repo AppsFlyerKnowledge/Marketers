@@ -10,6 +10,7 @@ x-zendesk:
   parent_section_id: 15329056926353
   type: section
   url: https://support.appsflyer.com/hc/en-us/sections/43560690387729-AppsFlyer-Web-Attribution
+edited_at: "2026-12-23T10:58:55Z"
 ---
 - [Web Performance Measurement - Overview](/docs/web-performance-measurement-overview)
 - [Onboard Web Performance Measurement](/docs/onboard-web-performance-measurement)
