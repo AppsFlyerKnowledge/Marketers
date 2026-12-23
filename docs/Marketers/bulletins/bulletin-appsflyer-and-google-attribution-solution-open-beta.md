@@ -1,6 +1,6 @@
 ---
 title: 'Bulletin: AppsFlyer and Google attribution solution [Open BETA]'
-edited_at: '2026-12-23T11:39:18Z'
+edited_at: "2026-12-23T11:41:47Z"
 metadata:
   keywords:
     - Marketers
