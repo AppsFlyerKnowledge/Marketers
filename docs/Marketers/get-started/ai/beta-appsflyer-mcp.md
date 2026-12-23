@@ -99,7 +99,7 @@ To create a token, go to **Account menu > Security Center > AppsFlyer Tokens** a
 
 ### Note
 
-MCP tokens support read-only access. Tools that make changes in your AppsFlyer account, such as `create_onelink_link`, aren't available when you connect with an MCP token. To use write tools, connect with browser-based OAuth login instead.
+MCP tokens support read-only access. Tools that make changes in your AppsFlyer account, such as `onelink_create_link`, aren't available when you connect with an MCP token. To use write tools, connect with browser-based OAuth login instead.
 
 </Callout>
 
@@ -140,11 +140,17 @@ For background on how Claude connectors work, see the <Anchor target="_blank" hr
 
 #### Test the Claude connection
 
-1. In any chat window, click the settings button.   
+1. In any chat window, click the settings button.   
    <Image align="center" alt="" src="https://files.readme.io/5f27783a0743f9005c5df4f580455777aa3ef612feb220d1058664ee63431cf3-46334217789073.png" width="25%" />
 2. If AppsFlyer MCP was set up correctly, the AppsFlyer tools appear in the menu.
 
 <div id="note-2" />
+
+> 📘 **Note**
+>
+> By default, AppsFlyer MCP returns analytics data in UTC and USD. To get data in your app's time zone and currency, include both in your prompt. They must match the app's settings.
+**Prompt:** "Show me last week's installs and cost for Mypets.android.com in Asia/Dubai and AUD."
+**Expected AI response:** The AI returns the data in the requested time zone and currency. Every response includes a metadata block, such as "timezone": "Asia/Dubai" and "currency": "AUD", so you can confirm what was applied.
 
 > 📘 **Note**
 >
@@ -751,36 +757,43 @@ Attribution spoofing is measured separately from the main fraud KPIs, and the AI
 <div id="onelink-management" />
 
 <Accordion title="OneLink management">
+  Create and edit OneLink links, query and audit templates, and Smart Banners to support consistent routing and accurate user journeys. MCP can help you troubleshoot issues, verify link setup at scale, and create or edit links from a conversation.
 
-Create OneLink links, query and audit templates, and Smart Banners to support consistent routing and accurate user journeys. MCP can help you troubleshoot issues, verify link setup at scale, and create new links from a conversation.
+  **Prompt:** "Create a OneLink link under the HolidayPush2025 template for our email newsletter, with the campaign name black_friday and deep link value sale_page."
 
-**Prompt:** "Create a OneLink link under the HolidayPush2025 template for our email newsletter, with the campaign name black\_friday and deep link value sale\_page."
+  **Expected AI response:** The AI finds the template and its domain, summarizes the link parameters, and asks you to confirm. After you approve, it creates the link and returns the short URL.
 
-**Expected AI response:** The AI finds the template and its domain, summarizes the link parameters, and asks you to confirm. After you approve, it creates the link and returns the short URL.
+  **Prompt:** "Audit the HolidayPush2025 template and show all links with parameters."
 
-**Prompt:** "Audit the HolidayPush2025 template and show all links with parameters."
+  **Expected AI response:** The AI returns a CSV table with short links and associated parameter values.
 
-**Expected AI response:** The AI returns a CSV table with short links and associated parameter values.
+  **Prompt:** "Why does this OneLink redirect to the App Store for existing users?"
 
-**Prompt:** "Why does this OneLink redirect to the App Store for existing users?"
+  **Expected AI response:** The AI returns troubleshooting insights based on link parameters and fallback logic.
 
-**Expected AI response:** The AI returns troubleshooting insights based on link parameters and fallback logic.
+  **Prompt:** "List all QR-enabled OneLinks for app TravelBuddy."
 
-**Prompt:** "List all QR-enabled OneLinks for app TravelBuddy."
+  **Expected AI response:** The AI returns a list of generated OneLinks with QR links and associated metadata.
 
-**Expected AI response:** The AI returns a list of generated OneLinks with QR links and associated metadata.
+  **Prompt:** "What parameters, capabilities, and redirect behavior does this link have: [https://mypets.onelink.me/abc123](https://mypets.onelink.me/abc123)?"
 
-**Prompt:** "What parameters, capabilities, and redirect behavior does this link have: https://mypets.onelink.me/abc123?"
+  **Expected AI response:** The AI returns the link's parameters by category, its enabled capabilities such as deep linking and retargeting, and how it redirects users by device, platform, and install status.
 
-**Expected AI response:** The AI returns the link's parameters by category, its enabled capabilities such as deep linking and retargeting, and how it redirects users by device, platform, and install status.
+  **Prompt:** "List all active Smart Banners for my account."
 
-**Prompt:** "List all active Smart Banners for my account."
+  **Expected AI response:** The AI returns banner metadata including banner ID, name, group, website, and banner type.
 
-**Expected AI response:** The AI returns banner metadata including banner ID, name, group, website, and banner type.
+  **Prompt:** "Compare the performance of my two Smart Banner creatives over the last 30 days."
 
-**Prompt:** "Compare the performance of my two Smart Banner creatives over the last 30 days."
+  **Expected AI response:** The AI returns impressions, clicks, and installs for the selected banners side by side.
 
-**Expected AI response:** The AI returns impressions, clicks, and installs for the selected banners side by side.
+  **Prompt**: "Add af_sub1=winter_sale to all links on HolidayPush2025 template." 
+  
+  **Expected AI response:** The AI finds the template and its links, summarizes the change for each link, and asks you to confirm. After you approve, it applies the change to the links.
+
+**Prompt:** "Change the media source of link spring_promo to newsletter."
+
+**Expected AI response:** The AI finds the link, shows the current and new media source, and asks you to confirm. After you approve, it changes the link.
 
 </Accordion>
 
@@ -1031,7 +1044,7 @@ Run this <once, on request> or <automatically two days before any scheduled laun
 I want a check on <app name(s)> that flags partner integrations that look forgotten. There's no per-integration updated_at field, so use the app-level "Last Updated" date and the integration's configuration contents instead.
 
 Here's the logic:
-1. For each app, call get_app_settings and note its "Last Updated" date. Call attribution_get_app_partner_integrations (all partner types) and keep only integrations where is_active is true.
+1. For each app, call domain_get_app_settings and note its "Last Updated" date. Call attribution_get_app_partner_integrations (all partner types) and keep only integrations where is_active is true.
 2. For each active integration that isn't an agency, call attribution_get_app_partner_integration_configuration with no include filter. Agency integrations can't be read by that tool, so list them by partner_id and say their configuration couldn't be checked.
 3. Flag any app whose "Last Updated" date is older than <12 months> from today. Label it as the app's date, not the integration's.
 4. For each readable integration, flag any of these signals:
@@ -1157,41 +1170,41 @@ Gain visibility and control over your cost data with the Cost Configuration MCP.
 
 **Prompt:** "What active cost integrations do I have in my AppsFlyer account?"
 
-**Expected AI response:** The AI lists all enabled cost integrations in your AppsFlyer account, along with their linked app IDs and current status.
+**Expected AI response:** The AI lists all enabled cost integrations in your AppsFlyer account, along with their linked app IDs and current status.
 
-**Prompt:** "Show me the issues I have in my active cost integrations."
+**Prompt:** "Show me the issues I have in my active cost integrations."
 
-**Expected AI response:** The AI displays active cost integrations that had issues in the last 7 days, ordered by ad network and connected apps.
+**Expected AI response:** The AI displays active cost integrations that had issues in the last 7 days, ordered by ad network and connected apps.
 
-**Prompt:** "Which cost integrations should I connect based on my recent attribution data?"
+**Prompt:** "Which cost integrations should I connect based on my recent attribution data?"
 
-**Expected AI response:** The AI shows ad networks that support cost integration but aren't connected yet, ranked by recent traffic volume by app.
+**Expected AI response:** The AI shows ad networks that support cost integration but aren't connected yet, ranked by recent traffic volume by app.
 
-**Prompt:** "Add app com.example.myapp to my Meta cost integration."
+**Prompt:** "Add app com.example.myapp to my Meta cost integration."
 
-**Expected AI response:** The AI identifies the matching cost connection, summarizes the change (connection name, ad network, app to add), and asks for your confirmation. After you confirm, it adds the app to the existing connection and reports the result.
+**Expected AI response:** The AI identifies the matching cost connection, summarizes the change (connection name, ad network, app to add), and asks for your confirmation. After you confirm, it adds the app to the existing connection and reports the result.
 
-**Prompt:** "Remove app id123456789 from my Google Ads cost integration."
+**Prompt:** "Remove app id123456789 from my Google Ads cost integration."
 
-**Expected AI response:** The AI identifies the matching cost connection, summarizes the change, and asks for your confirmation. After you confirm, it removes the app from the connection and reports the result. Cost data for the removed app is no longer collected through this connection.
+**Expected AI response:** The AI identifies the matching cost connection, summarizes the change, and asks for your confirmation. After you confirm, it removes the app from the connection and reports the result. Cost data for the removed app is no longer collected through this connection.
 
-**Prompt:** "Add these apps to my Liftoff cost integration: [com.example.app1](http://com.example.app/), [com.example.app2](http://com.example.app/)."
+**Prompt:** "Add these apps to my Liftoff cost integration: [com.example.app1](http://com.example.app/), [com.example.app2](http://com.example.app/)."
 
-**Expected AI response:** For ad networks that need extra app-level settings, the AI applies the configuration you provide, or asks for any missing value, before adding the apps. After you confirm, it adds the apps to the connection.
+**Expected AI response:** For ad networks that need extra app-level settings, the AI applies the configuration you provide, or asks for any missing value, before adding the apps. After you confirm, it adds the apps to the connection.
 
-**Note:** Extra configuration is needed only for these ad networks:
+**Note:** Extra configuration is needed only for these ad networks:
 
 * AppLovin and Aura: the Package Name (Android) or Bundle ID (iOS)
 * Chartboost: the Chartboost App ID
-* Liftoff: the Site ID mapping (`${APP_ID}`, `${APP_NAME}`, `${APP_ID}_${APP_NAME}` or `${APP_NAME}_${APP_ID}`)
+* Liftoff: the Site ID mapping (`${APP_ID}`, `${APP_NAME}`, `${APP_ID}_${APP_NAME}` or `${APP_NAME}_${APP_ID}`)
 
-**Prompt:** "Add app com.example.newapp to my AppLovin cost integration and remove com.example.oldapp from it."
+**Prompt:** "Add app com.example.newapp to my AppLovin cost integration and remove com.example.oldapp from it."
 
-**Expected AI response:** The AI handles both changes in a single update. It shows a summary of the apps to be added and removed, asks for your confirmation, and then applies the change.
+**Expected AI response:** The AI handles both changes in a single update. It shows a summary of the apps to be added and removed, asks for your confirmation, and then applies the change.
 
-**Prompt:** "Which apps are connected to my [ad network] cost integration?"  
+**Prompt:** "Which apps are connected to my [ad network] cost integration?"  
 
-**Expected AI response:** The AI lists the apps currently linked to each connection for that ad network, along with the connection status, so you can decide what to add or remove.
+**Expected AI response:** The AI lists the apps currently linked to each connection for that ad network, along with the connection status, so you can decide what to add or remove.
 
 **Prompt (text):** "Add or remove these app IDs to my ad network cost integration: `<app_id_1>`, `<app_id_2>`, `<app_id_3>`."  
 
@@ -1199,7 +1212,7 @@ Gain visibility and control over your cost data with the Cost Configuration MCP.
 
 **Prompt (file upload):** "Add or remove the app IDs in the attached file to my ad network cost integration."  
 
-**Expected AI response:** The AI reads the app IDs from your file, identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result. **Note**: Each request supports up to 100 app IDs.
+**Expected AI response:** The AI reads the app IDs from your file, identifies the matching cost connection, summarizes the change (connection name, ad network, apps to add or remove), and asks for your confirmation. After you confirm, it adds the apps to or removes them from the existing connection and reports the result.
 
 </Accordion>
 
@@ -1277,7 +1290,7 @@ There's no separate permission layer to configure for MCP access.
 
 #### Read and write access
 
-Most AppsFlyer MCP tools are read and query only. The exception is create\_onelink\_link, which creates OneLink links in your account. Before a link is created, the AI shows you its details and asks for confirmation. Nothing is created unless you approve.
+Most AppsFlyer MCP tools are read and query only. The exception is onelink\_create\_link, which creates OneLink links in your account. Before a link is created, the AI shows you its details and asks for confirmation. Nothing is created unless you approve.
 
 <div id="ai-provider-data-usage" />
 
@@ -1298,15 +1311,18 @@ AppsFlyer is ISO 27001, ISO 42001, and SOC 2 certified. ISO 42001 is the interna
 <div id="tool-mapping" />
 
 <Accordion title="Tool mapping">
+  By default, all tools are enabled. We recommend keeping them enabled to ensure full functionality and prevent issues during use.
 
-By default, all tools are enabled. We recommend keeping them enabled to ensure full functionality and prevent issues during use.
+  Each tool is mapped to a functional category, such as Analyze performance, apps management, or OneLink management. Some categories might include multiple tools.
 
 Each tool is mapped to a functional category, such as Analyze performance, apps management, or OneLink management. Some categories might include multiple tools.
 
 See the table below for the complete list of tools and their category mappings.
 
-<table><thead><tr><th>Category</th><th>Tool</th><th>Description</th></tr></thead><tbody><tr><td><a href="#analyze-performance">Analyze performance</a></td><td>fetch_aggregated_data</td><td>Retrieves aggregated dashboard data for mobile apps and websites, with custom date ranges, groupings, metrics, and filters.</td></tr><tr><td><a href="#h_analyze-creative-performance">Analyze creative performance</a></td><td>get_creative_performance</td><td>Retrieves aggregated creative-level performance data (spend, installs, CPI, ROAS, retention, and revenue cohorts) across networks, campaigns, and apps, broken down by creative name, type, size, duration, age, end card, in-app event name, and more. Includes asset links for creative previews.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analyze Incrementality for UA experiments</a></td><td>incrementality_list_experiments</td><td>Lists incrementality experiments, filtered by status, app, country, media source, and date range.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Gets results for a specific experiment, including lift, incremental conversions, incrementality factor, and cost per incremental conversion.</td></tr><tr><td rowspan="2"><a href="#apps-management">Apps management</a></td><td>get_apps</td><td>Lists all permitted apps organized by pinned and unpinned status with transfer requests.</td></tr><tr><td>get_app_settings</td><td>Gets app configuration settings including attribution windows, privacy controls, session management, and platform-specific configurations.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Partner integrations management</a></td><td>attribution_get_app_partner_integrations</td><td>Lists active partner integrations for an app, including partner name, partner type, and platform.</td></tr><tr><td>attribution_get_app_partner_integration_configuration</td><td>Gets full configuration for a specific partner integration, including attribution settings, data sharing, and in-app event mappings.</td></tr><tr><td><a href="#cost-configuration-integration">Cost configuration integration</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Gets an overview of active cost integration status and missing cost integrations in your account.</td></tr><tr><td><a href="#ad-revenue-integrations">Ad revenue integrations</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Checks which integrations are enabled, monitors health, detects configuration gaps, and helps keep ad revenue data consistent.</td></tr><tr><td><a href="#analyze-skan-performance">SKAN performance</a></td><td>skan_get_app_data</td><td>Retrieves aggregated SKAN performance data grouped by network, campaign, or event across custom date ranges.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Protect360 detection analytics</a></td><td>get_p360_available_filters</td><td>Retrieves the account's valid date range, filter values, and grouping options for the Protect360 tools. The AI calls this tool first, before any other Protect360 tool, to get valid date bounds and the exact filter values to use in later calls.</td></tr><tr><td>get_p360_kpis</td><td>Retrieves the Protect360 headline KPIs for a selected period in a single aggregated read. These include total fraudulent attributions split by real-time and post-attribution detection, tagged attributions, tagged in-app events, attribution spoofing totals, blocked in-app events, and device integrity metrics.</td></tr><tr><td>get_p360_breakdown</td><td>Retrieves Protect360 fraud metrics as a table grouped by a dimension of your choice: media source, agency, campaign, geo, site ID, attribution type, fraud reason, or app. Use it to slice fraud volume and rate across your traffic hierarchy, or to see which fraud type or reason drives the most detections.</td></tr><tr><td>get_p360_over_time</td><td>Retrieves Protect360 fraud metrics as a daily time series, so you can see how fraud trends over a selected period. Each day shows blocked and detected installs, tagged attributions, attribution types, organic vs. non-organic installs, in-app event fraud, and attribution spoofing.</td></tr><tr><td>get_p360_top_fraud</td><td>Retrieves the top five fraud rankings: either the top media sources by install fraud rate or volume, or the top sources by in-app event fraud activity. Use it for a quick read on which sources drive the most fraud in a given period, without running a full breakdown.</td></tr><tr><td rowspan="4"><a href="#onelink-management">OneLink management</a></td><td>get_onelink_templates</td><td>Lists all OneLink templates.</td></tr><tr><td>get_onelink_template_links</td><td>Gets all OneLink links created from a specific template.</td></tr><tr><td>get_onelink_details</td><td>Gets configuration details for a specific OneLink.</td></tr><tr><td>discover_onelink</td><td>Discovers a link's parameters, capabilities, and redirection behavior from a short or long URL.</td></tr><tr><td> </td><td>create_onelink_link</td><td>Creates a new short link under an existing OneLink template. Requires user confirmation before the link is created.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Lists Smart Banners for the account with metadata, filterable by active status and creation date.</p><p><strong>Note:</strong> list_smart_banners returns at most 30 banners per account, ordered by active banners first and then by last modified.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Gets Smart Banner performance for specific banner IDs, at total or daily granularity.</td></tr><tr><td rowspan="3"><a href="#audiences-management">Audiences management</a></td><td>list_active_audiences</td><td>Lists all active audiences that are calculated daily.</td></tr><tr><td>list_audiences_connections</td><td>Lists advertising partner integrations for audience data.</td></tr><tr><td>get_audience_connections</td><td>Gets partner connections for a specific audience.</td></tr><tr><td><a href="#knowledge-base-and-developer-support">Knowledge base and developer support</a></td><td>get_public_knowledge</td><td>Searches AppsFlyer Knowledge Base and DevHub documentation.</td></tr><tr><td><a href="#feedback-tool">Feedback tool</a></td><td>send_feedback</td><td>Submits feedback about the tools or system.</td></tr><tr><td><a href="#user-management-and-role-control">User management and role control</a></td><td>get_users</td><td>Lists users and roles from AppsFlyer.</td></tr></tbody></table>
+<table><thead><tr><th>Category</th><th>Tool</th><th>Description</th></tr></thead><tbody><tr><td><a href="#analyze-performance">Analyze performance</a></td><td>fetch_aggregated_data</td><td>Retrieves aggregated dashboard data for mobile apps and websites, with custom date ranges, groupings, metrics, and filters.</td></tr><tr><td><a href="#h_analyze-creative-performance">Analyze creative performance</a></td><td>creative_get_performance</td><td>Retrieves aggregated creative-level performance data (spend, installs, CPI, ROAS, retention, and revenue cohorts) across networks, campaigns, and apps, broken down by creative name, type, size, duration, age, end card, in-app event name, and more. Includes asset links for creative previews.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analyze Incrementality for UA experiments</a></td><td>incrementality_list_experiments</td><td>Lists incrementality experiments, filtered by status, app, country, media source, and date range.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Gets results for a specific experiment, including lift, incremental conversions, incrementality factor, and cost per incremental conversion.</td></tr><tr><td rowspan="2"><a href="#apps-management">Apps management</a></td><td>domain_list_apps</td><td>Lists all permitted apps organized by pinned and unpinned status with transfer requests.</td></tr><tr><td>domain_get_app_settings</td><td>Gets app configuration settings including attribution windows, privacy controls, session management, and platform-specific configurations.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Partner integrations management</a></td><td>attribution_get_app_partner_integrations</td><td>Lists active partner integrations for an app, including partner name, partner type, and platform.</td></tr><tr><td>attribution_get_app_partner_integration_configuration</td><td>Gets full configuration for a specific partner integration, including attribution settings, data sharing, and in-app event mappings.</td></tr><tr><td rowspan="2"><a href="#cost-configuration-integration">Cost configuration integration</a></td><td>
+<p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Gets an overview of active cost integration status and missing cost integrations in your account.</td></tr><tr><td>modify_cost_connection</td><td>Add or remove app IDs from existing cost integration. Requires user confirmation before the action is applied.</td></tr><tr><td><a href="#ad-revenue-integrations">Ad revenue integrations</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Checks which integrations are enabled, monitors health, detects configuration gaps, and helps keep ad revenue data consistent.</td></tr><tr><td><a href="#analyze-skan-performance">SKAN performance</a></td><td>skan_get_app_data</td><td>Retrieves aggregated SKAN performance data grouped by network, campaign, or event across custom date ranges.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Protect360 detection analytics</a></td><td>protect360_get_available_filters</td><td>Retrieves the account's valid date range, filter values, and grouping options for the Protect360 tools. The AI calls this tool first, before any other Protect360 tool, to get valid date bounds and the exact filter values to use in later calls.</td></tr><tr><td>protect360_get_kpis</td><td>Retrieves the Protect360 headline KPIs for a selected period in a single aggregated read. These include total fraudulent attributions split by real-time and post-attribution detection, tagged attributions, tagged in-app events, attribution spoofing totals, blocked in-app events, and device integrity metrics.</td></tr><tr><td>protect360_get_breakdown</td><td>Retrieves Protect360 fraud metrics as a table grouped by a dimension of your choice: media source, agency, campaign, geo, site ID, attribution type, fraud reason, or app. Use it to slice fraud volume and rate across your traffic hierarchy, or to see which fraud type or reason drives the most detections.</td></tr><tr><td>protect360_get_kpis_over_time</td><td>Retrieves Protect360 fraud metrics as a daily time series, so you can see how fraud trends over a selected period. Each day shows blocked and detected installs, tagged attributions, attribution types, organic vs. non-organic installs, in-app event fraud, and attribution spoofing.</td></tr><tr><td>protect360_get_top_fraud</td><td>Retrieves the top five fraud rankings: either the top media sources by install fraud rate or volume, or the top sources by in-app event fraud activity. Use it for a quick read on which sources drive the most fraud in a given period, without running a full breakdown.</td></tr><tr><td rowspan="4"><a href="#onelink-management">OneLink management</a></td><td>onelink_get_templates</td><td>Lists all OneLink templates.</td></tr><tr><td>onelink_get_template_links</td><td>Gets all OneLink links created from a specific template.</td></tr><tr><td>onelink_get_link</td><td>Gets configuration details for a specific OneLink.</td></tr><tr><td>onelink_discover_links</td><td>Discovers a link's parameters, capabilities, and redirection behavior from a short or long URL.</td></tr><tr><td> </td><td>onelink_create_link</td><td>Creates a new short link under an existing OneLink template. Requires user confirmation before the link is created.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Lists Smart Banners for the account with metadata, filterable by active status and creation date.</p><p><strong>Note:</strong> list_smart_banners returns at most 30 banners per account, ordered by active banners first and then by last modified.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Gets Smart Banner performance for specific banner IDs, at total or daily granularity.</td></tr><tr><td rowspan="3"><a href="#audiences-management">Audiences management</a></td><td>audiences_list_active</td><td>Lists all active audiences that are calculated daily.</td></tr><tr><td>audiences_list_connections</td><td>Lists advertising partner integrations for audience data.</td></tr><tr><td>audiences_get_connections</td><td>Gets partner connections for a specific audience.</td></tr><tr><td><a href="#knowledge-base-and-developer-support">Knowledge base and developer support</a></td><td>kb_get_public_knowledge</td><td>Searches AppsFlyer Knowledge Base and DevHub documentation.</td></tr><tr><td><a href="#feedback-tool">Feedback tool</a></td><td>send_feedback</td><td>Submits feedback about the tools or system.</td></tr><tr><td><a href="#user-management-and-role-control">User management and role control</a></td><td>domain_get_users</td><td>Lists users and roles from AppsFlyer.</td></tr></tbody></table>
 
+  <table><thead><tr><th>Category</th><th>Tool</th><th>Description</th></tr></thead><tbody><tr><td><a href="#analyze-performance">Analyze performance</a></td><td>fetch_aggregated_data</td><td>Retrieves aggregated dashboard data for mobile apps and websites, with custom date ranges, groupings, metrics, and filters.</td></tr><tr><td><a href="#h_analyze-creative-performance">Analyze creative performance</a></td><td>creative_get_performance</td><td>Retrieves aggregated creative-level performance data (spend, installs, CPI, ROAS, retention, and revenue cohorts) across networks, campaigns, and apps, broken down by creative name, type, size, duration, age, end card, in-app event name, and more. Includes asset links for creative previews.</td></tr><tr><td rowspan="2"><a href="#h_analyze-incrementality-experiments">Analyze Incrementality for UA experiments</a></td><td>incrementality_list_experiments</td><td>Lists incrementality experiments, filtered by status, app, country, media source, and date range.</td></tr><tr><td>incrementality_get_experiment_results</td><td>Gets results for a specific experiment, including lift, incremental conversions, incrementality factor, and cost per incremental conversion.</td></tr><tr><td rowspan="2"><a href="#apps-management">Apps management</a></td><td>domain_list_apps</td><td>Lists all permitted apps organized by pinned and unpinned status with transfer requests.</td></tr><tr><td>domain_get_app_settings</td><td>Gets app configuration settings including attribution windows, privacy controls, session management, and platform-specific configurations.</td></tr><tr><td rowspan="2"><a href="#h_01M6DQ8W2JQ9ECH5VEZPRT7221">Partner integrations management</a></td><td>attribution_get_app_partner_integrations</td><td>Lists active partner integrations for an app, including partner name, partner type, and platform.</td></tr><tr><td>attribution_get_app_partner_integration_configuration</td><td>Gets full configuration for a specific partner integration, including attribution settings, data sharing, and in-app event mappings.</td></tr><tr><td><a href="#cost-configuration-integration">Cost configuration integration</a></td><td><p>get_active_cost_integrations</p><p>list_cost_supported_media_source</p></td><td>Gets an overview of active cost integration status and missing cost integrations in your account.</td></tr><tr><td><a href="#ad-revenue-integrations">Ad revenue integrations</a></td><td><p>list_adrevenue_supported_media_sources</p><p>get_active_adrevenue_integrations</p></td><td>Checks which integrations are enabled, monitors health, detects configuration gaps, and helps keep ad revenue data consistent.</td></tr><tr><td><a href="#analyze-skan-performance">SKAN performance</a></td><td>skan_get_app_data</td><td>Retrieves aggregated SKAN performance data grouped by network, campaign, or event across custom date ranges.</td></tr><tr><td rowspan="5"><a href="#h_protect360-detection-analytics">Protect360 detection analytics</a></td><td>protect360_get_available_filters</td><td>Retrieves the account's valid date range, filter values, and grouping options for the Protect360 tools. The AI calls this tool first, before any other Protect360 tool, to get valid date bounds and the exact filter values to use in later calls.</td></tr><tr><td>protect360_get_kpis</td><td>Retrieves the Protect360 headline KPIs for a selected period in a single aggregated read. These include total fraudulent attributions split by real-time and post-attribution detection, tagged attributions, tagged in-app events, attribution spoofing totals, blocked in-app events, and device integrity metrics.</td></tr><tr><td>protect360_get_breakdown</td><td>Retrieves Protect360 fraud metrics as a table grouped by a dimension of your choice: media source, agency, campaign, geo, site ID, attribution type, fraud reason, or app. Use it to slice fraud volume and rate across your traffic hierarchy, or to see which fraud type or reason drives the most detections.</td></tr><tr><td>protect360_get_kpis_over_time</td><td>Retrieves Protect360 fraud metrics as a daily time series, so you can see how fraud trends over a selected period. Each day shows blocked and detected installs, tagged attributions, attribution types, organic vs. non-organic installs, in-app event fraud, and attribution spoofing.</td></tr><tr><td>protect360_get_top_fraud</td><td>Retrieves the top five fraud rankings: either the top media sources by install fraud rate or volume, or the top sources by in-app event fraud activity. Use it for a quick read on which sources drive the most fraud in a given period, without running a full breakdown.</td></tr><tr><td rowspan="4"><a href="#onelink-management">OneLink management</a></td><td>onelink_get_templates</td><td>Lists all OneLink templates.</td></tr><tr><td>onelink_get_template_links</td><td>Gets all OneLink links created from a specific template.</td></tr><tr><td>onelink_get_link</td><td>Gets configuration details for a specific OneLink.</td></tr><tr><td>onelink_discover_links</td><td>Discovers a link's parameters, capabilities, and redirection behavior from a short or long URL.</td></tr><tr><td> </td><td>onelink_create_link</td><td>Creates a new short link under an existing OneLink template. Requires user confirmation before the link is created.</td></tr><tr><td> </td><td>onelink_bulk_update_links</td><td>Edits existing OneLink custom links on one template, either a single link or up to 100 links in one call. A change can apply to every listed link, with per-link values overriding it. Requires user confirmation before the links are changed.</td></tr><tr><td> </td><td>list_smart_banners</td><td><p>Lists Smart Banners for the account with metadata, filterable by active status and creation date.</p><p><strong>Note:</strong> list_smart_banners returns at most 30 banners per account, ordered by active banners first and then by last modified.</p></td></tr><tr><td> </td><td>get_smart_banner_performance</td><td>Gets Smart Banner performance for specific banner IDs, at total or daily granularity.</td></tr><tr><td rowspan="3"><a href="#audiences-management">Audiences management</a></td><td>audiences_list_active</td><td>Lists all active audiences that are calculated daily.</td></tr><tr><td>audiences_list_connections</td><td>Lists advertising partner integrations for audience data.</td></tr><tr><td>audiences_get_connections</td><td>Gets partner connections for a specific audience.</td></tr><tr><td><a href="#knowledge-base-and-developer-support">Knowledge base and developer support</a></td><td>kb_get_public_knowledge</td><td>Searches AppsFlyer Knowledge Base and DevHub documentation.</td></tr><tr><td><a href="#feedback-tool">Feedback tool</a></td><td>send_feedback</td><td>Submits feedback about the tools or system.</td></tr><tr><td><a href="#user-management-and-role-control">User management and role control</a></td><td>domain_get_users</td><td>Lists users and roles from AppsFlyer.</td></tr></tbody></table>
 </Accordion>
 
 <div id="traits-and-limitations" />
@@ -1316,8 +1332,8 @@ See the table below for the complete list of tools and their category mappings.
 | Trait | Description |
 | --- | --- |
 | Multi-account use | AppsFlyer MCP uses data from the default account only. To switch accounts or connect several accounts at once, see [Use multiple accounts or agencies](#h_use-multiple-accounts-or-agencies). |
-| MCP token access | MCP tokens support read-only access. AppsFlyer write tools, such as `create_onelink_link`, aren't available when you connect with an MCP token. To use write tools, connect with browser-based OAuth login. |
-| OneLink links | <ul><li>**OneLink link creation:**</li></ul><ul><li>Up to 10 links can be created per day, per account.</li><li>Links are created under an existing OneLink template.</li></ul><ul><li>The get\_onelink\_template\_links tool includes only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>Discover OneLink (discover\_onelink) has no such restriction. It supports all AppsFlyer link types, including single-platform (legacy) links, branded domains, and links created via the UI, API, SDK, or bulk creation.</li></ul> |
+| MCP token access | MCP tokens support read-only access. AppsFlyer write tools, such as `onelink_create_link`, aren't available when you connect with an MCP token. To use write tools, connect with browser-based OAuth login. |
+| OneLink links | **OneLink link creation:**<ul><li>Up to 10 links can be created per day, per account.</li><li>Links are created under an existing OneLink template.</li><li>The onelink\_get\_template\_links tool includes only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>Discover OneLink (onelink\_discover\_links) has no such restriction. It supports all AppsFlyer link types, including single-platform (legacy) links, branded domains, and links created via the UI, API, SDK, or bulk creation.</li></ul>**OneLink link editing:**<ul><li>You can edit 1 to 100 links per request, all on one template.</li><li>Edits are all-or-nothing. If any link or value is invalid, nothing is saved.</li><li>Every edit requires your approval.</li><li>Up to 10 edit requests can be made per day, per account. This limit is separate from the limit for creating links.</li><li>You can edit only links created from the OneLink Management page, not links created via API, SDK, or bulk creation.</li><li>The tool can change existing values but can't remove them.</li></ul> |
 | Partner integrations | <ul><li>Configuration details aren't available for agency-type partner integrations through this tool.</li><li>Agency users and ad network users aren't supported.</li><li>Permissions configurations aren't available.</li></ul> |
 | Rate limits | <ul><li>Analytics: 20 requests per minute</li><li>Audiences: 350 requests per minute</li><li>SKAN: Up to 10,000 rows per query</li></ul> |
 | Row limit | Creative performance queries return a maximum of 300 rows per request. Pagination isn't currently supported. If a query matches more than 300 creatives or campaigns, narrow it by date range, media source, or another filter to stay under the limit. |
@@ -1327,8 +1343,10 @@ See the table below for the complete list of tools and their category mappings.
 | Supported dimensions | Analytics supports all dimensions available in My Dashboards. |
 | Aggregated data | Aggregated data is supported. This includes weekly and monthly granularity levels and custom metrics. |
 | Freshness | SKAN data is available with up to a 3-day delay, in UTC. |
-| Currency and time zone | SKAN data is available in USD by default. Alternative currencies are supported by using `revenue_alt = true`. Data is reported in UTC. |
+| Currency and time zone (SKAN) | SKAN data is available in USD by default. Alternative currencies are supported by using `revenue_alt = true`. Data is reported in UTC. |
+| Currency and time zone (Analytics) | <ul><li>Data is returned in UTC and USD by default. AppsFlyer MCP doesn't read your app settings, so request a time zone and currency in your prompt. They must match the app's configuration.</li><li>Use the exact time zone name, for example America/New_York. If you use an offset, such as UTC-5, your AI tool might pick a different time zone than the app's. Results then return in UTC.</li><li>Each query supports one time zone and one currency. With several apps, the currency applies only if all apps use it, otherwise results return in USD. The time zone applies only if all apps share it, otherwise results return in UTC.</li><li>The time zone applies only from the app's time zone switch date. A date range that starts on or before that date returns in UTC.</li><li>Check the metadata block in each response to confirm what was applied.</li></ul> |
 | Disabling MCP | <ul><li>MCP is enabled by default and can be disabled by an admin in **Account & Profile > AI capabilities**.</li><li>When MCP is disabled, users can't access AppsFlyer data through MCP in external AI tools.</li><li>Existing connections might continue until the current session expires.</li><li>Disabling MCP doesn't affect regular API connections or other AI capabilities in AppsFlyer.</li><li>If an MCP token is in use, delete it first in **Security Center > AppsFlyer Tokens**.</li></ul> |
+| Cost configuration integration | The request to add or remove app IDs in an existing cost integration supports up to 100 app IDs per request. |
 
 </Accordion>
 
@@ -1410,6 +1428,31 @@ If authentication succeeds but access still fails:
 * If you don't have access to Account & Profile settings, MCP access might be blocked.
 * Contact your AppsFlyer admin to enable access.
 * Make sure your user or token has access to the relevant apps and requested data.
+
+</Accordion>
+
+<Accordion title="Time zone and currency issues">
+
+If AppsFlyer MCP returns data in UTC and USD, or in a time zone or currency you didn't expect:
+
+**AppsFlyer MCP returns UTC and USD, but my app uses another time zone and currency**
+
+AppsFlyer MCP doesn't read your app settings, so analytics data is returned in UTC and USD by default. Request the time zone and currency in your prompt, for example "in Asia/Kolkata and INR". Check the app's settings first to make sure your request matches them.
+
+**I requested a time zone and currency, but the response shows UTC and USD**
+
+Check the metadata block in the response. It lists the timezone and currency that were applied. The usual causes are:
+
+* The query included apps with different time zones or currencies.
+* The date range starts on or before the app's time zone switch date.
+
+**Can I compare apps that use different currencies in one query?**
+
+No. A query that mixes currencies returns USD. Query each app separately to get its local currency.
+
+**Can I view data in any time zone, for example to match an ad network account set to UTC-7?**
+
+No. The time zone must match the app's configuration.
 
 </Accordion>
 
