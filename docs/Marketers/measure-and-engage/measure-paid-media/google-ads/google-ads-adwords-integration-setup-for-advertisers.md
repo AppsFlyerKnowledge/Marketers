@@ -27,8 +27,7 @@ x-zendesk:
   locale: en-us
   section: Google Ads
   section_id: 6551205645457
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/115002504686-Google-Ads-AdWords-Integration-setup-for-advertisers
+  url: https://support.appsflyer.com/hc/en-us/articles/115002504686-Google-Ads-AdWords-Integration-setup-for-advertisers
 ---
 > **At a glance:** Integrate your Google Ads account with AppsFlyer to display attribution data from all of your campaigns.
 
@@ -59,7 +58,7 @@ Make sure the requirements below are met to support Google PMOD install claims o
 
 1. [Update AppsFlyer’s iOS SDK](https://dev.appsflyer.com/hc/docs/install-ios-sdk) to **v6.17.9 or higher** (no additional SDK configuration is required).
 2. For Google SDK update, one of the following:
-   * **Google’s Firebase iOS** SDK **v11.14.0 or higher.** For more information, see [the Google documentation](https://github.com/firebase/firebase-ios-sdk/releases). **OR**
+   * Firebase SDK recommended version is 12.12.1 and above, while Firebase SDK minimum required version is 11.14.0 and above. For more information, see [the Google documentation](https://github.com/firebase/firebase-ios-sdk/releases). **OR**
    * **Google ODM standalone** SDK. For more information, see [the Firebase documentation.](https://support.google.com/google-ads/answer/16384720)
 3. Make sure that <Anchor target="_blank" href="/marketers/docs/appsflyer-knowledge-base-glossary#idfv">IDFV</Anchor> is sent to AppsFlyer with every app open or in-App event.
 4. Make sure the IP address is sent to AppsFlyer with every app open event. When IP masking is configured for the app, ICM might not work.
