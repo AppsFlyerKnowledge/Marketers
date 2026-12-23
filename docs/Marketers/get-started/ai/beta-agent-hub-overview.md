@@ -19,8 +19,7 @@ x-zendesk:
   locale: en-us
   section: AI
   section_id: 36348470056081
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/40967933109649--Beta-Agent-Hub-overview
+  url: https://support.appsflyer.com/hc/en-us/articles/40967933109649--Beta-Agent-Hub-overview
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
@@ -52,6 +51,7 @@ Use this tab to:
 * Set up and deploy agents.
 * Manage deployed agents.
 * Monitor the latest run status from the agent card.
+* Duplicate an agent to reuse its full setup.
 
 <div id="prerequisites-and-permissions" />
 
@@ -366,7 +366,9 @@ See [Agent Hub page](#agent-hub-page) and [Analyze activity with AI Assistant](#
 
 <Accordion title="Manage an agent made with Create an Agent">
 
-From the agent card under **My Agents**, you can run the agent now, edit its configuration (name, delivery, schedule), or delete it.
+From the agent card under My Agents, you can run the agent now, edit its configuration (name, delivery, schedule), duplicate it, or delete it.
+
+Duplicating an agent copies its full setup, so you don't have to start over. Because Create an Agent runs on one app per agent, set up the agent once, then duplicate it for each of your other apps.
 
 Deleting an agent also deletes its history, including outputs and reasoning. This action can't be undone.
 
@@ -376,7 +378,7 @@ Deleting an agent also deletes its history, including outputs and reasoning. Thi
 
 <Accordion title="Good to know">
 
-* One app per agent. Create a separate agent for each app.
+* One app per agent. Create a separate agent for each app, or duplicate an existing agent to reuse its setup.
 * Activity keeps runs from the last 30 days.
 
 </Accordion>
@@ -387,7 +389,7 @@ Deleting an agent also deletes its history, including outputs and reasoning. Thi
 
 <Accordion title="Ready-to-use agents">
 
-Ready-to-use agents are ready to deploy as they are: pick one, configure it, and let it run on your data. The table below lists what each agent does at a glance. Expand a section for the full detail before you deploy.
+Ready-to-use agents are ready to deploy as they are: pick one, configure it, and let it run on your data. The table below lists what each agent does at a glance. Expand a section for the full detail before you deploy. You can also duplicate a ready-to-use agent to reuse its setup.
 
 <div id="h_01M3PDTFQET68PRA9CN49CQ8Q7" />
 
