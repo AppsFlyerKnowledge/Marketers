@@ -26,6 +26,15 @@ x-zendesk:
 
 <Embed title="[Beta] AppsFlyer MCP" typeOfEmbed="youtube" url="https://www.youtube.com/embed/jAw7oocIx6o?si=-s107vTaTTwO076n" providerUrl="https://www.youtube.com" />
 
+> 📘 **Note: MCP tool names changed on December 23, 2026**
+>
+> Some AppsFlyer MCP tool names changed to make them more consistent and easier to use. See the new names in [Tool mapping](#tool-mapping).
+>
+> * If you use MCP by asking questions in plain language, no action is needed.
+> * If you call tools by exact name, for example in automations or saved prompts, change them to the new names.
+> * If a tool is missing or returns "not found", disconnect and reconnect MCP in your AI client to refresh the tool list.
+
+
 <div id="disclaimer" />
 
 <Accordion title="Disclaimer">
