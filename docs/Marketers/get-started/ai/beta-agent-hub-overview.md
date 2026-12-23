@@ -115,10 +115,33 @@ Follow the steps below to set up and deploy an agent.
 4. On the following page, configure the required agent settings.
 5. Add your email address or connect your Slack workspace if relevant.
    1. Make sure that the Slack channel has been set up. [See prerequisites](#prerequisites-and-permissions).
-6. Select a run schedule (currently based on UTC; additional time zones will be added soon).
+6. Under **Run schedule**, choose when the agent runs. See [Choose a run schedule](#choose-a-run-schedule).
 7. Click **Deploy Agent**.
 
 The agent appears under **My Agents**. See **Prebuilt agents** and **Custom Agent** below for the full list of available agents, and what each one does.
+
+#### Choose a run schedule
+
+Set each agent to run when your team works, in your own time zone, so the output is ready when you need it.
+
+Choose one of these schedule options:
+
+- **Daily:** The agent runs every day.
+- **Weekly:** The agent runs on the days you select. Choose any combination of days, for example Monday to Friday, Sunday to Thursday, or Monday, Wednesday and Friday.
+- **Monthly:** The agent runs on the 1st of each month.
+
+For every option, you also set:
+
+- **Time:** The hour the run starts, from 12:00 AM to 11:00 PM, in full hours.
+- **Time zone:** The time zone the schedule follows.
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+The schedule sets when a run starts, not when the results arrive. Output is delivered when the run is complete.
+
+</Callout>
 
 </Accordion>
 
@@ -272,7 +295,7 @@ From here:
 2. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
    * Slack: click **Connect to Slack** if the workspace isn't connected yet, then select the channel.
    * Email: up to five addresses of AppsFlyer users.
-3. Under **Run schedule**, select one of the options.
+3. Under **Run schedule**, choose when the agent runs. See [Choose a run schedule](#choose-a-run-schedule).
 4. Click **Deploy agent**.
 
 Schedules run in UTC.
