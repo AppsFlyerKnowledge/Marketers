@@ -22,12 +22,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2017-11-02T08:12:51Z'
-  edited_at: '2026-10-07T08:30:43Z'
   id: 115005544169
   locale: en-us
   section: In-app events
   section_id: 6551285343761
   url: https://support.appsflyer.com/hc/en-us/articles/115005544169-In-app-events-Overview
+edited_at: "2026-12-24T15:41:30Z"
 ---
 > **At a glance:** Record post-install in-app events (such as login, register, or in-app purchase) attributed to media sources and campaigns.
 
