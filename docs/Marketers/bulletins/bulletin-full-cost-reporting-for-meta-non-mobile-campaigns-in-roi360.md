@@ -14,12 +14,12 @@ x-zendesk:
   content_tags:
     - Marketers
   created_at: '2026-11-01T08:56:35Z'
-  edited_at: '2026-11-08T07:22:58Z'
   id: 52545079276561
   locale: en-us
   section: Bulletins
   section_id: 6551161473041
   url: https://support.appsflyer.com/hc/en-us/articles/52545079276561-Bulletin-Full-cost-reporting-for-Meta-non-mobile-campaigns-in-ROI360
+edited_at: "2026-12-24T09:41:37Z"
 ---
 | **Section** | **Details** |
 | --- | --- |
