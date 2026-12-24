@@ -1,5 +1,6 @@
 ---
 title: Mixpanel integration with AppsFlyer
+edited_at: '2026-12-23T19:03:04Z'
 metadata:
   keywords:
     - Attribution
@@ -25,7 +26,6 @@ x-zendesk:
   section: 3rd-party platforms
   section_id: 6551199962257
   url: https://support.appsflyer.com/hc/en-us/articles/207447103-Mixpanel-integration-with-AppsFlyer
-edited_at: "2026-12-23T19:03:04Z"
 ---
 > **At a glance:** Learn how to automatically share data from AppsFlyer to Mixpanel, a product analytics platform.
 
@@ -67,7 +67,7 @@ The integration between AppsFlyer and Mixpanel enables you to import the Acquisi
   <Image src="https://files.readme.io/a042b344a30ba7e439da3c2ab16ebd7138cc922c3a454b81d2397c2b8fc74373-Screenshot_2026-12-23_at_13.16.17.png" alt="mixpanel-general-settings.png" align="center" width="542px" />
 
 
-  * **India Data Residency**: AppsFlyer sends data to Mixpanel's US servers as a default. To send data to Mixpanel's India servers instead, turn this toggle on.
+ * **India Data Residency**: AppsFlyer sends data to Mixpanel's US servers as a default. To send data to Mixpanel's India servers instead, turn this toggle on.
 
   * **EU Data Residency**: AppsFlyer send data to Mixpanel's US servers as a default. To send data to Mixpanel's EU servers instead, turn this toggle on.<br />**\*token**: Mixpanel connects with AppsFlyer via a unique Token. If you don't already have it, you must obtain it from Mixpanel to continue with the integration.
 
