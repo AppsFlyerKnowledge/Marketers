@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2019-07-01T13:11:37Z'
-  edited_at: '2026-11-04T12:23:54Z'
   id: 360001923697
   locale: en-us
   section: Marketer onboarding
   section_id: 6550866490129
   url: https://support.appsflyer.com/hc/en-us/articles/360001923697-Migration-to-AppsFlyer-from-other-vendors
+edited_at: "2026-12-24T10:21:09Z"
 ---
 > **At a glance:** Plan your migration to AppsFlyer from another attribution vendor. Understand how to avoid double charges, data duplication, and data loss during the migration period.
 

@@ -12,12 +12,12 @@ x-zendesk:
     - Marketers
     - Platform essentials
   created_at: '2024-12-02T10:01:48Z'
-  edited_at: '2024-12-05T10:13:18Z'
   id: 30563700129297
   locale: en-us
   section: Marketer onboarding
   section_id: 6550866490129
   url: https://support.appsflyer.com/hc/en-us/articles/30563700129297-Migrate-from-Adjust-to-AppsFlyer
+edited_at: "2026-12-24T10:21:09Z"
 ---
 > **At a glance:** Plan your migration from Adjust to AppsFlyer. Understand how to avoid double charges, data duplication, and data loss during the migration period.
 
