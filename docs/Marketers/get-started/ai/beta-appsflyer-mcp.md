@@ -18,7 +18,7 @@ x-zendesk:
   section: AI
   section_id: 36348470056081
   url: https://support.appsflyer.com/hc/en-us/articles/36349070304785--Beta-AppsFlyer-MCP
-edited_at: "2026-12-23T13:38:11Z"
+edited_at: "2026-12-24T10:10:54Z"
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
