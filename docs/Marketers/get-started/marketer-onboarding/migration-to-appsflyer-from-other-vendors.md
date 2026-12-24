@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Marketer onboarding
   section_id: 6550866490129
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/360001923697-Migration-to-AppsFlyer-from-other-vendors
+  url: https://support.appsflyer.com/hc/en-us/articles/360001923697-Migration-to-AppsFlyer-from-other-vendors
 ---
 > **At a glance:** Plan your migration to AppsFlyer from another attribution vendor. Understand how to avoid double charges, data duplication, and data loss during the migration period.
 
@@ -159,7 +158,7 @@ Devices migrated to AppsFlyer with this method have their in-app events, and ses
 | platform | Device platform: ios or android | Yes | <ul><li>ios</li><li>android</li></ul> |
 | device\_id | <ul><li>Android: gaid, android\_id,</li><li>iOS: IDFV (recommended, if available) or IDFA</li><li>Do not duplicate the same combination of device ID and app ID in multiple rows. If duplication occurs, the last occurrence in the file is used.</li></ul> | Yes | <ul><li>**gaid** (lower case): 9c9a82fb-d5de-4cd1-90c3-527441c11828</li><li>**android\_id** (lower case): f35aea8908254891</li><li>**IDFV** (upper case): A7328D98-A973-402A-8B87-D22A8611F2AF</li><li>**IDFA** (upper case): 9876F1SS-2983-3855-27RR-2R626772VFNB</li></ul> |
 | id\_type | <ul><li>Android:<ul><li>advertiserId</li><li>android\_id</li><li>amazon\_aid</li></ul></li><li>iOS:<ul><li>idfa</li><li>idfv</li></ul></li><li>Currently, other identifiers, OAID, IMEI are not supported.<br />Use non-attributed migration for Android users, which are not from Google Play.</li></ul>**Note**<br />`android_id` is not collected by the AppsFlyer SDK by default. If you use `android_id` as your identifier, make sure to <Anchor target="_blank" href="https://dev.appsflyer.com/hc/docs/api#setandroididdata">collect it in your SDK integration</Anchor>. | Yes | <ul><li>advertiserId</li><li>android\_id</li><li>idfa</li><li>idfv</li><li>amazon\_aid (lower case): df07c7dc-cea7-4a89-b328-810ff5acb15d</li></ul> |
-| install\_time | The original app install time with the <Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor> UTC format:  <br />**yyyy-mm-ddTHH:MM:SS.SSS** | No | 2018-01-22T08:45:33.412 |
+| install\_time | The original app install time with the <Anchor target="_blank" href="http://joda-time.sourceforge.net/cal_iso.html">ISO 8601</Anchor> UTC format:  <br />**yyyy-mm-ddTHH:MM:SS.SSS**<br />If left empty, install_time is set to the time the file is processed, and any previous value isn't kept. | No | 2018-01-22T08:45:33.412 |
 | media\_source | <ul><li>Either:<ul><li>AppsFlyer partner ID</li><li>Custom media source (cannot be a partner ID).</li></ul></li><li>To get the list of partner IDs as required by AppsFlyer:<ul><li><Anchor target="_blank" href="/marketers/docs/set-up-an-integrated-partner">Enable all relevant integrated partners.</Anchor></li><li>Run the <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/get_v1-integrations">Get active integrations API</Anchor> for a list of all active integrations.</li><li>Use the **media\_source\_name** from the API as the **media\_source** value in the CSV.</li><li>Exceptions:<ul><li>For Apple Search Ads use **Apple Search Ads**.</li><li>For Twitter, use **twitter**.</li></ul></li></ul></li><li>Format: Values are case-sensitive</li></ul> | Yes | Non-organic: facebook\_int, googleadwords\_int<br /><br />Organic: organic |
 | integrated\_partner | <ul><li>Indicates whether the media source is an integrated partner or not. Meaning organic or custom media source.</li><li>Format: Values are case sensitive</li></ul> | Yes | <ul><li>yes</li><li>no (if media\_source is custom)</li></ul> |
 | campaign | For more granular attribution details, supply the original campaign name.<br /><br />Format: String | No |  |
@@ -204,7 +203,7 @@ Devices migrated to AppsFlyer with this method are recorded (but do not display)
 * Depending on the file structure option you choose, file columns must be as follows (and in the order listed):
   * Option 1: app\_id,device\_id
   * Option 2: app\_id,device\_id,id\_type
-* App IDs in lowercase
+* App ID as it appears in AppsFlyer dashboard (case-sensitive).
 * Android identifiers in lowercase
 * IDFA/IDFV in uppercase
 * Up to 25 million rows permitted
