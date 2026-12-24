@@ -1,6 +1,6 @@
 ---
 title: Mixpanel integration with AppsFlyer
-edited_at: '2026-12-23T19:03:04Z'
+edited_at: "2026-12-24T10:16:33Z"
 metadata:
   keywords:
     - Attribution
