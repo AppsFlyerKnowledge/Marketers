@@ -15,12 +15,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-04-11T08:47:14Z'
-  edited_at: '2026-11-23T08:58:54Z'
   id: 208439256
   locale: en-us
   section: Media source configuration
   section_id: 6551067072785
   url: https://support.appsflyer.com/hc/en-us/articles/208439256-In-app-event-postback-configuration
+edited_at: "2026-12-24T09:57:08Z"
 ---
 > **At a glance:** Measure app engagement and quality of your users, and optimize campaigns using in-app events data.
 
