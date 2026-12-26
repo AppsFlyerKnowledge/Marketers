@@ -1,5 +1,6 @@
 ---
 title: '[Beta] AppsFlyer MCP'
+edited_at: '2026-12-24T10:10:54Z'
 metadata:
   keywords:
     - Marketers
@@ -18,11 +19,10 @@ x-zendesk:
   section: AI
   section_id: 36348470056081
   url: https://support.appsflyer.com/hc/en-us/articles/36349070304785--Beta-AppsFlyer-MCP
-edited_at: "2026-12-24T10:10:54Z"
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
-> **At a glance:** AppsFlyer MCP connects your AppsFlyer data to large language models (LLMs), such as Claude, ChatGPT, Gemini CLI, Copilot CLI, and VS Code. Ask questions, get performance insights, and retrieve AppsFlyer information directly in your AI chat or development environment.
+> **At a glance:** AppsFlyer MCP connects your AppsFlyer data to large language models (LLMs), such as Claude, ChatGPT, Gemini CLI, Copilot CLI, and VS Code. Ask questions, get performance insights, retrieve AppsFlyer information, and create or edit OneLink links directly in your AI chat or development environment.
 
 <Embed title="[Beta] AppsFlyer MCP" typeOfEmbed="youtube" url="https://www.youtube.com/embed/jAw7oocIx6o?si=-s107vTaTTwO076n" providerUrl="https://www.youtube.com" />
 
@@ -55,7 +55,7 @@ With MCP, you can:
 
 * Get instant campaign performance, trends, and KPI information.
 * Compare metrics like ROAS, installs, and LTV.
-* Create OneLink links, and audit and troubleshoot OneLink templates and links.
+* Create and edit OneLink links, and audit and troubleshoot OneLink templates and links.
 * Audit and troubleshoot Audiences connections.
 * Retrieve setup guidance or product documentation.
 
@@ -1304,7 +1304,7 @@ There's no separate permission layer to configure for MCP access.
 
 #### Read and write access
 
-Most AppsFlyer MCP tools are read and query only. The exception is onelink\_create\_link, which creates OneLink links in your account. Before a link is created, the AI shows you its details and asks for confirmation. Nothing is created unless you approve.
+Most AppsFlyer MCP tools are read and query only. Exceptions include `onelink_create_link`, which creates OneLink links in your account, and `onelink_bulk_update_links`, which edits 1 to 100 existing links on one template. Before a link is created or edited, the AI shows you the details and asks for confirmation. Nothing is created or changed unless you approve. The OneLink edit tool is available only for accounts with write actions enabled.
 
 <div id="ai-provider-data-usage" />
 
