@@ -21,12 +21,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2016-08-31T09:04:38Z'
-  edited_at: '2026-11-08T10:56:39Z'
   id: 213747963
   locale: en-us
   section: Apple Ads
   section_id: 6551310453393
   url: https://support.appsflyer.com/hc/en-us/articles/213747963-Apple-Ads-integration-setup
+edited_at: "2026-12-26T15:42:30Z"
 ---
 > **At a glance:** Apple Ads, an AppsFlyer Self-Reporting Network (SRN) partner, helps users find your app in the App Store using keywords.
 
