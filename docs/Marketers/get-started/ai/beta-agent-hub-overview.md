@@ -14,12 +14,12 @@ x-zendesk:
     - Marketers
     - Agent Hub
   created_at: '2025-11-16T10:18:23Z'
-  edited_at: '2026-12-07T11:35:33Z'
   id: 40967933109649
   locale: en-us
   section: AI
   section_id: 36348470056081
   url: https://support.appsflyer.com/hc/en-us/articles/40967933109649--Beta-Agent-Hub-overview
+edited_at: "2026-12-26T15:33:35Z"
 ---
 <span class="af-tag af-tag--beta-feature">Beta feature</span>
 
