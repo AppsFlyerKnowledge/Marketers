@@ -12,12 +12,12 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2022-06-09T16:49:57Z'
-  edited_at: '2026-11-25T13:55:47Z'
   id: 6722785184913
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
   url: https://support.appsflyer.com/hc/en-us/articles/6722785184913-TikTok-for-Business-Advanced-SRN-integration-setup
+edited_at: "2026-12-26T15:52:30Z"
 ---
 > **At a glance:** TikTok for Business (tiktokglobal\_int) is an advanced Self-Reporting Network (SRN) providing app owners the ability to measure click and view-based mobile attribution with AppsFlyer. This includes app installs coming from app and non-mobile TikTok campaigns.
 
