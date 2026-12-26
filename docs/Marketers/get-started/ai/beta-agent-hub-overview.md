@@ -244,413 +244,390 @@ Agent Hub includes two kinds of agents: **Create an Agent**, which you configure
 <div id="h_01M3PDTFQDFQNMHTWKP23JV1A8" />
 
 <Accordion title="Create an Agent">
+  While ready-to-use agents in Agent Hub carry out specific, predefined tasks, **Create an Agent** executes a job you tailor to your specific requirements. Write the task in plain language, pick the app, review the plan the agent drafts, and choose how and when you want results delivered. The agent then does the work end to end, on demand or on a schedule, and sends you the output.
 
-While ready-to-use agents in Agent Hub carry out specific, predefined tasks, **Create an Agent** executes a job you tailor to your specific requirements. Write the task in plain language, pick the app, review the plan the agent drafts, and choose how and when you want results delivered. The agent then does the work end to end, on demand or on a schedule, and sends you the output.
+  It analyzes the data, executes the specified task, and delivers the requested results. That could be a ranked list, a weekly performance summary, a root-cause investigation, a recommendation with the evidence behind it, or a complex ad hoc analysis. The output takes whatever shape the job needs.
 
-It analyzes the data, executes the specified task, and delivers the requested results. That could be a ranked list, a weekly performance summary, a root-cause investigation, a recommendation with the evidence behind it, or a complex ad hoc analysis. The output takes whatever shape the job needs.
+  You brief it the way you'd brief an analyst on your team, and it works the same way: it confirms what it understood, shows you how it plans to approach the job and how it defines each term, and only runs once you've agreed.
 
-You brief it the way you'd brief an analyst on your team, and it works the same way: it confirms what it understood, shows you how it plans to approach the job and how it defines each term, and only runs once you've agreed.
+  <div id="how-to-make-an-agent"></div>
 
-<div id="how-to-make-an-agent" />
+  #### How to make an Agent
 
-#### How to make an Agent
+  Three steps: define the agent, review the plan, then configure and deploy.
 
-Three steps: define the agent, review the plan, then configure and deploy.
+  <div id="step-1-define-the-agent"></div>
 
-<div id="step-1-define-the-agent" />
+  ##### Step 1: Define the agent
 
-##### Step 1: Define the agent
+  1. In AppsFlyer, go to **Agent Hub** in the left-hand menu.
+  2. On the **Create an Agent** card, click **Create**.
+  3. Under **Select your app**, select the app. One app per agent.
+  4. (Optional) Set **Geo** and **Media source** filters. Leave them empty to include everything.
+  5. In **Task**, describe the job, or click a ready-to-use prompt and edit it to suit your needs.
+  6. Click **Generate plan**.
 
-1. In AppsFlyer, go to **Agent Hub** in the left-hand menu.
-2. On the **Create an Agent** card, click **Create**.
-3. Under **Select your app**, select the app. One app per agent.
-4. (Optional) Set **Geo** and **Media source** filters. Leave them empty to include everything.
-5. In **Task**, describe the job, or click a ready-to-use prompt and edit it to suit your needs.
-6. Click **Generate plan**.
+  <div id="step-2-review-the-agent-plan"></div>
 
-<div id="step-2-review-the-agent-plan" />
+  ##### Step 2: Review the agent plan
 
-##### Step 2: Review the agent plan
+  The agent turns your task into a plan and shows it to you before running anything. This is where you catch a misread task or a definition that doesn't match how your team measures.
 
-The agent turns your task into a plan and shows it to you before running anything. This is where you catch a misread task or a definition that doesn't match how your team measures.
+  | Plan section | What to check                                                                                                                                                                                                            |
+  | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+  | Goal         | One-line restatement of the job.                                                                                                                                                                                         |
+  | Agent plan   | How the agent will carry out the job.                                                                                                                                                                                    |
+  | Definitions  | Every metric, window, and threshold from your task, spelled out: what "Day-7 retention" means, what "significant decline" means, which media sources are in scope. Edit anything that differs from your own definitions. |
+  | Filters      | The app, geo, and media source the agent will apply.                                                                                                                                                                     |
 
-| Plan section | What to check |
-| --- | --- |
-| Goal | One-line restatement of the job. |
-| Agent plan | How the agent will carry out the job. |
-| Definitions | Every metric, window, and threshold from your task, spelled out: what "Day-7 retention" means, what "significant decline" means, which media sources are in scope. Edit anything that differs from your own definitions. |
-| Filters | The app, geo, and media source the agent will apply. |
+  From here:
 
-From here:
+  * **Edit** changes any field, then **Save changes**.
+  * **Start over** returns you to the task.
+  * **Accept plan** moves you on.
 
-* **Edit** changes any field, then **Save changes**.
-* **Start over** returns you to the task.
-* **Accept plan** moves you on.
+  <div id="step-3-configure-and-deploy"></div>
 
-<div id="step-3-configure-and-deploy" />
+  ##### Step 3: Configure and deploy
 
-##### Step 3: Configure and deploy
+  1. Enter an **Agent name**.
+  2. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
+     * Slack: click **Connect to Slack** if the workspace isn't connected yet, then select the channel.
+     * Email: up to five addresses of AppsFlyer users.
+  3. Under **Run schedule**, choose when the agent runs. See [Choose a run schedule](#choose-a-run-schedule).
+  4. Click **Deploy agent**.
 
-1. Enter an **Agent name**.
-2. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
-   * Slack: click **Connect to Slack** if the workspace isn't connected yet, then select the channel.
-   * Email: up to five addresses of AppsFlyer users.
-3. Under **Run schedule**, choose when the agent runs. See [Choose a run schedule](#choose-a-run-schedule).
-4. Click **Deploy agent**.
+  Schedules run in UTC.
 
-Schedules run in UTC.
+  The agent appears under **My Agents**. The card shows the latest run status. Completed runs are in **Activity**, filterable by app and agent name.
 
-The agent appears under **My Agents**. The card shows the latest run status. Completed runs are in **Activity**, filterable by app and agent name.
+  <div id="h_01M3PDTFQESQY349XK0SNH5NB8"></div>
 
-<div id="h_01M3PDTFQESQY349XK0SNH5NB8" />
+  <Accordion title="What data Create an Agent works on">
+    **Create an Agent** has two data sources, event-level and aggregated data, and picks between them based on the task; you don't need to specify. For some tasks, the agent uses both sources in a single run. In those rare cases, the same metric can show slightly different values across the two parts of a run. To understand which source the agent used during a run, explore the agent's reasoning using the **Analyze activity** feature.
 
-<Accordion title="What data Create an Agent works on">
+    **Event-level data.** Raw events across the funnel, from engagement to in-app activity. This is what makes **Create an Agent** different from a dashboard: you can define your own metrics and ratios, work at the individual-user level, and trace event sequences.
 
-**Create an Agent** has two data sources, event-level and aggregated data, and picks between them based on the task; you don't need to specify. For some tasks, the agent uses both sources in a single run. In those rare cases, the same metric can show slightly different values across the two parts of a run. To understand which source the agent used during a run, explore the agent's reasoning using the **Analyze activity** feature.
+    | Included                    | Details                                                                                                            |
+    | --------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+    | Engagements                 | Clicks and impressions                                                                                             |
+    | Installs and re-engagements | Conversions                                                                                                        |
+    | Sessions                    | App open events                                                                                                    |
+    | In-app events               | Including in-app purchase revenue                                                                                  |
+    | Dimensions                  | Media source, campaign, geo down to city, device, OS version, app version, ad, site ID, and other raw-event fields |
+    | Data timeframe              | Last 30 days                                                                                                       |
 
-**Event-level data.** Raw events across the funnel, from engagement to in-app activity. This is what makes **Create an Agent** different from a dashboard: you can define your own metrics and ratios, work at the individual-user level, and trace event sequences.
+    **Activity and Cohort data (aggregated).** All data points available in My Dashboards, including cost.
 
-| Included | Details |
-| --- | --- |
-| Engagements | Clicks and impressions |
-| Installs and re-engagements | Conversions |
-| Sessions | App open events |
-| In-app events | Including in-app purchase revenue |
-| Dimensions | Media source, campaign, geo down to city, device, OS version, app version, ad, site ID, and other raw-event fields |
-| Data timeframe | Last 30 days |
+    | Included                                         | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+    | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | Metrics                                          | Installs, conversions, first visits, sessions, event count, unique users, active users, revenue, net revenue, average revenue per user (ARPU), revenue per unique user, count per unique user, retention rate                                                                                                                                                                                                                                                                                                                                        |
+    | In-app events, conversions, uninstalls, sessions | Count, unique users, revenue, net revenue, first event count                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+    | Cost metrics                                     | Spend (cost), eCPI, ROAS, ROI                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+    | Dimensions                                       | Media source, channel, campaign ID and name, ad set ID and name, ad ID and name, site ID, agency, keywords, sub_param_1, engagement category and type and destination, unified app ID, platform, install app store, app version and OS version and country code (conversion), aggregated event type (conversion, session, in-app, uninstall), event name, conversion name and type, monetization type, is-attributed, is-organic, is-primary-attribution, event date (Cohort only), event date (conversion), days post conversion, customer currency |
+    | Data timeframe                                   | Three years for Activity, two years for Cohort                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-**Activity and Cohort data (aggregated).** All data points available in My Dashboards, including cost.
+    Aggregated data is in USD and your account currency. Cohorted aggregated data has daily granularity.
 
-| Included | Details |
-| --- | --- |
-| Metrics | Installs, conversions, first visits, sessions, event count, unique users, active users, revenue, net revenue, average revenue per user (ARPU), revenue per unique user, count per unique user, retention rate |
-| In-app events, conversions, uninstalls, sessions | Count, unique users, revenue, net revenue, first event count |
-| Cost metrics | Spend (cost), eCPI, ROAS, ROI |
-| Dimensions | Media source, channel, campaign ID and name, ad set ID and name, ad ID and name, site ID, agency, keywords, sub\_param\_1, engagement category and type and destination, unified app ID, platform, install app store, app version and OS version and country code (conversion), aggregated event type (conversion, session, in-app, uninstall), event name, conversion name and type, monetization type, is-attributed, is-organic, is-primary-attribution, event date (Cohort only), event date (conversion), days post conversion, customer currency |
-| Data timeframe | Three years for Activity, two years for Cohort |
+    **Current limitations.** These limitations are temporary and will evolve as **Create an Agent** moves out of beta.
 
-Aggregated data is in USD and your account currency. Cohorted aggregated data has daily granularity.
+    * Engagement and cost live in different sources. Clicks and impressions exist only in event-level data; cost exists only in aggregated data. The agent can't join the two, so metrics that combine them, such as CPC, CPM, CTR, IPM, and CPA, return no results. Cost-based metrics that don't need engagement data (spend, eCPI, ROAS, ROI) work as expected.
+    * Missing data: data generated by Audiences, SKAdNetwork, SSOT, Protect360, Creative, and Incrementality; ad revenue and subscription revenue (revenue covers in-app purchases only).
+    * Custom metrics or dimensions you've defined in your dashboards aren't included.
+    * Aggregated dimensions include data only from June 2025 onward for platform, sub_param_1, engagement destination, engagement type, and source (organic vs. non-organic).
+    * When there's no data, the agent shows 0, not N/A.
+    * "First visits" and "re-visits" are available only for web apps.
 
-**Current limitations.** These limitations are temporary and will evolve as **Create an Agent** moves out of beta.
+    <div id="note"></div>
 
-* Engagement and cost live in different sources. Clicks and impressions exist only in event-level data; cost exists only in aggregated data. The agent can't join the two, so metrics that combine them, such as CPC, CPM, CTR, IPM, and CPA, return no results. Cost-based metrics that don't need engagement data (spend, eCPI, ROAS, ROI) work as expected.
-* Missing data: data generated by Audiences, SKAdNetwork, SSOT, Protect360, Creative, and Incrementality; ad revenue and subscription revenue (revenue covers in-app purchases only).
-* Custom metrics or dimensions you've defined in your dashboards aren't included.
-* Aggregated dimensions include data only from June 2025 onward for platform, sub\_param\_1, engagement destination, engagement type, and source (organic vs. non-organic).
-* When there's no data, the agent shows 0, not N/A.
-* "First visits" and "re-visits" are available only for web apps.
+    <Callout icon="📘" theme="info">
+      ### **Note**
 
-<div id="note" />
+      Discrepancies can occur between raw event figures and dashboard data. Event-level figures (raw data) and aggregated (dashboard) figures won't always match; small gaps between the two are expected. Aggregated figures should match My Dashboards for the same app and dates.
+    </Callout>
+  </Accordion>
 
-> 📘 **Note**
->
-> Discrepancies can occur between raw event figures and dashboard data. Event-level figures (raw data) and aggregated (dashboard) figures won't always match; small gaps between the two are expected. Aggregated figures should match My Dashboards for the same app and dates.
+  <div id="h_01M3PDTFQEF8ZPV4PP04YGNGBK"></div>
 
-</Accordion>
+  <Accordion title="Write a good task">
+    The plan the agent drafts is only as good as the brief. Include as much of this as applies:
 
-<div id="h_01M3PDTFQEF8ZPV4PP04YGNGBK" />
+    1. **The job.** What you want done, in plain language. Verbs help: compare, rank, flag, find, recommend, summarize.
+    2. **Timeframe.** A defined window, for example "the last full week" or "last 14 days versus the prior 14." Leave out today; its data is still partial.
+    3. **Scope.** The geo, media source, campaign, or platform that matters. You can also set geo and media source as filters above the task box.
+    4. **Metrics and thresholds.** Name your KPIs and how you define them. "A drop of more than 10% versus the prior week counts as significant" gives the agent a rule it can apply.
+    5. **Output you want.** If it matters, say so: "a table sorted by spend," "a short summary with the top three findings," or "flag only, no narrative."
+    6. **Why.** One line of context helps the agent decide what to prioritize.
 
-<Accordion title="Write a good task">
+    See **Prerequisites and permissions** above for setup details.
+  </Accordion>
 
-The plan the agent drafts is only as good as the brief. Include as much of this as applies:
+  <div id="h_01M3PDTFQE6GP95M541FYHG15N"></div>
 
-1. **The job.** What you want done, in plain language. Verbs help: compare, rank, flag, find, recommend, summarize.
-2. **Timeframe.** A defined window, for example "the last full week" or "last 14 days versus the prior 14." Leave out today; its data is still partial.
-3. **Scope.** The geo, media source, campaign, or platform that matters. You can also set geo and media source as filters above the task box.
-4. **Metrics and thresholds.** Name your KPIs and how you define them. "A drop of more than 10% versus the prior week counts as significant" gives the agent a rule it can apply.
-5. **Output you want.** If it matters, say so: "a table sorted by spend," "a short summary with the top three findings," or "flag only, no narrative."
-6. **Why.** One line of context helps the agent decide what to prioritize.
+  <Accordion title="Review and refine a run">
+    Completed runs appear in **Activity** with the same content sent to Slack or email. From a run, you can copy the output, give a thumbs up or down, add written feedback, and open [Analyze activity](#analyze-activity-with-ai-assistant) to ask AI Assistant how the agent got to its result.
 
-See **Prerequisites and permissions** above for setup details.
+    If a run comes back empty or off-target, read the reasoning before changing the task. In [Analyze activity](#analyze-activity-with-ai-assistant), ask what data the agent used, why it reached that result, and what to change in the plan. Rewriting the task blind usually produces a different wrong answer. Then edit the plan or task and run the agent again.
 
-</Accordion>
+    If the reasoning also comes back empty, you might have requested data that doesn't yet exist. See **Limitations** above, revise the prompt, and try again.
 
-<div id="h_01M3PDTFQE6GP95M541FYHG15N" />
+    <div id="note-1"></div>
 
-<Accordion title="Review and refine a run">
+    <Callout icon="📘" theme="info">
+      ### **Note**
 
-Completed runs appear in **Activity** with the same content sent to Slack or email. From a run, you can copy the output, give a thumbs up or down, add written feedback, and open [Analyze activity](#analyze-activity-with-ai-assistant) to ask AI Assistant how the agent got to its result.
+      You can't return to your original prompt once you save and deploy an agent. You can only edit the approved agent plan.
+    </Callout>
 
-If a run comes back empty or off-target, read the reasoning before changing the task. In [Analyze activity](#analyze-activity-with-ai-assistant), ask what data the agent used, why it reached that result, and what to change in the plan. Rewriting the task blind usually produces a different wrong answer. Then edit the plan or task and run the agent again.
+    See [Agent Hub page](#agent-hub-page) and [Analyze activity with AI Assistant](#analyze-activity-with-ai-assistant) above for more detail.
+  </Accordion>
 
-If the reasoning also comes back empty, you might have requested data that doesn't yet exist. See **Limitations** above, revise the prompt, and try again.
+  <div id="h_01M3PDTFQE2XA949N4GPBSHVKY"></div>
 
-<div id="note-1" />
+  <Accordion title="Manage an agent made with Create an Agent">
+    From the agent card under My Agents, you can run the agent now, edit its configuration (name, delivery, schedule), click **Duplicate**, or delete it.
 
-> 📘 **Note**
->
-> You can't return to your original prompt once you save and deploy an agent. You can only edit the approved agent plan.
+    Clicking **Duplicate** copies the agent's full setup, so you don't have to start over.&#x20;
 
-See [Agent Hub page](#agent-hub-page) and [Analyze activity with AI Assistant](#analyze-activity-with-ai-assistant) above for more detail.
+    Deleting an agent also deletes its history, including outputs and reasoning. This action can't be undone.
+  </Accordion>
 
-</Accordion>
+  <div id="h_01M3PDTFQEENY4TB2QY7M1MPN9"></div>
 
-<div id="h_01M3PDTFQE2XA949N4GPBSHVKY" />
-
-<Accordion title="Manage an agent made with Create an Agent">
-
-From the agent card under My Agents, you can run the agent now, eddit its configuration (name, delivery, schedule), click **Duplicate**, or delete it.
-
-Clicking **Duplicate** copies the agent's full setup, so you don't have to start over. Because Create an Agent runs on one app per agent, set up the agent once, then click Duplicate for each of your other apps.
-
-Deleting an agent also deletes its history, including outputs and reasoning. This action can't be undone.
-
-</Accordion>
-
-<div id="h_01M3PDTFQEENY4TB2QY7M1MPN9" />
-
-<Accordion title="Good to know">
-
-* One app per agent. Create a separate agent for each app, or click **Duplicate** to reuse an existing agent's setup.
-* Activity keeps runs from the last 30 days.
-
-</Accordion>
-
+  <Accordion title="Good to know">
+    * One app per agent. Create a separate agent for each app, or click **Duplicate** to reuse an existing agent's setup.
+    * Activity keeps runs from the last 30 days.
+  </Accordion>
 </Accordion>
 
 <div id="h_01M3PDTFQEDCZ7AJFC1FCTHERZ" />
 
 <Accordion title="Ready-to-use agents">
+  Ready-to-use agents are ready to deploy as they are: pick one, configure it, and let it run on your data. The table below lists what each agent does at a glance. Expand a section for the full detail before you deploy.&#x20;
 
-Ready-to-use agents are ready to deploy as they are: pick one, configure it, and let it run on your data. The table below lists what each agent does at a glance. Expand a section for the full detail before you deploy. You can also click **Duplicate** on a ready-to-use agent to reuse its setup.
+  <div id="h_01M3PDTFQET68PRA9CN49CQ8Q7"></div>
 
-<div id="h_01M3PDTFQET68PRA9CN49CQ8Q7" />
+  <Accordion title="Spot Creative Opportunities">
+    **Job.** Finds the creatives that are performing best for you and tells you where they aren't running yet. The agent evaluates creative performance across all your partners over the past 30 days, ranks the winners, and then checks each partner to see which of those winners are missing. You get a list of concrete placements to add, with the numbers behind each.
 
-<Accordion title="Spot Creative Opportunities">
+    **What it works on.** Creative-level spend and ROAS across partners, over the past 30 days. Requires Creative optimization.
 
-**Job.** Finds the creatives that are performing best for you and tells you where they aren't running yet. The agent evaluates creative performance across all your partners over the past 30 days, ranks the winners, and then checks each partner to see which of those winners are missing. You get a list of concrete placements to add, with the numbers behind each.
+    **What a run delivers.** Top-performing creatives with their spend and ROAS, plus, for each partner, which of these creatives aren't currently running and the case for adding them. Delivered to Slack or email.
 
-**What it works on.** Creative-level spend and ROAS across partners, over the past 30 days. Requires Creative optimization.
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**What a run delivers.** Top-performing creatives with their spend and ROAS, plus, for each partner, which of these creatives aren't currently running and the case for adding them. Delivered to Slack or email.
+  <div id="h_01M3PDTFQE2WB2SNWBCS81C2DE"></div>
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+  <Accordion title="Build performance snapshots">
+    **Job.** Writes the performance update you'd otherwise assemble by hand for managers and stakeholders. The agent reads your aggregated analytics, identifies the trends, top performers, and changes that matter for the period, and turns them into a summary with recommendations, ready to forward.
 
-</Accordion>
+    **What it works on.** Aggregated analytics data across your apps and media sources. No premium subscription required.
 
-<div id="h_01M3PDTFQE2WB2SNWBCS81C2DE" />
+    **What a run delivers.** A written summary: headline trends, top and bottom performers, notable shifts, and recommended next steps. Delivered to Slack or email.
 
-<Accordion title="Build performance snapshots">
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**Job.** Writes the performance update you'd otherwise assemble by hand for managers and stakeholders. The agent reads your aggregated analytics, identifies the trends, top performers, and changes that matter for the period, and turns them into a summary with recommendations, ready to forward.
+  <div id="h_01M3PDTFQEB9MKH44X5XX4AGDT"></div>
 
-**What it works on.** Aggregated analytics data across your apps and media sources. No premium subscription required.
+  <Accordion title="Deep Research Analysis">
+    **Job.** Runs a weekly investigation into what changed and why. Every Monday, the agent compares the two most recent complete weeks (Monday to Sunday) and digs through raw event-level data, across partners, geos, OS versions, and SDK versions, to find shifts that aggregated dashboards can't show, including setup problems that look like performance changes.
 
-**What a run delivers.** A written summary: headline trends, top and bottom performers, notable shifts, and recommended next steps. Delivered to Slack or email.
+    **What it works on.** Raw, mature event-level data. The agent deliberately excludes the current week to avoid partial or immature data. For example, on Monday, January 26, it compares January 12–18 against January 5–11. No premium subscription required.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **What a run delivers.** A written report of meaningful week-over-week shifts, what's driving them, and setup issues uncovered along the way. Delivered to Slack or email.
 
-</Accordion>
+    **Cadence.** Weekly, on Mondays or on demand.
+  </Accordion>
 
-<div id="h_01M3PDTFQEB9MKH44X5XX4AGDT" />
+  <div id="h_01M3PDTFQEPFMS38RWXT923VX7"></div>
 
-<Accordion title="Deep Research Analysis">
+  <Accordion title="Detect Performance Anomalies">
+    **Job.** Watches your key KPIs every day and tells you when something moves that shouldn't have. The agent compares each metric to its expected range, flags significant positive or negative anomalies, and explains what changed and where: a CPI spike on one partner, an IPM drop in a geo, or a campaign that fell off a cliff.
 
-**Job.** Runs a weekly investigation into what changed and why. Every Monday, the agent compares the two most recent complete weeks (Monday to Sunday) and digs through raw event-level data, across partners, geos, OS versions, and SDK versions, to find shifts that aggregated dashboards can't show, including setup problems that look like performance changes.
+    **What it works on.** Daily KPI data across partners, campaigns, and geos. No premium subscription required.
 
-**What it works on.** Raw, mature event-level data. The agent deliberately excludes the current week to avoid partial or immature data. For example, on Monday, January 26, it compares January 12–18 against January 5–11. No premium subscription required.
+    **What a run delivers.** Story-style alerts: which metric moved, by how much, on which partner, campaign, or geo, and the likely reason. Delivered to Slack or email.
 
-**What a run delivers.** A written report of meaningful week-over-week shifts, what's driving them, and setup issues uncovered along the way. Delivered to Slack or email.
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**Cadence.** Weekly, on Mondays or on demand.
+  <div id="h_01M3PDTFQEFHYR29GN1XMRM16N"></div>
 
-</Accordion>
+  <Accordion title="Detect Configuration Issues">
+    **Job.** Audits your measurement setup and alerts you to gaps that quietly degrade data quality. The agent checks for inactive integrations in SKAdNetwork and Cost, disabled view-through attribution via probabilistic modeling, and other configuration problems, so you catch them before they distort a campaign read.
 
-<div id="h_01M3PDTFQEPFMS38RWXT923VX7" />
+    **What it works on.** Integration and configuration status across your apps and partners. No premium subscription required.
 
-<Accordion title="Detect Performance Anomalies">
+    **What a run delivers.** Alerts listing each issue found, where it is, and how to remediate it. Delivered to Slack or email.
 
-**Job.** Watches your key KPIs every day and tells you when something moves that shouldn't have. The agent compares each metric to its expected range, flags significant positive or negative anomalies, and explains what changed and where: a CPI spike on one partner, an IPM drop in a geo, or a campaign that fell off a cliff.
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**What it works on.** Daily KPI data across partners, campaigns, and geos. No premium subscription required.
+  <div id="h_01M3PDTFQEP6E7D4TF5G4PX1KV"></div>
 
-**What a run delivers.** Story-style alerts: which metric moved, by how much, on which partner, campaign, or geo, and the likely reason. Delivered to Slack or email.
+  <Accordion title="Monitor App Releases">
+    **Job.** Keeps you informed about your own app's releases without waiting on the dev team. The agent watches iOS and Android app store releases, alerts you when a version goes live, tracks rollout progress, and calls out the marketing-relevant changes: new features, changed in-app behavior, and events added or removed. That lets you align UA campaigns with what's actually in the app.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **What it works on.** App store release data and in-app event definitions for your apps. No premium subscription required.
 
-</Accordion>
+    **What a run delivers.** Release alerts with version, rollout status, and a summary of marketing-relevant changes. Delivered to Slack or email.
 
-<div id="h_01M3PDTFQEFHYR29GN1XMRM16N" />
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-<Accordion title="Detect Configuration Issues">
+  <div id="h_01M3PDTFQEEKJQTRKEC9GK4TE6"></div>
 
-**Job.** Audits your measurement setup and alerts you to gaps that quietly degrade data quality. The agent checks for inactive integrations in SKAdNetwork and Cost, disabled view-through attribution via probabilistic modeling, and other configuration problems, so you catch them before they distort a campaign read.
+  <Accordion title="Optimize Anti-Fraud Strategy (Protect360)">
+    **Job.** Looks for early signs of fraud in your traffic and tells you what to do about it. The agent scans your Protect360 data for emerging patterns, reports key findings, and recommends actions that cut fraud exposure without sacrificing performance.
 
-**What it works on.** Integration and configuration status across your apps and partners. No premium subscription required.
+    **What it works on.** Protect360 data. Requires Protect360 and Protect360 closed beta features.
 
-**What a run delivers.** Alerts listing each issue found, where it is, and how to remediate it. Delivered to Slack or email.
+    **What a run delivers.** Findings and recommendations inside the Protect360 dashboard.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **Cadence.** Weekly, on Mondays, or on demand.
+  </Accordion>
 
-</Accordion>
+  <div id="h_01M57AQ8G83P5H1JDJ4FM9ETCV"></div>
 
-<div id="h_01M3PDTFQEP6E7D4TF5G4PX1KV" />
+  <Accordion title="Measure UA Incrementality">
+    **Job.** The **Measure UA Incrementality** agent guides you through the full incrementality-testing lifecycle so you don't have to be an expert to run it. It defines what to test, explains what your experiment results mean, and recommends concrete marketing actions — turning a steep, specialist learning curve into a guided workflow aimed to measure the causal impact of your paid UA spend: which installs or events happened because of your ads, versus growth you'd have captured anyway.
 
-<Accordion title="Monitor App Releases">
+    **What it works on.** Installs, in-app events, revenue and cost data from the last 90 days; All Incrementality for UA experiment data.
 
-**Job.** Keeps you informed about your own app's releases without waiting on the dev team. The agent watches iOS and Android app store releases, alerts you when a version goes live, tracks rollout progress, and calls out the marketing-relevant changes: new features, changed in-app behavior, and events added or removed. That lets you align UA campaigns with what's actually in the app.
+    **What a run delivers.** A structured report in three parts: (1) your current UA state and analysis of any active or completed experiments, (2) a sequenced testing plan that defines what to test next and why it matters for your budget, and (3) recommended marketing actions — grow, hold, cut, or re-test.
 
-**What it works on.** App store release data and in-app event definitions for your apps. No premium subscription required.
+    **Cadence.** Runs on a schedule, weekly by default. You can increase it to as often as daily, or trigger it ad-hoc for a fresh read whenever you need one.
 
-**What a run delivers.** Release alerts with version, rollout status, and a summary of marketing-relevant changes. Delivered to Slack or email.
+    **Set up.** Requires an Incrementality for UA premium product subscription. Launch the agent from the Agent Hub and select an app, country, and success metric, then set your cadence (or run it ad-hoc); The agent inherits any existing Incrementality for UA geo design policy.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **Good to know.** The agent recommends — it never moves budget or launches an experiment on its own, you approve and act. Agents are app, country and event specific. For example, your Android and iOS apps would require two separate agents. As with any AI output, always validate before acting.
+  </Accordion>
 
-</Accordion>
+  <div id="h_01M3PDTFQEP2RQW39AD8127J19"></div>
 
-<div id="h_01M3PDTFQEEKJQTRKEC9GK4TE6" />
+  <Accordion title="Web health check">
+    **Job.** Audits how your web app collects events and attributes conversions to marketing sources. The report shows what's working, flags issues that could make attribution inaccurate, and recommends improvements to your implementation.
 
-<Accordion title="Optimize Anti-Fraud Strategy (Protect360)">
+    **What it works on.** Your selected web app's attribution settings and recent SDK or server-to-server data. Checks cover data collection, events and revenue, campaign links, referrers, identity, and cross-platform setup. The default analysis window is seven days.
 
-**Job.** Looks for early signs of fraud in your traffic and tells you what to do about it. The agent scans your Protect360 data for emerging patterns, reports key findings, and recommends actions that cut fraud exposure without sacrificing performance.
+    **What a run delivers.** One report with two sections: what was checked and looks good, and recommended improvements. Findings include supporting numbers, a recommended fix, and a green, yellow, or red status based on impact.
 
-**What it works on.** Protect360 data. Requires Protect360 and Protect360 closed beta features.
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**What a run delivers.** Findings and recommendations inside the Protect360 dashboard.
+  <div id="h_01M6A3KZ7XQ4N8RW5TB2VD9HYC"></div>
 
-**Cadence.** Weekly, on Mondays, or on demand.
+  <Accordion title="Monitor plan consumption">
+    **Job.** Stay ahead of your subscription usage without manually checking your plan status. The agent flags if you've exceeded your plan, forecasts whether you're about to, and highlights unusual week-over-week changes, so you can act before overage costs add up.
 
-</Accordion>
+    **What it works on.** Your **My plan** quota and usage, measured the way your plan is billed, plus consumption by app and media source. Available to users with the **Plan, Payment & Billing** permission. No premium subscription required.
 
-<div id="h_01M57AQ8G83P5H1JDJ4FM9ETCV" />
+    **What a run delivers.** Every run delivers your usage status and the apps and media sources driving consumption. When something needs attention, such as a projected overage or a sharp weekly spike, you also get an overage forecast with a recommended next step, and a summary of what changed. Delivered to Slack or email.
 
-<Accordion title="Measure UA Incrementality">
+    **Cadence.** Configurable via the standard schedule options or on demand.
+  </Accordion>
 
-**Job.** The **Measure UA Incrementality** agent guides you through the full incrementality-testing lifecycle so you don't have to be an expert to run it. It defines what to test, explains what your experiment results mean, and recommends concrete marketing actions — turning a steep, specialist learning curve into a guided workflow aimed to measure the causal impact of your paid UA spend: which installs or events happened because of your ads, versus growth you'd have captured anyway.
+  <div id="h_01M7Q5QW46FVQHD1FN20GK3R6V"></div>
 
-**What it works on.** Installs, in-app events, revenue and cost data from the last 90 days; All Incrementality for UA experiment data.
+  <Accordion title="Monitor Audience Health">
+    **Job.** Monitors your audience uploads and alerts you to any that failed. The agent checks the latest uploads for your selected apps and media sources, and sends a daily alert for any upload that failed, including the error details and a recommended fix.
 
-**What a run delivers.** A structured report in three parts: (1) your current UA state and analysis of any active or completed experiments, (2) a sequenced testing plan that defines what to test next and why it matters for your budget, and (3) recommended marketing actions — grow, hold, cut, or re-test.
+    **What it works on.** The upload statuses of all active audiences over the past seven days. Requires <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor>.
 
-**Cadence.** Runs on a schedule, weekly by default. You can increase it to as often as daily, or trigger it ad-hoc for a fresh read whenever you need one.
+    **What a run delivers.** A list of all new failures, with the reason for each failure, the affected audiences, a recommended fix, and a link to the relevant page. The agent also sends an alert when it finds no new failures, or when you have no active audiences. Delivered to Slack or email.
 
-**Set up.** Requires an Incrementality for UA premium product subscription. Launch the agent from the Agent Hub and select an app, country, and success metric, then set your cadence (or run it ad-hoc); The agent inherits any existing Incrementality for UA geo design policy.
+    **Cadence.** Designed to run daily. You select the run hour in UTC from a list of options. Weekly and monthly schedules are also available, and you can run the agent on demand.
 
-**Good to know.** The agent recommends — it never moves budget or launches an experiment on its own, you approve and act. Agents are app, country and event specific. For example, your Android and iOS apps would require two separate agents. As with any AI output, always validate before acting.
+    **Set up.** Select the apps and media sources to monitor. Then select a delivery channel (Slack, email, or both) and a run schedule. See [Set up an agent](#set-up-an-agent) for the full steps.
 
-</Accordion>
+    **Good to know.** The agent alerts on a specific failure no more than seven times in a row.
+  </Accordion>
 
-<div id="h_01M3PDTFQEP2RQW39AD8127J19" />
+  <div id="h_01M5VP47MCYYQVP89CJN9KZ4BP"></div>
 
-<Accordion title="Web health check">
+  <Accordion title="[Closed beta] Optimize Apple Ads Share of Voice">
+    **Job.** Keeps your Apple Ads Share of Voice (SoV) on your key keywords inside the range you set, without overpaying. SoV, also called impression share, is the percentage of eligible searches for a keyword where your ad appeared. When a keyword is off target, the agent recommends a bid change: raise the maximum cost-per-tap (max CPT) bid to recover share, or lower it to stop overpaying.
 
-**Job.** Audits how your web app collects events and attributes conversions to marketing sources. The report shows what's working, flags issues that could make attribution inaccurate, and recommends improvements to your implementation.
+    **How the agent checks your SoV.** Apple reports SoV with a one-day delay, but the auction changes during the day. Under **Off-target duration**, choose how long you stay off target before the agent recommends a bid change:
 
-**What it works on.** Your selected web app's attribution settings and recent SDK or server-to-server data. Checks cover data collection, events and revenue, campaign links, referrers, identity, and cross-platform setup. The default analysis window is seven days.
+    | Off-target duration | Based on                                                                                     | When you get a recommendation        |
+    | ------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------ |
+    | Intraday            | The agent's hourly SoV estimate, calibrated against Apple's official SoV from the day before | Within hours                         |
+    | 1 day               | Apple's official daily SoV                                                                   | When yesterday was off target        |
+    | 2 days              | Apple's official daily SoV                                                                   | After two days in a row off target   |
+    | 3 days              | Apple's official daily SoV                                                                   | After three days in a row off target |
+    | 5 days              | Apple's official daily SoV                                                                   | After five days in a row off target  |
+    | 7 days              | Apple's official daily SoV                                                                   | After seven days in a row off target |
 
-**What a run delivers.** One report with two sections: what was checked and looks good, and recommended improvements. Findings include supporting numbers, a recommended fix, and a green, yellow, or red status based on impact.
+    With daily durations, the agent checks once a day, when Apple's data is ready.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **What it works on.** Hourly keyword-level Apple Ads data (impressions, taps, spend, and current max CPT bid) and Apple's daily impression share report. The agent pulls both through your Apple Ads connection in **Cost Settings** and uses the last 30 days as history. Requires ROI360.
 
-</Accordion>
+    **What a run delivers.** For each keyword and geo outside the target range, a run delivers:
 
-<div id="h_01M6A3KZ7XQ4N8RW5TB2VD9HYC" />
+    * Apple's latest SoV range and whether the keyword is above or below target.
+    * The recommended bid change in %.
+    * The exact current and recommended max CPT bid for each campaign and ad group where the keyword runs.
+    * With daily durations, how many days in a row the keyword has been off target.
 
-<Accordion title="Monitor plan consumption">
+    Keywords that are on target or have no recommendation yet are listed at the end. Delivered to Slack or email, and to the **Activity** tab.
 
-**Job.** Stay ahead of your subscription usage without manually checking your plan status. The agent flags if you've exceeded your plan, forecasts whether you're about to, and highlights unusual week-over-week changes, so you can act before overage costs add up.
+    **Apply a recommendation.** In the **Activity** tab, each bid change appears as a card. Click **Apply** to send the recommended bid to Apple Ads, edit the bid and then click **Apply**, or click **Reject**. Nothing changes in Apple Ads until you apply a recommendation.
 
-**What it works on.** Your **My plan** quota and usage, measured the way your plan is billed, plus consumption by app and media source. Available to users with the **Plan, Payment & Billing** permission. No premium subscription required.
+    **Cadence.** The run schedule options are:
 
-**What a run delivers.** Every run delivers your usage status and the apps and media sources driving consumption. When something needs attention, such as a projected overage or a sharp weekly spike, you also get an overage forecast with a recommended next step, and a summary of what changed. Delivered to Slack or email.
+    * **On trigger:** The agent sends a message only when there's a new or changed recommendation. How often it checks depends on the off-target duration you select. See **How the agent checks your SoV** in this section.
+    * **No schedule:** The agent runs only when you run it manually.
 
-**Cadence.** Configurable via the standard schedule options or on demand.
+    **Set up. To deploy the agent:**
 
-</Accordion>
+    1. In **Cost Settings**, connect Apple Ads with the account that runs your keywords.
 
-<div id="h_01M7Q5QW46FVQHD1FN20GK3R6V" />
+       <div id="note-2"></div>
 
-<Accordion title="Monitor Audience Health">
+       <Callout icon="📘" theme="info">
+         ### **Note**
 
-**Job.** Monitors your audience uploads and alerts you to any that failed. The agent checks the latest uploads for your selected apps and media sources, and sends a daily alert for any upload that failed, including the error details and a recommended fix.
+         Connect Apple Ads with **Read & Write** permissions and a non-agency account. Read & Write lets you apply bid changes directly from Agent Hub. With Read only access, you get recommendations but can't apply them. You need to change bids manually in Apple Ads.
+       </Callout>
 
-**What it works on.** The upload statuses of all active audiences over the past seven days. Requires <Anchor target="_blank" href="/marketers/docs/audiences-guide">Audiences</Anchor>.
+    2. In **Agent Hub**, on the **Optimize Apple Ads Share of Voice** card, click **Deploy Agent**.
 
-**What a run delivers.** A list of all new failures, with the reason for each failure, the affected audiences, a recommended fix, and a link to the relevant page. The agent also sends an alert when it finds no new failures, or when you have no active audiences. Delivered to Slack or email.
+    3. Enter an **Agent Name**, or keep the prefilled name.
 
-**Cadence.** Designed to run daily. You select the run hour in UTC from a list of options. Weekly and monthly schedules are also available, and you can run the agent on demand.
+    4. Under **Select your iOS app**, select the app. One app per agent.
 
-**Set up.** Select the apps and media sources to monitor. Then select a delivery channel (Slack, email, or both) and a run schedule. See [Set up an agent](#set-up-an-agent) for the full steps.
+    5. Under **Keywords**, enter at least one and up to three keywords, as they're set up in your Apple Ads campaigns.
 
-**Good to know.** The agent alerts on a specific failure no more than seven times in a row.
+    6. Under **Apple Ads geo**, select up to five geos.
 
-</Accordion>
+    7. Under **Target Share of Voice range**, select the range, for example 81-90%.
 
-<div id="h_01M5VP47MCYYQVP89CJN9KZ4BP" />
+    8. Under **Off-target duration**, select how long you stay off target before the agent recommends a bid change.
 
-<Accordion title="[Closed beta] Optimize Apple Ads Share of Voice">
+    9. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
 
-**Job.** Keeps your Apple Ads Share of Voice (SoV) on your key keywords inside the range you set, without overpaying. SoV, also called impression share, is the percentage of eligible searches for a keyword where your ad appeared. When a keyword is off target, the agent recommends a bid change: raise the maximum cost-per-tap (max CPT) bid to recover share, or lower it to stop overpaying.
+    10. Under **Run Schedule**, select **On trigger** or **No schedule**.
 
-**How the agent checks your SoV.** Apple reports SoV with a one-day delay, but the auction changes during the day. Under **Off-target duration**, choose how long you stay off target before the agent recommends a bid change:
+    11. Click **Deploy Agent**.
 
-| Off-target duration | Based on | When you get a recommendation |
-| --- | --- | --- |
-| Intraday | The agent's hourly SoV estimate, calibrated against Apple's official SoV from the day before | Within hours |
-| 1 day | Apple's official daily SoV | When yesterday was off target |
-| 2 days | Apple's official daily SoV | After two days in a row off target |
-| 3 days | Apple's official daily SoV | After three days in a row off target |
-| 5 days | Apple's official daily SoV | After five days in a row off target |
-| 7 days | Apple's official daily SoV | After seven days in a row off target |
+    **No recommendation yet.** A keyword and geo can show this status in two cases:
 
-With daily durations, the agent checks once a day, when Apple's data is ready.
+    * There isn't enough data. For example, the keyword has low search volume and Apple doesn't report SoV for it, or the keyword doesn't run in this geo.
+    * The bid changed recently. The agent waits to see the effect of the change before it recommends again.
 
-**What it works on.** Hourly keyword-level Apple Ads data (impressions, taps, spend, and current max CPT bid) and Apple's daily impression share report. The agent pulls both through your Apple Ads connection in **Cost Settings** and uses the last 30 days as history. Requires ROI360.
+    **Limitations.** Keep these limitations in mind:
 
-**What a run delivers.** For each keyword and geo outside the target range, a run delivers:
+    * **First run is the next day.** After you deploy a new agent, it backfills 30 days of history the next morning (UTC). The agent starts running only after the backfill is done.
+    * **Apple Ads connection.** The Apple Ads connection in **Cost Settings** must be a non-agency account. Applying bid changes requires Read & Write permissions.
+    * **Automated bidding isn't supported.** If a campaign uses automated bidding on the Apple Ads side, its keywords have no manual max CPT bid. The agent can't recommend or apply a bid change for them.
+    * **Use single-geo campaigns.** Apple Ads sets one bid per keyword per ad group, for all countries the campaign targets. If a campaign targets several countries, a bid change for one geo also changes it for the others. The recommendation might not be accurate.
+    * **Scope per agent.** One app, up to three keywords, and up to five geos. Create more agents for more keywords or geos.
 
-* Apple's latest SoV range and whether the keyword is above or below target.
-* The recommended bid change in %.
-* The exact current and recommended max CPT bid for each campaign and ad group where the keyword runs.
-* With daily durations, how many days in a row the keyword has been off target.
-
-Keywords that are on target or have no recommendation yet are listed at the end. Delivered to Slack or email, and to the **Activity** tab.
-
-**Apply a recommendation.** In the **Activity** tab, each bid change appears as a card. Click **Apply** to send the recommended bid to Apple Ads, edit the bid and then click **Apply**, or click **Reject**. Nothing changes in Apple Ads until you apply a recommendation.
-
-**Cadence.** The run schedule options are:
-
-* **On trigger:** The agent sends a message only when there's a new or changed recommendation. How often it checks depends on the off-target duration you select. See **How the agent checks your SoV** in this section.
-* **No schedule:** The agent runs only when you run it manually.
-
-**Set up. To deploy the agent:**
-
-1. In **Cost Settings**, connect Apple Ads with the account that runs your keywords.
-
-   <div id="note-2" />
-
-   > 📘 **Note**
-   >
-   > Connect Apple Ads with **Read & Write** permissions and a non-agency account. Read & Write lets you apply bid changes directly from Agent Hub. With Read only access, you get recommendations but can't apply them. You need to change bids manually in Apple Ads.
-
-2. In **Agent Hub**, on the **Optimize Apple Ads Share of Voice** card, click **Deploy Agent**.
-3. Enter an **Agent Name**, or keep the prefilled name.
-4. Under **Select your iOS app**, select the app. One app per agent.
-5. Under **Keywords**, enter at least one and up to three keywords, as they're set up in your Apple Ads campaigns.
-6. Under **Apple Ads geo**, select up to five geos.
-7. Under **Target Share of Voice range**, select the range, for example 81-90%.
-8. Under **Off-target duration**, select how long you stay off target before the agent recommends a bid change.
-9. Under **Select how you want to receive the results**, select **Slack**, **Email**, or both.
-10. Under **Run Schedule**, select **On trigger** or **No schedule**.
-11. Click **Deploy Agent**.
-
-**No recommendation yet.** A keyword and geo can show this status in two cases:
-
-* There isn't enough data. For example, the keyword has low search volume and Apple doesn't report SoV for it, or the keyword doesn't run in this geo.
-* The bid changed recently. The agent waits to see the effect of the change before it recommends again.
-
-**Limitations.** Keep these limitations in mind:
-
-* **First run is the next day.** After you deploy a new agent, it backfills 30 days of history the next morning (UTC). The agent starts running only after the backfill is done.
-* **Apple Ads connection.** The Apple Ads connection in **Cost Settings** must be a non-agency account. Applying bid changes requires Read & Write permissions.
-* **Automated bidding isn't supported.** If a campaign uses automated bidding on the Apple Ads side, its keywords have no manual max CPT bid. The agent can't recommend or apply a bid change for them.
-* **Use single-geo campaigns.** Apple Ads sets one bid per keyword per ad group, for all countries the campaign targets. If a campaign targets several countries, a bid change for one geo also changes it for the others. The recommendation might not be accurate.
-* **Scope per agent.** One app, up to three keywords, and up to five geos. Create more agents for more keywords or geos.
-
-**Good to know.** The agent never changes a bid on its own. You approve each change. As with any AI output, validate recommendations before you apply them.
-
-</Accordion>
-
+    **Good to know.** The agent never changes a bid on its own. You approve each change. As with any AI output, validate recommendations before you apply them.
+  </Accordion>
 </Accordion>
 
 <Accordion title="Can I create my own agents?">
