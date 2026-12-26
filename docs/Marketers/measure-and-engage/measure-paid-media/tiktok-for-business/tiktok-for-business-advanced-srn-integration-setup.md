@@ -17,18 +17,11 @@ x-zendesk:
   locale: en-us
   section: TikTok for Business
   section_id: 12192554266385
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/6722785184913-TikTok-for-Business-Advanced-SRN-integration-setup
+  url: https://support.appsflyer.com/hc/en-us/articles/6722785184913-TikTok-for-Business-Advanced-SRN-integration-setup
 ---
 > **At a glance:** TikTok for Business (tiktokglobal\_int) is an advanced Self-Reporting Network (SRN) providing app owners the ability to measure click and view-based mobile attribution with AppsFlyer. This includes app installs coming from app and non-mobile TikTok campaigns.
 
 <div id="note" />
-
-> 📘 **Note**
->
-> On January 30, 2023, the new TikTok for Business (Advanced SRN) integration `tiktokglobal_int` was added. The [Legacy] TikTok for Business integration `bytedanceglobal_int` was gradually phased out and officially deprecated on March 20, 2024. TikTok handles the transition, and they will notify you when you can delete the old integration. To avoid any data loss, make sure to keep both integrations live during the transition phase. Learn more in the <Anchor target="_blank" href="/marketers/docs/bulletin-tiktok-for-business-advanced-srn">bulletin</Anchor>.
->
-> AppsFlyer supports measuring app activity for [non-app campaigns](#web-to-app-measure-app-activity-for-non-app-campaigns).
 
 <Image align="center" alt="TTFB_logo__4C_stacked_black_1.png" src="https://files.readme.io/f876dca1810a33266ad93de7822354d3a9aeb41a1e064a1f85f7120f713e699d-23689976309905.png" width="218px" />
 
@@ -116,14 +109,6 @@ A unique code generated in TikTok Ads Manager and used by TikTok to confirm adve
 
 <div id="note-3" />
 
-> 📘 **Note**
->
-> Configuring a TikTok App ID does not impact your data in AppsFlyer.
->
-> When migrating to the new integration (`tiktokglobal_int`), any values from the legacy integration (`bytedanceglobal_int`) are auto-populated in this field.
->
-> <Anchor target="_blank" href="https://ads.tiktok.com/help/article?aid=10001070">Learn more about TikTok App ID requirements for iOS 14</Anchor>.
-
 <div id="default-postbacks" />
 
 #### Default postbacks
@@ -138,8 +123,6 @@ Configure how to send postbacks for app **Installs**. For **Rejected installs** 
 > 📘 **Note**
 >
 > For iOS apps only: Your control over data shared with the partner via postbacks and <Anchor target="_blank" href="/marketers/docs/about-raw-data-identifier-restrictions">reports</Anchor> depends on the **Advanced Data Sharing toggle (iOS 14.5+ and later)**.
->
-> When migrating from the legacy integration (`bytedanceglobal_int`) and activating the new integration (`tiktokglobal_int`), the default selected state for postback installs is "**This partner only**," regardless of its state before the migration.
 
 <div id="share-organicnon-organic-indication" />
 
@@ -165,18 +148,6 @@ Set the different attribution windows to attribute new installs (first launches)
    * **Install view-through lookback window** between 1-24 hours. **Note:** TikTok for Business recommends aligning with them by setting the Install view-through lookback window to 1 day.
 
 <div id="note-6" />
-
-> 📘 **Note**
->
-> TikTok for Business is implementing advanced data privacy measures to protect users of its services. Starting October 23, 2021, TikTok for Business is providing advertisers with limited view-through attribution data at the device level. For user-level sources, such as raw data reports, Push API messages, Pull API reports, Export data page, and Data Locker, only the following fields are populated:
->
-> * Media source (bytedanceglobal\_int)
-> * Channel
-> * Attributed touch type (impression)
-> * Attributed touch time (reported as date only, "dd/mm/yyyy")
-> * The campaign is reported as "restricted." This data is not available in GCD. Aggregate data reports continue to display view-through conversions.
->
-> When migrating from the legacy integration (`bytedanceglobal_int`) and activating the new integration (`tiktokglobal_int`), the lookback window settings (click-through and view-through) are set to the **default values**, regardless of their state before the migration. You can update these settings.
 
 <div id="reinstall-attribution" />
 
@@ -214,13 +185,6 @@ Set the different attribution windows to attribute re-engagements of your existi
    * **Re-engagement view-through lookback window** between 1-24 hours. **Note:** TikTok for Business recommends aligning with them by setting the Re-engagement view-through lookback window to 1 day.
 2. Set the **Re-engagement window** to either 1-23 hours, 1-90 days, or **Lifetime**.
 
-<div id="warning" />
-
-> ❗️ **Warning**
->
-> When migrating from the legacy integration (`bytedanceglobal_int`) and activating the new integration (`tiktokglobal_int`), the **Re-engagement** toggle is turned off by default, regardless of its state before the migration. If your legacy integration has <Anchor target="_blank" href="/marketers/docs/retargeting-attribution-guide">retargeting campaigns</Anchor>, make sure to turn them on in the new integration to ensure continuity.
-
-Learn more about re-engagement <Anchor target="_blank" href="/marketers/docs/retargeting-attribution-guide#reengagement-rules-and-windows">rules and windows</Anchor>.
 
 <div id="ignore-active-users-for-retargeting" />
 
@@ -265,10 +229,6 @@ Configure mapping of in-app events with TikTok for Business events, sent via pos
 > 📘 **Note**
 >
 > For iOS apps only: Your control over data shared with the partner via postbacks and <Anchor target="_blank" href="/marketers/docs/about-raw-data-identifier-restrictions">reports</Anchor> depends on the **Advanced Data Sharing (iOS 14.5+ and later)** [toggle](#advanced-data-sharing).
->
-> When migrating to the new integration (`tiktokglobal_int`), all postback events configured at the legacy integration (`bytedanceglobal_int`) are auto-populated with the same configuration.
->
-> * If an event is mapped to the [Legacy] TikTok for Business **Pay** event, it is automatically renamed to Purchase when migrating to the new integration.
 
 </Accordion>
 
@@ -310,7 +270,6 @@ This integration provides aggregated data on cost, clicks, and impressions for y
 
 #### For ROI360 subscribers
 
-* Advertisers and agencies that have the cost API enabled in both the legacy `bytedanceglobal_int` and the current `tiktokglobal_int` integrations may see duplicated cost data. To avoid this, go to the `bytedanceglobal_int` integration > **Cost** tab, and turn off the toggle. However, when enabling the new cost integration, cost data from 5 days preceding the transition day is automatically collected. This means the new integration is expected to show duplicated cost data for those 5 days. For example, if the old cost integration was disabled on January 15 and the new cost integration was enabled on the same day, duplicate cost data appears in the new cost integration between January 10th and 14th, even though the new cost integration was only enabled on January 15.
 * See the <Anchor target="_blank" href="/marketers/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">ad network cost integration table</Anchor> for full details on the supported dimensions, metrics, and features.
 * <Anchor target="_blank" href="/marketers/docs/set-up-roi360-cost-api-to-measure-cost-data#view-cost-api-status">View your cost API status</Anchor> and the last time AppsFlyer managed to pull matching cost data, in either the cost (and ad revenue) integration status dashboard, or in the individual ad network dashboard.
 * Learn more about <Anchor target="_blank" href="/marketers/docs/set-up-roi360-cost-api-to-measure-cost-data#enable-cost-api">enabling the Cost API</Anchor>.
