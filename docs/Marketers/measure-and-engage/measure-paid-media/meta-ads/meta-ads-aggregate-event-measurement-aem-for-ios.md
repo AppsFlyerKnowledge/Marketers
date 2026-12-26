@@ -19,8 +19,7 @@ x-zendesk:
   locale: en-us
   section: Meta ads
   section_id: 6551109855761
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/19228737402129-Meta-Ads-Aggregate-Event-Measurement-AEM-for-iOS
+  url: https://support.appsflyer.com/hc/en-us/articles/19228737402129-Meta-Ads-Aggregate-Event-Measurement-AEM-for-iOS
 ---
 > **At a glance:** Learn about the Aggregated Event Measurement (AEM) solution for optimizing iOS conversions and in-app events and for attributing iOS re-engagements on Meta Ads.
 
@@ -166,91 +165,84 @@ Use the table below as a quick checklist to enable Meta Ads AEM in AppsFlyer.
 <div id="troubleshooting-ineligible-events-in-meta-aem" />
 
 <Accordion title="Troubleshooting ineligible events in Meta AEM">
+  If Meta Ads flags your app events as ineligible, showing errors like **“Missing opt-out events”** or other AEM-related messages, it’s typically due to missing or misconfigured data. Use the checklist below to diagnose and fix common issues.
 
-If Meta Ads flags your app events as ineligible, showing errors like **“Missing opt-out events”** or other AEM-related messages, it’s typically due to missing or misconfigured data. Use the checklist below to diagnose and fix common issues.
+  <div id="important"></div>
 
-<div id="important" />
+  <Callout icon="🚧" theme="warn">
+    ### **Important!**
 
-> 🚧 **Important!**
->
-> After you complete the steps below, allow time for changes to take effect. Meta Ads might take up to **2–3 days** to reflect AEM eligibility.
+    After you complete the steps below, allow time for changes to take effect. Meta Ads might take up to **2–3 days** to reflect AEM eligibility.
+  </Callout>
 
-<div id="step-1-advanced-data-sharing-is-enabled" />
+  <div id="step-1-advanced-data-sharing-is-enabled"></div>
 
-<Accordion title="Step 1: Advanced data sharing is enabled">
+  <Accordion title="Step 1: Advanced data sharing is enabled">
+    1. Go to **Collaborate** > **Active Integrations** > **Meta Ads**.
+    2. Make sure that Advanced data sharing is turned on.
+    3. In some cases the indication of Advanced Data Sharing being ON was not received by Meta. If Advanced Data Sharing is already ON, follow these steps:
+       1. Change it to OFF and save the integration.
+       2. Wait 1 hour and turn it ON.
+       3. Save the integration.
+       4. This action will re-send the indication of AEM readiness to Meta.
+  </Accordion>
 
-1. Go to **Collaborate** > **Active Integrations** > **Meta Ads**.
-2. Make sure that **Advanced data sharing** is turned on.
+  <div id="step-2-ip-masking-is-disabled"></div>
 
-</Accordion>
+  <Accordion title="Step 2: IP masking is disabled">
+    Events with masked IPs aren’t eligible for AEM.
 
-<div id="step-2-ip-masking-is-disabled" />
+    * Go to **App Settings**.
+    * Make sure **IP masking** is turned off.
+  </Accordion>
 
-<Accordion title="Step 2: IP masking is disabled">
+  <div id="step-3-servertoserver-s2s-events-include-required-parameters"></div>
 
-Events with masked IPs aren’t eligible for AEM.
+  <Accordion title="Step 3: Server-to-Server (S2S) events include required parameters">
+    Every S2S event must include:
 
-* Go to **App Settings**.
-* Make sure **IP masking** is turned off.
+    * **IP address**
+    * **IDFV** (Identifier for Vendors)
+  </Accordion>
 
-</Accordion>
+  <div id="step-4-review-att-consent-rate"></div>
 
-<div id="step-3-servertoserver-s2s-events-include-required-parameters" />
+  <Accordion title="Step 4: Review App Tracking Transparency (ATT) consent rate">
+    Meta accepts a limited volume of events with missing or zeroed-out Identifier for Advertisers (IDFA) values. If your app exceeds this threshold, you might see the following error: "**Advertiser Tracking Enabled parameter volume out of range."**
+  </Accordion>
 
-<Accordion title="Step 3: Server-to-Server (S2S) events include required parameters">
+  <div id="step-5-postback-mapping-configuration"></div>
 
-Every S2S event must include:
+  <Accordion title="Step 5: Postback mapping configuration">
+    Make sure event postbacks are mapped to **Send all (including organic)**.
+  </Accordion>
 
-* **IP address**
-* **IDFV** (Identifier for Vendors)
+  <div id="step-6-check-reengagement-settings-if-relevant"></div>
 
-</Accordion>
+  <Accordion title="Step 6: Check re-engagement settings (if relevant)">
+    For re-engagement campaigns:
 
-<div id="step-4-review-att-consent-rate" />
+    * Enable **Re-engagement attribution** in both **App Settings** and the **Meta Active integration page**.
+  </Accordion>
 
-<Accordion title="Step 4: Review App Tracking Transparency (ATT) consent rate">
+  <div id="still-not-working"></div>
 
-Meta accepts a limited volume of events with missing or zeroed-out Identifier for Advertisers (IDFA) values. If your app exceeds this threshold, you might see the following error: "**Advertiser Tracking Enabled parameter volume out of range."**
+  #### Still not working?
 
-</Accordion>
+  If specific events remain ineligible:
 
-<div id="step-5-postback-mapping-configuration" />
+  1. Go to Meta's Event Manager and follow the on-screen guidance.
+  2. Select the affected app event.
+  3. Set **MMP traffic** as the preferred connection method.
 
-<Accordion title="Step 5: Postback mapping configuration">
+  <div id="need-help"></div>
 
-Make sure event postbacks are mapped to **Send all (including organic)**.
+  #### Need help?
 
-</Accordion>
+  If the issue persists:
 
-<div id="step-6-check-reengagement-settings-if-relevant" />
-
-<Accordion title="Step 6: Check re-engagement settings (if relevant)">
-
-For re-engagement campaigns:
-
-* Enable **Re-engagement attribution** in both **App Settings** and the **Meta Active integration page**.
-
-</Accordion>
-
-<div id="still-not-working" />
-
-#### Still not working?
-
-If specific events remain ineligible:
-
-1. Go to Meta's Event Manager and follow the on-screen guidance.
-2. Select the affected app event.
-3. Set **MMP traffic** as the preferred connection method.
-
-<div id="need-help" />
-
-#### Need help?
-
-If the issue persists:
-
-* Submit a support ticket
-* Include a screenshot from Meta Ads showing the ineligible events
-
+  * Submit a support ticket
+  * Include a screenshot from Meta Ads showing the ineligible events
 </Accordion>
 
 <div id="why-can-t-i-see-aemattributed-installs-in-raw-reports-even-after-signing-the-amm-agreement" />
