@@ -14,12 +14,12 @@ x-zendesk:
     - Mobile Attribution
     - Agencies
   created_at: '2023-10-09T16:40:55Z'
-  edited_at: '2026-11-23T08:00:37Z'
   id: 19228737402129
   locale: en-us
   section: Meta ads
   section_id: 6551109855761
   url: https://support.appsflyer.com/hc/en-us/articles/19228737402129-Meta-Ads-Aggregate-Event-Measurement-AEM-for-iOS
+edited_at: "2026-12-26T15:54:24Z"
 ---
 > **At a glance:** Learn about the Aggregated Event Measurement (AEM) solution for optimizing iOS conversions and in-app events and for attributing iOS re-engagements on Meta Ads.
 
