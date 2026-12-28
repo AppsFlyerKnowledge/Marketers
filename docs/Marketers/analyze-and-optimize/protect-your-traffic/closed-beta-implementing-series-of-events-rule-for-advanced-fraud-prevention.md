@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Protect your traffic
   section_id: 6551015912465
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/26596474431761--Closed-beta-Implementing-Series-of-Events-Rule-for-advanced-fraud-prevention
+  url: https://support.appsflyer.com/hc/en-us/articles/26596474431761--Closed-beta-Implementing-Series-of-Events-Rule-for-advanced-fraud-prevention
 ---
 <span class="af-tag af-tag--closed-beta">Closed beta</span>
 
@@ -34,7 +33,7 @@ Advertisers can define an event sequence a real user should go through in your a
 If the sequence breaks, either in order or in timing, the user is considered fake and:
 
 * Any in-app events, as well as sessions, after the break are blocked immediately.
-* The install is blocked in post-attribution, if it falls within the post-attribution window (7 days)
+* The install is blocked in post-attribution, if it falls within the post-attribution window (8 days)
 * The associated in-app events inside the evaluation window are blocked as part of the post-attribution process
 * Other in-app events that meet the rule's conditions elsewhere in the app are not affected
 
