@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - Protect360
   created_at: '2024-07-10T09:41:19Z'
-  edited_at: '2026-09-28T07:49:15Z'
   id: 26596474431761
   locale: en-us
   section: Protect your traffic
   section_id: 6551015912465
   url: https://support.appsflyer.com/hc/en-us/articles/26596474431761--Closed-beta-Implementing-Series-of-Events-Rule-for-advanced-fraud-prevention
+edited_at: "2026-12-28T13:01:47Z"
 ---
 <span class="af-tag af-tag--closed-beta">Closed beta</span>
 
