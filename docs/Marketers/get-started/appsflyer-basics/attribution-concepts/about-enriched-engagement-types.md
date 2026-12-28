@@ -17,8 +17,7 @@ x-zendesk:
   locale: en-us
   section: Attribution concepts
   section_id: 6551394235409
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/21837486015889-About-Enriched-Engagement-Types
+  url: https://support.appsflyer.com/hc/en-us/articles/21837486015889-About-Enriched-Engagement-Types
 ---
 > **At a glance:** While ad types have become sophisticated and complex, reporting has remained very narrow, focusing solely on view-through and click-through attribution. Enriched Engagement Types changes that by reflecting users' full spectrum of engagement and intentionality when viewing or interacting with an ad.
 
@@ -93,6 +92,7 @@ The table below lists networks that are qualified by AppsFlyer to report `engage
 | onedigitalturbine\_int | Yes |  |
 | personalyrtb\_int | Yes | Yes |
 | pinterest\_int | Yes |  |
+| reddit_int | Yes | Yes |
 | remerge\_int | Yes | Yes |
 | revx\_int | Yes | Yes |
 | rtbhouse\_int | Yes | Yes |
