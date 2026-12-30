@@ -19,8 +19,7 @@ x-zendesk:
   locale: en-us
   section: Account management
   section_id: 6551191075473
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/207034366-Report-generation-quotas-rate-limitations
+  url: https://support.appsflyer.com/hc/en-us/articles/207034366-Report-generation-quotas-rate-limitations
 ---
 > **At a glance:** A quota (rate limitation) mechanism limits the number of reports you can generate per day through both Pull API and the data export pages.
 
@@ -59,7 +58,9 @@ The quota limits the number of reports you can generate per day per report type.
   * Day
   * App-level
   * Account-level
-* For advertisers, the quotas depend on your AppsFlyer subscription. The quotas also apply to reports that require a premium subscription.
+* For advertisers, the quotas depend on your AppsFlyer subscription.
+* For agencies, the quotas depend on the subscription of the advertiser whose apps you're pulling data for, so they can differ between advertisers. The account-level quota applies separately for each advertiser account you work with.
+* The quotas also apply to reports that require a premium subscription.
 * The daily quotas for Pull API raw data reports and ad network postback reports are as indicated in the tables that follow.
 
 For examples, see the FAQ below.
