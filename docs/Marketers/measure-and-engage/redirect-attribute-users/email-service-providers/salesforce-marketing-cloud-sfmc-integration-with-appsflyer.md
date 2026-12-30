@@ -7,12 +7,12 @@ x-zendesk:
   category: Marketers
   category_id: 6550444307985
   created_at: '2026-09-01T14:53:41Z'
-  edited_at: '2026-11-27T11:20:10Z'
   id: 50431751712529
   locale: en-us
   section: Email service providers
   section_id: 6551247620881
   url: https://support.appsflyer.com/hc/en-us/articles/50431751712529-Salesforce-Marketing-Cloud-SFMC-integration-with-AppsFlyer
+edited_at: "2026-12-30T09:54:09Z"
 ---
 > **At a glance:** Integrate AppsFlyer with Salesforce Marketing Cloud (SFMC) to deep link users from email campaigns to in-app content. Sync in-app event data into SFMC to build audiences and trigger journeys based on real app behavior.
 
