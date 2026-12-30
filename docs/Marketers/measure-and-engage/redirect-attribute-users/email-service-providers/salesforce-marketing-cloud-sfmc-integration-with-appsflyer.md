@@ -12,8 +12,7 @@ x-zendesk:
   locale: en-us
   section: Email service providers
   section_id: 6551247620881
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/50431751712529-Salesforce-Marketing-Cloud-SFMC-integration-with-AppsFlyer
+  url: https://support.appsflyer.com/hc/en-us/articles/50431751712529-Salesforce-Marketing-Cloud-SFMC-integration-with-AppsFlyer
 ---
 > **At a glance:** Integrate AppsFlyer with Salesforce Marketing Cloud (SFMC) to deep link users from email campaigns to in-app content. Sync in-app event data into SFMC to build audiences and trigger journeys based on real app behavior.
 
@@ -232,7 +231,7 @@ Create a separate attribution link for each campaign.
 > For readability purposes, the URL parameters are not URL encoded:
 >
 > ```
-> https://example.onelink.me/ABcd?pid=Email&c=Spring_Newsletter&
+> https://example.onelink.me/ABcd?pid=sfmcemail_int&c=Spring_Newsletter&
 > af_dp=testapp://path/to/content&af_web_dp=https://www.example.com/path/to/content&
 > af_ios_url=https://www.example.com/path/to/content&af_android_url=https://www.example.com/path/to/content
 > ```
@@ -253,6 +252,14 @@ Create a separate attribution link for each campaign.
 * A click should appear in both the AppsFlyer dashboard, attributed to the provided media source and campaign.
 * A click appears in Salesforce data.
 
+<Callout icon="far fa-circle-exclamation" theme="error">
+
+### Warning
+
+Test sends don't resolve the subscriber key. The `%%_subscriberkey%%` variable only resolves on a real send from Journey Builder or Email Studio to a real subscriber. In previews and test sends, Sub Param 1 is empty or wrong. Use a test send to check that your link works, not to check the subscriber key.
+
+</Callout>
+
 </Accordion>
 
 <div id="advanced-sfmc-in-app-events-data-sync" />
@@ -267,11 +274,43 @@ This is a premium feature, available as part of the Advanced SFMC app exchange i
 
 ### How it works
 
-When a user performs an in-app event (for example, completing a purchase), AppsFlyer sends a postback to the SFMC connector. The connector writes the event data into a Data Extension in your SFMC account, where each row represents one event for one contact. From there, use SFMC's Journey Builder or Automation Studio to trigger follow-up communications based on that event.
+When a user performs an in-app event (for example, completing a purchase), AppsFlyer sends a postback to the SFMC connector. The connector writes the event data into a Data Extension in your SFMC account. Each install is one row in `Installs-<mid>`, and each in-app event is one row in `Events-<mid>`, where `<mid>` is your SalesForce MID. Every row has a unique Transaction ID, which is the primary key of the Data Extension. It isn't a contact identifier. To link rows to SFMC contacts, pass the subscriber key in `af_sub1` on your OneLink. It appears in Sub Param 1 in the Data Extension. From there, use SFMC's Journey Builder or Automation Studio to trigger follow-up communications based on that event.
 
 **To set up the advanced data sync:**
 
-<Accordion title="Step 1: Enable postback sending in AppsFlyer">
+<Accordion title="Step 1: Add your SFMC credentials">
+
+**To create your SFMC credentials:**
+
+1. In SFMC, go to **Setup > Platform Tools > Apps > Installed Packages**, then create a package or open an existing one.
+2. Click **Add Component > API Integration**, then select **Server-to-Server**.
+3. Make sure the package has these scopes: **Data Extensions (Read/Write)** and **Email (Read/Write)**.
+4. On the package details page, copy the **Client ID**, **Client Secret**, and **Authentication Base URI**.
+
+**To add your credentials in AppsFlyer:**
+
+1. In AppsFlyer, go to **Collaborate > Active Integrations** and search for Salesforce Marketing Cloud.
+2. Select the app you want to configure and click **Set up integration**.
+3. In the **Integration** tab, under **General settings**, enter the following values:
+
+| Field | What to enter |
+| --- | --- |
+| **Client ID** | The Client ID from your SFMC installed package. |
+| **SubDomain** | Only the prefix of your Authentication Base URI. For example, for `https://mc06abc.auth.marketingcloudapis.com/`, enter `mc06abc`. Don't enter the full URL or the REST Base URI. |
+| **Client Secret** | The Client Secret from your SFMC installed package. |
+| **SalesForce MID** | Your Marketing Cloud account (business unit) ID. In SFMC, hover over your account name in the top-right corner to find it. It must match exactly, because AppsFlyer uses it to name your Data Extensions (`Installs-<mid>` and `Events-<mid>`). |
+
+<Callout icon="far fa-triangle-exclamation" theme="warn">
+
+### Important
+
+AppsFlyer doesn't show an error if these values are wrong. An incorrect SubDomain or SalesForce MID causes postbacks to fail silently, and your Data Extension stays empty. If you rotate your Client Secret in SFMC, enter the new one in AppsFlyer.
+
+</Callout>
+
+</Accordion>
+
+<Accordion title="Step 2: Enable postback sending in AppsFlyer">
 
 1. In AppsFlyer, go to **Collaborate > Active Integrations** and search for Salesforce Marketing Cloud.
 2. Select the app you want to configure and click **Set up integration**.
@@ -284,6 +323,8 @@ When a user performs an in-app event (for example, completing a purchase), AppsF
 | **This partner only** | New users acquired via SFMC email click | Email-driven acquisition, install confirmation, post-install journeys |
 | **All media sources including organic** | All users regardless of acquisition source | Lifecycle marketing, audience building, retargeting journeys based on app behavior |
 
+For most use cases, choose **All media sources including organic**. It covers all your users, so it works for lifecycle marketing and audience building. Choose **This partner only** if you want to send data only for users acquired through SFMC email clicks.
+
 6. Click **Save integration**.
 
 <div id="note-1" />
@@ -294,24 +335,24 @@ When a user performs an in-app event (for example, completing a purchase), AppsF
 
 </Accordion>
 
-<Accordion title="Step 2: Verify the Data Extension in SFMC">
+<Accordion title="Step 3: Verify the Data Extension in SFMC">
 
-After the first postback is sent, AppsFlyer automatically creates a Data Extension in your SFMC account, named Installs-`{mid} or Events-{mid}`. To verify:
+After the first postback is sent, AppsFlyer automatically creates a Data Extension in your SFMC account, named `Installs-<mid>` or `Events-<mid>`, where `<mid>` is the SalesForce MID you entered in Step 1. To verify:
 
 1. In SFMC, go to **Email Studio > Data Extensions**.
 2. Search for your app's Data Extension.
-3. Confirm rows are populating with event data. Each row should include the contact identifier, event name, event timestamp, and event parameters.
+3. Confirm rows are populating with event data. Each row includes a Transaction ID, event name, event time, and event parameters.
 
 If the Data Extension wasn't created automatically, confirm the SFMC connector app is correctly installed and that your SFMC admin has granted it the necessary data write permissions.
 
 </Accordion>
 
-<Accordion title="Step 3: Use event data in Journey Builder">
+<Accordion title="Step 4: Use event data in Journey Builder">
 
 1. In SFMC, open Journey Builder and create or edit a journey.
 2. Set the entry source to **Data Extension** and select the AppsFlyer Data Extension for your app.
 3. Configure the entry criteria, for example, contacts whose event\_name equals af\_purchase.
-4. Build the journey steps you need (send email, wait, branch by event value, and so on).
+4. Build the journey steps you need (send email, wait, etc.).
 5. Activate the journey.
 
 <div id="tip" />
@@ -319,6 +360,8 @@ If the Data Extension wasn't created automatically, confirm the SFMC connector a
 > 👍 **Tip**
 >
 > Use the af\_sub1 parameter in your OneLinks to pass the SFMC subscriber key as a user identifier. This lets postbacks match back to the correct contact record in Salesforce, enabling contact-level personalization rather than campaign-level attribution only.
+>
+> The subscriber key only resolves on real sends. For details, see Step 5 in [Set up the Advanced SFMC app exchange integration](#set-up-the-advanced-sfmc-app-exchange-integration).
 
 </Accordion>
 
@@ -328,12 +371,21 @@ If the Data Extension wasn't created automatically, confirm the SFMC connector a
 
 The SFMC connector creates two Data Extensions in your account: one for installs, one for in-app events. All fields exist in the schema, but some aren't currently populated. Fields marked "not written" are part of the schema but will always be empty.
 
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+You can't currently build revenue-based journeys. Event Value, Event Revenue Currency, and Event Revenue USD exist in the schema but aren't written to the Data Extension.
+
+</Callout>
+
 <Accordion title="Data fields">
 
 **Install Data Extension fields (49 fields)**
 
 | Field | Written | Notes |
 | --- | --- | --- |
+| Transaction ID | Yes | Primary key of the Data Extension. A unique identifier per postback, used to prevent duplicate rows. Not a contact identifier. |
 | Touch Type | Yes |  |
 | Touch Time | Yes |  |
 | Event Name | Yes |  |
@@ -388,8 +440,12 @@ All install fields above, plus:
 
 ### Troubleshooting
 
-* **No data in the Data Extension**: Check that the Activate partner toggle and the in-app event postbacks toggle are both on, and that the events you need are mapped. Also confirm the SFMC app has data write permissions in your SFMC account.
+* **No data in the Data Extension**: Check that the Activate partner toggle and the in-app event postbacks toggle are both on, and that the events you need are mapped. Also confirm the SFMC app has data write permissions in your SFMC account. Check your credentials too: SubDomain, Client ID, Client Secret, and SalesForce MID. If the Data Extension is still empty, contact AppsFlyer Support. Delivery errors aren't currently visible in AppsFlyer.
+* **SubDomain entered as a full URL**: Enter only the prefix of your Authentication Base URI, for example `mc06abc`, not the full URL or the REST Base URI. A full URL causes all postbacks to fail.
+* **Postbacks stop after a credentials change**: If you rotated your Client Secret in SFMC, enter the new one in AppsFlyer. Outdated credentials cause authentication (401) errors.
+* **Wrong SalesForce MID**: Make sure the SalesForce MID matches your SFMC account exactly. Otherwise, AppsFlyer can't find or create your Data Extensions, and postbacks fail without an error message.
 * **Events appearing but no matching contacts**: Make sure you're passing af\_sub1=%%\_subscriberkey%% in your OneLinks, so postbacks can match to SFMC contacts.
+* **Sub Param 1 is empty or wrong**: The `%%_subscriberkey%%` variable only resolves on a real send from Journey Builder or Email Studio to a real subscriber. Previews and test sends don't resolve it.
 * **Data Extension not created**: Contact your CSM or AppsFlyer support to confirm the connector is correctly provisioned for your account.
 
 <div data-zendesk-anchors="h_01M1EKQ4FWJDKEECDASNHC226Z=about-the-integration h_01M1EKQ4FWVTQ3R02AE6QREKKK=comparison-standard-vs-advanced h_01M1EKQ4FW9XVMFC7FXD8551C1=prerequisites h_01M1EKQ4FW115929RS4BR442QF=set-up-standard-sfmc-email-deep-linking h_01HE7RCE5NE25563AAGBH0EPZC=example h_01HE7RCE5N1WQA3XEN9W1QY29K=note h_01M1EKQ4FW5Q23VEPA4YJK9MQF=send-emails-with-standard-sfmc-email-deep-linking h_01M1EKQ4FW91474YRH5GZ0K805=set-up-the-advanced-sfmc-app-exchange-integration h_01HA51F56HX6VQDYNAQAADKBHJ=example-1 h_01M1EKQ4FW4N9ZGBDGYZ6VAKWN=advanced-sfmc-in-app-events-data-sync h_01M1EKQ4FWVP1A3J89BGQBV8A8=how-it-works h_01M1EKQ4FWZZS3D4T5QW7HNQ9W=postback-data-fields h_01M1EKQ4FW366GDCCXJS7TDEQS=troubleshooting" />
