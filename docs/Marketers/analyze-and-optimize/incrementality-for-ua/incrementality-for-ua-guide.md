@@ -232,8 +232,8 @@ The first step is creating the experiment.
 2. Click **+ New experiment**.
 3. **Fill out the experiment form:**
    1. <span class="af-ol-a"></span> **Enter experiment name** - Create a descriptive name for the experiment. Then select the experiment level and click **Next**:
-   * **Single app level:** for campaigns that target one app.
-   * **Multi app level:** for campaigns that target more than one app, such as CTV and web campaigns. See [Measure several apps in one experiment](#measure-several-apps-in-one-experiment).
+     * **Single app level:** for campaigns that target one app.
+     * **Multi app level:** for campaigns that target more than one app, such as CTV and web campaigns. See [Measure several apps in one experiment](#measure-several-apps-in-one-experiment).
    2. **Define your geo design** — Select the app, country, and main metric you want to measure. AppsFlyer uses this to calculate the optimal allocation of exposed and holdout regions for your experiment.
 
       <Image align="center" alt="step 2 geo design.png" src="https://files.readme.io/3a901bd4dcccb788b1d0cc8f118cbdb0c682b570b470d13deba4f6ce0f852c3b-41021758781713.png" width="335px" />
