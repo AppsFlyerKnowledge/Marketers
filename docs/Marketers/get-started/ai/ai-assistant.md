@@ -46,13 +46,13 @@ The following table shows what you can do in each area:
 
 | Area | What you can do | Try asking |
 | --- | --- | --- |
-| Campaign performance | Track installs, cost, revenue, ROAS, retention, and LTV. Spot trends and top or low performers. | “Which media sources had the highest ROAS last week?” |
+| Campaign performance | Measure installs, cost, revenue, ROAS, retention, and LTV. Spot trends and top or low performers. | “Which media sources had the highest ROAS last week?” |
 | SKAN | Review SKAdNetwork performance for your iOS campaigns. | “How did my SKAN campaigns perform last month?” |
 | Web performance | See where web traffic comes from and which sources drive acquisitions and revenue. | “Which traffic sources drove the most web revenue this month?” |
 | Fraud (Protect360) | Check fraud KPIs, trends, and top fraud sources. | “How has my fraud rate changed over the last 7 days vs. the previous 7 days?” |
 | Incrementality for UA | Review your experiments and their results. | “What did my latest incrementality experiment show?” |
 | Audiences | Explore active audiences and audit partner connections. | “Which audiences aren’t connected to a partner?” |
-| OneLink and Smart Banners | Audit templates and links, and track Smart Banner performance.<br />**Act:** Create a OneLink link under an existing template. | “Show the daily click trend for my Smart Banners.”<br />“Create an email link that opens the sale page in my app.” |
+| OneLink and Smart Banners | Audit templates and links, and record Smart Banner performance.<br />**Act:** Create a OneLink link under an existing template. | “Show the daily click trend for my Smart Banners.”<br />“Create an email link that opens the sale page in my app.” |
 | Partner integrations | Review integration settings, attribution windows, postbacks, and event mappings. | “Which in-app events do we send to this partner?” |
 | Cost and ad revenue | Check the status of your cost and ad revenue integrations.<br />**Act:** Add or remove apps in an existing cost connection. | “Which cost integrations are active?”<br />“Add my iOS app to our AppLovin cost connection.” |
 | Apps and SDK | Check app settings and SDK integration status. | “What’s the attribution lookback window for my Android app?” |
