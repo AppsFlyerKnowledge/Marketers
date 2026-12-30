@@ -13,12 +13,12 @@ x-zendesk:
     - Marketers
     - Incrementality
   created_at: '2025-11-18T06:58:45Z'
-  edited_at: '2026-12-03T14:18:33Z'
   id: 41021758795025
   locale: en-us
   section: Incrementality for UA
   section_id: 40761623209873
   url: https://support.appsflyer.com/hc/en-us/articles/41021758795025-Incrementality-for-UA-Guide
+edited_at: "2026-12-30T16:36:52Z"
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
