@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Incrementality for UA
   section_id: 40761623209873
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/41021758795025-Incrementality-for-UA-Guide
+  url: https://support.appsflyer.com/hc/en-us/articles/41021758795025-Incrementality-for-UA-Guide
 ---
 <span class="af-tag af-tag--premium" title="This AppsFlyer premium feature is available for advanced account plans or as an add-on. You can check the Account management page to see if this feature is already included in your plan. For any further questions, contact your AppsFlyer CSM or write to hello@appsflyer.com.">Premium</span>
 
@@ -43,6 +42,7 @@ User acquisition teams today face complex challenges, including fragmented user 
 
 * **Focus on true performance:** Get additional insights beyond ad engagement and attributed conversions. Understand which campaigns truly drive growth—extending the view provided by attribution.
 * **Perform head-to-head comparisons:** Test multiple campaigns or media sources simultaneously with automated test/control group allocation. Measure any AppsFlyer-integrated paid-media partner, with native holdout enforcement on Meta, Google Ads and TikTok.
+* **Measure campaigns across your iOS and Android apps:** Measure the combined impact of a CTV or web campaign that drives users to both apps, in one experiment.
 * **Optimize budget allocation:** Shift spend away from low-impact campaigns and reinvest in those that drive real user growth.
 * **Automate experiment workflows:** Skip the manual setup and avoid BI dependencies. AppsFlyer automates experiment design, execution, and analysis.
 * **Measure with privacy in mind:** Experiments run on aggregated geo-level data, compliant with privacy regulations like GDPR and Apple's ATT.
@@ -111,6 +111,8 @@ Incrementality for UA helps you solve key growth challenges by revealing the tru
    **Challenge:** You want to test two creative strategies (e.g., video vs. carousel) or bidding types (e.g., maximize installs vs. ROAS) within the same network. **Solution:** Run a multi-cell experiment with each strategy assigned to a different cell. Compare the incremental lift of each and choose the winner.
 5. **Reallocate spend from saturated to scalable markets**  
    **Challenge:** Mature markets show diminishing returns and rising acquisition costs, but attribution data doesn't clarify if you're reaching new users. **Solution:** Geo-lift tests show whether campaigns in these markets are still incremental. If not, shift budget to untapped or undervalued regions with higher potential.
+6. **Measure CTV and web campaigns that drive users to several apps**  
+   **Challenge:** Your CTV or web campaign sends users to both your iOS and Android apps, so measuring one app shows only part of its impact. **Solution:** Run a [multi-app experiment](#measure-several-apps-in-one-experiment) that measures both apps together. Use the combined result to judge the campaign, and the results for each app, when available, to see where the impact came from.
 
 </Accordion>
 
@@ -214,7 +216,7 @@ To get started with Incrementality for UA, follow the steps below:
 
 * An AppsFlyer <Anchor target="_blank" href="https://www.appsflyer.com/sign-up/">account</Anchor> with an **Incrementality for UA** subscription (ask your CSM to enable it).
 * The <Anchor target="_blank" href="/marketers/docs/basic-sdk-integration-guide">AppsFlyer SDK</Anchor> installed in your mobile apps.
-* Your app must have at least 120 days of install data.
+* Each app you measure must have at least 120 days of install data.
 
 <div id="create-the-experiment-" />
 
@@ -229,7 +231,9 @@ The first step is creating the experiment.
    <Image align="center" alt="Click Inc for UA new.png" src="https://files.readme.io/4170287cc98e038272fd91ee36cbf775a33b8a418920c7fabe54e32cff5789cd-41021731857041.png" width="254px" />
 2. Click **+ New experiment**.
 3. **Fill out the experiment form:**
-   1. <span class="af-ol-a"></span> **Enter experiment name** - Create a descriptive name for the experiment, then click **Next**.
+   1. <span class="af-ol-a"></span> **Enter experiment name** - Create a descriptive name for the experiment. Then select the experiment level and click **Next**:
+     * **Single app level:** for campaigns that target one app.
+     * **Multi app level:** for campaigns that target more than one app, such as CTV and web campaigns. See [Measure several apps in one experiment](#measure-several-apps-in-one-experiment).
    2. **Define your geo design** — Select the app, country, and main metric you want to measure. AppsFlyer uses this to calculate the optimal allocation of exposed and holdout regions for your experiment.
 
       <Image align="center" alt="step 2 geo design.png" src="https://files.readme.io/3a901bd4dcccb788b1d0cc8f118cbdb0c682b570b470d13deba4f6ce0f852c3b-41021758781713.png" width="335px" />
@@ -331,6 +335,42 @@ If an experiment cell measures a partner other than Meta, Google Ads or TikTok, 
 >
 > You can combine manual-holdout cells and Meta, Google Ads or TikTok cells in the same experiment for a head-to-head comparison.
 
+#### Measure several apps in one experiment
+
+Use a multi-app experiment when the same campaign drives users to both the iOS and Android versions of your app. This is common for CTV and web campaigns. The apps share one geo design, so each cell has a single set of holdout regions.
+
+**To set up a multi-app experiment:**
+
+1. Under **Enter experiment name**, select **Multi app level** and click **Next**.
+2. Under **Geo design**, select the country.
+3. Select your iOS and Android apps, and a main metric for each.
+4. Click **Request geo design**. When the design is ready, you'll see how many cells are available and whether they can provide split data for each app.
+5. Click **Next** and continue to **Set campaign details**:
+
+   * **Web campaigns on Meta, Google Ads or TikTok:** select the media source connection. AppsFlyer applies the holdout automatically.
+   * **Any other CTV or web partner:** click **Other** and follow [Measure other partners with a manual holdout](#measure-other-partners-with-a-manual-holdout).
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+Choose main metrics that measure the same action in every app, such as a first purchase. The event names can be different.
+
+</Callout>
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+If the selected apps have [geo design rules](#geo-design-rule-types) for the country, the rules of all the apps are applied to the shared geo design.
+
+</Callout>
+
+**Results you'll get:**
+
+* **Combined result:** always available. It measures the main metrics of all the selected apps together.
+* **Results for each app:** available when the geo design supports split data.
+
 5. **Review summary** - Check that the experiment summary looks good, then click **Launch experiment**.  
    The experiment begins. Initial results will display within 24 hours.
 
@@ -352,51 +392,64 @@ If an experiment cell measures a partner other than Meta, Google Ads or TikTok, 
 <div id="analyze-the-results" />
 
 <Accordion title="Step 2. Analyze the results and gain insights">
+  <span id="zd-access-the-experiment-dashboard"></span>You can see the experiment results on the experiment dashboard.
 
-<span id="zd-access-the-experiment-dashboard"></span>You can see the experiment results on the experiment dashboard.
+  <div id="access-the-experiment-dashboard"></div>
 
-<div id="access-the-experiment-dashboard" />
+  #### Access the experiment dashboard
 
-#### Access the experiment dashboard
+  1. Go to your Incrementality for UA experiments by clicking **Optimize** > **Incrementality for UA**, in the AppsFlyer side menu. 
 
-1. Go to your Incrementality for UA experiments by clicking **Optimize** > **Incrementality for UA**, in the AppsFlyer side menu. 
+     <Image src="https://files.readme.io/922e084c955b3220a5bc3ac82079515f2c07bc4bc1bc3861343132452cc4fc08-41021731858321.png" alt="from Oprimize click Incrementality UA.png" align="center" width="210px" />
 
-   <Image align="center" alt="from Oprimize click Incrementality UA.png" src="https://files.readme.io/922e084c955b3220a5bc3ac82079515f2c07bc4bc1bc3861343132452cc4fc08-41021731858321.png" width="210px" />
-2. Click the specific experiment to access the experiment dashboard.
+  2. Click the specific experiment to access the experiment dashboard.
 
-   <Image align="center" alt="Experiments table (1).png" src="https://files.readme.io/ffc37ed1e7381c73883933cb0de7a84495dd737e050849760e427e36d2b9918d-41021758785041.png" />
+     <Image src="https://files.readme.io/ffc37ed1e7381c73883933cb0de7a84495dd737e050849760e427e36d2b9918d-41021758785041.png" alt="Experiments table (1).png" align="center" />
 
-<div id="a-tour-of-the-dashboard" />
 
-#### A tour of the dashboard
+  <div id="a-tour-of-the-dashboard"></div>
 
-**![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)**
+  #### A tour of the dashboard
 
-**The top of the dashboard displays 2 visual graphs:**
+  ![New Incrementality dashboard.png](https://files.readme.io/721bab22a6a2f936b99abde0cbf37b38b9b569434bb13eb5e691628d864910ac-small-41021731859729.png)
 
-* The **Lift: Exposed vs. holdout regions** graph - Shows the incremental lift per experiment cell.
-* The **Experiment timeline: Exposed vs. holdout regions** graph - Shows a side-by-side comparison of incremental installs per day of the experiment date range, per cell.
+  **The top of the dashboard displays 2 visual graphs:**
 
-The middle section of the dashboard displays the **Experiment KPIs** by campaign cell, media source, and campaign:
+  * The **Lift: Exposed vs. holdout regions** graph - Shows the incremental lift per experiment cell.
+  * The **Experiment timeline: Exposed vs. holdout regions** graph - Shows a side-by-side comparison of incremental installs per day of the experiment date range, per cell. In a multi-app experiment with split data, you can also select a single app.
 
-* **Classic attribution installs -** The number of installs the campaign contributed, as measured by classic attribution.
-* **Incrementality installs -** The number of installs the campaign contributed, as measured by the experiment.
-* **Incrementality factor -** The ratio between incremental installs (measured by the experiment) to classic attribution installs. For example, a 110% rate means incremental installs are 10% higher than installs measured using classic attribution.
-* **Classic attribution cost per install -** The average cost of every attributed install, based on the campaign's ad spend.
-* **Incrementality cost per install -** The average cost of every incremental install, based on the campaign's ad spend.
-* **Lift** - How many more installs occurred because of your campaign, compared to what would have happened without it. Calculated as: Lift (%) = (actual performance in holdout group (excluded regions) - predicted performance in holdout group) / predicted performance in holdout group * 100 * -1.
-* **Confidence** - The level of statistical confidence that the lift is greater than zero.  
+  The middle section of the dashboard displays the **Experiment KPIs** by campaign cell, media source, and campaign:
 
-  For guidance on how to read the results, see [Understanding experiment results and using the insights.](#understanding-experiment-results)
+  * **Classic attribution installs -** The number of installs the campaign contributed, as measured by classic attribution.
+  * **Incrementality installs -** The number of installs the campaign contributed, as measured by the experiment.
+  * **Incrementality factor -** The ratio between incremental installs (measured by the experiment) to classic attribution installs. For example, a 110% rate means incremental installs are 10% higher than installs measured using classic attribution.
+  * **Classic attribution cost per install -** The average cost of every attributed install, based on the campaign's ad spend.
+  * **Incrementality cost per install -** The average cost of every incremental install, based on the campaign's ad spend.
+  * **Lift** - How many more installs occurred because of your campaign, compared to what would have happened without it. Calculated as: Lift (%) = (actual performance in holdout group (excluded regions) - predicted performance in holdout group) / predicted performance in holdout group \* 100 \* -1.
+  * **Confidence** - The level of statistical confidence that the lift is greater than zero.
 
-The bottom of the dashboard is the **Cumulative incremental installs** graph which shows the cumulative incremental installs per cell.
+    For guidance on how to read the results, see [Understanding experiment results and using the insights.](#understanding-experiment-results)
 
-**Note:** If **Channel level** measurement is selected (multiple campaigns within one cell):
+  The bottom of the dashboard is the **Cumulative incremental installs** graph which shows the cumulative incremental installs per cell.
 
-* All selected campaigns will share the same holdout regions.
-* Incrementality insights will be presented at the cell level, and not at the individual campaign level.
+  **Note:** If **Channel level** measurement is selected (multiple campaigns within one cell):
 
-<Image align="center" alt="Channel level experiments dashboard cropped narrower.png" src="https://files.readme.io/4bcf80c6427e58d13b7ab0380033cb7e34852bd402150b2c05c075e5db3604a3-small-46014061198353.png" width="2862px" />
+  * All selected campaigns will share the same holdout regions.
+  * Incrementality insights will be presented at the cell level, and not at the individual campaign level.
+
+<Callout icon="far fa-circle-info" theme="info">
+
+### Note
+
+In a multi-app experiment:
+
+* Results at the cell level are combined across all the selected apps.
+* If split data is available, expand a cell in the **Experiment KPIs** table to see the results for each app.
+* Expand an app to see its campaigns. Campaigns show classic attribution data only.
+
+</Callout>
+
+  <Image src="https://files.readme.io/4bcf80c6427e58d13b7ab0380033cb7e34852bd402150b2c05c075e5db3604a3-small-46014061198353.png" alt="Channel level experiments dashboard cropped narrower.png" align="center" width="2862px" />
 
 </Accordion>
 
@@ -499,7 +552,7 @@ Keep the following in mind when working with geo design rules:
 
 | Trait | Description |
 | --- | --- |
-| Scope | Rules apply per app and country combination. |
+| Scope | Rules apply per app and country combination. In a multi-app experiment, the rules of all the selected apps are applied. |
 | Geographic granularity | Regions are defined at the state or sub-state level, depending on the country. |
 | Rule persistence | Rules remain active until deleted. |
 | Retroactivity | Rules apply only to geo designs calculated after the rule was saved. Active experiments are not affected. |
@@ -521,7 +574,7 @@ In **Incrementality for UA**, click the **Experiments** tab.
 For each experiment, you can see the:
 
 * **Experiment name**
-* **App** - sortable
+* **App** - sortable. Multi-app experiments show every measured app.
 * **Country** - sortable
 * **Media source**
 * **Dates** - The experiment date range
@@ -591,8 +644,9 @@ This section outlines some key traits and limitations of Incrementality for UA.
 | --- | --- |
 | Supported countries | Incrementality for UA currently supports experiments in the United States, India, Mexico, Brazil, Japan, Germany, Indonesia, Thailand, Turkey, Spain, South Korea, and France. Additional countries will be added as they become available. |
 | Supported campaign geo-targeting | Incrementality for UA supports campaigns that target a single, entire country. Campaigns that target multiple countries or specific regions within a country (for example, states or cities) aren't supported. |
-| Historical app engagement data | The app must have at least 120 days of install and/or in-app event data available. |
-| Minimum monthly non-organic installs | Each measured app must generate at least 10,000 non-organic installs per month to run a valid experiment. |
+| Historical app engagement data | Each measured app must have at least 120 days of install and/or in-app event data available. |
+| Recommended monthly non-organic installs | As a general benchmark, we recommend at least 10,000 non-organic installs per month for each measured app. The volume you actually need may be lower. AppsFlyer shows the volume requirement for your experiment when you set up its campaigns. |
+| Multi-app experiments | Measure the iOS and Android versions of an app in one experiment. A combined result is always available. Results for each app depend on the geo design. Websites and CTV apps aren't supported as measured apps. |
 | Supported media sources | Meta, Google Ads and TikTok, with the holdout applied automatically, plus any other AppsFlyer-integrated paid-media partner with a manual holdout. For other partners, the partner's platform must let you exclude (or avoid targeting) specific regions at the campaign level, at the country's region granularity (see below). Their campaigns must also record a campaign ID in AppsFlyer and have at least one attributed install in the last 30 days. |
 | Region granularity | Holdout regions are defined per country at the level below. Partners measured with a manual holdout must support location exclusion at this level. |
 | Apple Ads (Apple Search Ads) | Not recommended for manual-holdout experiments. Apple Ads location targeting can only include regions, so a holdout means including every region except the holdout ones, and refining location narrows the campaign's audience beyond the excluded regions. Apple Ads also doesn't support DMA-level targeting, which US experiments use for holdout regions. |
