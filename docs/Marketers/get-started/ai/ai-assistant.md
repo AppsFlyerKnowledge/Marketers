@@ -13,12 +13,12 @@ x-zendesk:
     - AI Assistant
     - Marketers
   created_at: '2025-08-26T08:30:32Z'
-  edited_at: '2026-11-03T11:05:48Z'
   id: 38423389662609
   locale: en-us
   section: AI
   section_id: 36348470056081
   url: https://support.appsflyer.com/hc/en-us/articles/38423389662609-AI-Assistant
+edited_at: "2026-12-31T11:57:16Z"
 ---
 > **At a glance:** The AI Assistant is your virtual analyst and platform knowledge helper in AppsFlyer. Use it to uncover insights, measure performance, identify top and low performers, explore campaign trends, and understand visual insights like tables and charts, either by asking questions directly in the AI Assistant or by using Analyze with AI from My Dashboards to investigate specific charts in context.
 
