@@ -103,6 +103,5 @@ When an in-app event is unattributed, meaning it's following a reinstall but for
 | Trait | Details |
 | --- | --- |
 | Ad revenue events<br /><br />(af\_ad revenue) | <ul><li>Unique user count is supported for ad revenue events for:<ul><li>Cohort on-day metrics</li><li>Cohort cumulative metrics in My Dashboards (from June 2025)</li><li>Activity metrics</li><li>SKAN metrics</li></ul></li><li>Unique user count isn't supported for ad revenue events for:<ul><li>Cumulative metrics in the Cohort & Retention dashboard</li><li>LTV metrics via Classic attribution method. **Note**: To clarify, this means that when looking at a dashboard with SSOT view, unique user metric for ad revenue events is available for SKAN data, but not Classic attribution data.</li></ul></li></ul> |
-</Accordion>
 
 <div data-zendesk-anchors="overview=about-unique-users 01H7Z1003GTTMRY072BXWDFNP0=about-unique-users h_01J52T4MT63JVJEQ050E2BXMVQ=use-cases h_01J52T9B4ZZH1TBW98YM5MY675=install-and-reinstall h_01J52T9B4ZYWQAGS3QHG99G3AS=install-and-reattribution h_01J531V2AKW8QP33B6K8QFH72R=install-and-reengagement h_01J52WPCZEBFP4RR0Y4ZC5TABK=unattributed-inapp-events h_01J52ZHXKYDG77PE70QZV63KY3=traits-and-limitations" />
