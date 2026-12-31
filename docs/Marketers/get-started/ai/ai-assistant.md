@@ -30,20 +30,39 @@ x-zendesk:
 
 The AI Assistant is your self-service analytics and guidance companion, built to help you uncover insights and make smarter decisions with AppsFlyer. Use it side by side with your dashboard data to quickly explore and understand your marketing performance.
 
-<Image align="center" alt="Animated demo of the AI Assistant chat window in AppsFlyer" src="https://files.readme.io/faf2113de852c5c8d3f66a41c1267a2c69b8704e05280ed4683374a569b0ba74-38726194531729.gif" width="645px" />
-
 <div id="what-you-can-do" />
 
-## **What you can do**
+## What you can do
 
-Ask the AI Assistant plain-language questions to get:
+Ask a question in plain language to analyze your data, check your setup, or get guidance. When you’re ready, take action from the same chat.
 
-* **Data-related answers**: performance insights, campaign trends, top and low performers, and more, drawing on My Dashboards metrics and dimensions as well as AppsFlyer's growing set of connected data sources.
-* **How-to guidance**: platform navigation, feature explanations, and setup help based on AppsFlyer's documentation.
-* **Platform management, without switching screens**: check app settings, SDK integration status, audit OneLink templates and links, and review the health of your cost and ad revenue integrations, all from the chat.
-* **Agent Hub run analysis**: ask questions about a completed Agent Hub run, right from where you're reviewing it. See <Anchor target="_blank" href="/marketers/docs/beta-agent-hub-overview#analyze-activity-with-ai-assistant">Agent Hub overview [Beta]</Anchor> to learn more.
+### Ask and act
 
-Responses can appear as text, tables, or charts, depending on what best fits your question.
+Areas marked **Act** can also make changes for you. The AI Assistant prepares the change, and nothing happens until you approve it.
+
+The following table shows what you can do in each area:
+
+| Area | What you can do | Try asking |
+| --- | --- | --- |
+| Campaign performance | Measure installs, cost, revenue, ROAS, retention, and LTV. Spot trends and top or low performers. | “Which media sources had the highest ROAS last week?” |
+| SKAN | Review SKAdNetwork performance for your iOS campaigns. | “How did my SKAN campaigns perform last month?” |
+| Web performance | See where web traffic comes from and which sources drive acquisitions and revenue. | “Which traffic sources drove the most web revenue this month?” |
+| Fraud (Protect360) | Check fraud KPIs, trends, and top fraud sources. | “How has my fraud rate changed over the last 7 days vs. the previous 7 days?” |
+| Incrementality for UA | Review your experiments and their results. | “What did my latest incrementality experiment show?” |
+| Audiences | Explore active audiences and audit partner connections. | “Which audiences aren’t connected to a partner?” |
+| OneLink and Smart Banners | Audit templates and links, and record Smart Banner performance.<br />**Act:** Create a OneLink link under an existing template. | “Show the daily click trend for my Smart Banners.”<br />“Create an email link that opens the sale page in my app.” |
+| Partner integrations | Review integration settings, attribution windows, postbacks, and event mappings. | “Which in-app events do we send to this partner?” |
+| Cost and ad revenue | Check the status of your cost and ad revenue integrations.<br />**Act:** Add or remove apps in an existing cost connection. | “Which cost integrations are active?”<br />“Add my iOS app to our AppLovin cost connection.” |
+| Apps and SDK | Check app settings and SDK integration status. | “What’s the attribution lookback window for my Android app?” |
+| Agent Hub runs | Ask about a completed run, including the reasoning behind its results. See <Anchor target="_blank" href="/marketers/docs/beta-agent-hub-overview#analyze-activity-with-ai-assistant">Agent Hub overview [Beta]</Anchor>. | “Why did the agent reach this conclusion?” |
+
+The data you can see depends on your AppsFlyer package and user permissions.
+
+### Get guidance
+
+Ask how-to questions about platform navigation, features, and setup. Answers are based on AppsFlyer’s documentation.
+
+Responses appear as text, tables, or charts, depending on your question.
 
 <div id="where-to-open-it" />
 
@@ -64,11 +83,9 @@ Responses can appear as text, tables, or charts, depending on what best fits you
 
 > 👍 **Tip!**
 >
-> The AI assistant will respond differently depending on which page you ask the question on.
->
-> * When using the chat in **My dashboards**, responses will be shown according to the selected apps unless you tell the AI otherwise.
-> * In any other page, the answer will be provided based on the first app in the account, unless you tell the AI otherwise.
-> * Up to 20 apps can be analyzed at a time.
+> * Use **@** or **+** to choose apps for your question.
+> * If you don’t choose any apps, the AI Assistant asks you to provide them.
+> * When you open the app selector from a dashboard, your current dashboard apps are selected by default.
 
 <div id="other-features" />
 
@@ -101,6 +118,40 @@ From a completed run in Agent Hub
 3. Ask your question. The AI Assistant opens with context from that run already loaded.
 
 </Accordion>
+
+<Accordion title="How to use AI Assistant in OneLink management">
+
+Describe the link you need in plain language, and the AI Assistant sets it up under an existing OneLink template.
+
+**To create a OneLink link:**
+
+1. From the side menu, select **Engage** > **OneLink management**.
+2. Select a OneLink template and click **Link Generator**.
+3. Pick a suggested prompt or describe your link. For example: “Create a link for our Black Friday email newsletter that opens the sale page in the app.”
+4. Answer any follow-up questions.
+5. Review the link details and approve. The link is created only after you approve it.
+6. Make sure your domain redirect allowlist includes every domain you redirect to.
+
+You can create up to 10 links per day per account. The AI Assistant and AppsFlyer MCP share this limit. Learn how to <Anchor target="_blank" href="/marketers/docs/create-deep-linking-and-redirection-links-for-your-campaigns-with-onelink#create-onelink-links-from-your-ai-tool">create OneLink links from your AI tool</Anchor>.
+
+</Accordion>
+
+## Choose which apps you’re asking about
+
+Type **@** or click **+** in the chat box to pick apps from a list. You don’t need to type app names or IDs, or guess between iOS and Android versions.
+
+**To choose apps:**
+
+1. Type **@** or click **+**.
+2. Search by app name or app ID, or browse by **Apps** or **Product line**.
+3. Select up to 10 apps.
+4. Ask your question.
+
+Use the arrow keys to move, **Enter** to select, **Shift** to select several, and **Esc** to close the list.
+
+If you don’t choose any apps, the AI Assistant asks you to provide them. When you open the app selector from a dashboard, your current dashboard apps are selected by default. Your selection resets when you start a new conversation.
+
+Answers show each app’s icon and name instead of its app ID. Hover over an icon to see the name and platform. If an answer covers more than two apps, select **+** to see the rest.
 
 <div id="conversation-history" />
 
@@ -148,7 +199,7 @@ The AI Assistant is powered by OpenAI's large language models, combined with App
 The AI Assistant draws on several AppsFlyer data sets to generate its answers:
 
 * **Knowledge Base and Developer Hub**: combined with your account-level information to provide accurate, relevant answers to how-to and setup questions.
-* **AppsFlyer's platform data and tools**: the same dimensions and metrics available in My Dashboards, plus a growing set of MCP tools that connect the AI Assistant directly to live account data and platform actions, including My Apps and OneLink management, and analytics measurement. Learn more in <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp">AppsFlyer MCP [Beta]</Anchor>.
+* **AppsFlyer’s platform data and tools**: the same dimensions and metrics available in My Dashboards, plus AppsFlyer MCP tools that connect the AI Assistant to live account data. These cover campaign, SKAN, and web performance, Protect360, Incrementality for UA, Audiences, OneLink, partner integrations, cost and ad revenue integrations, and app settings. With your approval, the tools can also create OneLink links and edit cost integrations. Learn more in <Anchor target="_blank" href="/marketers/docs/beta-appsflyer-mcp">AppsFlyer MCP [Beta]</Anchor>.
 
 Any account, user, or app information used to generate answers is restricted and used only according to your permissions.
 
@@ -197,7 +248,7 @@ These limitations apply to both the AI Assistant and Analyze with AI:
 | Sessions | Sessions expire after 4 hours of inactivity or if you manually choose to start a new conversation. |
 | Access | Only displays results for data and apps that the user has access to. |
 | Unsupported | No recommendations, anomaly detection, predictive analytics, or predictions at this stage. |
-| App scope | Up to 20 apps can be analyzed at a time. |
+| App scope | Up to 10 apps can be analyzed at a time. |
 
 These additional limitations apply to Analyze with AI only:
 
