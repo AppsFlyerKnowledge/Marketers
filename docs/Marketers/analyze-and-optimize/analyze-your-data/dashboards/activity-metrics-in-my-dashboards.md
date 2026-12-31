@@ -146,6 +146,8 @@ You can group and filter Activity metrics using:
   * Engagement type
   * Engagement destination
   * Install app store
+  * Monetization type
+  * Mediation platform (for ad revenue from November 24, 2026, onward. Not available for aggregate-level integrations)
 * Monthly time breakdown
   * App
   * Campaign
