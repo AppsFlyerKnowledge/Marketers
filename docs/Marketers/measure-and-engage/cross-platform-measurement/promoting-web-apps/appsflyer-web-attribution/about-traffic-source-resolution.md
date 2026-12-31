@@ -20,8 +20,7 @@ x-zendesk:
   locale: en-us
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/43518064765201-About-traffic-source-resolution
+  url: https://support.appsflyer.com/hc/en-us/articles/43518064765201-About-traffic-source-resolution
 ---
 > **At a glance:** Use traffic source resolution to identify the initial media source, campaign, and channel for each web visit, using the URL parameters and referrer data available at landing page load. This gives attribution the traffic-source context it needs to attribute downstream web events, including the user-acquisition event, accurately.
 
@@ -153,6 +152,8 @@ If no PID is found in the URL, AppsFlyer evaluates the `utm_source` and `utm_med
 | Google | cpm / display / banner / video / listing | dv360\_int |
 | dfa / dbm / dcm / doubleclick | cpm | dv360\_int |
 | Facebook / FB / Meta, metaweb\_int, facebook\_int | cpc / ppc / cpm / cpa / paidsocial / paid-social / paid\_social / paid | Facebook Ads |
+| facebook / fb / meta / th / msg / an | post / social / share / organic | facebook.com | 
+| instagram / ig | post / social / share / organic | instagram.com |
 | Bing / microsoft / ms | cpc / ppc / paidsearch / paid\_search / paid-search / search / paid | bingsearch\_int |
 | Yahoo / gemini | cpm / display / listing | yahoogemini\_int |
 | twitter, twitter\_int, twitterweb\_int | cpc / ppc / paid / paidsocial / paid-social / paid\_social | Twitter |
