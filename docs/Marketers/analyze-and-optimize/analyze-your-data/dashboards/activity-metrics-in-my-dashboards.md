@@ -19,56 +19,55 @@ x-zendesk:
   locale: en-us
   section: Dashboards
   section_id: 6550925337873
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/38874924986001-Activity-metrics-in-My-Dashboards
+  url: https://support.appsflyer.com/hc/en-us/articles/38874924986001-Activity-metrics-in-My-Dashboards
 ---
 > **At a glance:** Use Activity metrics in <Anchor target="_blank" href="/marketers/docs/my-dashboards">My Dashboards</Anchor> to quickly assess app performance, spot engagement trends, analyze revenue, and detect issues early, across any date range, with improved accuracy and flexibility.
-
+ 
 <div id="note" />
-
+ 
 > 📘 **Note**
 >
 > Net revenue metrics roll out gradually to clients throughout July - August 2026. If you don't see them yet, no action is needed; they will become available for your account during this period. See <Anchor target="_blank" href="/marketers/docs/bulletin-cohort-and-activity-metrics-update-in-my-dashboards">Bulletin: Cohort and Activity metrics update in My Dashboards</Anchor>.
-
+ 
 <div id="about-activity-metrics" />
-
+ 
 ## About Activity metrics
-
+ 
 The Activity metrics in My Dashboards allow users to analyze Activity, LTV, and Cohort data in one place. This allows you to monitor business performance and gain deeper insights by:
-
+ 
 * Analyze **user Activity and stickiness** with real-time relevance.
 * Measure **event performance, revenue, and session trends.**  
   Get unified visibility across **LTV, Actual, and Cohort** periods in a single dashboard.
 * Customize reports using **daily or monthly** (Active users) breakdown.
-
+ 
 Note: In My Dashboards, the term A**ctivity** has been renamed to **Actual**. This change clarifies that these metrics reflect real user actions during the selected date range and aren’t tied to LTV aggregation. Actual is also the default period for Sessions, Gross-Profit and Total Revenue.
-
+ 
 <div id="dashboard-information" />
-
+ 
 ## Dashboard information
-
+ 
 **Activity View**
-
+ 
 The **Activity view** template helps marketers quickly assess app performance, spot engagement trends, analyze revenue, and detect issues early, enabling faster, data-driven decisions across campaigns and platforms.
-
+ 
 **Adding widgets to your dashboard**
-
+ 
 You can add widgets to your dashboard by clicking the **+ Create new** button in the top-right of the dashboard,and select the type of widget you want to create: Table, KPI, Chart, in-app events table, in-app events chart, text, or Custom metric. More detailed instructions can be found <Anchor target="_blank" href="/marketers/docs/my-dashboards#add-widget">here</Anchor>.
-
+ 
 **Adding metrics to your chart or table**
-
-In the Chart Settings or Table Settings dialog,  click the Metrics + plus sign.
-
+ 
+In the Chart Settings or Table Settings dialog,  click the Metrics + plus sign.
+ 
 You can then add a Group by dimension and select Filters.
-
+ 
 More detailed instructions can be found <Anchor target="_blank" href="/marketers/docs/my-dashboards#add-metric">here</Anchor>.
-
+ 
 <div id="available-activity-metrics" />
-
+ 
 ## Available Activity metrics
-
+ 
 * All metrics besides Active users, Active users last 31 days, and DAU/MAU also support cohort periods and LTV.
-
+ 
 | **Metric** | **Description** |
 | --- | --- |
 | Active Users | <ul><li>Number of unique Active users who opened the app at least once during the selected period, based on sessions, as per the selected time breakdown setting.</li><li>If daily is selected, it's shown as DAU.</li><li>If monthly is selected, it’s shown as MAU.</li><li>When viewed in line charts, column charts, or a table grouped by date, it is shown as DAU.</li><li>For information about querying raw data reports for DAU and MAU, see: <Anchor target="_blank" href="/marketers/docs/calculate-daily-and-monthly-active-users-dau-and-mau">Calculate daily and monthly active users (DAU and MAU)</Anchor>.</li></ul> |
@@ -76,15 +75,15 @@ More detailed instructions can be found <Anchor target="_blank" href="/marketers
 | DAU/MAU | The rate of returning users (stickiness).<br /><br />For example, a DAU/MAU rate of 50% means that the average user opened the app on 15 out of the previous 31 days.<br /><br />The DAU/MAU rate is a measure of user stickiness and provides a snapshot of user retention.<br /><br />Formula: Daily Active users / Active users in the last 31 days |
 | Sessions | Sessions during the selected date range. |
 | Total Revenue | Revenue generated for the selected period. Revenue consists of in-app purchases and ad revenue. |
-| Net revenue | Net revenue for the selected period, aggregated from the af\_net\_revenue event parameter. For apps using ROI360 store revenue, this is gross revenue minus app store fees and taxes (Net = Gross - store fees - taxes); apps that send af\_net\_revenue themselves define the calculation. |
+| Net revenue | Net revenue for the selected period, aggregated from the af\_net\_revenue event parameter. For apps using ROI360 store revenue, this is gross revenue minus app store fees and taxes (Net = Gross - store fees - taxes); apps that send af\_net\_revenue themselves define the calculation. For daily Activity and Cohort metrics, from November 24, 2026, onward, Net revenue also includes ad revenue. For ad revenue events, net revenue is equal to revenue. |
 | First Visits | Number of first-time visits to a web app. Counted as rows where conversion\_name = first\_visit. Available for web apps only. |
 | Re-visits | Number of non-organic returning visits to a web app. Counted as rows where conversion\_name = revisit. Available for web apps only. |
 | User Acquisitions | Available for Cross-platform attribution or web apps. For web apps, User Acquisitions reflects First Visits unless a User Acquisition Event is configured. For mobile apps, User Acquisitions equals Installs. When viewing multiple apps together, User Acquisitions = Installs + First Visits (or the custom web event configured by the client). |
-
+ 
 <div id="available-in-app-metrics" />
-
+ 
 ## Available In-app metrics
-
+ 
 | **Metric** | **Description** |
 | --- | --- |
 | Conversion rate | Percentage of unique users (attributions) who perform the event. Formula: Event unique users / Attributions x 100 |
@@ -102,27 +101,27 @@ More detailed instructions can be found <Anchor target="_blank" href="/marketers
 | Net profit | Net revenue - Cost |
 | Net ROAS | Return on ad spend, based on net revenue.<br /><br />Formula: Net revenue / Cost * 100 |
 | Net ROI | Return on investment, based on net revenue.<br /><br />Formula: (Net revenue - Cost) / Cost * 100 |
-
+ 
 **Net revenue metrics**
-
-Net metrics (Net revenue, Net ROI, Net ROAS, Net ARPU, Net profit) show net revenue instead of gross revenue. Net revenue is whatever value is sent in af\_net\_revenue, and the advertiser defines the calculation (for example, revenue after store fees and/or taxes, gross margin, or revenue after service fees). For apps using ROI360 store revenue, AppsFlyer calculates it as gross minus app store fees and taxes (Net = Gross - store fees - taxes).
-
+ 
+Net metrics (Net revenue, Net ROI, Net ROAS, Net ARPU, Net profit) show net revenue instead of gross revenue. Net revenue is whatever value is sent in af\_net\_revenue, and the advertiser defines the calculation (for example, revenue after store fees and/or taxes, gross margin, or revenue after service fees). For apps using ROI360 store revenue, AppsFlyer calculates it as gross minus app store fees and taxes (Net = Gross - store fees - taxes). For daily Activity and Cohort metrics, from November 24, 2026, onward, Net revenue also includes ad revenue. For ad revenue events, net revenue is equal to revenue.
+ 
 The value comes from the af\_net\_revenue parameter of your in-app events, in the same way regular revenue metrics use af\_revenue. The value is in the transaction currency, expressed by af\_currency (default USD).
-
+ 
 How the value is populated:
-
+ 
 * If **ROI360 store revenue** is enabled for the app, AppsFlyer populates af\_net\_revenue automatically on the in-app purchase and subscription events it records.
 * Otherwise, the value comes from the af\_net\_revenue parameter you send in the in-app event.
 * If net revenue is not provided by either, the metric shows N/A.
-
+ 
 See <Anchor target="_blank" href="/marketers/docs/about-roi360-store-revenue">About ROI360 store revenue</Anchor> and <Anchor target="_blank" href="/marketers/docs/in-app-events-event-structure">In-app events - Event structure</Anchor>.
-
+ 
 <div id="supported-filter-and-group-by-dimensions" />
-
+ 
 ## Supported filter and group by dimensions
-
+ 
 You can group and filter Activity metrics using:
-
+ 
 * Daily time breakdown
   * Ad
   * Ad ID
@@ -155,20 +154,18 @@ You can group and filter Activity metrics using:
   * Month
   * Media source
   * Agency
-
+ 
 <div id="specifications-and-limitations" />
-
+ 
 ## Specifications and limitations
-
+ 
 | **Spec** | **Remark** |
 | --- | --- |
 | Time granularity | For Web, CTV, and PC and console apps, Cohort and Activity data is available at daily granularity only. Weekly and monthly breakdowns aren't supported for these platforms. |
-| Ad revenue | Real-time data is not supported. |
 | Net revenue metrics - periods | Supported for Activity and Cohort metrics. Not supported for LTV. |
-| Net revenue metrics - ad revenue | Ad revenue events are not included in net revenue metrics.<br /><br />**Tip:** To see net revenue that includes ad revenue, create a custom metric that adds ad revenue to net revenue, for example: Net revenue + Revenue (event: af\_ad\_revenue). See <Anchor target="_blank" href="/marketers/docs/beta-set-up-custom-metrics-in-my-dashboards">Set up custom metrics in My Dashboards</Anchor>. |
 | Net revenue metrics - attribution source | Not supported for SKAN and SSOT. |
 | Net revenue metrics - platforms | Android and iOS (mobile) only. |
-| Timezones | All metrics are supported in local timezones except these that are UTC only:<ul><li>Active users last 31 days</li><li>DAU/MAU</li><li>Active users with a monthly grouping (MAU)</li></ul> |
+| Timezones | All metrics are supported in local timezones except these that are UTC only:<ul><li>Active users last 31 days</li><li>DAU/MAU</li><li>Active users with a monthly grouping (MAU)</li><li>Ad revenue collected via S2S API</li></ul> |
 | Charts | Currently supports **DAU** in line or column format |
 | Widgets | KPI and table widgets support all Activity metrics. |
 | Daily data range | Limited to 90 days per view |
@@ -176,5 +173,6 @@ You can group and filter Activity metrics using:
 | Historical data | Up to 3 years (daily) |
 | Geo grouping | Based on geo at install time; limited to top 62 geos |
 | Unique Users from in-app events and Active Users | **Unique Users from in-app events** and **Active Users** in My Dashboards are based on a statistical estimation algorithm that reduces duplicate counting and provides a consistent view of user Activity. |
-
+ 
 <div data-zendesk-anchors="h_01KXNJ1RB3ZWVG9SASCRNSS9N1=note h_01K4Q11V7F3KCHT69SC90J54Q6=about-activity-metrics h_01K4Q11V7MV95K09VC3D0190V3=dashboard-information h_01K4Q11V7QY8DB1FNRG3AJBDWR=available-activity-metrics available-inapp-metrics=available-in-app-metrics h_01K4Q11V7Z4Y4TWT5E2J0354JA=available-in-app-metrics h_01K4Q11V86S336QH6ZG5XS5AWG=supported-filter-and-group-by-dimensions h_01K4Q11V8DCBT4CY5MJZ44X7SX=specifications-and-limitations" />
+ 
