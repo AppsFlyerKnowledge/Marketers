@@ -1117,383 +1117,479 @@ Advertisers manage agency and ad network access in the **Permissions tab** in th
 <div id="traits-and-limitations" />
 
 <Accordion title="Traits and limitations">
+  <Table>
+    <thead>
+      <tr>
+        <th>
+          Trait
+        </th>
 
-<Table>
-  <thead>
-    <tr>
-      <th>
-        Trait
-      </th>
-      <th>
-        Description
-      </th>
-    </tr>
-  </thead>
+        <th>
+          Description
+        </th>
+      </tr>
+    </thead>
 
-  <tbody>
-    <tr>
-      <td colSpan="2">
-        **Metrics & attribution methods**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        SSOT
-      </td>
-      <td>
-        * SSOT is turned on by default if both Android and iOS apps are selected.
-        * When attribution method is SSOT but SSOT isn't configured for iOS apps in SKAN Conversion Studio, data is incorrect.
-        * D7 metrics for organic attributions aren't supported.
-        * Organic attributions for Android aren't supported.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Cohort metrics
-      </td>
-      <td>
-        * Organic data of unique users and retention metrics doesn't include unattributed events. This can cause lower values for cohort metrics than for LTV metrics.
-        * For weekly and monthly time granularity, 4 cohort metrics can be added per table. If more are needed, they can be added in a separate table.
-          * There's no limit on cohort metrics when the time granularity is Daily
-        * A date range of up to 90 days can be chosen.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Cohort periods
-      </td>
-      <td>
-        * The conversion period is referred to as Day 0, Week 0, or Month 0. The next period after the conversion is referred to as Day 1, Week 1, or Month 1, and so on.
-        * AppsFlyer cohort periods are based on calendar units, not the exact install timestamp. This may result in discrepancies when comparing AppsFlyer cohort data with networks that define cohort periods based on specific install timestamp (meaning a day is the 24-hour post-install period after the install timestamp, etc.).
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Active Users, Active Users last 31 days, and DAU/MAU
-      </td>
-      <td>
-        * Active Users last 31 days and DAU/MAU metrics do not support groupings in charts.
+    <tbody>
+      <tr>
+        <td>
+          **Metrics & attribution methods**
+        </td>
 
-        The total values might be lower than the sum of the values when grouped by any dimension.
+        <td>
 
-        The total is the distinctive number of users, while in some cases a user can be counted in more than one grouping.
+        </td>
+      </tr>
 
-        For example, if a user performed a UA session and a reengagement session within the time range, the user will be counted under 2 different media sources (the retargeting network and the UA network/organic).
-      </td>
-    </tr>
-    <tr>
-      <td>
-        In-app events table or in-app events charts
-      </td>
-      <td>
-        * Group by Event name must be the primary dimension and cannot be removed.
-        * Metrics are supported only for the LTV (user lifetime) period.
-        * Count, Unique users, or Revenue metrics are available.
-        * Attribution sources:  Classic (default), SSOT (default in SSOT views), SKAN
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Assisted installs
-      </td>
-      <td>
-        * From August 1, 2024, assisted installs are available in any timezone.
-        * For data July 31, 2024 and earlier, assisted installs are only available when viewing data in UTC timezone.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Cross-platform
-      </td>
-      <td>
-        For cross-platform requirements and limitations, see <Anchor target="_blank" href="/marketers/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Event widgets and the Events template
-      </td>
-      <td>
-        Cohort data isn't supported. The exception is Revenue and Unique users on Day 2 and Day 7, which are available for the SSOT attribution method only.
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Time: date ranges & data freshness**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Historical data
-      </td>
-      <td>
-        * LTV metrics has up to 25 months (2 years + 1 month).
-        * Activity metrics has up to:
-          * 3 years for daily metrics
-          * 1 year for monthly metrics
-        * Cohort metrics include data starting from October 1, 2024.
-        * Uninstalls metrics for the D0-D180 period include data starting from November 2026.
-        * Date range has up to:
+      <tr>
+        <td>
+          SSOT
+        </td>
 
-          * 3 years for Impressions, clicks, cost, attributions, and LTV metrics
-        * Activity and Cohort metrics:
-          * Up to 12 months for monthly
-        * Weekly and monthly data is displayed in UTC timezone.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Data freshness
-      </td>
-      <td>
-        Real-time data is not available for weekly and monthly cohorts, and for grouping or filtering by App version and OS version. Real-time is also not available for Web, CTV, or PC and console apps for Cohort metrics. This doesn't apply to LTV metrics for CTV and PC and console apps, which remain available in real-time.
+        <td>
+          * SSOT is turned on by default if both Android and iOS apps are selected.
+          * When attribution method is SSOT but SSOT isn't configured for iOS apps in SKAN Conversion Studio, data is incorrect.
+          * D7 metrics for organic attributions aren't supported.
+          * Organic attributions for Android aren't supported.
+        </td>
+      </tr>
 
-        Activity metrics (Classic attribution) have the following data freshness:
+      <tr>
+        <td>
+          Cohort metrics
+        </td>
 
-        * **Web apps:** Up to 3.5 hours
-        * **CTV, PC, and console apps:** Up to 50 minutes
-        * **Mobile apps:** Up to 70 minutes
+        <td>
+          * Organic data of unique users and retention metrics doesn't include unattributed events. This can cause lower values for cohort metrics than for LTV metrics.
+          * For weekly and monthly time granularity, 4 cohort metrics can be added per table. If more are needed, they can be added in a separate table.
+            * There's no limit on cohort metrics when the time granularity is Daily
+          * A date range of up to 90 days can be chosen.
+        </td>
+      </tr>
 
-        The update applies to Classic attribution only. Cross-platform data freshness remains daily.
+      <tr>
+        <td>
+          Cohort periods
+        </td>
 
-        **Note**: For Web, CTV, and PC and console apps, the Installs, re-engagements, and re-attributions metrics are now served from our AI-ready data pipeline (migrated between July 21 and August 10, 2026). This means these metrics for these platforms now show up with a delay instead of continuously.
+        <td>
+          * The conversion period is referred to as Day 0, Week 0, or Month 0. The next period after the conversion is referred to as Day 1, Week 1, or Month 1, and so on.
+          * AppsFlyer cohort periods are based on calendar units, not the exact install timestamp. This may result in discrepancies when comparing AppsFlyer cohort data with networks that define cohort periods based on specific install timestamp (meaning a day is the 24-hour post-install period after the install timestamp, etc.).
+        </td>
+      </tr>
 
-        Data will only show after it has been completed (meaning at the end of the day, week or month). However, data, where some of the install data has been completed, such as some data has finished (post-install time) and others haven't started yet, will be displayed.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Ad revenue time zone
-      </td>
-      <td>
-        Depends on your integration type. See <Anchor target="_blank" href="/marketers/docs/roi360-guide-ad-revenue-attribution#understand-time-zones">Understand time zones</Anchor>.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Attribution dates date range
-      </td>
-      <td>
-        If your computer is set to a timezone where it's a specific day, and the app timezone in AppsFlyer is for a timezone where it's still the previous day, "Today" isn't an option in the date range picker. For example, if, according to your computer settings, it's Monday, but according to your app timezone in AppsFlyer, it's still Sunday.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Week and Month time breakdowns
-      </td>
-      <td>
-        * Week and month time breakdowns are available only for Cohorted metrics and for the "Active Users" Activity metric (which supports monthly breakdown only). Weekly and monthly time breakdowns aren't available for Web, CTV, or PC and console apps — Cohort and Activity data is daily-only for these platforms.
-        * **Unique users**, **retention** and **conversion rate** metrics are not available if the data includes installs from before November 2022.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Changing app timezone settings
-      </td>
-      <td>
-        If you've changed your app's timezone configuration, historical data from before the change is only available when viewing the dashboard in UTC. To access this data, switch the dashboard's timezone setting to UTC manually.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Intraday SRN impressions and clicks
-      </td>
-      <td>
-        Self-reporting networks (SRNs) don't update impression and click data on the standard intraday cadence. This data is collected only a few times a day. As a result, impressions and clicks from SRNs might be missing from dashboards during the day. To view complete data for a specific date, review the dashboards on the following day, after the SRN completes its reporting cycles.
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Filtering, dimensions & scale limits**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Filter dimensions
-      </td>
-      <td>
-        Filters at the widget level also take into account filters set at the dashboard level. If there's a conflict, data doesn't display.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Geo
-      </td>
-      <td>
-        Aggregation by geo is based on the geo where the install occurred.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Multiple apps
-      </td>
-      <td>
-        * Up to 100 apps can be selected. However, if more than 5 apps are selected, only the following dimensions are available to group by and filter:
-          * Attribution type
-          * Media source
-          * Campaign
-          * Geo
-          * Agency
-          * Channel
-          * Source
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Filter and value limit
-      </td>
-      <td>
-        All dimension-based filters (for example, **Media source**, **Campaign**, **Adset**, **Ad**, **Site ID**, **Channel**) display up to **2,000 values**. If a dimension contains more than 2,000 values, some values might not appear in the list.
+      <tr>
+        <td>
+          Active Users, Active Users last 31 days, and DAU/MAU
+        </td>
 
-        To view a missing value, first apply a narrowing filter, such as selecting a relevant media source. This reduces the number of possible values and enables the missing value to appear.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Media source name standardization
-      </td>
-      <td>
-        Media source names are standardized to ensure consistent grouping and reporting across My Dashboards.
+        <td>
+          * Active Users last 31 days and DAU/MAU metrics do not support groupings in charts.
 
-        When data is received from partners, incoming values may be transformed before being displayed in the dashboards and metrics. This standardization aligns different naming variations under a single, unified media source name.
+          The total values might be lower than the sum of the values when grouped by any dimension.
 
-        Examples:
+          The total is the distinctive number of users, while in some cases a user can be counted in more than one grouping.
 
-        | Incoming value from media source | Displayed in My Dashboards |
-        | --- | --- |
-        | facebook | Facebook Ads |
-        | Facebook Ads | Facebook Ads |
-        | twitter | Twitter |
-        | Twitter | Twitter |
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Heavy affiliate traffic
-      </td>
-      <td>
-        For apps with heavy affiliate traffic, grouping or filtering impressions or clicks by Ad set, Ad set ID, Ad, Ad ID, or Site ID displays NA. These restrictions apply when daily impressions plus clicks exceed 100 million and do not apply to SRN networks, such as Meta, Google, TikTok, Snapchat, LinkedIn, and others. This limitation affects dashboards and aggregated APIs only. Attribution and raw data are not affected
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Tables & charts display limits**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Table
-      </td>
-      <td>
-        Max columns: 100
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Multiple metrics
-      </td>
-      <td>
-        * For line, bar, and column charts: Maximum 10 metrics per chart widget.
-        * For combo charts: Maximum 5 metrics per chart widget.
-        * Donut charts don't support multiple metrics.
-        * Group by dimensions aren't available when multiple metrics are selected.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Charts
-      </td>
-      <td>
-        When grouping by a dimension, charts can display up to dimension values. For example, when grouping data by media source, the top 10 media sources display.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Conditional formatting
-      </td>
-      <td>
-        Rule based coloring:
+          For example, if a user performed a UA session and a reengagement session within the time range, the user will be counted under 2 different media sources (the retargeting network and the UA network/organic).
+        </td>
+      </tr>
 
-        * Up to **five** conditions are supported.
-        * If multiple conditions apply to the same value, only the **first** matching rule is applied.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        [Compare in tables](/docs/my-dashboards#compare-in-tables)
-      </td>
-      <td>
-        * Rounded values may show unexpected % change. If the displayed metric is rounded (for example, eCPI shown as **0.01 vs. 0.01**) but the underlying values differ (for example, **0.0123 vs. 0.0189**), the table may display a noticeable percentage change such as **20%**
-        * Small changes may display as 0%. Very small percentage differences (for example, **0.3%**) may round to **0%** in the table.
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Exporting data**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Export table data
-      </td>
-      <td>
-        Limited up to top 100,000 rows
-      </td>
-    </tr>
-    <tr>
-      <td>
-        [Table Export data](/docs/my-dashboards#export-data)
-      </td>
-      <td>
-        Table exports include up to 4 group by dimensions, and all of them appear in the exported CSV file. Additional groupings are ignored.
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Access & navigation**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        My Dashboards
-      </td>
-      <td>
-        The My Dashboards section in the side menu shows up to 7 of your most recently viewed or pinned dashboards.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Agency and Adnets
-      </td>
-      <td>
-        * Agencies can grant ad networks access to My Dashboards data, if the agency received access from the advertiser.
-      </td>
-    </tr>
-    <tr>
-      <td colSpan="2">
-        **Legacy & migration quirks**
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Retention and cohort data
-      </td>
-      <td>
-        Migrated devices have no install record. As such, they aren't associated with any cohort, and can't be shown in the Retention and Cohort reports.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Legacy unattributed organic in-apps mode
-      </td>
-      <td>
-        If your app uses the legacy **Unattributed organic in-apps** mode, real-time **organic Active Users** may appear lower than expected. Values correct automatically after the current day completes. For the most accurate real-time view, we recommend switching to **first-install mode**.  
-        Learn more about <Anchor target="_blank" href="/marketers/docs/measure-reinstalls#unattributed-organic-inapps">Unattributed organic in-apps mode</Anchor> and <Anchor target="_blank" href="/marketers/docs/measure-reinstalls#attributed-to-the-first-install">first-install mode</Anchor>.
-      </td>
-    </tr>
-  </tbody>
-</Table>
+      <tr>
+        <td>
+          In-app events table or in-app events charts
+        </td>
 
+        <td>
+          * Group by Event name must be the primary dimension and cannot be removed.
+          * Metrics are supported only for the LTV (user lifetime) period.
+          * Count, Unique users, or Revenue metrics are available.
+          * Attribution sources:  Classic (default), SSOT (default in SSOT views), SKAN
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Assisted installs
+        </td>
+
+        <td>
+          * From August 1, 2024, assisted installs are available in any timezone.
+          * For data July 31, 2024 and earlier, assisted installs are only available when viewing data in UTC timezone.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Cross-platform
+        </td>
+
+        <td>
+          For cross-platform requirements and limitations, see <Anchor target="_blank" href="/marketers/docs/cross-platform-in-my-dashboards">Cross-platform in My Dashboards</Anchor>.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Event widgets and the Events template
+        </td>
+
+        <td>
+          Cohort data isn't supported. The exception is Revenue and Unique users on Day 2 and Day 7, which are available for the SSOT attribution method only.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Time: date ranges & data freshness**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Historical data
+        </td>
+
+        <td>
+          * LTV metrics has up to 25 months (2 years + 1 month).
+          * Activity metrics has up to:
+            * 3 years for daily metrics
+            * 1 year for monthly metrics
+          * Cohort metrics include data starting from October 1, 2024.
+          * Uninstalls metrics for the D0-D180 period include data starting from November 2026.
+          * Date range has up to:
+
+            * 3 years for Impressions, clicks, cost, attributions, and LTV metrics
+          * Activity and Cohort metrics:
+            * Up to 12 months for monthly
+          * Weekly and monthly data is displayed in UTC timezone.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Data freshness
+        </td>
+
+        <td>
+          Real-time data is not available for weekly and monthly cohorts, and for grouping or filtering by App version and OS version. Real-time is also not available for Web, CTV, or PC and console apps for Cohort metrics. This doesn't apply to LTV metrics for CTV and PC and console apps, which remain available in real-time.
+
+          Activity metrics (Classic attribution) have the following data freshness:
+
+          * **Web apps:** Up to 3.5 hours
+          * **CTV, PC, and console apps:** Up to 50 minutes
+          * **Mobile apps:** Up to 80 minutes
+
+          The update applies to Classic attribution only. Cross-platform data freshness remains daily.
+
+          **Note**: For Web, CTV, and PC and console apps, the Installs, re-engagements, and re-attributions metrics are now served from our AI-ready data pipeline (migrated between July 21 and August 10, 2026). This means these metrics for these platforms now show up with a delay instead of continuously.
+
+          Data will only show after it has been completed (meaning at the end of the day, week or month). However, data, where some of the install data has been completed, such as some data has finished (post-install time) and others haven't started yet, will be displayed.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Ad revenue time zone
+        </td>
+
+        <td>
+          Depends on your integration type. See <Anchor target="_blank" href="/marketers/docs/roi360-guide-ad-revenue-attribution#understand-time-zones">Understand time zones</Anchor>.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Attribution dates date range
+        </td>
+
+        <td>
+          If your computer is set to a timezone where it's a specific day, and the app timezone in AppsFlyer is for a timezone where it's still the previous day, "Today" isn't an option in the date range picker. For example, if, according to your computer settings, it's Monday, but according to your app timezone in AppsFlyer, it's still Sunday.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Week and Month time breakdowns
+        </td>
+
+        <td>
+          * Week and month time breakdowns are available only for Cohorted metrics and for the "Active Users" Activity metric (which supports monthly breakdown only). Weekly and monthly time breakdowns aren't available for Web, CTV, or PC and console apps — Cohort and Activity data is daily-only for these platforms.
+          * **Unique users**, **retention** and **conversion rate** metrics are not available if the data includes installs from before November 2022.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Changing app timezone settings
+        </td>
+
+        <td>
+          If you've changed your app's timezone configuration, historical data from before the change is only available when viewing the dashboard in UTC. To access this data, switch the dashboard's timezone setting to UTC manually.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Intraday SRN impressions and clicks
+        </td>
+
+        <td>
+          Self-reporting networks (SRNs) don't update impression and click data on the standard intraday cadence. This data is collected only a few times a day. As a result, impressions and clicks from SRNs might be missing from dashboards during the day. To view complete data for a specific date, review the dashboards on the following day, after the SRN completes its reporting cycles.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Filtering, dimensions & scale limits**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Filter dimensions
+        </td>
+
+        <td>
+          Filters at the widget level also take into account filters set at the dashboard level. If there's a conflict, data doesn't display.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Geo
+        </td>
+
+        <td>
+          Aggregation by geo is based on the geo where the install occurred.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Multiple apps
+        </td>
+
+        <td>
+          * Up to 100 apps can be selected. However, if more than 5 apps are selected, only the following dimensions are available to group by and filter:
+            * Attribution type
+            * Media source
+            * Campaign
+            * Geo
+            * Agency
+            * Channel
+            * Source
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Filter and value limit
+        </td>
+
+        <td>
+          All dimension-based filters (for example, **Media source**, **Campaign**, **Adset**, **Ad**, **Site ID**, **Channel**) display up to **2,000 values**. If a dimension contains more than 2,000 values, some values might not appear in the list.
+
+          To view a missing value, first apply a narrowing filter, such as selecting a relevant media source. This reduces the number of possible values and enables the missing value to appear.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Media source name standardization
+        </td>
+
+        <td>
+          Media source names are standardized to ensure consistent grouping and reporting across My Dashboards.
+
+          When data is received from partners, incoming values may be transformed before being displayed in the dashboards and metrics. This standardization aligns different naming variations under a single, unified media source name.
+
+          Examples:
+
+          | Incoming value from media source | Displayed in My Dashboards |
+          | -------------------------------- | -------------------------- |
+          | facebook                         | Facebook Ads               |
+          | Facebook Ads                     | Facebook Ads               |
+          | twitter                          | Twitter                    |
+          | Twitter                          | Twitter                    |
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Heavy affiliate traffic
+        </td>
+
+        <td>
+          For apps with heavy affiliate traffic, grouping or filtering impressions or clicks by Ad set, Ad set ID, Ad, Ad ID, or Site ID displays NA. These restrictions apply when daily impressions plus clicks exceed 100 million and do not apply to SRN networks, such as Meta, Google, TikTok, Snapchat, LinkedIn, and others. This limitation affects dashboards and aggregated APIs only. Attribution and raw data are not affected
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Tables & charts display limits**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Table
+        </td>
+
+        <td>
+          Max columns: 100
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Multiple metrics
+        </td>
+
+        <td>
+          * For line, bar, and column charts: Maximum 10 metrics per chart widget.
+          * For combo charts: Maximum 5 metrics per chart widget.
+          * Donut charts don't support multiple metrics.
+          * Group by dimensions aren't available when multiple metrics are selected.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Charts
+        </td>
+
+        <td>
+          When grouping by a dimension, charts can display up to dimension values. For example, when grouping data by media source, the top 10 media sources display.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Conditional formatting
+        </td>
+
+        <td>
+          Rule based coloring:
+
+          * Up to **five** conditions are supported.
+          * If multiple conditions apply to the same value, only the **first** matching rule is applied.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          [Compare in tables](/docs/my-dashboards#compare-in-tables)
+        </td>
+
+        <td>
+          * Rounded values may show unexpected % change. If the displayed metric is rounded (for example, eCPI shown as **0.01 vs. 0.01**) but the underlying values differ (for example, **0.0123 vs. 0.0189**), the table may display a noticeable percentage change such as **20%**
+          * Small changes may display as 0%. Very small percentage differences (for example, **0.3%**) may round to **0%** in the table.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Exporting data**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Export table data
+        </td>
+
+        <td>
+          Limited up to top 100,000 rows
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          [Table Export data](/docs/my-dashboards#export-data)
+        </td>
+
+        <td>
+          Table exports include up to 4 group by dimensions, and all of them appear in the exported CSV file. Additional groupings are ignored.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Access & navigation**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          My Dashboards
+        </td>
+
+        <td>
+          The My Dashboards section in the side menu shows up to 7 of your most recently viewed or pinned dashboards.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Agency and Adnets
+        </td>
+
+        <td>
+          * Agencies can grant ad networks access to My Dashboards data, if the agency received access from the advertiser.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          **Legacy & migration quirks**
+        </td>
+
+        <td>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Retention and cohort data
+        </td>
+
+        <td>
+          Migrated devices have no install record. As such, they aren't associated with any cohort, and can't be shown in the Retention and Cohort reports.
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          Legacy unattributed organic in-apps mode
+        </td>
+
+        <td>
+          If your app uses the legacy **Unattributed organic in-apps** mode, real-time **organic Active Users** may appear lower than expected. Values correct automatically after the current day completes. For the most accurate real-time view, we recommend switching to **first-install mode**.<br />Learn more about <Anchor target="_blank" href="/marketers/docs/measure-reinstalls#unattributed-organic-inapps">Unattributed organic in-apps mode</Anchor> and <Anchor target="_blank" href="/marketers/docs/measure-reinstalls#attributed-to-the-first-install">first-install mode</Anchor>.
+        </td>
+      </tr>
+    </tbody>
+  </Table>
 </Accordion>
 
 <div data-zendesk-anchors="h_01HSE6E4XTVG6EKSF318D01BEW=about-my-dashboards h_01HSE6E4XTRFV4ABNDV135B2BP=get-started procedures%E2%80%94set-up-your-dashboard=proceduresusing-the-platform h_01HT2EG6X5NQCM9MD7R689WFCF=proceduresusing-the-platform h_01HSZPQ31R0F4JV685WC2Z5WX8=create-dashboard h_01HSZPQ31S6TY5MZ70N9DFRQD0=add-widget h_01K0EZY2BYJQ8D2ABK1NA3VNPB=add-metric h_01KSHNVHZ6HC9AD3SVZ6771DKS=add-custom-dimensions-to-your-dashboard h_01KSHNZS19EDZ174G6RT2DCXQ0=suggested-custom-dimensions h_01M5APVNWBBYS15VE7ET9V49YG=pre-built-retargeting-campaigns-dimension h_01KSHNZS1BYJ2KYG2CFCSYA3AS=example-use-cases h_01KSHPQ8MASYKDY9DMX8H906QW=procedures h_01KSHNNAGKRN4VH0ZRHXDNWZBR=create-a-custom-dimension h_01KSHNNAGKJDHNRGSR7M74368R=edit-or-delete-a-custom-dimension h_01KSHNNAGKS88D6NDNFY1RPMY3=use-a-custom-dimension-in-a-widget h_01KSHNNAGKDJ32PK32V96ETH9Q=traits-and-limitations::b86d548 h_01KQ477EZD55HEHVXC39T0N22H=order-table-data-by-metric limitations::4059e7a7=limitations h_01KQ47B08EPZPXYB6SA8GXPZNQ=limitations h_01K5ZZFKAP5T1GQKBHATK4XA6X=skan-data h_01KCNS97640WH2AEE2BX5YA4D7=skan-and-appsflyer-data-scope-differences h_01K5ZZJGTGNC0RDKJN1MZJET8G=available-skan-metrics h_01K5ZZJGTMHH8DWNZ8Q0XQ9BE0=supported-dimensions h_01K5ZZJGTMMS4TJNWVC2GGGPM9=how-to-use h_01K9Y9XFD69DZCDD0QPGPRZ4E6=crossplatform-dashboard h_01HTM4FT86HXQT6845D63GRCPW=view-dashboard h_01KQPT13R22WNGZDN9ZWHTJD35=my-dashboards-preferences h_01KQPT5117YJYDHEV7Q1KK5XZM=theme autosave=auto-save h_01KQPT5QED6HT0KJ03A3QR0YBJ=auto-save h_01KQPT8ZK96SP4KRAQQZ1EZQPG=data-labels h_01HT2EKBMP6C255FTAZSXGJ9S5=concepts h_01HT2ERXJWAQ9AYCT3TMG22H4A=metrics h_01JNX32FZ03X7EXX2H5BZ8Q5MR=custom-metrics h_01HT2EMPAD9WVRF90QFRQBEBKV=periods h_01HT2EMPADSGATYMMWP5FJ2QX5=calculation h_01HT2ERXJXTCPZ50PQ2AFX5V9B=attribution-method h_01HT2ERXJXWS8SYAF11K2CS6PT=group-by-dimensions h_01JYKHSVE502QSPKFTGKMBHGZA=ssot-supported-dimension-metrics h_01KH5WT9GG7N8Y0VCPTHJT8KA3=metrics-breakdown-support installs-reattributions-reengagements=installs-re-attributions-re-engagements h_01KH5X19Y38V52A0WDATJJ30KP=installs-re-attributions-re-engagements cost-impressions-clicks-ctr-clicktoinstall-rate-ipm-ecpi=cost-impressions-clicks-ctr-click-to-install-rate-ipm-ecpi h_01KH5X6EF48PYGB0GA4T89MAP4=cost-impressions-clicks-ctr-click-to-install-rate-ipm-ecpi h_01KH5X8X366P618T5CNGH74RY3=click-through-view-through total-revenue-roas-roi-arpu-grossprofit-sessions=total-revenue-roas-roi-arpu-gross-profit-sessions h_01KH5XKVGX7GR56C20HPCHCTJE=total-revenue-roas-roi-arpu-gross-profit-sessions total-revenue-roas-roi-arpu-grossprofit-sessions-retention-rate=total-revenue-roas-roi-arpu-gross-profit-sessions-retention-rate h_01KH5XW5RAR2SEWZCMPVPXCGJ2=total-revenue-roas-roi-arpu-gross-profit-sessions-retention-rate inapp-events-unique-users-count-revenue-ecpi-conversion-rate-average-count=in-app-events-unique-users-count-revenue-ecpi-conversion-rate-average-count h_01KH5Y49E6K2KFS3NX5EX0TN42=in-app-events-unique-users-count-revenue-ecpi-conversion-rate-average-count h_01KH60ZDTRW2NV7HG4G3QQXHS4=active-users h_01KH6126RG34ECQZHXE7XCT4R5=active-users-last-31-days h_01KH6148DH5APNTDVJJF2X5EM8=daumau h_01KH6169WFG3XS2M865H1714Z6=uninstalls h_01KH61AKF20CGENVFXSNVBFY8C=assisted-installs h_01KH61CEHXTTRYW19SN37QQRVY=skan-duplicates h_NEW_FVRV_ID=first-visits-re-visits first-visits-revisits=first-visits-re-visits h_01KH61E4J8MN8TQAZR8JYWY1WS=multiple-metrics-in-a-table h_01KH61F4TD5ZYN82C1FQHF765K=multiple-groupings-in-a-table h_01JQ425AQ62G2X7NARN0N339A4=date-range-and-time-granularity h_01JQ42ASVZE0EGKET51PZSMHNH=dashboard-level h_01JQ42D1PZVJV29G5E7T4C3B74=widget-level h_01KADZ6ZQCXKK126C5ST86CPJP=stacked-area-charts h_01JYNM9Z09W799ZDFCMZM9GQGR=combo-charts 01J9GKX4G40DPKB2SQR4A0Y9KR=compare-to h_01KATH2DE2C6GNXX056876S8KR=compare-in-tables h_01KATH56Q6P9Z4V8HRZG981TF4=comparison-period-options h_01KATHCWPZHC456C5DWXBC2EHN=how-to-add-a-compare-to-in-tables h_01KATHF2DV34G0A8V063ZP99F1=use-case-example h_01JYZWQ5KZ3TQ4DKPJBF4EW0EC=conditional-formatting h_01KF0E9Z4SG9TZNQY3ZJMG9T12=available-formatting-types h_01KF0EPNEPCA2K6A0WD9Y76R88=how-to-apply-conditional-formatting h_01G8QRAG5J7EXZC8NSSKP95KGX=view-types h_01KJ53F0KG44TJCVGQ3KSPVKNG=late-event-dates h_01KJ53H1ASSKNYMJ3TJHFGRYDB=understand-event-dates-and-late-events h_01KJ53GPR604J068WMMHXG6NJF=what-are-late-events h_01KJ53GPR69K8EGMHKCYRB8M7K=how-dashboards-determine-the-event-date h_01KJ53GPR86J5ZHVK97AN6JJQD=example-event-date-differences-between-utc-and-utc-8 h_01HTM0KJA8979PBYGV4HMGDXWB=additional-information h_01J0JZXV1885HNZKTAVPTYMRBF=dashboard-templates h_01KRG7CHX5TRV8V57CTBRWS0NM=migration-to-my-dashboards-from-events-overview-and-activity-dashboards h_01KRG7CW0C8A6WGH10Y32GK4JR=match-legacy-dashboards-to-my-dashboards h_01KRG7CW0EQF9PH5HSNNCPN765=open-the-replacement-template-or-view h_01K91XBAWX1B3QP56DV21ZB5C9=export-data h_01K91XPFMVFBFHA7R0PWC5K1FC=how-it-works h_01KD7NHPD68HB2YDM3NENTQW30=agency-and-ad-networks h_01KD7P33GZMS80BFDB3A1SCCES=agency-access h_01KD7P3BTBTH9YD59P5NXVT3XN=ad-network-access h_01KD7PA5MHPFEWR6WY1SKEEGVS=configure-settings h_01HTM0KJA8TB44TSV5N2151N4N=traits-and-limitations" />
