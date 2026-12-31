@@ -15,12 +15,12 @@ x-zendesk:
     - Web Attribution
     - Agencies
   created_at: '2026-02-04T13:46:22Z'
-  edited_at: '2026-11-29T11:00:20Z'
   id: 43518064765201
   locale: en-us
   section: AppsFlyer Web Attribution
   section_id: 43560690387729
   url: https://support.appsflyer.com/hc/en-us/articles/43518064765201-About-traffic-source-resolution
+edited_at: "2026-12-31T07:19:37Z"
 ---
 > **At a glance:** Use traffic source resolution to identify the initial media source, campaign, and channel for each web visit, using the URL parameters and referrer data available at landing page load. This gives attribution the traffic-source context it needs to attribute downstream web events, including the user-acquisition event, accurately.
 
