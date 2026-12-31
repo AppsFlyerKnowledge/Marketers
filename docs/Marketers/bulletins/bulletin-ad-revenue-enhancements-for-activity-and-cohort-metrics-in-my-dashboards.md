@@ -3,10 +3,10 @@ title: >-
   Bulletin: Ad revenue enhancements for Activity and Cohort metrics in My
   Dashboards
 deprecated: false
-hidden: false
+edited_at: '2026-12-31T12:01:06Z'
+hidden: true
 metadata:
   robots: index
-edited_at: "2026-12-31T12:01:06Z"
 ---
 <table>
   <thead>
